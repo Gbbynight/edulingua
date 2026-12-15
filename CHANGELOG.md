@@ -1,5 +1,24 @@
 # CHANGELOG
 
+## [0.8.2] – 16/12/2026 – Lưu trữ lâu dài, bài tập truyện, giáo viên nhận xét, CI
+### Lưu trữ file (Object Storage)
+- Bộ lưu trữ 2 chế độ: `local` (ổ đĩa) và `s3` (Supabase Storage / Cloudflare R2 / AWS S3 / MinIO) – bắt buộc khi chạy Vercel. File riêng tư, chỉ đọc qua API có phân quyền; bản ghi âm mã hóa AES-256-GCM **trước** khi gửi lên bộ lưu trữ; phát audio truyện hỗ trợ tua (HTTP Range) trên cả hai chế độ.
+- Chạy trên Vercel mà chưa cấu hình S3 → báo lỗi rõ ràng (không ghi vào ổ đĩa tạm rồi mất). Trạng thái lưu trữ hiện ở Admin và `/api/v1/health`.
+- Sao lưu / khôi phục: `npm run storage:backup|storage:restore` (kiểm tra SHA-256; bản ghi vẫn mã hóa trong bản sao lưu).
+- Thời hạn lưu trữ & quyền xóa áp dụng cả bản ghi kể lại.
+### Bài tập truyện (5 truyện)
+- Mỗi truyện: 5 câu đọc hiểu, 4 câu từ vựng (trắc nghiệm/điền từ – chấm tự động, giải thích sau khi nộp), kể lại câu chuyện (viết có đếm từ & từ khóa gợi ý, ghi âm tùy chọn). Lưu mọi lượt làm, làm lại nhiều lần. Phần kể lại **không tự chấm điểm**.
+- Đáp án không gửi xuống trình duyệt trước khi nộp. Seed không ghi đè nội dung/bài tập/trạng thái đã có.
+### Giáo viên – kết quả đọc truyện
+- *Lớp → Kết quả đọc truyện*: bảng học sinh × truyện (tiến độ đọc, số bản ghi, điểm bài tập, trạng thái nhận xét); trang chi tiết: nghe bản ghi đọc thành tiếng & kể lại, xem từng câu, **nhận xét + đánh giá 1–5 sao** → học sinh thấy trên trang truyện.
+- Chỉ học sinh trong lớp mình (GV khác → 404); mỗi lần nghe bản ghi ghi nhật ký `recording.teacher_listen`.
+### Khác
+- Ảnh minh họa Stitch luôn dùng 17 file WebP trong repo (bỏ phụ thuộc liên kết `lh3.googleusercontent.com`, bỏ khỏi CSP); kiểm thử bảo đảm đủ file.
+- Sửa cảnh báo build: truy cập ổ đĩa động làm Vercel đóng gói cả dự án vào hàm máy chủ.
+- `npm run azure:check` để kiểm tra khóa Azure thật.
+- GitHub Actions `.github/workflows/ci.yml`.
+- Migration `0006_story_exercises`.
+
 ## [0.8.1] – 16/12/2026 (bổ sung)
 - Giảm số lượt truy vấn CSDL nối tiếp khi bắt đầu làm bài và mở phòng thi (chạy song song): 10 → 7 lượt đi–về.
 - Hướng dẫn triển khai Vercel: cùng vùng CSDL, lưu trữ file (`docs/DEPLOYMENT.md`); biến `DB_LOG=1` để đo truy vấn.

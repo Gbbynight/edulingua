@@ -1,6 +1,6 @@
-import { and, count, eq, gte, lt } from "drizzle-orm";
+import { and, count, eq, gte, isNotNull, lt } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { aiUsageEvents, storyRecordings, wordRecordings } from "../db/schema";
+import { aiUsageEvents, storyExerciseAttempts, storyRecordings, wordRecordings } from "../db/schema";
 import { ApiError } from "../http";
 import { deleteStoredFile } from "../storage";
 import type { Accent, PronunciationAssessor } from "../ai/pronunciation";
@@ -91,12 +91,17 @@ export function retentionDays() {
 /** Xóa bản ghi quá hạn (file mã hóa + dòng CSDL). Chạy định kỳ: npm run recordings:purge */
 export async function purgeExpiredRecordings(db: DB, now = new Date()) {
   const days = retentionDays();
-  if (!days) return { story: 0, word: 0, days };
+  if (!days) return { story: 0, word: 0, retell: 0, days };
   const cutoff = new Date(now.getTime() - days * 86_400_000);
   const s = await db.select({ id: storyRecordings.id, filePath: storyRecordings.filePath }).from(storyRecordings).where(lt(storyRecordings.createdAt, cutoff));
   const w = await db.select({ id: wordRecordings.id, filePath: wordRecordings.filePath }).from(wordRecordings).where(lt(wordRecordings.createdAt, cutoff));
+  const oldRetell = and(lt(storyExerciseAttempts.createdAt, cutoff), isNotNull(storyExerciseAttempts.retellAudioPath));
+  const rt = await db.select({ id: storyExerciseAttempts.id, filePath: storyExerciseAttempts.retellAudioPath }).from(storyExerciseAttempts).where(oldRetell);
   for (const r of [...s, ...w]) await deleteStoredFile(r.filePath);
+  for (const r of rt) if (r.filePath) await deleteStoredFile(r.filePath);
   await db.delete(storyRecordings).where(lt(storyRecordings.createdAt, cutoff));
   await db.delete(wordRecordings).where(lt(wordRecordings.createdAt, cutoff));
-  return { story: s.length, word: w.length, days };
+  // Bài kể lại: chỉ xóa file ghi âm, giữ bài viết & điểm
+  await db.update(storyExerciseAttempts).set({ retellAudioPath: null, retellAudioMs: null }).where(oldRetell);
+  return { story: s.length, word: w.length, retell: rt.length, days };
 }

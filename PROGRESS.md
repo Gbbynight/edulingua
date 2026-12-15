@@ -1,18 +1,32 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **15/12/2026** • Phiên bản: **0.8.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu)**
+Cập nhật: **15/12/2026** • Phiên bản: **0.8.2** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
 | 1. Phân tích tài liệu | ✅ `docs/PROJECT-AUDIT.md`, `docs/REQUIREMENTS-TRACEABILITY.md` |
 | 2. Thiết kế kỹ thuật | ✅ `docs/ARCHITECTURE.md`, `docs/IMPLEMENTATION-PLAN.md`, `docs/ACCEPTANCE-CRITERIA.md` |
 | 3. Nền tảng | ✅ 15/12/2026 |
-| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
+| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## Kết quả kiểm thử mới nhất (v0.8.1)
-Lint ✅ • TypeScript ✅ • Build ✅ • Unit 71/71 ✅ • Integration 48/48 ✅ • E2E 29/29 ✅ (desktop có micro giả lập + mobile 390px) • **Tổng 148/148**. Chưa kiểm thử: chấm phát âm với khóa Azure thật; Safari/iOS thật.
+## Kết quả kiểm thử mới nhất (v0.8.2)
+Lint ✅ • TypeScript ✅ • Build ✅ (0 cảnh báo) • Unit 77/77 ✅ • Integration 58/58 ✅ (PostgreSQL thật + S3 giả lập) • E2E 30/30 ✅ (desktop có micro giả lập + mobile 390px) • **Tổng 165/165** (148 ca cũ + 17 ca mới). CI GitHub Actions: đã thiết lập. Chưa kiểm chứng: Azure với khóa thật; S3 thật của nhà cung cấp (đã kiểm thử bằng máy chủ S3 giả lập); Safari/iOS thật.
 Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md](docs/TEST-REPORT.md).
+
+## v0.8.2 – Lưu trữ lâu dài, bài tập truyện, giáo viên nhận xét, CI
+**Đã hoạt động (có kiểm thử tự động):**
+- Lưu trữ file 2 chế độ (ổ đĩa / S3), mã hóa bản ghi trước khi lưu, phân quyền, xóa, sao lưu – khôi phục; báo lỗi rõ khi chạy Vercel chưa cấu hình S3.
+- 5 truyện có bài tập đọc hiểu, từ vựng (chấm tự động), kể lại (viết/ghi âm) – lưu mọi lượt.
+- Giáo viên xem kết quả đọc truyện của lớp, nghe bản ghi, nhận xét & đánh giá sao; học sinh thấy nhận xét.
+- Ảnh Stitch dùng hoàn toàn từ repo; GitHub Actions CI.
+
+**Chưa kiểm chứng / tồn tại:**
+- **Azure Pronunciation Assessment chưa chạy với khóa thật** (chưa được cung cấp khóa) → chưa nghiệm thu chấm điểm phát âm. Có lệnh `npm run azure:check` để kiểm tra ngay khi có khóa.
+- **S3 thật** (Supabase/R2/AWS) chưa thử – mới kiểm thử với máy chủ S3 giả lập (s3rver). Cần thử trên Vercel sau khi cấu hình.
+- **CI**: tệp workflow đã tạo nhưng lần chạy đầu tiên trên GitHub cần xem kết quả ở tab Actions.
+- Bài tập của 5 truyện do nhóm tự soạn – chờ giáo viên rà soát; truyện GV tải lên chưa có công cụ soạn bài tập.
+- Phần kể lại không có chấm tự động (cần AI + giáo viên duyệt – chưa làm).
 
 ## v0.8.1 – Gia sư phát âm & quản lý học liệu
 **Đã hoạt động thực tế (có kiểm thử):**
@@ -70,7 +84,7 @@ Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 - Thông báo trạng thái **mất mạng / kết nối lại**; trang `/forbidden`, 404, `/privacy` (dự thảo).
 
 ## Còn cần hoàn thiện
-**Giai đoạn 4 (còn lại, theo thứ tự):** Luyện nói bước 2–5 (ghi âm, IndexedDB, STT, AI, nói lại – cần khóa API để chấm) → Kho truyện (câu hỏi đọc hiểu, bài tập từ vựng, kể lại; GV nghe bản ghi) → Từ điển (1.000 từ, Chạm để Nói, âm vị – sau PoC) → Ôn HSG: thêm câu hỏi cho 8 đề còn lại, audio bản xứ cho bài nghe, gợi ý chấm bài viết bằng AI (GV duyệt) → Placement Test → GV: nghe ghi âm, sửa điểm AI → Admin: CMS soạn/nhập câu hỏi, giám sát AI/chi phí, sao lưu.
+**Giai đoạn 4 (còn lại, theo thứ tự):** Luyện nói bước 2–5 (ghi âm, IndexedDB, STT, AI, nói lại – cần khóa API để chấm) → Từ điển (1.000 từ, Chạm để Nói, âm vị – sau PoC) → Ôn HSG: thêm câu hỏi cho 8 đề còn lại, audio bản xứ cho bài nghe, gợi ý chấm bài viết bằng AI (GV duyệt) → Placement Test → GV: nghe ghi âm, sửa điểm AI → Admin: CMS soạn/nhập câu hỏi, giám sát AI/chi phí, sao lưu.
 
 **Thiếu sót của nền tảng hiện tại:** quên/đổi mật khẩu, hồ sơ cá nhân, yêu cầu xóa dữ liệu, đăng nhập Google.
 
@@ -87,6 +101,7 @@ Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 Phân công rà soát học liệu • Phê duyệt gamification • Nhà cung cấp AI cho PoC • Đăng nhập Google Workspace • Rà soát pháp lý thông báo dữ liệu • Ảnh bìa truyện "The Windmill Dream".
 
 ## Nhật ký giai đoạn
+- **16/12/2026 – v0.8.2**: Lưu trữ S3 + sao lưu, bài tập 5 truyện, GV nghe bản ghi & nhận xét, ảnh Stitch nội bộ, CI GitHub Actions; 165 kiểm thử.
 - **15/12/2026 – v0.8.1**: Đối soát & bảo toàn dữ liệu từ vựng, “Chạm để Nói” dùng chung, hạn mức/xóa/lưu trữ bản ghi, từ điển lọc–gợi ý–phân trang, quản lý học liệu GV/Admin; 148 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 5 (v0.8.0)**: Nhập 3.000 từ Oxford vào từ điển, lệnh nhập Excel, nhãn CEFR; 125 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 4 (v0.7.0)**: Kho truyện tương tác: chữ chạy, tra từ, ghi âm câu/từ (mã hóa), chấm âm vị qua Azure khi có khóa, GV tải truyện – Admin duyệt; 116 kiểm thử.

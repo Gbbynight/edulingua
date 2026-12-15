@@ -17,6 +17,7 @@ import {
 } from "drizzle-orm/pg-core";
 import { sql } from "drizzle-orm";
 import type { PronunciationResult } from "@/lib/pronunciation";
+import type { StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
 
 // ---------- Enums ----------
 export const roleEnum = pgEnum("user_role", ["STUDENT", "TEACHER", "ADMIN"]);
@@ -191,8 +192,33 @@ export const stories = pgTable("stories", {
   source: text("source"),
   rightsConfirmed: boolean("rights_confirmed").notNull().default(false),
   createdBy: uuid("created_by").references(() => users.id, { onDelete: "set null" }),
+  /** Bài tập sau truyện: đọc hiểu, từ vựng, kể lại (có đáp án – không gửi xuống trình duyệt trước khi nộp). */
+  exercises: jsonb("exercises").$type<StoryExercises>(),
   ...timestamps,
 });
+
+/** Một lượt làm bài tập truyện (đọc hiểu + từ vựng chấm tự động; kể lại do giáo viên nhận xét). */
+export const storyExerciseAttempts = pgTable(
+  "story_exercise_attempts",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    storyId: uuid("story_id").notNull().references(() => stories.id, { onDelete: "cascade" }),
+    answers: jsonb("answers").$type<Record<string, string | number>>().notNull(),
+    results: jsonb("results").$type<StoryExerciseResult[]>().notNull(),
+    score: integer("score").notNull(),
+    maxScore: integer("max_score").notNull(),
+    retellText: text("retell_text"),
+    retellAudioPath: varchar("retell_audio_path", { length: 200 }),
+    retellAudioMs: integer("retell_audio_ms"),
+    teacherRating: smallint("teacher_rating"),
+    teacherComment: text("teacher_comment"),
+    reviewedBy: uuid("reviewed_by").references(() => users.id, { onDelete: "set null" }),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("story_ex_attempts_user_story_idx").on(t.userId, t.storyId, t.createdAt)],
+);
 
 export const recordingStatusEnum = pgEnum("recording_status", ["PENDING_AI", "ASSESSED", "FAILED"]);
 

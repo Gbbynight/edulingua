@@ -6,8 +6,8 @@ const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
-  // lh3.googleusercontent.com: ảnh Stitch gốc khi chưa chạy `npm run assets:fetch`
-  "img-src 'self' data: blob: https://lh3.googleusercontent.com",
+  // Ảnh Stitch dùng file WebP trong repo – không cho phép tải ảnh từ liên kết ngoài
+  "img-src 'self' data: blob:",
   "font-src 'self'",
   "media-src 'self' blob:",
   "connect-src 'self'",

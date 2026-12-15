@@ -31,6 +31,9 @@ npm run dev               # http://localhost:3000 (chế độ phát triển –
 npm run build && npm start
 ```
 
+## Kiểm thử tự động (GitHub Actions)
+Mỗi lần đẩy mã lên `main` hoặc mở Pull Request, workflow `.github/workflows/ci.yml` chạy: lint, TypeScript, unit + integration (PostgreSQL 16 thật, S3 giả lập), build, E2E Playwright (desktop + mobile). Xem kết quả ở tab **Actions** của repository.
+
 ## Tài khoản thử nghiệm (dữ liệu giả lập)
 
 Mật khẩu mặc định: `EduLingua@2026` (đổi bằng biến `SEED_DEMO_PASSWORD`; **không dùng ở production**).
@@ -45,7 +48,11 @@ Mật khẩu mặc định: `EduLingua@2026` (đổi bằng biến `SEED_DEMO_PA
 
 ## Kho truyện: audio, ghi âm & chấm phát âm
 - **Tải truyện**: giáo viên vào *Kho truyện* (`/teacher/stories`) dán nội dung, có thể kèm file audio đọc mẫu (mp3/m4a/ogg/wav ≤ 25 MB), khai báo nguồn gốc và xác nhận quyền sử dụng. Quản trị viên duyệt ở `/admin/stories`; học sinh chỉ đọc được truyện đã xuất bản. **Không tải sách/tạp chí có bản quyền khi chưa được phép.**
-- **File lưu ở đâu**: thư mục `STORAGE_DIR` (mặc định `./storage`, không công khai qua URL). Cần sao lưu thư mục này cùng CSDL.
+- **File lưu ở đâu** (`STORAGE_DRIVER`):
+  - `local` (mặc định): thư mục `STORAGE_DIR` (`./storage`) trên máy chủ có ổ đĩa (VPS, máy trường).
+  - `s3`: Object Storage tương thích S3 (Supabase Storage, Cloudflare R2, AWS S3…) – **bắt buộc khi chạy Vercel**. Tạo bucket **riêng tư**, điền `S3_*` trong `.env` / Vercel (xem `.env.example`). Trang Admin và `/api/v1/health` báo trạng thái lưu trữ.
+  - File không có URL công khai; chỉ đọc qua API sau khi kiểm tra quyền. Bản ghi âm được mã hóa trước khi gửi lên bộ lưu trữ.
+  - Sao lưu / khôi phục file: `npm run storage:backup -- <thư-mục>` / `npm run storage:restore -- <thư-mục>` (kèm sao lưu CSDL và cất giữ `RECORDING_ENCRYPTION_KEY`).
 - **Bản ghi âm học sinh** được mã hóa AES-256-GCM bằng `RECORDING_ENCRYPTION_KEY` (`npm run setup` tự tạo). Mất khóa = không mở lại được bản ghi cũ – hãy cất khóa an toàn.
 - **Chấm phát âm từng âm (kiểu ELSA)** cần Azure Speech – Pronunciation Assessment. Tạo tài nguyên *Speech* trên Azure, điền vào `.env`:
   ```
@@ -54,6 +61,8 @@ Mật khẩu mặc định: `EduLingua@2026` (đổi bằng biến `SEED_DEMO_PA
   AI_SPEECH_REGION=southeastasia
   ```
   Khi chưa điền, học sinh vẫn ghi âm, nghe lại và so với giọng mẫu; hệ thống báo “chưa cấu hình” và **không tạo điểm**. Cấu hình xong, bấm “Chấm lại” trên bản ghi cũ để chấm.
+  Kiểm tra khóa thật trước khi dùng: `npm run azure:check -- mau.wav "The water was too low." en-US` (file WAV 16 kHz mono ghi giọng người đọc đúng câu).
+- **Bài tập truyện**: mỗi truyện có 5 câu đọc hiểu, 4 câu từ vựng (chấm tự động) và phần kể lại (viết và/hoặc ghi âm – giáo viên nhận xét, đánh giá 1–5 sao). Giáo viên xem ở *Lớp → Kết quả đọc truyện*: tiến độ, nghe bản ghi đọc/kể lại của học sinh lớp mình (mỗi lần nghe đều ghi nhật ký).
 
 ## Từ điển & quản lý từ vựng
 - Học sinh: `/student/dictionary` – lọc CEFR/từ loại, tra Anh–Việt/Việt–Anh, gợi ý khi gõ, “Chạm để Nói” ở từng từ (cả trong Sổ tay và khi chạm từ trong truyện).

@@ -8,6 +8,7 @@ import { importVocabulary } from "./vocab-import";
 import type { VocabRow } from "../../lib/vocab-import";
 import { EXAM_SETS, SPEAKING_TOPICS, STORIES } from "./seed-data/content";
 import { STORY_BODIES } from "./seed-data/story-bodies";
+import { STORY_EXERCISES } from "./seed-data/story-exercises";
 import { EXAM_CONTENT } from "./seed-data/exam-questions";
 import { currentSchoolYear } from "../../lib/learning";
 
@@ -96,9 +97,22 @@ export async function seedDatabase(db: DB, opts: { log?: (...a: unknown[]) => vo
     const extra = STORY_BODIES[s.slug];
     // Dữ liệu mẫu tự biên soạn: xuất bản ở môi trường dev/test để thử chức năng (vẫn chờ GV rà soát chuyên môn)
     const content = extra ? { body: extra.body, source: extra.source, rightsConfirmed: true, status: "PUBLISHED" as const } : {};
-    await db.insert(stories).values({ status: "DRAFT", ...s, ...content }).onConflictDoUpdate({ target: stories.slug, set: { ...s, ...content } });
+    const exercises = STORY_EXERCISES[s.slug] ?? null;
+    await db
+      .insert(stories)
+      .values({ status: "DRAFT", ...s, ...content, exercises })
+      // Chạy lại seed KHÔNG ghi đè nội dung, bài tập, trạng thái xuất bản đã có
+      .onConflictDoUpdate({
+        target: stories.slug,
+        set: {
+          ...s,
+          body: sql`coalesce(${stories.body}, excluded.body)`,
+          source: sql`coalesce(${stories.source}, excluded.source)`,
+          exercises: sql`coalesce(${stories.exercises}, excluded.exercises)`,
+        },
+      });
   }
-  log(`✔ ${STORIES.length} truyện mẫu tự biên soạn (đã có nội dung đọc)`);
+  log(`✔ ${STORIES.length} truyện mẫu tự biên soạn (nội dung đọc + bài tập)`);
 
   let questionCount = 0;
   for (const e of EXAM_SETS) {

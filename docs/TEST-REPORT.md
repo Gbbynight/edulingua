@@ -1,5 +1,29 @@
 # TEST-REPORT – Báo cáo kiểm thử
 
+## Lần chạy mới nhất – v0.8.2 (16/12/2026)
+
+| Hạng mục | Kết quả |
+|---|---|
+| Lint, TypeScript strict, Build production | ✅ 0 lỗi, 0 cảnh báo |
+| Unit | ✅ 77/77 (thêm `assets.test.ts`: đủ 17 ảnh WebP, không dùng liên kết tạm; `story-exercises.test.ts`: nội dung 5 truyện, không lộ đáp án, chấm, đếm từ) |
+| Integration | ✅ 58/58 (thêm `storage.test.ts` 4 ca trên máy chủ S3 giả lập: đọc/ghi/tua/xóa, bản ghi mã hóa trên S3 + phân quyền + xóa object, sao lưu S3 → khôi phục sang ổ đĩa, Vercel chưa cấu hình; `story-exercises.test.ts` 6 ca: bài tập không đáp án, nộp – chấm – kể lại mã hóa, kiểm tra đầu vào, báo cáo lớp & phạm vi GV, nghe bản ghi có nhật ký + nhận xét, xóa & hết hạn lưu trữ) |
+| E2E | ✅ 30/30 (thêm `story-exercises.spec.ts`: HS làm bài + ghi âm kể lại → GV xem lớp, nghe, nhận xét; GV khác bị chặn → HS thấy nhận xét) |
+
+**Tổng: 165 ca, 165 đạt** (148 ca cũ chạy lại đều đạt).
+
+**Chưa kiểm chứng:** Azure với khóa thật; Object Storage thật của nhà cung cấp; Safari/iOS thật; lần chạy đầu của GitHub Actions.
+
+Lỗi phát hiện ở đợt này:
+| # | Lỗi | Cách sửa |
+|---|---|---|
+| 23 | Trên Vercel, `resolveAsset` kiểm tra ổ đĩa không thấy `public/` → quay về liên kết ảnh tạm của Google | Luôn dùng `/images/stitch/*.webp`; test bảo đảm đủ file |
+| 24 | Build cảnh báo truy cập ổ đĩa động → Vercel đóng gói cả dự án vào hàm máy chủ | Đánh dấu `turbopackIgnore` cho bộ lưu trữ cục bộ |
+| 25 | Sao lưu lỗi khi chưa có file nào (thư mục đích chưa tạo) | Tạo thư mục trước |
+| 26 | Seed chạy lại ghi đè nội dung & trạng thái xuất bản truyện | Chỉ điền khi trống (`coalesce`), không đổi trạng thái |
+| 27 | Thông báo đáp án bị lặp dấu chấm (“too low..”) | Bỏ dấu câu cuối trước khi ghép |
+
+---
+
 ## Lần chạy mới nhất – v0.8.1 (15/12/2026, Từ điển & Gia sư phát âm)
 
 | Hạng mục | Kết quả |

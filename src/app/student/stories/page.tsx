@@ -93,8 +93,8 @@ export default async function StoriesHub({ searchParams }: { searchParams: Promi
           ))}
         </div>
         <PhaseNotice>
-          Đã có: đọc truyện với chữ chạy theo lời đọc, chỉnh tốc độ, chạm tra từ & lưu sổ tay, ghi âm từng câu/từng từ và theo dõi tiến độ.
-          Chấm phát âm từng âm cần dịch vụ chấm phát âm thật (đang chờ nhà trường cấu hình). Câu hỏi đọc hiểu, bài tập từ vựng và kể lại truyện sẽ làm ở đợt sau.
+          Có: đọc truyện với chữ chạy theo lời đọc, chỉnh tốc độ, chạm tra từ & lưu sổ tay, ghi âm từng câu/từng từ và theo dõi tiến độ.
+          Mỗi truyện có câu hỏi đọc hiểu, bài tập từ vựng và phần kể lại (giáo viên nhận xét). Chấm phát âm từng âm cần dịch vụ chấm phát âm thật (đang chờ nhà trường cấu hình).
         </PhaseNotice>
       </div>
     </>

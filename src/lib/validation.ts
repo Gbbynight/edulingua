@@ -157,3 +157,6 @@ export function parseVocabListParams(sp: URLSearchParams) {
   }
   return vocabListSchema.parse(o);
 }
+
+export const storyAnswersSchema = z.record(z.string().max(20), z.union([z.number().int().min(0).max(20), z.string().max(100)])).refine((o) => Object.keys(o).length <= 40, "Quá nhiều câu trả lời.");
+export const storyReviewSchema = z.object({ rating: z.number().int().min(1, "Chọn 1–5 sao.").max(5), comment: z.string().trim().max(2000).optional() });

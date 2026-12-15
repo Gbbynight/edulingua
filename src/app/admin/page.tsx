@@ -4,6 +4,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { roleCounts } from "@/server/services/admin.service";
 import { retentionDays, usageSummary } from "@/server/services/pronunciation-core";
+import { storageStatus } from "@/server/storage";
 import { PERMISSIONS, ROLES, ROLE_LABEL_VI, ROLE_PERMISSIONS, type Permission } from "@/lib/rbac";
 import { PhaseNotice } from "@/components/ui/Status";
 
@@ -38,6 +39,9 @@ export default async function AdminHome() {
             </li>
           ))}
         </ul>
+        <p className={`mt-3 rounded-lg border p-3 text-sm ${storageStatus().ok ? "border-emerald-200 bg-success-container" : "border-red-200 bg-error-container"}`} data-testid="storage-status">
+          <b>Lưu trữ file (audio, bản ghi âm):</b> {storageStatus().message}
+        </p>
         <p className="mt-3 text-sm" data-testid="ai-usage">
           Chấm phát âm tháng này: <b>{usage.month.toLocaleString("vi-VN")}</b> lượt gọi ({usage.monthOk.toLocaleString("vi-VN")} thành công) •
           hạn mức toàn trường {usage.monthlyTotal ? usage.monthlyTotal.toLocaleString("vi-VN") : "không giới hạn"}/tháng •

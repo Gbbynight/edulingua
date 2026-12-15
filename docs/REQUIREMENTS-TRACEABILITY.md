@@ -17,7 +17,7 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R4.3 | Bước 1: từ vựng, IPA, nghĩa, nghe mẫu | 5 bước | `/student/speaking/[slug]` | 🟡 nghe = TTS trình duyệt; audio bản xứ ⏳ | E2E |
 | R4.4 | Bước 2–5: câu hỏi/dàn ý, ghi âm, STT, chấm IPA, AI nhận xét, nói lại | 5 bước, Mobile 5 bước | – | ⏳ GĐ4 (sau PoC) | – |
 | R5.1 | Kho truyện 3 level, 5 truyện | Thư viện | `/student/stories`, `/teacher/stories`, `/admin/stories`, `story.service.ts` | ✅ 5 truyện tự biên soạn có nội dung; GV tải truyện + audio, Admin duyệt; tiến độ đọc | integration `stories`, E2E `stories.spec` |
-| R5.2 | Audio 0.8/1.0/1.2x, popup tra từ, Read Aloud, đọc hiểu, từ vựng, kể lại | Read Aloud | `/student/stories/[slug]`, `StoryReader`, `ReadAloudPanel` | 🟡 nghe + chữ chạy, tốc độ, tra từ, ghi âm câu/từ (mã hóa), chấm âm vị qua Azure khi có khóa; đọc hiểu/bài tập từ vựng/kể lại ⏳ | unit `story-text`, `pronunciation`; E2E `stories.spec` |
+| R5.2 | Audio 0.8/1.0/1.2x, popup tra từ, Read Aloud, đọc hiểu, từ vựng, kể lại | Read Aloud | `StoryReader`, `ReadAloudPanel`, `StoryExercises`, `story-exercise.service.ts` | ✅ nghe + chữ chạy, tốc độ, tra từ, ghi âm; đọc hiểu + từ vựng (chấm tự động), kể lại (viết/ghi âm, GV nhận xét); 🟡 chấm phát âm chờ khóa Azure | unit `story-exercises`, integration `story-exercises`, E2E `stories.spec`, `story-exercises.spec` |
 | R6.1 | Ngân hàng đề lọc khối/kỹ năng/4 mức độ | Ngân hàng đề | `/student/hsg` | 🟡 lọc chạy; 2/10 đề có câu hỏi mẫu (chờ rà soát) | E2E |
 | R6.2 | Làm bài có đồng hồ, tự lưu, chấm, giải thích, Mistake Bank | Làm bài, Kết quả | `/exam/[id]`, `/student/hsg/result/[id]`, `/student/hsg/mistakes`, `exam.service.ts` | ✅ trắc nghiệm & điền từ; tự luận Viết/Nói ⏳ | unit `grading`, integration `exam-flashcard`, E2E `exam.spec` |
 | R6.3 | Rubric Nói 5 tiêu chí, Viết 4 tiêu chí, Teacher Override | Hiệu chỉnh điểm AI | – | ⏳ GĐ4 | – |
@@ -31,7 +31,7 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R9.1 | GV: tạo lớp/đội tuyển, mã gia nhập, danh sách HS | Teacher LMS | `/teacher`, `/teacher/classes/[id]` | ✅ | integration, E2E |
 | R9.2 | GV: giao bài, đặt hạn | Teacher LMS | `CreateAssignmentForm`, API | ✅ | integration, E2E |
 | R9.3 | GV chỉ xem lớp mình | – | `getTeacherClass` | ✅ | integration, E2E |
-| R9.4 | GV: tỷ lệ làm bài, điểm TB, nghe ghi âm, sửa điểm, xuất Excel/PDF | Teacher LMS, Hiệu chỉnh | `/teacher/classes/[id]/results`, `report.service.ts`, `report-export.ts` | 🟡 tỷ lệ, điểm TB, xem bài, Excel/PDF ✅ (đề HSG); nghe ghi âm & sửa điểm AI ⏳ | unit `class-report`, integration `teacher-report`, E2E `teacher-report.spec` |
+| R9.4 | GV: tỷ lệ làm bài, điểm TB, nghe ghi âm, sửa điểm, xuất Excel/PDF | Teacher LMS, Hiệu chỉnh | `/teacher/classes/[id]/results`, `/teacher/classes/[id]/stories`, `report.service.ts`, `story-exercise.service.ts` | ✅ đề HSG (Excel/PDF, chấm bài viết); ✅ đọc truyện: nghe bản ghi, nhận xét, đánh giá sao; 🟡 sửa điểm AI phát âm (chờ khóa) | integration `teacher-report`, `story-exercises`; E2E |
 | R10.1 | Admin: quản lý tài khoản, phân quyền | Admin Portal | `/admin/users`, API | ✅ | integration, E2E |
 | R10.2 | Admin: nhật ký, ma trận RBAC | Admin Portal | `/admin`, `/admin/audit` | ✅ | E2E |
 | R10.3 | CMS học liệu, import/export, ngân hàng câu hỏi | Admin Portal | – | ⏳ GĐ4 | – |
@@ -53,3 +53,10 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | V4 | Nhập/xuất Excel, không trùng, không mất nghĩa | `vocab-excel.ts`, `db/vocab-import.ts` | ✅ | integration (xuất→nhập), CLI |
 | V5 | AI đề xuất định nghĩa/ví dụ ở trạng thái chờ duyệt | – | ⏳ chưa làm (cần khóa LLM) | – |
 | V6 | Rà soát nguồn gốc & quyền sử dụng | `docs/CONTENT-SOURCES.md` | 🟡 cần nhà trường xác nhận | – |
+
+## Bổ sung v0.8.2
+| Mã | Yêu cầu | Vị trí | Trạng thái | Kiểm thử |
+|---|---|---|---|---|
+| S1 | Lưu trữ file lâu dài khi triển khai Vercel (Object Storage), mã hóa, phân quyền, xóa, sao lưu | `src/server/storage.ts`, `storage-backup.ts`, `npm run storage:backup/restore` | ✅ (S3 giả lập); 🟡 S3 thật chưa thử | integration `storage` |
+| S2 | Ảnh minh họa Stitch dùng file trong repo | `src/lib/assets.ts`, `public/images/stitch` | ✅ | unit `assets` |
+| S3 | Kiểm thử tự động khi cập nhật mã | `.github/workflows/ci.yml` | 🟡 đã tạo, chờ xem lần chạy đầu | – |

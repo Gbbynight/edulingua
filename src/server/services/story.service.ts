@@ -101,7 +101,7 @@ export async function createStory(db: DB, actor: Actor, input: StoryUploadInput,
     const ext = STORY_AUDIO_TYPES[audio.mime];
     if (!ext) throw new ApiError(422, "VALIDATION", "Định dạng audio chưa hỗ trợ (dùng mp3, m4a, ogg, wav).", { audio: "Định dạng audio chưa hỗ trợ (mp3, m4a, ogg, wav)." });
     if (audio.data.length > STORY_AUDIO_MAX_BYTES) throw new ApiError(413, "TOO_LARGE", "File audio tối đa 25 MB.", { audio: "File audio tối đa 25 MB." });
-    audioPath = await saveFile("story-audio", ext, audio.data);
+    audioPath = await saveFile("story-audio", ext, audio.data, audio.mime);
     audioMime = audio.mime === "audio/mp3" ? "audio/mpeg" : audio.mime;
   }
   const base = slugify(input.title);

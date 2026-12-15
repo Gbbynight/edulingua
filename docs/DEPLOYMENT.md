@@ -83,6 +83,11 @@ git pull && npm ci && npm run db:migrate && npm run build && sudo systemctl rest
 - CSDL ở Singapore (khuyến nghị cho học sinh Việt Nam): Vercel → Project → Settings → Functions → **Function Region = Singapore (sin1)**, rồi Redeploy.
 - Dùng chuỗi kết nối **pooler** của nhà cung cấp (Supabase cổng 6543 / Neon “pooled”) cho `DATABASE_URL`.
 
-**Lưu trữ file:** Vercel không có ổ đĩa lâu dài (chỉ `/tmp`, bị xóa khi hàm tắt). Các chức năng ghi file – audio truyện do giáo viên tải lên, bản ghi âm luyện phát âm/đọc truyện – **cần dịch vụ lưu trữ ngoài** (Vercel Blob / S3 / Supabase Storage) hoặc chạy trên máy chủ có ổ đĩa (VPS, xem phần trên). Chưa có bộ chuyển lưu trữ ngoài trong mã hiện tại.
+**Lưu trữ file (từ v0.8.2):** Vercel không có ổ đĩa lâu dài → đặt `STORAGE_DRIVER=s3` và các biến `S3_*`. Ví dụ Supabase Storage (cùng dự án với CSDL):
+1. Supabase → Storage → tạo bucket **riêng tư** `edulingua-files`.
+2. Storage → Settings → S3 Connection: bật S3, tạo Access key.
+3. Vercel → Settings → Environment Variables: `STORAGE_DRIVER=s3`, `S3_BUCKET=edulingua-files`, `S3_ENDPOINT=https://<project-ref>.supabase.co/storage/v1/s3`, `S3_REGION=<vùng project>`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY`, `S3_FORCE_PATH_STYLE=true` → Redeploy.
+4. Mở trang Admin: dòng “Lưu trữ file” phải xanh; `/api/v1/health` có `"storage":{"driver":"s3","ok":true}`.
+Nếu chưa cấu hình mà chạy trên Vercel, website báo lỗi rõ ràng khi tải audio/ghi âm thay vì âm thầm làm mất file.
 
 Biến môi trường bắt buộc trên Vercel: `DATABASE_URL`, `APP_URL` (địa chỉ https của website), `COOKIE_SECURE=true`, `RECORDING_ENCRYPTION_KEY` (64 ký tự hex).

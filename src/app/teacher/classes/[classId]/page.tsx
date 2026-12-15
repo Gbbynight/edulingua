@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArrowLeft, KeyRound, Users, CalendarClock, BarChart3 } from "lucide-react";
+import { ArrowLeft, KeyRound, Users, CalendarClock, BarChart3, BookOpen } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getTeacherClass } from "@/server/services/class.service";
@@ -47,6 +47,7 @@ export default async function ClassPage({ params }: { params: Promise<{ classId:
         </div>
         <div className="flex flex-wrap items-center gap-3">
         <Link href={`/teacher/classes/${cls.id}/results`} className="btn-primary" data-testid="results-link"><BarChart3 className="h-4 w-4" aria-hidden /> Kết quả bài thi &amp; Xuất Excel</Link>
+        <Link href={`/teacher/classes/${cls.id}/stories`} className="btn-ghost" data-testid="story-results-link"><BookOpen className="h-4 w-4" aria-hidden /> Kết quả đọc truyện</Link>
         <div className="rounded-xl border border-blue-200 bg-blue-50 px-4 py-2 text-center">
           <p className="flex items-center gap-1 text-[11px] font-bold text-aurora-blue"><KeyRound className="h-3.5 w-3.5" aria-hidden /> Mã tham gia lớp</p>
           <p className="font-mono text-xl font-bold tracking-widest" data-testid="join-code">{cls.joinCode}</p>

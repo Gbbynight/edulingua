@@ -8,6 +8,7 @@ import { getStoryBySlug } from "@/server/services/story.service";
 import { assessorStatus } from "@/server/ai/pronunciation";
 import { ApiError } from "@/server/http";
 import { StoryReader } from "@/components/stories/StoryReader";
+import { StoryExercises } from "@/components/stories/StoryExercises";
 
 export const metadata: Metadata = { title: "Đọc truyện" };
 
@@ -28,6 +29,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
       </header>
       <StoryReader slug={story.slug} body={story.body!} hasAudio={story.hasAudio} initialRead={story.sentencesRead} ai={assessorStatus()} />
       {story.source && <p className="text-xs text-ink-muted">Nguồn: {story.source}</p>}
+      <StoryExercises slug={story.slug} />
     </div>
   );
 }

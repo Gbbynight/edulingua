@@ -1,6 +1,6 @@
 {
   "name": "edulingua-6-9",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "private": true,
   "description": "EduLingua 6–9 – Học tiếng Anh & Ôn luyện học sinh giỏi THCS",
   "scripts": {
@@ -21,12 +21,16 @@
     "test:integration": "vitest run tests/integration",
     "test:e2e": "playwright test",
     "vocab:import": "tsx scripts/import-vocab.ts",
-    "recordings:purge": "tsx --conditions=react-server scripts/purge-recordings.ts"
+    "recordings:purge": "tsx --conditions=react-server scripts/purge-recordings.ts",
+    "storage:backup": "tsx --conditions=react-server scripts/storage-backup.ts backup",
+    "storage:restore": "tsx --conditions=react-server scripts/storage-backup.ts restore",
+    "azure:check": "tsx --conditions=react-server scripts/azure-check.ts"
   },
   "engines": {
     "node": ">=20.9"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1190.0",
     "@fontsource/be-vietnam-pro": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "@fontsource/noto-sans-mono": "^5.3.1",
@@ -53,6 +57,7 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.1",
     "postcss": "^8.5.35",
+    "s3rver": "^3.7.1",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.16",
