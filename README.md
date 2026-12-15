@@ -15,17 +15,11 @@ Yêu cầu: Node.js ≥ 20.9, PostgreSQL ≥ 14.
 # 1. Cài thư viện
 npm install
 
-# 2. Tạo CSDL (ví dụ với psql, đổi mật khẩu cho phù hợp)
-psql -U postgres -c "CREATE USER edulingua WITH PASSWORD 'doi_mat_khau' CREATEDB;"
-psql -U postgres -c "CREATE DATABASE edulingua OWNER edulingua;"
-psql -U postgres -c "CREATE DATABASE edulingua_test OWNER edulingua;"
+# 2. Tạo tài khoản & CSDL PostgreSQL (file SQL có sẵn)
+psql -U postgres -f database/create-database.sql
 
-# 3. Cấu hình
-cp .env.example .env      # sửa DATABASE_URL, TEST_DATABASE_URL
-
-# 4. Tạo bảng + dữ liệu mẫu
-npm run db:migrate
-npm run db:seed
+# 3+4. Tạo file .env, tạo bảng, nạp dữ liệu mẫu – một lệnh
+npm run setup
 
 # 5. Tải ảnh minh họa Stitch về máy chủ (khuyến nghị – xem mục "Ảnh minh họa")
 npm run assets:fetch

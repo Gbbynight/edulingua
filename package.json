@@ -9,6 +9,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "setup:env": "node scripts/setup-env.mjs",
+    "setup": "node scripts/setup-env.mjs && npm run db:migrate && npm run db:seed",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx scripts/migrate.ts",
     "db:seed": "tsx scripts/seed.ts",
