@@ -75,3 +75,14 @@ git pull && npm ci && npm run db:migrate && npm run build && sudo systemctl rest
 - `curl https://<ten-mien>/api/v1/health` → `{"status":"ok","db":"ok",...}`
 - Đăng nhập 3 vai trò thử nghiệm; kiểm tra header bảo mật (securityheaders.com).
 - Đổi mật khẩu tài khoản thử nghiệm hoặc khóa chúng trước khi cho học sinh thật sử dụng.
+
+
+## Triển khai trên Vercel – lưu ý hiệu năng & lưu trữ
+
+**Đặt máy chủ web cùng vùng với CSDL.** Mỗi trang cần 3–6 lượt truy vấn CSDL nối tiếp. Nếu hàm Vercel ở Mỹ (mặc định `iad1`) mà CSDL ở Singapore, mỗi lượt mất ~200 ms → mở phòng thi 1–2 giây, lần đầu (khởi động nguội) thêm ~1,5 giây. Kiểm tra nhanh: mở `/api/v1/health` – `dbLatencyMs` nên < 20 ms khi đã “ấm”.
+- CSDL ở Singapore (khuyến nghị cho học sinh Việt Nam): Vercel → Project → Settings → Functions → **Function Region = Singapore (sin1)**, rồi Redeploy.
+- Dùng chuỗi kết nối **pooler** của nhà cung cấp (Supabase cổng 6543 / Neon “pooled”) cho `DATABASE_URL`.
+
+**Lưu trữ file:** Vercel không có ổ đĩa lâu dài (chỉ `/tmp`, bị xóa khi hàm tắt). Các chức năng ghi file – audio truyện do giáo viên tải lên, bản ghi âm luyện phát âm/đọc truyện – **cần dịch vụ lưu trữ ngoài** (Vercel Blob / S3 / Supabase Storage) hoặc chạy trên máy chủ có ổ đĩa (VPS, xem phần trên). Chưa có bộ chuyển lưu trữ ngoài trong mã hiện tại.
+
+Biến môi trường bắt buộc trên Vercel: `DATABASE_URL`, `APP_URL` (địa chỉ https của website), `COOKIE_SECURE=true`, `RECORDING_ENCRYPTION_KEY` (64 ký tự hex).

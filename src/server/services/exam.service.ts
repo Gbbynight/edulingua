@@ -52,8 +52,7 @@ export async function loadGroups(db: DB, examSetId: string) {
 
 export async function getExamIntro(db: DB, code: string) {
   const set = await getSetByCode(db, code);
-  const questions = await loadQuestions(db, set.id);
-  const groups = await loadGroups(db, set.id);
+  const [questions, groups] = await Promise.all([loadQuestions(db, set.id), loadGroups(db, set.id)]);
   const sections = [...new Set(questions.map((q) => q.section))];
   const parts = [...new Set(groups.map((g) => g.part))];
   const maxScore = questions.reduce((n, q) => n + q.points, 0);
@@ -63,15 +62,16 @@ export async function getExamIntro(db: DB, code: string) {
 /** Bắt đầu (hoặc tiếp tục) lượt làm bài. Hạn nộp do server đặt, không tin đồng hồ máy học sinh. */
 export async function startAttempt(db: DB, userId: string, code: string) {
   const set = await getSetByCode(db, code);
-  const questions = await loadQuestions(db, set.id);
+  const [questions, [open]] = await Promise.all([
+    loadQuestions(db, set.id),
+    db
+      .select()
+      .from(examAttempts)
+      .where(and(eq(examAttempts.userId, userId), eq(examAttempts.examSetId, set.id), eq(examAttempts.status, "IN_PROGRESS")))
+      .orderBy(desc(examAttempts.startedAt))
+      .limit(1),
+  ]);
   if (!isTakeable(set.status, questions.length)) throw new ApiError(409, "NOT_AVAILABLE", "Bộ đề chưa mở làm bài.");
-
-  const [open] = await db
-    .select()
-    .from(examAttempts)
-    .where(and(eq(examAttempts.userId, userId), eq(examAttempts.examSetId, set.id), eq(examAttempts.status, "IN_PROGRESS")))
-    .orderBy(desc(examAttempts.startedAt))
-    .limit(1);
   if (open) {
     if (open.deadlineAt.getTime() + SUBMIT_GRACE_MS > Date.now()) return { attemptId: open.id, resumed: true };
     await finalizeAttempt(db, open.id, userId, true);
@@ -114,9 +114,12 @@ export async function getAttemptView(db: DB, userId: string, attemptId: string) 
     await finalizeAttempt(db, attempt.id, userId, true);
     attempt = await getOwnAttempt(db, userId, attemptId);
   }
-  const [set] = await db.select().from(examSets).where(eq(examSets.id, attempt.examSetId)).limit(1);
-  const questions = await loadQuestions(db, attempt.examSetId);
-  const groups = await loadGroups(db, attempt.examSetId);
+  // Chạy song song để giảm số lượt đi–về CSDL (quan trọng khi CSDL ở xa máy chủ web)
+  const [[set], questions, groups] = await Promise.all([
+    db.select().from(examSets).where(eq(examSets.id, attempt.examSetId)).limit(1),
+    loadQuestions(db, attempt.examSetId),
+    loadGroups(db, attempt.examSetId),
+  ]);
   const submitted = attempt.status === "SUBMITTED";
   return {
     groups: groups.map((g) => ({
