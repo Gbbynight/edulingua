@@ -103,3 +103,5 @@ export async function listReviewCards(db: DB, userId: string, includeNotDue = fa
   const now = Date.now();
   return includeNotDue ? items : items.filter((i) => i.nextReviewAt.getTime() <= now);
 }
+
+export { importVocabulary } from "../db/vocab-import";

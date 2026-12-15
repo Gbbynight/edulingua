@@ -9,7 +9,7 @@ const MODULES = [
   { img: "module-hsg", tag: "Olympiad Prep", tagCls: "text-aurora-blue", Icon: Trophy, title: "Ôn luyện Tiếng Anh & HSG", desc: "10 bộ đề 4 kỹ năng • Phân tầng Nhận biết → Vận dụng cao • Giải thích chi tiết" },
   { img: "module-speaking", tag: "AI Speaking Studio", tagCls: "text-aurora-violet", Icon: Mic, title: "Luyện nói AI 5 bước", desc: "Từ vựng → Dàn ý → Nói → AI nhận xét → Nói lại và so sánh" },
   { img: "module-stories-alt", tag: "Story Adventure", tagCls: "text-aurora-teal", Icon: BookOpen, title: "Kho đọc truyện Song ngữ", desc: "5 truyện có audio • Chạm tra từ • Đọc thành tiếng" },
-  { img: "module-dictionary", tag: "IPA & Flashcards", tagCls: "text-accent-orange", Icon: AudioLines, title: "Từ điển & Gia sư IPA", desc: "1.000 từ cốt lõi • IPA Anh-Anh/Anh-Mỹ • Ôn tập ngắt quãng" },
+  { img: "module-dictionary", tag: "IPA & Flashcards", tagCls: "text-accent-orange", Icon: AudioLines, title: "Từ điển & Gia sư IPA", desc: "3.000 từ Oxford A1–B2 • IPA • Ôn tập ngắt quãng" },
 ];
 
 export default async function LandingPage() {

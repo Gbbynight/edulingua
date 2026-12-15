@@ -3,6 +3,9 @@ import type { DB } from "./client";
 import { assignments, classes, classMembers, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, users } from "./schema";
 import { hashPassword } from "../auth/password";
 import { DICTIONARY_SEED } from "./seed-data/dictionary";
+import OXFORD_3000 from "./seed-data/oxford3000.json";
+import { importVocabulary } from "./vocab-import";
+import type { VocabRow } from "../../lib/vocab-import";
 import { EXAM_SETS, SPEAKING_TOPICS, STORIES } from "./seed-data/content";
 import { STORY_BODIES } from "./seed-data/story-bodies";
 import { EXAM_CONTENT } from "./seed-data/exam-questions";
@@ -162,4 +165,6 @@ export async function seedDatabase(db: DB, opts: { log?: (...a: unknown[]) => vo
     else await db.insert(dictionaryEntries).values(values);
   }
   log(`✔ ${DICTIONARY_SEED.length} mục từ điển (chưa rà soát chuyên môn)`);
+  const oxford = await importVocabulary(db, OXFORD_3000 as VocabRow[], "oxford3000");
+  log(`✔ Bộ Oxford 3000: thêm ${oxford.inserted}, cập nhật ${oxford.updated}, bổ sung CEFR ${oxford.enriched} (chờ rà soát)`);
 }

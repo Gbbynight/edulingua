@@ -21,7 +21,7 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R6.1 | Ngân hàng đề lọc khối/kỹ năng/4 mức độ | Ngân hàng đề | `/student/hsg` | 🟡 lọc chạy; 2/10 đề có câu hỏi mẫu (chờ rà soát) | E2E |
 | R6.2 | Làm bài có đồng hồ, tự lưu, chấm, giải thích, Mistake Bank | Làm bài, Kết quả | `/exam/[id]`, `/student/hsg/result/[id]`, `/student/hsg/mistakes`, `exam.service.ts` | ✅ trắc nghiệm & điền từ; tự luận Viết/Nói ⏳ | unit `grading`, integration `exam-flashcard`, E2E `exam.spec` |
 | R6.3 | Rubric Nói 5 tiêu chí, Viết 4 tiêu chí, Teacher Override | Hiệu chỉnh điểm AI | – | ⏳ GĐ4 | – |
-| R7.1 | Từ điển Anh–Việt/Anh–Anh, từ loại, IPA UK/US, ví dụ | Từ điển IPA | `/student/dictionary`, `/api/v1/dictionary/search` | ✅ (125/1.000 từ) | integration, E2E |
+| R7.1 | Từ điển Anh–Việt/Anh–Anh, từ loại, IPA UK/US, ví dụ | Từ điển IPA | `/student/dictionary`, `/api/v1/dictionary/search` | ✅ 3.008 mục (Oxford 3000 + bộ lớp 6–9, có CEFR); định nghĩa Anh-Anh, ví dụ, IPA US mới có ở ~125 mục; `npm run vocab:import` | unit `vocab-import`, integration `vocabulary`, E2E |
 | R7.2 | Nghe chuẩn 1.0x & chậm 0.7x | Từ điển IPA | `SpeakButton` (Web Speech API) | 🟡 giọng máy | thủ công |
 | R7.3 | Lưu từ vào sổ tay | Từ điển IPA | `/api/v1/notebook` | ✅ | integration, E2E |
 | R7.4 | Chạm để nói, chấm %, tô màu âm vị, khẩu hình, cụm âm khó | Từ điển IPA | – | ⏳ GĐ4 (PoC) | – |

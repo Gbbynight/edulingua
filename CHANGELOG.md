@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## [0.8.0] – 15/12/2026 – Từ điển 3.000 từ Oxford
+### Thêm
+- Nhập **2.997 từ Oxford 3000** (A1–B2) từ bảng do nhà trường cung cấp: từ, phiên âm IPA, loại từ, trình độ CEFR, nghĩa tiếng Việt. Từ điển hiện có **3.008 mục**.
+- 112 từ đã có trong bộ biên soạn (có định nghĩa, câu ví dụ, IPA Anh-Anh/Anh-Mỹ) được giữ nguyên và bổ sung CEFR, không tạo trùng.
+- Lệnh `npm run vocab:import -- <file.xlsx> [--save-seed]` để nhập/cập nhật bảng từ vựng Excel (tự tìm dòng tiêu đề, báo các dòng lỗi, nhập lại không tạo trùng). Cài đặt mới tự nạp bộ từ qua `npm run setup`.
+- Giao diện từ điển, thẻ ôn tập, bảng tra từ trong truyện: nhãn loại từ tiếng Việt, nhãn CEFR, hiển thị “IPA” khi nguồn chỉ có một phiên âm; ẩn định nghĩa/ví dụ khi chưa có.
+- Migration `0004_dictionary_cefr` (cột `cefr`, `source`; định nghĩa, ví dụ, IPA Mỹ không bắt buộc).
+### Dữ liệu cần lưu ý
+- Bỏ qua 3 dòng lỗi trong file gốc: STT 795 “original” (thiếu phiên âm, nghĩa), STT 1933 và STT 2264 (mất từ vựng).
+- Phiên âm trong file trộn kiểu Anh-Anh và Anh-Mỹ; nghĩa tiếng Việt theo bảng tổng hợp gốc – tất cả để trạng thái **chờ giáo viên rà soát**.
+
 ## [0.7.0] – 15/12/2026 – Giai đoạn 4 (đợt 4): Kho truyện tương tác & luyện đọc thành tiếng
 ### Thêm
 - **Đọc truyện, chữ chạy theo lời đọc**: từ đang đọc sáng màu, câu đang đọc có nền; tốc độ 0.8x/1.0x/1.2x; nghe từng câu. Có audio giáo viên → phát audio (mốc thời gian ước lượng theo độ dài từ, ghi rõ); không có → giọng máy của trình duyệt (bám theo sự kiện từng từ nếu trình duyệt hỗ trợ).

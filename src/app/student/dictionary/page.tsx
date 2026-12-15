@@ -23,12 +23,12 @@ export default async function DictionaryPage() {
         theme="dictionary"
         eyebrow="IPA & Flashcards • Phân hệ 4"
         title="Từ điển thông minh & Gia sư phát âm IPA"
-        subtitle="Tra Anh–Việt, Anh–Anh, xem IPA Anh-Anh/Anh-Mỹ, nghe phát âm chuẩn và chậm, lưu từ vào sổ tay để ôn tập ngắt quãng."
+        subtitle="Tra Anh–Việt 3.000 từ Oxford (A1–B2) và bộ từ lớp 6–9: phiên âm IPA, nghe phát âm chuẩn và chậm, lưu từ vào sổ tay để ôn tập ngắt quãng."
         Icon={AudioLines}
         assetKey="module-dictionary"
         stats={[
           { label: "Mục từ hiện có", value: stats.total },
-          { label: "Mục tiêu MVP", value: "1.000" },
+          { label: "Trình độ", value: "A1–B2" },
           { label: "Sổ tay của bạn", value: nb.total },
         ]}
       />

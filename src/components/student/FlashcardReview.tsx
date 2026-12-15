@@ -1,11 +1,12 @@
 "use client";
+import { posLabel } from "@/lib/vocab-import";
 import { useState } from "react";
 import Link from "next/link";
 import { RotateCcw, Check, X, PartyPopper } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { SpeakButton } from "./SpeakButton";
 
-export type Card = { entryId: string; headword: string; partOfSpeech: string; ipaUk: string; ipaUs: string; meaningVi: string };
+export type Card = { entryId: string; headword: string; partOfSpeech: string; ipaUk: string; ipaUs: string | null; meaningVi: string };
 
 const fmt = new Intl.DateTimeFormat("vi-VN", { day: "2-digit", month: "2-digit", timeZone: "Asia/Ho_Chi_Minh" });
 
@@ -76,9 +77,9 @@ export function FlashcardReview({ cards }: { cards: Card[] }) {
           </>
         ) : (
           <>
-            <span className="text-xs italic text-ink-muted">{card.partOfSpeech}</span>
+            <span className="text-xs italic text-ink-muted">{posLabel(card.partOfSpeech)}</span>
             <span className="font-headline text-2xl font-extrabold" data-testid="flashcard-meaning">{card.meaningVi}</span>
-            <span className="text-sm text-ink-muted">{card.headword} • <span className="ipa">{card.ipaUs}</span> (US)</span>
+            <span className="text-sm text-ink-muted">{card.headword}{card.ipaUs && <> • <span className="ipa">{card.ipaUs}</span> (US)</>}</span>
           </>
         )}
       </button>

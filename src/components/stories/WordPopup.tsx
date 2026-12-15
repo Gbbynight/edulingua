@@ -3,9 +3,10 @@ import { useEffect, useRef, useState } from "react";
 import { X, BookmarkPlus, BookmarkCheck, Mic } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { lookupCandidates } from "@/lib/story-text";
+import { posLabel } from "@/lib/vocab-import";
 import { SpeakButton } from "@/components/student/SpeakButton";
 
-type Entry = { id: string; headword: string; partOfSpeech: string; ipaUk: string; ipaUs: string; meaningVi: string; example: string; saved: boolean };
+type Entry = { id: string; headword: string; partOfSpeech: string; ipaUk: string; ipaUs: string | null; meaningVi: string; example: string | null; cefr: string | null; saved: boolean };
 
 export function WordPopup({ word, anchor, onClose, onPractice }: { word: string; anchor: DOMRect; onClose: () => void; onPractice: () => void }) {
   const [state, setState] = useState<{ loading: boolean; entry: Entry | null; error?: string }>({ loading: true, entry: null });
@@ -74,7 +75,7 @@ export function WordPopup({ word, anchor, onClose, onPractice }: { word: string;
         <p className="text-sm text-ink-muted">Đang tra…</p>
       ) : e ? (
         <div className="mt-1 flex flex-col gap-2 text-sm">
-          <p className="ipa text-ink-muted">UK {e.ipaUk} • US {e.ipaUs} <span className="ml-1 text-xs italic">{e.partOfSpeech}</span></p>
+          <p className="ipa text-ink-muted">{e.ipaUs ? `UK ${e.ipaUk} • US ${e.ipaUs}` : e.ipaUk} <span className="ml-1 font-sans text-xs italic">{posLabel(e.partOfSpeech)}{e.cefr ? ` • ${e.cefr}` : ""}</span></p>
           <p className="font-semibold">{e.meaningVi}</p>
           {e.example && <p className="text-xs italic text-ink-muted" lang="en">{e.example}</p>}
           <div className="flex flex-wrap gap-1.5">

@@ -1,6 +1,6 @@
 {
   "name": "edulingua-6-9",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "description": "EduLingua 6–9 – Học tiếng Anh & Ôn luyện học sinh giỏi THCS",
   "scripts": {
@@ -19,7 +19,8 @@
     "test": "vitest run",
     "test:unit": "vitest run tests/unit",
     "test:integration": "vitest run tests/integration",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "vocab:import": "tsx scripts/import-vocab.ts"
   },
   "engines": {
     "node": ">=20.9"

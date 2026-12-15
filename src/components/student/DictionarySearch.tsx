@@ -3,21 +3,22 @@ import { useEffect, useRef, useState } from "react";
 import { Search, BookmarkPlus, BookmarkCheck, Loader2 } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { SpeakButton } from "./SpeakButton";
+import { posLabel } from "@/lib/vocab-import";
 
 type Entry = {
   id: string;
   headword: string;
   partOfSpeech: string;
   ipaUk: string;
-  ipaUs: string;
+  ipaUs: string | null;
   meaningVi: string;
-  definitionEn: string;
-  example: string;
+  definitionEn: string | null;
+  example: string | null;
+  cefr: string | null;
   reviewed: boolean;
   saved: boolean;
 };
 
-const POS_VI: Record<string, string> = { noun: "danh từ", verb: "động từ", adjective: "tính từ", adverb: "trạng từ", preposition: "giới từ", number: "số từ" };
 
 export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string }) {
   const [q, setQ] = useState(initialQuery);
@@ -101,7 +102,7 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
       {error && <p role="alert" className="rounded-xl bg-error-container px-3 py-2 text-sm text-on-error-container">{error}</p>}
       {results && results.length === 0 && state === "idle" && (
         <p className="card p-5 text-sm text-ink-muted" data-testid="dict-empty">
-          Chưa có từ “{q}” trong bộ từ điển khởi tạo. Bộ 1.000 từ MVP đang được biên soạn.
+          Chưa có từ “{q}” trong từ điển (gồm 3.000 từ Oxford A1–B2 và bộ từ lớp 6–9). Em thử viết dạng gốc của từ, vd. “go” thay cho “went”.
         </p>
       )}
       {results && results.length > 0 && (
@@ -111,11 +112,18 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
                   <h3 className="font-headline text-xl font-extrabold">
-                    {e.headword} <span className="ml-1 align-middle text-xs font-semibold italic text-ink-muted">{POS_VI[e.partOfSpeech] ?? e.partOfSpeech}</span>
+                    {e.headword} <span className="ml-1 align-middle text-xs font-semibold italic text-ink-muted">{posLabel(e.partOfSpeech)}</span>
+                    {e.cefr && <span className="chip ml-2 border border-blue-100 bg-blue-50 align-middle text-[10px] text-aurora-blue" data-testid="cefr">{e.cefr}</span>}
                   </h3>
                   <p className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
-                    <span><span className="mr-1 font-mono text-[10px] font-bold text-ink-muted">UK</span><span className="ipa text-accent-orange">{e.ipaUk}</span></span>
-                    <span><span className="mr-1 font-mono text-[10px] font-bold text-ink-muted">US</span><span className="ipa text-accent-orange">{e.ipaUs}</span></span>
+                    {e.ipaUs ? (
+                      <>
+                        <span><span className="mr-1 font-mono text-[10px] font-bold text-ink-muted">UK</span><span className="ipa text-accent-orange">{e.ipaUk}</span></span>
+                        <span><span className="mr-1 font-mono text-[10px] font-bold text-ink-muted">US</span><span className="ipa text-accent-orange">{e.ipaUs}</span></span>
+                      </>
+                    ) : (
+                      <span><span className="mr-1 font-mono text-[10px] font-bold text-ink-muted">IPA</span><span className="ipa text-accent-orange">{e.ipaUk}</span></span>
+                    )}
                   </p>
                 </div>
                 <button
@@ -130,8 +138,8 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
                 </button>
               </div>
               <p className="text-base font-semibold">{e.meaningVi}</p>
-              <p className="text-sm text-ink-muted">{e.definitionEn}</p>
-              <p className="rounded-xl bg-orange-50/70 px-3 py-2 text-sm italic">“{e.example}”</p>
+              {e.definitionEn && <p className="text-sm text-ink-muted">{e.definitionEn}</p>}
+              {e.example && <p className="rounded-xl bg-orange-50/70 px-3 py-2 text-sm italic">“{e.example}”</p>}
               <div className="flex flex-wrap items-center gap-1.5">
                 <span className="mr-1 text-[11px] font-bold text-ink-muted">Nghe:</span>
                 <SpeakButton text={e.headword} accent="en-GB" />
