@@ -92,3 +92,14 @@ export async function readJson(req: NextRequest): Promise<unknown> {
   if (text.length > 64_000) throw new ApiError(413, "TOO_LARGE", "Dữ liệu quá lớn.");
   return text ? JSON.parse(text) : {};
 }
+
+/** Đọc form multipart, chặn sớm theo Content-Length. */
+export async function readForm(req: NextRequest, maxBytes: number): Promise<FormData> {
+  const len = Number(req.headers.get("content-length") ?? 0);
+  if (len > maxBytes) throw new ApiError(413, "TOO_LARGE", `Dữ liệu tải lên tối đa ${Math.round(maxBytes / 1024 / 1024)} MB.`);
+  try {
+    return await req.formData();
+  } catch {
+    throw new ApiError(400, "BAD_FORM", "Dữ liệu tải lên không đúng định dạng.");
+  }
+}

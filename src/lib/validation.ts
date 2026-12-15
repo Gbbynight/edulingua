@@ -92,3 +92,19 @@ export const essayGradeSchema = z.object({
   score: z.number().min(0).max(100).refine((v) => Math.round(v * 4) === v * 4, "Điểm theo bước 0,25"),
   comment: z.string().trim().max(2000).optional(),
 });
+
+export const STORY_LEVELS = [1, 2, 3] as const;
+export const storyUploadSchema = z.object({
+  title: z.string().trim().min(2, "Nhập tên truyện.").max(160),
+  titleVi: z.string().trim().min(2, "Nhập tên tiếng Việt.").max(160),
+  readingLevel: z.coerce.number().int().min(1).max(3),
+  cefrRange: z.string().trim().min(2, "Nhập trình độ CEFR, vd. A2–B1.").max(30),
+  summaryVi: z.string().trim().min(10, "Tóm tắt ít nhất 10 ký tự.").max(600),
+  body: z.string().trim().min(80, "Nội dung truyện quá ngắn.").max(20_000, "Truyện tối đa khoảng 3.000 từ."),
+  source: z.string().trim().min(5, "Ghi rõ nguồn gốc truyện (tự biên soạn / phạm vi công cộng / được cấp phép…).").max(500),
+  rightsConfirmed: z.literal(true, { message: "Cần xác nhận quyền sử dụng truyện và audio." }),
+});
+export type StoryUploadInput = z.infer<typeof storyUploadSchema>;
+
+export const storyStatusSchema = z.object({ status: z.enum(["PUBLISHED", "IN_REVIEW", "ARCHIVED"]) });
+export const storyProgressSchema = z.object({ sentenceIndex: z.number().int().min(0).max(2000) });

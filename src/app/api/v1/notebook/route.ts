@@ -10,9 +10,11 @@ export const GET = api({ permission: "notebook.manage_own" }, async ({ db, user 
   return NextResponse.json({ items, counts });
 });
 
+const saveBody = body.extend({ source: z.enum(["DICTIONARY", "STORY", "SPEAKING"]).optional() });
+
 export const POST = api({ permission: "notebook.manage_own" }, async ({ req, db, user }) => {
-  const { entryId } = body.parse(await readJson(req));
-  const r = await saveToNotebook(db, user.id, entryId);
+  const { entryId, source } = saveBody.parse(await readJson(req));
+  const r = await saveToNotebook(db, user.id, entryId, source);
   return NextResponse.json(r, { status: r.alreadySaved ? 200 : 201 });
 });
 

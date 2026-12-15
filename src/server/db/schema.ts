@@ -16,6 +16,7 @@ import {
   real,
 } from "drizzle-orm/pg-core";
 import { sql } from "drizzle-orm";
+import type { PronunciationResult } from "@/lib/pronunciation";
 
 // ---------- Enums ----------
 export const roleEnum = pgEnum("user_role", ["STUDENT", "TEACHER", "ADMIN"]);
@@ -181,8 +182,55 @@ export const stories = pgTable("stories", {
   summaryVi: text("summary_vi").notNull(),
   imageKey: varchar("image_key", { length: 60 }),
   status: contentStatusEnum("status").notNull().default("DRAFT"),
+  /** Nội dung truyện: đoạn văn cách nhau bằng dòng trống. */
+  body: text("body"),
+  /** File audio giọng đọc mẫu (đường dẫn trong thư mục lưu trữ, không công khai). */
+  audioPath: varchar("audio_path", { length: 200 }),
+  audioMime: varchar("audio_mime", { length: 60 }),
+  /** Nguồn gốc & bản quyền do người tải lên khai báo. */
+  source: text("source"),
+  rightsConfirmed: boolean("rights_confirmed").notNull().default(false),
+  createdBy: uuid("created_by").references(() => users.id, { onDelete: "set null" }),
   ...timestamps,
 });
+
+export const recordingStatusEnum = pgEnum("recording_status", ["PENDING_AI", "ASSESSED", "FAILED"]);
+
+/** Bản ghi âm đọc truyện của học sinh – file được mã hóa AES-256-GCM trên đĩa. */
+export const storyRecordings = pgTable(
+  "story_recordings",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    storyId: uuid("story_id").notNull().references(() => stories.id, { onDelete: "cascade" }),
+    sentenceIndex: smallint("sentence_index").notNull(),
+    /** null = cả câu; số = luyện riêng một từ trong câu */
+    wordIndex: smallint("word_index"),
+    targetText: text("target_text").notNull(),
+    filePath: varchar("file_path", { length: 200 }).notNull(),
+    sizeBytes: integer("size_bytes").notNull(),
+    durationMs: integer("duration_ms"),
+    status: recordingStatusEnum("status").notNull().default("PENDING_AI"),
+    assessment: jsonb("assessment").$type<PronunciationResult>(),
+    errorMessage: text("error_message"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("story_recordings_user_story_idx").on(t.userId, t.storyId)],
+);
+
+/** Tiến độ đọc truyện của học sinh. */
+export const storyProgress = pgTable(
+  "story_progress",
+  {
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    storyId: uuid("story_id").notNull().references(() => stories.id, { onDelete: "cascade" }),
+    sentencesRead: integer("sentences_read").array().notNull().default(sql`'{}'::integer[]`),
+    totalSentences: integer("total_sentences").notNull(),
+    completedAt: timestamp("completed_at", { withTimezone: true }),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.storyId] })],
+);
 
 export const examSets = pgTable("exam_sets", {
   id: uuid("id").primaryKey().defaultRandom(),

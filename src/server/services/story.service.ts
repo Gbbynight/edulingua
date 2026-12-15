@@ -1,0 +1,268 @@
+import { and, asc, desc, eq, inArray } from "drizzle-orm";
+import type { DB } from "../db/client";
+import { stories, storyProgress, storyRecordings, users } from "../db/schema";
+import { ApiError } from "../http";
+import { audit } from "./audit";
+import { recordActivity } from "./activity.service";
+import { deleteStoredFile, readEncrypted, saveEncrypted, saveFile } from "../storage";
+import type { PronunciationAssessor } from "../ai/pronunciation";
+import { AssessmentError } from "@/lib/pronunciation";
+import { parseStory } from "@/lib/story-text";
+import { parseWavHeader, WAV_SAMPLE_RATE } from "@/lib/wav";
+import type { StoryUploadInput } from "@/lib/validation";
+import { can, type Role } from "@/lib/rbac";
+
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+type Actor = { id: string; role: Role; fullName?: string };
+
+export const STORY_AUDIO_TYPES: Record<string, string> = {
+  "audio/mpeg": "mp3",
+  "audio/mp3": "mp3",
+  "audio/mp4": "m4a",
+  "audio/x-m4a": "m4a",
+  "audio/aac": "aac",
+  "audio/ogg": "ogg",
+  "audio/wav": "wav",
+  "audio/x-wav": "wav",
+  "audio/wave": "wav",
+  "audio/webm": "webm",
+};
+export const STORY_AUDIO_MAX_BYTES = 25 * 1024 * 1024;
+export const RECORDING_MAX_MS = 60_000;
+
+function slugify(s: string) {
+  return (
+    s
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "")
+      .replace(/đ/gi, "d")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "")
+      .slice(0, 60) || "truyen"
+  );
+}
+
+function wordRange(n: number) {
+  const lo = Math.max(0, Math.floor(n / 50) * 50);
+  return `${lo}–${lo + 50}`;
+}
+
+/** Học sinh chỉ đọc truyện đã xuất bản và có nội dung; GV/Admin xem được tất cả. */
+function readable(role: Role, s: { status: string; body: string | null }) {
+  if (role !== "STUDENT") return true;
+  return s.status === "PUBLISHED" && Boolean(s.body);
+}
+
+export async function listStoriesFor(db: DB, user: Actor) {
+  const rows = await db
+    .select({
+      id: stories.id, slug: stories.slug, title: stories.title, titleVi: stories.titleVi, readingLevel: stories.readingLevel,
+      cefrRange: stories.cefrRange, targetWords: stories.targetWords, summaryVi: stories.summaryVi, imageKey: stories.imageKey,
+      status: stories.status, hasBody: stories.body, hasAudio: stories.audioPath, createdBy: stories.createdBy,
+    })
+    .from(stories)
+    .orderBy(asc(stories.readingLevel), asc(stories.title));
+  const progress =
+    user.role === "STUDENT"
+      ? await db.select().from(storyProgress).where(eq(storyProgress.userId, user.id))
+      : [];
+  return rows
+    .filter((r) => user.role !== "STUDENT" || r.status === "PUBLISHED" || r.status === "DRAFT") // DRAFT = khung chưa có nội dung, hiển thị "đang biên soạn"
+    .map((r) => {
+      const p = progress.find((x) => x.storyId === r.id);
+      return {
+        ...r,
+        hasBody: Boolean(r.hasBody),
+        hasAudio: Boolean(r.hasAudio),
+        canRead: readable(user.role, { status: r.status, body: r.hasBody }),
+        progress: p ? { read: p.sentencesRead.length, total: p.totalSentences, completed: Boolean(p.completedAt) } : null,
+      };
+    });
+}
+
+export async function getStoryBySlug(db: DB, user: Actor, slug: string) {
+  const [s] = await db.select().from(stories).where(eq(stories.slug, slug)).limit(1);
+  if (!s || !readable(user.role, s) || !s.body) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy truyện.");
+  const [p] = user.role === "STUDENT" ? await db.select().from(storyProgress).where(and(eq(storyProgress.userId, user.id), eq(storyProgress.storyId, s.id))) : [];
+  return {
+    id: s.id, slug: s.slug, title: s.title, titleVi: s.titleVi, readingLevel: s.readingLevel, cefrRange: s.cefrRange,
+    summaryVi: s.summaryVi, imageKey: s.imageKey, status: s.status, body: s.body, source: s.source,
+    hasAudio: Boolean(s.audioPath), sentencesRead: p?.sentencesRead ?? [],
+  };
+}
+
+export async function createStory(db: DB, actor: Actor, input: StoryUploadInput, audio?: { data: Buffer; mime: string } | null) {
+  if (!can(actor.role, "content.propose")) throw new ApiError(403, "FORBIDDEN", "Bạn không có quyền thêm truyện.");
+  const parsed = parseStory(input.body);
+  if (parsed.sentences.length < 2) throw new ApiError(422, "VALIDATION", "Nội dung truyện cần ít nhất 2 câu.", { body: "Nội dung truyện cần ít nhất 2 câu." });
+  let audioPath: string | null = null;
+  let audioMime: string | null = null;
+  if (audio) {
+    const ext = STORY_AUDIO_TYPES[audio.mime];
+    if (!ext) throw new ApiError(422, "VALIDATION", "Định dạng audio chưa hỗ trợ (dùng mp3, m4a, ogg, wav).", { audio: "Định dạng audio chưa hỗ trợ (mp3, m4a, ogg, wav)." });
+    if (audio.data.length > STORY_AUDIO_MAX_BYTES) throw new ApiError(413, "TOO_LARGE", "File audio tối đa 25 MB.", { audio: "File audio tối đa 25 MB." });
+    audioPath = await saveFile("story-audio", ext, audio.data);
+    audioMime = audio.mime === "audio/mp3" ? "audio/mpeg" : audio.mime;
+  }
+  const base = slugify(input.title);
+  const taken = new Set((await db.select({ slug: stories.slug }).from(stories)).map((r) => r.slug));
+  let slug = base;
+  for (let i = 2; taken.has(slug); i++) slug = `${base}-${i}`;
+
+  const [row] = await db
+    .insert(stories)
+    .values({
+      slug, title: input.title, titleVi: input.titleVi, readingLevel: input.readingLevel, cefrRange: input.cefrRange,
+      targetWords: wordRange(parsed.wordCount), summaryVi: input.summaryVi, body: input.body, source: input.source,
+      rightsConfirmed: true, audioPath, audioMime, createdBy: actor.id, status: "IN_REVIEW",
+    })
+    .returning({ id: stories.id, slug: stories.slug, status: stories.status });
+  await audit(db, { actorId: actor.id, action: "story.create", subject: row.slug, meta: { words: parsed.wordCount, audio: Boolean(audioPath), source: input.source } });
+  return { ...row, wordCount: parsed.wordCount, sentences: parsed.sentences.length };
+}
+
+export async function listStoriesForStaff(db: DB, actor: Actor) {
+  const q = db
+    .select({
+      id: stories.id, slug: stories.slug, title: stories.title, readingLevel: stories.readingLevel, status: stories.status,
+      source: stories.source, hasAudio: stories.audioPath, hasBody: stories.body, createdAt: stories.createdAt, author: users.fullName, createdBy: stories.createdBy,
+    })
+    .from(stories)
+    .leftJoin(users, eq(users.id, stories.createdBy))
+    .orderBy(desc(stories.createdAt));
+  const rows = actor.role === "ADMIN" ? await q : await q.where(eq(stories.createdBy, actor.id));
+  return rows.map((r) => ({ ...r, hasAudio: Boolean(r.hasAudio), hasBody: Boolean(r.hasBody) }));
+}
+
+export async function setStoryStatus(db: DB, actor: Actor, storyId: string, status: "PUBLISHED" | "IN_REVIEW" | "ARCHIVED") {
+  if (!can(actor.role, "content.moderate")) throw new ApiError(403, "FORBIDDEN", "Chỉ quản trị viên được xuất bản học liệu.");
+  if (!UUID_RE.test(storyId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy truyện.");
+  const [s] = await db.select({ id: stories.id, slug: stories.slug, body: stories.body, rights: stories.rightsConfirmed }).from(stories).where(eq(stories.id, storyId)).limit(1);
+  if (!s) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy truyện.");
+  if (status === "PUBLISHED" && (!s.body || !s.rights)) throw new ApiError(409, "NOT_READY", "Truyện chưa có nội dung hoặc chưa xác nhận quyền sử dụng.");
+  await db.update(stories).set({ status, updatedAt: new Date() }).where(eq(stories.id, storyId));
+  await audit(db, { actorId: actor.id, action: `story.${status.toLowerCase()}`, subject: s.slug });
+  return { id: s.id, status };
+}
+
+export async function getStoryAudio(db: DB, user: Actor, slug: string) {
+  const [s] = await db.select().from(stories).where(eq(stories.slug, slug)).limit(1);
+  if (!s || !s.audioPath || !readable(user.role, s)) throw new ApiError(404, "NOT_FOUND", "Truyện chưa có audio.");
+  return { path: s.audioPath, mime: s.audioMime ?? "audio/mpeg" };
+}
+
+async function loadReadableStory(db: DB, user: Actor, slug: string) {
+  const [s] = await db.select().from(stories).where(eq(stories.slug, slug)).limit(1);
+  if (!s || !readable(user.role, s) || !s.body) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy truyện.");
+  return { ...s, parsed: parseStory(s.body) };
+}
+
+export async function markSentenceRead(db: DB, userId: string, slug: string, sentenceIndex: number) {
+  const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
+  const total = s.parsed.sentences.length;
+  if (sentenceIndex >= total) throw new ApiError(422, "VALIDATION", "Câu không tồn tại.");
+  const [cur] = await db.select().from(storyProgress).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
+  const read = [...new Set([...(cur?.sentencesRead ?? []), sentenceIndex])].sort((a, b) => a - b);
+  const completedAt = read.length >= total ? (cur?.completedAt ?? new Date()) : null;
+  await db
+    .insert(storyProgress)
+    .values({ userId, storyId: s.id, sentencesRead: read, totalSentences: total, completedAt })
+    .onConflictDoUpdate({ target: [storyProgress.userId, storyProgress.storyId], set: { sentencesRead: read, totalSentences: total, completedAt, updatedAt: new Date() } });
+  if (!cur) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
+  if (completedAt && !cur?.completedAt) await recordActivity(db, userId, "STORIES", "story.complete", { resourceRef: s.slug });
+  return { read: read.length, total, completed: Boolean(completedAt) };
+}
+
+function publicRecording(r: typeof storyRecordings.$inferSelect) {
+  return {
+    id: r.id, sentenceIndex: r.sentenceIndex, wordIndex: r.wordIndex, targetText: r.targetText, durationMs: r.durationMs,
+    status: r.status, assessment: r.assessment, errorMessage: r.errorMessage, createdAt: r.createdAt,
+  };
+}
+
+async function runAssessment(db: DB, rec: typeof storyRecordings.$inferSelect, wav: Buffer, assessor: PronunciationAssessor | null) {
+  if (!assessor) return rec;
+  try {
+    const assessment = await assessor.assess(wav, rec.targetText);
+    const [u] = await db.update(storyRecordings).set({ status: "ASSESSED", assessment, errorMessage: null }).where(eq(storyRecordings.id, rec.id)).returning();
+    return u;
+  } catch (err) {
+    const msg = err instanceof AssessmentError ? err.message : "Chưa chấm được bản ghi. Em có thể thử chấm lại.";
+    if (!(err instanceof AssessmentError)) console.error("[pronunciation]", err);
+    const [u] = await db.update(storyRecordings).set({ status: "FAILED", errorMessage: msg }).where(eq(storyRecordings.id, rec.id)).returning();
+    return u;
+  }
+}
+
+/**
+ * Lưu bản ghi đọc (mã hóa), rồi chấm nếu có dịch vụ thật. Không có dịch vụ →
+ * trạng thái PENDING_AI, không có điểm.
+ */
+export async function saveRecording(
+  db: DB,
+  userId: string,
+  slug: string,
+  input: { sentenceIndex: number; wordIndex?: number | null; wav: Buffer },
+  assessor: PronunciationAssessor | null,
+) {
+  const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
+  const sentence = s.parsed.sentences[input.sentenceIndex];
+  if (!sentence) throw new ApiError(422, "VALIDATION", "Câu không tồn tại.");
+  let targetText = sentence.text;
+  let wordIndex: number | null = null;
+  if (input.wordIndex !== undefined && input.wordIndex !== null) {
+    const local = input.wordIndex - sentence.startWord;
+    if (local < 0 || local >= sentence.words.length) throw new ApiError(422, "VALIDATION", "Từ không thuộc câu này.");
+    wordIndex = input.wordIndex;
+    targetText = sentence.words[local];
+  }
+  const info = parseWavHeader(new Uint8Array(input.wav));
+  if (!info || info.channels !== 1 || info.bitsPerSample !== 16 || info.sampleRate !== WAV_SAMPLE_RATE) {
+    throw new ApiError(422, "BAD_AUDIO", "Bản ghi âm không đúng định dạng. Em tải lại trang và ghi âm lại nhé.");
+  }
+  if (info.durationMs < 300) throw new ApiError(422, "TOO_SHORT", "Bản ghi quá ngắn. Em giữ nút ghi âm và đọc hết câu nhé.");
+  if (info.durationMs > RECORDING_MAX_MS) throw new ApiError(413, "TOO_LONG", "Bản ghi tối đa 60 giây.");
+
+  const filePath = await saveEncrypted("recordings", input.wav);
+  const [rec] = await db
+    .insert(storyRecordings)
+    .values({ userId, storyId: s.id, sentenceIndex: input.sentenceIndex, wordIndex, targetText, filePath, sizeBytes: input.wav.length, durationMs: info.durationMs })
+    .returning();
+  await recordActivity(db, userId, "STORIES", "story.read_aloud", { resourceRef: s.slug, durationSeconds: Math.round(info.durationMs / 1000) });
+  return publicRecording(await runAssessment(db, rec, input.wav, assessor));
+}
+
+async function ownRecording(db: DB, userId: string, id: string) {
+  if (!UUID_RE.test(id)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bản ghi.");
+  const [rec] = await db.select().from(storyRecordings).where(and(eq(storyRecordings.id, id), eq(storyRecordings.userId, userId))).limit(1);
+  if (!rec) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bản ghi.");
+  return rec;
+}
+
+export async function retryAssessment(db: DB, userId: string, id: string, assessor: PronunciationAssessor | null) {
+  const rec = await ownRecording(db, userId, id);
+  if (!assessor) throw new ApiError(503, "AI_NOT_CONFIGURED", "Dịch vụ chấm phát âm chưa được cấu hình. Bản ghi vẫn được lưu.");
+  if (rec.status === "ASSESSED") return publicRecording(rec);
+  return publicRecording(await runAssessment(db, rec, await readEncrypted(rec.filePath), assessor));
+}
+
+export async function getRecordingAudio(db: DB, userId: string, id: string) {
+  const rec = await ownRecording(db, userId, id);
+  return readEncrypted(rec.filePath);
+}
+
+export async function listRecordings(db: DB, userId: string, slug: string) {
+  const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
+  const rows = await db.select().from(storyRecordings).where(and(eq(storyRecordings.userId, userId), eq(storyRecordings.storyId, s.id))).orderBy(desc(storyRecordings.createdAt)).limit(100);
+  return rows.map(publicRecording);
+}
+
+export async function deleteRecordings(db: DB, userId: string, ids: string[]) {
+  if (!ids.length) return 0;
+  const rows = await db.select().from(storyRecordings).where(and(eq(storyRecordings.userId, userId), inArray(storyRecordings.id, ids)));
+  for (const r of rows) await deleteStoredFile(r.filePath);
+  await db.delete(storyRecordings).where(and(eq(storyRecordings.userId, userId), inArray(storyRecordings.id, rows.map((r) => r.id))));
+  return rows.length;
+}

@@ -14,6 +14,7 @@ export const PERMISSIONS = {
   "class.join": "Tham gia lớp bằng mã lớp",
   "assignment.read_own": "Xem bài tập được giao cho mình",
   "exam.take": "Làm bài thi thử, xem kết quả và kho câu sai của mình",
+  "story.read_aloud": "Ghi âm đọc truyện, xem nhận xét phát âm của mình",
   // Giáo viên – chỉ trong lớp mình phụ trách
   "class.manage_own": "Tạo và quản lý lớp/đội tuyển mình phụ trách",
   "class.read_members_own": "Xem học sinh trong lớp mình phụ trách",
@@ -38,6 +39,7 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "class.join",
     "assignment.read_own",
     "exam.take",
+    "story.read_aloud",
   ],
   TEACHER: [
     "learning.use",

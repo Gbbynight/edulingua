@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## [0.7.0] – 15/12/2026 – Giai đoạn 4 (đợt 4): Kho truyện tương tác & luyện đọc thành tiếng
+### Thêm
+- **Đọc truyện, chữ chạy theo lời đọc**: từ đang đọc sáng màu, câu đang đọc có nền; tốc độ 0.8x/1.0x/1.2x; nghe từng câu. Có audio giáo viên → phát audio (mốc thời gian ước lượng theo độ dài từ, ghi rõ); không có → giọng máy của trình duyệt (bám theo sự kiện từng từ nếu trình duyệt hỗ trợ).
+- **Chạm vào từ** để tra nghĩa, IPA, nghe, lưu sổ tay (tự nhận dạng số nhiều, quá khứ, V-ing).
+- **Luyện đọc thành tiếng** từng câu và **luyện riêng từng từ**: ghi âm ngay trên trình duyệt (WAV 16 kHz), nghe lại so với giọng mẫu. Có dịch vụ Azure Pronunciation Assessment → điểm tổng, chính xác/trôi chảy/đầy đủ, tô màu từng từ, bảng **từng âm IPA** kèm mẹo khẩu hình tiếng Việt, nút “Luyện riêng từ này”. Chưa cấu hình → báo rõ, lưu bản ghi, “Chấm lại” sau; không có điểm giả.
+- Bản ghi âm **mã hóa AES-256-GCM** trên đĩa; chỉ chủ bản ghi nghe lại được.
+- **Tiến độ đọc** theo câu, hiển thị trên thẻ truyện.
+- **Giáo viên tải truyện** (nội dung + audio tùy chọn + nguồn gốc + xác nhận quyền sử dụng) → **Quản trị viên duyệt/xuất bản/gỡ/lưu trữ**; ghi nhật ký `story.*`.
+- 5 truyện mẫu có nội dung (3 truyện tự viết, 2 truyện phạm vi công cộng do nhóm tự kể lại).
+- Quyền mới `story.read_aloud` (Học sinh); migration `0003_story_read_aloud`; biến môi trường `STORAGE_DIR`, `RECORDING_ENCRYPTION_KEY`, `AI_SPEECH_*` (azure).
+- API: `GET|POST /stories`, `PATCH /stories/by-id/:id/status`, `GET /stories/:slug/audio` (hỗ trợ tua), `GET|POST /stories/:slug/recordings`, `POST /stories/:slug/progress`, `GET /recordings/:id/audio`, `POST /recordings/:id/assess`.
+
 ## [0.6.0] – 15/12/2026 – Giai đoạn 4 (đợt 3): Đề HSG đủ 4 kỹ năng
 ### Thêm
 - **Đề HSG 4 phần**: Nghe – Kiến thức ngôn ngữ – Đọc – Viết. Đề chia thành các nhóm câu (bài nghe, bài đọc, đoạn văn điền từ, viết lại câu, viết đoạn văn); phòng thi có thanh chuyển phần, hiển thị bài đọc cạnh câu hỏi.

@@ -22,7 +22,12 @@ export default defineConfig({
     launchOptions: { executablePath },
   },
   projects: [
-    { name: "desktop-chromium", use: { ...devices["Desktop Chrome"], launchOptions: { executablePath } }, testIgnore: /mobile\.spec\.ts/ },
+    {
+      name: "desktop-chromium",
+      // Micro giả lập để kiểm thử ghi âm (không cần thiết bị thật)
+      use: { ...devices["Desktop Chrome"], permissions: ["microphone"], launchOptions: { executablePath, args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] } },
+      testIgnore: /mobile\.spec\.ts/,
+    },
     { name: "mobile-390", use: { ...devices["Pixel 7"], viewport: { width: 390, height: 844 }, launchOptions: { executablePath } }, testMatch: /mobile\.spec\.ts/ },
   ],
   webServer: {
@@ -31,6 +36,6 @@ export default defineConfig({
     url: `http://localhost:${PORT}/api/v1/health`,
     reuseExistingServer: false,
     timeout: 60_000,
-    env: { DATABASE_URL: testDb, APP_URL: `http://localhost:${PORT}`, NODE_ENV: "production" },
+    env: { DATABASE_URL: testDb, APP_URL: `http://localhost:${PORT}`, NODE_ENV: "production", STORAGE_DIR: "storage/e2e", AI_SPEECH_PROVIDER: "", AI_SPEECH_API_KEY: "" },
   },
 });

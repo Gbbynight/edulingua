@@ -1,11 +1,12 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, Users, ScrollText } from "lucide-react";
+import { LayoutDashboard, Users, ScrollText, BookOpen } from "lucide-react";
 
 const ITEMS = [
   { href: "/admin", label: "Tổng quan", Icon: LayoutDashboard, exact: true },
   { href: "/admin/users", label: "Tài khoản & RBAC", Icon: Users },
+  { href: "/admin/stories", label: "Kho truyện", Icon: BookOpen },
   { href: "/admin/audit", label: "Nhật ký hệ thống", Icon: ScrollText },
 ];
 

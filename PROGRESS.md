@@ -1,18 +1,24 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **15/12/2026** • Phiên bản: **0.6.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng)**
+Cập nhật: **15/12/2026** • Phiên bản: **0.7.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
 | 1. Phân tích tài liệu | ✅ `docs/PROJECT-AUDIT.md`, `docs/REQUIREMENTS-TRACEABILITY.md` |
 | 2. Thiết kế kỹ thuật | ✅ `docs/ARCHITECTURE.md`, `docs/IMPLEMENTATION-PLAN.md`, `docs/ACCEPTANCE-CRITERIA.md` |
 | 3. Nền tảng | ✅ 15/12/2026 |
-| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
+| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## Kết quả kiểm thử mới nhất (v0.6.0)
-Lint ✅ • TypeScript ✅ • Build ✅ • Unit 50/50 ✅ • Integration 23/23 ✅ • E2E 23/23 ✅ (desktop + mobile 390px) • `npm audit`: 0 mức cao, 5 cảnh báo trung bình (glob, phụ thuộc gián tiếp).
+## Kết quả kiểm thử mới nhất (v0.7.0)
+Lint ✅ • TypeScript ✅ • Build ✅ • Unit 61/61 ✅ • Integration 30/30 ✅ • E2E 25/25 ✅ (desktop có micro giả lập + mobile 390px) • `npm audit`: 0 mức cao, 5 cảnh báo trung bình (glob, phụ thuộc gián tiếp).
 Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md](docs/TEST-REPORT.md).
+
+## Đợt 4 Giai đoạn 4 – Kho truyện & đọc thành tiếng (đã hoạt động thực tế)
+- Đọc 5 truyện mẫu: chữ chạy theo lời đọc, tốc độ 0.8–1.2x, chạm tra từ & lưu sổ tay, tiến độ đọc theo câu.
+- Ghi âm từng câu / từng từ, nghe lại; bản ghi mã hóa AES-256. Giáo viên tải truyện + audio, quản trị viên duyệt.
+- **Chưa chạy thật**: chấm phát âm từng âm – đã viết kết nối Azure Pronunciation Assessment nhưng **chưa thử với khóa thật** (môi trường dev không có khóa). Cần PoC khi nhà trường có tài khoản Azure.
+- Chưa có: câu hỏi đọc hiểu, bài tập từ vựng, kể lại truyện; giáo viên nghe bản ghi của học sinh; tự xóa bản ghi theo thời hạn lưu trữ.
 
 ## Đợt 3 Giai đoạn 4 – Đề HSG đủ 4 kỹ năng (đã hoạt động thực tế)
 - Đề chia phần Nghe – Kiến thức ngôn ngữ – Đọc – Viết; bài nghe giới hạn 2 lượt (server đếm), lời thoại chỉ xem sau khi nộp.
@@ -46,9 +52,9 @@ Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 - Thông báo trạng thái **mất mạng / kết nối lại**; trang `/forbidden`, 404, `/privacy` (dự thảo).
 
 ## Còn cần hoàn thiện
-**Giai đoạn 4 (còn lại, theo thứ tự):** Luyện nói bước 2–5 (ghi âm, IndexedDB, STT, AI, nói lại – cần khóa API để chấm) → Kho truyện (nội dung, audio, Read Aloud, câu hỏi) → Từ điển (1.000 từ, Chạm để Nói, âm vị – sau PoC) → Ôn HSG: thêm câu hỏi cho 8 đề còn lại, audio bản xứ cho bài nghe, gợi ý chấm bài viết bằng AI (GV duyệt) → Placement Test → GV: nghe ghi âm, sửa điểm AI → Admin: CMS soạn/nhập câu hỏi, giám sát AI/chi phí, sao lưu.
+**Giai đoạn 4 (còn lại, theo thứ tự):** Luyện nói bước 2–5 (ghi âm, IndexedDB, STT, AI, nói lại – cần khóa API để chấm) → Kho truyện (câu hỏi đọc hiểu, bài tập từ vựng, kể lại; GV nghe bản ghi) → Từ điển (1.000 từ, Chạm để Nói, âm vị – sau PoC) → Ôn HSG: thêm câu hỏi cho 8 đề còn lại, audio bản xứ cho bài nghe, gợi ý chấm bài viết bằng AI (GV duyệt) → Placement Test → GV: nghe ghi âm, sửa điểm AI → Admin: CMS soạn/nhập câu hỏi, giám sát AI/chi phí, sao lưu.
 
-**Thiếu sót của nền tảng hiện tại:** quên/đổi mật khẩu, hồ sơ cá nhân, yêu cầu xóa dữ liệu, mã hóa AES-256 bản ghi âm (chưa có ghi âm), đăng nhập Google.
+**Thiếu sót của nền tảng hiện tại:** quên/đổi mật khẩu, hồ sơ cá nhân, yêu cầu xóa dữ liệu, đăng nhập Google.
 
 ## Hạn chế kỹ thuật & rủi ro
 1. **Ảnh minh họa Stitch chưa được tải về**: môi trường phát triển bị chặn truy cập `lh3.googleusercontent.com`. Website đang trỏ tạm liên kết gốc (hiển thị được trên trình duyệt có Internet nếu liên kết chưa hết hạn). Cần chạy `npm run assets:fetch` sớm.
@@ -63,6 +69,7 @@ Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 Phân công rà soát học liệu • Phê duyệt gamification • Nhà cung cấp AI cho PoC • Đăng nhập Google Workspace • Rà soát pháp lý thông báo dữ liệu • Ảnh bìa truyện "The Windmill Dream".
 
 ## Nhật ký giai đoạn
+- **15/12/2026 – GĐ4 đợt 4 (v0.7.0)**: Kho truyện tương tác: chữ chạy, tra từ, ghi âm câu/từ (mã hóa), chấm âm vị qua Azure khi có khóa, GV tải truyện – Admin duyệt; 116 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 3 (v0.6.0)**: Đề HSG 4 kỹ năng, giới hạn lượt nghe, GV chấm bài viết, khung chương trình 6–9; 96 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 2 (v0.5.0)**: Báo cáo kết quả lớp, xuất Excel/PDF, xem bài làm HS, tiến độ bài giao; 91 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 1 (v0.4.0)**: Ôn HSG làm bài & chấm, Kho câu sai, Flashcard, 3 bảng mới, 6 endpoint, 78 kiểm thử.

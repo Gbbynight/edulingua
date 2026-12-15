@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { BookOpen, Headphones, Gauge, MousePointerClick, Mic2, ListChecks } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
-import { listStories } from "@/server/services/content.service";
+import { listStoriesFor } from "@/server/services/story.service";
 import { ModuleHero } from "@/components/student/ModuleHero";
 import { Illustration } from "@/components/ui/Illustration";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
@@ -17,9 +17,9 @@ const LEVELS: Record<number, { label: string; desc: string; cls: string }> = {
 };
 
 export default async function StoriesHub({ searchParams }: { searchParams: Promise<{ level?: string }> }) {
-  await requireRole(["STUDENT"], "/student/stories");
+  const user = await requireRole(["STUDENT"], "/student/stories");
   const lv = Number((await searchParams).level);
-  const all = await listStories(getDb());
+  const all = await listStoriesFor(getDb(), user);
   const stories = LEVELS[lv] ? all.filter((s) => s.readingLevel === lv) : all;
   const published = all.filter((s) => s.status === "PUBLISHED").length;
 
@@ -40,7 +40,7 @@ export default async function StoriesHub({ searchParams }: { searchParams: Promi
       <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6">
         <ul className="grid grid-cols-2 gap-2 text-xs font-semibold sm:grid-cols-5">
           {[
-            { Icon: Headphones, t: "Audio giọng đọc mẫu" },
+            { Icon: Headphones, t: "Nghe đọc, chữ chạy theo" },
             { Icon: Gauge, t: "Tốc độ 0.8x / 1.0x / 1.2x" },
             { Icon: MousePointerClick, t: "Chạm tra từ & lưu sổ tay" },
             { Icon: Mic2, t: "Đọc thành tiếng (Read Aloud)" },
@@ -72,18 +72,30 @@ export default async function StoriesHub({ searchParams }: { searchParams: Promi
                 <h2 className="font-headline text-base font-extrabold">{s.title}</h2>
                 <p className="text-xs font-semibold text-aurora-teal">{s.titleVi}</p>
                 <p className="text-xs text-ink-muted">{s.summaryVi}</p>
-                <p className="font-mono text-[11px] text-ink-muted">{s.targetWords} từ</p>
-                <div className="mt-auto pt-1"><ContentStatus status={s.status} /></div>
+                <p className="font-mono text-[11px] text-ink-muted">{s.targetWords} từ{s.hasAudio ? " • có audio mẫu" : ""}</p>
+                {s.progress && (
+                  <div className="flex items-center gap-2 text-[11px] font-semibold text-ink-muted" data-testid="story-progress">
+                    <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-aurora-teal" style={{ width: `${Math.round((s.progress.read / s.progress.total) * 100)}%` }} /></div>
+                    {s.progress.completed ? "Đã đọc xong" : `${s.progress.read}/${s.progress.total} câu`}
+                  </div>
+                )}
+                <div className="mt-auto pt-1">
+                  {s.canRead ? (
+                    <Link href={`/student/stories/${s.slug}`} className="btn-primary w-full justify-center py-2 text-xs" data-testid="read-story">
+                      <BookOpen className="h-4 w-4" aria-hidden /> {s.progress ? "Đọc tiếp" : "Đọc truyện"}
+                    </Link>
+                  ) : (
+                    <ContentStatus status={s.status} />
+                  )}
+                </div>
               </div>
             </article>
           ))}
         </div>
-        {published === 0 && (
-          <PhaseNotice>
-            Chính văn, audio giọng đọc, câu hỏi đọc hiểu và bài tập từ vựng của 5 truyện đang được biên soạn và rà soát bản quyền.
-            Truyện sẽ mở đọc khi được quản trị viên duyệt xuất bản.
-          </PhaseNotice>
-        )}
+        <PhaseNotice>
+          Đã có: đọc truyện với chữ chạy theo lời đọc, chỉnh tốc độ, chạm tra từ & lưu sổ tay, ghi âm từng câu/từng từ và theo dõi tiến độ.
+          Chấm phát âm từng âm cần dịch vụ chấm phát âm thật (đang chờ nhà trường cấu hình). Câu hỏi đọc hiểu, bài tập từ vựng và kể lại truyện sẽ làm ở đợt sau.
+        </PhaseNotice>
       </div>
     </>
   );

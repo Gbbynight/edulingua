@@ -31,7 +31,10 @@ test("nội dung các phân hệ lấy từ CSDL", async ({ page }) => {
   await expect(page.getByTestId("vocab-list")).toContainText("/ˌkɑːbən ˈfʊtprɪnt/");
 
   await page.goto("/student/stories");
-  await expect(page.getByTestId("story-card")).toHaveCount(5);
+  // 5 truyện mẫu (+ truyện GV tải lên ở kiểm thử Kho truyện nếu chạy trước)
+  for (const t of ["The Clever Crow", "Green Eco Market", "The Secret of the Lighthouse", "The Windmill Dream", "The Gift of the Magi"]) {
+    await expect(page.getByTestId("story-card").filter({ hasText: t })).toHaveCount(1);
+  }
   await page.getByRole("link", { name: /Level 3/ }).click();
   await expect(page.getByTestId("story-card")).toHaveCount(1);
 

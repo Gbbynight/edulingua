@@ -16,8 +16,8 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R4.2 | 3 chủ đề MVP (Technology, Environment, School Life) với từ vựng BRD | – | seed `content.ts` | ✅ (chờ GV rà soát IPA) | E2E |
 | R4.3 | Bước 1: từ vựng, IPA, nghĩa, nghe mẫu | 5 bước | `/student/speaking/[slug]` | 🟡 nghe = TTS trình duyệt; audio bản xứ ⏳ | E2E |
 | R4.4 | Bước 2–5: câu hỏi/dàn ý, ghi âm, STT, chấm IPA, AI nhận xét, nói lại | 5 bước, Mobile 5 bước | – | ⏳ GĐ4 (sau PoC) | – |
-| R5.1 | Kho truyện 3 level, 5 truyện | Thư viện | `/student/stories` | 🟡 khung truyện; nội dung ⏳ | E2E |
-| R5.2 | Audio 0.8/1.0/1.2x, popup tra từ, Read Aloud, đọc hiểu, từ vựng, kể lại | Read Aloud | – | ⏳ GĐ4 | – |
+| R5.1 | Kho truyện 3 level, 5 truyện | Thư viện | `/student/stories`, `/teacher/stories`, `/admin/stories`, `story.service.ts` | ✅ 5 truyện tự biên soạn có nội dung; GV tải truyện + audio, Admin duyệt; tiến độ đọc | integration `stories`, E2E `stories.spec` |
+| R5.2 | Audio 0.8/1.0/1.2x, popup tra từ, Read Aloud, đọc hiểu, từ vựng, kể lại | Read Aloud | `/student/stories/[slug]`, `StoryReader`, `ReadAloudPanel` | 🟡 nghe + chữ chạy, tốc độ, tra từ, ghi âm câu/từ (mã hóa), chấm âm vị qua Azure khi có khóa; đọc hiểu/bài tập từ vựng/kể lại ⏳ | unit `story-text`, `pronunciation`; E2E `stories.spec` |
 | R6.1 | Ngân hàng đề lọc khối/kỹ năng/4 mức độ | Ngân hàng đề | `/student/hsg` | 🟡 lọc chạy; 2/10 đề có câu hỏi mẫu (chờ rà soát) | E2E |
 | R6.2 | Làm bài có đồng hồ, tự lưu, chấm, giải thích, Mistake Bank | Làm bài, Kết quả | `/exam/[id]`, `/student/hsg/result/[id]`, `/student/hsg/mistakes`, `exam.service.ts` | ✅ trắc nghiệm & điền từ; tự luận Viết/Nói ⏳ | unit `grading`, integration `exam-flashcard`, E2E `exam.spec` |
 | R6.3 | Rubric Nói 5 tiêu chí, Viết 4 tiêu chí, Teacher Override | Hiệu chỉnh điểm AI | – | ⏳ GĐ4 | – |

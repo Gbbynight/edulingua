@@ -40,6 +40,18 @@ Mật khẩu mặc định: `EduLingua@2026` (đổi bằng biến `SEED_DEMO_PA
 | Học sinh lớp 8 | `hs.minhanh@edulingua.local` | Thuộc lớp 8A1, có 1 bài được giao |
 | Học sinh lớp 6 | `hs.baokhang@edulingua.local` | Chưa thuộc lớp nào |
 
+## Kho truyện: audio, ghi âm & chấm phát âm
+- **Tải truyện**: giáo viên vào *Kho truyện* (`/teacher/stories`) dán nội dung, có thể kèm file audio đọc mẫu (mp3/m4a/ogg/wav ≤ 25 MB), khai báo nguồn gốc và xác nhận quyền sử dụng. Quản trị viên duyệt ở `/admin/stories`; học sinh chỉ đọc được truyện đã xuất bản. **Không tải sách/tạp chí có bản quyền khi chưa được phép.**
+- **File lưu ở đâu**: thư mục `STORAGE_DIR` (mặc định `./storage`, không công khai qua URL). Cần sao lưu thư mục này cùng CSDL.
+- **Bản ghi âm học sinh** được mã hóa AES-256-GCM bằng `RECORDING_ENCRYPTION_KEY` (`npm run setup` tự tạo). Mất khóa = không mở lại được bản ghi cũ – hãy cất khóa an toàn.
+- **Chấm phát âm từng âm (kiểu ELSA)** cần Azure Speech – Pronunciation Assessment. Tạo tài nguyên *Speech* trên Azure, điền vào `.env`:
+  ```
+  AI_SPEECH_PROVIDER=azure
+  AI_SPEECH_API_KEY=<khóa>
+  AI_SPEECH_REGION=southeastasia
+  ```
+  Khi chưa điền, học sinh vẫn ghi âm, nghe lại và so với giọng mẫu; hệ thống báo “chưa cấu hình” và **không tạo điểm**. Cấu hình xong, bấm “Chấm lại” trên bản ghi cũ để chấm.
+
 ## Ảnh minh họa
 Ảnh 3D của Stitch được lưu trên `lh3.googleusercontent.com` (liên kết có thể hết hạn). Lệnh `npm run assets:fetch` tải ảnh về `public/images/stitch/` và nén sang WebP (nhẹ hơn ~95%, phù hợp mạng yếu). Khi chưa tải, website dùng tạm liên kết gốc; nếu ảnh lỗi, hiển thị khối màu của phân hệ thay vì ảnh vỡ. **Nên chạy sớm và commit thư mục ảnh.**
 
