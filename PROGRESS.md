@@ -1,18 +1,23 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **15/12/2026** • Phiên bản: **0.4.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1 xong: Ôn HSG, Flashcard)**
+Cập nhật: **15/12/2026** • Phiên bản: **0.5.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
 | 1. Phân tích tài liệu | ✅ `docs/PROJECT-AUDIT.md`, `docs/REQUIREMENTS-TRACEABILITY.md` |
 | 2. Thiết kế kỹ thuật | ✅ `docs/ARCHITECTURE.md`, `docs/IMPLEMENTATION-PLAN.md`, `docs/ACCEPTANCE-CRITERIA.md` |
 | 3. Nền tảng | ✅ 15/12/2026 |
-| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ (Ôn HSG làm bài, Kho câu sai, Flashcard) • còn: Luyện nói, Truyện, IPA, Placement, GV, Admin |
+| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## Kết quả kiểm thử mới nhất (v0.4.0)
-Lint ✅ • TypeScript ✅ • Build ✅ • Unit 41/41 ✅ • Integration 16/16 ✅ • E2E 21/21 ✅ (desktop + mobile 390px) • `npm audit` 0 lỗ hổng.
-Chi tiết, danh sách 13 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md](docs/TEST-REPORT.md).
+## Kết quả kiểm thử mới nhất (v0.5.0)
+Lint ✅ • TypeScript ✅ • Build ✅ • Unit 47/47 ✅ • Integration 21/21 ✅ • E2E 23/23 ✅ (desktop + mobile 390px) • `npm audit`: 0 mức cao, 5 cảnh báo trung bình (glob, phụ thuộc gián tiếp).
+Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md](docs/TEST-REPORT.md).
+
+## Đợt 2 Giai đoạn 4 – Báo cáo cho Giáo viên (đã hoạt động thực tế)
+- Trang kết quả bài thi của lớp: đã nộp/sĩ số, tỷ lệ hoàn thành, điểm TB, HS chưa làm, phổ điểm, câu nhiều HS sai, tỷ lệ đúng từng câu, bảng điểm từng HS.
+- Tải Excel (3 trang tính) và In/Lưu PDF; xem bài làm chi tiết từng HS; tiến độ "Đã nộp x/y" trên bài giao đề HSG.
+- Chỉ giáo viên phụ trách lớp xem được; HS rời lớp thì giáo viên mất quyền xem bài.
 
 ## Đợt 1 Giai đoạn 4 – đã hoạt động thực tế
 - **Ôn HSG làm bài thật** (đề HSG6-01, HSG8-01 – 24 câu mẫu chờ GV rà soát): phòng thi tập trung, đồng hồ theo server, tự lưu từng câu, tải lại không mất bài, mất mạng lưu IndexedDB và tự đồng bộ, xác nhận nộp, tự nộp khi hết giờ, chấm tự động, điểm hệ 10, giải thích từng câu.
@@ -35,14 +40,14 @@ Chi tiết, danh sách 13 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 - Thông báo trạng thái **mất mạng / kết nối lại**; trang `/forbidden`, 404, `/privacy` (dự thảo).
 
 ## Còn cần hoàn thiện
-**Giai đoạn 4 (còn lại, theo thứ tự):** Luyện nói bước 2–5 (ghi âm, IndexedDB, STT, AI, nói lại – cần khóa API để chấm) → Kho truyện (nội dung, audio, Read Aloud, câu hỏi) → Từ điển (1.000 từ, Chạm để Nói, âm vị – sau PoC) → Ôn HSG: thêm câu hỏi cho 8 đề còn lại, phần Viết/Nói tự luận chấm AI theo rubric → Placement Test → GV: xem kết quả bài thi của lớp, nghe ghi âm, sửa điểm AI, xuất Excel/PDF → Admin: CMS soạn/nhập câu hỏi, giám sát AI/chi phí, sao lưu.
+**Giai đoạn 4 (còn lại, theo thứ tự):** Luyện nói bước 2–5 (ghi âm, IndexedDB, STT, AI, nói lại – cần khóa API để chấm) → Kho truyện (nội dung, audio, Read Aloud, câu hỏi) → Từ điển (1.000 từ, Chạm để Nói, âm vị – sau PoC) → Ôn HSG: thêm câu hỏi cho 8 đề còn lại, phần Viết/Nói tự luận chấm AI theo rubric → Placement Test → GV: nghe ghi âm, sửa điểm AI → Admin: CMS soạn/nhập câu hỏi, giám sát AI/chi phí, sao lưu.
 
 **Thiếu sót của nền tảng hiện tại:** quên/đổi mật khẩu, hồ sơ cá nhân, yêu cầu xóa dữ liệu, mã hóa AES-256 bản ghi âm (chưa có ghi âm), đăng nhập Google.
 
 ## Hạn chế kỹ thuật & rủi ro
 1. **Ảnh minh họa Stitch chưa được tải về**: môi trường phát triển bị chặn truy cập `lh3.googleusercontent.com`. Website đang trỏ tạm liên kết gốc (hiển thị được trên trình duyệt có Internet nếu liên kết chưa hết hạn). Cần chạy `npm run assets:fetch` sớm.
 2. Học liệu: 125/1.000 từ, IPA & nghĩa **chưa được giáo viên rà soát**; 2/10 đề có câu hỏi mẫu (24 câu, chờ rà soát), 8 đề và 5 truyện mới là khung.
-7. Giáo viên chưa xem được điểm bài thi của học sinh trong lớp (dữ liệu đã lưu, giao diện ở đợt sau).
+7. Báo cáo giáo viên hiện chỉ cho đề HSG (trắc nghiệm, điền từ); kết quả Luyện nói, Kho truyện sẽ thêm khi các phân hệ hoàn thiện. PDF dùng chức năng in của trình duyệt (chưa có file PDF dựng sẵn ở server).
 3. Nghe phát âm dùng giọng máy của trình duyệt – chất lượng khác nhau theo thiết bị; không phải audio bản xứ.
 4. Chỉ số IPA (<0,5–1 s, ≥90%) và 500 HS đồng thời **chưa được đo** – không cam kết trước PoC/kiểm thử tải.
 5. E2E mới chạy trên Chromium; chưa thử Safari/iOS thật.
@@ -52,5 +57,6 @@ Chi tiết, danh sách 13 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 Phân công rà soát học liệu • Phê duyệt gamification • Nhà cung cấp AI cho PoC • Đăng nhập Google Workspace • Rà soát pháp lý thông báo dữ liệu • Ảnh bìa truyện "The Windmill Dream".
 
 ## Nhật ký giai đoạn
+- **15/12/2026 – GĐ4 đợt 2 (v0.5.0)**: Báo cáo kết quả lớp, xuất Excel/PDF, xem bài làm HS, tiến độ bài giao; 91 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 1 (v0.4.0)**: Ôn HSG làm bài & chấm, Kho câu sai, Flashcard, 3 bảng mới, 6 endpoint, 78 kiểm thử.
 - **15/12/2026 – GĐ3**: Khởi tạo repo, chuyển Design System sang Tailwind v4, 33 route, 13 bảng CSDL + migration, seed học liệu khởi tạo, 61 kiểm thử tự động. Xem [CHANGELOG.md](CHANGELOG.md).

@@ -1,5 +1,26 @@
 # TEST-REPORT – Báo cáo kiểm thử
 
+## Lần chạy mới nhất – v0.5.0 (15/12/2026, Báo cáo giáo viên)
+
+| Hạng mục | Kết quả |
+|---|---|
+| Lint, TypeScript strict, Build production | ✅ 0 lỗi |
+| Unit | ✅ 47/47 (thêm `class-report.test.ts`: tỷ lệ hoàn thành, điểm TB, tỷ lệ đúng theo câu, phổ điểm, tên file) |
+| Integration (PostgreSQL thật) | ✅ 21/21 (thêm `teacher-report.test.ts`: số liệu báo cáo, phạm vi GV, HS rời lớp, đọc lại file Excel, tiến độ bài giao) |
+| E2E Playwright | ✅ 23/23 (thêm `teacher-report.spec.ts`: GV giao đề → HS làm → GV xem kết quả, **tải Excel và đọc lại file**, xem bài làm; GV khác/HS bị chặn) |
+| `npm audit --omit=dev` | 🟡 0 cao/nghiêm trọng; 5 cảnh báo trung bình cùng nguồn `glob` (phụ thuộc gián tiếp của exceljs) |
+
+**Tổng: 91 ca kiểm thử tự động, 91 đạt.**
+
+Lỗi phát hiện ở đợt này:
+| # | Lỗi | Cách sửa |
+|---|---|---|
+| 14 | File Excel: nhãn thông tin bị cắt, giá trị số nằm lệch phải ngoài vùng in, in dọc mất cột | Gộp ô nhãn A:C / giá trị D:J căn trái; A4 ngang, vừa 1 trang chiều rộng |
+| 15 | "Câu nhiều HS sai" chỉ hiện đề bài chung ("Chọn từ có phần gạch chân…") nên không phân biệt được câu | Hiện thêm 4 phương án (trên web và trong Excel) |
+| 16 | `exceljs` kéo theo `unzipper` có lỗ hổng mức cao (Zip Slip) | `overrides` lên bản đã vá; chạy lại toàn bộ kiểm thử xuất Excel |
+
+---
+
 ## Lần chạy mới nhất – v0.4.0 (15/12/2026, Giai đoạn 4 đợt 1)
 
 | Hạng mục | Kết quả |

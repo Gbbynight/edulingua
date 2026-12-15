@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArrowLeft, KeyRound, Users, CalendarClock } from "lucide-react";
+import { ArrowLeft, KeyRound, Users, CalendarClock, BarChart3 } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getTeacherClass } from "@/server/services/class.service";
+import { hsgAssignmentProgress } from "@/server/services/report.service";
 import { listExamSets, listSpeakingTopics, listStories } from "@/server/services/content.service";
 import { ApiError } from "@/server/http";
 import { isPast } from "@/lib/learning";
@@ -34,6 +35,7 @@ export default async function ClassPage({ params }: { params: Promise<{ classId:
     DICTIONARY: [],
   };
   const { cls, members, assignments } = data;
+  const progress = await hsgAssignmentProgress(db, assignments, members.map((m) => m.id));
 
   return (
     <div className="flex flex-col gap-6">
@@ -43,9 +45,12 @@ export default async function ClassPage({ params }: { params: Promise<{ classId:
           <h1 className="font-headline text-2xl font-bold" data-testid="class-name">{cls.name}</h1>
           <p className="text-sm text-ink-muted">Khối {cls.grade} • {cls.type === "HSG_TEAM" ? "Đội tuyển HSG" : "Lớp thường"} • Năm học {cls.schoolYear}</p>
         </div>
+        <div className="flex flex-wrap items-center gap-3">
+        <Link href={`/teacher/classes/${cls.id}/results`} className="btn-primary" data-testid="results-link"><BarChart3 className="h-4 w-4" aria-hidden /> Kết quả bài thi &amp; Xuất Excel</Link>
         <div className="rounded-xl border border-blue-200 bg-blue-50 px-4 py-2 text-center">
           <p className="flex items-center gap-1 text-[11px] font-bold text-aurora-blue"><KeyRound className="h-3.5 w-3.5" aria-hidden /> Mã tham gia lớp</p>
           <p className="font-mono text-xl font-bold tracking-widest" data-testid="join-code">{cls.joinCode}</p>
+        </div>
         </div>
       </div>
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
@@ -85,13 +90,19 @@ export default async function ClassPage({ params }: { params: Promise<{ classId:
                     <div>
                       <p className="font-semibold">{a.title}</p>
                       <p className="text-xs text-ink-muted">{MODULE_VI[a.module]}{a.resourceRef ? ` • ${a.resourceRef}` : ""}</p>
+                      {progress[a.id] && (
+                        <p className="mt-0.5 text-xs font-bold text-aurora-teal" data-testid="assignment-progress">
+                          Đã nộp {progress[a.id].done}/{progress[a.id].total} học sinh
+                          {a.resourceRef && <Link href={`/teacher/classes/${cls.id}/results?exam=${a.resourceRef}`} className="ml-2 text-aurora-blue underline">xem kết quả</Link>}
+                        </p>
+                      )}
                     </div>
                     <span className={`chip ${isPast(a.dueAt) ? "bg-slate-100 text-ink-muted" : "bg-rose-50 text-rose-700"}`}>Hạn: {fmt.format(a.dueAt)}</span>
                   </li>
                 ))}
               </ul>
             )}
-            <p className="border-t border-outline-variant px-5 py-3 text-xs text-ink-muted">Theo dõi tỷ lệ nộp bài và điểm từng học sinh sẽ có khi các phân hệ làm bài hoàn thiện (Giai đoạn 4).</p>
+            <p className="border-t border-outline-variant px-5 py-3 text-xs text-ink-muted">Bài giao đề HSG hiển thị số học sinh đã nộp (tính các lượt nộp sau thời điểm giao). Tiến độ các phân hệ Luyện nói, Kho truyện sẽ có khi phân hệ hoàn thiện.</p>
           </section>
         </div>
         <CreateAssignmentForm classId={cls.id} resources={resources} />

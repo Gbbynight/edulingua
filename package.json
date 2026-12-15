@@ -1,6 +1,6 @@
 {
   "name": "edulingua-6-9",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "description": "EduLingua 6–9 – Học tiếng Anh & Ôn luyện học sinh giỏi THCS",
   "scripts": {
@@ -31,6 +31,7 @@
     "@fontsource/plus-jakarta-sans": "^5.3.1",
     "@node-rs/argon2": "^2.2.2",
     "drizzle-orm": "^0.45.4",
+    "exceljs": "^4.4.0",
     "lucide-react": "^1.92.0",
     "next": "^16.5.1",
     "pg": "^8.23.1",
@@ -55,5 +56,9 @@
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "unzipper": "^0.12.5",
+    "uuid": "^11.1.1"
   }
 }

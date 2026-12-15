@@ -40,6 +40,15 @@ Mỗi tiêu chí ghi cách kiểm chứng. ✅ = đã đạt và có kiểm th�
 | AC-27 | Học sinh khác / giáo viên không xem, sửa, nộp được bài của học sinh (404/403) | integration + E2E | ✅ |
 | AC-28 | Flashcard: chỉ chấm sau khi lật thẻ; Nhớ → +bậc (3 ngày), Chưa nhớ → 1 ngày | integration + E2E | ✅ |
 
+## A3. Giai đoạn 4 – đợt 2 (Báo cáo giáo viên)
+
+| Mã | Tiêu chí | Cách kiểm chứng | KQ |
+|---|---|---|---|
+| AC-29 | Trang kết quả lớp: đã nộp/sĩ số, tỷ lệ hoàn thành, điểm TB, chưa làm, phổ điểm, câu nhiều HS sai, tỷ lệ đúng từng câu – khớp dữ liệu thật | unit + integration + E2E | ✅ |
+| AC-30 | Tải Excel 3 trang tính, tên file không dấu, số liệu khớp màn hình; có ghi nhật ký | integration + E2E (đọc lại file) | ✅ |
+| AC-31 | GV khác / HS không xem được báo cáo, bài làm (404/403); HS rời lớp → GV mất quyền xem | integration + E2E | ✅ |
+| AC-32 | Bài giao đề HSG hiển thị số HS đã nộp sau thời điểm giao | integration + E2E | ✅ |
+
 ## B. Giai đoạn 4–5 (theo BRD 6.3 – sẽ đo thực tế)
 
 | Mã | Tiêu chí | Cách kiểm chứng |
@@ -53,4 +62,4 @@ Mỗi tiêu chí ghi cách kiểm chứng. ✅ = đã đạt và có kiểm th�
 | AC-36 | Ghi âm mã hóa AES-256 khi lưu; tự xóa sau 12 tháng; yêu cầu xóa thực hiện được | Integration + kiểm tra file |
 | AC-37 | 500 HS đồng thời làm bài/thu âm không bị ngắt | k6/Artillery |
 | AC-38 | Đủ định mức học liệu MVP, có nguồn gốc & đã rà soát | Danh mục học liệu ký duyệt |
-| AC-39 | Xuất báo cáo Excel/PDF đúng dữ liệu lớp | E2E + so sánh |
+| AC-39 | Xuất báo cáo Excel/PDF cho cả kết quả Luyện nói & Kho truyện | E2E + so sánh |

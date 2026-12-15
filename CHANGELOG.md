@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## [0.5.0] – 15/12/2026 – Giai đoạn 4 (đợt 2): Báo cáo kết quả cho Giáo viên
+### Thêm
+- Trang **Kết quả bài thi của lớp** (`/teacher/classes/[id]/results`): chọn đề, sĩ số đã nộp, tỷ lệ hoàn thành, điểm TB (cao nhất), danh sách chưa làm, phổ điểm, 3 câu nhiều học sinh sai, tỷ lệ đúng từng câu, bảng điểm từng học sinh (số lượt, cao nhất, gần nhất, thời gian, tự nộp khi hết giờ).
+- **Xuất Excel** 3 trang tính (Tổng hợp, Theo câu hỏi, Chi tiết Đ/S từng câu), khổ A4 ngang; **In / Lưu PDF** bằng hộp thoại in của trình duyệt (ẩn thanh điều hướng khi in). Ghi nhật ký `report.export`.
+- Giáo viên **xem bài làm chi tiết** của học sinh trong lớp mình (chỉ đọc).
+- Bài giao đề HSG hiển thị **“Đã nộp x/y học sinh”** (chỉ tính lượt nộp sau thời điểm giao) và liên kết tới kết quả.
+- API: `GET /teacher/classes/:id/report?exam=&format=json|xlsx`, `GET /teacher/classes/:id/attempts/:attemptId`.
+
+### Bảo mật
+- Báo cáo & bài làm kiểm tra phạm vi lớp: giáo viên khác → 404; học sinh đã rời lớp → giáo viên không xem được nữa; học sinh gọi API → 403.
+- Thêm thư viện `exceljs`; ghi đè `unzipper ≥0.12.5` (lỗ hổng mức cao Zip Slip) và `uuid ≥11.1.1`. Còn cảnh báo mức trung bình của `glob` (phụ thuộc gián tiếp, không dùng với dữ liệu người dùng).
+
 ## [0.4.0] – 15/12/2026 – Giai đoạn 4 (đợt 1): Ôn HSG, Flashcard
 ### Thêm
 - **Ôn luyện HSG làm bài thật**: phòng thi chế độ tập trung `/exam/[id]`, đồng hồ theo giờ server, bảng câu hỏi, tự lưu sau mỗi câu (server + IndexedDB trên máy), tiếp tục khi tải lại trang, đồng bộ lại khi có mạng, hộp xác nhận nộp bài, tự nộp khi hết giờ.

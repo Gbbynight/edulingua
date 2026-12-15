@@ -7,7 +7,7 @@ export type StaffNavItem = { href?: string; label: string; Icon: LucideIcon; soo
 /** Thanh điều hướng cho Giáo viên / Quản trị: phong cách chuyên nghiệp, nền sáng (Stitch Teacher LMS). */
 export function StaffHeader({ title, subtitle, Icon, items, user }: { title: string; subtitle: string; Icon: LucideIcon; items: StaffNavItem[]; user: { name: string; subtitle: string } }) {
   return (
-    <header className="sticky top-0 z-30 border-b border-outline-variant bg-surface">
+    <header className="sticky top-0 z-30 border-b border-outline-variant bg-surface print:hidden">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link href={items[0]?.href ?? "/"} className="flex shrink-0 items-center gap-2.5">
           <span className="flex h-9 w-9 items-center justify-center rounded-md bg-aurora-blue text-white">

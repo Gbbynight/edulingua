@@ -1,4 +1,4 @@
-import { Presentation, LayoutDashboard, ClipboardCheck, Library, FileBarChart } from "lucide-react";
+import { Presentation, LayoutDashboard, ClipboardCheck, Library } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { StaffHeader } from "@/components/shell/StaffHeader";
 
@@ -15,7 +15,6 @@ export default async function TeacherLayout({ children }: { children: React.Reac
           { href: "/teacher", label: "Lớp & Đội tuyển", Icon: LayoutDashboard, active: true },
           { label: "Duyệt điểm AI", Icon: ClipboardCheck, soon: true },
           { label: "Học liệu", Icon: Library, soon: true },
-          { label: "Báo cáo", Icon: FileBarChart, soon: true },
         ]}
       />
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6">{children}</main>

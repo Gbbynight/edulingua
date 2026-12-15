@@ -31,7 +31,7 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R9.1 | GV: tạo lớp/đội tuyển, mã gia nhập, danh sách HS | Teacher LMS | `/teacher`, `/teacher/classes/[id]` | ✅ | integration, E2E |
 | R9.2 | GV: giao bài, đặt hạn | Teacher LMS | `CreateAssignmentForm`, API | ✅ | integration, E2E |
 | R9.3 | GV chỉ xem lớp mình | – | `getTeacherClass` | ✅ | integration, E2E |
-| R9.4 | GV: tỷ lệ làm bài, điểm TB, nghe ghi âm, sửa điểm, xuất Excel/PDF | Teacher LMS, Hiệu chỉnh | – | ⏳ GĐ4 | – |
+| R9.4 | GV: tỷ lệ làm bài, điểm TB, nghe ghi âm, sửa điểm, xuất Excel/PDF | Teacher LMS, Hiệu chỉnh | `/teacher/classes/[id]/results`, `report.service.ts`, `report-export.ts` | 🟡 tỷ lệ, điểm TB, xem bài, Excel/PDF ✅ (đề HSG); nghe ghi âm & sửa điểm AI ⏳ | unit `class-report`, integration `teacher-report`, E2E `teacher-report.spec` |
 | R10.1 | Admin: quản lý tài khoản, phân quyền | Admin Portal | `/admin/users`, API | ✅ | integration, E2E |
 | R10.2 | Admin: nhật ký, ma trận RBAC | Admin Portal | `/admin`, `/admin/audit` | ✅ | E2E |
 | R10.3 | CMS học liệu, import/export, ngân hàng câu hỏi | Admin Portal | – | ⏳ GĐ4 | – |

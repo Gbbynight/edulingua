@@ -87,6 +87,8 @@ Bảng chính: `users(role, status, grade, level, consent_accepted_at, guardian_
 | `PATCH /api/v1/attempts/:id` | `exam.take` | Tự lưu câu trả lời (409 TIME_UP / ALREADY_SUBMITTED) |
 | `POST /api/v1/attempts/:id/submit` | `exam.take` | Nộp & chấm (gọi lại an toàn) |
 | `GET /api/v1/mistakes` | `exam.take` | Kho câu làm sai |
+| `GET /api/v1/teacher/classes/:id/report?exam=CODE&format=json\|xlsx` | `report.export_own_class` | Kết quả đề của lớp; xlsx = tải Excel (404 nếu không phải lớp mình) |
+| `GET /api/v1/teacher/classes/:id/attempts/:attemptId` | `grading.review_own_class` | Bài làm chi tiết của HS trong lớp |
 | `GET/POST /api/v1/teacher/classes` | `class.manage_own` | Lớp của tôi / tạo lớp |
 | `GET /api/v1/teacher/classes/:id` | `class.read_members_own` | Chi tiết lớp (404 nếu không phải lớp mình) |
 | `POST /api/v1/teacher/classes/:id/assignments` | `assignment.manage_own_class` | Giao bài |
@@ -105,7 +107,7 @@ Nguồn duy nhất: `src/lib/rbac.ts` (hiển thị trực tiếp ở `/admin`).
 | Sổ tay cá nhân, tham gia lớp, xem bài được giao | ✔ | | |
 | Làm bài thi thử, xem kết quả & kho câu sai của mình | ✔ | | |
 | Quản lý lớp mình, xem học sinh lớp mình, giao bài | | ✔ | |
-| Duyệt/sửa điểm AI, xuất báo cáo lớp mình (GĐ4) | | ✔ | |
+| Xem kết quả & bài làm, xuất Excel/PDF lớp mình (✔); duyệt/sửa điểm AI (GĐ4) | | ✔ | |
 | Đề xuất học liệu | | ✔ | ✔ |
 | Quản lý tài khoản, kiểm duyệt học liệu, nhật ký, giám sát hệ thống | | | ✔ |
 
