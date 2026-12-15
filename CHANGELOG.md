@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## [0.8.1] – 16/12/2026 (bổ sung)
+- Phòng thi hiện khung chờ “Đang mở phòng thi…” ngay khi bấm làm bài. Đo thời gian mở đề: bản đóng gói 0,2–0,4 giây; chế độ phát triển (`npm run dev`) lần đầu ~2,4 giây do biên dịch trang. README hướng dẫn dùng `npm run build && npm start` khi chạy thật.
+
 ## [0.8.1] – 15/12/2026 – Từ điển thông minh & Gia sư phát âm (kiểu ELSA)
 ### Bảo toàn & đối soát dữ liệu
 - Sửa lỗi v0.8.0 làm **mất 19 nghĩa/từ loại** (vd. *patient* “bệnh nhân”, *waste* động từ/tính từ) khi từ đã có trong bộ biên soạn → khôi phục; từ điển 3.027 mục. Chi tiết: `docs/VOCAB-DATA-AUDIT.md`.

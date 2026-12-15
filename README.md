@@ -25,7 +25,10 @@ npm run setup
 npm run assets:fetch
 
 # 6. Chạy
-npm run dev               # http://localhost:3000
+npm run dev               # http://localhost:3000 (chế độ phát triển – lần đầu mở mỗi trang sẽ chậm vài giây do biên dịch)
+
+# Dùng thật / thử với học sinh: chạy bản đóng gói (nhanh hơn nhiều)
+npm run build && npm start
 ```
 
 ## Tài khoản thử nghiệm (dữ liệu giả lập)
