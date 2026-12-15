@@ -1,7 +1,7 @@
 # CHANGELOG
 
 ## [0.8.1] – 16/12/2026 (bổ sung)
-- Giảm số lượt truy vấn CSDL nối tiếp khi bắt đầu làm bài và mở phòng thi (chạy song song): 10 → 6 lượt đi–về.
+- Giảm số lượt truy vấn CSDL nối tiếp khi bắt đầu làm bài và mở phòng thi (chạy song song): 10 → 7 lượt đi–về.
 - Hướng dẫn triển khai Vercel: cùng vùng CSDL, lưu trữ file (`docs/DEPLOYMENT.md`); biến `DB_LOG=1` để đo truy vấn.
 - Phòng thi hiện khung chờ “Đang mở phòng thi…” ngay khi bấm làm bài. Đo thời gian mở đề: bản đóng gói 0,2–0,4 giây; chế độ phát triển (`npm run dev`) lần đầu ~2,4 giây do biên dịch trang. README hướng dẫn dùng `npm run build && npm start` khi chạy thật.
 
