@@ -77,7 +77,7 @@ export async function buildClassReportWorkbook(report: ClassExamReport, exported
       r.attempts ? `${r.latestScore}/${r.maxScore}` : "",
       r.latestMinutes ?? "",
       r.latestSubmittedAt ? fmtDateTime.format(r.latestSubmittedAt) : "",
-      r.attempts === 0 ? "Chưa làm" : r.latestAuto ? "Hệ thống tự nộp khi hết giờ" : "",
+      r.attempts === 0 ? "Chưa làm" : [r.latestPending ? "Chờ chấm bài viết (điểm tạm tính)" : "", r.latestAuto ? "Hệ thống tự nộp khi hết giờ" : ""].filter(Boolean).join("; "),
     ];
   });
   styleTable(ws, startRow, startRow + rows.length, headers.length);

@@ -1,18 +1,43 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Timer, ChevronLeft, ChevronRight, Send, CloudCheck, CloudOff, Loader2, X } from "lucide-react";
+import { Timer, ChevronLeft, ChevronRight, Send, CloudCheck, CloudOff, Loader2, X, BookOpenText } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { draftDelete, draftGet, draftSet } from "@/lib/offline-store";
 import { MarkedText } from "@/components/ui/MarkedText";
+import { ListeningPlayer } from "./ListeningPlayer";
+import { EXAM_PARTS } from "@/lib/curriculum";
+import { wordCount } from "@/lib/grading";
 
-type Q = { id: string; position: number; section: string; skill: string; type: "MCQ" | "TEXT"; prompt: string; options: string[] | null };
+export type RunnerQuestion = {
+  id: string;
+  position: number;
+  section: string;
+  skill: string;
+  type: "MCQ" | "TEXT" | "ESSAY";
+  prompt: string;
+  options: string[] | null;
+  points: number;
+  groupId: string | null;
+};
+export type RunnerGroup = {
+  id: string;
+  part: string;
+  title: string;
+  instructions: string;
+  passage: string | null;
+  audioUrl: string | null;
+  hasTranscript: boolean;
+  maxPlays: number;
+  playsUsed: number;
+};
 type Answers = Record<string, string | number | null>;
 type Props = {
   attemptId: string;
   setCode: string;
   setTitle: string;
-  questions: Q[];
+  groups: RunnerGroup[];
+  questions: RunnerQuestion[];
   initialAnswers: Answers;
   deadlineAt: string;
   serverNow: string;
@@ -21,29 +46,47 @@ type SaveState = { kind: "idle" | "saving" | "saved" | "offline" | "error"; at?:
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
 const AUTOSAVE_MS = 1200;
+const isAnswered = (v: Answers[string] | undefined) => v !== undefined && v !== null && String(v).trim() !== "";
 
 function fmtClock(sec: number) {
-  const m = Math.floor(sec / 60);
+  const h = Math.floor(sec / 3600);
+  const m = Math.floor((sec % 3600) / 60);
   const s = sec % 60;
-  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  return `${h ? `${h}:` : ""}${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-export function ExamRunner({ attemptId, setCode, setTitle, questions, initialAnswers, deadlineAt, serverNow }: Props) {
+export function ExamRunner({ attemptId, setCode, setTitle, groups, questions, initialAnswers, deadlineAt, serverNow }: Props) {
   const router = useRouter();
   const draftKey = `attempt:${attemptId}`;
   const [answers, setAnswers] = useState<Answers>(initialAnswers);
-  const [current, setCurrent] = useState(0);
+  const [current, setCurrent] = useState(0); // chỉ số nhóm câu hỏi
   const [save, setSave] = useState<SaveState>({ kind: "idle" });
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  // Đồng hồ theo giờ server (bù lệch giờ máy học sinh)
   const [offset] = useState(() => new Date(serverNow).getTime() - Date.now());
   const deadline = useMemo(() => new Date(deadlineAt).getTime(), [deadlineAt]);
   const [left, setLeft] = useState(() => Math.max(0, Math.floor((deadline - (Date.now() + offset)) / 1000)));
   const pending = useRef<Answers>({});
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const submittedRef = useRef(false);
+
+  // Đề cũ không có nhóm → gom toàn bộ câu vào 1 nhóm
+  const allGroups: RunnerGroup[] = useMemo(
+    () =>
+      groups.length
+        ? groups
+        : [{ id: "_all", part: "LANGUAGE", title: setTitle, instructions: "", passage: null, audioUrl: null, hasTranscript: false, maxPlays: 0, playsUsed: 0 }],
+    [groups, setTitle],
+  );
+  const groupOf = useCallback((q: RunnerQuestion) => (groups.length ? (q.groupId ?? groups[0].id) : "_all"), [groups]);
+  const byGroup = useMemo(() => {
+    const m = new Map<string, RunnerQuestion[]>();
+    for (const g of allGroups) m.set(g.id, []);
+    for (const q of questions) m.get(groupOf(q))?.push(q);
+    return m;
+  }, [allGroups, groupOf, questions]);
+  const numberOf = useMemo(() => new Map(questions.map((q, i) => [q.id, i + 1])), [questions]);
 
   // Khôi phục bản nháp trên máy (nếu mất mạng trước khi kịp lưu lên server)
   useEffect(() => {
@@ -90,7 +133,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, questions, initialAns
     };
   }, [flush]);
 
-  function answer(qid: string, value: string | number | null) {
+  function answer(qid: string, value: string | number | null, delay = AUTOSAVE_MS) {
     setAnswers((a) => {
       const next = { ...a, [qid]: value };
       draftSet(draftKey, { answers: next, updatedAt: Date.now() });
@@ -98,7 +141,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, questions, initialAns
     });
     pending.current[qid] = value;
     if (timer.current) clearTimeout(timer.current);
-    timer.current = setTimeout(flush, AUTOSAVE_MS);
+    timer.current = setTimeout(flush, delay);
   }
 
   const submit = useCallback(
@@ -138,10 +181,23 @@ export function ExamRunner({ attemptId, setCode, setTitle, questions, initialAns
     return () => clearInterval(id);
   }, [deadline, offset, submit]);
 
-  const q = questions[current];
-  const answered = questions.filter((x) => answers[x.id] !== undefined && answers[x.id] !== null && answers[x.id] !== "").length;
+  const group = allGroups[current];
+  const groupQuestions = byGroup.get(group.id) ?? [];
+  const answered = questions.filter((x) => isAnswered(answers[x.id])).length;
   const unanswered = questions.length - answered;
   const low = left <= 300;
+  const partsPresent = EXAM_PARTS.filter((p) => allGroups.some((g) => g.part === p.key));
+
+  function goTo(index: number) {
+    setCurrent(index);
+    window.scrollTo({ top: 0 });
+  }
+
+  function goToQuestion(q: RunnerQuestion) {
+    const gi = allGroups.findIndex((g) => g.id === groupOf(q));
+    if (gi >= 0) setCurrent(gi);
+    requestAnimationFrame(() => document.getElementById(`q-${q.id}`)?.scrollIntoView({ behavior: "smooth", block: "center" }));
+  }
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -165,58 +221,91 @@ export function ExamRunner({ attemptId, setCode, setTitle, questions, initialAns
             </button>
           </div>
         </div>
+        {groups.length > 0 && (
+          <nav aria-label="Các phần thi" className="mx-auto flex max-w-7xl gap-1.5 overflow-x-auto px-4 pb-2.5 sm:px-6" data-testid="part-tabs">
+            {partsPresent.map((p) => {
+              const gi = allGroups.findIndex((g) => g.part === p.key);
+              const active = group.part === p.key;
+              const qs = allGroups.filter((g) => g.part === p.key).flatMap((g) => byGroup.get(g.id) ?? []);
+              const done = qs.filter((q) => isAnswered(answers[q.id])).length;
+              return (
+                <button key={p.key} type="button" onClick={() => goTo(gi)} aria-current={active ? "step" : undefined}
+                  className={`shrink-0 rounded-full px-3 py-1 text-xs font-bold ${active ? "bg-amber-400 text-slate-950" : "bg-white/10 text-slate-200 hover:bg-white/20"}`}>
+                  {p.vi} <span className="font-mono opacity-80">{done}/{qs.length}</span>
+                </button>
+              );
+            })}
+          </nav>
+        )}
       </header>
 
       <main id="main" className="mx-auto grid w-full max-w-7xl flex-1 grid-cols-1 items-start gap-6 px-4 py-6 sm:px-6 lg:grid-cols-12">
-        <section className="card flex flex-col gap-5 p-5 sm:p-6 lg:col-span-8" aria-labelledby="q-title">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-full bg-indigo-100 px-3 py-1 font-mono text-xs font-bold text-aurora-blue">Câu {current + 1} / {questions.length}</span>
-            <span className="text-xs font-bold text-ink-muted">{q.section} • {q.skill}</span>
+        <section className="flex flex-col gap-4 lg:col-span-8" aria-labelledby="group-title">
+          <div className="card flex flex-col gap-3 p-5 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 id="group-title" className="font-headline text-lg font-extrabold" data-testid="group-title">{group.title}</h2>
+              <span className="rounded-full bg-indigo-100 px-3 py-1 font-mono text-xs font-bold text-aurora-blue">Nhóm {current + 1}/{allGroups.length}</span>
+            </div>
+            {group.instructions && <p className="text-sm text-ink-muted">{group.instructions}</p>}
+            {group.part === "LISTENING" && (
+              <ListeningPlayer key={group.id} attemptId={attemptId} groupId={group.id} maxPlays={group.maxPlays} initialPlays={group.playsUsed} hasAudioFile={Boolean(group.audioUrl)} />
+            )}
+            {group.passage && (
+              <article className="max-h-[50vh] overflow-y-auto whitespace-pre-line rounded-2xl border border-slate-200 bg-slate-50 p-4 text-[15px] leading-relaxed" data-testid="passage" aria-label="Bài đọc">
+                <BookOpenText className="mb-1 h-4 w-4 text-aurora-teal" aria-hidden />
+                {group.passage}
+              </article>
+            )}
           </div>
-          <h2 id="q-title" className="font-headline text-lg font-bold leading-relaxed" data-testid="question-prompt">
-            <MarkedText text={q.prompt} />
-          </h2>
-          {q.type === "MCQ" && q.options ? (
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2" role="radiogroup" aria-labelledby="q-title">
-              {q.options.map((opt, i) => {
-                const chosen = answers[q.id] === i;
-                const label = /^[A-D]\. /.test(opt) ? opt : `${LETTERS[i]}. ${opt}`;
-                return (
-                  <button
-                    key={i}
-                    type="button"
-                    role="radio"
-                    aria-checked={chosen}
-                    onClick={() => answer(q.id, i)}
-                    className={`rounded-2xl p-4 text-left text-sm ${chosen ? "border-2 border-aurora-blue bg-blue-50 font-bold text-aurora-blue" : "border border-slate-200 bg-slate-50 font-medium hover:border-aurora-blue"}`}
-                  >
-                    <MarkedText text={label} />
-                  </button>
-                );
-              })}
-            </div>
-          ) : (
-            <div className="flex flex-col gap-1.5">
-              <label htmlFor={`ans-${q.id}`} className="label">Câu trả lời của em</label>
-              <input
-                id={`ans-${q.id}`}
-                className="field max-w-sm font-mono"
-                value={(answers[q.id] as string) ?? ""}
-                onChange={(e) => answer(q.id, e.target.value)}
-                autoComplete="off"
-                autoCapitalize="none"
-                spellCheck={false}
-                maxLength={200}
-              />
-            </div>
-          )}
-          <div className="flex items-center justify-between border-t border-slate-100 pt-3">
-            <button type="button" onClick={() => setCurrent((c) => Math.max(0, c - 1))} disabled={current === 0} className="btn-ghost">
-              <ChevronLeft className="h-4 w-4" aria-hidden /> Câu trước
+
+          {groupQuestions.map((q) => {
+            const promptId = `prompt-${q.id}`;
+            return (
+              <div key={q.id} id={`q-${q.id}`} className="card flex scroll-mt-32 flex-col gap-3 p-5" data-testid="question">
+                <div className="flex items-start gap-3">
+                  <span className="mt-0.5 flex h-7 min-w-7 items-center justify-center rounded-full bg-aurora-blue px-1.5 font-mono text-xs font-bold text-white">{numberOf.get(q.id)}</span>
+                  <p id={promptId} className="whitespace-pre-line font-semibold leading-relaxed" data-testid="question-prompt">
+                    <MarkedText text={q.prompt} />
+                  </p>
+                </div>
+                {q.type === "MCQ" && q.options ? (
+                  <div className={`grid gap-2 ${q.options.length === 2 ? "grid-cols-2" : "grid-cols-1 sm:grid-cols-2"}`} role="radiogroup" aria-labelledby={promptId}>
+                    {q.options.map((opt, i) => {
+                      const chosen = answers[q.id] === i;
+                      const label = /^[A-D]\. /.test(opt) ? opt : `${LETTERS[i]}. ${opt}`;
+                      return (
+                        <button key={i} type="button" role="radio" aria-checked={chosen} onClick={() => answer(q.id, i)}
+                          className={`rounded-xl p-3 text-left text-sm ${chosen ? "border-2 border-aurora-blue bg-blue-50 font-bold text-aurora-blue" : "border border-slate-200 bg-slate-50 font-medium hover:border-aurora-blue"}`}>
+                          <MarkedText text={label} />
+                        </button>
+                      );
+                    })}
+                  </div>
+                ) : q.type === "ESSAY" ? (
+                  <div className="flex flex-col gap-1.5">
+                    <label htmlFor={`ans-${q.id}`} className="label">Bài viết của em ({q.points} điểm – giáo viên chấm)</label>
+                    <textarea id={`ans-${q.id}`} rows={10} className="field leading-relaxed" value={(answers[q.id] as string) ?? ""}
+                      onChange={(e) => answer(q.id, e.target.value, 2500)} maxLength={4000} spellCheck={false} data-testid="essay-input" />
+                    <span className="text-right font-mono text-xs text-ink-muted" data-testid="word-count">{wordCount(String(answers[q.id] ?? ""))} từ</span>
+                  </div>
+                ) : (
+                  <div className="flex flex-col gap-1.5">
+                    <label htmlFor={`ans-${q.id}`} className="label">Câu trả lời của em</label>
+                    <input id={`ans-${q.id}`} className="field font-mono sm:max-w-md" value={(answers[q.id] as string) ?? ""}
+                      onChange={(e) => answer(q.id, e.target.value)} autoComplete="off" autoCapitalize="none" spellCheck={false} maxLength={200} />
+                  </div>
+                )}
+              </div>
+            );
+          })}
+
+          <div className="flex items-center justify-between">
+            <button type="button" onClick={() => goTo(Math.max(0, current - 1))} disabled={current === 0} className="btn-ghost">
+              <ChevronLeft className="h-4 w-4" aria-hidden /> Phần trước
             </button>
-            {current < questions.length - 1 ? (
-              <button type="button" onClick={() => setCurrent((c) => c + 1)} className="btn-primary px-5 py-2 text-xs">
-                Câu tiếp theo <ChevronRight className="h-4 w-4" aria-hidden />
+            {current < allGroups.length - 1 ? (
+              <button type="button" onClick={() => goTo(current + 1)} className="btn-primary px-5 py-2 text-xs">
+                Phần tiếp theo <ChevronRight className="h-4 w-4" aria-hidden />
               </button>
             ) : (
               <button type="button" onClick={() => setConfirmOpen(true)} className="btn-primary px-5 py-2 text-xs">
@@ -226,20 +315,16 @@ export function ExamRunner({ attemptId, setCode, setTitle, questions, initialAns
           </div>
         </section>
 
-        <aside className="card flex flex-col gap-4 p-5 lg:col-span-4">
+        <aside className="card flex flex-col gap-4 p-5 lg:sticky lg:top-32 lg:col-span-4">
           <h2 className="font-headline text-base font-extrabold">Bảng câu hỏi • {answered}/{questions.length} đã làm</h2>
-          <ol className="grid grid-cols-6 gap-2 font-mono text-xs font-bold sm:grid-cols-8 lg:grid-cols-5" data-testid="question-palette">
+          <ol className="grid grid-cols-8 gap-1.5 font-mono text-xs font-bold sm:grid-cols-10 lg:grid-cols-6" data-testid="question-palette">
             {questions.map((x, i) => {
-              const done = answers[x.id] !== undefined && answers[x.id] !== null && answers[x.id] !== "";
+              const done = isAnswered(answers[x.id]);
+              const inGroup = groupOf(x) === group.id;
               return (
                 <li key={x.id}>
-                  <button
-                    type="button"
-                    onClick={() => setCurrent(i)}
-                    aria-current={i === current ? "step" : undefined}
-                    aria-label={`Câu ${i + 1}${done ? " – đã làm" : " – chưa làm"}`}
-                    className={`w-full rounded-xl py-2 text-center ${i === current ? "ring-2 ring-aurora-blue" : ""} ${done ? "bg-emerald-100 text-emerald-900" : "bg-slate-100 text-ink-muted"}`}
-                  >
+                  <button type="button" onClick={() => goToQuestion(x)} aria-label={`Câu ${i + 1}${done ? " – đã làm" : " – chưa làm"}`}
+                    className={`w-full rounded-lg py-1.5 text-center ${inGroup ? "ring-2 ring-aurora-blue" : ""} ${done ? "bg-emerald-100 text-emerald-900" : "bg-slate-100 text-ink-muted"}`}>
                     {i + 1}
                   </button>
                 </li>
@@ -250,7 +335,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, questions, initialAns
             {save.kind === "saving" && <><Loader2 className="h-4 w-4 animate-spin text-ink-muted" aria-hidden /> Đang lưu…</>}
             {save.kind === "saved" && <><CloudCheck className="h-4 w-4 text-success" aria-hidden /> Đã tự động lưu lúc {save.at?.toLocaleTimeString("vi-VN")}</>}
             {(save.kind === "offline" || save.kind === "error") && <><CloudOff className="h-4 w-4 text-warning" aria-hidden /> {save.message}</>}
-            {save.kind === "idle" && <span className="text-ink-muted">Bài làm tự động lưu sau mỗi lần chọn đáp án.</span>}
+            {save.kind === "idle" && <span className="text-ink-muted">Bài làm tự động lưu sau mỗi lần trả lời.</span>}
           </p>
           <p className="text-[11px] text-ink-muted">Bộ đề thử nghiệm – câu hỏi đang chờ giáo viên rà soát chuyên môn.</p>
         </aside>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { gradeAttempt, isCorrect, normalizeText, secondsLeft, toTenScale } from "@/lib/grading";
+import { composeScore, gradeAttempt, isCorrect, normalizeText, secondsLeft, toTenScale, wordCount } from "@/lib/grading";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 
 const mcq = { id: "q1", type: "MCQ" as const, points: 1, answer: { correctIndex: 2 } };
@@ -42,5 +42,23 @@ describe("chấm tự động", () => {
     expect(answerLabel(null, "healthy")).toBe("healthy");
     expect(answerLabel(["x"], null)).toBe("(bỏ trống)");
     expect(correctLabel(null, { accepted: ["balanced"] })).toBe("balanced");
+  });
+});
+
+describe("bài viết tự luận", () => {
+  const essay = { id: "e1", type: "ESSAY" as const, points: 5, answer: {} };
+  it("có bài làm → chờ chấm, bỏ trống → 0 điểm không chờ", () => {
+    const r = gradeAttempt([mcq, essay], { q1: 2, e1: "I like my school." });
+    expect(r).toMatchObject({ score: 1, maxScore: 6, pendingCount: 1 });
+    expect(gradeAttempt([essay], { e1: "   " }).pendingCount).toBe(0);
+  });
+  it("tổng điểm gồm điểm giáo viên chấm", () => {
+    const r = gradeAttempt([mcq, essay], { q1: 2, e1: "text" });
+    expect(composeScore(r.results, {})).toEqual({ score: 1, pending: 1 });
+    expect(composeScore(r.results, { e1: { score: 3.5 } })).toEqual({ score: 4.5, pending: 0 });
+  });
+  it("đếm từ", () => {
+    expect(wordCount("  I go   to school.\nEvery day ")).toBe(6);
+    expect(wordCount("")).toBe(0);
   });
 });

@@ -4,7 +4,8 @@ import { classMembers, classes, examAttempts, examQuestions, examSets, users } f
 import { ApiError } from "../http";
 import { getTeacherClass } from "./class.service";
 import { isTakeable } from "./exam.service";
-import { toTenScale } from "@/lib/grading";
+import { composeScore, toTenScale } from "@/lib/grading";
+import { audit } from "./audit";
 import { summarizeClassResults, type StudentAttemptRow } from "@/lib/class-report";
 
 /** Các đề làm được (để giáo viên chọn xem kết quả). */
@@ -38,6 +39,7 @@ export async function getClassExamReport(db: DB, teacherId: string, classId: str
           startedAt: examAttempts.startedAt,
           autoSubmitted: examAttempts.autoSubmitted,
           results: examAttempts.results,
+          gradingStatus: examAttempts.gradingStatus,
         })
         .from(examAttempts)
         .where(and(eq(examAttempts.examSetId, set.id), eq(examAttempts.status, "SUBMITTED"), inArray(examAttempts.userId, memberIds)))
@@ -61,6 +63,7 @@ export async function getClassExamReport(db: DB, teacherId: string, classId: str
       latestMinutes: latest?.submittedAt ? Math.max(1, Math.round((latest.submittedAt.getTime() - latest.startedAt.getTime()) / 60000)) : null,
       latestAuto: latest?.autoSubmitted ?? false,
       latestResults: latest?.results ?? null,
+      latestPending: latest?.gradingStatus === "PENDING_MANUAL",
     };
   });
 
@@ -120,4 +123,35 @@ export async function hsgAssignmentProgress(db: DB, assignmentsList: { id: strin
     out[a.id] = { done: doneUsers.size, total: memberIds.length };
   }
   return out;
+}
+
+/**
+ * Giáo viên chấm câu tự luận (Viết) của học sinh trong lớp mình. Điểm AI (nếu có
+ * ở giai đoạn sau) chỉ là gợi ý – điểm giáo viên nhập là điểm chính thức.
+ */
+export async function gradeEssay(
+  db: DB,
+  teacher: { id: string; fullName: string },
+  classId: string,
+  attemptId: string,
+  input: { questionId: string; score: number; comment?: string },
+) {
+  const { attempt, questions } = await getStudentAttemptForTeacher(db, teacher.id, classId, attemptId);
+  const q = questions.find((x) => x.id === input.questionId);
+  if (!q || q.type !== "ESSAY") throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu tự luận.");
+  if (input.score > q.points) throw new ApiError(422, "VALIDATION", `Điểm tối đa của câu này là ${q.points}.`, { score: `Tối đa ${q.points} điểm` });
+  const result = attempt.results?.find((r) => r.questionId === q.id);
+  if (!result?.pending) throw new ApiError(409, "NOTHING_TO_GRADE", "Học sinh bỏ trống câu này nên không cần chấm.");
+
+  const manual = {
+    ...(attempt.manualScores ?? {}),
+    [q.id]: { score: input.score, comment: input.comment || null, gradedBy: teacher.fullName, gradedAt: new Date().toISOString() },
+  };
+  const composed = composeScore(attempt.results ?? [], manual);
+  await db
+    .update(examAttempts)
+    .set({ manualScores: manual, score: composed.score, gradingStatus: composed.pending > 0 ? "PENDING_MANUAL" : "GRADED" })
+    .where(eq(examAttempts.id, attemptId));
+  await audit(db, { actorId: teacher.id, action: "grading.essay", subject: attemptId, meta: { questionId: q.id, score: input.score } });
+  return { score: composed.score, pending: composed.pending };
 }

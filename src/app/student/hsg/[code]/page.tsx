@@ -8,6 +8,7 @@ import { ApiError } from "@/server/http";
 import { StartExamButton } from "@/components/student/StartExamButton";
 import { ContentStatus } from "@/components/ui/Status";
 import { DIFFICULTY } from "@/lib/exam-labels";
+import { EXAM_PARTS } from "@/lib/curriculum";
 
 export async function generateMetadata({ params }: { params: Promise<{ code: string }> }) {
   return { title: `Đề ${decodeURIComponent((await params).code)}` };
@@ -42,7 +43,17 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
           <div className="rounded-2xl bg-slate-50 p-3"><dt className="flex items-center gap-1 text-xs text-ink-muted"><Timer className="h-3.5 w-3.5" aria-hidden /> Thời gian</dt><dd className="font-mono text-lg font-bold">{set.durationMinutes} phút</dd></div>
           <div className="rounded-2xl bg-slate-50 p-3"><dt className="flex items-center gap-1 text-xs text-ink-muted"><ListOrdered className="h-3.5 w-3.5" aria-hidden /> Số câu</dt><dd className="font-mono text-lg font-bold">{intro.questionCount}</dd></div>
         </dl>
-        {intro.sections.length > 0 && (
+        {intro.parts.length > 0 ? (
+          <div>
+            <h2 className="text-xs font-bold text-ink-muted">Cấu trúc đề ({intro.maxScore} điểm thô, quy đổi hệ 10)</h2>
+            <ol className="mt-2 grid gap-2 sm:grid-cols-4" data-testid="exam-parts">
+              {EXAM_PARTS.filter((p) => intro.parts.includes(p.key)).map((p, i) => (
+                <li key={p.key} className="rounded-xl border border-blue-100 bg-blue-50 p-2.5 text-sm"><span className="font-mono text-xs text-aurora-blue">Phần {i + 1}</span><br /><strong>{p.vi}</strong> <span className="text-xs text-ink-muted">({p.en})</span></li>
+              ))}
+            </ol>
+            {intro.hasEssay && <p className="mt-2 text-xs text-ink-muted">Phần viết đoạn văn do giáo viên chấm – điểm tổng sẽ cập nhật sau khi giáo viên chấm.</p>}
+          </div>
+        ) : intro.sections.length > 0 && (
           <div>
             <h2 className="text-xs font-bold text-ink-muted">Cấu trúc đề</h2>
             <ul className="mt-1 list-inside list-disc text-sm">{intro.sections.map((s) => <li key={s}>{s}</li>)}</ul>
@@ -51,7 +62,7 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
         <ul className="grid gap-2 text-xs text-ink-muted sm:grid-cols-3">
           <li className="flex items-start gap-1.5"><Save className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden /> Bài tự động lưu sau mỗi câu trả lời.</li>
           <li className="flex items-start gap-1.5"><WifiOff className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden /> Mất mạng vẫn làm tiếp, có mạng sẽ tự đồng bộ.</li>
-          <li className="flex items-start gap-1.5"><ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden /> Hết giờ, hệ thống tự nộp bài.</li>
+          <li className="flex items-start gap-1.5"><ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden /> Bài nghe được nghe tối đa 2 lần. Hết giờ, hệ thống tự nộp bài.</li>
         </ul>
         {intro.takeable ? (
           <>

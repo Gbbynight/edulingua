@@ -1,8 +1,9 @@
 import { and, asc, desc, eq, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { examAttempts, examQuestions, examSets, mistakeEntries, type AnswerMap } from "../db/schema";
+import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, type AnswerMap } from "../db/schema";
 import { ApiError } from "../http";
 import { gradeAttempt, SUBMIT_GRACE_MS } from "@/lib/grading";
+import { parseCurriculumRef } from "@/lib/curriculum";
 import { recordActivity } from "./activity.service";
 
 const TAKEABLE = new Set(["IN_REVIEW", "PUBLISHED"]);
@@ -45,11 +46,18 @@ async function loadQuestions(db: DB, examSetId: string) {
   return db.select().from(examQuestions).where(eq(examQuestions.examSetId, examSetId)).orderBy(asc(examQuestions.position));
 }
 
+export async function loadGroups(db: DB, examSetId: string) {
+  return db.select().from(examQuestionGroups).where(eq(examQuestionGroups.examSetId, examSetId)).orderBy(asc(examQuestionGroups.position));
+}
+
 export async function getExamIntro(db: DB, code: string) {
   const set = await getSetByCode(db, code);
   const questions = await loadQuestions(db, set.id);
+  const groups = await loadGroups(db, set.id);
   const sections = [...new Set(questions.map((q) => q.section))];
-  return { set, questionCount: questions.length, sections, takeable: isTakeable(set.status, questions.length) };
+  const parts = [...new Set(groups.map((g) => g.part))];
+  const maxScore = questions.reduce((n, q) => n + q.points, 0);
+  return { set, questionCount: questions.length, sections, parts, maxScore, hasEssay: questions.some((q) => q.type === "ESSAY"), takeable: isTakeable(set.status, questions.length) };
 }
 
 /** Bắt đầu (hoặc tiếp tục) lượt làm bài. Hạn nộp do server đặt, không tin đồng hồ máy học sinh. */
@@ -93,7 +101,7 @@ function sanitizeAnswers(questions: Awaited<ReturnType<typeof loadQuestions>>, i
       const n = Number(v);
       if (Number.isInteger(n) && n >= 0 && n < (q.options?.length ?? 0)) out[id] = n;
     } else {
-      out[id] = String(v).slice(0, 200);
+      out[id] = String(v).slice(0, q.type === "ESSAY" ? 4000 : 200);
     }
   }
   return out;
@@ -108,8 +116,23 @@ export async function getAttemptView(db: DB, userId: string, attemptId: string) 
   }
   const [set] = await db.select().from(examSets).where(eq(examSets.id, attempt.examSetId)).limit(1);
   const questions = await loadQuestions(db, attempt.examSetId);
+  const groups = await loadGroups(db, attempt.examSetId);
   const submitted = attempt.status === "SUBMITTED";
   return {
+    groups: groups.map((g) => ({
+      id: g.id,
+      position: g.position,
+      part: g.part,
+      title: g.title,
+      instructions: g.instructions,
+      passage: g.passage,
+      audioUrl: g.audioUrl,
+      hasTranscript: Boolean(g.transcript),
+      maxPlays: g.maxPlays,
+      playsUsed: attempt.listenCounts?.[g.id] ?? 0,
+      // Lời thoại bài nghe chỉ hiển thị sau khi nộp
+      ...(submitted ? { transcript: g.transcript } : {}),
+    })),
     attempt: {
       id: attempt.id,
       status: attempt.status,
@@ -121,6 +144,8 @@ export async function getAttemptView(db: DB, userId: string, attemptId: string) 
       maxScore: attempt.maxScore,
       autoSubmitted: attempt.autoSubmitted,
       results: attempt.results,
+      gradingStatus: attempt.gradingStatus,
+      manualScores: attempt.manualScores,
     },
     set: { code: set.code, title: set.title, grade: set.grade, durationMinutes: set.durationMinutes, status: set.status },
     questions: questions.map((q) => ({
@@ -131,6 +156,9 @@ export async function getAttemptView(db: DB, userId: string, attemptId: string) 
       type: q.type,
       prompt: q.prompt,
       options: q.options,
+      points: q.points,
+      groupId: q.groupId,
+      curriculum: parseCurriculumRef(q.curriculumRef)?.label ?? null,
       ...(submitted ? { answer: q.answer, explanationVi: q.explanationVi } : {}),
     })),
   };
@@ -166,13 +194,24 @@ async function finalizeAttempt(db: DB, attemptId: string, userId: string, auto: 
   const submittedAt = new Date(Math.min(Date.now(), attempt.deadlineAt.getTime() + SUBMIT_GRACE_MS));
   const [updated] = await db
     .update(examAttempts)
-    .set({ status: "SUBMITTED", answers, results: graded.results, score: graded.score, maxScore: graded.maxScore, submittedAt, autoSubmitted: auto })
+    .set({
+      status: "SUBMITTED",
+      answers,
+      results: graded.results,
+      score: graded.score,
+      maxScore: graded.maxScore,
+      submittedAt,
+      autoSubmitted: auto,
+      gradingStatus: graded.pendingCount > 0 ? "PENDING_MANUAL" : "AUTO",
+    })
     .where(and(eq(examAttempts.id, attemptId), eq(examAttempts.status, "IN_PROGRESS")))
     .returning();
   if (!updated) return getOwnAttempt(db, userId, attemptId); // đã được nộp bởi yêu cầu khác
 
   // Kho câu sai: thêm câu sai, đánh dấu "đã khắc phục" câu làm đúng ở lần sau
+  const essayIds = new Set(questions.filter((q) => q.type === "ESSAY").map((q) => q.id));
   for (const r of graded.results) {
+    if (essayIds.has(r.questionId)) continue; // bài viết tự luận không vào kho câu sai
     if (!r.correct) {
       await db
         .insert(mistakeEntries)
@@ -198,7 +237,36 @@ async function finalizeAttempt(db: DB, attemptId: string, userId: string, auto: 
 
 export async function submitAttempt(db: DB, userId: string, attemptId: string, answers?: AnswerMap) {
   const a = await finalizeAttempt(db, attemptId, userId, false, answers);
-  return { attemptId: a.id, score: a.score, maxScore: a.maxScore };
+  return { attemptId: a.id, score: a.score, maxScore: a.maxScore, gradingStatus: a.gradingStatus };
+}
+
+/**
+ * Ghi nhận 1 lần nghe. Server đếm số lần (mặc định tối đa 2 như đề thi thật).
+ * Bài nghe có file audio → trả đường dẫn; chưa có audio → trả lời thoại để trình
+ * duyệt đọc bằng giọng máy (tạm thời, ghi rõ trên giao diện).
+ */
+export async function registerListen(db: DB, userId: string, attemptId: string, groupId: string) {
+  const attempt = await getOwnAttempt(db, userId, attemptId);
+  if (attempt.status !== "IN_PROGRESS") throw new ApiError(409, "ALREADY_SUBMITTED", "Bài đã nộp.");
+  if (attempt.deadlineAt.getTime() + SUBMIT_GRACE_MS < Date.now()) throw new ApiError(409, "TIME_UP", "Đã hết giờ làm bài.");
+  if (!UUID.test(groupId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nghe.");
+  const [g] = await db
+    .select()
+    .from(examQuestionGroups)
+    .where(and(eq(examQuestionGroups.id, groupId), eq(examQuestionGroups.examSetId, attempt.examSetId), eq(examQuestionGroups.part, "LISTENING")))
+    .limit(1);
+  if (!g) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nghe.");
+  const used = attempt.listenCounts?.[groupId] ?? 0;
+  if (used >= g.maxPlays) throw new ApiError(409, "NO_PLAYS_LEFT", `Em đã nghe đủ ${g.maxPlays} lần cho bài này.`);
+  const counts = { ...(attempt.listenCounts ?? {}), [groupId]: used + 1 };
+  await db.update(examAttempts).set({ listenCounts: counts }).where(eq(examAttempts.id, attemptId));
+  return {
+    playsUsed: used + 1,
+    maxPlays: g.maxPlays,
+    audioUrl: g.audioUrl,
+    // chỉ gửi lời thoại khi không có file audio (để trình duyệt đọc)
+    ttsText: g.audioUrl ? null : g.transcript,
+  };
 }
 
 export async function listMistakes(db: DB, userId: string) {

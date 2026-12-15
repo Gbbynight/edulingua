@@ -1,4 +1,4 @@
-import { Presentation, LayoutDashboard, ClipboardCheck, Library } from "lucide-react";
+import { Presentation, LayoutDashboard, Library, ListTree } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { StaffHeader } from "@/components/shell/StaffHeader";
 
@@ -12,8 +12,8 @@ export default async function TeacherLayout({ children }: { children: React.Reac
         Icon={Presentation}
         user={{ name: user.fullName, subtitle: `Giáo viên • ${user.email}` }}
         items={[
-          { href: "/teacher", label: "Lớp & Đội tuyển", Icon: LayoutDashboard, active: true },
-          { label: "Duyệt điểm AI", Icon: ClipboardCheck, soon: true },
+          { href: "/teacher", label: "Lớp & Đội tuyển", Icon: LayoutDashboard },
+          { href: "/teacher/curriculum", label: "Khung chương trình", Icon: ListTree },
           { label: "Học liệu", Icon: Library, soon: true },
         ]}
       />

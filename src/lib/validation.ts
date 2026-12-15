@@ -84,5 +84,11 @@ export function fieldErrors(error: z.ZodError): Record<string, string> {
 
 /** Câu trả lời bài thi: { questionId: chỉ số phương án | chuỗi điền từ | null (xóa) } */
 export const answersSchema = z
-  .record(z.string().max(40), z.union([z.string().max(200), z.number().int().min(0).max(20), z.null()]))
+  .record(z.string().max(40), z.union([z.string().max(4000), z.number().int().min(0).max(20), z.null()]))
   .refine((o) => Object.keys(o).length <= 300, "Quá nhiều câu trả lời");
+
+export const essayGradeSchema = z.object({
+  questionId: z.uuid(),
+  score: z.number().min(0).max(100).refine((v) => Math.round(v * 4) === v * 4, "Điểm theo bước 0,25"),
+  comment: z.string().trim().max(2000).optional(),
+});

@@ -22,13 +22,16 @@ test("GV giao đề HSG → HS làm bài → GV xem kết quả, tải Excel, xe
   await expect(s).toHaveURL(/\/student\/hsg/);
   await s.goto("/student/hsg/HSG8-01");
   await s.getByRole("button", { name: /Bắt đầu làm bài|Tiếp tục bài đang làm/ }).click();
-  await s.getByRole("radio", { name: "A. decided" }).click();
-  await s.getByRole("button", { name: "Câu tiếp theo" }).click();
-  await s.getByRole("radio", { name: "C. change" }).click();
+  await s.getByRole("radio", { name: "B. every Friday afternoon" }).click();
+  await s.getByRole("radio", { name: "C. 200" }).click();
+  await s.getByTestId("part-tabs").getByRole("button", { name: /^Viết/ }).click(); // phần Viết: viết lại câu → đoạn văn
+  await s.getByRole("button", { name: "Phần tiếp theo" }).click();
+  await s.getByTestId("essay-input").fill("Living in the countryside has many advantages. The air is fresh and people are friendly.");
   await expect(s.getByTestId("save-status")).toContainText("Đã tự động lưu");
   await s.getByRole("button", { name: "Nộp bài" }).first().click();
   await s.getByRole("button", { name: "Xác nhận nộp bài" }).click();
-  await expect(s.getByTestId("score")).toContainText("đúng 2/12 câu");
+  await expect(s.getByTestId("score")).toContainText("2/42 điểm thô");
+  await expect(s.getByTestId("pending-note")).toBeVisible();
 
   // GV xem kết quả
   await t.reload();
@@ -38,7 +41,8 @@ test("GV giao đề HSG → HS làm bài → GV xem kết quả, tải Excel, xe
   await expect(t.getByTestId("kpi-submitted")).toHaveText(`1/${total}`);
   await expect(t.getByTestId("kpi-completion")).toHaveText(`${Math.round((1 / total) * 100)}%`);
   const row = t.locator('tr[data-student="Lê Minh Anh"]');
-  await expect(row).toContainText("2/12");
+  await expect(row).toContainText("2/42");
+  await expect(row.getByTestId("needs-grading")).toBeVisible();
   await expect(t.getByTestId("hardest")).toBeVisible();
 
   // Tải Excel và đọc lại nội dung
@@ -50,14 +54,30 @@ test("GV giao đề HSG → HS làm bài → GV xem kết quả, tải Excel, xe
   let found = false;
   sheet.eachRow((r) => {
     const v = JSON.stringify(r.values);
-    if (v.includes("Lê Minh Anh") && v.includes("2/12")) found = true;
+    if (v.includes("Lê Minh Anh") && v.includes("2/42") && v.includes("Chờ chấm bài viết")) found = true;
   });
   expect(found).toBe(true);
 
   // Xem bài làm chi tiết
-  await row.getByRole("link", { name: "Xem bài" }).click();
+  await row.getByRole("link", { name: "Chấm bài" }).click();
   await expect(t.getByTestId("attempt-student")).toHaveText("Lê Minh Anh");
   await expect(t.getByText("Học sinh chọn:").first()).toBeVisible();
+
+  // Chấm bài viết: điểm vượt thang bị từ chối, điểm hợp lệ cập nhật tổng
+  await expect(t.getByTestId("essay-text")).toContainText("countryside");
+  await t.getByLabel("Điểm bài viết").fill("6");
+  await t.getByRole("button", { name: "Lưu điểm" }).click();
+  await expect(t.getByTestId("essay-grade-form").getByRole("status")).not.toContainText("Đã lưu");
+  await t.getByLabel("Điểm bài viết").fill("3,5");
+  await t.getByLabel("Nhận xét").fill("Ý hay, cần thêm ví dụ.");
+  await t.getByRole("button", { name: "Lưu điểm" }).click();
+  await expect(t.getByTestId("attempt-score")).toContainText("5,5/42");
+  await expect(t.getByTestId("teacher-essay")).toContainText("Đã chấm: 3,5/5");
+
+  // Học sinh thấy điểm và nhận xét
+  await s.reload();
+  await expect(s.getByTestId("pending-note")).toHaveCount(0);
+  await expect(s.getByTestId("essay-result")).toContainText("Ý hay, cần thêm ví dụ.");
 });
 
 test("GV khác và học sinh không truy cập được báo cáo lớp", async ({ page }) => {

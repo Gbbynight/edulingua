@@ -39,13 +39,15 @@ describe("Ôn luyện HSG – lượt làm bài", () => {
     const again = await exam.startAttempt(db, studentId, "HSG8-01");
     expect(again).toEqual({ attemptId: a.attemptId, resumed: true });
     const view = await exam.getAttemptView(db, studentId, a.attemptId);
-    expect(view.questions).toHaveLength(12);
+    expect(view.questions).toHaveLength(38);
+    expect(view.groups.map((g) => g.part)).toEqual(["LISTENING", "LANGUAGE", "LANGUAGE", "LANGUAGE", "READING", "READING", "WRITING", "WRITING"]);
+    for (const g of view.groups) expect(g).not.toHaveProperty("transcript");
     for (const q of view.questions) {
       expect(q).not.toHaveProperty("answer");
       expect(q).not.toHaveProperty("explanationVi");
     }
     const mins = (view.attempt.deadlineAt.getTime() - view.attempt.startedAt.getTime()) / 60000;
-    expect(Math.round(mins)).toBe(45);
+    expect(Math.round(mins)).toBe(90);
   });
 
   it("học sinh khác không xem/sửa/nộp được bài của mình (404)", async () => {
@@ -59,11 +61,12 @@ describe("Ôn luyện HSG – lượt làm bài", () => {
     const { attemptId } = await exam.startAttempt(db, studentId, "HSG8-01");
     const view = await exam.getAttemptView(db, studentId, attemptId);
     const qs = view.questions;
-    // Q1 đúng (A=0), Q2 sai, Q11 điền đúng (hoa thường), id lạ & chỉ số ngoài phạm vi bị bỏ qua
-    const saved = await exam.saveAnswers(db, studentId, attemptId, { [qs[0].id]: 0, [qs[1].id]: 0, [qs[10].id]: " POLLUTION ", "khong-co": 1, [qs[2].id]: 9 });
+    // Câu 1 đúng (B=1), câu 2 sai, câu 20 điền đúng (hoa thường), id lạ & chỉ số ngoài phạm vi bị bỏ qua
+    const saved = await exam.saveAnswers(db, studentId, attemptId, { [qs[0].id]: 1, [qs[1].id]: 0, [qs[19].id]: " POLLUTION ", "khong-co": 1, [qs[2].id]: 9 });
     expect(saved.answered).toBe(3);
     const r = await exam.submitAttempt(db, studentId, attemptId);
-    expect(r).toMatchObject({ score: 2, maxScore: 12 });
+    // 37 câu khách quan × 1đ + bài viết 5đ = 42; bài viết bỏ trống → không chờ chấm
+    expect(r).toMatchObject({ score: 2, maxScore: 42, gradingStatus: "AUTO" });
     // Nộp lần 2 trả kết quả cũ, không chấm lại
     expect(await exam.submitAttempt(db, studentId, attemptId)).toMatchObject({ score: 2 });
     await expect(exam.saveAnswers(db, studentId, attemptId, { [qs[3].id]: 1 })).rejects.toMatchObject({ status: 409 });
@@ -71,7 +74,7 @@ describe("Ôn luyện HSG – lượt làm bài", () => {
     const after = await exam.getAttemptView(db, studentId, attemptId);
     expect(after.questions[0]).toHaveProperty("explanationVi");
     const mistakes = await exam.listMistakes(db, studentId);
-    expect(mistakes).toHaveLength(10);
+    expect(mistakes).toHaveLength(35); // bài viết tự luận không vào kho câu sai
 
     // Lượt mới làm đúng câu 2 → câu 2 rời kho câu sai
     const second = await exam.startAttempt(db, studentId, "HSG8-01");
@@ -85,13 +88,57 @@ describe("Ôn luyện HSG – lượt làm bài", () => {
   it("hết giờ: không lưu được nữa, bài tự nộp với đáp án đã lưu", async () => {
     const { attemptId } = await exam.startAttempt(db, studentId, "HSG6-01");
     const v = await exam.getAttemptView(db, studentId, attemptId);
-    await exam.saveAnswers(db, studentId, attemptId, { [v.questions[0].id]: 2 });
+    await exam.saveAnswers(db, studentId, attemptId, { [v.questions[0].id]: 1 });
     await db.execute(sql`update exam_attempts set deadline_at = now() - interval '5 minutes' where id = ${attemptId}`);
     await expect(exam.saveAnswers(db, studentId, attemptId, { [v.questions[1].id]: 2 })).rejects.toMatchObject({ status: 409, code: "TIME_UP" });
     const done = await exam.getAttemptView(db, studentId, attemptId);
     expect(done.attempt.status).toBe("SUBMITTED");
     expect(done.attempt.autoSubmitted).toBe(true);
     expect(done.attempt.score).toBe(1);
+  });
+});
+
+describe("Đề 4 phần: bài nghe & bài viết", () => {
+  it("giới hạn 2 lượt nghe do server đếm; chỉ nhóm Nghe mới nghe được", async () => {
+    const { attemptId } = await exam.startAttempt(db, otherId, "HSG6-01");
+    const v = await exam.getAttemptView(db, otherId, attemptId);
+    const listening = v.groups.find((g) => g.part === "LISTENING")!;
+    const reading = v.groups.find((g) => g.part === "READING")!;
+    const p1 = await exam.registerListen(db, otherId, attemptId, listening.id);
+    expect(p1).toMatchObject({ playsUsed: 1, maxPlays: 2, audioUrl: null });
+    expect(p1.ttsText).toContain("Green Valley School");
+    expect((await exam.registerListen(db, otherId, attemptId, listening.id)).playsUsed).toBe(2);
+    await expect(exam.registerListen(db, otherId, attemptId, listening.id)).rejects.toMatchObject({ status: 409, code: "NO_PLAYS_LEFT" });
+    await expect(exam.registerListen(db, otherId, attemptId, reading.id)).rejects.toMatchObject({ status: 404 });
+    await expect(exam.registerListen(db, studentId, attemptId, listening.id)).rejects.toMatchObject({ status: 404 });
+    expect((await exam.getAttemptView(db, otherId, attemptId)).groups[0].playsUsed).toBe(2);
+  });
+
+  it("bài viết: chờ giáo viên chấm → giáo viên lớp chấm → tổng điểm cập nhật", async () => {
+    const report = await import("@/server/services/report.service");
+    const cls = await import("@/server/services/class.service");
+    const teacher = await db.execute(sql`select id, full_name from users where email = 'gv.lananh@edulingua.local'`);
+    const t = teacher.rows[0] as { id: string; full_name: string };
+    const classId = (await cls.listTeacherClasses(db, t.id))[0].id;
+    const { attemptId } = await exam.startAttempt(db, studentId, "HSG6-01");
+    const v = await exam.getAttemptView(db, studentId, attemptId);
+    const essay = v.questions.find((q) => q.type === "ESSAY")!;
+    const r = await exam.submitAttempt(db, studentId, attemptId, { [v.questions[0].id]: 1, [essay.id]: "My new school is Le Loi School. It is big and beautiful." });
+    expect(r.gradingStatus).toBe("PENDING_MANUAL");
+    expect(r.score).toBe(1);
+
+    const other = await db.execute(sql`select id, full_name from users where email = 'gv.quanghuy@edulingua.local'`);
+    const o = other.rows[0] as { id: string; full_name: string };
+    await expect(report.gradeEssay(db, { id: o.id, fullName: o.full_name }, classId, attemptId, { questionId: essay.id, score: 4 })).rejects.toMatchObject({ status: 404 });
+    await expect(report.gradeEssay(db, { id: t.id, fullName: t.full_name }, classId, attemptId, { questionId: essay.id, score: 6 })).rejects.toMatchObject({ status: 422 });
+    await expect(report.gradeEssay(db, { id: t.id, fullName: t.full_name }, classId, attemptId, { questionId: v.questions[0].id, score: 1 })).rejects.toMatchObject({ status: 404 });
+
+    const g = await report.gradeEssay(db, { id: t.id, fullName: t.full_name }, classId, attemptId, { questionId: essay.id, score: 3.75, comment: "Good ideas." });
+    expect(g).toEqual({ score: 4.75, pending: 0 });
+    const after = await exam.getAttemptView(db, studentId, attemptId);
+    expect(after.attempt).toMatchObject({ score: 4.75, gradingStatus: "GRADED" });
+    expect(after.attempt.manualScores[essay.id]).toMatchObject({ score: 3.75, comment: "Good ideas.", gradedBy: t.full_name });
+    expect(after.groups.find((x) => x.part === "LISTENING")?.transcript).toContain("Green Valley School");
   });
 });
 

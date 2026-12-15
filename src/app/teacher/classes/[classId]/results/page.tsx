@@ -74,7 +74,7 @@ export default async function ClassResultsPage({ params, searchParams }: { param
           { Icon: Users, label: "Đã nộp / sĩ số", value: `${s.submitted}/${s.students}`, testid: "kpi-submitted" },
           { Icon: CheckCircle2, label: "Tỷ lệ hoàn thành", value: `${Math.round(s.completionRate * 100)}%`, testid: "kpi-completion" },
           { Icon: Gauge, label: "Điểm TB (cao nhất)", value: num(s.avgBestTen), testid: "kpi-avg" },
-          { Icon: AlertTriangle, label: "Chưa làm", value: s.notSubmitted.length, testid: "kpi-missing" },
+          { Icon: AlertTriangle, label: "Chưa làm / chờ chấm", value: `${s.notSubmitted.length} / ${s.pendingGrading}`, testid: "kpi-missing" },
         ].map((k) => (
           <article key={k.label} className="rounded-lg border border-outline-variant bg-surface p-4">
             <span className="flex items-center gap-1.5 text-xs text-ink-muted"><k.Icon className="h-4 w-4" aria-hidden /> {k.label}</span>
@@ -108,11 +108,12 @@ export default async function ClassResultsPage({ params, searchParams }: { param
                     <td className="px-3 py-2.5 text-xs text-ink-muted">
                       {row.latestSubmittedAt ? fmt.format(row.latestSubmittedAt) : <span className="chip bg-warning-container text-on-warning-container">Chưa làm</span>}
                       {row.latestAuto && <span className="block text-[11px]">Tự nộp khi hết giờ</span>}
+                      {row.latestPending && <span className="chip mt-1 bg-warning-container text-on-warning-container" data-testid="needs-grading">Chờ chấm bài viết</span>}
                     </td>
                     <td className="px-3 py-2.5 text-right print:hidden">
                       {row.latestAttemptId && (
                         <Link href={`/teacher/classes/${classId}/attempts/${row.latestAttemptId}`} className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2 py-1 text-xs font-bold hover:bg-slate-50">
-                          <Eye className="h-3.5 w-3.5" aria-hidden /> Xem bài
+                          <Eye className="h-3.5 w-3.5" aria-hidden /> {row.latestPending ? "Chấm bài" : "Xem bài"}
                         </Link>
                       )}
                     </td>

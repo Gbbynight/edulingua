@@ -12,7 +12,8 @@ export type StudentAttemptRow = {
   latestSubmittedAt: Date | null;
   latestMinutes: number | null;
   latestAuto: boolean;
-  latestResults: { questionId: string; correct: boolean }[] | null;
+  latestResults: { questionId: string; correct: boolean; pending?: boolean }[] | null;
+  latestPending?: boolean;
 };
 
 export const SCORE_BANDS = [
@@ -59,6 +60,7 @@ export function summarizeClassResults(rows: StudentAttemptRow[], questionIds: st
     avgBestTen: avg(bestTens),
     avgLatestTen: avg(latestTens),
     notSubmitted: rows.filter((r) => r.attempts === 0).map((r) => r.fullName),
+    pendingGrading: rows.filter((r) => r.latestPending).length,
     questionStats,
     hardestQuestions: questionStats
       .filter((q) => q.rate !== null)

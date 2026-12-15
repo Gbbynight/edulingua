@@ -13,6 +13,7 @@ import {
   uniqueIndex,
   index,
   date,
+  real,
 } from "drizzle-orm/pg-core";
 import { sql } from "drizzle-orm";
 
@@ -254,7 +255,32 @@ export const learningActivities = pgTable(
 );
 
 // ---------- Ôn luyện HSG: câu hỏi, lượt làm bài, kho câu sai ----------
-export const questionTypeEnum = pgEnum("question_type", ["MCQ", "TEXT"]);
+export const questionTypeEnum = pgEnum("question_type", ["MCQ", "TEXT", "ESSAY"]);
+export const examPartEnum = pgEnum("exam_part", ["LISTENING", "LANGUAGE", "READING", "WRITING"]);
+export const gradingStatusEnum = pgEnum("grading_status", ["AUTO", "PENDING_MANUAL", "GRADED"]);
+
+/** Nhóm câu hỏi: 1 bài nghe / 1 bài đọc / 1 dạng bài, kèm hướng dẫn. */
+export const examQuestionGroups = pgTable(
+  "exam_question_groups",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    examSetId: uuid("exam_set_id")
+      .notNull()
+      .references(() => examSets.id, { onDelete: "cascade" }),
+    position: smallint("position").notNull(),
+    part: examPartEnum("part").notNull(),
+    title: varchar("title", { length: 160 }).notNull(),
+    instructions: text("instructions").notNull(),
+    // Bài đọc hiển thị cho học sinh
+    passage: text("passage"),
+    // Bài nghe: file audio (ưu tiên) và lời thoại. Lời thoại KHÔNG gửi xuống trình duyệt
+    // trước khi nộp, trừ khi đang phát bằng giọng máy (xem listen API).
+    audioUrl: varchar("audio_url", { length: 300 }),
+    transcript: text("transcript"),
+    maxPlays: smallint("max_plays").notNull().default(2),
+  },
+  (t) => [uniqueIndex("exam_group_pos_uq").on(t.examSetId, t.position)],
+);
 export const attemptStatusEnum = pgEnum("attempt_status", ["IN_PROGRESS", "SUBMITTED"]);
 
 export type QuestionAnswer = { correctIndex?: number; accepted?: string[] };
@@ -267,6 +293,11 @@ export const examQuestions = pgTable(
       .notNull()
       .references(() => examSets.id, { onDelete: "cascade" }),
     position: smallint("position").notNull(),
+    groupId: uuid("group_id").references(() => examQuestionGroups.id, { onDelete: "set null" }),
+    // Mã Unit trong khung chương trình, vd "G8-U9"
+    curriculumRef: varchar("curriculum_ref", { length: 12 }),
+    // Gợi ý chấm cho câu tự luận (giáo viên xem)
+    rubric: text("rubric"),
     section: varchar("section", { length: 80 }).notNull(),
     skill: varchar("skill", { length: 30 }).notNull(),
     type: questionTypeEnum("type").notNull(),
@@ -281,7 +312,8 @@ export const examQuestions = pgTable(
 );
 
 export type AnswerMap = Record<string, string | number | null>;
-export type QuestionResult = { questionId: string; correct: boolean; given: string | number | null; points: number };
+export type QuestionResult = { questionId: string; correct: boolean; given: string | number | null; points: number; pending?: boolean };
+export type ManualScore = { score: number; comment: string | null; gradedBy: string; gradedAt: string };
 
 export const examAttempts = pgTable(
   "exam_attempts",
@@ -296,13 +328,18 @@ export const examAttempts = pgTable(
     status: attemptStatusEnum("status").notNull().default("IN_PROGRESS"),
     answers: jsonb("answers").$type<AnswerMap>().notNull().default({}),
     results: jsonb("results").$type<QuestionResult[]>(),
-    score: smallint("score"),
-    maxScore: smallint("max_score"),
+    // real: giáo viên chấm tự luận theo bước 0,25
+    score: real("score"),
+    maxScore: real("max_score"),
     startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
     deadlineAt: timestamp("deadline_at", { withTimezone: true }).notNull(),
     lastSavedAt: timestamp("last_saved_at", { withTimezone: true }).notNull().defaultNow(),
     submittedAt: timestamp("submitted_at", { withTimezone: true }),
     autoSubmitted: boolean("auto_submitted").notNull().default(false),
+    gradingStatus: gradingStatusEnum("grading_status").notNull().default("AUTO"),
+    manualScores: jsonb("manual_scores").$type<Record<string, ManualScore>>().notNull().default({}),
+    // Số lần đã nghe từng bài nghe (server đếm)
+    listenCounts: jsonb("listen_counts").$type<Record<string, number>>().notNull().default({}),
   },
   (t) => [index("attempts_user_idx").on(t.userId, t.examSetId, t.startedAt)],
 );

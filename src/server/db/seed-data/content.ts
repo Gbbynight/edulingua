@@ -205,11 +205,11 @@ export const STORIES = [
 
 /** 10 bộ đề mẫu (khung). Câu hỏi, đáp án, giải thích nhập ở Giai đoạn 4. */
 export const EXAM_SETS = [
-  { code: "HSG6-01", title: "Đề luyện Lớp 6 – Ngữ âm & Từ vựng cơ bản", grade: 6, skills: ["Reading", "Use of English"], difficulty: "NHAN_BIET", durationMinutes: 45, plannedQuestions: 40 },
+  { code: "HSG6-01", title: "Đề luyện Lớp 6 – Đề số 1 (Nghe, Kiến thức ngôn ngữ, Đọc, Viết)", grade: 6, skills: ["Listening", "Language", "Reading", "Writing"], difficulty: "THONG_HIEU", durationMinutes: 60, plannedQuestions: 30 },
   { code: "HSG6-02", title: "Đề luyện Lớp 6 – Nghe & Đọc hiểu", grade: 6, skills: ["Listening", "Reading"], difficulty: "THONG_HIEU", durationMinutes: 45, plannedQuestions: 35 },
   { code: "HSG7-01", title: "Đề luyện Lớp 7 – Ngữ pháp trọng tâm", grade: 7, skills: ["Use of English", "Writing"], difficulty: "THONG_HIEU", durationMinutes: 60, plannedQuestions: 45 },
   { code: "HSG7-02", title: "Đề luyện Lớp 7 – 4 kỹ năng tổng hợp", grade: 7, skills: ["Listening", "Reading", "Writing", "Speaking"], difficulty: "VAN_DUNG", durationMinutes: 60, plannedQuestions: 45 },
-  { code: "HSG8-01", title: "Đề HSG Lớp 8 – Ngữ âm & Trọng âm", grade: 8, skills: ["Use of English"], difficulty: "VAN_DUNG", durationMinutes: 45, plannedQuestions: 40 },
+  { code: "HSG8-01", title: "Đề HSG Lớp 8 – Đề số 1 (Nghe, Kiến thức ngôn ngữ, Đọc, Viết)", grade: 8, skills: ["Listening", "Language", "Reading", "Writing"], difficulty: "VAN_DUNG", durationMinutes: 90, plannedQuestions: 38 },
   { code: "HSG8-02", title: "Đề HSG Lớp 8 – Đọc điền từ & Tìm lỗi sai", grade: 8, skills: ["Reading", "Use of English"], difficulty: "VAN_DUNG", durationMinutes: 60, plannedQuestions: 50 },
   { code: "HSG8-03", title: "Đề HSG Lớp 8 – Cấp Huyện (mô phỏng cấu trúc)", grade: 8, skills: ["Listening", "Reading", "Writing"], difficulty: "VAN_DUNG_CAO", durationMinutes: 120, plannedQuestions: 80 },
   { code: "HSG9-01", title: "Đề HSG Lớp 9 – Viết lại câu & Word form", grade: 9, skills: ["Use of English", "Writing"], difficulty: "VAN_DUNG_CAO", durationMinutes: 90, plannedQuestions: 60 },

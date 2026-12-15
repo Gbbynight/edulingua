@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## [0.6.0] – 15/12/2026 – Giai đoạn 4 (đợt 3): Đề HSG đủ 4 kỹ năng
+### Thêm
+- **Đề HSG 4 phần**: Nghe – Kiến thức ngôn ngữ – Đọc – Viết. Đề chia thành các nhóm câu (bài nghe, bài đọc, đoạn văn điền từ, viết lại câu, viết đoạn văn); phòng thi có thanh chuyển phần, hiển thị bài đọc cạnh câu hỏi.
+- **Bài nghe**: phát file audio của giáo viên, hoặc giọng máy của trình duyệt nếu chưa có file (ghi rõ “giọng máy”). **Server đếm lượt nghe** (tối đa 2), lời thoại chỉ hiện sau khi nộp bài.
+- **Bài viết đoạn văn** (tự luận): đếm số từ, tự lưu; sau khi nộp điểm hiển thị “tạm tính – chờ giáo viên chấm”.
+- **Giáo viên chấm bài viết** theo thang điểm (bước 0,25) kèm nhận xét; tổng điểm cập nhật; học sinh thấy điểm và nhận xét. Báo cáo lớp và Excel đánh dấu bài “Chờ chấm bài viết”. Ghi nhật ký `grading.essay`.
+- **Khung chương trình Tiếng Anh 6–9** (Global Success): tên Unit, chủ đề, ngữ pháp trọng tâm – trang cho học sinh và giáo viên. Mỗi câu hỏi gắn mã Unit (vd. G8-U9).
+- Đề HSG6-01 (28 câu, 60 phút) và HSG8-01 (38 câu, 90 phút) soạn lại đủ 4 phần – tự biên soạn, chờ giáo viên rà soát. Điểm từng phần trên trang kết quả.
+- Migration `0002_four_part_exams` (bảng `exam_question_groups`, loại câu ESSAY, trạng thái chấm, lượt nghe; điểm đổi sang số thực để chấm 0,25).
+- API: `POST /attempts/:id/listen`, `POST /teacher/classes/:id/attempts/:attemptId/grade`.
+
 ## [0.5.0] – 15/12/2026 – Giai đoạn 4 (đợt 2): Báo cáo kết quả cho Giáo viên
 ### Thêm
 - Trang **Kết quả bài thi của lớp** (`/teacher/classes/[id]/results`): chọn đề, sĩ số đã nộp, tỷ lệ hoàn thành, điểm TB (cao nhất), danh sách chưa làm, phổ điểm, 3 câu nhiều học sinh sai, tỷ lệ đúng từng câu, bảng điểm từng học sinh (số lượt, cao nhất, gần nhất, thời gian, tự nộp khi hết giờ).

@@ -1,40 +1,55 @@
 import { test, expect } from "@playwright/test";
 import { ACCOUNTS, login } from "./helpers";
 
-test("làm đề HSG: đồng hồ, tự lưu, tải lại không mất bài, nộp, kết quả & kho câu sai", async ({ page }) => {
+test("làm đề HSG 4 phần: nghe giới hạn lượt, tự lưu, tải lại không mất bài, bài viết chờ chấm, kết quả & kho câu sai", async ({ page }) => {
   await login(page, ACCOUNTS.student2); // lớp 6
   await page.goto("/student/hsg");
   await page.getByTestId("exam-HSG6-01").click();
   await expect(page).toHaveURL(/\/student\/hsg\/HSG6-01$/);
+  await expect(page.getByTestId("exam-parts")).toContainText("Nghe");
+  await expect(page.getByTestId("exam-parts")).toContainText("Viết");
   await page.getByRole("button", { name: "Bắt đầu làm bài" }).click();
   await expect(page).toHaveURL(/\/exam\//);
-  await expect(page.getByTestId("exam-timer")).toContainText(/4[45]:\d\d/);
+  await expect(page.getByTestId("exam-timer")).toContainText(/5\d:\d\d|1:00:00/);
+  await expect(page.getByTestId("part-tabs")).toContainText("Kiến thức ngôn ngữ");
 
-  // Câu 1: chọn đáp án đúng (meat = C)
-  await expect(page.getByTestId("question-prompt")).toContainText("phát âm khác");
-  await page.getByRole("radio", { name: "C. meat" }).click();
+  // Phần Nghe: chưa có lời thoại trên màn hình, còn 2 lượt nghe
+  await expect(page.getByTestId("group-title")).toContainText("A new school");
+  await expect(page.getByTestId("plays-left")).toContainText("2");
+  await expect(page.getByText("Green Valley School")).toHaveCount(0);
+
+  // Câu 1 đúng (6B), câu 2 sai
+  await page.getByRole("radio", { name: "B. 6B" }).click();
+  await page.getByRole("radio", { name: "B. next to the canteen" }).click();
   await expect(page.getByTestId("save-status")).toContainText("Đã tự động lưu");
 
   // Tải lại trang: đáp án vẫn còn (đã lưu ở server)
   await page.reload();
-  await expect(page.getByRole("radio", { name: "C. meat" })).toHaveAttribute("aria-checked", "true");
+  await expect(page.getByRole("radio", { name: "B. 6B" })).toHaveAttribute("aria-checked", "true");
 
-  // Câu 2 chọn sai, nhảy tới câu 11 bằng bảng câu hỏi và điền từ
-  await page.getByRole("button", { name: "Câu tiếp theo" }).click();
-  await page.getByRole("radio", { name: "A. wanted" }).click();
-  await page.getByTestId("question-palette").getByRole("button", { name: /^Câu 11/ }).click();
-  await page.getByLabel("Câu trả lời của em").fill("Healthy");
+  // Nhảy tới câu 18 (dạng đúng của từ) bằng bảng câu hỏi
+  await page.getByTestId("question-palette").getByRole("button", { name: /^Câu 18 / }).click();
+  await page.getByLabel("Câu trả lời của em").first().fill("Healthy");
+  // Phần Viết: viết đoạn văn, đếm từ
+  await page.getByTestId("part-tabs").getByRole("button", { name: /^Viết/ }).click(); // phần Viết: viết lại câu → đoạn văn
+  await page.getByRole("button", { name: "Phần tiếp theo" }).click();
+  await page.getByTestId("essay-input").fill("My new school is Green Hill School. It is big and beautiful. I love my teachers.");
+  await expect(page.getByTestId("word-count")).toContainText("16 từ");
   await expect(page.getByTestId("save-status")).toContainText("Đã tự động lưu");
-  await expect(page.getByRole("heading", { name: /3\/12 đã làm/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /4\/28 đã làm/ })).toBeVisible();
 
   await page.getByRole("button", { name: "Nộp bài" }).first().click();
-  await expect(page.getByRole("dialog")).toContainText("9 câu chưa làm");
+  await expect(page.getByRole("dialog")).toContainText("24 câu chưa làm");
   await page.getByRole("button", { name: "Xác nhận nộp bài" }).click();
 
   await expect(page).toHaveURL(/\/student\/hsg\/result\//);
-  await expect(page.getByTestId("score")).toContainText("đúng 2/12 câu");
-  await expect(page.getByTestId("result-list").locator("li")).toHaveCount(12);
-  await expect(page.getByTestId("result-list")).toContainText("meat /miːt/");
+  await expect(page.getByTestId("score")).toContainText("tạm tính");
+  await expect(page.getByTestId("score")).toContainText("2/32 điểm thô");
+  await expect(page.getByTestId("pending-note")).toBeVisible();
+  await expect(page.getByTestId("part-scores")).toContainText("Nghe");
+  // Sau khi nộp mới xem được lời thoại bài nghe
+  await expect(page.getByTestId("transcript").first()).toContainText("Green Valley School", { useInnerText: false });
+  await expect(page.getByTestId("essay-result")).toContainText("Green Hill School");
 
   // Không vào lại được phòng thi của bài đã nộp
   const resultUrl = page.url();
@@ -42,10 +57,12 @@ test("làm đề HSG: đồng hồ, tự lưu, tải lại không mất bài, n�
   await expect(page).toHaveURL(/\/student\/hsg\/result\//);
 
   await page.goto("/student/hsg/mistakes");
-  await expect(page.getByTestId("mistake-list").locator("li")).toHaveCount(10);
+  await expect(page.getByTestId("mistake-list").locator("li")).toHaveCount(25); // 27 câu khách quan − 2 câu đúng
   await page.goto("/student/hsg?grade=all");
   await expect(page.getByTestId("attempt-history")).toContainText("HSG6-01");
   await expect(page.getByTestId("exam-HSG6-01")).toContainText("Đã làm 1 lần");
+  await page.getByTestId("curriculum-link").click();
+  await expect(page.getByTestId("curriculum-table")).toContainText("My new school");
 });
 
 test("mất mạng khi đang làm: bài lưu trên máy, có mạng lại tự đồng bộ", async ({ page, context }) => {
@@ -54,12 +71,12 @@ test("mất mạng khi đang làm: bài lưu trên máy, có mạng lại tự �
   await page.getByRole("button", { name: /Bắt đầu làm bài|Tiếp tục bài đang làm/ }).click();
   await expect(page).toHaveURL(/\/exam\//);
   await context.setOffline(true);
-  await page.getByRole("radio", { name: "A. decided" }).click();
+  await page.getByRole("radio", { name: "B. every Friday afternoon" }).click();
   await expect(page.getByTestId("save-status")).toContainText("Mất mạng");
   await context.setOffline(false);
   await expect(page.getByTestId("save-status")).toContainText("Đã tự động lưu", { timeout: 15_000 });
   await page.reload();
-  await expect(page.getByRole("radio", { name: "A. decided" })).toHaveAttribute("aria-checked", "true");
+  await expect(page.getByRole("radio", { name: "B. every Friday afternoon" })).toHaveAttribute("aria-checked", "true");
 });
 
 test("đề chưa có câu hỏi không vào được phòng thi; giáo viên không làm bài", async ({ page }) => {

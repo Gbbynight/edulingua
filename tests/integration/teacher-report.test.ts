@@ -24,9 +24,9 @@ beforeAll(async () => {
   const view = async (id: string) => (await exam.getAttemptView(db, ids["hs.minhanh"], id)).questions;
   const a1 = await exam.startAttempt(db, ids["hs.minhanh"], "HSG8-01");
   const qs = await view(a1.attemptId);
-  await exam.submitAttempt(db, ids["hs.minhanh"], a1.attemptId, { [qs[0].id]: 0, [qs[1].id]: 2, [qs[2].id]: 3 }); // 3 đúng
+  await exam.submitAttempt(db, ids["hs.minhanh"], a1.attemptId, { [qs[0].id]: 1, [qs[1].id]: 2, [qs[2].id]: 2 }); // 3 đúng
   const a2 = await exam.startAttempt(db, ids["hs.minhanh"], "HSG8-01");
-  await exam.submitAttempt(db, ids["hs.minhanh"], a2.attemptId, { [qs[0].id]: 0 }); // 1 đúng
+  await exam.submitAttempt(db, ids["hs.minhanh"], a2.attemptId, { [qs[0].id]: 1 }); // 1 đúng
 });
 afterAll(async () => {
   const { closeDb } = await import("@/server/db/client");
@@ -37,7 +37,7 @@ describe("Báo cáo kết quả lớp cho giáo viên", () => {
   it("số liệu đúng: cao nhất vs gần nhất, chưa làm, tỷ lệ hoàn thành", async () => {
     const r = await report.getClassExamReport(db, ids["gv.lananh"], classId, "HSG8-01");
     const minh = r.rows.find((x) => x.fullName === "Lê Minh Anh")!;
-    expect(minh).toMatchObject({ attempts: 2, bestScore: 3, latestScore: 1, maxScore: 12 });
+    expect(minh).toMatchObject({ attempts: 2, bestScore: 3, latestScore: 1, maxScore: 42 });
     expect(r.summary).toMatchObject({ students: 2, submitted: 1, completionRate: 0.5, notSubmitted: ["Phạm Bảo Khang"] });
     expect(r.summary.questionStats[0]).toMatchObject({ answered: 1, correct: 1 });
     expect(r.summary.questionStats[1]).toMatchObject({ answered: 1, correct: 0 }); // theo lượt gần nhất
@@ -73,8 +73,8 @@ describe("Báo cáo kết quả lớp cho giáo viên", () => {
     const values: string[] = [];
     ws.eachRow((row) => values.push(JSON.stringify(row.values)));
     expect(values.join("\n")).toContain("Lê Minh Anh");
-    expect(values.join("\n")).toContain("1/12");
-    expect(wb.getWorksheet("Theo câu hỏi")!.rowCount).toBe(13);
+    expect(values.join("\n")).toContain("1/42");
+    expect(wb.getWorksheet("Theo câu hỏi")!.rowCount).toBe(39);
   });
 
   it("tiến độ bài giao đề HSG chỉ tính lượt nộp sau khi giao", async () => {

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Trophy, Timer, ListOrdered, ArrowRight, Bookmark, History, FlaskConical } from "lucide-react";
+import { Trophy, Timer, ListOrdered, ArrowRight, Bookmark, History, FlaskConical, ListTree } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
@@ -45,7 +45,14 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         ]}
       />
       <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 py-6 sm:px-6">
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <Link href="/student/hsg/curriculum" className="card flex items-center gap-3 p-4 hover:shadow-md" data-testid="curriculum-link">
+            <ListTree className="h-8 w-8 text-aurora-blue" aria-hidden />
+            <div>
+              <p className="font-headline text-sm font-extrabold">Khung chương trình</p>
+              <p className="text-xs text-ink-muted">Ngữ pháp trọng tâm từng Unit lớp 6–9</p>
+            </div>
+          </Link>
           <Link href="/student/hsg/mistakes" className="card flex items-center gap-3 p-4 hover:shadow-md" data-testid="mistake-link">
             <Bookmark className="h-8 w-8 text-rose-600" aria-hidden />
             <div>
@@ -136,7 +143,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
           </ul>
         )}
         <PhaseNotice>
-          Hai bộ đề HSG6-01 và HSG8-01 có câu hỏi mẫu (trắc nghiệm, điền từ) để thử nghiệm – đang chờ giáo viên rà soát. Các bộ đề còn lại và phần Viết/Nói tự luận (cần AI chấm theo rubric và giáo viên duyệt) sẽ bổ sung tiếp.
+          Hai bộ đề HSG6-01 và HSG8-01 đủ 4 phần Nghe – Kiến thức ngôn ngữ – Đọc – Viết (tự soạn, chờ giáo viên rà soát). Bài viết đoạn văn do giáo viên chấm. 8 bộ đề còn lại sẽ bổ sung khi có câu hỏi.
         </PhaseNotice>
       </div>
     </>

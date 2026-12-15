@@ -1,10 +1,10 @@
-import { and, eq, sql } from "drizzle-orm";
+import { and, eq, gt, sql } from "drizzle-orm";
 import type { DB } from "./client";
-import { assignments, classes, classMembers, dictionaryEntries, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, users } from "./schema";
+import { assignments, classes, classMembers, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, users } from "./schema";
 import { hashPassword } from "../auth/password";
 import { DICTIONARY_SEED } from "./seed-data/dictionary";
 import { EXAM_SETS, SPEAKING_TOPICS, STORIES } from "./seed-data/content";
-import { EXAM_QUESTIONS } from "./seed-data/exam-questions";
+import { EXAM_CONTENT } from "./seed-data/exam-questions";
 import { currentSchoolYear } from "../../lib/learning";
 
 export const DEFAULT_DEMO_PASSWORD = "EduLingua@2026";
@@ -95,30 +95,54 @@ export async function seedDatabase(db: DB, opts: { log?: (...a: unknown[]) => vo
 
   let questionCount = 0;
   for (const e of EXAM_SETS) {
-    const questions = EXAM_QUESTIONS[e.code] ?? [];
+    const groups = EXAM_CONTENT[e.code] ?? [];
+    const total = groups.reduce((n, g) => n + g.questions.length, 0);
     // Bộ đề có câu hỏi mẫu → IN_REVIEW (làm được ở chế độ thử nghiệm); chưa có câu hỏi → DRAFT
-    const status = questions.length ? ("IN_REVIEW" as const) : ("DRAFT" as const);
-    const [set] = await db
-      .insert(examSets)
-      .values({ ...e, skills: [...e.skills], status, plannedQuestions: questions.length || e.plannedQuestions })
-      .onConflictDoUpdate({ target: examSets.code, set: { ...e, skills: [...e.skills], status, plannedQuestions: questions.length || e.plannedQuestions } })
-      .returning({ id: examSets.id });
-    for (const [i, q] of questions.entries()) {
-      const values = {
+    const status = total ? ("IN_REVIEW" as const) : ("DRAFT" as const);
+    const setValues = { ...e, skills: [...e.skills], status, plannedQuestions: total || e.plannedQuestions };
+    const [set] = await db.insert(examSets).values(setValues).onConflictDoUpdate({ target: examSets.code, set: setValues }).returning({ id: examSets.id });
+    let position = 0;
+    for (const [gi, g] of groups.entries()) {
+      const gValues = {
         examSetId: set.id,
-        position: i + 1,
-        section: q.section,
-        skill: q.skill,
-        type: q.type,
-        prompt: q.prompt,
-        options: q.options ?? null,
-        answer: q.type === "MCQ" ? { correctIndex: q.correctIndex } : { accepted: q.accepted },
-        explanationVi: q.explanationVi,
-        points: 1,
+        position: gi + 1,
+        part: g.part,
+        title: g.title,
+        instructions: g.instructions,
+        passage: g.passage ?? null,
+        transcript: g.transcript ?? null,
+        audioUrl: g.audioUrl ?? null,
+        maxPlays: g.maxPlays ?? 2,
       };
-      await db.insert(examQuestions).values(values).onConflictDoUpdate({ target: [examQuestions.examSetId, examQuestions.position], set: values });
-      questionCount++;
+      const [group] = await db
+        .insert(examQuestionGroups)
+        .values(gValues)
+        .onConflictDoUpdate({ target: [examQuestionGroups.examSetId, examQuestionGroups.position], set: gValues })
+        .returning({ id: examQuestionGroups.id });
+      for (const q of g.questions) {
+        position++;
+        const values = {
+          examSetId: set.id,
+          position,
+          groupId: group.id,
+          curriculumRef: q.curriculumRef ?? null,
+          rubric: q.rubric ?? null,
+          section: q.section,
+          skill: q.skill,
+          type: q.type,
+          prompt: q.prompt,
+          options: q.options ?? null,
+          answer: q.type === "MCQ" ? { correctIndex: q.correctIndex } : q.type === "TEXT" ? { accepted: q.accepted } : {},
+          explanationVi: q.explanationVi,
+          points: q.points ?? 1,
+        };
+        await db.insert(examQuestions).values(values).onConflictDoUpdate({ target: [examQuestions.examSetId, examQuestions.position], set: values });
+        questionCount++;
+      }
     }
+    // Xóa câu/nhóm thừa nếu đề được rút gọn
+    await db.delete(examQuestions).where(and(eq(examQuestions.examSetId, set.id), gt(examQuestions.position, position)));
+    await db.delete(examQuestionGroups).where(and(eq(examQuestionGroups.examSetId, set.id), gt(examQuestionGroups.position, groups.length)));
   }
   log(`✔ ${questionCount} câu hỏi mẫu (chờ giáo viên rà soát)`);
   log(`✔ ${EXAM_SETS.length} bộ đề`);
