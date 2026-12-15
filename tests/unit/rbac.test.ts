@@ -7,12 +7,15 @@ describe("RBAC matrix", () => {
     expect(can("STUDENT", "class.manage_own")).toBe(false);
     expect(can("STUDENT", "user.manage")).toBe(false);
     expect(can("STUDENT", "audit.read")).toBe(false);
+    expect(can("STUDENT", "exam.take")).toBe(true);
   });
   it("giáo viên quản lý lớp mình nhưng không quản trị hệ thống", () => {
     expect(can("TEACHER", "class.manage_own")).toBe(true);
     expect(can("TEACHER", "assignment.manage_own_class")).toBe(true);
     expect(can("TEACHER", "user.manage")).toBe(false);
     expect(can("TEACHER", "class.join")).toBe(false);
+    expect(can("TEACHER", "exam.take")).toBe(false);
+    expect(can("ADMIN", "exam.take")).toBe(false);
   });
   it("quản trị viên không mặc định đọc dữ liệu học tập của học sinh", () => {
     expect(can("ADMIN", "user.manage")).toBe(true);

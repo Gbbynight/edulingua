@@ -18,16 +18,16 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R4.4 | Bước 2–5: câu hỏi/dàn ý, ghi âm, STT, chấm IPA, AI nhận xét, nói lại | 5 bước, Mobile 5 bước | – | ⏳ GĐ4 (sau PoC) | – |
 | R5.1 | Kho truyện 3 level, 5 truyện | Thư viện | `/student/stories` | 🟡 khung truyện; nội dung ⏳ | E2E |
 | R5.2 | Audio 0.8/1.0/1.2x, popup tra từ, Read Aloud, đọc hiểu, từ vựng, kể lại | Read Aloud | – | ⏳ GĐ4 | – |
-| R6.1 | Ngân hàng đề lọc khối/kỹ năng/4 mức độ | Ngân hàng đề | `/student/hsg` | 🟡 lọc khối & mức độ chạy; câu hỏi ⏳ | E2E |
-| R6.2 | Làm bài có đồng hồ, tự lưu, chấm, giải thích, Mistake Bank | Làm bài, Kết quả | – | ⏳ GĐ4 | – |
+| R6.1 | Ngân hàng đề lọc khối/kỹ năng/4 mức độ | Ngân hàng đề | `/student/hsg` | 🟡 lọc chạy; 2/10 đề có câu hỏi mẫu (chờ rà soát) | E2E |
+| R6.2 | Làm bài có đồng hồ, tự lưu, chấm, giải thích, Mistake Bank | Làm bài, Kết quả | `/exam/[id]`, `/student/hsg/result/[id]`, `/student/hsg/mistakes`, `exam.service.ts` | ✅ trắc nghiệm & điền từ; tự luận Viết/Nói ⏳ | unit `grading`, integration `exam-flashcard`, E2E `exam.spec` |
 | R6.3 | Rubric Nói 5 tiêu chí, Viết 4 tiêu chí, Teacher Override | Hiệu chỉnh điểm AI | – | ⏳ GĐ4 | – |
 | R7.1 | Từ điển Anh–Việt/Anh–Anh, từ loại, IPA UK/US, ví dụ | Từ điển IPA | `/student/dictionary`, `/api/v1/dictionary/search` | ✅ (125/1.000 từ) | integration, E2E |
 | R7.2 | Nghe chuẩn 1.0x & chậm 0.7x | Từ điển IPA | `SpeakButton` (Web Speech API) | 🟡 giọng máy | thủ công |
 | R7.3 | Lưu từ vào sổ tay | Từ điển IPA | `/api/v1/notebook` | ✅ | integration, E2E |
 | R7.4 | Chạm để nói, chấm %, tô màu âm vị, khẩu hình, cụm âm khó | Từ điển IPA | – | ⏳ GĐ4 (PoC) | – |
-| R8.1 | Sổ tay + lặp lại ngắt quãng 1-3-7-30 | Sổ tay Flashcard | `/student/notebook`, `nextReview()` | 🟡 lịch ôn thật; lật thẻ ⏳ | unit `learning` |
+| R8.1 | Sổ tay + lặp lại ngắt quãng 1-3-7-30 | Sổ tay Flashcard | `/student/notebook`, `/student/notebook/review` | ✅ | unit, integration, E2E |
 | R8.2 | Placement Test 20 phút | Placement | – | ⏳ GĐ4 | – |
-| R8.3 | Mistake Bank, lịch sử, thống kê | – | – | ⏳ GĐ4 | – |
+| R8.3 | Mistake Bank, lịch sử, thống kê | – | Kho câu sai, lịch sử bài thi ở `/student/hsg` | 🟡 thống kê tổng hợp ⏳ | integration, E2E |
 | R9.1 | GV: tạo lớp/đội tuyển, mã gia nhập, danh sách HS | Teacher LMS | `/teacher`, `/teacher/classes/[id]` | ✅ | integration, E2E |
 | R9.2 | GV: giao bài, đặt hạn | Teacher LMS | `CreateAssignmentForm`, API | ✅ | integration, E2E |
 | R9.3 | GV chỉ xem lớp mình | – | `getTeacherClass` | ✅ | integration, E2E |
@@ -39,7 +39,7 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R11.1 | HTTPS/TLS; AES-256 bản ghi âm | – | HSTS, cookie Secure; mã hóa file ⏳ | 🟡 | E2E header |
 | R11.2 | Lưu ghi âm ≤ 12 tháng, quyền xóa | – | Thông báo `/privacy`; cơ chế ⏳ | 🟡 | – |
 | R11.3 | Đồng ý xử lý dữ liệu | – | Bắt buộc khi đăng ký, lưu `consent_accepted_at` | ✅ | unit, integration, E2E |
-| R11.4 | Ngoại tuyến IndexedDB, tự đồng bộ | – | Báo trạng thái mất mạng ✅; lưu nháp ⏳ | 🟡 | E2E offline |
+| R11.4 | Ngoại tuyến IndexedDB, tự đồng bộ | – | Bài thi HSG lưu IndexedDB + tự đồng bộ ✅; ghi âm ⏳ | 🟡 | E2E offline (bài thi) |
 | R12 | Responsive desktop/tablet/mobile | Mobile 390px | Toàn bộ trang | ✅ | E2E mobile 390 |
 | R13 | Tối ưu mạng yếu | – | WebP, font tự host, SSR, ảnh lazy, nền màu khi tải | 🟡 (ảnh Stitch chưa tải về) | – |
 | R14 | Chỉ số: IPA <0,5–1 s, STT ≥90%, 500 HS đồng thời | – | – | ⏳ cần PoC & kiểm thử tải | – |

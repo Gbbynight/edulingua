@@ -1,9 +1,10 @@
 import { and, eq, sql } from "drizzle-orm";
 import type { DB } from "./client";
-import { assignments, classes, classMembers, dictionaryEntries, examSets, speakingTopicLevels, speakingTopics, stories, users } from "./schema";
+import { assignments, classes, classMembers, dictionaryEntries, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, users } from "./schema";
 import { hashPassword } from "../auth/password";
 import { DICTIONARY_SEED } from "./seed-data/dictionary";
 import { EXAM_SETS, SPEAKING_TOPICS, STORIES } from "./seed-data/content";
+import { EXAM_QUESTIONS } from "./seed-data/exam-questions";
 import { currentSchoolYear } from "../../lib/learning";
 
 export const DEFAULT_DEMO_PASSWORD = "EduLingua@2026";
@@ -92,13 +93,35 @@ export async function seedDatabase(db: DB, opts: { log?: (...a: unknown[]) => vo
   }
   log(`✔ ${STORIES.length} truyện (khung, trạng thái Đang biên soạn)`);
 
+  let questionCount = 0;
   for (const e of EXAM_SETS) {
-    await db
+    const questions = EXAM_QUESTIONS[e.code] ?? [];
+    // Bộ đề có câu hỏi mẫu → IN_REVIEW (làm được ở chế độ thử nghiệm); chưa có câu hỏi → DRAFT
+    const status = questions.length ? ("IN_REVIEW" as const) : ("DRAFT" as const);
+    const [set] = await db
       .insert(examSets)
-      .values({ ...e, skills: [...e.skills], status: "DRAFT" })
-      .onConflictDoUpdate({ target: examSets.code, set: { ...e, skills: [...e.skills] } });
+      .values({ ...e, skills: [...e.skills], status, plannedQuestions: questions.length || e.plannedQuestions })
+      .onConflictDoUpdate({ target: examSets.code, set: { ...e, skills: [...e.skills], status, plannedQuestions: questions.length || e.plannedQuestions } })
+      .returning({ id: examSets.id });
+    for (const [i, q] of questions.entries()) {
+      const values = {
+        examSetId: set.id,
+        position: i + 1,
+        section: q.section,
+        skill: q.skill,
+        type: q.type,
+        prompt: q.prompt,
+        options: q.options ?? null,
+        answer: q.type === "MCQ" ? { correctIndex: q.correctIndex } : { accepted: q.accepted },
+        explanationVi: q.explanationVi,
+        points: 1,
+      };
+      await db.insert(examQuestions).values(values).onConflictDoUpdate({ target: [examQuestions.examSetId, examQuestions.position], set: values });
+      questionCount++;
+    }
   }
-  log(`✔ ${EXAM_SETS.length} bộ đề (khung, trạng thái Đang biên soạn)`);
+  log(`✔ ${questionCount} câu hỏi mẫu (chờ giáo viên rà soát)`);
+  log(`✔ ${EXAM_SETS.length} bộ đề`);
 
   for (const [headword, pos, ipaUk, ipaUs, meaningVi, definitionEn, example, grade] of DICTIONARY_SEED) {
     const values = { headword, partOfSpeech: pos, ipaUk, ipaUs, meaningVi, definitionEn, example, grade };

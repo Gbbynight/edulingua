@@ -2,7 +2,7 @@ import { and, asc, count, eq, inArray, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { dictionaryEntries, notebookEntries } from "../db/schema";
 import { ApiError } from "../http";
-import { firstReviewAt } from "@/lib/learning";
+import { firstReviewAt, nextReview } from "@/lib/learning";
 import { recordActivity } from "./activity.service";
 
 export async function searchDictionary(db: DB, q: string, limit = 20) {
@@ -76,3 +76,30 @@ export async function savedEntryIds(db: DB, userId: string, entryIds: string[]) 
   return new Set(rows.map((r) => r.id));
 }
 
+
+/**
+ * Ghi nhận kết quả ôn 1 thẻ: Nhớ → lên bậc (1→3→7→30 ngày), Chưa nhớ → về 1 ngày.
+ */
+export async function reviewNotebookEntry(db: DB, userId: string, entryId: string, remembered: boolean) {
+  const [row] = await db
+    .select({ stage: notebookEntries.stage, headword: dictionaryEntries.headword })
+    .from(notebookEntries)
+    .innerJoin(dictionaryEntries, eq(dictionaryEntries.id, notebookEntries.entryId))
+    .where(and(eq(notebookEntries.userId, userId), eq(notebookEntries.entryId, entryId)))
+    .limit(1);
+  if (!row) throw new ApiError(404, "NOT_FOUND", "Từ này không có trong sổ tay của bạn.");
+  const next = nextReview(row.stage, remembered);
+  await db
+    .update(notebookEntries)
+    .set({ stage: next.stage, nextReviewAt: next.nextReviewAt, lastReviewedAt: new Date() })
+    .where(and(eq(notebookEntries.userId, userId), eq(notebookEntries.entryId, entryId)));
+  await recordActivity(db, userId, "UTILITIES", remembered ? "flashcard.remembered" : "flashcard.forgot", { resourceRef: row.headword, durationSeconds: 8 });
+  return next;
+}
+
+/** Thẻ cần ôn: đến hạn; nếu `includeNotDue` thì lấy toàn bộ (ôn sớm). */
+export async function listReviewCards(db: DB, userId: string, includeNotDue = false) {
+  const items = await listNotebook(db, userId);
+  const now = Date.now();
+  return includeNotDue ? items : items.filter((i) => i.nextReviewAt.getTime() <= now);
+}

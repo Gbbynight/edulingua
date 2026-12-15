@@ -1,4 +1,27 @@
-# TEST-REPORT – Báo cáo kiểm thử Giai đoạn 3 (Nền tảng)
+# TEST-REPORT – Báo cáo kiểm thử
+
+## Lần chạy mới nhất – v0.4.0 (15/12/2026, Giai đoạn 4 đợt 1)
+
+| Hạng mục | Kết quả |
+|---|---|
+| Lint, TypeScript strict, Build production | ✅ 0 lỗi |
+| Unit | ✅ 41/41 (thêm `grading.test.ts`: chấm trắc nghiệm/điền từ, hệ 10, nhãn đáp án) |
+| Integration (PostgreSQL thật) | ✅ 16/16 (thêm `exam-flashcard.test.ts` 6 ca + 1 ca hồi quy thẻ lớp GV) |
+| E2E Playwright | ✅ 21/21 (thêm `exam.spec.ts` 4 ca: làm bài – tự lưu – tải lại – nộp – kết quả – kho câu sai; mất mạng khi làm bài; đề chưa mở & giáo viên không làm bài; flashcard) |
+| `npm audit --omit=dev` | ✅ 0 lỗ hổng |
+
+**Tổng: 78 ca kiểm thử tự động, 78 đạt.**
+
+Lỗi phát hiện ở đợt này:
+| # | Lỗi | Cách sửa |
+|---|---|---|
+| 11 | Đếm "bài tập còn hạn" trên thẻ lớp GV luôn = 0; đếm số câu của đề = 0 | Truy vấn con dùng `${table.id}` bị Drizzle sinh thành `"id"` (trỏ nhầm bảng con) → viết rõ `"classes"."id"`, `"exam_sets"."id"`; thêm test hồi quy |
+| 12 | Lint React Compiler: `Date.now()` trong `useMemo` | Dùng lazy `useState` |
+| 13 | Menu xuống 2 dòng ở ~1150px | Nhãn ngắn ở cỡ `lg`, đầy đủ từ `xl` |
+
+---
+
+# Giai đoạn 3 (Nền tảng)
 
 Ngày chạy: 15/12/2026 • Môi trường: Node 22, PostgreSQL 16, Chromium (Playwright 1.66), bản build production `next build`.
 

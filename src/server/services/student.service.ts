@@ -3,7 +3,8 @@ import { computeStreak, localDate } from "@/lib/learning";
 import { activityDays, moduleActivityCounts, resourceActivityCounts, todayKinds } from "./activity.service";
 import { listStudentAssignments, listStudentClasses } from "./class.service";
 import { notebookCounts, dictionaryStats } from "./dictionary.service";
-import { listExamSets, listSpeakingTopics, listStories } from "./content.service";
+import { listSpeakingTopics, listStories } from "./content.service";
+import { listExamSetsForStudent } from "./exam.service";
 
 /**
  * Toàn bộ số liệu trang chủ học sinh đều lấy từ CSDL – không có số cố định.
@@ -21,7 +22,7 @@ export async function getStudentDashboard(db: DB, userId: string) {
     listStudentClasses(db, userId),
     listSpeakingTopics(db),
     listStories(db),
-    listExamSets(db),
+    listExamSetsForStudent(db, userId),
     dictionaryStats(db),
   ]);
   return {
@@ -36,7 +37,8 @@ export async function getStudentDashboard(db: DB, userId: string) {
       stories: storyList.length,
       storiesPublished: storyList.filter((s) => s.status === "PUBLISHED").length,
       examSets: exams.length,
-      examSetsPublished: exams.filter((e) => e.status === "PUBLISHED").length,
+      examSetsOpen: exams.filter((e) => e.takeable).length,
+      examsTaken: exams.reduce((n, e) => n + e.attemptCount, 0),
       dictionaryEntries: dict.total,
     },
   };

@@ -13,6 +13,7 @@ export const PERMISSIONS = {
   "notebook.manage_own": "Quản lý sổ tay từ vựng cá nhân",
   "class.join": "Tham gia lớp bằng mã lớp",
   "assignment.read_own": "Xem bài tập được giao cho mình",
+  "exam.take": "Làm bài thi thử, xem kết quả và kho câu sai của mình",
   // Giáo viên – chỉ trong lớp mình phụ trách
   "class.manage_own": "Tạo và quản lý lớp/đội tuyển mình phụ trách",
   "class.read_members_own": "Xem học sinh trong lớp mình phụ trách",
@@ -36,6 +37,7 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "notebook.manage_own",
     "class.join",
     "assignment.read_own",
+    "exam.take",
   ],
   TEACHER: [
     "learning.use",
@@ -77,6 +79,7 @@ export function homePathFor(role: Role): string {
 /** Không gian (route prefix) và vai trò được phép vào. */
 export const AREA_ROLES: { prefix: string; roles: readonly Role[] }[] = [
   { prefix: "/student", roles: ["STUDENT"] },
+  { prefix: "/exam", roles: ["STUDENT"] },
   { prefix: "/teacher", roles: ["TEACHER"] },
   { prefix: "/admin", roles: ["ADMIN"] },
 ];

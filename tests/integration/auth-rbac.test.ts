@@ -96,6 +96,9 @@ describe("Phạm vi dữ liệu giáo viên", () => {
     await cls.createAssignment(db, teacherId, c.id, { title: "Tra 5 từ chủ đề môi trường", module: "DICTIONARY", dueAt: new Date(Date.now() + 2 * 86_400_000) });
     const list = await cls.listStudentAssignments(db, studentId);
     expect(list.map((a) => a.title)).toContain("Tra 5 từ chủ đề môi trường");
+    // Số liệu thẻ lớp của giáo viên (hồi quy lỗi tham chiếu cột trong truy vấn con)
+    const mine = (await cls.listTeacherClasses(db, teacherId)).find((x) => x.id === c.id);
+    expect(mine).toMatchObject({ memberCount: 1, openAssignments: 1 });
   });
 });
 

@@ -27,6 +27,19 @@ Mỗi tiêu chí ghi cách kiểm chứng. ✅ = đã đạt và có kiểm th�
 | AC-19 | Admin cấp tài khoản, khóa/mở khóa, xem nhật ký, xem ma trận RBAC | E2E | ✅ |
 | AC-20 | `lint`, `typecheck`, `build` không lỗi | CI | ✅ |
 
+## A2. Giai đoạn 4 – đợt 1 (Ôn HSG, Flashcard)
+
+| Mã | Tiêu chí | Cách kiểm chứng | KQ |
+|---|---|---|---|
+| AC-21 | Chỉ đề có câu hỏi và trạng thái IN_REVIEW/PUBLISHED mới làm được; đề khác 409 | integration + E2E | ✅ |
+| AC-22 | Đáp án/giải thích không được gửi xuống trình duyệt khi bài chưa nộp | integration | ✅ |
+| AC-23 | Đồng hồ theo hạn nộp của server; hết giờ không lưu thêm được, bài tự nộp với đáp án đã lưu | integration + E2E | ✅ |
+| AC-24 | Tự lưu sau mỗi câu; tải lại trang không mất bài; mất mạng lưu trên máy (IndexedDB), có mạng tự đồng bộ | E2E | ✅ |
+| AC-25 | Chấm đúng trắc nghiệm & điền từ (không phân biệt hoa/thường, khoảng trắng); nộp 2 lần không chấm lại | unit + integration | ✅ |
+| AC-26 | Kết quả hiển thị điểm hệ 10, đáp án đúng, giải thích từng câu; câu sai vào Kho câu sai, làm đúng lần sau thì rời kho | integration + E2E | ✅ |
+| AC-27 | Học sinh khác / giáo viên không xem, sửa, nộp được bài của học sinh (404/403) | integration + E2E | ✅ |
+| AC-28 | Flashcard: chỉ chấm sau khi lật thẻ; Nhớ → +bậc (3 ngày), Chưa nhớ → 1 ngày | integration + E2E | ✅ |
+
 ## B. Giai đoạn 4–5 (theo BRD 6.3 – sẽ đo thực tế)
 
 | Mã | Tiêu chí | Cách kiểm chứng |

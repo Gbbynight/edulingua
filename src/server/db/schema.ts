@@ -253,6 +253,78 @@ export const learningActivities = pgTable(
   (t) => [index("activities_user_date_idx").on(t.userId, t.activityDate)],
 );
 
+// ---------- Ôn luyện HSG: câu hỏi, lượt làm bài, kho câu sai ----------
+export const questionTypeEnum = pgEnum("question_type", ["MCQ", "TEXT"]);
+export const attemptStatusEnum = pgEnum("attempt_status", ["IN_PROGRESS", "SUBMITTED"]);
+
+export type QuestionAnswer = { correctIndex?: number; accepted?: string[] };
+
+export const examQuestions = pgTable(
+  "exam_questions",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    examSetId: uuid("exam_set_id")
+      .notNull()
+      .references(() => examSets.id, { onDelete: "cascade" }),
+    position: smallint("position").notNull(),
+    section: varchar("section", { length: 80 }).notNull(),
+    skill: varchar("skill", { length: 30 }).notNull(),
+    type: questionTypeEnum("type").notNull(),
+    prompt: text("prompt").notNull(),
+    options: jsonb("options").$type<string[]>(),
+    // Đáp án chỉ đọc ở server, không bao giờ gửi xuống trước khi nộp bài
+    answer: jsonb("answer").$type<QuestionAnswer>().notNull(),
+    explanationVi: text("explanation_vi").notNull(),
+    points: smallint("points").notNull().default(1),
+  },
+  (t) => [uniqueIndex("exam_question_pos_uq").on(t.examSetId, t.position)],
+);
+
+export type AnswerMap = Record<string, string | number | null>;
+export type QuestionResult = { questionId: string; correct: boolean; given: string | number | null; points: number };
+
+export const examAttempts = pgTable(
+  "exam_attempts",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    examSetId: uuid("exam_set_id")
+      .notNull()
+      .references(() => examSets.id, { onDelete: "cascade" }),
+    status: attemptStatusEnum("status").notNull().default("IN_PROGRESS"),
+    answers: jsonb("answers").$type<AnswerMap>().notNull().default({}),
+    results: jsonb("results").$type<QuestionResult[]>(),
+    score: smallint("score"),
+    maxScore: smallint("max_score"),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
+    deadlineAt: timestamp("deadline_at", { withTimezone: true }).notNull(),
+    lastSavedAt: timestamp("last_saved_at", { withTimezone: true }).notNull().defaultNow(),
+    submittedAt: timestamp("submitted_at", { withTimezone: true }),
+    autoSubmitted: boolean("auto_submitted").notNull().default(false),
+  },
+  (t) => [index("attempts_user_idx").on(t.userId, t.examSetId, t.startedAt)],
+);
+
+export const mistakeEntries = pgTable(
+  "mistake_entries",
+  {
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    questionId: uuid("question_id")
+      .notNull()
+      .references(() => examQuestions.id, { onDelete: "cascade" }),
+    lastAttemptId: uuid("last_attempt_id").references(() => examAttempts.id, { onDelete: "set null" }),
+    wrongCount: smallint("wrong_count").notNull().default(1),
+    lastGiven: text("last_given"),
+    resolved: boolean("resolved").notNull().default(false),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.questionId] }), index("mistakes_user_idx").on(t.userId, t.resolved)],
+);
+
 export type User = typeof users.$inferSelect;
 export type Role = (typeof roleEnum.enumValues)[number];
 export type LearningModule = (typeof moduleEnum.enumValues)[number];

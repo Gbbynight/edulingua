@@ -34,8 +34,8 @@ export async function listTeacherClasses(db: DB, teacherId: string) {
       type: classes.type,
       schoolYear: classes.schoolYear,
       joinCode: classes.joinCode,
-      memberCount: sql<number>`(select count(*)::int from ${classMembers} cm where cm.class_id = ${classes.id})`,
-      openAssignments: sql<number>`(select count(*)::int from ${assignments} a where a.class_id = ${classes.id} and a.due_at > now())`,
+      memberCount: sql<number>`(select count(*)::int from ${classMembers} cm where cm.class_id = "classes"."id")`,
+      openAssignments: sql<number>`(select count(*)::int from ${assignments} a where a.class_id = "classes"."id" and a.due_at > now())`,
     })
     .from(classes)
     .where(and(eq(classes.teacherId, teacherId), eq(classes.archived, false)))

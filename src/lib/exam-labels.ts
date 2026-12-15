@@ -1,0 +1,28 @@
+export const DIFFICULTY: Record<string, { label: string; cls: string }> = {
+  NHAN_BIET: { label: "Nhận biết", cls: "bg-emerald-50 text-emerald-800 border-emerald-200" },
+  THONG_HIEU: { label: "Thông hiểu", cls: "bg-sky-50 text-sky-800 border-sky-200" },
+  VAN_DUNG: { label: "Vận dụng", cls: "bg-amber-50 text-amber-900 border-amber-200" },
+  VAN_DUNG_CAO: { label: "Vận dụng cao • HSG", cls: "bg-rose-50 text-rose-800 border-rose-200" },
+};
+
+const LETTERS = ["A", "B", "C", "D", "E", "F"];
+
+/** Hiển thị đáp án/ câu trả lời dạng chữ: "B. since" hoặc chuỗi điền từ. */
+export function answerLabel(options: string[] | null, value: string | number | null | undefined): string {
+  if (value === null || value === undefined || value === "") return "(bỏ trống)";
+  if (options && Number.isInteger(Number(value)) && typeof value !== "string") {
+    const opt = options[Number(value)] ?? "?";
+    return /^[A-D]\. /.test(opt) ? opt : `${LETTERS[Number(value)]}. ${opt}`;
+  }
+  if (options && /^\d+$/.test(String(value))) {
+    const i = Number(value);
+    const opt = options[i] ?? "?";
+    return /^[A-D]\. /.test(opt) ? opt : `${LETTERS[i]}. ${opt}`;
+  }
+  return String(value);
+}
+
+export function correctLabel(options: string[] | null, answer: { correctIndex?: number; accepted?: string[] }): string {
+  if (answer.correctIndex !== undefined) return answerLabel(options, answer.correctIndex);
+  return (answer.accepted ?? []).join(" / ");
+}

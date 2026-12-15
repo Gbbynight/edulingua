@@ -63,8 +63,8 @@ export default async function StudentHome() {
       key: "hsg",
       title: `Chặng ${d.catalog.speakingTopics.length + 1}: Đề HSG`,
       href: "/student/hsg",
-      state: d.catalog.examSetsPublished > 0 ? ("ready" as const) : ("locked" as const),
-      note: d.catalog.examSetsPublished > 0 ? `${d.catalog.examSetsPublished} đề đã mở` : "Mở khi bộ đề được xuất bản",
+      state: d.catalog.examsTaken > 0 ? ("started" as const) : d.catalog.examSetsOpen > 0 ? ("ready" as const) : ("locked" as const),
+      note: d.catalog.examsTaken > 0 ? `Đã nộp ${d.catalog.examsTaken} bài • ${d.catalog.examSetsOpen} đề mở` : d.catalog.examSetsOpen > 0 ? `${d.catalog.examSetsOpen} đề thử nghiệm đã mở` : "Mở khi bộ đề được xuất bản",
     },
   ];
 

@@ -41,7 +41,7 @@ docs/                     Tài liệu dự án, docs/source = BRD & yêu cầu g
 drizzle/                  Migration SQL
 e2e/                      Playwright
 scripts/                  migrate, seed, reset-db, fetch-stitch-assets
-src/app/                  Route: / (landing), (auth)/login|register, student/*, teacher/*, admin/*, api/v1/*
+src/app/                  Route: / (landing), (auth)/login|register, student/*, exam/[attemptId] (phòng thi), teacher/*, admin/*, api/v1/*
 src/components/           ui/, shell/, student/, teacher/, admin/, auth/
 src/lib/                  rbac, validation (zod), learning (thuật toán thuần), nav, assets
 src/server/               db (schema, client, seed), auth (password, session, current), services/*, http.ts
@@ -59,11 +59,14 @@ users ─┬─< sessions
        └─< learning_activities
 speaking_topics ─< speaking_topic_levels (band A1_A2 | B1_B2 | C1_C2, vocabulary jsonb)
 stories, exam_sets   (khung học liệu, trạng thái DRAFT/IN_REVIEW/PUBLISHED/ARCHIVED)
+exam_sets ─< exam_questions (MCQ | TEXT, answer jsonb – chỉ đọc ở server)
+users ─< exam_attempts (IN_PROGRESS | SUBMITTED, answers, results, score, deadline_at do server đặt)
+users ─< mistake_entries >── exam_questions (wrong_count, resolved)
 ```
 
 Bảng chính: `users(role, status, grade, level, consent_accepted_at, guardian_email)`, `sessions(id = sha256(token), expires_at)`, `audit_logs(action, subject, meta)`, `classes(join_code unique)`, `assignments(module, resource_ref, due_at)`, `learning_activities(module, kind, activity_date)` – nguồn tính chuỗi ngày học.
 
-Bổ sung ở GĐ4: `exam_questions`, `exam_attempts`, `attempt_answers`, `mistake_bank`, `speaking_attempts`, `recordings (encrypted_path, expires_at ≤ 12 tháng)`, `ai_jobs (status: QUEUED/PROCESSING/DONE/FAILED/NOT_CONFIGURED)`, `ai_scores`, `teacher_overrides`, `story_contents`, `placement_results`, `consent_records`, `deletion_requests`.
+Đã bổ sung (v0.4.0): `exam_questions`, `exam_attempts`, `mistake_entries`. Còn lại ở GĐ4: `speaking_attempts`, `recordings (encrypted_path, expires_at ≤ 12 tháng)`, `ai_jobs (status: QUEUED/PROCESSING/DONE/FAILED/NOT_CONFIGURED)`, `ai_scores`, `teacher_overrides`, `story_contents`, `placement_results`, `consent_records`, `deletion_requests`.
 
 ## 5. Danh mục API (v1)
 
@@ -78,6 +81,12 @@ Bổ sung ở GĐ4: `exam_questions`, `exam_attempts`, `attempt_answers`, `mista
 | `POST /api/v1/classes/join` | `class.join` | Tham gia lớp bằng mã |
 | `GET /api/v1/dictionary/search?q=&log=1` | `learning.use` | Tra từ (Anh/Việt) |
 | `GET/POST/DELETE /api/v1/notebook` | `notebook.manage_own` | Sổ tay từ vựng |
+| `POST /api/v1/notebook/review` | `notebook.manage_own` | Chấm thẻ flashcard Nhớ/Chưa nhớ |
+| `POST /api/v1/exams/:code/attempts` | `exam.take` | Bắt đầu / tiếp tục lượt làm bài (409 nếu đề chưa mở) |
+| `GET /api/v1/attempts/:id` | `exam.take` | Đề + bài làm (không kèm đáp án khi chưa nộp); 404 nếu không phải bài của mình |
+| `PATCH /api/v1/attempts/:id` | `exam.take` | Tự lưu câu trả lời (409 TIME_UP / ALREADY_SUBMITTED) |
+| `POST /api/v1/attempts/:id/submit` | `exam.take` | Nộp & chấm (gọi lại an toàn) |
+| `GET /api/v1/mistakes` | `exam.take` | Kho câu làm sai |
 | `GET/POST /api/v1/teacher/classes` | `class.manage_own` | Lớp của tôi / tạo lớp |
 | `GET /api/v1/teacher/classes/:id` | `class.read_members_own` | Chi tiết lớp (404 nếu không phải lớp mình) |
 | `POST /api/v1/teacher/classes/:id/assignments` | `assignment.manage_own_class` | Giao bài |
@@ -94,6 +103,7 @@ Nguồn duy nhất: `src/lib/rbac.ts` (hiển thị trực tiếp ở `/admin`).
 |---|:-:|:-:|:-:|
 | Dùng 4 phân hệ học tập | ✔ | ✔ | |
 | Sổ tay cá nhân, tham gia lớp, xem bài được giao | ✔ | | |
+| Làm bài thi thử, xem kết quả & kho câu sai của mình | ✔ | | |
 | Quản lý lớp mình, xem học sinh lớp mình, giao bài | | ✔ | |
 | Duyệt/sửa điểm AI, xuất báo cáo lớp mình (GĐ4) | | ✔ | |
 | Đề xuất học liệu | | ✔ | ✔ |
