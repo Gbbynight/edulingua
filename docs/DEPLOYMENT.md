@@ -1,0 +1,77 @@
+# DEPLOYMENT – Hướng dẫn triển khai lên máy chủ
+
+## 1. Cấu hình đề xuất (máy chủ thử nghiệm cho giáo viên)
+- VPS 2 vCPU / 4 GB RAM / 40 GB SSD, Ubuntu 24.04 (đủ cho giai đoạn nền tảng; đánh giá lại sau kiểm thử tải 500 HS ở GĐ5).
+- Node.js 22 LTS, PostgreSQL 16, Nginx hoặc Caddy (HTTPS), PM2 hoặc systemd.
+
+## 2. Cài đặt
+
+```bash
+# PostgreSQL
+sudo -u postgres psql -c "CREATE USER edulingua WITH PASSWORD '<mat_khau_manh>';"
+sudo -u postgres psql -c "CREATE DATABASE edulingua OWNER edulingua;"
+
+# Mã nguồn
+git clone <repo> /opt/edulingua && cd /opt/edulingua
+npm ci
+cp .env.example .env   # điền giá trị bên dưới
+npm run db:migrate
+SEED_DEMO_PASSWORD='<mat_khau_thu_nghiem>' npm run db:seed   # chỉ máy chủ thử nghiệm
+npm run assets:fetch   # tải ảnh Stitch (hoặc commit sẵn public/images/stitch)
+npm run build
+```
+
+`.env` production:
+```
+DATABASE_URL=postgres://edulingua:<mat_khau>@localhost:5432/edulingua
+APP_URL=https://edulingua.<ten-mien>
+COOKIE_SECURE=true
+SESSION_TTL_HOURS=168
+NODE_ENV=production
+```
+
+## 3. Chạy dịch vụ (systemd)
+
+`/etc/systemd/system/edulingua.service`:
+```ini
+[Unit]
+Description=EduLingua 6-9
+After=network.target postgresql.service
+
+[Service]
+WorkingDirectory=/opt/edulingua
+EnvironmentFile=/opt/edulingua/.env
+ExecStart=/usr/bin/npx next start -p 3000
+Restart=always
+User=edulingua
+
+[Install]
+WantedBy=multi-user.target
+```
+`sudo systemctl enable --now edulingua`
+
+## 4. Reverse proxy (Caddy – tự cấp HTTPS)
+```
+edulingua.<ten-mien> {
+  encode zstd gzip
+  reverse_proxy 127.0.0.1:3000
+}
+```
+Nginx: nhớ chuyển `X-Forwarded-For`, `X-Forwarded-Host`, `Host` (dùng cho kiểm tra Origin và nhật ký IP).
+
+## 5. Sao lưu
+```bash
+# /etc/cron.d/edulingua-backup – 2:00 sáng hằng ngày, giữ 14 bản
+0 2 * * * postgres pg_dump -Fc edulingua > /var/backups/edulingua/$(date +\%F).dump && find /var/backups/edulingua -mtime +14 -delete
+```
+Khôi phục: `pg_restore -d edulingua --clean /var/backups/edulingua/<ngay>.dump`. Nên sao chép bản sao lưu ra máy chủ khác.
+
+## 6. Cập nhật phiên bản
+```bash
+git pull && npm ci && npm run db:migrate && npm run build && sudo systemctl restart edulingua
+```
+
+## 7. Kiểm tra sau triển khai
+- `curl https://<ten-mien>/api/v1/health` → `{"status":"ok","db":"ok",...}`
+- Đăng nhập 3 vai trò thử nghiệm; kiểm tra header bảo mật (securityheaders.com).
+- Đổi mật khẩu tài khoản thử nghiệm hoặc khóa chúng trước khi cho học sinh thật sử dụng.

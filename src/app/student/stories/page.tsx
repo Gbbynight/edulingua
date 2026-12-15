@@ -1,0 +1,90 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { BookOpen, Headphones, Gauge, MousePointerClick, Mic2, ListChecks } from "lucide-react";
+import { requireRole } from "@/server/auth/current";
+import { getDb } from "@/server/db/client";
+import { listStories } from "@/server/services/content.service";
+import { ModuleHero } from "@/components/student/ModuleHero";
+import { Illustration } from "@/components/ui/Illustration";
+import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
+
+export const metadata: Metadata = { title: "Kho đọc truyện Phiêu lưu" };
+
+const LEVELS: Record<number, { label: string; desc: string; cls: string }> = {
+  1: { label: "Level 1", desc: "GDPT Standard • Lớp 6–7", cls: "bg-emerald-50 text-emerald-800 border-emerald-200" },
+  2: { label: "Level 2", desc: "GDPT Nâng cao • Lớp 8–9", cls: "bg-sky-50 text-sky-800 border-sky-200" },
+  3: { label: "Level 3", desc: "Bồi dưỡng HSG & Chuyên Anh", cls: "bg-purple-50 text-purple-800 border-purple-200" },
+};
+
+export default async function StoriesHub({ searchParams }: { searchParams: Promise<{ level?: string }> }) {
+  await requireRole(["STUDENT"], "/student/stories");
+  const lv = Number((await searchParams).level);
+  const all = await listStories(getDb());
+  const stories = LEVELS[lv] ? all.filter((s) => s.readingLevel === lv) : all;
+  const published = all.filter((s) => s.status === "PUBLISHED").length;
+
+  return (
+    <>
+      <ModuleHero
+        theme="stories"
+        eyebrow="Story Adventure • Phân hệ 3"
+        title="Kho đọc truyện Phiêu lưu – Thư viện song ngữ"
+        subtitle="Đọc hiểu, tích lũy từ vựng tự nhiên, luyện nghe đa tốc độ và đọc thành tiếng có AI nhận xét."
+        Icon={BookOpen}
+        assetKey="module-stories"
+        stats={[
+          { label: "Truyện", value: all.length },
+          { label: "Đã xuất bản", value: published },
+        ]}
+      />
+      <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6">
+        <ul className="grid grid-cols-2 gap-2 text-xs font-semibold sm:grid-cols-5">
+          {[
+            { Icon: Headphones, t: "Audio giọng đọc mẫu" },
+            { Icon: Gauge, t: "Tốc độ 0.8x / 1.0x / 1.2x" },
+            { Icon: MousePointerClick, t: "Chạm tra từ & lưu sổ tay" },
+            { Icon: Mic2, t: "Đọc thành tiếng (Read Aloud)" },
+            { Icon: ListChecks, t: "Đọc hiểu • Từ vựng • Kể lại" },
+          ].map(({ Icon, t }) => (
+            <li key={t} className="flex items-center gap-2 rounded-2xl border border-teal-100 bg-teal-50/60 p-3 text-teal-900">
+              <Icon className="h-4 w-4 shrink-0" aria-hidden /> {t}
+            </li>
+          ))}
+        </ul>
+
+        <nav aria-label="Lọc theo cấp độ đọc" className="flex flex-wrap gap-2">
+          <Link href="/student/stories" className={`chip border px-3 py-1 text-xs ${!LEVELS[lv] ? "border-aurora-teal bg-aurora-teal text-white" : "border-slate-200 bg-white text-ink-muted"}`}>Tất cả</Link>
+          {Object.entries(LEVELS).map(([k, v]) => (
+            <Link key={k} href={`/student/stories?level=${k}`} className={`chip border px-3 py-1 text-xs ${lv === Number(k) ? "border-aurora-teal bg-aurora-teal text-white" : "border-slate-200 bg-white text-ink-muted"}`}>
+              {v.label} • {v.desc}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          {stories.map((s) => (
+            <article key={s.id} className="card flex flex-col overflow-hidden" data-testid="story-card">
+              <div className="relative">
+                <Illustration assetKey={s.imageKey ?? "module-stories"} className="h-44 w-full object-cover" />
+                <span className={`chip absolute left-3 top-3 border ${LEVELS[s.readingLevel]?.cls}`}>{LEVELS[s.readingLevel]?.label} • {s.cefrRange}</span>
+              </div>
+              <div className="flex flex-1 flex-col gap-2 p-4">
+                <h2 className="font-headline text-base font-extrabold">{s.title}</h2>
+                <p className="text-xs font-semibold text-aurora-teal">{s.titleVi}</p>
+                <p className="text-xs text-ink-muted">{s.summaryVi}</p>
+                <p className="font-mono text-[11px] text-ink-muted">{s.targetWords} từ</p>
+                <div className="mt-auto pt-1"><ContentStatus status={s.status} /></div>
+              </div>
+            </article>
+          ))}
+        </div>
+        {published === 0 && (
+          <PhaseNotice>
+            Chính văn, audio giọng đọc, câu hỏi đọc hiểu và bài tập từ vựng của 5 truyện đang được biên soạn và rà soát bản quyền.
+            Truyện sẽ mở đọc khi được quản trị viên duyệt xuất bản.
+          </PhaseNotice>
+        )}
+      </div>
+    </>
+  );
+}

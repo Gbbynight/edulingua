@@ -1,0 +1,101 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { ArrowLeft, KeyRound, Users, CalendarClock } from "lucide-react";
+import { requireRole } from "@/server/auth/current";
+import { getDb } from "@/server/db/client";
+import { getTeacherClass } from "@/server/services/class.service";
+import { listExamSets, listSpeakingTopics, listStories } from "@/server/services/content.service";
+import { ApiError } from "@/server/http";
+import { isPast } from "@/lib/learning";
+import { CreateAssignmentForm } from "@/components/teacher/CreateAssignmentForm";
+
+export const metadata: Metadata = { title: "Quản lý lớp" };
+
+const MODULE_VI: Record<string, string> = { HSG: "Ôn luyện HSG", SPEAKING: "Luyện nói AI", STORIES: "Kho truyện", DICTIONARY: "Từ điển IPA", UTILITIES: "Tiện ích" };
+const fmt = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Asia/Ho_Chi_Minh" });
+
+export default async function ClassPage({ params }: { params: Promise<{ classId: string }> }) {
+  const { classId } = await params;
+  const user = await requireRole(["TEACHER"], `/teacher/classes/${classId}`);
+  const db = getDb();
+  let data;
+  try {
+    data = await getTeacherClass(db, user.id, classId);
+  } catch (e) {
+    if (e instanceof ApiError && e.status === 404) notFound();
+    throw e;
+  }
+  const [topics, stories, exams] = await Promise.all([listSpeakingTopics(db), listStories(db), listExamSets(db)]);
+  const resources = {
+    SPEAKING: topics.map((t) => ({ value: t.slug, label: t.titleEn })),
+    STORIES: stories.map((s) => ({ value: s.slug, label: s.title })),
+    HSG: exams.map((e) => ({ value: e.code, label: `${e.code} – ${e.title}` })),
+    DICTIONARY: [],
+  };
+  const { cls, members, assignments } = data;
+
+  return (
+    <div className="flex flex-col gap-6">
+      <Link href="/teacher" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Tất cả lớp</Link>
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h1 className="font-headline text-2xl font-bold" data-testid="class-name">{cls.name}</h1>
+          <p className="text-sm text-ink-muted">Khối {cls.grade} • {cls.type === "HSG_TEAM" ? "Đội tuyển HSG" : "Lớp thường"} • Năm học {cls.schoolYear}</p>
+        </div>
+        <div className="rounded-xl border border-blue-200 bg-blue-50 px-4 py-2 text-center">
+          <p className="flex items-center gap-1 text-[11px] font-bold text-aurora-blue"><KeyRound className="h-3.5 w-3.5" aria-hidden /> Mã tham gia lớp</p>
+          <p className="font-mono text-xl font-bold tracking-widest" data-testid="join-code">{cls.joinCode}</p>
+        </div>
+      </div>
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <div className="flex flex-col gap-6 lg:col-span-2">
+          <section className="rounded-lg border border-outline-variant bg-surface" aria-labelledby="members-h">
+            <h2 id="members-h" className="flex items-center gap-2 border-b border-outline-variant px-5 py-3 font-headline text-base font-bold"><Users className="h-4 w-4" aria-hidden /> Học sinh ({members.length})</h2>
+            {members.length === 0 ? (
+              <p className="p-5 text-sm text-ink-muted">Chưa có học sinh. Gửi mã <strong className="font-mono">{cls.joinCode}</strong> để học sinh tham gia.</p>
+            ) : (
+              <div className="overflow-x-auto">
+                <table className="w-full text-left text-sm" data-testid="members-table">
+                  <thead className="bg-surface-low text-xs text-ink-muted">
+                    <tr><th className="px-5 py-2 font-semibold">Họ tên</th><th className="px-3 py-2 font-semibold">Khối</th><th className="px-3 py-2 font-semibold">Trình độ</th><th className="px-3 py-2 font-semibold">Tham gia</th></tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {members.map((m) => (
+                      <tr key={m.id}>
+                        <td className="px-5 py-2.5"><p className="font-semibold">{m.fullName}</p><p className="text-xs text-ink-muted">{m.email}</p></td>
+                        <td className="px-3 py-2.5">{m.grade ?? "–"}</td>
+                        <td className="px-3 py-2.5 font-mono">{m.level ?? "Chưa xếp"}</td>
+                        <td className="px-3 py-2.5 text-xs text-ink-muted">{fmt.format(m.joinedAt)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </section>
+          <section className="rounded-lg border border-outline-variant bg-surface" aria-labelledby="assign-list-h">
+            <h2 id="assign-list-h" className="flex items-center gap-2 border-b border-outline-variant px-5 py-3 font-headline text-base font-bold"><CalendarClock className="h-4 w-4" aria-hidden /> Bài tập đã giao ({assignments.length})</h2>
+            {assignments.length === 0 ? (
+              <p className="p-5 text-sm text-ink-muted">Chưa giao bài nào.</p>
+            ) : (
+              <ul className="divide-y divide-slate-100" data-testid="class-assignments">
+                {assignments.map((a) => (
+                  <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 px-5 py-3">
+                    <div>
+                      <p className="font-semibold">{a.title}</p>
+                      <p className="text-xs text-ink-muted">{MODULE_VI[a.module]}{a.resourceRef ? ` • ${a.resourceRef}` : ""}</p>
+                    </div>
+                    <span className={`chip ${isPast(a.dueAt) ? "bg-slate-100 text-ink-muted" : "bg-rose-50 text-rose-700"}`}>Hạn: {fmt.format(a.dueAt)}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <p className="border-t border-outline-variant px-5 py-3 text-xs text-ink-muted">Theo dõi tỷ lệ nộp bài và điểm từng học sinh sẽ có khi các phân hệ làm bài hoàn thiện (Giai đoạn 4).</p>
+          </section>
+        </div>
+        <CreateAssignmentForm classId={cls.id} resources={resources} />
+      </div>
+    </div>
+  );
+}

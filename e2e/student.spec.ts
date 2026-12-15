@@ -1,0 +1,74 @@
+import { test, expect } from "@playwright/test";
+import { ACCOUNTS, login } from "./helpers";
+
+test("điều hướng thực tế giữa Hành trình và 4 phân hệ", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  const nav = page.getByRole("navigation", { name: "Điều hướng chính" });
+  const stops = [
+    [/HSG/, /\/student\/hsg/, /Ôn luyện Tiếng Anh & Học sinh giỏi/],
+    [/Speaking|Luyện nói/, /\/student\/speaking/, /Quy trình 5 bước/],
+    [/Stories|Kho truyện/, /\/student\/stories/, /Kho đọc truyện Phiêu lưu/],
+    [/IPA/, /\/student\/dictionary/, /Từ điển thông minh/],
+    [/Hành trình/, /\/student$/, /Hành trình chinh phục/],
+  ] as const;
+  for (const [name, url, heading] of stops) {
+    await nav.getByRole("link", { name }).click();
+    await expect(page).toHaveURL(url);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(heading);
+    await expect(nav.getByRole("link", { name })).toHaveAttribute("aria-current", "page");
+  }
+  await expect(page.getByTestId("module-card")).toHaveCount(4);
+});
+
+test("nội dung các phân hệ lấy từ CSDL", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/speaking");
+  await expect(page.getByTestId("topic-card")).toHaveCount(3);
+  await page.getByRole("link", { name: "B1–B2 HSG", exact: true }).click();
+  await expect(page.getByTestId("topic-card")).toHaveCount(3);
+  await page.getByTestId("topic-card").filter({ hasText: "Environment" }).click();
+  await expect(page.getByTestId("vocab-list")).toContainText("carbon footprint");
+  await expect(page.getByTestId("vocab-list")).toContainText("/ˌkɑːbən ˈfʊtprɪnt/");
+
+  await page.goto("/student/stories");
+  await expect(page.getByTestId("story-card")).toHaveCount(5);
+  await page.getByRole("link", { name: /Level 3/ }).click();
+  await expect(page.getByTestId("story-card")).toHaveCount(1);
+
+  await page.goto("/student/hsg?grade=all");
+  await expect(page.getByTestId("exam-list").locator("li")).toHaveCount(10);
+  await page.getByRole("link", { name: "Lớp 9" }).click();
+  await expect(page.getByTestId("exam-list").locator("li")).toHaveCount(3);
+});
+
+test("tra từ điển, lưu sổ tay → trang chủ và sổ tay cập nhật thật", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/dictionary");
+  await page.getByTestId("dict-input").fill("pronunciation");
+  await page.getByRole("button", { name: "Tra từ" }).click();
+  const card = page.getByTestId("dict-results").locator("li").first();
+  await expect(card).toContainText("/prəˌnʌnsiˈeɪʃn/");
+  await card.getByRole("button", { name: "Lưu vào sổ tay" }).click();
+  await expect(card.getByRole("button", { name: "Đã lưu vào sổ tay" })).toBeVisible();
+
+  await page.getByTestId("dict-input").fill("xyzkhongco");
+  await expect(page.getByTestId("dict-empty")).toBeVisible();
+
+  await page.goto("/student/notebook");
+  await expect(page.getByTestId("notebook-list")).toContainText("pronunciation");
+
+  await page.goto("/student");
+  // Hai nhiệm vụ vừa làm (tra cứu + lưu từ) được đánh dấu xong từ dữ liệu thật
+  for (const q of ["Tra cứu ít nhất 1 từ", "Lưu 1 từ mới vào Sổ tay"]) {
+    await expect(page.getByRole("link", { name: new RegExp(q) }).getByLabel("Đã xong")).toBeVisible();
+  }
+  await expect(page.getByTestId("streak-chip")).toContainText("1 ngày");
+});
+
+test("mất mạng hiển thị trạng thái rõ ràng, có mạng lại thì báo đã kết nối", async ({ page, context }) => {
+  await login(page, ACCOUNTS.student);
+  await context.setOffline(true);
+  await expect(page.getByRole("status").filter({ hasText: "Mất kết nối mạng" })).toBeVisible();
+  await context.setOffline(false);
+  await expect(page.getByRole("status").filter({ hasText: "Đã kết nối mạng trở lại" })).toBeVisible();
+});

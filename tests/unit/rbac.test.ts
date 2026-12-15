@@ -1,0 +1,38 @@
+import { describe, expect, it } from "vitest";
+import { can, homePathFor, rolesForPath, ROLE_PERMISSIONS, PERMISSIONS, type Permission } from "@/lib/rbac";
+
+describe("RBAC matrix", () => {
+  it("học sinh không có quyền quản lý lớp hay tài khoản", () => {
+    expect(can("STUDENT", "learning.use")).toBe(true);
+    expect(can("STUDENT", "class.manage_own")).toBe(false);
+    expect(can("STUDENT", "user.manage")).toBe(false);
+    expect(can("STUDENT", "audit.read")).toBe(false);
+  });
+  it("giáo viên quản lý lớp mình nhưng không quản trị hệ thống", () => {
+    expect(can("TEACHER", "class.manage_own")).toBe(true);
+    expect(can("TEACHER", "assignment.manage_own_class")).toBe(true);
+    expect(can("TEACHER", "user.manage")).toBe(false);
+    expect(can("TEACHER", "class.join")).toBe(false);
+  });
+  it("quản trị viên không mặc định đọc dữ liệu học tập của học sinh", () => {
+    expect(can("ADMIN", "user.manage")).toBe(true);
+    expect(can("ADMIN", "grading.review_own_class")).toBe(false);
+    expect(can("ADMIN", "notebook.manage_own")).toBe(false);
+  });
+  it("không có vai trò thì không có quyền", () => {
+    expect(can(null, "learning.use")).toBe(false);
+    expect(can(undefined, "profile.read_own")).toBe(false);
+  });
+  it("mọi quyền gán cho vai trò đều đã được khai báo", () => {
+    const all = Object.keys(PERMISSIONS) as Permission[];
+    for (const perms of Object.values(ROLE_PERMISSIONS)) for (const p of perms) expect(all).toContain(p);
+  });
+  it("định tuyến không gian theo vai trò", () => {
+    expect(homePathFor("STUDENT")).toBe("/student");
+    expect(homePathFor("TEACHER")).toBe("/teacher");
+    expect(homePathFor("ADMIN")).toBe("/admin");
+    expect(rolesForPath("/teacher/classes/abc")).toEqual(["TEACHER"]);
+    expect(rolesForPath("/studentx")).toBeNull();
+    expect(rolesForPath("/")).toBeNull();
+  });
+});

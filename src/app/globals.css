@@ -1,0 +1,132 @@
+@import "tailwindcss";
+/* Lớp gradient dự phòng của ảnh nằm trong file JSON → khai báo để Tailwind quét */
+@source "../lib/stitch-assets.json";
+
+/*
+ * EduLingua 6–9 Design System (Adventure Path) – chuyển từ
+ * design/stitch-original/edulingua_6_9_design_system.md sang token Tailwind v4.
+ */
+@theme {
+  /* Aurora & module accents */
+  --color-aurora-navy: #1e1b4b;
+  --color-aurora-blue: #1d4ed8;
+  --color-aurora-teal: #0f766e;
+  --color-aurora-violet: #6d28d9;
+  --color-accent-amber: #f59e0b;
+  --color-accent-orange: #c2410c;
+  --color-accent-green: #15803d;
+
+  /* Surfaces & text (light) */
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-low: #f1f5f9;
+  --color-surface-container: #e8eef5;
+  --color-ink: #0f172a;
+  --color-ink-muted: #475569;
+  --color-outline: #64748b;
+  --color-outline-variant: #cbd5e1;
+
+  /* Semantic status – chỉ dùng cho trạng thái */
+  --color-success: #15803d;
+  --color-success-container: #dcfce7;
+  --color-on-success-container: #14532d;
+  --color-warning: #b45309;
+  --color-warning-container: #fef3c7;
+  --color-on-warning-container: #78350f;
+  --color-info: #0369a1;
+  --color-info-container: #e0f2fe;
+  --color-on-info-container: #0c4a6e;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  /* Typography */
+  --font-headline: "Plus Jakarta Sans", "Be Vietnam Pro", system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Noto Sans Mono", ui-monospace, monospace;
+  --font-ipa: "Noto Sans Mono", "JetBrains Mono", ui-monospace, monospace;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  /* Motion */
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas text-ink font-body antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid color-mix(in srgb, var(--color-aurora-blue) 70%, white);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .hover-lift {
+    transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+  }
+  .ipa {
+    font-family: var(--font-ipa);
+    font-feature-settings: "liga" 0;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .aurora {
+    background-image: linear-gradient(90deg, var(--color-aurora-navy), #1e3a8a 50%, #115e59);
+  }
+  .aurora-diag {
+    background-image: linear-gradient(135deg, var(--color-aurora-navy), #1e3a8a 50%, #115e59);
+  }
+  .field {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-ink placeholder:text-slate-400
+      focus:border-aurora-blue focus:outline-none focus:ring-2 focus:ring-aurora-blue/30
+      aria-[invalid=true]:border-error aria-[invalid=true]:ring-error/20;
+  }
+  .label {
+    @apply text-xs font-bold text-ink;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-aurora-blue px-5 py-3 font-headline text-sm font-extrabold text-white shadow
+      transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-quest {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-accent-orange to-accent-amber px-5 py-3 font-headline text-sm font-extrabold text-slate-950 shadow-lg
+      transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-bold text-ink transition hover:bg-slate-100
+      disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .card {
+    @apply rounded-3xl border border-slate-200 bg-surface shadow-sm;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .hover-lift:hover {
+    transform: none;
+  }
+}

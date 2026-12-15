@@ -1,0 +1,58 @@
+# TEST-REPORT – Báo cáo kiểm thử Giai đoạn 3 (Nền tảng)
+
+Ngày chạy: 15/12/2026 • Môi trường: Node 22, PostgreSQL 16, Chromium (Playwright 1.66), bản build production `next build`.
+
+## Tổng hợp
+
+| Hạng mục | Lệnh | Kết quả |
+|---|---|---|
+| Lint (ESLint + Next core-web-vitals + React Compiler rules) | `npm run lint` | ✅ 0 lỗi, 0 cảnh báo |
+| Kiểm tra kiểu TypeScript strict | `npm run typecheck` | ✅ 0 lỗi |
+| Build production | `npm run build` | ✅ 33 route |
+| Unit test | `npx vitest run tests/unit` | ✅ 34/34 |
+| Integration test (PostgreSQL thật, CSDL test riêng) | `npx vitest run tests/integration` | ✅ 10/10 |
+| End-to-End (Playwright, desktop 1280 + mobile 390px) | `npm run test:e2e` | ✅ 17/17 (≈31 giây) |
+| Lỗ hổng thư viện production | `npm audit --omit=dev` | ✅ 0 |
+
+**Tổng: 61 ca kiểm thử tự động, 61 đạt.**
+
+## Chi tiết E2E (`e2e/`)
+
+| Spec | Ca kiểm thử |
+|---|---|
+| `public-auth.spec.ts` | Landing 4 phân hệ & anchor; chuyển hướng `next` sau đăng nhập; sai mật khẩu; đăng ký với mã lớp → thấy bài được giao; đăng ký thiếu đồng ý bị chặn; 3 vai trò vào đúng không gian & đăng xuất |
+| `rbac.spec.ts` | HS bị chặn `/teacher`, `/admin`; GV bị chặn `/admin`, `/student` và không xem được lớp GV khác (trang 404, API 404); API 401/403; CSRF Origin lạ → 403; header bảo mật & cookie httpOnly/SameSite |
+| `student.spec.ts` | Điều hướng thật 5 mục với `aria-current`; dữ liệu phân hệ từ CSDL (3 chủ đề, lọc band, từ vựng + IPA, 5 truyện, lọc Level 3, 10 đề, lọc Lớp 9 = 3 đề); tra từ → lưu sổ tay → sổ tay & trang chủ cập nhật (nhiệm vụ, streak 1 ngày); mất mạng / có mạng lại |
+| `teacher-admin.spec.ts` | GV tạo lớp → HS tham gia bằng mã → GV giao bài → HS thấy và mở bài; Admin cấp tài khoản GV → GV đăng nhập → Admin khóa → phiên GV bị thu hồi → nhật ký ghi nhận |
+| `mobile.spec.ts` (390×844) | Thanh điều hướng đáy, thanh trên ẩn, điều hướng 5 trang, không tràn ngang |
+
+## Chi tiết Unit/Integration
+- `rbac.test.ts` (6): ma trận quyền từng vai trò, admin không đọc dữ liệu học tập, định tuyến không gian.
+- `learning.test.ts` (18): chuỗi ngày học (kể cả qua năm), lặp lại ngắt quãng 1-3-7-30, chống open-redirect (7 trường hợp), mã lớp, giờ Việt Nam, năm học, định dạng hạn nộp.
+- `validation.test.ts` (7): đăng ký (chuẩn hóa email, đồng ý bắt buộc, mật khẩu, khối 6–9, bỏ qua trường `role`), hạn nộp tương lai.
+- `auth-crypto.test.ts` (3): Argon2id, hash hỏng không làm sập, token phiên chỉ lưu SHA-256.
+- `auth-rbac.test.ts` (10, CSDL thật): phiên chỉ lưu hash; khóa sau 5 lần sai (429); thông báo lỗi giống nhau khi tài khoản không tồn tại; đăng ký luôn là STUDENT + lưu đồng ý + chặn email trùng (không phân biệt hoa thường); mã lớp sai không chặn đăng ký; phạm vi lớp của GV (404); tạo lớp – tham gia – giao bài; admin không tự khóa/hạ quyền, khóa → thu hồi phiên → đăng nhập bị 403; sổ tay chống trùng & trang chủ cập nhật; tìm kiếm an toàn với `%` và tiếng Việt có dấu.
+
+## Lỗi phát hiện & đã sửa trong quá trình kiểm thử
+
+| # | Lỗi | Nguyên nhân | Cách sửa |
+|---|---|---|---|
+| 1 | Seed lỗi `value too long` | `cefr_range varchar(10)` quá ngắn cho "B1–B2 (C1 mở rộng)" | Tăng lên 30, sinh lại migration |
+| 2 | Seed lỗi upsert | Drizzle không hỗ trợ `ON CONFLICT` theo chỉ mục biểu thức `lower(email)` | Chuyển sang tìm-rồi-cập-nhật; seed chạy lặp lại an toàn |
+| 3 | IPA hiển thị lẫn font | JetBrains Mono thiếu ʃ ʒ ɪ ʊ ʌ ˈ ː… | Dùng Noto Sans Mono cho `.ipa` |
+| 4 | Ảnh vỡ hiển thị chữ alt | Ảnh lỗi trước khi React hydrate nên `onError` không chạy | Kiểm tra `complete && naturalWidth === 0` khi mount; nền màu phân hệ khi đang tải |
+| 5 | Khối màu dự phòng phân hệ Từ điển bị trắng | Class gradient nằm trong JSON, Tailwind không quét | Thêm `@source` cho file JSON |
+| 6 | Lời chào "Chào Anh!" | Lấy âm tiết cuối của "Lê Minh Anh" | Hàm `callName()` lấy 2 âm tiết cuối (có test) |
+| 7 | Hạn nộp hiển thị "14:30 CN, 20/12" | Định dạng Intl vi-VN | Hàm `formatDue()` → "T6 18/12 • 20:00" |
+| 8 | Thẻ phân hệ mobile mất ảnh | `h-full` không có chiều cao tham chiếu | Ảnh thu nhỏ 80×80 như Stitch mobile |
+| 9 | 5 lỗi React Compiler lint (gọi `Date.now()` khi render, `setState` trong effect) | – | `isPast()`, lazy `useState`, `useSyncExternalStore` |
+| 10 | Playwright không tìm thấy Chromium | Phiên bản trình duyệt cài sẵn khác | Hỗ trợ biến `PW_CHROMIUM_EXECUTABLE` |
+
+## Chưa kiểm thử được ở giai đoạn này
+- **Ảnh minh họa Stitch thật**: máy kiểm thử không truy cập được `lh3.googleusercontent.com` (bị chặn mạng), nên ảnh chụp màn hình hiển thị khối màu dự phòng. Cần chạy `npm run assets:fetch` và kiểm tra trực quan trên máy có Internet.
+- Ghi âm, STT, chấm phát âm, AI (chưa triển khai – GĐ4).
+- Kiểm thử tải 500 người dùng, kiểm thử trên thiết bị iOS/Android thật, Safari/Firefox (mới chạy Chromium).
+- Nghe TTS (Web Speech API) chỉ kiểm tra thủ công – chất lượng giọng phụ thuộc trình duyệt/hệ điều hành.
+
+## Ảnh chụp màn hình
+`docs/screenshots/` – chụp từ bản build production bằng Playwright. Ảnh 3D của Stitch hiển thị dưới dạng khối màu dự phòng vì máy kiểm thử không truy cập được máy chủ ảnh Google.

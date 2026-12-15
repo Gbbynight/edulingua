@@ -1,0 +1,45 @@
+import type { DB } from "../db/client";
+import { computeStreak, localDate } from "@/lib/learning";
+import { activityDays, moduleActivityCounts, resourceActivityCounts, todayKinds } from "./activity.service";
+import { listStudentAssignments, listStudentClasses } from "./class.service";
+import { notebookCounts, dictionaryStats } from "./dictionary.service";
+import { listExamSets, listSpeakingTopics, listStories } from "./content.service";
+
+/**
+ * Toàn bộ số liệu trang chủ học sinh đều lấy từ CSDL – không có số cố định.
+ * Khi học sinh chưa học gì, các chỉ số bằng 0 và giao diện hiển thị trạng thái
+ * "bắt đầu hành trình".
+ */
+export async function getStudentDashboard(db: DB, userId: string) {
+  const [days, modules, kinds, topicCounts, notebook, assignments, classList, topics, storyList, exams, dict] = await Promise.all([
+    activityDays(db, userId),
+    moduleActivityCounts(db, userId),
+    todayKinds(db, userId),
+    resourceActivityCounts(db, userId, "SPEAKING"),
+    notebookCounts(db, userId),
+    listStudentAssignments(db, userId, { upcomingOnly: true, limit: 5 }),
+    listStudentClasses(db, userId),
+    listSpeakingTopics(db),
+    listStories(db),
+    listExamSets(db),
+    dictionaryStats(db),
+  ]);
+  return {
+    streakDays: computeStreak(days, localDate()),
+    todayKinds: kinds,
+    modules,
+    notebook,
+    assignments,
+    classes: classList,
+    catalog: {
+      speakingTopics: topics.map((t) => ({ slug: t.slug, titleEn: t.titleEn, titleVi: t.titleVi, status: t.status, imageKey: t.imageKey, activityCount: topicCounts[t.slug] ?? 0 })),
+      stories: storyList.length,
+      storiesPublished: storyList.filter((s) => s.status === "PUBLISHED").length,
+      examSets: exams.length,
+      examSetsPublished: exams.filter((e) => e.status === "PUBLISHED").length,
+      dictionaryEntries: dict.total,
+    },
+  };
+}
+
+export type StudentDashboard = Awaited<ReturnType<typeof getStudentDashboard>>;

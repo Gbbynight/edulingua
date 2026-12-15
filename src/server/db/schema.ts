@@ -1,0 +1,258 @@
+import {
+  pgTable,
+  pgEnum,
+  uuid,
+  text,
+  varchar,
+  integer,
+  smallint,
+  timestamp,
+  boolean,
+  jsonb,
+  primaryKey,
+  uniqueIndex,
+  index,
+  date,
+} from "drizzle-orm/pg-core";
+import { sql } from "drizzle-orm";
+
+// ---------- Enums ----------
+export const roleEnum = pgEnum("user_role", ["STUDENT", "TEACHER", "ADMIN"]);
+export const userStatusEnum = pgEnum("user_status", ["ACTIVE", "LOCKED"]);
+export const cefrEnum = pgEnum("cefr_level", ["A1", "A2", "B1", "B2", "C1", "C2"]);
+export const moduleEnum = pgEnum("learning_module", ["HSG", "SPEAKING", "STORIES", "DICTIONARY", "UTILITIES"]);
+export const contentStatusEnum = pgEnum("content_status", ["DRAFT", "IN_REVIEW", "PUBLISHED", "ARCHIVED"]);
+export const classTypeEnum = pgEnum("class_type", ["REGULAR", "HSG_TEAM"]);
+
+const timestamps = {
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+};
+
+// ---------- Identity & access ----------
+export const users = pgTable(
+  "users",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    email: varchar("email", { length: 254 }).notNull(),
+    username: varchar("username", { length: 40 }),
+    passwordHash: text("password_hash").notNull(),
+    fullName: varchar("full_name", { length: 120 }).notNull(),
+    role: roleEnum("role").notNull().default("STUDENT"),
+    status: userStatusEnum("status").notNull().default("ACTIVE"),
+    grade: smallint("grade"), // 6–9, only for students
+    level: cefrEnum("level"), // self-declared or placement result
+    // Consent for processing a minor's learning data (Section VIII)
+    consentAcceptedAt: timestamp("consent_accepted_at", { withTimezone: true }),
+    guardianEmail: varchar("guardian_email", { length: 254 }),
+    lastLoginAt: timestamp("last_login_at", { withTimezone: true }),
+    ...timestamps,
+  },
+  (t) => [
+    uniqueIndex("users_email_lower_uq").on(sql`lower(${t.email})`),
+    uniqueIndex("users_username_lower_uq").on(sql`lower(${t.username})`),
+    index("users_role_idx").on(t.role),
+  ],
+);
+
+export const sessions = pgTable(
+  "sessions",
+  {
+    // SHA-256 of the random token; the raw token only lives in the httpOnly cookie
+    id: varchar("id", { length: 64 }).primaryKey(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    userAgent: varchar("user_agent", { length: 300 }),
+  },
+  (t) => [index("sessions_user_idx").on(t.userId), index("sessions_expires_idx").on(t.expiresAt)],
+);
+
+export const auditLogs = pgTable(
+  "audit_logs",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    actorId: uuid("actor_id").references(() => users.id, { onDelete: "set null" }),
+    action: varchar("action", { length: 80 }).notNull(),
+    // free-form subject (e.g. login identifier, target user id)
+    subject: varchar("subject", { length: 254 }),
+    meta: jsonb("meta").$type<Record<string, unknown>>(),
+    ip: varchar("ip", { length: 64 }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("audit_action_subject_idx").on(t.action, t.subject, t.createdAt), index("audit_created_idx").on(t.createdAt)],
+);
+
+// ---------- Classes (teacher scope) ----------
+export const classes = pgTable(
+  "classes",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    name: varchar("name", { length: 80 }).notNull(),
+    grade: smallint("grade").notNull(),
+    type: classTypeEnum("type").notNull().default("REGULAR"),
+    schoolYear: varchar("school_year", { length: 9 }).notNull(),
+    joinCode: varchar("join_code", { length: 12 }).notNull(),
+    teacherId: uuid("teacher_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "restrict" }),
+    archived: boolean("archived").notNull().default(false),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex("classes_join_code_uq").on(t.joinCode), index("classes_teacher_idx").on(t.teacherId)],
+);
+
+export const classMembers = pgTable(
+  "class_members",
+  {
+    classId: uuid("class_id")
+      .notNull()
+      .references(() => classes.id, { onDelete: "cascade" }),
+    studentId: uuid("student_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    joinedAt: timestamp("joined_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.classId, t.studentId] }), index("class_members_student_idx").on(t.studentId)],
+);
+
+export const assignments = pgTable(
+  "assignments",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    classId: uuid("class_id")
+      .notNull()
+      .references(() => classes.id, { onDelete: "cascade" }),
+    createdBy: uuid("created_by")
+      .notNull()
+      .references(() => users.id, { onDelete: "restrict" }),
+    title: varchar("title", { length: 160 }).notNull(),
+    instructions: text("instructions"),
+    module: moduleEnum("module").notNull(),
+    // slug / code of the learning resource (topic slug, story slug, exam code...)
+    resourceRef: varchar("resource_ref", { length: 80 }),
+    dueAt: timestamp("due_at", { withTimezone: true }).notNull(),
+    ...timestamps,
+  },
+  (t) => [index("assignments_class_idx").on(t.classId, t.dueAt)],
+);
+
+// ---------- Learning content (seeded, managed by CMS later) ----------
+export const speakingTopics = pgTable("speaking_topics", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  slug: varchar("slug", { length: 80 }).notNull().unique(),
+  titleEn: varchar("title_en", { length: 120 }).notNull(),
+  titleVi: varchar("title_vi", { length: 160 }).notNull(),
+  descriptionVi: text("description_vi").notNull(),
+  imageKey: varchar("image_key", { length: 60 }),
+  sortOrder: smallint("sort_order").notNull().default(0),
+  status: contentStatusEnum("status").notNull().default("DRAFT"),
+  ...timestamps,
+});
+
+export type VocabItem = { term: string; ipa: string; meaningVi: string; example?: string };
+
+export const speakingTopicLevels = pgTable(
+  "speaking_topic_levels",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    topicId: uuid("topic_id")
+      .notNull()
+      .references(() => speakingTopics.id, { onDelete: "cascade" }),
+    band: varchar("band", { length: 8 }).notNull(), // A1_A2 | B1_B2 | C1_C2
+    focusVi: text("focus_vi").notNull(),
+    vocabulary: jsonb("vocabulary").$type<VocabItem[]>().notNull().default([]),
+    inMvp: boolean("in_mvp").notNull().default(true),
+  },
+  (t) => [uniqueIndex("topic_band_uq").on(t.topicId, t.band)],
+);
+
+export const stories = pgTable("stories", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  slug: varchar("slug", { length: 80 }).notNull().unique(),
+  title: varchar("title", { length: 160 }).notNull(),
+  titleVi: varchar("title_vi", { length: 160 }).notNull(),
+  readingLevel: smallint("reading_level").notNull(), // 1–3
+  cefrRange: varchar("cefr_range", { length: 30 }).notNull(),
+  targetWords: varchar("target_words", { length: 20 }).notNull(), // e.g. "150–250"
+  summaryVi: text("summary_vi").notNull(),
+  imageKey: varchar("image_key", { length: 60 }),
+  status: contentStatusEnum("status").notNull().default("DRAFT"),
+  ...timestamps,
+});
+
+export const examSets = pgTable("exam_sets", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  code: varchar("code", { length: 20 }).notNull().unique(),
+  title: varchar("title", { length: 160 }).notNull(),
+  grade: smallint("grade").notNull(),
+  skills: text("skills").array().notNull(),
+  difficulty: varchar("difficulty", { length: 20 }).notNull(), // NHAN_BIET | THONG_HIEU | VAN_DUNG | VAN_DUNG_CAO
+  durationMinutes: smallint("duration_minutes").notNull(),
+  plannedQuestions: smallint("planned_questions").notNull(),
+  status: contentStatusEnum("status").notNull().default("DRAFT"),
+  ...timestamps,
+});
+
+export const dictionaryEntries = pgTable(
+  "dictionary_entries",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    headword: varchar("headword", { length: 80 }).notNull(),
+    partOfSpeech: varchar("part_of_speech", { length: 20 }).notNull(),
+    ipaUk: varchar("ipa_uk", { length: 80 }).notNull(),
+    ipaUs: varchar("ipa_us", { length: 80 }).notNull(),
+    meaningVi: text("meaning_vi").notNull(),
+    definitionEn: text("definition_en").notNull(),
+    example: text("example").notNull(),
+    exampleVi: text("example_vi"),
+    grade: smallint("grade"),
+    reviewed: boolean("reviewed").notNull().default(false),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex("dict_headword_pos_uq").on(sql`lower(${t.headword})`, t.partOfSpeech)],
+);
+
+// ---------- Personal learning data ----------
+export const notebookEntries = pgTable(
+  "notebook_entries",
+  {
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    entryId: uuid("entry_id")
+      .notNull()
+      .references(() => dictionaryEntries.id, { onDelete: "cascade" }),
+    source: varchar("source", { length: 20 }).notNull().default("DICTIONARY"),
+    // Spaced repetition: stage 0..4 maps to 1, 3, 7, 30 day intervals (BRD 5.1)
+    stage: smallint("stage").notNull().default(0),
+    nextReviewAt: timestamp("next_review_at", { withTimezone: true }).notNull(),
+    lastReviewedAt: timestamp("last_reviewed_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.entryId] }), index("notebook_due_idx").on(t.userId, t.nextReviewAt)],
+);
+
+export const learningActivities = pgTable(
+  "learning_activities",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    module: moduleEnum("module").notNull(),
+    kind: varchar("kind", { length: 40 }).notNull(), // e.g. "dictionary.lookup", "notebook.save"
+    resourceRef: varchar("resource_ref", { length: 80 }),
+    durationSeconds: integer("duration_seconds").notNull().default(0),
+    // local calendar day (Asia/Ho_Chi_Minh) for streak computation
+    activityDate: date("activity_date").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("activities_user_date_idx").on(t.userId, t.activityDate)],
+);
+
+export type User = typeof users.$inferSelect;
+export type Role = (typeof roleEnum.enumValues)[number];
+export type LearningModule = (typeof moduleEnum.enumValues)[number];

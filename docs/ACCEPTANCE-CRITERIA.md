@@ -1,0 +1,43 @@
+# ACCEPTANCE-CRITERIA – Tiêu chí nghiệm thu
+
+Mỗi tiêu chí ghi cách kiểm chứng. ✅ = đã đạt và có kiểm thử tự động ở Giai đoạn 3.
+
+## A. Giai đoạn 3 – Nền tảng
+
+| Mã | Tiêu chí | Cách kiểm chứng | KQ |
+|---|---|---|---|
+| AC-01 | Trang giới thiệu hiển thị 4 phân hệ, liên kết `#modules`, `#placement`, `#roles` hoạt động, nút CTA dẫn tới đăng ký | E2E `public-auth.spec` | ✅ |
+| AC-02 | Học sinh tự đăng ký với khối 6–9, trình độ, đồng ý xử lý dữ liệu bắt buộc; mã lớp tùy chọn | E2E + integration | ✅ |
+| AC-03 | Không thể tự đăng ký vai trò GV/Admin (trường `role` bị bỏ qua) | unit `validation` | ✅ |
+| AC-04 | Đăng nhập đúng → chuyển đúng không gian theo vai trò; sai → thông báo tiếng Việt, không tiết lộ tài khoản tồn tại | E2E + integration | ✅ |
+| AC-05 | Sau 5 lần sai trong 15 phút → khóa tạm (HTTP 429) | integration | ✅ |
+| AC-06 | Truy cập `/student|/teacher|/admin` khi chưa đăng nhập → `/login?next=…`, đăng nhập xong quay lại đúng trang | E2E | ✅ |
+| AC-07 | Sai vai trò → trang `/forbidden` (trang) / HTTP 403 (API); chưa đăng nhập → HTTP 401 | E2E `rbac.spec` | ✅ |
+| AC-08 | Giáo viên không xem/giao bài cho lớp của giáo viên khác (404) | integration + E2E | ✅ |
+| AC-09 | API thay đổi dữ liệu từ Origin lạ bị từ chối (403 BAD_ORIGIN) | E2E | ✅ |
+| AC-10 | Cookie phiên httpOnly, SameSite=Lax; header CSP/X-Frame-Options/Permissions-Policy | E2E | ✅ |
+| AC-11 | Khóa tài khoản / đổi vai trò thu hồi phiên ngay; admin không tự khóa, luôn còn ≥1 admin | integration + E2E | ✅ |
+| AC-12 | Trang chủ học sinh: mọi số liệu lấy từ CSDL (streak, nhiệm vụ hôm nay, sổ tay, bài GV giao, số học liệu); tài khoản mới hiển thị 0 | integration + E2E | ✅ |
+| AC-13 | Điều hướng thật giữa Hành trình và 4 phân hệ trên desktop (thanh trên) và mobile 390px (thanh đáy), có `aria-current` | E2E | ✅ |
+| AC-14 | Không tràn ngang trên mobile 390px ở 5 trang chính | E2E `mobile.spec` | ✅ |
+| AC-15 | Tra từ điển (Anh hoặc Việt), hiển thị IPA UK/US đúng ký hiệu, lưu/bỏ lưu sổ tay | E2E + integration | ✅ |
+| AC-16 | Mất mạng hiển thị trạng thái rõ ràng; có mạng lại báo đã kết nối | E2E | ✅ |
+| AC-17 | Chức năng chưa triển khai hiển thị thông báo "Giai đoạn 4", không có nút bấm chết, không có điểm giả | Rà soát thủ công + E2E | ✅ |
+| AC-18 | GV tạo lớp → HS tham gia bằng mã → GV giao bài → HS thấy bài trên trang chủ | E2E | ✅ |
+| AC-19 | Admin cấp tài khoản, khóa/mở khóa, xem nhật ký, xem ma trận RBAC | E2E | ✅ |
+| AC-20 | `lint`, `typecheck`, `build` không lỗi | CI | ✅ |
+
+## B. Giai đoạn 4–5 (theo BRD 6.3 – sẽ đo thực tế)
+
+| Mã | Tiêu chí | Cách kiểm chứng |
+|---|---|---|
+| AC-30 | Quy trình luyện nói 5 bước hoàn chỉnh cho 3 chủ đề (A1–B1 + một số B2) | E2E với micro giả lập + kiểm tra GV |
+| AC-31 | Thời gian trả kết quả chấm phát âm từ đơn < 1,0 s (p95) trên hạ tầng chuẩn | Báo cáo PoC + đo tải |
+| AC-32 | Độ chính xác STT ≥ 90% (WER ≤ 10%) với giọng HS THCS, môi trường ít ồn | Bộ dữ liệu có nhãn |
+| AC-33 | Khi AI chưa cấu hình/lỗi: bài được lưu, trạng thái rõ, thử lại được, không có điểm | Integration + E2E |
+| AC-34 | GV sửa điểm từng tiêu chí và điểm tổng; lịch sử hiệu chỉnh được lưu | E2E |
+| AC-35 | Bài làm & ghi âm lưu IndexedDB khi mất mạng, tự đồng bộ khi có mạng | E2E offline |
+| AC-36 | Ghi âm mã hóa AES-256 khi lưu; tự xóa sau 12 tháng; yêu cầu xóa thực hiện được | Integration + kiểm tra file |
+| AC-37 | 500 HS đồng thời làm bài/thu âm không bị ngắt | k6/Artillery |
+| AC-38 | Đủ định mức học liệu MVP, có nguồn gốc & đã rà soát | Danh mục học liệu ký duyệt |
+| AC-39 | Xuất báo cáo Excel/PDF đúng dữ liệu lớp | E2E + so sánh |

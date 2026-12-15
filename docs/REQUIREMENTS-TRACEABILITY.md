@@ -1,0 +1,45 @@
+# REQUIREMENTS-TRACEABILITY – Đối chiếu BRD ↔ màn hình ↔ mã nguồn ↔ kiểm thử
+
+Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần • ⏳ chưa làm (giai đoạn sau) • ❓ chờ quyết định
+
+| Mã | Yêu cầu BRD | Màn hình Stitch | Route / mã nguồn | Trạng thái | Kiểm thử |
+|---|---|---|---|---|---|
+| R1.1 | RBAC 3 vai trò HS/GV/Admin, không gian riêng | Auth, Sơ đồ | `src/lib/rbac.ts`, `requireRole`, `api()` | ✅ | unit `rbac`, E2E `rbac.spec` |
+| R1.2 | Đăng nhập, đăng ký, điều hướng theo vai trò | Auth | `/login`, `/register`, `/api/v1/auth/*` | ✅ | integration, E2E `public-auth.spec` |
+| R1.3 | Quên mật khẩu | Auth (liên kết) | – | ⏳ cần dịch vụ email | – |
+| R1.4 | Chọn khối 6–9 & trình độ A1–B2 | Sơ đồ | Form đăng ký | ✅ | unit `validation`, E2E |
+| R2 | Trang giới thiệu, 4 phân hệ | Landing | `/` | ✅ | E2E |
+| R3 | Trang chủ học sinh, lộ trình, 4 phân hệ, bài GV giao | Adventure Path, Mobile | `/student` | ✅ (số liệu từ CSDL) | E2E `student.spec`, `teacher-admin.spec` |
+| R3.1 | Điều hướng cố định desktop, Bottom Bar mobile | Adventure Path, Mobile | `NavLinks.tsx` | ✅ | E2E `mobile.spec` |
+| R3.2 | XP, huy hiệu, streak, thử thách | Adventure Path | Streak từ hoạt động thật; XP/huy hiệu: ghi chú chờ duyệt | 🟡 ❓ | integration (streak) |
+| R4.1 | Luyện nói: thẻ chủ đề song ngữ, ảnh, nhãn cấp độ, lọc/tìm, đã luyện/chưa | Luyện nói danh sách | `/student/speaking` | ✅ | E2E |
+| R4.2 | 3 chủ đề MVP (Technology, Environment, School Life) với từ vựng BRD | – | seed `content.ts` | ✅ (chờ GV rà soát IPA) | E2E |
+| R4.3 | Bước 1: từ vựng, IPA, nghĩa, nghe mẫu | 5 bước | `/student/speaking/[slug]` | 🟡 nghe = TTS trình duyệt; audio bản xứ ⏳ | E2E |
+| R4.4 | Bước 2–5: câu hỏi/dàn ý, ghi âm, STT, chấm IPA, AI nhận xét, nói lại | 5 bước, Mobile 5 bước | – | ⏳ GĐ4 (sau PoC) | – |
+| R5.1 | Kho truyện 3 level, 5 truyện | Thư viện | `/student/stories` | 🟡 khung truyện; nội dung ⏳ | E2E |
+| R5.2 | Audio 0.8/1.0/1.2x, popup tra từ, Read Aloud, đọc hiểu, từ vựng, kể lại | Read Aloud | – | ⏳ GĐ4 | – |
+| R6.1 | Ngân hàng đề lọc khối/kỹ năng/4 mức độ | Ngân hàng đề | `/student/hsg` | 🟡 lọc khối & mức độ chạy; câu hỏi ⏳ | E2E |
+| R6.2 | Làm bài có đồng hồ, tự lưu, chấm, giải thích, Mistake Bank | Làm bài, Kết quả | – | ⏳ GĐ4 | – |
+| R6.3 | Rubric Nói 5 tiêu chí, Viết 4 tiêu chí, Teacher Override | Hiệu chỉnh điểm AI | – | ⏳ GĐ4 | – |
+| R7.1 | Từ điển Anh–Việt/Anh–Anh, từ loại, IPA UK/US, ví dụ | Từ điển IPA | `/student/dictionary`, `/api/v1/dictionary/search` | ✅ (125/1.000 từ) | integration, E2E |
+| R7.2 | Nghe chuẩn 1.0x & chậm 0.7x | Từ điển IPA | `SpeakButton` (Web Speech API) | 🟡 giọng máy | thủ công |
+| R7.3 | Lưu từ vào sổ tay | Từ điển IPA | `/api/v1/notebook` | ✅ | integration, E2E |
+| R7.4 | Chạm để nói, chấm %, tô màu âm vị, khẩu hình, cụm âm khó | Từ điển IPA | – | ⏳ GĐ4 (PoC) | – |
+| R8.1 | Sổ tay + lặp lại ngắt quãng 1-3-7-30 | Sổ tay Flashcard | `/student/notebook`, `nextReview()` | 🟡 lịch ôn thật; lật thẻ ⏳ | unit `learning` |
+| R8.2 | Placement Test 20 phút | Placement | – | ⏳ GĐ4 | – |
+| R8.3 | Mistake Bank, lịch sử, thống kê | – | – | ⏳ GĐ4 | – |
+| R9.1 | GV: tạo lớp/đội tuyển, mã gia nhập, danh sách HS | Teacher LMS | `/teacher`, `/teacher/classes/[id]` | ✅ | integration, E2E |
+| R9.2 | GV: giao bài, đặt hạn | Teacher LMS | `CreateAssignmentForm`, API | ✅ | integration, E2E |
+| R9.3 | GV chỉ xem lớp mình | – | `getTeacherClass` | ✅ | integration, E2E |
+| R9.4 | GV: tỷ lệ làm bài, điểm TB, nghe ghi âm, sửa điểm, xuất Excel/PDF | Teacher LMS, Hiệu chỉnh | – | ⏳ GĐ4 | – |
+| R10.1 | Admin: quản lý tài khoản, phân quyền | Admin Portal | `/admin/users`, API | ✅ | integration, E2E |
+| R10.2 | Admin: nhật ký, ma trận RBAC | Admin Portal | `/admin`, `/admin/audit` | ✅ | E2E |
+| R10.3 | CMS học liệu, import/export, ngân hàng câu hỏi | Admin Portal | – | ⏳ GĐ4 | – |
+| R10.4 | Giám sát AI, chi phí API, sao lưu/khôi phục | Admin Portal | Trạng thái cấu hình AI (thật) | 🟡 | thủ công |
+| R11.1 | HTTPS/TLS; AES-256 bản ghi âm | – | HSTS, cookie Secure; mã hóa file ⏳ | 🟡 | E2E header |
+| R11.2 | Lưu ghi âm ≤ 12 tháng, quyền xóa | – | Thông báo `/privacy`; cơ chế ⏳ | 🟡 | – |
+| R11.3 | Đồng ý xử lý dữ liệu | – | Bắt buộc khi đăng ký, lưu `consent_accepted_at` | ✅ | unit, integration, E2E |
+| R11.4 | Ngoại tuyến IndexedDB, tự đồng bộ | – | Báo trạng thái mất mạng ✅; lưu nháp ⏳ | 🟡 | E2E offline |
+| R12 | Responsive desktop/tablet/mobile | Mobile 390px | Toàn bộ trang | ✅ | E2E mobile 390 |
+| R13 | Tối ưu mạng yếu | – | WebP, font tự host, SSR, ảnh lazy, nền màu khi tải | 🟡 (ảnh Stitch chưa tải về) | – |
+| R14 | Chỉ số: IPA <0,5–1 s, STT ≥90%, 500 HS đồng thời | – | – | ⏳ cần PoC & kiểm thử tải | – |
