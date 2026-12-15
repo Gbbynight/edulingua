@@ -58,6 +58,9 @@ export default async function DictionaryPage() {
               </div>
             </div>
           </div>
+          <p className="text-[11px] leading-relaxed text-ink-muted" data-testid="dict-credit">
+            Nguồn từ vựng: danh sách Oxford 3000 (© Oxford University Press); phiên âm và nghĩa tiếng Việt: tác giả Kim Loan; bộ từ lớp 6–9: nhóm EduLingua biên soạn. Nội dung đang chờ giáo viên rà soát.
+          </p>
           <div className={`rounded-2xl border p-4 text-xs leading-relaxed ${ai.configured ? "border-emerald-200 bg-emerald-50 text-emerald-900" : "border-amber-200 bg-warning-container text-on-warning-container"}`} data-testid="ai-config">
             <p className="font-bold">{ai.configured ? "Chấm phát âm: đã bật" : "Chấm phát âm: chưa cấu hình"}</p>
             <p className="mt-0.5">

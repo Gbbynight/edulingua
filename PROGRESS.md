@@ -24,7 +24,7 @@ Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 **Chưa hoàn thành / hạn chế:**
 - **Chấm điểm phát âm bằng Azure: CHƯA kiểm thử với khóa thật** → chưa nghiệm thu. Luồng lưu kết quả đã kiểm thử bằng dịch vụ giả lập trong test (không dùng ở môi trường chạy thật).
 - AI đề xuất định nghĩa/câu ví dụ: chưa làm (cần khóa LLM).
-- Nguồn gốc bộ Oxford 3000 & nghĩa tiếng Việt “Kim Loan”: **cần nhà trường xác nhận** (`docs/CONTENT-SOURCES.md`). 0/3.027 mục đã duyệt.
+- Nghĩa tiếng Việt & phiên âm bộ 3000 từ: tác giả **Kim Loan** (đã ghi công trên trang Từ điển) – cần lưu lại sự đồng ý của tác giả; danh sách Oxford 3000: cần nhà trường xác nhận (`docs/CONTENT-SOURCES.md`). 0/3.027 mục đã duyệt.
 - Giọng mẫu vẫn là giọng máy của trình duyệt.
 
 ## Đợt 5 Giai đoạn 4 – Từ điển 3.000 từ (đã hoạt động thực tế)

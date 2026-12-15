@@ -1,6 +1,6 @@
 # Đối soát dữ liệu từ vựng (v0.8.1)
 
-Nguồn: `3000_TỪ_VỰNG_TIẾNG_ANH_OXFORD_HOÀN_CHỈNH.xlsx` (nhà trường cung cấp, tiêu đề “3000 TỪ VỰNG TIẾNG ANH OXRORD HOÀN CHỈNH KIM LOAN”), 3.000 dòng dữ liệu.
+Nguồn: `3000_TỪ_VỰNG_TIẾNG_ANH_OXFORD_HOÀN_CHỈNH.xlsx` (nhà trường cung cấp; **tác giả: Kim Loan**), 3.000 dòng dữ liệu.
 
 ## 1. Số lượng
 

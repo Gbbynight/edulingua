@@ -19,7 +19,7 @@
 ### Quản lý học liệu (Giáo viên `/teacher/vocabulary`, Quản trị `/admin/vocabulary`)
 - Tìm, thêm, sửa (IPA Anh-Anh/Anh-Mỹ, nghĩa, định nghĩa, câu ví dụ, nghĩa ví dụ, CEFR); chống trùng; lọc thiếu dữ liệu, chưa duyệt, nguồn; tỷ lệ hoàn thiện; **nhập/xuất Excel** (cùng định dạng cột).
 - Quản trị viên **duyệt từng mục** (`reviewed_by`, `reviewed_at`); giáo viên sửa mục đã duyệt → về “chờ duyệt”. Nhật ký `vocab.*` ghi giá trị cũ/mới.
-- Tài liệu nguồn gốc & quyền sử dụng: `docs/CONTENT-SOURCES.md`.
+- Tài liệu nguồn gốc & quyền sử dụng: `docs/CONTENT-SOURCES.md`. Ghi công tác giả Kim Loan (phiên âm, nghĩa tiếng Việt bộ 3000 từ) trên trang Từ điển.
 - Chưa làm: AI đề xuất định nghĩa/câu ví dụ (cần khóa LLM; phải ở trạng thái chờ duyệt).
 - Migration `0005_pronunciation_practice`.
 
