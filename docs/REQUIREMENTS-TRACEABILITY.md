@@ -59,4 +59,4 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 |---|---|---|---|---|
 | S1 | Lưu trữ file lâu dài khi triển khai Vercel (Object Storage), mã hóa, phân quyền, xóa, sao lưu | `src/server/storage.ts`, `storage-backup.ts`, `npm run storage:backup/restore` | ✅ (S3 giả lập); 🟡 S3 thật chưa thử | integration `storage` |
 | S2 | Ảnh minh họa Stitch dùng file trong repo | `src/lib/assets.ts`, `public/images/stitch` | ✅ | unit `assets` |
-| S3 | Kiểm thử tự động khi cập nhật mã | `.github/workflows/ci.yml` | 🟡 đã tạo, chờ xem lần chạy đầu | – |
+| S3 | Kiểm thử tự động khi cập nhật mã | `.github/workflows/ci.yml` | ✅ chạy trên GitHub: 135 unit/integration + 30 E2E đạt | GitHub Actions |

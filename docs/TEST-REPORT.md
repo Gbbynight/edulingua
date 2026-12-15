@@ -11,7 +11,9 @@
 
 **Tổng: 165 ca, 165 đạt** (148 ca cũ chạy lại đều đạt).
 
-**Chưa kiểm chứng:** Azure với khóa thật; Object Storage thật của nhà cung cấp; Safari/iOS thật; lần chạy đầu của GitHub Actions.
+**GitHub Actions:** lần chạy đầu (commit 581c035) đạt 135/135 unit + integration và 30/30 E2E trên máy chủ GitHub.
+
+**Chưa kiểm chứng:** Azure với khóa thật; Object Storage thật của nhà cung cấp; Safari/iOS thật.
 
 Lỗi phát hiện ở đợt này:
 | # | Lỗi | Cách sửa |

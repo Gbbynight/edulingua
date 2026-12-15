@@ -7,11 +7,11 @@ Cập nhật: **15/12/2026** • Phiên bản: **0.8.2** • Giai đoạn hiện
 | 1. Phân tích tài liệu | ✅ `docs/PROJECT-AUDIT.md`, `docs/REQUIREMENTS-TRACEABILITY.md` |
 | 2. Thiết kế kỹ thuật | ✅ `docs/ARCHITECTURE.md`, `docs/IMPLEMENTATION-PLAN.md`, `docs/ACCEPTANCE-CRITERIA.md` |
 | 3. Nền tảng | ✅ 15/12/2026 |
-| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
+| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
 ## Kết quả kiểm thử mới nhất (v0.8.2)
-Lint ✅ • TypeScript ✅ • Build ✅ (0 cảnh báo) • Unit 77/77 ✅ • Integration 58/58 ✅ (PostgreSQL thật + S3 giả lập) • E2E 30/30 ✅ (desktop có micro giả lập + mobile 390px) • **Tổng 165/165** (148 ca cũ + 17 ca mới). CI GitHub Actions: đã thiết lập. Chưa kiểm chứng: Azure với khóa thật; S3 thật của nhà cung cấp (đã kiểm thử bằng máy chủ S3 giả lập); Safari/iOS thật.
+Lint ✅ • TypeScript ✅ • Build ✅ (0 cảnh báo) • Unit 77/77 ✅ • Integration 58/58 ✅ (PostgreSQL thật + S3 giả lập) • E2E 30/30 ✅ (desktop có micro giả lập + mobile 390px) • **Tổng 165/165** (148 ca cũ + 17 ca mới). CI GitHub Actions: ✅ lần chạy đầu trên GitHub đạt 165/165 (2 phút 39 giây). Chưa kiểm chứng: Azure với khóa thật; S3 thật của nhà cung cấp (đã kiểm thử bằng máy chủ S3 giả lập); Safari/iOS thật.
 Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md](docs/TEST-REPORT.md).
 
 ## v0.8.2 – Lưu trữ lâu dài, bài tập truyện, giáo viên nhận xét, CI
@@ -24,7 +24,6 @@ Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 **Chưa kiểm chứng / tồn tại:**
 - **Azure Pronunciation Assessment chưa chạy với khóa thật** (chưa được cung cấp khóa) → chưa nghiệm thu chấm điểm phát âm. Có lệnh `npm run azure:check` để kiểm tra ngay khi có khóa.
 - **S3 thật** (Supabase/R2/AWS) chưa thử – mới kiểm thử với máy chủ S3 giả lập (s3rver). Cần thử trên Vercel sau khi cấu hình.
-- **CI**: tệp workflow đã tạo nhưng lần chạy đầu tiên trên GitHub cần xem kết quả ở tab Actions.
 - Bài tập của 5 truyện do nhóm tự soạn – chờ giáo viên rà soát; truyện GV tải lên chưa có công cụ soạn bài tập.
 - Phần kể lại không có chấm tự động (cần AI + giáo viên duyệt – chưa làm).
 
