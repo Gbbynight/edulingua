@@ -207,6 +207,7 @@ export const storyRecordings = pgTable(
     /** null = cả câu; số = luyện riêng một từ trong câu */
     wordIndex: smallint("word_index"),
     targetText: text("target_text").notNull(),
+    accent: varchar("accent", { length: 5 }).notNull().default("en-US"),
     filePath: varchar("file_path", { length: 200 }).notNull(),
     sizeBytes: integer("size_bytes").notNull(),
     durationMs: integer("duration_ms"),
@@ -216,6 +217,39 @@ export const storyRecordings = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [index("story_recordings_user_story_idx").on(t.userId, t.storyId)],
+);
+
+/** Bản ghi luyện phát âm từ vựng (Từ điển, Sổ tay, tra từ trong truyện) – file mã hóa AES-256-GCM. */
+export const wordRecordings = pgTable(
+  "word_recordings",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    entryId: uuid("entry_id").notNull().references(() => dictionaryEntries.id, { onDelete: "cascade" }),
+    targetText: varchar("target_text", { length: 80 }).notNull(),
+    accent: varchar("accent", { length: 5 }).notNull().default("en-US"),
+    filePath: varchar("file_path", { length: 200 }).notNull(),
+    sizeBytes: integer("size_bytes").notNull(),
+    durationMs: integer("duration_ms"),
+    status: recordingStatusEnum("status").notNull().default("PENDING_AI"),
+    assessment: jsonb("assessment").$type<PronunciationResult>(),
+    errorMessage: text("error_message"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("word_recordings_user_entry_idx").on(t.userId, t.entryId, t.createdAt)],
+);
+
+/** Nhật ký lượt gọi dịch vụ AI để áp hạn mức sử dụng (không lưu nội dung). */
+export const aiUsageEvents = pgTable(
+  "ai_usage_events",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").references(() => users.id, { onDelete: "set null" }),
+    kind: varchar("kind", { length: 30 }).notNull(),
+    ok: boolean("ok").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("ai_usage_kind_time_idx").on(t.kind, t.createdAt)],
 );
 
 /** Tiến độ đọc truyện của học sinh. */
@@ -263,6 +297,8 @@ export const dictionaryEntries = pgTable(
     cefr: varchar("cefr", { length: 2 }),
     /** Nguồn nhập (vd. "oxford3000"); null = bộ từ do nhóm biên soạn. */
     source: varchar("source", { length: 40 }),
+    reviewedBy: uuid("reviewed_by").references(() => users.id, { onDelete: "set null" }),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
     ...timestamps,
   },
   (t) => [uniqueIndex("dict_headword_pos_uq").on(sql`lower(${t.headword})`, t.partOfSpeech)],

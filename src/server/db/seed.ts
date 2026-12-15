@@ -166,5 +166,5 @@ export async function seedDatabase(db: DB, opts: { log?: (...a: unknown[]) => vo
   }
   log(`✔ ${DICTIONARY_SEED.length} mục từ điển (chưa rà soát chuyên môn)`);
   const oxford = await importVocabulary(db, OXFORD_3000 as VocabRow[], "oxford3000");
-  log(`✔ Bộ Oxford 3000: thêm ${oxford.inserted}, cập nhật ${oxford.updated}, bổ sung CEFR ${oxford.enriched} (chờ rà soát)`);
+  log(`✔ Bộ Oxford 3000: thêm ${oxford.inserted}, điền ô trống ${oxford.filled}, bổ sung CEFR ${oxford.enriched}, giữ nguyên ${oxford.unchanged} (chờ rà soát)`);
 }

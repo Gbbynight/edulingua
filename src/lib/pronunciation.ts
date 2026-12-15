@@ -5,7 +5,8 @@
  */
 export type ErrorType = "None" | "Mispronunciation" | "Omission" | "Insertion" | "UnexpectedBreak" | "MissingBreak" | "Monotone";
 export type PhonemeResult = { phoneme: string; accuracy: number };
-export type WordResult = { word: string; accuracy: number; errorType: ErrorType; phonemes: PhonemeResult[] };
+export type SyllableResult = { syllable: string; grapheme?: string; accuracy: number };
+export type WordResult = { word: string; accuracy: number; errorType: ErrorType; phonemes: PhonemeResult[]; syllables?: SyllableResult[] };
 export type PronunciationResult = {
   provider: string;
   overall: { pron: number; accuracy: number; fluency: number; completeness: number };
@@ -29,7 +30,8 @@ export function phonemeLevel(accuracy: number): "good" | "fair" | "poor" {
 
 type AzureScores = { AccuracyScore?: number; FluencyScore?: number; CompletenessScore?: number; PronScore?: number; ErrorType?: string };
 type AzurePhoneme = { Phoneme?: string; AccuracyScore?: number; PronunciationAssessment?: AzureScores };
-type AzureWord = { Word?: string; AccuracyScore?: number; ErrorType?: string; PronunciationAssessment?: AzureScores; Phonemes?: AzurePhoneme[] };
+type AzureSyllable = { Syllable?: string; Grapheme?: string; AccuracyScore?: number; PronunciationAssessment?: AzureScores };
+type AzureWord = { Word?: string; AccuracyScore?: number; ErrorType?: string; PronunciationAssessment?: AzureScores; Phonemes?: AzurePhoneme[]; Syllables?: AzureSyllable[] };
 type AzureNBest = AzureScores & { Lexical?: string; Display?: string; PronunciationAssessment?: AzureScores; Words?: AzureWord[] };
 export type AzureResponse = { RecognitionStatus?: string; DisplayText?: string; NBest?: AzureNBest[] };
 
@@ -39,7 +41,7 @@ const num = (...v: (number | undefined)[]) => {
 };
 
 export class AssessmentError extends Error {
-  constructor(public code: "NO_SPEECH" | "BAD_RESPONSE" | "PROVIDER", message: string) {
+  constructor(public code: "NO_SPEECH" | "BAD_RESPONSE" | "PROVIDER" | "NETWORK" | "AUTH" | "PROVIDER_QUOTA" | "QUOTA", message: string) {
     super(message);
   }
 }
@@ -66,6 +68,9 @@ export function parseAzureResult(json: AzureResponse): PronunciationResult {
       accuracy: num(w.PronunciationAssessment?.AccuracyScore, w.AccuracyScore),
       errorType: (w.PronunciationAssessment?.ErrorType ?? w.ErrorType ?? "None") as ErrorType,
       phonemes: (w.Phonemes ?? []).map((p) => ({ phoneme: p.Phoneme ?? "", accuracy: num(p.PronunciationAssessment?.AccuracyScore, p.AccuracyScore) })),
+      ...(w.Syllables?.length
+        ? { syllables: w.Syllables.map((y) => ({ syllable: y.Syllable ?? "", grapheme: y.Grapheme, accuracy: num(y.PronunciationAssessment?.AccuracyScore, y.AccuracyScore) })) }
+        : {}),
     })),
   };
 }
@@ -115,4 +120,14 @@ export const PHONEME_TIPS: Record<string, string> = {
 
 export function phonemeTip(p: string): string | null {
   return PHONEME_TIPS[p] ?? PHONEME_TIPS[p.replace(/ː/g, "")] ?? null;
+}
+
+/** So sánh các lần luyện (chỉ các lần có điểm thật). */
+export function compareAttempts(scores: { pron: number; at: string }[]) {
+  if (!scores.length) return null;
+  const sorted = [...scores].sort((a, b) => a.at.localeCompare(b.at));
+  const first = sorted[0].pron;
+  const latest = sorted[sorted.length - 1].pron;
+  const best = Math.max(...sorted.map((s) => s.pron));
+  return { count: sorted.length, first, latest, best, change: latest - first };
 }

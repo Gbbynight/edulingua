@@ -21,10 +21,10 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R6.1 | Ngân hàng đề lọc khối/kỹ năng/4 mức độ | Ngân hàng đề | `/student/hsg` | 🟡 lọc chạy; 2/10 đề có câu hỏi mẫu (chờ rà soát) | E2E |
 | R6.2 | Làm bài có đồng hồ, tự lưu, chấm, giải thích, Mistake Bank | Làm bài, Kết quả | `/exam/[id]`, `/student/hsg/result/[id]`, `/student/hsg/mistakes`, `exam.service.ts` | ✅ trắc nghiệm & điền từ; tự luận Viết/Nói ⏳ | unit `grading`, integration `exam-flashcard`, E2E `exam.spec` |
 | R6.3 | Rubric Nói 5 tiêu chí, Viết 4 tiêu chí, Teacher Override | Hiệu chỉnh điểm AI | – | ⏳ GĐ4 | – |
-| R7.1 | Từ điển Anh–Việt/Anh–Anh, từ loại, IPA UK/US, ví dụ | Từ điển IPA | `/student/dictionary`, `/api/v1/dictionary/search` | ✅ 3.008 mục (Oxford 3000 + bộ lớp 6–9, có CEFR); định nghĩa Anh-Anh, ví dụ, IPA US mới có ở ~125 mục; `npm run vocab:import` | unit `vocab-import`, integration `vocabulary`, E2E |
+| R7.1 | Từ điển Anh–Việt/Anh–Anh, từ loại, IPA UK/US, ví dụ | Từ điển IPA | `/student/dictionary`, `/api/v1/dictionary/browse`, `/suggest` | ✅ 3.027 mục, lọc CEFR/từ loại, Anh–Việt/Việt–Anh (không dấu), gợi ý, phân trang; định nghĩa/ví dụ/IPA US mới có ở ~125 mục | unit, integration `vocabulary`, E2E `dictionary.spec` |
 | R7.2 | Nghe chuẩn 1.0x & chậm 0.7x | Từ điển IPA | `SpeakButton` (Web Speech API) | 🟡 giọng máy | thủ công |
 | R7.3 | Lưu từ vào sổ tay | Từ điển IPA | `/api/v1/notebook` | ✅ | integration, E2E |
-| R7.4 | Chạm để nói, chấm %, tô màu âm vị, khẩu hình, cụm âm khó | Từ điển IPA | – | ⏳ GĐ4 (PoC) | – |
+| R7.4 | Chạm để nói, chấm %, tô màu âm vị, khẩu hình, cụm âm khó | Từ điển IPA | `PronunciationPractice` (Từ điển, Sổ tay, truyện), `pronunciation.service.ts`, Azure adapter | 🟡 ghi âm, nghe lại, lịch sử, xóa, kết quả từ/âm tiết/âm vị + mẹo khẩu hình ✅; **chấm thật chưa kiểm thử với khóa Azure** | unit, integration `pronunciation`, E2E `dictionary.spec` |
 | R8.1 | Sổ tay + lặp lại ngắt quãng 1-3-7-30 | Sổ tay Flashcard | `/student/notebook`, `/student/notebook/review` | ✅ | unit, integration, E2E |
 | R8.2 | Placement Test 20 phút | Placement | – | ⏳ GĐ4 | – |
 | R8.3 | Mistake Bank, lịch sử, thống kê | – | Kho câu sai, lịch sử bài thi ở `/student/hsg` | 🟡 thống kê tổng hợp ⏳ | integration, E2E |
@@ -35,11 +35,21 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R10.1 | Admin: quản lý tài khoản, phân quyền | Admin Portal | `/admin/users`, API | ✅ | integration, E2E |
 | R10.2 | Admin: nhật ký, ma trận RBAC | Admin Portal | `/admin`, `/admin/audit` | ✅ | E2E |
 | R10.3 | CMS học liệu, import/export, ngân hàng câu hỏi | Admin Portal | – | ⏳ GĐ4 | – |
-| R10.4 | Giám sát AI, chi phí API, sao lưu/khôi phục | Admin Portal | Trạng thái cấu hình AI (thật) | 🟡 | thủ công |
-| R11.1 | HTTPS/TLS; AES-256 bản ghi âm | – | HSTS, cookie Secure; mã hóa file ⏳ | 🟡 | E2E header |
-| R11.2 | Lưu ghi âm ≤ 12 tháng, quyền xóa | – | Thông báo `/privacy`; cơ chế ⏳ | 🟡 | – |
+| R10.4 | Giám sát AI, chi phí API, sao lưu/khôi phục | Admin Portal | Trạng thái cấu hình AI; lượt chấm phát âm/tháng & hạn mức | 🟡 sao lưu ⏳ | integration `pronunciation` |
+| R11.1 | HTTPS/TLS; AES-256 bản ghi âm | – | HSTS, cookie Secure; bản ghi mã hóa AES-256-GCM (`storage.ts`) | ✅ | unit `pronunciation`, integration |
+| R11.2 | Lưu ghi âm ≤ 12 tháng, quyền xóa | – | `RECORDING_RETENTION_DAYS` (180) + `recordings:purge`; HS xóa bản ghi/lịch sử | ✅ (cần đặt lịch chạy hằng ngày) | integration `pronunciation`, E2E |
 | R11.3 | Đồng ý xử lý dữ liệu | – | Bắt buộc khi đăng ký, lưu `consent_accepted_at` | ✅ | unit, integration, E2E |
 | R11.4 | Ngoại tuyến IndexedDB, tự đồng bộ | – | Bài thi HSG lưu IndexedDB + tự đồng bộ ✅; ghi âm ⏳ | 🟡 | E2E offline (bài thi) |
 | R12 | Responsive desktop/tablet/mobile | Mobile 390px | Toàn bộ trang | ✅ | E2E mobile 390 |
 | R13 | Tối ưu mạng yếu | – | WebP, font tự host, SSR, ảnh lazy, nền màu khi tải | 🟡 (ảnh Stitch chưa tải về) | – |
 | R14 | Chỉ số: IPA <0,5–1 s, STT ≥90%, 500 HS đồng thời | – | – | ⏳ cần PoC & kiểm thử tải | – |
+
+## Bổ sung v0.8.1 – Quản lý học liệu từ vựng
+| Mã | Yêu cầu | Vị trí | Trạng thái | Kiểm thử |
+|---|---|---|---|---|
+| V1 | Tìm, thêm, sửa từ theo quyền; bổ sung IPA, nghĩa, định nghĩa, ví dụ, nghĩa ví dụ | `/teacher/vocabulary`, `/admin/vocabulary`, `vocab-admin.service.ts` | ✅ | integration `vocabulary`, E2E |
+| V2 | Kiểm duyệt từng mục | `POST /vocabulary/:id/review` (Admin) | ✅ | integration, E2E |
+| V3 | Lọc thiếu dữ liệu / chưa duyệt; tỷ lệ hoàn thiện | `listVocabulary`, `vocabularyStats` | ✅ | integration |
+| V4 | Nhập/xuất Excel, không trùng, không mất nghĩa | `vocab-excel.ts`, `db/vocab-import.ts` | ✅ | integration (xuất→nhập), CLI |
+| V5 | AI đề xuất định nghĩa/ví dụ ở trạng thái chờ duyệt | – | ⏳ chưa làm (cần khóa LLM) | – |
+| V6 | Rà soát nguồn gốc & quyền sử dụng | `docs/CONTENT-SOURCES.md` | 🟡 cần nhà trường xác nhận | – |

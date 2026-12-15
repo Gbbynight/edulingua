@@ -1,5 +1,30 @@
 # TEST-REPORT – Báo cáo kiểm thử
 
+## Lần chạy mới nhất – v0.8.1 (15/12/2026, Từ điển & Gia sư phát âm)
+
+| Hạng mục | Kết quả |
+|---|---|
+| Lint, TypeScript strict, Build production | ✅ 0 lỗi |
+| Unit | ✅ 71/71 (thêm: nhóm từ loại, so sánh lần luyện, đọc âm tiết Azure, thông báo lỗi 401/403/429, tìm tiếng Việt không dấu, chuẩn hóa dòng Excel) |
+| Integration (PostgreSQL thật) | ✅ 48/48 (thêm `vocabulary.test.ts` 9 ca: đối soát số mục, không mất nghĩa, nhập lại không trùng/không ghi đè, lọc/phân trang/Việt–Anh/gợi ý, phân quyền, sửa–duyệt–nhật ký, xuất→nhập Excel; `pronunciation.test.ts` 8 ca: chưa cấu hình không có điểm, chấm theo giọng, lịch sử, lỗi khóa, hạn mức HS & toàn trường, quyền nghe/xóa, xóa quá hạn) |
+| E2E Playwright | ✅ 29/29 (thêm `dictionary.spec.ts` 3 ca: lọc–gợi ý–Việt–Anh–tải thêm; Chạm để Nói ở Từ điển & Sổ tay với micro giả lập; GV sửa & xuất Excel, Admin duyệt, HS bị chặn; `mobile.spec.ts` +1 ca từ điển 390px) |
+
+**Tổng: 148 ca kiểm thử tự động, 148 đạt** (125 ca cũ chạy lại đều đạt sau khi cập nhật số liệu mới).
+
+**Chưa kiểm thử được:** chấm phát âm với khóa Azure thật (môi trường phát triển không có khóa) – kiểm thử dùng dịch vụ giả lập chỉ có trong file test; Safari/iOS thật.
+
+Lỗi phát hiện ở đợt này:
+| # | Lỗi | Cách sửa |
+|---|---|---|
+| 17 | Nhập Oxford 3000 bỏ qua cả dòng khi từ đã có trong bộ biên soạn → mất 19 nghĩa/từ loại | Chỉ bỏ qua khi bộ biên soạn đã phủ hết từ loại; thêm test hồi quy (`patient`) |
+| 18 | Nhập lại file ghi đè IPA/nghĩa của mục đã nhập | Chỉ điền ô trống, báo khác biệt |
+| 19 | Lọc từ loại: dấu `.` trong biểu thức chính quy bị JavaScript nuốt mất (`n\.` → `n.`) làm “number” khớp danh từ | Viết `\\.` trong template SQL; có test |
+| 20 | Script xóa bản ghi quá hạn lỗi do `server-only` | Chạy bằng `tsx --conditions=react-server` |
+| 21 | E2E: dữ liệu sổ tay của kiểm thử mới làm hỏng kiểm thử flashcard | Dùng tài khoản học sinh khác cho kiểm thử mới |
+| 22 | Ô chọn bộ lọc bị cắt chữ trên trang Quản lý từ vựng | Tăng chiều cao ô chọn |
+
+---
+
 ## Lần chạy mới nhất – v0.5.0 (15/12/2026, Báo cáo giáo viên)
 
 | Hạng mục | Kết quả |

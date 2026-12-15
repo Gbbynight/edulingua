@@ -1,17 +1,100 @@
-import { and, asc, count, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, count, eq, inArray, isNull, not, or, sql, type SQL } from "drizzle-orm";
+import type { DictionaryBrowseInput } from "@/lib/validation";
 import type { DB } from "../db/client";
 import { dictionaryEntries, notebookEntries } from "../db/schema";
 import { ApiError } from "../http";
 import { firstReviewAt, nextReview } from "@/lib/learning";
 import { recordActivity } from "./activity.service";
 
+const VI_FROM = "àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ";
+const VI_TO = "aaaaaaaaaaaaaaaaaeeeeeeeeeeeiiiiiooooooooooooooooouuuuuuuuuuuyyyyyd";
+
+/** Bỏ dấu tiếng Việt (để tìm "nha bep" ra "nhà bếp"). */
+export function foldVi(s: string) {
+  const lower = s.toLowerCase();
+  let out = "";
+  for (const ch of lower) {
+    const i = VI_FROM.indexOf(ch);
+    out += i >= 0 ? VI_TO[i] : ch;
+  }
+  return out;
+}
+const foldedMeaning = sql`translate(lower(${dictionaryEntries.meaningVi}), ${VI_FROM}, ${VI_TO})`;
+
+const POS_SQL: Record<"n" | "v" | "adj" | "adv", SQL> = {
+  n: sql`${dictionaryEntries.partOfSpeech} ~* '(^|[ ,/])(n\\.|noun)'`,
+  v: sql`${dictionaryEntries.partOfSpeech} ~* '(^|[ ,/])(v\\.|verb)'`,
+  adj: sql`${dictionaryEntries.partOfSpeech} ~* '(adj\\.|adjective)'`,
+  adv: sql`${dictionaryEntries.partOfSpeech} ~* '(^|[ ,/])(adv\\.|adverb)'`,
+};
+
+export function posSql(k: "n" | "v" | "adj" | "adv" | "other"): SQL {
+  return k === "other" ? not(or(...Object.values(POS_SQL))!) : POS_SQL[k];
+}
+
+function escapeLike(s: string) {
+  return s.replace(/[%_\\]/g, "");
+}
+
+/**
+ * Tra & duyệt từ điển có phân trang. dir=en: tìm theo từ tiếng Anh (bắt đầu bằng);
+ * dir=vi: tìm theo nghĩa tiếng Việt (có hoặc không dấu). q rỗng = duyệt theo bộ lọc.
+ */
+export async function browseDictionary(db: DB, input: DictionaryBrowseInput) {
+  const term = escapeLike(input.q.trim().toLowerCase());
+  const conds: SQL[] = [];
+  if (term) {
+    if (input.dir === "en") conds.push(sql`lower(${dictionaryEntries.headword}) like ${term + "%"}`);
+    else conds.push(sql`${foldedMeaning} like ${"%" + foldVi(term) + "%"}`);
+  }
+  const levels = input.cefr.filter((c) => c !== "none");
+  if (input.cefr.length) {
+    const parts: SQL[] = [];
+    if (levels.length) parts.push(inArray(dictionaryEntries.cefr, levels));
+    if (input.cefr.includes("none")) parts.push(isNull(dictionaryEntries.cefr));
+    conds.push(parts.length === 1 ? parts[0] : or(...parts)!);
+  }
+  if (input.pos === "other") conds.push(not(or(...Object.values(POS_SQL))!));
+  else if (input.pos) conds.push(POS_SQL[input.pos]);
+  const where = conds.length ? and(...conds) : undefined;
+  const order = term
+    ? input.dir === "en"
+      ? [sql`case when lower(${dictionaryEntries.headword}) = ${term} then 0 else 1 end`, sql`length(${dictionaryEntries.headword})`, asc(dictionaryEntries.headword)]
+      : [sql`case when ${foldedMeaning} = ${foldVi(term)} then 0 when ${foldedMeaning} like ${foldVi(term) + "%"} then 1 else 2 end`, asc(dictionaryEntries.headword)]
+    : [sql`coalesce(${dictionaryEntries.cefr}, 'Z')`, asc(dictionaryEntries.headword)];
+  const [{ n }] = await db.select({ n: count() }).from(dictionaryEntries).where(where);
+  const results = await db
+    .select()
+    .from(dictionaryEntries)
+    .where(where)
+    .orderBy(...order)
+    .limit(input.pageSize)
+    .offset((input.page - 1) * input.pageSize);
+  const total = Number(n);
+  return { results, total, page: input.page, pageSize: input.pageSize, hasMore: input.page * input.pageSize < total };
+}
+
+/** Gợi ý khi gõ: tối đa 8 mục, ưu tiên từ tiếng Anh bắt đầu bằng chuỗi nhập. */
+export async function suggestWords(db: DB, q: string, dir: "en" | "vi" = "en") {
+  const term = escapeLike(q.trim().toLowerCase());
+  if (!term) return [];
+  const where = dir === "en" ? sql`lower(${dictionaryEntries.headword}) like ${term + "%"}` : sql`${foldedMeaning} like ${"%" + foldVi(term) + "%"}`;
+  return db
+    .select({ id: dictionaryEntries.id, headword: dictionaryEntries.headword, partOfSpeech: dictionaryEntries.partOfSpeech, meaningVi: dictionaryEntries.meaningVi, cefr: dictionaryEntries.cefr })
+    .from(dictionaryEntries)
+    .where(where)
+    .orderBy(sql`case when lower(${dictionaryEntries.headword}) = ${term} then 0 else 1 end`, sql`length(${dictionaryEntries.headword})`, asc(dictionaryEntries.headword))
+    .limit(8);
+}
+
+/** Tra nhanh (dùng cho bảng tra từ trong truyện): từ tiếng Anh bắt đầu bằng q, hoặc nghĩa chứa q. */
 export async function searchDictionary(db: DB, q: string, limit = 20) {
-  const term = q.trim().toLowerCase().replace(/[%_\\]/g, "");
+  const term = escapeLike(q.trim().toLowerCase());
   if (!term) return [];
   return db
     .select()
     .from(dictionaryEntries)
-    .where(sql`lower(${dictionaryEntries.headword}) like ${term + "%"} or lower(${dictionaryEntries.meaningVi}) like ${"%" + term + "%"}`)
+    .where(sql`lower(${dictionaryEntries.headword}) like ${term + "%"} or ${foldedMeaning} like ${"%" + foldVi(term) + "%"}`)
     .orderBy(sql`case when lower(${dictionaryEntries.headword}) = ${term} then 0 when lower(${dictionaryEntries.headword}) like ${term + "%"} then 1 else 2 end`, asc(dictionaryEntries.headword))
     .limit(limit);
 }

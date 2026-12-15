@@ -13,3 +13,18 @@ test("mobile 390px: thanh điều hướng đáy, không tràn ngang", async ({ 
     expect(overflow).toBeLessThanOrEqual(1);
   }
 });
+
+test("mobile 390px: từ điển có bộ lọc, Chạm để Nói mở dạng bảng dưới, không tràn ngang", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/dictionary");
+  await page.getByTestId("dict-input").fill("water");
+  const card = page.getByTestId("dict-results").locator("li").first();
+  await expect(card).toContainText("water");
+  await expect(page.getByTestId("dict-filters")).toBeVisible();
+  let overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+  await card.getByTestId("practice-entry").click();
+  await expect(page.getByTestId("pron-practice").getByTestId("start-record")).toBeInViewport();
+  overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+});

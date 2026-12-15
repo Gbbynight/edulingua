@@ -73,6 +73,16 @@ export const dictionarySearchSchema = z.object({
   q: z.string().trim().min(1).max(80),
 });
 
+export const dictionaryBrowseSchema = z.object({
+  q: z.string().trim().max(80).default(""),
+  dir: z.enum(["en", "vi"]).default("en"),
+  cefr: z.array(z.enum(["A1", "A2", "B1", "B2", "C1", "C2", "none"])).max(7).default([]),
+  pos: z.enum(["n", "v", "adj", "adv", "other"]).optional(),
+  page: z.coerce.number().int().min(1).max(500).default(1),
+  pageSize: z.coerce.number().int().min(1).max(50).default(20),
+});
+export type DictionaryBrowseInput = z.infer<typeof dictionaryBrowseSchema>;
+
 export function fieldErrors(error: z.ZodError): Record<string, string> {
   const out: Record<string, string> = {};
   for (const issue of error.issues) {
@@ -108,3 +118,42 @@ export type StoryUploadInput = z.infer<typeof storyUploadSchema>;
 
 export const storyStatusSchema = z.object({ status: z.enum(["PUBLISHED", "IN_REVIEW", "ARCHIVED"]) });
 export const storyProgressSchema = z.object({ sentenceIndex: z.number().int().min(0).max(2000) });
+
+const ipaField = z.string().trim().max(120).refine((v) => v === "" || v.startsWith("/"), "Phiên âm IPA đặt trong dấu /…/");
+const optText = (max: number) => z.string().trim().max(max).optional().transform((v) => (v ? v : null));
+export const vocabEntrySchema = z.object({
+  headword: z.string().trim().min(1, "Nhập từ vựng.").max(80),
+  partOfSpeech: z.string().trim().min(1, "Nhập loại từ (vd. n., v., adj.).").max(40),
+  ipaUk: ipaField.refine((v) => v !== "", "Nhập phiên âm IPA."),
+  ipaUs: ipaField.optional().transform((v) => (v ? v : null)),
+  meaningVi: z.string().trim().min(1, "Nhập nghĩa tiếng Việt.").max(500),
+  definitionEn: optText(500),
+  example: optText(500),
+  exampleVi: optText(500),
+  cefr: z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]).nullable().optional().transform((v) => v ?? null),
+});
+export type VocabEntryInput = z.infer<typeof vocabEntrySchema>;
+export const vocabPatchSchema = vocabEntrySchema.partial();
+
+export const VOCAB_MISSING = ["definition", "example", "exampleVi", "ipaUs", "cefr", "any"] as const;
+export const vocabListSchema = z.object({
+  q: z.string().trim().max(80).default(""),
+  cefr: z.enum(["A1", "A2", "B1", "B2", "C1", "C2", "none"]).optional(),
+  pos: z.enum(["n", "v", "adj", "adv", "other"]).optional(),
+  missing: z.enum(VOCAB_MISSING).optional(),
+  reviewed: z.enum(["yes", "no"]).optional(),
+  source: z.enum(["curated", "oxford3000", "other"]).optional(),
+  page: z.coerce.number().int().min(1).max(1000).default(1),
+  pageSize: z.coerce.number().int().min(1).max(100).default(25),
+});
+export type VocabListInput = z.infer<typeof vocabListSchema>;
+export const vocabReviewSchema = z.object({ reviewed: z.boolean() });
+
+export function parseVocabListParams(sp: URLSearchParams) {
+  const o: Record<string, string> = {};
+  for (const k of ["q", "cefr", "pos", "missing", "reviewed", "source", "page", "pageSize"]) {
+    const v = sp.get(k);
+    if (v) o[k] = v;
+  }
+  return vocabListSchema.parse(o);
+}

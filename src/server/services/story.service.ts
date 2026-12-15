@@ -5,10 +5,9 @@ import { ApiError } from "../http";
 import { audit } from "./audit";
 import { recordActivity } from "./activity.service";
 import { deleteStoredFile, readEncrypted, saveEncrypted, saveFile } from "../storage";
-import type { PronunciationAssessor } from "../ai/pronunciation";
-import { AssessmentError } from "@/lib/pronunciation";
+import type { Accent, PronunciationAssessor } from "../ai/pronunciation";
+import { parseAccent, tryAssess, validateWav } from "./pronunciation-core";
 import { parseStory } from "@/lib/story-text";
-import { parseWavHeader, WAV_SAMPLE_RATE } from "@/lib/wav";
 import type { StoryUploadInput } from "@/lib/validation";
 import { can, type Role } from "@/lib/rbac";
 
@@ -29,7 +28,6 @@ export const STORY_AUDIO_TYPES: Record<string, string> = {
   "audio/webm": "webm",
 };
 export const STORY_AUDIO_MAX_BYTES = 25 * 1024 * 1024;
-export const RECORDING_MAX_MS = 60_000;
 
 function slugify(s: string) {
   return (
@@ -177,23 +175,16 @@ export async function markSentenceRead(db: DB, userId: string, slug: string, sen
 
 function publicRecording(r: typeof storyRecordings.$inferSelect) {
   return {
-    id: r.id, sentenceIndex: r.sentenceIndex, wordIndex: r.wordIndex, targetText: r.targetText, durationMs: r.durationMs,
+    id: r.id, sentenceIndex: r.sentenceIndex, wordIndex: r.wordIndex, targetText: r.targetText, accent: r.accent, durationMs: r.durationMs,
     status: r.status, assessment: r.assessment, errorMessage: r.errorMessage, createdAt: r.createdAt,
   };
 }
 
 async function runAssessment(db: DB, rec: typeof storyRecordings.$inferSelect, wav: Buffer, assessor: PronunciationAssessor | null) {
+  const r = await tryAssess(db, rec.userId, assessor, wav, rec.targetText, parseAccent(rec.accent));
   if (!assessor) return rec;
-  try {
-    const assessment = await assessor.assess(wav, rec.targetText);
-    const [u] = await db.update(storyRecordings).set({ status: "ASSESSED", assessment, errorMessage: null }).where(eq(storyRecordings.id, rec.id)).returning();
-    return u;
-  } catch (err) {
-    const msg = err instanceof AssessmentError ? err.message : "Chưa chấm được bản ghi. Em có thể thử chấm lại.";
-    if (!(err instanceof AssessmentError)) console.error("[pronunciation]", err);
-    const [u] = await db.update(storyRecordings).set({ status: "FAILED", errorMessage: msg }).where(eq(storyRecordings.id, rec.id)).returning();
-    return u;
-  }
+  const [u] = await db.update(storyRecordings).set(r).where(eq(storyRecordings.id, rec.id)).returning();
+  return u;
 }
 
 /**
@@ -204,7 +195,7 @@ export async function saveRecording(
   db: DB,
   userId: string,
   slug: string,
-  input: { sentenceIndex: number; wordIndex?: number | null; wav: Buffer },
+  input: { sentenceIndex: number; wordIndex?: number | null; wav: Buffer; accent?: Accent },
   assessor: PronunciationAssessor | null,
 ) {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
@@ -218,17 +209,12 @@ export async function saveRecording(
     wordIndex = input.wordIndex;
     targetText = sentence.words[local];
   }
-  const info = parseWavHeader(new Uint8Array(input.wav));
-  if (!info || info.channels !== 1 || info.bitsPerSample !== 16 || info.sampleRate !== WAV_SAMPLE_RATE) {
-    throw new ApiError(422, "BAD_AUDIO", "Bản ghi âm không đúng định dạng. Em tải lại trang và ghi âm lại nhé.");
-  }
-  if (info.durationMs < 300) throw new ApiError(422, "TOO_SHORT", "Bản ghi quá ngắn. Em giữ nút ghi âm và đọc hết câu nhé.");
-  if (info.durationMs > RECORDING_MAX_MS) throw new ApiError(413, "TOO_LONG", "Bản ghi tối đa 60 giây.");
+  const info = validateWav(input.wav);
 
   const filePath = await saveEncrypted("recordings", input.wav);
   const [rec] = await db
     .insert(storyRecordings)
-    .values({ userId, storyId: s.id, sentenceIndex: input.sentenceIndex, wordIndex, targetText, filePath, sizeBytes: input.wav.length, durationMs: info.durationMs })
+    .values({ userId, storyId: s.id, sentenceIndex: input.sentenceIndex, wordIndex, targetText, accent: input.accent ?? "en-US", filePath, sizeBytes: input.wav.length, durationMs: info.durationMs })
     .returning();
   await recordActivity(db, userId, "STORIES", "story.read_aloud", { resourceRef: s.slug, durationSeconds: Math.round(info.durationMs / 1000) });
   return publicRecording(await runAssessment(db, rec, input.wav, assessor));
@@ -257,6 +243,13 @@ export async function listRecordings(db: DB, userId: string, slug: string) {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
   const rows = await db.select().from(storyRecordings).where(and(eq(storyRecordings.userId, userId), eq(storyRecordings.storyId, s.id))).orderBy(desc(storyRecordings.createdAt)).limit(100);
   return rows.map(publicRecording);
+}
+
+export async function deleteRecording(db: DB, userId: string, id: string) {
+  const rec = await ownRecording(db, userId, id);
+  await deleteStoredFile(rec.filePath);
+  await db.delete(storyRecordings).where(eq(storyRecordings.id, rec.id));
+  return { deleted: 1 };
 }
 
 export async function deleteRecordings(db: DB, userId: string, ids: string[]) {

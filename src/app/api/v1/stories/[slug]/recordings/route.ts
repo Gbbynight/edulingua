@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { api, ApiError, readForm } from "@/server/http";
 import { listRecordings, saveRecording } from "@/server/services/story.service";
 import { assessorStatus, getPronunciationAssessor } from "@/server/ai/pronunciation";
+import { parseAccent } from "@/server/services/pronunciation-core";
 
 export const GET = api<{ slug: string }>({ permission: "story.read_aloud" }, async ({ db, user, params }) =>
   NextResponse.json({ recordings: await listRecordings(db, user.id, params.slug), ai: assessorStatus() }),
@@ -18,6 +19,6 @@ export const POST = api<{ slug: string }>({ permission: "story.read_aloud" }, as
   if (!Number.isInteger(sentenceIndex) || sentenceIndex < 0 || (wordIndex !== null && !Number.isInteger(wordIndex))) {
     throw new ApiError(422, "VALIDATION", "Thông tin câu không hợp lệ.");
   }
-  const recording = await saveRecording(db, user.id, params.slug, { sentenceIndex, wordIndex, wav: Buffer.from(await file.arrayBuffer()) }, getPronunciationAssessor());
+  const recording = await saveRecording(db, user.id, params.slug, { sentenceIndex, wordIndex, wav: Buffer.from(await file.arrayBuffer()), accent: parseAccent(form.get("accent")) }, getPronunciationAssessor());
   return NextResponse.json({ recording, ai: assessorStatus() }, { status: 201 });
 });

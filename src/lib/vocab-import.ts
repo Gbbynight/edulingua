@@ -5,8 +5,18 @@
 export const CEFR_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 export type Cefr = (typeof CEFR_LEVELS)[number];
 
-export type VocabRow = { headword: string; ipa: string; pos: string; cefr: Cefr; meaningVi: string };
-export type RawRow = { no: unknown; word: unknown; ipa: unknown; pos: unknown; level: unknown; meaning: unknown };
+export type VocabRow = {
+  headword: string;
+  ipa: string;
+  pos: string;
+  cefr: Cefr;
+  meaningVi: string;
+  ipaUs?: string | null;
+  definitionEn?: string | null;
+  example?: string | null;
+  exampleVi?: string | null;
+};
+export type RawRow = { no: unknown; word: unknown; ipa: unknown; pos: unknown; level: unknown; meaning: unknown; ipaUs?: unknown; definitionEn?: unknown; example?: unknown; exampleVi?: unknown };
 
 const str = (v: unknown) => (v === null || v === undefined ? "" : String(v)).replace(/\s+/g, " ").trim();
 
@@ -41,7 +51,11 @@ export function normalizeRow(r: RawRow): { ok: true; row: VocabRow } | { ok: fal
   if (!(CEFR_LEVELS as readonly string[]).includes(level)) return { ok: false, reason: "sai trình độ CEFR" };
   if (!meaningVi) return { ok: false, reason: "thiếu nghĩa tiếng Việt" };
   if (headword.length > 80 || ipa.length > 120 || pos.length > 40) return { ok: false, reason: "dữ liệu quá dài" };
-  return { ok: true, row: { headword, ipa, pos, cefr: minLevel([...levels, level as Cefr]), meaningVi } };
+  const row: VocabRow = { headword, ipa, pos, cefr: minLevel([...levels, level as Cefr]), meaningVi };
+  const opt = { ipaUs: str(r.ipaUs), definitionEn: str(r.definitionEn), example: str(r.example), exampleVi: str(r.exampleVi) };
+  if (opt.ipaUs && !opt.ipaUs.startsWith("/")) return { ok: false, reason: "sai phiên âm Anh-Mỹ" };
+  for (const [k, v] of Object.entries(opt)) if (v) (row as Record<string, unknown>)[k] = v.slice(0, 1000);
+  return { ok: true, row };
 }
 
 /** Nhãn tiếng Việt cho loại từ (cả dạng viết tắt "n., v." lẫn "noun"). */
@@ -60,3 +74,30 @@ export function posLabel(pos: string): string {
     })
     .join(", ");
 }
+
+/** Chuẩn hóa từ loại về nhóm: "n., v." / "noun" → {"n","v"}. */
+const POS_CANON: Record<string, string> = {
+  n: "n", noun: "n", v: "v", verb: "v", "modal v": "v", "auxiliary v": "v", adj: "adj", adjective: "adj", adv: "adv", adverb: "adv",
+  prep: "prep", preposition: "prep", conj: "conj", conjunction: "conj", pron: "pron", pronoun: "pron", det: "det", determiner: "det",
+  exclam: "exclam", exclamation: "exclam", number: "number", "indefinite article": "article", "definite article": "article",
+};
+export function posParts(pos: string): Set<string> {
+  const out = new Set<string>();
+  for (const part of pos.split(",")) {
+    for (const p of part.split("/")) {
+      const k = p.trim().replace(/\./g, "").toLowerCase();
+      if (k) out.add(POS_CANON[k] ?? k);
+    }
+  }
+  return out;
+}
+
+/** Nhóm từ loại dùng cho bộ lọc giao diện. */
+export const POS_FILTERS = [
+  { key: "n", label: "Danh từ" },
+  { key: "v", label: "Động từ" },
+  { key: "adj", label: "Tính từ" },
+  { key: "adv", label: "Trạng từ" },
+  { key: "other", label: "Khác" },
+] as const;
+export type PosFilter = (typeof POS_FILTERS)[number]["key"];

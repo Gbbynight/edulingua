@@ -1,18 +1,31 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **15/12/2026** • Phiên bản: **0.8.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ)**
+Cập nhật: **15/12/2026** • Phiên bản: **0.8.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
 | 1. Phân tích tài liệu | ✅ `docs/PROJECT-AUDIT.md`, `docs/REQUIREMENTS-TRACEABILITY.md` |
 | 2. Thiết kế kỹ thuật | ✅ `docs/ARCHITECTURE.md`, `docs/IMPLEMENTATION-PLAN.md`, `docs/ACCEPTANCE-CRITERIA.md` |
 | 3. Nền tảng | ✅ 15/12/2026 |
-| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
+| 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## Kết quả kiểm thử mới nhất (v0.8.0)
-Lint ✅ • TypeScript ✅ • Build ✅ • Unit 66/66 ✅ • Integration 34/34 ✅ • E2E 25/25 ✅ (desktop có micro giả lập + mobile 390px) • `npm audit`: 0 mức cao, 5 cảnh báo trung bình (glob, phụ thuộc gián tiếp).
+## Kết quả kiểm thử mới nhất (v0.8.1)
+Lint ✅ • TypeScript ✅ • Build ✅ • Unit 71/71 ✅ • Integration 48/48 ✅ • E2E 29/29 ✅ (desktop có micro giả lập + mobile 390px) • **Tổng 148/148**. Chưa kiểm thử: chấm phát âm với khóa Azure thật; Safari/iOS thật.
 Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md](docs/TEST-REPORT.md).
+
+## v0.8.1 – Gia sư phát âm & quản lý học liệu
+**Đã hoạt động thực tế (có kiểm thử):**
+- Đối soát dữ liệu, khôi phục 19 nghĩa bị mất ở v0.8.0, nhập Excel bảo toàn (không ghi đè, không trùng), xuất 3 dòng lỗi.
+- “Chạm để Nói” ở Từ điển, Sổ tay, tra từ trong truyện, luyện đọc câu: chọn giọng, nghe chuẩn/chậm, ghi âm, nghe lại, lịch sử, xóa; bản ghi mã hóa; hạn mức; thời hạn lưu trữ.
+- Từ điển: lọc CEFR/từ loại, Anh–Việt/Việt–Anh (không dấu), gợi ý, tải thêm.
+- Quản lý từ vựng cho GV/Admin: thêm/sửa/duyệt, lọc thiếu dữ liệu & chưa duyệt, tỷ lệ hoàn thiện, nhập/xuất Excel, nhật ký.
+
+**Chưa hoàn thành / hạn chế:**
+- **Chấm điểm phát âm bằng Azure: CHƯA kiểm thử với khóa thật** → chưa nghiệm thu. Luồng lưu kết quả đã kiểm thử bằng dịch vụ giả lập trong test (không dùng ở môi trường chạy thật).
+- AI đề xuất định nghĩa/câu ví dụ: chưa làm (cần khóa LLM).
+- Nguồn gốc bộ Oxford 3000 & nghĩa tiếng Việt “Kim Loan”: **cần nhà trường xác nhận** (`docs/CONTENT-SOURCES.md`). 0/3.027 mục đã duyệt.
+- Giọng mẫu vẫn là giọng máy của trình duyệt.
 
 ## Đợt 5 Giai đoạn 4 – Từ điển 3.000 từ (đã hoạt động thực tế)
 - 3.008 mục từ (2.997 từ Oxford 3000 + bộ biên soạn lớp 6–9), có CEFR A1–B2; tra từ trong từ điển và trong truyện đều dùng chung.
@@ -63,7 +76,7 @@ Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 
 ## Hạn chế kỹ thuật & rủi ro
 1. **Ảnh minh họa Stitch chưa được tải về**: môi trường phát triển bị chặn truy cập `lh3.googleusercontent.com`. Website đang trỏ tạm liên kết gốc (hiển thị được trên trình duyệt có Internet nếu liên kết chưa hết hạn). Cần chạy `npm run assets:fetch` sớm.
-2. Học liệu: 3.008 mục từ (vượt mục tiêu 1.000), IPA & nghĩa **chưa được giáo viên rà soát**; 2/10 đề có câu hỏi mẫu đủ 4 phần (66 câu, chờ rà soát), 8 đề và 5 truyện mới là khung.
+2. Học liệu: 3.027 mục từ (vượt mục tiêu 1.000), IPA & nghĩa **chưa được giáo viên rà soát**; 2/10 đề có câu hỏi mẫu đủ 4 phần (66 câu, chờ rà soát), 8 đề và 5 truyện mới là khung.
 7. Báo cáo giáo viên hiện chỉ cho đề HSG (trắc nghiệm, điền từ); kết quả Luyện nói, Kho truyện sẽ thêm khi các phân hệ hoàn thiện. PDF dùng chức năng in của trình duyệt (chưa có file PDF dựng sẵn ở server).
 3. Nghe phát âm dùng giọng máy của trình duyệt – chất lượng khác nhau theo thiết bị; không phải audio bản xứ.
 4. Chỉ số IPA (<0,5–1 s, ≥90%) và 500 HS đồng thời **chưa được đo** – không cam kết trước PoC/kiểm thử tải.
@@ -74,6 +87,7 @@ Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md]
 Phân công rà soát học liệu • Phê duyệt gamification • Nhà cung cấp AI cho PoC • Đăng nhập Google Workspace • Rà soát pháp lý thông báo dữ liệu • Ảnh bìa truyện "The Windmill Dream".
 
 ## Nhật ký giai đoạn
+- **15/12/2026 – v0.8.1**: Đối soát & bảo toàn dữ liệu từ vựng, “Chạm để Nói” dùng chung, hạn mức/xóa/lưu trữ bản ghi, từ điển lọc–gợi ý–phân trang, quản lý học liệu GV/Admin; 148 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 5 (v0.8.0)**: Nhập 3.000 từ Oxford vào từ điển, lệnh nhập Excel, nhãn CEFR; 125 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 4 (v0.7.0)**: Kho truyện tương tác: chữ chạy, tra từ, ghi âm câu/từ (mã hóa), chấm âm vị qua Azure khi có khóa, GV tải truyện – Admin duyệt; 116 kiểm thử.
 - **15/12/2026 – GĐ4 đợt 3 (v0.6.0)**: Đề HSG 4 kỹ năng, giới hạn lượt nghe, GV chấm bài viết, khung chương trình 6–9; 96 kiểm thử.

@@ -3,6 +3,7 @@ import { Check, Minus } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { roleCounts } from "@/server/services/admin.service";
+import { retentionDays, usageSummary } from "@/server/services/pronunciation-core";
 import { PERMISSIONS, ROLES, ROLE_LABEL_VI, ROLE_PERMISSIONS, type Permission } from "@/lib/rbac";
 import { PhaseNotice } from "@/components/ui/Status";
 
@@ -10,7 +11,8 @@ export const metadata: Metadata = { title: "Admin Portal" };
 
 export default async function AdminHome() {
   await requireRole(["ADMIN"], "/admin");
-  const counts = await roleCounts(getDb());
+  const db = getDb();
+  const [counts, usage] = await Promise.all([roleCounts(db), usageSummary(db)]);
   const ai = [
     { name: "LLM (chấm Viết/Nói, giải thích)", ok: Boolean(process.env.AI_LLM_PROVIDER && process.env.AI_LLM_API_KEY), provider: process.env.AI_LLM_PROVIDER },
     { name: "Speech (STT & Pronunciation Assessment)", ok: Boolean(process.env.AI_SPEECH_PROVIDER && process.env.AI_SPEECH_API_KEY), provider: process.env.AI_SPEECH_PROVIDER },
@@ -36,7 +38,12 @@ export default async function AdminHome() {
             </li>
           ))}
         </ul>
-        <p className="mt-2 text-xs text-ink-muted">Khóa API chỉ đọc ở server từ biến môi trường, không bao giờ gửi xuống trình duyệt. Giám sát chi phí & tỷ lệ gọi thành công: Giai đoạn 4.</p>
+        <p className="mt-3 text-sm" data-testid="ai-usage">
+          Chấm phát âm tháng này: <b>{usage.month.toLocaleString("vi-VN")}</b> lượt gọi ({usage.monthOk.toLocaleString("vi-VN")} thành công) •
+          hạn mức toàn trường {usage.monthlyTotal ? usage.monthlyTotal.toLocaleString("vi-VN") : "không giới hạn"}/tháng •
+          mỗi học sinh {usage.perUserDaily || "không giới hạn"} lượt/24 giờ • lưu bản ghi âm {retentionDays() || "không giới hạn"} ngày
+        </p>
+        <p className="mt-2 text-xs text-ink-muted">Khóa API chỉ đọc ở server từ biến môi trường, không bao giờ gửi xuống trình duyệt. Hạn mức chỉnh trong .env (PRONUNCIATION_DAILY_LIMIT_PER_USER, PRONUNCIATION_MONTHLY_LIMIT, RECORDING_RETENTION_DAYS).</p>
       </section>
       <section className="rounded-lg border border-outline-variant bg-surface" aria-labelledby="rbac-h">
         <h2 id="rbac-h" className="border-b border-outline-variant px-5 py-3 font-headline text-base font-bold">Ma trận phân quyền RBAC (đang áp dụng ở Backend)</h2>

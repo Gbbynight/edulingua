@@ -27,3 +27,23 @@ describe("chuẩn hóa dòng từ vựng", () => {
     expect(posLabel("modal v.")).toBe("động từ khuyết thiếu");
   });
 });
+
+import { posParts } from "@/lib/vocab-import";
+import { compareAttempts, parseAzureResult } from "@/lib/pronunciation";
+
+describe("nhóm từ loại & so sánh lần luyện", () => {
+  it("posParts gom ký hiệu khác nhau về cùng nhóm", () => {
+    expect([...posParts("n., v.")]).toEqual(["n", "v"]);
+    expect([...posParts("noun")]).toEqual(["n"]);
+    expect([...posParts("det./pron., adv.")]).toEqual(["det", "pron", "adv"]);
+    expect([...posParts("modal v.")]).toEqual(["v"]);
+  });
+  it("so sánh lần đầu – gần nhất – cao nhất (chỉ điểm thật)", () => {
+    expect(compareAttempts([])).toBeNull();
+    expect(compareAttempts([{ pron: 70, at: "2026-12-02" }, { pron: 55, at: "2026-12-01" }, { pron: 62, at: "2026-12-03" }])).toEqual({ count: 3, first: 55, latest: 62, best: 70, change: 7 });
+  });
+  it("đọc kết quả âm tiết của Azure", () => {
+    const r = parseAzureResult({ RecognitionStatus: "Success", NBest: [{ PronunciationAssessment: { PronScore: 80 }, Words: [{ Word: "water", PronunciationAssessment: { AccuracyScore: 70 }, Syllables: [{ Syllable: "wɔ", Grapheme: "wa", PronunciationAssessment: { AccuracyScore: 90 } }, { Syllable: "tər", Grapheme: "ter", PronunciationAssessment: { AccuracyScore: 40 } }], Phonemes: [] }] }] });
+    expect(r.words[0].syllables).toEqual([{ syllable: "wɔ", grapheme: "wa", accuracy: 90 }, { syllable: "tər", grapheme: "ter", accuracy: 40 }]);
+  });
+});

@@ -5,6 +5,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listNotebook } from "@/server/services/dictionary.service";
 import { SRS_INTERVALS_DAYS, isPast } from "@/lib/learning";
+import { WordPracticeButton } from "@/components/pronunciation/WordPracticeButton";
 
 export const metadata: Metadata = { title: "Sổ tay từ vựng" };
 
@@ -46,9 +47,12 @@ export default async function NotebookPage() {
                 <p className="font-headline font-bold">{i.headword} <span className="ipa ml-2 text-sm font-normal text-accent-orange">{i.ipaUk}</span></p>
                 <p className="text-sm text-ink-muted">{i.meaningVi}</p>
               </div>
-              <span className={`chip ${isPast(i.nextReviewAt) ? "bg-warning-container text-on-warning-container" : "bg-slate-100 text-ink-muted"}`}>
-                Ôn lại: {fmt.format(i.nextReviewAt)}
-              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className={`chip ${isPast(i.nextReviewAt) ? "bg-warning-container text-on-warning-container" : "bg-slate-100 text-ink-muted"}`}>
+                  Ôn lại: {fmt.format(i.nextReviewAt)}
+                </span>
+                <WordPracticeButton entry={{ id: i.entryId, headword: i.headword, ipaUk: i.ipaUk, ipaUs: i.ipaUs }} compact />
+              </div>
             </li>
           ))}
         </ul>

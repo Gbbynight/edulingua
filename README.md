@@ -52,6 +52,12 @@ Mật khẩu mặc định: `EduLingua@2026` (đổi bằng biến `SEED_DEMO_PA
   ```
   Khi chưa điền, học sinh vẫn ghi âm, nghe lại và so với giọng mẫu; hệ thống báo “chưa cấu hình” và **không tạo điểm**. Cấu hình xong, bấm “Chấm lại” trên bản ghi cũ để chấm.
 
+## Từ điển & quản lý từ vựng
+- Học sinh: `/student/dictionary` – lọc CEFR/từ loại, tra Anh–Việt/Việt–Anh, gợi ý khi gõ, “Chạm để Nói” ở từng từ (cả trong Sổ tay và khi chạm từ trong truyện).
+- Giáo viên `/teacher/vocabulary`, Quản trị `/admin/vocabulary`: thêm/sửa/duyệt từ, lọc thiếu dữ liệu, nhập/xuất Excel.
+- Nhập Excel bằng lệnh: `npm run vocab:import -- file.xlsx [--errors-out loi.xlsx]`. Nguyên tắc: **chỉ điền ô trống, không ghi đè**, nhập lại không tạo trùng. Đối soát dữ liệu: `docs/VOCAB-DATA-AUDIT.md`; nguồn gốc: `docs/CONTENT-SOURCES.md`.
+- Hạn mức chấm phát âm & lưu trữ (trong `.env`): `PRONUNCIATION_DAILY_LIMIT_PER_USER`, `PRONUNCIATION_MONTHLY_LIMIT`, `RECORDING_RETENTION_DAYS`. Đặt lịch chạy hằng ngày: `npm run recordings:purge` (vd. cron `0 2 * * *`).
+
 ## Ảnh minh họa
 Ảnh 3D của Stitch được lưu trên `lh3.googleusercontent.com` (liên kết có thể hết hạn). Lệnh `npm run assets:fetch` tải ảnh về `public/images/stitch/` và nén sang WebP (nhẹ hơn ~95%, phù hợp mạng yếu). Khi chưa tải, website dùng tạm liên kết gốc; nếu ảnh lỗi, hiển thị khối màu của phân hệ thay vì ảnh vỡ. **Nên chạy sớm và commit thư mục ảnh.**
 

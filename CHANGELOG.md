@@ -1,5 +1,28 @@
 # CHANGELOG
 
+## [0.8.1] – 15/12/2026 – Từ điển thông minh & Gia sư phát âm (kiểu ELSA)
+### Bảo toàn & đối soát dữ liệu
+- Sửa lỗi v0.8.0 làm **mất 19 nghĩa/từ loại** (vd. *patient* “bệnh nhân”, *waste* động từ/tính từ) khi từ đã có trong bộ biên soạn → khôi phục; từ điển 3.027 mục. Chi tiết: `docs/VOCAB-DATA-AUDIT.md`.
+- Quy tắc nhập mới: chỉ điền ô trống, **không ghi đè** dữ liệu đã có, báo danh sách khác biệt; nhập lại không sinh trùng.
+- Đối soát CEFR (A1 899, A2 801, B1 715, B2 600, 12 từ biên soạn không thuộc Oxford 3000 chưa có CEFR) và giải thích chênh lệch với cột gốc.
+- Xuất 3 dòng Excel lỗi: `docs/data/oxford3000-dong-loi-can-sua.xlsx` (không tự đoán dữ liệu thiếu). Lệnh `vocab:import --errors-out`.
+### “Chạm để Nói” dùng chung
+- Thành phần `PronunciationPractice` dùng chung cho Từ điển, Sổ tay, bảng tra từ trong truyện và luyện đọc câu: chọn giọng Anh-Anh/Anh-Mỹ, nghe chuẩn/chậm, ghi âm, nghe lại, kết quả theo **từ – âm tiết – âm vị IPA** kèm mẹo khẩu hình tiếng Việt, luyện lại nhiều lần, **lịch sử & so sánh** (lần đầu → gần nhất, cao nhất – chỉ tính lần có điểm thật), xóa từng bản ghi.
+- Bảng `word_recordings` (mã hóa AES-256-GCM), quyền `pronunciation.practice` (Học sinh).
+### Azure Pronunciation Assessment
+- Chấm theo giọng đã chọn (en-GB/en-US), đọc kết quả âm tiết; thông báo rõ khi **lỗi mạng, quá thời gian, khóa sai/hết hạn (401/403), hết hạn mức nhà cung cấp (429)**, chưa cấu hình.
+- **Hạn mức**: `PRONUNCIATION_DAILY_LIMIT_PER_USER` (mặc định 100/24 giờ), `PRONUNCIATION_MONTHLY_LIMIT` (20.000/tháng toàn trường); vượt hạn mức → lưu bản ghi, không gọi dịch vụ. Nhật ký `ai_usage_events`, hiển thị ở Admin.
+- **Thời hạn lưu trữ** `RECORDING_RETENTION_DAYS` (mặc định 180 ngày, BRD ≤ 12 tháng) + lệnh `npm run recordings:purge`; học sinh tự xóa bản ghi/lịch sử của mình.
+- ⚠ **Chưa kiểm thử với khóa Azure thật** – chức năng chấm điểm AI chưa được coi là hoàn thành.
+### Giao diện từ điển
+- Lọc CEFR (A1–B2) và từ loại; tra **Anh–Việt / Việt–Anh** (tiếng Việt có hoặc không dấu); **gợi ý khi gõ** (phím mũi tên/Enter); phân trang “Xem thêm” 20 mục/lần; nút “Chạm để Nói” và “Lưu vào sổ tay” nổi bật; hiển thị nghĩa câu ví dụ.
+### Quản lý học liệu (Giáo viên `/teacher/vocabulary`, Quản trị `/admin/vocabulary`)
+- Tìm, thêm, sửa (IPA Anh-Anh/Anh-Mỹ, nghĩa, định nghĩa, câu ví dụ, nghĩa ví dụ, CEFR); chống trùng; lọc thiếu dữ liệu, chưa duyệt, nguồn; tỷ lệ hoàn thiện; **nhập/xuất Excel** (cùng định dạng cột).
+- Quản trị viên **duyệt từng mục** (`reviewed_by`, `reviewed_at`); giáo viên sửa mục đã duyệt → về “chờ duyệt”. Nhật ký `vocab.*` ghi giá trị cũ/mới.
+- Tài liệu nguồn gốc & quyền sử dụng: `docs/CONTENT-SOURCES.md`.
+- Chưa làm: AI đề xuất định nghĩa/câu ví dụ (cần khóa LLM; phải ở trạng thái chờ duyệt).
+- Migration `0005_pronunciation_practice`.
+
 ## [0.8.0] – 15/12/2026 – Từ điển 3.000 từ Oxford
 ### Thêm
 - Nhập **2.997 từ Oxford 3000** (A1–B2) từ bảng do nhà trường cung cấp: từ, phiên âm IPA, loại từ, trình độ CEFR, nghĩa tiếng Việt. Từ điển hiện có **3.008 mục**.

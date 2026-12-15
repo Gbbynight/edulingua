@@ -7,7 +7,7 @@ import { dictionaryStats, notebookCounts } from "@/server/services/dictionary.se
 import { ModuleHero } from "@/components/student/ModuleHero";
 import { DictionarySearch } from "@/components/student/DictionarySearch";
 import { Illustration } from "@/components/ui/Illustration";
-import { PhaseNotice } from "@/components/ui/Status";
+import { assessorStatus } from "@/server/ai/pronunciation";
 
 export const metadata: Metadata = { title: "Từ điển thông minh & Gia sư IPA" };
 
@@ -17,6 +17,7 @@ export default async function DictionaryPage() {
   const user = await requireRole(["STUDENT"], "/student/dictionary");
   const db = getDb();
   const [stats, nb] = await Promise.all([dictionaryStats(db), notebookCounts(db, user.id)]);
+  const ai = assessorStatus();
   return (
     <>
       <ModuleHero
@@ -48,6 +49,7 @@ export default async function DictionaryPage() {
             <Illustration assetKey="ipa-wave" className="h-36 w-full object-cover" />
             <div className="flex flex-col gap-3 p-4">
               <h2 className="font-headline text-sm font-extrabold">“Chạm để Nói” – Gia sư phát âm</h2>
+              <p className="text-xs text-ink-muted">Có ở mọi từ trong từ điển, sổ tay và khi chạm vào từ trong truyện.</p>
               <p className="text-xs text-ink-muted">Luyện các nhóm âm dễ nhầm lẫn:</p>
               <div className="flex flex-wrap gap-1.5">
                 {PAIRS.map((p) => (
@@ -56,9 +58,14 @@ export default async function DictionaryPage() {
               </div>
             </div>
           </div>
-          <PhaseNotice>
-            Chấm phát âm từng âm vị IPA, tô màu lỗi và hướng dẫn khẩu hình cần công nghệ Pronunciation Assessment chuyên dụng – sẽ chọn sau khi chạy thử nghiệm PoC, không dùng Speech-to-Text để giả lập điểm.
-          </PhaseNotice>
+          <div className={`rounded-2xl border p-4 text-xs leading-relaxed ${ai.configured ? "border-emerald-200 bg-emerald-50 text-emerald-900" : "border-amber-200 bg-warning-container text-on-warning-container"}`} data-testid="ai-config">
+            <p className="font-bold">{ai.configured ? "Chấm phát âm: đã bật" : "Chấm phát âm: chưa cấu hình"}</p>
+            <p className="mt-0.5">
+              {ai.configured
+                ? "Bấm “Chạm để Nói” ở mỗi từ để ghi âm và nhận điểm từng âm vị IPA, âm tiết và mẹo khẩu hình."
+                : "Em vẫn ghi âm, nghe lại và so với giọng mẫu được. Điểm từng âm vị chỉ hiện khi nhà trường cấu hình dịch vụ chấm thật – hệ thống không tự tạo điểm."}
+            </p>
+          </div>
         </aside>
       </div>
     </>
