@@ -9,7 +9,7 @@ test("đọc truyện: chữ chạy, tra từ, ghi âm câu/từ – chưa cấu
   await expect(page).toHaveURL(/\/student\/stories\/the-clever-crow$/);
   await expect(page.getByTestId("story-title")).toHaveText("The Clever Crow");
   await expect(page.getByTestId("voice-source")).toContainText("Giọng máy");
-  await expect(page.getByTestId("read-progress")).toContainText("Đã đọc");
+  await expect(page.getByTestId("read-progress")).toContainText("Đã xem");
 
   // Chạm vào từ → bảng tra từ
   await page.getByTestId("story-text").getByRole("button", { name: "pitcher", exact: true }).first().click();
@@ -29,11 +29,14 @@ test("đọc truyện: chữ chạy, tra từ, ghi âm câu/từ – chưa cấu
   await expect(page.getByTestId("ra-result")).toHaveCount(0); // không có điểm giả
   await expect(page.getByTestId("my-recording")).toBeVisible();
   await page.getByRole("button", { name: "Đóng" }).click();
-  // Câu đã luyện đọc (và các câu đọc thầm trên màn hình) được tính là đã đọc, lưu ở máy chủ
-  await expect(page.getByTestId("read-progress")).not.toContainText("Đã đọc 0/");
-  const after = await page.getByTestId("read-progress").innerText();
+  // v0.8.5: câu hiển thị trên màn hình được ghi là "đã xem" (ghi âm tính riêng ở "luyện đọc"), lưu ở máy chủ
+  await expect(page.getByTestId("read-progress")).not.toContainText("Đã xem 0/");
+  await expect(page.getByTestId("progress-sync")).toHaveCount(0); // đã gửi xong, không còn mục chờ
+  const seen = async () => Number((await page.getByTestId("read-progress").innerText()).match(/Đã xem (\d+)/)![1]);
+  const before = await seen();
   await page.reload();
-  await expect(page.getByTestId("read-progress")).toContainText(after.match(/Đã đọc \d+/)![0]);
+  // Không mất tiến độ sau khi tải lại (có thể nhiều hơn vì câu mới hiển thị tiếp tục được ghi nhận)
+  await expect.poll(seen).toBeGreaterThanOrEqual(before);
   await page.goto("/student/stories");
   await expect(page.getByTestId("story-card").filter({ hasText: "The Clever Crow" }).getByTestId("story-progress")).toBeVisible();
 });

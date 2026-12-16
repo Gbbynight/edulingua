@@ -123,9 +123,9 @@ describe("Đọc thành tiếng – ghi âm & chấm phát âm", () => {
     const story = await svc.getStoryBySlug(db, actor("hs.baokhang", "STUDENT"), "the-clever-crow");
     const total = (await svc.markSentenceRead(db, ids["hs.baokhang"], "the-clever-crow", 0)).total;
     expect(total).toBeGreaterThan(5);
-    let last = { read: 0, total, completed: false };
+    let last: { read: number; total: number; completed: boolean } = { read: 0, total, completed: false };
     for (let i = 0; i < total; i++) last = await svc.markSentenceRead(db, ids["hs.baokhang"], "the-clever-crow", i);
-    expect(last).toEqual({ read: total, total, completed: true });
+    expect(last).toMatchObject({ read: total, total, completed: true });
     const list = await svc.listStoriesFor(db, actor("hs.baokhang", "STUDENT"));
     expect(list.find((s) => s.slug === "the-clever-crow")?.progress).toEqual({ read: total, total, completed: true });
     expect(story.sentencesRead).toEqual([]);

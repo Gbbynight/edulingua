@@ -75,6 +75,7 @@ Mục đích: chạy thử nâng cấp trên **bản sao**, chứng minh không 
    $env:REHEARSAL_DATABASE_URL = "<CHUỖI_BẢN_SAO>"
    npm run db:migration-check
    ```
+   Lệnh tự kiểm tra bản sao là **cơ sở dữ liệu khác** bằng định danh thật của máy chủ (không chỉ so chuỗi kết nối) – trỏ nhầm vào CSDL đang dùng sẽ bị từ chối. Cần `DATABASE_URL` (CSDL đang dùng) trong `.env` để đối chiếu; nếu `.env` không trỏ CSDL đang dùng, đặt thêm `$env:PRODUCTION_DATABASE_URL = "<CHUỖI_KẾT_NỐI>"`.
    Lệnh in bảng so sánh từng bảng: số dòng trước → sau, “✔ giữ nguyên”. Dòng cuối phải là
    **“✔ Không mất, không thay đổi dữ liệu cũ”**. Nếu có “✘” → **dừng lại**, không nâng cấp CSDL thật, gửi kết quả cho người phụ trách kỹ thuật.
 4. (Tùy chọn) Xem trước cập nhật học liệu trên bản sao:
@@ -94,6 +95,7 @@ npm run db:update-content:dry            # 2. xem trước học liệu sẽ c�
 npm run db:update-content                # 3. cập nhật học liệu (không đụng tài khoản, lớp, điểm, tiến độ, bản ghi âm)
 ```
 **Không** chạy `npm run db:seed` hay `npm run db:reset` trên CSDL thật (`db:reset` xóa sạch dữ liệu; `db:seed` dành cho máy thử nghiệm).
+Từ v0.8.5, `db:reset` (và kiểm thử tự động) **tự từ chối** nếu: không phải máy cục bộ, là máy chủ Supabase/Neon/AWS…, chạy trên Vercel/production, hoặc CSDL có bất kỳ tài khoản nào không phải `@edulingua.local` – không chỉ dựa vào `NODE_ENV`.
 
 ---
 
@@ -115,4 +117,4 @@ Trên máy thử nghiệm với CSDL ở trạng thái **v0.8.2** có dữ liệ
 - `npm run db:migration-check` (migration 0007 của v0.8.3): **22/22 bảng giữ nguyên dữ liệu cũ**, thêm 4 cột mới; `opened_at` được điền cho toàn bộ tiến độ cũ; nhận xét sao cũ vẫn hiển thị.
 - `npm run db:update-content` trên bản sao: bổ sung dẫn chứng 45 câu, sửa 7 lỗi đã xác định; **14 bảng dữ liệu người dùng không thay đổi**; chạy lại lần 2 không còn gì để đổi.
 
-Chi tiết: `docs/MIGRATION-REHEARSAL-v0.8.3.md`.
+Chi tiết: `docs/MIGRATION-REHEARSAL-v0.8.3.md`, `docs/MIGRATION-REHEARSAL-v0.8.5.md` (migration 0008, diễn tập từ CSDL v0.8.4).

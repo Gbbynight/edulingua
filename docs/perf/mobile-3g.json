@@ -1,0 +1,102 @@
+{
+  "measuredAt": "2026-12-16T11:23:15.812Z",
+  "conditions": "3G chậm giả lập: trễ 400 ms, 400 kbit/s; CPU ×4; 390 px",
+  "results": [
+    {
+      "visit": "lần đầu (không cache)",
+      "page": "/student",
+      "visibleMs": 727,
+      "ttfb": 403,
+      "domContentLoaded": 2677,
+      "load": 15139,
+      "htmlKB": 15,
+      "totalKB": 660,
+      "jsKB": 147,
+      "requests": 52
+    },
+    {
+      "visit": "lần đầu (không cache)",
+      "page": "/student/stories",
+      "visibleMs": 1166,
+      "ttfb": 405,
+      "domContentLoaded": 936,
+      "load": 5392,
+      "htmlKB": 16,
+      "totalKB": 198,
+      "jsKB": 1,
+      "requests": 46
+    },
+    {
+      "visit": "lần đầu (không cache)",
+      "page": "/student/stories/the-clever-crow",
+      "visibleMs": 1215,
+      "ttfb": 403,
+      "domContentLoaded": 755,
+      "load": 1645,
+      "htmlKB": 12,
+      "totalKB": 44,
+      "jsKB": 32,
+      "requests": 37
+    },
+    {
+      "visit": "lần đầu (không cache)",
+      "page": "/student/dictionary",
+      "visibleMs": 831,
+      "ttfb": 407,
+      "domContentLoaded": 707,
+      "load": 3552,
+      "htmlKB": 10,
+      "totalKB": 106,
+      "jsKB": 7,
+      "requests": 50
+    },
+    {
+      "visit": "mở lại (có cache)",
+      "page": "/student",
+      "visibleMs": 840,
+      "ttfb": 406,
+      "domContentLoaded": 783,
+      "load": 1233,
+      "htmlKB": 16,
+      "totalKB": 18,
+      "jsKB": 0,
+      "requests": 43
+    },
+    {
+      "visit": "mở lại (có cache)",
+      "page": "/student/stories",
+      "visibleMs": 1131,
+      "ttfb": 402,
+      "domContentLoaded": 994,
+      "load": 1478,
+      "htmlKB": 14,
+      "totalKB": 16,
+      "jsKB": 0,
+      "requests": 44
+    },
+    {
+      "visit": "mở lại (có cache)",
+      "page": "/student/stories/the-clever-crow",
+      "visibleMs": 1116,
+      "ttfb": 403,
+      "domContentLoaded": 771,
+      "load": 1132,
+      "htmlKB": 12,
+      "totalKB": 13,
+      "jsKB": 0,
+      "requests": 40
+    },
+    {
+      "visit": "mở lại (có cache)",
+      "page": "/student/dictionary",
+      "visibleMs": 828,
+      "ttfb": 405,
+      "domContentLoaded": 742,
+      "load": 982,
+      "htmlKB": 10,
+      "totalKB": 11,
+      "jsKB": 0,
+      "requests": 39
+    }
+  ]
+}

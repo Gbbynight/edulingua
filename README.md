@@ -86,7 +86,9 @@ Mật khẩu mặc định: `EduLingua@2026` (đổi bằng biến `SEED_DEMO_PA
 | `npm run db:migration-check` | Diễn tập migration trên **bản sao** CSDL (`REHEARSAL_DATABASE_URL`), chứng minh không mất dữ liệu |
 | `npm run db:update-content:dry` / `db:update-content` | Xem trước / cập nhật học liệu – **không** đụng tài khoản, lớp, điểm, tiến độ, bản ghi âm, nội dung GV đã sửa |
 | `npm run db:seed` (`db:seed:accounts`) | Máy dev: tài khoản & lớp mẫu (**chỉ thêm khi chưa có**) + học liệu |
-| `npm run db:reset` | Xóa sạch & làm lại CSDL **dev** (không dùng trên production) |
+| `npm run db:reset` | Xóa sạch & làm lại CSDL **dev** – tự từ chối nếu không phải CSDL thử nghiệm cục bộ chỉ có tài khoản `@edulingua.local` |
+| `npm run perf:seed` | Tạo dữ liệu giả lập lớn (151 HS × 20 truyện × 3 lượt) trên CSDL đo riêng `PERF_DATABASE_URL` |
+| `npm run perf:api -- <url>` | Đo thời gian thực tế từng API (trung vị, số truy vấn CSDL qua `Server-Timing`) |
 
 Nếu máy đã có sẵn Chromium khác phiên bản Playwright: `PW_CHROMIUM_EXECUTABLE=/đường/dẫn/chrome npm run test:e2e`.
 

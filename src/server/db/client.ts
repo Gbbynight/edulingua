@@ -1,5 +1,6 @@
 import { drizzle, type NodePgDatabase } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
+import { instrumentPool } from "./query-stats";
 import * as schema from "./schema";
 
 export type DB = NodePgDatabase<typeof schema>;
@@ -20,6 +21,7 @@ export function getDb(): DB {
     });
     // Kết nối rảnh bị máy chủ/pooler đóng → pg báo lỗi trên pool; bỏ kết nối đó (lần sau tự mở lại), không làm sập ứng dụng
     pool.on("error", (e) => console.warn("[db] kết nối rảnh bị đóng:", e.message));
+    instrumentPool(pool);
     globalForDb.__edulinguaPool = pool;
     globalForDb.__edulinguaDb = drizzle(globalForDb.__edulinguaPool, {
       schema,

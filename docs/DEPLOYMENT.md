@@ -81,7 +81,9 @@ npm run build && sudo systemctl restart edulingua                               
 | `db:migrate` | Có migration mới | Không (đã diễn tập: dữ liệu cũ giữ nguyên) |
 | `db:update-content` (`:dry` = xem trước) | Cập nhật học liệu mẫu, dẫn chứng, sửa lỗi đã xác định | **Không** – chỉ thêm mục thiếu, điền ô trống, sửa lỗi khi còn nguyên bản cũ |
 | `db:seed` | Chỉ máy dev/thử nghiệm | Chỉ **thêm** tài khoản/lớp mẫu còn thiếu – không sửa tài khoản đã có; bị chặn trên production nếu không đặt `SEED_DEMO_PASSWORD` |
-| `db:reset` | Chỉ máy dev | **XÓA SẠCH** – không bao giờ chạy trên production |
+| `db:reset` | Chỉ máy dev | **XÓA SẠCH** – không bao giờ chạy trên production. Từ v0.8.5 tự từ chối với máy chủ không cục bộ, dịch vụ CSDL trực tuyến, production/Vercel, hoặc khi có tài khoản thật |
+| `db:migration-check` | Trước mỗi migration | Không – chạy trên **bản sao**; từ chối nếu bản sao trùng CSDL đang dùng (so định danh máy chủ) |
+| `perf:seed` / `perf:api` | Đo hiệu năng | `perf:seed` xóa & tạo dữ liệu giả lập trên CSDL đo riêng (`PERF_DATABASE_URL`, có rào chắn); `perf:api` chỉ đọc + ghi tiến độ của tài khoản thử nghiệm |
 
 ## 7. Kiểm tra sau triển khai
 - `curl https://<ten-mien>/api/v1/health` → `{"status":"ok","db":"ok",...}`
@@ -91,7 +93,7 @@ npm run build && sudo systemctl restart edulingua                               
 
 ## Triển khai trên Vercel – lưu ý hiệu năng & lưu trữ
 
-> **Đo ngày 16/12/2026:** website trên Vercel đang chạy phiên bản **cũ hơn v0.8.2** (Vercel chưa tự triển khai từ GitHub) và mỗi truy vấn CSDL mất ~1,5 giây khi mở kết nối mới → xem [PERFORMANCE.md](PERFORMANCE.md). Trước khi triển khai v0.8.3/v0.8.4 **phải chạy migration 0007** (mã mới đọc cột mới) theo mục 6.
+> **Đo ngày 16/12/2026:** website trên Vercel đang chạy phiên bản **cũ hơn v0.8.2** (Vercel chưa tự triển khai từ GitHub) và mỗi truy vấn CSDL mất ~1,5 giây khi mở kết nối mới → xem [PERFORMANCE.md](PERFORMANCE.md). Trước khi triển khai v0.8.3 trở lên **phải chạy migration 0007 và 0008** (v0.8.5) (mã mới đọc cột mới) theo mục 6.
 
 **Đặt máy chủ web cùng vùng với CSDL.** Mỗi trang cần 3–6 lượt truy vấn CSDL nối tiếp. Nếu hàm Vercel ở Mỹ (mặc định `iad1`) mà CSDL ở Singapore, mỗi lượt mất ~200 ms → mở phòng thi 1–2 giây, lần đầu (khởi động nguội) thêm ~1,5 giây. Kiểm tra nhanh: mở `/api/v1/health` – `dbLatencyMs` nên < 20 ms khi đã “ấm”.
 - CSDL ở Singapore (khuyến nghị cho học sinh Việt Nam): Vercel → Project → Settings → Functions → **Function Region = Singapore (sin1)**, rồi Redeploy.

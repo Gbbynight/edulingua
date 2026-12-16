@@ -53,19 +53,19 @@ describe("Xác thực", () => {
   });
 
   it("đăng ký học sinh: vai trò luôn là STUDENT, ghi nhận đồng ý, email trùng bị chặn", async () => {
-    const r = await svc.registerStudent(db, { fullName: "Hồ Thu Trang", email: "thutrang@test.vn", password: "matkhau123", grade: 7, consent: true, classCode: seed.DEMO_CLASS_CODE }, meta);
+    const r = await svc.registerStudent(db, { fullName: "Hồ Thu Trang", email: "thutrang@edulingua.local", password: "matkhau123", grade: 7, consent: true, classCode: seed.DEMO_CLASS_CODE }, meta);
     expect(r.role).toBe("STUDENT");
     expect(r.joinedClass).toContain("8A1");
-    const row = await db.execute(sql`select role, consent_accepted_at from users where email = 'thutrang@test.vn'`);
+    const row = await db.execute(sql`select role, consent_accepted_at from users where email = 'thutrang@edulingua.local'`);
     expect((row.rows[0] as { role: string }).role).toBe("STUDENT");
     expect((row.rows[0] as { consent_accepted_at: Date | null }).consent_accepted_at).not.toBeNull();
     await expect(
-      svc.registerStudent(db, { fullName: "X", email: "THUTRANG@test.vn", password: "matkhau123", grade: 7, consent: true }, meta),
+      svc.registerStudent(db, { fullName: "X", email: "THUTRANG@EduLingua.local", password: "matkhau123", grade: 7, consent: true }, meta),
     ).rejects.toMatchObject({ status: 409 });
   });
 
   it("mã lớp sai không chặn tạo tài khoản", async () => {
-    const r = await svc.registerStudent(db, { fullName: "Ngô Gia Bảo", email: "giabao@test.vn", password: "matkhau123", grade: 6, consent: true, classCode: "ZZZZZZZZ" }, meta);
+    const r = await svc.registerStudent(db, { fullName: "Ngô Gia Bảo", email: "giabao@edulingua.local", password: "matkhau123", grade: 6, consent: true, classCode: "ZZZZZZZZ" }, meta);
     expect(r.classCodeRejected).toBe(true);
   });
 });

@@ -34,7 +34,7 @@ test("sai mật khẩu hiển thị lỗi rõ ràng", async ({ page }) => {
 test("đăng ký học sinh mới bằng mã lớp → vào trang chủ học sinh, thấy bài được giao", async ({ page }) => {
   await page.goto("/register");
   await page.getByLabel("Họ và tên học sinh").fill("Đỗ Khánh Linh");
-  await page.getByLabel("Email", { exact: true }).fill(`khanhlinh.${Date.now()}@test.vn`);
+  await page.getByLabel("Email", { exact: true }).fill(`khanhlinh.${Date.now()}@edulingua.local`);
   await page.getByLabel(/Mật khẩu \(≥ 8/).fill("hocTiengAnh9");
   await page.getByRole("button", { name: "Lớp 8" }).click();
   await page.getByRole("button", { name: "B1", exact: true }).click();
@@ -49,7 +49,7 @@ test("đăng ký học sinh mới bằng mã lớp → vào trang chủ học si
 test("đăng ký thiếu đồng ý xử lý dữ liệu bị từ chối", async ({ page }) => {
   await page.goto("/register");
   await page.getByLabel("Họ và tên học sinh").fill("Thử Nghiệm");
-  await page.getByLabel("Email", { exact: true }).fill(`nocon.${Date.now()}@test.vn`);
+  await page.getByLabel("Email", { exact: true }).fill(`nocon.${Date.now()}@edulingua.local`);
   await page.getByLabel(/Mật khẩu \(≥ 8/).fill("hocTiengAnh9");
   await page.getByRole("button", { name: "Lớp 6" }).click();
   await page.getByRole("button", { name: "Tạo tài khoản học sinh" }).click();

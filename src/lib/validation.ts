@@ -117,10 +117,14 @@ export const storyUploadSchema = z.object({
 export type StoryUploadInput = z.infer<typeof storyUploadSchema>;
 
 export const storyStatusSchema = z.object({ status: z.enum(["PUBLISHED", "IN_REVIEW", "ARCHIVED"]) });
+/** userId (tùy chọn): tài khoản đã tạo tín hiệu – khác phiên hiện tại → từ chối (409), tránh ghi nhầm tài khoản khi đổi người dùng. */
+const progressOwner = { userId: z.string().uuid().optional() };
 export const storyProgressSchema = z.union([
-  z.object({ sentenceIndex: z.number().int().min(0).max(2000) }),
-  z.object({ event: z.literal("open") }),
-  z.object({ seconds: z.number().int().min(1).max(120) }),
+  z.object({ sentenceIndex: z.number().int().min(0).max(2000), via: z.enum(["view", "listen"]).default("view"), ...progressOwner }),
+  z.object({ sentences: z.array(z.number().int().min(0).max(2000)).min(1).max(500), via: z.enum(["view", "listen"]), ...progressOwner }),
+  z.object({ event: z.literal("open"), ...progressOwner }),
+  /** ageMs: tín hiệu lưu tạm khi mất mạng – xảy ra cách đây bao lâu (≤ 72 giờ). */
+  z.object({ seconds: z.number().int().min(1).max(120), ageMs: z.number().int().min(0).max(72 * 3600 * 1000).default(0), ...progressOwner }),
 ]);
 
 const ipaField = z.string().trim().max(120).refine((v) => v === "" || v.startsWith("/"), "Phiên âm IPA đặt trong dấu /…/");

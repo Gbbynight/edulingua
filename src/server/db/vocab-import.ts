@@ -1,4 +1,4 @@
-import { eq } from "drizzle-orm";
+import { and, eq, isNull, or, sql } from "drizzle-orm";
 import type { DB } from "./client";
 import { dictionaryEntries } from "./schema";
 import { minLevel, posParts, type VocabRow } from "../../lib/vocab-import";
@@ -25,7 +25,18 @@ const OPTIONAL = ["ipaUs", "definitionEn", "example", "exampleVi"] as const;
  * 3. Còn lại (từ mới, hoặc có từ loại/nghĩa chưa có) → thêm mục mới, reviewed = false.
  * Nhập lại cùng một file không tạo bản trùng và không làm mất nghĩa.
  */
-export async function importVocabulary(db: DB, rows: VocabRow[], source: string): Promise<ImportReport> {
+/** Điều kiện "ô còn trống" kiểm tra NGAY TRONG câu UPDATE – giáo viên lưu xen giữa thì không bị ghi đè. */
+const stillEmpty = (f: keyof typeof dictionaryEntries.$inferSelect) => {
+  const col = dictionaryEntries[f as "example"];
+  return or(isNull(col), sql`${col}::text = ''`)!;
+};
+
+export type ImportOptions = {
+  /** Cập nhật học liệu tự động: bỏ qua mục giáo viên/quản trị đã sửa tay (edited_at) hoặc đã duyệt (reviewed). */
+  skipStaffEdited?: boolean;
+};
+
+export async function importVocabulary(db: DB, rows: VocabRow[], source: string, opts: ImportOptions = {}): Promise<ImportReport> {
   const existing = await db.select().from(dictionaryEntries);
   const byHead = new Map<string, (typeof existing)[number][]>();
   for (const e of existing) {
@@ -47,6 +58,10 @@ export async function importVocabulary(db: DB, rows: VocabRow[], source: string)
       const same = byHead.get(r.headword.toLowerCase()) ?? [];
       const exact = same.find((e) => e.partOfSpeech === r.pos);
       if (exact) {
+        if (opts.skipStaffEdited && (exact.editedAt || exact.reviewed)) {
+          report.unchanged++;
+          continue;
+        }
         const patch: Partial<typeof dictionaryEntries.$inferInsert> = {};
         if (!exact.cefr) patch.cefr = r.cefr;
         for (const f of OPTIONAL) {
@@ -60,9 +75,13 @@ export async function importVocabulary(db: DB, rows: VocabRow[], source: string)
           if (exact[f] !== incoming) report.conflicts.push({ headword: r.headword, pos: r.pos, field: f, current: exact[f], incoming });
         }
         if (Object.keys(patch).length) {
-          await tx.update(dictionaryEntries).set({ ...patch, updatedAt: new Date() }).where(eq(dictionaryEntries.id, exact.id));
-          Object.assign(exact, patch);
-          report.filled++;
+          const conds = [eq(dictionaryEntries.id, exact.id), ...Object.keys(patch).map((k) => stillEmpty(k as never))];
+          if (opts.skipStaffEdited) conds.push(isNull(dictionaryEntries.editedAt), eq(dictionaryEntries.reviewed, false));
+          const done = await tx.update(dictionaryEntries).set({ ...patch, updatedAt: new Date() }).where(and(...conds)).returning({ id: dictionaryEntries.id });
+          if (done.length) {
+            Object.assign(exact, patch);
+            report.filled++;
+          } else report.unchanged++; // đã có người sửa trong lúc nhập → giữ bản của họ
         } else report.unchanged++;
         continue;
       }
@@ -73,10 +92,14 @@ export async function importVocabulary(db: DB, rows: VocabRow[], source: string)
         // Bổ sung CEFR (trình độ thấp nhất của từ) cho mục biên soạn còn trống
         let touched = false;
         for (const e of curated) {
-          if (!e.cefr) {
-            await tx.update(dictionaryEntries).set({ cefr: r.cefr }).where(eq(dictionaryEntries.id, e.id));
-            e.cefr = r.cefr;
-            touched = true;
+          if (!e.cefr && !(opts.skipStaffEdited && (e.editedAt || e.reviewed))) {
+            const conds = [eq(dictionaryEntries.id, e.id), stillEmpty("cefr")];
+            if (opts.skipStaffEdited) conds.push(isNull(dictionaryEntries.editedAt));
+            const done = await tx.update(dictionaryEntries).set({ cefr: r.cefr }).where(and(...conds)).returning({ id: dictionaryEntries.id });
+            if (done.length) {
+              e.cefr = r.cefr;
+              touched = true;
+            }
           }
         }
         if (!missing.length) {
@@ -91,7 +114,7 @@ export async function importVocabulary(db: DB, rows: VocabRow[], source: string)
         ipaUs: r.ipaUs ?? null, definitionEn: r.definitionEn ?? null, example: r.example ?? null, exampleVi: r.exampleVi ?? null,
       };
       toInsert.push(values);
-      byHead.set(r.headword.toLowerCase(), [...same, { ...values, id: "", grade: null, createdAt: new Date(), updatedAt: new Date(), reviewedAt: null, reviewedBy: null } as never]);
+      byHead.set(r.headword.toLowerCase(), [...same, { ...values, id: "", grade: null, createdAt: new Date(), updatedAt: new Date(), reviewedAt: null, reviewedBy: null, editedAt: null, editedBy: null } as never]);
     }
     for (let i = 0; i < toInsert.length; i += 500) await tx.insert(dictionaryEntries).values(toInsert.slice(i, i + 500));
     report.inserted = toInsert.length;

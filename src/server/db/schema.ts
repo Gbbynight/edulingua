@@ -286,13 +286,20 @@ export const storyProgress = pgTable(
   {
     userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
     storyId: uuid("story_id").notNull().references(() => stories.id, { onDelete: "cascade" }),
+    /**
+     * Câu đã XEM trên màn hình (hiển thị ≥ 90% trong 2,5 giây). Chỉ là dấu hiệu "đã xem nội dung",
+     * không phải bằng chứng chắc chắn đã đọc (v0.8.5). Tên cột giữ nguyên để không mất dữ liệu cũ.
+     */
     sentencesRead: integer("sentences_read").array().notNull().default(sql`'{}'::integer[]`),
+    /** Câu đã NGHE đọc mẫu trọn vẹn (audio giáo viên hoặc giọng máy). */
+    sentencesListened: integer("sentences_listened").array().notNull().default(sql`'{}'::integer[]`),
     totalSentences: integer("total_sentences").notNull(),
     /** Lần đầu mở truyện (trang đọc hoặc bài tập). */
     openedAt: timestamp("opened_at", { withTimezone: true }),
     /** Thời gian đọc thực tế (giây) – cộng dồn từ tín hiệu khi trang truyện đang mở và hiển thị. */
     secondsSpent: integer("seconds_spent").notNull().default(0),
     lastActiveAt: timestamp("last_active_at", { withTimezone: true }),
+    /** Thời điểm đã XEM hết mọi câu (không đồng nghĩa "hoàn thành truyện" – xem summarize()). */
     completedAt: timestamp("completed_at", { withTimezone: true }),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
   },
@@ -332,6 +339,9 @@ export const dictionaryEntries = pgTable(
     source: varchar("source", { length: 40 }),
     reviewedBy: uuid("reviewed_by").references(() => users.id, { onDelete: "set null" }),
     reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    /** Lần cuối giáo viên/quản trị SỬA TAY mục từ (v0.8.5). Cập nhật học liệu tự động không điền/ghi đè mục đã sửa tay. */
+    editedAt: timestamp("edited_at", { withTimezone: true }),
+    editedBy: uuid("edited_by").references(() => users.id, { onDelete: "set null" }),
     ...timestamps,
   },
   (t) => [uniqueIndex("dict_headword_pos_uq").on(sql`lower(${t.headword})`, t.partOfSpeech)],

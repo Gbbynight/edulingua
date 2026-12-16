@@ -13,6 +13,7 @@ loadEnv();
 import { Pool } from "pg";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
+import { identityOf, identityOfUrl } from "../src/server/db/db-identity";
 
 type Snap = Map<string, { columns: string[]; rows: number; hash: string; colHash: Record<string, string> }>;
 const q = (id: string) => '"' + id.replace(/"/g, '""') + '"';
@@ -54,10 +55,24 @@ async function snapshot(pool: Pool, restrict?: Snap): Promise<Snap> {
 async function main() {
   const url = process.env.REHEARSAL_DATABASE_URL;
   if (!url) throw new Error("Cần đặt REHEARSAL_DATABASE_URL = địa chỉ BẢN SAO cơ sở dữ liệu (xem docs/BACKUP-RESTORE.md).");
-  if (process.env.DATABASE_URL && url === process.env.DATABASE_URL) throw new Error("REHEARSAL_DATABASE_URL trùng DATABASE_URL – chỉ được diễn tập trên bản sao.");
+  // So sánh bằng ĐỊNH DANH THẬT của máy chủ (system_identifier + tên CSDL), không chỉ chuỗi kết nối:
+  // pooler/direct, IP/tên miền, tham số khác nhau vẫn có thể là cùng một CSDL.
+  const compareWith = [process.env.DATABASE_URL, process.env.PRODUCTION_DATABASE_URL].filter((u): u is string => Boolean(u));
+  if (!compareWith.length) throw new Error("Cần DATABASE_URL (hoặc PRODUCTION_DATABASE_URL) = CSDL đang dùng để đối chiếu, bảo đảm bản sao là CSDL KHÁC.");
   console.log(`Bản sao: ${mask(url)}\n`);
   const pool = new Pool({ connectionString: url, max: 2 });
   try {
+    const copyId = await identityOf(pool);
+    for (const other of compareWith) {
+      let id;
+      try {
+        id = await identityOfUrl(other);
+      } catch (e) {
+        throw new Error(`Không kết nối được CSDL đối chiếu ${mask(other)} để xác nhận bản sao là CSDL khác (${e instanceof Error ? e.message : e}). Dừng lại để an toàn.`);
+      }
+      if (id.key === copyId.key) throw new Error(`REHEARSAL_DATABASE_URL trỏ CÙNG cơ sở dữ liệu với ${mask(other)} (cùng định danh máy chủ "${copyId.database}") – chỉ được diễn tập trên bản sao.`);
+    }
+    console.log(`Đã xác nhận bản sao là CSDL khác (định danh ${copyId.system ? "system_identifier" : "thời điểm khởi động máy chủ"} + tên CSDL "${copyId.database}").`);
     const applied = await pool
       .query<{ n: number }>(`select count(*)::int n from drizzle.__drizzle_migrations`)
       .then((r) => r.rows[0].n)

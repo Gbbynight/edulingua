@@ -1,5 +1,28 @@
 # CHANGELOG
 
+## [0.8.5] – 16/12/2026 – Tiến độ học tập chính xác, an toàn dữ liệu, hiệu năng
+Mỗi lỗi dưới đây đã được **xác nhận bằng kiểm thử chạy trên mã v0.8.4** (kiểm thử trượt), rồi sửa (kiểm thử đạt).
+### Sửa lỗi tiến độ học tập
+- **Cộng thời gian khi học sinh không hoạt động** (truyện không có audio): `!audioRef.current?.paused` = `true` khi không có thẻ audio → luôn coi là “đang phát”. E2E: 10 phút không thao tác → v0.8.4 tạo 20 tín hiệu, v0.8.5 ≤ 4 (dừng sau 2 phút).
+- **Mất tiến độ khi nhiều câu được ghi đồng thời** (`markSentenceRead` đọc–gộp–ghi đè): 22 câu đồng thời → v0.8.4 chỉ còn 4 câu. Nay một câu lệnh nguyên tử gộp tập câu trong CSDL; “bắt đầu/xem hết” ghi đúng 1 lần.
+- **Cộng trùng thời gian khi mở nhiều tab**: 3 tín hiệu đồng thời → v0.8.4 cộng 90 giây thay vì 30. Nay khóa dòng, tab sau chỉ được cộng phần chênh lệch thời gian thực.
+- **Truyện chưa có bài tập không bao giờ “hoàn thành”** (`completed = đọc hết && có lượt làm`). Nay không yêu cầu bài tập khi truyện chưa có bài tập.
+- **Lỗi bị nuốt im lặng**: bỏ `.catch(() => {})` khi lưu tiến độ; lỗi tải bài tập trước đây làm phần bài tập biến mất như “truyện chưa có bài tập” → nay báo rõ + nút Thử lại.
+- **Lưu tạm tiến độ bằng IndexedDB** (`src/lib/progress-queue.ts`): ghi trước, gửi sau, tự đồng bộ khi có mạng; tách theo tài khoản (máy chủ từ chối 409 nếu phiên đã đổi người → không ghi nhầm); chống gửi trùng (khóa cố định, Web Locks, máy chủ idempotent; tín hiệu lưu tạm tính theo thời điểm xảy ra); chỉ lưu slug/số câu/số giây/thời điểm – **không lưu âm thanh**; tự sửa nếu CSDL cục bộ hỏng.
+- **5 trạng thái tách riêng**: Đã mở truyện • Đã xem nội dung • Đã nghe đọc mẫu • Đã luyện đọc thành tiếng • Đã hoàn thành bài tập. “Đã xem” (câu hiển thị 2,5 giây) **không còn được coi là bằng chứng đã đọc**: hoàn thành = nghe hết đọc mẫu, hoặc xem hết **và** thời gian đọc thật ≥ mức tối thiểu theo số từ (≤ 250 từ/phút); “đã nghe” chỉ tính khi phát ≥ 60% câu (tua qua không tính); ghi âm không còn tính là “đã đọc”. Giáo viên thấy cảnh báo “xem nhanh”. Excel thêm 4 cột trạng thái.
+### An toàn dữ liệu
+- `db:reset`, kiểm thử tích hợp, E2E: rào chắn chung `destructive-guard.ts` – không chỉ dựa vào `NODE_ENV`: chỉ máy chủ cục bộ (hoặc xác nhận tên CSDL), từ chối Supabase/Neon/AWS…, Vercel/production, và **CSDL có tài khoản thật** (không phải `@edulingua.local`). Phát hiện & sửa 5 kiểm thử cũ tạo tài khoản `@test.vn`.
+- `db:migration-check`: so **định danh thật của máy chủ** (system_identifier + tên CSDL) thay vì chuỗi kết nối – trỏ nhầm cùng CSDL bằng chuỗi khác (127.0.0.1/localhost, thêm tham số) bị từ chối.
+- Cập nhật học liệu không ghi đè giáo viên: mọi lệnh ghi là “so sánh rồi ghi” (giáo viên lưu xen giữa → giữ bản giáo viên, báo “đang được chỉnh sửa”); bỏ qua mục từ đã sửa tay/đã duyệt (cột mới `edited_at`, điền bù từ nhật ký) và truyện do giáo viên tạo. v0.8.4 điền lại ô giáo viên cố ý xóa – đã chứng minh bằng kiểm thử.
+- Migration `0008_progress_stages_edited` (chỉ thêm cột + điền bù), diễn tập trên bản sao CSDL v0.8.4: 22/22 bảng giữ nguyên (`docs/MIGRATION-REHEARSAL-v0.8.5.md`).
+### Hiệu năng (số liệu trong `docs/PERFORMANCE.md` mục 6)
+- Header `Server-Timing` (thời gian CSDL, số truy vấn) cho mọi API; log yêu cầu chậm; công cụ `npm run perf:seed`, `npm run perf:api`.
+- Báo cáo đọc truyện lớp 151 HS × 20 truyện × 3 lượt: tổng hợp trong SQL – 654 → 163 ms; trang giáo viên 28,6 MB → 2,1 MB HTML (chia trang 30 HS, ô bảng không dùng SVG), 2,75 → 0,39 s.
+- Ghi tiến độ: 7–9 → 3–4 truy vấn (ở trễ 100 ms: 731 → 316 ms).
+- Đo điện thoại + 3G chậm giả lập (`e2e/perf-mobile.spec.ts`): nội dung hiện ≤ 1,3 s; lần đầu trang chủ 660 KB (phông chữ 274 KB – chưa đổi vì thuộc Design System, có đề xuất).
+### Kiểm thử
+- 31 ca mới: hàng đợi lưu tạm (6), tiến độ đồng thời/nhiều tab/ngoại tuyến/truyện không bài tập/5 trạng thái/SQL = JS (9), rào chắn xóa CSDL (5), giáo viên sửa học liệu khi đang cập nhật (4), E2E mất mạng–có mạng, không hoạt động, 2 tab, đổi tài khoản cùng máy, truyện chưa có bài tập, lỗi tải bài tập (6), đo mạng yếu (1).
+
 ## [0.8.4] – 16/12/2026 – An toàn dữ liệu & triển khai thực tế
 ### An toàn dữ liệu khi cập nhật
 - **Sửa lỗi nghiêm trọng của `db:seed`**: trước đây chạy lại sẽ **ghi đè** mật khẩu, vai trò, trạng thái, họ tên của tài khoản mẫu; đặt lại giáo viên phụ trách/bỏ lưu trữ lớp mẫu; ghi đè chủ đề nói, truyện, mục từ điển, bộ đề (kể cả trạng thái xuất bản) và **xóa câu hỏi “thừa”** của bộ đề – thao tác có thể xóa dây chuyền bài làm của học sinh.

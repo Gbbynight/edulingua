@@ -84,3 +84,22 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | D6 | Kiểm tra migration v0.8.3 trên bản sao | `npm run db:migration-check`, `docs/MIGRATION-REHEARSAL-v0.8.3.md` | ✅ trên bản sao v0.8.2; 🟡 chưa chạy production (chờ đồng ý) | thủ công |
 | D7 | Đo & tối ưu tốc độ Vercel | `docs/PERFORMANCE.md`, `client.ts`, các service GV | ✅ trong mã; 🟡 cần đặt vùng Vercel trùng Supabase | đo thực tế + toàn bộ kiểm thử |
 | D8 | Hướng dẫn Supabase Storage, Azure cho người không chuyên | `docs/SETUP-*.md` | ✅ tài liệu; 🟡 chưa thử với tài khoản thật | – |
+
+## Bổ sung v0.8.5 – Tiến độ, an toàn dữ liệu, hiệu năng
+| Mã | Yêu cầu | Vị trí | Trạng thái | Kiểm thử |
+|---|---|---|---|---|
+| P1 | Không cộng thời gian khi audioRef null | `StoryReader.tsx` | ✅ | E2E `progress-offline` (trượt trên v0.8.4) |
+| P2 | Ghi câu đồng thời không mất/không lặp | `story.service.ts` `markSentences` | ✅ | integration `progress-concurrency` |
+| P3 | Nhiều tab không cộng trùng | `addReadingTime` | ✅ | integration + E2E |
+| P4 | Truyện không bài tập được hoàn thành | `summarize()` | ✅ | integration + E2E |
+| P5 | Không nuốt lỗi lưu tiến độ | `progress-queue.ts`, `StoryExercises.tsx` | ✅ | unit + E2E |
+| P6 | IndexedDB lưu tạm, đồng bộ, chống trùng, tách tài khoản, không lưu ghi âm | `progress-queue.ts`, API 409 | ✅ | unit + E2E |
+| P7 | 5 trạng thái; “đã xem” không phải bằng chứng đã đọc | `summarize()`, `ReadingStages.tsx`, Excel | ✅ | integration + E2E |
+| S1 | Reset chỉ trên CSDL dev/test xác nhận | `destructive-guard.ts` | ✅ | integration `destructive-guard` |
+| S2 | migration-check không chỉ so chuỗi | `db-identity.ts` | ✅ | integration + diễn tập |
+| S3 | Không ghi đè học liệu GV đang sửa | `update-content.ts`, `vocab-import.ts`, `edited_at` | ✅ | integration `content-update-concurrency` |
+| H1 | Đo thời gian từng API | `Server-Timing`, `perf:api` | ✅ (giả lập trễ); 🟡 Vercel sau triển khai | đo |
+| H2 | Số truy vấn CSDL | `query-stats.ts` | ✅ | đo |
+| H3 | Báo cáo GV nhiều HS/truyện/lượt | tổng hợp SQL, chia trang | ✅ | integration SQL = JS + đo |
+| H4 | Hạn chế dữ liệu không cần thiết | chia trang, bỏ SVG ô bảng, results chỉ lượt gần nhất | ✅; 🟡 phông chữ (đề xuất) | đo |
+| H5 | Mạng yếu/di động | `e2e/perf-mobile.spec.ts` | ✅ giả lập DevTools; 🟡 chưa đo thiết bị thật | E2E |

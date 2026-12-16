@@ -2,22 +2,27 @@
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { Pause, Play, Mic, RotateCcw, Headphones, Info } from "lucide-react";
 import { estimateWordTimes, parseStory, wordAt, wordIndexAtChar, type Sentence } from "@/lib/story-text";
-import { apiFetch } from "@/lib/client-api";
+import { createProgressQueue, type ProgressQueue, type QueueStatus } from "@/lib/progress-queue";
 import { WordPopup } from "./WordPopup";
 import { ReadAloudPanel } from "./ReadAloudPanel";
 
 type Props = {
   slug: string;
+  /** Tài khoản đang đọc – hàng đợi tiến độ lưu tạm được tách theo tài khoản. */
+  userId: string;
   body: string;
   hasAudio: boolean;
+  /** Câu đã xem (hiển thị trên màn hình). */
   initialRead: number[];
+  /** Câu đã nghe đọc mẫu. */
+  initialListened?: number[];
   ai: { configured: boolean; message: string };
 };
 
 const RATES = [0.8, 1, 1.2] as const;
 const noop = () => () => {};
 
-export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
+export function StoryReader({ slug, userId, body, hasAudio, initialRead, initialListened = [], ai }: Props) {
   const story = useMemo(() => parseStory(body), [body]);
   const ttsSupported = useSyncExternalStore(noop, () => "speechSynthesis" in window, () => null);
   const [rate, setRate] = useState<(typeof RATES)[number]>(1);
@@ -25,6 +30,8 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
   const [word, setWord] = useState(-1);
   const [sentence, setSentence] = useState(-1);
   const [read, setRead] = useState<Set<number>>(() => new Set(initialRead));
+  const [listened, setListened] = useState<Set<number>>(() => new Set(initialListened));
+  const [sync, setSync] = useState<QueueStatus>({ pending: 0, state: "idle", message: null });
   const [popup, setPopup] = useState<{ word: string; index: number; sentence: number; rect: DOMRect } | null>(null);
   const [practice, setPractice] = useState<{ sentence: number; word?: number } | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -34,16 +41,70 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
 
   const sentenceOfWord = useCallback((w: number) => story.sentences.findIndex((s) => w >= s.startWord && w < s.startWord + s.words.length), [story]);
 
+  // Hàng đợi tiến độ: lưu tạm IndexedDB → gửi máy chủ → tự gửi lại khi có mạng (không nuốt lỗi)
+  const queueRef = useRef<ProgressQueue | null>(null);
+  useEffect(() => {
+    const q = createProgressQueue({ userId });
+    queueRef.current = q;
+    const off = q.subscribe(setSync);
+    void q.refreshPending().then(() => q.flush());
+    const retry = () => void q.flush();
+    window.addEventListener("online", retry);
+    const onVisible = () => document.visibilityState === "visible" && retry();
+    document.addEventListener("visibilitychange", onVisible);
+    const t = setInterval(retry, 30_000);
+    return () => {
+      off();
+      clearInterval(t);
+      window.removeEventListener("online", retry);
+      document.removeEventListener("visibilitychange", onVisible);
+      queueRef.current = null;
+    };
+  }, [userId]);
+  const track = useCallback((i: Parameters<ProgressQueue["enqueue"]>[0]) => void queueRef.current?.enqueue(i), []);
+
   const readRef = useRef<Set<number>>(new Set(initialRead));
+  const listenedRef = useRef<Set<number>>(new Set(initialListened));
   const sentenceRef = useRef(-1);
+  /** Câu đã XEM trên màn hình (chỉ là dấu hiệu, không phải bằng chứng đã đọc). */
   const markRead = useCallback(
     (i: number) => {
       if (i < 0 || readRef.current.has(i)) return;
       readRef.current.add(i);
       setRead(new Set(readRef.current));
-      void apiFetch(`/api/v1/stories/${slug}/progress`, { method: "POST", json: { sentenceIndex: i } }).catch(() => {});
+      track({ slug, kind: "view", sentence: i });
     },
-    [slug],
+    [slug, track],
+  );
+  /** Câu đã NGHE đọc mẫu trọn vẹn. */
+  const markListened = useCallback(
+    (i: number) => {
+      if (i < 0 || listenedRef.current.has(i)) return;
+      listenedRef.current.add(i);
+      setListened(new Set(listenedRef.current));
+      track({ slug, kind: "listen", sentence: i });
+    },
+    [slug, track],
+  );
+  // Audio giáo viên: chỉ tính "đã nghe" khi phần đã phát của câu ≥ 60% độ dài câu (tua qua không tính)
+  const sentenceStartRef = useRef<number | null>(null);
+  const sentenceDuration = useCallback(
+    (si: number) => {
+      const s = story.sentences[si];
+      const t = timesRef.current;
+      if (!s || !t.length) return 0;
+      const start = t[s.startWord] ?? 0;
+      const end = t[s.startWord + s.words.length] ?? audioRef.current?.duration ?? start;
+      return Math.max(0, end - start);
+    },
+    [story],
+  );
+  const finishSentence = useCallback(
+    (si: number, at: number) => {
+      const from = sentenceStartRef.current;
+      if (si >= 0 && from !== null && at - from >= 0.6 * sentenceDuration(si)) markListened(si);
+    },
+    [markListened, sentenceDuration],
   );
 
   // ---------- Chế độ 1: file audio của giáo viên (mốc thời gian ước lượng) ----------
@@ -53,10 +114,13 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
     const w = wordAt(timesRef.current, a.currentTime);
     setWord(w);
     const si = w >= 0 ? sentenceOfWord(w) : -1;
-    if (sentenceRef.current >= 0 && si !== sentenceRef.current && si > sentenceRef.current) markRead(sentenceRef.current);
+    if (si !== sentenceRef.current) {
+      if (si > sentenceRef.current) finishSentence(sentenceRef.current, a.currentTime);
+      sentenceStartRef.current = si >= 0 ? a.currentTime : null;
+    }
     sentenceRef.current = si;
     setSentence(si);
-  }, [markRead, sentenceOfWord]);
+  }, [finishSentence, sentenceOfWord]);
 
   useEffect(() => {
     const a = audioRef.current;
@@ -111,7 +175,7 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
         u.onend = () => {
           if (state.timer) clearInterval(state.timer);
           if (state.cancelled) return;
-          markRead(i);
+          markListened(i);
           speakOne(i + 1);
         };
         u.onerror = () => {
@@ -123,27 +187,33 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
       setPlaying(true);
       speakOne(start);
     },
-    [markRead, rate, stopTts, story],
+    [markListened, rate, stopTts, story],
   );
 
   // Ghi nhận mở truyện + thời gian đọc thực tế (chỉ khi trang đang hiển thị và học sinh có thao tác trong 2 phút gần nhất)
   useEffect(() => {
-    void apiFetch(`/api/v1/stories/${slug}/progress`, { method: "POST", json: { event: "open" } }).catch(() => {});
+    track({ slug, kind: "open" });
     let lastInput = Date.now();
     const bump = () => (lastInput = Date.now());
     const evts = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
     evts.forEach((e) => window.addEventListener(e, bump, { passive: true }));
     const timer = setInterval(() => {
-      const active = document.visibilityState === "visible" && (Date.now() - lastInput < 120_000 || !audioRef.current?.paused || window.speechSynthesis?.speaking);
-      if (active) void apiFetch(`/api/v1/stories/${slug}/progress`, { method: "POST", json: { seconds: 30 } }).catch(() => {});
+      // Chỉ tính khi trang hiển thị VÀ (có thao tác trong 2 phút HOẶC đang thật sự phát đọc mẫu).
+      // Truyện không có audio: audioRef.current = null → KHÔNG được coi là "đang phát" (lỗi v0.8.4).
+      const a = audioRef.current;
+      const audioPlaying = a !== null && !a.paused && !a.ended;
+      const ttsSpeaking = typeof window.speechSynthesis !== "undefined" && window.speechSynthesis.speaking;
+      const active = document.visibilityState === "visible" && (Date.now() - lastInput < 120_000 || audioPlaying || ttsSpeaking);
+      if (active) track({ slug, kind: "seconds", seconds: 30 });
     }, 30_000);
     return () => {
       clearInterval(timer);
       evts.forEach((e) => window.removeEventListener(e, bump));
     };
-  }, [slug]);
+  }, [slug, track]);
 
-  // Đọc thầm: câu hiển thị trên màn hình ≥ 2,5 giây được tính là đã đọc
+  // Đã XEM: câu hiển thị trên màn hình ≥ 2,5 giây – chỉ là dấu hiệu đã xem nội dung, không phải bằng chứng đã đọc
+  // (giáo viên xem thêm thời gian đọc thực tế, nghe đọc mẫu, ghi âm, bài tập)
   const articleRef = useRef<HTMLElement | null>(null);
   useEffect(() => {
     const el = articleRef.current;
@@ -232,6 +302,12 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
 
   const canPlay = hasAudio || ttsSupported !== false;
   const pct = Math.round((read.size / story.sentences.length) * 100);
+  const syncNote =
+    sync.state === "offline" || sync.state === "session" || sync.state === "error"
+      ? sync.message
+      : sync.pending > 0
+        ? `Đang lưu ${sync.pending} mục tiến độ…`
+        : null;
 
   return (
     <div className="flex flex-col gap-4">
@@ -256,8 +332,13 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
         </span>
         <div className="ml-auto flex items-center gap-2 text-xs font-semibold text-ink-muted" data-testid="read-progress">
           <div className="h-2 w-24 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-aurora-teal" style={{ width: `${pct}%` }} /></div>
-          Đã đọc {read.size}/{story.sentences.length} câu
+          Đã xem {read.size}/{story.sentences.length} câu{listened.size ? ` • đã nghe ${listened.size}` : ""}
         </div>
+        {syncNote && (
+          <p role="status" className={`w-full text-xs font-semibold ${sync.state === "idle" || sync.state === "syncing" ? "text-ink-muted" : "text-amber-700"}`} data-testid="progress-sync" data-state={sync.state}>
+            {syncNote}
+          </p>
+        )}
         {hasAudio && (
           <audio
             ref={audioRef}
@@ -278,10 +359,14 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
               rafRef.current = requestAnimationFrame(loop);
             }}
             onPause={() => setPlaying(false)}
-            onSeeked={tick}
+            onSeeking={() => (sentenceStartRef.current = null)}
+            onSeeked={() => {
+              tick();
+              if (audioRef.current) sentenceStartRef.current = audioRef.current.currentTime;
+            }}
             onEnded={() => {
               setPlaying(false);
-              markRead(sentenceRef.current);
+              finishSentence(sentenceRef.current, audioRef.current?.duration ?? 0);
               sentenceRef.current = -1;
               setWord(-1);
               setSentence(-1);
@@ -353,7 +438,7 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
           ai={ai}
           onClose={() => setPractice(null)}
           onPracticeWord={(w) => setPractice({ sentence: practice.sentence, word: w })}
-          onRecorded={() => markRead(practice.sentence)}
+          onRecorded={() => undefined /* bản ghi được tính riêng ở "Đã luyện đọc thành tiếng" (máy chủ) */}
           stopPlayback={() => {
             if (hasAudio) audioRef.current?.pause();
             else {

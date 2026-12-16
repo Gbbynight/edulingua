@@ -79,7 +79,7 @@ describe("Đồng bộ trạng thái đọc & thời gian đọc", () => {
     const b = await st.addReadingTime(db, ids["hs.minhanh"], "the-windmill-dream", 30, new Date(t0.getTime() + 5000));
     expect(b.added).toBe(5); // gửi dồn dập → chỉ tính 5 giây thực
     const c = await st.addReadingTime(db, ids["hs.minhanh"], "the-windmill-dream", 120, new Date(t0.getTime() + 600_000));
-    expect(c).toEqual({ added: 60, total: 95 });
+    expect(c).toMatchObject({ added: 60, total: 95 });
   });
 });
 
@@ -90,7 +90,9 @@ describe("Giáo viên – kết quả đọc truyện của lớp", () => {
     expect(r.students.map((s) => s.fullName)).toEqual(["Lê Minh Anh"]);
     const crow = r.stories.find((s) => s.slug === "the-clever-crow")!;
     expect(r.students[0].stories[crow.id]).toMatchObject({
-      status: "OPENED", statusVi: "Đã mở truyện", attempts: 1, improvement: null,
+      // v0.8.5: đã nộp bài tập (dù chưa xem/nghe truyện) → "Đang học"; 5 trạng thái tách riêng
+      status: "IN_PROGRESS", statusVi: "Đang học", attempts: 1, improvement: null, completed: false,
+      stages: { opened: true, exercises: { available: true, done: true }, listened: { count: 0 } },
       latest: { score: 8, maxScore: 9, hasRetell: true, reviewed: false, comprehension: { correct: 5, total: 5 }, vocabulary: { correct: 3, total: 4 } },
       best: { score: 8, maxScore: 9 },
     });
@@ -144,11 +146,13 @@ describe("Giáo viên – kết quả đọc truyện của lớp", () => {
     ws.eachRow((row, n) => n > 4 && rows.push(row.values as unknown[]));
     const crowRow = rows.find((v) => v[2] === "The Clever Crow")!;
     expect(crowRow[1]).toBe("Lê Minh Anh");
-    expect(crowRow[7]).toBe(2);
-    expect(crowRow[8]).toBe("5/5");
-    expect(crowRow[11]).toBe("9/9");
-    expect(crowRow[14]).toBe("Chưa chấm");
-    expect(String(crowRow[19])).toContain("tiến bộ về từ nối");
+    expect(crowRow[7]).toBe("Đã nộp"); // Bài tập
+    expect(crowRow[8]).toBe("Chưa"); // Hoàn thành (chưa xem/nghe hết truyện)
+    expect(crowRow[10]).toBe(2); // Số lần làm bài
+    expect(crowRow[11]).toBe("5/5");
+    expect(crowRow[14]).toBe("9/9");
+    expect(crowRow[17]).toBe("Chưa chấm");
+    expect(String(crowRow[22])).toContain("tiến bộ về từ nối");
     await expect(svc.exportClassStoryReport(db, T2(), classId)).rejects.toMatchObject({ status: 404 });
   });
 

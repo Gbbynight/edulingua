@@ -105,7 +105,7 @@ async function dupCheck(db: DB, headword: string, pos: string, exceptId?: string
 export async function createVocabEntry(db: DB, actor: Actor, input: VocabEntryInput) {
   assertPropose(actor);
   await dupCheck(db, input.headword, input.partOfSpeech);
-  const [row] = await db.insert(E).values({ ...input, source: "manual", reviewed: false }).returning();
+  const [row] = await db.insert(E).values({ ...input, source: "manual", reviewed: false, editedAt: new Date(), editedBy: actor.id }).returning();
   await audit(db, { actorId: actor.id, action: "vocab.create", subject: `${row.headword} (${row.partOfSpeech})` });
   return row;
 }
@@ -136,7 +136,7 @@ export async function updateVocabEntry(db: DB, actor: Actor, id: string, patch: 
   const reset = cur.reviewed && !can(actor.role, "content.moderate");
   const [row] = await db
     .update(E)
-    .set({ ...set, ...(reset ? { reviewed: false, reviewedAt: null, reviewedBy: null } : {}), updatedAt: new Date() })
+    .set({ ...set, ...(reset ? { reviewed: false, reviewedAt: null, reviewedBy: null } : {}), updatedAt: new Date(), editedAt: new Date(), editedBy: actor.id })
     .where(eq(E.id, id))
     .returning();
   await audit(db, { actorId: actor.id, action: "vocab.update", subject: `${row.headword} (${row.partOfSpeech})`, meta: { changes, reviewReset: reset } });

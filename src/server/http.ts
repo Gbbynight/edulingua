@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { serverTiming, withQueryStats } from "./db/query-stats";
 import { ZodError } from "zod";
 import { getDb, type DB } from "./db/client";
 import { SESSION_COOKIE, validateSessionToken, type SessionUser } from "./auth/session";
@@ -50,6 +51,9 @@ type PublicCtx<P> = { req: NextRequest; db: DB; user: SessionUser | null; params
 
 type Options = { permission?: Permission; public?: false } | { public: true; permission?: undefined };
 
+/** Yêu cầu API chậm hơn ngưỡng này (ms) được ghi log kèm số truy vấn – xem trong Vercel → Logs. */
+const SLOW_MS = Number(process.env.SLOW_REQUEST_MS ?? 1000);
+
 /**
  * Bọc Route Handler: kiểm tra Origin, phiên đăng nhập, quyền RBAC và chuẩn hóa lỗi.
  */
@@ -62,6 +66,22 @@ export function api<P = Record<string, string>>(
   handler: (ctx: Ctx<P>) => Promise<Response>,
 ): (req: NextRequest, ctx: { params: Promise<P> }) => Promise<Response>;
 export function api<P>(options: Options, handler: (ctx: never) => Promise<Response>) {
+  const inner = innerApi<P>(options, handler);
+  return async (req: NextRequest, routeCtx: { params: Promise<P> }) => {
+    const t0 = performance.now();
+    const { result: res, stats } = await withQueryStats(() => inner(req, routeCtx));
+    const total = performance.now() - t0;
+    try {
+      res.headers.set("Server-Timing", serverTiming(stats, total));
+    } catch {
+      /* header bất biến (vd. Response.redirect) – bỏ qua việc gắn số đo, không ảnh hưởng dữ liệu */
+    }
+    if (total > SLOW_MS) console.warn(`[api] chậm ${req.method} ${req.nextUrl.pathname}: ${total.toFixed(0)} ms, ${stats.queries} truy vấn, CSDL ${stats.dbMs.toFixed(0)} ms`);
+    return res;
+  };
+}
+
+function innerApi<P>(options: Options, handler: (ctx: never) => Promise<Response>) {
   return async (req: NextRequest, routeCtx: { params: Promise<P> }) => {
     try {
       if (UNSAFE.has(req.method) && !isSameOrigin(req)) {

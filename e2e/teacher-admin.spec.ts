@@ -34,7 +34,7 @@ test("quản trị viên cấp tài khoản giáo viên, khóa / mở khóa, xem
   await login(page, ACCOUNTS.admin);
   await expect(page.getByTestId("rbac-matrix")).toBeVisible();
   await page.goto("/admin/users");
-  const email = `gv.moi.${Date.now()}@test.vn`;
+  const email = `gv.moi.${Date.now()}@edulingua.local`;
   await page.getByLabel("Họ tên").fill("Vũ Thị Mới");
   await page.getByLabel("Email").fill(email);
   await page.getByLabel("Mật khẩu tạm").fill("tamThoi2026");

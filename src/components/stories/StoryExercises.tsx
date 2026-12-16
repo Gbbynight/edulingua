@@ -32,6 +32,8 @@ function targetWord(it: PublicItem, rv?: Review[string]) {
 
 export function StoryExercises({ slug, imageKey }: { slug: string; imageKey?: string | null }) {
   const [ex, setEx] = useState<Ex | null | undefined>(undefined);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [reload, setReload] = useState(0);
   const [attempts, setAttempts] = useState<Attempt[]>([]);
   const [review, setReview] = useState<Review | null>(null);
   const [shown, setShown] = useState<Attempt | null>(null); // lượt đang xem kết quả
@@ -52,19 +54,31 @@ export function StoryExercises({ slug, imageKey }: { slug: string; imageKey?: st
     apiFetch<{ exercises: Ex | null; attempts: Attempt[]; review: Review | null }>(`/api/v1/stories/${slug}/exercises`)
       .then((r) => {
         if (!alive) return;
+        setLoadError(null);
         setEx(r.exercises);
         setAttempts(r.attempts);
         setReview(r.review);
         if (r.attempts.length) setShown(r.attempts[0]);
       })
-      .catch(() => alive && setEx(null));
+      // Lỗi tải ≠ "truyện chưa có bài tập": báo rõ và cho thử lại (không ẩn phần bài tập)
+      .catch((e: unknown) => {
+        if (!alive) return;
+        setLoadError(e instanceof Error ? e.message : "Không tải được bài tập.");
+      });
     return () => {
       alive = false;
       handle.current?.cancel();
     };
-  }, [slug]);
+  }, [slug, reload]);
 
   const items = useMemo(() => (ex ? [...ex.comprehension, ...ex.vocabulary] : []), [ex]);
+  if (loadError && ex === undefined)
+    return (
+      <div role="alert" className="card flex flex-wrap items-center gap-3 border-amber-200 bg-amber-50 p-4 text-sm text-amber-900" data-testid="exercises-load-error">
+        <span>Chưa tải được bài tập: {loadError}</span>
+        <button type="button" className="btn-ghost px-3 py-1.5 text-xs" onClick={() => setReload((n) => n + 1)}>Thử lại</button>
+      </div>
+    );
   if (ex === undefined) return <p className="text-sm text-ink-muted">Đang tải bài tập…</p>;
   if (ex === null) return null;
 

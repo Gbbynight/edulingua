@@ -87,7 +87,7 @@ export async function getStoryBySlug(db: DB, user: Actor, slug: string) {
   return {
     id: s.id, slug: s.slug, title: s.title, titleVi: s.titleVi, readingLevel: s.readingLevel, cefrRange: s.cefrRange,
     summaryVi: s.summaryVi, imageKey: s.imageKey, status: s.status, body: s.body, source: s.source,
-    hasAudio: Boolean(s.audioPath), sentencesRead: p?.sentencesRead ?? [],
+    hasAudio: Boolean(s.audioPath), sentencesRead: p?.sentencesRead ?? [], sentencesListened: p?.sentencesListened ?? [],
   };
 }
 
@@ -157,60 +157,106 @@ async function loadReadableStory(db: DB, user: Actor, slug: string) {
   return { ...s, parsed: parseStory(s.body) };
 }
 
-export async function markSentenceRead(db: DB, userId: string, slug: string, sentenceIndex: number) {
+export type ProgressVia = "view" | "listen";
+
+/**
+ * Ghi nhận câu đã XEM (hiển thị trên màn hình) hoặc đã NGHE đọc mẫu – an toàn khi nhiều yêu cầu đến đồng thời.
+ * MỘT câu lệnh nguyên tử (INSERT … ON CONFLICT DO UPDATE): PostgreSQL khóa dòng và GỘP tập câu ngay trong CSDL
+ * (hợp với giá trị mới nhất, không ghi đè) → không mất câu nào; chỉ 1 lượt đi–về.
+ * "Bắt đầu" ghi khi dòng vừa được tạo (xmax = 0); "xem hết" ghi khi completed_at vừa được đặt trong chính câu lệnh này.
+ */
+export async function markSentences(db: DB, userId: string, slug: string, indexes: number[], via: ProgressVia = "view") {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
   const total = s.parsed.sentences.length;
-  if (sentenceIndex >= total) throw new ApiError(422, "VALIDATION", "Câu không tồn tại.");
-  const [cur] = await db.select().from(storyProgress).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
-  const read = [...new Set([...(cur?.sentencesRead ?? []), sentenceIndex])].sort((a, b) => a - b);
-  const completedAt = read.length >= total ? (cur?.completedAt ?? new Date()) : null;
-  const now = new Date();
-  await db
-    .insert(storyProgress)
-    .values({ userId, storyId: s.id, sentencesRead: read, totalSentences: total, completedAt, openedAt: now, lastActiveAt: now })
-    .onConflictDoUpdate({
-      target: [storyProgress.userId, storyProgress.storyId],
-      set: { sentencesRead: read, totalSentences: total, completedAt, openedAt: cur?.openedAt ?? now, updatedAt: now },
-    });
-  if (!cur) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
-  if (completedAt && !cur?.completedAt) await recordActivity(db, userId, "STORIES", "story.complete", { resourceRef: s.slug });
-  return { read: read.length, total, completed: Boolean(completedAt) };
+  const add = [...new Set(indexes)].sort((x, y) => x - y);
+  if (!add.length || add.some((i) => !Number.isInteger(i) || i < 0 || i >= total)) throw new ApiError(422, "VALIDATION", "Câu không tồn tại.");
+  const arr = sql`array[${sql.join(add.map((i) => sql`${i}`), sql`, `)}]::integer[]`;
+  const empty = sql`'{}'::integer[]`;
+  const merge = (col: "sentences_read" | "sentences_listened") =>
+    sql`(select coalesce(array_agg(distinct x order by x), '{}') from unnest(story_progress.${sql.raw(col)} || excluded.${sql.raw(col)}) as x where x < ${total})`;
+  const viewedNew = via === "view" ? arr : empty;
+  const listenedNew = via === "listen" ? arr : empty;
+  const res = await db.execute(sql`
+    insert into story_progress (user_id, story_id, sentences_read, sentences_listened, total_sentences, opened_at, last_active_at, completed_at, updated_at)
+    values (${userId}, ${s.id}, ${viewedNew}, ${listenedNew}, ${total}, now(), now(), case when cardinality(${viewedNew}) >= ${total} then now() end, now())
+    on conflict (user_id, story_id) do update set
+      sentences_read = ${merge("sentences_read")},
+      sentences_listened = ${merge("sentences_listened")},
+      total_sentences = ${total},
+      opened_at = coalesce(story_progress.opened_at, now()),
+      completed_at = coalesce(story_progress.completed_at, case when cardinality(${merge("sentences_read")}) >= ${total} then now() end),
+      updated_at = now()
+    returning (xmax = 0) as created, cardinality(sentences_read) as viewed, cardinality(sentences_listened) as listened,
+      (completed_at is not null and completed_at = now()) as just_viewed_all`);
+  const r = res.rows[0] as { created: boolean; viewed: number; listened: number; just_viewed_all: boolean };
+  if (r.created) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
+  if (r.just_viewed_all) await recordActivity(db, userId, "STORIES", "story.complete", { resourceRef: s.slug });
+  const viewed = Number(r.viewed);
+  return { read: viewed, viewed, listened: Number(r.listened), total, completed: viewed >= total };
 }
 
-/** Ghi nhận học sinh đã mở truyện (trang đọc hoặc khi nộp bài tập) – tạo dòng tiến độ nếu chưa có. */
+/** Tương thích API cũ: một câu, mặc định "đã xem". */
+export async function markSentenceRead(db: DB, userId: string, slug: string, sentenceIndex: number, via: ProgressVia = "view") {
+  return markSentences(db, userId, slug, [sentenceIndex], via);
+}
+
+/** Ghi nhận học sinh đã mở truyện (trang đọc hoặc khi nộp bài tập) – tạo dòng tiến độ nếu chưa có. Đồng thời an toàn. */
 export async function openStory(db: DB, userId: string, slug: string) {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
   const now = new Date();
-  const [cur] = await db.select().from(storyProgress).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
-  if (!cur) {
+  const created = await db
+    .insert(storyProgress)
+    .values({ userId, storyId: s.id, sentencesRead: [], totalSentences: s.parsed.sentences.length, openedAt: now })
+    .onConflictDoNothing()
+    .returning({ userId: storyProgress.userId });
+  if (created.length) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
+  else
     await db
-      .insert(storyProgress)
-      .values({ userId, storyId: s.id, sentencesRead: [], totalSentences: s.parsed.sentences.length, openedAt: now })
-      .onConflictDoNothing();
-    await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
-  } else if (!cur.openedAt) {
-    await db.update(storyProgress).set({ openedAt: now }).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
-  }
+      .update(storyProgress)
+      .set({ openedAt: now })
+      .where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id), sql`${storyProgress.openedAt} is null`));
   return { opened: true };
 }
 
 export const READING_HEARTBEAT_MAX = 60;
+/** Tín hiệu lưu tạm khi mất mạng được chấp nhận trong 72 giờ. */
+export const READING_OFFLINE_MAX_AGE_MS = 72 * 3600 * 1000;
 
 /**
  * Cộng thời gian đọc thực tế. Trình duyệt gửi mỗi 30 giây khi trang truyện đang hiển thị và học sinh có thao tác.
- * Chống cộng khống: mỗi lần tối đa 60 giây và không vượt quá thời gian thực đã trôi qua kể từ lần gửi trước.
+ * Chống cộng khống & cộng trùng (nhiều tab, gửi lại khi có mạng):
+ *  - mỗi tín hiệu tối đa 60 giây và không vượt quá thời gian thực kể từ tín hiệu trước (last_active_at);
+ *  - khóa dòng trong giao dịch → các tab gửi đồng thời được xử lý lần lượt, tab sau chỉ được cộng phần chênh lệch;
+ *  - tín hiệu lưu tạm (ageMs = đã xảy ra cách đây bao lâu, đo bằng đồng hồ của chính trình duyệt nên không lệch giờ)
+ *    được tính theo thời điểm xảy ra; tín hiệu cũ hơn tín hiệu đã ghi → cộng 0 (gửi lại không bị tính 2 lần).
  */
-export async function addReadingTime(db: DB, userId: string, slug: string, seconds: number, now = new Date()) {
+export async function addReadingTime(db: DB, userId: string, slug: string, seconds: number, now = new Date(), ageMs = 0) {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
-  await openStory(db, userId, slug);
-  const [cur] = await db.select().from(storyProgress).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
-  const elapsed = cur.lastActiveAt ? Math.floor((now.getTime() - cur.lastActiveAt.getTime()) / 1000) : READING_HEARTBEAT_MAX;
-  const add = Math.max(0, Math.min(Math.floor(seconds), READING_HEARTBEAT_MAX, elapsed));
-  await db
-    .update(storyProgress)
-    .set({ secondsSpent: sql`${storyProgress.secondsSpent} + ${add}`, lastActiveAt: now })
-    .where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
-  return { added: add, total: cur.secondsSpent + add };
+  if (ageMs < 0 || ageMs > READING_OFFLINE_MAX_AGE_MS) return { added: 0, total: null as number | null, ignored: true };
+  const at = new Date(now.getTime() - Math.floor(ageMs));
+  const created = await db
+    .insert(storyProgress)
+    .values({ userId, storyId: s.id, sentencesRead: [], totalSentences: s.parsed.sentences.length, openedAt: now })
+    .onConflictDoNothing()
+    .returning({ userId: storyProgress.userId });
+  if (created.length) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
+  // Một câu lệnh: khóa dòng (FOR UPDATE trong CTE) → tab gửi đồng thời chờ nhau và thấy last_active_at mới nhất
+  const sec = Math.floor(seconds);
+  const atIso = at.toISOString();
+  const res = await db.execute(sql`
+    with cur as (
+      select seconds_spent, last_active_at from story_progress where user_id = ${userId} and story_id = ${s.id} for update
+    )
+    update story_progress p set
+      seconds_spent = p.seconds_spent + greatest(0, least(${sec}, ${READING_HEARTBEAT_MAX},
+        coalesce(floor(extract(epoch from (${atIso}::timestamptz - p.last_active_at)))::int, ${READING_HEARTBEAT_MAX}))),
+      last_active_at = greatest(coalesce(p.last_active_at, ${atIso}::timestamptz), ${atIso}::timestamptz),
+      opened_at = coalesce(p.opened_at, ${now.toISOString()}::timestamptz)
+    from cur
+    where p.user_id = ${userId} and p.story_id = ${s.id}
+    returning p.seconds_spent as total, p.seconds_spent - cur.seconds_spent as added`);
+  const r = res.rows[0] as { total: number; added: number };
+  return { added: Number(r.added), total: Number(r.total), ignored: false };
 }
 
 function publicRecording(r: typeof storyRecordings.$inferSelect) {

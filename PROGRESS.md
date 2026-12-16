@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **16/12/2026** • Phiên bản: **0.8.4** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai)**
+Cập nhật: **16/12/2026** • Phiên bản: **0.8.5** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -10,7 +10,15 @@ Cập nhật: **16/12/2026** • Phiên bản: **0.8.4** • Giai đoạn hiện
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## Kết quả kiểm thử mới nhất (v0.8.4)
+## Kết quả kiểm thử mới nhất (v0.8.5)
+Lint ✅ • TypeScript ✅ • Build ✅ (0 cảnh báo) • Unit 89/89 ✅ • Integration 87/87 ✅ • E2E 43/43 ✅ (desktop + mobile 390px) • **Tổng 219/219** (188 ca v0.8.4 chạy lại + 31 ca mới). Diễn tập migration 0008 trên bản sao CSDL v0.8.4: ✅.
+
+## v0.8.5 – Tiến độ học tập chính xác, an toàn dữ liệu, hiệu năng
+**Đã làm & kiểm chứng (kiểm thử trượt trên v0.8.4, đạt trên v0.8.5):** không cộng thời gian khi không hoạt động; không mất câu khi ghi đồng thời; không cộng trùng nhiều tab; truyện chưa có bài tập được tính hoàn thành; lưu tạm IndexedDB + tự đồng bộ + tách tài khoản; 5 trạng thái học truyện; rào chắn reset/kiểm thử; migration-check so định danh máy chủ; cập nhật học liệu không ghi đè giáo viên; báo cáo lớp lớn nhanh hơn 4 lần, trang nhẹ hơn 13 lần.
+**Chỉ đo trong môi trường giả lập:** độ trễ CSDL (bộ trễ 100 ms), 3G/CPU chậm (Chrome DevTools), dữ liệu lớn (giả lập). Chưa đo trên Vercel bản mới (chưa triển khai).
+**Chưa làm (chờ nhà trường):** chưa chạy gì trên CSDL production; chưa triển khai v0.8.3–v0.8.5 lên Vercel; chưa đặt vùng Vercel trùng Supabase; chưa giảm phông chữ (cần đồng ý vì đổi giao diện); chưa có khóa Azure/Supabase Storage thật.
+
+## Kết quả kiểm thử v0.8.4
 Lint ✅ • TypeScript ✅ • Build ✅ (0 cảnh báo) • Unit 83/83 ✅ • Integration 69/69 ✅ • E2E 36/36 ✅ • **Tổng 188/188** (181 ca cũ + 7 ca mới bảo toàn dữ liệu). Diễn tập migration 0007 trên bản sao CSDL v0.8.2: ✅ không mất dữ liệu.
 
 ## v0.8.4 – An toàn dữ liệu & triển khai thực tế

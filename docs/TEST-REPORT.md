@@ -1,6 +1,42 @@
 # TEST-REPORT – Báo cáo kiểm thử
 
-## Lần chạy mới nhất – v0.8.4 (16/12/2026)
+## Lần chạy mới nhất – v0.8.5 (16/12/2026)
+| Hạng mục | Kết quả |
+|---|---|
+| Lint, TypeScript strict, Build production | ✅ 0 lỗi, 0 cảnh báo |
+| Unit | ✅ 89/89 (thêm `progress-queue.test.ts` 6 ca: mất mạng → lưu tạm → có mạng gửi đủ & không gửi lại; đổi tài khoản; nhiều tab; 404 bỏ & báo; 5xx giữ lại; không lưu dữ liệu nhạy cảm) |
+| Integration | ✅ 87/87 (thêm `progress-concurrency` 9, `destructive-guard` 5, `content-update-concurrency` 4) |
+| E2E | ✅ 43/43 (thêm `progress-offline.spec.ts` 6, `perf-mobile.spec.ts` 1) |
+
+**Tổng: 219 ca, 219 đạt** (188 ca v0.8.4 chạy lại; vài ca cũ cập nhật theo thay đổi có chủ đích: nhãn “Đã xem”, trạng thái “Đang học”, cột Excel mới, dữ liệu kiểm thử dùng `@edulingua.local`).
+
+**Kiểm chứng hai chiều** (kiểm thử chạy trên mã v0.8.4 → trượt; trên v0.8.5 → đạt):
+| Lỗi | v0.8.4 | v0.8.5 |
+|---|---|---|
+| 22 câu ghi đồng thời | còn 4 câu (`[0,3,7,13]`) | đủ 22, bắt đầu/xem hết 1 lần |
+| 3 tab gửi thời gian cùng lúc | +90 giây | +30 giây |
+| Truyện chưa có bài tập, nghe hết | không hoàn thành | hoàn thành |
+| 10 phút không thao tác (truyện không audio) | 20 tín hiệu thời gian | ≤ 4 |
+| Giáo viên xóa trắng ví dụ mục từ → cập nhật học liệu | điền lại | giữ trống |
+
+Lỗi phát hiện ở đợt này:
+| # | Lỗi | Cách sửa |
+|---|---|---|
+| 36 | Cộng thời gian khi không hoạt động (audioRef null) | Kiểm tra thẻ audio tồn tại & đang phát |
+| 37 | Mất câu khi ghi đồng thời | Upsert nguyên tử gộp tập câu trong CSDL |
+| 38 | Cộng trùng thời gian nhiều tab | Khóa dòng + tính theo thời gian thực |
+| 39 | Truyện chưa có bài tập không hoàn thành | Quy tắc hoàn thành theo có/không bài tập |
+| 40 | Lỗi lưu tiến độ / tải bài tập bị nuốt | Hàng đợi có trạng thái hiển thị; thông báo + Thử lại |
+| 41 | `db:reset` chỉ dựa NODE_ENV | Rào chắn: máy cục bộ, không dịch vụ trực tuyến, không tài khoản thật |
+| 42 | `migration-check` chỉ so chuỗi kết nối | So định danh máy chủ |
+| 43 | Cập nhật học liệu điền lại ô GV cố ý xóa / ghi đè khi GV lưu xen giữa | `edited_at` + so sánh-rồi-ghi |
+| 44 | Kiểm thử cũ tạo tài khoản `@test.vn` (trái quy định dữ liệu giả lập) | Dùng `@edulingua.local` |
+| 45 | Trang GV lớp lớn 28,6 MB HTML | Tổng hợp SQL, chia trang, ô không SVG |
+| 46 | IndexedDB tồn tại nhưng thiếu kho → hàng đợi hỏng vĩnh viễn | Phiên bản 2 tự tạo lại kho |
+
+---
+
+## Lần chạy – v0.8.4 (16/12/2026)
 | Hạng mục | Kết quả |
 |---|---|
 | Lint, TypeScript strict, Build production | ✅ 0 lỗi, 0 cảnh báo |

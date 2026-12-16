@@ -134,94 +134,225 @@ async function assertStudentInClass(db: DB, teacherId: string, classId: string, 
   return cls;
 }
 
-export type ReadingStatus = "NOT_STARTED" | "OPENED" | "READING" | "FINISHED";
-export const READING_STATUS_VI: Record<ReadingStatus, string> = { NOT_STARTED: "Chưa bắt đầu", OPENED: "Đã mở truyện", READING: "Đang đọc", FINISHED: "Đã đọc hết" };
 
 type ProgressRow = typeof storyProgress.$inferSelect;
-type AttemptLite = { id: string; userId: string; storyId: string; score: number; maxScore: number; results: typeof storyExerciseAttempts.$inferSelect["results"]; reviewedAt: Date | null; createdAt: Date; hasRetell: boolean; rubric: RetellRubric | null };
+type AttemptLite = { id: string; userId: string; storyId: string; score: number; maxScore: number; results: typeof storyExerciseAttempts.$inferSelect["results"] | null; reviewedAt: Date | null; createdAt: Date; hasRetell: boolean; rubric: RetellRubric | null };
+type RecStats = { n: number; sentences: number; assessed: number; pronAvg: number | null };
+type SectionCount = { correct: number; total: number; unanswered: number };
+/** Tổng hợp các lượt làm bài của 1 học sinh × 1 truyện (tính trong SQL cho báo cáo lớp, trong JS cho trang chi tiết). */
+export type AttemptAgg = {
+  count: number;
+  first: { pct: number; createdAt: Date };
+  best: { score: number; maxScore: number; pct: number };
+  latest: {
+    id: string; score: number; maxScore: number; pct: number; createdAt: Date; reviewedAt: Date | null; rubric: RetellRubric | null; hasRetell: boolean;
+    comprehension: SectionCount; vocabulary: SectionCount;
+  };
+};
+const pctOf = (x: { score: number; maxScore: number }) => (x.maxScore ? Math.round((x.score / x.maxScore) * 100) : 0);
+
+/** Gộp danh sách lượt làm (đã có results) – cùng quy tắc với truy vấn SQL của báo cáo lớp. */
+export function aggregateAttempts(atts: AttemptLite[]): AttemptAgg | undefined {
+  if (!atts.length) return undefined;
+  const sorted = [...atts].sort((x, y) => x.createdAt.getTime() - y.createdAt.getTime() || x.id.localeCompare(y.id));
+  const first = sorted[0];
+  const latest = sorted[sorted.length - 1];
+  const best = sorted.reduce((m, x) => (pctOf(x) > pctOf(m) ? x : m));
+  const sec = latest.results ? sectionScores(latest.results) : { comprehension: { correct: 0, total: 0, unanswered: 0 }, vocabulary: { correct: 0, total: 0, unanswered: 0 } };
+  return {
+    count: atts.length,
+    first: { pct: pctOf(first), createdAt: first.createdAt },
+    best: { score: best.score, maxScore: best.maxScore, pct: pctOf(best) },
+    latest: {
+      id: latest.id, score: latest.score, maxScore: latest.maxScore, pct: pctOf(latest), createdAt: latest.createdAt, reviewedAt: latest.reviewedAt,
+      rubric: latest.rubric, hasRetell: latest.hasRetell, comprehension: sec.comprehension, vocabulary: sec.vocabulary,
+    },
+  };
+}
+export type StoryMeta = { hasExercises: boolean; wordCount: number };
+
+/** Tốc độ đọc nhanh nhất được coi là hợp lý (từ/phút) – dùng để kiểm tra "đã xem hết" có kèm thời gian đọc thật. */
+export const MAX_READING_WPM = 250;
+export const minReadingSeconds = (words: number) => Math.ceil((words / MAX_READING_WPM) * 60);
+
+export type ReadingStatus = "NOT_STARTED" | "OPENED" | "IN_PROGRESS" | "COMPLETED";
+export const READING_STATUS_VI: Record<ReadingStatus, string> = { NOT_STARTED: "Chưa bắt đầu", OPENED: "Đã mở truyện", IN_PROGRESS: "Đang học", COMPLETED: "Hoàn thành" };
 
 /**
  * Tổng hợp số liệu THẬT của 1 học sinh × 1 truyện. Không có dữ liệu → trả null/0, không suy đoán.
- * Trạng thái đọc lấy từ cả tiến độ đọc, bản ghi âm và bài tập (nộp bài tập = đã mở truyện).
+ *
+ * 5 trạng thái tách riêng (v0.8.5):
+ *  1. Đã mở truyện      – có dòng tiến độ / có bài làm / có bản ghi.
+ *  2. Đã xem nội dung   – số câu hiển thị trên màn hình ≥ 2,5 giây (chỉ là dấu hiệu, KHÔNG phải bằng chứng đã đọc).
+ *  3. Đã nghe đọc mẫu   – số câu nghe trọn vẹn (audio giáo viên hoặc giọng máy).
+ *  4. Đã luyện đọc thành tiếng – số câu có bản ghi âm.
+ *  5. Đã hoàn thành bài tập    – có ≥ 1 lượt nộp (truyện chưa có bài tập → "không áp dụng").
+ *
+ * Hoàn thành truyện = nội dung đã được tiếp nhận (nghe hết đọc mẫu, HOẶC xem hết mọi câu VÀ thời gian đọc thật
+ * ≥ thời gian tối thiểu theo số từ) VÀ (truyện có bài tập → đã nộp bài; chưa có bài tập → không yêu cầu).
  */
-export function summarize(p: ProgressRow | undefined, atts: AttemptLite[], rec: { n: number; assessed: number; pronAvg: number | null } | undefined) {
-  const sorted = [...atts].sort((x, y) => x.createdAt.getTime() - y.createdAt.getTime());
-  const first = sorted[0];
-  const latest = sorted[sorted.length - 1];
-  const read = p?.sentencesRead.length ?? 0;
+export function summarize(p: ProgressRow | undefined, agg: AttemptAgg | undefined, rec: RecStats | undefined, meta: StoryMeta) {
+  const attempts = agg?.count ?? 0;
   const total = p?.totalSentences ?? 0;
-  const status: ReadingStatus = p?.completedAt ? "FINISHED" : read > 0 ? "READING" : p || atts.length || rec?.n ? "OPENED" : "NOT_STARTED";
-  const pct = (x: { score: number; maxScore: number }) => (x.maxScore ? Math.round((x.score / x.maxScore) * 100) : 0);
-  const best = sorted.length ? sorted.reduce((m, x) => (pct(x) > pct(m) ? x : m)) : null;
-  const latestSec = latest ? sectionScores(latest.results) : null;
+  const viewed = p?.sentencesRead.length ?? 0;
+  const listened = p?.sentencesListened?.length ?? 0;
+  const seconds = p?.secondsSpent ?? 0;
+  const minSeconds = minReadingSeconds(meta.wordCount);
+  const listenedAll = total > 0 && listened >= total;
+  const viewedAll = total > 0 && viewed >= total;
+  const contentDone = listenedAll || (viewedAll && seconds >= minSeconds);
+  const exercisesDone = attempts > 0;
+  const completed = contentDone && (!meta.hasExercises || exercisesDone);
+  const opened = Boolean(p || attempts || rec?.n);
+  const status: ReadingStatus = completed ? "COMPLETED" : viewed || listened || rec?.n || attempts ? "IN_PROGRESS" : opened ? "OPENED" : "NOT_STARTED";
+  const latest = agg?.latest;
   return {
     status,
     statusVi: READING_STATUS_VI[status],
-    read,
+    stages: {
+      opened,
+      viewed: { count: viewed, total, all: viewedAll },
+      listened: { count: listened, total, all: listenedAll },
+      practiced: { sentences: rec?.sentences ?? 0, recordings: rec?.n ?? 0 },
+      exercises: { available: meta.hasExercises, done: exercisesDone },
+      minReadingSeconds: minSeconds,
+      /** Xem hết nhưng chưa đủ thời gian đọc tối thiểu → chưa tính là đã đọc. */
+      viewedTooFast: viewedAll && !listenedAll && seconds < minSeconds,
+    },
+    /** Tương thích: số câu đã xem. */
+    read: viewed,
     total,
-    readPct: total ? Math.round((read / total) * 100) : 0,
-    secondsSpent: p?.secondsSpent ?? 0,
-    openedAt: p?.openedAt ?? (first ? first.createdAt : null),
-    completed: Boolean(p?.completedAt) && atts.length > 0,
-    attempts: atts.length,
+    readPct: total ? Math.round((viewed / total) * 100) : 0,
+    secondsSpent: seconds,
+    openedAt: p?.openedAt ?? agg?.first.createdAt ?? null,
+    completed,
+    attempts,
     latest: latest
-      ? { id: latest.id, score: latest.score, maxScore: latest.maxScore, pct: pct(latest), comprehension: latestSec!.comprehension, vocabulary: latestSec!.vocabulary, hasRetell: latest.hasRetell, reviewed: Boolean(latest.reviewedAt), rubricTotal: rubricTotal(latest.rubric), at: latest.createdAt }
+      ? {
+          id: latest.id, score: latest.score, maxScore: latest.maxScore, pct: latest.pct,
+          comprehension: latest.comprehension, vocabulary: latest.vocabulary,
+          hasRetell: latest.hasRetell, reviewed: Boolean(latest.reviewedAt), rubricTotal: rubricTotal(latest.rubric), at: latest.createdAt,
+        }
       : null,
-    best: best ? { score: best.score, maxScore: best.maxScore, pct: pct(best) } : null,
+    best: agg ? agg.best : null,
     /** Tiến bộ: % lần gần nhất − % lần đầu (chỉ khi có ≥ 2 lần làm). */
-    improvement: sorted.length >= 2 ? pct(latest) - pct(first) : null,
+    improvement: agg && agg.count >= 2 ? agg.latest.pct - agg.first.pct : null,
     recordings: rec?.n ?? 0,
     pronunciation: rec && rec.assessed ? { avg: rec.pronAvg, assessed: rec.assessed } : null,
   };
 }
 
-/** Bảng kết quả đọc truyện của cả lớp – số liệu thực tế từ CSDL. */
-export async function classStoryReport(db: DB, teacherId: string, classId: string) {
+/** Số từ của truyện tính bằng SQL (không tải nội dung truyện về máy chủ ứng dụng). */
+const wordCountSql = sql<number>`coalesce(array_length(regexp_split_to_array(trim(coalesce(${stories.body}, '')), '\\s+'), 1), 0)`.mapWith(Number);
+const key = (u: string, st: string) => `${u}|${st}`;
+
+/**
+ * Tổng hợp lượt làm bài theo học sinh × truyện NGAY TRONG CSDL (v0.8.5): chỉ trả 1 dòng/cặp
+ * (số lần, lần đầu, lần tốt nhất, lần gần nhất + điểm từng phần) – không tải mọi lượt và mọi `results` về máy chủ.
+ * Quy tắc giống aggregateAttempts(): sắp theo thời gian rồi id; tốt nhất = % cao nhất, sớm nhất nếu bằng nhau.
+ */
+const inList = (ids: string[]) => sql.join(ids.map((i) => sql`${i}::uuid`), sql`, `);
+
+async function attemptAggregates(db: DB, userIds: string[], storyIds: string[]): Promise<Map<string, AttemptAgg>> {
+  // Một lượt quét, không tự-nối: first_value() theo từng thứ tự sắp xếp (lần đầu / tốt nhất), row_number() chọn lần gần nhất
+  const res = await db.execute(sql`
+    select l.user_id, l.story_id, l.n, l.id, l.score, l.max_score, l.pct, l.created_at, l.reviewed_at, l.teacher_rubric, l.has_retell,
+      l.first_pct, l.first_at, l.best_score, l.best_max, l.best_pct, s.cc, s.ct, s.cu, s.vc, s.vt, s.vu
+    from (
+      select id, user_id, story_id, score, max_score, created_at, reviewed_at, teacher_rubric, results, has_retell, pct,
+        count(*) over w::int as n,
+        row_number() over (w order by created_at desc, id desc) as rn_last,
+        first_value(pct) over (w order by created_at asc, id asc) as first_pct,
+        first_value(created_at) over (w order by created_at asc, id asc) as first_at,
+        first_value(score) over (w order by pct desc, created_at asc, id asc) as best_score,
+        first_value(max_score) over (w order by pct desc, created_at asc, id asc) as best_max,
+        first_value(pct) over (w order by pct desc, created_at asc, id asc) as best_pct
+      from (
+        select id, user_id, story_id, score, max_score, created_at, reviewed_at, teacher_rubric, results,
+          (retell_text is not null or retell_audio_path is not null) as has_retell,
+          coalesce(round(score * 100.0 / nullif(max_score, 0)), 0)::int as pct
+        from story_exercise_attempts
+        where user_id in (${inList(userIds)}) and story_id in (${inList(storyIds)})
+      ) x
+      window w as (partition by user_id, story_id)
+    ) l
+    cross join lateral (
+      select
+        count(*) filter (where e->>'section' = 'comprehension' and (e->>'correct')::boolean)::int as cc,
+        count(*) filter (where e->>'section' = 'comprehension')::int as ct,
+        count(*) filter (where e->>'section' = 'comprehension' and coalesce(e->>'given', '') = '')::int as cu,
+        count(*) filter (where e->>'section' = 'vocabulary' and (e->>'correct')::boolean)::int as vc,
+        count(*) filter (where e->>'section' = 'vocabulary')::int as vt,
+        count(*) filter (where e->>'section' = 'vocabulary' and coalesce(e->>'given', '') = '')::int as vu
+      from jsonb_array_elements(l.results) e
+    ) s
+    where l.rn_last = 1`);
+  const out = new Map<string, AttemptAgg>();
+  const d = (v: unknown) => (v instanceof Date ? v : v ? new Date(String(v)) : null);
+  for (const r of res.rows as Record<string, unknown>[]) {
+    out.set(key(String(r.user_id), String(r.story_id)), {
+      count: Number(r.n),
+      first: { pct: Number(r.first_pct), createdAt: d(r.first_at)! },
+      best: { score: Number(r.best_score), maxScore: Number(r.best_max), pct: Number(r.best_pct) },
+      latest: {
+        id: String(r.id), score: Number(r.score), maxScore: Number(r.max_score), pct: Number(r.pct), createdAt: d(r.created_at)!, reviewedAt: d(r.reviewed_at),
+        rubric: (r.teacher_rubric as RetellRubric | null) ?? null, hasRetell: Boolean(r.has_retell),
+        comprehension: { correct: Number(r.cc), total: Number(r.ct), unanswered: Number(r.cu) },
+        vocabulary: { correct: Number(r.vc), total: Number(r.vt), unanswered: Number(r.vu) },
+      },
+    });
+  }
+  return out;
+}
+
+/**
+ * Bảng kết quả đọc truyện của cả lớp – số liệu thực tế từ CSDL.
+ * Hiệu năng (v0.8.5): chỉ tải cột cần thiết; `results` chỉ của lượt GẦN NHẤT mỗi học sinh × truyện (DISTINCT ON);
+ * tra cứu bằng Map (O(1)) thay cho tìm tuần tự.
+ */
+export async function classStoryReport(db: DB, teacherId: string, classId: string, opts: { page?: number; pageSize?: number } = {}) {
   const [cls, ids, storyList] = await Promise.all([
     getTeacherClass(db, teacherId, classId),
     UUID_RE.test(classId) ? classStudentIds(db, classId) : Promise.resolve([] as string[]),
     db
-      .select({ id: stories.id, slug: stories.slug, title: stories.title, readingLevel: stories.readingLevel, imageKey: stories.imageKey, hasExercises: sql<boolean>`${stories.exercises} is not null` })
+      .select({ id: stories.id, slug: stories.slug, title: stories.title, readingLevel: stories.readingLevel, imageKey: stories.imageKey, hasExercises: sql<boolean>`${stories.exercises} is not null`, wordCount: wordCountSql })
       .from(stories)
       .where(eq(stories.status, "PUBLISHED"))
       .orderBy(asc(stories.readingLevel), asc(stories.title)),
   ]);
-  if (!ids.length) return { cls, stories: storyList.map((s) => ({ ...s, completionRate: 0, avgLatestPct: null as number | null })), students: [] };
-  const [studentRows, prog, recs, atts] = await Promise.all([
+  const pageSize = opts.pageSize ? Math.min(Math.max(1, Math.floor(opts.pageSize)), 500) : null;
+  const page = Math.max(1, Math.floor(opts.page ?? 1));
+  const paging = (total: number) => ({ page: pageSize ? Math.min(page, Math.max(1, Math.ceil(total / pageSize))) : 1, pageSize: pageSize ?? total, totalStudents: total });
+  if (!ids.length) return { cls, stories: storyList.map((s) => ({ ...s, completionRate: 0, avgLatestPct: null as number | null })), students: [], ...paging(0) };
+  const storyIds = storyList.map((s) => s.id);
+  if (!storyIds.length) storyIds.push("00000000-0000-0000-0000-000000000000");
+  const [studentRows, prog, recs, aggs] = await Promise.all([
     db.select({ id: users.id, fullName: users.fullName }).from(users).where(inArray(users.id, ids)).orderBy(asc(users.fullName)),
-    db.select().from(storyProgress).where(inArray(storyProgress.userId, ids)),
+    db.select().from(storyProgress).where(and(inArray(storyProgress.userId, ids), inArray(storyProgress.storyId, storyIds))),
     db
       .select({
         userId: storyRecordings.userId,
         storyId: storyRecordings.storyId,
         n: count(),
+        sentences: sql<number>`count(distinct ${storyRecordings.sentenceIndex})`.mapWith(Number),
         assessed: sql<number>`count(*) filter (where ${storyRecordings.status} = 'ASSESSED')`.mapWith(Number),
         pronAvg: sql<number | null>`round(avg((${storyRecordings.assessment}->'overall'->>'pron')::numeric) filter (where ${storyRecordings.status} = 'ASSESSED'))`.mapWith((v) => (v === null ? null : Number(v))),
       })
       .from(storyRecordings)
-      .where(inArray(storyRecordings.userId, ids))
+      .where(and(inArray(storyRecordings.userId, ids), inArray(storyRecordings.storyId, storyIds)))
       .groupBy(storyRecordings.userId, storyRecordings.storyId),
-    db
-      .select({
-        id: storyExerciseAttempts.id, userId: storyExerciseAttempts.userId, storyId: storyExerciseAttempts.storyId, score: storyExerciseAttempts.score,
-        maxScore: storyExerciseAttempts.maxScore, results: storyExerciseAttempts.results, reviewedAt: storyExerciseAttempts.reviewedAt, createdAt: storyExerciseAttempts.createdAt,
-        rubric: storyExerciseAttempts.teacherRubric,
-        hasRetell: sql<boolean>`(${storyExerciseAttempts.retellText} is not null or ${storyExerciseAttempts.retellAudioPath} is not null)`,
-      })
-      .from(storyExerciseAttempts)
-      .where(inArray(storyExerciseAttempts.userId, ids)),
+    attemptAggregates(db, ids, storyIds),
   ]);
+  const progMap = new Map(prog.map((x) => [key(x.userId, x.storyId), x]));
+  const recMap = new Map(recs.map((x) => [key(x.userId, x.storyId), x]));
+
   const students = studentRows.map((st) => ({
     ...st,
     stories: Object.fromEntries(
-      storyList.map((s) => [
-        s.id,
-        summarize(
-          prog.find((x) => x.userId === st.id && x.storyId === s.id),
-          atts.filter((x) => x.userId === st.id && x.storyId === s.id),
-          recs.find((x) => x.userId === st.id && x.storyId === s.id),
-        ),
-      ]),
+      storyList.map((s) => {
+        const k = key(st.id, s.id);
+        return [s.id, summarize(progMap.get(k), aggs.get(k), recMap.get(k), s)];
+      }),
     ),
   }));
   const storiesOut = storyList.map((s) => {
@@ -233,36 +364,49 @@ export async function classStoryReport(db: DB, teacherId: string, classId: strin
       avgLatestPct: withLatest.length ? Math.round(withLatest.reduce((n, c) => n + c.latest!.pct, 0) / withLatest.length) : null,
     };
   });
-  return { cls, stories: storiesOut, students };
+  // Tỷ lệ hoàn thành tính trên CẢ LỚP; danh sách học sinh trả về theo trang (hạn chế dữ liệu gửi xuống trình duyệt)
+  const pg = paging(students.length);
+  const shown = pageSize ? students.slice((pg.page - 1) * pageSize, pg.page * pageSize) : students;
+  return { cls, stories: storiesOut, students: shown, ...pg };
 }
 
 /** Chi tiết một học sinh với một truyện: bản ghi đọc, các lượt bài tập (kể cả đáp án đúng/sai), nhận xét. */
 export async function studentStoryDetail(db: DB, teacherId: string, classId: string, studentId: string, slug: string) {
-  const [cls, [s]] = await Promise.all([assertStudentInClass(db, teacherId, classId, studentId), db.select().from(stories).where(eq(stories.slug, slug)).limit(1)]);
+  const [cls, [s]] = await Promise.all([
+    assertStudentInClass(db, teacherId, classId, studentId),
+    db.select({ story: stories, wordCount: wordCountSql }).from(stories).where(eq(stories.slug, slug)).limit(1),
+  ]);
   if (!s) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy truyện.");
+  const story = s.story;
   const [[student], recs, atts, [prog]] = await Promise.all([
     db.select({ id: users.id, fullName: users.fullName }).from(users).where(eq(users.id, studentId)).limit(1),
-    db.select().from(storyRecordings).where(and(eq(storyRecordings.userId, studentId), eq(storyRecordings.storyId, s.id))).orderBy(asc(storyRecordings.sentenceIndex), desc(storyRecordings.createdAt)),
+    db.select().from(storyRecordings).where(and(eq(storyRecordings.userId, studentId), eq(storyRecordings.storyId, story.id))).orderBy(asc(storyRecordings.sentenceIndex), desc(storyRecordings.createdAt)),
     db
       .select({ a: storyExerciseAttempts, reviewer: users.fullName })
       .from(storyExerciseAttempts)
       .leftJoin(users, eq(users.id, storyExerciseAttempts.reviewedBy))
-      .where(and(eq(storyExerciseAttempts.userId, studentId), eq(storyExerciseAttempts.storyId, s.id)))
+      .where(and(eq(storyExerciseAttempts.userId, studentId), eq(storyExerciseAttempts.storyId, story.id)))
       .orderBy(desc(storyExerciseAttempts.createdAt)),
-    db.select().from(storyProgress).where(and(eq(storyProgress.userId, studentId), eq(storyProgress.storyId, s.id))),
+    db.select().from(storyProgress).where(and(eq(storyProgress.userId, studentId), eq(storyProgress.storyId, story.id))),
   ]);
   const assessed = recs.filter((r) => r.status === "ASSESSED" && r.assessment);
   const summary = summarize(
     prog,
-    atts.map((r) => ({ id: r.a.id, userId: r.a.userId, storyId: r.a.storyId, score: r.a.score, maxScore: r.a.maxScore, results: r.a.results, reviewedAt: r.a.reviewedAt, createdAt: r.a.createdAt, rubric: r.a.teacherRubric, hasRetell: Boolean(r.a.retellText || r.a.retellAudioPath) })),
-    { n: recs.length, assessed: assessed.length, pronAvg: assessed.length ? Math.round(assessed.reduce((n, r) => n + r.assessment!.overall.pron, 0) / assessed.length) : null },
+    aggregateAttempts(atts.map((r) => ({ id: r.a.id, userId: r.a.userId, storyId: r.a.storyId, score: r.a.score, maxScore: r.a.maxScore, results: r.a.results, reviewedAt: r.a.reviewedAt, createdAt: r.a.createdAt, rubric: r.a.teacherRubric, hasRetell: Boolean(r.a.retellText || r.a.retellAudioPath) }))),
+    {
+      n: recs.length,
+      sentences: new Set(recs.map((r) => r.sentenceIndex)).size,
+      assessed: assessed.length,
+      pronAvg: assessed.length ? Math.round(assessed.reduce((n, r) => n + r.assessment!.overall.pron, 0) / assessed.length) : null,
+    },
+    { hasExercises: Boolean(story.exercises), wordCount: s.wordCount },
   );
   return {
     cls: { id: cls.id, name: cls.name },
     student,
-    story: { id: s.id, slug: s.slug, title: s.title, imageKey: s.imageKey, exercises: s.exercises },
+    story: { id: story.id, slug: story.slug, title: story.title, imageKey: story.imageKey, exercises: story.exercises },
     summary,
-    progress: prog ? { read: prog.sentencesRead.length, total: prog.totalSentences, completed: Boolean(prog.completedAt) } : null,
+    progress: prog ? { read: prog.sentencesRead.length, total: prog.totalSentences, completed: summary.completed } : null,
     recordings: recs.map((r) => ({ id: r.id, sentenceIndex: r.sentenceIndex, wordIndex: r.wordIndex, targetText: r.targetText, accent: r.accent, durationMs: r.durationMs, status: r.status, assessment: r.assessment, createdAt: r.createdAt })),
     attempts: atts.map((r) => attemptDto(r.a, r.reviewer)),
   };
@@ -322,7 +466,8 @@ export async function exportClassStoryReport(db: DB, teacher: Teacher, classId: 
         .where(and(inArray(storyExerciseAttempts.userId, ids), sql`${storyExerciseAttempts.reviewedAt} is not null`))
         .orderBy(desc(storyExerciseAttempts.reviewedAt))
     : [];
-  const latestReviewed = reviewed.filter((x, i) => reviewed.findIndex((y) => y.studentId === x.studentId && y.storyId === x.storyId) === i);
+  const seen = new Set<string>();
+  const latestReviewed = reviewed.filter((x) => (seen.has(key(x.studentId, x.storyId)) ? false : (seen.add(key(x.studentId, x.storyId)), true)));
   const { storyReportWorkbook } = await import("./story-report-export");
   const buffer = await storyReportWorkbook(r, latestReviewed, teacher.fullName);
   await audit(db, { actorId: teacher.id, action: "report.export_stories", subject: classId, meta: { students: r.students.length } });

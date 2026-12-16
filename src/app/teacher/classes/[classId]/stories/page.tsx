@@ -1,26 +1,30 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Download, Mic, MessageSquareText, Clock, TrendingUp, TrendingDown } from "lucide-react";
+import { ArrowLeft, Download } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { ApiError } from "@/server/http";
 import { classStoryReport } from "@/server/services/story-exercise.service";
+import { ReadingStagesCompact } from "@/components/teacher/ReadingStages";
 
 export const metadata: Metadata = { title: "Kết quả đọc truyện" };
 
 const STATUS_CLS: Record<string, string> = {
   NOT_STARTED: "bg-slate-100 text-slate-500",
   OPENED: "bg-sky-50 text-sky-700",
-  READING: "bg-amber-50 text-amber-800",
-  FINISHED: "bg-emerald-50 text-emerald-700",
+  IN_PROGRESS: "bg-amber-50 text-amber-800",
+  COMPLETED: "bg-emerald-50 text-emerald-700",
 };
 const fmtDuration = (s: number) => (s >= 60 ? `${Math.floor(s / 60)} phút` : s > 0 ? `${s} giây` : "–");
 
-export default async function ClassStories({ params }: { params: Promise<{ classId: string }> }) {
+const PAGE_SIZE = 30;
+
+export default async function ClassStories({ params, searchParams }: { params: Promise<{ classId: string }>; searchParams: Promise<{ page?: string }> }) {
   const { classId } = await params;
+  const requested = Number((await searchParams).page) || 1;
   const user = await requireRole(["TEACHER"], `/teacher/classes/${classId}/stories`);
-  const r = await classStoryReport(getDb(), user.id, classId).catch((e) => {
+  const r = await classStoryReport(getDb(), user.id, classId, { page: requested, pageSize: PAGE_SIZE }).catch((e) => {
     if (e instanceof ApiError && e.status === 404) notFound();
     throw e;
   });
@@ -30,7 +34,7 @@ export default async function ClassStories({ params }: { params: Promise<{ class
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="font-headline text-2xl font-bold">Kết quả đọc truyện – {r.cls.name}</h1>
-          <p className="text-sm text-ink-muted">{r.students.length} học sinh • số liệu thực tế từ hệ thống, ô “–” là chưa có dữ liệu.</p>
+          <p className="text-sm text-ink-muted">{r.totalStudents} học sinh • số liệu thực tế từ hệ thống, ô “–” là chưa có dữ liệu.</p>
         </div>
         <a href={`/api/v1/teacher/classes/${classId}/stories/export`} className="btn-primary px-4 py-2 text-sm" data-testid="story-export"><Download className="h-4 w-4" aria-hidden /> Xuất Excel</a>
       </div>
@@ -48,7 +52,7 @@ export default async function ClassStories({ params }: { params: Promise<{ class
           </div>
         ))}
       </section>
-      <p className="text-xs text-ink-muted">“Hoàn thành” = đã đọc hết truyện và đã nộp bài tập. Thời gian đọc chỉ tính khi trang truyện đang mở, hiển thị và học sinh có thao tác.</p>
+      <p className="text-xs text-ink-muted">“Hoàn thành” = đã nghe hết đọc mẫu, hoặc đã xem hết mọi câu với thời gian đọc thực tế đủ tối thiểu (≤ 250 từ/phút); truyện có bài tập thì cần thêm đã nộp bài. “Đã xem” chỉ là dấu hiệu câu đã hiển thị trên màn hình, không phải bằng chứng chắc chắn đã đọc. Thời gian đọc chỉ tính khi trang truyện đang mở, hiển thị và học sinh có thao tác.</p>
 
       {r.students.length === 0 ? (
         <p className="card p-5 text-sm text-ink-muted">Lớp chưa có học sinh.</p>
@@ -73,29 +77,28 @@ export default async function ClassStories({ params }: { params: Promise<{ class
                           <span className={`chip ${STATUS_CLS[c.status]}`} data-testid="status-chip">{c.statusVi}</span>
                         ) : (
                           <Link href={`/teacher/classes/${classId}/stories/${st.id}/${s.slug}`} className="flex flex-col gap-1 rounded-lg p-1.5 hover:bg-slate-50" data-testid="story-cell">
-                            <span className={`chip self-start ${STATUS_CLS[c.status]}`} data-testid="status-chip">{c.statusVi}{c.total ? ` • ${c.readPct}%` : ""}</span>
-                            <span className="inline-flex items-center gap-1 text-ink-muted"><Clock className="h-3 w-3" aria-hidden /> {fmtDuration(c.secondsSpent)}</span>
+                            <span className={`chip self-start ${STATUS_CLS[c.status]}`} data-testid="status-chip">{c.statusVi}</span>
+                            <ReadingStagesCompact s={c.stages} />
+                            <span className="text-ink-muted" title="Thời gian đọc thực tế"><span aria-hidden>⏱ </span>{fmtDuration(c.secondsSpent)}</span>
                             {c.latest ? (
                               <>
-                                <span>Đọc hiểu <b>{c.latest.comprehension.correct}/{c.latest.comprehension.total}</b> • Từ vựng <b>{c.latest.vocabulary.correct}/{c.latest.vocabulary.total}</b></span>
+                                {c.latest.comprehension && c.latest.vocabulary && <span>Đọc hiểu <b>{c.latest.comprehension.correct}/{c.latest.comprehension.total}</b> • Từ vựng <b>{c.latest.vocabulary.correct}/{c.latest.vocabulary.total}</b></span>}
                                 <span className="text-ink-muted">
                                   {c.attempts} lần • tốt nhất {c.best!.score}/{c.best!.maxScore}
                                   {c.improvement !== null && (
                                     <span className={`ml-1 inline-flex items-center gap-0.5 font-bold ${c.improvement >= 0 ? "text-success" : "text-error"}`}>
-                                      {c.improvement >= 0 ? <TrendingUp className="h-3 w-3" aria-hidden /> : <TrendingDown className="h-3 w-3" aria-hidden />}{c.improvement > 0 ? "+" : ""}{c.improvement}%
+                                      <span aria-hidden>{c.improvement >= 0 ? "↗" : "↘"}</span>{c.improvement > 0 ? "+" : ""}{c.improvement}%
                                     </span>
                                   )}
                                 </span>
                               </>
-                            ) : (
-                              <span className="text-ink-muted">Chưa làm bài tập</span>
-                            )}
+                            ) : null}
                             {c.recordings > 0 && (
-                              <span className="inline-flex items-center gap-1"><Mic className="h-3 w-3" aria-hidden /> {c.recordings} bản ghi{c.pronunciation ? ` • phát âm ${c.pronunciation.avg}%` : ""}</span>
+                              <span><span aria-hidden>🎙 </span>{c.recordings} bản ghi{c.pronunciation ? ` • phát âm ${c.pronunciation.avg}%` : ""}</span>
                             )}
                             {c.latest?.hasRetell && (
                               <span className={`inline-flex items-center gap-1 ${c.latest.reviewed ? "text-success" : "text-amber-700"}`}>
-                                <MessageSquareText className="h-3 w-3" aria-hidden /> {c.latest.reviewed ? `Đã nhận xét${c.latest.rubricTotal !== null ? ` • ${c.latest.rubricTotal}/16` : ""}` : "Chờ nhận xét"}
+                                <span aria-hidden>💬 </span>{c.latest.reviewed ? `Đã nhận xét${c.latest.rubricTotal !== null ? ` • ${c.latest.rubricTotal}/16` : ""}` : "Chờ nhận xét"}
                               </span>
                             )}
                           </Link>
@@ -108,6 +111,13 @@ export default async function ClassStories({ params }: { params: Promise<{ class
             </tbody>
           </table>
         </div>
+      )}
+      {r.totalStudents > r.pageSize && (
+        <nav className="flex items-center justify-center gap-3 text-sm" aria-label="Phân trang học sinh" data-testid="student-pager">
+          {r.page > 1 ? <Link className="btn-ghost px-3 py-1.5" href={`?page=${r.page - 1}`}>← Trước</Link> : <span className="px-3 py-1.5 text-ink-muted">← Trước</span>}
+          <span>Học sinh {(r.page - 1) * r.pageSize + 1}–{Math.min(r.page * r.pageSize, r.totalStudents)} / {r.totalStudents}</span>
+          {r.page * r.pageSize < r.totalStudents ? <Link className="btn-ghost px-3 py-1.5" href={`?page=${r.page + 1}`}>Sau →</Link> : <span className="px-3 py-1.5 text-ink-muted">Sau →</span>}
+        </nav>
       )}
     </div>
   );

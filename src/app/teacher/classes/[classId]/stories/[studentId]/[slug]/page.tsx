@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ReadingStages } from "@/components/teacher/ReadingStages";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AlertCircle, ArrowLeft, CheckCircle2, XCircle } from "lucide-react";
@@ -27,8 +28,8 @@ export default async function StudentStory({ params }: { params: Promise<{ class
         <h1 className="font-headline text-2xl font-bold"><span data-testid="detail-student">{d.student?.fullName}</span> – <span lang="en">{d.story.title}</span></h1>
         <dl className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-4 lg:grid-cols-8" data-testid="detail-metrics">
           {([
-            ["Trạng thái đọc", d.summary.statusVi],
-            ["Đã đọc", d.summary.total ? `${d.summary.read}/${d.summary.total} câu (${d.summary.readPct}%)` : "–"],
+            ["Trạng thái", d.summary.statusVi],
+            ["Hoàn thành", d.summary.completed ? "Có" : "Chưa"],
             ["Thời gian đọc", d.summary.secondsSpent >= 60 ? `${Math.floor(d.summary.secondsSpent / 60)} phút` : d.summary.secondsSpent ? `${d.summary.secondsSpent} giây` : "–"],
             ["Số lần làm bài", String(d.summary.attempts)],
             ["Gần nhất", d.summary.latest ? `${d.summary.latest.score}/${d.summary.latest.maxScore}` : "–"],
@@ -39,6 +40,10 @@ export default async function StudentStory({ params }: { params: Promise<{ class
             <div key={k} className="card p-3"><dt className="text-[11px] font-bold text-ink-muted">{k}</dt><dd className="font-semibold">{v}</dd></div>
           ))}
         </dl>
+        <div className="card p-4" data-testid="detail-stages">
+          <h2 className="mb-2 text-sm font-bold">Các bước học truyện</h2>
+          <ReadingStages s={d.summary.stages} />
+        </div>
       </header>
 
       <section className="card flex flex-col gap-3 p-5" data-testid="reading-recordings">
