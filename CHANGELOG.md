@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## [0.8.10] – 16/12/2026 – Sửa lỗi: audio cũ phát với chữ chạy mới sau khi giáo viên thay giọng đọc
+- **Lỗi (được báo khi rà soát mã, đã tái hiện bằng kiểm thử):**
+  - Service worker lấy audio đã tải theo đường dẫn không có phiên bản.
+  - Sau khi giáo viên thay giọng đọc, máy học sinh đã tải truyện vẫn phát **audio cũ** – kể cả khi đang có mạng (đo được 19,6 giây thay vì audio mới 21,6 giây) – trong khi mốc chữ chạy là bản mới.
+  - Tải lại truyện cũng lấy lại audio cũ.
+- **Sửa:**
+  - Mỗi audio có **mã phiên bản** trong đường dẫn (`/audio?v=…`). Bộ đệm chỉ trả đúng phiên bản được yêu cầu, nên không bao giờ phát nhầm.
+  - Tải truyện luôn lấy thẳng từ máy chủ và xóa audio các phiên bản cũ của truyện.
+  - Mỗi gói học liệu có **mã phiên bản nội dung** (lời, audio, mốc, bản dịch):
+    - trang đọc truyện nhắc "bản trên máy đã cũ" và có nút cập nhật;
+    - trang Học ngoại tuyến hiện "Có bản mới", có nút **Cập nhật** từng truyện hoặc **Cập nhật tất cả**.
+  - Audio đã lưu bởi bản trước (không có mã phiên bản) bị bỏ khi service worker mới kích hoạt; gói cũ được đánh dấu "tải lại".
+- **Kiểm thử:**
+  - E2E `pack-version.spec.ts`: trượt trên mã cũ, đạt trên mã mới. Bao gồm đang có mạng, cập nhật, và học ngoại tuyến với audio + mốc mới khớp nhau.
+  - Tích hợp: mã phiên bản ổn định khi không có thay đổi; đổi khi thay audio, thay mốc, duyệt bản dịch.
+
 ## [0.8.9] – 16/12/2026 – PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, trang kiểm tra cấu hình
 ### PWA
 - **Cài đặt:**

@@ -10,6 +10,7 @@ import { GAP_OPTIONS, REPEAT_OPTIONS, useLearnerPrefs } from "@/components/learn
 import { ShadowingPlayer } from "@/components/learning/ShadowingPlayer";
 import { PronunciationPractice } from "@/components/pronunciation/PronunciationPractice";
 import { WordPopup } from "./WordPopup";
+import { audioUrl, getPack, isOutdated, savePack } from "@/lib/offline-packs";
 import { ReadAloudPanel } from "./ReadAloudPanel";
 
 export type ReaderSync = { mode: "word" | "sentence" | "none"; timings: WordTimings | null; source: string | null; note: string | null };
@@ -33,13 +34,17 @@ type Props = {
   offline?: boolean;
   /** Không có tài khoản để ghi tiến độ (đọc ngoại tuyến khi chưa đăng nhập trên máy này). */
   noTracking?: boolean;
+  /** Mã phiên bản audio (đường dẫn audio có ?v=…) – không bao giờ phát nhầm audio cũ với mốc chữ chạy mới. */
+  audioVersion?: string | null;
+  /** Mã phiên bản nội dung (trực tuyến) – so với bản đã tải trên máy để nhắc cập nhật. */
+  contentVersion?: string | null;
 };
 
 const noop = () => () => {};
 const EMPTY_SYNC: ReaderSync = { mode: "none", timings: null, source: null, note: null };
 type Seg = { resolve: (r: "ended" | "stopped") => void } | null;
 
-export function StoryReader({ slug, userId, body, hasAudio, initialRead, initialListened = [], ai, sync = EMPTY_SYNC, translations = [], offline = false, noTracking = false }: Props) {
+export function StoryReader({ slug, userId, body, hasAudio, initialRead, initialListened = [], ai, sync = EMPTY_SYNC, translations = [], offline = false, noTracking = false, audioVersion = null, contentVersion = null }: Props) {
   const story = useMemo(() => parseStory(body), [body]);
   const ttsSupported = useSyncExternalStore(noop, () => "speechSynthesis" in window, () => null);
   // Tùy chọn cá nhân (tốc độ, chế độ nghe, lặp, nghỉ, tô màu, bản dịch) – ghi nhớ theo tài khoản trên máy
@@ -72,6 +77,26 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
   const trByIndex = useMemo(() => new Map(translations.map((t) => [t.index, t])), [translations]);
   const timed = hasAudio && sync.timings ? sync.timings : null;
   const audioUntimed = hasAudio && !timed;
+
+  // ---------- Truyện đã tải về máy có bản mới hơn trên máy chủ? → nhắc cập nhật ----------
+  const [outdated, setOutdated] = useState<"no" | "yes" | "updating" | "done" | "error">("no");
+  useEffect(() => {
+    if (offline || !contentVersion) return;
+    let alive = true;
+    void getPack(slug).then((p) => alive && isOutdated(p, contentVersion) && setOutdated("yes"));
+    return () => {
+      alive = false;
+    };
+  }, [slug, contentVersion, offline]);
+  const updatePack = async () => {
+    setOutdated("updating");
+    try {
+      await savePack(slug);
+      setOutdated("done");
+    } catch {
+      setOutdated("error");
+    }
+  };
 
   // ---------- Hàng đợi tiến độ: lưu tạm IndexedDB → gửi máy chủ → tự gửi lại khi có mạng ----------
   const queueRef = useRef<ProgressQueue | null>(null);
@@ -531,7 +556,7 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
         {hasAudio && (
           <audio
             ref={audioRef}
-            src={`/api/v1/stories/${slug}/audio`}
+            src={audioUrl(slug, audioVersion)}
             preload="metadata"
             className="h-10 w-full"
             controls
@@ -551,6 +576,19 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
         )}
       </div>
       {ready && !canPlay && <p className="text-xs text-error">Trình duyệt này không có giọng đọc. Em vẫn có thể đọc, tra từ và ghi âm.</p>}
+      {outdated !== "no" && (
+        <p role="status" className="flex flex-wrap items-center gap-2 rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-900" data-testid="pack-outdated" data-state={outdated}>
+          {outdated === "done"
+            ? "Đã cập nhật bản trên máy – học ngoại tuyến sẽ dùng giọng đọc và nội dung mới."
+            : outdated === "error"
+              ? "Chưa cập nhật được bản trên máy – thử lại khi mạng ổn định."
+              : "Truyện này đã tải về máy nhưng giáo viên vừa cập nhật (giọng đọc, chữ chạy hoặc bản dịch). Bản trên máy đã cũ."}
+          {(outdated === "yes" || outdated === "error") && (
+            <button type="button" onClick={() => void updatePack()} className="btn-ghost min-h-9 px-3 py-1 text-xs" data-testid="update-pack-inline">Cập nhật bản trên máy</button>
+          )}
+          {outdated === "updating" && <span>Đang cập nhật…</span>}
+        </p>
+      )}
       {offline && <p className="rounded-xl bg-sky-50 px-3 py-2 text-xs text-sky-900" data-testid="offline-reader-note">Đang đọc học liệu đã tải về máy. Tiến độ được lưu trên máy và tự gửi khi có mạng. Ghi âm và bài tập cần có mạng.</p>}
 
       <div className="flex flex-wrap items-center gap-2 text-xs">

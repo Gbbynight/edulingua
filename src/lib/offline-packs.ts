@@ -22,6 +22,10 @@ export type StoryPack = {
   source: string | null;
   body: string;
   hasAudio: boolean;
+  /** Mã phiên bản audio – nằm trong đường dẫn audio, nên audio mới KHÔNG BAO GIỜ bị thay bằng bản cũ trong bộ đệm. */
+  audioVersion: string | null;
+  /** Mã phiên bản toàn bộ nội dung gói (lời, audio, mốc, bản dịch) – khác máy chủ → "có bản mới". Gói cũ (trước khi có mã) = undefined. */
+  contentVersion?: string;
   sync: ReaderSync;
   translations: ReaderTranslation[];
   savedAt: number;
@@ -60,7 +64,23 @@ function tx<T>(mode: IDBTransactionMode, fn: (s: IDBObjectStore) => IDBRequest<T
   );
 }
 
-export const audioUrl = (slug: string) => `/api/v1/stories/${slug}/audio`;
+/** Đường dẫn audio CÓ mã phiên bản (?v=…): bộ đệm theo đúng phiên bản, không lẫn bản cũ/mới. */
+export const audioUrl = (slug: string, version?: string | null) => `/api/v1/stories/${slug}/audio${version ? `?v=${version}` : ""}`;
+
+/** Gói đã tải có còn khớp bản trên máy chủ? (gói tải trước khi có mã phiên bản → coi là cần cập nhật) */
+export const isOutdated = (pack: Pick<StoryPack, "contentVersion"> | null | undefined, current: string | null | undefined) =>
+  Boolean(pack && current && pack.contentVersion !== current);
+
+/** Xóa MỌI bản audio của truyện trong bộ đệm, trừ phiên bản cần giữ. */
+async function removeAudio(slug: string, keepVersion?: string | null) {
+  if (typeof caches === "undefined") return;
+  const cache = await caches.open(PACK_AUDIO_CACHE);
+  const base = `/api/v1/stories/${slug}/audio`;
+  for (const req of await cache.keys()) {
+    const u = new URL(req.url);
+    if (u.pathname === base && (!keepVersion || u.searchParams.get("v") !== keepVersion)) await cache.delete(req);
+  }
+}
 
 export async function listPacks(): Promise<StoryPack[]> {
   try {
@@ -81,13 +101,14 @@ export async function savePack(slug: string): Promise<StoryPack> {
   let audioBytes = 0;
   if (data.hasAudio) {
     if (typeof caches === "undefined") throw new PackError("Trình duyệt này không lưu được audio ngoại tuyến.");
-    const a = await fetch(audioUrl(slug), { credentials: "same-origin" });
+    // Tải thẳng từ máy chủ (không lấy bản trong bộ đệm của trình duyệt)
+    const a = await fetch(audioUrl(slug, data.audioVersion), { credentials: "same-origin", cache: "no-store" });
     if (!a.ok) throw new PackError("Không tải được audio của truyện.");
     const buf = await a.arrayBuffer();
     audioBytes = buf.byteLength;
     try {
       await (await caches.open(PACK_AUDIO_CACHE)).put(
-        audioUrl(slug),
+        audioUrl(slug, data.audioVersion),
         new Response(buf, { headers: { "Content-Type": a.headers.get("Content-Type") ?? "audio/mpeg", "Content-Length": String(buf.byteLength), "Accept-Ranges": "bytes" } }),
       );
     } catch (e) {
@@ -96,12 +117,14 @@ export async function savePack(slug: string): Promise<StoryPack> {
   }
   const pack: StoryPack = { ...data, savedAt: Date.now(), textBytes: new Blob([JSON.stringify(data)]).size, audioBytes };
   await tx("readwrite", (s) => s.put(pack));
+  // Gói mới đã lưu xong → bỏ audio các phiên bản cũ của truyện này (giải phóng dung lượng, tránh phát nhầm)
+  await removeAudio(slug, data.hasAudio ? data.audioVersion : null);
   return pack;
 }
 
 export async function deletePack(slug: string) {
   await tx("readwrite", (s) => s.delete(slug)).catch(() => undefined);
-  if (typeof caches !== "undefined") await (await caches.open(PACK_AUDIO_CACHE)).delete(audioUrl(slug));
+  await removeAudio(slug);
 }
 export async function deleteAllPacks() {
   await tx("readwrite", (s) => s.clear()).catch(() => undefined);

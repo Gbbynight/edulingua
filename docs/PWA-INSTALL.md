@@ -25,6 +25,10 @@ Tài liệu cho giáo viên và phụ huynh – không cần biết lập trình
 - Có thể **xóa từng truyện** hoặc **Xóa tất cả** (có bước xác nhận). Khi xóa, audio trong bộ nhớ đệm cũng bị xóa.
 - Lần tải đầu, ứng dụng xin trình duyệt giữ học liệu lâu dài để máy không tự xóa khi thiếu chỗ.
 
+## 3b. Khi giáo viên cập nhật truyện (giọng đọc, chữ chạy, bản dịch)
+- Truyện đã tải trên máy học sinh **không tự thay** khi đang đọc. Lúc có mạng, trang đọc truyện và trang Học ngoại tuyến sẽ báo **"Có bản mới"** → bấm **Cập nhật**.
+- Audio có mã phiên bản riêng, nên máy không bao giờ phát giọng đọc cũ kèm chữ chạy mới. Khi chưa cập nhật, học ngoại tuyến dùng trọn bộ bản cũ (audio cũ + mốc cũ – vẫn khớp nhau).
+
 ## 4. Bảo vệ dữ liệu học sinh
 Service worker (`public/sw.js`) **chỉ** lưu:
 - tệp tĩnh của ứng dụng;

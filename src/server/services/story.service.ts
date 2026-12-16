@@ -151,8 +151,14 @@ export async function getStoryForReader(db: DB, user: Actor, slug: string) {
     getSetting(db, "translations.showDrafts"),
   ]);
   // v0.8.9: học sinh chỉ thấy bản dịch ĐÃ DUYỆT và còn khớp câu gốc; bản tham khảo chỉ khi quản trị viên cho phép
-  const visible = translations.filter((t) => !t.stale && (t.status === "APPROVED" || showDrafts));
-  return { ...base, sync, translations: visible.map(({ index, textVi, status }) => ({ index, textVi, status })) };
+  const visible = translations.filter((t) => !t.stale && (t.status === "APPROVED" || showDrafts)).map(({ index, textVi, status }) => ({ index, textVi, status }));
+  // v0.9.0-fix: mã phiên bản – audio (đổi khi thay file giọng đọc) và toàn bộ nội dung gói học liệu (lời, mốc, bản dịch).
+  // Máy học sinh dùng để không phát audio cũ với mốc mới, và để biết truyện đã tải có bản mới.
+  const { createHash } = await import("node:crypto");
+  const h = (x: string) => createHash("sha256").update(x).digest("hex").slice(0, 16);
+  const audioVersion = row.audioPath ? h(row.audioPath) : null;
+  const contentVersion = h(JSON.stringify({ body: base.body, audioVersion, sync: [sync.mode, sync.source, sync.timings?.coverage ?? null, sync.timings ? h(JSON.stringify(sync.timings.words)) : null], tr: visible }));
+  return { ...base, sync, translations: visible, audioVersion, contentVersion };
 }
 
 export async function createStory(db: DB, actor: Actor, input: StoryUploadInput, audio?: { data: Buffer; mime: string } | null) {

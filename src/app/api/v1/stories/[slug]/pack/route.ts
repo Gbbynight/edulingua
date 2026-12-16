@@ -19,6 +19,8 @@ export const GET = api<{ slug: string }>({ permission: "learning.use" }, async (
     source: s.source,
     body: s.body,
     hasAudio: s.hasAudio,
+    audioVersion: s.audioVersion,
+    contentVersion: s.contentVersion,
     sync: s.sync,
     translations: s.translations,
   });

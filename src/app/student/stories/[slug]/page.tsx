@@ -33,7 +33,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
         </div>
       </header>
       <StoryReader slug={story.slug} userId={user.id} body={story.body!} hasAudio={story.hasAudio} initialRead={story.sentencesRead} initialListened={story.sentencesListened} ai={assessorStatus()}
-        sync={story.sync} translations={story.translations.map((t) => ({ index: t.index, textVi: t.textVi, status: t.status }))} />
+        sync={story.sync} translations={story.translations} audioVersion={story.audioVersion} contentVersion={story.contentVersion} />
       {story.source && <p className="text-xs text-ink-muted">Nguồn: {story.source}</p>}
       <StoryExercises slug={story.slug} imageKey={story.imageKey} />
     </div>

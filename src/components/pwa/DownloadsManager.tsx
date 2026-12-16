@@ -2,9 +2,9 @@
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { CheckCircle2, Download, HardDrive, Loader2, RefreshCw, Trash2, WifiOff } from "lucide-react";
-import { deleteAllPacks, deletePack, formatBytes, listPacks, PackError, requestPersist, savePack, storageUsage, type StoryPack } from "@/lib/offline-packs";
+import { deleteAllPacks, deletePack, formatBytes, isOutdated, listPacks, PackError, requestPersist, savePack, storageUsage, type StoryPack } from "@/lib/offline-packs";
 
-type Story = { slug: string; title: string; titleVi: string; hasAudio: boolean };
+type Story = { slug: string; title: string; titleVi: string; hasAudio: boolean; version: string };
 
 /** Tải truyện về máy để học ngoại tuyến, xem dung lượng, xóa từng truyện / xóa hết (v0.8.9). */
 export function DownloadsManager({ stories }: { stories: Story[] }) {
@@ -32,7 +32,7 @@ export function DownloadsManager({ stories }: { stories: Story[] }) {
         await savePack(s.slug);
         await refresh();
       }
-      setMsg({ ok: true, text: list.length === 1 ? `Đã tải “${list[0].title}” – đọc được khi mất mạng.` : `Đã tải ${list.length} truyện.` });
+      setMsg({ ok: true, text: list.length === 1 ? `Đã tải “${list[0].title}” (bản mới nhất) – đọc được khi mất mạng.` : `Đã tải ${list.length} truyện.` });
     } catch (e) {
       setMsg({ ok: false, text: e instanceof PackError ? e.message : "Không tải được – kiểm tra kết nối mạng." });
     } finally {
@@ -42,6 +42,7 @@ export function DownloadsManager({ stories }: { stories: Story[] }) {
 
   const total = [...packs.values()].reduce((n, p) => n + p.textBytes + p.audioBytes, 0);
   const missing = stories.filter((s) => !packs.has(s.slug));
+  const stale = stories.filter((s) => isOutdated(packs.get(s.slug), s.version));
 
   return (
     <div className="flex flex-col gap-4">
@@ -50,6 +51,11 @@ export function DownloadsManager({ stories }: { stories: Story[] }) {
         <span>Đã tải <b>{packs.size}</b> truyện • <b>{formatBytes(total)}</b></span>
         {usage && <span className="text-xs text-ink-muted">(trình duyệt đang dùng {formatBytes(usage.usage)} / {formatBytes(usage.quota)}{usage.persisted ? ", được giữ lâu dài" : ""})</span>}
         <div className="ml-auto flex flex-wrap gap-2">
+          {stale.length > 0 && (
+            <button type="button" className="btn-primary min-h-11 px-4 py-2 text-sm" disabled={busy !== null} onClick={() => void download(stale)} data-testid="update-all">
+              <RefreshCw className="h-4 w-4" aria-hidden /> Cập nhật {stale.length} truyện có bản mới
+            </button>
+          )}
           {missing.length > 0 && (
             <button type="button" className="btn-primary min-h-11 px-4 py-2 text-sm" disabled={busy !== null} onClick={() => void download(missing)} data-testid="download-all">
               <Download className="h-4 w-4" aria-hidden /> Tải tất cả ({missing.length})
@@ -71,14 +77,21 @@ export function DownloadsManager({ stories }: { stories: Story[] }) {
       <ul className="flex flex-col gap-2">
         {stories.map((s) => {
           const p = packs.get(s.slug);
+          const old = isOutdated(p, s.version);
           return (
-            <li key={s.slug} className="flex flex-wrap items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3" data-testid="download-row" data-slug={s.slug} data-saved={p ? "true" : "false"}>
+            <li key={s.slug} className="flex flex-wrap items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3" data-testid="download-row" data-slug={s.slug} data-saved={p ? "true" : "false"} data-outdated={old ? "true" : "false"}>
               <div className="min-w-0 flex-1">
                 <p className="font-bold" lang="en">{s.title}</p>
                 <p className="text-xs text-ink-muted">{s.titleVi}{s.hasAudio ? " • có audio" : " • giọng máy"}{p ? ` • đã tải ${formatBytes(p.textBytes + p.audioBytes)}` : ""}</p>
               </div>
               {busy === s.slug ? (
                 <span className="flex items-center gap-1 text-xs text-ink-muted"><Loader2 className="h-4 w-4 animate-spin" aria-hidden /> Đang tải…</span>
+              ) : p && old ? (
+                <>
+                  <span className="text-xs font-semibold text-amber-700">Có bản mới (giáo viên vừa cập nhật)</span>
+                  <button type="button" className="btn-primary min-h-11 px-4 py-2 text-sm" disabled={busy !== null} onClick={() => void download([s])} data-testid="update-pack"><RefreshCw className="h-4 w-4" aria-hidden /> Cập nhật</button>
+                  <button type="button" className="btn-ghost min-h-11 px-3 py-2 text-xs" disabled={busy !== null} data-testid="delete-pack" onClick={async () => { await deletePack(s.slug); await refresh(); }} aria-label={`Xóa ${s.title} khỏi máy`}><Trash2 className="h-4 w-4" aria-hidden /></button>
+                </>
               ) : p ? (
                 <>
                   <span className="flex items-center gap-1 text-xs font-semibold text-success"><CheckCircle2 className="h-4 w-4" aria-hidden /> Đã tải</span>

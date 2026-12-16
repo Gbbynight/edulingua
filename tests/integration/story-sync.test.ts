@@ -173,3 +173,28 @@ describe("CSDL production chưa chạy migration 0009", () => {
     }
   });
 });
+
+describe("Mã phiên bản gói học liệu (lỗi audio cũ sau khi giáo viên thay giọng đọc)", () => {
+  it("không đổi khi không có gì thay đổi; đổi khi thay audio, căn lại mốc, duyệt bản dịch", async () => {
+    const slug = "the-secret-of-the-lighthouse";
+    const v = async () => {
+      const r = await story.getStoryForReader(db, actor("hs.minhanh"), slug);
+      return { audio: r.audioVersion, content: r.contentVersion };
+    };
+    const a = await v();
+    expect(a.audio).toBeNull();
+    expect(await v()).toEqual(a); // ổn định
+    const id = await storyId(slug);
+    await db.execute(sql`update stories set audio_path = 'story-audio/a1.mp3' where id = ${id}`);
+    const b = await v();
+    expect(b.audio).not.toBeNull();
+    expect(b.content).not.toBe(a.content);
+    await db.execute(sql`update stories set audio_path = 'story-audio/a2.mp3' where id = ${id}`);
+    const c = await v();
+    expect(c.audio).not.toBe(b.audio); // thay file giọng đọc → phiên bản audio mới
+    await svc.approveTranslations(db, actor("gv.lananh"), id, [0]);
+    const d = await v();
+    expect(d.audio).toBe(c.audio);
+    expect(d.content).not.toBe(c.content); // bản dịch mới được duyệt → gói đã tải cần cập nhật
+  });
+});

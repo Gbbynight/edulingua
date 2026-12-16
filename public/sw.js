@@ -6,7 +6,7 @@
  *    và AUDIO TRUYỆN mà học sinh chủ động tải về để học ngoại tuyến (bộ đệm "edulingua-packs-audio", do trang quản lý tải/xóa).
  *  - Mất mạng khi mở trang → hiện trang "Học ngoại tuyến".
  */
-const VERSION = "2026-12-16.1";
+const VERSION = "2026-12-16.2";
 const STATIC_CACHE = `edulingua-static-${VERSION}`;
 const SHELL_CACHE = `edulingua-shell-${VERSION}`;
 const PACK_AUDIO_CACHE = "edulingua-packs-audio";
@@ -42,6 +42,9 @@ self.addEventListener("activate", (event) => {
     (async () => {
       const keep = new Set([STATIC_CACHE, SHELL_CACHE, PACK_AUDIO_CACHE]);
       for (const k of await caches.keys()) if (k.startsWith("edulingua-") && !keep.has(k)) await caches.delete(k);
+      // Audio lưu bởi bản cũ (không có mã phiên bản ?v=) không chắc khớp mốc chữ chạy → bỏ; học sinh tải lại truyện
+      const packs = await caches.open(PACK_AUDIO_CACHE);
+      for (const r of await packs.keys()) if (!new URL(r.url).searchParams.get("v")) await packs.delete(r);
       await self.clients.claim();
     })(),
   );
@@ -81,9 +84,13 @@ self.addEventListener("fetch", (event) => {
   if (AUDIO_RE.test(url.pathname)) {
     event.respondWith(
       (async () => {
-        const cache = await caches.open(PACK_AUDIO_CACHE);
-        const hit = await cache.match(url.pathname);
-        if (hit) return serveRange(hit, req);
+        // Chỉ dùng bản đã tải khi ĐÚNG phiên bản được yêu cầu (?v=…) – không bao giờ phát audio cũ cho mốc chữ chạy mới
+        const v = url.searchParams.get("v");
+        if (v) {
+          const cache = await caches.open(PACK_AUDIO_CACHE);
+          const hit = await cache.match(url.pathname + "?v=" + v);
+          if (hit) return serveRange(hit, req);
+        }
         return fetch(req);
       })(),
     );

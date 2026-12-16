@@ -1,5 +1,5 @@
 {
- "measuredAt": "2026-12-16T15:08:13.106Z",
+ "measuredAt": "2026-12-16T16:10:34.623Z",
  "audio": "e2e/fixtures/sync-story.mp3 (espeak-ng, MP3 64 kbps)",
  "results": {
   "0.5x": {
@@ -8,11 +8,11 @@
    "missingHighlight": 0,
    "missingOnset": 0,
    "medianAbsMs": 66,
-   "p95AbsMs": 81,
-   "maxAbsMs": 81,
+   "p95AbsMs": 78,
+   "maxAbsMs": 80,
    "medianSignedMs": 66,
    "within200": 100,
-   "onsetVsTruthMedianMs": -28
+   "onsetVsTruthMedianMs": -29
   },
   "0.65x": {
    "words": 39,
@@ -20,35 +20,35 @@
    "missingHighlight": 0,
    "missingOnset": 0,
    "medianAbsMs": 44,
-   "p95AbsMs": 56,
-   "maxAbsMs": 62,
+   "p95AbsMs": 63,
+   "maxAbsMs": 63,
    "medianSignedMs": 44,
    "within200": 100,
-   "onsetVsTruthMedianMs": -23
+   "onsetVsTruthMedianMs": -22
   },
   "0.75x": {
    "words": 39,
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 39,
+   "medianAbsMs": 36,
    "p95AbsMs": 54,
-   "maxAbsMs": 56,
-   "medianSignedMs": 39,
+   "maxAbsMs": 55,
+   "medianSignedMs": 36,
    "within200": 100,
-   "onsetVsTruthMedianMs": -22
+   "onsetVsTruthMedianMs": -21
   },
   "0.85x": {
    "words": 39,
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 25,
-   "p95AbsMs": 44,
-   "maxAbsMs": 47,
-   "medianSignedMs": 25,
+   "medianAbsMs": 27,
+   "p95AbsMs": 42,
+   "maxAbsMs": 49,
+   "medianSignedMs": 27,
    "within200": 100,
-   "onsetVsTruthMedianMs": -14
+   "onsetVsTruthMedianMs": -15
   },
   "1x": {
    "words": 39,
@@ -56,8 +56,8 @@
    "missingHighlight": 0,
    "missingOnset": 0,
    "medianAbsMs": 5,
-   "p95AbsMs": 14,
-   "maxAbsMs": 18,
+   "p95AbsMs": 13,
+   "maxAbsMs": 14,
    "medianSignedMs": 3,
    "within200": 100,
    "onsetVsTruthMedianMs": 6
@@ -68,11 +68,11 @@
    "missingHighlight": 0,
    "missingOnset": 0,
    "medianAbsMs": 16,
-   "p95AbsMs": 29,
+   "p95AbsMs": 26,
    "maxAbsMs": 34,
    "medianSignedMs": 16,
    "within200": 100,
-   "onsetVsTruthMedianMs": -5
+   "onsetVsTruthMedianMs": -8
   }
  }
 }

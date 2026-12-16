@@ -63,6 +63,7 @@ export function OfflineHub() {
           offline
           body={open.body}
           hasAudio={open.hasAudio}
+          audioVersion={open.audioVersion ?? null}
           initialRead={[]}
           ai={{ configured: false, message: "Chấm phát âm cần có mạng." }}
           sync={open.sync}
@@ -97,6 +98,7 @@ export function OfflineHub() {
               <div className="min-w-0 flex-1">
                 <p className="font-bold" lang="en">{p.title}</p>
                 <p className="text-xs text-ink-muted">{p.titleVi} • {formatBytes(p.textBytes + p.audioBytes)}{p.hasAudio ? " • có audio" : " • giọng máy"}</p>
+                {!p.contentVersion && <p className="text-xs font-semibold text-amber-700" data-testid="pack-legacy">Bản tải từ phiên bản cũ – khi có mạng hãy tải lại để audio khớp chữ chạy.</p>}
               </div>
               <button type="button" onClick={() => openPack(p)} className="btn-primary min-h-11 px-4 py-2 text-sm" data-testid="offline-open">Đọc</button>
               <button type="button" onClick={async () => { await deletePack(p.slug); await load(); }} className="btn-ghost min-h-11 px-3 py-2 text-xs" aria-label={`Xóa ${p.title} khỏi máy`}><Trash2 className="h-4 w-4" aria-hidden /></button>
