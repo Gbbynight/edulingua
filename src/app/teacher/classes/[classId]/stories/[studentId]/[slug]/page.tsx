@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowLeft, CheckCircle2, XCircle } from "lucide-react";
+import { AlertCircle, ArrowLeft, CheckCircle2, XCircle } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { ApiError } from "@/server/http";
@@ -23,9 +23,22 @@ export default async function StudentStory({ params }: { params: Promise<{ class
   return (
     <div className="flex flex-col gap-5">
       <Link href={`/teacher/classes/${classId}/stories`} className="flex items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kết quả đọc truyện</Link>
-      <header>
+      <header className="flex flex-col gap-3">
         <h1 className="font-headline text-2xl font-bold"><span data-testid="detail-student">{d.student?.fullName}</span> – <span lang="en">{d.story.title}</span></h1>
-        <p className="text-sm text-ink-muted">{d.progress ? `Đã đọc ${d.progress.read}/${d.progress.total} câu${d.progress.completed ? " (xong)" : ""}` : "Chưa mở truyện"}</p>
+        <dl className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-4 lg:grid-cols-8" data-testid="detail-metrics">
+          {([
+            ["Trạng thái đọc", d.summary.statusVi],
+            ["Đã đọc", d.summary.total ? `${d.summary.read}/${d.summary.total} câu (${d.summary.readPct}%)` : "–"],
+            ["Thời gian đọc", d.summary.secondsSpent >= 60 ? `${Math.floor(d.summary.secondsSpent / 60)} phút` : d.summary.secondsSpent ? `${d.summary.secondsSpent} giây` : "–"],
+            ["Số lần làm bài", String(d.summary.attempts)],
+            ["Gần nhất", d.summary.latest ? `${d.summary.latest.score}/${d.summary.latest.maxScore}` : "–"],
+            ["Tốt nhất", d.summary.best ? `${d.summary.best.score}/${d.summary.best.maxScore}` : "–"],
+            ["Tiến bộ", d.summary.improvement === null ? "–" : `${d.summary.improvement > 0 ? "+" : ""}${d.summary.improvement}%`],
+            ["Phát âm (đã chấm)", d.summary.pronunciation ? `${d.summary.pronunciation.avg}% • ${d.summary.pronunciation.assessed} bản ghi` : "Chưa có điểm thật"],
+          ] as const).map(([k, v]) => (
+            <div key={k} className="card p-3"><dt className="text-[11px] font-bold text-ink-muted">{k}</dt><dd className="font-semibold">{v}</dd></div>
+          ))}
+        </dl>
       </header>
 
       <section className="card flex flex-col gap-3 p-5" data-testid="reading-recordings">
@@ -51,17 +64,18 @@ export default async function StudentStory({ params }: { params: Promise<{ class
         {d.attempts.map((a) => (
           <article key={a.id} className="card flex flex-col gap-3 p-5" data-testid="attempt-card">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className="font-bold">Lần nộp {dt(a.createdAt)} • đọc hiểu + từ vựng: <span className="font-mono text-aurora-teal">{a.score}/{a.maxScore}</span></p>
+              <p className="font-bold">Lần nộp {dt(a.createdAt)} • Đọc hiểu <span className="font-mono text-aurora-teal">{a.sections.comprehension.correct}/{a.sections.comprehension.total}</span> • Từ vựng <span className="font-mono text-aurora-teal">{a.sections.vocabulary.correct}/{a.sections.vocabulary.total}</span>{a.sections.comprehension.unanswered + a.sections.vocabulary.unanswered > 0 && <span className="ml-1 text-xs font-semibold text-orange-700">({a.sections.comprehension.unanswered + a.sections.vocabulary.unanswered} câu bỏ trống)</span>}</p>
             </div>
             <details>
               <summary className="cursor-pointer text-sm font-semibold text-aurora-blue">Xem từng câu</summary>
               <ol className="mt-2 flex flex-col gap-1 text-sm">
                 {a.results.map((r, i) => {
                   const it = items.find((x) => x.id === r.id);
-                  const given = r.given === null ? "(bỏ trống)" : it && it.kind === "MCQ" ? it.options[Number(r.given)] : String(r.given);
+                  const blank = r.given === null || r.given === "";
+                  const given = blank ? "(bỏ trống)" : it && it.kind === "MCQ" ? it.options[Number(r.given)] : String(r.given);
                   return (
                     <li key={r.id} className="flex items-start gap-1.5">
-                      {r.correct ? <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-success" aria-label="Đúng" /> : <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-error" aria-label="Sai" />}
+                      {r.correct ? <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-success" aria-label="Đúng" /> : blank ? <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-orange-600" aria-label="Chưa trả lời" /> : <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-error" aria-label="Sai" />}
                       <span><span className="font-mono text-xs text-ink-muted">{i + 1}.</span> <span lang="en">{it?.prompt}</span> – HS: <b>{given}</b>{!r.correct && <> • đúng: {r.expected}</>}</span>
                     </li>
                   );
@@ -73,7 +87,7 @@ export default async function StudentStory({ params }: { params: Promise<{ class
               {a.retellText ? <p className="whitespace-pre-line text-sm leading-relaxed" lang="en" data-testid="retell-view">{a.retellText}</p> : <p className="text-sm text-ink-muted">(không viết)</p>}
               {a.hasRetellAudio && <audio controls preload="none" src={`/api/v1/teacher/classes/${classId}/story-attempts/${a.id}/retell-audio`} className="h-9" data-testid="retell-audio-teacher"><track kind="captions" /></audio>}
             </div>
-            <StoryReviewForm classId={classId} attemptId={a.id} initial={a.teacherRating ? { rating: a.teacherRating, comment: a.teacherComment ?? "" } : undefined} />
+            <StoryReviewForm classId={classId} attemptId={a.id} initial={a.reviewedAt ? { rubric: a.teacherRubric, comment: a.teacherComment ?? "", reviewer: a.reviewerName, at: String(a.reviewedAt) } : undefined} />
           </article>
         ))}
       </section>

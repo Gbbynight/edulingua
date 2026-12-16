@@ -96,4 +96,6 @@ Nếu máy đã có sẵn Chromium khác phiên bản Playwright: `PW_CHROMIUM_E
 - [docs/ACCEPTANCE-CRITERIA.md](docs/ACCEPTANCE-CRITERIA.md) – tiêu chí nghiệm thu
 - [docs/TEST-REPORT.md](docs/TEST-REPORT.md) – báo cáo kiểm thử
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) – triển khai máy chủ
+- [docs/SETUP-SUPABASE-STORAGE.md](docs/SETUP-SUPABASE-STORAGE.md) – cấu hình lưu trữ file trên Vercel (từng bước)
+- [docs/SETUP-AZURE-SPEECH.md](docs/SETUP-AZURE-SPEECH.md) – cấu hình chấm phát âm Azure (từng bước)
 - [CHANGELOG.md](CHANGELOG.md)

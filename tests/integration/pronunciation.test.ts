@@ -122,4 +122,16 @@ describe("Chạm để Nói – luyện phát âm từ", () => {
     await expect(svc.saveWordRecording(db, ids["hs.minhanh"], entryId, { wav: Buffer.from("xx") }, null)).rejects.toMatchObject({ status: 422 });
     expect(svc.practiceText("a, an")).toBe("a");
   });
+
+  it("bản ghi dài hơn 30 giây: không gửi tới dịch vụ chấm, báo rõ (FAILED), không tính lượt", async () => {
+    const before = calls;
+    const long = Buffer.from(encodeWav(new Float32Array(16000 * 31).fill(0.05)));
+    const r = await core.tryAssess(db, ids["hs.baokhang"], fake, long, "The water was too low.", "en-US");
+    expect(r.status).toBe("FAILED");
+    expect(r.assessment).toBeNull();
+    expect(r.errorMessage).toMatch(/30 giây/);
+    expect(calls).toBe(before);
+    const ok = await core.tryAssess(db, ids["hs.baokhang"], fake, Buffer.from(encodeWav(new Float32Array(16000 * 29).fill(0.05))), "Hi.", "en-US");
+    expect(ok.status).toBe("ASSESSED");
+  });
 });

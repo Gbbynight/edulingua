@@ -117,7 +117,11 @@ export const storyUploadSchema = z.object({
 export type StoryUploadInput = z.infer<typeof storyUploadSchema>;
 
 export const storyStatusSchema = z.object({ status: z.enum(["PUBLISHED", "IN_REVIEW", "ARCHIVED"]) });
-export const storyProgressSchema = z.object({ sentenceIndex: z.number().int().min(0).max(2000) });
+export const storyProgressSchema = z.union([
+  z.object({ sentenceIndex: z.number().int().min(0).max(2000) }),
+  z.object({ event: z.literal("open") }),
+  z.object({ seconds: z.number().int().min(1).max(120) }),
+]);
 
 const ipaField = z.string().trim().max(120).refine((v) => v === "" || v.startsWith("/"), "Phiên âm IPA đặt trong dấu /…/");
 const optText = (max: number) => z.string().trim().max(max).optional().transform((v) => (v ? v : null));
@@ -159,4 +163,8 @@ export function parseVocabListParams(sp: URLSearchParams) {
 }
 
 export const storyAnswersSchema = z.record(z.string().max(20), z.union([z.number().int().min(0).max(20), z.string().max(100)])).refine((o) => Object.keys(o).length <= 40, "Quá nhiều câu trả lời.");
-export const storyReviewSchema = z.object({ rating: z.number().int().min(1, "Chọn 1–5 sao.").max(5), comment: z.string().trim().max(2000).optional() });
+const rubricScore = z.number().int().min(1, "Chọn mức 1–4 cho mỗi tiêu chí.").max(4);
+export const storyReviewSchema = z.object({
+  rubric: z.object({ content: rubricScore, vocabulary: rubricScore, grammar: rubricScore, coherence: rubricScore }),
+  comment: z.string().trim().max(2000).optional(),
+});

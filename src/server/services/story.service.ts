@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, inArray } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { stories, storyProgress, storyRecordings, users } from "../db/schema";
 import { ApiError } from "../http";
@@ -164,13 +164,53 @@ export async function markSentenceRead(db: DB, userId: string, slug: string, sen
   const [cur] = await db.select().from(storyProgress).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
   const read = [...new Set([...(cur?.sentencesRead ?? []), sentenceIndex])].sort((a, b) => a - b);
   const completedAt = read.length >= total ? (cur?.completedAt ?? new Date()) : null;
+  const now = new Date();
   await db
     .insert(storyProgress)
-    .values({ userId, storyId: s.id, sentencesRead: read, totalSentences: total, completedAt })
-    .onConflictDoUpdate({ target: [storyProgress.userId, storyProgress.storyId], set: { sentencesRead: read, totalSentences: total, completedAt, updatedAt: new Date() } });
+    .values({ userId, storyId: s.id, sentencesRead: read, totalSentences: total, completedAt, openedAt: now, lastActiveAt: now })
+    .onConflictDoUpdate({
+      target: [storyProgress.userId, storyProgress.storyId],
+      set: { sentencesRead: read, totalSentences: total, completedAt, openedAt: cur?.openedAt ?? now, updatedAt: now },
+    });
   if (!cur) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
   if (completedAt && !cur?.completedAt) await recordActivity(db, userId, "STORIES", "story.complete", { resourceRef: s.slug });
   return { read: read.length, total, completed: Boolean(completedAt) };
+}
+
+/** Ghi nhận học sinh đã mở truyện (trang đọc hoặc khi nộp bài tập) – tạo dòng tiến độ nếu chưa có. */
+export async function openStory(db: DB, userId: string, slug: string) {
+  const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
+  const now = new Date();
+  const [cur] = await db.select().from(storyProgress).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
+  if (!cur) {
+    await db
+      .insert(storyProgress)
+      .values({ userId, storyId: s.id, sentencesRead: [], totalSentences: s.parsed.sentences.length, openedAt: now })
+      .onConflictDoNothing();
+    await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
+  } else if (!cur.openedAt) {
+    await db.update(storyProgress).set({ openedAt: now }).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
+  }
+  return { opened: true };
+}
+
+export const READING_HEARTBEAT_MAX = 60;
+
+/**
+ * Cộng thời gian đọc thực tế. Trình duyệt gửi mỗi 30 giây khi trang truyện đang hiển thị và học sinh có thao tác.
+ * Chống cộng khống: mỗi lần tối đa 60 giây và không vượt quá thời gian thực đã trôi qua kể từ lần gửi trước.
+ */
+export async function addReadingTime(db: DB, userId: string, slug: string, seconds: number, now = new Date()) {
+  const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
+  await openStory(db, userId, slug);
+  const [cur] = await db.select().from(storyProgress).where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
+  const elapsed = cur.lastActiveAt ? Math.floor((now.getTime() - cur.lastActiveAt.getTime()) / 1000) : READING_HEARTBEAT_MAX;
+  const add = Math.max(0, Math.min(Math.floor(seconds), READING_HEARTBEAT_MAX, elapsed));
+  await db
+    .update(storyProgress)
+    .set({ secondsSpent: sql`${storyProgress.secondsSpent} + ${add}`, lastActiveAt: now })
+    .where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id)));
+  return { added: add, total: cur.secondsSpent + add };
 }
 
 function publicRecording(r: typeof storyRecordings.$inferSelect) {

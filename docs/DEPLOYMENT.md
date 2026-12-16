@@ -83,10 +83,12 @@ git pull && npm ci && npm run db:migrate && npm run build && sudo systemctl rest
 - CSDL ở Singapore (khuyến nghị cho học sinh Việt Nam): Vercel → Project → Settings → Functions → **Function Region = Singapore (sin1)**, rồi Redeploy.
 - Dùng chuỗi kết nối **pooler** của nhà cung cấp (Supabase cổng 6543 / Neon “pooled”) cho `DATABASE_URL`.
 
+**Hướng dẫn từng bước:** [SETUP-SUPABASE-STORAGE.md](SETUP-SUPABASE-STORAGE.md) • [SETUP-AZURE-SPEECH.md](SETUP-AZURE-SPEECH.md)
+
 **Lưu trữ file (từ v0.8.2):** Vercel không có ổ đĩa lâu dài → đặt `STORAGE_DRIVER=s3` và các biến `S3_*`. Ví dụ Supabase Storage (cùng dự án với CSDL):
 1. Supabase → Storage → tạo bucket **riêng tư** `edulingua-files`.
 2. Storage → Settings → S3 Connection: bật S3, tạo Access key.
-3. Vercel → Settings → Environment Variables: `STORAGE_DRIVER=s3`, `S3_BUCKET=edulingua-files`, `S3_ENDPOINT=https://<project-ref>.supabase.co/storage/v1/s3`, `S3_REGION=<vùng project>`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY`, `S3_FORCE_PATH_STYLE=true` → Redeploy.
+3. Vercel → Settings → Environment Variables: `STORAGE_DRIVER=s3`, `S3_BUCKET=edulingua-files`, `S3_ENDPOINT=https://<project-ref>.storage.supabase.co/storage/v1/s3`, `S3_REGION=<vùng project>`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY`, `S3_FORCE_PATH_STYLE=true` → Redeploy.
 4. Mở trang Admin: dòng “Lưu trữ file” phải xanh; `/api/v1/health` có `"storage":{"driver":"s3","ok":true}`.
 Nếu chưa cấu hình mà chạy trên Vercel, website báo lỗi rõ ràng khi tải audio/ghi âm thay vì âm thầm làm mất file.
 

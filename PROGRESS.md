@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **15/12/2026** • Phiên bản: **0.8.2** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI)**
+Cập nhật: **16/12/2026** • Phiên bản: **0.8.3** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -10,7 +10,23 @@ Cập nhật: **15/12/2026** • Phiên bản: **0.8.2** • Giai đoạn hiện
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## Kết quả kiểm thử mới nhất (v0.8.2)
+## Kết quả kiểm thử mới nhất (v0.8.3)
+Lint ✅ • TypeScript ✅ • Build ✅ (0 cảnh báo) • Unit 83/83 ✅ • Integration 62/62 ✅ (PostgreSQL thật + S3 giả lập) • E2E 36/36 ✅ (desktop + mobile 390px; thêm phân quyền và 4 độ rộng màn hình) • **Tổng 181/181** (165 ca cũ chạy lại + 16 ca mới). Chưa kiểm chứng: Azure với khóa thật; Supabase Storage thật; Safari/iOS thật.
+Chi tiết: [docs/TEST-REPORT.md](docs/TEST-REPORT.md). Ảnh trước/sau: `docs/screenshots/v0.8.3/`.
+
+## v0.8.3 – Sửa trạng thái đọc, giao diện bài tập, rubric kể lại
+**Đã hoạt động (có kiểm thử tự động):**
+- Trạng thái đọc đồng bộ đúng (mở truyện, đọc thầm, nộp bài); thời gian đọc có chống cộng khống.
+- Bài tập: 3 trạng thái câu, tô đáp án đúng/lựa chọn, cảnh báo câu chưa trả lời, điểm đọc hiểu – từ vựng tách riêng, dẫn chứng trong truyện, ôn từ sai, làm lại.
+- Giáo viên: bảng số liệu thật, rubric 4 tiêu chí, sửa nhận xét, xuất Excel.
+- Phân quyền HS/GV/Admin và giao diện 360–1366px được kiểm thử tự động.
+
+**Chỉ kiểm thử với giả lập / chưa làm:**
+- Điểm phát âm: luồng lưu kết quả kiểm thử bằng dịch vụ chấm giả (chỉ trong test); **chưa chạy với khóa Azure thật** → cột phát âm hiển thị “Chưa có điểm thật”.
+- Lưu trữ S3 kiểm thử bằng s3rver; Supabase thật chưa thử.
+- Kể lại chưa chấm tự động (giáo viên chấm rubric); truyện GV tải lên chưa có công cụ soạn bài tập; chưa thử Safari/iOS thật.
+
+## Kết quả kiểm thử v0.8.2
 Lint ✅ • TypeScript ✅ • Build ✅ (0 cảnh báo) • Unit 77/77 ✅ • Integration 58/58 ✅ (PostgreSQL thật + S3 giả lập) • E2E 30/30 ✅ (desktop có micro giả lập + mobile 390px) • **Tổng 165/165** (148 ca cũ + 17 ca mới). CI GitHub Actions: ✅ lần chạy đầu trên GitHub đạt 165/165 (2 phút 39 giây). Chưa kiểm chứng: Azure với khóa thật; S3 thật của nhà cung cấp (đã kiểm thử bằng máy chủ S3 giả lập); Safari/iOS thật.
 Chi tiết, danh sách 16 lỗi đã phát hiện & sửa: [docs/TEST-REPORT.md](docs/TEST-REPORT.md).
 

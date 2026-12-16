@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { and, desc, eq, gte, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { learningActivities, type LearningModule } from "../db/schema";
@@ -20,8 +21,11 @@ export async function recordActivity(
   });
 }
 
-/** Các ngày có hoạt động trong 400 ngày gần nhất (để tính chuỗi ngày học). */
-export async function activityDays(db: DB, userId: string): Promise<string[]> {
+/**
+ * Các ngày có hoạt động trong 400 ngày gần nhất (để tính chuỗi ngày học).
+ * Dùng React cache: layout và trang trong cùng một lượt tải chỉ truy vấn một lần.
+ */
+export const activityDays = cache(async (db: DB, userId: string): Promise<string[]> => {
   const since = localDate(new Date(Date.now() - 400 * 86_400_000));
   const rows = await db
     .selectDistinct({ d: learningActivities.activityDate })
@@ -29,7 +33,7 @@ export async function activityDays(db: DB, userId: string): Promise<string[]> {
     .where(and(eq(learningActivities.userId, userId), gte(learningActivities.activityDate, since)))
     .orderBy(desc(learningActivities.activityDate));
   return rows.map((r) => r.d);
-}
+});
 
 export async function moduleActivityCounts(db: DB, userId: string) {
   const rows = await db

@@ -9,6 +9,7 @@ import { assessorStatus } from "@/server/ai/pronunciation";
 import { ApiError } from "@/server/http";
 import { StoryReader } from "@/components/stories/StoryReader";
 import { StoryExercises } from "@/components/stories/StoryExercises";
+import { Illustration } from "@/components/ui/Illustration";
 
 export const metadata: Metadata = { title: "Đọc truyện" };
 
@@ -22,14 +23,18 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-4 px-4 py-6 sm:px-6">
       <Link href="/student/stories" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-teal hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kho truyện</Link>
-      <header className="flex flex-col gap-1">
-        <p className="text-xs font-bold uppercase tracking-wide text-aurora-teal">Level {story.readingLevel} • {story.cefrRange}</p>
-        <h1 className="font-headline text-3xl font-extrabold" lang="en" data-testid="story-title">{story.title}</h1>
-        <p className="font-semibold text-ink-muted">{story.titleVi}</p>
+      <header className="relative overflow-hidden rounded-3xl bg-slate-900 text-white shadow-sm" id="story-top">
+        {story.imageKey && <Illustration assetKey={story.imageKey} className="absolute inset-0 h-full w-full object-cover opacity-60" priority />}
+        <div className="relative flex min-h-44 flex-col justify-end gap-1 bg-gradient-to-t from-slate-950/85 via-slate-900/40 to-transparent p-5 sm:min-h-56 sm:p-7">
+          <p className="self-start rounded-full bg-white/90 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wide text-teal-800">Level {story.readingLevel} • {story.cefrRange}</p>
+          <h1 className="font-headline text-3xl font-extrabold drop-shadow sm:text-4xl" lang="en" data-testid="story-title">{story.title}</h1>
+          <p className="font-semibold text-white/90">{story.titleVi}</p>
+          {story.summaryVi && <p className="max-w-2xl text-sm text-white/80">{story.summaryVi}</p>}
+        </div>
       </header>
       <StoryReader slug={story.slug} body={story.body!} hasAudio={story.hasAudio} initialRead={story.sentencesRead} ai={assessorStatus()} />
       {story.source && <p className="text-xs text-ink-muted">Nguồn: {story.source}</p>}
-      <StoryExercises slug={story.slug} />
+      <StoryExercises slug={story.slug} imageKey={story.imageKey} />
     </div>
   );
 }

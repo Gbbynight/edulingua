@@ -60,3 +60,15 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | S1 | Lưu trữ file lâu dài khi triển khai Vercel (Object Storage), mã hóa, phân quyền, xóa, sao lưu | `src/server/storage.ts`, `storage-backup.ts`, `npm run storage:backup/restore` | ✅ (S3 giả lập); 🟡 S3 thật chưa thử | integration `storage` |
 | S2 | Ảnh minh họa Stitch dùng file trong repo | `src/lib/assets.ts`, `public/images/stitch` | ✅ | unit `assets` |
 | S3 | Kiểm thử tự động khi cập nhật mã | `.github/workflows/ci.yml` | ✅ chạy trên GitHub: 135 unit/integration + 30 E2E đạt | GitHub Actions |
+
+## Bổ sung v0.8.3
+| Mã | Yêu cầu | Vị trí | Trạng thái | Kiểm thử |
+|---|---|---|---|---|
+| R1 | Trạng thái đọc đồng bộ chính xác (lỗi “Chưa mở truyện”) | `story.service.ts` (`openStory`, `addReadingTime`), `StoryReader.tsx` | ✅ | integration + E2E `story-exercises` |
+| R2 | 3 trạng thái câu, tô đáp án đúng/lựa chọn, cảnh báo câu chưa trả lời | `StoryExercises.tsx` | ✅ | E2E `story-exercises` |
+| R3 | Rà soát dấu câu, chính tả, trích dẫn | seed-data, `content-quality.test.ts` | ✅ (tự động); 🟡 GV rà soát chuyên môn | unit |
+| R4 | Thẻ kết quả, điểm tách riêng, dẫn chứng, ôn từ sai, làm lại | `StoryExercises.tsx`, `lib/story-exercises.ts` | ✅ | unit + E2E |
+| R5 | Số liệu GV thật (trạng thái, thời gian, hoàn thành, điểm, phát âm đã chấm, số lần, tốt nhất/gần nhất, tiến bộ) | `story-exercise.service.ts` (`summarize`) | ✅; phát âm 🟡 chờ khóa Azure | integration |
+| R6 | Rubric kể lại 4 tiêu chí, sửa nhận xét, xuất Excel | `StoryReviewForm.tsx`, `story-report-export.ts` | ✅ | integration + E2E |
+| R7 | Hướng dẫn Supabase Storage, Azure Speech | `docs/SETUP-*.md` | ✅ tài liệu; 🟡 chưa thử với tài khoản thật | – |
+| R8 | Phân quyền 3 vai trò, giao diện 360/390/768/1366px | `e2e/access-responsive.spec.ts` | ✅ | E2E |

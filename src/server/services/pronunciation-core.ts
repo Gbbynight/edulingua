@@ -8,6 +8,8 @@ import { AssessmentError, type PronunciationResult } from "@/lib/pronunciation";
 import { parseWavHeader, WAV_SAMPLE_RATE } from "@/lib/wav";
 
 export const RECORDING_MAX_MS = 60_000;
+/** Dịch vụ Azure chỉ chấm phát âm bản ghi tối đa 30 giây (REST API cho âm thanh ngắn). */
+export const ASSESS_MAX_MS = 30_000;
 const KIND = "pronunciation";
 
 function intEnv(name: string, fallback: number) {
@@ -53,6 +55,10 @@ export async function tryAssess(
   accent: Accent,
 ): Promise<{ status: "PENDING_AI" | "ASSESSED" | "FAILED"; assessment: PronunciationResult | null; errorMessage: string | null }> {
   if (!assessor) return { status: "PENDING_AI", assessment: null, errorMessage: null };
+  const info = parseWavHeader(new Uint8Array(wav));
+  if (info && info.durationMs > ASSESS_MAX_MS) {
+    return { status: "FAILED", assessment: null, errorMessage: "Bản ghi dài hơn 30 giây – dịch vụ chấm phát âm chỉ nhận tối đa 30 giây. Em đọc từng câu ngắn rồi ghi âm lại nhé." };
+  }
   try {
     await checkQuota(db, userId);
   } catch (e) {

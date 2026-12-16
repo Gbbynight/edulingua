@@ -1,6 +1,29 @@
 # TEST-REPORT – Báo cáo kiểm thử
 
-## Lần chạy mới nhất – v0.8.2 (16/12/2026)
+## Lần chạy mới nhất – v0.8.3 (16/12/2026)
+
+| Hạng mục | Kết quả |
+|---|---|
+| Lint, TypeScript strict, Build production | ✅ 0 lỗi, 0 cảnh báo |
+| Unit | ✅ 83/83 (thêm `content-quality.test.ts`: dấu câu/khoảng trắng/ngoặc trong mọi câu hỏi & giải thích; `story-exercises.test.ts`: dẫn chứng có nguyên văn trong truyện, lời giải thích trích đúng truyện, điểm từng phần, lời động viên, rubric) |
+| Integration | ✅ 62/62 (thêm: trạng thái đọc sau khi nộp bài – hồi quy lỗi “Chưa mở truyện”; chống cộng khống thời gian đọc; rubric + sửa nhận xét + nhật ký; báo cáo tiến bộ, phát âm chỉ tính bản đã chấm, xuất Excel, GV khác 404; bản ghi > 30 giây không gửi dịch vụ chấm) |
+| E2E | ✅ 36/36 (viết lại `story-exercises.spec.ts`: cảnh báo câu chưa trả lời, điểm tách riêng, trạng thái & nhãn đáp án, dẫn chứng tô sáng, xem lại câu sai, GV xem số liệu – tải Excel – rubric 12/16 → sửa 13/16, HS thấy rubric; thêm `access-responsive.spec.ts`: ma trận phân quyền trang + API cho 3 vai trò và khách, không tràn ngang ở 360/390/768/1366px trên 15 trang) |
+
+**Tổng: 181 ca, 181 đạt** (165 ca cũ chạy lại; một số ca cũ được cập nhật theo giao diện mới).
+
+**Chưa kiểm chứng:** Azure với khóa thật; Supabase Storage thật; Safari/iOS thật.
+
+Lỗi phát hiện ở đợt này:
+| # | Lỗi | Cách sửa |
+|---|---|---|
+| 28 | GV thấy “Chưa mở truyện” dù HS đã nộp bài (đọc thầm/nộp bài không ghi tiến độ) | Ghi `opened_at` khi mở trang/nộp bài; đọc thầm đánh dấu câu; trạng thái tính từ dữ liệu thật |
+| 29 | Khoảng trắng trước dấu chấm trong 3 câu đề HSG8; lời giải thích thiếu dấu chấm | Sửa nội dung + kiểm thử tự động |
+| 30 | 2 lời giải thích *The Clever Crow* trích sai nguyên văn truyện | Sửa seed + CSDL (chỉ khi còn bản cũ) + kiểm thử |
+| 31 | Xuất Excel lấy nhận xét của lượt mới nhất chưa được chấm | Lấy lượt mới nhất **đã** nhận xét |
+
+---
+
+## Lần chạy – v0.8.2 (16/12/2026)
 
 | Hạng mục | Kết quả |
 |---|---|

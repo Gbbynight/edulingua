@@ -1,5 +1,27 @@
 # CHANGELOG
 
+## [0.8.3] – 16/12/2026 – Sửa lỗi trạng thái đọc, giao diện bài tập, rubric kể lại, triển khai
+### Sửa lỗi
+- **Giáo viên thấy “Chưa mở truyện” dù học sinh đã nộp bài**: nguyên nhân – tiến độ đọc chỉ được tạo khi nghe audio/ghi âm, đọc thầm và nộp bài không được ghi. Nay: mở trang truyện, đọc thầm (câu hiện ≥ 90% trong 2,5 giây) và nộp bài đều cập nhật; trạng thái tính từ dữ liệu thật: *Chưa bắt đầu / Đã mở truyện / Đang đọc / Đã đọc hết*. Migration `0007` điền `opened_at` cho dữ liệu cũ (không xóa dữ liệu).
+- 3 trạng thái câu sau khi nộp: **Đúng** (xanh, ✓) • **Sai** (đỏ, ✗) • **Chưa trả lời** (cam). Đáp án đúng và lựa chọn của học sinh được tô màu và gắn nhãn riêng (“✓ Đáp án đúng”, “✗ Em chọn”).
+- Cảnh báo trước khi nộp: “Còn N câu chưa trả lời” kèm số câu từng phần, chọn *Làm tiếp* hoặc *Vẫn nộp bài*.
+- Rà soát dấu câu, chính tả, định dạng: sửa khoảng trắng thừa trước dấu chấm (3 câu đề HSG8), thêm dấu chấm cuối lời giải thích, sửa 2 lời giải thích trích **sai nguyên văn** truyện *The Clever Crow* (CSDL chỉ cập nhật khi còn đúng bản cũ). Thêm kiểm thử tự động cho các lỗi này.
+### Giao diện học sinh
+- Trang truyện có ảnh minh họa, thanh tiến độ “Đã hoàn thành X/9 câu”, số câu đã làm trên từng thẻ.
+- Thẻ kết quả: điểm **Đọc hiểu** và **Từ vựng** tách riêng, lời động viên theo kết quả; nút *Xem lại câu sai*, *Đọc lại truyện*, *Ôn từ sai* (mở Từ điển), *Làm lại bài*.
+- Mỗi câu có **dẫn chứng trong truyện** + nút “Xem trong truyện” (cuộn tới và tô sáng câu).
+- Thời gian đọc: đếm khi trang đang mở và học sinh thực sự hoạt động (tối đa 60 giây/lần gửi, không vượt thời gian thực).
+### Giáo viên
+- Bảng *Kết quả đọc truyện*: trạng thái đọc, thời gian đọc, tỷ lệ hoàn thành, đọc hiểu, từ vựng, phát âm (**chỉ khi đã được chấm thật**), số lần làm, kết quả tốt nhất/gần nhất, mức tiến bộ; thẻ tổng hợp theo truyện.
+- **Rubric kể lại 4 tiêu chí** (mỗi tiêu chí 1–4): Nội dung & mức độ hiểu truyện • Từ vựng • Ngữ pháp • Mạch lạc & diễn đạt; nhận xét, **sửa nhận xét** (ghi nhật ký bản trước), học sinh thấy rubric.
+- **Xuất Excel** kết quả đọc truyện của lớp (2 trang tính).
+### Triển khai & hiệu năng
+- Khung chờ (loading) cho khu học sinh/giáo viên; bộ đếm ngày hoạt động dùng chung trong một lượt tải.
+- Chấm phát âm: bản ghi > 30 giây không gửi Azure (giới hạn dịch vụ) – báo rõ; ghi âm câu tối đa 30 giây.
+- Hướng dẫn từng bước: `docs/SETUP-SUPABASE-STORAGE.md`, `docs/SETUP-AZURE-SPEECH.md`.
+- Kiểm thử mới: ma trận phân quyền HS/GV/Admin (trang + API), không tràn ngang ở 360/390/768/1366px.
+- Migration `0007_reading_status_rubric`.
+
 ## [0.8.2] – 16/12/2026 – Lưu trữ lâu dài, bài tập truyện, giáo viên nhận xét, CI
 ### Lưu trữ file (Object Storage)
 - Bộ lưu trữ 2 chế độ: `local` (ổ đĩa) và `s3` (Supabase Storage / Cloudflare R2 / AWS S3 / MinIO) – bắt buộc khi chạy Vercel. File riêng tư, chỉ đọc qua API có phân quyền; bản ghi âm mã hóa AES-256-GCM **trước** khi gửi lên bộ lưu trữ; phát audio truyện hỗ trợ tua (HTTP Range) trên cả hai chế độ.

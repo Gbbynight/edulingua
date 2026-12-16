@@ -112,6 +112,29 @@ export async function seedDatabase(db: DB, opts: { log?: (...a: unknown[]) => vo
         },
       });
   }
+  // Sửa lời giải thích trích dẫn sai truyện (v0.8.3) – CHỈ khi nội dung trong CSDL còn đúng bản cũ (không đè bản giáo viên đã sửa)
+  const EXPLANATION_FIXES: Record<string, string> = {
+    "Đầu truyện: “There was no rain for many weeks, and the fields were dry.”": "Đầu truyện: “There was no rain for many weeks, and the fields were dry and brown.”",
+    "“The water was too low. He could not reach it.”": "Trong truyện: “…the water was too low. He could not reach it.” (nước quá thấp, quạ không với tới).",
+  };
+  // Bổ sung dẫn chứng (evidence) còn thiếu cho bài tập mẫu đã có – chỉ thêm trường trống, không sửa nội dung khác
+  for (const [slug, ex] of Object.entries(STORY_EXERCISES)) {
+    const [row] = await db.select({ id: stories.id, exercises: stories.exercises }).from(stories).where(eq(stories.slug, slug)).limit(1);
+    if (!row?.exercises) continue;
+    let changed = false;
+    const fill = <T extends { id: string; prompt: string; evidence?: string; explanationVi?: string }>(cur: T[], src: T[]) =>
+      cur.map((it) => {
+        const s0 = src.find((x) => x.id === it.id && x.prompt === it.prompt);
+        let out = it;
+        if (!it.evidence && s0?.evidence) out = { ...out, evidence: s0.evidence };
+        const fixed = it.explanationVi ? EXPLANATION_FIXES[it.explanationVi] : undefined;
+        if (s0 && fixed && s0.explanationVi === fixed) out = { ...out, explanationVi: fixed };
+        if (out !== it) changed = true;
+        return out;
+      });
+    const next = { ...row.exercises, comprehension: fill(row.exercises.comprehension, ex.comprehension), vocabulary: fill(row.exercises.vocabulary, ex.vocabulary) };
+    if (changed) await db.update(stories).set({ exercises: next }).where(eq(stories.id, row.id));
+  }
   log(`✔ ${STORIES.length} truyện mẫu tự biên soạn (nội dung đọc + bài tập)`);
 
   let questionCount = 0;

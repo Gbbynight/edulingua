@@ -64,13 +64,38 @@ describe("Bài tập truyện – học sinh", () => {
   });
 });
 
+describe("Đồng bộ trạng thái đọc & thời gian đọc", () => {
+  it("lỗi cũ: nộp bài tập mà chưa nghe/ghi âm → trước đây hiện “Chưa mở truyện”; nay có dòng tiến độ “đã mở”", async () => {
+    const r = await db.execute(sql`select opened_at is not null opened, total_sentences from story_progress p join stories s on s.id = p.story_id where p.user_id = ${ids["hs.minhanh"]} and s.slug = 'the-clever-crow'`);
+    expect(r.rows[0]).toMatchObject({ opened: true });
+    expect((r.rows[0] as { total_sentences: number }).total_sentences).toBeGreaterThan(5);
+  });
+
+  it("thời gian đọc: chỉ cộng tối đa 60 giây/lần và không vượt thời gian thực đã trôi qua", async () => {
+    const st = await import("@/server/services/story.service");
+    const t0 = new Date("2026-12-16T08:00:00Z");
+    const a = await st.addReadingTime(db, ids["hs.minhanh"], "the-windmill-dream", 30, t0);
+    expect(a.added).toBe(30); // lần đầu: tối đa 60
+    const b = await st.addReadingTime(db, ids["hs.minhanh"], "the-windmill-dream", 30, new Date(t0.getTime() + 5000));
+    expect(b.added).toBe(5); // gửi dồn dập → chỉ tính 5 giây thực
+    const c = await st.addReadingTime(db, ids["hs.minhanh"], "the-windmill-dream", 120, new Date(t0.getTime() + 600_000));
+    expect(c).toEqual({ added: 60, total: 95 });
+  });
+});
+
 describe("Giáo viên – kết quả đọc truyện của lớp", () => {
   it("bảng kết quả lớp: chỉ học sinh trong lớp; giáo viên khác 404", async () => {
     await svc.submitStoryExercises(db, ids["hs.baokhang"], "the-clever-crow", { answers: { c1: 1 }, retellText: RETELL }); // HS không thuộc lớp
     const r = await svc.classStoryReport(db, ids["gv.lananh"], classId);
     expect(r.students.map((s) => s.fullName)).toEqual(["Lê Minh Anh"]);
     const crow = r.stories.find((s) => s.slug === "the-clever-crow")!;
-    expect(r.students[0].stories[crow.id]).toMatchObject({ attempts: 1, latest: { score: 8, maxScore: 9, hasRetell: true, reviewed: false } });
+    expect(r.students[0].stories[crow.id]).toMatchObject({
+      status: "OPENED", statusVi: "Đã mở truyện", attempts: 1, improvement: null,
+      latest: { score: 8, maxScore: 9, hasRetell: true, reviewed: false, comprehension: { correct: 5, total: 5 }, vocabulary: { correct: 3, total: 4 } },
+      best: { score: 8, maxScore: 9 },
+    });
+    const green = r.stories.find((s) => s.slug === "green-eco-market")!;
+    expect(r.students[0].stories[green.id]).toMatchObject({ status: "NOT_STARTED", attempts: 0, latest: null, secondsSpent: 0 });
     await expect(svc.classStoryReport(db, ids["gv.quanghuy"], classId)).rejects.toMatchObject({ status: 404 });
   });
 
@@ -88,11 +113,43 @@ describe("Giáo viên – kết quả đọc truyện của lớp", () => {
     const log = await db.execute(sql`select count(*)::int n from audit_logs where action = 'recording.teacher_listen'`);
     expect(log.rows[0]).toEqual({ n: 2 });
 
-    const rv = await svc.reviewStoryAttempt(db, T(), classId, d.attempts[0].id, { rating: 4, comment: "Kể rõ ràng, cần thêm từ nối." });
-    expect(rv).toMatchObject({ teacherRating: 4, reviewerName: "Nguyễn Lan Anh" });
-    await expect(svc.reviewStoryAttempt(db, T2(), classId, d.attempts[0].id, { rating: 1 })).rejects.toMatchObject({ status: 404 });
+    const rubric = { content: 4, vocabulary: 3, grammar: 3, coherence: 2 };
+    const rv = await svc.reviewStoryAttempt(db, T(), classId, d.attempts[0].id, { rubric, comment: "Kể rõ ràng, cần thêm từ nối." });
+    expect(rv).toMatchObject({ teacherRubric: rubric, rubricTotal: 12, teacherRating: 4, reviewerName: "Nguyễn Lan Anh" });
+    await expect(svc.reviewStoryAttempt(db, T2(), classId, d.attempts[0].id, { rubric })).rejects.toMatchObject({ status: 404 });
+    // Sửa nhận xét: lưu lại, nhật ký ghi “review_update” kèm rubric cũ
+    const rv2 = await svc.reviewStoryAttempt(db, T(), classId, d.attempts[0].id, { rubric: { ...rubric, coherence: 3 }, comment: "Đã tiến bộ về từ nối." });
+    expect(rv2).toMatchObject({ rubricTotal: 13, teacherComment: "Đã tiến bộ về từ nối." });
+    const upd = await db.execute(sql`select action from audit_logs where action like 'story.review%' order by created_at`);
+    expect(upd.rows.map((x) => (x as { action: string }).action)).toEqual(["story.review", "story.review_update"]);
     const mine = await svc.getStoryExercises(db, ids["hs.minhanh"], "the-clever-crow");
-    expect(mine.attempts[0]).toMatchObject({ teacherRating: 4, teacherComment: "Kể rõ ràng, cần thêm từ nối." });
+    expect(mine.attempts[0]).toMatchObject({ rubricTotal: 13, teacherComment: "Đã tiến bộ về từ nối." });
+  });
+
+  it("tiến bộ qua các lần làm & xuất Excel số liệu thật", async () => {
+    await svc.submitStoryExercises(db, ids["hs.minhanh"], "the-clever-crow", { answers: { c1: 1, c2: 2, c3: 0, c4: 3, c5: 1, v1: 1, v2: "reach", v3: 2, v4: "up" }, retellText: RETELL });
+    const r = await svc.classStoryReport(db, ids["gv.lananh"], classId);
+    const crow = r.stories.find((s) => s.slug === "the-clever-crow")!;
+    const c = r.students[0].stories[crow.id];
+    expect(c).toMatchObject({ attempts: 2, best: { score: 9 }, latest: { score: 9 } });
+    expect(c.improvement).toBe(11); // 89% → 100%
+    expect(c.pronunciation).toBeNull(); // bản ghi chưa được chấm thật → không có điểm phát âm
+    const ExcelJS = (await import("exceljs")).default;
+    const { buffer } = await svc.exportClassStoryReport(db, T(), classId);
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.load(buffer as never);
+    const ws = wb.getWorksheet("Kết quả đọc truyện")!;
+    expect(ws.getRow(4).getCell(1).value).toBe("Học sinh");
+    const rows: unknown[][] = [];
+    ws.eachRow((row, n) => n > 4 && rows.push(row.values as unknown[]));
+    const crowRow = rows.find((v) => v[2] === "The Clever Crow")!;
+    expect(crowRow[1]).toBe("Lê Minh Anh");
+    expect(crowRow[7]).toBe(2);
+    expect(crowRow[8]).toBe("5/5");
+    expect(crowRow[11]).toBe("9/9");
+    expect(crowRow[14]).toBe("Chưa chấm");
+    expect(String(crowRow[19])).toContain("tiến bộ về từ nối");
+    await expect(svc.exportClassStoryReport(db, T2(), classId)).rejects.toMatchObject({ status: 404 });
   });
 
   it("học sinh xóa bản ghi kể lại; hết thời hạn lưu trữ thì xóa file nhưng giữ bài viết & điểm", async () => {
@@ -104,6 +161,6 @@ describe("Giáo viên – kết quả đọc truyện của lớp", () => {
     const p = await core.purgeExpiredRecordings(db);
     expect(p.retell).toBe(1);
     const left = await db.execute(sql`select count(*) filter (where retell_audio_path is not null)::int audio, count(*) filter (where retell_text is not null)::int text from story_exercise_attempts`);
-    expect(left.rows[0]).toEqual({ audio: 0, text: 2 });
+    expect(left.rows[0]).toEqual({ audio: 0, text: 3 });
   });
 });

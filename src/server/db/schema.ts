@@ -17,7 +17,7 @@ import {
 } from "drizzle-orm/pg-core";
 import { sql } from "drizzle-orm";
 import type { PronunciationResult } from "@/lib/pronunciation";
-import type { StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
+import type { RetellRubric, StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
 
 // ---------- Enums ----------
 export const roleEnum = pgEnum("user_role", ["STUDENT", "TEACHER", "ADMIN"]);
@@ -212,6 +212,8 @@ export const storyExerciseAttempts = pgTable(
     retellAudioPath: varchar("retell_audio_path", { length: 200 }),
     retellAudioMs: integer("retell_audio_ms"),
     teacherRating: smallint("teacher_rating"),
+    /** Rubric kể lại: 4 tiêu chí, mỗi tiêu chí 1–4 điểm. */
+    teacherRubric: jsonb("teacher_rubric").$type<RetellRubric>(),
     teacherComment: text("teacher_comment"),
     reviewedBy: uuid("reviewed_by").references(() => users.id, { onDelete: "set null" }),
     reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
@@ -286,6 +288,11 @@ export const storyProgress = pgTable(
     storyId: uuid("story_id").notNull().references(() => stories.id, { onDelete: "cascade" }),
     sentencesRead: integer("sentences_read").array().notNull().default(sql`'{}'::integer[]`),
     totalSentences: integer("total_sentences").notNull(),
+    /** Lần đầu mở truyện (trang đọc hoặc bài tập). */
+    openedAt: timestamp("opened_at", { withTimezone: true }),
+    /** Thời gian đọc thực tế (giây) – cộng dồn từ tín hiệu khi trang truyện đang mở và hiển thị. */
+    secondsSpent: integer("seconds_spent").notNull().default(0),
+    lastActiveAt: timestamp("last_active_at", { withTimezone: true }),
     completedAt: timestamp("completed_at", { withTimezone: true }),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
   },

@@ -90,7 +90,7 @@ export function PronunciationPractice({ target, words, ipaUk, ipaUs, ai: initial
     setError(null);
     onBeforeRecord?.();
     try {
-      handle.current = await startRecording(maxMs ?? (isWord ? 8_000 : 60_000), () => void finish());
+      handle.current = await startRecording(maxMs ?? (isWord ? 8_000 : 30_000), () => void finish());
       const t0 = Date.now();
       setElapsed(0);
       timer.current = setInterval(() => {

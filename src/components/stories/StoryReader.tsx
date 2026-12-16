@@ -126,6 +126,69 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
     [markRead, rate, stopTts, story],
   );
 
+  // Ghi nhận mở truyện + thời gian đọc thực tế (chỉ khi trang đang hiển thị và học sinh có thao tác trong 2 phút gần nhất)
+  useEffect(() => {
+    void apiFetch(`/api/v1/stories/${slug}/progress`, { method: "POST", json: { event: "open" } }).catch(() => {});
+    let lastInput = Date.now();
+    const bump = () => (lastInput = Date.now());
+    const evts = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
+    evts.forEach((e) => window.addEventListener(e, bump, { passive: true }));
+    const timer = setInterval(() => {
+      const active = document.visibilityState === "visible" && (Date.now() - lastInput < 120_000 || !audioRef.current?.paused || window.speechSynthesis?.speaking);
+      if (active) void apiFetch(`/api/v1/stories/${slug}/progress`, { method: "POST", json: { seconds: 30 } }).catch(() => {});
+    }, 30_000);
+    return () => {
+      clearInterval(timer);
+      evts.forEach((e) => window.removeEventListener(e, bump));
+    };
+  }, [slug]);
+
+  // Đọc thầm: câu hiển thị trên màn hình ≥ 2,5 giây được tính là đã đọc
+  const articleRef = useRef<HTMLElement | null>(null);
+  useEffect(() => {
+    const el = articleRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const timers = new Map<number, ReturnType<typeof setTimeout>>();
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          const i = Number((e.target as HTMLElement).dataset.sentence);
+          if (e.isIntersecting && e.intersectionRatio >= 0.9) {
+            if (!timers.has(i)) timers.set(i, setTimeout(() => markRead(i), 2500));
+          } else {
+            clearTimeout(timers.get(i));
+            timers.delete(i);
+          }
+        }
+      },
+      { threshold: [0, 0.9] },
+    );
+    el.querySelectorAll("[data-sentence]").forEach((n) => io.observe(n));
+    return () => {
+      io.disconnect();
+      timers.forEach(clearTimeout);
+    };
+  }, [markRead]);
+
+  // “Xem trong truyện”: bài tập gửi sự kiện kèm câu dẫn chứng → cuộn tới và làm nổi bật câu đó
+  const [flash, setFlash] = useState<number | null>(null);
+  useEffect(() => {
+    const norm = (t: string) => t.replace(/[“”"]/g, "").replace(/[‘’']/g, "'").replace(/^…/, "").replace(/\s+/g, " ").trim().toLowerCase();
+    const onShow = (ev: Event) => {
+      const text = norm((ev as CustomEvent<string>).detail ?? "");
+      if (!text) return;
+      const head = text.slice(0, 40);
+      const hit = story.sentences.find((x) => norm(x.text).includes(head) || text.includes(norm(x.text)));
+      if (!hit) return;
+      const node = articleRef.current?.querySelector(`[data-sentence="${hit.index}"]`);
+      node?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+      setFlash(hit.index);
+      setTimeout(() => setFlash(null), 3500);
+    };
+    window.addEventListener("edulingua:show-evidence", onShow);
+    return () => window.removeEventListener("edulingua:show-evidence", onShow);
+  }, [story]);
+
   useEffect(() => () => {
     stopTts();
     cancelAnimationFrame(rafRef.current);
@@ -233,11 +296,11 @@ export function StoryReader({ slug, body, hasAudio, initialRead, ai }: Props) {
       <p className="flex items-start gap-2 text-xs text-ink-muted"><Info className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden /> Chạm vào một từ để tra nghĩa. Bấm biểu tượng micro cuối mỗi câu để luyện đọc và sửa phát âm.</p>
 
       {/* Nội dung truyện */}
-      <article className="flex flex-col gap-4 rounded-3xl border border-slate-200 bg-white p-5 text-lg leading-[2.1] sm:p-8 sm:text-xl" lang="en" data-testid="story-text">
+      <article ref={articleRef} id="story-text" className="flex scroll-mt-40 flex-col gap-4 rounded-3xl border border-slate-200 bg-white p-5 text-lg leading-[2.1] sm:p-8 sm:text-xl" lang="en" data-testid="story-text">
         {story.paragraphs.map((para, pi) => (
           <p key={pi}>
             {para.map((s) => (
-              <span key={s.index} data-sentence={s.index} className={`rounded-md transition-colors ${sentence === s.index ? "bg-teal-50" : ""}`}>
+              <span key={s.index} data-sentence={s.index} data-flash={flash === s.index ? "true" : undefined} className={`rounded-md transition-colors duration-500 ${flash === s.index ? "bg-amber-100 ring-2 ring-amber-300" : sentence === s.index ? "bg-teal-50" : ""}`}>
                 {s.tokens.map((t, ti) =>
                   t.word ? (
                     <button

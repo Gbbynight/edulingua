@@ -18,11 +18,32 @@ test("HS làm bài tập truyện (đọc hiểu, từ vựng, kể lại có gh
   await s.waitForTimeout(1500);
   await ex.getByTestId("retell-record").click();
   await expect(ex.getByTestId("retell-audio")).toBeVisible();
+  await expect(ex.getByTestId("ex-progress")).toContainText("Đã hoàn thành 3/9");
   await ex.getByTestId("ex-submit").click();
-  await expect(ex.getByTestId("ex-result")).toContainText("3/9");
-  await ex.getByRole("button", { name: "Đọc hiểu" }).click();
-  await expect(ex.getByTestId("ex-item").first()).toContainText("Đúng.");
-  await expect(ex.getByTestId("ex-item").nth(2)).toContainText("Đáp án: Plastic pipes");
+  // Cảnh báo câu chưa trả lời trước khi nộp
+  const dlg = s.getByTestId("unanswered-dialog");
+  await expect(dlg).toContainText("Còn 6 câu chưa trả lời");
+  await expect(dlg).toContainText("Đọc hiểu: câu 3, 4, 5");
+  await dlg.getByTestId("submit-anyway").click();
+  const res = ex.getByTestId("ex-result");
+  await expect(res.getByTestId("score-comprehension")).toContainText("2/5");
+  await expect(res.getByTestId("score-vocabulary")).toContainText("1/4");
+  await expect(res).toContainText("6 câu bỏ trống");
+  await expect(res.getByTestId("encouragement")).toContainText("Cố lên");
+  await ex.getByRole("button", { name: /^Đọc hiểu/ }).click();
+  const items = ex.getByTestId("ex-item");
+  await expect(items.nth(0)).toHaveAttribute("data-state", "correct");
+  await expect(items.nth(0).getByTestId("key-badge")).toContainText("Đáp án đúng • Em chọn");
+  await expect(items.nth(2)).toHaveAttribute("data-state", "unanswered");
+  await expect(items.nth(2).getByTestId("state-label")).toHaveText("Chưa trả lời");
+  await expect(items.nth(2).getByRole("radio", { name: /Plastic pipes/ })).toContainText("✓ Đáp án đúng");
+  await expect(items.nth(2).getByTestId("evidence")).toContainText("He cut the pipes into blades");
+  // Xem dẫn chứng trong truyện → câu được làm nổi bật
+  await items.nth(2).getByRole("button", { name: "Xem trong truyện" }).click();
+  await expect(s.locator('[data-flash="true"]')).toContainText("He cut the pipes into blades");
+  // Chỉ xem câu sai / bỏ trống
+  await ex.getByTestId("only-wrong").click();
+  await expect(items).toHaveCount(3);
 
   // Giáo viên
   const t = await (await browser.newContext()).newPage();
@@ -30,9 +51,15 @@ test("HS làm bài tập truyện (đọc hiểu, từ vựng, kể lại có gh
   await t.getByTestId("teacher-classes").getByRole("link").first().click();
   await t.getByTestId("story-results-link").click();
   const row = t.locator('tr[data-student="Lê Minh Anh"]');
-  await expect(row).toContainText("Bài tập 3/9");
-  await expect(row).toContainText("Chờ nhận xét");
-  await row.getByTestId("story-cell").filter({ hasText: "3/9" }).click();
+  const cell = row.getByTestId("story-cell").filter({ hasText: "Đọc hiểu 2/5" });
+  await expect(cell).toContainText("Từ vựng 1/4");
+  await expect(cell).toContainText("Chờ nhận xét");
+  await expect(cell.getByTestId("status-chip")).not.toContainText("Chưa bắt đầu");
+  await expect(t.getByTestId("story-summary")).toContainText("Hoàn thành");
+  const [xlsx] = await Promise.all([t.waitForEvent("download"), t.getByTestId("story-export").click()]);
+  expect(xlsx.suggestedFilename()).toMatch(/^Ket-qua-doc-truyen-.*\.xlsx$/);
+  await cell.click();
+  await expect(t.getByTestId("detail-metrics")).toContainText("Số lần làm bài");
   await expect(t.getByTestId("detail-student")).toHaveText("Lê Minh Anh");
   await expect(t.getByTestId("retell-view")).toContainText("windmill");
   const src = await t.getByTestId("retell-audio-teacher").first().getAttribute("src");
@@ -40,10 +67,23 @@ test("HS làm bài tập truyện (đọc hiểu, từ vựng, kể lại có gh
   expect(audio.status()).toBe(200);
   expect(audio.headers()["content-type"]).toBe("audio/wav");
   const form = t.getByTestId("story-review-form").first();
-  await form.getByRole("radio", { name: "5 sao" }).click();
+  await form.getByRole("radio", { name: "Nội dung & mức độ hiểu truyện: mức 4" }).click();
+  await form.getByRole("radio", { name: "Từ vựng: mức 3" }).click();
+  await form.getByRole("radio", { name: "Ngữ pháp: mức 3" }).click();
+  await form.getByRole("button", { name: "Lưu nhận xét" }).click();
+  await expect(form.getByRole("status")).toContainText("đủ 4 tiêu chí");
+  await form.getByRole("radio", { name: "Mạch lạc & diễn đạt: mức 2" }).click();
+  await expect(form.getByTestId("rubric-total")).toHaveText("12/16");
   await form.getByLabel("Nhận xét").fill("Bài kể lại đủ ý, phát âm rõ. Cố gắng dùng thêm từ nối nhé!");
   await form.getByRole("button", { name: "Lưu nhận xét" }).click();
-  await expect(form.getByRole("status")).toContainText("Đã lưu nhận xét");
+  const view = t.getByTestId("story-review-view").first();
+  await expect(view).toContainText("Rubric 12/16");
+  // Sửa nhận xét
+  await view.getByTestId("edit-review").click();
+  const form2 = t.getByTestId("story-review-form").first();
+  await form2.getByRole("radio", { name: "Mạch lạc & diễn đạt: mức 3" }).click();
+  await form2.getByRole("button", { name: "Cập nhật nhận xét" }).click();
+  await expect(t.getByTestId("story-review-view").first()).toContainText("Rubric 13/16");
 
   // GV khác không nghe được
   const t2 = await (await browser.newContext()).newPage();
@@ -52,5 +92,7 @@ test("HS làm bài tập truyện (đọc hiểu, từ vựng, kể lại có gh
 
   await s.reload();
   await expect(s.getByTestId("teacher-feedback")).toContainText("Cố gắng dùng thêm từ nối");
+  await expect(s.getByTestId("teacher-feedback")).toContainText("13/16");
+  await expect(s.getByTestId("rubric-view")).toContainText("Mạch lạc & diễn đạt: 3/4");
   await expect(s.getByTestId("ex-history")).toContainText("Đã làm 1 lần");
 });

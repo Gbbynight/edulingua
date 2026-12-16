@@ -40,3 +40,53 @@ describe("bài tập truyện", () => {
     expect(keywordsUsed("He found a pitcher and dropped stones.", ex.retell.keywords)).toEqual(["pitcher", "stones"]);
   });
 });
+
+describe("dẫn chứng trong truyện", () => {
+  it("mỗi câu hỏi có dẫn chứng trích đúng nguyên văn từ truyện", () => {
+    const norm = (t: string) => t.replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/^…/, "").replace(/\s+/g, " ");
+    for (const [slug, e] of Object.entries(STORY_EXERCISES)) {
+      const body = norm(STORY_BODIES[slug].body);
+      for (const it of [...e.comprehension, ...e.vocabulary]) {
+        expect(it.evidence, `${slug}/${it.id}`).toBeTruthy();
+        expect(body.includes(norm(it.evidence!)), `${slug}/${it.id}: ${it.evidence}`).toBe(true);
+      }
+    }
+  });
+});
+
+import { encouragement, rubricTotal, sectionScores, RUBRIC } from "@/lib/story-exercises";
+describe("kết quả: điểm từng phần, lời động viên, rubric", () => {
+  it("tách điểm đọc hiểu / từ vựng và đếm câu bỏ trống", () => {
+    const r = gradeStoryExercises(ex, { c1: 1, c2: 0, v2: "reach" });
+    expect(sectionScores(r.results)).toEqual({ comprehension: { correct: 1, total: 5, unanswered: 3 }, vocabulary: { correct: 1, total: 4, unanswered: 3 } });
+  });
+  it("lời động viên theo mức điểm, luôn tích cực", () => {
+    expect(encouragement(9, 9).title).toMatch(/Xuất sắc/);
+    expect(encouragement(8, 9).title).toMatch(/Rất tốt/);
+    expect(encouragement(5, 9).title).toMatch(/Khá/);
+    expect(encouragement(1, 9).title).toMatch(/Cố lên/);
+    expect(encouragement(0, 0).text.length).toBeGreaterThan(10);
+  });
+  it("rubric 4 tiêu chí × 4 mức", () => {
+    expect(RUBRIC.map((c) => c.key)).toEqual(["content", "vocabulary", "grammar", "coherence"]);
+    for (const c of RUBRIC) expect(c.levels).toHaveLength(4);
+    expect(rubricTotal({ content: 4, vocabulary: 3, grammar: 2, coherence: 1 })).toBe(10);
+    expect(rubricTotal(null)).toBeNull();
+  });
+});
+
+describe("lời giải thích trích đúng nguyên văn truyện", () => {
+  it("mọi đoạn trong ngoặc kép (dài ≥ 4 từ) có trong truyện", () => {
+    const n = (s: string) => s.replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/\s+/g, " ").toLowerCase();
+    for (const [slug, e] of Object.entries(STORY_EXERCISES)) {
+      const body = n(STORY_BODIES[slug].body);
+      for (const it of [...e.comprehension, ...e.vocabulary]) {
+        for (const m of n(it.explanationVi ?? "").matchAll(/"([^"]+)"/g)) {
+          const q = m[1].replace(/^…\s*/, "").replace(/[.,!?…]+$/, "");
+          if (q.split(" ").length < 4) continue;
+          expect(body.includes(q), `${slug}/${it.id}: ${q}`).toBe(true);
+        }
+      }
+    }
+  });
+});

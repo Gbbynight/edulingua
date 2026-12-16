@@ -13,7 +13,8 @@ export const metadata: Metadata = { title: "Từ điển thông minh & Gia sư I
 
 const PAIRS = ["/θ/ – /s/", "/ʃ/ – /tʃ/", "/iː/ – /ɪ/", "/æ/ – /e/", "/str/", "/kts/"];
 
-export default async function DictionaryPage() {
+export default async function DictionaryPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+  const q = ((await searchParams).q ?? "").slice(0, 80);
   const user = await requireRole(["STUDENT"], "/student/dictionary");
   const db = getDb();
   const [stats, nb] = await Promise.all([dictionaryStats(db), notebookCounts(db, user.id)]);
@@ -35,7 +36,7 @@ export default async function DictionaryPage() {
       />
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 py-6 sm:px-6 lg:grid-cols-3">
         <div className="lg:col-span-2">
-          <DictionarySearch />
+          <DictionarySearch initialQuery={q} />
         </div>
         <aside className="flex flex-col gap-4">
           <Link href="/student/notebook" className="card flex items-center gap-3 p-4 hover:shadow-md">

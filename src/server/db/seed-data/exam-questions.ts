@@ -181,7 +181,7 @@ export const EXAM_CONTENT: Record<string, SeedGroup[]> = {
       instructions: "Chọn đáp án đúng để hoàn thành câu.",
       questions: [
         { section: "Từ vựng & Ngữ pháp", skill: "Grammar", type: "MCQ", prompt: "I enjoy ___ my grandparents in the countryside at weekends.", options: ["visit", "to visiting", "visiting", "visited"], correctIndex: 2, explanationVi: "enjoy + V-ing: enjoy visiting.", curriculumRef: "G8-U1" },
-        { section: "Từ vựng & Ngữ pháp", skill: "Grammar", type: "MCQ", prompt: "City life is noisy, but people in the countryside live more ___ .", options: ["peaceful", "peacefully", "peace", "most peaceful"], correctIndex: 1, explanationVi: "Bổ nghĩa cho động từ “live” cần trạng từ; so sánh hơn của trạng từ dài: more peacefully.", curriculumRef: "G8-U2" },
+        { section: "Từ vựng & Ngữ pháp", skill: "Grammar", type: "MCQ", prompt: "City life is noisy, but people in the countryside live more ___.", options: ["peaceful", "peacefully", "peace", "most peaceful"], correctIndex: 1, explanationVi: "Bổ nghĩa cho động từ “live” cần trạng từ; so sánh hơn của trạng từ dài: more peacefully.", curriculumRef: "G8-U2" },
         { section: "Từ vựng & Ngữ pháp", skill: "Grammar", type: "MCQ", prompt: "While we ___ dinner, the storm suddenly hit our village.", options: ["had", "were having", "are having", "have"], correctIndex: 1, explanationVi: "Hành động đang diễn ra (quá khứ tiếp diễn) thì hành động khác xen vào (quá khứ đơn).", curriculumRef: "G8-U9" },
         { section: "Từ vựng & Ngữ pháp", skill: "Grammar", type: "MCQ", prompt: "If we plant more trees, the air ___ cleaner.", options: ["is", "will be", "would be", "was"], correctIndex: 1, explanationVi: "Câu điều kiện loại 1: If + hiện tại đơn, S + will + V.", curriculumRef: "G8-U6" },
         { section: "Từ vựng & Ngữ pháp", skill: "Grammar", type: "MCQ", prompt: "Lan said that she ___ a new smartphone the week before.", options: ["buys", "has bought", "had bought", "will buy"], correctIndex: 2, explanationVi: "Câu tường thuật lùi thì: quá khứ đơn → quá khứ hoàn thành; “last week” → “the week before”.", curriculumRef: "G8-U11" },
@@ -213,9 +213,9 @@ export const EXAM_CONTENT: Record<string, SeedGroup[]> = {
       ].join("\n\n"),
       questions: [
         { section: "Đọc hiểu", skill: "Reading", type: "MCQ", prompt: "When do typhoons often hit the central coast of Viet Nam?", options: ["between June and August", "between September and November", "in spring", "all year round"], correctIndex: 1, explanationVi: "Câu đầu bài đọc.", curriculumRef: "G8-U9" },
-        { section: "Đọc hiểu", skill: "Reading", type: "MCQ", prompt: "Families should store supplies for at least ___ .", options: ["one day", "two days", "three days", "a week"], correctIndex: 2, explanationVi: "“…for at least three days.”", curriculumRef: "G8-U9" },
+        { section: "Đọc hiểu", skill: "Reading", type: "MCQ", prompt: "Families should store supplies for at least ___.", options: ["one day", "two days", "three days", "a week"], correctIndex: 2, explanationVi: "“…for at least three days.”", curriculumRef: "G8-U9" },
         { section: "Đọc hiểu", skill: "Reading", type: "MCQ", prompt: "Where are people in low areas often asked to go?", options: ["to the beach", "to schools or community halls", "to the river", "to the market"], correctIndex: 1, explanationVi: "“…are often asked to move to schools or community halls…”" },
-        { section: "Đọc hiểu", skill: "Reading", type: "MCQ", prompt: "The word “which” in paragraph 2 refers to ___ .", options: ["rivers", "low areas", "schools or community halls", "families"], correctIndex: 2, explanationVi: "“which are safer places” bổ nghĩa cho “schools or community halls”." },
+        { section: "Đọc hiểu", skill: "Reading", type: "MCQ", prompt: "The word “which” in paragraph 2 refers to ___.", options: ["rivers", "low areas", "schools or community halls", "families"], correctIndex: 2, explanationVi: "“which are safer places” bổ nghĩa cho “schools or community halls”." },
         { section: "Đọc hiểu", skill: "Reading", type: "MCQ", prompt: "What is the passage mainly about?", options: ["Typhoons only happen in Viet Nam.", "How people prepare for and recover from typhoons.", "Why fishing is dangerous.", "How to build a strong house."], correctIndex: 1, explanationVi: "Bài đọc đi theo trình tự trước – trong – sau cơn bão." },
         { section: "Đọc hiểu", skill: "Reading", type: "MCQ", prompt: "Fewer people are hurt by typhoons today than in the past.", options: TF, correctIndex: 0, explanationVi: "Đúng – câu cuối bài: “fewer people are hurt by typhoons today than in the past.”" },
       ],
@@ -228,8 +228,8 @@ export const EXAM_CONTENT: Record<string, SeedGroup[]> = {
         "Shopping online is becoming more and more popular (1) ___ teenagers. You can buy almost everything, from clothes (2) ___ books, without leaving your home. However, you should be careful. Some websites sell products of poor quality, (3) ___ you should read the reviews before you buy. You should also never share your password (4) ___ anyone.",
       questions: [
         { section: "Điền từ", skill: "Reading", type: "TEXT", prompt: "(1)", accepted: ["among", "with"], explanationVi: "popular among/with + nhóm người.", curriculumRef: "G8-U8" },
-        { section: "Điền từ", skill: "Reading", type: "TEXT", prompt: "(2)", accepted: ["to"], explanationVi: "Cấu trúc from … to …", curriculumRef: "G8-U8" },
-        { section: "Điền từ", skill: "Reading", type: "TEXT", prompt: "(3)", accepted: ["so"], explanationVi: "Liên từ chỉ kết quả trong câu ghép: …, so …", curriculumRef: "G8-U3" },
+        { section: "Điền từ", skill: "Reading", type: "TEXT", prompt: "(2)", accepted: ["to"], explanationVi: "Cấu trúc from … to … (từ … đến …).", curriculumRef: "G8-U8" },
+        { section: "Điền từ", skill: "Reading", type: "TEXT", prompt: "(3)", accepted: ["so"], explanationVi: "Liên từ chỉ kết quả trong câu ghép: …, so … (…, vì vậy …).", curriculumRef: "G8-U3" },
         { section: "Điền từ", skill: "Reading", type: "TEXT", prompt: "(4)", accepted: ["with"], explanationVi: "share something with someone.", curriculumRef: "G8-U8" },
       ],
     },

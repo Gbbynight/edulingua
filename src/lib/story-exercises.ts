@@ -2,8 +2,8 @@
  * Bài tập sau truyện: đọc hiểu (trắc nghiệm), từ vựng (trắc nghiệm / điền từ), kể lại (giáo viên nhận xét).
  * Thuật toán chấm thuần – có unit test.
  */
-export type ChoiceItem = { id: string; kind: "MCQ"; prompt: string; options: string[]; answer: number; explanationVi: string };
-export type GapItem = { id: string; kind: "GAP"; prompt: string; hintVi?: string; accepted: string[]; explanationVi: string };
+export type ChoiceItem = { id: string; kind: "MCQ"; prompt: string; options: string[]; answer: number; explanationVi: string; evidence?: string };
+export type GapItem = { id: string; kind: "GAP"; prompt: string; hintVi?: string; accepted: string[]; explanationVi: string; evidence?: string };
 export type StoryExercises = {
   comprehension: ChoiceItem[];
   vocabulary: (ChoiceItem | GapItem)[];
@@ -50,4 +50,34 @@ export function countWords(s: string) {
 export function keywordsUsed(text: string, keywords: string[]) {
   const t = ` ${text.toLowerCase().replace(/[^a-z0-9' ]+/g, " ")} `;
   return keywords.filter((k) => t.includes(` ${k.toLowerCase()}`));
+}
+
+/** Tách điểm đọc hiểu / từ vựng từ kết quả chấm. */
+export function sectionScores(results: StoryExerciseResult[]) {
+  const sec = (k: StoryExerciseResult["section"]) => {
+    const r = results.filter((x) => x.section === k);
+    return { correct: r.filter((x) => x.correct).length, total: r.length, unanswered: r.filter((x) => x.given === null || x.given === "").length };
+  };
+  return { comprehension: sec("comprehension"), vocabulary: sec("vocabulary") };
+}
+
+/** Lời động viên theo tỉ lệ đúng (tiếng Việt, nhẹ nhàng, không chê bai). */
+export function encouragement(correct: number, total: number) {
+  const p = total ? correct / total : 0;
+  if (p === 1) return { title: "Xuất sắc! 🎉", text: "Em trả lời đúng tất cả. Hãy thử kể lại thật hay và ghi âm phần kể nhé!" };
+  if (p >= 0.8) return { title: "Rất tốt! 🌟", text: "Em hiểu truyện rất chắc. Xem lại vài câu chưa đúng để hoàn hảo hơn nhé." };
+  if (p >= 0.5) return { title: "Khá lắm! 💪", text: "Em đã nắm được ý chính. Đọc lại đoạn có dẫn chứng rồi làm lại để tiến bộ hơn." };
+  return { title: "Cố lên nào! 🌱", text: "Không sao cả – mỗi lần đọc lại là một lần tiến bộ. Em nghe truyện chậm rồi thử lại nhé." };
+}
+
+/** Rubric chấm phần kể lại – 4 tiêu chí, mỗi tiêu chí 1–4 điểm (tổng 16). */
+export type RetellRubric = { content: number; vocabulary: number; grammar: number; coherence: number };
+export const RUBRIC: { key: keyof RetellRubric; label: string; levels: [string, string, string, string] }[] = [
+  { key: "content", label: "Nội dung & mức độ hiểu truyện", levels: ["Thiếu nhiều ý chính, hiểu sai truyện", "Có một số ý chính, còn sai/thiếu", "Đủ hầu hết ý chính, đúng trình tự", "Đủ ý chính, đúng trình tự, có chi tiết hay/suy nghĩ riêng"] },
+  { key: "vocabulary", label: "Từ vựng", levels: ["Rất ít từ phù hợp, nhiều từ sai", "Từ vựng đơn giản, còn lặp/sai", "Dùng đúng phần lớn từ khóa của truyện", "Từ vựng phong phú, chính xác, dùng tốt từ khóa"] },
+  { key: "grammar", label: "Ngữ pháp", levels: ["Nhiều lỗi làm khó hiểu", "Lỗi thường gặp (thì, chia động từ)", "Ít lỗi, chủ yếu đúng thì quá khứ", "Hầu như không lỗi, có câu phức"] },
+  { key: "coherence", label: "Mạch lạc & diễn đạt", levels: ["Rời rạc, khó theo dõi", "Ý nối chưa mượt, ít từ nối", "Mạch lạc, có từ nối (first, then, finally…)", "Trôi chảy, liên kết chặt, diễn đạt tự nhiên"] },
+];
+export function rubricTotal(r: RetellRubric | null | undefined) {
+  return r ? r.content + r.vocabulary + r.grammar + r.coherence : null;
 }
