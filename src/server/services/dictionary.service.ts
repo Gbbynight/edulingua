@@ -163,21 +163,36 @@ export async function savedEntryIds(db: DB, userId: string, entryIds: string[]) 
 /**
  * Ghi nhận kết quả ôn 1 thẻ: Nhớ → lên bậc (1→3→7→30 ngày), Chưa nhớ → về 1 ngày.
  */
-export async function reviewNotebookEntry(db: DB, userId: string, entryId: string, remembered: boolean) {
-  const [row] = await db
-    .select({ stage: notebookEntries.stage, headword: dictionaryEntries.headword })
-    .from(notebookEntries)
-    .innerJoin(dictionaryEntries, eq(dictionaryEntries.id, notebookEntries.entryId))
-    .where(and(eq(notebookEntries.userId, userId), eq(notebookEntries.entryId, entryId)))
-    .limit(1);
-  if (!row) throw new ApiError(404, "NOT_FOUND", "Từ này không có trong sổ tay của bạn.");
-  const next = nextReview(row.stage, remembered);
-  await db
-    .update(notebookEntries)
-    .set({ stage: next.stage, nextReviewAt: next.nextReviewAt, lastReviewedAt: new Date() })
-    .where(and(eq(notebookEntries.userId, userId), eq(notebookEntries.entryId, entryId)));
-  await recordActivity(db, userId, "UTILITIES", remembered ? "flashcard.remembered" : "flashcard.forgot", { resourceRef: row.headword, durationSeconds: 8 });
-  return next;
+/**
+ * Ghi kết quả ôn một thẻ (v0.8.7: an toàn đồng thời & gửi lại ngoại tuyến).
+ * - Khóa dòng trong giao dịch → hai yêu cầu cùng lúc không làm tăng bậc 2 lần dựa trên cùng một giá trị cũ.
+ * - `reviewedAt` (thời điểm học sinh bấm, có thể là lúc mất mạng): kết quả TRÙNG (cùng thời điểm) hoặc CŨ HƠN lần ôn
+ *   đã ghi → không áp dụng lại (trả `applied: false`); lịch ôn tính từ thời điểm ôn thật, không muộn hơn hiện tại.
+ */
+export async function reviewNotebookEntry(db: DB, userId: string, entryId: string, remembered: boolean, reviewedAtInput?: Date) {
+  const now = new Date();
+  const reviewedAt = reviewedAtInput && reviewedAtInput.getTime() <= now.getTime() ? reviewedAtInput : now;
+  const result = await db.transaction(async (txRaw) => {
+    const tx = txRaw as unknown as DB;
+    const [row] = await tx
+      .select({ stage: notebookEntries.stage, nextReviewAt: notebookEntries.nextReviewAt, lastReviewedAt: notebookEntries.lastReviewedAt, headword: dictionaryEntries.headword })
+      .from(notebookEntries)
+      .innerJoin(dictionaryEntries, eq(dictionaryEntries.id, notebookEntries.entryId))
+      .where(and(eq(notebookEntries.userId, userId), eq(notebookEntries.entryId, entryId)))
+      .for("update", { of: notebookEntries });
+    if (!row) throw new ApiError(404, "NOT_FOUND", "Từ này không có trong sổ tay của bạn.");
+    if (reviewedAtInput && row.lastReviewedAt && reviewedAt.getTime() <= row.lastReviewedAt.getTime()) {
+      return { stage: row.stage, nextReviewAt: row.nextReviewAt, applied: false, headword: row.headword };
+    }
+    const next = nextReview(row.stage, remembered, reviewedAt);
+    await tx
+      .update(notebookEntries)
+      .set({ stage: next.stage, nextReviewAt: next.nextReviewAt, lastReviewedAt: reviewedAt })
+      .where(and(eq(notebookEntries.userId, userId), eq(notebookEntries.entryId, entryId)));
+    return { ...next, applied: true, headword: row.headword };
+  });
+  if (result.applied) await recordActivity(db, userId, "UTILITIES", remembered ? "flashcard.remembered" : "flashcard.forgot", { resourceRef: result.headword, durationSeconds: 8 });
+  return { stage: result.stage, nextReviewAt: result.nextReviewAt, applied: result.applied };
 }
 
 /** Thẻ cần ôn: đến hạn; nếu `includeNotDue` thì lấy toàn bộ (ôn sớm). */

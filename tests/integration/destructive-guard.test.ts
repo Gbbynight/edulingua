@@ -88,4 +88,15 @@ describe("Rào chắn xóa CSDL (db:reset, kiểm thử)", () => {
     expect(await sameDatabase(a, b)).toBe(true);
     expect(await sameDatabase(urlFor(DEMO), urlFor(REAL))).toBe(false);
   });
+  it("v0.8.7: từ chối khi KHÔNG kiểm tra được CSDL chính (máy chủ không kết nối được / sai mật khẩu)", async () => {
+    const unreachable = "postgres://u:p@127.0.0.1:1/edulingua";
+    await expect(assertDisposableDatabase(urlFor(DEMO), { purpose: "xóa CSDL kiểm thử", mustDifferFrom: unreachable })).rejects.toThrow(/không kiểm tra được CSDL chính/);
+    const u = new URL(urlFor(DEMO));
+    u.password = "sai-mat-khau-" + Date.now();
+    await expect(assertDisposableDatabase(urlFor(DEMO), { purpose: "xóa CSDL kiểm thử", mustDifferFrom: u.toString() })).rejects.toThrow(/không kiểm tra được CSDL chính/);
+  });
+
+  it("v0.8.7: cho phép khi máy chủ khẳng định CSDL chính không tồn tại (3D000)", async () => {
+    await expect(assertDisposableDatabase(urlFor(DEMO), { purpose: "xóa CSDL kiểm thử", mustDifferFrom: urlFor("khong_ton_tai_" + Date.now()) })).resolves.toBeTruthy();
+  });
 });

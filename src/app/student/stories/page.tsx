@@ -74,9 +74,15 @@ export default async function StoriesHub({ searchParams }: { searchParams: Promi
                 <p className="text-xs text-ink-muted">{s.summaryVi}</p>
                 <p className="font-mono text-[11px] text-ink-muted">{s.targetWords} từ{s.hasAudio ? " • có audio mẫu" : ""}</p>
                 {s.progress && (
-                  <div className="flex items-center gap-2 text-[11px] font-semibold text-ink-muted" data-testid="story-progress">
-                    <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-aurora-teal" style={{ width: `${Math.round((s.progress.read / s.progress.total) * 100)}%` }} /></div>
-                    {s.progress.completed ? "Đã đọc xong" : `${s.progress.read}/${s.progress.total} câu`}
+                  <div className="flex flex-col gap-1" data-testid="story-progress" data-completed={s.progress.completed ? "true" : "false"}>
+                    <div className="flex items-center gap-2 text-[11px] font-semibold text-ink-muted">
+                      <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-aurora-teal" style={{ width: `${s.progress.total ? Math.round((Math.max(s.progress.read, s.progress.listened) / s.progress.total) * 100) : 0}%` }} /></div>
+                      {s.progress.completed ? <span className="text-success">Hoàn thành ✓</span> : `Đã xem ${s.progress.read}/${s.progress.total} câu`}
+                    </div>
+                    {/* Cùng tiêu chí với giáo viên: nói rõ còn thiếu gì */}
+                    {!s.progress.completed && s.progress.missing.length > 0 && (
+                      <p className="text-[11px] text-ink-muted" data-testid="story-missing">Còn: {s.progress.missing.join(" • ")}</p>
+                    )}
                   </div>
                 )}
                 <div className="mt-auto pt-1">

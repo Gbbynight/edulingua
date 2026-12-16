@@ -123,9 +123,11 @@ const progressOwner = { userId: z.string().uuid().optional() };
 export const storyProgressSchema = z.union([
   z.object({ sentenceIndex: z.number().int().min(0).max(2000), via: z.enum(["view", "listen"]).default("view"), ...progressOwner }),
   z.object({ sentences: z.array(z.number().int().min(0).max(2000)).min(1).max(500), via: z.enum(["view", "listen"]), ...progressOwner }),
-  z.object({ event: z.literal("open"), ...progressOwner }),
+  /** ageMs: "mở truyện" lúc mất mạng, gửi sau – xảy ra cách đây bao lâu (máy chủ giới hạn 72 giờ). */
+  z.object({ event: z.literal("open"), ageMs: z.number().int().min(0).max(365 * 24 * 3600 * 1000).default(0), ...progressOwner }),
   /** ageMs: tín hiệu lưu tạm khi mất mạng – xảy ra cách đây bao lâu (≤ 72 giờ). */
-  z.object({ seconds: z.number().int().min(1).max(120), ageMs: z.number().int().min(0).max(72 * 3600 * 1000).default(0), ...progressOwner }),
+  /** ageMs không giới hạn trên ở đây: tín hiệu quá 72 giờ được NHẬN nhưng không cộng thời gian, trả về reason "TOO_OLD". */
+  z.object({ seconds: z.number().int().min(1).max(120), ageMs: z.number().int().min(0).max(365 * 24 * 3600 * 1000).default(0), ...progressOwner }),
 ]);
 
 const ipaField = z.string().trim().max(120).refine((v) => v === "" || v.startsWith("/"), "Phiên âm IPA đặt trong dấu /…/");

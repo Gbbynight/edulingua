@@ -8,7 +8,8 @@ import { classes } from "../db/schema";
 import { readEncrypted, saveEncrypted, deleteStoredFile } from "../storage";
 import { validateWav } from "./pronunciation-core";
 import { countWords, gradeStoryExercises, publicExercises, rubricTotal, sectionScores, type RetellRubric, type StoryExercises } from "@/lib/story-exercises";
-import { openStory } from "./story.service";
+import { openStory, recordCompletionIfReached } from "./story.service";
+import { storyCompletion } from "@/lib/story-completion";
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -84,6 +85,7 @@ export async function submitStoryExercises(
     .values({ userId, storyId: s.id, answers: input.answers, results: graded.results, score: graded.score, maxScore: graded.maxScore, retellText, retellAudioPath, retellAudioMs })
     .returning();
   await recordActivity(db, userId, "STORIES", "story.exercise", { resourceRef: s.slug });
+  await recordCompletionIfReached(db, userId, s.id, s.slug);
   // Trả kèm đáp án, lời giải, dẫn chứng SAU khi nộp
   const review = reviewMap(s.exercises);
   return { attempt: attemptDto(row), review, explanations: Object.fromEntries(Object.entries(review).map(([k, v]) => [k, v.explanation])) };
@@ -171,9 +173,7 @@ export function aggregateAttempts(atts: AttemptLite[]): AttemptAgg | undefined {
 }
 export type StoryMeta = { hasExercises: boolean; wordCount: number };
 
-/** Tốc độ đọc nhanh nhất được coi là hợp lý (từ/phút) – dùng để kiểm tra "đã xem hết" có kèm thời gian đọc thật. */
-export const MAX_READING_WPM = 250;
-export const minReadingSeconds = (words: number) => Math.ceil((words / MAX_READING_WPM) * 60);
+export { MAX_READING_WPM, minReadingSeconds } from "@/lib/story-completion";
 
 export type ReadingStatus = "NOT_STARTED" | "OPENED" | "IN_PROGRESS" | "COMPLETED";
 export const READING_STATUS_VI: Record<ReadingStatus, string> = { NOT_STARTED: "Chưa bắt đầu", OPENED: "Đã mở truyện", IN_PROGRESS: "Đang học", COMPLETED: "Hoàn thành" };
@@ -197,12 +197,10 @@ export function summarize(p: ProgressRow | undefined, agg: AttemptAgg | undefine
   const viewed = p?.sentencesRead.length ?? 0;
   const listened = p?.sentencesListened?.length ?? 0;
   const seconds = p?.secondsSpent ?? 0;
-  const minSeconds = minReadingSeconds(meta.wordCount);
-  const listenedAll = total > 0 && listened >= total;
-  const viewedAll = total > 0 && viewed >= total;
-  const contentDone = listenedAll || (viewedAll && seconds >= minSeconds);
-  const exercisesDone = attempts > 0;
-  const completed = contentDone && (!meta.hasExercises || exercisesDone);
+  // Tiêu chí hoàn thành dùng chung toàn ứng dụng (src/lib/story-completion.ts)
+  const c = storyCompletion({ totalSentences: total, viewed, listened, secondsSpent: seconds, wordCount: meta.wordCount, hasExercises: meta.hasExercises, attempts });
+  const { viewedAll, listenedAll, exercisesDone, completed } = c;
+  const minSeconds = c.minReadingSeconds;
   const opened = Boolean(p || attempts || rec?.n);
   const status: ReadingStatus = completed ? "COMPLETED" : viewed || listened || rec?.n || attempts ? "IN_PROGRESS" : opened ? "OPENED" : "NOT_STARTED";
   const latest = agg?.latest;
@@ -217,8 +215,9 @@ export function summarize(p: ProgressRow | undefined, agg: AttemptAgg | undefine
       exercises: { available: meta.hasExercises, done: exercisesDone },
       minReadingSeconds: minSeconds,
       /** Xem hết nhưng chưa đủ thời gian đọc tối thiểu → chưa tính là đã đọc. */
-      viewedTooFast: viewedAll && !listenedAll && seconds < minSeconds,
+      viewedTooFast: c.viewedTooFast,
     },
+    missing: c.missing,
     /** Tương thích: số câu đã xem. */
     read: viewed,
     total,

@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## [0.8.7] – 16/12/2026 – Sửa lỗi flashcard trên CI, thống nhất tiêu chí hoàn thành, đồng bộ ngoại tuyến toàn ứng dụng
+### Sửa lỗi
+- **Flashcard (CI đỏ ở `e2e/exam.spec.ts:98`)**: lỗi thật, không phải do kiểm thử chậm. Nếu học sinh lật thẻ trong lúc kết quả đang được lưu, thẻ bị lật ngược lại; sang thẻ mới vẫn ở trạng thái chưa lật nên nút “Chưa nhớ” bị khóa. Đã tái hiện bằng mạng chậm 800 ms (bản cũ trượt đúng như CI). Sửa: khóa đồng bộ khi đang lưu; không lật được thẻ khi đang lưu; hiển thị “Đang lưu kết quả…”; luôn sang đúng thẻ kế tiếp (đúng thẻ, chưa lật). Không tăng timeout, không bỏ test, không dùng thời gian chờ cố định.
+- **Ôn thẻ khi mất mạng**: kết quả được lưu vào hàng đợi trên máy và gửi sau theo đúng thời điểm ôn. Máy chủ khóa dòng, bỏ bản gửi trùng hoặc cũ hơn, nên không bao giờ áp dụng 2 lần.
+- **Thời gian đọc bị cộng quá thời gian thực khi đồng hồ máy học sinh sai hoặc nhảy** (phát hiện khi kiểm thử 2 tab): nay thời gian đọc được tính từ lúc mở truyện, nên tổng không vượt thời gian thực đã trôi qua. Kiểm thử: bản cũ cộng 120 giây cho 5 giây thực, bản mới ≤ 5 giây; đọc ngoại tuyến 3 phút rồi gửi sau 1 giờ vẫn được cộng ≈ 180 giây.
+### Tiêu chí hoàn thành truyện thống nhất (`src/lib/story-completion.ts`)
+- Dùng chung cho trang học sinh, API, báo cáo giáo viên, Excel và nhật ký hoạt động. Hoàn thành = (nghe hết **hoặc** xem hết + đủ thời gian đọc tối thiểu) **và** (truyện có bài tập → đã nộp bài).
+- Trước đây trang học sinh báo “Đã đọc xong” chỉ vì đã xem hết các câu, trong khi giáo viên/Excel báo chưa hoàn thành. Nay thẻ truyện hiện “Hoàn thành ✓” hoặc “Còn: …” (việc còn thiếu).
+- Hoạt động `story.complete` chỉ ghi 1 lần, khi đạt tiêu chí; “xem hết” ghi riêng là `story.viewed_all`.
+### Đồng bộ ngoại tuyến toàn ứng dụng
+- Khu học sinh có bộ đồng bộ chung: kết quả học còn chờ được gửi khi có mạng lại ở **bất kỳ trang nào**, kèm thông báo số mục đang chờ.
+- Không còn âm thầm xóa tín hiệu cũ hơn 72 giờ: tín hiệu vẫn được gửi, máy chủ trả lời rõ “không cộng thời gian”, và học sinh thấy thông báo.
+### An toàn dữ liệu
+- Rào chắn xóa CSDL kiểm thử **từ chối** khi không kết nối/đăng nhập được CSDL chính để so sánh. Trước đây trường hợp này bị bỏ qua và vẫn xóa. Chỉ cho phép khi máy chủ khẳng định CSDL chính không tồn tại.
+### Kiểm thử
+- 239/239 (191 unit + tích hợp, 48 E2E). Mỗi lỗi có kiểm thử trượt trên mã cũ. Không đổi cấu trúc CSDL (không migration mới).
+
 ## [0.8.6] – 16/12/2026 – Xuất bản được truyện mẫu trên production
 - **Lỗi phát hiện khi kiểm tra website thật**: 5 truyện mẫu trên production ở trạng thái DRAFT, `rights_confirmed = false` (dữ liệu từ bản đầu). Xuất bản yêu cầu “đã xác nhận quyền sử dụng”, nhưng dấu này chỉ đặt được khi giáo viên tải truyện mới → quản trị viên **không có cách nào** xuất bản; học sinh thấy “Đã xuất bản 0”, mở truyện báo 404.
 - Trang Quản trị → Truyện: truyện chưa được xác nhận có ô **“Tôi xác nhận nhà trường có quyền sử dụng nội dung này cho học sinh (nguồn: …)”**; phải đánh dấu mới xuất bản được. Lưu xác nhận và ghi nhật ký người xác nhận (`story.published`, `rightsConfirmedBy`). API: `confirmRights: true`; thiếu xác nhận → 409 `RIGHTS_REQUIRED`. Giáo viên vẫn không được xuất bản.

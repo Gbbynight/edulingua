@@ -184,3 +184,39 @@ test("lỗi tải bài tập: báo rõ và cho thử lại (không ẩn như tru
   await page.getByTestId("exercises-load-error").getByRole("button", { name: "Thử lại" }).click();
   await expect(page.getByTestId("story-exercises")).toBeVisible();
 });
+
+test("v0.8.7: tiến độ còn chờ được tự gửi ở TRANG KHÁC (đồng bộ toàn ứng dụng), không cần mở lại truyện", async ({ page, context }) => {
+  const slug = "the-windmill-dream";
+  await resetProgress(ST, slug);
+  await login(page, ST);
+  const uid = await userId(ST);
+  await page.goto("/student/dictionary");
+  await expect(page.locator("#main")).toBeVisible();
+  // Mô phỏng: lúc trước học sinh đọc truyện khi mất mạng rồi rời trang → 3 câu còn nằm trong hàng đợi trên máy
+  await context.setOffline(true);
+  await page.evaluate(async ([u, s]) => {
+    const db = await new Promise<IDBDatabase>((res, rej) => {
+      const r = indexedDB.open("edulingua-progress", 2);
+      r.onupgradeneeded = () => {
+        if (!r.result.objectStoreNames.contains("queue")) r.result.createObjectStore("queue", { keyPath: "key" }).createIndex("userId", "userId");
+      };
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => rej(r.error);
+    });
+    const tx = db.transaction("queue", "readwrite");
+    const t = Date.now() - 60_000;
+    tx.objectStore("queue").put({ key: `${u}|${s}|open|${t}`, userId: u, slug: s, kind: "open", createdAt: t });
+    for (const i of [0, 1, 2]) tx.objectStore("queue").put({ key: `${u}|${s}|view|${i}`, userId: u, slug: s, kind: "view", sentence: i, createdAt: t + i });
+    await new Promise((r) => (tx.oncomplete = r));
+    db.close();
+  }, [uid, slug] as const);
+  await page.evaluate(() => document.dispatchEvent(new Event("visibilitychange")));
+  await expect(page.getByTestId("global-sync")).toContainText("Mất kết nối");
+  await expect(page.getByTestId("global-sync")).toHaveAttribute("data-pending", "4");
+  expect(await progressOf(ST, slug)).toBeNull();
+  await context.setOffline(false);
+  await page.evaluate(() => window.dispatchEvent(new Event("online")));
+  await expect(page.getByTestId("global-sync")).toHaveCount(0);
+  expect(await queued(page)).toBe(0);
+  expect((await progressOf(ST, slug))!.sentences_read).toEqual([0, 1, 2]);
+});

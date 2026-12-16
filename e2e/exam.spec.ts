@@ -110,10 +110,88 @@ test("flashcard: ôn sớm, lật thẻ, chấm Nhớ / Chưa nhớ", async ({ p
   await page.getByRole("link", { name: /Ôn sớm tất cả/ }).click();
   await expect(page).toHaveURL(/review\?all=1/);
   await expect(page.getByRole("button", { name: "Nhớ rồi" })).toBeDisabled();
-  await page.getByTestId("flashcard").click();
+  const card = page.getByTestId("flashcard");
+  await expect(page.getByTestId("flashcard-counter")).toHaveText("Thẻ 1/2");
+  const first = await card.getAttribute("data-entry");
+  await card.click();
   await expect(page.getByTestId("flashcard-meaning")).toBeVisible();
   await page.getByRole("button", { name: "Nhớ rồi" }).click();
-  await page.getByTestId("flashcard").click();
+  // Chờ THẺ MỚI xuất hiện (đã lưu xong, ở mặt trước) rồi mới lật – không dùng thời gian chờ cố định
+  await expect(page.getByTestId("flashcard-counter")).toHaveText("Thẻ 2/2");
+  await expect(card).not.toHaveAttribute("data-entry", first!);
+  await expect(card).toHaveAttribute("data-flipped", "false");
+  await card.click();
+  await expect(page.getByTestId("flashcard-meaning")).toBeVisible();
   await page.getByRole("button", { name: "Chưa nhớ" }).click();
   await expect(page.getByTestId("review-done")).toContainText("Nhớ 1/2 thẻ");
+});
+
+/** Mở trang ôn sớm với 2 thẻ đã lưu sẵn trong sổ tay (dùng sau bài kiểm thử phía trên). */
+async function openEarlyReview(page: import("@playwright/test").Page) {
+  await login(page, ACCOUNTS.student2);
+  await page.goto("/student/notebook/review?all=1");
+  await expect(page.getByTestId("flashcard-counter")).toHaveText(/Thẻ 1\/\d+/);
+}
+
+test("flashcard – mạng chậm: đang lưu thì khóa lật thẻ & nút chấm, hiện 'Đang lưu', lưu xong sang đúng thẻ tiếp theo", async ({ page }) => {
+  await openEarlyReview(page);
+  let release!: () => void;
+  const gate = new Promise<void>((r) => (release = r));
+  await page.route("**/api/v1/notebook/review", async (route) => {
+    await gate; // giữ yêu cầu cho tới khi kiểm tra xong trạng thái "đang lưu"
+    await route.continue();
+  });
+  const card = page.getByTestId("flashcard");
+  const first = await card.getAttribute("data-entry");
+  await card.click();
+  await page.getByRole("button", { name: "Nhớ rồi" }).click();
+  await expect(page.getByTestId("flashcard-saving")).toBeVisible();
+  await expect(card).toBeDisabled();
+  await expect(page.getByRole("button", { name: "Nhớ rồi" })).toBeDisabled();
+  await expect(page.getByRole("button", { name: "Chưa nhớ" })).toBeDisabled();
+  await expect(card).toHaveAttribute("data-flipped", "true"); // vẫn là thẻ cũ, không bị lật ngược
+  release();
+  await expect(page.getByTestId("flashcard-saving")).toHaveCount(0);
+  await expect(page.getByTestId("flashcard-counter")).toHaveText(/Thẻ 2\//);
+  await expect(card).not.toHaveAttribute("data-entry", first!);
+  await expect(card).toHaveAttribute("data-flipped", "false");
+  await expect(card).toBeEnabled();
+});
+
+test("flashcard – bấm nhanh liên tiếp: mỗi thẻ chỉ gửi 1 kết quả", async ({ page }) => {
+  await openEarlyReview(page);
+  const posts: string[] = [];
+  page.on("request", (r) => {
+    if (r.method() === "POST" && r.url().endsWith("/api/v1/notebook/review")) posts.push(JSON.parse(r.postData() ?? "{}").entryId);
+  });
+  const card = page.getByTestId("flashcard");
+  const first = await card.getAttribute("data-entry");
+  await card.click();
+  // 3 lần bấm liên tiếp trong cùng một nhịp (trước khi giao diện kịp cập nhật)
+  await page.getByRole("button", { name: "Nhớ rồi" }).evaluate((b: HTMLButtonElement) => {
+    b.click();
+    b.click();
+    b.click();
+  });
+  await expect(page.getByTestId("flashcard-counter")).toHaveText(/Thẻ 2\//);
+  await expect.poll(() => posts.length).toBeGreaterThan(0);
+  expect(posts.filter((e) => e === first)).toHaveLength(1);
+});
+
+test("flashcard – mất mạng giữa lượt ôn: lưu tạm, vẫn học tiếp, có mạng lại tự gửi", async ({ page, context }) => {
+  await openEarlyReview(page);
+  const total = Number((await page.getByTestId("flashcard-counter").innerText()).split("/")[1]);
+  const card = page.getByTestId("flashcard");
+  const first = await card.getAttribute("data-entry");
+  await context.setOffline(true);
+  await card.click();
+  await page.getByRole("button", { name: "Chưa nhớ" }).click();
+  await expect(page.getByTestId("flashcard-counter")).toHaveText(`Thẻ 2/${total}`);
+  await expect(page.getByTestId("review-sync")).toContainText("Mất kết nối");
+  const sent = page.waitForResponse((r) => r.url().endsWith("/api/v1/notebook/review") && r.request().method() === "POST" && JSON.parse(r.request().postData() ?? "{}").entryId === first);
+  await context.setOffline(false);
+  await page.evaluate(() => window.dispatchEvent(new Event("online")));
+  const res = await sent;
+  expect(res.status()).toBe(200);
+  await expect(page.getByTestId("review-sync")).toHaveCount(0);
 });

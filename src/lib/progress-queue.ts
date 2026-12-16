@@ -12,10 +12,17 @@
  */
 import { apiFetch, ClientApiError } from "./client-api";
 
-export type ProgressKind = "open" | "view" | "listen" | "seconds";
-export type ProgressItem = { key: string; userId: string; slug: string; kind: ProgressKind; sentence?: number; seconds?: number; createdAt: number };
+export type ProgressKind = "open" | "view" | "listen" | "seconds" | "review";
+/**
+ * Một tín hiệu tiến độ. Truyện: slug + sentence/seconds. Ôn flashcard (kind = "review"): entryId + remembered.
+ * slug của mục "review" là "notebook" (chỉ để nhóm khi gửi).
+ */
+export type ProgressItem = {
+  key: string; userId: string; slug: string; kind: ProgressKind; sentence?: number; seconds?: number;
+  entryId?: string; remembered?: boolean; createdAt: number;
+};
 export type QueueState = "idle" | "syncing" | "offline" | "session" | "error";
-export type QueueStatus = { pending: number; state: QueueState; message: string | null };
+export type QueueStatus = { pending: number; state: QueueState; message: string | null; /** Thông báo cần người dùng biết (vd. tín hiệu quá hạn không được tính) – KHÔNG xóa âm thầm. */ notice: string | null };
 
 export interface QueueBackend {
   put(item: ProgressItem): Promise<void>;
@@ -23,7 +30,7 @@ export interface QueueBackend {
   remove(keys: string[]): Promise<void>;
 }
 
-/** Bỏ mục quá 72 giờ (máy chủ cũng không nhận) để hàng đợi không phình to. */
+/** Máy chủ chỉ CỘNG thời gian đọc cho tín hiệu trong 72 giờ; mục cũ hơn vẫn được gửi để máy chủ xác nhận và người dùng được báo rõ. */
 export const MAX_AGE_MS = 72 * 3600 * 1000;
 const DB_NAME = "edulingua-progress";
 const STORE = "queue";
@@ -92,14 +99,19 @@ export function memoryBackend(): QueueBackend {
   };
 }
 
-export type Sender = (slug: string, body: Record<string, unknown>) => Promise<unknown>;
-const defaultSender: Sender = (slug, body) => apiFetch(`/api/v1/stories/${encodeURIComponent(slug)}/progress`, { method: "POST", json: body });
+/** Gửi một yêu cầu: url đích + nội dung JSON. */
+export type Sender = (url: string, body: Record<string, unknown>) => Promise<unknown>;
+const defaultSender: Sender = (url, body) => apiFetch(url, { method: "POST", json: body });
+const storyUrl = (slug: string) => `/api/v1/stories/${encodeURIComponent(slug)}/progress`;
+export const REVIEW_URL = "/api/v1/notebook/review";
 
 type LockManager = { request: (name: string, cb: () => Promise<void>) => Promise<void> };
 
 export function itemKey(i: Omit<ProgressItem, "key">): string {
-  if (i.kind === "open") return `${i.userId}|${i.slug}|open`;
+  // Giữ mọi lần "mở" (không ghi đè) để gửi mốc mở SỚM NHẤT – thời gian đọc tính từ đó
+  if (i.kind === "open") return `${i.userId}|${i.slug}|open|${i.createdAt}`;
   if (i.kind === "seconds") return `${i.userId}|${i.slug}|sec|${i.createdAt}|${Math.random().toString(36).slice(2, 8)}`;
+  if (i.kind === "review") return `${i.userId}|review|${i.entryId}|${i.createdAt}`;
   return `${i.userId}|${i.slug}|${i.kind}|${i.sentence}`;
 }
 
@@ -110,7 +122,7 @@ export function createProgressQueue(opts: { userId: string; backend?: QueueBacke
   const now = opts.now ?? (() => Date.now());
   const locks: LockManager | null =
     opts.locks !== undefined ? opts.locks : typeof navigator !== "undefined" && "locks" in navigator ? (navigator.locks as unknown as LockManager) : null;
-  let status: QueueStatus = { pending: 0, state: "idle", message: null };
+  let status: QueueStatus = { pending: 0, state: "idle", message: null, notice: null };
   const listeners = new Set<(s: QueueStatus) => void>();
   const setStatus = (s: Partial<QueueStatus>) => {
     status = { ...status, ...s };
@@ -118,7 +130,7 @@ export function createProgressQueue(opts: { userId: string; backend?: QueueBacke
   };
   let running: Promise<void> | null = null;
 
-  async function enqueue(i: { slug: string; kind: ProgressKind; sentence?: number; seconds?: number }) {
+  async function enqueue(i: { slug: string; kind: ProgressKind; sentence?: number; seconds?: number; entryId?: string; remembered?: boolean }) {
     const base = { userId, createdAt: now(), ...i };
     const item = { ...base, key: itemKey(base) };
     try {
@@ -140,55 +152,67 @@ export function createProgressQueue(opts: { userId: string; backend?: QueueBacke
 
   /** Gửi danh sách mục (đã sắp theo thời gian). Dừng ở lỗi mạng/phiên; mục bị máy chủ từ chối vĩnh viễn thì bỏ và báo. */
   async function sendItems(items: ProgressItem[], o = { persisted: true }): Promise<"ok" | "stop"> {
+    const batches: { url: string; body: Record<string, unknown>; keys: string[] }[] = [];
+    // Ôn flashcard: gửi lần lượt theo thời điểm ôn (máy chủ bỏ qua bản trùng/cũ hơn – không áp dụng 2 lần)
+    for (const i of items.filter((x) => x.kind === "review").sort((a, b) => a.createdAt - b.createdAt)) {
+      batches.push({ url: REVIEW_URL, body: { entryId: i.entryId, remembered: i.remembered, reviewedAt: new Date(i.createdAt).toISOString() }, keys: [i.key] });
+    }
     const bySlug = new Map<string, ProgressItem[]>();
-    for (const i of items) bySlug.set(i.slug, [...(bySlug.get(i.slug) ?? []), i]);
+    for (const i of items.filter((x) => x.kind !== "review")) bySlug.set(i.slug, [...(bySlug.get(i.slug) ?? []), i]);
     for (const [slug, list] of bySlug) {
-      const batches: { body: Record<string, unknown>; keys: string[] }[] = [];
+      const url = storyUrl(slug);
       const open = list.filter((i) => i.kind === "open");
-      if (open.length) batches.push({ body: { event: "open" }, keys: open.map((i) => i.key) });
+      // Mốc mở truyện sớm nhất còn chờ: thời gian đọc được tính từ mốc này (máy chủ giới hạn 72 giờ)
+      if (open.length) batches.push({ url, body: { event: "open", ageMs: Math.max(0, now() - Math.min(...open.map((i) => i.createdAt))) }, keys: open.map((i) => i.key) });
       for (const via of ["view", "listen"] as const) {
         const part = list.filter((i) => i.kind === via);
         for (let k = 0; k < part.length; k += 500) {
           const chunk = part.slice(k, k + 500);
-          batches.push({ body: { sentences: chunk.map((i) => i.sentence), via }, keys: chunk.map((i) => i.key) });
+          batches.push({ url, body: { sentences: chunk.map((i) => i.sentence), via }, keys: chunk.map((i) => i.key) });
         }
       }
       for (const i of list.filter((x) => x.kind === "seconds").sort((a, b) => a.createdAt - b.createdAt)) {
-        batches.push({ body: { seconds: i.seconds, ageMs: Math.max(0, now() - i.createdAt) }, keys: [i.key] });
+        // Không cắt ở máy: tín hiệu quá 72 giờ vẫn gửi (ageMs có thể lớn) để máy chủ trả lời rõ "không cộng"
+        batches.push({ url, body: { seconds: i.seconds, ageMs: Math.max(0, now() - i.createdAt) }, keys: [i.key] });
       }
-      for (const b of batches) {
-        try {
-          await send(slug, { ...b.body, userId });
-          if (o.persisted) await backend.remove(b.keys);
-        } catch (e) {
-          const err = e instanceof ClientApiError ? e : null;
-          if (!err || err.status === 0) {
-            setStatus({ state: "offline", message: "Mất kết nối – tiến độ được lưu tạm trên máy và tự gửi khi có mạng." });
-            return "stop";
-          }
-          if (err.status === 401 || err.status === 403 || err.status === 409) {
-            setStatus({ state: "session", message: "Phiên đăng nhập đã thay đổi – tiến độ được giữ lại cho đúng tài khoản, sẽ gửi khi tài khoản này đăng nhập lại." });
-            return "stop";
-          }
-          if (err.status >= 500 || err.status === 429) {
-            setStatus({ state: "error", message: "Máy chủ đang bận – tiến độ được lưu tạm, sẽ thử gửi lại." });
-            return "stop";
-          }
-          // 4xx khác (truyện đã gỡ, câu không tồn tại…) → không thể gửi lại được: bỏ mục này và ghi rõ lý do
-          console.warn(`[progress] máy chủ từ chối (${err.status} ${err.code}): ${err.message}`, b.body);
-          if (o.persisted) await backend.remove(b.keys);
-          setStatus({ state: "error", message: `Một phần tiến độ không được ghi nhận: ${err.message}` });
+    }
+    let expired = 0;
+    for (const b of batches) {
+      try {
+        const res = (await send(b.url, { ...b.body, userId })) as { ignored?: boolean; reason?: string } | null;
+        if (res && res.ignored && res.reason === "TOO_OLD") expired++;
+        if (o.persisted) await backend.remove(b.keys);
+      } catch (e) {
+        const err = e instanceof ClientApiError ? e : null;
+        if (!err || err.status === 0) {
+          setStatus({ state: "offline", message: "Mất kết nối – tiến độ được lưu tạm trên máy và tự gửi khi có mạng." });
+          return "stop";
         }
+        if (err.status === 401 || err.status === 403 || err.status === 409) {
+          setStatus({ state: "session", message: "Phiên đăng nhập đã thay đổi – tiến độ được giữ lại cho đúng tài khoản, sẽ gửi khi tài khoản này đăng nhập lại." });
+          return "stop";
+        }
+        if (err.status >= 500 || err.status === 429) {
+          setStatus({ state: "error", message: "Máy chủ đang bận – tiến độ được lưu tạm, sẽ thử gửi lại." });
+          return "stop";
+        }
+        // 4xx khác (truyện đã gỡ, câu không tồn tại…) → không thể gửi lại được: bỏ mục này và ghi rõ lý do
+        console.warn(`[progress] máy chủ từ chối (${err.status} ${err.code}): ${err.message}`, b.body);
+        if (o.persisted) await backend.remove(b.keys);
+        setStatus({ state: "error", message: `Một phần tiến độ không được ghi nhận: ${err.message}` });
       }
+    }
+    if (expired) {
+      const msg = `${expired} lần ghi thời gian đọc lưu trên máy quá 72 giờ nên không được cộng vào thời gian học (các câu đã xem/đã nghe vẫn được ghi nhận).`;
+      console.warn("[progress] " + msg);
+      setStatus({ notice: msg });
     }
     return "ok";
   }
 
   async function doFlush() {
-    const all = (await backend.list(userId)).sort((a, b) => a.createdAt - b.createdAt);
-    const expired = all.filter((i) => now() - i.createdAt > MAX_AGE_MS);
-    if (expired.length) await backend.remove(expired.map((i) => i.key));
-    const items = all.filter((i) => now() - i.createdAt <= MAX_AGE_MS);
+    // KHÔNG tự xóa mục cũ: mọi mục đều được gửi, máy chủ quyết định và trả lời rõ (xem sendItems)
+    const items = (await backend.list(userId)).sort((a, b) => a.createdAt - b.createdAt);
     if (!items.length) {
       setStatus({ pending: 0, state: "idle", message: null });
       return;

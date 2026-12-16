@@ -8,14 +8,16 @@ const B = "22222222-2222-4222-8222-222222222222";
 
 /** Máy chủ giả: ghi lại các yêu cầu; có thể "mất mạng". */
 function server() {
-  const calls: { slug: string; body: Record<string, unknown> }[] = [];
+  const calls: { url: string; body: Record<string, unknown> }[] = [];
   const s = { online: true, status: 200 as number, calls, session: null as string | null };
-  const send: Sender = async (slug, body) => {
+  const send: Sender = async (url, body) => {
     if (!s.online) throw new ClientApiError(0, "NETWORK", "offline");
     if (s.status !== 200) throw new ClientApiError(s.status, "X", "từ chối");
     // Giống máy chủ thật: userId khác tài khoản đang đăng nhập → 409
     if (s.session && body.userId !== s.session) throw new ClientApiError(409, "SESSION_CHANGED", "đổi phiên");
-    calls.push({ slug, body });
+    calls.push({ url, body });
+    // Giống máy chủ thật: tín hiệu thời gian quá 72 giờ được nhận nhưng không cộng
+    if (typeof body.ageMs === "number" && body.ageMs > 72 * 3600 * 1000) return { ignored: true, reason: "TOO_OLD" };
     return {};
   };
   return { s, send };
@@ -57,7 +59,7 @@ describe("Hàng đợi tiến độ lưu tạm (IndexedDB)", () => {
     const q2 = createProgressQueue({ userId: A, backend, send, now: () => t, locks: null });
     await q2.flush();
     expect(s.calls.map((c) => c.body)).toEqual([
-      { event: "open", userId: A },
+      { event: "open", ageMs: 120_000, userId: A }, // v0.8.7: mốc mở truyện thật (thời gian đọc tính từ đây)
       { sentences: [0, 1], via: "view", userId: A },
       { seconds: 30, ageMs: 90_000, userId: A },
       { seconds: 30, ageMs: 60_000, userId: A },
@@ -138,5 +140,41 @@ describe("Hàng đợi tiến độ lưu tạm (IndexedDB)", () => {
     await q.enqueue({ slug: "crow", kind: "seconds", seconds: 30 });
     const [item] = await backend.list(A);
     expect(Object.keys(item).sort()).toEqual(["createdAt", "key", "kind", "seconds", "slug", "userId"]);
+  });
+
+  it("không âm thầm xóa mục quá 72 giờ: vẫn gửi, máy chủ báo không cộng, người dùng được thông báo; câu đã xem vẫn được ghi", async () => {
+    const backend = idbBackend(new IDBFactory());
+    const { s, send } = server();
+    let t = 1_000_000_000;
+    const q = createProgressQueue({ userId: A, backend, send, now: () => t, locks: null });
+    s.online = false;
+    await q.enqueue({ slug: "crow", kind: "view", sentence: 4 });
+    await q.enqueue({ slug: "crow", kind: "seconds", seconds: 30 });
+    t += 80 * 3600 * 1000; // 80 giờ sau mới có mạng
+    s.online = true;
+    await q.flush();
+    expect(s.calls.map((c) => c.body)).toEqual([
+      { sentences: [4], via: "view", userId: A },
+      { seconds: 30, ageMs: 80 * 3600 * 1000, userId: A },
+    ]);
+    expect(q.status().notice).toMatch(/quá 72 giờ/);
+    expect(q.status().pending).toBe(0);
+  });
+
+  it("kết quả ôn flashcard lưu tạm: gửi đúng địa chỉ, theo thứ tự thời điểm ôn, kèm thời điểm ôn", async () => {
+    const backend = idbBackend(new IDBFactory());
+    const { s, send } = server();
+    let t = Date.UTC(2026, 11, 16, 8, 0, 0);
+    const q = createProgressQueue({ userId: A, backend, send, now: () => t, locks: null });
+    s.online = false;
+    await q.enqueue({ slug: "notebook", kind: "review", entryId: "e1", remembered: true });
+    t += 5000;
+    await q.enqueue({ slug: "notebook", kind: "review", entryId: "e2", remembered: false });
+    s.online = true;
+    await q.flush();
+    expect(s.calls).toEqual([
+      { url: "/api/v1/notebook/review", body: { entryId: "e1", remembered: true, reviewedAt: "2026-12-16T08:00:00.000Z", userId: A } },
+      { url: "/api/v1/notebook/review", body: { entryId: "e2", remembered: false, reviewedAt: "2026-12-16T08:00:05.000Z", userId: A } },
+    ]);
   });
 });

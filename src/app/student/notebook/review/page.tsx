@@ -26,7 +26,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
           {!early && <Link href="/student/notebook/review?all=1" className="btn-ghost self-start">Ôn sớm tất cả từ đã lưu</Link>}
         </div>
       ) : (
-        <FlashcardReview cards={cards.map((c) => ({ entryId: c.entryId, headword: c.headword, partOfSpeech: c.partOfSpeech, ipaUk: c.ipaUk, ipaUs: c.ipaUs, meaningVi: c.meaningVi }))} />
+        <FlashcardReview userId={user.id} cards={cards.map((c) => ({ entryId: c.entryId, headword: c.headword, partOfSpeech: c.partOfSpeech, ipaUk: c.ipaUk, ipaUs: c.ipaUs, meaningVi: c.meaningVi }))} />
       )}
     </div>
   );

@@ -35,7 +35,20 @@ export async function assertDisposableDatabase(url: string, opts: { purpose: str
       fail(`máy chủ "${host}" không phải máy cục bộ. Nếu chắc chắn đây là CSDL thử nghiệm, đặt ALLOW_REMOTE_DB_RESET=${id.database}.`);
     }
     if (opts.mustDifferFrom && opts.mustDifferFrom !== url) {
-      const other = await identityOfUrl(opts.mustDifferFrom).catch(() => null);
+      // v0.8.7: không kiểm tra được CSDL chính → TỪ CHỐI (trước đây bỏ qua và vẫn xóa).
+      // Ngoại lệ duy nhất: máy chủ trả lời rõ "CSDL không tồn tại" (3D000) – khi đó chắc chắn không trùng.
+      let other: Awaited<ReturnType<typeof identityOfUrl>> | null = null;
+      try {
+        other = await identityOfUrl(opts.mustDifferFrom);
+      } catch (e) {
+        const code = (e as { code?: string }).code;
+        if (code !== "3D000") {
+          fail(
+            `không kiểm tra được CSDL chính (DATABASE_URL) để chắc chắn nó khác CSDL sẽ bị xóa (${code ?? (e as Error).message}). ` +
+              "Hãy bật CSDL chính, sửa DATABASE_URL, hoặc bỏ biến DATABASE_URL nếu không dùng.",
+          );
+        }
+      }
       if (other && other.key === id.key) fail("CSDL kiểm thử trùng với CSDL chính (DATABASE_URL) – kiểm thử sẽ xóa dữ liệu thật.");
     } else if (opts.mustDifferFrom && opts.mustDifferFrom === url) {
       fail("CSDL kiểm thử trùng với CSDL chính (DATABASE_URL).");

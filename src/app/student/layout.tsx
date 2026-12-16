@@ -8,6 +8,7 @@ import { Logo } from "@/components/ui/Logo";
 import { DesktopNav, BottomNav } from "@/components/shell/NavLinks";
 import { LangToggle } from "@/components/shell/LangToggle";
 import { UserMenu } from "@/components/shell/UserMenu";
+import { OfflineSync } from "@/components/shell/OfflineSync";
 
 export default async function StudentLayout({ children }: { children: React.ReactNode }) {
   const user = await requireRole(["STUDENT"], "/student");
@@ -37,6 +38,7 @@ export default async function StudentLayout({ children }: { children: React.Reac
       <main id="main" className="flex-1">
         {children}
       </main>
+      <OfflineSync userId={user.id} />
       <BottomNav />
     </div>
   );

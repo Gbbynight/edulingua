@@ -1,6 +1,6 @@
 import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { stories, storyProgress, storyRecordings, users } from "../db/schema";
+import { learningActivities, stories, storyProgress, storyRecordings, users } from "../db/schema";
 import { ApiError } from "../http";
 import { audit } from "./audit";
 import { recordActivity } from "./activity.service";
@@ -10,6 +10,8 @@ import { parseAccent, tryAssess, validateWav } from "./pronunciation-core";
 import { parseStory } from "@/lib/story-text";
 import type { StoryUploadInput } from "@/lib/validation";
 import { can, type Role } from "@/lib/rbac";
+import { storyCompletion, type Completion } from "@/lib/story-completion";
+
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -58,26 +60,68 @@ export async function listStoriesFor(db: DB, user: Actor) {
     .select({
       id: stories.id, slug: stories.slug, title: stories.title, titleVi: stories.titleVi, readingLevel: stories.readingLevel,
       cefrRange: stories.cefrRange, targetWords: stories.targetWords, summaryVi: stories.summaryVi, imageKey: stories.imageKey,
-      status: stories.status, hasBody: stories.body, hasAudio: stories.audioPath, createdBy: stories.createdBy,
+      status: stories.status,
+      // Chỉ cần biết CÓ nội dung/audio – không tải toàn văn truyện (v0.8.7)
+      hasBody: sql<boolean>`${stories.body} is not null`, hasAudio: sql<boolean>`${stories.audioPath} is not null`, createdBy: stories.createdBy,
     })
     .from(stories)
     .orderBy(asc(stories.readingLevel), asc(stories.title));
-  const progress =
-    user.role === "STUDENT"
-      ? await db.select().from(storyProgress).where(eq(storyProgress.userId, user.id))
-      : [];
+  const completions = user.role === "STUDENT" ? await studentCompletions(db, user.id) : new Map<string, StudentCompletion>();
   return rows
     .filter((r) => user.role !== "STUDENT" || r.status === "PUBLISHED" || r.status === "DRAFT") // DRAFT = khung chưa có nội dung, hiển thị "đang biên soạn"
     .map((r) => {
-      const p = progress.find((x) => x.storyId === r.id);
+      const c = completions.get(r.id);
       return {
         ...r,
         hasBody: Boolean(r.hasBody),
         hasAudio: Boolean(r.hasAudio),
-        canRead: readable(user.role, { status: r.status, body: r.hasBody }),
-        progress: p ? { read: p.sentencesRead.length, total: p.totalSentences, completed: Boolean(p.completedAt) } : null,
+        canRead: readable(user.role, { status: r.status, body: r.hasBody ? "x" : null }),
+        // Cùng tiêu chí hoàn thành với giáo viên/Excel (src/lib/story-completion.ts)
+        progress: c ? { read: c.viewed, listened: c.listened, total: c.total, completed: c.completion.completed, viewedAll: c.completion.viewedAll, missing: c.completion.missing } : null,
       };
     });
+}
+
+export type StudentCompletion = { viewed: number; listened: number; total: number; completion: Completion };
+
+/** Hoàn thành của 1 học sinh theo từng truyện (một truy vấn) – cùng tiêu chí với báo cáo giáo viên. */
+export async function studentCompletions(db: DB, userId: string, storyId?: string): Promise<Map<string, StudentCompletion>> {
+  const res = await db.execute(sql`
+    select p.story_id, cardinality(p.sentences_read) as viewed, cardinality(p.sentences_listened) as listened, p.total_sentences, p.seconds_spent,
+      coalesce(array_length(regexp_split_to_array(trim(coalesce(s.body, '')), '\s+'), 1), 0) as words,
+      (s.exercises is not null) as has_exercises,
+      (select count(*)::int from story_exercise_attempts a where a.user_id = p.user_id and a.story_id = p.story_id) as attempts
+    from story_progress p join stories s on s.id = p.story_id
+    where p.user_id = ${userId} ${storyId ? sql`and p.story_id = ${storyId}` : sql``}`);
+  const out = new Map<string, StudentCompletion>();
+  for (const r of res.rows as Record<string, unknown>[]) {
+    const viewed = Number(r.viewed), listened = Number(r.listened), total = Number(r.total_sentences);
+    out.set(String(r.story_id), {
+      viewed, listened, total,
+      completion: storyCompletion({ totalSentences: total, viewed, listened, secondsSpent: Number(r.seconds_spent), wordCount: Number(r.words), hasExercises: Boolean(r.has_exercises), attempts: Number(r.attempts) }),
+    });
+  }
+  return out;
+}
+
+/**
+ * Ghi hoạt động "story.complete" đúng 1 lần, CHỈ khi đạt tiêu chí hoàn thành thống nhất
+ * (gọi sau mỗi lần ghi tiến độ / thời gian đọc / nộp bài tập).
+ */
+export async function recordCompletionIfReached(db: DB, userId: string, storyId: string, slug: string): Promise<Completion | null> {
+  const c = (await studentCompletions(db, userId, storyId)).get(storyId)?.completion ?? null;
+  if (!c?.completed) return c;
+  // Khóa theo (học sinh, truyện) để hai yêu cầu đồng thời không ghi "hoàn thành" 2 lần
+  await db.transaction(async (tx) => {
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"story.complete:" + userId + ":" + storyId}))`);
+    const [done] = await tx
+      .select({ id: learningActivities.id })
+      .from(learningActivities)
+      .where(and(eq(learningActivities.userId, userId), eq(learningActivities.kind, "story.complete"), eq(learningActivities.resourceRef, slug)))
+      .limit(1);
+    if (!done) await recordActivity(tx as unknown as DB, userId, "STORIES", "story.complete", { resourceRef: slug });
+  });
+  return c;
 }
 
 export async function getStoryBySlug(db: DB, user: Actor, slug: string) {
@@ -198,9 +242,11 @@ export async function markSentences(db: DB, userId: string, slug: string, indexe
       (completed_at is not null and completed_at = now()) as just_viewed_all`);
   const r = res.rows[0] as { created: boolean; viewed: number; listened: number; just_viewed_all: boolean };
   if (r.created) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
-  if (r.just_viewed_all) await recordActivity(db, userId, "STORIES", "story.complete", { resourceRef: s.slug });
+  // Xem hết các câu ≠ hoàn thành: ghi riêng "story.viewed_all"; "story.complete" chỉ khi đạt tiêu chí thống nhất
+  if (r.just_viewed_all) await recordActivity(db, userId, "STORIES", "story.viewed_all", { resourceRef: s.slug });
+  const c = await recordCompletionIfReached(db, userId, s.id, s.slug);
   const viewed = Number(r.viewed);
-  return { read: viewed, viewed, listened: Number(r.listened), total, completed: viewed >= total };
+  return { read: viewed, viewed, listened: Number(r.listened), total, viewedAll: viewed >= total, completed: Boolean(c?.completed), missing: c?.missing ?? [] };
 }
 
 /** Tương thích API cũ: một câu, mặc định "đã xem". */
@@ -209,20 +255,26 @@ export async function markSentenceRead(db: DB, userId: string, slug: string, sen
 }
 
 /** Ghi nhận học sinh đã mở truyện (trang đọc hoặc khi nộp bài tập) – tạo dòng tiến độ nếu chưa có. Đồng thời an toàn. */
-export async function openStory(db: DB, userId: string, slug: string) {
+/**
+ * Mở truyện. Đặt mốc bắt đầu phiên đọc (last_active_at) nếu chưa có phiên đang chạy (lần hoạt động cuối > 60 giây):
+ * thời gian đọc chỉ được tính từ lúc mở truyện → tổng thời gian cộng không vượt thời gian thực đã trôi qua,
+ * kể cả khi đồng hồ máy học sinh sai/nhảy (v0.8.7). ageMs: "mở" lúc mất mạng, gửi sau (≤ 72 giờ).
+ */
+export async function openStory(db: DB, userId: string, slug: string, ageMs = 0, now = new Date()) {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
-  const now = new Date();
-  const created = await db
-    .insert(storyProgress)
-    .values({ userId, storyId: s.id, sentencesRead: [], totalSentences: s.parsed.sentences.length, openedAt: now })
-    .onConflictDoNothing()
-    .returning({ userId: storyProgress.userId });
-  if (created.length) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
-  else
-    await db
-      .update(storyProgress)
-      .set({ openedAt: now })
-      .where(and(eq(storyProgress.userId, userId), eq(storyProgress.storyId, s.id), sql`${storyProgress.openedAt} is null`));
+  const at = new Date(now.getTime() - Math.min(Math.max(0, Math.floor(ageMs)), READING_OFFLINE_MAX_AGE_MS));
+  const atIso = at.toISOString();
+  const res = await db.execute(sql`
+    insert into story_progress (user_id, story_id, sentences_read, sentences_listened, total_sentences, opened_at, last_active_at, updated_at)
+    values (${userId}, ${s.id}, '{}', '{}', ${s.parsed.sentences.length}, ${atIso}::timestamptz, ${atIso}::timestamptz, now())
+    on conflict (user_id, story_id) do update set
+      opened_at = coalesce(story_progress.opened_at, ${atIso}::timestamptz),
+      last_active_at = case
+        when story_progress.last_active_at is null or story_progress.last_active_at < ${atIso}::timestamptz - make_interval(secs => ${READING_HEARTBEAT_MAX})
+          then ${atIso}::timestamptz
+        else story_progress.last_active_at end
+    returning (xmax = 0) as created`);
+  if ((res.rows[0] as { created: boolean }).created) await recordActivity(db, userId, "STORIES", "story.start", { resourceRef: s.slug });
   return { opened: true };
 }
 
@@ -240,7 +292,8 @@ export const READING_OFFLINE_MAX_AGE_MS = 72 * 3600 * 1000;
  */
 export async function addReadingTime(db: DB, userId: string, slug: string, seconds: number, now = new Date(), ageMs = 0) {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
-  if (ageMs < 0 || ageMs > READING_OFFLINE_MAX_AGE_MS) return { added: 0, total: null as number | null, ignored: true };
+  // Tín hiệu lưu tạm quá 72 giờ: KHÔNG cộng thời gian (tránh khai khống), trả lý do rõ ràng để trình duyệt báo cho học sinh
+  if (ageMs < 0 || ageMs > READING_OFFLINE_MAX_AGE_MS) return { added: 0, total: null as number | null, ignored: true, reason: "TOO_OLD" as const };
   const at = new Date(now.getTime() - Math.floor(ageMs));
   const created = await db
     .insert(storyProgress)
@@ -264,7 +317,8 @@ export async function addReadingTime(db: DB, userId: string, slug: string, secon
     where p.user_id = ${userId} and p.story_id = ${s.id}
     returning p.seconds_spent as total, p.seconds_spent - cur.seconds_spent as added`);
   const r = res.rows[0] as { total: number; added: number };
-  return { added: Number(r.added), total: Number(r.total), ignored: false };
+  const c = Number(r.added) > 0 ? await recordCompletionIfReached(db, userId, s.id, s.slug) : null;
+  return { added: Number(r.added), total: Number(r.total), ignored: false, reason: null, completed: c ? c.completed : undefined };
 }
 
 function publicRecording(r: typeof storyRecordings.$inferSelect) {

@@ -31,7 +31,7 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
   const [sentence, setSentence] = useState(-1);
   const [read, setRead] = useState<Set<number>>(() => new Set(initialRead));
   const [listened, setListened] = useState<Set<number>>(() => new Set(initialListened));
-  const [sync, setSync] = useState<QueueStatus>({ pending: 0, state: "idle", message: null });
+  const [sync, setSync] = useState<QueueStatus>({ pending: 0, state: "idle", message: null, notice: null });
   const [popup, setPopup] = useState<{ word: string; index: number; sentence: number; rect: DOMRect } | null>(null);
   const [practice, setPractice] = useState<{ sentence: number; word?: number } | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -334,6 +334,9 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
           <div className="h-2 w-24 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-aurora-teal" style={{ width: `${pct}%` }} /></div>
           Đã xem {read.size}/{story.sentences.length} câu{listened.size ? ` • đã nghe ${listened.size}` : ""}
         </div>
+        {sync.notice && (
+          <p role="status" className="w-full text-xs font-semibold text-amber-700" data-testid="progress-notice">{sync.notice}</p>
+        )}
         {syncNote && (
           <p role="status" className={`w-full text-xs font-semibold ${sync.state === "idle" || sync.state === "syncing" ? "text-ink-muted" : "text-amber-700"}`} data-testid="progress-sync" data-state={sync.state}>
             {syncNote}

@@ -35,7 +35,9 @@ describe("Tiến độ đọc – đồng thời & nhiều tab", () => {
     expect(p.sentences_read).toEqual(Array.from({ length: total }, (_, i) => i));
     expect(p.completed_at).not.toBeNull();
     expect(await acts(uid, "story.start")).toBe(1);
-    expect(await acts(uid, "story.complete")).toBe(1);
+    expect(await acts(uid, "story.viewed_all")).toBe(1);
+    // v0.8.7: xem hết ≠ hoàn thành → chưa ghi "story.complete"
+    expect(await acts(uid, "story.complete")).toBe(0);
   });
 
   it("hai tab gửi thời gian đọc cùng lúc: chỉ cộng một lần", async () => {
@@ -153,5 +155,35 @@ describe("Báo cáo lớp tổng hợp trong SQL = tổng hợp trong JS", () =>
     expect(fromSql.attempts).toBe(4);
     expect(fromSql.latest).toMatchObject({ score: 6, comprehension: { correct: 2, total: 5, unanswered: 2 }, vocabulary: { correct: 4, total: 4, unanswered: 1 } });
     expect([67 - 56, 67 - 78]).toContain(fromSql.improvement); // lượt "đầu tiên" khi trùng thời điểm do id quyết định – SQL và JS phải giống nhau (đã kiểm ở trên)
+  });
+});
+
+describe("v0.8.7: thời gian đọc không vượt thời gian thực kể từ lúc mở truyện (đồng hồ máy sai/nhảy)", () => {
+  it("tín hiệu khai lùi thời điểm (ageMs) trước lúc mở truyện không được cộng; tổng ≤ thời gian thực", async () => {
+    const uid = ids["hs.baokhang"];
+    const slug = "green-eco-market";
+    const t0 = new Date("2026-12-16T08:00:00Z");
+    await db.execute(sql`delete from story_progress where user_id = ${uid}`);
+    // Mở truyện (trực tuyến) lúc t0
+    const { openStory, addReadingTime } = story;
+    await openStory(db, uid, slug, 0, t0);
+    const at = (sec: number) => new Date(t0.getTime() + sec * 1000);
+    // 5 giây thực sau khi mở, máy học sinh (đồng hồ chạy nhanh) gửi 3 tín hiệu khai đã xảy ra trải dài 90 giây trước đó
+    for (const ageS of [90, 60, 30]) await addReadingTime(db, uid, slug, 30, at(5), ageS * 1000);
+    const r = await addReadingTime(db, uid, slug, 30, at(5), 0);
+    expect(r.total).toBeLessThanOrEqual(5);
+  });
+
+  it("mở lúc mất mạng rồi đọc 3 phút, gửi sau 1 giờ: vẫn được cộng đủ (≈ thời gian đã đọc)", async () => {
+    const uid = ids["hs.baokhang"];
+    const slug = "green-eco-market";
+    await db.execute(sql`delete from story_progress where user_id = ${uid}`);
+    const now = new Date();
+    const H = 3600_000;
+    await story.openStory(db, uid, slug, H + 180_000);
+    for (const k of [1, 2, 3, 4, 5, 6]) await story.addReadingTime(db, uid, slug, 30, now, H + 180_000 - k * 30_000);
+    const total = Number(((await db.execute(sql`select seconds_spent from story_progress where user_id = ${uid}`)).rows[0] as { seconds_spent: number }).seconds_spent);
+    expect(total).toBeGreaterThanOrEqual(178); // làm tròn xuống theo giây giữa 2 lần lấy giờ máy chủ
+    expect(total).toBeLessThanOrEqual(180);
   });
 });
