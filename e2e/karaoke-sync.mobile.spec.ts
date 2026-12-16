@@ -42,7 +42,11 @@ test("điện thoại – tô sáng không làm xô lệch bố cục; câu đan
   await login(page, ACCOUNTS.student);
   await page.goto(`/student/stories/${SYNC_SLUG}`);
   const box = async () => page.locator("[data-word]").evaluateAll((els) => els.map((e) => { const r = e.getBoundingClientRect(); return [Math.round(r.width * 10), Math.round(r.height * 10)].join("x"); }));
+  // Đo khi trang đã hiển thị xong (máy CI chậm: nội dung còn đang được “stream” vào vùng ẩn → mọi từ đo được 0×0)
+  await expect(page.getByTestId("reader-controls")).toHaveAttribute("data-ready", "true");
+  await page.evaluate(async () => { await document.fonts.ready; });
   const before = await box();
+  expect(before.filter((b) => b.startsWith("0x") || b.endsWith("x0"))).toEqual([]);
   await page.getByTestId("options-toggle").tap();
   await page.getByTestId("rate-picker").locator('[data-rate="1.2"]').tap();
   await page.getByTestId("play-toggle").tap();

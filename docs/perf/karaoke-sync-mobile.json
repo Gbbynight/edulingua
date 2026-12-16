@@ -1,5 +1,5 @@
 {
- "measuredAt": "2026-12-16T15:10:40.342Z",
+ "measuredAt": "2026-12-16T15:29:21.588Z",
  "device": "Pixel 7 giả lập, 390×844, cảm ứng",
  "results": {
   "0.5x": {
@@ -8,21 +8,21 @@
    "missingHighlight": 0,
    "missingOnset": 0,
    "medianAbsMs": 65,
-   "p95AbsMs": 83,
-   "maxAbsMs": 85,
+   "p95AbsMs": 81,
+   "maxAbsMs": 89,
    "medianSignedMs": 65,
    "within200": 100,
-   "onsetVsTruthMedianMs": -28
+   "onsetVsTruthMedianMs": -29
   },
   "0.85x": {
    "words": 39,
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 26,
-   "p95AbsMs": 44,
-   "maxAbsMs": 45,
-   "medianSignedMs": 26,
+   "medianAbsMs": 22,
+   "p95AbsMs": 43,
+   "maxAbsMs": 44,
+   "medianSignedMs": 22,
    "within200": 100,
    "onsetVsTruthMedianMs": -13
   },
@@ -31,12 +31,12 @@
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 14,
-   "p95AbsMs": 28,
+   "medianAbsMs": 15,
+   "p95AbsMs": 27,
    "maxAbsMs": 34,
-   "medianSignedMs": 13,
+   "medianSignedMs": 15,
    "within200": 100,
-   "onsetVsTruthMedianMs": -3
+   "onsetVsTruthMedianMs": -8
   }
  }
 }
