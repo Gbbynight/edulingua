@@ -85,3 +85,24 @@ test("GV tải truyện + audio → Admin duyệt → HS đọc với audio mẫ
   expect(ranged.status()).toBe(206);
   expect(ranged.headers()["content-range"]).toMatch(/^bytes 0-99\//);
 });
+
+test("Admin xuất bản truyện mẫu chưa xác nhận quyền: phải đánh dấu xác nhận, rồi học sinh mở được", async ({ page }) => {
+  const { q } = await import("./db");
+  await q(`update stories set status = 'DRAFT', rights_confirmed = false where slug = 'green-eco-market'`);
+  await login(page, ACCOUNTS.admin);
+  await page.goto("/admin/stories");
+  const row = page.getByRole("row").filter({ hasText: "Green Eco Market" });
+  await expect(row.getByTestId("confirm-rights")).toBeVisible();
+  // Bấm Xuất bản khi chưa đánh dấu → nhắc, không gửi
+  await row.getByRole("button", { name: "Xuất bản Green Eco Market" }).click();
+  await expect(row).toContainText("Hãy đánh dấu xác nhận quyền sử dụng");
+  await row.getByRole("checkbox", { name: "Xác nhận quyền sử dụng Green Eco Market" }).check();
+  await row.getByRole("button", { name: "Xuất bản Green Eco Market" }).click();
+  await expect(row.getByRole("button", { name: "Gỡ xuất bản Green Eco Market" })).toBeVisible();
+  await expect(row.getByTestId("confirm-rights")).toHaveCount(0);
+  expect((await q<{ status: string; rights_confirmed: boolean }>(`select status, rights_confirmed from stories where slug = 'green-eco-market'`))[0]).toEqual({ status: "PUBLISHED", rights_confirmed: true });
+  await page.request.post("/api/v1/auth/logout", { headers: { Origin: new URL(page.url()).origin } });
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/stories/green-eco-market");
+  await expect(page.getByTestId("story-text")).toBeVisible();
+});

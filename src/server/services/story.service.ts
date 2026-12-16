@@ -126,6 +126,7 @@ export async function listStoriesForStaff(db: DB, actor: Actor) {
     .select({
       id: stories.id, slug: stories.slug, title: stories.title, readingLevel: stories.readingLevel, status: stories.status,
       source: stories.source, hasAudio: stories.audioPath, hasBody: stories.body, createdAt: stories.createdAt, author: users.fullName, createdBy: stories.createdBy,
+      rightsConfirmed: stories.rightsConfirmed,
     })
     .from(stories)
     .leftJoin(users, eq(users.id, stories.createdBy))
@@ -134,15 +135,22 @@ export async function listStoriesForStaff(db: DB, actor: Actor) {
   return rows.map((r) => ({ ...r, hasAudio: Boolean(r.hasAudio), hasBody: Boolean(r.hasBody) }));
 }
 
-export async function setStoryStatus(db: DB, actor: Actor, storyId: string, status: "PUBLISHED" | "IN_REVIEW" | "ARCHIVED") {
+/**
+ * Đổi trạng thái truyện (chỉ quản trị viên). Xuất bản cần có nội dung VÀ đã xác nhận quyền sử dụng.
+ * Truyện chưa được xác nhận (vd. truyện mẫu có sẵn): quản trị viên xác nhận ngay khi xuất bản (confirmRights) – ghi nhật ký người xác nhận.
+ */
+export async function setStoryStatus(db: DB, actor: Actor, storyId: string, status: "PUBLISHED" | "IN_REVIEW" | "ARCHIVED", opts: { confirmRights?: boolean } = {}) {
   if (!can(actor.role, "content.moderate")) throw new ApiError(403, "FORBIDDEN", "Chỉ quản trị viên được xuất bản học liệu.");
   if (!UUID_RE.test(storyId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy truyện.");
   const [s] = await db.select({ id: stories.id, slug: stories.slug, body: stories.body, rights: stories.rightsConfirmed }).from(stories).where(eq(stories.id, storyId)).limit(1);
   if (!s) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy truyện.");
-  if (status === "PUBLISHED" && (!s.body || !s.rights)) throw new ApiError(409, "NOT_READY", "Truyện chưa có nội dung hoặc chưa xác nhận quyền sử dụng.");
-  await db.update(stories).set({ status, updatedAt: new Date() }).where(eq(stories.id, storyId));
-  await audit(db, { actorId: actor.id, action: `story.${status.toLowerCase()}`, subject: s.slug });
-  return { id: s.id, status };
+  if (status === "PUBLISHED" && !s.body) throw new ApiError(409, "NOT_READY", "Truyện chưa có nội dung.");
+  const confirmingNow = status === "PUBLISHED" && !s.rights && opts.confirmRights === true;
+  if (status === "PUBLISHED" && !s.rights && !confirmingNow)
+    throw new ApiError(409, "RIGHTS_REQUIRED", "Cần xác nhận nhà trường có quyền sử dụng nội dung này trước khi xuất bản.");
+  await db.update(stories).set({ status, ...(confirmingNow ? { rightsConfirmed: true } : {}), updatedAt: new Date() }).where(eq(stories.id, storyId));
+  await audit(db, { actorId: actor.id, action: `story.${status.toLowerCase()}`, subject: s.slug, meta: confirmingNow ? { rightsConfirmed: true, rightsConfirmedBy: actor.id } : undefined });
+  return { id: s.id, status, rightsConfirmed: s.rights || confirmingNow };
 }
 
 export async function getStoryAudio(db: DB, user: Actor, slug: string) {

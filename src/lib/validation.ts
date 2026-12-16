@@ -116,7 +116,8 @@ export const storyUploadSchema = z.object({
 });
 export type StoryUploadInput = z.infer<typeof storyUploadSchema>;
 
-export const storyStatusSchema = z.object({ status: z.enum(["PUBLISHED", "IN_REVIEW", "ARCHIVED"]) });
+/** confirmRights: quản trị viên xác nhận nhà trường có quyền sử dụng nội dung (bắt buộc khi xuất bản truyện chưa được xác nhận). */
+export const storyStatusSchema = z.object({ status: z.enum(["PUBLISHED", "IN_REVIEW", "ARCHIVED"]), confirmRights: z.boolean().optional() });
 /** userId (tùy chọn): tài khoản đã tạo tín hiệu – khác phiên hiện tại → từ chối (409), tránh ghi nhầm tài khoản khi đổi người dùng. */
 const progressOwner = { userId: z.string().uuid().optional() };
 export const storyProgressSchema = z.union([

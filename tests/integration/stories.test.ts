@@ -131,3 +131,28 @@ describe("Đọc thành tiếng – ghi âm & chấm phát âm", () => {
     expect(story.sentencesRead).toEqual([]);
   });
 });
+
+describe("Xuất bản truyện chưa xác nhận quyền sử dụng (tình huống production v0.8.5)", () => {
+  it("DRAFT có nội dung nhưng rights_confirmed = false: phải xác nhận quyền khi xuất bản, ghi nhật ký", async () => {
+    await db.execute(sql`update stories set status = 'DRAFT', rights_confirmed = false where slug = 'green-eco-market'`);
+    const id = ((await db.execute(sql`select id from stories where slug = 'green-eco-market'`)).rows[0] as { id: string }).id;
+    const admin = actor("admin", "ADMIN");
+    // Không xác nhận → từ chối rõ ràng, trạng thái không đổi
+    await expect(svc.setStoryStatus(db, admin, id, "PUBLISHED")).rejects.toMatchObject({ status: 409, code: "RIGHTS_REQUIRED" });
+    expect((await db.execute(sql`select status, rights_confirmed from stories where id = ${id}`)).rows[0]).toEqual({ status: "DRAFT", rights_confirmed: false });
+    // Giáo viên không được xác nhận/xuất bản
+    await expect(svc.setStoryStatus(db, actor("gv.lananh", "TEACHER"), id, "PUBLISHED", { confirmRights: true })).rejects.toMatchObject({ status: 403 });
+    // Quản trị viên xác nhận → xuất bản, lưu xác nhận, ghi nhật ký người xác nhận
+    const r = await svc.setStoryStatus(db, admin, id, "PUBLISHED", { confirmRights: true });
+    expect(r).toMatchObject({ status: "PUBLISHED", rightsConfirmed: true });
+    expect((await db.execute(sql`select status, rights_confirmed from stories where id = ${id}`)).rows[0]).toEqual({ status: "PUBLISHED", rights_confirmed: true });
+    const log = (await db.execute(sql`select action, meta from audit_logs where subject = 'green-eco-market' order by created_at desc limit 1`)).rows[0] as { action: string; meta: { rightsConfirmed: boolean; rightsConfirmedBy: string } };
+    expect(log.action).toBe("story.published");
+    expect(log.meta).toMatchObject({ rightsConfirmed: true, rightsConfirmedBy: admin.id });
+    // Học sinh mở được truyện
+    await expect(svc.getStoryBySlug(db, actor("hs.minhanh", "STUDENT"), "green-eco-market")).resolves.toMatchObject({ slug: "green-eco-market" });
+    // Gỡ xuất bản rồi xuất bản lại: đã xác nhận trước đó → không cần xác nhận lần nữa
+    await svc.setStoryStatus(db, admin, id, "IN_REVIEW");
+    await expect(svc.setStoryStatus(db, admin, id, "PUBLISHED")).resolves.toMatchObject({ status: "PUBLISHED" });
+  });
+});

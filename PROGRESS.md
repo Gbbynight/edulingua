@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **16/12/2026** • Phiên bản: **0.8.5** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng)**
+Cập nhật: **16/12/2026** • Phiên bản: **0.8.6** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -10,7 +10,10 @@ Cập nhật: **16/12/2026** • Phiên bản: **0.8.5** • Giai đoạn hiện
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## Kết quả kiểm thử mới nhất (v0.8.5)
+## v0.8.6 – Xuất bản truyện mẫu trên production
+Quản trị viên xác nhận quyền sử dụng ngay khi xuất bản (trước đây truyện mẫu `rights_confirmed = false` không thể xuất bản). Kiểm thử 221/221 (89 unit, 88 tích hợp, 44 E2E).
+
+## Kết quả kiểm thử v0.8.5
 Lint ✅ • TypeScript ✅ • Build ✅ (0 cảnh báo) • Unit 89/89 ✅ • Integration 87/87 ✅ • E2E 43/43 ✅ (desktop + mobile 390px) • **Tổng 219/219** (188 ca v0.8.4 chạy lại + 31 ca mới). Diễn tập migration 0008 trên bản sao CSDL v0.8.4: ✅.
 
 ## v0.8.5 – Tiến độ học tập chính xác, an toàn dữ liệu, hiệu năng

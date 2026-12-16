@@ -85,6 +85,9 @@ npm run build && sudo systemctl restart edulingua                               
 | `db:migration-check` | Trước mỗi migration | Không – chạy trên **bản sao**; từ chối nếu bản sao trùng CSDL đang dùng (so định danh máy chủ) |
 | `perf:seed` / `perf:api` | Đo hiệu năng | `perf:seed` xóa & tạo dữ liệu giả lập trên CSDL đo riêng (`PERF_DATABASE_URL`, có rào chắn); `perf:api` chỉ đọc + ghi tiến độ của tài khoản thử nghiệm |
 
+## 6b. Xuất bản truyện mẫu (lần đầu)
+Truyện mẫu có thể ở trạng thái **Bản nháp** và chưa xác nhận quyền sử dụng. Đăng nhập **Quản trị** → **Truyện** → ở từng truyện: đọc nguồn, đánh dấu ô **“Tôi xác nhận nhà trường có quyền sử dụng nội dung này…”** → **Xuất bản**. Học sinh thấy truyện ngay (Kho truyện: “Đã xuất bản” tăng lên).
+
 ## 7. Kiểm tra sau triển khai
 - `curl https://<ten-mien>/api/v1/health` → `{"status":"ok","db":"ok",...}`
 - Đăng nhập 3 vai trò thử nghiệm; kiểm tra header bảo mật (securityheaders.com).

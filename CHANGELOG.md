@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.8.6] – 16/12/2026 – Xuất bản được truyện mẫu trên production
+- **Lỗi phát hiện khi kiểm tra website thật**: 5 truyện mẫu trên production ở trạng thái DRAFT, `rights_confirmed = false` (dữ liệu từ bản đầu). Xuất bản yêu cầu “đã xác nhận quyền sử dụng”, nhưng dấu này chỉ đặt được khi giáo viên tải truyện mới → quản trị viên **không có cách nào** xuất bản; học sinh thấy “Đã xuất bản 0”, mở truyện báo 404.
+- Trang Quản trị → Truyện: truyện chưa được xác nhận có ô **“Tôi xác nhận nhà trường có quyền sử dụng nội dung này cho học sinh (nguồn: …)”**; phải đánh dấu mới xuất bản được. Lưu xác nhận và ghi nhật ký người xác nhận (`story.published`, `rightsConfirmedBy`). API: `confirmRights: true`; thiếu xác nhận → 409 `RIGHTS_REQUIRED`. Giáo viên vẫn không được xuất bản.
+- Không tự xuất bản, không sửa CSDL production – quản trị viên tự quyết định.
+- Kiểm thử: +1 tích hợp, +1 E2E. Tổng 221/221.
+
 ## [0.8.5] – 16/12/2026 – Tiến độ học tập chính xác, an toàn dữ liệu, hiệu năng
 Mỗi lỗi dưới đây đã được **xác nhận bằng kiểm thử chạy trên mã v0.8.4** (kiểm thử trượt), rồi sửa (kiểm thử đạt).
 ### Sửa lỗi tiến độ học tập
