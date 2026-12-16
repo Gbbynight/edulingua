@@ -7,6 +7,7 @@ import { getStudentDashboard } from "@/server/services/student.service";
 import { Illustration } from "@/components/ui/Illustration";
 import { JoinClassForm } from "@/components/student/JoinClassForm";
 import { callName, formatDue } from "@/lib/learning";
+import { InstallHint } from "@/components/pwa/InstallGuide";
 
 export const metadata: Metadata = { title: "Hành trình học tập" };
 
@@ -77,6 +78,7 @@ export default async function StudentHome() {
 
   return (
     <>
+      <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6"><InstallHint /></div>
       {/* Aurora hero */}
       <section className="aurora text-white">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-6 px-4 py-6 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:py-8">

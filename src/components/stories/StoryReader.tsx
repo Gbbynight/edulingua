@@ -1,11 +1,12 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { Pause, Play, Mic, RotateCcw, Headphones, Info, Languages, AudioLines } from "lucide-react";
+import { Pause, Play, Mic, RotateCcw, Headphones, Info, Languages, AudioLines, Repeat, SlidersHorizontal } from "lucide-react";
 import { parseStory, wordIndexAtChar } from "@/lib/story-text";
 import type { WordTimings } from "@/lib/word-timing";
 import { createProgressQueue, type ProgressQueue, type QueueStatus } from "@/lib/progress-queue";
 import { KaraokeDom, keepInView, useAudioKaraoke } from "@/components/learning/karaoke";
-import { PlaybackRatePicker, usePlaybackRate, useStoredChoice } from "@/components/learning/PlaybackRate";
+import { PlaybackRatePicker } from "@/components/learning/PlaybackRate";
+import { GAP_OPTIONS, REPEAT_OPTIONS, useLearnerPrefs } from "@/components/learning/prefs";
 import { ShadowingPlayer } from "@/components/learning/ShadowingPlayer";
 import { PronunciationPractice } from "@/components/pronunciation/PronunciationPractice";
 import { WordPopup } from "./WordPopup";
@@ -28,19 +29,26 @@ type Props = {
   /** Mốc thời gian từng từ đã lưu cho audio (v0.8.8). */
   sync?: ReaderSync;
   translations?: ReaderTranslation[];
+  /** Đọc ngoại tuyến từ học liệu đã tải (PWA): ẩn ghi âm/luyện nói (cần mạng). */
+  offline?: boolean;
+  /** Không có tài khoản để ghi tiến độ (đọc ngoại tuyến khi chưa đăng nhập trên máy này). */
+  noTracking?: boolean;
 };
 
 const noop = () => () => {};
-const TR_MODES = ["en", "on-demand", "bilingual"] as const;
-type TrMode = (typeof TR_MODES)[number];
 const EMPTY_SYNC: ReaderSync = { mode: "none", timings: null, source: null, note: null };
 type Seg = { resolve: (r: "ended" | "stopped") => void } | null;
 
-export function StoryReader({ slug, userId, body, hasAudio, initialRead, initialListened = [], ai, sync = EMPTY_SYNC, translations = [] }: Props) {
+export function StoryReader({ slug, userId, body, hasAudio, initialRead, initialListened = [], ai, sync = EMPTY_SYNC, translations = [], offline = false, noTracking = false }: Props) {
   const story = useMemo(() => parseStory(body), [body]);
   const ttsSupported = useSyncExternalStore(noop, () => "speechSynthesis" in window, () => null);
-  const [rate, setRate] = usePlaybackRate();
-  const [trMode, setTrMode] = useStoredChoice<TrMode>("edulingua:translation-mode", TR_MODES, "on-demand");
+  // Tùy chọn cá nhân (tốc độ, chế độ nghe, lặp, nghỉ, tô màu, bản dịch) – ghi nhớ theo tài khoản trên máy
+  const [prefs, setPrefs] = useLearnerPrefs(userId);
+  const { rate, trMode } = prefs;
+  const setRate = (r: number) => setPrefs({ rate: r });
+  const setTrMode = (m: typeof trMode) => setPrefs({ trMode: m });
+  const [optionsOpen, setOptionsOpen] = useState(false);
+  const [seqInfo, setSeqInfo] = useState<string | null>(null);
   const [openTr, setOpenTr] = useState<Set<number>>(() => new Set());
   const [playing, setPlaying] = useState(false);
   const [noBoundary, setNoBoundary] = useState(false);
@@ -85,7 +93,7 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
       queueRef.current = null;
     };
   }, [userId]);
-  const track = useCallback((i: Parameters<ProgressQueue["enqueue"]>[0]) => void queueRef.current?.enqueue(i), []);
+  const track = useCallback((i: Parameters<ProgressQueue["enqueue"]>[0]) => (noTracking ? undefined : void queueRef.current?.enqueue(i)), [noTracking]);
 
   const readRef = useRef<Set<number>>(new Set(initialRead));
   const listenedRef = useRef<Set<number>>(new Set(initialListened));
@@ -243,8 +251,19 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
     [markListened, pickVoice, stopTts, story, ttsDomFor],
   );
 
-  /** Dừng mọi thứ đang phát (audio, giọng máy, đoạn câu đang nghe). */
+  // ---------- Chế độ "nghe từng câu": lặp N lần, nghỉ giữa câu theo lựa chọn của học sinh ----------
+  const seqRef = useRef(0);
+  const [seqRunning, setSeqRunning] = useState(false);
+  const prefsRef = useRef(prefs);
+  useEffect(() => {
+    prefsRef.current = prefs;
+  });
+
+  /** Dừng mọi thứ đang phát (audio, giọng máy, đoạn câu đang nghe, chuỗi nghe từng câu). */
   const stopAll = useCallback(() => {
+    seqRef.current++;
+    setSeqRunning(false);
+    setSeqInfo(null);
     if (audioRef.current && !audioRef.current.paused) audioRef.current.pause();
     stopTts();
     setPlaying(false);
@@ -273,13 +292,45 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
     [finishSegment, speakFrom, stopTts, timed, ttsSupported],
   );
 
+  const runSentenceMode = useCallback(
+    async (start: number) => {
+      const run = ++seqRef.current;
+      const alive = () => run === seqRef.current;
+      setSeqRunning(true);
+      const total = story.sentences.length;
+      try {
+        for (let i = start; i < total; i++) {
+          for (let k = 1; ; k++) {
+            const { repeat, gapSec } = prefsRef.current; // đổi lựa chọn giữa chừng → áp dụng ngay
+            if (k > repeat) break;
+            setSeqInfo(`Câu ${i + 1}/${total} • lần ${k}/${repeat}`);
+            const r = await playSentence(i);
+            if (!alive() || r === "stopped") return;
+            const gap = Math.max(gapSec * 1000, k < repeat ? 400 : 0);
+            if (gap && i < total - 1 + (k < repeat ? 1 : 0)) {
+              setSeqInfo(`Câu ${i + 1}/${total} • nghỉ ${gapSec} giây`);
+              await new Promise((res) => setTimeout(res, gap));
+              if (!alive()) return;
+            }
+          }
+        }
+      } finally {
+        if (alive()) {
+          setSeqRunning(false);
+          setSeqInfo(null);
+        }
+      }
+    },
+    [playSentence, story],
+  );
+
   // Đổi tốc độ khi giọng máy đang đọc → đọc lại câu hiện tại với tốc độ mới
   const prevRate = useRef(rate);
   useEffect(() => {
     if (prevRate.current === rate) return;
     prevRate.current = rate;
-    if (!hasAudio && playing && shadow === null) void speakFrom(Math.max(0, currentSentenceRef.current));
-  }, [rate, hasAudio, playing, shadow, speakFrom]);
+    if (!hasAudio && playing && shadow === null && !seqRunning) void speakFrom(Math.max(0, currentSentenceRef.current));
+  }, [rate, hasAudio, playing, shadow, seqRunning, speakFrom]);
 
   // ---------- Ghi nhận mở truyện + thời gian đọc thực tế ----------
   useEffect(() => {
@@ -349,6 +400,11 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
   useEffect(() => () => stopTts(), [stopTts]);
 
   function toggle() {
+    if (prefs.listenMode === "sentence") {
+      if (seqRunning) stopAll();
+      else void runSentenceMode(Math.max(0, currentSentenceRef.current));
+      return;
+    }
     if (hasAudio) {
       const a = audioRef.current;
       if (!a) return;
@@ -363,6 +419,13 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
     } else void speakFrom(Math.max(0, currentSentenceRef.current));
   }
 
+  /** Nghe lại câu đang/vừa đọc (1 lần). */
+  function replaySentence() {
+    const i = Math.max(0, currentSentenceRef.current);
+    stopAll();
+    void playSentence(i);
+  }
+
   function restart() {
     stopAll();
     currentSentenceRef.current = -1;
@@ -370,7 +433,10 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
     ttsDomRef.current?.reset();
   }
 
-  const canPlay = hasAudio || ttsSupported !== false;
+  // Chưa tải xong mã điều khiển (mạng yếu): khóa nút để không có lần bấm "mất tác dụng"
+  const ready = ttsSupported !== null;
+  const canPlay = ready && (hasAudio || ttsSupported !== false);
+  const busyPlaying = playing || seqRunning;
   const pct = Math.round((read.size / story.sentences.length) * 100);
   const syncNote =
     syncStatus.state === "offline" || syncStatus.state === "session" || syncStatus.state === "error"
@@ -403,28 +469,62 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
 
   return (
     <div className="flex flex-col gap-4">
-      {/* Thanh điều khiển */}
-      <div className="sticky top-16 z-20 flex flex-wrap items-center gap-3 rounded-2xl border border-teal-100 bg-white/95 p-3 shadow-sm" data-testid="reader-controls">
-        <button type="button" onClick={toggle} disabled={!canPlay} className="btn-primary px-4 py-2 text-sm" data-testid="play-toggle" aria-label={playing ? "Tạm dừng" : "Nghe đọc truyện"}>
-          {playing ? <Pause className="h-4 w-4" aria-hidden /> : <Play className="h-4 w-4" aria-hidden />}
-          {playing ? "Tạm dừng" : "Nghe đọc"}
-        </button>
-        <button type="button" onClick={restart} className="btn-ghost px-3 py-2 text-xs" aria-label="Đọc lại từ đầu" data-testid="restart"><RotateCcw className="h-4 w-4" aria-hidden /></button>
-        <PlaybackRatePicker rate={rate} onChange={setRate} />
-        <button type="button" onClick={() => { stopAll(); setShadow(Math.max(0, currentSentenceRef.current)); }} disabled={!canPlay} className="btn-ghost px-3 py-2 text-xs" data-testid="start-shadowing">
-          <AudioLines className="h-4 w-4" aria-hidden /> Luyện đọc nhại
-        </button>
-        <span className="chip border border-slate-200 bg-slate-50 text-[11px] text-ink-muted" data-testid="sync-mode" data-mode={mode}>
-          <Headphones className="h-3.5 w-3.5" aria-hidden /> {modeLabel}
-        </span>
-        <div className="ml-auto flex items-center gap-2 text-xs font-semibold text-ink-muted" data-testid="read-progress">
-          <div className="h-2 w-24 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-aurora-teal" style={{ width: `${pct}%` }} /></div>
-          Đã xem {read.size}/{story.sentences.length} câu{listened.size ? ` • đã nghe ${listened.size}` : ""}
+      {/* Thanh điều khiển: gọn trên điện thoại (tùy chọn nằm trong “Tùy chọn”), đầy đủ trên máy tính */}
+      <div className="sticky top-14 z-20 flex flex-col gap-2 rounded-2xl border border-teal-100 bg-white/95 p-2.5 shadow-sm sm:top-16 sm:p-3" data-testid="reader-controls" data-ready={ready ? "true" : "false"}>
+        <div className="flex flex-wrap items-center gap-2">
+          <button type="button" onClick={toggle} disabled={!canPlay} className="btn-primary min-h-11 px-4 py-2 text-sm" data-testid="play-toggle" aria-label={busyPlaying ? "Tạm dừng" : "Nghe đọc truyện"}>
+            {busyPlaying ? <Pause className="h-4 w-4" aria-hidden /> : <Play className="h-4 w-4" aria-hidden />}
+            {busyPlaying ? "Tạm dừng" : prefs.listenMode === "sentence" ? "Nghe từng câu" : "Nghe đọc"}
+          </button>
+          <button type="button" onClick={replaySentence} disabled={!canPlay} className="btn-ghost min-h-11 px-3 py-2 text-xs" data-testid="replay-sentence" aria-label="Nghe lại câu">
+            <Repeat className="h-4 w-4" aria-hidden /> <span className="hidden min-[380px]:inline">Nghe lại câu</span>
+          </button>
+          <button type="button" onClick={restart} disabled={!ready} className="btn-ghost min-h-11 px-3 py-2 text-xs" aria-label="Đọc lại từ đầu" data-testid="restart"><RotateCcw className="h-4 w-4" aria-hidden /></button>
+          <button type="button" onClick={() => setOptionsOpen((o) => !o)} disabled={!ready} aria-expanded={optionsOpen} aria-controls="reader-options" className="btn-ghost min-h-11 px-3 py-2 text-xs sm:hidden" data-testid="options-toggle">
+            <SlidersHorizontal className="h-4 w-4" aria-hidden /> Tùy chọn
+          </button>
+          {seqInfo && <span role="status" className="text-xs font-semibold text-aurora-teal" data-testid="seq-info">{seqInfo}</span>}
+          <div className="ml-auto flex items-center gap-2 text-xs font-semibold text-ink-muted" data-testid="read-progress">
+            <div className="h-2 w-16 overflow-hidden rounded-full bg-slate-100 sm:w-24"><div className="h-full bg-aurora-teal" style={{ width: `${pct}%` }} /></div>
+            Đã xem {read.size}/{story.sentences.length} câu{listened.size ? ` • đã nghe ${listened.size}` : ""}
+          </div>
         </div>
-        {modeNote && <p className="w-full text-xs text-amber-700" data-testid="sync-note">{modeNote}</p>}
-        {syncStatus.notice && <p role="status" className="w-full text-xs font-semibold text-amber-700" data-testid="progress-notice">{syncStatus.notice}</p>}
+        <div id="reader-options" className={`${optionsOpen ? "flex" : "hidden"} flex-col gap-2 border-t border-slate-100 pt-2 text-xs sm:flex sm:flex-row sm:flex-wrap sm:items-center`} data-testid="reader-options">
+          <div role="group" aria-label="Chế độ nghe" className="flex overflow-hidden rounded-lg border border-slate-200 font-bold">
+            {([["story", "Toàn bài"], ["sentence", "Từng câu"]] as const).map(([m, label]) => (
+              <button key={m} type="button" aria-pressed={prefs.listenMode === m} data-testid={`listen-${m}`} onClick={() => { stopAll(); setPrefs({ listenMode: m }); }}
+                className={`min-h-9 px-3 py-1.5 ${prefs.listenMode === m ? "bg-aurora-teal text-white" : "bg-white text-ink-muted"}`}>{label}</button>
+            ))}
+          </div>
+          {prefs.listenMode === "sentence" && (
+            <>
+              <label className="flex items-center gap-1.5 font-semibold text-ink-muted">Lặp lại
+                <select value={prefs.repeat} onChange={(e) => setPrefs({ repeat: Number(e.target.value) as typeof prefs.repeat })} className="min-h-9 rounded-lg border border-slate-200 bg-white px-2 py-1 text-ink" data-testid="repeat-select">
+                  {REPEAT_OPTIONS.map((n) => <option key={n} value={n}>{n} lần</option>)}
+                </select>
+              </label>
+              <label className="flex items-center gap-1.5 font-semibold text-ink-muted">Nghỉ giữa câu
+                <select value={prefs.gapSec} onChange={(e) => setPrefs({ gapSec: Number(e.target.value) as typeof prefs.gapSec })} className="min-h-9 rounded-lg border border-slate-200 bg-white px-2 py-1 text-ink" data-testid="gap-select">
+                  {GAP_OPTIONS.map((n) => <option key={n} value={n}>{n === 0 ? "Không nghỉ" : `${n} giây`}</option>)}
+                </select>
+              </label>
+            </>
+          )}
+          <div className="flex items-center gap-1.5"><span className="font-semibold text-ink-muted">Tốc độ</span><PlaybackRatePicker rate={rate} onChange={setRate} /></div>
+          <label className="flex min-h-9 items-center gap-1.5 font-semibold text-ink-muted">
+            <input type="checkbox" checked={prefs.highlight} onChange={(e) => setPrefs({ highlight: e.target.checked })} data-testid="highlight-toggle" /> Đổi màu chữ theo giọng đọc
+          </label>
+          <button type="button" onClick={() => { stopAll(); setShadow(Math.max(0, currentSentenceRef.current)); }} disabled={!canPlay} className="btn-ghost min-h-9 self-start px-3 py-1.5 text-xs" data-testid="start-shadowing">
+            <AudioLines className="h-4 w-4" aria-hidden /> Luyện đọc nhại
+          </button>
+          <span className="chip border border-slate-200 bg-slate-50 text-[11px] text-ink-muted" data-testid="sync-mode" data-mode={mode}>
+            <Headphones className="h-3.5 w-3.5" aria-hidden /> {modeLabel}
+          </span>
+        </div>
+        {modeNote && <p className="text-xs text-amber-700" data-testid="sync-note">{modeNote}</p>}
+        {syncStatus.notice && <p role="status" className="text-xs font-semibold text-amber-700" data-testid="progress-notice">{syncStatus.notice}</p>}
         {syncNote && (
-          <p role="status" className={`w-full text-xs font-semibold ${syncStatus.state === "idle" || syncStatus.state === "syncing" ? "text-ink-muted" : "text-amber-700"}`} data-testid="progress-sync" data-state={syncStatus.state}>
+          <p role="status" className={`text-xs font-semibold ${syncStatus.state === "idle" || syncStatus.state === "syncing" ? "text-ink-muted" : "text-amber-700"}`} data-testid="progress-sync" data-state={syncStatus.state}>
             {syncNote}
           </p>
         )}
@@ -433,7 +533,7 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
             ref={audioRef}
             src={`/api/v1/stories/${slug}/audio`}
             preload="metadata"
-            className="w-full"
+            className="h-10 w-full"
             controls
             data-testid="story-audio"
             onLoadedMetadata={(e) => (e.currentTarget.playbackRate = rateRef.current)}
@@ -450,26 +550,27 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
           </audio>
         )}
       </div>
-      {!canPlay && <p className="text-xs text-error">Trình duyệt này không có giọng đọc. Em vẫn có thể đọc, tra từ và ghi âm.</p>}
+      {ready && !canPlay && <p className="text-xs text-error">Trình duyệt này không có giọng đọc. Em vẫn có thể đọc, tra từ và ghi âm.</p>}
+      {offline && <p className="rounded-xl bg-sky-50 px-3 py-2 text-xs text-sky-900" data-testid="offline-reader-note">Đang đọc học liệu đã tải về máy. Tiến độ được lưu trên máy và tự gửi khi có mạng. Ghi âm và bài tập cần có mạng.</p>}
 
       <div className="flex flex-wrap items-center gap-2 text-xs">
-        <p className="flex flex-1 items-start gap-2 text-ink-muted"><Info className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden /> Chạm vào một từ để tra nghĩa. Cuối mỗi câu: nghe câu, luyện nói{hasTr ? ", dịch tiếng Việt" : ""}.</p>
+        <p className="flex flex-1 items-start gap-2 text-ink-muted"><Info className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden /> Chạm vào một từ để tra nghĩa. Cuối mỗi câu: nghe câu{offline ? "" : ", luyện nói"}{hasTr ? ", dịch tiếng Việt" : ""}.</p>
         {hasTr ? (
-          <div role="group" aria-label="Hiển thị bản dịch" className="flex overflow-hidden rounded-lg border border-slate-200 font-bold">
-            {([["en", "Chỉ tiếng Anh"], ["on-demand", "Dịch từng câu"], ["bilingual", "Song ngữ Anh – Việt"]] as const).map(([m, label]) => (
+          <div role="group" aria-label="Hiển thị bản dịch" className="flex flex-wrap overflow-hidden rounded-lg border border-slate-200 font-bold">
+            {([["en", "Chỉ tiếng Anh"], ["on-demand", "Dịch từng câu"], ["bilingual", "Song ngữ"]] as const).map(([m, label]) => (
               <button key={m} type="button" onClick={() => setTrMode(m)} aria-pressed={trMode === m} data-testid={`tr-mode-${m}`}
-                className={`px-2.5 py-1.5 ${trMode === m ? "bg-aurora-teal text-white" : "bg-white text-ink-muted hover:bg-slate-50"}`}>
+                className={`min-h-9 px-2.5 py-1.5 ${trMode === m ? "bg-aurora-teal text-white" : "bg-white text-ink-muted hover:bg-slate-50"}`}>
                 {label}
               </button>
             ))}
           </div>
         ) : (
-          <span className="text-ink-muted" data-testid="no-translation">Truyện chưa có bản dịch tiếng Việt.</span>
+          <span className="text-ink-muted" data-testid="no-translation">Truyện chưa có bản dịch tiếng Việt đã duyệt.</span>
         )}
       </div>
 
       {/* Nội dung truyện */}
-      <article ref={articleRef} id="story-text" className="karaoke flex scroll-mt-40 flex-col gap-4 rounded-3xl border border-slate-200 bg-white p-5 text-lg leading-[2.1] sm:p-8 sm:text-xl" lang="en" data-testid="story-text">
+      <article ref={articleRef} id="story-text" className={`${prefs.highlight ? "karaoke" : "karaoke-off"} flex scroll-mt-40 flex-col gap-4 rounded-3xl border border-slate-200 bg-white p-5 text-lg leading-[2.1] sm:p-8 sm:text-xl`} lang="en" data-testid="story-text" data-highlight={prefs.highlight ? "on" : "off"}>
         {story.paragraphs.map((para, pi) => (
           <p key={pi}>
             {para.map((s) => {
@@ -493,10 +594,10 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
                       className="rounded-full p-1 text-slate-400 hover:bg-teal-50 hover:text-aurora-teal disabled:opacity-30">
                       <Play className="h-3.5 w-3.5" aria-hidden />
                     </button>
-                    <button type="button" onClick={() => setPractice({ sentence: s.index })} aria-label={`Luyện nói câu ${s.index + 1}`} data-testid="practice-sentence"
+                    {!offline && <button type="button" onClick={() => setPractice({ sentence: s.index })} aria-label={`Luyện nói câu ${s.index + 1}`} data-testid="practice-sentence"
                       className={`rounded-full p-1 hover:bg-orange-50 hover:text-accent-orange ${read.has(s.index) ? "text-aurora-teal" : "text-slate-400"}`}>
                       <Mic className="h-3.5 w-3.5" aria-hidden />
-                    </button>
+                    </button>}
                     {tr && trMode === "on-demand" && (
                       <button type="button" aria-label={`Dịch câu ${s.index + 1}`} aria-expanded={openTr.has(s.index)} data-testid="translate-sentence"
                         onClick={() => setOpenTr((o) => { const n = new Set(o); if (n.has(s.index)) n.delete(s.index); else n.add(s.index); return n; })}
@@ -549,9 +650,11 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
           play={playSentence}
           stop={stopAll}
           note={mode === "none" ? "Audio truyện chưa có mốc thời gian – câu mẫu được đọc bằng giọng máy của thiết bị." : null}
+          defaultRepeats={Math.max(2, prefs.repeat)}
           onSentenceChange={(i) => keepInView(articleRef.current?.querySelector(`[data-sentence="${i}"]`))}
           onClose={() => setShadow(null)}
           practice={(i) => {
+            if (offline) return <p className="rounded-xl bg-sky-50 px-3 py-2 text-xs text-sky-900">Em đọc theo thành tiếng nhé. Ghi âm và chấm phát âm cần có mạng.</p>;
             const s = story.sentences[i];
             return (
               <PronunciationPractice

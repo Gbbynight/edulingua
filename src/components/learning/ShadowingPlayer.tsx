@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight, Headphones, Repeat, X } from "lucide-react";
 
 /**
  * LUYỆN ĐỌC NHẠI (SHADOWING) – thành phần dùng chung (truyện, bài nghe, hội thoại, luyện nói). v0.8.8
- * Nghe từng câu (lặp 1–3 lần) → tự dừng → học sinh đọc theo, ghi âm, nghe lại giọng mình (và chấm phát âm khi có AI thật)
+ * Nghe từng câu (lặp 1, 2, 3 hoặc 5 lần) → tự dừng → học sinh đọc theo, ghi âm, nghe lại giọng mình (và chấm phát âm khi có AI thật)
  * → bấm “sẵn sàng” để sang câu kế. Việc phát câu do nơi dùng cung cấp (audio có mốc thời gian hoặc giọng máy) để
  * chữ trong bài vẫn chạy theo giọng đọc.
  */
@@ -21,11 +21,15 @@ type Props = {
   onSentenceChange?: (index: number) => void;
   onClose: () => void;
   note?: string | null;
+  /** Số lần nghe mỗi câu (lấy từ tùy chọn cá nhân). */
+  defaultRepeats?: number;
 };
 
-export function ShadowingPlayer({ items, start = 0, play, stop, practice, onSentenceChange, onClose, note }: Props) {
+const REPEATS = [1, 2, 3, 5] as const;
+
+export function ShadowingPlayer({ items, start = 0, play, stop, practice, onSentenceChange, onClose, note, defaultRepeats = 2 }: Props) {
   const [pos, setPos] = useState(() => Math.max(0, items.findIndex((x) => x.index === start)));
-  const [repeats, setRepeats] = useState(2);
+  const [repeats, setRepeats] = useState(defaultRepeats);
   const [phase, setPhase] = useState<"listening" | "your-turn">("listening");
   const [round, setRound] = useState(0);
   const runRef = useRef(0);
@@ -84,7 +88,7 @@ export function ShadowingPlayer({ items, start = 0, play, stop, practice, onSent
       <p className="rounded-xl bg-teal-50 p-3 text-lg leading-relaxed" lang="en" data-testid="shadow-text">{item.text}</p>
       <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
         <span className="font-semibold text-ink-muted">Nghe mỗi câu:</span>
-        {[1, 2, 3].map((n) => (
+        {REPEATS.map((n) => (
           <button key={n} type="button" aria-pressed={repeats === n} onClick={() => setRepeats(n)} className={`rounded-lg border px-2.5 py-1 font-bold ${repeats === n ? "border-aurora-teal bg-aurora-teal text-white" : "border-slate-200"}`}>
             {n} lần
           </button>

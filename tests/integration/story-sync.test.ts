@@ -55,12 +55,24 @@ afterAll(async () => {
 });
 
 describe("Bản dịch từng câu", () => {
-  it("học liệu mẫu có bản dịch đề xuất (nháp) cho mọi câu của 5 truyện; học sinh thấy kèm trạng thái", async () => {
+  it("học liệu mẫu có bản dịch đề xuất (nháp) cho mọi câu; MẶC ĐỊNH học sinh không thấy bản chưa duyệt", async () => {
     const n = ((await db.execute(sql`select count(*)::int n from story_translations where status = 'DRAFT' and origin = 'seed'`)).rows[0] as { n: number }).n;
     expect(n).toBe(22 + 22 + 27 + 26 + 25);
     const r = await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow");
+    expect(r.translations).toEqual([]);
+  });
+
+  it("quản trị viên cho phép bản dịch tham khảo → học sinh thấy kèm trạng thái nháp; tắt lại → ẩn", async () => {
+    const settings = await import("@/server/services/settings.service");
+    await expect(settings.setSetting(db, actor("gv.lananh"), "translations.showDrafts", true)).rejects.toMatchObject({ status: 403 });
+    await settings.setSetting(db, actor("admin"), "translations.showDrafts", true);
+    const r = await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow");
     expect(r.translations).toHaveLength(22);
-    expect(r.translations[0]).toMatchObject({ index: 0, textVi: "Đó là một ngày hè nóng nực.", status: "DRAFT" });
+    expect(r.translations[0]).toEqual({ index: 0, textVi: "Đó là một ngày hè nóng nực.", status: "DRAFT" });
+    await settings.setSetting(db, actor("admin"), "translations.showDrafts", false);
+    expect((await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow")).translations).toEqual([]);
+    const a = (await db.execute(sql`select count(*)::int n from audit_logs where action = 'settings.update'`)).rows[0] as { n: number };
+    expect(a.n).toBe(2);
   });
 
   it("giáo viên sửa & duyệt; học sinh không được sửa; cập nhật học liệu không ghi đè bản giáo viên", async () => {
@@ -70,7 +82,7 @@ describe("Bản dịch từng câu", () => {
     const { updateContent } = await import("@/server/db/update-content");
     await updateContent(db);
     const r = await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow");
-    expect(r.translations[1]).toMatchObject({ textVi: "Đã mấy tuần liền trời không mưa, ruộng đồng khô nẻ.", status: "APPROVED" });
+    expect(r.translations).toEqual([{ index: 1, textVi: "Đã mấy tuần liền trời không mưa, ruộng đồng khô nẻ.", status: "APPROVED" }]);
     const audit = (await db.execute(sql`select count(*)::int n from audit_logs where action = 'story.translation_approved'`)).rows[0] as { n: number };
     expect(audit.n).toBeGreaterThan(0);
     await svc.approveTranslations(db, actor("gv.lananh"), id, [2, 3]);
@@ -78,11 +90,19 @@ describe("Bản dịch từng câu", () => {
     expect(t.filter((x) => x.status === "APPROVED").map((x) => x.index)).toEqual([1, 2, 3]);
   });
 
-  it("câu gốc bị sửa → bản dịch cũ bị ẩn với học sinh (không hiện nghĩa sai câu)", async () => {
+  it("câu gốc bị sửa → bản đã duyệt bị ẩn và phải DUYỆT LẠI; duyệt lại → học sinh thấy lại", async () => {
+    const id = await storyId("the-clever-crow");
+    await svc.approveTranslations(db, actor("gv.lananh"), id, [19]);
+    expect((await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow")).translations.map((t) => t.index)).toContain(19);
     await db.execute(sql`update stories set body = replace(body, 'He was very happy.', 'He was very, very happy.') where slug = 'the-clever-crow'`);
-    const r = await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow");
-    expect(r.translations.find((x) => x.index === 19)).toBeUndefined();
-    expect(r.translations).toHaveLength(21);
+    expect((await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow")).translations.map((t) => t.index)).not.toContain(19);
+    const body = ((await db.execute(sql`select body from stories where id = ${id}`)).rows[0] as { body: string }).body;
+    const t = (await svc.getTranslations(db, id, parseStory(body).sentences)).find((x) => x.index === 19)!;
+    expect(t).toMatchObject({ stale: true, sourceText: "He was very happy." });
+    const list = await svc.listStoriesForSync(db, actor("gv.lananh"));
+    expect(list.find((x) => x.slug === "the-clever-crow")!.needsReview).toBe(1);
+    await svc.approveTranslations(db, actor("gv.lananh"), id, [19]);
+    expect((await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow")).translations.map((x) => x.index)).toContain(19);
   });
 
   it("chưa cấu hình dịch máy → báo rõ, không tạo bản dịch giả", async () => {
@@ -140,6 +160,7 @@ describe("CSDL production chưa chạy migration 0009", () => {
   it("trang đọc vẫn chạy: không có mốc, không có bản dịch (không lỗi 500)", async () => {
     await db.execute(sql`alter table story_translations rename to story_translations_x`);
     await db.execute(sql`alter table story_audio_timings rename to story_audio_timings_x`);
+    await db.execute(sql`alter table app_settings rename to app_settings_x`);
     try {
       const r = await story.getStoryForReader(db, actor("hs.minhanh"), "the-windmill-dream");
       expect(r.translations).toEqual([]);
@@ -148,6 +169,7 @@ describe("CSDL production chưa chạy migration 0009", () => {
     } finally {
       await db.execute(sql`alter table story_translations_x rename to story_translations`);
       await db.execute(sql`alter table story_audio_timings_x rename to story_audio_timings`);
+      await db.execute(sql`alter table app_settings_x rename to app_settings`);
     }
   });
 });

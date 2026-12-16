@@ -39,6 +39,11 @@ const nextConfig: NextConfig = {
         source: "/api/:path*",
         headers: [{ key: "Cache-Control", value: "no-store" }],
       },
+      {
+        // Service worker luôn được kiểm tra bản mới
+        source: "/sw.js",
+        headers: [{ key: "Cache-Control", value: "no-cache" }, { key: "Service-Worker-Allowed", value: "/" }],
+      },
     ];
   },
 };

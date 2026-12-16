@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { CloudOff, RefreshCw } from "lucide-react";
 import { createProgressQueue, type QueueStatus } from "@/lib/progress-queue";
+import { setOfflineUser } from "@/lib/offline-packs";
 
 /**
  * Đồng bộ tiến độ học ngoại tuyến cho TOÀN BỘ khu học sinh (v0.8.7).
@@ -17,6 +18,7 @@ export function OfflineSync({ userId }: { userId: string }) {
   const [status, setStatus] = useState<QueueStatus>({ pending: 0, state: "idle", message: null, notice: null });
 
   useEffect(() => {
+    setOfflineUser(userId); // để trang “Học ngoại tuyến” ghi tiến độ cho đúng tài khoản
     const q = createProgressQueue({ userId });
     const off = q.subscribe(setStatus);
     const retry = () => void q.flush();

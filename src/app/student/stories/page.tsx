@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { BookOpen, Headphones, Gauge, MousePointerClick, Mic2, ListChecks } from "lucide-react";
+import { BookOpen, Headphones, Gauge, MousePointerClick, Mic2, ListChecks, WifiOff } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listStoriesFor } from "@/server/services/story.service";
@@ -41,7 +41,7 @@ export default async function StoriesHub({ searchParams }: { searchParams: Promi
         <ul className="grid grid-cols-2 gap-2 text-xs font-semibold sm:grid-cols-5">
           {[
             { Icon: Headphones, t: "Nghe đọc, chữ chạy theo" },
-            { Icon: Gauge, t: "Tốc độ 0.8x / 1.0x / 1.2x" },
+            { Icon: Gauge, t: "Tốc độ 0.5x – 1.2x, nghe từng câu" },
             { Icon: MousePointerClick, t: "Chạm tra từ & lưu sổ tay" },
             { Icon: Mic2, t: "Đọc thành tiếng (Read Aloud)" },
             { Icon: ListChecks, t: "Đọc hiểu • Từ vựng • Kể lại" },
@@ -51,6 +51,10 @@ export default async function StoriesHub({ searchParams }: { searchParams: Promi
             </li>
           ))}
         </ul>
+
+        <Link href="/student/downloads" className="flex min-h-11 items-center gap-2 self-start rounded-2xl border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-aurora-teal" data-testid="go-downloads">
+          <WifiOff className="h-4 w-4" aria-hidden /> Học ngoại tuyến: tải truyện về máy
+        </Link>
 
         <nav aria-label="Lọc theo cấp độ đọc" className="flex flex-wrap gap-2">
           <Link href="/student/stories" className={`chip border px-3 py-1 text-xs ${!LEVELS[lv] ? "border-aurora-teal bg-aurora-teal text-white" : "border-slate-200 bg-white text-ink-muted"}`}>Tất cả</Link>

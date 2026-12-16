@@ -546,3 +546,14 @@ export const mistakeEntries = pgTable(
 export type User = typeof users.$inferSelect;
 export type Role = (typeof roleEnum.enumValues)[number];
 export type LearningModule = (typeof moduleEnum.enumValues)[number];
+
+/**
+ * Cài đặt hệ thống do quản trị viên đặt (v0.8.9), vd. "translations.showDrafts" – cho phép học sinh xem bản dịch tham khảo chưa duyệt.
+ * Không lưu khóa API/mật khẩu ở đây (khóa chỉ nằm trong biến môi trường máy chủ).
+ */
+export const appSettings = pgTable("app_settings", {
+  key: varchar("key", { length: 80 }).primaryKey(),
+  value: jsonb("value").$type<unknown>().notNull(),
+  updatedBy: uuid("updated_by").references(() => users.id, { onDelete: "set null" }),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+});

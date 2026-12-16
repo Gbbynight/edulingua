@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-type Row = { id: string; slug: string; title: string; status: string; hasAudio: boolean; sentences: number; translated: number; approved: number; syncMode: "word" | "sentence" | "none" };
+type Row = { id: string; slug: string; title: string; status: string; hasAudio: boolean; sentences: number; translated: number; approved: number; needsReview: number; syncMode: "word" | "sentence" | "none" };
 
 const SYNC_LABEL = { word: "Có mốc từng từ", sentence: "Chỉ theo câu", none: "Chưa có mốc" } as const;
 
@@ -18,7 +18,7 @@ export function StorySyncList({ rows, base }: { rows: Row[]; base: string }) {
             <tr key={r.id} data-sync-story={r.slug}>
               <td className="px-4 py-2.5 font-semibold">{r.title}</td>
               <td className="px-4 py-2.5 text-xs">{r.hasAudio ? `Audio • ${SYNC_LABEL[r.syncMode]}` : "Giọng máy của thiết bị"}</td>
-              <td className="px-4 py-2.5 text-xs tabular">{r.translated}/{r.sentences} câu • đã duyệt {r.approved}</td>
+              <td className="px-4 py-2.5 text-xs tabular">{r.translated}/{r.sentences} câu • đã duyệt {r.approved}{r.needsReview ? <span className="text-error"> • {r.needsReview} cần duyệt lại</span> : null}</td>
               <td className="px-4 py-2.5 text-right"><Link href={`${base}/${r.slug}`} className="text-xs font-bold text-aurora-teal hover:underline" data-testid="manage-sync">Quản lý</Link></td>
             </tr>
           ))}

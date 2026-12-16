@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { CheckCircle2, Loader2, Wand2 } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 
-type Tr = { index: number; textVi: string; status: "DRAFT" | "APPROVED"; origin: string; stale: boolean };
+type Tr = { index: number; textVi: string; status: "DRAFT" | "APPROVED"; origin: string; stale: boolean; sourceText: string };
 type Props = {
   story: { id: string; title: string; hasAudio: boolean; sentences: { index: number; text: string }[]; translations: Tr[]; sync: { mode: "word" | "sentence" | "none"; source: string | null; note: string | null; coverage: number | null } };
   services: { speech: { configured: boolean; message: string }; translator: { configured: boolean; message: string }; storage: { ok: boolean; message: string } };
@@ -17,6 +17,7 @@ export function StorySyncManager({ story, services, canSync }: Props) {
   const [busy, setBusy] = useState<string | null>(null);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [replace, setReplace] = useState(false);
+  const [onlyTodo, setOnlyTodo] = useState(false);
   const byIndex = new Map(story.translations.map((t) => [t.index, t]));
   const [drafts, setDrafts] = useState<Record<number, string>>(() => Object.fromEntries(story.sentences.map((s) => [s.index, byIndex.get(s.index)?.textVi ?? ""])));
 
@@ -43,6 +44,16 @@ export function StorySyncManager({ story, services, canSync }: Props) {
       return approve ? `Đã lưu và duyệt câu ${i + 1}.` : `Đã lưu bản dịch câu ${i + 1}.`;
     });
   const pendingApprove = story.translations.filter((t) => t.status === "DRAFT" && !t.stale).map((t) => t.index);
+  const approveOne = (i: number) =>
+    run(`ap-${i}`, async () => {
+      await apiFetch(`/api/v1/stories/by-id/${story.id}/translations`, { method: "POST", json: { action: "approve", sentences: [i] } });
+      return `Đã duyệt lại câu ${i + 1}.`;
+    });
+  const todo = (i: number) => {
+    const t = byIndex.get(i);
+    return !t || t.stale || t.status !== "APPROVED";
+  };
+  const stale = story.translations.filter((t) => t.stale).length;
 
   return (
     <div className="flex flex-col gap-6">
@@ -83,7 +94,8 @@ export function StorySyncManager({ story, services, canSync }: Props) {
       <section className="flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-5" data-testid="translation-section">
         <div className="flex flex-wrap items-center gap-3">
           <h2 className="font-headline text-lg font-bold">Bản dịch tiếng Việt từng câu</h2>
-          <span className="text-xs text-ink-muted">{story.translations.filter((t) => !t.stale).length}/{story.sentences.length} câu • đã duyệt {story.translations.filter((t) => t.status === "APPROVED" && !t.stale).length}</span>
+          <span className="text-xs text-ink-muted" data-testid="tr-summary">{story.translations.filter((t) => !t.stale).length}/{story.sentences.length} câu • đã duyệt {story.translations.filter((t) => t.status === "APPROVED" && !t.stale).length}{stale ? ` • ${stale} câu cần duyệt lại` : ""}</span>
+          <label className="flex items-center gap-1.5 text-xs"><input type="checkbox" checked={onlyTodo} onChange={(e) => setOnlyTodo(e.target.checked)} data-testid="only-todo" /> Chỉ hiện câu cần xử lý</label>
           {pendingApprove.length > 0 && (
             <button type="button" className="btn-ghost ml-auto px-3 py-1.5 text-xs" disabled={busy !== null} data-testid="approve-all"
               onClick={() => void run("approve", async () => {
@@ -105,20 +117,26 @@ export function StorySyncManager({ story, services, canSync }: Props) {
         </div>
         {!services.translator.configured && <p className="text-xs text-ink-muted">{services.translator.message}</p>}
         <ol className="flex flex-col divide-y divide-slate-100">
-          {story.sentences.map((s) => {
+          {story.sentences.filter((s) => !onlyTodo || todo(s.index)).map((s) => {
             const t = byIndex.get(s.index);
             return (
               <li key={s.index} className="flex flex-col gap-2 py-3" data-testid="tr-row" data-index={s.index}>
                 <p className="text-sm" lang="en"><span className="mr-2 font-mono text-xs text-ink-muted">{s.index + 1}.</span>{s.text}</p>
+                {t?.stale && <p className="text-xs text-error" lang="en" data-testid="tr-old-source">Câu gốc khi dịch: “{t.sourceText}”</p>}
                 <textarea value={drafts[s.index] ?? ""} onChange={(e) => setDrafts((d) => ({ ...d, [s.index]: e.target.value }))} rows={2} lang="vi"
                   className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm" aria-label={`Bản dịch câu ${s.index + 1}`} placeholder="Nhập bản dịch tự nhiên, phù hợp học sinh lớp 6–9" />
                 <div className="flex flex-wrap items-center gap-2 text-xs">
                   {t ? (
                     <span className={`chip ${t.stale ? "bg-red-50 text-error" : t.status === "APPROVED" ? "bg-success-container text-on-success-container" : "bg-amber-50 text-amber-800"}`} data-testid="tr-status">
-                      {t.stale ? "Câu gốc đã sửa – cần dịch lại" : t.status === "APPROVED" ? "Đã duyệt" : `Nháp (${t.origin === "ai" ? "dịch máy" : t.origin === "seed" ? "bản đề xuất" : "giáo viên"})`}
+                      {t.stale ? "Câu gốc đã thay đổi – cần duyệt lại" : t.status === "APPROVED" ? "Đã duyệt" : `Nháp (${t.origin === "ai" ? "dịch máy" : t.origin === "seed" ? "bản đề xuất" : "giáo viên"})`}
                     </span>
                   ) : (
                     <span className="chip bg-slate-100 text-ink-muted">Chưa có</span>
+                  )}
+                  {t && (t.stale || t.status === "DRAFT") && (drafts[s.index] ?? "") === t.textVi && (
+                    <button type="button" className="btn-ghost px-3 py-1 text-xs" disabled={busy !== null} onClick={() => void approveOne(s.index)} data-testid="approve-one">
+                      {t.stale ? "Duyệt lại (bản dịch vẫn đúng)" : "Duyệt"}
+                    </button>
                   )}
                   <button type="button" className="btn-ghost ml-auto px-3 py-1 text-xs" disabled={busy !== null || !(drafts[s.index] ?? "").trim()} onClick={() => void save(s.index, false)}>Lưu</button>
                   <button type="button" className="btn-primary px-3 py-1 text-xs" disabled={busy !== null || !(drafts[s.index] ?? "").trim()} onClick={() => void save(s.index, true)} data-testid="save-approve">Lưu & duyệt</button>

@@ -1,5 +1,52 @@
 # CHANGELOG
 
+## [0.8.9] – 16/12/2026 – PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, trang kiểm tra cấu hình
+### PWA
+- **Cài đặt:**
+  - Cài lên màn hình chính Android/iPhone, chạy độc lập (`display: standalone`).
+  - Biểu tượng mới (thường + maskable cho Android + biểu tượng iPhone).
+  - Trang hướng dẫn cài `/install`, tự nhận biết iPhone/Android, có nút cài trực tiếp khi trình duyệt cho phép.
+  - Lời nhắc cài đặt ở trang chủ, ẩn được.
+- **Học ngoại tuyến:**
+  - Tải truyện về máy gồm văn bản, bản dịch đã duyệt, mốc chữ chạy và audio.
+  - Mất mạng → trang **Học ngoại tuyến**: đọc, nghe, tua, chữ chạy, dịch.
+  - Tiến độ lưu trên máy và tự đồng bộ khi có mạng, chỉ cho tài khoản đăng nhập gần nhất (xóa khi đăng xuất).
+- **Quản lý dung lượng:** xem dung lượng, xóa từng truyện / xóa tất cả, xin giữ bộ nhớ lâu dài.
+- **Service worker:** KHÔNG lưu trang cá nhân, API riêng tư, thông tin đăng nhập, bản ghi âm (có kiểm thử tự động).
+### Karaoke
+- Nút **Nghe lại câu**.
+- Chế độ **Toàn bài / Từng câu**:
+  - lặp **1, 2, 3, 5** lần;
+  - **khoảng nghỉ giữa câu** 0–5 giây do học sinh chọn.
+- **Bật/tắt đổi màu chữ.**
+- **Tùy chọn cá nhân:** tốc độ, chế độ nghe, lặp, nghỉ, đổi màu, chế độ dịch. Lưu theo **từng tài khoản** trên máy, nên máy dùng chung không lẫn tùy chọn.
+- Luyện đọc nhại lặp 1/2/3/5 lần.
+- **Điện thoại:**
+  - Thanh điều khiển gọn, phần "Tùy chọn" thu gọn được, nút chạm cao ≥ 44 px.
+  - Nút bị khóa cho tới khi trang sẵn sàng. Trên mạng yếu không còn lần bấm "mất tác dụng" – lỗi này được phát hiện khi kiểm thử 3G.
+### Bản dịch
+- Học sinh mặc định **chỉ thấy bản dịch đã duyệt**.
+- Quản trị viên có thể bật cho học sinh xem bản dịch tham khảo (kèm nhãn). Bảng `app_settings`, migration 0010 chỉ thêm bảng, có ghi nhật ký.
+- Câu gốc thay đổi → bản dịch bị ẩn với học sinh, giáo viên thấy "cần duyệt lại" kèm câu gốc cũ. Có nút **Duyệt lại** hoặc sửa rồi duyệt, và bộ lọc "Chỉ hiện câu cần xử lý".
+### Trang quản trị "Kiểm tra cấu hình" (`/admin/system`)
+- Trạng thái Supabase Storage, Azure Speech, Azure Translator, migration CSDL. Mỗi mục chưa cấu hình có cách khắc phục.
+- **Kiểm tra kết nối thật:**
+  - lưu trữ: ghi–đọc–xóa tệp thử;
+  - Azure Speech: cấp token;
+  - Translator: dịch thử.
+- Số truyện có audio / có mốc từng từ; số câu dịch đã duyệt / nháp / cần duyệt lại / chưa có.
+- **Không bao giờ hiển thị khóa** (đã kiểm thử, kể cả trong thông báo lỗi).
+### Kiểm thử
+- 217 unit + tích hợp; E2E mới: PWA, Karaoke tùy chọn, quản trị, khả năng dùng trên điện thoại.
+- **Màn hình 320/375 px:** không tràn ngang trên 9 trang học sinh.
+- **Máy yếu (CPU chậm 6 lần):** chữ chạy lệch trung vị 9 ms, 95% ≤ 19 ms so với audio thật.
+- **3G chậm + CPU ×4, trình đọc truyện:**
+
+| | Nội dung hiện | Bấm được |
+|---|---|---|
+| Lần đầu | 3,0 giây | 10,9 giây |
+| Lần sau | 0,7 giây | 1,3 giây |
+
 ## [0.8.8] – 16/12/2026 – Kho truyện: chữ chạy đồng bộ từng từ, bản dịch tiếng Việt, luyện đọc nhại
 ### Đồng bộ từng từ với giọng đọc (thay cơ chế ước lượng)
 - **Nguyên nhân chữ chạy nhanh hơn giọng đọc:**

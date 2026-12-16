@@ -136,14 +136,15 @@ export async function alignStoryAudio(db: DB, actor: Actor, storyId: string, opt
 }
 
 // ---------------- Bản dịch tiếng Việt từng câu ----------------
-export type SentenceTranslation = { index: number; textVi: string; status: "DRAFT" | "APPROVED"; origin: string; stale: boolean };
+/** stale = câu gốc đã đổi sau khi dịch/duyệt → phải duyệt lại (học sinh không thấy cho tới khi duyệt lại). */
+export type SentenceTranslation = { index: number; textVi: string; status: "DRAFT" | "APPROVED"; origin: string; stale: boolean; sourceText: string };
 
 export async function getTranslations(db: DB, storyId: string, sentences: { index: number; text: string }[]): Promise<SentenceTranslation[]> {
   const rows = await tolerant([] as (typeof storyTranslations.$inferSelect)[], () => db.select().from(storyTranslations).where(eq(storyTranslations.storyId, storyId)));
   const textOf = new Map(sentences.map((s) => [s.index, s.text]));
   return rows
     .filter((r) => textOf.has(r.sentenceIndex))
-    .map((r) => ({ index: r.sentenceIndex, textVi: r.textVi, status: r.status === "APPROVED" ? "APPROVED" : "DRAFT", origin: r.origin, stale: r.sourceText !== textOf.get(r.sentenceIndex) }) as SentenceTranslation)
+    .map((r) => ({ index: r.sentenceIndex, textVi: r.textVi, status: r.status === "APPROVED" ? "APPROVED" : "DRAFT", origin: r.origin, stale: r.sourceText !== textOf.get(r.sentenceIndex), sourceText: r.sourceText }) as SentenceTranslation)
     .sort((a, b) => a.index - b.index);
 }
 
@@ -167,16 +168,22 @@ export async function saveTranslation(db: DB, actor: Actor, storyId: string, ind
   return { index, status: values.status };
 }
 
-/** Duyệt nguyên văn các bản dịch nháp (không sửa chữ) – theo danh sách câu. */
+/**
+ * Duyệt nguyên văn (không sửa chữ) các bản dịch theo danh sách câu.
+ * Câu gốc đã đổi (stale): duyệt = giáo viên xác nhận bản dịch vẫn đúng với câu MỚI → cập nhật câu gốc lưu kèm.
+ */
 export async function approveTranslations(db: DB, actor: Actor, storyId: string, indexes: number[]) {
   assertTranslate(actor);
   const s = await loadStory(db, storyId);
+  const sentences = parseStory(s.body).sentences;
   const now = new Date();
   let n = 0;
   for (const i of indexes) {
+    const sentence = sentences[i];
+    if (!sentence) continue;
     const r = await db
       .update(storyTranslations)
-      .set({ status: "APPROVED", approvedBy: actor.id, approvedAt: now, updatedAt: now })
+      .set({ status: "APPROVED", sourceText: sentence.text, approvedBy: actor.id, approvedAt: now, updatedAt: now })
       .where(and(eq(storyTranslations.storyId, s.id), eq(storyTranslations.sentenceIndex, i)))
       .returning({ id: storyTranslations.id })
       .catch(requireMigration);
@@ -217,11 +224,12 @@ export async function listStoriesForSync(db: DB, actor: Actor) {
   const out = [];
   for (const r of rows.filter((x) => x.body)) {
     const sentences = parseStory(r.body!).sentences;
-    const mine = trs.filter((t) => t.storyId === r.id && sentences[t.sentenceIndex]?.text === t.sourceText);
+    const all = trs.filter((t) => t.storyId === r.id && sentences[t.sentenceIndex]);
+    const mine = all.filter((t) => sentences[t.sentenceIndex].text === t.sourceText);
     const sync = await getStoryTimings(db, { id: r.id, audioPath: r.audioPath, body: r.body });
     out.push({
       id: r.id, slug: r.slug, title: r.title, status: r.status, hasAudio: Boolean(r.audioPath), sentences: sentences.length,
-      translated: mine.length, approved: mine.filter((t) => t.status === "APPROVED").length, syncMode: sync.mode,
+      translated: mine.length, approved: mine.filter((t) => t.status === "APPROVED").length, needsReview: all.length - mine.length, syncMode: sync.mode,
     });
   }
   return out;

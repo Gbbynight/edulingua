@@ -7,34 +7,47 @@ import { seedSyncStory, SYNC_SLUG } from "./karaoke-helpers";
 test.describe.configure({ mode: "serial" });
 test.use({ launchOptions: { executablePath: process.env.PW_CHROMIUM_EXECUTABLE || undefined, args: ["--autoplay-policy=no-user-gesture-required", "--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] } });
 
-test("học sinh: mặc định chỉ tiếng Anh; bấm Dịch hiện nghĩa dưới câu, bấm lần nữa thu gọn; song ngữ; ghi nhớ lựa chọn", async ({ page }) => {
+test("học sinh: mặc định chỉ thấy bản dịch ĐÃ DUYỆT (bản nháp bị ẩn)", async ({ page }) => {
+  await q(`delete from app_settings where key = 'translations.showDrafts'`);
   await login(page, ACCOUNTS.student);
-  await page.goto("/student/stories/the-clever-crow");
-  await expect(page.getByTestId("tr-mode-on-demand")).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByTestId("translation")).toHaveCount(0);
-  const s0 = page.locator('[data-sentence="0"]');
-  await s0.getByTestId("translate-sentence").click();
-  await expect(s0.getByTestId("translation")).toContainText("Đó là một ngày hè nóng nực.");
-  await expect(s0.getByTestId("translation")).toContainText("chưa được giáo viên duyệt");
-  await s0.getByTestId("translate-sentence").click();
-  await expect(page.getByTestId("translation")).toHaveCount(0);
-  // Mỗi câu có 3 nút: nghe, luyện nói, dịch
-  await expect(s0.getByTestId("play-sentence")).toBeVisible();
-  await expect(s0.getByTestId("practice-sentence")).toBeVisible();
-  await page.getByTestId("tr-mode-bilingual").click();
-  await expect(page.getByTestId("translation")).toHaveCount(22);
-  await page.reload();
-  await expect(page.getByTestId("translation")).toHaveCount(22); // nhớ chế độ song ngữ
-  await page.getByTestId("tr-mode-en").click();
-  await expect(page.getByTestId("translation")).toHaveCount(0);
+  await page.goto("/student/stories/the-gift-of-the-magi");
+  await expect(page.getByTestId("no-translation")).toContainText("chưa có bản dịch tiếng Việt đã duyệt");
   await expect(page.getByTestId("translate-sentence")).toHaveCount(0);
-  // Không gọi dịch lại: bản dịch có sẵn trong trang, không có yêu cầu mạng khi bấm
-  await page.getByTestId("tr-mode-on-demand").click();
-  const calls: string[] = [];
-  page.on("request", (r) => r.url().includes("/api/") && calls.push(r.url()));
-  await page.locator('[data-sentence="3"]').getByTestId("translate-sentence").click();
-  await expect(page.locator('[data-sentence="3"]').getByTestId("translation")).toBeVisible();
-  expect(calls.filter((u) => /translat/i.test(u))).toEqual([]);
+});
+
+test("khi quản trị viên cho phép bản tham khảo: bấm Dịch hiện nghĩa dưới câu, bấm lần nữa thu gọn; song ngữ; ghi nhớ lựa chọn", async ({ page }) => {
+  await q(`insert into app_settings (key, value) values ('translations.showDrafts', 'true'::jsonb) on conflict (key) do update set value = 'true'::jsonb`);
+  try {
+    await login(page, ACCOUNTS.student);
+    await page.goto("/student/stories/the-clever-crow");
+    await expect(page.getByTestId("tr-mode-on-demand")).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByTestId("translation")).toHaveCount(0);
+    const s0 = page.locator('[data-sentence="0"]');
+    await s0.getByTestId("translate-sentence").click();
+    await expect(s0.getByTestId("translation")).toContainText("Đó là một ngày hè nóng nực.");
+    await expect(s0.getByTestId("translation")).toContainText("chưa được giáo viên duyệt");
+    await s0.getByTestId("translate-sentence").click();
+    await expect(page.getByTestId("translation")).toHaveCount(0);
+    // Mỗi câu có 3 nút: nghe, luyện nói, dịch
+    await expect(s0.getByTestId("play-sentence")).toBeVisible();
+    await expect(s0.getByTestId("practice-sentence")).toBeVisible();
+    await page.getByTestId("tr-mode-bilingual").click();
+    await expect(page.getByTestId("translation")).toHaveCount(22);
+    await page.reload();
+    await expect(page.getByTestId("translation")).toHaveCount(22); // nhớ chế độ song ngữ
+    await page.getByTestId("tr-mode-en").click();
+    await expect(page.getByTestId("translation")).toHaveCount(0);
+    await expect(page.getByTestId("translate-sentence")).toHaveCount(0);
+    // Không gọi dịch lại: bản dịch có sẵn trong trang, không có yêu cầu mạng khi bấm
+    await page.getByTestId("tr-mode-on-demand").click();
+    const calls: string[] = [];
+    page.on("request", (r) => r.url().includes("/api/") && calls.push(r.url()));
+    await page.locator('[data-sentence="3"]').getByTestId("translate-sentence").click();
+    await expect(page.locator('[data-sentence="3"]').getByTestId("translation")).toBeVisible();
+    expect(calls.filter((u) => /translat/i.test(u))).toEqual([]);
+  } finally {
+    await q(`delete from app_settings where key = 'translations.showDrafts'`);
+  }
 });
 
 test("giáo viên sửa & duyệt bản dịch; học sinh thấy bản đã duyệt (không còn nhãn tham khảo)", async ({ page, browser }) => {
@@ -55,7 +68,33 @@ test("giáo viên sửa & duyệt bản dịch; học sinh thấy bản đã duy
   await st.goto("/student/stories/the-clever-crow");
   await st.locator('[data-sentence="0"]').getByTestId("translate-sentence").click();
   await expect(st.locator('[data-sentence="0"]').getByTestId("translation")).toHaveText("Hôm ấy là một ngày hè oi ả.");
+  await expect(st.getByTestId("translate-sentence")).toHaveCount(1); // chỉ câu đã duyệt
   await ctx.close();
+});
+
+test("đổi văn bản gốc → bản dịch đã duyệt bị ẩn với học sinh và giáo viên phải DUYỆT LẠI", async ({ page, browser }) => {
+  const [{ body }] = await q<{ body: string }>(`select body from stories where slug = 'the-clever-crow'`);
+  await q(`update stories set body = replace(body, 'It was a hot summer day.', 'It was a very hot summer day.') where slug = 'the-clever-crow'`);
+  try {
+    const ctx = await browser.newContext();
+    const st = await ctx.newPage();
+    await login(st, ACCOUNTS.student2);
+    await st.goto("/student/stories/the-clever-crow");
+    await expect(st.getByTestId("translate-sentence")).toHaveCount(0);
+    await login(page, ACCOUNTS.teacher);
+    await page.goto("/teacher/stories/the-clever-crow");
+    await page.getByTestId("only-todo").check();
+    const row = page.locator('[data-testid="tr-row"][data-index="0"]');
+    await expect(row.getByTestId("tr-status")).toHaveText("Câu gốc đã thay đổi – cần duyệt lại");
+    await expect(row.getByTestId("tr-old-source")).toContainText("It was a hot summer day.");
+    await row.getByTestId("approve-one").click();
+    await expect(page.getByTestId("sync-msg")).toContainText("Đã duyệt lại câu 1");
+    await st.reload();
+    await expect(st.getByTestId("translate-sentence")).toHaveCount(1);
+    await ctx.close();
+  } finally {
+    await q(`update stories set body = $1 where slug = 'the-clever-crow'`, [body]);
+  }
 });
 
 test("luyện đọc nhại: nghe câu (lặp lại), tự dừng, đến lượt em ghi âm & nghe lại, sang câu tiếp", async ({ page }) => {

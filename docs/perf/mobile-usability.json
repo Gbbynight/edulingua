@@ -1,0 +1,30 @@
+{
+ "measuredAt": "2026-12-16T15:13:23.267Z",
+ "report": {
+  "readerBarHeight375": 166,
+  "lowEndKaraoke1x": {
+   "words": 39,
+   "measured": 39,
+   "missingHighlight": 0,
+   "missingOnset": 0,
+   "medianAbsMs": 6,
+   "p95AbsMs": 26,
+   "maxAbsMs": 31,
+   "medianSignedMs": 6,
+   "within200": 100,
+   "onsetVsTruthMedianMs": 6
+  },
+  "slow3gReader lần đầu (chưa có gì trên máy)": {
+   "textMs": 3542,
+   "interactiveMs": 11341,
+   "totalKB": 453,
+   "jsKB": 185
+  },
+  "slow3gReader lần sau (đã có tệp ứng dụng trong bộ đệm)": {
+   "textMs": 755,
+   "interactiveMs": 1111,
+   "totalKB": 85,
+   "jsKB": 0
+  }
+ }
+}

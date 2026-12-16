@@ -24,6 +24,7 @@ for (const rate of [0.5, 0.85, 1.2]) {
     test.setTimeout(30_000 + (truth.durationMs / rate) * 1.5);
     await login(page, ACCOUNTS.student);
     await page.goto(`/student/stories/${SYNC_SLUG}`);
+    await page.getByTestId("options-toggle").tap(); // điện thoại: tùy chọn nằm trong “Tùy chọn”
     await page.getByTestId("rate-picker").locator(`[data-rate="${rate}"]`).tap();
     await installMeter(page);
     await page.getByTestId("play-toggle").tap();
@@ -42,6 +43,7 @@ test("điện thoại – tô sáng không làm xô lệch bố cục; câu đan
   await page.goto(`/student/stories/${SYNC_SLUG}`);
   const box = async () => page.locator("[data-word]").evaluateAll((els) => els.map((e) => { const r = e.getBoundingClientRect(); return [Math.round(r.width * 10), Math.round(r.height * 10)].join("x"); }));
   const before = await box();
+  await page.getByTestId("options-toggle").tap();
   await page.getByTestId("rate-picker").locator('[data-rate="1.2"]').tap();
   await page.getByTestId("play-toggle").tap();
   await expect(page.locator('[data-k="current"]')).toHaveCount(1);

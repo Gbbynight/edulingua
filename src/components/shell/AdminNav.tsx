@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, Users, ScrollText, BookOpen, SpellCheck } from "lucide-react";
+import { LayoutDashboard, Users, ScrollText, BookOpen, SpellCheck, Settings2 } from "lucide-react";
 
 const ITEMS = [
   { href: "/admin", label: "Tổng quan", Icon: LayoutDashboard, exact: true },
@@ -9,6 +9,7 @@ const ITEMS = [
   { href: "/admin/stories", label: "Kho truyện", Icon: BookOpen },
   { href: "/admin/vocabulary", label: "Từ vựng", Icon: SpellCheck },
   { href: "/admin/audit", label: "Nhật ký hệ thống", Icon: ScrollText },
+  { href: "/admin/system", label: "Kiểm tra cấu hình", Icon: Settings2 },
 ];
 
 export function AdminNav() {
