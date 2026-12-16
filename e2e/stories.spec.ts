@@ -8,7 +8,7 @@ test("đọc truyện: chữ chạy, tra từ, ghi âm câu/từ – chưa cấu
   await page.getByTestId("story-card").filter({ hasText: "The Clever Crow" }).getByTestId("read-story").click();
   await expect(page).toHaveURL(/\/student\/stories\/the-clever-crow$/);
   await expect(page.getByTestId("story-title")).toHaveText("The Clever Crow");
-  await expect(page.getByTestId("voice-source")).toContainText("Giọng máy");
+  await expect(page.getByTestId("sync-mode")).toContainText("Giọng máy");
   await expect(page.getByTestId("read-progress")).toContainText("Đã xem");
 
   // Chạm vào từ → bảng tra từ
@@ -80,7 +80,7 @@ test("GV tải truyện + audio → Admin duyệt → HS đọc với audio mẫ
   await expect(a.locator('tr[data-story="the-lost-kite"]')).toContainText("Đã xuất bản");
 
   await s.goto("/student/stories/the-lost-kite");
-  await expect(s.getByTestId("voice-source")).toContainText("Audio giọng đọc mẫu");
+  await expect(s.getByTestId("sync-mode")).toHaveAttribute("data-mode", "none"); // v0.8.8: audio chưa căn mốc → không tô sáng giả
   const ranged = await s.request.get("/api/v1/stories/the-lost-kite/audio", { headers: { range: "bytes=0-99" } });
   expect(ranged.status()).toBe(206);
   expect(ranged.headers()["content-range"]).toMatch(/^bytes 0-99\//);
@@ -91,7 +91,7 @@ test("Admin xuất bản truyện mẫu chưa xác nhận quyền: phải đánh
   await q(`update stories set status = 'DRAFT', rights_confirmed = false where slug = 'green-eco-market'`);
   await login(page, ACCOUNTS.admin);
   await page.goto("/admin/stories");
-  const row = page.getByRole("row").filter({ hasText: "Green Eco Market" });
+  const row = page.getByTestId("story-table").getByRole("row").filter({ hasText: "Green Eco Market" });
   await expect(row.getByTestId("confirm-rights")).toBeVisible();
   // Bấm Xuất bản khi chưa đánh dấu → nhắc, không gửi
   await row.getByRole("button", { name: "Xuất bản Green Eco Market" }).click();

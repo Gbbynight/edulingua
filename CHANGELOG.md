@@ -1,5 +1,57 @@
 # CHANGELOG
 
+## [0.8.8] – 16/12/2026 – Kho truyện: chữ chạy đồng bộ từng từ, bản dịch tiếng Việt, luyện đọc nhại
+### Đồng bộ từng từ với giọng đọc (thay cơ chế ước lượng)
+- **Nguyên nhân chữ chạy nhanh hơn giọng đọc:**
+  - Audio: chia thời lượng theo độ dài chữ (`estimateWordTimes`).
+  - Giọng máy: bộ hẹn giờ ước lượng chạy khi thiết bị không báo vị trí từ.
+  - Cả hai đã bị **xóa**.
+- Nay chỉ dùng mốc thời gian THẬT, tính 1 lần, lưu CSDL (bảng `story_audio_timings`) và dùng lại:
+  - Azure TTS: sự kiện WordBoundary.
+  - Audio giáo viên tải lên: forced alignment = nhận dạng có mốc từng từ (Azure Fast Transcription) + căn với văn bản bằng quy hoạch động. Xử lý số, năm, viết tắt, từ ghép, tên riêng nhận dạng lệch chính tả.
+- Không đủ mốc → tô theo câu kèm ghi chú. Audio chưa có mốc → không tô sáng, ghi rõ lý do.
+- Giọng máy của thiết bị: tô từng từ chỉ theo sự kiện vị trí thật. Thiết bị không báo vị trí → tô theo câu và ghi rõ.
+- Karaoke:
+  - Từ đã đọc màu xanh ngọc; từ đang đọc nền vàng, chữ đậm (không đổi độ rộng chữ, nên không xô bố cục); câu đang đọc nền sáng nhẹ.
+  - Chuyển màu mượt, tôn trọng "giảm chuyển động"; tự cuộn theo câu.
+  - Cập nhật thẳng DOM mỗi khung hình theo `audio.currentTime`, nên đúng khi tạm dừng, tua, phát lại, đổi tốc độ.
+- Tốc độ 0.5x / 0.65x / 0.75x / 0.85x (mặc định) / 1.0x / 1.2x, ghi nhớ trên máy. Có nút "Nghe câu" (tự dừng cuối câu).
+### Bản dịch tiếng Việt
+- Mỗi câu có 3 nút: Nghe câu, Luyện nói, Dịch.
+- 3 chế độ, máy ghi nhớ lựa chọn:
+  - Chỉ tiếng Anh.
+  - Dịch từng câu (mặc định – chỉ hiện tiếng Anh).
+  - Song ngữ.
+- Bản dịch lưu CSDL (`story_translations`), không dịch lại khi bấm.
+- 5 truyện mẫu có 122 câu dịch đề xuất (nháp). Giáo viên sửa và duyệt tại Kho truyện → Giọng đọc & bản dịch → Quản lý (ghi nhật ký).
+- Dịch máy tạo bản nháp khi cấu hình Azure Translator.
+- Câu gốc bị sửa → bản dịch cũ bị ẩn với học sinh.
+### Luyện đọc nhại (Shadowing)
+- Nghe từng câu (1–3 lần), tự dừng, ghi âm và nghe lại giọng mình.
+- Chấm phát âm chỉ khi có AI thật.
+- Học sinh bấm khi sẵn sàng để sang câu tiếp.
+### Dùng chung, quyền, dữ liệu
+- Thành phần `src/components/learning/` (karaoke, tốc độ, shadowing) và thuật toán `src/lib/word-timing.ts`.
+- Quyền mới `story.translate`, `story.audio_sync` (giáo viên, quản trị viên).
+- Lệnh `npm run story:sync` xử lý nhiều truyện một lần.
+- Migration 0009 chỉ **thêm 2 bảng**. Mã mới vẫn chạy khi production chưa migrate (không bản dịch, tô theo câu). Health có `schema.storySync`.
+- Diễn tập nâng cấp: dữ liệu cũ giữ nguyên (mã băm trước/sau giống hệt).
+### Kiểm thử
+- 209 unit + tích hợp, 64 E2E.
+- **Đo với audio thật** (giọng espeak-ng đọc 39 từ, có dấu câu, viết tắt, tên riêng, số, năm, khoảng nghỉ; MP3; mốc chuẩn = nơi âm thanh thật bắt đầu). Bộ đo nghe tín hiệu đang phát bằng WebAudio.
+
+| Tốc độ | Trung vị (ms) | 95% số từ ≤ (ms) |
+|---|---|---|
+| 0.5x | ~66 | ~85 |
+| 0.65x | ~45 | ~58 |
+| 0.75x | ~35 | ~51 |
+| 0.85x | ~24 | ~45 |
+| 1.0x | ~5 | ~16 |
+| 1.2x | ~15 | ~29 |
+
+- 100% số từ ≤ 200 ms. Điện thoại (390 px): 0.5x / 0.85x / 1.2x tương tự.
+- **Chưa kiểm chứng với Azure thật** (chưa có khóa): độ chính xác mốc từ Azure TTS / Fast Transcription chưa được đo.
+
 ## [0.8.7] – 16/12/2026 – Sửa lỗi flashcard trên CI, thống nhất tiêu chí hoàn thành, đồng bộ ngoại tuyến toàn ứng dụng
 ### Sửa lỗi
 - **Flashcard (CI đỏ ở `e2e/exam.spec.ts:98`)**: lỗi thật, không phải do kiểm thử chậm. Nếu học sinh lật thẻ trong lúc kết quả đang được lưu, thẻ bị lật ngược lại; sang thẻ mới vẫn ở trạng thái chưa lật nên nút “Chưa nhớ” bị khóa. Đã tái hiện bằng mạng chậm 800 ms (bản cũ trượt đúng như CI). Sửa: khóa đồng bộ khi đang lưu; không lật được thẻ khi đang lưu; hiển thị “Đang lưu kết quả…”; luôn sang đúng thẻ kế tiếp (đúng thẻ, chưa lật). Không tăng timeout, không bỏ test, không dùng thời gian chờ cố định.

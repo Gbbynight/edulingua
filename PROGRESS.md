@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **16/12/2026** • Phiên bản: **0.8.7** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng)**
+Cập nhật: **16/12/2026** • Phiên bản: **0.8.8** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,22 @@ Cập nhật: **16/12/2026** • Phiên bản: **0.8.7** • Giai đoạn hiện
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.8.8 – Kho truyện: đồng bộ từng từ, bản dịch, shadowing
+- **Đã chạy thật:**
+  - lint, typecheck;
+  - 209 unit + tích hợp, 64 E2E;
+  - build;
+  - diễn tập nâng cấp CSDL;
+  - đo đồng bộ bằng audio thật ở 6 mức tốc độ (máy tính) và 3 mức (điện thoại). Mục tiêu trung vị ≤ 100 ms, 95% ≤ 200 ms: đạt ở mọi mức.
+- **Chưa kiểm chứng:**
+  - mốc từ Azure TTS (WordBoundary) và căn audio bằng Azure Fast Transcription với dịch vụ thật (chưa có khóa);
+  - dịch máy Azure Translator.
+- **Production cần làm (người quản trị):**
+  1. `db:migrate`;
+  2. `db:update-content`;
+  3. cấu hình Azure Speech + Supabase Storage để tạo mốc thời gian.
+- **Còn lại từ v0.8.7:** PWA chưa làm.
 
 ## v0.8.7 – Sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến
 Đã chạy thật: lint, typecheck, 191 unit + tích hợp, 48 E2E (tổng 239/239), build. Không có migration mới.

@@ -135,6 +135,22 @@ export async function getStoryBySlug(db: DB, user: Actor, slug: string) {
   };
 }
 
+/**
+ * Dữ liệu cho trình đọc (v0.8.8): truyện + mốc thời gian từng từ đã lưu + bản dịch câu.
+ * Học sinh chỉ thấy bản dịch khớp câu hiện tại (bản dịch của câu đã bị sửa thì ẩn).
+ */
+export async function getStoryForReader(db: DB, user: Actor, slug: string) {
+  const base = await getStoryBySlug(db, user, slug);
+  const [row] = await db.select({ audioPath: stories.audioPath, body: stories.body }).from(stories).where(eq(stories.id, base.id)).limit(1);
+  const { getStoryTimings, getTranslations } = await import("./story-sync.service");
+  const parsed = parseStory(base.body);
+  const [sync, translations] = await Promise.all([
+    getStoryTimings(db, { id: base.id, audioPath: row.audioPath, body: row.body }),
+    getTranslations(db, base.id, parsed.sentences),
+  ]);
+  return { ...base, sync, translations: translations.filter((t) => !t.stale) };
+}
+
 export async function createStory(db: DB, actor: Actor, input: StoryUploadInput, audio?: { data: Buffer; mime: string } | null) {
   if (!can(actor.role, "content.propose")) throw new ApiError(403, "FORBIDDEN", "Bạn không có quyền thêm truyện.");
   const parsed = parseStory(input.body);

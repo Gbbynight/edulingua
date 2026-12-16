@@ -71,7 +71,7 @@ test("học sinh để máy không hoạt động (truyện không có audio): n
   const opened = page.waitForRequest((r) => r.url().includes(`/stories/${slug}/progress`) && Boolean(r.postData()?.includes('"event":"open"')));
   await page.goto(`/student/stories/${slug}`);
   await opened;
-  await expect(page.getByTestId("voice-source")).toContainText("Giọng máy");
+  await expect(page.getByTestId("sync-mode")).toContainText("Giọng máy");
   // Không chạm, không cuộn, không phát đọc: tua đồng hồ trình duyệt 10 phút (20 chu kỳ 30 giây)
   await page.clock.runFor(600_000);
   const heartbeats = () => queued(page, undefined, "seconds");

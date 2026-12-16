@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { estimateWordTimes, lookupCandidates, parseStory, splitSentences, tokenize, wordAt, wordIndexAtChar } from "@/lib/story-text";
+import { lookupCandidates, parseStory, splitSentences, tokenize, wordIndexAtChar } from "@/lib/story-text";
 
 describe("tách truyện thành đoạn, câu, từ", () => {
   const story = parseStory(`It was a hot day. Mr Bao said, "Hello!" Did he go?\n\nThe crow's idea worked… Finally, he drank.`);
@@ -21,23 +21,6 @@ describe("tách truyện thành đoạn, câu, từ", () => {
     expect(wordIndexAtChar(s, 0)).toBe(s.startWord);
     expect(wordIndexAtChar(s, 3)).toBe(s.startWord + 1);
     expect(wordIndexAtChar(s, 11)).toBe(s.startWord + 3); // dấu phẩy → từ tiếp theo
-  });
-});
-
-describe("mốc thời gian ước lượng", () => {
-  const story = parseStory("One two three. Four five, six.");
-  const t = estimateWordTimes(story.sentences, 12);
-  it("tăng dần, bắt đầu từ 0, nằm trong thời lượng", () => {
-    expect(t).toHaveLength(6);
-    expect(t[0]).toBe(0);
-    for (let i = 1; i < t.length; i++) expect(t[i]).toBeGreaterThan(t[i - 1]);
-    expect(t[5]).toBeLessThan(12);
-  });
-  it("tìm từ theo thời điểm", () => {
-    expect(wordAt(t, -1)).toBe(-1);
-    expect(wordAt(t, 0)).toBe(0);
-    expect(wordAt(t, t[3] + 0.01)).toBe(3);
-    expect(wordAt(t, 999)).toBe(5);
   });
 });
 

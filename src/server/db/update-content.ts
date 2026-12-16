@@ -1,6 +1,8 @@
 import { and, eq, isNull, or, sql, type SQL } from "drizzle-orm";
 import type { DB } from "./client";
-import { auditLogs, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories } from "./schema";
+import { auditLogs, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, storyTranslations } from "./schema";
+import { STORY_TRANSLATIONS } from "./seed-data/story-translations";
+import { parseStory } from "../../lib/story-text";
 import { DICTIONARY_SEED } from "./seed-data/dictionary";
 import OXFORD_3000 from "./seed-data/oxford3000.json";
 import { importVocabulary } from "./vocab-import";
@@ -26,7 +28,7 @@ import { CONTENT_FIXES } from "./content-fixes";
  * dryRun = true: chạy toàn bộ trong một giao dịch rồi HỦY (rollback) → báo cáo chính xác, CSDL không đổi.
  */
 export type ContentChange = {
-  area: "Chủ đề nói" | "Truyện" | "Bộ đề" | "Từ điển" | "Sửa lỗi";
+  area: "Chủ đề nói" | "Truyện" | "Bản dịch truyện" | "Bộ đề" | "Từ điển" | "Sửa lỗi";
   action: "thêm mới" | "điền ô trống" | "bổ sung dẫn chứng" | "sửa lỗi" | "bỏ qua (đã được chỉnh sửa)" | "bỏ qua (đang được chỉnh sửa)" | "bỏ qua (do giáo viên tạo/sửa tay)";
   key: string;
   detail?: string;
@@ -167,6 +169,23 @@ async function run(db: DB, report: ContentReport, afterRead: NonNullable<UpdateC
         else busy("Truyện", s.slug, "bổ sung dẫn chứng");
       }
     }
+  }
+
+  // ── Bản dịch đề xuất từng câu truyện (v0.8.8) – chỉ thêm câu CHƯA có bản dịch; không ghi đè bản giáo viên đã sửa ──
+  for (const [slug, list] of Object.entries(STORY_TRANSLATIONS)) {
+    const [row] = await db.select({ id: stories.id, body: stories.body }).from(stories).where(eq(stories.slug, slug)).limit(1);
+    if (!row?.body) continue;
+    const sentences = parseStory(row.body).sentences;
+    if (sentences.length !== list.length) {
+      add({ area: "Bản dịch truyện", action: "bỏ qua (đã được chỉnh sửa)", key: slug, detail: `nội dung truyện có ${sentences.length} câu, bản dịch có ${list.length} câu` });
+      continue;
+    }
+    const ins = await db
+      .insert(storyTranslations)
+      .values(sentences.map((x) => ({ storyId: row.id, sentenceIndex: x.index, sourceText: x.text, textVi: list[x.index], status: "DRAFT", origin: "seed" })))
+      .onConflictDoNothing()
+      .returning({ id: storyTranslations.id });
+    if (ins.length) add({ area: "Bản dịch truyện", action: "thêm mới", key: slug, detail: `${ins.length} câu (bản nháp chờ giáo viên duyệt)` });
   }
 
   // ── Bộ đề HSG ────────────────────────────────────────────────────

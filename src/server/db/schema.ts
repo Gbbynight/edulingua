@@ -197,6 +197,56 @@ export const stories = pgTable("stories", {
   ...timestamps,
 });
 
+/**
+ * Mốc thời gian THẬT của từng từ trong giọng đọc truyện (v0.8.8) – tính một lần, dùng lại cho mọi lần nghe.
+ * Gắn với đúng file audio (audio_path): đổi audio → mốc cũ không còn dùng.
+ * source: azure-tts (WordBoundary khi tạo giọng đọc) | azure-align (căn audio giáo viên tải lên).
+ */
+export const storyAudioTimings = pgTable(
+  "story_audio_timings",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    storyId: uuid("story_id").notNull().references(() => stories.id, { onDelete: "cascade" }),
+    audioPath: varchar("audio_path", { length: 200 }).notNull(),
+    source: varchar("source", { length: 20 }).notNull(),
+    /** READY | FAILED */
+    status: varchar("status", { length: 12 }).notNull(),
+    granularity: varchar("granularity", { length: 10 }).notNull().default("sentence"),
+    coverage: real("coverage").notNull().default(0),
+    /** Chuỗi văn bản truyện lúc căn (để biết khi nội dung truyện đổi). */
+    bodyHash: varchar("body_hash", { length: 64 }).notNull(),
+    words: jsonb("words").$type<({ startMs: number; endMs: number } | null)[]>().notNull().default([]),
+    sentences: jsonb("sentences").$type<({ startMs: number; endMs: number } | null)[]>().notNull().default([]),
+    voice: varchar("voice", { length: 80 }),
+    error: text("error"),
+    createdBy: uuid("created_by").references(() => users.id, { onDelete: "set null" }),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex("story_audio_timings_story_audio").on(t.storyId, t.audioPath)],
+);
+
+/** Bản dịch tiếng Việt từng câu truyện (v0.8.8) – lưu sẵn, giáo viên sửa & duyệt; không gọi AI mỗi lần học sinh bấm. */
+export const storyTranslations = pgTable(
+  "story_translations",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    storyId: uuid("story_id").notNull().references(() => stories.id, { onDelete: "cascade" }),
+    sentenceIndex: integer("sentence_index").notNull(),
+    /** Câu tiếng Anh lúc dịch – câu truyện bị sửa thì bản dịch được đánh dấu cần xem lại. */
+    sourceText: text("source_text").notNull(),
+    textVi: text("text_vi").notNull(),
+    /** DRAFT (chưa duyệt) | APPROVED */
+    status: varchar("status", { length: 12 }).notNull().default("DRAFT"),
+    /** seed | ai | teacher */
+    origin: varchar("origin", { length: 12 }).notNull(),
+    updatedBy: uuid("updated_by").references(() => users.id, { onDelete: "set null" }),
+    approvedBy: uuid("approved_by").references(() => users.id, { onDelete: "set null" }),
+    approvedAt: timestamp("approved_at", { withTimezone: true }),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex("story_translations_story_sentence").on(t.storyId, t.sentenceIndex)],
+);
+
 /** Một lượt làm bài tập truyện (đọc hiểu + từ vựng chấm tự động; kể lại do giáo viên nhận xét). */
 export const storyExerciseAttempts = pgTable(
   "story_exercise_attempts",

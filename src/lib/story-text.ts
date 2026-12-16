@@ -80,45 +80,7 @@ export function lookupCandidates(word: string): string[] {
   return [...c];
 }
 
-/**
- * Ước lượng thời điểm bắt đầu (giây) của từng từ khi chỉ có file audio mà không
- * có mốc thời gian: chia theo độ dài từ, cộng thêm khoảng nghỉ ở dấu câu.
- * Đây là ƯỚC LƯỢNG – giao diện phải ghi rõ cho người dùng.
- */
-export function estimateWordTimes(sentences: Sentence[], durationSec: number): number[] {
-  const weights: number[] = [];
-  for (const s of sentences) {
-    s.tokens.forEach((t, i) => {
-      if (!t.word) return;
-      let w = Math.max(2, t.text.length) + 1.5;
-      const next = s.tokens[i + 1];
-      if (next && !next.word && /[,;:]/.test(next.text)) w += 3;
-      weights.push(w);
-    });
-    if (weights.length) weights[weights.length - 1] += 6; // nghỉ cuối câu
-  }
-  const total = weights.reduce((a, b) => a + b, 0) || 1;
-  const times: number[] = [];
-  let acc = 0;
-  for (const w of weights) {
-    times.push((acc / total) * durationSec);
-    acc += w;
-  }
-  return times;
-}
-
-/** Tìm chỉ số từ đang đọc tại thời điểm t (tìm nhị phân). */
-export function wordAt(times: number[], t: number): number {
-  if (!times.length || t < times[0]) return -1;
-  let lo = 0;
-  let hi = times.length - 1;
-  while (lo < hi) {
-    const mid = (lo + hi + 1) >> 1;
-    if (times[mid] <= t) lo = mid;
-    else hi = mid - 1;
-  }
-  return lo;
-}
+// v0.8.8: đã bỏ "ước lượng mốc thời gian theo độ dài từ" – chữ chạy chỉ dùng mốc thời gian THẬT (src/lib/word-timing.ts).
 
 /** Map vị trí ký tự (sự kiện boundary của giọng máy) → chỉ số từ trong câu. */
 export function wordIndexAtChar(sentence: Sentence, charIndex: number): number {

@@ -39,3 +39,13 @@ describe("RBAC matrix", () => {
     expect(rolesForPath("/")).toBeNull();
   });
 });
+
+describe("v0.8.8 – bản dịch & mốc thời gian truyện", () => {
+  it("giáo viên, quản trị viên được sửa/duyệt bản dịch và tạo mốc thời gian; học sinh không", () => {
+    for (const p of ["story.translate", "story.audio_sync"] as const) {
+      expect(can("TEACHER", p)).toBe(true);
+      expect(can("ADMIN", p)).toBe(true);
+      expect(can("STUDENT", p)).toBe(false);
+    }
+  });
+});

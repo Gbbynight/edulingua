@@ -54,7 +54,10 @@ export async function GET(req: Request) {
       ai: {
         llm: process.env.AI_LLM_PROVIDER && process.env.AI_LLM_API_KEY ? "configured" : "not_configured",
         speech: process.env.AI_SPEECH_PROVIDER && process.env.AI_SPEECH_API_KEY ? "configured" : "not_configured",
+        translator: process.env.AI_TRANSLATOR_PROVIDER && process.env.AI_TRANSLATOR_API_KEY ? "configured" : "not_configured",
       },
+      // v0.8.8: CSDL đã có bảng mốc thời gian & bản dịch (migration 0009) chưa – chưa có thì trang đọc vẫn chạy (tô theo câu, không bản dịch)
+      schema: { storySync: Boolean(((await getDb().execute(sql`select to_regclass('public.story_translations')::text as t`)).rows[0] as { t: string | null }).t) },
     };
     if (new URL(req.url).searchParams.get("detail") !== "1") return NextResponse.json(base);
     // Chỉ thông tin kỹ thuật không nhạy cảm: phiên bản, commit, vùng – không lộ địa chỉ/mật khẩu CSDL

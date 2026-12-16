@@ -1,0 +1,78 @@
+{
+ "measuredAt": "2026-12-16T13:56:47.868Z",
+ "audio": "e2e/fixtures/sync-story.mp3 (espeak-ng, MP3 64 kbps)",
+ "results": {
+  "0.5x": {
+   "words": 39,
+   "measured": 39,
+   "missingHighlight": 0,
+   "missingOnset": 0,
+   "medianAbsMs": 67,
+   "p95AbsMs": 85,
+   "maxAbsMs": 87,
+   "medianSignedMs": 67,
+   "within200": 100,
+   "onsetVsTruthMedianMs": -29
+  },
+  "0.65x": {
+   "words": 39,
+   "measured": 39,
+   "missingHighlight": 0,
+   "missingOnset": 0,
+   "medianAbsMs": 45,
+   "p95AbsMs": 58,
+   "maxAbsMs": 63,
+   "medianSignedMs": 45,
+   "within200": 100,
+   "onsetVsTruthMedianMs": -23
+  },
+  "0.75x": {
+   "words": 39,
+   "measured": 39,
+   "missingHighlight": 0,
+   "missingOnset": 0,
+   "medianAbsMs": 36,
+   "p95AbsMs": 50,
+   "maxAbsMs": 51,
+   "medianSignedMs": 36,
+   "within200": 100,
+   "onsetVsTruthMedianMs": -20
+  },
+  "0.85x": {
+   "words": 39,
+   "measured": 39,
+   "missingHighlight": 0,
+   "missingOnset": 0,
+   "medianAbsMs": 22,
+   "p95AbsMs": 45,
+   "maxAbsMs": 47,
+   "medianSignedMs": 22,
+   "within200": 100,
+   "onsetVsTruthMedianMs": -14
+  },
+  "1x": {
+   "words": 39,
+   "measured": 39,
+   "missingHighlight": 0,
+   "missingOnset": 0,
+   "medianAbsMs": 4,
+   "p95AbsMs": 16,
+   "maxAbsMs": 16,
+   "medianSignedMs": 3,
+   "within200": 100,
+   "onsetVsTruthMedianMs": 6
+  },
+  "1.2x": {
+   "words": 39,
+   "measured": 39,
+   "missingHighlight": 0,
+   "missingOnset": 0,
+   "medianAbsMs": 15,
+   "p95AbsMs": 29,
+   "maxAbsMs": 38,
+   "medianSignedMs": 14,
+   "within200": 100,
+   "onsetVsTruthMedianMs": -9
+  }
+ }
+}

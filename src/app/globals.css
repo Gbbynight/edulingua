@@ -130,3 +130,30 @@
     transform: none;
   }
 }
+
+/* ---------- Karaoke đọc theo giọng (v0.8.8) – dùng chung: src/components/learning/karaoke.ts ----------
+   Từ đã đọc: xanh ngọc • Từ đang đọc: nền vàng, chữ đậm • Từ chưa đọc: màu gốc • Câu đang đọc: nền sáng nhẹ.
+   Chữ đậm bằng text-shadow (không đổi độ rộng chữ) → không xô lệch bố cục. */
+.karaoke [data-word] {
+  transition: color 160ms ease-out, background-color 160ms ease-out, text-shadow 160ms ease-out;
+}
+.karaoke [data-word][data-k="done"] {
+  color: var(--color-aurora-teal);
+}
+.karaoke [data-word][data-k="current"] {
+  color: var(--color-ink);
+  background-color: #fde68a;
+  text-shadow: 0.35px 0 0 currentColor, -0.35px 0 0 currentColor;
+}
+.karaoke [data-sentence] {
+  transition: background-color 220ms ease-out;
+}
+.karaoke [data-sentence][data-k-active] {
+  background-color: #f0fdfa;
+}
+@media (prefers-reduced-motion: reduce) {
+  .karaoke [data-word],
+  .karaoke [data-sentence] {
+    transition: none;
+  }
+}

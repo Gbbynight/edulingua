@@ -23,6 +23,8 @@ export const PERMISSIONS = {
   "grading.review_own_class": "Nghe ghi âm, xem bài viết, hiệu chỉnh điểm AI (Giai đoạn 4)",
   "report.export_own_class": "Xuất báo cáo lớp (Giai đoạn 4)",
   "content.propose": "Tạo và đề xuất học liệu",
+  "story.translate": "Sửa và duyệt bản dịch tiếng Việt từng câu truyện",
+  "story.audio_sync": "Tạo mốc thời gian từng từ cho giọng đọc truyện (Azure TTS / căn audio tải lên)",
   // Quản trị viên
   "user.manage": "Quản lý tài khoản & phân quyền",
   "content.moderate": "Kiểm duyệt và xuất bản học liệu",
@@ -52,11 +54,13 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "grading.review_own_class",
     "report.export_own_class",
     "content.propose",
+    "story.translate",
+    "story.audio_sync",
   ],
   // Admin quản trị hệ thống, KHÔNG mặc định đọc bài làm/ghi âm của học sinh
   // (nguyên tắc tối thiểu quyền – Section VIII). Truy cập dữ liệu học sinh
   // cụ thể cần quy trình riêng có ghi nhật ký (chưa mở trong MVP).
-  ADMIN: ["profile.read_own", "user.manage", "content.moderate", "content.propose", "audit.read", "system.monitor"],
+  ADMIN: ["profile.read_own", "user.manage", "content.moderate", "content.propose", "audit.read", "system.monitor", "story.translate", "story.audio_sync"],
 };
 
 export function isRole(value: unknown): value is Role {

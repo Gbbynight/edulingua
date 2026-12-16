@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
-import { getStoryBySlug } from "@/server/services/story.service";
+import { getStoryForReader } from "@/server/services/story.service";
 import { assessorStatus } from "@/server/ai/pronunciation";
 import { ApiError } from "@/server/http";
 import { StoryReader } from "@/components/stories/StoryReader";
@@ -16,7 +16,7 @@ export const metadata: Metadata = { title: "Đọc truyện" };
 export default async function StoryPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const user = await requireRole(["STUDENT"], `/student/stories/${slug}`);
-  const story = await getStoryBySlug(getDb(), user, slug).catch((e) => {
+  const story = await getStoryForReader(getDb(), user, slug).catch((e) => {
     if (e instanceof ApiError && e.status === 404) notFound();
     throw e;
   });
@@ -32,7 +32,8 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           {story.summaryVi && <p className="max-w-2xl text-sm text-white/80">{story.summaryVi}</p>}
         </div>
       </header>
-      <StoryReader slug={story.slug} userId={user.id} body={story.body!} hasAudio={story.hasAudio} initialRead={story.sentencesRead} initialListened={story.sentencesListened} ai={assessorStatus()} />
+      <StoryReader slug={story.slug} userId={user.id} body={story.body!} hasAudio={story.hasAudio} initialRead={story.sentencesRead} initialListened={story.sentencesListened} ai={assessorStatus()}
+        sync={story.sync} translations={story.translations.map((t) => ({ index: t.index, textVi: t.textVi, status: t.status }))} />
       {story.source && <p className="text-xs text-ink-muted">Nguồn: {story.source}</p>}
       <StoryExercises slug={story.slug} imageKey={story.imageKey} />
     </div>
