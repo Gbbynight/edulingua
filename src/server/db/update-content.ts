@@ -1,0 +1,263 @@
+import { and, eq, sql } from "drizzle-orm";
+import type { DB } from "./client";
+import { auditLogs, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories } from "./schema";
+import { DICTIONARY_SEED } from "./seed-data/dictionary";
+import OXFORD_3000 from "./seed-data/oxford3000.json";
+import { importVocabulary } from "./vocab-import";
+import type { VocabRow } from "../../lib/vocab-import";
+import { EXAM_SETS, SPEAKING_TOPICS, STORIES } from "./seed-data/content";
+import { STORY_BODIES } from "./seed-data/story-bodies";
+import { STORY_EXERCISES } from "./seed-data/story-exercises";
+import { EXAM_CONTENT } from "./seed-data/exam-questions";
+import { CONTENT_FIXES } from "./content-fixes";
+
+/**
+ * Cập nhật HỌC LIỆU mẫu một cách an toàn (dùng cho cả dev lẫn production).
+ *
+ * Chỉ đụng tới các bảng học liệu: speaking_topics(+levels), stories, exam_sets/groups/questions, dictionary_entries.
+ * KHÔNG đọc/ghi: users, sessions, classes, class_members, assignments, mọi bảng kết quả/tiến độ/bản ghi âm.
+ *
+ * Quy tắc:
+ *  1. Mục chưa có → thêm mới.
+ *  2. Mục đã có → chỉ điền trường đang TRỐNG (null/""), không ghi đè giá trị đã có.
+ *  3. Sửa lỗi nội dung đã xác định (content-fixes.ts) → chỉ khi CSDL còn đúng nguyên văn bản cũ.
+ *  4. Không bao giờ xóa dữ liệu; không đổi trạng thái xuất bản của mục đã có.
+ *
+ * dryRun = true: chạy toàn bộ trong một giao dịch rồi HỦY (rollback) → báo cáo chính xác, CSDL không đổi.
+ */
+export type ContentChange = {
+  area: "Chủ đề nói" | "Truyện" | "Bộ đề" | "Từ điển" | "Sửa lỗi";
+  action: "thêm mới" | "điền ô trống" | "bổ sung dẫn chứng" | "sửa lỗi" | "bỏ qua (đã được chỉnh sửa)";
+  key: string;
+  detail?: string;
+};
+export type ContentReport = { dryRun: boolean; changes: ContentChange[]; vocabulary: { inserted: number; filled: number; enriched: number; unchanged: number } };
+
+class DryRunRollback extends Error {}
+
+const empty = (v: unknown) => v === null || v === undefined || v === "";
+
+export async function updateContent(db: DB, opts: { dryRun?: boolean; log?: (...a: unknown[]) => void } = {}): Promise<ContentReport> {
+  const report: ContentReport = { dryRun: !!opts.dryRun, changes: [], vocabulary: { inserted: 0, filled: 0, enriched: 0, unchanged: 0 } };
+  try {
+    await db.transaction(async (txRaw) => {
+      const tx = txRaw as unknown as DB;
+      await run(tx, report);
+      if (opts.dryRun) throw new DryRunRollback();
+      const real = report.changes.filter((c) => !c.action.startsWith("bỏ qua"));
+      if (real.length || report.vocabulary.inserted || report.vocabulary.filled || report.vocabulary.enriched) {
+        await tx.insert(auditLogs).values({
+          action: "content.update",
+          subject: "seed-content",
+          meta: { changes: real.length, vocabulary: report.vocabulary, fixes: real.filter((c) => c.action === "sửa lỗi").map((c) => c.key) },
+        });
+      }
+    });
+  } catch (e) {
+    if (!(e instanceof DryRunRollback)) throw e;
+  }
+  opts.log?.(formatReport(report));
+  return report;
+}
+
+async function run(db: DB, report: ContentReport) {
+  const add = (c: ContentChange) => report.changes.push(c);
+
+  // ── Chủ đề luyện nói ─────────────────────────────────────────────
+  for (const [i, t] of SPEAKING_TOPICS.entries()) {
+    let [topic] = await db.select().from(speakingTopics).where(eq(speakingTopics.slug, t.slug)).limit(1);
+    if (!topic) {
+      [topic] = await db
+        .insert(speakingTopics)
+        .values({ slug: t.slug, titleEn: t.titleEn, titleVi: t.titleVi, descriptionVi: t.descriptionVi, imageKey: t.imageKey, sortOrder: i, status: "IN_REVIEW" })
+        .returning();
+      add({ area: "Chủ đề nói", action: "thêm mới", key: t.slug });
+    } else {
+      const fill: Record<string, unknown> = {};
+      for (const k of ["titleEn", "titleVi", "descriptionVi", "imageKey"] as const) if (empty(topic[k]) && !empty(t[k])) fill[k] = t[k];
+      if (Object.keys(fill).length) {
+        await db.update(speakingTopics).set(fill).where(eq(speakingTopics.id, topic.id));
+        add({ area: "Chủ đề nói", action: "điền ô trống", key: t.slug, detail: Object.keys(fill).join(", ") });
+      }
+    }
+    for (const l of t.levels) {
+      const ins = await db
+        .insert(speakingTopicLevels)
+        .values({ topicId: topic.id, band: l.band, focusVi: l.focusVi, vocabulary: l.vocabulary, inMvp: l.inMvp })
+        .onConflictDoNothing()
+        .returning({ id: speakingTopicLevels.id });
+      if (ins.length) add({ area: "Chủ đề nói", action: "thêm mới", key: `${t.slug} / ${l.band}` });
+    }
+  }
+
+  // ── Truyện ───────────────────────────────────────────────────────
+  for (const s of STORIES) {
+    const extra = STORY_BODIES[s.slug];
+    const exercises = STORY_EXERCISES[s.slug] ?? null;
+    const [row] = await db.select().from(stories).where(eq(stories.slug, s.slug)).limit(1);
+    if (!row) {
+      // Truyện mẫu tự biên soạn: xuất bản để dùng thử (vẫn chờ GV rà soát chuyên môn)
+      const content = extra ? { body: extra.body, source: extra.source, rightsConfirmed: true, status: "PUBLISHED" as const } : { status: "DRAFT" as const };
+      await db.insert(stories).values({ ...s, ...content, exercises });
+      add({ area: "Truyện", action: "thêm mới", key: s.slug });
+      continue;
+    }
+    const fill: Record<string, unknown> = {};
+    for (const [k, v] of Object.entries(s)) if (empty(row[k as keyof typeof row]) && !empty(v)) fill[k] = v;
+    if (empty(row.body) && extra) fill.body = extra.body;
+    if (empty(row.source) && extra) fill.source = extra.source;
+    if (empty(row.exercises) && exercises) fill.exercises = exercises;
+    if (Object.keys(fill).length) {
+      await db.update(stories).set(fill).where(eq(stories.id, row.id));
+      add({ area: "Truyện", action: "điền ô trống", key: s.slug, detail: Object.keys(fill).join(", ") });
+    }
+    // Bổ sung dẫn chứng còn thiếu – chỉ khi câu hỏi trong CSDL trùng mã & đề với bản mẫu (GV chưa sửa đề)
+    if (row.exercises && exercises) {
+      let n = 0;
+      const fillEvidence = <T extends { id: string; prompt: string; evidence?: string }>(cur: T[], src: T[]) =>
+        cur.map((it) => {
+          const s0 = src.find((x) => x.id === it.id && x.prompt === it.prompt);
+          if (empty(it.evidence) && s0?.evidence) {
+            n++;
+            return { ...it, evidence: s0.evidence };
+          }
+          return it;
+        });
+      const next = {
+        ...row.exercises,
+        comprehension: fillEvidence(row.exercises.comprehension, exercises.comprehension),
+        vocabulary: fillEvidence(row.exercises.vocabulary, exercises.vocabulary),
+      };
+      if (n) {
+        await db.update(stories).set({ exercises: next }).where(eq(stories.id, row.id));
+        add({ area: "Truyện", action: "bổ sung dẫn chứng", key: s.slug, detail: `${n} câu` });
+      }
+    }
+  }
+
+  // ── Bộ đề HSG ────────────────────────────────────────────────────
+  for (const e of EXAM_SETS) {
+    const groups = EXAM_CONTENT[e.code] ?? [];
+    const total = groups.reduce((n, g) => n + g.questions.length, 0);
+    let [set] = await db.select().from(examSets).where(eq(examSets.code, e.code)).limit(1);
+    if (!set) {
+      [set] = await db
+        .insert(examSets)
+        .values({ ...e, skills: [...e.skills], status: total ? "IN_REVIEW" : "DRAFT", plannedQuestions: total || e.plannedQuestions })
+        .returning();
+      add({ area: "Bộ đề", action: "thêm mới", key: e.code });
+    }
+    const [{ n: existingQuestions }] = await db.select({ n: sql<number>`count(*)::int` }).from(examQuestions).where(eq(examQuestions.examSetId, set.id));
+    // Chỉ nạp câu hỏi cho bộ đề CHƯA có câu nào; bộ đề đã có câu hỏi giữ nguyên (không ghi đè, không xóa – tránh mất bài làm của học sinh)
+    if (existingQuestions > 0 || !total) continue;
+    let position = 0;
+    for (const [gi, g] of groups.entries()) {
+      const [group] = await db
+        .insert(examQuestionGroups)
+        .values({ examSetId: set.id, position: gi + 1, part: g.part, title: g.title, instructions: g.instructions, passage: g.passage ?? null, transcript: g.transcript ?? null, audioUrl: g.audioUrl ?? null, maxPlays: g.maxPlays ?? 2 })
+        .onConflictDoNothing()
+        .returning({ id: examQuestionGroups.id });
+      const groupId =
+        group?.id ??
+        (await db.select({ id: examQuestionGroups.id }).from(examQuestionGroups).where(and(eq(examQuestionGroups.examSetId, set.id), eq(examQuestionGroups.position, gi + 1))))[0].id;
+      for (const q of g.questions) {
+        position++;
+        await db.insert(examQuestions).values({
+          examSetId: set.id,
+          position,
+          groupId,
+          curriculumRef: q.curriculumRef ?? null,
+          rubric: q.rubric ?? null,
+          section: q.section,
+          skill: q.skill,
+          type: q.type,
+          prompt: q.prompt,
+          options: q.options ?? null,
+          answer: q.type === "MCQ" ? { correctIndex: q.correctIndex } : q.type === "TEXT" ? { accepted: q.accepted } : {},
+          explanationVi: q.explanationVi,
+          points: q.points ?? 1,
+        });
+      }
+    }
+    const setFill: Record<string, unknown> = { plannedQuestions: total };
+    if (set.status === "DRAFT") setFill.status = "IN_REVIEW";
+    await db.update(examSets).set(setFill).where(eq(examSets.id, set.id));
+    add({ area: "Bộ đề", action: "thêm mới", key: `${e.code}: ${position} câu hỏi` });
+  }
+
+  // ── Sửa lỗi đã xác định (chỉ khi còn nguyên văn bản cũ) ───────────
+  for (const f of CONTENT_FIXES) {
+    if (f.kind === "exam_question") {
+      const [q] = await db
+        .select({ id: examQuestions.id, prompt: examQuestions.prompt, explanationVi: examQuestions.explanationVi })
+        .from(examQuestions)
+        .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+        .where(and(eq(examSets.code, f.examSet), eq(examQuestions.position, f.position)))
+        .limit(1);
+      if (!q) continue;
+      const cur = q[f.field];
+      if (cur === f.from) {
+        await db.update(examQuestions).set({ [f.field]: f.to }).where(eq(examQuestions.id, q.id));
+        add({ area: "Sửa lỗi", action: "sửa lỗi", key: f.id, detail: `${f.examSet} câu ${f.position}` });
+      } else if (cur !== f.to) add({ area: "Sửa lỗi", action: "bỏ qua (đã được chỉnh sửa)", key: f.id });
+    } else {
+      const [row] = await db.select({ id: stories.id, exercises: stories.exercises }).from(stories).where(eq(stories.slug, f.story)).limit(1);
+      if (!row?.exercises) continue;
+      let hit: "fixed" | "custom" | "done" | null = null;
+      const map = <T extends { id: string; prompt: string; explanationVi?: string }>(items: T[]) =>
+        items.map((it) => {
+          if (it.id !== f.item) return it;
+          const cur = it[f.field];
+          if (cur === f.from) {
+            hit = "fixed";
+            return { ...it, [f.field]: f.to };
+          }
+          hit = cur === f.to ? "done" : "custom";
+          return it;
+        });
+      const next = { ...row.exercises, comprehension: map(row.exercises.comprehension), vocabulary: map(row.exercises.vocabulary) };
+      if (hit === "fixed") {
+        await db.update(stories).set({ exercises: next }).where(eq(stories.id, row.id));
+        add({ area: "Sửa lỗi", action: "sửa lỗi", key: f.id, detail: `${f.story} / ${f.item}` });
+      } else if (hit === "custom") add({ area: "Sửa lỗi", action: "bỏ qua (đã được chỉnh sửa)", key: f.id });
+    }
+  }
+
+  // ── Từ điển: bộ biên soạn (125 mục) – thêm mục thiếu, điền ô trống ──
+  for (const [headword, pos, ipaUk, ipaUs, meaningVi, definitionEn, example, grade] of DICTIONARY_SEED) {
+    const values = { headword, partOfSpeech: pos, ipaUk, ipaUs, meaningVi, definitionEn, example, grade };
+    const [found] = await db
+      .select()
+      .from(dictionaryEntries)
+      .where(and(sql`lower(${dictionaryEntries.headword}) = ${headword.toLowerCase()}`, eq(dictionaryEntries.partOfSpeech, pos)))
+      .limit(1);
+    if (!found) {
+      await db.insert(dictionaryEntries).values(values);
+      add({ area: "Từ điển", action: "thêm mới", key: `${headword} (${pos})` });
+      continue;
+    }
+    const fill: Record<string, unknown> = {};
+    for (const [k, v] of Object.entries(values)) if (empty(found[k as keyof typeof found]) && !empty(v)) fill[k] = v;
+    if (Object.keys(fill).length) {
+      await db.update(dictionaryEntries).set(fill).where(eq(dictionaryEntries.id, found.id));
+      add({ area: "Từ điển", action: "điền ô trống", key: `${headword} (${pos})`, detail: Object.keys(fill).join(", ") });
+    }
+  }
+  // Bộ Oxford 3000 – trình nhập vốn chỉ thêm mục thiếu & điền ô trống (không ghi đè)
+  const ox = await importVocabulary(db, OXFORD_3000 as VocabRow[], "oxford3000");
+  report.vocabulary = { inserted: ox.inserted, filled: ox.filled, enriched: ox.enriched, unchanged: ox.unchanged };
+}
+
+export function formatReport(r: ContentReport): string {
+  const lines: string[] = [];
+  lines.push(r.dryRun ? "══ XEM TRƯỚC (dry-run) – CHƯA ghi gì vào cơ sở dữ liệu ══" : "══ ĐÃ CẬP NHẬT HỌC LIỆU ══");
+  const real = r.changes.filter((c) => !c.action.startsWith("bỏ qua"));
+  const skipped = r.changes.filter((c) => c.action.startsWith("bỏ qua"));
+  if (!real.length) lines.push("• Học liệu đã đầy đủ – không có thay đổi.");
+  for (const c of real) lines.push(`• [${c.area}] ${c.action}: ${c.key}${c.detail ? ` – ${c.detail}` : ""}`);
+  for (const c of skipped) lines.push(`• [${c.area}] ${c.action}: ${c.key} – giữ nguyên bản đã chỉnh`);
+  const v = r.vocabulary;
+  lines.push(`• [Từ vựng Oxford 3000] thêm ${v.inserted}, điền ô trống ${v.filled}, bổ sung CEFR ${v.enriched}, giữ nguyên ${v.unchanged}`);
+  lines.push("Không thay đổi: tài khoản, mật khẩu, phân quyền, lớp học, điểm số, tiến độ, bản ghi âm.");
+  return lines.join("\n");
+}

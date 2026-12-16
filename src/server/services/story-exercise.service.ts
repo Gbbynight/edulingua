@@ -124,9 +124,12 @@ async function classStudentIds(db: DB, classId: string) {
 }
 
 async function assertStudentInClass(db: DB, teacherId: string, classId: string, studentId: string) {
-  const cls = await getTeacherClass(db, teacherId, classId);
-  if (!UUID_RE.test(studentId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy học sinh trong lớp.");
-  const [m] = await db.select({ id: classMembers.studentId }).from(classMembers).where(and(eq(classMembers.classId, cls.id), eq(classMembers.studentId, studentId))).limit(1);
+  if (!UUID_RE.test(studentId) || !UUID_RE.test(classId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy học sinh trong lớp.");
+  // Song song: quyền với lớp + học sinh thuộc lớp (lớp được kiểm tra trước khi dùng kết quả)
+  const [cls, [m]] = await Promise.all([
+    getTeacherClass(db, teacherId, classId),
+    db.select({ id: classMembers.studentId }).from(classMembers).where(and(eq(classMembers.classId, classId), eq(classMembers.studentId, studentId))).limit(1),
+  ]);
   if (!m) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy học sinh trong lớp.");
   return cls;
 }
@@ -174,13 +177,15 @@ export function summarize(p: ProgressRow | undefined, atts: AttemptLite[], rec: 
 
 /** Bảng kết quả đọc truyện của cả lớp – số liệu thực tế từ CSDL. */
 export async function classStoryReport(db: DB, teacherId: string, classId: string) {
-  const cls = await getTeacherClass(db, teacherId, classId);
-  const ids = await classStudentIds(db, cls.id);
-  const storyList = await db
-    .select({ id: stories.id, slug: stories.slug, title: stories.title, readingLevel: stories.readingLevel, imageKey: stories.imageKey, hasExercises: sql<boolean>`${stories.exercises} is not null` })
-    .from(stories)
-    .where(eq(stories.status, "PUBLISHED"))
-    .orderBy(asc(stories.readingLevel), asc(stories.title));
+  const [cls, ids, storyList] = await Promise.all([
+    getTeacherClass(db, teacherId, classId),
+    UUID_RE.test(classId) ? classStudentIds(db, classId) : Promise.resolve([] as string[]),
+    db
+      .select({ id: stories.id, slug: stories.slug, title: stories.title, readingLevel: stories.readingLevel, imageKey: stories.imageKey, hasExercises: sql<boolean>`${stories.exercises} is not null` })
+      .from(stories)
+      .where(eq(stories.status, "PUBLISHED"))
+      .orderBy(asc(stories.readingLevel), asc(stories.title)),
+  ]);
   if (!ids.length) return { cls, stories: storyList.map((s) => ({ ...s, completionRate: 0, avgLatestPct: null as number | null })), students: [] };
   const [studentRows, prog, recs, atts] = await Promise.all([
     db.select({ id: users.id, fullName: users.fullName }).from(users).where(inArray(users.id, ids)).orderBy(asc(users.fullName)),
@@ -233,8 +238,7 @@ export async function classStoryReport(db: DB, teacherId: string, classId: strin
 
 /** Chi tiết một học sinh với một truyện: bản ghi đọc, các lượt bài tập (kể cả đáp án đúng/sai), nhận xét. */
 export async function studentStoryDetail(db: DB, teacherId: string, classId: string, studentId: string, slug: string) {
-  const cls = await assertStudentInClass(db, teacherId, classId, studentId);
-  const [s] = await db.select().from(stories).where(eq(stories.slug, slug)).limit(1);
+  const [cls, [s]] = await Promise.all([assertStudentInClass(db, teacherId, classId, studentId), db.select().from(stories).where(eq(stories.slug, slug)).limit(1)]);
   if (!s) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy truyện.");
   const [[student], recs, atts, [prog]] = await Promise.all([
     db.select({ id: users.id, fullName: users.fullName }).from(users).where(eq(users.id, studentId)).limit(1),

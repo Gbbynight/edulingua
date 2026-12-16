@@ -20,14 +20,13 @@ export default async function ClassResultsPage({ params, searchParams }: { param
   const { classId } = await params;
   const user = await requireRole(["TEACHER"], `/teacher/classes/${classId}/results`);
   const db = getDb();
-  let cls;
+  let cls, exams;
   try {
-    cls = (await getTeacherClass(db, user.id, classId)).cls;
+    [{ cls }, exams] = await Promise.all([getTeacherClass(db, user.id, classId), listReportableExams(db)]);
   } catch (e) {
     if (e instanceof ApiError && e.status === 404) notFound();
     throw e;
   }
-  const exams = await listReportableExams(db);
   const sp = await searchParams;
   const preferred = exams.find((e) => e.grade === cls.grade) ?? exams[0];
   const code = exams.find((e) => e.code === sp.exam)?.code ?? preferred?.code;

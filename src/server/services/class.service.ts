@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { randomBytes } from "node:crypto";
 import { and, asc, count, desc, eq, gt, inArray, sql } from "drizzle-orm";
 import type { z } from "zod";
@@ -47,30 +48,30 @@ export async function listTeacherClasses(db: DB, teacherId: string) {
  * Lấy lớp trong phạm vi giáo viên. Lớp không tồn tại HOẶC thuộc giáo viên khác
  * đều trả 404 để không làm lộ thông tin lớp của người khác.
  */
-export async function getTeacherClass(db: DB, teacherId: string, classId: string) {
+/**
+ * Lớp của giáo viên (404 nếu không phải lớp mình). 3 truy vấn chạy song song (1 lượt đi–về);
+ * dữ liệu chỉ được trả về SAU khi đã xác nhận quyền sở hữu lớp. Dùng chung trong một lượt tải trang (React cache).
+ */
+export const getTeacherClass = cache(async function getTeacherClass(db: DB, teacherId: string, classId: string) {
   if (!/^[0-9a-f-]{36}$/i.test(classId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy lớp.");
-  const [cls] = await db
-    .select()
-    .from(classes)
-    .where(and(eq(classes.id, classId), eq(classes.teacherId, teacherId)))
-    .limit(1);
+  const [[cls], members, tasks] = await Promise.all([
+    db
+      .select()
+      .from(classes)
+      .where(and(eq(classes.id, classId), eq(classes.teacherId, teacherId)))
+      .limit(1),
+    db
+      .select({ id: users.id, fullName: users.fullName, email: users.email, grade: users.grade, level: users.level, joinedAt: classMembers.joinedAt })
+      .from(classMembers)
+      .innerJoin(users, eq(users.id, classMembers.studentId))
+      .where(eq(classMembers.classId, classId))
+      .orderBy(asc(users.fullName)),
+    db.select().from(assignments).where(eq(assignments.classId, classId)).orderBy(desc(assignments.dueAt)),
+  ]);
   if (!cls) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy lớp.");
 
-  const members = await db
-    .select({ id: users.id, fullName: users.fullName, email: users.email, grade: users.grade, level: users.level, joinedAt: classMembers.joinedAt })
-    .from(classMembers)
-    .innerJoin(users, eq(users.id, classMembers.studentId))
-    .where(eq(classMembers.classId, classId))
-    .orderBy(asc(users.fullName));
-
-  const tasks = await db
-    .select()
-    .from(assignments)
-    .where(eq(assignments.classId, classId))
-    .orderBy(desc(assignments.dueAt));
-
   return { cls, members, assignments: tasks };
-}
+});
 
 export async function joinClassByCode(db: DB, studentId: string, code: string) {
   const [cls] = await db

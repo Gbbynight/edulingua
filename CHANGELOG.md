@@ -1,5 +1,25 @@
 # CHANGELOG
 
+## [0.8.4] – 16/12/2026 – An toàn dữ liệu & triển khai thực tế
+### An toàn dữ liệu khi cập nhật
+- **Sửa lỗi nghiêm trọng của `db:seed`**: trước đây chạy lại sẽ **ghi đè** mật khẩu, vai trò, trạng thái, họ tên của tài khoản mẫu; đặt lại giáo viên phụ trách/bỏ lưu trữ lớp mẫu; ghi đè chủ đề nói, truyện, mục từ điển, bộ đề (kể cả trạng thái xuất bản) và **xóa câu hỏi “thừa”** của bộ đề – thao tác có thể xóa dây chuyền bài làm của học sinh.
+- Tách riêng:
+  - `db:seed` / `db:seed:accounts` – tài khoản & lớp mẫu **chỉ thêm khi chưa có**; production bị chặn nếu không đặt `SEED_DEMO_PASSWORD`.
+  - `db:update-content` – chỉ học liệu: thêm mục thiếu, điền ô trống, bổ sung dẫn chứng, sửa **7 lỗi đã xác định** (`content-fixes.ts`) **chỉ khi CSDL còn nguyên văn bản cũ**; nội dung GV/quản trị đã sửa → “bỏ qua (đã được chỉnh sửa)”. Không xóa, không đổi trạng thái xuất bản. Chạy trong một giao dịch: lỗi giữa chừng → hủy toàn bộ. Ghi nhật ký `content.update`.
+  - `db:update-content:dry` (`--dry-run`) – xem trước chính xác những gì sẽ đổi, không ghi gì.
+- `db:migration-check` – diễn tập migration trên bản sao: so số dòng + mã băm từng cột của mọi bảng trước/sau.
+- Diễn tập thật migration 0007 trên CSDL v0.8.2 có dữ liệu sử dụng: 22/22 bảng giữ nguyên (`docs/MIGRATION-REHEARSAL-v0.8.3.md`).
+- Nhận xét sao cũ (trước v0.8.3) hiển thị “x/5 sao (đánh giá trước v0.8.3)” thay vì “Rubric –”.
+### Hiệu năng (đo thực tế – `docs/PERFORMANCE.md`)
+- Đo website thật: 1 truy vấn `select 1` mất **1,49–1,64 giây** (5 lần) → mở kết nối mới tới CSDL ở vùng khác (~250 ms/lượt đi–về). Website đang chạy bản cũ hơn v0.8.2.
+- Giữ kết nối CSDL rảnh 5 phút (trước: 10 giây), keep-alive, tự phục hồi khi pooler đóng kết nối.
+- Giảm lượt đi–về nối tiếp: Kết quả bài thi lớp 13 → 4; Trang lớp 6 → 3; Kết quả đọc truyện 5 → 3; Chi tiết đọc truyện 5 → 3 (quyền giáo viên vẫn kiểm tra trước khi trả dữ liệu).
+- `/api/v1/health` thêm `version`; `?detail=1` cho vùng hàm, vùng CSDL, thời gian lấy kết nối và từng lượt đi–về.
+### Tài liệu
+- `docs/BACKUP-RESTORE.md` (sao lưu/diễn tập/khôi phục từng bước, Windows & macOS), viết lại `SETUP-SUPABASE-STORAGE.md`, `SETUP-AZURE-SPEECH.md` cho người không chuyên; quy trình nâng cấp trong `DEPLOYMENT.md`.
+### Kiểm thử
+- Thêm `content-update-safety.test.ts` (7 ca): dấu vân tay md5 mọi bảng người dùng không đổi sau `update-content` và `db:seed`; dry-run không ghi; giữ nội dung GV đã sửa; idempotent; chặn seed trên production; lỗi giữa chừng hủy toàn bộ.
+
 ## [0.8.3] – 16/12/2026 – Sửa lỗi trạng thái đọc, giao diện bài tập, rubric kể lại, triển khai
 ### Sửa lỗi
 - **Giáo viên thấy “Chưa mở truyện” dù học sinh đã nộp bài**: nguyên nhân – tiến độ đọc chỉ được tạo khi nghe audio/ghi âm, đọc thầm và nộp bài không được ghi. Nay: mở trang truyện, đọc thầm (câu hiện ≥ 90% trong 2,5 giây) và nộp bài đều cập nhật; trạng thái tính từ dữ liệu thật: *Chưa bắt đầu / Đã mở truyện / Đang đọc / Đã đọc hết*. Migration `0007` điền `opened_at` cho dữ liệu cũ (không xóa dữ liệu).

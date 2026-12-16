@@ -87,7 +87,7 @@ export default async function StudentStory({ params }: { params: Promise<{ class
               {a.retellText ? <p className="whitespace-pre-line text-sm leading-relaxed" lang="en" data-testid="retell-view">{a.retellText}</p> : <p className="text-sm text-ink-muted">(không viết)</p>}
               {a.hasRetellAudio && <audio controls preload="none" src={`/api/v1/teacher/classes/${classId}/story-attempts/${a.id}/retell-audio`} className="h-9" data-testid="retell-audio-teacher"><track kind="captions" /></audio>}
             </div>
-            <StoryReviewForm classId={classId} attemptId={a.id} initial={a.reviewedAt ? { rubric: a.teacherRubric, comment: a.teacherComment ?? "", reviewer: a.reviewerName, at: String(a.reviewedAt) } : undefined} />
+            <StoryReviewForm classId={classId} attemptId={a.id} initial={a.reviewedAt ? { rubric: a.teacherRubric, rating: a.teacherRating, comment: a.teacherComment ?? "", reviewer: a.reviewerName, at: String(a.reviewedAt) } : undefined} />
           </article>
         ))}
       </section>

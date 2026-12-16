@@ -1,4 +1,4 @@
-import { and, asc, desc, eq, inArray } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { classMembers, classes, examAttempts, examQuestions, examSets, users } from "../db/schema";
 import { ApiError } from "../http";
@@ -10,10 +10,13 @@ import { summarizeClassResults, type StudentAttemptRow } from "@/lib/class-repor
 
 /** Các đề làm được (để giáo viên chọn xem kết quả). */
 export async function listReportableExams(db: DB) {
-  const sets = await db.select().from(examSets).orderBy(asc(examSets.code));
-  const counts = await db.select({ setId: examQuestions.examSetId, id: examQuestions.id }).from(examQuestions);
+  const [sets, counts] = await Promise.all([
+    db.select().from(examSets).orderBy(asc(examSets.code)),
+    db.select({ setId: examQuestions.examSetId, n: sql<number>`count(*)::int` }).from(examQuestions).groupBy(examQuestions.examSetId),
+  ]);
+  const bySet = new Map(counts.map((c) => [c.setId, c.n]));
   return sets
-    .map((s) => ({ ...s, questionCount: counts.filter((c) => c.setId === s.id).length }))
+    .map((s) => ({ ...s, questionCount: bySet.get(s.id) ?? 0 }))
     .filter((s) => isTakeable(s.status, s.questionCount));
 }
 
@@ -22,14 +25,14 @@ export async function listReportableExams(db: DB) {
  * Chỉ tính các lượt đã NỘP của học sinh đang là thành viên lớp.
  */
 export async function getClassExamReport(db: DB, teacherId: string, classId: string, examCode: string) {
-  const { cls, members } = await getTeacherClass(db, teacherId, classId);
-  const [set] = await db.select().from(examSets).where(eq(examSets.code, examCode)).limit(1);
-  if (!set) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bộ đề.");
-  const questions = await db.select().from(examQuestions).where(eq(examQuestions.examSetId, set.id)).orderBy(asc(examQuestions.position));
-
-  const memberIds = members.map((m) => m.id);
-  const attempts = memberIds.length
-    ? await db
+  // Một lượt đi–về: lớp (kiểm tra quyền), bộ đề, câu hỏi, bài làm của thành viên lớp – chạy song song.
+  // Quyền vẫn được kiểm tra trước khi trả dữ liệu (getTeacherClass ném 404 → Promise.all dừng, không trả gì).
+  const setIdByCode = db.select({ id: examSets.id }).from(examSets).where(eq(examSets.code, examCode));
+  const [{ cls, members }, [set], questions, attempts] = await Promise.all([
+    getTeacherClass(db, teacherId, classId),
+    db.select().from(examSets).where(eq(examSets.code, examCode)).limit(1),
+    db.select().from(examQuestions).where(inArray(examQuestions.examSetId, setIdByCode)).orderBy(asc(examQuestions.position)),
+    db
         .select({
           id: examAttempts.id,
           userId: examAttempts.userId,
@@ -42,9 +45,16 @@ export async function getClassExamReport(db: DB, teacherId: string, classId: str
           gradingStatus: examAttempts.gradingStatus,
         })
         .from(examAttempts)
-        .where(and(eq(examAttempts.examSetId, set.id), eq(examAttempts.status, "SUBMITTED"), inArray(examAttempts.userId, memberIds)))
-        .orderBy(desc(examAttempts.submittedAt))
-    : [];
+        .where(
+          and(
+            inArray(examAttempts.examSetId, setIdByCode),
+            eq(examAttempts.status, "SUBMITTED"),
+            inArray(examAttempts.userId, db.select({ id: classMembers.studentId }).from(classMembers).where(eq(classMembers.classId, classId))),
+          ),
+        )
+        .orderBy(desc(examAttempts.submittedAt)),
+  ]);
+  if (!set) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bộ đề.");
 
   const rows: StudentAttemptRow[] = members.map((m) => {
     const mine = attempts.filter((a) => a.userId === m.id);
@@ -110,13 +120,16 @@ export async function hsgAssignmentProgress(db: DB, assignmentsList: { id: strin
   const hsg = assignmentsList.filter((a) => a.module === "HSG" && a.resourceRef);
   if (!hsg.length) return out;
   const codes = [...new Set(hsg.map((a) => a.resourceRef as string))];
-  const sets = await db.select({ id: examSets.id, code: examSets.code }).from(examSets).where(inArray(examSets.code, codes));
-  const attempts = memberIds.length
-    ? await db
-        .select({ userId: examAttempts.userId, setId: examAttempts.examSetId, submittedAt: examAttempts.submittedAt })
-        .from(examAttempts)
-        .where(and(eq(examAttempts.status, "SUBMITTED"), inArray(examAttempts.userId, memberIds), inArray(examAttempts.examSetId, sets.map((s) => s.id).length ? sets.map((s) => s.id) : ["00000000-0000-0000-0000-000000000000"])))
-    : [];
+  // 1 lượt đi–về: bộ đề & bài làm (lọc bộ đề bằng truy vấn con) chạy song song
+  const [sets, attempts] = await Promise.all([
+    db.select({ id: examSets.id, code: examSets.code }).from(examSets).where(inArray(examSets.code, codes)),
+    memberIds.length
+      ? db
+          .select({ userId: examAttempts.userId, setId: examAttempts.examSetId, submittedAt: examAttempts.submittedAt })
+          .from(examAttempts)
+          .where(and(eq(examAttempts.status, "SUBMITTED"), inArray(examAttempts.userId, memberIds), inArray(examAttempts.examSetId, db.select({ id: examSets.id }).from(examSets).where(inArray(examSets.code, codes)))))
+      : Promise.resolve([] as { userId: string; setId: string; submittedAt: Date | null }[]),
+  ]);
   for (const a of hsg) {
     const setId = sets.find((s) => s.code === a.resourceRef)?.id;
     const doneUsers = new Set(attempts.filter((t) => t.setId === setId && t.submittedAt && t.submittedAt >= a.createdAt).map((t) => t.userId));

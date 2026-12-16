@@ -72,3 +72,15 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R6 | Rubric kể lại 4 tiêu chí, sửa nhận xét, xuất Excel | `StoryReviewForm.tsx`, `story-report-export.ts` | ✅ | integration + E2E |
 | R7 | Hướng dẫn Supabase Storage, Azure Speech | `docs/SETUP-*.md` | ✅ tài liệu; 🟡 chưa thử với tài khoản thật | – |
 | R8 | Phân quyền 3 vai trò, giao diện 360/390/768/1366px | `e2e/access-responsive.spec.ts` | ✅ | E2E |
+
+## Bổ sung v0.8.4 – An toàn dữ liệu & triển khai
+| Mã | Yêu cầu | Vị trí | Trạng thái | Kiểm thử |
+|---|---|---|---|---|
+| D1 | Tách seed tài khoản mẫu và cập nhật học liệu | `src/server/db/seed.ts`, `update-content.ts` | ✅ | integration `content-update-safety` |
+| D2 | `npm run db:update-content` (dẫn chứng, sửa lỗi đã xác định) | `update-content.ts`, `content-fixes.ts` | ✅ | integration |
+| D3 | Không thay đổi tài khoản, mật khẩu, quyền, lớp, điểm, tiến độ, bản ghi âm, nội dung GV đã sửa | như trên | ✅ | integration (md5 từng bảng) + diễn tập |
+| D4 | Dry-run | `db:update-content:dry` | ✅ | integration |
+| D5 | Hướng dẫn sao lưu/khôi phục trước migration | `docs/BACKUP-RESTORE.md` | ✅ (đã diễn tập thật) | thủ công |
+| D6 | Kiểm tra migration v0.8.3 trên bản sao | `npm run db:migration-check`, `docs/MIGRATION-REHEARSAL-v0.8.3.md` | ✅ trên bản sao v0.8.2; 🟡 chưa chạy production (chờ đồng ý) | thủ công |
+| D7 | Đo & tối ưu tốc độ Vercel | `docs/PERFORMANCE.md`, `client.ts`, các service GV | ✅ trong mã; 🟡 cần đặt vùng Vercel trùng Supabase | đo thực tế + toàn bộ kiểm thử |
+| D8 | Hướng dẫn Supabase Storage, Azure cho người không chuyên | `docs/SETUP-*.md` | ✅ tài liệu; 🟡 chưa thử với tài khoản thật | – |

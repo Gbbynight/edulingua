@@ -82,7 +82,11 @@ Mật khẩu mặc định: `EduLingua@2026` (đổi bằng biến `SEED_DEMO_PA
 | `npm test` | Unit + Integration (dùng `TEST_DATABASE_URL`, **xóa sạch** CSDL test) |
 | `npm run test:e2e` | Playwright E2E (cần `npm run build` trước; tự khởi động server cổng 3100 trên CSDL test) |
 | `npm run db:generate` | Sinh migration khi đổi `src/server/db/schema.ts` |
-| `npm run db:migrate`, `db:seed`, `db:reset` | Migration / dữ liệu mẫu / làm lại CSDL dev |
+| `npm run db:migrate` | Chạy migration (sao lưu trước – `docs/BACKUP-RESTORE.md`) |
+| `npm run db:migration-check` | Diễn tập migration trên **bản sao** CSDL (`REHEARSAL_DATABASE_URL`), chứng minh không mất dữ liệu |
+| `npm run db:update-content:dry` / `db:update-content` | Xem trước / cập nhật học liệu – **không** đụng tài khoản, lớp, điểm, tiến độ, bản ghi âm, nội dung GV đã sửa |
+| `npm run db:seed` (`db:seed:accounts`) | Máy dev: tài khoản & lớp mẫu (**chỉ thêm khi chưa có**) + học liệu |
+| `npm run db:reset` | Xóa sạch & làm lại CSDL **dev** (không dùng trên production) |
 
 Nếu máy đã có sẵn Chromium khác phiên bản Playwright: `PW_CHROMIUM_EXECUTABLE=/đường/dẫn/chrome npm run test:e2e`.
 
@@ -96,6 +100,8 @@ Nếu máy đã có sẵn Chromium khác phiên bản Playwright: `PW_CHROMIUM_E
 - [docs/ACCEPTANCE-CRITERIA.md](docs/ACCEPTANCE-CRITERIA.md) – tiêu chí nghiệm thu
 - [docs/TEST-REPORT.md](docs/TEST-REPORT.md) – báo cáo kiểm thử
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) – triển khai máy chủ
+- [docs/BACKUP-RESTORE.md](docs/BACKUP-RESTORE.md) – sao lưu, diễn tập & khôi phục CSDL trước migration
+- [docs/PERFORMANCE.md](docs/PERFORMANCE.md) – tốc độ trên Vercel: số liệu đo & cách khắc phục
 - [docs/SETUP-SUPABASE-STORAGE.md](docs/SETUP-SUPABASE-STORAGE.md) – cấu hình lưu trữ file trên Vercel (từng bước)
 - [docs/SETUP-AZURE-SPEECH.md](docs/SETUP-AZURE-SPEECH.md) – cấu hình chấm phát âm Azure (từng bước)
 - [CHANGELOG.md](CHANGELOG.md)

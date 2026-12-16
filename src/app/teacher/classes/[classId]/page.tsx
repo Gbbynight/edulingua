@@ -20,14 +20,13 @@ export default async function ClassPage({ params }: { params: Promise<{ classId:
   const { classId } = await params;
   const user = await requireRole(["TEACHER"], `/teacher/classes/${classId}`);
   const db = getDb();
-  let data;
+  let data, topics, stories, exams;
   try {
-    data = await getTeacherClass(db, user.id, classId);
+    [data, topics, stories, exams] = await Promise.all([getTeacherClass(db, user.id, classId), listSpeakingTopics(db), listStories(db), listExamSets(db)]);
   } catch (e) {
     if (e instanceof ApiError && e.status === 404) notFound();
     throw e;
   }
-  const [topics, stories, exams] = await Promise.all([listSpeakingTopics(db), listStories(db), listExamSets(db)]);
   const resources = {
     SPEAKING: topics.map((t) => ({ value: t.slug, label: t.titleEn })),
     STORIES: stories.map((s) => ({ value: s.slug, label: s.title })),

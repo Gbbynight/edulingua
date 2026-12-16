@@ -1,46 +1,75 @@
-# Cấu hình Azure Speech (chấm phát âm) cho EduLingua (từng bước)
+# Hướng dẫn cấu hình Azure Speech (chấm phát âm) – dành cho người không chuyên
 
-EduLingua dùng **Azure AI Speech – Pronunciation Assessment** để chấm phát âm theo từ, âm tiết, âm vị IPA.
-Khi chưa cấu hình, học sinh vẫn ghi âm và nghe lại được, nhưng **không có điểm** (hệ thống không tạo điểm giả).
+**Mục đích:** bật chức năng **chấm điểm phát âm** (điểm từng từ, từng âm IPA) cho học sinh.
+Khi chưa cấu hình: học sinh vẫn ghi âm và nghe lại được, nhưng **không có điểm** – website không bao giờ tự tạo điểm giả.
+**Thời gian:** khoảng 20 phút. **Cần:** tài khoản Microsoft và tài khoản Azure (có thể phải nhập thẻ để xác minh, kể cả khi dùng gói miễn phí).
 
-## Bước 1 – Tạo tài nguyên Speech
-1. Đăng nhập https://portal.azure.com (cần tài khoản Azure; tài khoản giáo dục/miễn phí đều được).
-2. **Create a resource** → tìm **Speech** (Azure AI services → *Speech service*) → **Create**.
+## Giải thích vài từ
+| Từ | Nghĩa |
+|---|---|
+| Azure | Dịch vụ đám mây của Microsoft |
+| Speech (Azure AI Speech) | Dịch vụ nhận dạng & chấm phát âm |
+| Resource | "Một dịch vụ" bạn tạo trong Azure |
+| Key | Mật khẩu để website gọi dịch vụ. **Tuyệt mật** |
+| Region | Vùng đặt dịch vụ – chọn gần Việt Nam |
+| F0 / S0 | Gói miễn phí (giới hạn) / gói trả theo mức dùng |
+
+## Chuẩn bị
+- [ ] Đăng nhập được https://portal.azure.com
+- [ ] Tài khoản Vercel quản lý website
+- [ ] File ghi chép cá nhân để chép **KEY 1** và **Region**
+
+---
+
+## Bước 1 – Tạo dịch vụ Speech
+1. Mở https://portal.azure.com → ô tìm kiếm trên cùng gõ **Speech** → chọn **Speech services** (thuộc *Azure AI services*).
+2. Bấm **+ Create**.
 3. Điền:
-   - **Subscription / Resource group**: chọn hoặc tạo mới, ví dụ `rg-edulingua`.
-   - **Region**: **Southeast Asia** (`southeastasia`) – gần Việt Nam, giảm độ trễ.
-   - **Name**: ví dụ `edulingua-speech`.
-   - **Pricing tier**: **Free F0** để thử nghiệm (có hạn mức giờ âm thanh miễn phí mỗi tháng) hoặc **Standard S0** khi dùng chính thức. Xem bảng giá hiện hành trên trang giá Azure Speech trước khi chọn.
-4. **Review + create** → **Create** → chờ triển khai xong → **Go to resource**.
+   - **Subscription**: gói Azure của bạn.
+   - **Resource group**: bấm *Create new* → gõ `rg-edulingua`.
+   - **Region**: **Southeast Asia** (gần Việt Nam nhất).
+   - **Name**: `edulingua-speech` (nếu báo trùng, thêm số, ví dụ `edulingua-speech-01`).
+   - **Pricing tier**: **Free F0** để thử; khi dùng chính thức với cả trường chọn **Standard S0**. Xem bảng giá Azure Speech trước khi chọn S0.
+4. Bấm **Review + create** → **Create**. Chờ thông báo *Your deployment is complete* → **Go to resource**.
 
 ## Bước 2 – Lấy khóa và vùng
-Trong tài nguyên vừa tạo → **Keys and Endpoint** → sao chép **KEY 1** và **Location/Region** (ví dụ `southeastasia`).
-Khóa là bí mật: chỉ đặt ở biến môi trường máy chủ, không đưa vào mã nguồn/GitHub, không dùng `NEXT_PUBLIC_*`.
+1. Trong dịch vụ vừa tạo → menu trái **Keys and Endpoint** (thuộc *Resource Management*).
+2. Bấm biểu tượng sao chép cạnh **KEY 1** → dán vào file ghi chép.
+3. Chép **Location/Region** – dạng chữ thường không dấu cách, ví dụ `southeastasia`.
 
-## Bước 3 – Khai báo biến môi trường
-Trên Vercel (Settings → Environment Variables) hoặc file `.env` của máy chủ:
+⚠️ Không gửi khóa qua tin nhắn, không dán vào mã nguồn/GitHub. Nếu nghi lộ khóa: bấm **Regenerate Key 1** rồi cập nhật lại Vercel.
 
-| Tên biến | Giá trị |
-|---|---|
-| `AI_SPEECH_PROVIDER` | `azure` |
-| `AI_SPEECH_API_KEY` | KEY 1 |
-| `AI_SPEECH_REGION` | `southeastasia` |
-| `PRONUNCIATION_DAILY_LIMIT_PER_USER` | ví dụ `100` (lượt chấm / học sinh / 24 giờ) |
-| `PRONUNCIATION_MONTHLY_LIMIT` | ví dụ `20000` (tổng lượt / tháng toàn trường – kiểm soát chi phí) |
+## Bước 3 – Nhập cấu hình vào Vercel
+Vercel → dự án EduLingua → **Settings** → **Environment Variables** → thêm (tích **Production**):
 
-Redeploy (Vercel) hoặc khởi động lại máy chủ.
+| Key (gõ chính xác) | Value | Ý nghĩa |
+|---|---|---|
+| `AI_SPEECH_PROVIDER` | `azure` | Dùng Azure |
+| `AI_SPEECH_API_KEY` | KEY 1 | Khóa |
+| `AI_SPEECH_REGION` | `southeastasia` | Vùng – phải **đúng** vùng ở Bước 2 |
+| `PRONUNCIATION_DAILY_LIMIT_PER_USER` | `100` | Tối đa lượt chấm/học sinh/ngày |
+| `PRONUNCIATION_MONTHLY_LIMIT` | `20000` | Tối đa lượt chấm/tháng cả trường – **kiểm soát chi phí** |
 
-## Bước 4 – Kiểm tra bằng khóa thật
-1. Trang Từ điển: khung trạng thái chuyển thành **“Chấm phát âm: đã bật”**.
-2. Kiểm tra trực tiếp bằng dòng lệnh (máy có mã nguồn + `.env`):
+Sau đó **Deployments → ⋯ → Redeploy**, chờ **Ready**.
+
+## Bước 4 – Kiểm tra
+1. Mở `https://<tên-miền>/api/v1/health` → thấy `"speech":"configured"`.
+2. Đăng nhập học sinh → **Từ điển** → khung trạng thái ghi **“Chấm phát âm: đã bật”**.
+3. Chọn một từ → **Chạm để Nói** → đọc rõ → phải thấy **vòng điểm %**, các âm IPA tô màu xanh/vàng/đỏ và mẹo khẩu hình.
+4. (Người phụ trách kỹ thuật) kiểm tra bằng dòng lệnh trên máy có mã nguồn và `.env` chứa 3 biến trên:
    ```
    npm run azure:check -- mau.wav "The water was too low." en-US
    ```
-   `mau.wav`: giọng người thật đọc đúng câu, định dạng WAV PCM 16 kHz mono (có thể lấy bằng cách ghi âm trên web rồi tải file nghe lại). Lệnh in điểm tổng, từng từ, từng âm vị do Azure trả về.
-3. Trên web: Từ điển → “Chạm để Nói” → ghi âm một từ → phải thấy vòng điểm %, các âm IPA tô màu, mẹo khẩu hình.
+   `mau.wav`: giọng người thật đọc đúng câu (WAV 16 kHz, mono).
 
-## Giới hạn & lưu ý
-- Mỗi bản ghi gửi chấm **tối đa 30 giây** (giới hạn của Azure cho chấm phát âm qua REST API). EduLingua tự dừng ghi âm câu ở 30 giây; bản ghi dài hơn được lưu nhưng không gửi chấm.
-- Thông báo lỗi trên web: khóa sai/hết hạn (401/403), hết hạn mức nhà cung cấp (429), mất mạng/quá thời gian → bản ghi vẫn lưu, bấm **“Chấm lại”** sau.
-- Hạn mức nội bộ (Bước 3) chặn trước khi gọi Azure; Admin xem số lượt đã dùng trong tháng ở trang Tổng quan.
-- Bản ghi âm gửi tới Azure để chấm rồi lưu (đã mã hóa) trong kho lưu trữ của trường; cần nêu trong thông báo quyền riêng tư gửi phụ huynh.
+## Gặp lỗi?
+| Thông báo trên website | Nguyên nhân | Cách sửa |
+|---|---|---|
+| Khóa không hợp lệ (401/403) | Sai KEY hoặc sai Region | Chép lại KEY 1; `AI_SPEECH_REGION` đúng vùng dịch vụ |
+| Hết hạn mức nhà cung cấp (429) | Gói F0 dùng hết hạn mức | Chờ sang tháng hoặc chuyển S0 |
+| Đã hết lượt chấm hôm nay/tháng này | Chạm giới hạn nội bộ ở Bước 3 | Tăng giới hạn nếu nhà trường đồng ý |
+| Bản ghi dài quá 30 giây | Azure chỉ chấm bản ghi ≤ 30 giây | Ghi ngắn hơn (website tự dừng ở 30 giây) |
+| Lỗi mạng/quá thời gian | Mạng chập chờn | Bản ghi **vẫn được lưu** – bấm **Chấm lại** sau |
+
+## Lưu ý quyền riêng tư
+Bản ghi được gửi tới Microsoft Azure để chấm, sau đó lưu (đã mã hóa) trong kho của trường. Nên nêu điều này trong thông báo gửi phụ huynh/học sinh trước khi bật.

@@ -1,6 +1,30 @@
 # TEST-REPORT – Báo cáo kiểm thử
 
-## Lần chạy mới nhất – v0.8.3 (16/12/2026)
+## Lần chạy mới nhất – v0.8.4 (16/12/2026)
+| Hạng mục | Kết quả |
+|---|---|
+| Lint, TypeScript strict, Build production | ✅ 0 lỗi, 0 cảnh báo |
+| Unit | ✅ 83/83 |
+| Integration | ✅ 69/69 (thêm `content-update-safety.test.ts` 7 ca: dữ liệu người dùng giữ nguyên tuyệt đối – so md5 từng bảng – sau `update-content` và `db:seed`; dry-run không ghi bảng nào; sửa đúng lỗi đã xác định, bỏ qua nội dung GV đã sửa, điền ô trống, vẫn 3.027 mục từ; chạy lại không đổi gì; chặn seed tài khoản trên production; lỗi giữa chừng → hủy toàn bộ) |
+| E2E | ✅ 36/36 |
+
+**Tổng: 188 ca, 188 đạt** (181 ca cũ chạy lại).
+
+**Diễn tập trên bản sao (thủ công, có số liệu):** `docs/MIGRATION-REHEARSAL-v0.8.3.md` – sao lưu/khôi phục 23/23 bảng giống hệt; migration 0007: 22/22 bảng giữ nguyên dữ liệu cũ; cập nhật học liệu: 14 bảng người dùng không đổi.
+
+**Đo hiệu năng:** `docs/PERFORMANCE.md` – website thật 1,49–1,64 s/truy vấn khi mở kết nối; trang Kết quả bài thi 13 → 4 lượt đi–về.
+
+Lỗi phát hiện ở đợt này:
+| # | Lỗi | Cách sửa |
+|---|---|---|
+| 32 | `db:seed` ghi đè mật khẩu/vai trò/trạng thái tài khoản, lớp, học liệu; xóa câu hỏi bộ đề (có thể xóa bài làm HS) | Tách seed tài khoản (chỉ thêm) & `db:update-content` (chỉ thêm/điền trống/sửa có điều kiện) |
+| 33 | Kết nối CSDL bị đóng sau 10 giây rảnh → mỗi lần chuyển trang mở lại kết nối (~1,5 s trên Vercel) | Giữ 5 phút, keep-alive, xử lý kết nối bị đóng |
+| 34 | Trang giáo viên chạy truy vấn nối tiếp (tối đa 13 lượt) | Chạy song song, vẫn kiểm tra quyền trước |
+| 35 | Nhận xét sao trước v0.8.3 hiển thị “Rubric –” | Hiển thị “x/5 sao (đánh giá trước v0.8.3)” |
+
+---
+
+## Lần chạy – v0.8.3 (16/12/2026)
 
 | Hạng mục | Kết quả |
 |---|---|

@@ -5,7 +5,7 @@ import { Save, Pencil } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { RUBRIC, type RetellRubric } from "@/lib/story-exercises";
 
-type Initial = { rubric: RetellRubric | null; comment: string; reviewer: string | null; at: string };
+type Initial = { rubric: RetellRubric | null; rating?: number | null; comment: string; reviewer: string | null; at: string };
 
 /** Rubric 4 tiêu chí (1–4) + nhận xét cho phần kể lại; chỉnh sửa được sau khi lưu. */
 export function StoryReviewForm({ classId, attemptId, initial }: { classId: string; attemptId: string; initial?: Initial }) {
@@ -42,7 +42,7 @@ export function StoryReviewForm({ classId, attemptId, initial }: { classId: stri
     return (
       <div className="flex flex-col gap-2 rounded-xl border border-violet-200 bg-violet-50 p-3 text-sm" data-testid="story-review-view">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="font-bold text-violet-900">Đã nhận xét{initial?.reviewer ? ` – ${initial.reviewer}` : ""} • Rubric {total ? `${total}/16` : "–"}</p>
+          <p className="font-bold text-violet-900">Đã nhận xét{initial?.reviewer ? ` – ${initial.reviewer}` : ""} • {total ? `Rubric ${total}/16` : initial?.rating ? `${initial.rating}/5 sao (đánh giá trước v0.8.3)` : "Rubric –"}</p>
           <button type="button" onClick={() => setEditing(true)} className="btn-ghost px-3 py-1.5 text-xs" data-testid="edit-review"><Pencil className="h-3.5 w-3.5" aria-hidden /> Sửa nhận xét</button>
         </div>
         {RUBRIC.every((c) => rubric[c.key]) && (
