@@ -50,16 +50,25 @@ function tx<T>(mode: IDBTransactionMode, fn: (s: IDBObjectStore) => IDBRequest<T
   return openDb().then(
     (db) =>
       new Promise<T | undefined>((resolve, reject) => {
-        const t = db.transaction(STORE, mode);
-        const r = fn(t.objectStore(STORE));
+        const quota = (e: unknown) => (e as { name?: string } | null)?.name === "QuotaExceededError";
+        const fail = (e: unknown) => {
+          db.close();
+          reject(quota(e) ? new PackError("Máy không còn đủ dung lượng. Hãy xóa bớt truyện đã tải.") : new PackError("Không lưu được trên máy."));
+        };
+        let t: IDBTransaction;
+        let r: IDBRequest<T> | void;
+        try {
+          t = db.transaction(STORE, mode);
+          r = fn(t.objectStore(STORE));
+        } catch (e) {
+          return fail(e);
+        }
         t.oncomplete = () => {
           db.close();
           resolve(r ? (r.result as T) : undefined);
         };
-        t.onerror = () => {
-          db.close();
-          reject(t.error?.name === "QuotaExceededError" ? new PackError("Máy không còn đủ dung lượng. Hãy xóa bớt truyện đã tải.") : new PackError("Không lưu được trên máy."));
-        };
+        t.onerror = () => fail(t.error);
+        t.onabort = () => fail(t.error);
       }),
   );
 }
@@ -93,33 +102,91 @@ export async function getPack(slug: string): Promise<StoryPack | null> {
   return (await tx<StoryPack>("readonly", (s) => s.get(slug)).catch(() => undefined)) ?? null;
 }
 
-/** Tải một truyện về máy (nội dung + audio nếu có). */
+/** Lỗi tạm thời: giáo viên vừa thay audio giữa lúc đang tải – tải lại thông tin truyện rồi thử lần nữa. */
+class AudioChanged extends Error {}
+
+const offlineMsg = "Mất kết nối khi đang tải. Bản đã tải trước đó (nếu có) vẫn dùng được – em thử lại khi có mạng nhé.";
+
+/**
+ * Tải một truyện về máy (nội dung + audio nếu có) – AN TOÀN (v0.8.11):
+ *  - Bản cũ trên máy chỉ bị thay khi bản mới đã tải ĐỦ (audio đã nằm trong bộ đệm + nội dung ghi xong).
+ *    Mất mạng, hết dung lượng hay lỗi giữa chừng → bản cũ còn nguyên, audio dở dang bị dọn.
+ *  - Giáo viên thay audio đúng lúc đang tải (máy chủ trả 409) → tải lại thông tin truyện, lấy audio mới cùng mốc mới.
+ */
 export async function savePack(slug: string): Promise<StoryPack> {
-  const res = await fetch(`/api/v1/stories/${slug}/pack`, { credentials: "same-origin" });
-  if (!res.ok) throw new PackError(res.status === 401 ? "Phiên đăng nhập đã hết – em đăng nhập lại nhé." : "Không tải được truyện.");
-  const data = (await res.json()) as Omit<StoryPack, "savedAt" | "textBytes" | "audioBytes">;
-  let audioBytes = 0;
-  if (data.hasAudio) {
-    if (typeof caches === "undefined") throw new PackError("Trình duyệt này không lưu được audio ngoại tuyến.");
-    // Tải thẳng từ máy chủ (không lấy bản trong bộ đệm của trình duyệt)
-    const a = await fetch(audioUrl(slug, data.audioVersion), { credentials: "same-origin", cache: "no-store" });
-    if (!a.ok) throw new PackError("Không tải được audio của truyện.");
-    const buf = await a.arrayBuffer();
-    audioBytes = buf.byteLength;
+  for (let attempt = 0; ; attempt++) {
     try {
-      await (await caches.open(PACK_AUDIO_CACHE)).put(
-        audioUrl(slug, data.audioVersion),
-        new Response(buf, { headers: { "Content-Type": a.headers.get("Content-Type") ?? "audio/mpeg", "Content-Length": String(buf.byteLength), "Accept-Ranges": "bytes" } }),
-      );
+      return await savePackOnce(slug);
     } catch (e) {
-      throw (e as Error).name === "QuotaExceededError" ? new PackError("Máy không còn đủ dung lượng cho audio. Hãy xóa bớt truyện đã tải.") : new PackError("Không lưu được audio trên máy.");
+      if (e instanceof AudioChanged && attempt < 2) continue;
+      if (e instanceof AudioChanged) throw new PackError("Giọng đọc của truyện đang được cập nhật – em thử tải lại sau ít phút nhé.");
+      throw e;
     }
   }
-  const pack: StoryPack = { ...data, savedAt: Date.now(), textBytes: new Blob([JSON.stringify(data)]).size, audioBytes };
-  await tx("readwrite", (s) => s.put(pack));
-  // Gói mới đã lưu xong → bỏ audio các phiên bản cũ của truyện này (giải phóng dung lượng, tránh phát nhầm)
-  await removeAudio(slug, data.hasAudio ? data.audioVersion : null);
-  return pack;
+}
+
+async function savePackOnce(slug: string): Promise<StoryPack> {
+  let res: Response;
+  try {
+    res = await fetch(`/api/v1/stories/${slug}/pack`, { credentials: "same-origin", cache: "no-store" });
+  } catch {
+    throw new PackError(offlineMsg);
+  }
+  if (!res.ok) throw new PackError(res.status === 401 ? "Phiên đăng nhập đã hết – em đăng nhập lại nhé." : "Không tải được truyện.");
+  const data = (await res.json().catch(() => {
+    throw new PackError(offlineMsg);
+  })) as Omit<StoryPack, "savedAt" | "textBytes" | "audioBytes">;
+  const previous = await getPack(slug);
+  let audioBytes = 0;
+  let cachedNewAudio = false;
+  try {
+    if (data.hasAudio) {
+      if (typeof caches === "undefined") throw new PackError("Trình duyệt này không lưu được audio ngoại tuyến.");
+      const url = audioUrl(slug, data.audioVersion);
+      const cache = await caches.open(PACK_AUDIO_CACHE);
+      const have = await cache.match(url);
+      if (have) {
+        // Đúng phiên bản này đã có trên máy (chỉ lời/bản dịch đổi) – không tải lại audio
+        audioBytes = Number(have.headers.get("Content-Length")) || (previous?.audioVersion === data.audioVersion ? previous.audioBytes : 0);
+      } else {
+        let a: Response;
+        let buf: ArrayBuffer;
+        try {
+          // Tải thẳng từ máy chủ (không lấy bản trong bộ đệm HTTP của trình duyệt)
+          a = await fetch(url, { credentials: "same-origin", cache: "no-store" });
+          if (a.status === 409) throw new AudioChanged();
+          if (!a.ok) throw new PackError("Không tải được audio của truyện.");
+          buf = await a.arrayBuffer();
+        } catch (e) {
+          throw e instanceof PackError || e instanceof AudioChanged ? e : new PackError(offlineMsg);
+        }
+        audioBytes = buf.byteLength;
+        try {
+          await cache.put(
+            url,
+            new Response(buf, { headers: { "Content-Type": a.headers.get("Content-Type") ?? "audio/mpeg", "Content-Length": String(buf.byteLength), "Accept-Ranges": "bytes" } }),
+          );
+          cachedNewAudio = true;
+        } catch (e) {
+          throw (e as Error).name === "QuotaExceededError" ? new PackError("Máy không còn đủ dung lượng cho audio. Hãy xóa bớt truyện đã tải.") : new PackError("Không lưu được audio trên máy.");
+        }
+      }
+    }
+    const pack: StoryPack = { ...data, savedAt: Date.now(), textBytes: new Blob([JSON.stringify(data)]).size, audioBytes };
+    await tx("readwrite", (s) => s.put(pack));
+    // Bản mới đã lưu xong → mới bỏ audio các phiên bản cũ của truyện này (giải phóng dung lượng, tránh phát nhầm)
+    await removeAudio(slug, data.hasAudio ? data.audioVersion : null).catch(() => undefined);
+    return pack;
+  } catch (e) {
+    // Thất bại giữa chừng: dọn audio MỚI vừa lưu (nếu bản cũ không dùng nó); bản cũ giữ nguyên
+    if (cachedNewAudio && previous?.audioVersion !== data.audioVersion) {
+      await caches
+        .open(PACK_AUDIO_CACHE)
+        .then((c) => c.delete(audioUrl(slug, data.audioVersion)))
+        .catch(() => undefined);
+    }
+    throw e;
+  }
 }
 
 export async function deletePack(slug: string) {
