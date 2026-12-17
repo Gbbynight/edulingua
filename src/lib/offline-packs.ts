@@ -6,6 +6,8 @@
  * Học sinh tự quản lý: xem dung lượng, xóa từng truyện hoặc xóa hết.
  */
 import type { ReaderSync, ReaderTranslation } from "@/components/stories/StoryReader";
+import { SENTENCE_SPLIT_VERSION } from "./story-text";
+import { buildSentenceRemap } from "./sentence-remap";
 
 export const PACK_DB = "edulingua-packs";
 export const PACK_AUDIO_CACHE = "edulingua-packs-audio";
@@ -28,6 +30,8 @@ export type StoryPack = {
   contentVersion?: string;
   sync: ReaderSync;
   translations: ReaderTranslation[];
+  /** Quy tắc tách câu lúc tải (v0.8.11). Gói cũ (không có) = v1 → tự chuyển chỉ số câu khi đọc (upgradePack). */
+  splitVersion?: number;
   savedAt: number;
   textBytes: number;
   audioBytes: number;
@@ -91,15 +95,53 @@ async function removeAudio(slug: string, keepVersion?: string | null) {
   }
 }
 
+/**
+ * Gói tải trước v0.8.11 lưu bản dịch & mốc câu theo quy tắc tách câu cũ. Khi đọc, chuyển sang chỉ số câu hiện tại
+ * (gộp lời dẫn thoại vào lời thoại) để chữ, bản dịch và chữ chạy vẫn khớp nhau cho tới khi học sinh cập nhật gói.
+ * Mốc từng từ đánh số theo cả truyện – không đổi.
+ */
+export function upgradePack(p: StoryPack): StoryPack {
+  if ((p.splitVersion ?? 1) >= SENTENCE_SPLIT_VERSION) return p;
+  let m: ReturnType<typeof buildSentenceRemap>;
+  try {
+    m = buildSentenceRemap(p.body);
+  } catch {
+    return { ...p, translations: [], splitVersion: SENTENCE_SPLIT_VERSION };
+  }
+  if (!m.changed) return { ...p, splitVersion: SENTENCE_SPLIT_VERSION };
+  const byOld = new Map(p.translations.map((t) => [t.index, t]));
+  const translations: ReaderTranslation[] = m.groups.flatMap((g, j) => {
+    const parts = g.map((i) => byOld.get(i));
+    if (parts.some((x) => !x)) return [];
+    return [{ index: j, textVi: parts.map((x) => x!.textVi.trim()).join(" "), status: parts.every((x) => x!.status === "APPROVED") ? "APPROVED" : "DRAFT" }];
+  });
+  const t = p.sync.timings;
+  const sync: ReaderSync = t
+    ? {
+        ...p.sync,
+        timings: {
+          ...t,
+          sentences: m.groups.map((g) => {
+            const a = t.sentences[g[0]];
+            const b = t.sentences[g[g.length - 1]];
+            return a && b ? { startMs: a.startMs, endMs: b.endMs } : null;
+          }),
+        },
+      }
+    : p.sync;
+  return { ...p, translations, sync, splitVersion: SENTENCE_SPLIT_VERSION };
+}
+
 export async function listPacks(): Promise<StoryPack[]> {
   try {
-    return ((await tx<StoryPack[]>("readonly", (s) => s.getAll())) ?? []).sort((a, b) => b.savedAt - a.savedAt);
+    return ((await tx<StoryPack[]>("readonly", (s) => s.getAll())) ?? []).map(upgradePack).sort((a, b) => b.savedAt - a.savedAt);
   } catch {
     return [];
   }
 }
 export async function getPack(slug: string): Promise<StoryPack | null> {
-  return (await tx<StoryPack>("readonly", (s) => s.get(slug)).catch(() => undefined)) ?? null;
+  const p = (await tx<StoryPack>("readonly", (s) => s.get(slug)).catch(() => undefined)) ?? null;
+  return p ? upgradePack(p) : null;
 }
 
 /** Lỗi tạm thời: giáo viên vừa thay audio giữa lúc đang tải – tải lại thông tin truyện rồi thử lần nữa. */
@@ -172,7 +214,7 @@ async function savePackOnce(slug: string): Promise<StoryPack> {
         }
       }
     }
-    const pack: StoryPack = { ...data, savedAt: Date.now(), textBytes: new Blob([JSON.stringify(data)]).size, audioBytes };
+    const pack: StoryPack = { ...data, splitVersion: SENTENCE_SPLIT_VERSION, savedAt: Date.now(), textBytes: new Blob([JSON.stringify(data)]).size, audioBytes };
     await tx("readwrite", (s) => s.put(pack));
     // Bản mới đã lưu xong → mới bỏ audio các phiên bản cũ của truyện này (giải phóng dung lượng, tránh phát nhầm)
     await removeAudio(slug, data.hasAudio ? data.audioVersion : null).catch(() => undefined);
