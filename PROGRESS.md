@@ -10,6 +10,15 @@ Cập nhật: **16/12/2026** • Phiên bản: **0.8.10** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## 17/12/2026 – Nghiệm thu production và kế hoạch v0.9
+- **Production đã làm (có sao lưu, diễn tập trước, đối chiếu 23 bảng):**
+  - migration 0009 + 0010;
+  - cập nhật học liệu (122 câu dịch);
+  - Supabase Storage thật (bản ghi âm mã hóa);
+  - giáo viên duyệt 122/122 câu dịch.
+- **Tạm gác:** Azure Speech (chưa đăng ký được).
+- **Kế hoạch tiếp theo và các quyết định chờ duyệt:** [docs/PLAN-v0.9.md](docs/PLAN-v0.9.md).
+
 ## v0.8.10 – Sửa lỗi audio cũ sau khi thay giọng đọc
 Đã tái hiện bằng kiểm thử (trượt trên v0.8.9) và sửa: audio & gói học liệu có mã phiên bản, máy học sinh tự phát hiện bản mới và nhắc cập nhật. Giai đoạn hiện tại: **nghiệm thu production** – tạm dừng tính năng mới.
 
