@@ -7,11 +7,27 @@ import { createProgressQueue, type ProgressQueue, type QueueStatus } from "@/lib
 import { KaraokeDom, keepInView, useAudioKaraoke } from "@/components/learning/karaoke";
 import { PlaybackRatePicker } from "@/components/learning/PlaybackRate";
 import { GAP_OPTIONS, REPEAT_OPTIONS, useLearnerPrefs } from "@/components/learning/prefs";
-import { ShadowingPlayer } from "@/components/learning/ShadowingPlayer";
-import { PronunciationPractice } from "@/components/pronunciation/PronunciationPractice";
-import { WordPopup } from "./WordPopup";
+import dynamic from "next/dynamic";
 import { audioUrl, getPack, isOutdated, savePack } from "@/lib/offline-packs";
-import { ReadAloudPanel } from "./ReadAloudPanel";
+
+/*
+ * v0.8.11 – mạng yếu: các bảng chỉ mở khi học sinh bấm (tra từ, luyện đọc, đọc nhại, ghi âm) được tải RIÊNG, sau khi trang
+ * đã dùng được. Ngay khi trang tải xong, máy tải sẵn chúng ở chế độ nền (preloadPanels) → bộ đệm ứng dụng giữ lại để học khi mất mạng.
+ */
+const loadShadowing = () => import("@/components/learning/ShadowingPlayer").then((m) => m.ShadowingPlayer);
+const loadPractice = () => import("@/components/pronunciation/PronunciationPractice").then((m) => m.PronunciationPractice);
+const loadPopup = () => import("./WordPopup").then((m) => m.WordPopup);
+const loadReadAloud = () => import("./ReadAloudPanel").then((m) => m.ReadAloudPanel);
+const ShadowingPlayer = dynamic(loadShadowing, { ssr: false });
+const PronunciationPractice = dynamic(loadPractice, { ssr: false });
+const WordPopup = dynamic(loadPopup, { ssr: false });
+const ReadAloudPanel = dynamic(loadReadAloud, { ssr: false });
+function preloadPanels() {
+  const run = () => void Promise.all([loadShadowing(), loadPractice(), loadPopup(), loadReadAloud()]).catch(() => undefined);
+  const idle = (cb: () => void) => ("requestIdleCallback" in window ? window.requestIdleCallback(cb, { timeout: 3000 }) : setTimeout(cb, 1500));
+  if (document.readyState === "complete") idle(run);
+  else window.addEventListener("load", () => idle(run), { once: true });
+}
 
 export type ReaderSync = { mode: "word" | "sentence" | "none"; timings: WordTimings | null; source: string | null; note: string | null };
 export type ReaderTranslation = { index: number; textVi: string; status: "DRAFT" | "APPROVED" };
@@ -73,6 +89,9 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
   useEffect(() => {
     rateRef.current = rate;
   }, [rate]);
+  useEffect(() => {
+    if (!offline) preloadPanels();
+  }, [offline]);
 
   const trByIndex = useMemo(() => new Map(translations.map((t) => [t.index, t])), [translations]);
   const timed = hasAudio && sync.timings ? sync.timings : null;

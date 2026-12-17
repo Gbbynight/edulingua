@@ -9,15 +9,28 @@ type Props = {
   className?: string;
   priority?: boolean;
   label?: string;
+  /** v0.8.11: ảnh trang trí – chỉ tải sau khi trang đã tải xong, nhường băng thông mạng yếu cho phần học. */
+  afterLoad?: boolean;
 };
 
 /**
  * Ảnh minh họa có khối dự phòng: khi mạng yếu hoặc liên kết Stitch hết hạn,
  * hiển thị nền gradient cùng màu phân hệ thay vì ảnh vỡ.
  */
-export function SmartImage({ src, alt, fallback, className = "", priority, label }: Props) {
+export function SmartImage({ src, alt, fallback, className = "", priority, label, afterLoad }: Props) {
   const [failed, setFailed] = useState(!src);
+  const [ready, setReady] = useState(!afterLoad);
   const ref = useRef<HTMLImageElement>(null);
+  useEffect(() => {
+    if (ready) return;
+    const go = () => setTimeout(() => setReady(true), 0);
+    if (document.readyState === "complete") {
+      const t = go();
+      return () => clearTimeout(t);
+    }
+    window.addEventListener("load", go, { once: true });
+    return () => window.removeEventListener("load", go);
+  }, [ready]);
   // Ảnh có thể lỗi trước khi React hydrate (onError chưa gắn) → kiểm tra lại khi mount
   useEffect(() => {
     const img = ref.current;
@@ -37,6 +50,7 @@ export function SmartImage({ src, alt, fallback, className = "", priority, label
       </div>
     );
   }
+  if (!ready) return <div role="img" aria-label={alt} className={`bg-gradient-to-br ${fallback} ${className}`} />;
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img

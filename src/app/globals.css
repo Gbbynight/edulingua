@@ -157,3 +157,13 @@
     transition: none;
   }
 }
+
+/*
+ * v0.8.11 – Mạng yếu: lần đầu mở ứng dụng, chữ hiện bằng phông của máy cho tới khi trang tải xong (sự kiện "load"),
+ * rồi mới tải phông EduLingua (font-display: swap). Nhờ vậy băng thông dành cho mã điều khiển → bấm được sớm hơn.
+ * Các lần sau (phông đã có trên máy) không áp dụng – xem đoạn script trong app/layout.tsx. Phiên âm IPA giữ phông riêng.
+ */
+html.fonts-pending,
+html.fonts-pending *:not(.ipa):not(.ipa *) {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif !important;
+}

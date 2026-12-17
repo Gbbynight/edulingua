@@ -1,12 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource/be-vietnam-pro/400.css";
-import "@fontsource/be-vietnam-pro/500.css";
-import "@fontsource/be-vietnam-pro/600.css";
-import "@fontsource/be-vietnam-pro/700.css";
-import "@fontsource/plus-jakarta-sans/700.css";
-import "@fontsource/plus-jakarta-sans/800.css";
-import "@fontsource/jetbrains-mono/500.css";
-import "@fontsource/jetbrains-mono/700.css";
+// v0.8.11: chỉ nạp bảng chữ Latin + tiếng Việt (bỏ latin-ext, cyrillic…) – giao diện không đổi, bớt ~65 KB khi mở lần đầu.
+// Phiên âm IPA cần ký hiệu mở rộng → Noto Sans Mono giữ đủ bộ chữ.
+import "@fontsource/be-vietnam-pro/latin-400.css";
+import "@fontsource/be-vietnam-pro/vietnamese-400.css";
+import "@fontsource/be-vietnam-pro/latin-500.css";
+import "@fontsource/be-vietnam-pro/vietnamese-500.css";
+import "@fontsource/be-vietnam-pro/latin-600.css";
+import "@fontsource/be-vietnam-pro/vietnamese-600.css";
+import "@fontsource/be-vietnam-pro/latin-700.css";
+import "@fontsource/be-vietnam-pro/vietnamese-700.css";
+import "@fontsource/plus-jakarta-sans/latin-700.css";
+import "@fontsource/plus-jakarta-sans/vietnamese-700.css";
+import "@fontsource/plus-jakarta-sans/latin-800.css";
+import "@fontsource/plus-jakarta-sans/vietnamese-800.css";
+import "@fontsource/jetbrains-mono/latin-500.css";
+import "@fontsource/jetbrains-mono/vietnamese-500.css";
+import "@fontsource/jetbrains-mono/latin-700.css";
+import "@fontsource/jetbrains-mono/vietnamese-700.css";
 import "@fontsource/noto-sans-mono/500.css";
 import "./globals.css";
 import { NetworkStatus } from "@/components/ui/NetworkStatus";
@@ -31,9 +41,15 @@ export const viewport: Viewport = {
   themeColor: "#1E1B4B",
 };
 
+const FONT_DEFER_SCRIPT = `(function(){var d=document.documentElement,k="edulingua:fonts";try{if(localStorage.getItem(k)==="1")return}catch(e){}d.classList.add("fonts-pending");function go(){d.classList.remove("fonts-pending");if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){try{localStorage.setItem(k,"1")}catch(e){}})}if(document.readyState==="complete")setTimeout(go,0);else addEventListener("load",function(){setTimeout(go,0)})})();`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi">
+    <html lang="vi" suppressHydrationWarning>
+      <head>
+        {/* v0.8.11: chỉ lần đầu (phông chưa có trên máy) mới hoãn tải phông tới khi trang tải xong – xem globals.css */}
+        <script dangerouslySetInnerHTML={{ __html: FONT_DEFER_SCRIPT }} />
+      </head>
       <body>
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:font-bold">
           Bỏ qua điều hướng

@@ -24,7 +24,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     <div className="mx-auto flex max-w-4xl flex-col gap-4 px-4 py-6 sm:px-6">
       <Link href="/student/stories" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-teal hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kho truyện</Link>
       <header className="relative overflow-hidden rounded-3xl bg-slate-900 text-white shadow-sm" id="story-top">
-        {story.imageKey && <Illustration assetKey={story.imageKey} className="absolute inset-0 h-full w-full object-cover opacity-60" priority />}
+        {story.imageKey && <Illustration assetKey={story.imageKey} className="absolute inset-0 h-full w-full object-cover opacity-60" afterLoad />}
         <div className="relative flex min-h-44 flex-col justify-end gap-1 bg-gradient-to-t from-slate-950/85 via-slate-900/40 to-transparent p-5 sm:min-h-56 sm:p-7">
           <p className="self-start rounded-full bg-white/90 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wide text-teal-800">Level {story.readingLevel} • {story.cefrRange}</p>
           <h1 className="font-headline text-3xl font-extrabold drop-shadow sm:text-4xl" lang="en" data-testid="story-title">{story.title}</h1>
