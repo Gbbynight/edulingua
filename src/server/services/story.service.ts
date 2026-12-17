@@ -7,7 +7,7 @@ import { recordActivity } from "./activity.service";
 import { deleteStoredFile, readEncrypted, saveEncrypted, saveFile } from "../storage";
 import type { Accent, PronunciationAssessor } from "../ai/pronunciation";
 import { parseAccent, tryAssess, validateWav } from "./pronunciation-core";
-import { parseStory } from "@/lib/story-text";
+import { parseStory, SENTENCE_SPLIT_VERSION } from "@/lib/story-text";
 import type { StoryUploadInput } from "@/lib/validation";
 import { can, type Role } from "@/lib/rbac";
 import { storyCompletion, type Completion } from "@/lib/story-completion";
@@ -157,7 +157,7 @@ export async function getStoryForReader(db: DB, user: Actor, slug: string) {
   const { createHash } = await import("node:crypto");
   const h = (x: string) => createHash("sha256").update(x).digest("hex").slice(0, 16);
   const audioVersion = row.audioPath ? h(row.audioPath) : null;
-  const contentVersion = h(JSON.stringify({ body: base.body, audioVersion, sync: [sync.mode, sync.source, sync.timings?.coverage ?? null, sync.timings ? h(JSON.stringify(sync.timings.words)) : null], tr: visible }));
+  const contentVersion = h(JSON.stringify({ body: base.body, split: SENTENCE_SPLIT_VERSION, audioVersion, sync: [sync.mode, sync.source, sync.timings?.coverage ?? null, sync.timings ? h(JSON.stringify(sync.timings.words)) : null], tr: visible }));
   return { ...base, sync, translations: visible, audioVersion, contentVersion };
 }
 

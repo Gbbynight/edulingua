@@ -20,6 +20,8 @@
     "db:seed:accounts": "tsx scripts/seed.ts --accounts-only",
     "db:update-content": "tsx --conditions=react-server scripts/update-content.ts",
     "db:update-content:dry": "tsx --conditions=react-server scripts/update-content.ts --dry-run",
+    "db:remap-sentences": "tsx scripts/remap-sentences.ts",
+    "db:remap-sentences:dry": "tsx scripts/remap-sentences.ts --dry-run",
     "db:reset": "tsx scripts/reset-db.ts",
     "assets:fetch": "node scripts/fetch-stitch-assets.mjs",
     "test": "vitest run",

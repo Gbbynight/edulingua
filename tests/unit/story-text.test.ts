@@ -35,3 +35,20 @@ describe("dạng gốc để tra từ", () => {
     expect(lookupCandidates("crow's")).toEqual(["crow"]);
   });
 });
+
+describe("v0.8.11 – không tách lời dẫn thoại khỏi lời thoại", () => {
+  it("chữ thường hoặc Tên + động từ nói ngay sau lời thoại → cùng một câu", () => {
+    expect(splitSentences('"Reduce, reuse, recycle!" he shouted with a big smile. At the end of the day, they counted.')).toEqual([
+      '"Reduce, reuse, recycle!" he shouted with a big smile.',
+      "At the end of the day, they counted.",
+    ]);
+    expect(splitSentences('"Should we go inside?" Tuan asked nervously. Mai hesitated.')).toEqual(['"Should we go inside?" Tuan asked nervously.', "Mai hesitated."]);
+    expect(splitSentences("“Stop!” Mr Bao said. We stopped.")).toEqual(["“Stop!” Mr Bao said.", "We stopped."]);
+  });
+  it("câu mới thật vẫn được tách", () => {
+    expect(splitSentences('Mr Bao said, "Hello!" Did he go?')).toEqual(['Mr Bao said, "Hello!"', "Did he go?"]);
+    expect(splitSentences('"Maybe I can build one." His friends laughed at him.')).toEqual(['"Maybe I can build one."', "His friends laughed at him."]);
+    expect(splitSentences('"Just for a minute. We\'ll be careful."')).toEqual(['"Just for a minute.', 'We\'ll be careful."']);
+    expect(splitSentences("He won! The crowd cheered.")).toEqual(["He won!", "The crowd cheered."]);
+  });
+});
