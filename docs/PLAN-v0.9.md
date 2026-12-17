@@ -2,7 +2,7 @@
 
 - **Lập ngày:** 17/12/2026.
 - **Xuất phát từ:** v0.8.10 (commit `02bedf9`), đang chạy trên production.
-- **Trạng thái:** đã lưu, **chờ người phụ trách duyệt các quyết định ở mục C** trước khi bắt đầu lập trình.
+- **Trạng thái:** đã duyệt ngày 17/12/2026 (mục C: 1A, 2B, 3B, 4A, 5A). Bắt đầu v0.8.11.
 
 **Căn cứ:**
 - mã nguồn hiện tại;
@@ -107,11 +107,13 @@ Ký hiệu: ✅ chạy thật trên production • 🧪 chỉ kiểm thử giả
 
 ---
 
-## C. Quyết định cần người phụ trách duyệt
-| # | Nội dung | Trạng thái |
+## C. Quyết định đã duyệt (17/12/2026)
+| # | Nội dung | Quyết định |
 |---|---|---|
-| 1 | Làm **v0.8.11 trước**, chưa làm giao diện mới | ⏳ chờ duyệt |
-| 2 | XP, huy hiệu, kiểm tra đầu vào, lộ trình cá nhân vượt ngoài BRD bản MVP. Khi duyệt sẽ ghi vào `docs/PROJECT-AUDIT.md`. Quy tắc tính XP duyệt riêng ở v0.9.5 | ⏳ chờ duyệt |
-| 3 | Người soạn/rà bộ câu hỏi đầu vào (v0.9.4) và nội dung bổ sung từ điển (v0.9.6) | ⏳ chờ quyết định |
-| 4 | Thầy cô thử trên Android và iPhone thật ở v0.8.11 theo hướng dẫn từng bước | ⏳ chờ xác nhận |
-| 5 | Azure Speech: đăng ký lại bằng thẻ quốc tế phù hợp, hoặc tiếp tục gác | ⏳ chờ quyết định |
+| 1 | Làm gì trước | **1A**: làm v0.8.11 (hoàn thiện và ổn định) trước, chưa làm giao diện mới |
+| 2 | Tính năng ngoài BRD bản MVP | **2B**: chưa thêm. Hoãn **v0.9.5 (XP, huy hiệu, nhiệm vụ ngày, trò chơi)**; trang chủ v0.9.0 không hiện XP/huy hiệu. **Bài kiểm tra xếp lớp 20 phút có trong BRD (R8.2)** nên v0.9.4 chỉ làm phần này và gợi ý bài học theo kết quả; lộ trình cá nhân hằng ngày mở rộng thì hoãn |
+| 3 | Người soạn nội dung | **3B**: Claude soạn bản nháp (câu hỏi xếp lớp, bổ sung từ điển); giáo viên đọc và duyệt từng phần trước khi học sinh thấy |
+| 4 | Thử trên điện thoại thật | **4A**: một thầy cô thử Android và (nếu có) iPhone theo hướng dẫn từng bước ở v0.8.11 |
+| 5 | Azure Speech | **5A**: nhà trường tìm thẻ Visa/Mastercard đã bật thanh toán quốc tế để đăng ký lại; khi có sẽ tiếp tục `docs/SETUP-AZURE-SPEECH.md` |
+
+Phiếu quyết định (bản dễ đọc cho nhà trường): tài liệu "EduLingua – 5 quyết định trước khi phát triển v0.9".
