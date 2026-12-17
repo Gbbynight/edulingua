@@ -39,7 +39,7 @@ describe("Kiểm tra cấu hình", () => {
     expect(byId.speech.fix.join(" ")).toContain("AI_SPEECH_API_KEY");
     expect(byId.translator.ok).toBe(false);
     expect(byId.schema.ok).toBe(true);
-    expect(o.counts).toMatchObject({ stories: 5, withAudio: 0, wordTimings: 0, sentences: 122, approved: 0, drafts: 122, needsReview: 0, missing: 0 });
+    expect(o.counts).toMatchObject({ stories: 5, withAudio: 0, wordTimings: 0, sentences: 120, approved: 0, drafts: 120, needsReview: 0, missing: 0 });
     expect(o.settings.showDraftTranslations).toBe(false);
   });
 

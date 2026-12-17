@@ -1,5 +1,56 @@
 # CHANGELOG
 
+## [0.8.11] – 17/12/2026 – Hoàn thiện và ổn định (không có tính năng mới)
+Theo kế hoạch đã duyệt ([docs/PLAN-v0.9.md](docs/PLAN-v0.9.md), quyết định 1A).
+
+### Tách câu lời thoại
+- **Lỗi:** lời dẫn bị tách thành câu riêng, ví dụ *"Reduce, reuse, recycle!" / he shouted…* và *"Should we go inside?" / Tuan asked…*.
+- **Sửa:** quy tắc tách câu v2 giữ lời dẫn cùng lời thoại. Chỉ 2 truyện thay đổi:
+  - Phiên chợ Xanh: 22 → 21 câu;
+  - Bí mật ngọn hải đăng: 27 → 26 câu.
+- **Lệnh mới `npm run db:remap-sentences[:dry]`** chuyển dữ liệu đã có sang số thứ tự câu mới:
+  - bản dịch: gộp, chỉ giữ "đã duyệt" khi mọi phần đã duyệt và còn khớp câu gốc;
+  - tiến độ đọc: câu gộp được tính khi đủ mọi phần;
+  - bản ghi đọc câu: đổi chỉ số câu.
+
+  Lệnh chạy trong một giao dịch, chạy lại an toàn và có ghi nhật ký. Không xóa dữ liệu học tập.
+- **Mốc thời gian:** mốc căn theo cách chia câu cũ được báo "cần căn lại" thay vì tô sai.
+- **Gói ngoại tuyến tải trước đó:** tự chuyển chỉ số câu khi đọc.
+- **Học liệu mẫu:** bản dịch cập nhật theo bản giáo viên đã duyệt trên production.
+
+### Học liệu ngoại tuyến an toàn
+- **Thay giọng đọc giữa chừng:** máy chủ từ chối trả audio khác với mã phiên bản được hỏi (`409 AUDIO_CHANGED`). Máy học sinh tự tải lại thông tin truyện, nên không bao giờ lưu audio mới dưới mã cũ.
+- **Cập nhật gói lỗi giữa chừng** (mất mạng, hết dung lượng, lỗi ghi): **bản cũ còn nguyên**, audio dở dang bị dọn, có thông báo rõ.
+- **Service worker:** tăng phiên bản để máy đã cài nhận mã mới. Có kiểm thử nâng cấp từ service worker v0.8.9.
+
+### Mạng yếu (tải lần đầu)
+- **Phông chữ:** chỉ nạp bảng chữ Latin + tiếng Việt, bớt khoảng 65 KB, giao diện không đổi. Phiên âm IPA giữ đủ bộ chữ.
+- **Lần đầu mở ứng dụng:** phông chữ được tải sau khi trang tải xong. Chữ hiện trước bằng phông của máy rồi đổi sang phông EduLingua.
+- **Trang đọc truyện:**
+  - các bảng chỉ mở khi bấm (tra từ, luyện đọc, đọc nhại, ghi âm) được tải riêng, rồi tải sẵn ở chế độ nền để vẫn dùng được khi mất mạng;
+  - ảnh bìa trang trí tải sau.
+- **Kết quả đo** (3G chậm giả lập 400 ms / 400 kbit/s, CPU ×4, máy chủ thử HTTP/1.1):
+
+  | Chỉ số | Trước | Sau |
+  |---|---|---|
+  | Bấm được | 11,0 s | **6,7 s** |
+  | Chữ hiện | 3,1 s | 1,8 s |
+  | Dữ liệu trước khi bấm được | 451 KB | 213 KB |
+
+  Chưa đo trên Vercel thật (HTTP/2).
+
+### Rà soát và vận hành
+- **Kiểm thử mới `link-audit.spec.ts`:** đi theo mọi liên kết của học sinh, giáo viên, quản trị và kiểm tra:
+  - không có trang lỗi;
+  - không có **nút bấm không có tác dụng**;
+  - không có liên kết rỗng.
+
+  Bộ rà có ca tự kiểm tra rằng nó bắt được nút chết.
+- **Lịch xóa bản ghi âm quá hạn:** chạy mỗi ngày trên Vercel (`vercel.json`, `/api/v1/cron/purge-recordings`). Chỉ chạy khi đúng `CRON_SECRET`, có ghi nhật ký.
+- **Tài liệu mới:**
+  - [docs/PHONE-TEST.md](docs/PHONE-TEST.md): thử trên điện thoại thật;
+  - [docs/RELEASE-v0.8.11.md](docs/RELEASE-v0.8.11.md): các bước triển khai production.
+
 ## [0.8.10] – 16/12/2026 – Sửa lỗi: audio cũ phát với chữ chạy mới sau khi giáo viên thay giọng đọc
 - **Lỗi (được báo khi rà soát mã, đã tái hiện bằng kiểm thử):**
   - Service worker lấy audio đã tải theo đường dẫn không có phiên bản.

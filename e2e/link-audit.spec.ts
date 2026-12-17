@@ -94,6 +94,14 @@ for (const role of ["student", "teacher", "admin"] as const) {
         broken.push(`${key} → chuyển về trang đăng nhập`);
         continue;
       }
+      // Chỉ rà sau khi trang đã gắn xử lý (hydrate xong) – trước đó mọi nút đều "chưa có tác dụng"
+      await page.waitForLoadState("networkidle").catch(() => undefined);
+      await page
+        .waitForFunction(() => {
+          const bs = Array.from(document.querySelectorAll("button")).filter((b) => (b as HTMLElement).offsetParent);
+          return bs.length === 0 || bs.every((b) => Object.keys(b).some((k) => k.startsWith("__reactProps$")));
+        }, undefined, { timeout: 15_000 })
+        .catch(() => undefined);
       const r = await auditPage(page);
       dead.push(...r.dead);
       empty.push(...r.emptyLinks.map((t) => `${key}: ${t}`));
