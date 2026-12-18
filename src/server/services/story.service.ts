@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { learningActivities, stories, storyProgress, storyRecordings, users } from "../db/schema";
@@ -7,7 +8,7 @@ import { recordActivity } from "./activity.service";
 import { deleteStoredFile, readEncrypted, saveEncrypted, saveFile } from "../storage";
 import type { Accent, PronunciationAssessor } from "../ai/pronunciation";
 import { parseAccent, tryAssess, validateWav } from "./pronunciation-core";
-import { parseStory } from "@/lib/story-text";
+import { parseStory, SENTENCE_SPLIT_VERSION } from "@/lib/story-text";
 import type { StoryUploadInput } from "@/lib/validation";
 import { can, type Role } from "@/lib/rbac";
 import { storyCompletion, type Completion } from "@/lib/story-completion";
@@ -154,10 +155,9 @@ export async function getStoryForReader(db: DB, user: Actor, slug: string) {
   const visible = translations.filter((t) => !t.stale && (t.status === "APPROVED" || showDrafts)).map(({ index, textVi, status }) => ({ index, textVi, status }));
   // v0.9.0-fix: mã phiên bản – audio (đổi khi thay file giọng đọc) và toàn bộ nội dung gói học liệu (lời, mốc, bản dịch).
   // Máy học sinh dùng để không phát audio cũ với mốc mới, và để biết truyện đã tải có bản mới.
-  const { createHash } = await import("node:crypto");
   const h = (x: string) => createHash("sha256").update(x).digest("hex").slice(0, 16);
-  const audioVersion = row.audioPath ? h(row.audioPath) : null;
-  const contentVersion = h(JSON.stringify({ body: base.body, audioVersion, sync: [sync.mode, sync.source, sync.timings?.coverage ?? null, sync.timings ? h(JSON.stringify(sync.timings.words)) : null], tr: visible }));
+  const audioVersion = row.audioPath ? audioVersionOf(row.audioPath) : null;
+  const contentVersion = h(JSON.stringify({ body: base.body, split: SENTENCE_SPLIT_VERSION, audioVersion, sync: [sync.mode, sync.source, sync.timings?.coverage ?? null, sync.timings ? h(JSON.stringify(sync.timings.words)) : null], tr: visible }));
   return { ...base, sync, translations: visible, audioVersion, contentVersion };
 }
 
@@ -226,7 +226,12 @@ export async function setStoryStatus(db: DB, actor: Actor, storyId: string, stat
 export async function getStoryAudio(db: DB, user: Actor, slug: string) {
   const [s] = await db.select().from(stories).where(eq(stories.slug, slug)).limit(1);
   if (!s || !s.audioPath || !readable(user.role, s)) throw new ApiError(404, "NOT_FOUND", "Truyện chưa có audio.");
-  return { path: s.audioPath, mime: s.audioMime ?? "audio/mpeg" };
+  return { path: s.audioPath, mime: s.audioMime ?? "audio/mpeg", version: audioVersionOf(s.audioPath) };
+}
+
+/** Mã phiên bản audio (v0.8.10): đổi khi giáo viên thay file giọng đọc. Dùng trong đường dẫn audio `?v=…`. */
+export function audioVersionOf(audioPath: string) {
+  return createHash("sha256").update(audioPath).digest("hex").slice(0, 16);
 }
 
 async function loadReadableStory(db: DB, user: Actor, slug: string) {

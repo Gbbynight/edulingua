@@ -15,7 +15,7 @@ test("trang kiểm tra cấu hình: trạng thái từng dịch vụ, cách kh�
   await expect(page.getByTestId("live-result-storage")).toHaveText("Ghi – đọc – xóa tệp thử thành công.");
   await expect(page.getByTestId("count-stories")).toContainText("5");
   await expect(page.getByTestId("count-audio")).toContainText("/5");
-  await expect(page.getByTestId("count-approved")).toContainText("/122");
+  await expect(page.getByTestId("count-approved")).toContainText("/120");
   const html = await page.content();
   expect(html).not.toMatch(/edulingua_dev|edulingua_ci|RECORDING_ENCRYPTION_KEY|SESSION_SECRET/);
 });

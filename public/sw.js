@@ -1,4 +1,4 @@
-/* EduLingua 6–9 – Service Worker (v0.8.9)
+/* EduLingua 6–9 – Service Worker (v0.8.9, cập nhật v0.8.11)
  *
  * NGUYÊN TẮC (bảo vệ dữ liệu học sinh THCS):
  *  - KHÔNG lưu đệm trang cá nhân (HTML các trang đăng nhập), API riêng tư (/api/*), thông tin đăng nhập, bản ghi âm.
@@ -6,7 +6,7 @@
  *    và AUDIO TRUYỆN mà học sinh chủ động tải về để học ngoại tuyến (bộ đệm "edulingua-packs-audio", do trang quản lý tải/xóa).
  *  - Mất mạng khi mở trang → hiện trang "Học ngoại tuyến".
  */
-const VERSION = "2026-12-16.2";
+const VERSION = "2026-12-17.1";
 const STATIC_CACHE = `edulingua-static-${VERSION}`;
 const SHELL_CACHE = `edulingua-shell-${VERSION}`;
 const PACK_AUDIO_CACHE = "edulingua-packs-audio";

@@ -97,6 +97,8 @@ for (const visit of ["lần đầu (chưa có gì trên máy)", "lần sau (đã
       await page.goto("/student/stories/the-windmill-dream"); // tệp ứng dụng được lưu đệm khi dùng
       await page.getByTestId("reader-controls").waitFor();
     }
+    // Lần đầu: máy chưa có phông chữ EduLingua (v0.8.11 hoãn tải phông tới khi trang tải xong)
+    if (first) await page.evaluate(() => localStorage.removeItem("edulingua:fonts"));
     const cdp = await ctx.newCDPSession(page);
     await cdp.send("Network.enable");
     if (first) await cdp.send("Network.clearBrowserCache");
@@ -120,7 +122,8 @@ for (const visit of ["lần đầu (chưa có gì trên máy)", "lần sau (đã
     report[`slow3gReader ${visit}`] = { textMs, interactiveMs, ...m };
     console.log(`[3G chậm, trình đọc – ${visit}]`, JSON.stringify({ textMs, interactiveMs, ...m }));
     expect(textMs).toBeLessThan(first ? 15_000 : 8_000);
-    expect(interactiveMs).toBeLessThan(first ? 60_000 : 15_000);
+    // v0.8.11: lần đầu bấm được ≤ 10 s ngay cả với máy chủ thử HTTP/1.1 (trước: ~11 s); bản thật trên Vercel dùng HTTP/2 nên nhanh hơn
+    expect(interactiveMs).toBeLessThan(first ? 10_000 : 15_000);
     await ctx.close();
   });
 }

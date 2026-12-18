@@ -10,18 +10,44 @@ const WORD_RE = /[A-Za-zÀ-ÿ0-9]+(?:['’][A-Za-z]+)*(?:-[A-Za-z0-9]+)*/g;
 // Không tách câu sau các từ viết tắt thường gặp
 const ABBR = /\b(Mr|Mrs|Ms|Dr|St|Mt|e\.g|i\.e|etc)\.$/i;
 
-export function splitSentences(paragraph: string): string[] {
+/**
+ * Phiên bản quy tắc tách câu. Mọi dữ liệu gắn theo chỉ số câu (bản dịch, tiến độ, bản ghi, mốc thời gian, gói ngoại tuyến)
+ * phụ thuộc vào nó – đổi quy tắc thì tăng số này và chạy `npm run db:remap-sentences` (v0.8.11).
+ *  v1: tách sau mọi dấu kết câu.
+ *  v2: không tách lời dẫn thoại khỏi lời thoại: `"Reduce, reuse, recycle!" he shouted…`, `"Should we go inside?" Tuan asked…`.
+ */
+export const SENTENCE_SPLIT_VERSION = 2;
+
+const SPEECH_VERBS = "asked|said|says|shouted|replied|cried|whispered|answered|called|exclaimed|added|explained|laughed|thought|wondered|yelled|screamed|told|continued|agreed|smiled";
+// Lời thoại kết thúc bằng ! ? hoặc dấu phẩy… trong ngoặc kép, rồi tới lời dẫn: chữ thường, hoặc Tên + động từ nói.
+const QUOTE_END = /[.!?…,]["”’]$/;
+const TAG_START = new RegExp(`^(?:[a-z]|[A-Z][a-zÀ-ÿ]+(?:\\s+[A-Z][a-zÀ-ÿ]+)?\\s+(?:${SPEECH_VERBS})\\b)`);
+
+function splitRaw(paragraph: string, mergeTags: boolean): string[] {
   const out: string[] = [];
   let buf = "";
   const parts = paragraph.split(/(?<=[.!?…]["”’)]?)\s+/);
   for (const p of parts) {
-    buf = buf ? `${buf} ${p}` : p;
+    if (mergeTags && out.length && !buf && QUOTE_END.test(out[out.length - 1]) && TAG_START.test(p)) {
+      buf = `${out.pop()} ${p}`;
+    } else {
+      buf = buf ? `${buf} ${p}` : p;
+    }
     if (ABBR.test(buf)) continue;
     out.push(buf.trim());
     buf = "";
   }
   if (buf.trim()) out.push(buf.trim());
   return out.filter(Boolean);
+}
+
+export function splitSentences(paragraph: string): string[] {
+  return splitRaw(paragraph, true);
+}
+
+/** Quy tắc tách câu v1 (trước v0.8.11) – CHỈ dùng để chuyển dữ liệu cũ sang chỉ số câu mới. */
+export function splitSentencesV1(paragraph: string): string[] {
+  return splitRaw(paragraph, false);
 }
 
 export function tokenize(sentence: string, firstWordIndex = 0): Token[] {

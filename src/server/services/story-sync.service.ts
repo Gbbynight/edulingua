@@ -56,6 +56,9 @@ export async function getStoryTimings(db: DB, story: { id: string; audioPath: st
   });
   if (!row || row.status !== "READY") return { mode: "none", timings: null, source: null, note: row?.error ?? "Audio này chưa được căn mốc thời gian từng từ." };
   if (row.bodyHash !== bodyHash(story.body)) return { mode: "none", timings: null, source: row.source, note: "Nội dung truyện đã thay đổi sau khi căn mốc thời gian – cần căn lại." };
+  // Quy tắc tách câu đổi (v0.8.11) → mốc theo câu cũ không còn khớp chỉ số câu.
+  if (row.sentences.length && row.sentences.length !== parseStory(story.body).sentences.length)
+    return { mode: "none", timings: null, source: row.source, note: "Cách chia câu của truyện đã thay đổi sau khi căn mốc thời gian – cần căn lại." };
   const timings: WordTimings = { granularity: row.granularity === "word" ? "word" : "sentence", words: row.words, sentences: row.sentences, coverage: row.coverage };
   return {
     mode: timings.granularity,

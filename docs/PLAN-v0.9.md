@@ -2,7 +2,7 @@
 
 - **Lập ngày:** 17/12/2026.
 - **Xuất phát từ:** v0.8.10 (commit `02bedf9`), đang chạy trên production.
-- **Trạng thái:** đã lưu, **chờ người phụ trách duyệt các quyết định ở mục C** trước khi bắt đầu lập trình.
+- **Trạng thái:** đã duyệt. Quyết định cuối cùng ngày 18/12/2026 (mục C: 1A, **2A**, 3B, 4A, **5B**); triển khai v0.8.11 trước.
 
 **Căn cứ:**
 - mã nguồn hiện tại;
@@ -96,7 +96,7 @@ Ký hiệu: ✅ chạy thật trên production • 🧪 chỉ kiểm thử giả
 | **v0.9.2 – Công cụ soạn truyện cho giáo viên** (IV) | Trình soạn bài tập (trắc nghiệm, từ vựng, điền từ, sắp xếp câu, kể lại, đáp án + giải thích); ảnh bìa; xem trước như học sinh; nháp → duyệt → xuất bản | Đáp án không gửi xuống máy học sinh trước khi nộp. Giáo viên chỉ sửa truyện của mình. Sửa truyện đã xuất bản không mất bài làm cũ | Chỉ thêm |
 | **v0.9.3 – Giáo viên theo dõi lớp** (VI) | Giao lớp/nhóm/cá nhân; đã làm/chưa làm/muộn; lỗi sai phổ biến; tiến bộ tuần/tháng; cảnh báo theo quy tắc rõ ràng; nhận xét cá nhân; Excel | Số liệu khớp truy vấn kiểm chứng. Không xem được lớp khác. Báo cáo 350 học sinh < 2 s (đo trên dự án thử) | Có |
 | **v0.9.4 – Đầu vào và lộ trình cá nhân** (III) | Kiểm tra đầu vào theo khối; kỹ năng yếu; lộ trình hằng ngày theo quy tắc (không AI trả phí); so sánh đầu vào – hiện tại | Quy tắc đề xuất có kiểm thử; học sinh thấy lý do được gợi ý | Có. Cần ngân hàng câu hỏi |
-| **v0.9.5 – Trò chơi hóa** (VII) | XP theo quy tắc minh bạch; huy hiệu; nhiệm vụ ngày; ghép nghĩa, nghe chọn từ, sắp xếp câu, điền từ; thử thách đọc tuần | Không xếp hạng công khai; có chống cộng điểm khống; không cơ chế gây nghiện (không phạt mất chuỗi, không đếm ngược ép buộc) | Có |
+| **v0.9.5 – Trò chơi hóa** (VII, đã được duyệt mở rộng phạm vi 18/12/2026) | XP theo quy tắc minh bạch; huy hiệu; nhiệm vụ ngày; ghép nghĩa, nghe chọn từ, sắp xếp câu, điền từ; thử thách đọc tuần | Không xếp hạng công khai; có chống cộng điểm khống; không cơ chế gây nghiện (không phạt mất chuỗi, không đếm ngược ép buộc) | Có |
 | **v0.9.6 – Bổ sung từ điển theo đợt** (V) | Bổ sung theo đợt qua bản nháp, giáo viên duyệt; không ghi đè dữ liệu gốc; ghi nguồn | 3.027 mục và ghi công giữ nguyên (đối chiếu md5); mục chưa duyệt không hiện cho học sinh | Có |
 
 **Áp dụng cho mọi phiên bản (mục IX):**
@@ -107,11 +107,15 @@ Ký hiệu: ✅ chạy thật trên production • 🧪 chỉ kiểm thử giả
 
 ---
 
-## C. Quyết định cần người phụ trách duyệt
-| # | Nội dung | Trạng thái |
+## C. Quyết định đã duyệt (17/12/2026)
+| # | Nội dung | Quyết định |
 |---|---|---|
-| 1 | Làm **v0.8.11 trước**, chưa làm giao diện mới | ⏳ chờ duyệt |
-| 2 | XP, huy hiệu, kiểm tra đầu vào, lộ trình cá nhân vượt ngoài BRD bản MVP. Khi duyệt sẽ ghi vào `docs/PROJECT-AUDIT.md`. Quy tắc tính XP duyệt riêng ở v0.9.5 | ⏳ chờ duyệt |
-| 3 | Người soạn/rà bộ câu hỏi đầu vào (v0.9.4) và nội dung bổ sung từ điển (v0.9.6) | ⏳ chờ quyết định |
-| 4 | Thầy cô thử trên Android và iPhone thật ở v0.8.11 theo hướng dẫn từng bước | ⏳ chờ xác nhận |
-| 5 | Azure Speech: đăng ký lại bằng thẻ quốc tế phù hợp, hoặc tiếp tục gác | ⏳ chờ quyết định |
+| 1 | Làm gì trước | **1A**: làm v0.8.11 (hoàn thiện và ổn định) trước, chưa làm giao diện mới |
+| 2 | Tính năng ngoài BRD bản MVP | **2A (18/12/2026, thay 2B ngày 17/12)**: đồng ý mở rộng MVP với XP, huy hiệu, kiểm tra đầu vào và lộ trình học cá nhân hóa. **Không làm trong v0.8.11**; làm theo các bản v0.9.x. Quy tắc tính XP duyệt riêng trước khi lập trình; không xếp hạng công khai, không cơ chế gây áp lực |
+| 3 | Người soạn nội dung | **3B**: AI soạn bản nháp câu hỏi đầu vào và học liệu từ điển; giáo viên rà soát, chỉnh sửa, duyệt trước khi xuất bản |
+| 4 | Thử trên điện thoại thật | **4A**: người phụ trách phối hợp thử Android và iPhone thật theo checklist nghiệm thu đơn giản |
+| 5 | Azure Speech | **5B (18/12/2026)**: tạm gác do khó đăng ký. Nghiên cứu phương án thay thế miễn phí/chi phí thấp (giọng đọc, karaoke từng từ, nhận diện giọng nói, chấm phát âm từng âm); **chưa đổi nhà cung cấp** khi chưa được duyệt |
+
+Phiếu quyết định (bản dễ đọc cho nhà trường): tài liệu "EduLingua – 5 quyết định trước khi phát triển v0.9".
+
+**Yêu cầu giữ nguyên (18/12/2026):** dữ liệu, tài khoản, 3.027 mục từ và các bản dịch đã duyệt; chạy lại toàn bộ kiểm thử và chỉ báo hoàn thành khi GitHub Actions thành công; không tự ý thay đổi CSDL production.

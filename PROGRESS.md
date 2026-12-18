@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **16/12/2026** • Phiên bản: **0.8.10** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **17/12/2026** • Phiên bản: **0.8.11** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,37 @@ Cập nhật: **16/12/2026** • Phiên bản: **0.8.10** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.8.11 – Hoàn thiện và ổn định (17/12/2026)
+- **Đã chạy thật trên máy kiểm thử:**
+  - lint, TypeScript, build (0 cảnh báo);
+  - 233 unit + tích hợp (trước 218), 90 E2E (trước 84). Tổng **323 ca, đạt hết**.
+- **Kiểm thử E2E chạy trên Chromium:**
+  - **Tách câu lời thoại:** chuyển dữ liệu cũ, kiểm thử trên dữ liệu dựng giống production.
+  - **Thay giọng đọc giữa lúc tải:** máy chủ từ chối audio sai phiên bản, máy tự tải lại đúng bản.
+  - **Mất mạng khi cập nhật:** bản cũ còn nguyên.
+  - **Hết dung lượng khi cập nhật:** giả lập bằng cách làm lệnh ghi IndexedDB báo lỗi. Bản cũ còn nguyên.
+  - **Nâng cấp service worker:** từ v0.8.9 lên bản mới.
+  - **Rà 99 trang theo 3 vai trò:** 0 liên kết hỏng, 0 nút chết.
+- **Đo trong môi trường giả lập** (3G chậm, CPU ×4, máy chủ thử HTTP/1.1):
+
+  | Chỉ số | Trước | Sau |
+  |---|---|---|
+  | Bấm được lần đầu | 11,0 s | 6,6–6,7 s |
+  | Chữ hiện | 3,1 s | 1,8–2,3 s |
+
+  Mục tiêu ≤ 6 s **chưa đạt trong môi trường thử**. Vercel dùng HTTP/2, dự kiến nhanh hơn nhưng **chưa đo**.
+- **Chưa làm trên production (chờ đồng ý)** – theo [docs/RELEASE-v0.8.11.md](docs/RELEASE-v0.8.11.md):
+  1. sao lưu;
+  2. triển khai;
+  3. `db:remap-sentences`;
+  4. đặt `CRON_SECRET`.
+- **Chưa kiểm chứng:**
+  - điện thoại Android/iPhone thật (thầy cô thử theo [docs/PHONE-TEST.md](docs/PHONE-TEST.md));
+  - lịch chạy cron trên Vercel thật.
+- **Không đổi trong bản này:**
+  - các màn hình khác ngoài trang đọc truyện chưa được rà riêng về khả năng học tiếp khi mất mạng (đã có hàng đợi cho tiến độ, flashcard, bài thi);
+  - Azure Speech vẫn tạm gác.
 
 ## 17/12/2026 – Nghiệm thu production và kế hoạch v0.9
 - **Production đã làm (có sao lưu, diễn tập trước, đối chiếu 23 bảng):**

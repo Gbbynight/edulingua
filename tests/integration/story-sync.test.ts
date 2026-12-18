@@ -57,7 +57,7 @@ afterAll(async () => {
 describe("Bản dịch từng câu", () => {
   it("học liệu mẫu có bản dịch đề xuất (nháp) cho mọi câu; MẶC ĐỊNH học sinh không thấy bản chưa duyệt", async () => {
     const n = ((await db.execute(sql`select count(*)::int n from story_translations where status = 'DRAFT' and origin = 'seed'`)).rows[0] as { n: number }).n;
-    expect(n).toBe(22 + 22 + 27 + 26 + 25);
+    expect(n).toBe(22 + 21 + 26 + 26 + 25);
     const r = await story.getStoryForReader(db, actor("hs.minhanh"), "the-clever-crow");
     expect(r.translations).toEqual([]);
   });
