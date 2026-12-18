@@ -29,11 +29,15 @@ Cập nhật: **17/12/2026** • Phiên bản: **0.8.11** • Giai đoạn hiệ
   | Chữ hiện | 3,1 s | 1,8–2,3 s |
 
   Mục tiêu ≤ 6 s **chưa đạt trong môi trường thử**. Vercel dùng HTTP/2, dự kiến nhanh hơn nhưng **chưa đo**.
-- **Chưa làm trên production (chờ đồng ý)** – theo [docs/RELEASE-v0.8.11.md](docs/RELEASE-v0.8.11.md):
-  1. sao lưu;
-  2. triển khai;
-  3. `db:remap-sentences`;
-  4. đặt `CRON_SECRET`.
+- **Đã triển khai production ngày 18/12/2026 (có đồng ý):**
+  - sao lưu `edulingua-truoc-v0.8.11-…dump`;
+  - đổi mật khẩu tài khoản CSDL `edulingua_app` (mật khẩu cũ bị lộ trong chat đã vô hiệu);
+  - gộp pull request #1 (`d7b59cd`), health báo 0.8.11;
+  - `db:remap-sentences`:
+    - Phiên chợ Xanh 22 → 21 câu, Hải đăng 27 → 26 câu;
+    - bản dịch gộp giữ đã duyệt;
+    - kiểm tra trên trang giáo viên: 120/120 câu đã duyệt, 0 nháp, 0 cần duyệt lại.
+- **Còn chờ:** đặt `CRON_SECRET` trên Vercel (lịch xóa bản ghi quá hạn chưa chạy cho tới khi đặt).
 - **Chưa kiểm chứng:**
   - điện thoại Android/iPhone thật (thầy cô thử theo [docs/PHONE-TEST.md](docs/PHONE-TEST.md));
   - lịch chạy cron trên Vercel thật.
