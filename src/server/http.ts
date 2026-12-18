@@ -107,9 +107,9 @@ function innerApi<P>(options: Options, handler: (ctx: never) => Promise<Response
   };
 }
 
-export async function readJson(req: NextRequest): Promise<unknown> {
+export async function readJson(req: NextRequest, maxChars = 64_000): Promise<unknown> {
   const text = await req.text();
-  if (text.length > 64_000) throw new ApiError(413, "TOO_LARGE", "Dữ liệu quá lớn.");
+  if (text.length > maxChars) throw new ApiError(413, "TOO_LARGE", "Dữ liệu quá lớn.");
   return text ? JSON.parse(text) : {};
 }
 

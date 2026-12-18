@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, CheckCircle2, Circle, Flame, PlayCircle, Trophy, CalendarClock, Users, Lock, Award } from "lucide-react";
+import { ArrowRight, CheckCircle2, Circle, Flame, PlayCircle, Trophy, CalendarClock, Users, Lock, Award, GraduationCap } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getStudentDashboard } from "@/server/services/student.service";
@@ -12,6 +12,7 @@ import { InstallHint } from "@/components/pwa/InstallGuide";
 export const metadata: Metadata = { title: "Hành trình học tập" };
 
 const MODULE_LABEL: Record<string, string> = {
+  LESSONS: "Bài học",
   HSG: "Ôn luyện HSG",
   SPEAKING: "Luyện nói AI",
   STORIES: "Kho truyện",
@@ -19,6 +20,7 @@ const MODULE_LABEL: Record<string, string> = {
 };
 
 const MODULE_HREF: Record<string, (ref: string | null) => string> = {
+  LESSONS: (ref) => (ref ? `/student/lessons/${ref}` : "/student/lessons"),
   HSG: () => "/student/hsg",
   SPEAKING: (ref) => (ref ? `/student/speaking/${ref}` : "/student/speaking"),
   STORIES: () => "/student/stories",
@@ -244,6 +246,11 @@ export default async function StudentHome() {
                   </li>
                 ))}
               </ul>
+            )}
+            {d.classes.length > 0 && (
+              <Link href="/student/lessons" className="btn-ghost self-start" data-testid="lessons-link">
+                <GraduationCap className="h-4 w-4" aria-hidden /> Tất cả bài học của thầy cô
+              </Link>
             )}
             <JoinClassForm compact={d.classes.length > 0} />
           </div>

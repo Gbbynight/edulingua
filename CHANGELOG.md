@@ -1,5 +1,35 @@
 # CHANGELOG
 
+## [0.9.0] – 18/12/2026 – Giáo viên soạn bài học (giai đoạn 1/6 của v0.9)
+Kế hoạch: tài liệu "EduLingua v0.9.0 – Kế hoạch triển khai" (tóm tắt trong [docs/PLAN-v0.9.md](docs/PLAN-v0.9.md)).
+
+### Giáo viên
+- **Trang mới "Bài học"** (`/teacher/lessons`): tạo bài nháp, soạn câu hỏi, xem trước như học sinh, xuất bản / về nháp / lưu trữ.
+- **6 loại câu:** trắc nghiệm, điền từ (nhiều đáp án đúng, không phân biệt hoa thường), nối từ, sắp xếp câu (giữ được cụm từ bằng dấu `/`), đọc hiểu (đoạn văn + câu trắc nghiệm/điền từ), tự luận (số từ tối thiểu, điểm tối đa).
+- Mỗi câu gắn kỹ năng riêng (mặc định theo bài) – dữ liệu cho báo cáo điểm mạnh/yếu ở bản sau.
+- **Chống ghi đè** khi mở 2 tab (`409 VERSION_CONFLICT`). Sửa bài đã xuất bản không làm mất bài làm cũ (lượt làm lưu kèm đề và đáp án lúc chấm).
+- **Xem bài làm học sinh lớp mình, chấm tự luận, nhận xét.**
+- **Giao bài học cho lớp** trong trang lớp (phân hệ "Bài học của thầy cô"); chỉ giao được bài đã xuất bản của chính mình.
+
+### Học sinh
+- **Trang "Bài học của thầy cô"** (`/student/lessons`) và trang làm bài. Bài được giao dẫn thẳng tới bài học.
+- Làm trên điện thoại: chạm để sắp xếp câu (không cần kéo thả), thanh tiến độ, bài làm dở lưu tạm trên máy.
+- Nộp xong thấy điểm, đáp án và lời giải; phần tự luận hiện "chờ thầy cô chấm", không tự cho điểm.
+
+### Bảo mật
+- Quyền mới `lesson.author` (giáo viên), `lesson.take` (học sinh); quản trị viên không đọc bài làm học sinh.
+- Giáo viên chỉ thấy bài của mình (bài người khác → 404); học sinh chỉ làm bài đã xuất bản của giáo viên dạy lớp em.
+- Đáp án và lời giải không gửi xuống máy học sinh trước khi nộp; máy chủ chấm; khóa câu trả lời lạ bị bỏ.
+- Ghi nhật ký: `lesson.create`, `lesson.update`, `lesson.published`, `lesson.draft`, `lesson.archived`, `lesson.grade`.
+
+### CSDL
+- Migration `0011_lessons`: thêm bảng `lessons`, `lesson_attempts`, thêm giá trị `LESSONS` vào `learning_module`. **Chỉ thêm, không sửa dữ liệu cũ.** Chưa chạy trên production.
+
+### Kiểm thử mới
+- Đơn vị: chấm 6 loại câu, bản công khai không lộ đáp án, xáo trộn ổn định, chuẩn hóa câu trả lời, phân quyền.
+- Tích hợp: 14 ca (phân quyền giáo viên/học sinh, chống ghi đè, xuất bản, nộp bài, chấm tự luận, sửa sau khi có bài làm, giao bài).
+- E2E: luồng đầy đủ giáo viên soạn → giao → học sinh làm → giáo viên chấm; điện thoại 360 px không tràn chữ.
+
 ## [0.8.11] – 17/12/2026 – Hoàn thiện và ổn định (không có tính năng mới)
 Theo kế hoạch đã duyệt ([docs/PLAN-v0.9.md](docs/PLAN-v0.9.md), quyết định 1A).
 

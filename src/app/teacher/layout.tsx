@@ -1,4 +1,4 @@
-import { Presentation, LayoutDashboard, Library, ListTree, BookOpen, SpellCheck } from "lucide-react";
+import { Presentation, LayoutDashboard, Library, ListTree, BookOpen, SpellCheck, NotebookPen } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { StaffHeader } from "@/components/shell/StaffHeader";
 
@@ -13,6 +13,7 @@ export default async function TeacherLayout({ children }: { children: React.Reac
         user={{ name: user.fullName, subtitle: `Giáo viên • ${user.email}` }}
         items={[
           { href: "/teacher", label: "Lớp & Đội tuyển", Icon: LayoutDashboard },
+          { href: "/teacher/lessons", label: "Bài học", Icon: NotebookPen },
           { href: "/teacher/curriculum", label: "Khung chương trình", Icon: ListTree },
           { href: "/teacher/stories", label: "Kho truyện", Icon: BookOpen },
           { href: "/teacher/vocabulary", label: "Từ vựng", Icon: SpellCheck },
