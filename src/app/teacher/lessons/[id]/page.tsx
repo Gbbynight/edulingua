@@ -29,7 +29,8 @@ export default async function EditLesson({ params }: { params: Promise<{ id: str
       <Link href="/teacher/lessons" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Tất cả bài học</Link>
       <h1 className="font-headline text-2xl font-bold">Soạn bài: {lesson.title}</h1>
       <LessonEditor
-        key={`${lesson.id}:${lesson.version}`}
+        // Khóa cố định: sau khi lưu (version tăng) trình soạn không bị dựng lại, giữ thông báo và trạng thái đang soạn
+        key={lesson.id}
         lessonId={lesson.id}
         initialMeta={{ title: lesson.title, description: lesson.description ?? "", grade: lesson.grade, cefr: lesson.cefr, skill: lesson.skill as LessonSkill, imageKey: lesson.imageKey }}
         initialContent={lesson.content}

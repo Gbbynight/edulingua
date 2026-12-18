@@ -78,7 +78,11 @@ test("giáo viên giao bài học cho lớp", async ({ page }) => {
   await page.locator('a[href^="/teacher/classes/"]').first().click();
   await page.getByLabel("Tên bài tập").fill("Làm bài Unit 2");
   await page.getByLabel("Phân hệ").selectOption("LESSONS");
+  // Hạn gần nhất (2 giờ nữa) để bài nằm đầu danh sách "sắp đến hạn" của học sinh
+  const due = new Date(Date.now() + 2 * 3600_000);
+  await page.locator("#as-due").fill(new Date(due.getTime() - due.getTimezoneOffset() * 60000).toISOString().slice(0, 16));
   await expect(page.getByLabel("Học liệu")).toContainText("E2E – Unit 2 My friends");
+  await page.getByLabel("Học liệu").selectOption(lessonUrl.split("/").pop()!);
   await page.getByRole("button", { name: /Giao bài/ }).click();
   await expect(page.getByText("Đã giao bài cho lớp.")).toBeVisible();
 });
@@ -87,7 +91,7 @@ test("học sinh làm bài: đáp án không có trong trang, chấm đúng, t�
   await login(page, ACCOUNTS.student);
   await page.goto("/student");
   // Bài được giao dẫn thẳng tới bài học
-  await page.getByTestId("assignment-list").locator("li", { hasText: "Làm bài Unit 2" }).getByRole("link", { name: "Làm ngay" }).click();
+  await page.getByTestId("assignment-list").locator(`a[href="${lessonUrl.replace("/teacher/", "/student/")}"]`).first().click();
   await expect(page).toHaveURL(lessonUrl.replace("/teacher/", "/student/"));
   const html = await page.content();
   expect(html).not.toContain("Chủ ngữ số ít dùng is.");
