@@ -16,6 +16,7 @@ export const PERMISSIONS = {
   "exam.take": "Làm bài thi thử, xem kết quả và kho câu sai của mình",
   "story.read_aloud": "Ghi âm đọc truyện, xem nhận xét phát âm của mình",
   "pronunciation.practice": "Luyện phát âm từ vựng (Chạm để Nói), xem/xóa lịch sử ghi âm của mình",
+  "lesson.take": "Làm bài học giáo viên của lớp mình đã xuất bản, xem kết quả của mình",
   // Giáo viên – chỉ trong lớp mình phụ trách
   "class.manage_own": "Tạo và quản lý lớp/đội tuyển mình phụ trách",
   "class.read_members_own": "Xem học sinh trong lớp mình phụ trách",
@@ -25,6 +26,7 @@ export const PERMISSIONS = {
   "content.propose": "Tạo và đề xuất học liệu",
   "story.translate": "Sửa và duyệt bản dịch tiếng Việt từng câu truyện",
   "story.audio_sync": "Tạo mốc thời gian từng từ cho giọng đọc truyện (Azure TTS / căn audio tải lên)",
+  "lesson.author": "Soạn, sửa, xuất bản bài học của mình; xem và chấm bài làm của học sinh lớp mình",
   // Quản trị viên
   "user.manage": "Quản lý tài khoản & phân quyền",
   "content.moderate": "Kiểm duyệt và xuất bản học liệu",
@@ -44,6 +46,7 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "exam.take",
     "story.read_aloud",
     "pronunciation.practice",
+    "lesson.take",
   ],
   TEACHER: [
     "learning.use",
@@ -56,6 +59,7 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "content.propose",
     "story.translate",
     "story.audio_sync",
+    "lesson.author",
   ],
   // Admin quản trị hệ thống, KHÔNG mặc định đọc bài làm/ghi âm của học sinh
   // (nguyên tắc tối thiểu quyền – Section VIII). Truy cập dữ liệu học sinh

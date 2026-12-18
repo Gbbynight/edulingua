@@ -49,7 +49,7 @@ export const createClassSchema = z.object({
 export const createAssignmentSchema = z.object({
   title: z.string().trim().min(3, "Nhập tên bài tập").max(160),
   instructions: z.string().trim().max(2000).optional(),
-  module: z.enum(["HSG", "SPEAKING", "STORIES", "DICTIONARY"]),
+  module: z.enum(["HSG", "SPEAKING", "STORIES", "DICTIONARY", "LESSONS"]),
   resourceRef: z.string().trim().max(80).optional(),
   dueAt: z.coerce.date().refine((d) => d.getTime() > Date.now(), "Hạn nộp phải ở tương lai"),
 });

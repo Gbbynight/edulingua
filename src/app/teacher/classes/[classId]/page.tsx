@@ -7,27 +7,29 @@ import { getDb } from "@/server/db/client";
 import { getTeacherClass } from "@/server/services/class.service";
 import { hsgAssignmentProgress } from "@/server/services/report.service";
 import { listExamSets, listSpeakingTopics, listStories } from "@/server/services/content.service";
+import { lessonOptionsForTeacher } from "@/server/services/lesson.service";
 import { ApiError } from "@/server/http";
 import { isPast } from "@/lib/learning";
 import { CreateAssignmentForm } from "@/components/teacher/CreateAssignmentForm";
 
 export const metadata: Metadata = { title: "Quản lý lớp" };
 
-const MODULE_VI: Record<string, string> = { HSG: "Ôn luyện HSG", SPEAKING: "Luyện nói AI", STORIES: "Kho truyện", DICTIONARY: "Từ điển IPA", UTILITIES: "Tiện ích" };
+const MODULE_VI: Record<string, string> = { LESSONS: "Bài học", HSG: "Ôn luyện HSG", SPEAKING: "Luyện nói AI", STORIES: "Kho truyện", DICTIONARY: "Từ điển IPA", UTILITIES: "Tiện ích" };
 const fmt = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Asia/Ho_Chi_Minh" });
 
 export default async function ClassPage({ params }: { params: Promise<{ classId: string }> }) {
   const { classId } = await params;
   const user = await requireRole(["TEACHER"], `/teacher/classes/${classId}`);
   const db = getDb();
-  let data, topics, stories, exams;
+  let data, topics, stories, exams, lessonOpts;
   try {
-    [data, topics, stories, exams] = await Promise.all([getTeacherClass(db, user.id, classId), listSpeakingTopics(db), listStories(db), listExamSets(db)]);
+    [data, topics, stories, exams, lessonOpts] = await Promise.all([getTeacherClass(db, user.id, classId), listSpeakingTopics(db), listStories(db), listExamSets(db), lessonOptionsForTeacher(db, user.id)]);
   } catch (e) {
     if (e instanceof ApiError && e.status === 404) notFound();
     throw e;
   }
   const resources = {
+    LESSONS: lessonOpts,
     SPEAKING: topics.map((t) => ({ value: t.slug, label: t.titleEn })),
     STORIES: stories.map((s) => ({ value: s.slug, label: s.title })),
     HSG: exams.map((e) => ({ value: e.code, label: `${e.code} – ${e.title}` })),

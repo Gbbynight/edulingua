@@ -119,3 +119,20 @@ Ký hiệu: ✅ chạy thật trên production • 🧪 chỉ kiểm thử giả
 Phiếu quyết định (bản dễ đọc cho nhà trường): tài liệu "EduLingua – 5 quyết định trước khi phát triển v0.9".
 
 **Yêu cầu giữ nguyên (18/12/2026):** dữ liệu, tài khoản, 3.027 mục từ và các bản dịch đã duyệt; chạy lại toàn bộ kiểm thử và chỉ báo hoàn thành khi GitHub Actions thành công; không tự ý thay đổi CSDL production.
+
+---
+
+## D. Kế hoạch v0.9.0 → v0.9.5 (lập 18/12/2026, thay thứ tự mục B)
+
+Yêu cầu ngày 18/12/2026: nền tảng hoàn chỉnh cho khoảng 320 học sinh; tạm hoãn Azure Speech, Azure Translator và mọi dịch vụ AI trả phí (giữ mã nguồn để bật lại sau). Bản đầy đủ: tài liệu "EduLingua v0.9.0 – Kế hoạch triển khai".
+
+| Bản | Phạm vi | Cần quyết định trước |
+|---|---|---|
+| **v0.9.0** | Giáo viên soạn bài học: 6 loại câu, xem trước, xuất bản, học sinh làm, chấm ở máy chủ, giáo viên chấm tự luận, giao bài học cho lớp | Thứ tự giai đoạn (đề xuất) |
+| v0.9.1 | Giao bài cho lớp / nhóm / từng học sinh; hạn nộp; số lần làm lại; chưa làm / đã nộp / nộp muộn; nhận xét; Excel | — |
+| v0.9.2 | Báo cáo tuần / tháng / học kỳ; mạnh–yếu theo kỹ năng; học sinh cần hỗ trợ (có lý do); Excel | Mốc học kỳ; tiêu chí "cần hỗ trợ" |
+| v0.9.3 | Cá nhân hóa theo quy tắc: nhóm củng cố / khá giỏi / ôn HSG; đề xuất kèm lý do; ôn lại câu sai + từ chưa thuộc; SRS Quên/Khó/Nhớ | Ngưỡng phân nhóm |
+| v0.9.4 | Nhiệm vụ ngày, huy hiệu, tiến độ kỹ năng, lời động viên, điểm học tập chống gian lận | Bảng quy tắc XP |
+| v0.9.5 | Trang chủ học sinh mobile-first mới, minh họa, đo lại 3G | — |
+
+Mỗi bản: migration chỉ thêm, diễn tập trên bản sao, **xin phép trước khi chạy production**; toàn bộ kiểm thử + CI xanh.
