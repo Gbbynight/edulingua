@@ -17,23 +17,23 @@ export default async function LandingPage() {
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="sticky top-0 z-30 border-b border-white/10 bg-aurora-navy text-white">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
-          <Logo />
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-3 sm:gap-4 sm:px-6">
+          <Logo narrowIconOnly />
           <nav aria-label="Điều hướng trang giới thiệu" className="hidden items-center gap-6 text-sm font-medium text-slate-200 md:flex">
             <a href="#modules" className="hover:text-white">4 Phân hệ</a>
             <a href="#placement" className="hover:text-white">Kiểm tra xếp lớp</a>
             <a href="#roles" className="hover:text-white">Dành cho Giáo viên</a>
           </nav>
-          <div className="flex shrink-0 items-center gap-2.5">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
             <span className="hidden rounded-full bg-teal-500 px-2.5 py-0.5 font-mono text-[11px] font-bold text-slate-950 sm:inline">VI–EN</span>
             {user ? (
-              <Link href={homePathFor(user.role)} className="rounded-xl bg-amber-400 px-4 py-2 text-xs font-extrabold text-slate-950">
+              <Link href={homePathFor(user.role)} className="whitespace-nowrap rounded-xl bg-amber-400 px-3 py-2 text-xs font-extrabold text-slate-950 sm:px-4">
                 Vào không gian học tập
               </Link>
             ) : (
               <>
-                <Link href="/login" className="rounded-xl bg-white/10 px-4 py-2 text-xs font-bold text-white hover:bg-white/20">Đăng nhập</Link>
-                <Link href="/register" className="rounded-xl bg-amber-400 px-4 py-2 text-xs font-extrabold text-slate-950">Học thử miễn phí</Link>
+                <Link href="/login" className="whitespace-nowrap rounded-xl bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/20 sm:px-4">Đăng nhập</Link>
+                <Link href="/register" className="whitespace-nowrap rounded-xl bg-amber-400 px-3 py-2 text-xs font-extrabold text-slate-950 sm:px-4">Học thử miễn phí</Link>
               </>
             )}
           </div>
@@ -136,7 +136,7 @@ export default async function LandingPage() {
               </div>
             ))}
           </div>
-          <p className="mt-6 text-center text-xs text-ink-muted">Tài khoản Giáo viên do Quản trị viên nhà trường cấp. <Link href="/login" className="font-bold text-aurora-blue hover:underline">Đăng nhập</Link></p>
+          <p className="mt-6 text-center text-xs text-ink-muted">Tài khoản Giáo viên do Quản trị viên nhà trường cấp. <Link href="/login" className="whitespace-nowrap font-bold text-aurora-blue hover:underline">Đăng nhập</Link></p>
         </section>
       </main>
 

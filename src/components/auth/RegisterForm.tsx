@@ -83,10 +83,11 @@ export function RegisterForm() {
       </fieldset>
       <fieldset className="flex flex-col gap-1.5">
         <legend className="label mb-1.5">Trình độ dự kiến (có thể đổi sau bài kiểm tra xếp lớp)</legend>
-        <div className="grid grid-cols-5 gap-2">
+        {/* v0.8.11: tự xuống hàng trên màn hình hẹp thay vì ép chữ "Chưa rõ" thành 2 dòng */}
+        <div className="flex flex-wrap gap-2">
           {LEVELS.map((l) => (
             <button key={l.v || "none"} type="button" onClick={() => set("level", l.v)} aria-pressed={f.level === l.v}
-              className={`rounded-xl py-2 text-xs font-bold ${f.level === l.v ? "border-2 border-aurora-teal bg-teal-50 text-aurora-teal" : "border border-slate-200 bg-slate-50 text-ink-muted hover:bg-slate-100"}`}>
+              className={`min-w-[3.75rem] flex-1 whitespace-nowrap rounded-xl px-2 py-2 text-xs font-bold ${f.level === l.v ? "border-2 border-aurora-teal bg-teal-50 text-aurora-teal" : "border border-slate-200 bg-slate-50 text-ink-muted hover:bg-slate-100"}`}>
               {l.label}
             </button>
           ))}

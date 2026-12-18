@@ -1,5 +1,5 @@
 {
- "measuredAt": "2026-12-17T14:00:43.712Z",
+ "measuredAt": "2026-12-18T04:54:20.993Z",
  "audio": "e2e/fixtures/sync-story.mp3 (espeak-ng, MP3 64 kbps)",
  "results": {
   "0.5x": {
@@ -7,10 +7,10 @@
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 68,
-   "p95AbsMs": 79,
-   "maxAbsMs": 89,
-   "medianSignedMs": 68,
+   "medianAbsMs": 64,
+   "p95AbsMs": 81,
+   "maxAbsMs": 87,
+   "medianSignedMs": 64,
    "within200": 100,
    "onsetVsTruthMedianMs": -29
   },
@@ -19,22 +19,22 @@
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 44,
-   "p95AbsMs": 57,
-   "maxAbsMs": 66,
-   "medianSignedMs": 44,
+   "medianAbsMs": 46,
+   "p95AbsMs": 62,
+   "maxAbsMs": 64,
+   "medianSignedMs": 46,
    "within200": 100,
-   "onsetVsTruthMedianMs": -22
+   "onsetVsTruthMedianMs": -24
   },
   "0.75x": {
    "words": 39,
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 36,
-   "p95AbsMs": 52,
-   "maxAbsMs": 55,
-   "medianSignedMs": 36,
+   "medianAbsMs": 37,
+   "p95AbsMs": 50,
+   "maxAbsMs": 51,
+   "medianSignedMs": 37,
    "within200": 100,
    "onsetVsTruthMedianMs": -20
   },
@@ -43,12 +43,12 @@
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 27,
-   "p95AbsMs": 47,
-   "maxAbsMs": 48,
-   "medianSignedMs": 27,
+   "medianAbsMs": 23,
+   "p95AbsMs": 41,
+   "maxAbsMs": 44,
+   "medianSignedMs": 23,
    "within200": 100,
-   "onsetVsTruthMedianMs": -14
+   "onsetVsTruthMedianMs": -13
   },
   "1x": {
    "words": 39,
@@ -56,9 +56,9 @@
    "missingHighlight": 0,
    "missingOnset": 0,
    "medianAbsMs": 4,
-   "p95AbsMs": 16,
-   "maxAbsMs": 17,
-   "medianSignedMs": 4,
+   "p95AbsMs": 14,
+   "maxAbsMs": 16,
+   "medianSignedMs": 3,
    "within200": 100,
    "onsetVsTruthMedianMs": 5
   },
@@ -67,12 +67,12 @@
    "measured": 39,
    "missingHighlight": 0,
    "missingOnset": 0,
-   "medianAbsMs": 16,
-   "p95AbsMs": 31,
-   "maxAbsMs": 31,
-   "medianSignedMs": 16,
+   "medianAbsMs": 13,
+   "p95AbsMs": 29,
+   "maxAbsMs": 36,
+   "medianSignedMs": 13,
    "within200": 100,
-   "onsetVsTruthMedianMs": -5
+   "onsetVsTruthMedianMs": -6
   }
  }
 }

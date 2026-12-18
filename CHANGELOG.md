@@ -39,6 +39,19 @@ Theo kế hoạch đã duyệt ([docs/PLAN-v0.9.md](docs/PLAN-v0.9.md), quyết 
 
   Chưa đo trên Vercel thật (HTTP/2).
 
+### Giao diện điện thoại màn hình hẹp (lỗi người dùng báo trên Xiaomi 11T)
+- **Lỗi:** ở trang giới thiệu, nút **"Học thử miễn phí"** bị đẩy lố ra ngoài mép phải màn hình, nên chữ "phí" bị cắt. Cụ thể, ở màn hình 393px nút nằm từ 295px tới 427px; nút "Vào không gian học tập" cũng bị như vậy ở màn hình 360px.
+- **Sửa:**
+  - dưới 420px chỉ hiện biểu tượng logo;
+  - các nút không bị xuống dòng;
+  - nút chọn trình độ ở trang đăng ký tự xuống hàng thay vì ép chữ "Chưa rõ" thành 2 dòng.
+- **Kiểm thử mới `text-overflow.mobile.spec.ts`:** ở màn hình 360px, 393px và cỡ chữ 115%, kiểm tra không có nút hay liên kết nào:
+  - lố ra ngoài màn hình;
+  - tràn chữ;
+  - nút ngắn bị xuống dòng.
+
+  Đã xác nhận kiểm thử này **báo lỗi trên bản cũ** và **đạt trên bản sửa**.
+
 ### Rà soát và vận hành
 - **Kiểm thử mới `link-audit.spec.ts`:** đi theo mọi liên kết của học sinh, giáo viên, quản trị và kiểm tra:
   - không có trang lỗi;
