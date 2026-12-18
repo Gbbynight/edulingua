@@ -56,3 +56,8 @@ Từ đồng âm đánh số trong file (`last1`, `close1`, `tear1/tear2`, `can2
 - Nghĩa tiếng Việt lấy nguyên bảng gốc, nhiều từ chỉ có 1 nghĩa ngắn.
 - ~2.900 mục Oxford chưa có định nghĩa tiếng Anh, câu ví dụ, nghĩa ví dụ, IPA Anh-Mỹ riêng.
 - Toàn bộ 3.027 mục đang **chờ duyệt** (chưa mục nào được giáo viên xác nhận).
+
+## 6. Cập nhật 18/12/2026 – đối soát lại với file gốc và xử lý dòng lỗi
+- So từng dòng file gốc (3.000 dòng, STT 1–3.000 liền mạch) với dữ liệu đã nhập: 2.997 dòng khớp hoàn toàn cả 5 cột, đúng thứ tự; không dòng nào bị sót ngoài 3 dòng lỗi ở mục 3.
+- **Dòng 798 (STT 795) `original`**: đã thêm trên production qua trang *Quản lý từ vựng* (nguồn "manual", **chờ duyệt**): tính từ, A2 (theo file), IPA `/əˈrɪdʒənl/` (theo Oxford Learner's), nghĩa "nguyên bản, ban đầu, gốc" (**bản nháp do AI soạn**, cần giáo viên/tác giả rà soát). Từ điển production: 3.028 mục. Dữ liệu seed cho cài đặt mới chưa đổi (3.027).
+- **Dòng 1936 (STT 1933, `n.`, B1) và 2267 (STT 2264, `adv.`, B1)**: file gốc mất hẳn từ vựng; không xác định được từ nào. Đối chiếu danh sách Oxford 3000: mọi từ Oxford 3000 đều có trong file (một số viết khác: icecream, oclock, alright, anymore, percent, disc, enquiry, nobody), **trừ `match`** (n./v., A1) – không khớp với 2 dòng B1 trên. Vẫn chờ tác giả/nhà trường xác nhận.
