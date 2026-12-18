@@ -72,6 +72,15 @@ Ngày rà soát: 15/12/2026 • Nguồn: `project.zip` (giữ nguyên tại `des
 | JetBrains Mono cho IPA | IPA dùng **Noto Sans Mono** | JetBrains Mono thiếu ký hiệu ʃ ʒ ɪ ʊ ʌ ɑ ɒ ɔ ɜ ˈ ˌ ː |
 | Hiệu ứng kính mờ (Neo-Glass) | Không dùng | Design System cấm `backdrop-blur` vì nặng máy |
 
+### Mở rộng phạm vi so với BRD bản MVP (được duyệt 18/12/2026)
+Người phụ trách dự án đồng ý mở rộng MVP với: **điểm kinh nghiệm XP, huy hiệu, bài kiểm tra đầu vào, lộ trình học cá nhân hóa** (quyết định 2A, xem [PLAN-v0.9.md](PLAN-v0.9.md)). Điều kiện:
+- làm theo các bản v0.9.x, không làm trong v0.8.11;
+- bảng quy tắc tính XP được duyệt riêng trước khi lập trình;
+- không xếp hạng công khai, không cơ chế gây nghiện hoặc gây áp lực;
+- mọi số liệu lấy từ CSDL (CLAUDE.md, mục 2).
+
+Nguyên tắc "XP, huy hiệu, thử thách: chỉ ở mức giao diện mô phỏng cho tới khi được phê duyệt phạm vi" trong CLAUDE.md được coi là **đã có phê duyệt** từ ngày này.
+
 ## 4. Tài nguyên hình ảnh & phụ thuộc ngoài
 
 | Tài nguyên | Xử lý |
