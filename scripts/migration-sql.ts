@@ -2,7 +2,10 @@
  * Xuất các migration CHƯA chạy thành MỘT file SQL để dán vào SQL Editor của Supabase
  * (dùng khi không kết nối được bằng PowerShell). Không kết nối CSDL, chỉ đọc thư mục drizzle/.
  *
- *   npx tsx scripts/migration-sql.ts 0011_lessons [vai_trò_ứng_dụng] > nang-cap.sql
+ *   npx tsx scripts/migration-sql.ts 0011_lessons [vai_trò_ứng_dụng] [--placement-bank] > nang-cap.sql
+ *
+ * --placement-bank (v0.10.1): thêm 72 câu + 8 bài đọc/nghe của ngân hàng câu đầu vào (CHỜ DUYỆT,
+ * ON CONFLICT DO NOTHING) ngay trong cùng giao dịch, sau khi tạo bảng.
  *
  * Nếu có `vai_trò_ứng_dụng` (vd edulingua_app – tài khoản website dùng, chủ sở hữu các bảng):
  * file tạm cho người chạy (postgres trong SQL Editor) hoạt động dưới danh nghĩa tài khoản đó
@@ -17,10 +20,13 @@
  */
 import crypto from "node:crypto";
 import fs from "node:fs";
+import { placementBankInsertSql } from "../src/server/db/placement-bank-sql";
 
 const DIR = "./drizzle";
-const from = process.argv[2];
-const appRole = process.argv[3];
+const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+const withBank = process.argv.includes("--placement-bank");
+const from = args[0];
+const appRole = args[1];
 if (appRole && !/^[a-z_][a-z0-9_]{0,62}$/.test(appRole)) {
   console.error("Tên vai trò không hợp lệ.");
   process.exit(1);
@@ -75,6 +81,12 @@ for (const e of pending) {
   }
   out.push(`INSERT INTO drizzle.__drizzle_migrations ("hash", "created_at") VALUES ('${hash}', ${e.when});`);
 }
+if (withBank) {
+  out.push("-- ===== Ngân hàng câu kiểm tra đầu vào (bản nháp AI, CHỜ GIÁO VIÊN DUYỆT) =====");
+  out.push(...placementBankInsertSql());
+  // Đếm ngay trong giao dịch (dưới vai trò chủ bảng) – sau đó người chạy có thể không còn quyền đọc bảng
+  out.push(`SELECT set_config('edulingua.so_cau', (SELECT count(*) FROM placement_bank_items)::text, false), set_config('edulingua.cho_duyet', (SELECT count(*) FROM placement_bank_items WHERE status = 'IN_REVIEW')::text, false);`);
+}
 if (appRole) {
   out.push("RESET ROLE;");
   out.push(`DO $$
@@ -85,5 +97,9 @@ BEGIN
 END $$;`);
 }
 out.push("COMMIT;");
-out.push(`SELECT 'Xong: đã nâng cấp ${pending.map((e) => e.tag).join(", ")}' AS ket_qua;`);
+out.push(
+  withBank
+    ? `SELECT 'Xong: đã nâng cấp ${pending.map((e) => e.tag).join(", ")}' AS ket_qua, current_setting('edulingua.so_cau') AS so_cau_dau_vao, current_setting('edulingua.cho_duyet') AS cho_duyet;`
+    : `SELECT 'Xong: đã nâng cấp ${pending.map((e) => e.tag).join(", ")}' AS ket_qua;`,
+);
 process.stdout.write(out.join("\n") + "\n");

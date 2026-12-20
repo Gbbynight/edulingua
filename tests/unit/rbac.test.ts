@@ -68,3 +68,11 @@ describe("GĐ1 – kiểm tra đầu vào", () => {
     expect(can("ADMIN", "placement.take")).toBe(false);
   });
 });
+
+describe("v0.10.1 – duyệt ngân hàng câu đầu vào", () => {
+  it("giáo viên và quản trị viên duyệt được; học sinh không", () => {
+    expect(can("TEACHER", "placement.review")).toBe(true);
+    expect(can("ADMIN", "placement.review")).toBe(true);
+    expect(can("STUDENT", "placement.review")).toBe(false);
+  });
+});

@@ -6,7 +6,9 @@
  *    và AUDIO TRUYỆN mà học sinh chủ động tải về để học ngoại tuyến (bộ đệm "edulingua-packs-audio", do trang quản lý tải/xóa).
  *  - Mất mạng khi mở trang → hiện trang "Học ngoại tuyến".
  */
-const VERSION = "2026-12-17.1";
+// Phiên bản bộ nhớ đệm = phiên bản ứng dụng (package.json). Đổi phiên bản → bộ đệm cũ bị xóa ở bước activate.
+// tests/unit/sw-version.test.ts bắt buộc hai số này khớp nhau.
+const VERSION = "0.10.1";
 const STATIC_CACHE = `edulingua-static-${VERSION}`;
 const SHELL_CACHE = `edulingua-shell-${VERSION}`;
 const PACK_AUDIO_CACHE = "edulingua-packs-audio";

@@ -9,6 +9,7 @@ import { PlaybackRatePicker } from "@/components/learning/PlaybackRate";
 import { GAP_OPTIONS, REPEAT_OPTIONS, useLearnerPrefs } from "@/components/learning/prefs";
 import dynamic from "next/dynamic";
 import { audioUrl, getPack, isOutdated, savePack } from "@/lib/offline-packs";
+import { SENTENCE_SPLIT_VERSION } from "@/lib/story-text";
 
 /*
  * v0.8.11 – mạng yếu: các bảng chỉ mở khi học sinh bấm (tra từ, luyện đọc, đọc nhại, ghi âm) được tải RIÊNG, sau khi trang
@@ -721,7 +722,7 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
                 ai={ai}
                 endpoints={{
                   record: `/api/v1/stories/${slug}/recordings`,
-                  extraFields: { sentenceIndex: String(i) },
+                  extraFields: { sentenceIndex: String(i), split: String(SENTENCE_SPLIT_VERSION) },
                   retry: (id) => `/api/v1/recordings/${id}/assess`,
                   audio: (id) => `/api/v1/recordings/${id}/audio`,
                   remove: (id) => `/api/v1/recordings/${id}`,

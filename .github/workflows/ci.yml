@@ -57,6 +57,10 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: E2E (desktop + mobile 390px)
         run: npm run test:e2e
+      - name: Cài Firefox & WebKit cho kiểm thử đa trình duyệt
+        run: npx playwright install --with-deps firefox webkit
+      - name: E2E đa trình duyệt (Firefox, WebKit desktop, Safari iPhone)
+        run: PW_CROSS_BROWSER=1 npx playwright test --project=firefox --project=webkit --project=mobile-safari
       - name: Lưu báo cáo E2E khi lỗi
         if: failure()
         uses: actions/upload-artifact@v4

@@ -8,6 +8,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { CheckCircle2, XCircle, Hourglass, RotateCcw, Send, Undo2 } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
+import { lessonDraftKey } from "@/lib/local-drafts";
 import { countWords, KIND_VI, type Answer, type ItemResult, type PublicItem, type PublicSub } from "@/lib/lessons";
 
 export type AttemptView = {
@@ -22,13 +23,11 @@ export type AttemptView = {
   results: ItemResult[];
 };
 
-type Props = { lessonId: string; version: number; items: PublicItem[]; attempts?: AttemptView[]; preview?: boolean };
+type Props = { lessonId: string; version: number; items: PublicItem[]; attempts?: AttemptView[]; preview?: boolean; /** Mã học sinh – khóa lưu tạm theo tài khoản. */ ownerId?: string };
 
 const fmt = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Asia/Ho_Chi_Minh" });
 
-function storageKey(id: string, version: number) {
-  return `edulingua:lesson:${id}:${version}`;
-}
+
 function loadDraft(key: string): Record<string, Answer> {
   try {
     return JSON.parse(localStorage.getItem(key) ?? "{}") as Record<string, Answer>;
@@ -70,9 +69,9 @@ function progressOf(items: PublicItem[], a: Record<string, Answer>) {
   return { total, done };
 }
 
-export function LessonPlayer({ lessonId, version, items, attempts = [], preview = false }: Props) {
+export function LessonPlayer({ lessonId, version, items, attempts = [], preview = false, ownerId = "preview" }: Props) {
   const router = useRouter();
-  const key = storageKey(lessonId, version);
+  const key = lessonDraftKey(ownerId, lessonId, version);
   const [answers, setAnswers] = useState<Record<string, Answer>>({});
   const [result, setResult] = useState<AttemptView | null>(null);
   const [busy, setBusy] = useState(false);
@@ -111,7 +110,7 @@ export function LessonPlayer({ lessonId, version, items, attempts = [], preview 
       router.refresh();
     } catch (e) {
       if (e instanceof ClientApiError) setErr({ text: e.message, fields: e.details, changed: e.code === "LESSON_CHANGED" });
-      else setErr({ text: "Có lỗi xảy ra, em thử lại nhé." });
+      else setErr({ text: "Chưa nộp được bài (có thể do mất mạng). Bài làm vẫn được giữ trên máy – em bấm Nộp bài lại khi có mạng nhé." });
     } finally {
       setBusy(false);
     }

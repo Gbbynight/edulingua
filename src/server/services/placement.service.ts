@@ -7,7 +7,7 @@
 import { and, asc, desc, eq, inArray, isNotNull, sql } from "drizzle-orm";
 import { z } from "zod";
 import type { DB } from "../db/client";
-import { classMembers, dictionaryEntries, examQuestionGroups, examQuestions, examSets, placementAttempts, users } from "../db/schema";
+import { classMembers, dictionaryEntries, examQuestionGroups, examQuestions, examSets, mistakeEntries, notebookEntries, placementAttempts, placementBankGroups, placementBankItems, users } from "../db/schema";
 import { ApiError } from "../http";
 import { recordActivity } from "./activity.service";
 import { getTeacherClass } from "./class.service";
@@ -87,7 +87,41 @@ export async function buildPlacementTest(db: DB, grade: number | null, seed: str
     .orderBy(sql`md5(${dictionaryEntries.id}::text || ${seed})`)
     .limit(400);
   const vocab = buildVocabItems(cands.map((c) => ({ ...c, cefr: c.cefr ?? "" })), seed);
-  return { code, test: { groups: outGroups, items: [...vocab, ...items] } };
+
+  // Ngân hàng câu theo khối (v0.10.1): kỹ năng có câu ĐÃ DUYỆT cho khối này → thay câu HSG của kỹ năng đó
+  const bank = grade
+    ? await db
+        .select()
+        .from(placementBankItems)
+        .where(and(eq(placementBankItems.grade, grade), eq(placementBankItems.status, "PUBLISHED")))
+        .orderBy(asc(placementBankItems.difficulty), asc(placementBankItems.code))
+    : [];
+  const bankSkills = new Set(bank.map((b) => b.skill));
+  let finalItems = items.filter((i) => !bankSkills.has(i.skill));
+  let finalGroups = outGroups.filter((g) => finalItems.some((i) => i.groupId === g.id));
+  if (bank.length) {
+    const keys = [...new Set(bank.map((b) => b.groupKey).filter(Boolean))] as string[];
+    const bgs = keys.length ? await db.select().from(placementBankGroups).where(inArray(placementBankGroups.key, keys)) : [];
+    finalItems = [
+      ...finalItems,
+      ...bank.map((b) => ({
+        id: b.id,
+        skill: b.skill as PlacementSkill,
+        kind: b.kind === "TEXT" ? ("TEXT" as const) : ("MCQ" as const),
+        prompt: b.prompt,
+        ...(b.options ? { options: b.options } : {}),
+        ...(b.groupKey ? { groupId: `bank:${b.groupKey}` } : {}),
+        difficulty: b.difficulty,
+        answer: b.answer,
+        explanationVi: b.explanationVi,
+      })),
+    ];
+    finalGroups = [
+      ...finalGroups,
+      ...bgs.map((g) => ({ id: `bank:${g.key}`, skill: g.skill as PlacementSkill, title: g.title, instructions: g.instructions, passage: g.passage, transcript: g.transcript, audioUrl: null, maxPlays: 2 })),
+    ];
+  }
+  return { code: bank.length ? `${code}+BANK${grade}` : code, test: { groups: finalGroups, items: [...vocab, ...finalItems] } };
 }
 
 async function own(db: DB, userId: string, id: string) {
@@ -176,8 +210,33 @@ export async function submitPlacement(db: DB, userId: string, id: string, input:
       .update(placementAttempts)
       .set({ status: "SUBMITTED", answers, skipped, results, profile, durationSeconds: data.durationSeconds ?? 0, submittedAt: new Date() })
       .where(eq(placementAttempts.id, id));
+    // Nối vào ôn tập (v0.10.1): từ vựng làm sai → sổ từ (đến hạn ôn ngay); câu đề HSG làm sai → kho câu sai
+    const missedWords = [...new Set(results.filter((r) => r.skill === "VOCABULARY" && !r.correct && r.entryId).map((r) => r.entryId!))];
+    let wordsAdded = 0;
+    if (missedWords.length) {
+      const ins = await tx
+        .insert(notebookEntries)
+        .values(missedWords.map((entryId) => ({ userId, entryId, source: "PLACEMENT", stage: 0, nextReviewAt: new Date() })))
+        .onConflictDoNothing()
+        .returning({ entryId: notebookEntries.entryId });
+      wordsAdded = ins.length;
+    }
+    const examIds = new Set(a.test.items.filter((i) => !i.entryId && !i.groupId?.startsWith("bank:") && !("difficulty" in i && i.difficulty)).map((i) => i.id));
+    const wrongExam = results.filter((r) => !r.correct && examIds.has(r.id) && UUID.test(r.id));
+    let mistakesAdded = 0;
+    if (wrongExam.length) {
+      const known = await tx.select({ id: examQuestions.id }).from(examQuestions).where(inArray(examQuestions.id, wrongExam.map((r) => r.id)));
+      const ok = new Set(known.map((k) => k.id));
+      for (const r of wrongExam.filter((x) => ok.has(x.id))) {
+        await tx
+          .insert(mistakeEntries)
+          .values({ userId, questionId: r.id, lastGiven: r.given === null ? null : String(r.given), wrongCount: 1 })
+          .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, resolved: false, lastGiven: r.given === null ? null : String(r.given), updatedAt: new Date() } });
+        mistakesAdded++;
+      }
+    }
     await recordActivity(tx as unknown as DB, userId, "PLACEMENT", "placement.submit", { resourceRef: id, durationSeconds: data.durationSeconds ?? 0 });
-    return { id, profile };
+    return { id, profile, wordsAdded, mistakesAdded };
   });
 }
 

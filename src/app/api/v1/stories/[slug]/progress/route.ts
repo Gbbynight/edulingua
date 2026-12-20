@@ -13,5 +13,5 @@ export const POST = api<{ slug: string }>({ permission: "story.read_aloud" }, as
   if ("event" in body) return NextResponse.json(await openStory(db, user.id, params.slug, body.ageMs));
   if ("seconds" in body) return NextResponse.json(await addReadingTime(db, user.id, params.slug, body.seconds, new Date(), body.ageMs));
   const list = "sentences" in body ? body.sentences : [body.sentenceIndex];
-  return NextResponse.json(await markSentences(db, user.id, params.slug, list, body.via));
+  return NextResponse.json(await markSentences(db, user.id, params.slug, list, body.via, body.split));
 });

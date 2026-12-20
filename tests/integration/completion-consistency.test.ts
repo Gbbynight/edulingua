@@ -47,7 +47,7 @@ describe("Tiêu chí hoàn thành thống nhất", () => {
   it("truyện có bài tập: xem lướt → chưa; đủ thời gian nhưng chưa làm bài → chưa; nộp bài → hoàn thành (4 nơi giống nhau, ghi 'hoàn thành' 1 lần)", async () => {
     const slug = "the-clever-crow";
     const total = (await story.markSentenceRead(db, ids[STUDENT], slug, 0)).total;
-    const r = await story.markSentences(db, ids[STUDENT], slug, Array.from({ length: total }, (_, i) => i), "view");
+    const r = await story.markSentences(db, ids[STUDENT], slug, Array.from({ length: total }, (_, i) => i), "view", 2);
     expect(r).toMatchObject({ viewedAll: true, completed: false });
     expect(await views(slug)).toEqual({ fromStudent: false, fromDetail: false, fromReport: false, fromExcel: false });
     await setSeconds(slug, 600);
@@ -67,7 +67,7 @@ describe("Tiêu chí hoàn thành thống nhất", () => {
     await db.execute(sql`update stories set exercises = null where slug = ${slug}`);
     const total = (await story.markSentenceRead(db, ids[STUDENT], slug, 0)).total;
     expect(await views(slug)).toEqual({ fromStudent: false, fromDetail: false, fromReport: false, fromExcel: false });
-    const r = await story.markSentences(db, ids[STUDENT], slug, Array.from({ length: total }, (_, i) => i), "listen");
+    const r = await story.markSentences(db, ids[STUDENT], slug, Array.from({ length: total }, (_, i) => i), "listen", 2);
     expect(r.completed).toBe(true);
     expect(await views(slug)).toEqual({ fromStudent: true, fromDetail: true, fromReport: true, fromExcel: true });
     expect(await completes(slug)).toBe(1);
@@ -77,7 +77,7 @@ describe("Tiêu chí hoàn thành thống nhất", () => {
     const slug = "the-windmill-dream";
     await db.execute(sql`update stories set exercises = null where slug = ${slug}`);
     const total = (await story.markSentenceRead(db, ids[STUDENT], slug, 0)).total;
-    await story.markSentences(db, ids[STUDENT], slug, Array.from({ length: total }, (_, i) => i), "view");
+    await story.markSentences(db, ids[STUDENT], slug, Array.from({ length: total }, (_, i) => i), "view", 2);
     expect(await completes(slug)).toBe(0);
     const d = await ex.studentStoryDetail(db, ids["gv.lananh"], cls, ids[STUDENT], slug);
     await setSeconds(slug, d.summary.stages.minReadingSeconds - 30);
@@ -96,7 +96,7 @@ describe("Ghi 'hoàn thành' đồng thời", () => {
     const other = ids["hs.baokhang"];
     await db.execute(sql`update stories set exercises = null where slug = ${slug}`);
     const total = (await story.markSentenceRead(db, other, slug, 0)).total;
-    await story.markSentences(db, other, slug, Array.from({ length: total }, (_, i) => i), "listen");
+    await story.markSentences(db, other, slug, Array.from({ length: total }, (_, i) => i), "listen", 2);
     await db.execute(sql`delete from learning_activities where user_id = ${other} and kind = 'story.complete'`);
     await Promise.all(Array.from({ length: 5 }, () => story.recordCompletionIfReached(db, other, sid, slug)));
     const n = ((await db.execute(sql`select count(*)::int n from learning_activities where user_id = ${other} and kind = 'story.complete' and resource_ref = ${slug}`)).rows[0] as { n: number }).n;

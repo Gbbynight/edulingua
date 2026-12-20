@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { ACCOUNTS, login } from "./helpers";
+import { q } from "./db";
 
 test("điều hướng thực tế giữa Hành trình và 4 phân hệ", async ({ page }) => {
   await login(page, ACCOUNTS.student);
@@ -61,10 +62,14 @@ test("tra từ điển, lưu sổ tay → trang chủ và sổ tay cập nhật 
   await expect(page.getByTestId("notebook-list")).toContainText("pronunciation");
 
   await page.goto("/student");
-  // Hai nhiệm vụ vừa làm (tra cứu + lưu từ) được đánh dấu xong từ dữ liệu thật
-  for (const q of ["Tra cứu ít nhất 1 từ", "Lưu 1 từ mới vào Sổ tay"]) {
-    await expect(page.getByRole("link", { name: new RegExp(q) }).getByLabel("Đã xong")).toBeVisible();
-  }
+  // v0.10.1: trang chủ không còn nhiệm vụ cố định; lộ trình đề xuất ôn đúng SỐ TỪ đến hạn trong sổ (lấy từ CSDL, gồm từ vừa lưu)
+  const [{ n }] = await q<{ n: number }>(
+    `select count(*)::int n from notebook_entries ne join users u on u.id = ne.user_id where u.email = $1 and ne.next_review_at <= now()`,
+    [ACCOUNTS.student],
+  );
+  // Từ vừa lưu có lịch ôn theo sổ; chỉ khi có từ ĐẾN HẠN mới đề xuất ôn – không bịa số
+  if (n > 0) await expect(page.locator('a[href="/student/notebook"]').filter({ hasText: `Ôn ${n} từ` }).first()).toBeVisible();
+  else await expect(page.locator('a[href="/student/notebook"]').filter({ hasText: /Ôn \d+ từ/ })).toHaveCount(0);
   await expect(page.getByTestId("streak-chip")).toContainText("1 ngày");
 });
 

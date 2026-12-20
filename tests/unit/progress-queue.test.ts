@@ -60,7 +60,7 @@ describe("Hàng đợi tiến độ lưu tạm (IndexedDB)", () => {
     await q2.flush();
     expect(s.calls.map((c) => c.body)).toEqual([
       { event: "open", ageMs: 120_000, userId: A }, // v0.8.7: mốc mở truyện thật (thời gian đọc tính từ đây)
-      { sentences: [0, 1], via: "view", userId: A },
+      { sentences: [0, 1], via: "view", split: 2, userId: A },
       { seconds: 30, ageMs: 90_000, userId: A },
       { seconds: 30, ageMs: 60_000, userId: A },
     ]);
@@ -84,14 +84,14 @@ describe("Hàng đợi tiến độ lưu tạm (IndexedDB)", () => {
     await qb.enqueue({ slug: "crow", kind: "view", sentence: 7 });
     await qb.flush();
     await qa.flush(); // tab A thử gửi → máy chủ từ chối vì phiên là B
-    expect(s.calls.map((c) => c.body)).toEqual([{ sentences: [7], via: "view", userId: B }]);
+    expect(s.calls.map((c) => c.body)).toEqual([{ sentences: [7], via: "view", split: 2, userId: B }]);
     expect(qa.status().state).toBe("session");
     expect(qa.status().pending).toBe(1); // vẫn giữ cho A
     expect(qb.status().pending).toBe(0);
     // A đăng nhập lại → mục của A được gửi đúng tài khoản
     s.session = A;
     await qa.flush();
-    expect(s.calls.at(-1)!.body).toEqual({ sentences: [3], via: "view", userId: A });
+    expect(s.calls.at(-1)!.body).toEqual({ sentences: [3], via: "view", split: 2, userId: A });
     expect(qa.status().pending).toBe(0);
   });
 
@@ -154,7 +154,7 @@ describe("Hàng đợi tiến độ lưu tạm (IndexedDB)", () => {
     s.online = true;
     await q.flush();
     expect(s.calls.map((c) => c.body)).toEqual([
-      { sentences: [4], via: "view", userId: A },
+      { sentences: [4], via: "view", split: 2, userId: A },
       { seconds: 30, ageMs: 80 * 3600 * 1000, userId: A },
     ]);
     expect(q.status().notice).toMatch(/quá 72 giờ/);
@@ -176,5 +176,26 @@ describe("Hàng đợi tiến độ lưu tạm (IndexedDB)", () => {
       { url: "/api/v1/notebook/review", body: { entryId: "e1", remembered: true, reviewedAt: "2026-12-16T08:00:00.000Z", userId: A } },
       { url: "/api/v1/notebook/review", body: { entryId: "e2", remembered: false, reviewedAt: "2026-12-16T08:00:05.000Z", userId: A } },
     ]);
+  });
+});
+
+describe("Hàng đợi gửi kèm phiên bản cách chia câu (v0.10.1)", () => {
+  it("mục xem/nghe mới có split; mục cũ không có split được gửi riêng; 422 → bỏ mục, không chặn mục khác", async () => {
+    const { SENTENCE_SPLIT_VERSION } = await import("@/lib/story-text");
+    const backend = idbBackend(new IDBFactory());
+    const calls: Record<string, unknown>[] = [];
+    const send: Sender = async (_url, body) => {
+      if ("sentences" in body && body.split === undefined) throw new ClientApiError(422, "SPLIT_CHANGED", "đổi cách chia câu");
+      calls.push(body);
+      return {};
+    };
+    // Mục cũ (trước v0.10.1) nằm sẵn trong IndexedDB, không có split
+    await backend.put({ key: `${A}|crow|view|5`, userId: A, slug: "crow", kind: "view", sentence: 5, createdAt: 1 });
+    const q = createProgressQueue({ userId: A, backend, send, now: () => 2, locks: null });
+    await q.enqueue({ slug: "crow", kind: "view", sentence: 0 });
+    await q.flush();
+    expect(calls).toHaveLength(1);
+    expect(calls[0]).toMatchObject({ sentences: [0], split: SENTENCE_SPLIT_VERSION });
+    expect(q.status().pending).toBe(0);
   });
 });

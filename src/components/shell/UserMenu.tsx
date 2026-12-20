@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { LogOut, ChevronDown, UserRound } from "lucide-react";
 import { clearOfflineUser } from "@/lib/offline-packs";
+import { clearLocalDrafts } from "@/lib/local-drafts";
 
 type Props = { name: string; subtitle: string; avatarSrc?: string | null; tone?: "dark" | "light" };
 
@@ -36,6 +37,7 @@ export function UserMenu({ name, subtitle, avatarSrc, tone = "dark" }: Props) {
       const res = await fetch("/api/v1/auth/logout", { method: "POST" });
       if (!res.ok) throw new Error();
       clearOfflineUser(); // học ngoại tuyến sau khi đăng xuất không ghi tiến độ cho tài khoản này
+      clearLocalDrafts(); // bài làm dở trên máy dùng chung không để lại cho người sau
       router.replace("/login");
       router.refresh();
     } catch {

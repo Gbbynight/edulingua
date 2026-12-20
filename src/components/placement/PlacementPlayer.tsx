@@ -10,28 +10,29 @@ import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { PLACEMENT_SKILLS, PLACEMENT_SKILL_VI, type PlacementSkill, type PublicPlacementGroup, type PublicPlacementItem } from "@/lib/placement";
 import { ListeningPlayer } from "@/components/student/ListeningPlayer";
 import { MarkedText } from "@/components/ui/MarkedText";
+import { placementDraftKey } from "@/lib/local-drafts";
 
 type Answer = string | number | null;
-type Props = { id: string; groups: PublicPlacementGroup[]; items: PublicPlacementItem[]; listenCounts: Record<string, number> };
+type Props = { id: string; groups: PublicPlacementGroup[]; items: PublicPlacementItem[]; listenCounts: Record<string, number>; ownerId: string };
 
-const KEY = (id: string) => `edulingua:placement:${id}`;
-function load(id: string): { answers: Record<string, Answer>; skipListening: boolean } {
+function load(key: string): { answers: Record<string, Answer>; skipListening: boolean } {
   try {
-    const v = JSON.parse(localStorage.getItem(KEY(id)) ?? "null");
+    const v = JSON.parse(localStorage.getItem(key) ?? "null");
     return v && typeof v === "object" ? { answers: v.answers ?? {}, skipListening: Boolean(v.skipListening) } : { answers: {}, skipListening: false };
   } catch {
     return { answers: {}, skipListening: false };
   }
 }
-function save(id: string, v: { answers: Record<string, Answer>; skipListening: boolean }) {
+function save(key: string, v: { answers: Record<string, Answer>; skipListening: boolean }) {
   try {
-    localStorage.setItem(KEY(id), JSON.stringify(v));
+    localStorage.setItem(key, JSON.stringify(v));
   } catch {
     /* bỏ qua: bộ nhớ đầy hoặc chế độ riêng tư */
   }
 }
 
-export function PlacementPlayer({ id, groups, items, listenCounts }: Props) {
+export function PlacementPlayer({ id, groups, items, listenCounts, ownerId }: Props) {
+  const draftKey = placementDraftKey(ownerId, id);
   const router = useRouter();
   const [answers, setAnswers] = useState<Record<string, Answer>>({});
   const [skipListening, setSkipListening] = useState(false);
@@ -41,23 +42,23 @@ export function PlacementPlayer({ id, groups, items, listenCounts }: Props) {
 
   useEffect(() => {
     started.current = Date.now();
-    const d = load(id);
+    const d = load(draftKey);
     // Khôi phục bài làm dở trên máy (chỉ có sau khi hydrate)
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setAnswers(d.answers);
     setSkipListening(d.skipListening);
-  }, [id]);
+  }, [draftKey]);
 
   function setA(qid: string, v: Answer) {
     setAnswers((p) => {
       const n = { ...p, [qid]: v };
-      save(id, { answers: n, skipListening });
+      save(draftKey, { answers: n, skipListening });
       return n;
     });
   }
   function toggleSkip(v: boolean) {
     setSkipListening(v);
-    save(id, { answers, skipListening: v });
+    save(draftKey, { answers, skipListening: v });
   }
 
   // Thứ tự phần: theo kỹ năng; trong mỗi phần, câu cùng nhóm (bài đọc/bài nghe) đi liền nhau
@@ -82,7 +83,7 @@ export function PlacementPlayer({ id, groups, items, listenCounts }: Props) {
         json: { answers, skipped: skipListening ? (["LISTENING"] as PlacementSkill[]) : [], durationSeconds: Math.min(6 * 3600, Math.round((Date.now() - started.current) / 1000)) },
       });
       try {
-        localStorage.removeItem(KEY(id));
+        localStorage.removeItem(draftKey);
       } catch {
         /* bỏ qua */
       }
