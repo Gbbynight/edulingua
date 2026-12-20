@@ -21,6 +21,8 @@ test("luồng học sinh chính chạy được: trang chủ lộ trình, đọc
   const sent = page.waitForResponse((r) => r.url().endsWith(`/api/v1/stories/${slug}/progress`) && Boolean(r.request().postData()?.includes('"sentences"')));
   await page.goto(`/student/stories/${slug}`);
   await expect(page.getByTestId("read-progress")).toContainText("Đã xem");
+  // Câu chỉ tính "đã xem" khi nằm trọn trên màn hình ≥ 2,5 giây – trên điện thoại câu đầu có thể ở dưới ảnh minh họa
+  await page.locator('[data-sentence="0"]').scrollIntoViewIfNeeded();
   const res = await sent;
   expect(res.status()).toBe(200);
   expect(JSON.parse(res.request().postData()!)).toMatchObject({ split: 2 });
@@ -28,6 +30,7 @@ test("luồng học sinh chính chạy được: trang chủ lộ trình, đọc
 
   await page.goto("/student/dictionary");
   await page.getByTestId("dict-input").fill("kitchen");
+  await page.getByRole("button", { name: "Tra từ" }).click();
   await expect(page.getByTestId("dict-results")).toContainText("nhà bếp");
 
   await page.goto("/student/lessons");
