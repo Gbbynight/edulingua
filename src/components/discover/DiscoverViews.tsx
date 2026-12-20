@@ -5,6 +5,9 @@ import { LS_COLORS } from "./LangSonArt";
 
 type MapLesson = { slug: string; title: string; completed: boolean; meta: { placeName: string; mapX: number; mapY: number; kind: string } };
 
+/** Neo nhãn theo vị trí để không bị cắt ở mép sơ đồ (điện thoại 360px). */
+const anchor = (x: number) => (x >= 72 ? "-translate-x-[88%]" : x <= 24 ? "-translate-x-[12%]" : "-translate-x-1/2");
+
 export const KIND_ICON: Record<string, typeof Mountain> = { "school-life": School, food: Soup, nature: Mountain, festival: Landmark, heritage: Music, history: Landmark, culture: Music };
 
 /**
@@ -19,10 +22,10 @@ export function DiscoverMap({ lessons, hrefBase }: { lessons: MapLesson[]; hrefB
         <path d="M14 70 Q24 60 30 66 Q36 56 44 64" fill="none" stroke="#9cc9b3" strokeWidth="0.8" />
         <path d="M60 24 Q68 16 74 22 Q80 14 86 22" fill="none" stroke="#9cc9b3" strokeWidth="0.8" />
       </svg>
-      <div className="relative aspect-[4/3] w-full sm:aspect-[16/10]">
+      <div className="relative aspect-square w-full sm:aspect-[16/10]">
         {UPCOMING_PLACES.map((p) => (
-          <span key={p.name} className="absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border border-dashed border-emerald-900/30 bg-white/70 px-2 py-0.5 text-[10px] font-semibold text-emerald-900/70 sm:text-xs" style={{ left: `${p.mapX}%`, top: `${p.mapY}%` }}>
-            {p.name} · sắp có
+          <span key={p.name} className={`absolute ${anchor(p.mapX)} -translate-y-1/2 whitespace-nowrap rounded-full border border-dashed border-emerald-900/30 bg-white/70 px-2 py-0.5 text-[10px] font-semibold text-emerald-900/70 sm:text-xs`} style={{ left: `${p.mapX}%`, top: `${p.mapY}%` }}>
+            {p.name} <span className="hidden sm:inline">· </span>sắp có
           </span>
         ))}
         {lessons.map((l, i) => {
@@ -31,7 +34,7 @@ export function DiscoverMap({ lessons, hrefBase }: { lessons: MapLesson[]; hrefB
             <Link
               key={l.slug}
               href={`${hrefBase}/${l.slug}`}
-              className="group absolute flex -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-1 focus-visible:outline-none"
+              className={`group absolute flex ${anchor(l.meta.mapX)} -translate-y-1/2 flex-col ${l.meta.mapX >= 72 ? "items-end" : l.meta.mapX <= 24 ? "items-start" : "items-center"} gap-1 focus-visible:outline-none`}
               style={{ left: `${l.meta.mapX}%`, top: `${l.meta.mapY}%` }}
               aria-label={`Chặng ${i + 1}: ${l.meta.placeName} – ${l.title}${l.completed ? " (đã khám phá)" : ""}`}
               data-testid="map-point"
@@ -40,7 +43,7 @@ export function DiscoverMap({ lessons, hrefBase }: { lessons: MapLesson[]; hrefB
                 <Icon className="h-5 w-5" aria-hidden />
                 {!l.completed && <span className="absolute inset-0 rounded-full border-2 border-emerald-700 motion-safe:animate-ping motion-safe:[animation-duration:2.6s] opacity-40" aria-hidden />}
               </span>
-              <span className="max-w-[9rem] rounded-lg bg-white/90 px-2 py-0.5 text-center text-[11px] font-bold leading-tight text-emerald-950 shadow-sm sm:text-xs">{l.meta.placeName}</span>
+              <span className="max-w-[7.5rem] rounded-lg bg-white/90 px-2 py-0.5 text-center text-[11px] font-bold leading-tight text-emerald-950 shadow-sm sm:text-xs">{l.meta.placeName}</span>
             </Link>
           );
         })}

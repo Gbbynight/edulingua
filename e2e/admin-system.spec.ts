@@ -13,9 +13,10 @@ test("trang kiểm tra cấu hình: trạng thái từng dịch vụ, cách kh�
   await expect(page.getByTestId("check-schema")).toHaveAttribute("data-ok", "true");
   await page.getByTestId("live-storage").click();
   await expect(page.getByTestId("live-result-storage")).toHaveText("Ghi – đọc – xóa tệp thử thành công.");
-  await expect(page.getByTestId("count-stories")).toContainText("5");
-  await expect(page.getByTestId("count-audio")).toContainText("/5");
-  await expect(page.getByTestId("count-approved")).toContainText("/120");
+  // v0.11.0: 5 truyện mẫu + 5 bài Khám phá Xứ Lạng (199 câu)
+  await expect(page.getByTestId("count-stories")).toContainText("10");
+  await expect(page.getByTestId("count-audio")).toContainText("/10");
+  await expect(page.getByTestId("count-approved")).toContainText("/199");
   const html = await page.content();
   expect(html).not.toMatch(/edulingua_dev|edulingua_ci|RECORDING_ENCRYPTION_KEY|SESSION_SECRET/);
 });

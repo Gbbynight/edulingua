@@ -1,5 +1,50 @@
 # CHANGELOG
 
+## [0.11.0] – 21/12/2026 – Discover Lang Son – Khám phá Xứ Lạng
+Learn English through Local Culture. Phân hệ dự thi Ngày hội Tiếng Anh.
+
+### Học sinh
+- **Trang Khám phá Xứ Lạng** (`/student/discover-lang-son`):
+  - ảnh bìa minh họa riêng với núi đá, ruộng lúa và dải hoa văn thổ cẩm;
+  - **sơ đồ khám phá** có điểm bấm được (sơ đồ minh họa, không theo tỉ lệ);
+  - **My Lang Son Passport**;
+  - thẻ các chặng.
+- **Lối vào** từ trang chủ học sinh và Kho truyện.
+- **5 bài mẫu:** Welcome to Hung Son, A Bowl of Grass Jelly, A Postcard from Bac Son, Following the Festival, More Than a Song.
+- Mỗi bài là một truyện của Kho truyện, nên **dùng lại** sẵn:
+  - chữ chạy theo giọng đọc, nghe cả bài, từng câu, nghe lặp, chỉnh tốc độ;
+  - dịch từng câu hoặc cả bài;
+  - chạm từ để tra nghĩa, IPA và lưu sổ từ; flashcard;
+  - câu hỏi đọc hiểu và từ vựng chấm tự động, giải thích có dẫn chứng;
+  - lưu tiến độ, tải học ngoại tuyến, giao bài và báo cáo của giáo viên.
+- **Trang chặng:**
+  - học theo 4 bước, từ khóa của chặng;
+  - nguồn tham khảo và ghi chú đối chiếu, trạng thái giáo viên đã duyệt nguồn.
+- **Be a Local Tour Guide – Em là hướng dẫn viên:**
+  - tình huống, câu hỏi gợi ý, từ khóa, mẫu câu;
+  - bài nói mẫu theo trình độ A1–B1, nghe bằng giọng máy;
+  - ghi âm tối đa 3 phút, nghe lại, thu lại, nộp cho giáo viên;
+  - lịch sử luyện tập, kèm điểm rubric và nhận xét.
+- **Hộ chiếu:** dấu "Khám phá" khi hoàn thành bài theo tiêu chí chung; dấu "Hướng dẫn viên" khi bài nói được chấm từ 15/25 trở lên. Mở trang không được dấu. Có thống kê số từ của bài đã lưu.
+
+### Giáo viên / Quản trị
+- Trang **Xứ Lạng** (`/teacher/discover-lang-son`, `/admin/discover-lang-son`):
+  - nghe và chấm bài nói theo rubric Nội dung – Từ vựng – Ngữ pháp – Phát âm – Độ trôi chảy (1–5), viết nhận xét, xuất Excel;
+  - xác nhận đã đối chiếu nguồn (sửa thông tin thì phải xác nhận lại);
+  - sửa thông tin địa phương và hoạt động hướng dẫn viên;
+  - tải ảnh thật của địa danh, bắt buộc ghi nguồn và quyền dùng;
+  - gắn truyện mới thành bài địa phương.
+- Giáo viên chỉ thấy, nghe và chấm bài của học sinh lớp mình. Mỗi lần nghe hoặc chấm đều ghi nhật ký.
+
+### Bảo mật & dữ liệu
+- Quyền mới: `discover.talk` (học sinh), `discover.author` và `discover.review` (giáo viên, quản trị viên).
+- Bài nói mã hóa AES-256-GCM, không công khai, không có điểm phát âm tự động. Bản sao lưu file có thêm bài nói và ảnh bìa.
+- Nội dung AI soạn được nạp ở trạng thái **Chờ duyệt**. Bài lễ hội chỉ khẳng định điều nguồn ghi: nguồn không ghi ngày rước về riêng nên bài không ghi ngày này.
+
+### Kiểm thử & triển khai
+- Unit, integration và E2E mới: nội dung 5 bài (dẫn chứng có thật trong bài, số câu dịch khớp), quy tắc hộ chiếu, rubric, phân quyền, luồng nộp và chấm bài nói đầy đủ, không tràn chữ ở 360px, đa trình duyệt.
+- Migration `0014_discover_lang_son` (chỉ thêm). `scripts/migration-sql.ts --discover`. Hướng dẫn: [docs/RELEASE-v0.11.0.md](docs/RELEASE-v0.11.0.md).
+
 ## [0.10.1] – 20/12/2026 – Lộ trình cá nhân hóa & trang chủ học sinh mới
 Phục vụ dự thi Ngày hội Tiếng Anh. Azure Speech vẫn tạm hoãn.
 

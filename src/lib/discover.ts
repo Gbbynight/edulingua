@@ -132,9 +132,9 @@ export type Passport = ReturnType<typeof buildPassport>;
 /** Địa danh sẽ bổ sung sau (giáo viên soạn) – chỉ hiển thị trên sơ đồ dưới dạng "Sắp có", không phải nút bấm. */
 export const UPCOMING_PLACES: { name: string; mapX: number; mapY: number }[] = [
   { name: "Mẫu Sơn", mapX: 84, mapY: 40 },
-  { name: "Tam Thanh – Nhị Thanh", mapX: 58, mapY: 70 },
-  { name: "Thành nhà Mạc", mapX: 80, mapY: 66 },
-  { name: "Ải Chi Lăng", mapX: 42, mapY: 86 },
+  { name: "Tam Thanh – Nhị Thanh", mapX: 40, mapY: 74 },
+  { name: "Thành nhà Mạc", mapX: 80, mapY: 80 },
+  { name: "Ải Chi Lăng", mapX: 30, mapY: 90 },
 ];
 
 /** Ô "Nguồn gốc & bản quyền" của truyện cho bài địa phương (hiển thị ở trang duyệt của Kho truyện). */
