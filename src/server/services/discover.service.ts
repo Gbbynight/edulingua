@@ -11,7 +11,7 @@ import { audit } from "./audit";
 import { recordActivity } from "./activity.service";
 import { studentCompletions } from "./story.service";
 import { validateWav } from "./pronunciation-core";
-import { deleteStoredFile, readEncrypted, saveEncrypted } from "../storage";
+import { deleteStoredFile, readEncrypted, readStoredFile, saveEncrypted, saveFile } from "../storage";
 import { buildPassport, GUIDE_LEVELS, localLessonMetaSchema, rubricSchema, rubricTotal, type GuideLevel, type LocalLessonMeta, type Rubric } from "@/lib/discover";
 import type { Role } from "@/lib/rbac";
 import { z } from "zod";
@@ -218,4 +218,67 @@ export async function markSourcesReviewed(db: DB, actor: Actor, storyId: string,
   const [row] = await db.update(localLessons).set({ sourcesReviewedBy: actor.id, sourcesReviewedAt: new Date() }).where(eq(localLessons.storyId, storyId)).returning({ id: localLessons.id });
   if (!row) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài.");
   await audit(db, { actorId: actor.id, action: "discover.sources_reviewed", subject: storyId, ip });
+}
+
+/** Truyện này có phải bài Khám phá Xứ Lạng không (để trang đọc hiện đường quay về chặng). */
+export async function isDiscoverStory(db: DB, storyId: string) {
+  const [r] = await db.select({ id: localLessons.id }).from(localLessons).where(eq(localLessons.storyId, storyId)).limit(1);
+  return Boolean(r);
+}
+
+// ---------------- Ảnh bìa thật (giáo viên tải lên, bắt buộc ghi nguồn/bản quyền) ----------------
+
+const IMAGE_TYPES: Record<string, string> = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" };
+export const COVER_MAX_BYTES = 2 * 1024 * 1024;
+
+function sniffImage(b: Buffer): string | null {
+  if (b.length > 3 && b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return "image/jpeg";
+  if (b.length > 8 && b.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) return "image/png";
+  if (b.length > 12 && b.subarray(0, 4).toString("ascii") === "RIFF" && b.subarray(8, 12).toString("ascii") === "WEBP") return "image/webp";
+  return null;
+}
+
+export async function setCover(db: DB, actor: Actor, storyId: string, data: Buffer, credit: string, ip?: string | null) {
+  if (!UUID_RE.test(storyId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài.");
+  const c = credit.trim();
+  if (c.length < 5) throw new ApiError(422, "VALIDATION", "Cần ghi nguồn ảnh và quyền sử dụng (vd: “Ảnh do cô Kim Loan chụp, cho phép dùng trong EduLingua”).");
+  if (data.length > COVER_MAX_BYTES) throw new ApiError(413, "TOO_LARGE", "Ảnh tối đa 2 MB.");
+  const mime = sniffImage(data);
+  if (!mime) throw new ApiError(422, "BAD_IMAGE", "Chỉ nhận ảnh JPG, PNG hoặc WEBP.");
+  const [row] = await db.select({ id: localLessons.id, coverPath: localLessons.coverPath }).from(localLessons).where(eq(localLessons.storyId, storyId)).limit(1);
+  if (!row) throw new ApiError(404, "NOT_FOUND", "Bài chưa có thông tin Khám phá Xứ Lạng.");
+  const key = await saveFile("discover-covers", IMAGE_TYPES[mime], data, mime);
+  await db.update(localLessons).set({ coverPath: key, coverMime: mime, coverCredit: c.slice(0, 500), updatedBy: actor.id, updatedAt: new Date() }).where(eq(localLessons.id, row.id));
+  if (row.coverPath) await deleteStoredFile(row.coverPath).catch(() => undefined);
+  await audit(db, { actorId: actor.id, action: "discover.cover_upload", subject: storyId, ip });
+}
+
+export async function getCover(db: DB, user: Actor, storyId: string) {
+  if (!UUID_RE.test(storyId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy ảnh.");
+  const [r] = await db.select({ path: localLessons.coverPath, mime: localLessons.coverMime, status: stories.status }).from(localLessons).innerJoin(stories, eq(stories.id, localLessons.storyId)).where(eq(localLessons.storyId, storyId)).limit(1);
+  if (!r?.path || (user.role === "STUDENT" && r.status !== "PUBLISHED")) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy ảnh.");
+  return { data: await readStoredFile(r.path), mime: r.mime ?? "image/jpeg" };
+}
+
+/** Tóm tắt cho lối vào (trang chủ, Kho truyện): số chặng đã xuất bản, số chặng học sinh đã hoàn thành. */
+export async function discoverSummary(db: DB, user: Actor) {
+  const rows = await db
+    .select({ storyId: stories.id })
+    .from(localLessons)
+    .innerJoin(stories, eq(stories.id, localLessons.storyId))
+    .where(and(eq(stories.status, "PUBLISHED"), sql`${stories.body} is not null`));
+  if (user.role !== "STUDENT" || !rows.length) return { published: rows.length, explored: user.role === "STUDENT" ? 0 : null };
+  const c = await studentCompletions(db, user.id);
+  return { published: rows.length, explored: rows.filter((r) => c.get(r.storyId)?.completion.completed).length };
+}
+
+/** Truyện có thể gắn thành bài Khám phá Xứ Lạng: chưa gắn; giáo viên chỉ thấy truyện của mình. */
+export async function attachableStories(db: DB, actor: Actor) {
+  const rows = await db
+    .select({ id: stories.id, title: stories.title, slug: stories.slug, createdBy: stories.createdBy, status: stories.status })
+    .from(stories)
+    .leftJoin(localLessons, eq(localLessons.storyId, stories.id))
+    .where(sql`${localLessons.id} is null and ${stories.body} is not null`)
+    .orderBy(asc(stories.title));
+  return rows.filter((r) => actor.role === "ADMIN" || r.createdBy === actor.id);
 }
