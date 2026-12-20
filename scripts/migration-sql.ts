@@ -4,8 +4,10 @@
  *
  *   npx tsx scripts/migration-sql.ts 0011_lessons [vai_trò_ứng_dụng] > nang-cap.sql
  *
- * Nếu có `vai_trò_ứng_dụng` (vd edulingua_app – tài khoản website dùng), file cấp quyền
- * SELECT/INSERT/UPDATE/DELETE cho tài khoản đó trên CÁC BẢNG MỚI (chỉ khi tài khoản tồn tại).
+ * Nếu có `vai_trò_ứng_dụng` (vd edulingua_app – tài khoản website dùng, chủ sở hữu các bảng):
+ * file tạm cho người chạy (postgres trong SQL Editor) hoạt động dưới danh nghĩa tài khoản đó
+ * (SET LOCAL ROLE) để tạo bảng/sửa kiểu dữ liệu – bảng mới thuộc cùng chủ sở hữu với bảng cũ.
+ * Quyền thành viên tạm thời được thu hồi ngay trong giao dịch (nếu trước đó chưa có).
  *
  * File sinh ra:
  *  - chạy trong MỘT giao dịch: lỗi ở bất kỳ câu nào → không thay đổi gì;
@@ -40,6 +42,21 @@ const out: string[] = [];
 out.push(`-- EduLingua: nâng cấp CSDL ${pending.map((e) => e.tag).join(", ")}`);
 out.push(`-- Sinh bởi scripts/migration-sql.ts. Chạy MỘT lần trong Supabase → SQL Editor. Chỉ thêm bảng/cột/giá trị, không xóa dữ liệu.`);
 out.push("BEGIN;");
+if (appRole) {
+  // Tạm là thành viên của vai trò chủ sở hữu (nếu chưa), rồi chạy dưới vai trò đó trong giao dịch này
+  out.push(`DO $$
+BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = '${appRole}') THEN
+    RAISE EXCEPTION 'Không có tài khoản ${appRole}. Không thay đổi gì.';
+  END IF;
+  -- PostgreSQL 16+: cần quyền SET ROLE; bản cũ hơn: là thành viên là đủ
+  IF NOT pg_has_role(current_user, '${appRole}', CASE WHEN current_setting('server_version_num')::int >= 160000 THEN 'SET' ELSE 'MEMBER' END) THEN
+    EXECUTE format('GRANT %I TO %I', '${appRole}', current_user);
+    PERFORM set_config('edulingua.tam_cap_quyen', 'co', true);
+  END IF;
+END $$;`);
+  out.push(`SET LOCAL ROLE ${appRole};`);
+}
 out.push(`DO $$
 DECLARE last_ms bigint;
 BEGIN
@@ -48,7 +65,6 @@ BEGIN
     RAISE EXCEPTION 'CSDL không ở đúng trạng thái mong đợi (migration cuối phải là ${prev.tag}). Không thay đổi gì. Gửi thông báo này cho người phụ trách kỹ thuật.';
   END IF;
 END $$;`);
-const newTables: string[] = [];
 for (const e of pending) {
   const query = fs.readFileSync(`${DIR}/${e.tag}.sql`, "utf8");
   const hash = crypto.createHash("sha256").update(query).digest("hex");
@@ -56,17 +72,15 @@ for (const e of pending) {
   for (const stmt of query.split("--> statement-breakpoint")) {
     const s = stmt.trim();
     if (s) out.push(s.endsWith(";") ? s : `${s};`);
-    const m = s.match(/^CREATE TABLE "([a-z_0-9]+)"/);
-    if (m) newTables.push(m[1]);
   }
   out.push(`INSERT INTO drizzle.__drizzle_migrations ("hash", "created_at") VALUES ('${hash}', ${e.when});`);
 }
-if (appRole && newTables.length) {
-  out.push(`-- Cấp quyền đọc/ghi bảng mới cho tài khoản website (${appRole}), nếu tài khoản này tồn tại`);
+if (appRole) {
+  out.push("RESET ROLE;");
   out.push(`DO $$
 BEGIN
-  IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = '${appRole}') THEN
-    GRANT SELECT, INSERT, UPDATE, DELETE ON ${newTables.map((t) => `public."${t}"`).join(", ")} TO ${appRole};
+  IF current_setting('edulingua.tam_cap_quyen', true) = 'co' THEN
+    EXECUTE format('REVOKE %I FROM %I', '${appRole}', current_user);
   END IF;
 END $$;`);
 }

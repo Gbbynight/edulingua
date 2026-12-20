@@ -2,6 +2,18 @@
 -- Sinh bởi scripts/migration-sql.ts. Chạy MỘT lần trong Supabase → SQL Editor. Chỉ thêm bảng/cột/giá trị, không xóa dữ liệu.
 BEGIN;
 DO $$
+BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'edulingua_app') THEN
+    RAISE EXCEPTION 'Không có tài khoản edulingua_app. Không thay đổi gì.';
+  END IF;
+  -- PostgreSQL 16+: cần quyền SET ROLE; bản cũ hơn: là thành viên là đủ
+  IF NOT pg_has_role(current_user, 'edulingua_app', CASE WHEN current_setting('server_version_num')::int >= 160000 THEN 'SET' ELSE 'MEMBER' END) THEN
+    EXECUTE format('GRANT %I TO %I', 'edulingua_app', current_user);
+    PERFORM set_config('edulingua.tam_cap_quyen', 'co', true);
+  END IF;
+END $$;
+SET LOCAL ROLE edulingua_app;
+DO $$
 DECLARE last_ms bigint;
 BEGIN
   SELECT max(created_at) INTO last_ms FROM drizzle.__drizzle_migrations;
@@ -74,11 +86,11 @@ CREATE TABLE "placement_attempts" (
 ALTER TABLE "placement_attempts" ADD CONSTRAINT "placement_attempts_user_id_users_id_fk" FOREIGN KEY ("user_id") REFERENCES "public"."users"("id") ON DELETE cascade ON UPDATE no action;
 CREATE INDEX "placement_user_idx" ON "placement_attempts" USING btree ("user_id","started_at");
 INSERT INTO drizzle.__drizzle_migrations ("hash", "created_at") VALUES ('bf696004787c8df15a336431208b10c8c66a0e0b7199daa58fc9846d26108911', 1797756303648);
--- Cấp quyền đọc/ghi bảng mới cho tài khoản website (edulingua_app), nếu tài khoản này tồn tại
+RESET ROLE;
 DO $$
 BEGIN
-  IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'edulingua_app') THEN
-    GRANT SELECT, INSERT, UPDATE, DELETE ON public."lesson_attempts", public."lessons", public."placement_attempts" TO edulingua_app;
+  IF current_setting('edulingua.tam_cap_quyen', true) = 'co' THEN
+    EXECUTE format('REVOKE %I FROM %I', 'edulingua_app', current_user);
   END IF;
 END $$;
 COMMIT;

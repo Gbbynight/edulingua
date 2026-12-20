@@ -23,7 +23,7 @@ $env:DATABASE_URL = $DB      # $DB đã nhập ẩn ở bước sao lưu
 npm run db:migrate
 ```
 
-Sau đó cấp quyền cho tài khoản website: dán vào SQL Editor đoạn `GRANT …` ở cuối file `nang-cap.sql` của cách B.
+(Chuỗi kết nối phải là của `edulingua_app`, vì tài khoản này là chủ sở hữu các bảng.)
 
 **Cách B – Supabase SQL Editor** (không cần mật khẩu, không cần PowerShell):
 
@@ -37,11 +37,14 @@ Sau đó cấp quyền cho tài khoản website: dán vào SQL Editor đoạn `G
 
 Nếu hiện lỗi *"CSDL không ở đúng trạng thái mong đợi"*, nghĩa là **không có gì thay đổi**. Hãy chụp màn hình gửi người phụ trách kỹ thuật.
 
-File này đã được thử trên CSDL giả lập ở đúng trạng thái 0010:
-- cấu trúc sau nâng cấp giống hệt khi chạy `db:migrate`;
-- chạy lần 2 thì tự từ chối;
-- `db:migrate` chạy sau đó không làm lại gì;
-- tài khoản `edulingua_app` được quyền đọc/ghi đúng 3 bảng mới.
+Các bảng của EduLingua thuộc tài khoản `edulingua_app`, không thuộc `postgres`. Lần chạy đầu ngày 20/12 báo lỗi *must be owner of type learning_module* và không thay đổi gì. Vì vậy file tạm cho `postgres` hoạt động dưới danh nghĩa `edulingua_app` trong giao dịch, rồi thu hồi quyền tạm này ngay.
+
+File đã được thử trên PostgreSQL 16, dựng đúng tình huống này: tài khoản quản trị không phải superuser, các bảng thuộc tài khoản website. Kết quả:
+- bảng mới thuộc `edulingua_app`;
+- danh sách phân hệ có thêm `LESSONS` và `PLACEMENT`;
+- quyền tạm được thu hồi;
+- chạy lần 2 tự từ chối;
+- `db:migrate` chạy sau đó không làm lại gì.
 
 ## Bước 3 – Đưa mã lên
 
