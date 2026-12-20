@@ -4,21 +4,23 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { isNotNull } from "drizzle-orm";
 import type { DB } from "./db/client";
-import { stories, storyExerciseAttempts, storyRecordings, wordRecordings } from "./db/schema";
+import { localLessons, stories, storyExerciseAttempts, storyRecordings, tourGuideTalks, wordRecordings } from "./db/schema";
 import type { StorageDriver } from "./storage";
 
 export type BackupManifest = { createdAt: string; driver: string; files: { key: string; size: number; sha256: string; kind: string }[]; missing: string[] };
 
-/** Tất cả file đang được CSDL tham chiếu (audio truyện, bản ghi đọc, bản ghi luyện từ, bản ghi kể lại). */
+/** Tất cả file đang được CSDL tham chiếu (audio truyện, bản ghi đọc, luyện từ, kể lại, bài nói hướng dẫn viên, ảnh bìa bài địa phương). */
 export async function referencedKeys(db: DB) {
-  const [a, b, c, d] = await Promise.all([
+  const [a, b, c, d, e, f] = await Promise.all([
     db.select({ k: stories.audioPath }).from(stories).where(isNotNull(stories.audioPath)),
     db.select({ k: storyRecordings.filePath }).from(storyRecordings),
     db.select({ k: wordRecordings.filePath }).from(wordRecordings),
     db.select({ k: storyExerciseAttempts.retellAudioPath }).from(storyExerciseAttempts).where(isNotNull(storyExerciseAttempts.retellAudioPath)),
+    db.select({ k: tourGuideTalks.filePath }).from(tourGuideTalks),
+    db.select({ k: localLessons.coverPath }).from(localLessons).where(isNotNull(localLessons.coverPath)),
   ]);
   const out: { key: string; kind: string }[] = [];
-  for (const [rows, kind] of [[a, "story-audio"], [b, "reading"], [c, "word"], [d, "retell"]] as const) for (const r of rows) if (r.k) out.push({ key: r.k, kind });
+  for (const [rows, kind] of [[a, "story-audio"], [b, "reading"], [c, "word"], [d, "retell"], [e, "tour-guide"], [f, "discover-cover"]] as const) for (const r of rows) if (r.k) out.push({ key: r.k, kind });
   return out;
 }
 

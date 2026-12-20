@@ -18,6 +18,7 @@ export const PERMISSIONS = {
   "pronunciation.practice": "Luyện phát âm từ vựng (Chạm để Nói), xem/xóa lịch sử ghi âm của mình",
   "lesson.take": "Làm bài học giáo viên của lớp mình đã xuất bản, xem kết quả của mình",
   "placement.take": "Làm bài kiểm tra đầu vào, xem hồ sơ năng lực của mình",
+  "discover.talk": "Khám phá Xứ Lạng: ghi âm, nộp bài nói “Em là hướng dẫn viên”, xem nhận xét của mình",
   // Giáo viên – chỉ trong lớp mình phụ trách
   "class.manage_own": "Tạo và quản lý lớp/đội tuyển mình phụ trách",
   "class.read_members_own": "Xem học sinh trong lớp mình phụ trách",
@@ -29,6 +30,8 @@ export const PERMISSIONS = {
   "story.audio_sync": "Tạo mốc thời gian từng từ cho giọng đọc truyện (Azure TTS / căn audio tải lên)",
   "lesson.author": "Soạn, sửa, xuất bản bài học của mình; xem và chấm bài làm của học sinh lớp mình",
   "placement.review": "Xem, sửa, duyệt câu hỏi ngân hàng kiểm tra đầu vào (câu chưa duyệt không dùng trong bài kiểm tra)",
+  "discover.author": "Khám phá Xứ Lạng: soạn, sửa thông tin địa phương, nguồn tham khảo, hoạt động hướng dẫn viên",
+  "discover.review": "Khám phá Xứ Lạng: nghe và chấm bài nói hướng dẫn viên theo rubric (giáo viên: chỉ học sinh lớp mình)",
   // Quản trị viên
   "user.manage": "Quản lý tài khoản & phân quyền",
   "content.moderate": "Kiểm duyệt và xuất bản học liệu",
@@ -50,6 +53,7 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "pronunciation.practice",
     "lesson.take",
     "placement.take",
+    "discover.talk",
   ],
   TEACHER: [
     "learning.use",
@@ -64,11 +68,13 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "story.audio_sync",
     "lesson.author",
     "placement.review",
+    "discover.author",
+    "discover.review",
   ],
   // Admin quản trị hệ thống, KHÔNG mặc định đọc bài làm/ghi âm của học sinh
   // (nguyên tắc tối thiểu quyền – Section VIII). Truy cập dữ liệu học sinh
   // cụ thể cần quy trình riêng có ghi nhật ký (chưa mở trong MVP).
-  ADMIN: ["profile.read_own", "user.manage", "content.moderate", "content.propose", "audit.read", "system.monitor", "story.translate", "story.audio_sync", "placement.review"],
+  ADMIN: ["profile.read_own", "user.manage", "content.moderate", "content.propose", "audit.read", "system.monitor", "story.translate", "story.audio_sync", "placement.review", "discover.author", "discover.review"],
 };
 
 export function isRole(value: unknown): value is Role {

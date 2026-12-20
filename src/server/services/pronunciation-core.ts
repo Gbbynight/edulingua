@@ -75,13 +75,13 @@ export async function tryAssess(
   }
 }
 
-export function validateWav(wav: Buffer, minMs = 300) {
+export function validateWav(wav: Buffer, minMs = 300, maxMs = RECORDING_MAX_MS) {
   const info = parseWavHeader(new Uint8Array(wav));
   if (!info || info.channels !== 1 || info.bitsPerSample !== 16 || info.sampleRate !== WAV_SAMPLE_RATE) {
     throw new ApiError(422, "BAD_AUDIO", "Bản ghi âm không đúng định dạng. Em tải lại trang và ghi âm lại nhé.");
   }
   if (info.durationMs < minMs) throw new ApiError(422, "TOO_SHORT", "Bản ghi quá ngắn. Em bấm ghi âm rồi đọc rõ nhé.");
-  if (info.durationMs > RECORDING_MAX_MS) throw new ApiError(413, "TOO_LONG", "Bản ghi tối đa 60 giây.");
+  if (info.durationMs > maxMs) throw new ApiError(413, "TOO_LONG", `Bản ghi tối đa ${Math.round(maxMs / 1000)} giây.`);
   return info;
 }
 
