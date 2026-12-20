@@ -1,5 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { ApiError } from "@/server/http";
 import { ArrowLeft, BookOpen, CheckCircle2, Headphones, Layers, ListChecks, Search, ShieldCheck } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
@@ -13,7 +15,10 @@ export const metadata: Metadata = { title: "Chặng khám phá – Discover Lang
 export default async function DiscoverLesson({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const user = await requireRole(["STUDENT"], `/student/discover-lang-son/${slug}`);
-  const l = await getDiscoverLesson(getDb(), user, slug);
+  const l = await getDiscoverLesson(getDb(), user, slug).catch((e) => {
+    if (e instanceof ApiError && e.status === 404) notFound();
+    throw e;
+  });
   const reader = `/student/stories/${l.slug}`;
   return (
     <div className="pb-10">

@@ -39,7 +39,8 @@ describe("Kiểm tra cấu hình", () => {
     expect(byId.speech.fix.join(" ")).toContain("AI_SPEECH_API_KEY");
     expect(byId.translator.ok).toBe(false);
     expect(byId.schema.ok).toBe(true);
-    expect(o.counts).toMatchObject({ stories: 5, withAudio: 0, wordTimings: 0, sentences: 120, approved: 0, drafts: 120, needsReview: 0, missing: 0 });
+    // v0.11.0: thêm 5 bài Khám phá Xứ Lạng (79 câu, bản dịch nháp)
+    expect(o.counts).toMatchObject({ stories: 10, withAudio: 0, wordTimings: 0, sentences: 199, approved: 0, drafts: 199, needsReview: 0, missing: 0 });
     expect(o.settings.showDraftTranslations).toBe(false);
   });
 
