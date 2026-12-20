@@ -17,6 +17,7 @@ export const PERMISSIONS = {
   "story.read_aloud": "Ghi âm đọc truyện, xem nhận xét phát âm của mình",
   "pronunciation.practice": "Luyện phát âm từ vựng (Chạm để Nói), xem/xóa lịch sử ghi âm của mình",
   "lesson.take": "Làm bài học giáo viên của lớp mình đã xuất bản, xem kết quả của mình",
+  "placement.take": "Làm bài kiểm tra đầu vào, xem hồ sơ năng lực của mình",
   // Giáo viên – chỉ trong lớp mình phụ trách
   "class.manage_own": "Tạo và quản lý lớp/đội tuyển mình phụ trách",
   "class.read_members_own": "Xem học sinh trong lớp mình phụ trách",
@@ -47,6 +48,7 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "story.read_aloud",
     "pronunciation.practice",
     "lesson.take",
+    "placement.take",
   ],
   TEACHER: [
     "learning.use",

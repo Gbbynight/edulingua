@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **18/12/2026** • Phiên bản: **0.9.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **20/12/2026** • Phiên bản: **0.10.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,27 @@ Cập nhật: **18/12/2026** • Phiên bản: **0.9.0** • Giai đoạn hiện
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.10.0 – GĐ1 dự thi: Kiểm tra đầu vào & hồ sơ năng lực (20/12/2026)
+- **Đã làm:**
+  - bài kiểm tra đầu vào 6 kỹ năng (từ vựng sinh từ từ điển theo CEFR; các kỹ năng khác từ ngân hàng đề HSG);
+  - hồ sơ năng lực có độ tin cậy;
+  - trang hồ sơ năng lực lớp cho giáo viên;
+  - ô tóm tắt trên trang Hành trình;
+  - công cụ sinh file SQL để nâng cấp CSDL qua Supabase SQL Editor.
+- **Đã chạy thật trên máy kiểm thử:** lint, TypeScript, build; **277** ca đơn vị + tích hợp (trước 260), **102** ca E2E (trước 98). Tất cả đạt. File SQL nâng cấp đã thử trên CSDL giả lập ở trạng thái 0010:
+  - cấu trúc giống hệt khi chạy `db:migrate`;
+  - chạy lần 2 tự từ chối;
+  - quyền `edulingua_app` cấp đúng.
+- **Chưa kiểm chứng:**
+  - chưa lên website thật (chờ chạy SQL nâng cấp và gộp mã);
+  - chưa thử trên điện thoại thật;
+  - phần nghe bằng giọng máy chưa thử trên Android đời cũ.
+- **Hạn chế:**
+  - ngân hàng câu nhỏ: khoảng 36 câu (khối 6–7) và 46 câu (khối 8–9); câu HSG đang chờ giáo viên rà soát;
+  - từ vựng chỉ 3 câu mỗi bậc nên trình độ ước lượng còn thô;
+  - chưa có phần Viết đoạn văn và Nói;
+  - kết quả chưa nối vào lộ trình (GĐ2).
 
 ## v0.9.0 – Giáo viên soạn bài học (18/12/2026) – giai đoạn 1/6 của v0.9
 - **Đã làm:** trình soạn bài học 6 loại câu (trắc nghiệm, điền từ, nối từ, sắp xếp câu, đọc hiểu, tự luận); xem trước như học sinh; xuất bản / về nháp / lưu trữ; học sinh làm bài, máy chủ chấm; giáo viên chấm tự luận và nhận xét; giao bài học cho lớp.

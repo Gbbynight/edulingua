@@ -1,5 +1,34 @@
 # CHANGELOG
 
+## [0.10.0] – 20/12/2026 – GĐ1 dự thi: Kiểm tra đầu vào & hồ sơ năng lực
+Kế hoạch: tài liệu "EduLingua – Kế hoạch dự thi Ngày hội Tiếng Anh" (7 giai đoạn, mốc tháng 3/2027).
+
+### Học sinh
+- **Bài kiểm tra đầu vào** (`/student/placement`), khoảng 20–25 phút, 6 kỹ năng: Từ vựng, Ngữ pháp, Đọc hiểu, Nghe, Phát âm – trọng âm, Viết câu.
+- **Câu từ vựng sinh tự động từ từ điển** theo CEFR A1–B2: 3 câu mỗi bậc, phương án nhiễu cùng bậc. Không đủ phương án nhiễu thì bỏ câu, không bịa. Các kỹ năng còn lại lấy từ ngân hàng đề HSG tự biên soạn, bỏ câu tự luận.
+- **Hồ sơ năng lực:**
+  - điểm từng kỹ năng tính từ câu trả lời thật;
+  - 3 mức: Cần củng cố (dưới 50%), Đạt, Tốt (từ 80%);
+  - nhãn "sơ bộ" khi kỹ năng có dưới 4 câu;
+  - vốn từ ước lượng (bậc cao nhất mà mọi bậc từ A1 đều đúng ít nhất 2/3);
+  - danh sách kỹ năng cần ưu tiên.
+- **Máy không phát được bài nghe:** học sinh đánh dấu bỏ qua, phần Nghe **không tính điểm** và được ghi rõ trên kết quả. Chỉ được bỏ qua phần Nghe.
+- Bài làm dở lưu tạm trên máy; số lượt nghe do máy chủ đếm.
+- Trang Hành trình có ô tóm tắt năng lực.
+
+### Giáo viên
+- Trang **Hồ sơ năng lực lớp** (`/teacher/classes/[id]/skills`): bảng từng học sinh × kỹ năng, trung bình lớp, số học sinh cần củng cố mỗi kỹ năng.
+
+### Bảo mật
+- Quyền mới `placement.take` (chỉ học sinh).
+- Đề gửi xuống không có đáp án, lời giải, lời thoại bài nghe.
+- Học sinh khác → 404; giáo viên chỉ xem lớp mình.
+
+### Triển khai
+- Migration `0012_placement` (chỉ thêm).
+- **Cách nâng cấp mới không cần mật khẩu `postgres`:** `scripts/migration-sql.ts` sinh một file SQL (`docs/sql/nang-cap-0011-0012.sql`) để dán vào Supabase SQL Editor. File chạy trong 1 giao dịch, tự kiểm tra trạng thái trước, ghi sổ migration như `db:migrate`, và cấp quyền cho `edulingua_app` trên bảng mới. Hướng dẫn: [docs/RELEASE-v0.10.0.md](docs/RELEASE-v0.10.0.md).
+- `ListeningPlayer` nhận địa chỉ API tùy chọn, dùng chung cho đề HSG và kiểm tra đầu vào.
+
 ## [0.9.0] – 18/12/2026 – Giáo viên soạn bài học (giai đoạn 1/6 của v0.9)
 Kế hoạch: tài liệu "EduLingua v0.9.0 – Kế hoạch triển khai" (tóm tắt trong [docs/PLAN-v0.9.md](docs/PLAN-v0.9.md)).
 

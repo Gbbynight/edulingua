@@ -19,12 +19,13 @@ import { sql } from "drizzle-orm";
 import type { PronunciationResult } from "@/lib/pronunciation";
 import type { RetellRubric, StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
 import type { Answers, ItemResult, LessonContent } from "@/lib/lessons";
+import type { PlacementAnswers, PlacementItemResult, PlacementProfile, PlacementSkill, PlacementTest } from "@/lib/placement";
 
 // ---------- Enums ----------
 export const roleEnum = pgEnum("user_role", ["STUDENT", "TEACHER", "ADMIN"]);
 export const userStatusEnum = pgEnum("user_status", ["ACTIVE", "LOCKED"]);
 export const cefrEnum = pgEnum("cefr_level", ["A1", "A2", "B1", "B2", "C1", "C2"]);
-export const moduleEnum = pgEnum("learning_module", ["HSG", "SPEAKING", "STORIES", "DICTIONARY", "UTILITIES", "LESSONS"]);
+export const moduleEnum = pgEnum("learning_module", ["HSG", "SPEAKING", "STORIES", "DICTIONARY", "UTILITIES", "LESSONS", "PLACEMENT"]);
 export const contentStatusEnum = pgEnum("content_status", ["DRAFT", "IN_REVIEW", "PUBLISHED", "ARCHIVED"]);
 export const classTypeEnum = pgEnum("class_type", ["REGULAR", "HSG_TEAM"]);
 
@@ -611,4 +612,32 @@ export const lessonAttempts = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [index("lesson_attempts_user_idx").on(t.userId, t.lessonId, t.createdAt), index("lesson_attempts_lesson_idx").on(t.lessonId, t.createdAt)],
+);
+
+// ---------- Kiểm tra đầu vào & hồ sơ năng lực (GĐ1 dự thi) ----------
+
+/**
+ * Một lượt kiểm tra đầu vào. `test` lưu đề đã sinh KÈM đáp án và lời thoại bài nghe – chỉ đọc ở máy chủ.
+ * `profile` = điểm từng kỹ năng tính từ câu trả lời thật (lib/placement.ts).
+ */
+export const placementAttempts = pgTable(
+  "placement_attempts",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    grade: smallint("grade"),
+    /** Bộ đề HSG làm nguồn câu hỏi (vd HSG6-01). */
+    sourceCode: varchar("source_code", { length: 20 }).notNull(),
+    test: jsonb("test").$type<PlacementTest>().notNull(),
+    status: attemptStatusEnum("status").notNull().default("IN_PROGRESS"),
+    answers: jsonb("answers").$type<PlacementAnswers>(),
+    skipped: jsonb("skipped").$type<PlacementSkill[]>(),
+    results: jsonb("results").$type<PlacementItemResult[]>(),
+    profile: jsonb("profile").$type<PlacementProfile>(),
+    listenCounts: jsonb("listen_counts").$type<Record<string, number>>().notNull().default({}),
+    durationSeconds: integer("duration_seconds").notNull().default(0),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
+    submittedAt: timestamp("submitted_at", { withTimezone: true }),
+  },
+  (t) => [index("placement_user_idx").on(t.userId, t.startedAt)],
 );

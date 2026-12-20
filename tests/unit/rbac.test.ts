@@ -60,3 +60,11 @@ describe("v0.9.0 – bài học do giáo viên soạn", () => {
     expect(can("ADMIN", "lesson.take")).toBe(false);
   });
 });
+
+describe("GĐ1 – kiểm tra đầu vào", () => {
+  it("chỉ học sinh làm bài kiểm tra đầu vào", () => {
+    expect(can("STUDENT", "placement.take")).toBe(true);
+    expect(can("TEACHER", "placement.take")).toBe(false);
+    expect(can("ADMIN", "placement.take")).toBe(false);
+  });
+});
