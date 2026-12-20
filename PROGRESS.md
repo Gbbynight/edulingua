@@ -23,9 +23,10 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.10.1** • Giai đoạn hiệ
   - Firefox/WebKit: không cài được trên máy kiểm thử (mạng chặn), chỉ chạy trên GitHub Actions;
   - chưa thử trên điện thoại, máy tính thật của trường;
   - 72 câu ngân hàng là bản nháp AI, cần giáo viên đọc và duyệt trước khi dùng;
-  - chưa lên website thật (chờ gộp mã).
 - **CSDL thật đã nâng cấp 20/12/2026** (Supabase SQL Editor, file `docs/sql/nang-cap-0013.sql`): 14 migration, 2 bảng mới thuộc `edulingua_app`, 72 câu chờ duyệt; 5 tài khoản và 3.029 mục từ giữ nguyên; quyền tạm đã thu hồi. Bảng mới để RLS tắt giống 28 bảng cũ (website kết nối trực tiếp bằng `edulingua_app`).
 - CI lần 1: 308 unit/integration và 108 E2E Chromium đạt; Firefox đạt; WebKit và Safari iPhone lỗi ở kiểm thử (gõ từ điển trước khi trang sẵn sàng; câu đầu nằm dưới màn hình điện thoại) → đã sửa kiểm thử.
+- CI lần 2: kiểm thử Safari tìm ra lỗi thật: trên WebKit/Safari, từ gõ vào ô Từ điển trước khi trang sẵn sàng không được tìm → đã sửa (PR #4).
+- **Đã lên website thật 20/12/2026:** PR #3, #4 gộp vào `main`; GitHub Actions trên `main` xanh (109 E2E Chromium; Firefox, WebKit, Safari iPhone đạt). Website báo phiên bản 0.10.1, CSDL ok. Đã xem trên website: trang chủ học sinh hiện nhiệm vụ và lý do đề xuất từ dữ liệu thật; ô Từ điển tìm đúng "kitchen → nhà bếp".
 
 ## v0.10.0 – GĐ1 dự thi: Kiểm tra đầu vào & hồ sơ năng lực (20/12/2026)
 - **Đã làm:**
