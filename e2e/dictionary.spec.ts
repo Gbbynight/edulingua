@@ -90,3 +90,20 @@ test("quản lý từ vựng: GV sửa & xuất Excel, Admin duyệt; HS không 
   await s.goto("/teacher/vocabulary");
   await expect(s).toHaveURL(/forbidden/);
 });
+
+test("gõ từ khi trang chưa sẵn sàng (máy chậm, Safari): từ khóa không bị mất", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  // Giữ các tệp JS lại cho tới khi học sinh đã gõ xong – giống máy chậm tải mã lâu hơn lúc gõ.
+  // (Chromium vốn giữ được chữ; lỗi mất từ khóa gặp trên WebKit/Safari – kiểm ở cross-browser.spec.ts trên CI.)
+  let release!: () => void;
+  const gate = new Promise<void>((r) => (release = r));
+  await page.route("**/_next/static/chunks/**", async (route) => {
+    await gate;
+    await route.continue();
+  });
+  await page.goto("/student/dictionary", { waitUntil: "domcontentloaded" });
+  await page.getByTestId("dict-input").fill("kitchen");
+  release();
+  await expect(page.getByTestId("dict-results")).toContainText("nhà bếp");
+  await expect(page.getByTestId("dict-input")).toHaveValue("kitchen");
+});

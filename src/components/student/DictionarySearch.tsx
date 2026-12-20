@@ -47,6 +47,16 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
   const sugTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const reqId = useRef(0);
   const lastLogged = useRef("");
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  // Máy chậm (Safari/iPhone, máy phòng tin): học sinh gõ trước khi trang sẵn sàng → chữ đã gõ nằm trong ô
+  // nhưng chưa vào trạng thái tìm kiếm. Khi trang sẵn sàng thì lấy lại chữ đó để không mất từ khóa.
+  useEffect(() => {
+    const typed = inputRef.current?.value ?? "";
+    if (typed && typed !== initialQuery) onType(typed);
+    // chỉ chạy một lần sau khi trang sẵn sàng
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const url = useCallback(
     (page: number, log = false) => {
@@ -166,6 +176,7 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
             <label className="sr-only" htmlFor="dict-q">{dir === "en" ? "Nhập từ tiếng Anh" : "Nhập nghĩa tiếng Việt"}</label>
             <Search className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-ink-muted" aria-hidden />
             <input
+              ref={inputRef}
               id="dict-q"
               value={q}
               onChange={(e) => onType(e.target.value)}
