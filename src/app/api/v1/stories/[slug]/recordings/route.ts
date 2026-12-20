@@ -19,6 +19,8 @@ export const POST = api<{ slug: string }>({ permission: "story.read_aloud" }, as
   if (!Number.isInteger(sentenceIndex) || sentenceIndex < 0 || (wordIndex !== null && !Number.isInteger(wordIndex))) {
     throw new ApiError(422, "VALIDATION", "Thông tin câu không hợp lệ.");
   }
-  const recording = await saveRecording(db, user.id, params.slug, { sentenceIndex, wordIndex, wav: Buffer.from(await file.arrayBuffer()), accent: parseAccent(form.get("accent")) }, getPronunciationAssessor());
+  const sp = form.get("split");
+  const split = typeof sp === "string" && /^\d{1,2}$/.test(sp) ? Number(sp) : null;
+  const recording = await saveRecording(db, user.id, params.slug, { sentenceIndex, wordIndex, split, wav: Buffer.from(await file.arrayBuffer()), accent: parseAccent(form.get("accent")) }, getPronunciationAssessor());
   return NextResponse.json({ recording, ai: assessorStatus() }, { status: 201 });
 });

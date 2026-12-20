@@ -29,7 +29,7 @@ export default async function PlacementAttempt({ params }: { params: Promise<{ i
       {v.status === "IN_PROGRESS" ? (
         <>
           <h1 className="font-headline text-2xl font-bold">Bài kiểm tra đầu vào</h1>
-          <PlacementPlayer id={v.id} groups={v.groups} items={v.items} listenCounts={v.listenCounts ?? {}} />
+          <PlacementPlayer id={v.id} groups={v.groups} items={v.items} listenCounts={v.listenCounts ?? {}} ownerId={user.id} />
         </>
       ) : (
         <>

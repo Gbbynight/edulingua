@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **20/12/2026** • Phiên bản: **0.10.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **20/12/2026** • Phiên bản: **0.10.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,21 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.10.0** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.10.1 – Lộ trình cá nhân hóa & trang chủ học sinh mới (20/12/2026)
+- **Đã làm:**
+  - lộ trình cá nhân hóa nối kiểm tra đầu vào với bài học, truyện, từ vựng, bài tập; mỗi đề xuất có lý do kèm số liệu thật;
+  - trang chủ học sinh: Nhiệm vụ hôm nay, Tiến độ từng kỹ năng, Lộ trình của em;
+  - ngân hàng câu đầu vào khối 6–9 × 3 mức độ khó (72 câu + 8 bài đọc/nghe, bản nháp AI, chờ giáo viên duyệt) và trang duyệt "Đề đầu vào";
+  - từ sai ở bài đầu vào tự vào sổ từ, câu HSG sai tự vào kho câu sai;
+  - an toàn dữ liệu: chỉ số câu kèm phiên bản cách chia câu, bài làm dở theo tài khoản và xóa khi đăng xuất, bộ nhớ đệm PWA theo số phiên bản;
+  - kiểm thử đa trình duyệt (Firefox, WebKit, Safari iPhone) trên CI.
+- **Đã chạy thật trên máy kiểm thử:** lint, TypeScript, build; **308** ca đơn vị + tích hợp (trước 277); **108** ca E2E Chromium desktop + mobile 390px (trước 102). Lần chạy toàn bộ: 107 đạt, 1 ca cũ (`student.spec` – kiểm tra nhiệm vụ cố định đã bỏ) được viết lại theo trang chủ mới rồi chạy lại đạt. File SQL nâng cấp `0013` đã thử trên CSDL giả lập ở trạng thái 0012: cấu trúc giống hệt `db:migrate`, 72 câu chờ duyệt, quyền tạm thu hồi, chạy lần 2 tự từ chối.
+- **Chưa kiểm chứng:**
+  - Firefox/WebKit: không cài được trên máy kiểm thử (mạng chặn), chỉ chạy trên GitHub Actions;
+  - chưa thử trên điện thoại, máy tính thật của trường;
+  - 72 câu ngân hàng là bản nháp AI, cần giáo viên đọc và duyệt trước khi dùng;
+  - chưa lên website thật (chờ chạy SQL nâng cấp và gộp mã).
 
 ## v0.10.0 – GĐ1 dự thi: Kiểm tra đầu vào & hồ sơ năng lực (20/12/2026)
 - **Đã làm:**

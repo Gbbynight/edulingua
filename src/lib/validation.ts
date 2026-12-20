@@ -120,9 +120,11 @@ export type StoryUploadInput = z.infer<typeof storyUploadSchema>;
 export const storyStatusSchema = z.object({ status: z.enum(["PUBLISHED", "IN_REVIEW", "ARCHIVED"]), confirmRights: z.boolean().optional() });
 /** userId (tùy chọn): tài khoản đã tạo tín hiệu – khác phiên hiện tại → từ chối (409), tránh ghi nhầm tài khoản khi đổi người dùng. */
 const progressOwner = { userId: z.string().uuid().optional() };
+/** split: phiên bản cách chia câu của trình duyệt (v0.10.1) – khác máy chủ → từ chối, tránh ghi nhầm câu. */
+const splitField = { split: z.number().int().min(1).max(99).optional() };
 export const storyProgressSchema = z.union([
-  z.object({ sentenceIndex: z.number().int().min(0).max(2000), via: z.enum(["view", "listen"]).default("view"), ...progressOwner }),
-  z.object({ sentences: z.array(z.number().int().min(0).max(2000)).min(1).max(500), via: z.enum(["view", "listen"]), ...progressOwner }),
+  z.object({ sentenceIndex: z.number().int().min(0).max(2000), via: z.enum(["view", "listen"]).default("view"), ...progressOwner, ...splitField }),
+  z.object({ sentences: z.array(z.number().int().min(0).max(2000)).min(1).max(500), via: z.enum(["view", "listen"]), ...progressOwner, ...splitField }),
   /** ageMs: "mở truyện" lúc mất mạng, gửi sau – xảy ra cách đây bao lâu (máy chủ giới hạn 72 giờ). */
   z.object({ event: z.literal("open"), ageMs: z.number().int().min(0).max(365 * 24 * 3600 * 1000).default(0), ...progressOwner }),
   /** ageMs: tín hiệu lưu tạm khi mất mạng – xảy ra cách đây bao lâu (≤ 72 giờ). */

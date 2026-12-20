@@ -31,3 +31,13 @@ test("không tràn chữ ở các trang học sinh chính (360px, 393px)", async
   }
   expect(problems).toEqual([]);
 });
+
+test("không tràn chữ ở trang mới v0.10.1: duyệt đề đầu vào (giáo viên), kiểm tra đầu vào (học sinh) – 360px", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await login(page, ACCOUNTS.teacher);
+  const problems: string[] = [...(await check(page, "/teacher/placement-bank")), ...(await check(page, "/teacher/placement-bank?grade=9&status=IN_REVIEW"))];
+  await page.context().clearCookies();
+  await login(page, ACCOUNTS.student);
+  problems.push(...(await check(page, "/student/placement")));
+  expect(problems).toEqual([]);
+});

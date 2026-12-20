@@ -1,5 +1,34 @@
 # CHANGELOG
 
+## [0.10.1] – 20/12/2026 – Lộ trình cá nhân hóa & trang chủ học sinh mới
+Phục vụ dự thi Ngày hội Tiếng Anh. Azure Speech vẫn tạm hoãn.
+
+### Học sinh
+- **Lộ trình cá nhân hóa** nối kết quả kiểm tra đầu vào với bài học, truyện, từ vựng, bài tập:
+  - kỹ năng yếu được ưu tiên trước; mỗi kỹ năng có bài học, truyện hợp trình độ, luyện phát âm hoặc ôn câu sai tương ứng;
+  - bài thầy cô giao luôn đứng đầu (càng gần hạn càng trước);
+  - chưa làm kiểm tra đầu vào → việc đầu tiên là làm bài kiểm tra, không có thanh tiến độ giả.
+- **Giải thích vì sao đề xuất:** mỗi đề xuất có mục "Vì sao em nên làm bài này?" với số liệu thật (điểm kỹ năng, số câu đã làm, số từ đến hạn…).
+- **Trang chủ mới:** Nhiệm vụ hôm nay (3 việc, đánh dấu khi làm xong), Tiến độ từng kỹ năng (điểm đầu vào cộng bài học, bài tập truyện 30 ngày gần đây; vạch đen là mốc đầu vào), Lộ trình của em. Bỏ các nhiệm vụ cố định cũ.
+- **Từ sai ở bài kiểm tra đầu vào** tự vào sổ từ để ôn. Câu đề HSG làm sai tự vào kho câu sai.
+
+### Giáo viên / Quản trị
+- **Ngân hàng câu đầu vào theo khối 6–9 và 3 mức độ khó** (menu "Đề đầu vào"): 72 câu + 8 bài đọc/nghe do AI soạn nháp, **chờ duyệt**. Thầy cô xem, sửa, duyệt, bỏ câu. Câu đã duyệt thay đề HSG ở kỹ năng tương ứng của khối đó. Mọi thao tác ghi nhật ký.
+- Quyền mới `placement.review` (giáo viên, quản trị viên).
+
+### An toàn dữ liệu & PWA
+- **Chỉ số câu theo cách chia câu cũ không còn ghi nhầm câu:** trình duyệt gửi kèm phiên bản cách chia câu khi ghi tiến độ và gửi bản ghi âm. Máy chủ từ chối (422, báo rõ "tải lại trang") nếu phiên bản khác. Dữ liệu cũ thiếu phiên bản chỉ bị từ chối ở 2 truyện đã đổi cách chia câu ngày 18/12; truyện khác vẫn nhận.
+- **Máy dùng chung:** bài làm dở (bài học, kiểm tra đầu vào) lưu theo từng tài khoản và tự xóa khi đăng xuất.
+- **Bộ nhớ đệm ứng dụng** đổi tên theo số phiên bản → bản cũ tự xóa khi cập nhật (trước đây giữ mãi tên 17/12). Có kiểm thử bắt buộc hai số khớp nhau.
+- Mất mạng khi nộp bài học: thông báo rõ bài làm vẫn giữ trên máy.
+
+### Kiểm thử
+- Kiểm thử đa trình duyệt: Firefox, WebKit (Safari máy tính) và Safari iPhone chạy trên CI (`PW_CROSS_BROWSER=1`).
+- E2E mới: duyệt ngân hàng câu, trang chủ lộ trình, không tràn chữ ở trang mới (360px).
+
+### Triển khai
+- Migration `0013_placement_bank` (chỉ thêm). `scripts/migration-sql.ts` có thêm tùy chọn `--placement-bank` để nạp câu hỏi trong cùng giao dịch. Hướng dẫn: [docs/RELEASE-v0.10.1.md](docs/RELEASE-v0.10.1.md).
+
 ## [0.10.0] – 20/12/2026 – GĐ1 dự thi: Kiểm tra đầu vào & hồ sơ năng lực
 Kế hoạch: tài liệu "EduLingua – Kế hoạch dự thi Ngày hội Tiếng Anh" (7 giai đoạn, mốc tháng 3/2027).
 

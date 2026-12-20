@@ -56,3 +56,19 @@ export function remapIndexSet(old: readonly number[], m: SentenceRemap): number[
   const set = new Set(old);
   return m.groups.flatMap((g, j) => (g.length && g.every((i) => set.has(i)) ? [j] : []));
 }
+
+/**
+ * Chỉ số câu do trình duyệt gửi có dùng được không (v0.10.1).
+ * - `split` trùng phiên bản hiện tại → dùng được.
+ * - `split` khác → không (đánh số theo cách chia câu khác).
+ * - Không có `split` (mã cũ, tín hiệu lưu tạm từ trước): chỉ dùng được ở truyện mà cách chia câu cũ và mới cho cùng kết quả.
+ */
+export function sentenceNumberingOk(body: string, split: number | null | undefined, current: number): boolean {
+  if (split === current) return true;
+  if (split !== null && split !== undefined) return false;
+  try {
+    return !buildSentenceRemap(body).changed;
+  } catch {
+    return false;
+  }
+}

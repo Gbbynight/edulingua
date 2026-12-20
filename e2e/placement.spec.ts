@@ -45,7 +45,7 @@ test("học sinh làm bài kiểm tra đầu vào, bài dở giữ khi tải l�
 
   // Trang chủ học sinh hiện tóm tắt hồ sơ
   await page.goto("/student");
-  await expect(page.getByTestId("placement-card").getByTestId("skill-profile")).toBeVisible();
+  await expect(page.getByTestId("placement-card").getByTestId("skill-progress")).toBeVisible();
 });
 
 test("học sinh khác không mở được bài của bạn", async ({ page }) => {

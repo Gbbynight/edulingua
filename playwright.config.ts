@@ -29,6 +29,14 @@ export default defineConfig({
       testIgnore: /mobile\.spec\.ts/,
     },
     { name: "mobile-390", use: { ...devices["Pixel 7"], viewport: { width: 390, height: 844 }, launchOptions: { executablePath } }, testMatch: /mobile\.spec\.ts/ },
+    // Đa trình duyệt (v0.10.1): bật bằng PW_CROSS_BROWSER=1 (CI cài sẵn Firefox & WebKit). Chạy bộ kiểm thử khói.
+    ...(process.env.PW_CROSS_BROWSER === "1"
+      ? [
+          { name: "firefox", use: { ...devices["Desktop Firefox"], launchOptions: {} }, testMatch: /cross-browser\.spec\.ts/ },
+          { name: "webkit", use: { ...devices["Desktop Safari"], launchOptions: {} }, testMatch: /cross-browser\.spec\.ts/ },
+          { name: "mobile-safari", use: { ...devices["iPhone 13"], launchOptions: {} }, testMatch: /cross-browser\.spec\.ts/ },
+        ]
+      : []),
   ],
   webServer: {
     // Yêu cầu đã chạy `npm run build` trước

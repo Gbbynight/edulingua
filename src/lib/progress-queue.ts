@@ -11,6 +11,7 @@
  * - KHÔNG lưu bản ghi âm hay dữ liệu nhạy cảm: chỉ slug truyện, số thứ tự câu, số giây, thời điểm.
  */
 import { apiFetch, ClientApiError } from "./client-api";
+import { SENTENCE_SPLIT_VERSION } from "./story-text";
 
 export type ProgressKind = "open" | "view" | "listen" | "seconds" | "review";
 /**
@@ -20,6 +21,8 @@ export type ProgressKind = "open" | "view" | "listen" | "seconds" | "review";
 export type ProgressItem = {
   key: string; userId: string; slug: string; kind: ProgressKind; sentence?: number; seconds?: number;
   entryId?: string; remembered?: boolean; createdAt: number;
+  /** Phiên bản cách chia câu lúc ghi (v0.10.1). Mục cũ không có → máy chủ tự kiểm tra truyện có đổi cách chia không. */
+  split?: number;
 };
 export type QueueState = "idle" | "syncing" | "offline" | "session" | "error";
 export type QueueStatus = { pending: number; state: QueueState; message: string | null; /** Thông báo cần người dùng biết (vd. tín hiệu quá hạn không được tính) – KHÔNG xóa âm thầm. */ notice: string | null };
@@ -131,7 +134,7 @@ export function createProgressQueue(opts: { userId: string; backend?: QueueBacke
   let running: Promise<void> | null = null;
 
   async function enqueue(i: { slug: string; kind: ProgressKind; sentence?: number; seconds?: number; entryId?: string; remembered?: boolean }) {
-    const base = { userId, createdAt: now(), ...i };
+    const base = { userId, createdAt: now(), ...i, ...(i.kind === "view" || i.kind === "listen" ? { split: SENTENCE_SPLIT_VERSION } : {}) };
     const item = { ...base, key: itemKey(base) };
     try {
       await backend.put(item);
@@ -165,11 +168,14 @@ export function createProgressQueue(opts: { userId: string; backend?: QueueBacke
       // Mốc mở truyện sớm nhất còn chờ: thời gian đọc được tính từ mốc này (máy chủ giới hạn 72 giờ)
       if (open.length) batches.push({ url, body: { event: "open", ageMs: Math.max(0, now() - Math.min(...open.map((i) => i.createdAt))) }, keys: open.map((i) => i.key) });
       for (const via of ["view", "listen"] as const) {
-        const part = list.filter((i) => i.kind === via);
-        for (let k = 0; k < part.length; k += 500) {
-          const chunk = part.slice(k, k + 500);
-          batches.push({ url, body: { sentences: chunk.map((i) => i.sentence), via }, keys: chunk.map((i) => i.key) });
-        }
+        // Tách theo phiên bản cách chia câu: mục ghi theo cách đánh số cũ không gửi chung với mục mới
+        const parts = new Map<number | undefined, ProgressItem[]>();
+        for (const i of list.filter((x) => x.kind === via)) parts.set(i.split, [...(parts.get(i.split) ?? []), i]);
+        for (const [split, part] of parts)
+          for (let k = 0; k < part.length; k += 500) {
+            const chunk = part.slice(k, k + 500);
+            batches.push({ url, body: { sentences: chunk.map((i) => i.sentence), via, ...(split ? { split } : {}) }, keys: chunk.map((i) => i.key) });
+          }
       }
       for (const i of list.filter((x) => x.kind === "seconds").sort((a, b) => a.createdAt - b.createdAt)) {
         // Không cắt ở máy: tín hiệu quá 72 giờ vẫn gửi (ageMs có thể lớn) để máy chủ trả lời rõ "không cộng"

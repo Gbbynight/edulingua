@@ -63,6 +63,8 @@ export type PlacementItem = {
   /** Câu từ vựng: trình độ của từ và mã mục từ (để đưa vào ôn tập sau). */
   cefr?: CefrStep;
   entryId?: string;
+  /** Độ khó 1–3 (câu từ ngân hàng theo khối). */
+  difficulty?: number;
   answer: { correctIndex?: number; accepted?: string[] };
   explanationVi?: string;
 };

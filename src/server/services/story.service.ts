@@ -9,6 +9,7 @@ import { deleteStoredFile, readEncrypted, saveEncrypted, saveFile } from "../sto
 import type { Accent, PronunciationAssessor } from "../ai/pronunciation";
 import { parseAccent, tryAssess, validateWav } from "./pronunciation-core";
 import { parseStory, SENTENCE_SPLIT_VERSION } from "@/lib/story-text";
+import { sentenceNumberingOk } from "@/lib/sentence-remap";
 import type { StoryUploadInput } from "@/lib/validation";
 import { can, type Role } from "@/lib/rbac";
 import { storyCompletion, type Completion } from "@/lib/story-completion";
@@ -240,6 +241,18 @@ async function loadReadableStory(db: DB, user: Actor, slug: string) {
   return { ...s, parsed: parseStory(s.body) };
 }
 
+/**
+ * Chỉ số câu do trình duyệt gửi có cùng cách chia câu với máy chủ không (v0.10.1).
+ * - Có `split` khác phiên bản hiện tại → từ chối.
+ * - Không có `split` (mã cũ / tín hiệu lưu tạm từ trước 18/12/2026): chỉ từ chối ở truyện mà cách chia câu
+ *   cũ và mới THẬT SỰ khác nhau (chỉ số câu có thể trỏ nhầm câu); truyện không đổi vẫn nhận.
+ * Từ chối = 422 SPLIT_CHANGED (không ghi nhầm câu; hàng đợi ngoại tuyến bỏ mục này và báo rõ).
+ */
+export function assertSentenceNumbering(body: string, split: number | null | undefined) {
+  if (sentenceNumberingOk(body, split, SENTENCE_SPLIT_VERSION)) return;
+  throw new ApiError(422, "SPLIT_CHANGED", "Cách chia câu của truyện đã được cập nhật. Em tải lại trang rồi làm lại phần này nhé (dữ liệu theo cách đánh số cũ không được ghi để tránh nhầm câu).");
+}
+
 export type ProgressVia = "view" | "listen";
 
 /**
@@ -248,8 +261,9 @@ export type ProgressVia = "view" | "listen";
  * (hợp với giá trị mới nhất, không ghi đè) → không mất câu nào; chỉ 1 lượt đi–về.
  * "Bắt đầu" ghi khi dòng vừa được tạo (xmax = 0); "xem hết" ghi khi completed_at vừa được đặt trong chính câu lệnh này.
  */
-export async function markSentences(db: DB, userId: string, slug: string, indexes: number[], via: ProgressVia = "view") {
+export async function markSentences(db: DB, userId: string, slug: string, indexes: number[], via: ProgressVia = "view", split?: number | null) {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
+  assertSentenceNumbering(s.body!, split);
   const total = s.parsed.sentences.length;
   const add = [...new Set(indexes)].sort((x, y) => x - y);
   if (!add.length || add.some((i) => !Number.isInteger(i) || i < 0 || i >= total)) throw new ApiError(422, "VALIDATION", "Câu không tồn tại.");
@@ -280,9 +294,9 @@ export async function markSentences(db: DB, userId: string, slug: string, indexe
   return { read: viewed, viewed, listened: Number(r.listened), total, viewedAll: viewed >= total, completed: Boolean(c?.completed), missing: c?.missing ?? [] };
 }
 
-/** Tương thích API cũ: một câu, mặc định "đã xem". */
+/** Tiện ích phía máy chủ (chỉ số câu theo cách chia hiện tại): một câu, mặc định "đã xem". */
 export async function markSentenceRead(db: DB, userId: string, slug: string, sentenceIndex: number, via: ProgressVia = "view") {
-  return markSentences(db, userId, slug, [sentenceIndex], via);
+  return markSentences(db, userId, slug, [sentenceIndex], via, SENTENCE_SPLIT_VERSION);
 }
 
 /** Ghi nhận học sinh đã mở truyện (trang đọc hoặc khi nộp bài tập) – tạo dòng tiến độ nếu chưa có. Đồng thời an toàn. */
@@ -374,10 +388,11 @@ export async function saveRecording(
   db: DB,
   userId: string,
   slug: string,
-  input: { sentenceIndex: number; wordIndex?: number | null; wav: Buffer; accent?: Accent },
+  input: { sentenceIndex: number; wordIndex?: number | null; wav: Buffer; accent?: Accent; split?: number | null },
   assessor: PronunciationAssessor | null,
 ) {
   const s = await loadReadableStory(db, { id: userId, role: "STUDENT" }, slug);
+  assertSentenceNumbering(s.body!, input.split);
   const sentence = s.parsed.sentences[input.sentenceIndex];
   if (!sentence) throw new ApiError(422, "VALIDATION", "Câu không tồn tại.");
   let targetText = sentence.text;

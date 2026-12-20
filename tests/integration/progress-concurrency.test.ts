@@ -67,7 +67,7 @@ describe("Truyện chưa có bài tập", () => {
     const sid = ((await db.execute(sql`select id from stories where slug = 'green-eco-market'`)).rows[0] as { id: string }).id;
     await db.execute(sql`update stories set exercises = null where id = ${sid}`);
     const total = await sentences(uid, "green-eco-market");
-    await story.markSentences(db, uid, "green-eco-market", Array.from({ length: total }, (_, i) => i), "listen");
+    await story.markSentences(db, uid, "green-eco-market", Array.from({ length: total }, (_, i) => i), "listen", 2);
     const cls = ((await db.execute(sql`select id from classes limit 1`)).rows[0] as { id: string }).id;
     const d = await ex.studentStoryDetail(db, ids["gv.lananh"], cls, uid, "green-eco-market");
     expect(d.summary.completed).toBe(true);
@@ -83,7 +83,7 @@ describe("Truyện chưa có bài tập", () => {
     // hs.baokhang chưa thuộc lớp mẫu → thêm vào lớp để giáo viên xem
     await db.execute(sql`insert into class_members (class_id, student_id) values (${cls}, ${uid}) on conflict do nothing`);
     const total = await sentences(uid, slug);
-    await story.markSentences(db, uid, slug, Array.from({ length: total }, (_, i) => i), "view");
+    await story.markSentences(db, uid, slug, Array.from({ length: total }, (_, i) => i), "view", 2);
     await db.execute(sql`update story_progress p set seconds_spent = 5 from stories s where s.id = p.story_id and s.slug = ${slug} and p.user_id = ${uid}`);
     let d = await ex.studentStoryDetail(db, ids["gv.lananh"], cls, uid, slug);
     expect(d.summary.stages.viewed.all).toBe(true);
@@ -100,7 +100,7 @@ describe("Truyện chưa có bài tập", () => {
     const uid = ids["hs.minhanh"];
     const slug = "the-clever-crow";
     const cls = ((await db.execute(sql`select id from classes limit 1`)).rows[0] as { id: string }).id;
-    await story.markSentences(db, uid, slug, [0, 1], "listen");
+    await story.markSentences(db, uid, slug, [0, 1], "listen", 2);
     const d = await ex.studentStoryDetail(db, ids["gv.lananh"], cls, uid, slug);
     expect(d.summary.stages.opened).toBe(true);
     expect(d.summary.stages.viewed.count).toBe(d.summary.stages.viewed.total); // từ test đầu

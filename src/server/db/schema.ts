@@ -641,3 +641,46 @@ export const placementAttempts = pgTable(
   },
   (t) => [index("placement_user_idx").on(t.userId, t.startedAt)],
 );
+
+// ---------- Ngân hàng câu kiểm tra đầu vào theo khối & độ khó (v0.10.1) ----------
+
+/** Bài đọc / bài nghe dùng chung cho nhiều câu trong ngân hàng đầu vào. */
+export const placementBankGroups = pgTable("placement_bank_groups", {
+  key: varchar("key", { length: 40 }).primaryKey(),
+  grade: smallint("grade").notNull(),
+  skill: varchar("skill", { length: 20 }).notNull(),
+  difficulty: smallint("difficulty").notNull(),
+  title: varchar("title", { length: 160 }).notNull(),
+  instructions: text("instructions").notNull(),
+  passage: text("passage"),
+  /** Lời thoại bài nghe – chỉ ở máy chủ. */
+  transcript: text("transcript"),
+  ...timestamps,
+});
+
+/**
+ * Câu hỏi đầu vào. status: IN_REVIEW (chờ duyệt – KHÔNG dùng trong bài kiểm tra) → PUBLISHED (đã duyệt)
+ * → ARCHIVED (bỏ). source: AI_DRAFT (AI soạn nháp, quyết định 3B) | TEACHER.
+ */
+export const placementBankItems = pgTable(
+  "placement_bank_items",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    code: varchar("code", { length: 40 }).notNull().unique(),
+    grade: smallint("grade").notNull(),
+    skill: varchar("skill", { length: 20 }).notNull(),
+    difficulty: smallint("difficulty").notNull(),
+    kind: varchar("kind", { length: 8 }).notNull(),
+    prompt: text("prompt").notNull(),
+    options: jsonb("options").$type<string[]>(),
+    answer: jsonb("answer").$type<{ correctIndex?: number; accepted?: string[] }>().notNull(),
+    explanationVi: text("explanation_vi").notNull(),
+    groupKey: varchar("group_key", { length: 40 }).references(() => placementBankGroups.key, { onDelete: "restrict" }),
+    status: contentStatusEnum("status").notNull().default("IN_REVIEW"),
+    source: varchar("source", { length: 20 }).notNull().default("AI_DRAFT"),
+    reviewedBy: uuid("reviewed_by").references(() => users.id, { onDelete: "set null" }),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    ...timestamps,
+  },
+  (t) => [index("placement_bank_grade_idx").on(t.grade, t.skill, t.status)],
+);

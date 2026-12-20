@@ -1,6 +1,6 @@
 import { and, eq, isNull, or, sql, type SQL } from "drizzle-orm";
 import type { DB } from "./client";
-import { auditLogs, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, storyTranslations } from "./schema";
+import { auditLogs, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, storyTranslations, placementBankGroups, placementBankItems } from "./schema";
 import { STORY_TRANSLATIONS } from "./seed-data/story-translations";
 import { parseStory } from "../../lib/story-text";
 import { DICTIONARY_SEED } from "./seed-data/dictionary";
@@ -11,6 +11,7 @@ import { EXAM_SETS, SPEAKING_TOPICS, STORIES } from "./seed-data/content";
 import { STORY_BODIES } from "./seed-data/story-bodies";
 import { STORY_EXERCISES } from "./seed-data/story-exercises";
 import { EXAM_CONTENT } from "./seed-data/exam-questions";
+import { PLACEMENT_GROUPS, PLACEMENT_ITEMS } from "./seed-data/placement-items";
 import { CONTENT_FIXES } from "./content-fixes";
 
 /**
@@ -28,7 +29,7 @@ import { CONTENT_FIXES } from "./content-fixes";
  * dryRun = true: chạy toàn bộ trong một giao dịch rồi HỦY (rollback) → báo cáo chính xác, CSDL không đổi.
  */
 export type ContentChange = {
-  area: "Chủ đề nói" | "Truyện" | "Bản dịch truyện" | "Bộ đề" | "Từ điển" | "Sửa lỗi";
+  area: "Chủ đề nói" | "Truyện" | "Bản dịch truyện" | "Bộ đề" | "Từ điển" | "Sửa lỗi" | "Ngân hàng đầu vào";
   action: "thêm mới" | "điền ô trống" | "bổ sung dẫn chứng" | "sửa lỗi" | "bỏ qua (đã được chỉnh sửa)" | "bỏ qua (đang được chỉnh sửa)" | "bỏ qua (do giáo viên tạo/sửa tay)";
   key: string;
   detail?: string;
@@ -236,6 +237,17 @@ async function run(db: DB, report: ContentReport, afterRead: NonNullable<UpdateC
     if (set.status === "DRAFT") setFill.status = "IN_REVIEW";
     await db.update(examSets).set(setFill).where(eq(examSets.id, set.id));
     add({ area: "Bộ đề", action: "thêm mới", key: `${e.code}: ${position} câu hỏi` });
+  }
+
+  // ── Ngân hàng câu đầu vào (v0.10.1): chỉ THÊM câu chưa có, trạng thái chờ duyệt; không ghi đè câu đã sửa/duyệt ──
+  {
+    const g = await db.insert(placementBankGroups).values(PLACEMENT_GROUPS.map((x) => ({ ...x, passage: x.passage ?? null, transcript: x.transcript ?? null }))).onConflictDoNothing().returning({ key: placementBankGroups.key });
+    const it = await db
+      .insert(placementBankItems)
+      .values(PLACEMENT_ITEMS.map((x) => ({ ...x, options: x.options ?? null, groupKey: x.groupKey ?? null, status: "IN_REVIEW" as const, source: "AI_DRAFT" })))
+      .onConflictDoNothing()
+      .returning({ code: placementBankItems.code });
+    if (g.length || it.length) add({ area: "Ngân hàng đầu vào", action: "thêm mới", key: "placement-bank", detail: `${it.length} câu, ${g.length} bài đọc/nghe (chờ giáo viên duyệt)` });
   }
 
   // ── Sửa lỗi đã xác định (chỉ khi còn nguyên văn bản cũ) ───────────

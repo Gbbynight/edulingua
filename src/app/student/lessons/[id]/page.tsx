@@ -36,7 +36,7 @@ export default async function StudentLesson({ params }: { params: Promise<{ id: 
         </div>
       </header>
       {lesson.description && <p className="whitespace-pre-line rounded-2xl bg-blue-50 p-4 text-sm">{lesson.description}</p>}
-      <LessonPlayer lessonId={lesson.id} version={lesson.version} items={lesson.items} attempts={attempts} />
+      <LessonPlayer lessonId={lesson.id} version={lesson.version} items={lesson.items} attempts={attempts} ownerId={user.id} />
     </div>
   );
 }
