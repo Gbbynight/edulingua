@@ -49,3 +49,22 @@ describe("v0.8.8 – bản dịch & mốc thời gian truyện", () => {
     }
   });
 });
+
+describe("v0.9.0 – bài học do giáo viên soạn", () => {
+  it("chỉ giáo viên soạn bài; chỉ học sinh làm bài; quản trị viên không đọc bài làm học sinh", () => {
+    expect(can("TEACHER", "lesson.author")).toBe(true);
+    expect(can("STUDENT", "lesson.author")).toBe(false);
+    expect(can("ADMIN", "lesson.author")).toBe(false);
+    expect(can("STUDENT", "lesson.take")).toBe(true);
+    expect(can("TEACHER", "lesson.take")).toBe(false);
+    expect(can("ADMIN", "lesson.take")).toBe(false);
+  });
+});
+
+describe("GĐ1 – kiểm tra đầu vào", () => {
+  it("chỉ học sinh làm bài kiểm tra đầu vào", () => {
+    expect(can("STUDENT", "placement.take")).toBe(true);
+    expect(can("TEACHER", "placement.take")).toBe(false);
+    expect(can("ADMIN", "placement.take")).toBe(false);
+  });
+});

@@ -18,12 +18,14 @@ import {
 import { sql } from "drizzle-orm";
 import type { PronunciationResult } from "@/lib/pronunciation";
 import type { RetellRubric, StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
+import type { Answers, ItemResult, LessonContent } from "@/lib/lessons";
+import type { PlacementAnswers, PlacementItemResult, PlacementProfile, PlacementSkill, PlacementTest } from "@/lib/placement";
 
 // ---------- Enums ----------
 export const roleEnum = pgEnum("user_role", ["STUDENT", "TEACHER", "ADMIN"]);
 export const userStatusEnum = pgEnum("user_status", ["ACTIVE", "LOCKED"]);
 export const cefrEnum = pgEnum("cefr_level", ["A1", "A2", "B1", "B2", "C1", "C2"]);
-export const moduleEnum = pgEnum("learning_module", ["HSG", "SPEAKING", "STORIES", "DICTIONARY", "UTILITIES"]);
+export const moduleEnum = pgEnum("learning_module", ["HSG", "SPEAKING", "STORIES", "DICTIONARY", "UTILITIES", "LESSONS", "PLACEMENT"]);
 export const contentStatusEnum = pgEnum("content_status", ["DRAFT", "IN_REVIEW", "PUBLISHED", "ARCHIVED"]);
 export const classTypeEnum = pgEnum("class_type", ["REGULAR", "HSG_TEAM"]);
 
@@ -557,3 +559,85 @@ export const appSettings = pgTable("app_settings", {
   updatedBy: uuid("updated_by").references(() => users.id, { onDelete: "set null" }),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
 });
+
+// ---------- Bài học do giáo viên soạn (v0.9.0) ----------
+
+/**
+ * Bài học giáo viên tự soạn: 6 loại câu (lib/lessons.ts). Đáp án nằm trong `content`,
+ * không gửi xuống trình duyệt học sinh trước khi nộp. `version` tăng mỗi lần sửa nội dung;
+ * lượt làm cũ giữ nguyên kết quả đã chấm (results lưu kèm đề và đáp án lúc chấm).
+ */
+export const lessons = pgTable(
+  "lessons",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    title: varchar("title", { length: 160 }).notNull(),
+    description: text("description"),
+    grade: smallint("grade"), // 6–9, null = mọi khối
+    cefr: cefrEnum("cefr"),
+    /** Kỹ năng chính (VOCABULARY | GRAMMAR | READING | WRITING | LISTENING | SPEAKING). */
+    skill: varchar("skill", { length: 20 }).notNull(),
+    /** Ảnh minh họa: khóa trong stitch-assets.json. */
+    imageKey: varchar("image_key", { length: 60 }),
+    /** DRAFT | PUBLISHED | ARCHIVED */
+    status: contentStatusEnum("status").notNull().default("DRAFT"),
+    content: jsonb("content").$type<LessonContent>().notNull().default({ items: [] }),
+    version: integer("version").notNull().default(1),
+    createdBy: uuid("created_by").notNull().references(() => users.id, { onDelete: "restrict" }),
+    publishedAt: timestamp("published_at", { withTimezone: true }),
+    ...timestamps,
+  },
+  (t) => [index("lessons_creator_idx").on(t.createdBy, t.updatedAt), index("lessons_status_idx").on(t.status)],
+);
+
+/** Một lượt làm bài học. Tự luận: giáo viên chấm (essay_points), hệ thống không tự cho điểm. */
+export const lessonAttempts = pgTable(
+  "lesson_attempts",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    lessonId: uuid("lesson_id").notNull().references(() => lessons.id, { onDelete: "cascade" }),
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    lessonVersion: integer("lesson_version").notNull(),
+    answers: jsonb("answers").$type<Answers>().notNull(),
+    results: jsonb("results").$type<ItemResult[]>().notNull(),
+    /** Điểm chấm tự động (không gồm tự luận). */
+    score: integer("score").notNull(),
+    maxScore: integer("max_score").notNull(),
+    essayPending: boolean("essay_pending").notNull().default(false),
+    essayPoints: integer("essay_points"),
+    teacherComment: text("teacher_comment"),
+    reviewedBy: uuid("reviewed_by").references(() => users.id, { onDelete: "set null" }),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    durationSeconds: integer("duration_seconds").notNull().default(0),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("lesson_attempts_user_idx").on(t.userId, t.lessonId, t.createdAt), index("lesson_attempts_lesson_idx").on(t.lessonId, t.createdAt)],
+);
+
+// ---------- Kiểm tra đầu vào & hồ sơ năng lực (GĐ1 dự thi) ----------
+
+/**
+ * Một lượt kiểm tra đầu vào. `test` lưu đề đã sinh KÈM đáp án và lời thoại bài nghe – chỉ đọc ở máy chủ.
+ * `profile` = điểm từng kỹ năng tính từ câu trả lời thật (lib/placement.ts).
+ */
+export const placementAttempts = pgTable(
+  "placement_attempts",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    grade: smallint("grade"),
+    /** Bộ đề HSG làm nguồn câu hỏi (vd HSG6-01). */
+    sourceCode: varchar("source_code", { length: 20 }).notNull(),
+    test: jsonb("test").$type<PlacementTest>().notNull(),
+    status: attemptStatusEnum("status").notNull().default("IN_PROGRESS"),
+    answers: jsonb("answers").$type<PlacementAnswers>(),
+    skipped: jsonb("skipped").$type<PlacementSkill[]>(),
+    results: jsonb("results").$type<PlacementItemResult[]>(),
+    profile: jsonb("profile").$type<PlacementProfile>(),
+    listenCounts: jsonb("listen_counts").$type<Record<string, number>>().notNull().default({}),
+    durationSeconds: integer("duration_seconds").notNull().default(0),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
+    submittedAt: timestamp("submitted_at", { withTimezone: true }),
+  },
+  (t) => [index("placement_user_idx").on(t.userId, t.startedAt)],
+);

@@ -3,13 +3,13 @@ import { useRef, useState } from "react";
 import { Headphones, Loader2, Volume2 } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 
-type Props = { attemptId: string; groupId: string; maxPlays: number; initialPlays: number; hasAudioFile: boolean };
+type Props = { attemptId: string; groupId: string; maxPlays: number; initialPlays: number; hasAudioFile: boolean; endpoint?: string };
 
 /**
  * Bài nghe: ưu tiên file audio; khi chưa có file thì trình duyệt đọc lời thoại
  * bằng giọng máy (tạm thời). Số lượt nghe do server đếm và giới hạn.
  */
-export function ListeningPlayer({ attemptId, groupId, maxPlays, initialPlays, hasAudioFile }: Props) {
+export function ListeningPlayer({ attemptId, groupId, maxPlays, initialPlays, hasAudioFile, endpoint }: Props) {
   const [plays, setPlays] = useState(initialPlays);
   const [state, setState] = useState<"idle" | "loading" | "playing">("idle");
   const [error, setError] = useState<string | null>(null);
@@ -52,7 +52,7 @@ export function ListeningPlayer({ attemptId, groupId, maxPlays, initialPlays, ha
     setError(null);
     setState("loading");
     try {
-      const r = await apiFetch<{ playsUsed: number; audioUrl: string | null; ttsText: string | null }>(`/api/v1/attempts/${attemptId}/listen`, {
+      const r = await apiFetch<{ playsUsed: number; audioUrl: string | null; ttsText: string | null }>(endpoint ?? `/api/v1/attempts/${attemptId}/listen`, {
         method: "POST",
         json: { groupId },
       });

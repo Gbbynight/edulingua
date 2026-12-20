@@ -3,7 +3,7 @@ import { randomBytes } from "node:crypto";
 import { and, asc, count, desc, eq, gt, inArray, sql } from "drizzle-orm";
 import type { z } from "zod";
 import type { DB } from "../db/client";
-import { assignments, classes, classMembers, users } from "../db/schema";
+import { assignments, classes, classMembers, lessons, users } from "../db/schema";
 import { ApiError } from "../http";
 import { generateJoinCode } from "@/lib/learning";
 import type { createAssignmentSchema, createClassSchema } from "@/lib/validation";
@@ -87,6 +87,13 @@ export async function joinClassByCode(db: DB, studentId: string, code: string) {
 
 export async function createAssignment(db: DB, teacherId: string, classId: string, input: z.infer<typeof createAssignmentSchema>) {
   await getTeacherClass(db, teacherId, classId); // kiểm tra phạm vi lớp
+  if (input.module === "LESSONS") {
+    // Chỉ giao bài học ĐÃ XUẤT BẢN của chính giáo viên
+    const ok = input.resourceRef && /^[0-9a-f-]{36}$/i.test(input.resourceRef)
+      ? (await db.select({ id: lessons.id }).from(lessons).where(and(eq(lessons.id, input.resourceRef), eq(lessons.createdBy, teacherId), eq(lessons.status, "PUBLISHED"))).limit(1)).length > 0
+      : false;
+    if (!ok) throw new ApiError(422, "VALIDATION", "Hãy chọn một bài học đã xuất bản của thầy cô.", { resourceRef: "Chọn bài học đã xuất bản" });
+  }
   const [row] = await db
     .insert(assignments)
     .values({

@@ -1,5 +1,64 @@
 # CHANGELOG
 
+## [0.10.0] – 20/12/2026 – GĐ1 dự thi: Kiểm tra đầu vào & hồ sơ năng lực
+Kế hoạch: tài liệu "EduLingua – Kế hoạch dự thi Ngày hội Tiếng Anh" (7 giai đoạn, mốc tháng 3/2027).
+
+### Học sinh
+- **Bài kiểm tra đầu vào** (`/student/placement`), khoảng 20–25 phút, 6 kỹ năng: Từ vựng, Ngữ pháp, Đọc hiểu, Nghe, Phát âm – trọng âm, Viết câu.
+- **Câu từ vựng sinh tự động từ từ điển** theo CEFR A1–B2: 3 câu mỗi bậc, phương án nhiễu cùng bậc. Không đủ phương án nhiễu thì bỏ câu, không bịa. Các kỹ năng còn lại lấy từ ngân hàng đề HSG tự biên soạn, bỏ câu tự luận.
+- **Hồ sơ năng lực:**
+  - điểm từng kỹ năng tính từ câu trả lời thật;
+  - 3 mức: Cần củng cố (dưới 50%), Đạt, Tốt (từ 80%);
+  - nhãn "sơ bộ" khi kỹ năng có dưới 4 câu;
+  - vốn từ ước lượng (bậc cao nhất mà mọi bậc từ A1 đều đúng ít nhất 2/3);
+  - danh sách kỹ năng cần ưu tiên.
+- **Máy không phát được bài nghe:** học sinh đánh dấu bỏ qua, phần Nghe **không tính điểm** và được ghi rõ trên kết quả. Chỉ được bỏ qua phần Nghe.
+- Bài làm dở lưu tạm trên máy; số lượt nghe do máy chủ đếm.
+- Trang Hành trình có ô tóm tắt năng lực.
+
+### Giáo viên
+- Trang **Hồ sơ năng lực lớp** (`/teacher/classes/[id]/skills`): bảng từng học sinh × kỹ năng, trung bình lớp, số học sinh cần củng cố mỗi kỹ năng.
+
+### Bảo mật
+- Quyền mới `placement.take` (chỉ học sinh).
+- Đề gửi xuống không có đáp án, lời giải, lời thoại bài nghe.
+- Học sinh khác → 404; giáo viên chỉ xem lớp mình.
+
+### Triển khai
+- Migration `0012_placement` (chỉ thêm).
+- **Cách nâng cấp mới không cần mật khẩu `postgres`:** `scripts/migration-sql.ts` sinh một file SQL (`docs/sql/nang-cap-0011-0012.sql`) để dán vào Supabase SQL Editor. File chạy trong 1 giao dịch, tự kiểm tra trạng thái trước, ghi sổ migration như `db:migrate`, và cấp quyền cho `edulingua_app` trên bảng mới. Hướng dẫn: [docs/RELEASE-v0.10.0.md](docs/RELEASE-v0.10.0.md).
+- `ListeningPlayer` nhận địa chỉ API tùy chọn, dùng chung cho đề HSG và kiểm tra đầu vào.
+
+## [0.9.0] – 18/12/2026 – Giáo viên soạn bài học (giai đoạn 1/6 của v0.9)
+Kế hoạch: tài liệu "EduLingua v0.9.0 – Kế hoạch triển khai" (tóm tắt trong [docs/PLAN-v0.9.md](docs/PLAN-v0.9.md)).
+
+### Giáo viên
+- **Trang mới "Bài học"** (`/teacher/lessons`): tạo bài nháp, soạn câu hỏi, xem trước như học sinh, xuất bản / về nháp / lưu trữ.
+- **6 loại câu:** trắc nghiệm, điền từ (nhiều đáp án đúng, không phân biệt hoa thường), nối từ, sắp xếp câu (giữ được cụm từ bằng dấu `/`), đọc hiểu (đoạn văn + câu trắc nghiệm/điền từ), tự luận (số từ tối thiểu, điểm tối đa).
+- Mỗi câu gắn kỹ năng riêng (mặc định theo bài) – dữ liệu cho báo cáo điểm mạnh/yếu ở bản sau.
+- **Chống ghi đè** khi mở 2 tab (`409 VERSION_CONFLICT`). Sửa bài đã xuất bản không làm mất bài làm cũ (lượt làm lưu kèm đề và đáp án lúc chấm).
+- **Xem bài làm học sinh lớp mình, chấm tự luận, nhận xét.**
+- **Giao bài học cho lớp** trong trang lớp (phân hệ "Bài học của thầy cô"); chỉ giao được bài đã xuất bản của chính mình.
+
+### Học sinh
+- **Trang "Bài học của thầy cô"** (`/student/lessons`) và trang làm bài. Bài được giao dẫn thẳng tới bài học.
+- Làm trên điện thoại: chạm để sắp xếp câu (không cần kéo thả), thanh tiến độ, bài làm dở lưu tạm trên máy.
+- Nộp xong thấy điểm, đáp án và lời giải; phần tự luận hiện "chờ thầy cô chấm", không tự cho điểm.
+
+### Bảo mật
+- Quyền mới `lesson.author` (giáo viên), `lesson.take` (học sinh); quản trị viên không đọc bài làm học sinh.
+- Giáo viên chỉ thấy bài của mình (bài người khác → 404); học sinh chỉ làm bài đã xuất bản của giáo viên dạy lớp em.
+- Đáp án và lời giải không gửi xuống máy học sinh trước khi nộp; máy chủ chấm; khóa câu trả lời lạ bị bỏ.
+- Ghi nhật ký: `lesson.create`, `lesson.update`, `lesson.published`, `lesson.draft`, `lesson.archived`, `lesson.grade`.
+
+### CSDL
+- Migration `0011_lessons`: thêm bảng `lessons`, `lesson_attempts`, thêm giá trị `LESSONS` vào `learning_module`. **Chỉ thêm, không sửa dữ liệu cũ.** Chưa chạy trên production.
+
+### Kiểm thử mới
+- Đơn vị: chấm 6 loại câu, bản công khai không lộ đáp án, xáo trộn ổn định, chuẩn hóa câu trả lời, phân quyền.
+- Tích hợp: 14 ca (phân quyền giáo viên/học sinh, chống ghi đè, xuất bản, nộp bài, chấm tự luận, sửa sau khi có bài làm, giao bài).
+- E2E: luồng đầy đủ giáo viên soạn → giao → học sinh làm → giáo viên chấm; điện thoại 360 px không tràn chữ.
+
 ## [0.8.11] – 17/12/2026 – Hoàn thiện và ổn định (không có tính năng mới)
 Theo kế hoạch đã duyệt ([docs/PLAN-v0.9.md](docs/PLAN-v0.9.md), quyết định 1A).
 

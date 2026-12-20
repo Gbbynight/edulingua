@@ -50,6 +50,7 @@ export function CreateAssignmentForm({ classId, resources }: { classId: string; 
         <div className="flex flex-col gap-1.5">
           <label htmlFor="as-module" className="label">Phân hệ</label>
           <select id="as-module" className="field" value={f.module} onChange={(e) => setF({ ...f, module: e.target.value, resourceRef: resources[e.target.value]?.[0]?.value ?? "" })}>
+            <option value="LESSONS">Bài học của thầy cô</option>
             <option value="SPEAKING">Luyện nói AI</option>
             <option value="STORIES">Kho truyện</option>
             <option value="HSG">Ôn luyện HSG</option>

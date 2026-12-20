@@ -1,8 +1,10 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, CheckCircle2, Circle, Flame, PlayCircle, Trophy, CalendarClock, Users, Lock, Award } from "lucide-react";
+import { ArrowRight, CheckCircle2, Circle, Flame, PlayCircle, Trophy, CalendarClock, Users, Lock, Award, GraduationCap } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
+import { latestProfile } from "@/server/services/placement.service";
+import { SkillProfile } from "@/components/placement/SkillProfile";
 import { getStudentDashboard } from "@/server/services/student.service";
 import { Illustration } from "@/components/ui/Illustration";
 import { JoinClassForm } from "@/components/student/JoinClassForm";
@@ -12,6 +14,7 @@ import { InstallHint } from "@/components/pwa/InstallGuide";
 export const metadata: Metadata = { title: "Hành trình học tập" };
 
 const MODULE_LABEL: Record<string, string> = {
+  LESSONS: "Bài học",
   HSG: "Ôn luyện HSG",
   SPEAKING: "Luyện nói AI",
   STORIES: "Kho truyện",
@@ -19,6 +22,7 @@ const MODULE_LABEL: Record<string, string> = {
 };
 
 const MODULE_HREF: Record<string, (ref: string | null) => string> = {
+  LESSONS: (ref) => (ref ? `/student/lessons/${ref}` : "/student/lessons"),
   HSG: () => "/student/hsg",
   SPEAKING: (ref) => (ref ? `/student/speaking/${ref}` : "/student/speaking"),
   STORIES: () => "/student/stories",
@@ -33,7 +37,8 @@ function bandFor(level: string | null) {
 
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
-  const d = await getStudentDashboard(getDb(), user.id);
+  const db = getDb();
+  const [d, profile] = await Promise.all([getStudentDashboard(db, user.id), latestProfile(db, user.id)]);
   const firstName = callName(user.fullName);
 
   const quests = [
@@ -160,6 +165,19 @@ export default async function StudentHome() {
           </ol>
         </section>
 
+        {/* Kiểm tra đầu vào & hồ sơ năng lực (GĐ1) */}
+        <section className="card flex flex-col gap-3 p-5" aria-labelledby="placement-h" data-testid="placement-card">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 id="placement-h" className="font-headline text-lg font-extrabold">Năng lực của em theo từng kỹ năng</h2>
+            <Link href="/student/placement" className="btn-ghost">{profile ? "Xem chi tiết / làm lại" : "Làm bài kiểm tra đầu vào"}</Link>
+          </div>
+          {profile?.profile ? (
+            <SkillProfile profile={profile.profile} compact />
+          ) : (
+            <p className="text-sm text-ink-muted">Làm bài kiểm tra ngắn (~20 phút) để biết em mạnh, yếu ở kỹ năng nào: từ vựng, ngữ pháp, đọc, nghe, phát âm, viết câu.</p>
+          )}
+        </section>
+
         {/* 4 modules */}
         <section className="flex flex-col gap-4" aria-labelledby="modules-title">
           <div className="flex items-center justify-between">
@@ -244,6 +262,11 @@ export default async function StudentHome() {
                   </li>
                 ))}
               </ul>
+            )}
+            {d.classes.length > 0 && (
+              <Link href="/student/lessons" className="btn-ghost self-start" data-testid="lessons-link">
+                <GraduationCap className="h-4 w-4" aria-hidden /> Tất cả bài học của thầy cô
+              </Link>
             )}
             <JoinClassForm compact={d.classes.length > 0} />
           </div>
