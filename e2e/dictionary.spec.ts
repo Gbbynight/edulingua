@@ -97,7 +97,8 @@ test("gõ từ khi trang chưa sẵn sàng (máy chậm, Safari): từ khóa kh�
   // (Chromium vốn giữ được chữ; lỗi mất từ khóa gặp trên WebKit/Safari – kiểm ở cross-browser.spec.ts trên CI.)
   let release!: () => void;
   const gate = new Promise<void>((r) => (release = r));
-  await page.route("**/_next/static/chunks/**", async (route) => {
+  // Chỉ giữ tệp .js: CSS chặn hiển thị, giữ cả CSS thì trang không bao giờ tới DOMContentLoaded.
+  await page.route(/\/_next\/static\/chunks\/.*\.js(\?|$)/, async (route) => {
     await gate;
     await route.continue();
   });

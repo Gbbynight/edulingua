@@ -4,6 +4,8 @@ import { useRouter } from "next/navigation";
 import { CheckCircle2, Clock, Mic, Send, Square, Trash2, RotateCcw } from "lucide-react";
 import { startRecording, RecorderError, type RecorderHandle, type Recording } from "@/lib/recorder";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
+import { draftDelete, draftGet, draftSet } from "@/lib/offline-store";
+import { newUploadId, partCount, pendingTalkKey, sendParts, sha256Hex, type PendingTalk } from "@/lib/chunked-upload";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { GUIDE_LEVELS, RUBRIC_KEYS, RUBRIC_VI, type GuideLevel, type LocalLessonMeta, type Rubric } from "@/lib/discover";
 
@@ -15,12 +17,14 @@ const MAX_MS = 180_000;
  * Ghi âm (tối đa 3 phút) → nghe lại → thu lại → nộp cho thầy cô. Không có điểm tự động.
  * Bản ghi chưa nộp chỉ nằm trong bộ nhớ trình duyệt, mất khi rời trang.
  */
-export function TourGuide({ slug, guide, talks }: { slug: string; guide: LocalLessonMeta["tourGuide"]; talks: Talk[] }) {
+export function TourGuide({ slug, guide, talks, userId }: { slug: string; guide: LocalLessonMeta["tourGuide"]; talks: Talk[]; userId: string }) {
   const router = useRouter();
   const levels = GUIDE_LEVELS.filter((l) => guide.models[l]);
   const [level, setLevel] = useState<GuideLevel>(levels[0] ?? "A2");
   const [showModel, setShowModel] = useState(false);
-  const [rec, setRec] = useState<Recording | null>(null);
+  const [rec, setRec] = useState<(Recording & { uploadId: string; startedAt: number; restored?: number }) | null>(null);
+  const [progress, setProgress] = useState<string | null>(null);
+  const storeKey = pendingTalkKey(userId, slug);
   const [state, setState] = useState<"idle" | "starting" | "recording" | "sending">("idle");
   const [elapsed, setElapsed] = useState(0);
   const [note, setNote] = useState("");
@@ -35,6 +39,23 @@ export function TourGuide({ slug, guide, talks }: { slug: string; guide: LocalLe
   useEffect(() => () => {
     if (rec) URL.revokeObjectURL(rec.url);
   }, [rec]);
+  // Bản ghi chưa nộp (mất mạng, tải lại trang, đóng trình duyệt) được giữ trong IndexedDB của máy → khôi phục
+  useEffect(() => {
+    let alive = true;
+    void draftGet<PendingTalk>(storeKey).then((p) => {
+      if (!alive || !p?.wav) return;
+      const wav = new Uint8Array(p.wav);
+      setRec({ wav, durationMs: p.durationMs, url: URL.createObjectURL(new Blob([wav.slice().buffer], { type: "audio/wav" })), uploadId: p.uploadId, startedAt: p.startedAt, restored: p.savedAt });
+      if (GUIDE_LEVELS.includes(p.level as GuideLevel)) setLevel(p.level as GuideLevel);
+      setNote(p.note ?? "");
+    });
+    return () => {
+      alive = false;
+    };
+  }, [storeKey]);
+  function persist(r: { wav: Uint8Array; durationMs: number; uploadId: string; startedAt: number }, lv: string, nt: string) {
+    void draftSet<PendingTalk>(storeKey, { uploadId: r.uploadId, startedAt: r.startedAt, wav: r.wav, durationMs: r.durationMs, level: lv, note: nt, savedAt: Date.now() });
+  }
 
   async function begin() {
     setMsg(null);
@@ -58,7 +79,10 @@ export function TourGuide({ slug, guide, talks }: { slug: string; guide: LocalLe
     handle.current = null;
     if (!h) return;
     try {
-      setRec(await h.stop());
+      const r = await h.stop();
+      const full = { ...r, uploadId: newUploadId(), startedAt: Date.now() };
+      setRec(full);
+      persist(full, level, note);
     } catch {
       setMsg({ ok: false, text: "Chưa thu được âm thanh, em thử lại nhé." });
     }
@@ -68,20 +92,41 @@ export function TourGuide({ slug, guide, talks }: { slug: string; guide: LocalLe
     if (!rec) return;
     setState("sending");
     setMsg(null);
-    const form = new FormData();
-    form.append("audio", new Blob([rec.wav.slice().buffer], { type: "audio/wav" }), "talk.wav");
-    form.append("level", level);
-    if (note.trim()) form.append("note", note.trim());
+    persist(rec, level, note);
+    const q = (i: number, total: number) => `uploadId=${rec.uploadId}&startedAt=${rec.startedAt}&index=${i}&total=${total}`;
     try {
-      await apiFetch(`/api/v1/discover/${slug}/talks`, { method: "POST", body: form });
+      const total = partCount(rec.wav.length);
+      const hash = await sha256Hex(rec.wav);
+      await sendParts(
+        rec.wav,
+        async (i, body) => {
+          const res = await fetch(`/api/v1/discover/${slug}/talks/parts?${q(i, total)}`, { method: "PUT", body: body.slice().buffer as ArrayBuffer, headers: { "Content-Type": "application/octet-stream" }, credentials: "same-origin" });
+          if (!res.ok) {
+            const j = (await res.json().catch(() => null)) as { error?: { message?: string; code?: string } } | null;
+            throw Object.assign(new Error(j?.error?.message ?? "Lỗi tải lên"), { status: res.status });
+          }
+        },
+        { onProgress: (d, t) => setProgress(`Đang gửi ${d}/${t} phần…`) },
+      );
+      setProgress("Đang hoàn tất…");
+      await apiFetch(`/api/v1/discover/${slug}/talks/finalize`, { method: "POST", json: { uploadId: rec.uploadId, startedAt: rec.startedAt, total, sha256: hash, level, noteText: note.trim() || null } });
+      await draftDelete(storeKey);
       setRec(null);
       setNote("");
       setMsg({ ok: true, text: "Đã nộp bài nói cho thầy cô. Khi được chấm, nhận xét sẽ hiện ở đây." });
       router.refresh();
     } catch (e) {
-      setMsg({ ok: false, text: e instanceof ClientApiError ? e.message : "Chưa nộp được (có thể do mất mạng). Bản ghi vẫn còn, em bấm Nộp lại nhé." });
+      const status = (e as { status?: number }).status;
+      const text = e instanceof ClientApiError || (status && status < 500) ? (e as Error).message : "Chưa nộp được (có thể do mất mạng).";
+      setMsg({ ok: false, text: /Nộp lại/.test(text) ? text : `${text} Bản ghi vẫn được giữ trên máy này – em bấm Nộp lại khi có mạng.` });
     }
+    setProgress(null);
     setState("idle");
+  }
+  async function discard() {
+    await draftDelete(storeKey);
+    setRec(null);
+    setMsg(null);
   }
   async function remove(id: string) {
     try {
@@ -149,14 +194,16 @@ export function TourGuide({ slug, guide, talks }: { slug: string; guide: LocalLe
             </div>
             {rec && (
               <div className="mt-3 flex flex-col gap-2" data-testid="talk-preview">
+                {rec.restored && <p className="rounded-lg bg-amber-100 p-2 text-xs font-semibold text-amber-900" data-testid="talk-restored">Bản ghi chưa nộp, lưu trên máy lúc {new Date(rec.restored).toLocaleString("vi-VN")}. Em nghe lại rồi bấm Nộp nhé.</p>}
                 <audio controls src={rec.url} className="w-full" />
                 <label className="text-xs font-semibold text-ink-muted" htmlFor="talk-note">Ghi chú cho thầy cô (không bắt buộc, có thể dán dàn ý tiếng Anh)</label>
-                <textarea id="talk-note" className="field min-h-20 text-sm" maxLength={1500} value={note} onChange={(e) => setNote(e.target.value)} />
-                <button type="button" className="btn-primary min-h-11 self-start" onClick={() => void submit()} disabled={state === "sending"} data-testid="talk-submit"><Send className="h-4 w-4" aria-hidden /> {state === "sending" ? "Đang nộp…" : `Nộp bài (${Math.round(rec.durationMs / 1000)} giây, trình độ ${level})`}</button>
+                <textarea id="talk-note" className="field min-h-20 text-sm" maxLength={1500} value={note} onChange={(e) => setNote(e.target.value)} onBlur={() => persist(rec, level, note)} />
+                <button type="button" className="btn-primary min-h-11 self-start" onClick={() => void submit()} disabled={state === "sending"} data-testid="talk-submit"><Send className="h-4 w-4" aria-hidden /> {state === "sending" ? progress ?? "Đang nộp…" : `${rec.restored || msg?.ok === false ? "Nộp lại" : "Nộp bài"} (${Math.round(rec.durationMs / 1000)} giây, trình độ ${level})`}</button>
+                <button type="button" className="self-start text-xs font-bold text-red-700 underline" onClick={() => void discard()} disabled={state === "sending"} data-testid="talk-discard">Bỏ bản ghi này</button>
               </div>
             )}
             {msg && <p role={msg.ok ? "status" : "alert"} className={`mt-2 text-sm font-semibold ${msg.ok ? "text-emerald-800" : "text-red-700"}`} data-testid="talk-msg">{msg.text}</p>}
-            <p className="mt-2 text-[11px] text-ink-muted">Không có điểm phát âm tự động. Bản ghi được mã hóa, chỉ em và thầy cô phụ trách lớp nghe được.</p>
+            <p className="mt-2 text-[11px] text-ink-muted">Không có điểm phát âm tự động. Bản ghi được mã hóa, chỉ em và thầy cô phụ trách lớp nghe được. Bản ghi chưa nộp được giữ trên máy này (mất mạng vẫn không mất) và tự xóa khi em đăng xuất.</p>
           </div>
         </div>
       </div>

@@ -3,6 +3,7 @@ import { sql } from "drizzle-orm";
 import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
 import { encodeWav } from "@/lib/wav";
+import { createHash, randomUUID } from "node:crypto";
 
 let db: DB;
 let svc: typeof import("@/server/services/discover.service");
@@ -121,5 +122,107 @@ describe("Giáo viên sửa thông tin địa phương", () => {
     expect(l2.sourcesReviewedAt).toBeNull();
     expect(l2.origin).toBe("AI_EDITED");
     await expect(svc.updateLocalMeta(db, T(), sid, { ...l.meta, sources: [{ title: "x", url: "javascript:alert(1)" }] })).rejects.toBeTruthy();
+  });
+});
+
+describe("v0.11.1 – nộp bài nói theo từng phần (vượt giới hạn 4,5 MB của Vercel)", () => {
+  async function upload(userId: string, sec: number, opts: { skip?: number; tamper?: boolean; uploadId?: string } = {}) {
+    const { partCount, slicePart } = await import("@/lib/chunked-upload");
+    const data = wav(sec);
+    const uploadId = opts.uploadId ?? randomUUID();
+    const startedAt = Date.now();
+    const total = partCount(data.length);
+    for (let i = 0; i < total; i++) if (i !== opts.skip) await svc.putTalkPart(userId, { uploadId, startedAt, index: i, total, data: Buffer.from(slicePart(data, i)) });
+    const sha256 = createHash("sha256").update(opts.tamper ? Buffer.concat([data, Buffer.from([1])]) : data).digest("hex");
+    return { uploadId, startedAt, total, sha256, level: "B1" as const, bytes: data.length };
+  }
+  const lessonTalks = async () => ((await db.execute(sql`select count(*)::int n from tour_guide_talks t join stories s on s.id = t.story_id where s.slug = ${SLUG} and t.user_id = ${ids["hs.minhanh"]}`)).rows[0] as { n: number }).n;
+
+  for (const sec of [5, 30, 60, 120, 150, 180]) {
+    it(`${sec} giây: nhận đủ, thời lượng đúng, tệp mã hóa, xóa phần tạm`, async () => {
+      const u = await upload(ids["hs.minhanh"], sec);
+      const t = await svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u);
+      expect(t.duplicate).toBe(false);
+      expect(Math.round(t.durationMs! / 1000)).toBe(sec);
+      const { storage } = await import("@/server/storage");
+      const raw = await storage().get(svc.talkFileKey(u.uploadId));
+      expect(raw.subarray(0, 4).toString()).toBe("ELR1"); // đã mã hóa
+      expect((await svc.talkAudio(db, S(), t.id)).length).toBe(u.bytes);
+      expect(await storage().list(`tour-guide-parts/${ids["hs.minhanh"]}.${u.uploadId}`)).toEqual([]);
+    });
+  }
+  it("bấm nộp nhiều lần / hai thiết bị gửi cùng lượt → chỉ MỘT bài nói", async () => {
+    const before = await lessonTalks();
+    const u = await upload(ids["hs.minhanh"], 6);
+    const [a, b] = await Promise.all([svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u), svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u)]);
+    expect(a.id).toBe(b.id);
+    expect([a.duplicate, b.duplicate].sort()).toEqual([false, true]);
+    expect(await lessonTalks()).toBe(before + 1);
+  });
+  it("thiếu phần (mất mạng giữa chừng) → 409, không tạo bài; gửi bù phần thiếu rồi nộp lại → thành công", async () => {
+    const before = await lessonTalks();
+    const u = await upload(ids["hs.minhanh"], 70, { skip: 1 });
+    await expect(svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u)).rejects.toMatchObject({ status: 409, code: "MISSING_PARTS" });
+    expect(await lessonTalks()).toBe(before);
+    const { slicePart } = await import("@/lib/chunked-upload");
+    await svc.putTalkPart(ids["hs.minhanh"], { uploadId: u.uploadId, startedAt: u.startedAt, index: 1, total: u.total, data: Buffer.from(slicePart(wav(70), 1)) });
+    await expect(svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u)).resolves.toMatchObject({ duplicate: false });
+  });
+  it("sai SHA-256 → 422, không tạo bài", async () => {
+    const u = await upload(ids["hs.minhanh"], 8, { tamper: true });
+    await expect(svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u)).rejects.toMatchObject({ code: "CHECKSUM" });
+  });
+  it("học sinh khác không dùng được phần tải lên của bạn (khóa gắn tài khoản)", async () => {
+    const u = await upload(ids["hs.minhanh"], 6);
+    await expect(svc.finalizeTalk(db, ids["hs.baokhang"], SLUG, u)).rejects.toBeTruthy();
+  });
+  it("phần quá 1 MB, chỉ số sai, lượt quá 24 giờ → từ chối", async () => {
+    const id = randomUUID();
+    await expect(svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: Date.now(), index: 0, total: 1, data: Buffer.alloc(1_000_001) })).rejects.toMatchObject({ status: 413 });
+    await expect(svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: Date.now(), index: 3, total: 2, data: Buffer.alloc(10) })).rejects.toMatchObject({ status: 422 });
+    await expect(svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: Date.now() - 2 * 86_400_000, index: 0, total: 1, data: Buffer.alloc(10) })).rejects.toMatchObject({ code: "EXPIRED" });
+  });
+  it("lịch chạy dọn phần nộp dở quá 24 giờ", async () => {
+    const id = randomUUID();
+    const old = Date.now() - 23 * 3_600_000;
+    await svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: old, index: 0, total: 2, data: Buffer.alloc(10) });
+    expect(await svc.purgeStaleTalkParts(Date.now())).toBe(0);
+    expect(await svc.purgeStaleTalkParts(Date.now() + 2 * 3_600_000)).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe("v0.11.1 – sửa điểm và chính sách lưu bài nói", () => {
+  it("giáo viên sửa điểm → điểm mới có hiệu lực, nhật ký giữ điểm cũ (không ghi nhận xét)", async () => {
+    const [t] = (await db.execute(sql`select id, total from tour_guide_talks where status = 'REVIEWED' limit 1`)).rows as { id: string; total: number }[];
+    await svc.reviewTalk(db, T(), t.id, { rubric: { content: 2, vocabulary: 2, grammar: 2, pronunciation: 2, fluency: 2 }, commentVi: "Cần nói lại phần mở đầu." });
+    const [log] = (await db.execute(sql`select action, meta from audit_logs where subject = ${t.id} and action = 'discover.talk_rereview'`)).rows as { meta: { total: number; previousTotal: number } }[];
+    expect(log.meta).toMatchObject({ total: 10, previousTotal: t.total });
+    expect(JSON.stringify(log.meta)).not.toContain("Cần nói lại");
+    // hộ chiếu cập nhật theo điểm mới (< 15 → đề nghị nói lại nếu không còn bài nào ≥ 15)
+    const p = (await svc.listDiscover(db, S())).passport!;
+    expect(["stamped", "retry", "pending"]).toContain(p.stops[0].guide);
+  });
+  it("chưa bật chính sách → không xóa gì", async () => {
+    delete process.env.TOUR_TALK_RETENTION_DAYS;
+    delete process.env.TOUR_TALK_REVIEWED_RETENTION_DAYS;
+    const n = ((await db.execute(sql`select count(*)::int n from tour_guide_talks`)).rows[0] as { n: number }).n;
+    expect(await svc.purgeExpiredTalks(db, new Date(Date.now() + 10 * 365 * 86_400_000))).toMatchObject({ pending: 0, reviewedAudio: 0 });
+    expect(((await db.execute(sql`select count(*)::int n from tour_guide_talks`)).rows[0] as { n: number }).n).toBe(n);
+  });
+  it("bật chính sách: bài chưa chấm quá hạn bị xóa; bài đã chấm chỉ xóa tệp âm thanh, giữ điểm & nhận xét", async () => {
+    process.env.TOUR_TALK_RETENTION_DAYS = "180";
+    process.env.TOUR_TALK_REVIEWED_RETENTION_DAYS = "365";
+    try {
+      const r = await svc.purgeExpiredTalks(db, new Date(Date.now() + 400 * 86_400_000));
+      expect(r.pending).toBeGreaterThan(0);
+      expect(r.reviewedAudio).toBeGreaterThan(0);
+      const rows = (await db.execute(sql`select status, file_path, total from tour_guide_talks`)).rows as { status: string; file_path: string; total: number | null }[];
+      expect(rows.every((x) => x.status === "REVIEWED" && x.file_path === "" && x.total !== null)).toBe(true);
+      const [t] = (await db.execute(sql`select id from tour_guide_talks limit 1`)).rows as { id: string }[];
+      await expect(svc.talkAudio(db, T(), t.id)).rejects.toMatchObject({ status: 410 });
+    } finally {
+      delete process.env.TOUR_TALK_RETENTION_DAYS;
+      delete process.env.TOUR_TALK_REVIEWED_RETENTION_DAYS;
+    }
   });
 });

@@ -96,3 +96,30 @@ test("phân quyền: học sinh không vào trang giáo viên, không nghe bài 
   await expect(page.getByRole("heading", { name: "Không tìm thấy trang" })).toBeVisible();
   await expect(page.getByText("More Than a Song")).toHaveCount(0);
 });
+
+test("mất mạng khi nộp bài nói: bản ghi không mất, tải lại trang vẫn còn, có mạng nộp lại được (một bài duy nhất)", async ({ page, context }) => {
+  test.setTimeout(90_000);
+  await q(`update stories set status = 'PUBLISHED', rights_confirmed = true where slug = $1`, [SLUG]);
+  const count = async () => Number((await q<{ n: number }>(`select count(*)::int n from tour_guide_talks t join stories s on s.id = t.story_id join users u on u.id = t.user_id where s.slug = $1 and u.email = $2`, [SLUG, ACCOUNTS.student]))[0].n);
+  const before = await count();
+  await login(page, ACCOUNTS.student);
+  await page.goto(`/student/discover-lang-son/${SLUG}`);
+  const guide = page.getByTestId("tour-guide");
+  await guide.getByTestId("talk-record").click();
+  const stop = guide.getByTestId("talk-stop");
+  await expect.poll(async () => Number(((await stop.innerText()).match(/\((\d+)s\)/) ?? [])[1] ?? 0), { timeout: 15_000 }).toBeGreaterThanOrEqual(6);
+  await stop.click();
+  await expect(guide.getByTestId("talk-preview")).toBeVisible();
+  await context.setOffline(true);
+  await guide.getByTestId("talk-submit").click();
+  await expect(guide.getByTestId("talk-msg")).toContainText("giữ trên máy", { timeout: 30_000 });
+  await context.setOffline(false);
+  expect(await count()).toBe(before);
+  await page.reload();
+  await expect(page.getByTestId("talk-restored")).toBeVisible();
+  await page.getByTestId("talk-submit").click();
+  await expect(page.getByTestId("talk-msg")).toContainText("Đã nộp");
+  await expect.poll(count).toBe(before + 1);
+  await page.reload();
+  await expect(page.getByTestId("talk-restored")).toHaveCount(0);
+});

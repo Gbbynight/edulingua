@@ -62,7 +62,7 @@ export default async function DiscoverLesson({ params }: { params: Promise<{ slu
           </div>
         </section>
 
-        <TourGuide slug={l.slug} guide={l.meta.tourGuide} talks={l.talks} />
+        <TourGuide slug={l.slug} guide={l.meta.tourGuide} talks={l.talks} userId={user.id} />
 
         <section aria-labelledby="src-h" className="rounded-3xl border border-emerald-900/10 bg-white p-5 text-sm" data-testid="lesson-sources">
           <h2 id="src-h" className="flex items-center gap-2 font-headline text-lg font-extrabold text-emerald-950"><ShieldCheck className="h-5 w-5" aria-hidden /> Nguồn tham khảo & ghi chú</h2>

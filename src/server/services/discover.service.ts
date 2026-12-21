@@ -11,7 +11,9 @@ import { audit } from "./audit";
 import { recordActivity } from "./activity.service";
 import { studentCompletions } from "./story.service";
 import { validateWav } from "./pronunciation-core";
-import { deleteStoredFile, readEncrypted, readStoredFile, saveEncrypted, saveFile } from "../storage";
+import { decrypt, deleteStoredFile, encrypt, readEncrypted, readStoredFile, recordingKey, saveEncrypted, saveFile, storage } from "../storage";
+import { createHash } from "node:crypto";
+import { TALK_CHUNK_BYTES, TALK_MAX_PARTS } from "@/lib/chunked-upload";
 import { buildPassport, GUIDE_LEVELS, localLessonMetaSchema, rubricSchema, rubricTotal, type GuideLevel, type LocalLessonMeta, type Rubric } from "@/lib/discover";
 import type { Role } from "@/lib/rbac";
 import { z } from "zod";
@@ -114,6 +116,96 @@ export async function submitTalk(db: DB, userId: string, slug: string, input: { 
   return row;
 }
 
+// ---------------- Nộp bài nói theo từng phần (v0.11.1) – xem src/lib/chunked-upload.ts ----------------
+
+const PART_FOLDER = "tour-guide-parts";
+const DAY = 86_400_000;
+function requireRecKey() {
+  const k = recordingKey();
+  if (!k) throw new ApiError(503, "STORAGE_NOT_CONFIGURED", "Máy chủ chưa cấu hình khóa mã hóa bản ghi âm. Vui lòng báo quản trị viên.");
+  return k;
+}
+function checkUpload(uploadId: string, startedAt: number, now: number) {
+  if (!UUID_RE.test(uploadId)) throw new ApiError(422, "VALIDATION", "Mã lượt nộp không hợp lệ.");
+  if (!Number.isInteger(startedAt) || startedAt < now - DAY || startedAt > now + 10 * 60_000) throw new ApiError(422, "EXPIRED", "Lượt nộp đã quá 24 giờ. Em ghi âm lại rồi nộp nhé.");
+}
+const partPrefix = (userId: string, uploadId: string, startedAt: number) => `${PART_FOLDER}/${userId}.${uploadId.toLowerCase()}.${startedAt}.`;
+export const talkFileKey = (uploadId: string) => `tour-guide/u-${uploadId.toLowerCase()}.bin`;
+
+/** Nhận một phần (≤ 1 MB), mã hóa ngay rồi lưu. Gửi lại cùng phần → ghi đè (an toàn khi thử lại). Khóa gắn với tài khoản nên không ai ghi vào lượt nộp của người khác. */
+export async function putTalkPart(userId: string, p: { uploadId: string; startedAt: number; index: number; total: number; data: Buffer }, now = Date.now()) {
+  checkUpload(p.uploadId, p.startedAt, now);
+  if (!Number.isInteger(p.total) || p.total < 1 || p.total > TALK_MAX_PARTS) throw new ApiError(422, "VALIDATION", "Số phần không hợp lệ.");
+  if (!Number.isInteger(p.index) || p.index < 0 || p.index >= p.total) throw new ApiError(422, "VALIDATION", "Thứ tự phần không hợp lệ.");
+  if (!p.data.length || p.data.length > TALK_CHUNK_BYTES) throw new ApiError(413, "TOO_LARGE", "Mỗi phần tối đa 1 MB.");
+  const pending = await storage().list(`${PART_FOLDER}/${userId}.`);
+  if (pending.length >= TALK_MAX_PARTS * 4) throw new ApiError(429, "TOO_MANY", "Em đang có quá nhiều lượt nộp dở. Hãy nộp xong bài trước hoặc đợi 24 giờ.");
+  await storage().put(`${partPrefix(userId, p.uploadId, p.startedAt)}${p.index}.bin`, encrypt(p.data, requireRecKey()));
+  return { index: p.index, received: p.data.length };
+}
+
+export const finalizeSchema = z
+  .object({
+    uploadId: z.string().regex(UUID_RE),
+    startedAt: z.number().int(),
+    total: z.number().int().min(1).max(TALK_MAX_PARTS),
+    sha256: z.string().regex(/^[0-9a-f]{64}$/),
+    level: z.enum(GUIDE_LEVELS),
+    noteText: z.string().trim().max(1500).optional().nullable(),
+  })
+  .strict();
+
+/**
+ * Ghép các phần → kiểm tra SHA-256 + WAV → lưu mã hóa → tạo bài nói. GỌI LẠI an toàn: cùng uploadId chỉ có MỘT bài
+ * (khóa tư vấn theo uploadId + kiểm tra tệp đích), lần sau trả về bài đã có (`duplicate: true`).
+ */
+export async function finalizeTalk(db: DB, userId: string, slug: string, input: z.infer<typeof finalizeSchema>, now = Date.now()) {
+  checkUpload(input.uploadId, input.startedAt, now);
+  const filePath = talkFileKey(input.uploadId);
+  return db.transaction(async (tx) => {
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"talk:" + input.uploadId.toLowerCase()}))`);
+    const [dup] = await tx.select({ id: tourGuideTalks.id, status: tourGuideTalks.status, createdAt: tourGuideTalks.createdAt, durationMs: tourGuideTalks.durationMs, userId: tourGuideTalks.userId }).from(tourGuideTalks).where(eq(tourGuideTalks.filePath, filePath)).limit(1);
+    if (dup) {
+      if (dup.userId !== userId) throw new ApiError(409, "CONFLICT", "Mã lượt nộp đã được dùng.");
+      return { id: dup.id, status: dup.status, createdAt: dup.createdAt, durationMs: dup.durationMs, duplicate: true };
+    }
+    const lesson = await getDiscoverLesson(tx as unknown as DB, { id: userId, role: "STUDENT" }, slug);
+    const prefix = partPrefix(userId, input.uploadId, input.startedAt);
+    const keys = new Set(await storage().list(prefix));
+    const missing = Array.from({ length: input.total }, (_, i) => i).filter((i) => !keys.has(`${prefix}${i}.bin`));
+    if (missing.length) throw new ApiError(409, "MISSING_PARTS", `Máy chủ chưa nhận đủ bản ghi (thiếu phần ${missing.map((i) => i + 1).join(", ")}). Em bấm Nộp lại nhé – bản ghi vẫn còn trên máy.`);
+    const key = requireRecKey();
+    const parts = await Promise.all(Array.from({ length: input.total }, async (_, i) => decrypt(await storage().get(`${prefix}${i}.bin`), key)));
+    const wav = Buffer.concat(parts);
+    if (createHash("sha256").update(wav).digest("hex") !== input.sha256) throw new ApiError(422, "CHECKSUM", "Bản ghi bị lỗi khi truyền. Em bấm Nộp lại nhé – bản ghi vẫn còn trên máy.");
+    const info = validateWav(wav, TALK_MIN_MS, TALK_MAX_MS + 1000);
+    const [{ n }] = await tx.select({ n: sql<number>`count(*)::int` }).from(tourGuideTalks).where(and(eq(tourGuideTalks.userId, userId), eq(tourGuideTalks.storyId, lesson.storyId)));
+    if (n >= 20) throw new ApiError(422, "LIMIT", "Em đã nộp 20 bài cho bài học này. Hãy xóa bớt bài cũ chưa được chấm.");
+    await storage().put(filePath, encrypt(wav, key));
+    const [row] = await tx
+      .insert(tourGuideTalks)
+      .values({ userId, storyId: lesson.storyId, level: input.level, filePath, sizeBytes: wav.length, durationMs: info.durationMs, noteText: input.noteText || null })
+      .returning({ id: tourGuideTalks.id, status: tourGuideTalks.status, createdAt: tourGuideTalks.createdAt, durationMs: tourGuideTalks.durationMs });
+    await recordActivity(tx as unknown as DB, userId, "STORIES", "discover.talk_submit", { resourceRef: slug, durationSeconds: Math.round(info.durationMs / 1000) });
+    await Promise.all([...keys].map((k) => storage().remove(k).catch(() => undefined)));
+    return { ...row, duplicate: false };
+  });
+}
+
+/** Dọn các phần nộp dở quá 24 giờ (lịch chạy hằng ngày). */
+export async function purgeStaleTalkParts(now = Date.now()) {
+  const keys = await storage().list(`${PART_FOLDER}/`);
+  let removed = 0;
+  for (const k of keys) {
+    const started = Number(k.split("/")[1]?.split(".")[2]);
+    if (!Number.isFinite(started) || started < now - DAY) {
+      await storage().remove(k).catch(() => undefined);
+      removed++;
+    }
+  }
+  return removed;
+}
+
 export async function deleteOwnTalk(db: DB, userId: string, id: string) {
   if (!UUID_RE.test(id)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
   const [t] = await db.select().from(tourGuideTalks).where(and(eq(tourGuideTalks.id, id), eq(tourGuideTalks.userId, userId))).limit(1);
@@ -130,6 +222,7 @@ export async function talkAudio(db: DB, actor: Actor, id: string, ip?: string | 
   if (!t) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
   if (actor.role === "STUDENT" && t.userId !== actor.id) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
   if (actor.role === "TEACHER" && !(await teacherHasStudent(db, actor.id, t.userId))) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
+  if (!t.filePath) throw new ApiError(410, "AUDIO_EXPIRED", "Tệp âm thanh đã hết hạn lưu trữ theo chính sách của trường (điểm và nhận xét vẫn được giữ).");
   if (actor.role !== "STUDENT") await audit(db, { actorId: actor.id, action: "discover.talk_listen", subject: id, ip });
   return readEncrypted(t.filePath);
 }
@@ -179,7 +272,7 @@ export const reviewSchema = z.object({ rubric: rubricSchema, commentVi: z.string
 
 export async function reviewTalk(db: DB, actor: Actor, id: string, input: { rubric: Rubric; commentVi?: string }, ip?: string | null) {
   if (!UUID_RE.test(id)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
-  const [t] = await db.select({ id: tourGuideTalks.id, userId: tourGuideTalks.userId }).from(tourGuideTalks).where(eq(tourGuideTalks.id, id)).limit(1);
+  const [t] = await db.select({ id: tourGuideTalks.id, userId: tourGuideTalks.userId, total: tourGuideTalks.total, rubric: tourGuideTalks.rubric }).from(tourGuideTalks).where(eq(tourGuideTalks.id, id)).limit(1);
   if (!t || (actor.role === "TEACHER" && !(await teacherHasStudent(db, actor.id, t.userId)))) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
   const total = rubricTotal(input.rubric);
   const [row] = await db
@@ -187,7 +280,8 @@ export async function reviewTalk(db: DB, actor: Actor, id: string, input: { rubr
     .set({ rubric: input.rubric, total, commentVi: input.commentVi || null, status: "REVIEWED", reviewedBy: actor.id, reviewedAt: new Date() })
     .where(eq(tourGuideTalks.id, id))
     .returning({ id: tourGuideTalks.id, total: tourGuideTalks.total, status: tourGuideTalks.status });
-  await audit(db, { actorId: actor.id, action: "discover.talk_review", subject: id, meta: { total }, ip });
+  // Sửa điểm: nhật ký giữ điểm cũ để đối chiếu (không ghi nội dung nhận xét – tránh lưu thông tin nhạy cảm trong log)
+  await audit(db, { actorId: actor.id, action: t.total === null ? "discover.talk_review" : "discover.talk_rereview", subject: id, meta: { total, ...(t.total !== null ? { previousTotal: t.total, previousRubric: t.rubric } : {}) }, ip });
   return row;
 }
 
@@ -281,4 +375,40 @@ export async function attachableStories(db: DB, actor: Actor) {
     .where(sql`${localLessons.id} is null and ${stories.body} is not null`)
     .orderBy(asc(stories.title));
   return rows.filter((r) => actor.role === "ADMIN" || r.createdBy === actor.id);
+}
+
+/**
+ * CHÍNH SÁCH LƯU BÀI NÓI (đề xuất v0.11.1 – chỉ chạy khi nhà trường bật bằng biến môi trường):
+ *  • TOUR_TALK_RETENTION_DAYS: bài CHƯA chấm tự xóa sau N ngày kể từ khi nộp (đề xuất 180, như bản ghi luyện đọc).
+ *  • TOUR_TALK_REVIEWED_RETENTION_DAYS: bài ĐÃ chấm tự xóa sau N ngày kể từ khi chấm (đề xuất 365 – hết năm học,
+ *    đủ làm minh chứng tiến bộ). Điểm rubric và nhận xét có thể giữ lại; chỉ xóa tệp âm thanh.
+ * Chưa đặt biến → KHÔNG xóa gì (không tự ý xóa dữ liệu học sinh).
+ */
+export async function purgeExpiredTalks(db: DB, now = new Date()) {
+  const days = (name: string) => {
+    const n = Number(process.env[name]);
+    return Number.isInteger(n) && n > 0 ? n : 0;
+  };
+  const pendingDays = days("TOUR_TALK_RETENTION_DAYS");
+  const reviewedDays = days("TOUR_TALK_REVIEWED_RETENTION_DAYS");
+  const out = { pending: 0, reviewedAudio: 0, pendingDays, reviewedDays };
+  if (pendingDays) {
+    const cut = new Date(now.getTime() - pendingDays * DAY);
+    const rows = await db.select({ id: tourGuideTalks.id, filePath: tourGuideTalks.filePath }).from(tourGuideTalks).where(and(eq(tourGuideTalks.status, "SUBMITTED"), sql`${tourGuideTalks.createdAt} < ${cut}`));
+    for (const r of rows) {
+      await deleteStoredFile(r.filePath).catch(() => undefined);
+      await db.delete(tourGuideTalks).where(eq(tourGuideTalks.id, r.id));
+      out.pending++;
+    }
+  }
+  if (reviewedDays) {
+    const cut = new Date(now.getTime() - reviewedDays * DAY);
+    const rows = await db.select({ id: tourGuideTalks.id, filePath: tourGuideTalks.filePath }).from(tourGuideTalks).where(and(eq(tourGuideTalks.status, "REVIEWED"), sql`${tourGuideTalks.reviewedAt} < ${cut}`, sql`${tourGuideTalks.filePath} <> ''`));
+    for (const r of rows) {
+      await deleteStoredFile(r.filePath).catch(() => undefined);
+      await db.update(tourGuideTalks).set({ filePath: "", sizeBytes: 0 }).where(eq(tourGuideTalks.id, r.id));
+      out.reviewedAudio++;
+    }
+  }
+  return out;
 }

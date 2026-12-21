@@ -1,5 +1,42 @@
 # CHANGELOG
 
+## [0.11.1] – 21/12/2026 – Rà soát chất lượng, sửa lỗi ghi âm và cập nhật ngoại tuyến
+Báo cáo đầy đủ: [docs/AUDIT-v0.11.1.md](docs/AUDIT-v0.11.1.md). Không thay đổi CSDL (không có migration).
+
+### Sửa lỗi
+- **P0 – Bài nói Xứ Lạng dài hơn khoảng 140 giây không nộp được** (WAV 180 giây = 5 760 044 byte, vượt giới hạn 4,5 MB của Vercel):
+  - bản ghi được chia thành các phần ≤ 1 MB, mỗi phần mã hóa ngay khi tới máy chủ;
+  - máy chủ ghép lại và kiểm tra SHA-256 cùng định dạng WAV;
+  - chất lượng âm thanh giữ nguyên, không cần gói trả phí.
+- **P1 – Mất mạng khi nộp bài nói không còn làm mất bản ghi:**
+  - bản ghi lưu ngay trên máy (IndexedDB, gắn với tài khoản), tải lại trang vẫn khôi phục;
+  - có nút "Nộp lại"; khi mạng chập chờn, từng phần tự thử lại.
+- **P1 – Nộp trùng:** bấm nhiều lần hoặc hai thiết bị cùng nộp chỉ tạo **một** bài nói.
+- **P1 – Service worker:** bản mới chỉ kích hoạt khi đã tải đủ trang ngoại tuyến và tệp của nó. Tải dở thì trình duyệt giữ nguyên bản đang chạy.
+- P2 – Trình duyệt cũ không có `crypto.randomUUID` (Safari < 15.4) vẫn ghi âm và nộp được.
+- P2 – Bản ghi chưa nộp tự xóa khi đăng xuất, tránh để lại trên máy dùng chung.
+
+### Bảo vệ dữ liệu
+- Thêm cơ chế lưu trữ bài nói, **mặc định tắt**, nhà trường bật bằng biến môi trường:
+  - `TOUR_TALK_RETENTION_DAYS`: xóa bài chưa chấm sau N ngày;
+  - `TOUR_TALK_REVIEWED_RETENTION_DAYS`: xóa tệp âm thanh của bài đã chấm sau N ngày, giữ điểm và nhận xét;
+  - phần nộp dở quá 24 giờ được tự dọn.
+- Giáo viên sửa điểm: nhật ký giữ điểm cũ để đối chiếu, không ghi nội dung nhận xét.
+
+### Hiệu năng & chất lượng mã
+- Thêm `scripts/load-test.ts` (chỉ chạy với localhost). Đã chạy 5 mức 30–320 người dùng mô phỏng, kết quả ở `docs/perf/load-test-2026-12-21.md`.
+- Chuyển truy vấn của trang ngân hàng câu đầu vào vào service (trước đây trùng ở 2 trang).
+
+### Kiểm thử
+- Thêm:
+  - kích thước bản ghi và cách chia phần ở 5, 30, 60, 120, 150, 180 giây;
+  - nộp thật ở cả 6 mốc (integration);
+  - thiếu phần, sai SHA-256, nộp đồng thời, dùng phần của người khác;
+  - dọn phần nộp dở; chính sách lưu trữ; sửa điểm;
+  - service worker trong môi trường giả lập (bản cũ thất bại 2 ca, bản sửa đạt);
+  - E2E mất mạng khi nộp.
+- Kế hoạch v0.12.0 (chưa triển khai, chờ duyệt): [docs/PLAN-v0.12.0.md](docs/PLAN-v0.12.0.md).
+
 ## [0.11.0] – 21/12/2026 – Discover Lang Son – Khám phá Xứ Lạng
 Learn English through Local Culture. Phân hệ dự thi Ngày hội Tiếng Anh.
 
