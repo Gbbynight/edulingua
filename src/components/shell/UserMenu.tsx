@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { LogOut, ChevronDown, UserRound } from "lucide-react";
 import { clearOfflineUser } from "@/lib/offline-packs";
 import { clearLocalDrafts } from "@/lib/local-drafts";
+import { draftDeletePrefix } from "@/lib/offline-store";
 
 type Props = { name: string; subtitle: string; avatarSrc?: string | null; tone?: "dark" | "light" };
 
@@ -38,6 +39,7 @@ export function UserMenu({ name, subtitle, avatarSrc, tone = "dark" }: Props) {
       if (!res.ok) throw new Error();
       clearOfflineUser(); // học ngoại tuyến sau khi đăng xuất không ghi tiến độ cho tài khoản này
       clearLocalDrafts(); // bài làm dở trên máy dùng chung không để lại cho người sau
+      void draftDeletePrefix("talk-pending:"); // bản ghi bài nói chưa nộp (IndexedDB)
       router.replace("/login");
       router.refresh();
     } catch {

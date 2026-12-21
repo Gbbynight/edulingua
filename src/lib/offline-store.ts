@@ -45,3 +45,26 @@ export async function draftDelete(key: string): Promise<void> {
   if (!db) return;
   db.transaction(STORE, "readwrite").objectStore(STORE).delete(key);
 }
+
+/** Xóa mọi bản nháp có khóa bắt đầu bằng `prefix` (vd. bản ghi bài nói chưa nộp khi đăng xuất). Trả về số mục đã xóa. */
+export async function draftDeletePrefix(prefix: string): Promise<number> {
+  const db = await open();
+  if (!db) return 0;
+  return new Promise((resolve) => {
+    const tx = db.transaction(STORE, "readwrite");
+    const store = tx.objectStore(STORE);
+    let n = 0;
+    const req = store.openCursor();
+    req.onsuccess = () => {
+      const c = req.result;
+      if (!c) return;
+      if (String(c.key).startsWith(prefix)) {
+        c.delete();
+        n++;
+      }
+      c.continue();
+    };
+    tx.oncomplete = () => resolve(n);
+    tx.onerror = () => resolve(n);
+  });
+}

@@ -123,3 +123,70 @@ describe("Giáo viên sửa thông tin địa phương", () => {
     await expect(svc.updateLocalMeta(db, T(), sid, { ...l.meta, sources: [{ title: "x", url: "javascript:alert(1)" }] })).rejects.toBeTruthy();
   });
 });
+
+describe("v0.11.1 – nộp bài nói theo từng phần (vượt giới hạn 4,5 MB của Vercel)", () => {
+  const { createHash, randomUUID } = require("node:crypto") as typeof import("node:crypto");
+  async function upload(userId: string, sec: number, opts: { skip?: number; tamper?: boolean; uploadId?: string } = {}) {
+    const { partCount, slicePart } = await import("@/lib/chunked-upload");
+    const data = wav(sec);
+    const uploadId = opts.uploadId ?? randomUUID();
+    const startedAt = Date.now();
+    const total = partCount(data.length);
+    for (let i = 0; i < total; i++) if (i !== opts.skip) await svc.putTalkPart(userId, { uploadId, startedAt, index: i, total, data: Buffer.from(slicePart(data, i)) });
+    const sha256 = createHash("sha256").update(opts.tamper ? Buffer.concat([data, Buffer.from([1])]) : data).digest("hex");
+    return { uploadId, startedAt, total, sha256, level: "B1" as const, bytes: data.length };
+  }
+  const lessonTalks = async () => ((await db.execute(sql`select count(*)::int n from tour_guide_talks t join stories s on s.id = t.story_id where s.slug = ${SLUG} and t.user_id = ${ids["hs.minhanh"]}`)).rows[0] as { n: number }).n;
+
+  for (const sec of [5, 30, 60, 120, 150, 180]) {
+    it(`${sec} giây: nhận đủ, thời lượng đúng, tệp mã hóa, xóa phần tạm`, async () => {
+      const u = await upload(ids["hs.minhanh"], sec);
+      const t = await svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u);
+      expect(t.duplicate).toBe(false);
+      expect(Math.round(t.durationMs! / 1000)).toBe(sec);
+      const { storage } = await import("@/server/storage");
+      const raw = await storage().get(svc.talkFileKey(u.uploadId));
+      expect(raw.subarray(0, 4).toString()).toBe("ELR1"); // đã mã hóa
+      expect((await svc.talkAudio(db, S(), t.id)).length).toBe(u.bytes);
+      expect(await storage().list(`tour-guide-parts/${ids["hs.minhanh"]}.${u.uploadId}`)).toEqual([]);
+    });
+  }
+  it("bấm nộp nhiều lần / hai thiết bị gửi cùng lượt → chỉ MỘT bài nói", async () => {
+    const before = await lessonTalks();
+    const u = await upload(ids["hs.minhanh"], 6);
+    const [a, b] = await Promise.all([svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u), svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u)]);
+    expect(a.id).toBe(b.id);
+    expect([a.duplicate, b.duplicate].sort()).toEqual([false, true]);
+    expect(await lessonTalks()).toBe(before + 1);
+  });
+  it("thiếu phần (mất mạng giữa chừng) → 409, không tạo bài; gửi bù phần thiếu rồi nộp lại → thành công", async () => {
+    const before = await lessonTalks();
+    const u = await upload(ids["hs.minhanh"], 70, { skip: 1 });
+    await expect(svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u)).rejects.toMatchObject({ status: 409, code: "MISSING_PARTS" });
+    expect(await lessonTalks()).toBe(before);
+    const { slicePart } = await import("@/lib/chunked-upload");
+    await svc.putTalkPart(ids["hs.minhanh"], { uploadId: u.uploadId, startedAt: u.startedAt, index: 1, total: u.total, data: Buffer.from(slicePart(wav(70), 1)) });
+    await expect(svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u)).resolves.toMatchObject({ duplicate: false });
+  });
+  it("sai SHA-256 → 422, không tạo bài", async () => {
+    const u = await upload(ids["hs.minhanh"], 8, { tamper: true });
+    await expect(svc.finalizeTalk(db, ids["hs.minhanh"], SLUG, u)).rejects.toMatchObject({ code: "CHECKSUM" });
+  });
+  it("học sinh khác không dùng được phần tải lên của bạn (khóa gắn tài khoản)", async () => {
+    const u = await upload(ids["hs.minhanh"], 6);
+    await expect(svc.finalizeTalk(db, ids["hs.baokhang"], SLUG, u)).rejects.toBeTruthy();
+  });
+  it("phần quá 1 MB, chỉ số sai, lượt quá 24 giờ → từ chối", async () => {
+    const id = randomUUID();
+    await expect(svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: Date.now(), index: 0, total: 1, data: Buffer.alloc(1_000_001) })).rejects.toMatchObject({ status: 413 });
+    await expect(svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: Date.now(), index: 3, total: 2, data: Buffer.alloc(10) })).rejects.toMatchObject({ status: 422 });
+    await expect(svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: Date.now() - 2 * 86_400_000, index: 0, total: 1, data: Buffer.alloc(10) })).rejects.toMatchObject({ code: "EXPIRED" });
+  });
+  it("lịch chạy dọn phần nộp dở quá 24 giờ", async () => {
+    const id = randomUUID();
+    const old = Date.now() - 23 * 3_600_000;
+    await svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: old, index: 0, total: 2, data: Buffer.alloc(10) });
+    expect(await svc.purgeStaleTalkParts(Date.now())).toBe(0);
+    expect(await svc.purgeStaleTalkParts(Date.now() + 2 * 3_600_000)).toBeGreaterThanOrEqual(1);
+  });
+});
