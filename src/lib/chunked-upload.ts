@@ -60,3 +60,15 @@ export async function sendParts(data: Uint8Array, send: PartSender, opts: { retr
 /** Khóa lưu bản ghi CHƯA NỘP trên máy (IndexedDB) – gắn với tài khoản, xóa khi nộp xong hoặc đăng xuất. */
 export const pendingTalkKey = (userId: string, slug: string) => `talk-pending:${userId}:${slug}`;
 export type PendingTalk = { uploadId: string; startedAt: number; wav: Uint8Array; durationMs: number; level: string; note: string; savedAt: number };
+
+/** UUID v4 – có dự phòng cho trình duyệt cũ chưa có crypto.randomUUID (Safari < 15.4, Chrome < 92 trên máy cũ). */
+export function newUploadId(): string {
+  const c = globalThis.crypto;
+  if (typeof c?.randomUUID === "function") return c.randomUUID();
+  const b = new Uint8Array(16);
+  c.getRandomValues(b);
+  b[6] = (b[6] & 0x0f) | 0x40;
+  b[8] = (b[8] & 0x3f) | 0x80;
+  const h = [...b].map((x) => x.toString(16).padStart(2, "0")).join("");
+  return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+}

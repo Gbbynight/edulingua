@@ -5,7 +5,7 @@ import { CheckCircle2, Clock, Mic, Send, Square, Trash2, RotateCcw } from "lucid
 import { startRecording, RecorderError, type RecorderHandle, type Recording } from "@/lib/recorder";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { draftDelete, draftGet, draftSet } from "@/lib/offline-store";
-import { partCount, pendingTalkKey, sendParts, sha256Hex, type PendingTalk } from "@/lib/chunked-upload";
+import { newUploadId, partCount, pendingTalkKey, sendParts, sha256Hex, type PendingTalk } from "@/lib/chunked-upload";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { GUIDE_LEVELS, RUBRIC_KEYS, RUBRIC_VI, type GuideLevel, type LocalLessonMeta, type Rubric } from "@/lib/discover";
 
@@ -80,7 +80,7 @@ export function TourGuide({ slug, guide, talks, userId }: { slug: string; guide:
     if (!h) return;
     try {
       const r = await h.stop();
-      const full = { ...r, uploadId: crypto.randomUUID(), startedAt: Date.now() };
+      const full = { ...r, uploadId: newUploadId(), startedAt: Date.now() };
       setRec(full);
       persist(full, level, note);
     } catch {

@@ -59,3 +59,18 @@ describe("Gửi từng phần: thử lại khi mạng chập chờn, dừng khi 
     expect(await sha256Hex(d)).toBe(createHash("sha256").update(d).digest("hex"));
   });
 });
+
+describe("Mã lượt nộp trên trình duyệt cũ", () => {
+  it("không có crypto.randomUUID → vẫn tạo UUID v4 hợp lệ", async () => {
+    const { newUploadId } = await import("@/lib/chunked-upload");
+    const orig = globalThis.crypto.randomUUID;
+    Object.defineProperty(globalThis.crypto, "randomUUID", { value: undefined, configurable: true });
+    try {
+      const id = newUploadId();
+      expect(id).toMatch(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/);
+      expect(newUploadId()).not.toBe(id);
+    } finally {
+      Object.defineProperty(globalThis.crypto, "randomUUID", { value: orig, configurable: true });
+    }
+  });
+});
