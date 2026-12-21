@@ -10,6 +10,7 @@ import { ApiError } from "@/server/http";
 import { StoryReader } from "@/components/stories/StoryReader";
 import { StoryExercises } from "@/components/stories/StoryExercises";
 import { Illustration } from "@/components/ui/Illustration";
+import { isDiscoverStory } from "@/server/services/discover.service";
 
 export const metadata: Metadata = { title: "Đọc truyện" };
 
@@ -20,9 +21,14 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     if (e instanceof ApiError && e.status === 404) notFound();
     throw e;
   });
+  const discover = await isDiscoverStory(getDb(), story.id);
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-4 px-4 py-6 sm:px-6">
-      <Link href="/student/stories" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-teal hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kho truyện</Link>
+      {discover ? (
+        <Link href={`/student/discover-lang-son/${story.slug}`} className="flex items-center gap-1 self-start text-sm font-bold text-emerald-800 hover:underline" data-testid="back-discover"><ArrowLeft className="h-4 w-4" aria-hidden /> Chặng khám phá Xứ Lạng (hướng dẫn viên, nguồn tham khảo)</Link>
+      ) : (
+        <Link href="/student/stories" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-teal hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kho truyện</Link>
+      )}
       <header className="relative overflow-hidden rounded-3xl bg-slate-900 text-white shadow-sm" id="story-top">
         {story.imageKey && <Illustration assetKey={story.imageKey} className="absolute inset-0 h-full w-full object-cover opacity-60" afterLoad />}
         <div className="relative flex min-h-44 flex-col justify-end gap-1 bg-gradient-to-t from-slate-950/85 via-slate-900/40 to-transparent p-5 sm:min-h-56 sm:p-7">
@@ -35,7 +41,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
       <StoryReader slug={story.slug} userId={user.id} body={story.body!} hasAudio={story.hasAudio} initialRead={story.sentencesRead} initialListened={story.sentencesListened} ai={assessorStatus()}
         sync={story.sync} translations={story.translations} audioVersion={story.audioVersion} contentVersion={story.contentVersion} />
       {story.source && <p className="text-xs text-ink-muted">Nguồn: {story.source}</p>}
-      <StoryExercises slug={story.slug} imageKey={story.imageKey} />
+      <div id="exercises" className="scroll-mt-20"><StoryExercises slug={story.slug} imageKey={story.imageKey} /></div>
     </div>
   );
 }

@@ -4,6 +4,7 @@
  *
  *   npx tsx scripts/migration-sql.ts 0011_lessons [vai_trò_ứng_dụng] [--placement-bank] > nang-cap.sql
  *
+ * --discover (v0.11.0): thêm 5 bài Khám phá Xứ Lạng (chờ duyệt) cùng giao dịch.
  * --placement-bank (v0.10.1): thêm 72 câu + 8 bài đọc/nghe của ngân hàng câu đầu vào (CHỜ DUYỆT,
  * ON CONFLICT DO NOTHING) ngay trong cùng giao dịch, sau khi tạo bảng.
  *
@@ -21,10 +22,12 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import { placementBankInsertSql } from "../src/server/db/placement-bank-sql";
+import { discoverInsertSql } from "../src/server/db/discover-sql";
 
 const DIR = "./drizzle";
 const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const withBank = process.argv.includes("--placement-bank");
+const withDiscover = process.argv.includes("--discover");
 const from = args[0];
 const appRole = args[1];
 if (appRole && !/^[a-z_][a-z0-9_]{0,62}$/.test(appRole)) {
@@ -87,6 +90,11 @@ if (withBank) {
   // Đếm ngay trong giao dịch (dưới vai trò chủ bảng) – sau đó người chạy có thể không còn quyền đọc bảng
   out.push(`SELECT set_config('edulingua.so_cau', (SELECT count(*) FROM placement_bank_items)::text, false), set_config('edulingua.cho_duyet', (SELECT count(*) FROM placement_bank_items WHERE status = 'IN_REVIEW')::text, false);`);
 }
+if (withDiscover) {
+  out.push("-- ===== Khám phá Xứ Lạng: 5 bài mẫu (bản nháp AI, CHỜ GIÁO VIÊN DUYỆT) =====");
+  out.push(...discoverInsertSql());
+  out.push(`SELECT set_config('edulingua.so_bai_xu_lang', (SELECT count(*) FROM local_lessons)::text, false);`);
+}
 if (appRole) {
   out.push("RESET ROLE;");
   out.push(`DO $$
@@ -98,7 +106,9 @@ END $$;`);
 }
 out.push("COMMIT;");
 out.push(
-  withBank
+  withDiscover
+    ? `SELECT 'Xong: đã nâng cấp ${pending.map((e) => e.tag).join(", ")}' AS ket_qua, current_setting('edulingua.so_bai_xu_lang') AS so_bai_xu_lang;`
+    : withBank
     ? `SELECT 'Xong: đã nâng cấp ${pending.map((e) => e.tag).join(", ")}' AS ket_qua, current_setting('edulingua.so_cau') AS so_cau_dau_vao, current_setting('edulingua.cho_duyet') AS cho_duyet;`
     : `SELECT 'Xong: đã nâng cấp ${pending.map((e) => e.tag).join(", ")}' AS ket_qua;`,
 );

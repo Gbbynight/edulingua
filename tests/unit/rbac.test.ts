@@ -76,3 +76,16 @@ describe("v0.10.1 – duyệt ngân hàng câu đầu vào", () => {
     expect(can("STUDENT", "placement.review")).toBe(false);
   });
 });
+
+describe("v0.11.0 – Khám phá Xứ Lạng", () => {
+  it("chỉ học sinh nộp bài nói; giáo viên & quản trị soạn bài và chấm; học sinh không soạn/chấm", () => {
+    expect(can("STUDENT", "discover.talk")).toBe(true);
+    expect(can("TEACHER", "discover.talk")).toBe(false);
+    expect(can("ADMIN", "discover.talk")).toBe(false);
+    for (const p of ["discover.author", "discover.review"] as const) {
+      expect(can("TEACHER", p)).toBe(true);
+      expect(can("ADMIN", p)).toBe(true);
+      expect(can("STUDENT", p)).toBe(false);
+    }
+  });
+});

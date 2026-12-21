@@ -1,6 +1,6 @@
 import { and, eq, isNull, or, sql, type SQL } from "drizzle-orm";
 import type { DB } from "./client";
-import { auditLogs, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, storyTranslations, placementBankGroups, placementBankItems } from "./schema";
+import { auditLogs, dictionaryEntries, examQuestionGroups, examQuestions, examSets, speakingTopicLevels, speakingTopics, stories, storyTranslations, placementBankGroups, placementBankItems, localLessons } from "./schema";
 import { STORY_TRANSLATIONS } from "./seed-data/story-translations";
 import { parseStory } from "../../lib/story-text";
 import { DICTIONARY_SEED } from "./seed-data/dictionary";
@@ -13,6 +13,8 @@ import { STORY_EXERCISES } from "./seed-data/story-exercises";
 import { EXAM_CONTENT } from "./seed-data/exam-questions";
 import { PLACEMENT_GROUPS, PLACEMENT_ITEMS } from "./seed-data/placement-items";
 import { CONTENT_FIXES } from "./content-fixes";
+import { DISCOVER_LESSONS } from "./seed-data/discover-lang-son";
+import { discoverSourceText } from "../../lib/discover";
 
 /**
  * Cập nhật HỌC LIỆU mẫu một cách an toàn (dùng cho cả dev lẫn production).
@@ -29,7 +31,7 @@ import { CONTENT_FIXES } from "./content-fixes";
  * dryRun = true: chạy toàn bộ trong một giao dịch rồi HỦY (rollback) → báo cáo chính xác, CSDL không đổi.
  */
 export type ContentChange = {
-  area: "Chủ đề nói" | "Truyện" | "Bản dịch truyện" | "Bộ đề" | "Từ điển" | "Sửa lỗi" | "Ngân hàng đầu vào";
+  area: "Chủ đề nói" | "Truyện" | "Bản dịch truyện" | "Bộ đề" | "Từ điển" | "Sửa lỗi" | "Ngân hàng đầu vào" | "Khám phá Xứ Lạng";
   action: "thêm mới" | "điền ô trống" | "bổ sung dẫn chứng" | "sửa lỗi" | "bỏ qua (đã được chỉnh sửa)" | "bỏ qua (đang được chỉnh sửa)" | "bỏ qua (do giáo viên tạo/sửa tay)";
   key: string;
   detail?: string;
@@ -248,6 +250,33 @@ async function run(db: DB, report: ContentReport, afterRead: NonNullable<UpdateC
       .onConflictDoNothing()
       .returning({ code: placementBankItems.code });
     if (g.length || it.length) add({ area: "Ngân hàng đầu vào", action: "thêm mới", key: "placement-bank", detail: `${it.length} câu, ${g.length} bài đọc/nghe (chờ giáo viên duyệt)` });
+  }
+
+  // ── Discover Lang Son (v0.11.0): bài địa phương = truyện CHỜ DUYỆT + thông tin địa phương + bản dịch nháp.
+  //    Chỉ thêm bài chưa có (theo slug); không ghi đè bài giáo viên đã sửa, không đổi trạng thái xuất bản.
+  for (const [i, l] of DISCOVER_LESSONS.entries()) {
+    let [row] = await db.select({ id: stories.id, body: stories.body }).from(stories).where(eq(stories.slug, l.slug)).limit(1);
+    if (!row) {
+      [row] = await db
+        .insert(stories)
+        .values({
+          slug: l.slug, title: l.title, titleVi: l.titleVi, readingLevel: l.readingLevel, cefrRange: l.cefrRange, targetWords: l.targetWords,
+          summaryVi: l.summaryVi, imageKey: null, status: "IN_REVIEW", body: l.body, source: discoverSourceText(l.meta), rightsConfirmed: false, exercises: l.exercises,
+        })
+        .returning({ id: stories.id, body: stories.body });
+      add({ area: "Khám phá Xứ Lạng", action: "thêm mới", key: l.slug, detail: "bài địa phương – chờ giáo viên duyệt" });
+    }
+    const meta = await db.insert(localLessons).values({ storyId: row.id, placeKey: l.meta.placeKey, position: (i + 1) * 10, meta: l.meta, origin: "AI_DRAFT" }).onConflictDoNothing().returning({ id: localLessons.id });
+    if (meta.length) add({ area: "Khám phá Xứ Lạng", action: "thêm mới", key: `${l.slug} (thông tin địa phương)` });
+    if (row.body === l.body) {
+      const sentences = parseStory(row.body).sentences;
+      if (sentences.length === l.translations.length) {
+        await db
+          .insert(storyTranslations)
+          .values(sentences.map((x) => ({ storyId: row.id, sentenceIndex: x.index, sourceText: x.text, textVi: l.translations[x.index], status: "DRAFT", origin: "seed" })))
+          .onConflictDoNothing();
+      }
+    }
   }
 
   // ── Sửa lỗi đã xác định (chỉ khi còn nguyên văn bản cũ) ───────────

@@ -7,6 +7,8 @@ import { listStoriesFor } from "@/server/services/story.service";
 import { ModuleHero } from "@/components/student/ModuleHero";
 import { Illustration } from "@/components/ui/Illustration";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
+import { DiscoverEntry } from "@/components/discover/DiscoverEntry";
+import { discoverSummary } from "@/server/services/discover.service";
 
 export const metadata: Metadata = { title: "Kho đọc truyện Phiêu lưu" };
 
@@ -19,7 +21,7 @@ const LEVELS: Record<number, { label: string; desc: string; cls: string }> = {
 export default async function StoriesHub({ searchParams }: { searchParams: Promise<{ level?: string }> }) {
   const user = await requireRole(["STUDENT"], "/student/stories");
   const lv = Number((await searchParams).level);
-  const all = await listStoriesFor(getDb(), user);
+  const [all, discover] = await Promise.all([listStoriesFor(getDb(), user), discoverSummary(getDb(), user)]);
   const stories = LEVELS[lv] ? all.filter((s) => s.readingLevel === lv) : all;
   const published = all.filter((s) => s.status === "PUBLISHED").length;
 
@@ -38,6 +40,7 @@ export default async function StoriesHub({ searchParams }: { searchParams: Promi
         ]}
       />
       <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6">
+        <DiscoverEntry published={discover.published} explored={discover.explored} />
         <ul className="grid grid-cols-2 gap-2 text-xs font-semibold sm:grid-cols-5">
           {[
             { Icon: Headphones, t: "Nghe đọc, chữ chạy theo" },

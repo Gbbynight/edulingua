@@ -50,3 +50,21 @@ test("luồng học sinh chính chạy được: trang chủ lộ trình, đọc
   const left = await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("edulingua:lesson:") || k.startsWith("edulingua:placement:")));
   expect(left).toEqual([]);
 });
+
+test("Khám phá Xứ Lạng hiển thị và dùng được: sơ đồ, hộ chiếu, chặng, bài mẫu hướng dẫn viên", async ({ page }) => {
+  const { q } = await import("./db");
+  await q(`update stories set status = 'PUBLISHED', rights_confirmed = true where slug = 'ls-a-postcard-from-bac-son'`);
+  try {
+    await login(page, ACCOUNTS.student);
+    await page.goto("/student/stories");
+    await page.getByTestId("discover-entry").click();
+    await expect(page.getByTestId("discover-map")).toBeVisible();
+    await expect(page.getByTestId("passport")).toBeVisible();
+    await page.getByTestId("map-point").filter({ hasText: "Bắc Sơn" }).click();
+    await expect(page.getByRole("heading", { level: 1, name: "A Postcard from Bac Son" })).toBeVisible();
+    await page.getByTestId("show-model").click();
+    await expect(page.getByTestId("model-talk")).toContainText("Na Lay");
+  } finally {
+    await q(`update stories set status = 'IN_REVIEW' where slug = 'ls-a-postcard-from-bac-son'`);
+  }
+});

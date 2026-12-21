@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **20/12/2026** • Phiên bản: **0.10.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **20/12/2026** • Phiên bản: **0.11.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,22 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.10.1** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.11.0 – Discover Lang Son – Khám phá Xứ Lạng (21/12/2026)
+- **Đã làm** (chi tiết ở CHANGELOG):
+  - phân hệ Khám phá Xứ Lạng, dựng trên Kho truyện (không phải trang độc lập);
+  - 5 bài mẫu có nguồn tham khảo, đang chờ giáo viên duyệt;
+  - sơ đồ khám phá, hộ chiếu đóng dấu theo kết quả thật;
+  - "Em là hướng dẫn viên": ghi âm, nộp bài, giáo viên chấm rubric, xuất Excel;
+  - trang giáo viên/quản trị: đối chiếu nguồn, sửa thông tin địa phương, tải ảnh thật, gắn bài mới.
+- **Mã mẫu trong file ZIP:** đã đánh giá, không gộp nguyên bản. Bản mẫu chạy riêng trong trình duyệt, điểm chỉ lưu trong phiên, không lưu tiến độ, không nộp bài. Giữ lại ý tưởng và nội dung, có sửa một điểm sai so với nguồn: bản mẫu ghi "đoàn rước về ngày 27", nguồn chỉ ghi lễ hội kết thúc ngày 27.
+- **Đã chạy thật trên máy kiểm thử:** lint, TypeScript, build; **341** ca đơn vị + tích hợp; E2E (xem kết quả CI trong PR). File SQL `0014` đã thử trên CSDL giả lập ở trạng thái 0013.
+- **Chưa làm / giới hạn:**
+  - chưa có ảnh thật (đang dùng tranh minh họa vẽ riêng, đã ghi rõ);
+  - chưa thử trên điện thoại thật;
+  - Firefox/WebKit chỉ chạy trên CI;
+  - 5 bài cần giáo viên duyệt và quản trị viên xuất bản;
+  - chưa chạy SQL nâng cấp trên CSDL thật (chờ đồng ý).
 
 ## v0.10.1 – Lộ trình cá nhân hóa & trang chủ học sinh mới (20/12/2026)
 - **Đã làm:**

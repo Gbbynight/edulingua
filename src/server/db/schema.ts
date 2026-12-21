@@ -19,6 +19,7 @@ import { sql } from "drizzle-orm";
 import type { PronunciationResult } from "@/lib/pronunciation";
 import type { RetellRubric, StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
 import type { Answers, ItemResult, LessonContent } from "@/lib/lessons";
+import type { LocalLessonMeta, Rubric } from "@/lib/discover";
 import type { PlacementAnswers, PlacementItemResult, PlacementProfile, PlacementSkill, PlacementTest } from "@/lib/placement";
 
 // ---------- Enums ----------
@@ -683,4 +684,59 @@ export const placementBankItems = pgTable(
     ...timestamps,
   },
   (t) => [index("placement_bank_grade_idx").on(t.grade, t.skill, t.status)],
+);
+
+/**
+ * DISCOVER LANG SON – thông tin địa phương gắn với một truyện (v0.11.0).
+ * Bài học = truyện (nội dung, dịch, bài tập, tiến độ dùng chung Kho truyện) + phần này.
+ * Trạng thái xuất bản theo truyện (giáo viên duyệt ở Kho truyện); reviewed_* ghi người đã rà soát nguồn tham khảo.
+ */
+export const localLessons = pgTable(
+  "local_lessons",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    storyId: uuid("story_id").notNull().unique().references(() => stories.id, { onDelete: "cascade" }),
+    placeKey: varchar("place_key", { length: 60 }).notNull(),
+    position: smallint("position").notNull().default(100),
+    meta: jsonb("meta").$type<LocalLessonMeta>().notNull(),
+    /** AI_DRAFT | AI_EDITED | TEACHER */
+    origin: varchar("origin", { length: 12 }).notNull().default("AI_DRAFT"),
+    /** Ảnh bìa thật do giáo viên tải lên (kèm nguồn) – null = dùng hình minh họa. */
+    coverPath: varchar("cover_path", { length: 200 }),
+    coverMime: varchar("cover_mime", { length: 60 }),
+    coverCredit: text("cover_credit"),
+    sourcesReviewedBy: uuid("sources_reviewed_by").references(() => users.id, { onDelete: "set null" }),
+    sourcesReviewedAt: timestamp("sources_reviewed_at", { withTimezone: true }),
+    updatedBy: uuid("updated_by").references(() => users.id, { onDelete: "set null" }),
+    ...timestamps,
+  },
+  (t) => [index("local_lessons_place_idx").on(t.placeKey)],
+);
+
+/**
+ * "Be a Local Tour Guide" – bài nói học sinh nộp cho giáo viên (v0.11.0).
+ * File WAV mã hóa AES-256-GCM (như mọi bản ghi học sinh), không công khai. Giáo viên chấm rubric 5 tiêu chí.
+ * KHÔNG có điểm phát âm tự động.
+ */
+export const tourGuideTalks = pgTable(
+  "tour_guide_talks",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    storyId: uuid("story_id").notNull().references(() => stories.id, { onDelete: "cascade" }),
+    level: varchar("level", { length: 2 }).notNull(),
+    filePath: varchar("file_path", { length: 200 }).notNull(),
+    sizeBytes: integer("size_bytes").notNull(),
+    durationMs: integer("duration_ms"),
+    noteText: text("note_text"),
+    /** SUBMITTED | REVIEWED */
+    status: varchar("status", { length: 12 }).notNull().default("SUBMITTED"),
+    rubric: jsonb("rubric").$type<Rubric>(),
+    total: smallint("total"),
+    commentVi: text("comment_vi"),
+    reviewedBy: uuid("reviewed_by").references(() => users.id, { onDelete: "set null" }),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("tour_guide_talks_user_story_idx").on(t.userId, t.storyId), index("tour_guide_talks_status_idx").on(t.status)],
 );

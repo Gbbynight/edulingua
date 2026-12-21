@@ -41,3 +41,19 @@ test("không tràn chữ ở trang mới v0.10.1: duyệt đề đầu vào (gi�
   problems.push(...(await check(page, "/student/placement")));
   expect(problems).toEqual([]);
 });
+
+test("không tràn chữ ở Khám phá Xứ Lạng (360px): sơ đồ, hộ chiếu, chặng, trang giáo viên", async ({ page }) => {
+  const { q } = await import("./db");
+  await q(`update stories set status = 'PUBLISHED', rights_confirmed = true where slug = 'ls-following-the-festival'`);
+  try {
+    await page.setViewportSize({ width: 360, height: 800 });
+    await login(page, ACCOUNTS.student);
+    const problems: string[] = [...(await check(page, "/student/discover-lang-son")), ...(await check(page, "/student/discover-lang-son/ls-following-the-festival"))];
+    await page.context().clearCookies();
+    await login(page, ACCOUNTS.teacher);
+    problems.push(...(await check(page, "/teacher/discover-lang-son?tab=lessons")));
+    expect(problems).toEqual([]);
+  } finally {
+    await q(`update stories set status = 'IN_REVIEW' where slug = 'ls-following-the-festival'`);
+  }
+});

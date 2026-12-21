@@ -11,6 +11,8 @@ import { Illustration } from "@/components/ui/Illustration";
 import { JoinClassForm } from "@/components/student/JoinClassForm";
 import { callName, formatDue } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
+import { DiscoverEntry } from "@/components/discover/DiscoverEntry";
+import { discoverSummary } from "@/server/services/discover.service";
 
 export const metadata: Metadata = { title: "Hành trình học tập" };
 
@@ -33,7 +35,7 @@ function bandFor(level: string | null) {
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id)]);
+  const [d, path, discover] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), discoverSummary(db, user)]);
   const firstName = callName(user.fullName);
 
   // Nhiệm vụ hôm nay = 3 đề xuất đầu của lộ trình cá nhân (đánh dấu theo hoạt động thật trong ngày)
@@ -96,6 +98,9 @@ export default async function StudentHome() {
       </section>
 
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-6 sm:px-6 lg:py-7">
+        {/* Khám phá Xứ Lạng (v0.11.0) – lối vào nổi bật */}
+        <DiscoverEntry published={discover.published} explored={discover.explored} />
+
         {/* Nhiệm vụ hôm nay (lộ trình cá nhân v0.10.1) */}
         <section className="card flex flex-col gap-4 p-5 sm:p-6" aria-labelledby="missions-h">
           <div className="flex flex-wrap items-center justify-between gap-2">
