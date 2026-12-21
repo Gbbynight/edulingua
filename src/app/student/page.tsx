@@ -48,7 +48,7 @@ export default async function StudentHome() {
   const modules = [
     { href: "/student/hsg", img: "module-hsg", badge: `${d.catalog.examSets} bộ đề HSG`, badgeCls: "bg-blue-700", title: "Ôn luyện Tiếng Anh & HSG", desc: "Thi thử 4 kỹ năng & giải thích đáp án", cta: "Vào phòng thi", ctaCls: "text-aurora-blue" },
     { href: "/student/speaking", img: "module-speaking", badge: "Quy trình 5 bước", badgeCls: "bg-violet-700", title: "Luyện nói AI theo chủ đề", desc: `${d.catalog.speakingTopics.length} chủ đề • Phân tích phát âm IPA`, cta: "Chọn chủ đề", ctaCls: "text-aurora-violet" },
-    { href: "/student/stories", img: "module-stories", badge: `${d.catalog.stories} truyện + bài tập`, badgeCls: "bg-teal-700", title: "Kho đọc truyện Phiêu lưu", desc: "Nghe đa tốc độ & Read Aloud", cta: "Khám phá truyện", ctaCls: "text-aurora-teal" },
+    { href: "/student/stories", img: "module-stories", badge: `${d.catalog.storiesPublished} truyện + bài tập`, badgeCls: "bg-teal-700", title: "Kho đọc truyện Phiêu lưu", desc: "Nghe đa tốc độ & Read Aloud", cta: "Khám phá truyện", ctaCls: "text-aurora-teal" },
     { href: "/student/dictionary", img: "module-dictionary", badge: `${d.catalog.dictionaryEntries} từ vựng`, badgeCls: "bg-orange-700", title: "Từ điển & Gia sư IPA", desc: "Tra từ, nghe phát âm, lưu sổ tay", cta: d.notebook.due > 0 ? `Ôn ${d.notebook.due} thẻ đến hạn` : `Sổ tay: ${d.notebook.total} từ`, ctaCls: "text-accent-orange" },
   ];
 
