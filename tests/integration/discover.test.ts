@@ -190,3 +190,39 @@ describe("v0.11.1 – nộp bài nói theo từng phần (vượt giới hạn 4
     expect(await svc.purgeStaleTalkParts(Date.now() + 2 * 3_600_000)).toBeGreaterThanOrEqual(1);
   });
 });
+
+describe("v0.11.1 – sửa điểm và chính sách lưu bài nói", () => {
+  it("giáo viên sửa điểm → điểm mới có hiệu lực, nhật ký giữ điểm cũ (không ghi nhận xét)", async () => {
+    const [t] = (await db.execute(sql`select id, total from tour_guide_talks where status = 'REVIEWED' limit 1`)).rows as { id: string; total: number }[];
+    await svc.reviewTalk(db, T(), t.id, { rubric: { content: 2, vocabulary: 2, grammar: 2, pronunciation: 2, fluency: 2 }, commentVi: "Cần nói lại phần mở đầu." });
+    const [log] = (await db.execute(sql`select action, meta from audit_logs where subject = ${t.id} and action = 'discover.talk_rereview'`)).rows as { meta: { total: number; previousTotal: number } }[];
+    expect(log.meta).toMatchObject({ total: 10, previousTotal: t.total });
+    expect(JSON.stringify(log.meta)).not.toContain("Cần nói lại");
+    // hộ chiếu cập nhật theo điểm mới (< 15 → đề nghị nói lại nếu không còn bài nào ≥ 15)
+    const p = (await svc.listDiscover(db, S())).passport!;
+    expect(["stamped", "retry", "pending"]).toContain(p.stops[0].guide);
+  });
+  it("chưa bật chính sách → không xóa gì", async () => {
+    delete process.env.TOUR_TALK_RETENTION_DAYS;
+    delete process.env.TOUR_TALK_REVIEWED_RETENTION_DAYS;
+    const n = ((await db.execute(sql`select count(*)::int n from tour_guide_talks`)).rows[0] as { n: number }).n;
+    expect(await svc.purgeExpiredTalks(db, new Date(Date.now() + 10 * 365 * 86_400_000))).toMatchObject({ pending: 0, reviewedAudio: 0 });
+    expect(((await db.execute(sql`select count(*)::int n from tour_guide_talks`)).rows[0] as { n: number }).n).toBe(n);
+  });
+  it("bật chính sách: bài chưa chấm quá hạn bị xóa; bài đã chấm chỉ xóa tệp âm thanh, giữ điểm & nhận xét", async () => {
+    process.env.TOUR_TALK_RETENTION_DAYS = "180";
+    process.env.TOUR_TALK_REVIEWED_RETENTION_DAYS = "365";
+    try {
+      const r = await svc.purgeExpiredTalks(db, new Date(Date.now() + 400 * 86_400_000));
+      expect(r.pending).toBeGreaterThan(0);
+      expect(r.reviewedAudio).toBeGreaterThan(0);
+      const rows = (await db.execute(sql`select status, file_path, total from tour_guide_talks`)).rows as { status: string; file_path: string; total: number | null }[];
+      expect(rows.every((x) => x.status === "REVIEWED" && x.file_path === "" && x.total !== null)).toBe(true);
+      const [t] = (await db.execute(sql`select id from tour_guide_talks limit 1`)).rows as { id: string }[];
+      await expect(svc.talkAudio(db, T(), t.id)).rejects.toMatchObject({ status: 410 });
+    } finally {
+      delete process.env.TOUR_TALK_RETENTION_DAYS;
+      delete process.env.TOUR_TALK_REVIEWED_RETENTION_DAYS;
+    }
+  });
+});

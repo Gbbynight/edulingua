@@ -222,6 +222,7 @@ export async function talkAudio(db: DB, actor: Actor, id: string, ip?: string | 
   if (!t) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
   if (actor.role === "STUDENT" && t.userId !== actor.id) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
   if (actor.role === "TEACHER" && !(await teacherHasStudent(db, actor.id, t.userId))) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
+  if (!t.filePath) throw new ApiError(410, "AUDIO_EXPIRED", "Tệp âm thanh đã hết hạn lưu trữ theo chính sách của trường (điểm và nhận xét vẫn được giữ).");
   if (actor.role !== "STUDENT") await audit(db, { actorId: actor.id, action: "discover.talk_listen", subject: id, ip });
   return readEncrypted(t.filePath);
 }
@@ -271,7 +272,7 @@ export const reviewSchema = z.object({ rubric: rubricSchema, commentVi: z.string
 
 export async function reviewTalk(db: DB, actor: Actor, id: string, input: { rubric: Rubric; commentVi?: string }, ip?: string | null) {
   if (!UUID_RE.test(id)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
-  const [t] = await db.select({ id: tourGuideTalks.id, userId: tourGuideTalks.userId }).from(tourGuideTalks).where(eq(tourGuideTalks.id, id)).limit(1);
+  const [t] = await db.select({ id: tourGuideTalks.id, userId: tourGuideTalks.userId, total: tourGuideTalks.total, rubric: tourGuideTalks.rubric }).from(tourGuideTalks).where(eq(tourGuideTalks.id, id)).limit(1);
   if (!t || (actor.role === "TEACHER" && !(await teacherHasStudent(db, actor.id, t.userId)))) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nói.");
   const total = rubricTotal(input.rubric);
   const [row] = await db
@@ -279,7 +280,8 @@ export async function reviewTalk(db: DB, actor: Actor, id: string, input: { rubr
     .set({ rubric: input.rubric, total, commentVi: input.commentVi || null, status: "REVIEWED", reviewedBy: actor.id, reviewedAt: new Date() })
     .where(eq(tourGuideTalks.id, id))
     .returning({ id: tourGuideTalks.id, total: tourGuideTalks.total, status: tourGuideTalks.status });
-  await audit(db, { actorId: actor.id, action: "discover.talk_review", subject: id, meta: { total }, ip });
+  // Sửa điểm: nhật ký giữ điểm cũ để đối chiếu (không ghi nội dung nhận xét – tránh lưu thông tin nhạy cảm trong log)
+  await audit(db, { actorId: actor.id, action: t.total === null ? "discover.talk_review" : "discover.talk_rereview", subject: id, meta: { total, ...(t.total !== null ? { previousTotal: t.total, previousRubric: t.rubric } : {}) }, ip });
   return row;
 }
 
@@ -373,4 +375,40 @@ export async function attachableStories(db: DB, actor: Actor) {
     .where(sql`${localLessons.id} is null and ${stories.body} is not null`)
     .orderBy(asc(stories.title));
   return rows.filter((r) => actor.role === "ADMIN" || r.createdBy === actor.id);
+}
+
+/**
+ * CHÍNH SÁCH LƯU BÀI NÓI (đề xuất v0.11.1 – chỉ chạy khi nhà trường bật bằng biến môi trường):
+ *  • TOUR_TALK_RETENTION_DAYS: bài CHƯA chấm tự xóa sau N ngày kể từ khi nộp (đề xuất 180, như bản ghi luyện đọc).
+ *  • TOUR_TALK_REVIEWED_RETENTION_DAYS: bài ĐÃ chấm tự xóa sau N ngày kể từ khi chấm (đề xuất 365 – hết năm học,
+ *    đủ làm minh chứng tiến bộ). Điểm rubric và nhận xét có thể giữ lại; chỉ xóa tệp âm thanh.
+ * Chưa đặt biến → KHÔNG xóa gì (không tự ý xóa dữ liệu học sinh).
+ */
+export async function purgeExpiredTalks(db: DB, now = new Date()) {
+  const days = (name: string) => {
+    const n = Number(process.env[name]);
+    return Number.isInteger(n) && n > 0 ? n : 0;
+  };
+  const pendingDays = days("TOUR_TALK_RETENTION_DAYS");
+  const reviewedDays = days("TOUR_TALK_REVIEWED_RETENTION_DAYS");
+  const out = { pending: 0, reviewedAudio: 0, pendingDays, reviewedDays };
+  if (pendingDays) {
+    const cut = new Date(now.getTime() - pendingDays * DAY);
+    const rows = await db.select({ id: tourGuideTalks.id, filePath: tourGuideTalks.filePath }).from(tourGuideTalks).where(and(eq(tourGuideTalks.status, "SUBMITTED"), sql`${tourGuideTalks.createdAt} < ${cut}`));
+    for (const r of rows) {
+      await deleteStoredFile(r.filePath).catch(() => undefined);
+      await db.delete(tourGuideTalks).where(eq(tourGuideTalks.id, r.id));
+      out.pending++;
+    }
+  }
+  if (reviewedDays) {
+    const cut = new Date(now.getTime() - reviewedDays * DAY);
+    const rows = await db.select({ id: tourGuideTalks.id, filePath: tourGuideTalks.filePath }).from(tourGuideTalks).where(and(eq(tourGuideTalks.status, "REVIEWED"), sql`${tourGuideTalks.reviewedAt} < ${cut}`, sql`${tourGuideTalks.filePath} <> ''`));
+    for (const r of rows) {
+      await deleteStoredFile(r.filePath).catch(() => undefined);
+      await db.update(tourGuideTalks).set({ filePath: "", sizeBytes: 0 }).where(eq(tourGuideTalks.id, r.id));
+      out.reviewedAudio++;
+    }
+  }
+  return out;
 }

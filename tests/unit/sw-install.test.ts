@@ -23,7 +23,7 @@ function loadSw(fetchImpl: (url: string) => Promise<Response>) {
   };
   const listeners: Record<string, (e: { waitUntil: (p: Promise<unknown>) => void }) => void> = {};
   let skipped = false;
-  const self = { addEventListener: (t: string, fn: (e: never) => void) => (listeners[t] = fn), skipWaiting: async () => void (skipped = true), clients: { claim: async () => {} }, location: { origin: "https://x" } };
+  const self = { addEventListener: (t: string, fn: (typeof listeners)[string]) => (listeners[t] = fn), skipWaiting: async () => void (skipped = true), clients: { claim: async () => {} }, location: { origin: "https://x" } };
   vm.runInNewContext(readFileSync("public/sw.js", "utf8"), { self, caches: cacheApi, fetch: fetchImpl, URL, Response, Set, Promise, console });
   async function install() {
     let p: Promise<unknown> = Promise.resolve();
