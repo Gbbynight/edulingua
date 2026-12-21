@@ -14,24 +14,34 @@ const SHELL_CACHE = `edulingua-shell-${VERSION}`;
 const PACK_AUDIO_CACHE = "edulingua-packs-audio";
 const SHELL_URLS = ["/offline", "/install", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/icons/favicon-32.png"];
 
+/**
+ * Cài bản mới (v0.11.1): tải ĐỦ trang /offline cùng mọi tệp JS/CSS của nó vào bộ đệm MỚI rồi mới kích hoạt.
+ * Thiếu bất kỳ tệp bắt buộc nào (mất mạng giữa chừng, máy hết dung lượng) → cài đặt thất bại, trình duyệt
+ * GIỮ NGUYÊN bản cũ đang chạy (bộ đệm cũ không bị xóa) và thử lại lần sau. Biểu tượng/trang /install: không bắt buộc.
+ */
+const REQUIRED_SHELL = new Set(["/offline", "/manifest.webmanifest"]);
+
 self.addEventListener("install", (event) => {
   event.waitUntil(
     (async () => {
       const shell = await caches.open(SHELL_CACHE);
       const stat = await caches.open(STATIC_CACHE);
       for (const url of SHELL_URLS) {
+        const required = REQUIRED_SHELL.has(url);
         try {
           const res = await fetch(url, { credentials: "omit", cache: "no-store" });
-          if (!res.ok) continue;
+          if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
           await shell.put(url, res.clone());
           // Tệp JS/CSS cần để trang /offline chạy được khi mất mạng
           if (url === "/offline" || url === "/install") {
             const html = await res.text();
             const assets = [...new Set(html.match(/\/_next\/static\/[^"'\s)]+/g) || [])];
-            await Promise.all(assets.map((a) => stat.add(a).catch(() => undefined)));
+            if (url === "/offline") await stat.addAll(assets);
+            else await Promise.all(assets.map((a) => stat.add(a).catch(() => undefined)));
           }
-        } catch {
-          /* mất mạng lúc cài – lần sau sẽ thử lại */
+        } catch (e) {
+          // Không xóa bộ đệm dở ở đây: nếu trùng tên với bản đang chạy sẽ xóa nhầm. Bản cài thành công sau sẽ dọn.
+          if (required) throw e;
         }
       }
       await self.skipWaiting();
