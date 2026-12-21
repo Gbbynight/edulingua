@@ -18,13 +18,17 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.11.0** • Giai đoạn hiệ
   - "Em là hướng dẫn viên": ghi âm, nộp bài, giáo viên chấm rubric, xuất Excel;
   - trang giáo viên/quản trị: đối chiếu nguồn, sửa thông tin địa phương, tải ảnh thật, gắn bài mới.
 - **Mã mẫu trong file ZIP:** đã đánh giá, không gộp nguyên bản. Bản mẫu chạy riêng trong trình duyệt, điểm chỉ lưu trong phiên, không lưu tiến độ, không nộp bài. Giữ lại ý tưởng và nội dung, có sửa một điểm sai so với nguồn: bản mẫu ghi "đoàn rước về ngày 27", nguồn chỉ ghi lễ hội kết thúc ngày 27.
+- **Đã lên website thật 21/12/2026:**
+  - PR #6 đã gộp; website báo phiên bản 0.11.0;
+  - CSDL Supabase đã nâng cấp (đồng ý 21/12): 15 migration, 2 bảng mới thuộc `edulingua_app`, 5 bài ở trạng thái Chờ duyệt; 5 tài khoản và 3.029 mục từ giữ nguyên;
+  - trang Khám phá Xứ Lạng hiện thông báo chờ duyệt đúng như thiết kế.
+- Sửa sau khi lên website: thẻ Kho truyện ở trang chủ học sinh đếm cả truyện chưa xuất bản (hiện 10). Nay chỉ đếm truyện đã xuất bản.
 - **Đã chạy thật trên máy kiểm thử:** lint, TypeScript, build; **341** ca đơn vị + tích hợp; E2E (xem kết quả CI trong PR). File SQL `0014` đã thử trên CSDL giả lập ở trạng thái 0013.
 - **Chưa làm / giới hạn:**
   - chưa có ảnh thật (đang dùng tranh minh họa vẽ riêng, đã ghi rõ);
   - chưa thử trên điện thoại thật;
   - Firefox/WebKit chỉ chạy trên CI;
   - 5 bài cần giáo viên duyệt và quản trị viên xuất bản;
-  - chưa chạy SQL nâng cấp trên CSDL thật (chờ đồng ý).
 
 ## v0.10.1 – Lộ trình cá nhân hóa & trang chủ học sinh mới (20/12/2026)
 - **Đã làm:**
