@@ -3,6 +3,7 @@ import { sql } from "drizzle-orm";
 import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
 import { encodeWav } from "@/lib/wav";
+import { createHash, randomUUID } from "node:crypto";
 
 let db: DB;
 let svc: typeof import("@/server/services/discover.service");
@@ -125,7 +126,6 @@ describe("Giáo viên sửa thông tin địa phương", () => {
 });
 
 describe("v0.11.1 – nộp bài nói theo từng phần (vượt giới hạn 4,5 MB của Vercel)", () => {
-  const { createHash, randomUUID } = require("node:crypto") as typeof import("node:crypto");
   async function upload(userId: string, sec: number, opts: { skip?: number; tamper?: boolean; uploadId?: string } = {}) {
     const { partCount, slicePart } = await import("@/lib/chunked-upload");
     const data = wav(sec);

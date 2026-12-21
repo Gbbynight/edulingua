@@ -99,3 +99,8 @@ export function coverage(items: { grade: number; skill: string; status: string }
   for (const i of items) if (i.status === "PUBLISHED" && out[i.grade] && i.skill in out[i.grade]) out[i.grade][i.skill]++;
   return out;
 }
+
+/** Trạng thái toàn bộ câu (để tính bảng phủ kỹ năng) – dùng chung trang giáo viên & quản trị (v0.11.1: chuyển khỏi trang). */
+export async function bankStatusRows(db: DB) {
+  return db.select({ grade: placementBankItems.grade, skill: placementBankItems.skill, status: placementBankItems.status }).from(placementBankItems);
+}

@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
-import { placementBankItems } from "@/server/db/schema";
-import { bankFilterSchema, listBank } from "@/server/services/placement-bank.service";
+import { bankFilterSchema, bankStatusRows, listBank } from "@/server/services/placement-bank.service";
 import { BankReview } from "@/components/placement/BankReview";
 
 export const metadata: Metadata = { title: "Ngân hàng câu đầu vào" };
@@ -15,7 +14,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
   const db = getDb();
   const [data, all] = await Promise.all([
     listBank(db, filter),
-    db.select({ grade: placementBankItems.grade, skill: placementBankItems.skill, status: placementBankItems.status }).from(placementBankItems),
+    bankStatusRows(db),
   ]);
   return <BankReview base="/admin/placement-bank" grade={filter.grade ?? 6} status={filter.status ?? "IN_REVIEW"} data={data} allItems={all} />;
 }
