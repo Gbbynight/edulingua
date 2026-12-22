@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Sửa thông báo "Đã duyệt" ở trang Đề đầu vào
+- Sau khi giáo viên bấm Duyệt, câu vừa duyệt rời khỏi danh sách "Chờ duyệt", kéo theo cả dòng thông báo trong thẻ câu hỏi. Lỗi này làm giáo viên không thấy xác nhận, và làm một kiểm thử E2E chập chờn (khoảng 1/4 lần chạy, lần đầu đỏ trên main sau PR #10).
+- Thông báo giờ hiện ở đầu trang (`BankFlash`), nằm ngoài danh sách, nên giữ được sau khi trang làm mới. Kiểm thử đã chạy lặp 10 lần, đều đạt.
+
 ## [Chưa phát hành] – Ôn luyện HSG: nhập đề, giải thích chi tiết, chế độ trình chiếu
 **Cần nâng cấp CSDL** (`docs/sql/nang-cap-0015.sql`, migration `0015_hsg_explanation_detail`): thêm 3 cột và 1 chỉ mục, không xóa hay sửa dữ liệu cũ. Phải chạy **trước** khi gộp code.
 - **Nhập đề từ JSON** (khuôn `docs/HSG-IMPORT-FORMAT.md`, file mẫu `docs/samples/hsg-import-sample.json`):
