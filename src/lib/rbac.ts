@@ -32,6 +32,7 @@ export const PERMISSIONS = {
   "placement.review": "Xem, sửa, duyệt câu hỏi ngân hàng kiểm tra đầu vào (câu chưa duyệt không dùng trong bài kiểm tra)",
   "discover.author": "Khám phá Xứ Lạng: soạn, sửa thông tin địa phương, nguồn tham khảo, hoạt động hướng dẫn viên",
   "discover.review": "Khám phá Xứ Lạng: nghe và chấm bài nói hướng dẫn viên theo rubric (giáo viên: chỉ học sinh lớp mình)",
+  "exam.present": "Trình chiếu đề Ôn luyện HSG trên lớp: hiện/ẩn đáp án và giải thích từng câu",
   // Quản trị viên
   "user.manage": "Quản lý tài khoản & phân quyền",
   "content.moderate": "Kiểm duyệt và xuất bản học liệu",
@@ -70,11 +71,12 @@ export const ROLE_PERMISSIONS: Record<Role, readonly Permission[]> = {
     "placement.review",
     "discover.author",
     "discover.review",
+    "exam.present",
   ],
   // Admin quản trị hệ thống, KHÔNG mặc định đọc bài làm/ghi âm của học sinh
   // (nguyên tắc tối thiểu quyền – Section VIII). Truy cập dữ liệu học sinh
   // cụ thể cần quy trình riêng có ghi nhật ký (chưa mở trong MVP).
-  ADMIN: ["profile.read_own", "user.manage", "content.moderate", "content.propose", "audit.read", "system.monitor", "story.translate", "story.audio_sync", "placement.review", "discover.author", "discover.review"],
+  ADMIN: ["profile.read_own", "user.manage", "content.moderate", "content.propose", "audit.read", "system.monitor", "story.translate", "story.audio_sync", "placement.review", "discover.author", "discover.review", "exam.present"],
 };
 
 export function isRole(value: unknown): value is Role {

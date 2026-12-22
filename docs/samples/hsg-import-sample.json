@@ -1,0 +1,63 @@
+{
+  "code": "MAU-HSG9",
+  "title": "Đề mẫu nhập liệu – Lớp 9 (Kiến thức ngôn ngữ)",
+  "grade": 9,
+  "difficulty": "VAN_DUNG",
+  "durationMinutes": 15,
+  "sourceNote": "Đề mẫu do nhóm phát triển tự soạn để minh họa khuôn nhập liệu.",
+  "groups": [
+    {
+      "part": "LANGUAGE",
+      "title": "Part 1. Choose the best answer",
+      "instructions": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
+      "questions": [
+        {
+          "section": "Ngữ pháp", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U2",
+          "prompt": "By the time we reached the bus station, the last bus ______.",
+          "options": ["leaves", "has left", "had left", "was leaving"],
+          "correctIndex": 2,
+          "explanationVi": "Hành động xe buýt rời đi xảy ra trước một mốc trong quá khứ (khi chúng tôi đến bến) nên dùng quá khứ hoàn thành.",
+          "whyCorrect": "“By the time + quá khứ đơn” báo hiệu một mốc trong quá khứ; việc xảy ra TRƯỚC mốc đó chia quá khứ hoàn thành: had + V3 → had left.",
+          "wrongOptions": [
+            { "index": 0, "why": "“leaves” là hiện tại đơn, không hợp với câu kể chuyện đã xảy ra (reached)." },
+            { "index": 1, "why": "“has left” là hiện tại hoàn thành – nối quá khứ với hiện tại, không dùng trước một mốc quá khứ." },
+            { "index": 3, "why": "“was leaving” diễn tả việc đang diễn ra, trong khi xe đã đi hẳn trước khi chúng tôi đến." }
+          ],
+          "grammar": ["Quá khứ hoàn thành: S + had + V3/ed – hành động xảy ra trước một hành động/mốc khác trong quá khứ.", "Dấu hiệu: by the time, before, after, when (+ quá khứ đơn)."],
+          "vocabulary": [{ "term": "bus station", "meaningVi": "bến xe buýt" }]
+        },
+        {
+          "section": "Từ vựng", "skill": "Vocabulary", "type": "MCQ", "curriculumRef": "G9-U4",
+          "prompt": "My grandmother still remembers the days when people had to ______ water from the village well.",
+          "options": ["carry", "bring up", "take off", "put on"],
+          "correctIndex": 0,
+          "explanationVi": "“carry water” = gánh/xách nước – hợp với ngữ cảnh lấy nước ở giếng làng ngày xưa.",
+          "whyCorrect": "“carry” nghĩa là mang, xách, gánh một vật đi; “carry water from the well” là cụm tự nhiên.",
+          "wrongOptions": [
+            { "index": 1, "why": "“bring up” = nuôi nấng hoặc nêu ra một vấn đề, không dùng cho việc lấy nước." },
+            { "index": 2, "why": "“take off” = cởi (quần áo), cất cánh – sai nghĩa." },
+            { "index": 3, "why": "“put on” = mặc vào, đội vào – sai nghĩa." }
+          ],
+          "grammar": ["used to + V / had to + V: nói về thói quen, việc phải làm trong quá khứ."],
+          "vocabulary": [{ "term": "well", "meaningVi": "cái giếng", "note": "danh từ; khác với trạng từ well (tốt)" }, { "term": "carry", "meaningVi": "mang, xách, gánh" }]
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Part 2. Word form",
+      "instructions": "Cho dạng đúng của từ trong ngoặc.",
+      "questions": [
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "The local market is always crowded and full of ______ on Sunday mornings. (ACTIVE)",
+          "accepted": ["activity", "activities"],
+          "explanationVi": "Sau “full of” cần danh từ → activity/activities (hoạt động).",
+          "whyCorrect": "Cấu trúc be full of + danh từ. Danh từ của “active” là “activity”; số nhiều “activities” cũng hợp nghĩa.",
+          "grammar": ["Hậu tố -ity tạo danh từ từ tính từ: active → activity, possible → possibility."],
+          "vocabulary": [{ "term": "crowded", "meaningVi": "đông đúc" }]
+        }
+      ]
+    }
+  ]
+}

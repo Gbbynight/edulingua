@@ -89,3 +89,16 @@ describe("v0.11.0 – Khám phá Xứ Lạng", () => {
     }
   });
 });
+
+describe("Ôn luyện HSG – trình chiếu & nhập đề (v0.12)", () => {
+  it("chỉ giáo viên và quản trị được trình chiếu (xem đáp án theo từng câu)", () => {
+    expect(can("TEACHER", "exam.present")).toBe(true);
+    expect(can("ADMIN", "exam.present")).toBe(true);
+    expect(can("STUDENT", "exam.present")).toBe(false);
+  });
+  it("chỉ quản trị được nhập đề và phát hành (content.moderate)", () => {
+    expect(can("ADMIN", "content.moderate")).toBe(true);
+    expect(can("TEACHER", "content.moderate")).toBe(false);
+    expect(can("STUDENT", "content.moderate")).toBe(false);
+  });
+});

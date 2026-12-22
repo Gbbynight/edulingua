@@ -29,6 +29,7 @@
     "test:integration": "vitest run tests/integration",
     "test:e2e": "playwright test",
     "vocab:import": "tsx scripts/import-vocab.ts",
+    "exam:import": "tsx scripts/import-exam.ts",
     "recordings:purge": "tsx --conditions=react-server scripts/purge-recordings.ts",
     "storage:backup": "tsx --conditions=react-server scripts/storage-backup.ts backup",
     "storage:restore": "tsx --conditions=react-server scripts/storage-backup.ts restore",

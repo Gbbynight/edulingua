@@ -1,5 +1,24 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Ôn luyện HSG: nhập đề, giải thích chi tiết, chế độ trình chiếu
+**Cần nâng cấp CSDL** (`docs/sql/nang-cap-0015.sql`, migration `0015_hsg_explanation_detail`): thêm 3 cột và 1 chỉ mục, không xóa hay sửa dữ liệu cũ. Phải chạy **trước** khi gộp code.
+- **Nhập đề từ JSON** (khuôn `docs/HSG-IMPORT-FORMAT.md`, file mẫu `docs/samples/hsg-import-sample.json`):
+  - mỗi câu bắt buộc có đáp án, giải thích tiếng Việt, lý do đúng và lý do sai của **từng** phương án sai; có thể kèm ngữ pháp và từ vựng liên quan;
+  - xem trước trước khi ghi;
+  - không ghi đè mã đề đã có;
+  - **bỏ câu trùng** trong file và với mọi đề đã có, so theo dấu vân tay nội dung đã chuẩn hóa;
+  - nhập trên trang Quản trị › Đề HSG, hoặc bằng lệnh `npm run exam:import`.
+- **Bản nháp ẩn với học sinh:** đề vừa nhập luôn ở trạng thái Bản nháp. Bản nháp đã có câu hỏi và đề đã lưu trữ không hiện ở Ngân hàng đề và không mở được. Quản trị phát hành, ngừng phát hành hoặc lưu trữ; mỗi thao tác ghi nhật ký.
+- **Tự luyện:** màn kết quả và Kho câu sai hiện phần giải thích chi tiết. Đáp án và giải thích vẫn **chỉ gửi xuống sau khi nộp bài** (có kiểm thử).
+- **Giáo viên trình chiếu** (`/teacher/hsg`, `/admin/hsg`; quyền mới `exam.present` cho giáo viên và quản trị):
+  - hiện từng câu, nút Hiện/Ẩn đáp án và Hiện/Ẩn giải thích, toàn màn hình, phím ← →;
+  - đáp án không có sẵn trong trang mà chỉ tải về từng câu khi bấm "Hiện"; học sinh gọi API này nhận lỗi 403.
+- **Kiểm thử mới:**
+  - unit: khuôn nhập và chống trùng (7 ca), RBAC (2 ca);
+  - integration: 7 ca nhập, phát hành, ẩn đáp án, trình chiếu;
+  - E2E: một luồng từ quản trị nhập đề, giáo viên trình chiếu, học sinh bị chặn, đến phát hành.
+- **Sửa một kiểm thử chập chờn của v0.11.1:** ca dọn phần bài nói nộp dở trước đây đếm cả phần của các file kiểm thử khác chạy song song.
+
 ## [Chưa phát hành] – v0.12.0 phần 1: nền tảng giao diện (thiết kế chốt D)
 Thiết kế đã được duyệt ngày 22/12/2026: màu và linh vật của phương án C, nhịp điệu của A, bố cục gọn của B. Không thay đổi CSDL.
 - **Màu và chữ:** chàm, ngọc núi, hoa hồi, vàng lúa, tím thổ cẩm (token mới `cham`, `ngoc`, `ngoc-dam`, `hoi`, `hoi-press`, `lua`, `thocam`, `nen`, `ke`). Nền, chữ chính, chữ phụ và thanh trên đổi sang tông chàm. Tiêu đề dùng Lexend thay Plus Jakarta Sans. Viền tiêu điểm đổi sang tím thổ cẩm.
