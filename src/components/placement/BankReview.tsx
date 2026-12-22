@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PLACEMENT_SKILLS, PLACEMENT_SKILL_VI } from "@/lib/placement";
 import { coverage, listBank } from "@/server/services/placement-bank.service";
 import { BankItemCard } from "./BankItemCard";
+import { BankFlash } from "./BankFlash";
 import { MarkedText } from "@/components/ui/MarkedText";
 
 type Data = Awaited<ReturnType<typeof listBank>>;
@@ -23,6 +24,7 @@ export function BankReview({ base, grade, status, data, allItems }: { base: stri
           Câu hỏi theo khối và độ khó. Câu do AI soạn nháp chỉ được dùng trong bài kiểm tra <b>sau khi thầy cô duyệt</b>. Kỹ năng chưa có câu nào được duyệt ở một khối thì bài kiểm tra khối đó vẫn dùng đề HSG có sẵn. Từ vựng luôn sinh tự động từ từ điển.
         </p>
       </div>
+      <BankFlash />
       <div className="overflow-x-auto rounded-2xl border border-slate-200">
         <table className="w-full min-w-[36rem] text-sm" data-testid="bank-coverage">
           <caption className="px-3 py-2 text-left text-xs font-bold text-ink-muted">Số câu đã duyệt theo khối × kỹ năng</caption>

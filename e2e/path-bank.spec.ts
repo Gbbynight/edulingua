@@ -18,7 +18,7 @@ test("giáo viên duyệt câu AI soạn nháp → bảng phủ kỹ năng cập
   const card = page.getByTestId(`bank-${code}`);
   await expect(card.getByTestId("bank-status")).toHaveText(/Chờ duyệt/);
   await card.getByTestId("bank-approve").click();
-  await expect(page.getByText("Đã duyệt – câu sẽ dùng trong bài kiểm tra mới.")).toBeVisible();
+  await expect(page.getByTestId("bank-flash")).toHaveText("Đã duyệt – câu sẽ dùng trong bài kiểm tra mới.");
   await expect(page.getByTestId("bank-coverage").getByRole("row", { name: /Lớp 7/ }).getByRole("cell").nth(1)).toHaveText("1");
   const [row] = await q<{ status: string; reviewed: boolean }>(`select status, reviewed_by is not null reviewed from placement_bank_items where code = $1`, [code]);
   expect(row).toEqual({ status: "PUBLISHED", reviewed: true });

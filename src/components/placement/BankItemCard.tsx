@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { Check, Archive, Undo2, Save } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { MarkedText } from "@/components/ui/MarkedText";
+import { BANK_FLASH_EVENT } from "./BankFlash";
 
 export type BankItemView = {
   id: string;
@@ -44,6 +45,8 @@ export function BankItemCard({ item }: { item: BankItemView }) {
     try {
       await apiFetch(`/api/v1/placement-bank/items/${item.id}`, { method: "PATCH", json: body });
       setMsg({ ok: true, text: ok });
+      // Thông báo ở đầu trang: thẻ này có thể rời danh sách sau khi làm mới (vd câu vừa duyệt không còn "Chờ duyệt")
+      window.dispatchEvent(new CustomEvent(BANK_FLASH_EVENT, { detail: ok }));
       setEdit(false);
       router.refresh();
     } catch (e) {
@@ -117,7 +120,7 @@ export function BankItemCard({ item }: { item: BankItemView }) {
             {item.status !== "ARCHIVED" && <button type="button" className="btn-ghost" onClick={() => send({ status: "ARCHIVED" }, "Đã bỏ câu này.")} disabled={busy}><Archive className="h-4 w-4" aria-hidden /> Bỏ câu</button>}
           </>
         )}
-        {msg && <span role="status" className={`text-xs font-bold ${msg.ok ? "text-emerald-700" : "text-red-700"}`}>{msg.text}</span>}
+        {msg && <span className={`text-xs font-bold ${msg.ok ? "text-emerald-700" : "text-red-700"}`}>{msg.text}</span>}
       </div>
     </li>
   );
