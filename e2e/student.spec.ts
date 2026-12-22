@@ -2,22 +2,29 @@ import { test, expect } from "@playwright/test";
 import { ACCOUNTS, login } from "./helpers";
 import { q } from "./db";
 
-test("điều hướng thực tế giữa Hành trình và 4 phân hệ", async ({ page }) => {
+test("điều hướng 5 mục (v0.12.0) và các phân hệ vẫn vào được qua Luyện, Thư viện", async ({ page }) => {
   await login(page, ACCOUNTS.student);
   const nav = page.getByRole("navigation", { name: "Điều hướng chính" });
-  const stops = [
-    [/HSG/, /\/student\/hsg/, /Ôn luyện Tiếng Anh & Học sinh giỏi/],
-    [/Speaking|Luyện nói/, /\/student\/speaking/, /Quy trình 5 bước/],
-    [/Stories|Kho truyện/, /\/student\/stories/, /Kho đọc truyện Phiêu lưu/],
-    [/IPA/, /\/student\/dictionary/, /Từ điển thông minh/],
-    [/Hành trình/, /\/student$/, /Hành trình chinh phục/],
+  const hubs = [
+    ["Luyện", /\/student\/practice$/, "Ôn luyện HSG", /\/student\/hsg$/, /Ôn luyện Tiếng Anh & Học sinh giỏi/],
+    ["Luyện", /\/student\/practice$/, "Luyện nói theo chủ đề", /\/student\/speaking$/, /Quy trình 5 bước/],
+    ["Thư viện", /\/student\/library$/, "Kho truyện", /\/student\/stories$/, /Kho đọc truyện Phiêu lưu/],
+    ["Thư viện", /\/student\/library$/, "Từ điển IPA", /\/student\/dictionary$/, /Từ điển thông minh/],
   ] as const;
-  for (const [name, url, heading] of stops) {
-    await nav.getByRole("link", { name }).click();
+  for (const [hub, hubUrl, item, url, heading] of hubs) {
+    await nav.getByRole("link", { name: hub, exact: true }).click();
+    await expect(page).toHaveURL(hubUrl);
+    await page.getByRole("link", { name: new RegExp(item) }).click();
     await expect(page).toHaveURL(url);
     await expect(page.getByRole("heading", { level: 1 })).toContainText(heading);
-    await expect(nav.getByRole("link", { name })).toHaveAttribute("aria-current", "page");
+    // Đang ở trang con → mục cha vẫn được đánh dấu
+    await expect(nav.getByRole("link", { name: hub, exact: true })).toHaveAttribute("aria-current", "page");
   }
+  await nav.getByRole("link", { name: "Hành trình", exact: true }).click();
+  await expect(page).toHaveURL(/\/student\/journey$/);
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hành trình của em");
+  await nav.getByRole("link", { name: "Hôm nay", exact: true }).click();
+  await expect(page).toHaveURL(/\/student$/);
   await expect(page.getByTestId("module-card")).toHaveCount(4);
 });
 

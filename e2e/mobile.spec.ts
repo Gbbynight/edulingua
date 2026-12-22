@@ -6,9 +6,10 @@ test("mobile 390px: thanh điều hướng đáy, không tràn ngang", async ({ 
   const bottom = page.getByRole("navigation", { name: "Điều hướng di động" });
   await expect(bottom).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Điều hướng chính" })).toBeHidden();
-  for (const [label, url] of [["Luyện nói", /speaking/], ["Truyện", /stories/], ["Từ điển", /dictionary/], ["Đề HSG", /hsg/], ["Hành trình", /student$/]] as const) {
+  for (const [label, url] of [["Hành trình", /\/student\/journey$/], ["Luyện", /\/student\/practice$/], ["Thư viện", /\/student\/library$/], ["Xứ Lạng", /\/student\/discover-lang-son$/], ["Hôm nay", /\/student$/]] as const) {
     await bottom.getByRole("link", { name: label }).click();
     await expect(page).toHaveURL(url);
+    await expect(bottom.getByRole("link", { name: label })).toHaveAttribute("aria-current", "page");
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     expect(overflow).toBeLessThanOrEqual(1);
   }
