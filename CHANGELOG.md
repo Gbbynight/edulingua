@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## [Chưa phát hành] – v0.12.0 phần 1: nền tảng giao diện (thiết kế chốt D)
+Thiết kế đã được duyệt ngày 22/12/2026: màu và linh vật của phương án C, nhịp điệu của A, bố cục gọn của B. Không thay đổi CSDL.
+- **Màu và chữ:** chàm, ngọc núi, hoa hồi, vàng lúa, tím thổ cẩm (token mới `cham`, `ngoc`, `ngoc-dam`, `hoi`, `hoi-press`, `lua`, `thocam`, `nen`, `ke`). Nền, chữ chính, chữ phụ và thanh trên đổi sang tông chàm. Tiêu đề dùng Lexend thay Plus Jakarta Sans. Viền tiêu điểm đổi sang tím thổ cẩm.
+- **Linh vật Hồi:** component `Hoi` vẽ bằng SVG, đủ 7 trạng thái. Mặc định là hình trang trí, không đọc ra cho trình đọc màn hình.
+- **Điều hướng 5 mục:** Hôm nay · Hành trình · Luyện · Thư viện · Xứ Lạng. Các phân hệ cũ giữ nguyên địa chỉ; khi em ở trang con, mục cha vẫn được đánh dấu. Vùng bấm của thanh dưới ≥ 44 px.
+- **Trang mới, số liệu lấy từ CSDL:**
+  - `/student/journey`: lộ trình đề xuất và tiến độ kỹ năng;
+  - `/student/practice`: bài của thầy cô, HSG, luyện nói, kiểm tra đầu vào;
+  - `/student/library`: truyện, từ điển, sổ tay, học ngoại tuyến.
+- **Kiểm thử:**
+  - unit: điều hướng (16 ca) và linh vật (3 ca);
+  - E2E: kiểm tra 5 mục ở các chiều rộng 320, 360, 375, 390, 412, 430 px (không tràn ngang, vùng bấm ≥ 44 px);
+  - cập nhật E2E điều hướng cũ theo 5 mục mới.
+
 ## [0.11.1] – 21/12/2026 – Rà soát chất lượng, sửa lỗi ghi âm và cập nhật ngoại tuyến
 Báo cáo đầy đủ: [docs/AUDIT-v0.11.1.md](docs/AUDIT-v0.11.1.md). Không thay đổi CSDL (không có migration).
 

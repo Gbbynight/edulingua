@@ -7,8 +7,20 @@
  * design/stitch-original/edulingua_6_9_design_system.md sang token Tailwind v4.
  */
 @theme {
-  /* Aurora & module accents */
-  --color-aurora-navy: #1e1b4b;
+  /* v0.12.0 – Thiết kế chốt D (màu Xứ Lạng): chàm, ngọc núi, hoa hồi, vàng lúa, tím thổ cẩm */
+  --color-cham: #1b2a4a;
+  --color-cham-2: #24406a;
+  --color-ngoc: #12857a;
+  --color-ngoc-dam: #0e6b62;
+  --color-hoi: #e0823a;
+  --color-hoi-press: #a8561a;
+  --color-lua: #f2c14e;
+  --color-thocam: #8e3f9e;
+  --color-nen: #f3f5f0;
+  --color-ke: #e6eae2;
+
+  /* Aurora & module accents (tên cũ giữ nguyên để không vỡ giao diện; navy = chàm) */
+  --color-aurora-navy: #1b2a4a;
   --color-aurora-blue: #1d4ed8;
   --color-aurora-teal: #0f766e;
   --color-aurora-violet: #6d28d9;
@@ -17,12 +29,12 @@
   --color-accent-green: #15803d;
 
   /* Surfaces & text (light) */
-  --color-canvas: #f8fafc;
+  --color-canvas: #f3f5f0;
   --color-surface: #ffffff;
   --color-surface-low: #f1f5f9;
   --color-surface-container: #e8eef5;
-  --color-ink: #0f172a;
-  --color-ink-muted: #475569;
+  --color-ink: #1b2a4a;
+  --color-ink-muted: #44506a;
   --color-outline: #64748b;
   --color-outline-variant: #cbd5e1;
 
@@ -41,7 +53,7 @@
   --color-on-error-container: #93000a;
 
   /* Typography */
-  --font-headline: "Plus Jakarta Sans", "Be Vietnam Pro", system-ui, sans-serif;
+  --font-headline: "Lexend", "Be Vietnam Pro", system-ui, sans-serif;
   --font-body: "Be Vietnam Pro", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", "Noto Sans Mono", ui-monospace, monospace;
   --font-ipa: "Noto Sans Mono", "JetBrains Mono", ui-monospace, monospace;
@@ -66,7 +78,7 @@
     @apply bg-canvas text-ink font-body antialiased;
   }
   :focus-visible {
-    outline: 3px solid color-mix(in srgb, var(--color-aurora-blue) 70%, white);
+    outline: 3px solid var(--color-thocam);
     outline-offset: 2px;
   }
 }
