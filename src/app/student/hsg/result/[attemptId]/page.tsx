@@ -10,6 +10,7 @@ import { MarkedText } from "@/components/ui/MarkedText";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import { toTenScale } from "@/lib/grading";
 import { EXAM_PARTS } from "@/lib/curriculum";
+import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 
 export const metadata: Metadata = { title: "Kết quả & giải thích" };
 
@@ -92,7 +93,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
         {wrong > 0 && <Link href="/student/hsg/mistakes" className="btn-ghost"><Bookmark className="h-4 w-4" aria-hidden /> Ôn {wrong} câu sai trong Kho câu sai</Link>}
         <Link href="/student/hsg" className="btn-ghost">Ngân hàng đề</Link>
       </div>
-      <p className="text-xs text-ink-muted">Trắc nghiệm và điền từ được chấm tự động; bài viết đoạn văn do giáo viên chấm. Bộ đề thử nghiệm – đáp án đang chờ giáo viên rà soát.</p>
+      <p className="text-xs text-ink-muted">Trắc nghiệm và điền từ được chấm tự động; bài viết đoạn văn do giáo viên chấm.{set.status === "IN_REVIEW" ? " Bộ đề thử nghiệm – đáp án đang chờ giáo viên rà soát." : ""}{set.sourceNote ? ` ${set.sourceNote}` : ""}</p>
 
       <div className="flex flex-col gap-6" data-testid="result-list">
         {sections.map(({ g, qs }) => (
@@ -154,6 +155,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
                       <p>Đáp án đúng: <strong className="text-success"><MarkedText text={q.answer ? correctLabel(q.options, q.answer) : ""} /></strong></p>
                     </div>
                     <p className="rounded-xl bg-slate-50 p-3 text-sm leading-relaxed">💡 {q.explanationVi}</p>
+                    {q.explanationDetail && <ExplanationDetailView detail={q.explanationDetail} options={q.options} />}
                   </li>
                 );
               })}

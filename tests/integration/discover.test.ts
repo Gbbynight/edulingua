@@ -186,8 +186,13 @@ describe("v0.11.1 – nộp bài nói theo từng phần (vượt giới hạn 4
     const id = randomUUID();
     const old = Date.now() - 23 * 3_600_000;
     await svc.putTalkPart(ids["hs.minhanh"], { uploadId: id, startedAt: old, index: 0, total: 2, data: Buffer.alloc(10) });
-    expect(await svc.purgeStaleTalkParts(Date.now())).toBe(0);
-    expect(await svc.purgeStaleTalkParts(Date.now() + 2 * 3_600_000)).toBeGreaterThanOrEqual(1);
+    // Đếm riêng phần của lượt này (các file kiểm thử khác chạy song song có thể cũng để lại phần nộp dở)
+    const { storage } = await import("@/server/storage");
+    const mine = async () => (await storage().list("tour-guide-parts/")).filter((k) => k.includes(id)).length;
+    await svc.purgeStaleTalkParts(Date.now());
+    expect(await mine()).toBe(1); // chưa quá 24 giờ → giữ
+    await svc.purgeStaleTalkParts(Date.now() + 2 * 3_600_000);
+    expect(await mine()).toBe(0); // quá 24 giờ → xóa
   });
 });
 

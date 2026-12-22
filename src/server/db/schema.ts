@@ -369,6 +369,8 @@ export const examSets = pgTable("exam_sets", {
   durationMinutes: smallint("duration_minutes").notNull(),
   plannedQuestions: smallint("planned_questions").notNull(),
   status: contentStatusEnum("status").notNull().default("DRAFT"),
+  /** v0.12: ghi chú nguồn, vd "Biên soạn theo dạng đề HSG lớp 9 …" – hiển thị cho học sinh và khi trình chiếu. */
+  sourceNote: varchar("source_note", { length: 300 }),
   ...timestamps,
 });
 
@@ -468,6 +470,13 @@ export const examQuestionGroups = pgTable(
 export const attemptStatusEnum = pgEnum("attempt_status", ["IN_PROGRESS", "SUBMITTED"]);
 
 export type QuestionAnswer = { correctIndex?: number; accepted?: string[] };
+/** Giải thích chi tiết (v0.12): vì sao đúng, vì sao từng phương án sai, kiến thức liên quan. Chỉ gửi sau khi nộp bài. */
+export type ExplanationDetail = {
+  whyCorrect: string;
+  wrongOptions?: { index: number; why: string }[];
+  grammar?: string[];
+  vocabulary?: { term: string; meaningVi: string; note?: string }[];
+};
 
 export const examQuestions = pgTable(
   "exam_questions",
@@ -490,9 +499,13 @@ export const examQuestions = pgTable(
     // Đáp án chỉ đọc ở server, không bao giờ gửi xuống trước khi nộp bài
     answer: jsonb("answer").$type<QuestionAnswer>().notNull(),
     explanationVi: text("explanation_vi").notNull(),
+    // v0.12: giải thích chi tiết – cũng chỉ gửi xuống sau khi nộp bài
+    explanationDetail: jsonb("explanation_detail").$type<ExplanationDetail>(),
+    // v0.12: dấu vân tay nội dung (sha256 của câu hỏi đã chuẩn hóa) để phát hiện câu trùng khi nhập đề
+    contentHash: varchar("content_hash", { length: 64 }),
     points: smallint("points").notNull().default(1),
   },
-  (t) => [uniqueIndex("exam_question_pos_uq").on(t.examSetId, t.position)],
+  (t) => [uniqueIndex("exam_question_pos_uq").on(t.examSetId, t.position), index("exam_question_hash_idx").on(t.contentHash)],
 );
 
 export type AnswerMap = Record<string, string | number | null>;

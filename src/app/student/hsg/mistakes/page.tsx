@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 import type { Metadata } from "next";
 import { ArrowLeft, Bookmark } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
@@ -38,6 +39,7 @@ export default async function MistakesPage() {
                   <p>Đáp án đúng: <strong className="text-success"><MarkedText text={correctLabel(m.options, m.answer)} /></strong></p>
                 </div>
                 <p className="rounded-xl bg-slate-50 p-3 text-sm leading-relaxed">💡 {m.explanationVi}</p>
+                {m.explanationDetail && <ExplanationDetailView detail={m.explanationDetail} options={m.options} />}
               </li>
             ))}
           </ul>

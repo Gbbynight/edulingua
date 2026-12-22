@@ -13,6 +13,14 @@ export function isTakeable(status: string, questionCount: number) {
   return TAKEABLE.has(status) && questionCount > 0;
 }
 
+/**
+ * v0.12: bộ đề đang chờ duyệt (bản nháp đã có câu hỏi, vd đề vừa nhập) hoặc đã lưu trữ thì học sinh KHÔNG thấy.
+ * Bản nháp chưa có câu nào vẫn hiện như "sắp có" (giữ nguyên hành vi cũ).
+ */
+export function hiddenFromStudents(status: string, questionCount: number) {
+  return status === "ARCHIVED" || (status === "DRAFT" && questionCount > 0);
+}
+
 /** Danh sách đề kèm tiến độ của học sinh (số lượt, điểm cao nhất, lượt đang làm). */
 export async function listExamSetsForStudent(db: DB, userId: string) {
   const sets = await db
@@ -33,7 +41,7 @@ export async function listExamSetsForStudent(db: DB, userId: string) {
     })
     .from(examSets)
     .orderBy(asc(examSets.code));
-  return sets.map((s) => ({ ...s, takeable: isTakeable(s.status, s.questionCount) }));
+  return sets.filter((s) => !hiddenFromStudents(s.status, s.questionCount)).map((s) => ({ ...s, takeable: isTakeable(s.status, s.questionCount) }));
 }
 
 async function getSetByCode(db: DB, code: string) {
@@ -55,6 +63,7 @@ export async function getExamIntro(db: DB, code: string) {
   const [questions, groups] = await Promise.all([loadQuestions(db, set.id), loadGroups(db, set.id)]);
   const sections = [...new Set(questions.map((q) => q.section))];
   const parts = [...new Set(groups.map((g) => g.part))];
+  if (hiddenFromStudents(set.status, questions.length)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bộ đề.");
   const maxScore = questions.reduce((n, q) => n + q.points, 0);
   return { set, questionCount: questions.length, sections, parts, maxScore, hasEssay: questions.some((q) => q.type === "ESSAY"), takeable: isTakeable(set.status, questions.length) };
 }
@@ -150,7 +159,7 @@ export async function getAttemptView(db: DB, userId: string, attemptId: string) 
       gradingStatus: attempt.gradingStatus,
       manualScores: attempt.manualScores,
     },
-    set: { code: set.code, title: set.title, grade: set.grade, durationMinutes: set.durationMinutes, status: set.status },
+    set: { code: set.code, title: set.title, grade: set.grade, durationMinutes: set.durationMinutes, status: set.status, sourceNote: set.sourceNote },
     questions: questions.map((q) => ({
       id: q.id,
       position: q.position,
@@ -162,7 +171,7 @@ export async function getAttemptView(db: DB, userId: string, attemptId: string) 
       points: q.points,
       groupId: q.groupId,
       curriculum: parseCurriculumRef(q.curriculumRef)?.label ?? null,
-      ...(submitted ? { answer: q.answer, explanationVi: q.explanationVi } : {}),
+      ...(submitted ? { answer: q.answer, explanationVi: q.explanationVi, explanationDetail: q.explanationDetail ?? null } : {}),
     })),
   };
 }
@@ -281,6 +290,7 @@ export async function listMistakes(db: DB, userId: string) {
       options: examQuestions.options,
       answer: examQuestions.answer,
       explanationVi: examQuestions.explanationVi,
+      explanationDetail: examQuestions.explanationDetail,
       section: examQuestions.section,
       skill: examQuestions.skill,
       setCode: examSets.code,

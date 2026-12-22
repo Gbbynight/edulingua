@@ -35,6 +35,7 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
       <div className="card flex flex-col gap-4 p-6">
         <span className="font-mono text-xs font-bold text-aurora-blue">{set.code} • Lớp {set.grade}</span>
         <h1 className="font-headline text-2xl font-extrabold">{set.title}</h1>
+        {set.sourceNote && <p className="text-sm text-ink-muted" data-testid="source-note">{set.sourceNote}</p>}
         <div className="flex flex-wrap gap-2">
           <span className={`chip border ${DIFFICULTY[set.difficulty]?.cls}`}>{DIFFICULTY[set.difficulty]?.label}</span>
           {set.skills.map((s) => <span key={s} className="chip border border-slate-200 bg-slate-50 text-ink-muted">{s}</span>)}
