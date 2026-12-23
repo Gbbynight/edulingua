@@ -6,7 +6,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getAttemptView } from "@/server/services/exam.service";
 import { ApiError } from "@/server/http";
-import { MarkedText } from "@/components/ui/MarkedText";
+import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import { toTenScale } from "@/lib/grading";
 import { EXAM_PARTS } from "@/lib/curriculum";
@@ -115,7 +115,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
                 )}
               </div>
             )}
-            <ol className="flex flex-col gap-3">
+            <ol className="de-thi flex flex-col gap-4">
               {qs.map((q) => {
                 n++;
                 const r = results.get(q.id);
@@ -131,13 +131,13 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
                       <p className="whitespace-pre-line font-semibold"><MarkedText text={q.prompt} /></p>
                       {typeof r?.given === "string" && r.given && <p className="whitespace-pre-line rounded-xl border border-slate-200 p-3 text-sm leading-relaxed">{r.given}</p>}
                       {m?.comment && <p className="rounded-xl bg-amber-50 p-3 text-sm"><strong>Nhận xét của {m.gradedBy}:</strong> {m.comment}</p>}
-                      <p className="rounded-xl bg-slate-50 p-3 text-sm leading-relaxed">💡 {q.explanationVi}</p>
+                      <p className="rounded-xl bg-slate-50 px-4 py-3">💡 <StructureText text={q.explanationVi ?? ""} /></p>
                     </li>
                   );
                 }
                 const ok = Boolean(r?.correct);
                 return (
-                  <li key={q.id} className={`card flex flex-col gap-2 border-l-4 p-5 ${ok ? "border-l-emerald-500" : "border-l-rose-500"}`}>
+                  <li key={q.id} className={`card flex flex-col gap-4 border-l-4 p-6 ${ok ? "border-l-emerald-500" : "border-l-rose-500"}`}>
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-mono text-xs font-bold text-ink-muted">Câu {n} • {q.section}{q.curriculum ? ` • ${q.curriculum}` : ""}</span>
                       {ok ? (
@@ -146,15 +146,18 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
                         <span className="flex items-center gap-1 text-xs font-bold text-error"><XCircle className="h-4 w-4" aria-hidden /> {r?.given === null || r?.given === undefined ? "Bỏ trống" : "Sai"}</span>
                       )}
                     </div>
-                    <p className="whitespace-pre-line font-semibold"><MarkedText text={q.prompt} /></p>
+                    <p className="whitespace-pre-line text-2xl font-semibold leading-normal"><PromptText text={q.prompt} fix={q.type === "TEXT" ? q.answer?.accepted?.[0] : null} /></p>
                     {q.options && q.options.length > 2 && (
-                      <p className="text-sm text-ink-muted">{q.options.map((o, k) => <span key={k} className="mr-3 inline-block"><MarkedText text={answerLabel(q.options, k)} /></span>)}</p>
+                      <p className="flex flex-wrap gap-x-5 gap-y-1">{q.options.map((o, k) => {
+                        const right = q.answer?.correctIndex === k;
+                        return <span key={k} className={right ? "font-bold text-ngoc-dam" : "text-[#B00000]"}>{right ? "✓ " : "✗ "}<MarkedText text={answerLabel(q.options, k)} /></span>;
+                      })}</p>
                     )}
-                    <div className="grid gap-1 text-sm sm:grid-cols-2">
+                    <div className="grid gap-2 sm:grid-cols-2">
                       <p>Em chọn: <strong className={ok ? "text-success" : "text-error"}><MarkedText text={answerLabel(q.options, r?.given ?? null)} /></strong></p>
                       <p>Đáp án đúng: <strong className="text-success"><MarkedText text={q.answer ? correctLabel(q.options, q.answer) : ""} /></strong></p>
                     </div>
-                    <p className="rounded-xl bg-slate-50 p-3 text-sm leading-relaxed">💡 {q.explanationVi}</p>
+                    <p className="rounded-xl bg-slate-50 px-4 py-3">💡 <StructureText text={q.explanationVi ?? ""} /></p>
                     {q.explanationDetail && <ExplanationDetailView detail={q.explanationDetail} options={q.options} />}
                   </li>
                 );

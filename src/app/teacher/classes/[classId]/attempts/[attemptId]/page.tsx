@@ -6,7 +6,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getStudentAttemptForTeacher } from "@/server/services/report.service";
 import { ApiError } from "@/server/http";
-import { MarkedText } from "@/components/ui/MarkedText";
+import { MarkedText, PromptText } from "@/components/ui/MarkedText";
 import { PrintButton } from "@/components/teacher/PrintButton";
 import { EssayGradeForm } from "@/components/teacher/EssayGradeForm";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
@@ -42,7 +42,7 @@ export default async function TeacherAttemptPage({ params }: { params: Promise<{
           <PrintButton />
         </div>
       </div>
-      <ol className="flex flex-col gap-3">
+      <ol className="de-thi flex flex-col gap-3">
         {questions.map((q, i) => {
           const res = results.get(q.id);
           const ok = Boolean(res?.correct);
@@ -69,8 +69,8 @@ export default async function TeacherAttemptPage({ params }: { params: Promise<{
                 <span className="font-mono font-bold text-ink-muted">Câu {i + 1} • {q.section}</span>
                 {ok ? <span className="flex items-center gap-1 font-bold text-success"><CheckCircle2 className="h-4 w-4" aria-hidden /> Đúng</span> : <span className="flex items-center gap-1 font-bold text-error"><XCircle className="h-4 w-4" aria-hidden /> {res?.given === null || res?.given === undefined ? "Bỏ trống" : "Sai"}</span>}
               </div>
-              <p className="mt-1 font-semibold"><MarkedText text={q.prompt} /></p>
-              <div className="mt-1 grid gap-1 text-sm sm:grid-cols-2">
+              <p className="mt-2 text-lg font-semibold"><PromptText text={q.prompt} fix={q.type === "TEXT" ? q.answer.accepted?.[0] : null} /></p>
+              <div className="mt-2 grid gap-2 sm:grid-cols-2">
                 <p>Học sinh chọn: <strong className={ok ? "text-success" : "text-error"}><MarkedText text={answerLabel(q.options, res?.given ?? null)} /></strong></p>
                 <p>Đáp án: <strong className="text-success"><MarkedText text={correctLabel(q.options, q.answer)} /></strong></p>
               </div>

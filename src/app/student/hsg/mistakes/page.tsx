@@ -5,7 +5,7 @@ import { ArrowLeft, Bookmark } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listMistakes } from "@/server/services/exam.service";
-import { MarkedText } from "@/components/ui/MarkedText";
+import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 
 export const metadata: Metadata = { title: "Kho câu làm sai" };
@@ -26,19 +26,19 @@ export default async function MistakesPage() {
           <div className="flex flex-wrap gap-2">
             {sets.map((c) => <Link key={c} href={`/student/hsg/${c}`} className="btn-ghost">Làm lại đề {c}</Link>)}
           </div>
-          <ul className="flex flex-col gap-3" data-testid="mistake-list">
+          <ul className="de-thi flex flex-col gap-4" data-testid="mistake-list">
             {items.map((m) => (
-              <li key={m.questionId} className="card flex flex-col gap-2 p-5">
+              <li key={m.questionId} className="card flex flex-col gap-4 p-6">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                   <span className="font-mono font-bold text-aurora-blue">{m.setCode} • {m.section}</span>
                   <span className="chip bg-rose-50 text-rose-700">Sai {m.wrongCount} lần</span>
                 </div>
-                <p className="font-semibold"><MarkedText text={m.prompt} /></p>
-                <div className="grid gap-1 text-sm sm:grid-cols-2">
+                <p className="text-2xl font-semibold leading-normal"><PromptText text={m.prompt} fix={m.type === "TEXT" ? m.answer.accepted?.[0] : null} /></p>
+                <div className="grid gap-2 sm:grid-cols-2">
                   <p>Lần gần nhất em chọn: <strong className="text-error"><MarkedText text={answerLabel(m.options, m.type === "MCQ" && m.lastGiven !== null ? Number(m.lastGiven) : m.lastGiven)} /></strong></p>
                   <p>Đáp án đúng: <strong className="text-success"><MarkedText text={correctLabel(m.options, m.answer)} /></strong></p>
                 </div>
-                <p className="rounded-xl bg-slate-50 p-3 text-sm leading-relaxed">💡 {m.explanationVi}</p>
+                <p className="rounded-xl bg-slate-50 px-4 py-3">💡 <StructureText text={m.explanationVi} /></p>
                 {m.explanationDetail && <ExplanationDetailView detail={m.explanationDetail} options={m.options} />}
               </li>
             ))}
