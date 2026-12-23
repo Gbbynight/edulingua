@@ -34,6 +34,8 @@ test("nhập đề, trình chiếu, phát hành; đáp án không lộ cho học
     const p = teacher.getByTestId("presenter");
     await expect(p).toContainText("Câu 1/3");
     await expect(p).toContainText("Bản nháp");
+    // Nội dung đề dùng phông Times New Roman
+    expect(await p.evaluate((el) => getComputedStyle(el).fontFamily)).toMatch(/^"?Times New Roman/);
     // Chưa bấm thì không có đáp án trong trang
     await expect(teacher.getByTestId("present-correct")).toHaveCount(0);
     const html = await teacher.content();

@@ -57,6 +57,8 @@
   --font-body: "Be Vietnam Pro", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", "Noto Sans Mono", ui-monospace, monospace;
   --font-ipa: "Noto Sans Mono", "JetBrains Mono", ui-monospace, monospace;
+  /* Phông chữ cho nội dung đề thi (theo yêu cầu giáo viên). Máy không có Times New Roman (Android, Linux) dùng phông có chân tương đương. */
+  --font-exam: "Times New Roman", Times, Tinos, "Liberation Serif", "Noto Serif", serif;
 
   /* Shape */
   --radius-sm: 6px;
@@ -176,6 +178,29 @@
  * Các lần sau (phông đã có trên máy) không áp dụng – xem đoạn script trong app/layout.tsx. Phiên âm IPA giữ phông riêng.
  */
 html.fonts-pending,
-html.fonts-pending *:not(.ipa):not(.ipa *) {
+html.fonts-pending *:not(.ipa):not(.ipa *):not(.de-thi):not(.de-thi *) {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif !important;
+}
+
+/* Nội dung đề thi: Times New Roman (phông có sẵn trên máy, không phải tải). Chữ to hơn một chút vì phông có chân trông nhỏ hơn.
+   Phiên âm IPA, nhãn số câu (font-mono) và nút bấm vẫn giữ phông riêng. */
+.de-thi {
+  font-family: var(--font-exam);
+  font-size: 1.0625em;
+}
+.de-thi :is(input, textarea, select) {
+  font-family: var(--font-exam);
+}
+
+/* Công thức cấu trúc trong lời giải: đỏ đậm, đủ tương phản trên nền sáng (≥ 7:1 với #B00000 trên #F3F5F0). */
+.cau-truc {
+  color: #b00000;
+  font-weight: 700;
+}
+/* Đề thi: chữ đậm màu hơn để dễ đọc, kể cả khi chiếu lên máy chiếu. */
+.de-thi {
+  color: #111827;
+}
+.de-thi .text-ink-muted {
+  color: #2f3a4f;
 }

@@ -15,6 +15,7 @@ test("làm đề HSG 4 phần: nghe giới hạn lượt, tự lưu, tải lại
 
   // Phần Nghe: chưa có lời thoại trên màn hình, còn 2 lượt nghe
   await expect(page.getByTestId("group-title")).toContainText("A new school");
+  expect(await page.getByTestId("group-title").evaluate((el) => getComputedStyle(el.closest(".de-thi")!).fontFamily)).toMatch(/^"?Times New Roman/);
   await expect(page.getByTestId("plays-left")).toContainText("2");
   await expect(page.getByText("Green Valley School")).toHaveCount(0);
 

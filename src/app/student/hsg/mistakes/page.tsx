@@ -5,7 +5,7 @@ import { ArrowLeft, Bookmark } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listMistakes } from "@/server/services/exam.service";
-import { MarkedText } from "@/components/ui/MarkedText";
+import { MarkedText, StructureText } from "@/components/ui/MarkedText";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 
 export const metadata: Metadata = { title: "Kho câu làm sai" };
@@ -26,7 +26,7 @@ export default async function MistakesPage() {
           <div className="flex flex-wrap gap-2">
             {sets.map((c) => <Link key={c} href={`/student/hsg/${c}`} className="btn-ghost">Làm lại đề {c}</Link>)}
           </div>
-          <ul className="flex flex-col gap-3" data-testid="mistake-list">
+          <ul className="de-thi flex flex-col gap-3" data-testid="mistake-list">
             {items.map((m) => (
               <li key={m.questionId} className="card flex flex-col gap-2 p-5">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
@@ -38,7 +38,7 @@ export default async function MistakesPage() {
                   <p>Lần gần nhất em chọn: <strong className="text-error"><MarkedText text={answerLabel(m.options, m.type === "MCQ" && m.lastGiven !== null ? Number(m.lastGiven) : m.lastGiven)} /></strong></p>
                   <p>Đáp án đúng: <strong className="text-success"><MarkedText text={correctLabel(m.options, m.answer)} /></strong></p>
                 </div>
-                <p className="rounded-xl bg-slate-50 p-3 text-sm leading-relaxed">💡 {m.explanationVi}</p>
+                <p className="rounded-xl bg-slate-50 p-3 text-sm leading-relaxed">💡 <StructureText text={m.explanationVi} /></p>
                 {m.explanationDetail && <ExplanationDetailView detail={m.explanationDetail} options={m.options} />}
               </li>
             ))}

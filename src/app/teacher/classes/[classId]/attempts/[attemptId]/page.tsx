@@ -42,7 +42,7 @@ export default async function TeacherAttemptPage({ params }: { params: Promise<{
           <PrintButton />
         </div>
       </div>
-      <ol className="flex flex-col gap-3">
+      <ol className="de-thi flex flex-col gap-3">
         {questions.map((q, i) => {
           const res = results.get(q.id);
           const ok = Boolean(res?.correct);

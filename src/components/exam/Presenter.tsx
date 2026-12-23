@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Eye, EyeOff, Maximize, Minimize, Lightbulb } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
-import { MarkedText } from "@/components/ui/MarkedText";
+import { MarkedText, StructureText } from "@/components/ui/MarkedText";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import type { ExplanationDetail, QuestionAnswer } from "@/server/db/schema";
@@ -81,7 +81,7 @@ export function Presenter({ code, title, sourceNote, status, groups, questions }
   const correctIdx = showAnswer && data?.answer.correctIndex !== undefined ? data.answer.correctIndex : -1;
 
   return (
-    <div ref={box} tabIndex={-1} className={`flex flex-col gap-4 outline-none ${full ? "overflow-y-auto bg-nen p-8" : ""}`} data-testid="presenter">
+    <div ref={box} tabIndex={-1} className={`de-thi flex flex-col gap-4 outline-none ${full ? "overflow-y-auto bg-nen p-8" : ""}`} data-testid="presenter">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
           <p className="text-sm font-bold text-ngoc-dam">{code}{status === "DRAFT" ? " · Bản nháp – học sinh chưa thấy" : status === "IN_REVIEW" ? " · Thử nghiệm – đáp án đang chờ rà soát" : ""}</p>
@@ -124,7 +124,7 @@ export function Presenter({ code, title, sourceNote, status, groups, questions }
         )}
         {showExplain && data && (
           <div className="flex flex-col gap-2" data-testid="present-explanation">
-            <p className={`rounded-xl bg-nen p-3 leading-relaxed ${full ? "text-xl" : "text-base"}`}>💡 {data.explanationVi}</p>
+            <p className={`rounded-xl bg-nen p-3 leading-relaxed ${full ? "text-xl" : "text-base"}`}>💡 <StructureText text={data.explanationVi} /></p>
             {data.detail && <ExplanationDetailView detail={data.detail} options={q.options} large={full} />}
             {data.transcript && <details className="rounded-xl bg-nen p-3 text-sm"><summary className="cursor-pointer font-bold">Lời thoại bài nghe</summary><p className="mt-2 whitespace-pre-line">{data.transcript}</p></details>}
           </div>

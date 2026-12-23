@@ -1,3 +1,5 @@
+import { splitStructures } from "@/lib/structure-highlight";
+
 /** Hiển thị **chữ** thành phần gạch chân (dùng cho câu hỏi ngữ âm / tìm lỗi sai). */
 export function MarkedText({ text, className }: { text: string; className?: string }) {
   const parts = text.split(/(\*\*[^*]+\*\*)/g);
@@ -17,4 +19,20 @@ export function MarkedText({ text, className }: { text: string; className?: stri
 /** Văn bản thuần (bỏ ký hiệu **) – dùng cho aria-label. */
 export function plainText(text: string) {
   return text.replace(/\*\*/g, "");
+}
+
+
+/** Lời giải: tô đỏ, in đậm các công thức cấu trúc (dạng "No sooner + had + S + V3 + than…"). */
+export function StructureText({ text }: { text: string }) {
+  return (
+    <>
+      {splitStructures(text).map((s, i) =>
+        s.structure ? (
+          <strong key={i} className="cau-truc">{s.text}</strong>
+        ) : (
+          <MarkedText key={i} text={s.text} />
+        ),
+      )}
+    </>
+  );
 }

@@ -240,7 +240,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, groups, questions, in
       </header>
 
       <main id="main" className="mx-auto grid w-full max-w-7xl flex-1 grid-cols-1 items-start gap-6 px-4 py-6 sm:px-6 lg:grid-cols-12">
-        <section className="flex flex-col gap-4 lg:col-span-8" aria-labelledby="group-title">
+        <section className="de-thi flex flex-col gap-4 lg:col-span-8" aria-labelledby="group-title">
           <div className="card flex flex-col gap-3 p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 id="group-title" className="font-headline text-lg font-extrabold" data-testid="group-title">{group.title}</h2>
