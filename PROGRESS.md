@@ -10,6 +10,19 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.11.1** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Sửa lỗi đăng nhập trên máy chậm (23/12/2026)
+- Đã tái hiện lỗi: nếu bấm "Đăng nhập" trước khi JS tải xong, trình duyệt gửi `GET /login?identifier=…&password=…`, tức là mật khẩu hiện lên URL.
+- Đã sửa trong form đăng nhập và form đăng ký:
+  - nút gửi bị khóa cho đến khi JS sẵn sàng;
+  - form dùng `method="post"`;
+  - chữ đã gõ sớm vẫn được giữ.
+- Kiểm thử chạy thật:
+  - lint, typecheck: đạt;
+  - 407 unit/integration: đạt;
+  - 117 E2E (desktop và mobile-390, Chromium): đạt;
+  - E2E mới `login-hydration` hỏng trên code cũ, đạt trên code đã sửa.
+- Chưa chạy được trên máy này: WebKit và Firefox. Phần này chờ CI.
+
 ## v0.11.1 – Rà soát chất lượng (21/12/2026)
 - **Đã làm:**
   - sửa 1 lỗi P0, 3 lỗi P1, 3 lỗi P2 và 1 mục P3 (xem docs/AUDIT-v0.11.1.md);
