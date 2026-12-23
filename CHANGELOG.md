@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Đề HSG 9: 2 bộ thử biên soạn lại và công cụ tách đề từ HTML
+- **`content/hsg9/`:** 2 bộ đề thử, biên soạn lại theo dạng đề tham khảo của nhà trường, không chứa văn bản gốc:
+  - HSG9-NP01, ngữ pháp & từ vựng, 40 câu;
+  - HSG9-DH01, đọc hiểu, 3 bài đọc viết mới, 24 câu.
+
+  Mỗi câu có đáp án, giải thích, lý do đúng, lý do sai của từng phương án, ngữ pháp và từ vựng. Đã kiểm tra: đúng khuôn nhập, không trùng với đề đang có, không trùng nguyên văn với file gốc (độ giống cao nhất 0,69, chỉ do cùng điểm ngữ pháp).
+- **`npm run exam:extract`:** tách ngân hàng câu hỏi từ file HTML gốc. Chỉ đọc JSON, không chạy mã trong file. Kết quả ghi vào `content/raw/` (gitignore) và có thống kê câu trùng. Công cụ tự đánh số lại các chỗ trống "(56)" bị lặp trong file gốc.
+- **Kiểm thử:** 3 ca unit cho công cụ tách đề.
+- **Chưa nhập vào CSDL production.** Chờ giáo viên duyệt nội dung và chủ dự án đồng ý.
+
 ## [Chưa phát hành] – Sửa thông báo "Đã duyệt" ở trang Đề đầu vào
 - Sau khi giáo viên bấm Duyệt, câu vừa duyệt rời khỏi danh sách "Chờ duyệt", kéo theo cả dòng thông báo trong thẻ câu hỏi. Lỗi này làm giáo viên không thấy xác nhận, và làm một kiểm thử E2E chập chờn (khoảng 1/4 lần chạy, lần đầu đỏ trên main sau PR #10).
 - Thông báo giờ hiện ở đầu trang (`BankFlash`), nằm ngoài danh sách, nên giữ được sau khi trang làm mới. Kiểm thử đã chạy lặp 10 lần, đều đạt.

@@ -1,0 +1,491 @@
+{
+  "code": "HSG9-NP01",
+  "title": "HSG lớp 9 – Ngữ pháp & từ vựng (Bộ 1)",
+  "grade": 9,
+  "difficulty": "VAN_DUNG",
+  "durationMinutes": 40,
+  "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và phương án đã được viết lại; chờ giáo viên duyệt.",
+  "groups": [
+    {
+      "part": "LANGUAGE",
+      "title": "Part 1. Choose the best answer",
+      "instructions": "Chọn phương án đúng nhất (A, B, C hoặc D) để hoàn thành mỗi câu.",
+      "questions": [
+        {
+          "section": "Ngữ pháp", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U1",
+          "prompt": "My grandfather had his old bicycle ___ at the shop near the market last weekend.",
+          "options": ["repaired", "repairing", "to repair", "repair"],
+          "correctIndex": 0,
+          "explanationVi": "Cấu trúc nhờ/thuê người khác làm việc gì: have + vật + V3/ed. Chiếc xe đạp được sửa (bị động) nên dùng repaired.",
+          "whyCorrect": "Chủ ngữ (ông tôi) không tự sửa xe mà nhờ thợ sửa. Với vật làm tân ngữ, ta dùng have + something + V3: had his bicycle repaired.",
+          "wrongOptions": [
+            { "index": 1, "why": "have + vật + V-ing diễn tả để vật ở trạng thái đang diễn ra một hành động; xe đạp không thể tự “đang sửa”." },
+            { "index": 2, "why": "Không có cấu trúc have + tân ngữ + to V với nghĩa nhờ làm." },
+            { "index": 3, "why": "have + NGƯỜI + V nguyên mẫu (have the mechanic repair it). Ở đây tân ngữ là vật nên không dùng V nguyên mẫu." }
+          ],
+          "grammar": ["Thể truyền khiến chủ động: have + somebody + V (have the mechanic repair it).", "Thể truyền khiến bị động: have/get + something + V3/ed (have the bicycle repaired)."],
+          "vocabulary": [{ "term": "repair", "meaningVi": "sửa chữa" }]
+        },
+        {
+          "section": "Ngữ pháp", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U2",
+          "prompt": "Nobody in the class finished the test early, ___?",
+          "options": ["didn't they", "did they", "was it", "do they"],
+          "correctIndex": 1,
+          "explanationVi": "Nobody mang nghĩa phủ định nên câu hỏi đuôi ở thể khẳng định; nobody được thay bằng they; finished là quá khứ đơn → did they.",
+          "whyCorrect": "Ba bước: (1) mệnh đề chính đã phủ định (nobody) → đuôi khẳng định; (2) đại từ thay cho nobody/everybody là they; (3) động từ chính ở quá khứ đơn → trợ động từ did.",
+          "wrongOptions": [
+            { "index": 0, "why": "Đuôi phủ định chỉ dùng khi mệnh đề chính khẳng định. Nobody đã mang nghĩa phủ định." },
+            { "index": 2, "why": "Sai trợ động từ (finished không đi với was) và sai đại từ (nobody không thay bằng it)." },
+            { "index": 3, "why": "Sai thì: finished là quá khứ nên phải dùng did, không dùng do." }
+          ],
+          "grammar": ["Câu hỏi đuôi: mệnh đề chính phủ định → đuôi khẳng định và ngược lại.", "nobody, no one, nothing, never, hardly… mang nghĩa phủ định.", "Đại từ thay thế: nobody/everybody/somebody → they; nothing/everything → it."]
+        },
+        {
+          "section": "Ngữ pháp", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U3",
+          "prompt": "No sooner had the guests arrived ___ the lights suddenly went out.",
+          "options": ["when", "then", "than", "as"],
+          "correctIndex": 2,
+          "explanationVi": "Cấu trúc cố định: No sooner + had + S + V3 + than + S + V (quá khứ đơn) = vừa mới… thì…",
+          "whyCorrect": "No sooner là dạng so sánh (sooner) nên luôn đi với than. Hai hành động nối tiếp nhau rất nhanh trong quá khứ.",
+          "wrongOptions": [
+            { "index": 0, "why": "when đi với Hardly/Scarcely (Hardly had… when…), không đi với No sooner." },
+            { "index": 1, "why": "then là trạng từ “sau đó”, không phải từ nối bắt buộc của cấu trúc này." },
+            { "index": 3, "why": "as không tạo thành cấu trúc với No sooner." }
+          ],
+          "grammar": ["No sooner had + S + V3 + than + S + V2.", "Hardly/Scarcely had + S + V3 + when + S + V2.", "Đảo ngữ: trợ động từ had đứng trước chủ ngữ khi No sooner/Hardly đứng đầu câu."]
+        },
+        {
+          "section": "Cụm động từ", "skill": "Vocabulary", "type": "MCQ", "curriculumRef": "G9-U4",
+          "prompt": "We had to stop the game early because the younger players had run ___ of energy.",
+          "options": ["off", "out", "up", "down"],
+          "correctIndex": 1,
+          "explanationVi": "run out of something = dùng hết, cạn kiệt cái gì.",
+          "whyCorrect": "Các cầu thủ nhỏ tuổi đã kiệt sức (hết năng lượng) nên phải dừng trận: run out of energy.",
+          "wrongOptions": [
+            { "index": 0, "why": "run off = bỏ chạy, chạy đi; không đi với of energy." },
+            { "index": 2, "why": "run up = tích lũy (nợ, hóa đơn) hoặc chạy lên; không mang nghĩa cạn kiệt." },
+            { "index": 3, "why": "run down = chê bai, làm cạn pin dần (the battery ran down), nhưng không dùng run down of." }
+          ],
+          "vocabulary": [{ "term": "run out of", "meaningVi": "dùng hết, cạn" }, { "term": "energy", "meaningVi": "năng lượng, sức lực" }]
+        },
+        {
+          "section": "Danh động từ", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U2",
+          "prompt": "The school has postponed ___ the sports day because of the heavy rain.",
+          "options": ["hold", "to hold", "holding", "held"],
+          "correctIndex": 2,
+          "explanationVi": "postpone + V-ing = hoãn làm việc gì.",
+          "whyCorrect": "postpone thuộc nhóm động từ theo sau là danh động từ (V-ing), giống delay, avoid, consider, enjoy.",
+          "wrongOptions": [
+            { "index": 0, "why": "Sau postpone không dùng động từ nguyên mẫu không to." },
+            { "index": 1, "why": "postpone không đi với to V (khác với decide to, plan to)." },
+            { "index": 3, "why": "held là V2/V3, không đứng làm tân ngữ cho postpone." }
+          ],
+          "grammar": ["Động từ + V-ing: postpone, delay, avoid, consider, deny, enjoy, finish, mind, practise, suggest."],
+          "vocabulary": [{ "term": "postpone", "meaningVi": "hoãn lại" }]
+        },
+        {
+          "section": "Ngữ pháp", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U5",
+          "prompt": "It's high time the city ___ something about the traffic jams near the school gate.",
+          "options": ["does", "did", "has done", "will do"],
+          "correctIndex": 1,
+          "explanationVi": "It's (high) time + S + V2 (quá khứ đơn) = đã đến lúc ai phải làm gì (lẽ ra nên làm rồi).",
+          "whyCorrect": "Sau It's high time + chủ ngữ, động từ chia ở quá khứ đơn dù nghĩa là hiện tại – đây là dạng giả định.",
+          "wrongOptions": [
+            { "index": 0, "why": "Hiện tại đơn không dùng sau It's high time + S." },
+            { "index": 2, "why": "Hiện tại hoàn thành không dùng trong cấu trúc này." },
+            { "index": 3, "why": "Tương lai đơn không dùng sau It's high time + S." }
+          ],
+          "grammar": ["It's (high/about) time + S + V2 = đã đến lúc… (hơi muộn).", "It's time + (for somebody) + to V = đến lúc làm gì."]
+        },
+        {
+          "section": "Danh động từ", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U2",
+          "prompt": "All the students are looking forward to ___ the science museum next Friday.",
+          "options": ["visit", "visiting", "visited", "have visited"],
+          "correctIndex": 1,
+          "explanationVi": "look forward to + V-ing: to ở đây là giới từ nên theo sau là danh động từ.",
+          "whyCorrect": "to trong look forward to là giới từ, không phải to của động từ nguyên mẫu; sau giới từ dùng V-ing.",
+          "wrongOptions": [
+            { "index": 0, "why": "Lỗi thường gặp: coi to là to-infinitive rồi dùng V nguyên mẫu." },
+            { "index": 2, "why": "visited là V2/V3, không đứng sau giới từ." },
+            { "index": 3, "why": "have visited là dạng thì, không đứng sau giới từ." }
+          ],
+          "grammar": ["Các cụm có to là giới từ: look forward to, be used to, object to, be committed to → + V-ing."],
+          "vocabulary": [{ "term": "look forward to", "meaningVi": "mong đợi, háo hức chờ" }]
+        },
+        {
+          "section": "Cụm động từ", "skill": "Vocabulary", "type": "MCQ", "curriculumRef": "G9-U4",
+          "prompt": "After a long discussion, Minh ___ up with a brilliant idea for the class poster.",
+          "options": ["came", "got", "brought", "went"],
+          "correctIndex": 0,
+          "explanationVi": "come up with = nghĩ ra, nảy ra (ý tưởng, giải pháp).",
+          "whyCorrect": "Minh nghĩ ra một ý tưởng hay → came up with a brilliant idea.",
+          "wrongOptions": [
+            { "index": 1, "why": "get up with không phải cụm động từ có nghĩa; get up = thức dậy, đứng dậy." },
+            { "index": 2, "why": "bring up = nuôi nấng, nêu ra (vấn đề); không đi với with để chỉ nghĩ ra ý tưởng." },
+            { "index": 3, "why": "go up = tăng lên, đi lên; không đi với with an idea." }
+          ],
+          "vocabulary": [{ "term": "come up with", "meaningVi": "nghĩ ra" }, { "term": "brilliant", "meaningVi": "xuất sắc, rất hay" }]
+        },
+        {
+          "section": "Hòa hợp chủ ngữ – động từ", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U6",
+          "prompt": "Neither the teacher nor the students ___ in the classroom at the moment.",
+          "options": ["is", "are", "was", "has"],
+          "correctIndex": 1,
+          "explanationVi": "Với neither… nor…, động từ hòa hợp với chủ ngữ gần nhất (the students – số nhiều); at the moment → hiện tại → are.",
+          "whyCorrect": "Quy tắc chủ ngữ gần: Neither A nor B + V chia theo B. B = the students (số nhiều), thời gian hiện tại → are.",
+          "wrongOptions": [
+            { "index": 0, "why": "is chia theo the teacher, nhưng động từ phải hòa hợp với chủ ngữ gần nhất là the students." },
+            { "index": 2, "why": "was là quá khứ, mâu thuẫn với at the moment, lại là số ít." },
+            { "index": 3, "why": "has không đi trực tiếp với cụm giới từ in the classroom (cần be)." }
+          ],
+          "grammar": ["Either A or B / Neither A nor B / Not only A but also B → động từ chia theo B.", "Both A and B → động từ số nhiều."]
+        },
+        {
+          "section": "Mệnh đề quan hệ rút gọn", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U7",
+          "prompt": "The bus ___ our village to the city centre leaves every hour.",
+          "options": ["connecting", "connects", "connected", "to connecting"],
+          "correctIndex": 0,
+          "explanationVi": "Rút gọn mệnh đề quan hệ chủ động: The bus which connects… → The bus connecting…",
+          "whyCorrect": "Câu đã có động từ chính leaves. Cụm bổ nghĩa cho the bus mang nghĩa chủ động (xe buýt nối làng với trung tâm) nên dùng V-ing.",
+          "wrongOptions": [
+            { "index": 1, "why": "connects là động từ chia; câu sẽ có hai động từ chính (connects… leaves) mà không có từ nối." },
+            { "index": 2, "why": "V3 dùng khi rút gọn mệnh đề bị động; xe buýt chủ động nối các nơi, không “bị nối”." },
+            { "index": 3, "why": "to connecting sai cấu trúc; nếu dùng to-V thì phải là to connect và mang nghĩa khác." }
+          ],
+          "grammar": ["Rút gọn mệnh đề quan hệ: chủ động → V-ing; bị động → V3/ed; sau the first/the only/so sánh nhất → to V."],
+          "vocabulary": [{ "term": "connect", "meaningVi": "nối, kết nối" }]
+        },
+        {
+          "section": "So sánh", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U8",
+          "prompt": "The harder you train, ___ your results will be.",
+          "options": ["the best", "better", "the better", "the most good"],
+          "correctIndex": 2,
+          "explanationVi": "So sánh kép: The + so sánh hơn…, the + so sánh hơn… = càng… càng…",
+          "whyCorrect": "Vế đầu là The harder (so sánh hơn có the) nên vế sau cũng phải là the + so sánh hơn: the better.",
+          "wrongOptions": [
+            { "index": 0, "why": "the best là so sánh nhất; cấu trúc càng… càng… dùng so sánh hơn." },
+            { "index": 1, "why": "Thiếu the ở đầu vế thứ hai của so sánh kép." },
+            { "index": 3, "why": "good không có dạng the most good; so sánh hơn của good là better." }
+          ],
+          "grammar": ["The + comparative + S + V, the + comparative + S + V.", "good/well → better → the best."]
+        },
+        {
+          "section": "Câu điều kiện", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U9",
+          "prompt": "If she had taken the earlier train, she ___ here now.",
+          "options": ["would be", "would have been", "will be", "had been"],
+          "correctIndex": 0,
+          "explanationVi": "Câu điều kiện hỗn hợp: giả thiết trái với quá khứ (had taken), kết quả trái với hiện tại (now) → would + V.",
+          "whyCorrect": "Vế if thuộc loại 3 (quá khứ) nhưng mốc thời gian của kết quả là now, nên vế chính dùng would + V nguyên mẫu.",
+          "wrongOptions": [
+            { "index": 1, "why": "would have been là kết quả trong quá khứ (loại 3), mâu thuẫn với now." },
+            { "index": 2, "why": "will be dùng cho điều kiện có thật (loại 1)." },
+            { "index": 3, "why": "had been không đứng ở mệnh đề kết quả của câu điều kiện." }
+          ],
+          "grammar": ["Hỗn hợp (quá khứ → hiện tại): If + S + had V3, S + would + V (now).", "Loại 3: If + S + had V3, S + would have V3."]
+        },
+        {
+          "section": "Cụm động từ", "skill": "Vocabulary", "type": "MCQ", "curriculumRef": "G9-U4",
+          "prompt": "I don't know how she puts ___ with such a noisy neighbour every night.",
+          "options": ["up", "off", "on", "down"],
+          "correctIndex": 0,
+          "explanationVi": "put up with = chịu đựng.",
+          "whyCorrect": "Ngữ cảnh: người hàng xóm ồn ào mỗi tối → chịu đựng: puts up with.",
+          "wrongOptions": [
+            { "index": 1, "why": "put off = trì hoãn; không đi với with." },
+            { "index": 2, "why": "put on = mặc vào, tăng (cân); không mang nghĩa chịu đựng." },
+            { "index": 3, "why": "put down = đặt xuống, ghi chép; không đi với with để chỉ chịu đựng." }
+          ],
+          "vocabulary": [{ "term": "put up with", "meaningVi": "chịu đựng", "note": "đồng nghĩa: tolerate, stand" }, { "term": "noisy", "meaningVi": "ồn ào" }]
+        },
+        {
+          "section": "Thì động từ", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U1",
+          "prompt": "By the end of this year, my brother ___ English for five years.",
+          "options": ["has studied", "will have studied", "studies", "is studying"],
+          "correctIndex": 1,
+          "explanationVi": "By + mốc tương lai + for + khoảng thời gian → tương lai hoàn thành (will have V3).",
+          "whyCorrect": "Hành động kéo dài và hoàn tất tính đến một mốc trong tương lai (cuối năm nay) → will have studied.",
+          "wrongOptions": [
+            { "index": 0, "why": "Hiện tại hoàn thành tính đến bây giờ, không đến mốc tương lai by the end of this year." },
+            { "index": 2, "why": "Hiện tại đơn không diễn tả khoảng thời gian tính đến mốc tương lai." },
+            { "index": 3, "why": "Hiện tại tiếp diễn chỉ việc đang diễn ra lúc nói, không đi với by + mốc tương lai." }
+          ],
+          "grammar": ["Tương lai hoàn thành: S + will have + V3; dấu hiệu: by + mốc tương lai, by the time + hiện tại đơn."]
+        },
+        {
+          "section": "Đảo ngữ", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U3",
+          "prompt": "Only after the teacher explained the rule a second time ___ it.",
+          "options": ["we understood", "did we understand", "had we understand", "we did understand"],
+          "correctIndex": 1,
+          "explanationVi": "Only after + mệnh đề đứng đầu câu → đảo ngữ ở mệnh đề chính: trợ động từ + S + V.",
+          "whyCorrect": "Khi Only after… đứng đầu câu, mệnh đề chính phải đảo trợ động từ lên trước chủ ngữ; quá khứ đơn → did we understand.",
+          "wrongOptions": [
+            { "index": 0, "why": "Không đảo ngữ – sai sau Only after đầu câu." },
+            { "index": 2, "why": "had phải đi với V3 (understood), không đi với understand." },
+            { "index": 3, "why": "Trật tự S + did + V là câu nhấn mạnh, không phải đảo ngữ." }
+          ],
+          "grammar": ["Only after/Only when/Not until + mệnh đề, + trợ động từ + S + V.", "Only then/Only in this way + trợ động từ + S + V."]
+        },
+        {
+          "section": "Động từ khuyết thiếu", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U5",
+          "prompt": "You ___ an umbrella. It didn't rain at all.",
+          "options": ["mustn't bring", "needn't have brought", "can't bring", "needn't bring"],
+          "correctIndex": 1,
+          "explanationVi": "needn't have + V3 = lẽ ra không cần làm (nhưng đã làm rồi).",
+          "whyCorrect": "Người nghe đã mang ô, nhưng trời không mưa → việc mang ô hóa ra không cần thiết: needn't have brought.",
+          "wrongOptions": [
+            { "index": 0, "why": "mustn't = cấm, không được phép; không hợp ngữ cảnh." },
+            { "index": 2, "why": "can't = không thể; không diễn tả việc làm thừa trong quá khứ." },
+            { "index": 3, "why": "needn't bring nói về hiện tại/tương lai; việc mang ô đã xảy ra." }
+          ],
+          "grammar": ["needn't have V3: đã làm nhưng không cần.", "didn't need to V: không cần nên (thường) đã không làm.", "should have V3: lẽ ra nên làm (nhưng không làm)."]
+        },
+        {
+          "section": "Mệnh đề quan hệ rút gọn", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U7",
+          "prompt": "The paintings ___ by students from our school will be shown at the town festival.",
+          "options": ["drawn", "drawing", "drew", "draw"],
+          "correctIndex": 0,
+          "explanationVi": "Rút gọn mệnh đề quan hệ bị động: The paintings which were drawn… → The paintings drawn…",
+          "whyCorrect": "Bức tranh được vẽ (bị động, có by students) → dùng V3: drawn.",
+          "wrongOptions": [
+            { "index": 1, "why": "V-ing dùng cho nghĩa chủ động; tranh không tự vẽ." },
+            { "index": 2, "why": "drew là động từ chia ở quá khứ, sẽ tạo thêm một động từ chính." },
+            { "index": 3, "why": "draw nguyên mẫu không dùng để rút gọn mệnh đề quan hệ ở đây." }
+          ],
+          "grammar": ["Rút gọn bị động: N + V3 (+ by…).", "draw – drew – drawn."]
+        },
+        {
+          "section": "Động từ + to V / V-ing", "skill": "Grammar", "type": "MCQ", "curriculumRef": "G9-U2",
+          "prompt": "We regret ___ you that the museum will be closed on Monday.",
+          "options": ["informing", "to inform", "inform", "informed"],
+          "correctIndex": 1,
+          "explanationVi": "regret to V = lấy làm tiếc phải (thông báo điều không vui) – dùng trong thông báo trang trọng.",
+          "whyCorrect": "Đây là lời thông báo việc sẽ xảy ra (bảo tàng đóng cửa) → regret to inform.",
+          "wrongOptions": [
+            { "index": 0, "why": "regret + V-ing = hối tiếc vì đã làm gì trong quá khứ; không phải lời thông báo." },
+            { "index": 2, "why": "Sau regret không dùng V nguyên mẫu không to." },
+            { "index": 3, "why": "informed là V2/V3, không làm tân ngữ cho regret." }
+          ],
+          "grammar": ["regret to V: tiếc phải làm (thông báo); regret V-ing: hối tiếc đã làm.", "Tương tự: remember/forget/stop + to V khác nghĩa với + V-ing."]
+        },
+        {
+          "section": "Kết hợp từ", "skill": "Vocabulary", "type": "MCQ", "curriculumRef": "G9-U6",
+          "prompt": "New photographs have ___ doubt on the old story about the stone bridge.",
+          "options": ["thrown away", "made", "cast", "put up"],
+          "correctIndex": 2,
+          "explanationVi": "cast doubt on something = làm dấy lên nghi ngờ về điều gì (cụm cố định).",
+          "whyCorrect": "Ảnh mới khiến câu chuyện cũ trở nên đáng ngờ → have cast doubt on (cast – cast – cast).",
+          "wrongOptions": [
+            { "index": 0, "why": "throw away = vứt bỏ; không kết hợp với doubt." },
+            { "index": 1, "why": "Không có cụm make doubt on trong tiếng Anh." },
+            { "index": 3, "why": "put up = dựng lên, cho ở nhờ; không kết hợp với doubt." }
+          ],
+          "vocabulary": [{ "term": "cast doubt on", "meaningVi": "gây nghi ngờ về" }, { "term": "evidence", "meaningVi": "bằng chứng" }]
+        },
+        {
+          "section": "Cụm động từ", "skill": "Vocabulary", "type": "MCQ", "curriculumRef": "G9-U4",
+          "prompt": "The school trip to the waterfall was called ___ because the river was too high.",
+          "options": ["up", "off", "for", "in"],
+          "correctIndex": 1,
+          "explanationVi": "call off = hủy bỏ (sự kiện, kế hoạch).",
+          "whyCorrect": "Nước sông dâng cao nên chuyến đi bị hủy: was called off.",
+          "wrongOptions": [
+            { "index": 0, "why": "call up = gọi điện, gọi nhập ngũ; không mang nghĩa hủy." },
+            { "index": 2, "why": "call for = đòi hỏi, cần đến; không hợp ngữ cảnh." },
+            { "index": 3, "why": "call in = ghé qua, mời (chuyên gia) đến; không mang nghĩa hủy." }
+          ],
+          "vocabulary": [{ "term": "call off", "meaningVi": "hủy bỏ", "note": "đồng nghĩa: cancel" }, { "term": "waterfall", "meaningVi": "thác nước" }]
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Part 2. Word form",
+      "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+      "questions": [
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "The new library is very ___ for students who live far from town. (USE)",
+          "accepted": ["useful"],
+          "explanationVi": "Sau very cần một tính từ: use → useful (hữu ích).",
+          "whyCorrect": "be + very + tính từ. Hậu tố -ful tạo tính từ chỉ “có nhiều…”; useful chỉ có một chữ l.",
+          "grammar": ["Hậu tố tạo tính từ: -ful, -less, -able, -ive, -ous, -al."],
+          "vocabulary": [{ "term": "useful", "meaningVi": "hữu ích", "note": "trái nghĩa: useless" }]
+        },
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "Nobody was surprised by the result; it was completely ___. (PREDICT)",
+          "accepted": ["predictable"],
+          "explanationVi": "Sau completely cần tính từ: predict → predictable (có thể đoán trước).",
+          "whyCorrect": "Ngữ cảnh “không ai ngạc nhiên” → kết quả có thể đoán trước. Hậu tố -able = có thể.",
+          "vocabulary": [{ "term": "predictable", "meaningVi": "có thể đoán trước", "note": "trái nghĩa: unpredictable" }]
+        },
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "Please tell the head teacher about the ___ of the guests as soon as they reach the gate. (ARRIVE)",
+          "accepted": ["arrival"],
+          "explanationVi": "Sau the và trước of cần danh từ: arrive → arrival (sự đến).",
+          "whyCorrect": "Cấu trúc the + N + of. Danh từ của arrive là arrival (hậu tố -al).",
+          "grammar": ["Hậu tố -al tạo danh từ từ động từ: arrive → arrival, refuse → refusal, approve → approval."]
+        },
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "She translated the letter ___, without a single mistake. (ACCURATE)",
+          "accepted": ["accurately"],
+          "explanationVi": "Bổ nghĩa cho động từ translated cần trạng từ: accurate → accurately.",
+          "whyCorrect": "Tính từ + -ly → trạng từ chỉ cách thức, đứng sau tân ngữ the letter.",
+          "vocabulary": [{ "term": "accurately", "meaningVi": "một cách chính xác" }]
+        },
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "The audience listened in complete ___ while she sang. (SILENT)",
+          "accepted": ["silence"],
+          "explanationVi": "Sau tính từ complete cần danh từ: silent → silence (sự im lặng).",
+          "whyCorrect": "in + (adj) + N: in complete silence = trong im lặng hoàn toàn.",
+          "vocabulary": [{ "term": "in silence", "meaningVi": "trong im lặng" }]
+        },
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "The landslide made the mountain road ___ for several days. (PASS)",
+          "accepted": ["impassable"],
+          "explanationVi": "make + O + tính từ; sạt lở khiến đường không đi qua được → impassable (im- + pass + -able).",
+          "whyCorrect": "Cần tính từ mang nghĩa phủ định hợp ngữ cảnh: tiền tố im- (không) + hậu tố -able (có thể).",
+          "grammar": ["make + O + adj: khiến ai/cái gì trở nên…", "Tiền tố phủ định: un-, in-, im- (trước p, b, m), il- (trước l), ir- (trước r)."],
+          "vocabulary": [{ "term": "landslide", "meaningVi": "sạt lở đất" }, { "term": "impassable", "meaningVi": "không thể đi qua" }]
+        },
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "Their ___ began when they sat next to each other in Grade 6. (FRIEND)",
+          "accepted": ["friendship"],
+          "explanationVi": "Sau tính từ sở hữu Their cần danh từ chỉ mối quan hệ: friend → friendship (tình bạn).",
+          "whyCorrect": "Hậu tố -ship tạo danh từ chỉ mối quan hệ/trạng thái; tình bạn mới “bắt đầu” được.",
+          "vocabulary": [{ "term": "friendship", "meaningVi": "tình bạn" }]
+        },
+        {
+          "section": "Cấu tạo từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U3",
+          "prompt": "My father wants a more ___ motorbike that does not use much petrol. (ECONOMY)",
+          "accepted": ["economical"],
+          "explanationVi": "Cần tính từ nghĩa “tiết kiệm”: economy → economical.",
+          "whyCorrect": "Phân biệt economical (tiết kiệm, ít tốn) với economic (thuộc về kinh tế). Ngữ cảnh ít tốn xăng → economical.",
+          "vocabulary": [{ "term": "economical", "meaningVi": "tiết kiệm" }, { "term": "economic", "meaningVi": "thuộc về kinh tế", "note": "dễ nhầm" }]
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Part 3. Correct the word in brackets",
+      "instructions": "Mỗi câu có một từ/cụm từ trong ngoặc vuông bị sai. Viết dạng đúng.",
+      "questions": [
+        {
+          "section": "Sửa lỗi", "skill": "Grammar", "type": "TEXT", "curriculumRef": "G9-U8",
+          "prompt": "Of all the students in my class, Lan is the [more] hard-working.",
+          "accepted": ["most"],
+          "explanationVi": "So sánh một người với cả nhóm (of all the students) → so sánh nhất: the most hard-working.",
+          "whyCorrect": "Tính từ dài (hard-working) dùng the most; có of all… là dấu hiệu so sánh nhất.",
+          "grammar": ["So sánh nhất: the + adj-est / the most + adj dài (+ of/in…)."]
+        },
+        {
+          "section": "Sửa lỗi", "skill": "Grammar", "type": "TEXT", "curriculumRef": "G9-U6",
+          "prompt": "Neither of my brothers [are] interested in football. (formal English)",
+          "accepted": ["is"],
+          "explanationVi": "Trong văn phong trang trọng, neither of + danh từ số nhiều đi với động từ số ít → is.",
+          "whyCorrect": "Chủ ngữ thật là neither (không ai trong hai người) → số ít.",
+          "grammar": ["neither of / either of / each of + N số nhiều + V số ít (trang trọng)."]
+        },
+        {
+          "section": "Sửa lỗi", "skill": "Grammar", "type": "TEXT", "curriculumRef": "G9-U2",
+          "prompt": "My teacher suggested [to read] the story twice before answering the questions.",
+          "accepted": ["reading"],
+          "explanationVi": "suggest + V-ing (không dùng suggest to V).",
+          "whyCorrect": "suggest đi với V-ing hoặc mệnh đề that + S + (should) V.",
+          "grammar": ["suggest + V-ing / suggest that + S + (should) + V."]
+        },
+        {
+          "section": "Sửa lỗi", "skill": "Grammar", "type": "TEXT", "curriculumRef": "G9-U1",
+          "prompt": "We have known each other [since] three years.",
+          "accepted": ["for"],
+          "explanationVi": "Trước khoảng thời gian (three years) dùng for; since đi với mốc thời gian.",
+          "whyCorrect": "three years là khoảng thời gian → for three years.",
+          "grammar": ["for + khoảng thời gian (for two weeks); since + mốc (since 2020, since Monday)."]
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Part 4. Prepositions",
+      "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
+      "questions": [
+        {
+          "section": "Giới từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U4",
+          "prompt": "The whole class congratulated Hoa ___ passing the provincial exam.",
+          "accepted": ["on"],
+          "explanationVi": "congratulate somebody on (doing) something = chúc mừng ai về việc gì.",
+          "whyCorrect": "Cụm cố định congratulate + người + on + V-ing/N.",
+          "vocabulary": [{ "term": "congratulate somebody on", "meaningVi": "chúc mừng ai về" }]
+        },
+        {
+          "section": "Giới từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U4",
+          "prompt": "The shop owner accused the boy ___ breaking the window.",
+          "accepted": ["of"],
+          "explanationVi": "accuse somebody of (doing) something = buộc tội ai về việc gì.",
+          "whyCorrect": "Cụm cố định accuse + người + of + V-ing.",
+          "vocabulary": [{ "term": "accuse somebody of", "meaningVi": "buộc tội ai" }]
+        },
+        {
+          "section": "Giới từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U4",
+          "prompt": "The line of trees protects the village ___ strong winds.",
+          "accepted": ["from", "against"],
+          "explanationVi": "protect somebody/something from/against something = bảo vệ khỏi.",
+          "whyCorrect": "Cả from và against đều đúng sau protect.",
+          "vocabulary": [{ "term": "protect … from/against", "meaningVi": "bảo vệ khỏi" }]
+        },
+        {
+          "section": "Giới từ", "skill": "Vocabulary", "type": "TEXT", "curriculumRef": "G9-U4",
+          "prompt": "My younger sister is very keen ___ drawing.",
+          "accepted": ["on"],
+          "explanationVi": "be keen on (doing) something = say mê, thích làm gì.",
+          "whyCorrect": "Tính từ keen đi với giới từ on.",
+          "vocabulary": [{ "term": "be keen on", "meaningVi": "say mê, rất thích" }]
+        }
+      ]
+    },
+    {
+      "part": "WRITING",
+      "title": "Part 5. Sentence transformation",
+      "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
+      "questions": [
+        {
+          "section": "Viết lại câu", "skill": "Writing", "type": "TEXT", "curriculumRef": "G9-U6",
+          "prompt": "People built this temple in the 18th century. → This temple ___ in the 18th century.",
+          "accepted": ["was built"],
+          "explanationVi": "Chuyển sang bị động quá khứ đơn: was/were + V3. Temple số ít → was built.",
+          "whyCorrect": "Tân ngữ this temple lên làm chủ ngữ; built là quá khứ đơn → was built.",
+          "grammar": ["Bị động quá khứ đơn: S + was/were + V3 (+ by O)."]
+        },
+        {
+          "section": "Viết lại câu", "skill": "Writing", "type": "TEXT", "curriculumRef": "G9-U1",
+          "prompt": "He started learning the guitar three years ago and he still plays it. → He ___ the guitar for three years.",
+          "accepted": ["has learned", "has learnt", "has been learning", "has played", "has been playing"],
+          "explanationVi": "Hành động bắt đầu trong quá khứ và còn tiếp diễn → hiện tại hoàn thành (tiếp diễn) + for + khoảng thời gian.",
+          "whyCorrect": "started… ago + still → nối quá khứ với hiện tại: has learned / has been learning (hoặc has played).",
+          "grammar": ["S + started V-ing + time ago → S + has/have V3 / been V-ing + for + time."]
+        },
+        {
+          "section": "Viết lại câu", "skill": "Writing", "type": "TEXT", "curriculumRef": "G9-U2",
+          "prompt": "It took us an hour to clean the classroom. → We spent an hour ___ the classroom.",
+          "accepted": ["cleaning"],
+          "explanationVi": "It takes somebody + time + to V = S + spend + time + V-ing.",
+          "whyCorrect": "Sau spend + thời gian dùng V-ing.",
+          "grammar": ["It took + O + time + to V ⇔ S + spent + time + V-ing."]
+        },
+        {
+          "section": "Viết lại câu", "skill": "Writing", "type": "TEXT", "curriculumRef": "G9-U5",
+          "prompt": "I'm sorry I didn't listen to my mother. → I wish I ___ to my mother.",
+          "accepted": ["had listened"],
+          "explanationVi": "Ước điều trái với quá khứ: wish + S + had + V3.",
+          "whyCorrect": "Hối tiếc về việc đã không làm trong quá khứ → I wish I had listened.",
+          "grammar": ["wish + quá khứ đơn: trái hiện tại; wish + had V3: trái quá khứ; wish + would V: mong điều khác đi trong tương lai."]
+        }
+      ]
+    }
+  ]
+}

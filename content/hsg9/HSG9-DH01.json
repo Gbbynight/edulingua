@@ -1,0 +1,369 @@
+{
+  "code": "HSG9-DH01",
+  "title": "HSG lớp 9 – Đọc hiểu (Bộ 1)",
+  "grade": 9,
+  "difficulty": "VAN_DUNG",
+  "durationMinutes": 35,
+  "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Bài đọc và câu hỏi được viết mới theo cùng dạng bài; chờ giáo viên duyệt.",
+  "groups": [
+    {
+      "part": "READING",
+      "title": "Passage 1. The seed library",
+      "instructions": "Đọc đoạn văn và chọn phương án đúng nhất cho mỗi câu hỏi.",
+      "passage": "Last spring, the students of Class 9B started a seed library to help local families grow vegetables without buying new seeds every season. In the first month, villagers brought in 60 packets. Most of them could be shared straight away, but 12 packets had become damp, so the students dried them in the sun and tested them. All but 4 of the tested packets grew well and were added to the shelves in May.\n\nAt first the library was kept in the school office. It was close to the gate, but the office was only open during lessons, so many farmers could not visit after work. In June the class moved the shelves to the community house, which stays open until eight in the evening.\n\nA local farmers' club then offered the class fifty cloth bags on one condition: the students had to run a free planting workshop for younger children. They agreed and held the workshop in July.\n\nAt the end of the summer, the visitors' book had twice as many signatures as in the first month. A teacher pointed out, however, that some families had signed every time they came. From September, each family was given a card with its own number, so the class could see how many different households were really using the library.",
+      "questions": [
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "What was the main purpose of the seed library?",
+          "options": ["To earn money for the class", "To help families avoid buying seeds every season", "To sell vegetables at the market", "To train students to become farmers"],
+          "correctIndex": 1,
+          "explanationVi": "Câu đầu tiên nêu mục đích: to help local families grow vegetables without buying new seeds every season.",
+          "whyCorrect": "“without buying new seeds every season” được diễn đạt lại thành “avoid buying seeds every season”. Câu hỏi về mục đích chính thường có đáp án ở câu mở đầu.",
+          "wrongOptions": [
+            { "index": 0, "why": "Bài không nhắc đến việc kiếm tiền; hạt giống được chia sẻ miễn phí." },
+            { "index": 2, "why": "Bài nói về trồng rau, không nói về bán rau ở chợ." },
+            { "index": 3, "why": "Học sinh tổ chức thư viện, không phải được đào tạo làm nông dân." }
+          ],
+          "vocabulary": [{ "term": "seed", "meaningVi": "hạt giống" }, { "term": "packet", "meaningVi": "gói nhỏ" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Why were 12 packets NOT shared straight away?",
+          "options": ["They were empty.", "They had no labels.", "They had become damp.", "They were too old to grow."],
+          "correctIndex": 2,
+          "explanationVi": "Đoạn 1: 12 packets had become damp, so the students dried them…",
+          "whyCorrect": "Từ but báo hiệu sự đối lập với “most could be shared straight away”: 12 gói bị ẩm (damp) nên phải phơi khô và thử.",
+          "wrongOptions": [
+            { "index": 0, "why": "Không có chi tiết gói hạt bị rỗng." },
+            { "index": 1, "why": "Bài không nói đến nhãn mác." },
+            { "index": 3, "why": "Bài không nói hạt quá cũ; vấn đề là bị ẩm." }
+          ],
+          "vocabulary": [{ "term": "damp", "meaningVi": "ẩm ướt" }, { "term": "straight away", "meaningVi": "ngay lập tức" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "How many of the dried packets were added to the shelves?",
+          "options": ["4", "12", "56", "8"],
+          "correctIndex": 3,
+          "explanationVi": "“All but 4” = tất cả trừ 4. Có 12 gói được phơi khô và thử → 12 − 4 = 8 gói.",
+          "whyCorrect": "all but + số = tất cả ngoại trừ số đó. Phép tính 12 − 4 = 8.",
+          "wrongOptions": [
+            { "index": 0, "why": "4 là số gói KHÔNG nảy mầm tốt – bẫy hiểu sai “all but”." },
+            { "index": 1, "why": "12 là tổng số gói được phơi khô, chưa trừ 4 gói hỏng." },
+            { "index": 2, "why": "56 = 60 − 4, lấy nhầm tổng số gói ban đầu." }
+          ],
+          "grammar": ["all but + N = tất cả trừ…; nothing but = chỉ…"],
+          "vocabulary": [{ "term": "all but", "meaningVi": "tất cả trừ" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "How many packets could be shared straight away?",
+          "options": ["48", "60", "12", "52"],
+          "correctIndex": 0,
+          "explanationVi": "60 gói, trong đó 12 gói bị ẩm → 60 − 12 = 48 gói chia sẻ được ngay.",
+          "whyCorrect": "“Most of them could be shared straight away, but 12 packets had become damp” → phần còn lại 60 − 12 = 48.",
+          "wrongOptions": [
+            { "index": 1, "why": "60 là tổng số gói, chưa trừ số gói bị ẩm." },
+            { "index": 2, "why": "12 là số gói bị ẩm, không dùng được ngay." },
+            { "index": 3, "why": "52 = 60 − 8, nhầm với số gói sau khi thử." }
+          ]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Why did the class move the library in June?",
+          "options": ["The office was too small.", "The office was too noisy.", "The community house was cheaper.", "Farmers could not visit after work."],
+          "correctIndex": 3,
+          "explanationVi": "Đoạn 2: the office was only open during lessons, so many farmers could not visit after work.",
+          "whyCorrect": "Từ but chỉ ra nhược điểm của văn phòng: chỉ mở trong giờ học; nhà văn hóa mở đến 8 giờ tối.",
+          "wrongOptions": [
+            { "index": 0, "why": "Bài không nhắc kích thước văn phòng." },
+            { "index": 1, "why": "Bài không nói văn phòng ồn." },
+            { "index": 2, "why": "Bài không so sánh chi phí." }
+          ],
+          "vocabulary": [{ "term": "community house", "meaningVi": "nhà văn hóa (thôn/xóm)" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "What did the farmers' club ask for in return for the cloth bags?",
+          "options": ["A free workshop for younger children", "Fifty packets of seeds", "Money for the bags", "A written report about the library"],
+          "correctIndex": 0,
+          "explanationVi": "Đoạn 3: on one condition: the students had to run a free planting workshop for younger children.",
+          "whyCorrect": "“on one condition” = với một điều kiện; điều kiện chính là tổ chức buổi hướng dẫn trồng cây miễn phí cho trẻ nhỏ.",
+          "wrongOptions": [
+            { "index": 1, "why": "Câu lạc bộ cho túi vải, không đòi hạt giống." },
+            { "index": 2, "why": "Bài không nhắc đến tiền." },
+            { "index": 3, "why": "Không có yêu cầu viết báo cáo." }
+          ],
+          "vocabulary": [{ "term": "on condition that", "meaningVi": "với điều kiện là" }, { "term": "workshop", "meaningVi": "buổi hướng dẫn thực hành" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "What does the teacher's comment suggest about the visitors' book?",
+          "options": ["The number of families really doubled.", "Nobody used the library in summer.", "Some families were counted more than once.", "The book had been lost."],
+          "correctIndex": 2,
+          "explanationVi": "Giáo viên chỉ ra: some families had signed every time they came → số chữ ký tăng gấp đôi không có nghĩa số gia đình tăng gấp đôi.",
+          "whyCorrect": "Câu hỏi suy luận: however báo hiệu điều trái với kết luận “gấp đôi”. Mỗi lần đến lại ký → một gia đình được đếm nhiều lần.",
+          "wrongOptions": [
+            { "index": 0, "why": "Đây chính là kết luận mà nhận xét của giáo viên phản bác." },
+            { "index": 1, "why": "Ngược lại – sổ có nhiều chữ ký hơn." },
+            { "index": 3, "why": "Không có chi tiết sổ bị mất." }
+          ],
+          "vocabulary": [{ "term": "point out", "meaningVi": "chỉ ra" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "The word \"households\" in the last paragraph is closest in meaning to ___.",
+          "options": ["shelves", "families living together", "farmers' clubs", "visitors' books"],
+          "correctIndex": 1,
+          "explanationVi": "household = hộ gia đình (những người sống chung một nhà). Câu trước nói mỗi family được phát một thẻ.",
+          "whyCorrect": "Ngữ cảnh: each family was given a card… how many different households → household đồng nghĩa với family.",
+          "wrongOptions": [
+            { "index": 0, "why": "shelves là giá để hạt giống, không phải người dùng thư viện." },
+            { "index": 2, "why": "Câu lạc bộ nông dân là tổ chức tặng túi, không phải đối tượng được đếm." },
+            { "index": 3, "why": "Sổ khách là thứ ghi chép, không phải đối tượng sử dụng thư viện." }
+          ],
+          "vocabulary": [{ "term": "household", "meaningVi": "hộ gia đình" }]
+        }
+      ]
+    },
+    {
+      "part": "READING",
+      "title": "Passage 2. Monday morning radio",
+      "instructions": "Đọc đoạn văn và chọn phương án đúng nhất cho mỗi câu hỏi.",
+      "passage": "In October, a group of Grade 9 students launched a ten-minute English radio programme that was played through the school loudspeakers every Monday morning. The idea came from their English teacher, who wanted shy students to practise speaking without standing in front of an audience.\n\nThe first programmes were not easy. The students recorded them on a phone in the library, but the sound of the ceiling fan made many words hard to hear. After three weeks, they borrowed a small microphone from the music club and moved to an empty storeroom, where they hung blankets on the walls to stop echoes.\n\nEach programme had three parts: a short news report, an interview with a teacher or a student, and a song request. The song request quickly became the most popular part, but the team decided to keep it short because they wanted listeners to hear as much spoken English as possible.\n\nBy December, the number of students who volunteered to read the news had risen from four to fifteen. Not everyone was a confident speaker, though. Several volunteers asked if they could record their parts at home first and send them to the team, and the team agreed.",
+      "questions": [
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Why did the English teacher suggest the radio programme?",
+          "options": ["To advertise the music club", "To help shy students practise speaking", "To replace some English lessons", "To teach students how to use phones"],
+          "correctIndex": 1,
+          "explanationVi": "Đoạn 1: the teacher wanted shy students to practise speaking without standing in front of an audience.",
+          "whyCorrect": "Mục đích được nêu trực tiếp sau “The idea came from their English teacher, who wanted…”.",
+          "wrongOptions": [
+            { "index": 0, "why": "Câu lạc bộ âm nhạc chỉ cho mượn micro, không phải mục đích chương trình." },
+            { "index": 2, "why": "Bài không nói chương trình thay thế giờ học." },
+            { "index": 3, "why": "Điện thoại chỉ là công cụ ghi âm lúc đầu." }
+          ],
+          "vocabulary": [{ "term": "launch", "meaningVi": "khởi động, ra mắt" }, { "term": "shy", "meaningVi": "nhút nhát" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "What was the problem with the first recordings?",
+          "options": ["The phone was broken.", "The library was always closed.", "Nobody wanted to speak.", "Noise from the fan made words hard to hear."],
+          "correctIndex": 3,
+          "explanationVi": "Đoạn 2: the sound of the ceiling fan made many words hard to hear.",
+          "whyCorrect": "“The first programmes were not easy” rồi giải thích nguyên nhân bằng but: tiếng quạt trần làm khó nghe.",
+          "wrongOptions": [
+            { "index": 0, "why": "Điện thoại vẫn ghi âm được; vấn đề là tiếng ồn." },
+            { "index": 1, "why": "Họ ghi âm trong thư viện, nên thư viện không đóng cửa." },
+            { "index": 2, "why": "Ngược lại, số người tình nguyện còn tăng." }
+          ],
+          "vocabulary": [{ "term": "ceiling fan", "meaningVi": "quạt trần" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Why did the students hang blankets on the walls?",
+          "options": ["To stop echoes", "To keep the room warm", "To decorate the storeroom", "To hide the microphone"],
+          "correctIndex": 0,
+          "explanationVi": "Đoạn 2: they hung blankets on the walls to stop echoes.",
+          "whyCorrect": "to + V chỉ mục đích: to stop echoes (để chặn tiếng vang).",
+          "wrongOptions": [
+            { "index": 1, "why": "Bài không nói về nhiệt độ phòng." },
+            { "index": 2, "why": "Không có chi tiết trang trí." },
+            { "index": 3, "why": "Micro không cần giấu; mục đích là cách âm." }
+          ],
+          "vocabulary": [{ "term": "echo", "meaningVi": "tiếng vang" }, { "term": "storeroom", "meaningVi": "phòng kho" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Where did the microphone come from?",
+          "options": ["The library", "The English teacher", "The music club", "A local radio station"],
+          "correctIndex": 2,
+          "explanationVi": "Đoạn 2: they borrowed a small microphone from the music club.",
+          "whyCorrect": "Chi tiết trực tiếp: borrowed … from the music club.",
+          "wrongOptions": [
+            { "index": 0, "why": "Thư viện là nơi ghi âm lúc đầu, không phải nơi cho mượn micro." },
+            { "index": 1, "why": "Giáo viên đưa ra ý tưởng, không cho mượn micro." },
+            { "index": 3, "why": "Bài không nhắc đến đài phát thanh địa phương." }
+          ]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Which part of the programme became the most popular?",
+          "options": ["The news report", "The song request", "The interview", "The weather forecast"],
+          "correctIndex": 1,
+          "explanationVi": "Đoạn 3: The song request quickly became the most popular part.",
+          "whyCorrect": "Chi tiết nêu trực tiếp bằng so sánh nhất the most popular.",
+          "wrongOptions": [
+            { "index": 0, "why": "Bản tin là một phần của chương trình nhưng không được nói là phổ biến nhất." },
+            { "index": 2, "why": "Phỏng vấn không được nói là phổ biến nhất." },
+            { "index": 3, "why": "Chương trình không có mục dự báo thời tiết." }
+          ],
+          "vocabulary": [{ "term": "request", "meaningVi": "yêu cầu (bài hát theo yêu cầu)" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Why did the team keep the most popular part short?",
+          "options": ["Songs were too expensive.", "The loudspeakers were too weak.", "The teacher did not like music.", "They wanted listeners to hear more spoken English."],
+          "correctIndex": 3,
+          "explanationVi": "Đoạn 3: because they wanted listeners to hear as much spoken English as possible.",
+          "whyCorrect": "Lý do nêu sau because: muốn người nghe nghe được nhiều tiếng Anh nói nhất có thể.",
+          "wrongOptions": [
+            { "index": 0, "why": "Không có chi tiết về chi phí bài hát." },
+            { "index": 1, "why": "Bài không nói loa yếu." },
+            { "index": 2, "why": "Bài không nói giáo viên không thích âm nhạc." }
+          ],
+          "grammar": ["as much + N (không đếm được) + as possible = càng nhiều… càng tốt."]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "By December, how many MORE students had volunteered to read the news than at the start?",
+          "options": ["4", "15", "11", "19"],
+          "correctIndex": 2,
+          "explanationVi": "Số người tình nguyện tăng from four to fifteen → nhiều hơn 15 − 4 = 11 người.",
+          "whyCorrect": "Câu hỏi hỏi số tăng thêm (how many more), không hỏi tổng số: 15 − 4 = 11.",
+          "wrongOptions": [
+            { "index": 0, "why": "4 là số người lúc đầu." },
+            { "index": 1, "why": "15 là tổng số vào tháng 12, không phải số tăng thêm." },
+            { "index": 3, "why": "19 = 15 + 4, cộng nhầm thay vì trừ." }
+          ],
+          "vocabulary": [{ "term": "volunteer", "meaningVi": "tình nguyện" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "What can be inferred about the volunteers who recorded their parts at home?",
+          "options": ["They did not have phones.", "They felt nervous about speaking live.", "They wanted to leave the team.", "They preferred singing to speaking."],
+          "correctIndex": 1,
+          "explanationVi": "“Not everyone was a confident speaker” ngay trước chi tiết ghi âm ở nhà → họ chưa tự tin, ngại nói trực tiếp.",
+          "whyCorrect": "Suy luận từ hai câu liền nhau: chưa tự tin (not confident) → xin ghi âm trước ở nhà.",
+          "wrongOptions": [
+            { "index": 0, "why": "Ngược lại – họ ghi âm ở nhà rồi gửi, nên có thiết bị ghi âm." },
+            { "index": 2, "why": "Họ vẫn tham gia, chỉ thay cách ghi âm." },
+            { "index": 3, "why": "Bài không nói họ thích hát hơn." }
+          ],
+          "vocabulary": [{ "term": "confident", "meaningVi": "tự tin" }, { "term": "infer", "meaningVi": "suy ra" }]
+        }
+      ]
+    },
+    {
+      "part": "READING",
+      "title": "Passage 3. The Sunday repair corner",
+      "instructions": "Đọc đoạn văn và chọn phương án đúng nhất cho mỗi câu hỏi.",
+      "passage": "Every Sunday morning, a \"repair corner\" opens beside the vegetable stalls at our town market. It was started by Mr Long, a retired electrician, who was tired of seeing people throw away radios and fans that needed only a small repair.\n\nVisitors do not pay for the work itself. Instead, they are asked to watch while their item is being fixed and to try one simple step themselves, such as changing a fuse or tightening a screw. \"If people understand how something works, they are less likely to throw it away,\" Mr Long explains.\n\nIn its first year, the corner received 240 items. Three out of four were repaired on the spot. Most of the rest needed spare parts, which Mr Long ordered and fitted the following week; only twelve items could not be saved at all.\n\nNot all of the stall holders were happy at first. One woman who sold new electric fans worried that the corner would reduce her sales. In fact, her business improved: people who had their old fans checked often bought a new one when they learned that the motor was too old to repair safely.",
+      "questions": [
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Why did Mr Long start the repair corner?",
+          "options": ["He needed a job after retiring.", "The market manager asked him to.", "He wanted to sell spare parts.", "He disliked seeing easily repaired items thrown away."],
+          "correctIndex": 3,
+          "explanationVi": "Đoạn 1: he was tired of seeing people throw away radios and fans that needed only a small repair.",
+          "whyCorrect": "be tired of = chán ngán, không muốn thấy. Đồ chỉ cần sửa nhỏ = easily repaired.",
+          "wrongOptions": [
+            { "index": 0, "why": "Ông không lấy tiền công, nên không phải vì cần việc làm." },
+            { "index": 1, "why": "Bài không nói ban quản lý chợ yêu cầu." },
+            { "index": 2, "why": "Ông đặt linh kiện để thay cho khách, không nói đến việc bán linh kiện." }
+          ],
+          "vocabulary": [{ "term": "retired", "meaningVi": "đã nghỉ hưu" }, { "term": "electrician", "meaningVi": "thợ điện" }, { "term": "be tired of", "meaningVi": "chán ngán" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "What are visitors asked to do instead of paying for the work?",
+          "options": ["Watch the repair and try one simple step themselves", "Buy vegetables from the nearby stalls", "Bring their own spare parts", "Come back the following week to pay"],
+          "correctIndex": 0,
+          "explanationVi": "Đoạn 2: Instead, they are asked to watch… and to try one simple step themselves.",
+          "whyCorrect": "Từ Instead nối trực tiếp “không trả tiền công” với việc khách phải làm.",
+          "wrongOptions": [
+            { "index": 1, "why": "Quầy rau chỉ là vị trí của góc sửa chữa." },
+            { "index": 2, "why": "Ông Long tự đặt linh kiện." },
+            { "index": 3, "why": "Không có chi tiết trả tiền sau." }
+          ],
+          "vocabulary": [{ "term": "fuse", "meaningVi": "cầu chì" }, { "term": "tighten a screw", "meaningVi": "vặn chặt ốc vít" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "According to Mr Long, what happens when people understand how something works?",
+          "options": ["They open their own repair shops.", "They are less likely to throw it away.", "Repairs become cheaper.", "Their items work faster."],
+          "correctIndex": 1,
+          "explanationVi": "Lời ông Long: “If people understand how something works, they are less likely to throw it away.”",
+          "whyCorrect": "be less likely to V = ít có khả năng làm gì → ít vứt bỏ đồ hơn.",
+          "wrongOptions": [
+            { "index": 0, "why": "Bài không nói khách mở tiệm sửa chữa." },
+            { "index": 2, "why": "Công sửa vốn đã miễn phí; câu nói không bàn về giá." },
+            { "index": 3, "why": "Không liên quan đến tốc độ hoạt động của đồ vật." }
+          ],
+          "vocabulary": [{ "term": "be likely to", "meaningVi": "có khả năng" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "How many items were repaired on the spot in the first year?",
+          "options": ["60", "180", "228", "240"],
+          "correctIndex": 1,
+          "explanationVi": "Three out of four (3/4) của 240 món = 180 món được sửa ngay tại chỗ.",
+          "whyCorrect": "240 × 3/4 = 180. three out of four = ba phần tư.",
+          "wrongOptions": [
+            { "index": 0, "why": "60 là một phần tư còn lại (chưa sửa ngay)." },
+            { "index": 2, "why": "228 = 240 − 12, là tổng số món cứu được (cả sửa ngay và sửa sau)." },
+            { "index": 3, "why": "240 là tổng số món nhận được." }
+          ],
+          "vocabulary": [{ "term": "three out of four", "meaningVi": "ba trên bốn (3/4)" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "How many items were fixed later with spare parts?",
+          "options": ["12", "60", "48", "72"],
+          "correctIndex": 2,
+          "explanationVi": "Còn lại 240 − 180 = 60 món; trừ 12 món không thể cứu → 60 − 12 = 48 món được thay linh kiện tuần sau.",
+          "whyCorrect": "Hai bước: tìm “the rest” (60), rồi trừ 12 món hỏng hẳn (only twelve items could not be saved).",
+          "wrongOptions": [
+            { "index": 0, "why": "12 là số món không thể sửa." },
+            { "index": 1, "why": "60 là toàn bộ phần còn lại, chưa trừ 12 món hỏng hẳn." },
+            { "index": 3, "why": "72 = 60 + 12, cộng nhầm." }
+          ],
+          "vocabulary": [{ "term": "spare parts", "meaningVi": "linh kiện thay thế" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "What did the fan seller worry about at first?",
+          "options": ["The corner would be too noisy.", "Mr Long would take her stall.", "Her sales would go down.", "Customers would complain about her prices."],
+          "correctIndex": 2,
+          "explanationVi": "Đoạn 4: she worried that the corner would reduce her sales.",
+          "whyCorrect": "reduce her sales = làm giảm doanh số → her sales would go down.",
+          "wrongOptions": [
+            { "index": 0, "why": "Bài không nhắc tiếng ồn." },
+            { "index": 1, "why": "Không có chi tiết chiếm quầy hàng." },
+            { "index": 3, "why": "Bài không nói về giá cả của bà." }
+          ],
+          "vocabulary": [{ "term": "stall holder", "meaningVi": "người bán hàng có quầy ở chợ" }]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "Why did the fan seller's business actually improve?",
+          "options": ["Some customers learned their old fan motors could not be repaired safely.", "She started repairing fans herself.", "She lowered the price of new fans.", "Mr Long sent all his customers to her."],
+          "correctIndex": 0,
+          "explanationVi": "Đoạn 4: people … often bought a new one when they learned that the motor was too old to repair safely.",
+          "whyCorrect": "In fact báo hiệu kết quả ngược với nỗi lo; nguyên nhân nằm ở mệnh đề sau dấu hai chấm.",
+          "wrongOptions": [
+            { "index": 1, "why": "Bà bán quạt mới, không sửa quạt." },
+            { "index": 2, "why": "Không có chi tiết giảm giá." },
+            { "index": 3, "why": "Bài không nói ông Long giới thiệu tất cả khách cho bà." }
+          ],
+          "grammar": ["too + adj + to V = quá… đến nỗi không thể…"]
+        },
+        {
+          "section": "Đọc hiểu", "skill": "Reading", "type": "MCQ",
+          "prompt": "The phrase \"on the spot\" in paragraph 3 is closest in meaning to ___.",
+          "options": ["the following week", "immediately, right there", "in a dangerous place", "at the customer's home"],
+          "correctIndex": 1,
+          "explanationVi": "on the spot = ngay tại chỗ, ngay lúc đó – đối lập với nhóm phải đợi linh kiện “the following week”.",
+          "whyCorrect": "Ngữ cảnh đối lập: 3/4 sửa on the spot, phần còn lại phải đợi tuần sau → on the spot = ngay lập tức, tại chỗ.",
+          "wrongOptions": [
+            { "index": 0, "why": "“the following week” mô tả nhóm cần linh kiện – nghĩa ngược lại." },
+            { "index": 2, "why": "spot không mang nghĩa nguy hiểm trong cụm này." },
+            { "index": 3, "why": "Việc sửa diễn ra ở chợ, không ở nhà khách." }
+          ],
+          "vocabulary": [{ "term": "on the spot", "meaningVi": "ngay tại chỗ, ngay lập tức" }]
+        }
+      ]
+    }
+  ]
+}
