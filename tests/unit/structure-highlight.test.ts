@@ -20,3 +20,31 @@ describe("splitStructures", () => {
     expect(marked(t)).toEqual(["It's high time + S + V2", "look forward to + V-ing."]);
   });
 });
+
+describe("khung cấu trúc viết bằng dấu …", () => {
+  it("tô đỏ Hardly had… when… trong lý do sai", () => {
+    expect(marked("when đi với Hardly/Scarcely (Hardly had… when…), không đi với No sooner.")).toEqual(["Hardly had… when…"]);
+  });
+  it("neither… nor… và the more… the more…", () => {
+    expect(marked("Dùng neither… nor… để nối hai chủ ngữ")).toEqual(["neither… nor…"]);
+    expect(marked("Cấu trúc the more… the more… diễn tả")).toEqual(["the more… the more…"]);
+  });
+  it("không tô chữ tiếng Việt có dấu …", () => {
+    expect(marked("= vừa mới… thì…")).toEqual([]);
+    expect(marked("có of all… là dấu hiệu so sánh nhất")).toEqual([]);
+  });
+});
+
+import { splitBracketError } from "@/lib/structure-highlight";
+describe("splitBracketError", () => {
+  it("tách chỗ sai trong [ ]", () => {
+    expect(splitBracketError("Lan is the [more] hard-working.")).toEqual([
+      { text: "Lan is the ", error: false },
+      { text: "more", error: true },
+      { text: " hard-working.", error: false },
+    ]);
+  });
+  it("câu không có [ ] thì trả về null", () => {
+    expect(splitBracketError("It was ___. (PREDICT)")).toBeNull();
+  });
+});

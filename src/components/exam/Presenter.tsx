@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Eye, EyeOff, Maximize, Minimize, Lightbulb } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
-import { MarkedText, StructureText } from "@/components/ui/MarkedText";
+import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import type { ExplanationDetail, QuestionAnswer } from "@/server/db/schema";
@@ -101,16 +101,20 @@ export function Presenter({ code, title, sourceNote, status, groups, questions }
         </section>
       )}
 
-      <section className="flex flex-col gap-4 rounded-2xl bg-surface p-5 shadow-[0_1px_3px_rgb(27_42_74/0.12)]" aria-live="polite">
+      <section className="flex flex-col gap-7 rounded-2xl bg-surface p-6 sm:p-8 shadow-[0_1px_3px_rgb(27_42_74/0.12)]" aria-live="polite">
         <p className="text-sm font-bold text-ink-muted" data-testid="present-counter">Câu {idx + 1}/{questions.length} · {q.section}</p>
-        <p className={`whitespace-pre-line font-semibold leading-snug ${full ? "text-3xl" : "text-xl"}`}><MarkedText text={q.prompt} /></p>
+        <p className={`whitespace-pre-line font-semibold leading-normal ${full ? "text-5xl" : "text-3xl"}`}>
+          <PromptText text={q.prompt} fix={showAnswer && q.type === "TEXT" ? data?.answer.accepted?.[0] : null} />
+        </p>
         {q.options && (
-          <ol className={`grid gap-2 ${q.options.length > 2 ? "sm:grid-cols-2" : ""}`}>
+          <ol className={`grid gap-4 ${q.options.length > 2 ? "sm:grid-cols-2" : ""}`}>
             {q.options.map((o, k) => {
               const ok = k === correctIdx;
+              const wrong = correctIdx >= 0 && !ok;
               return (
-                <li key={k} className={`rounded-xl border-2 px-4 py-3 ${full ? "text-2xl" : "text-lg"} ${ok ? "border-ngoc-dam bg-[#DDEFEC] font-bold" : "border-ke"}`} data-testid={ok ? "present-correct" : undefined}>
+                <li key={k} className={`rounded-xl border-2 px-6 py-5 ${full ? "text-4xl" : "text-2xl"} ${ok ? "border-ngoc-dam bg-[#DDEFEC] font-bold" : wrong ? "border-[#B00000] bg-[#FDECEC] text-[#B00000]" : "border-ke"}`} data-testid={ok ? "present-correct" : wrong ? "present-wrong" : undefined}>
                   {ok && <span className="mr-2 text-ngoc-dam" aria-label="Đáp án đúng">✓</span>}
+                  {wrong && <span className="mr-2" aria-label="Phương án sai">✗</span>}
                   <MarkedText text={answerLabel(q.options, k)} />
                 </li>
               );
@@ -118,14 +122,14 @@ export function Presenter({ code, title, sourceNote, status, groups, questions }
           </ol>
         )}
         {showAnswer && data && q.type !== "MCQ" && (
-          <p className={`rounded-xl border-2 border-ngoc-dam bg-[#DDEFEC] px-4 py-3 font-bold ${full ? "text-2xl" : "text-lg"}`} data-testid="present-correct">
+          <p className={`rounded-xl border-2 border-ngoc-dam bg-[#DDEFEC] px-5 py-4 font-bold ${full ? "text-4xl" : "text-2xl"}`} data-testid="present-correct">
             ✓ {q.type === "ESSAY" ? "Gợi ý chấm: " + (data.rubric ?? "") : <MarkedText text={correctLabel(q.options, data.answer)} />}
           </p>
         )}
         {showExplain && data && (
-          <div className="flex flex-col gap-2" data-testid="present-explanation">
-            <p className={`rounded-xl bg-nen p-3 leading-relaxed ${full ? "text-xl" : "text-base"}`}>💡 <StructureText text={data.explanationVi} /></p>
-            {data.detail && <ExplanationDetailView detail={data.detail} options={q.options} large={full} />}
+          <div className="flex flex-col gap-5" data-testid="present-explanation">
+            <p className={`rounded-xl bg-nen px-5 py-4 ${full ? "text-3xl" : "text-2xl"}`}>💡 <StructureText text={data.explanationVi} /></p>
+            {data.detail && <ExplanationDetailView detail={data.detail} options={q.options} size={full ? "2xl" : "xl"} />}
             {data.transcript && <details className="rounded-xl bg-nen p-3 text-sm"><summary className="cursor-pointer font-bold">Lời thoại bài nghe</summary><p className="mt-2 whitespace-pre-line">{data.transcript}</p></details>}
           </div>
         )}

@@ -45,6 +45,8 @@ test("nhập đề, trình chiếu, phát hành; đáp án không lộ cho học
     await teacher.getByTestId("present-toggle-answer").click();
     const id = (await (await reveal).json()).id as string;
     await expect(teacher.getByTestId("present-correct")).toContainText("had left");
+    // Phương án sai được đánh dấu đỏ
+    await expect(teacher.getByTestId("present-wrong")).toHaveCount(3);
     await teacher.getByTestId("present-toggle-explain").click();
     await expect(teacher.getByTestId("explanation-detail")).toContainText("Vì sao các phương án khác sai");
     await teacher.getByTestId("present-toggle-answer").click();

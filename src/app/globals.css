@@ -186,7 +186,8 @@ html.fonts-pending *:not(.ipa):not(.ipa *):not(.de-thi):not(.de-thi *) {
    Phiên âm IPA, nhãn số câu (font-mono) và nút bấm vẫn giữ phông riêng. */
 .de-thi {
   font-family: var(--font-exam);
-  font-size: 1.0625em;
+  font-size: 1.25em;
+  line-height: 1.75;
 }
 .de-thi :is(input, textarea, select) {
   font-family: var(--font-exam);
@@ -203,4 +204,16 @@ html.fonts-pending *:not(.ipa):not(.ipa *):not(.de-thi):not(.de-thi *) {
 }
 .de-thi .text-ink-muted {
   color: #2f3a4f;
+}
+
+/* Dạng sửa lỗi / phương án sai khi đã hiện đáp án */
+.loi-sai {
+  color: #b00000;
+  font-weight: 700;
+  text-decoration: line-through 2px;
+}
+.sua-dung {
+  color: #0e6b62;
+  font-weight: 700;
+  text-decoration: none;
 }

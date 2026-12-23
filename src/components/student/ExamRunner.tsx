@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { Timer, ChevronLeft, ChevronRight, Send, CloudCheck, CloudOff, Loader2, X, BookOpenText } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { draftDelete, draftGet, draftSet } from "@/lib/offline-store";
-import { MarkedText } from "@/components/ui/MarkedText";
+import { MarkedText, PromptText } from "@/components/ui/MarkedText";
 import { ListeningPlayer } from "./ListeningPlayer";
 import { EXAM_PARTS } from "@/lib/curriculum";
 import { wordCount } from "@/lib/grading";
@@ -251,7 +251,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, groups, questions, in
               <ListeningPlayer key={group.id} attemptId={attemptId} groupId={group.id} maxPlays={group.maxPlays} initialPlays={group.playsUsed} hasAudioFile={Boolean(group.audioUrl)} />
             )}
             {group.passage && (
-              <article className="max-h-[50vh] overflow-y-auto whitespace-pre-line rounded-2xl border border-slate-200 bg-slate-50 p-4 text-[15px] leading-relaxed" data-testid="passage" aria-label="Bài đọc">
+              <article className="max-h-[50vh] overflow-y-auto whitespace-pre-line rounded-2xl border border-slate-200 bg-slate-50 p-6 text-xl leading-loose" data-testid="passage" aria-label="Bài đọc">
                 <BookOpenText className="mb-1 h-4 w-4 text-aurora-teal" aria-hidden />
                 {group.passage}
               </article>
@@ -261,21 +261,21 @@ export function ExamRunner({ attemptId, setCode, setTitle, groups, questions, in
           {groupQuestions.map((q) => {
             const promptId = `prompt-${q.id}`;
             return (
-              <div key={q.id} id={`q-${q.id}`} className="card flex scroll-mt-32 flex-col gap-3 p-5" data-testid="question">
+              <div key={q.id} id={`q-${q.id}`} className="card flex scroll-mt-32 flex-col gap-6 p-6 sm:p-8" data-testid="question">
                 <div className="flex items-start gap-3">
                   <span className="mt-0.5 flex h-7 min-w-7 items-center justify-center rounded-full bg-aurora-blue px-1.5 font-mono text-xs font-bold text-white">{numberOf.get(q.id)}</span>
-                  <p id={promptId} className="whitespace-pre-line font-semibold leading-relaxed" data-testid="question-prompt">
-                    <MarkedText text={q.prompt} />
+                  <p id={promptId} className="whitespace-pre-line text-2xl font-semibold leading-normal" data-testid="question-prompt">
+                    <PromptText text={q.prompt} />
                   </p>
                 </div>
                 {q.type === "MCQ" && q.options ? (
-                  <div className={`grid gap-2 ${q.options.length === 2 ? "grid-cols-2" : "grid-cols-1 sm:grid-cols-2"}`} role="radiogroup" aria-labelledby={promptId}>
+                  <div className={`grid gap-4 ${q.options.length === 2 ? "grid-cols-2" : "grid-cols-1 sm:grid-cols-2"}`} role="radiogroup" aria-labelledby={promptId}>
                     {q.options.map((opt, i) => {
                       const chosen = answers[q.id] === i;
                       const label = /^[A-D]\. /.test(opt) ? opt : `${LETTERS[i]}. ${opt}`;
                       return (
                         <button key={i} type="button" role="radio" aria-checked={chosen} onClick={() => answer(q.id, i)}
-                          className={`rounded-xl p-3 text-left text-sm ${chosen ? "border-2 border-aurora-blue bg-blue-50 font-bold text-aurora-blue" : "border border-slate-200 bg-slate-50 font-medium hover:border-aurora-blue"}`}>
+                          className={`min-h-16 rounded-xl px-5 py-4 text-left text-xl ${chosen ? "border-2 border-aurora-blue bg-blue-50 font-bold text-aurora-blue" : "border border-slate-200 bg-slate-50 font-medium hover:border-aurora-blue"}`}>
                           <MarkedText text={label} />
                         </button>
                       );
@@ -291,7 +291,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, groups, questions, in
                 ) : (
                   <div className="flex flex-col gap-1.5">
                     <label htmlFor={`ans-${q.id}`} className="label">Câu trả lời của em</label>
-                    <input id={`ans-${q.id}`} className="field font-mono sm:max-w-md" value={(answers[q.id] as string) ?? ""}
+                    <input id={`ans-${q.id}`} className="field min-h-14 text-xl sm:max-w-md" value={(answers[q.id] as string) ?? ""}
                       onChange={(e) => answer(q.id, e.target.value)} autoComplete="off" autoCapitalize="none" spellCheck={false} maxLength={200} />
                   </div>
                 )}

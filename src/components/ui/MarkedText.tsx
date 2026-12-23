@@ -1,4 +1,4 @@
-import { splitStructures } from "@/lib/structure-highlight";
+import { splitBracketError, splitStructures } from "@/lib/structure-highlight";
 
 /** Hiển thị **chữ** thành phần gạch chân (dùng cho câu hỏi ngữ âm / tìm lỗi sai). */
 export function MarkedText({ text, className }: { text: string; className?: string }) {
@@ -31,6 +31,31 @@ export function StructureText({ text }: { text: string }) {
           <strong key={i} className="cau-truc">{s.text}</strong>
         ) : (
           <MarkedText key={i} text={s.text} />
+        ),
+      )}
+    </>
+  );
+}
+
+/**
+ * Câu hỏi (có thể là dạng sửa lỗi với chỗ sai trong [ ]).
+ * - Chưa hiện đáp án: chỗ sai in đậm, gạch chân.
+ * - Đã hiện đáp án (fix): chỗ sai màu đỏ gạch ngang, kèm từ sửa đúng màu xanh.
+ */
+export function PromptText({ text, fix }: { text: string; fix?: string | null }) {
+  const parts = splitBracketError(text);
+  if (!parts) return <MarkedText text={text} />;
+  return (
+    <>
+      {parts.map((p, i) =>
+        !p.error ? (
+          <MarkedText key={i} text={p.text} />
+        ) : fix ? (
+          <span key={i} data-testid="error-fixed">
+            <del className="loi-sai">{p.text}</del> <ins className="sua-dung">{fix}</ins>
+          </span>
+        ) : (
+          <u key={i} className="font-extrabold decoration-2 underline-offset-4">{p.text}</u>
         ),
       )}
     </>

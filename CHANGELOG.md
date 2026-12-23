@@ -10,7 +10,18 @@
   - Thuật toán nằm trong `src/lib/structure-highlight.ts`, có unit test.
   - Không phải sửa dữ liệu đề.
 - **Chữ rõ hơn:** chữ trong vùng đề đậm màu hơn (#111827). Lời giải chi tiết tăng cỡ từ nhỏ lên cỡ thường.
-- **Kiểm thử:** E2E kiểm tra phông của trang làm bài và trang trình chiếu.
+- **Phương án sai:** khi hiện đáp án lúc trình chiếu, phương án đúng có viền xanh kèm ✓, các phương án sai có viền và chữ đỏ kèm ✗. Trang kết quả đánh dấu tương tự.
+- **Dạng sửa lỗi (từ trong [ ]):**
+  - khi chưa hiện đáp án, chỗ sai in đậm, gạch chân;
+  - khi đã hiện đáp án, chỗ sai chuyển đỏ, gạch ngang, kèm từ sửa đúng màu xanh ngay trong câu.
+- **Tô đỏ cả khung cấu trúc viết bằng dấu "…"**, ví dụ "Hardly had… when…", "neither… nor…" trong phần lý do sai.
+- **Chữ to và thoáng hơn** (theo góp ý "chữ chi chít"):
+  - Trang làm bài: câu hỏi cỡ 2xl, phương án cỡ xl, nút cao 64px; bài đọc cỡ xl, giãn dòng rộng.
+  - Trình chiếu: câu hỏi 3xl (toàn màn hình 5xl), phương án 2xl (4xl), lời giải 2xl.
+  - Lời giải chi tiết cỡ lg trở lên.
+  - Khoảng cách giữa các khối rộng hơn.
+  - Đã kiểm tra trên điện thoại 390px: không tràn ngang.
+- **Kiểm thử:** E2E kiểm tra phông của trang làm bài và trang trình chiếu; unit test cho phần tô đỏ cấu trúc và dạng sửa lỗi.
 
 ## [Chưa phát hành] – Sửa lỗi bảo mật: mật khẩu có thể hiện trên thanh địa chỉ khi đăng nhập trên máy chậm
 - **Lỗi (P1):** form đăng nhập có các ô `name="identifier"` và `name="password"` nhưng không khai báo phương thức gửi. Nếu em bấm "Đăng nhập" trước khi trang tải xong JS (máy yếu, mạng 3G), trình duyệt tự gửi form theo cách mặc định là `GET /login?identifier=…&password=…`. Khi đó:
