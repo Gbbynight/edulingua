@@ -1,5 +1,18 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Sửa lỗi bảo mật: mật khẩu có thể hiện trên thanh địa chỉ khi đăng nhập trên máy chậm
+- **Lỗi (P1):** form đăng nhập có các ô `name="identifier"` và `name="password"` nhưng không khai báo phương thức gửi. Nếu em bấm "Đăng nhập" trước khi trang tải xong JS (máy yếu, mạng 3G), trình duyệt tự gửi form theo cách mặc định là `GET /login?identifier=…&password=…`. Khi đó:
+  - mật khẩu nằm trên thanh địa chỉ, lịch sử trình duyệt và nhật ký máy chủ;
+  - em vẫn không đăng nhập được.
+
+  Đã tái hiện trên code cũ. Đây cũng là nguyên nhân kiểm thử Safari iPhone thỉnh thoảng hỏng.
+- **Sửa** (form đăng nhập và đăng ký):
+  - nút gửi bị khóa cho đến khi JS sẵn sàng (`useHydrated`);
+  - form đặt `method="post"` để phòng hờ;
+  - chữ đã gõ trước khi JS tải xong được giữ lại, không bị xóa trắng.
+- **Kiểm thử:** E2E `login-hydration` giữ JS lại, gõ và bấm sớm, rồi kiểm tra nút bị khóa, chữ được giữ, đăng nhập thành công và URL không bao giờ chứa `password=`. Kiểm thử này hỏng trên code cũ và đạt trên code đã sửa.
+- **Việc nên làm thêm:** nếu đã có ai đăng nhập theo cách trên, mật khẩu có thể còn trong lịch sử trình duyệt hoặc nhật ký truy cập của Vercel. Nên nhắc học sinh dùng máy chung đổi mật khẩu.
+
 ## [Chưa phát hành] – Sửa thông báo "Đã duyệt" ở trang Đề đầu vào
 - Sau khi giáo viên bấm Duyệt, câu vừa duyệt rời khỏi danh sách "Chờ duyệt", kéo theo cả dòng thông báo trong thẻ câu hỏi. Lỗi này làm giáo viên không thấy xác nhận, và làm một kiểm thử E2E chập chờn (khoảng 1/4 lần chạy, lần đầu đỏ trên main sau PR #10).
 - Thông báo giờ hiện ở đầu trang (`BankFlash`), nằm ngoài danh sách, nên giữ được sau khi trang làm mới. Kiểm thử đã chạy lặp 10 lần, đều đạt.

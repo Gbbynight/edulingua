@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { useHydrated } from "@/lib/use-hydrated";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { UserPlus } from "lucide-react";
@@ -20,6 +21,7 @@ export function RegisterForm() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [fe, setFe] = useState<Record<string, string>>({});
+  const hydrated = useHydrated();
   const set = <K extends keyof typeof f>(k: K, v: (typeof f)[K]) => setF((p) => ({ ...p, [k]: v }));
 
   async function submit(e: React.FormEvent) {
@@ -46,7 +48,7 @@ export function RegisterForm() {
   const err = (k: string) => fe[k] && <span className="text-xs text-error">{fe[k]}</span>;
 
   return (
-    <form onSubmit={submit} className="flex flex-col gap-3.5" noValidate>
+    <form onSubmit={submit} method="post" className="flex flex-col gap-3.5" noValidate>
       {error && (
         <p role="alert" className="rounded-xl border border-error/20 bg-error-container px-3 py-2 text-sm font-semibold text-on-error-container">
           {error}
@@ -114,7 +116,7 @@ export function RegisterForm() {
         </span>
       </label>
       {err("consent")}
-      <button type="submit" disabled={busy} className="btn-primary w-full">
+      <button type="submit" disabled={busy || !hydrated} className="btn-primary w-full">
         <UserPlus className="h-4 w-4" aria-hidden /> {busy ? "Đang tạo tài khoản…" : "Tạo tài khoản học sinh"}
       </button>
       <p className="text-center text-xs text-ink-muted">Giáo viên: tài khoản do quản trị viên nhà trường cấp.</p>
