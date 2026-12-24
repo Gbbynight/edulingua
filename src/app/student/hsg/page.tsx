@@ -6,24 +6,28 @@ import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
 import { ModuleHero } from "@/components/student/ModuleHero";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
-import { DIFFICULTY } from "@/lib/exam-labels";
+import { CATEGORY_ORDER, EXAM_CATEGORIES, isExamCategory, type ExamCategory } from "@/lib/exam-category";
 import { toTenScale } from "@/lib/grading";
 
 export const metadata: Metadata = { title: "Ôn luyện Tiếng Anh & HSG" };
 
 const fmt = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Asia/Ho_Chi_Minh" });
 
-export default async function HsgHub({ searchParams }: { searchParams: Promise<{ grade?: string; difficulty?: string }> }) {
+export default async function HsgHub({ searchParams }: { searchParams: Promise<{ grade?: string; type?: string }> }) {
   const user = await requireRole(["STUDENT"], "/student/hsg");
   const sp = await searchParams;
   const db = getDb();
   const [all, mistakes, recent] = await Promise.all([listExamSetsForStudent(db, user.id), listMistakes(db, user.id), listRecentAttempts(db, user.id, 5)]);
   const gradeParam = sp.grade === "all" ? null : Number(sp.grade ?? user.grade ?? 0) || null;
-  const diff = sp.difficulty && DIFFICULTY[sp.difficulty] ? sp.difficulty : null;
-  const sets = all.filter((e) => (!gradeParam || e.grade === gradeParam) && (!diff || e.difficulty === diff));
+  const type: ExamCategory | null = isExamCategory(sp.type) ? sp.type : null;
+  const inGrade = all.filter((e) => !gradeParam || e.grade === gradeParam);
+  const sets = inGrade.filter((e) => !type || e.category === type);
+  const countOf = (c: ExamCategory) => inGrade.filter((e) => e.category === c).length;
+  // Không lọc dạng bài: hiện từng nhóm dạng bài có đề; có lọc: một nhóm.
+  const sections = (type ? [type] : CATEGORY_ORDER).map((c) => ({ c, items: sets.filter((e) => e.category === c) })).filter((x) => x.items.length > 0);
   const q = (o: Record<string, string | number | null>) => {
     const p = new URLSearchParams();
-    const merged = { grade: gradeParam ?? "all", difficulty: diff, ...o };
+    const merged = { grade: gradeParam ?? "all", type, ...o };
     Object.entries(merged).forEach(([k, v]) => v !== null && v !== undefined && p.set(k, String(v)));
     return `/student/hsg?${p.toString()}`;
   };
@@ -35,7 +39,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         theme="hsg"
         eyebrow="Olympiad Prep • Phân hệ 1"
         title="Ôn luyện Tiếng Anh & Học sinh giỏi Lớp 6–9"
-        subtitle="Ngân hàng đề 4 kỹ năng phân tầng Nhận biết → Vận dụng cao, thi thử có giới hạn thời gian, chấm điểm và giải thích chi tiết."
+        subtitle="Đề luyện theo từng khối và từng dạng bài: phát âm – trọng âm, kiến thức ngôn ngữ, đọc, viết và bộ đề tổng hợp; chấm điểm, giải thích chi tiết."
         Icon={Trophy}
         assetKey="module-hsg"
         stats={[
@@ -90,57 +94,66 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
               </Link>
             ))}
           </nav>
-          <nav aria-label="Lọc theo mức độ" className="flex flex-wrap gap-2">
-            <Link href={q({ difficulty: null })} className={`chip border px-3 py-1 text-xs ${!diff ? "border-aurora-blue bg-blue-50 text-aurora-blue" : "border-slate-200 bg-white text-ink-muted"}`}>Mọi mức độ</Link>
-            {Object.entries(DIFFICULTY).map(([k, v]) => (
-              <Link key={k} href={q({ difficulty: k })} className={`chip border px-3 py-1 text-xs ${diff === k ? "border-aurora-blue bg-blue-50 text-aurora-blue" : "border-slate-200 bg-white text-ink-muted"}`}>{v.label}</Link>
+          <nav aria-label="Lọc theo dạng bài" className="flex flex-wrap gap-2" data-testid="type-filter">
+            <Link href={q({ type: null })} className={`chip border px-3 py-1 text-xs ${!type ? "border-aurora-blue bg-blue-50 text-aurora-blue" : "border-slate-200 bg-white text-ink-muted"}`}>Mọi dạng bài ({inGrade.length})</Link>
+            {CATEGORY_ORDER.map((c) => (
+              <Link key={c} href={q({ type: c })} aria-current={type === c ? "true" : undefined} className={`chip border px-3 py-1 text-xs ${type === c ? "border-aurora-blue bg-blue-50 text-aurora-blue" : "border-slate-200 bg-white text-ink-muted"}`}>
+                {EXAM_CATEGORIES[c]} ({countOf(c)})
+              </Link>
             ))}
           </nav>
         </div>
 
-        {sets.length === 0 ? (
+        {sections.length === 0 ? (
           <p className="card p-6 text-sm text-ink-muted">Chưa có bộ đề phù hợp bộ lọc.</p>
         ) : (
-          <ul className="grid grid-cols-1 gap-4 md:grid-cols-2" data-testid="exam-list">
-            {sets.map((e) => {
-              const Wrapper = e.takeable ? Link : "div";
-              return (
-                <li key={e.id}>
-                  <Wrapper href={`/student/hsg/${e.code}`} className={`card flex h-full flex-col gap-3 p-5 ${e.takeable ? "hover-lift hover:border-aurora-blue" : "opacity-80"}`} data-testid={`exam-${e.code}`}>
-                    <div className="flex items-start justify-between gap-3">
-                      <div>
-                        <span className="font-mono text-[11px] font-bold text-aurora-blue">{e.code} • Lớp {e.grade}</span>
-                        <h2 className="font-headline text-base font-extrabold">{e.title}</h2>
-                      </div>
-                      <span className={`chip shrink-0 border ${DIFFICULTY[e.difficulty]?.cls}`}>{DIFFICULTY[e.difficulty]?.label}</span>
-                    </div>
-                    <div className="flex flex-wrap gap-1.5">
-                      {e.skills.map((s) => <span key={s} className="chip border border-slate-200 bg-slate-50 text-ink-muted">{s}</span>)}
-                    </div>
-                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
-                      <span className="flex items-center gap-3 font-mono tabular">
-                        <span className="flex items-center gap-1"><Timer className="h-3.5 w-3.5" aria-hidden /> {e.durationMinutes} phút</span>
-                        <span className="flex items-center gap-1"><ListOrdered className="h-3.5 w-3.5" aria-hidden /> {e.takeable ? `${e.questionCount} câu` : `~${e.plannedQuestions} câu (dự kiến)`}</span>
-                      </span>
-                      {e.takeable ? (
-                        <span className="chip border border-amber-200 bg-amber-50 text-amber-900"><FlaskConical className="h-3 w-3" aria-hidden /> Bản thử nghiệm</span>
-                      ) : (
-                        <ContentStatus status={e.status} />
-                      )}
-                    </div>
-                    {e.takeable && (
-                      <div className="mt-auto flex items-center justify-between border-t border-slate-100 pt-3 text-xs">
-                        <span className="text-ink-muted">
-                          {e.attemptCount > 0 ? <>Đã làm {e.attemptCount} lần • cao nhất <strong className="font-mono text-ink">{toTenScale(e.bestScore ?? 0, e.questionCount)}/10</strong></> : "Chưa làm"}
-                        </span>
-                        <span className="flex items-center gap-1 font-bold text-aurora-blue">{e.inProgressId ? "Tiếp tục bài" : "Vào phòng thi"} <ArrowRight className="h-4 w-4" aria-hidden /></span>
-                      </div>
-                    )}
-                  </Wrapper>
-                </li>
-              );
-            })}
-          </ul>
+          <div className="flex flex-col gap-6" data-testid="exam-list">
+            {sections.map(({ c, items }) => (
+              <section key={c} aria-labelledby={`type-${c}`} className="flex flex-col gap-3" data-testid={`type-section-${c}`}>
+                <h2 id={`type-${c}`} className="font-headline text-lg font-extrabold">{EXAM_CATEGORIES[c]} <span className="text-sm font-semibold text-ink-muted">· {items.length} bộ</span></h2>
+                <ul className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                  {items.map((e) => {
+                    const Wrapper = e.takeable ? Link : "div";
+                    return (
+                      <li key={e.id}>
+                        <Wrapper href={`/student/hsg/${e.code}`} className={`card flex h-full flex-col gap-3 p-5 ${e.takeable ? "hover-lift hover:border-aurora-blue" : "opacity-80"}`} data-testid={`exam-${e.code}`}>
+                          <div className="flex items-start justify-between gap-3">
+                            <div>
+                              <span className="font-mono text-[11px] font-bold text-aurora-blue">{e.code} • Lớp {e.grade}</span>
+                              <h3 className="font-headline text-base font-extrabold">{e.title}</h3>
+                            </div>
+                            <span className="chip shrink-0 border border-slate-200 bg-slate-50 text-ink">{EXAM_CATEGORIES[e.category]}</span>
+                          </div>
+                          <div className="flex flex-wrap gap-1.5">
+                            {e.skills.map((s) => <span key={s} className="chip border border-slate-200 bg-slate-50 text-ink-muted">{s}</span>)}
+                          </div>
+                          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
+                            <span className="flex items-center gap-3 font-mono tabular">
+                              <span className="flex items-center gap-1"><Timer className="h-3.5 w-3.5" aria-hidden /> {e.durationMinutes} phút</span>
+                              <span className="flex items-center gap-1"><ListOrdered className="h-3.5 w-3.5" aria-hidden /> {e.takeable ? `${e.questionCount} câu` : `~${e.plannedQuestions} câu (dự kiến)`}</span>
+                            </span>
+                            {e.takeable ? (
+                              <span className="chip border border-amber-200 bg-amber-50 text-amber-900"><FlaskConical className="h-3 w-3" aria-hidden /> Bản thử nghiệm</span>
+                            ) : (
+                              <ContentStatus status={e.status} />
+                            )}
+                          </div>
+                          {e.takeable && (
+                            <div className="mt-auto flex items-center justify-between border-t border-slate-100 pt-3 text-xs">
+                              <span className="text-ink-muted">
+                                {e.attemptCount > 0 ? <>Đã làm {e.attemptCount} lần • cao nhất <strong className="font-mono text-ink">{toTenScale(e.bestScore ?? 0, e.questionCount)}/10</strong></> : "Chưa làm"}
+                              </span>
+                              <span className="flex items-center gap-1 font-bold text-aurora-blue">{e.inProgressId ? "Tiếp tục bài" : "Vào phòng thi"} <ArrowRight className="h-4 w-4" aria-hidden /></span>
+                            </div>
+                          )}
+                        </Wrapper>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
+            ))}
+          </div>
         )}
         <PhaseNotice>
           Hai bộ đề HSG6-01 và HSG8-01 đủ 4 phần Nghe – Kiến thức ngôn ngữ – Đọc – Viết (tự soạn, chờ giáo viên rà soát). Bài viết đoạn văn do giáo viên chấm. 8 bộ đề còn lại sẽ bổ sung khi có câu hỏi.

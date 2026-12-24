@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Ôn luyện HSG: chia theo khối và dạng bài, bỏ chia theo mức độ
+- Theo góp ý giáo viên (24/12): bỏ bộ lọc mức độ (Nhận biết… Vận dụng cao), thay bằng 5 dạng bài:
+  - Phát âm, trọng âm;
+  - Kiến thức ngôn ngữ;
+  - Kĩ năng đọc;
+  - Kĩ năng viết;
+  - Bộ đề.
+- Vẫn lọc theo khối (Lớp 6–9). Mỗi nút dạng bài có số bộ đề của khối đang chọn.
+- Khi chọn "Mọi dạng bài", danh sách chia thành từng nhóm dạng bài có tiêu đề.
+- Dạng bài **tự suy ra từ câu hỏi**, không thêm cột CSDL, không đổi dữ liệu production (`src/lib/exam-category.ts`):
+  - đề có ít nhất 3 trong 4 phần (Nghe, Kiến thức ngôn ngữ, Đọc, Viết) là "Bộ đề";
+  - còn lại theo phần có nhiều câu nhất; câu mục Ngữ âm, Trọng âm tính là "Phát âm, trọng âm";
+  - đề đang soạn (chưa có câu) thì đoán theo tên.
+- Thẻ bộ đề hiện dạng bài thay cho mức độ.
+- Kiểm thử: 12 unit test phân loại, kiểm tra tích hợp với CSDL, E2E lọc theo dạng bài.
+
 ## [Chưa phát hành] – Đề thi: phông Times New Roman, tô đỏ cấu trúc, chữ rõ hơn
 - **Phông chữ:** nội dung đề (câu hỏi, phương án, bài đọc, lời giải) dùng Times New Roman.
   - Áp dụng ở các trang: làm bài, trình chiếu, kết quả, kho câu làm sai, bài làm của học sinh (giáo viên xem).
