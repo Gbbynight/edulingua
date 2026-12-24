@@ -1,5 +1,31 @@
 # CHANGELOG
 
+## [Chưa phát hành] – v0.12 phần 3: Trang chủ "Hôm nay" theo thiết kế D
+- **Đầu trang:**
+  - nền chàm có dãy núi;
+  - ngày, lớp, lời chào "Chào {tên}!";
+  - chuỗi ngày học thật (khi chưa có: "Học hôm nay để bắt đầu chuỗi ngày");
+  - trình độ;
+  - linh vật Hồi (vui mừng khi xong hết việc hôm nay).
+- **Thẻ "Việc tiếp theo":**
+  - việc chưa làm đầu tiên của lộ trình, kèm lý do;
+  - thanh tiến độ việc hôm nay;
+  - nút cam lớn "Tiếp tục học".
+- **Mục "Hôm nay":**
+  - danh sách việc hôm nay có trạng thái ✓ Xong / Chưa làm;
+  - ngay dưới là bài thầy cô giao (hạn nộp, lớp, nút Làm ngay) và ô tham gia lớp.
+- **Kỹ năng và Dành cho em:**
+  - không lặp lại việc đã có ở mục Hôm nay;
+  - nếu lộ trình chỉ có các việc đó, ghi rõ và hiện lý do hệ thống chọn chúng;
+  - chưa làm bài kiểm tra đầu vào thì hiện 6 kỹ năng sẽ được đánh giá, không vẽ số liệu giả.
+- **Lối tắt:** 4 phân hệ dạng ô màu có biểu tượng, gọn hơn ảnh lớn (2 cột trên điện thoại).
+- **Chữ to hơn** (tiêu đề mục 2xl, nội dung cỡ thường), nút cao ≥ 44px. Không tràn ngang ở 390px.
+- **Giữ nguyên toàn bộ chức năng:**
+  - nhiệm vụ, bài được giao, tham gia lớp;
+  - kiểm tra đầu vào, tiến độ kỹ năng, đề xuất có lý do;
+  - Khám phá Xứ Lạng, sổ từ.
+- **Kiểm thử:** 117 E2E đạt (cập nhật tiêu đề trang chủ trong `public-auth.spec`).
+
 ## [Chưa phát hành] – Ôn luyện HSG: màu riêng cho từng dạng bài
 - Mỗi dạng bài có màu và biểu tượng riêng:
   - Phát âm, trọng âm: tím 🔊

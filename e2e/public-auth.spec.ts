@@ -59,7 +59,7 @@ test("đăng ký thiếu đồng ý xử lý dữ liệu bị từ chối", asyn
 
 test("mỗi vai trò được đưa vào đúng không gian và đăng xuất được", async ({ page }) => {
   for (const [email, path, heading] of [
-    [ACCOUNTS.student, "/student", /Hành trình chinh phục/],
+    [ACCOUNTS.student, "/student", /Chào /],
     [ACCOUNTS.teacher, "/teacher", /Tổng quan Lớp học/],
     [ACCOUNTS.admin, "/admin", /Quản trị hệ thống/],
   ] as const) {
