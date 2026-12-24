@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Ôn luyện HSG: màu riêng cho từng dạng bài
+- Mỗi dạng bài có màu và biểu tượng riêng:
+  - Phát âm, trọng âm: tím 🔊
+  - Kiến thức ngôn ngữ: xanh dương 🧩
+  - Kĩ năng đọc: xanh lá 📖
+  - Kĩ năng viết: vàng cam ✍️
+  - Bộ đề: đỏ hồng 🏆
+- Màu được dùng ở nút lọc (tô đậm khi đang chọn), tiêu đề nhóm, viền trái và nhãn của từng thẻ bộ đề.
+- Nút lọc khối và dạng bài to hơn.
+- Chữ đậm trên nền nhạt, đủ tương phản. Biểu tượng không được đọc bằng trình đọc màn hình (`aria-hidden`).
+- Không tràn ngang trên điện thoại 390px.
+
 ## [Chưa phát hành] – Ôn luyện HSG: chia theo khối và dạng bài, bỏ chia theo mức độ
 - Theo góp ý giáo viên (24/12): bỏ bộ lọc mức độ (Nhận biết… Vận dụng cao), thay bằng 5 dạng bài:
   - Phát âm, trọng âm;

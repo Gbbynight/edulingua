@@ -6,7 +6,7 @@ import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
 import { ModuleHero } from "@/components/student/ModuleHero";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
-import { CATEGORY_ORDER, EXAM_CATEGORIES, isExamCategory, type ExamCategory } from "@/lib/exam-category";
+import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, isExamCategory, type ExamCategory } from "@/lib/exam-category";
 import { toTenScale } from "@/lib/grading";
 
 export const metadata: Metadata = { title: "Ôn luyện Tiếng Anh & HSG" };
@@ -89,16 +89,16 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         <div className="flex flex-col gap-3">
           <nav aria-label="Lọc theo khối" className="flex flex-wrap gap-2">
             {[null, 6, 7, 8, 9].map((g) => (
-              <Link key={g ?? "all"} href={q({ grade: g ?? "all" })} className={`chip border px-3 py-1 text-xs ${gradeParam === g ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-200 bg-white text-ink-muted"}`}>
+              <Link key={g ?? "all"} href={q({ grade: g ?? "all" })} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${gradeParam === g ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-300 bg-white text-ink"}`}>
                 {g ? `Lớp ${g}` : "Mọi khối"}
               </Link>
             ))}
           </nav>
           <nav aria-label="Lọc theo dạng bài" className="flex flex-wrap gap-2" data-testid="type-filter">
-            <Link href={q({ type: null })} className={`chip border px-3 py-1 text-xs ${!type ? "border-aurora-blue bg-blue-50 text-aurora-blue" : "border-slate-200 bg-white text-ink-muted"}`}>Mọi dạng bài ({inGrade.length})</Link>
+            <Link href={q({ type: null })} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${!type ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-300 bg-white text-ink"}`}>Mọi dạng bài ({inGrade.length})</Link>
             {CATEGORY_ORDER.map((c) => (
-              <Link key={c} href={q({ type: c })} aria-current={type === c ? "true" : undefined} className={`chip border px-3 py-1 text-xs ${type === c ? "border-aurora-blue bg-blue-50 text-aurora-blue" : "border-slate-200 bg-white text-ink-muted"}`}>
-                {EXAM_CATEGORIES[c]} ({countOf(c)})
+              <Link key={c} href={q({ type: c })} aria-current={type === c ? "true" : undefined} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${type === c ? CATEGORY_STYLE[c].active : CATEGORY_STYLE[c].chip}`}>
+                <span aria-hidden>{CATEGORY_STYLE[c].icon}</span> {EXAM_CATEGORIES[c]} ({countOf(c)})
               </Link>
             ))}
           </nav>
@@ -110,19 +110,22 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
           <div className="flex flex-col gap-6" data-testid="exam-list">
             {sections.map(({ c, items }) => (
               <section key={c} aria-labelledby={`type-${c}`} className="flex flex-col gap-3" data-testid={`type-section-${c}`}>
-                <h2 id={`type-${c}`} className="font-headline text-lg font-extrabold">{EXAM_CATEGORIES[c]} <span className="text-sm font-semibold text-ink-muted">· {items.length} bộ</span></h2>
+                <h2 id={`type-${c}`} className={`flex items-center gap-2 font-headline text-xl font-extrabold ${CATEGORY_STYLE[c].heading}`}>
+                  <span className={`h-6 w-1.5 rounded-full ${CATEGORY_STYLE[c].dot}`} aria-hidden />
+                  <span aria-hidden>{CATEGORY_STYLE[c].icon}</span> {EXAM_CATEGORIES[c]} <span className="text-sm font-semibold text-ink-muted">· {items.length} bộ</span>
+                </h2>
                 <ul className="grid grid-cols-1 gap-4 md:grid-cols-2">
                   {items.map((e) => {
                     const Wrapper = e.takeable ? Link : "div";
                     return (
                       <li key={e.id}>
-                        <Wrapper href={`/student/hsg/${e.code}`} className={`card flex h-full flex-col gap-3 p-5 ${e.takeable ? "hover-lift hover:border-aurora-blue" : "opacity-80"}`} data-testid={`exam-${e.code}`}>
+                        <Wrapper href={`/student/hsg/${e.code}`} className={`card flex h-full flex-col gap-3 border-l-[6px] p-5 ${CATEGORY_STYLE[e.category].bar} ${e.takeable ? "hover-lift hover:border-aurora-blue" : "opacity-80"}`} data-testid={`exam-${e.code}`}>
                           <div className="flex items-start justify-between gap-3">
                             <div>
                               <span className="font-mono text-[11px] font-bold text-aurora-blue">{e.code} • Lớp {e.grade}</span>
                               <h3 className="font-headline text-base font-extrabold">{e.title}</h3>
                             </div>
-                            <span className="chip shrink-0 border border-slate-200 bg-slate-50 text-ink">{EXAM_CATEGORIES[e.category]}</span>
+                            <span className={`chip shrink-0 border font-bold ${CATEGORY_STYLE[e.category].badge}`}><span aria-hidden>{CATEGORY_STYLE[e.category].icon}</span> {EXAM_CATEGORIES[e.category]}</span>
                           </div>
                           <div className="flex flex-wrap gap-1.5">
                             {e.skills.map((s) => <span key={s} className="chip border border-slate-200 bg-slate-50 text-ink-muted">{s}</span>)}

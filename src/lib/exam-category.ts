@@ -50,3 +50,15 @@ export function classifyByTitle(title: string): ExamCategory {
 
 /** Tên mục được coi là phát âm / trọng âm. */
 export const PHONETIC_SECTION_PATTERN = "^(ngữ âm|trọng âm|phát âm)";
+
+/**
+ * Màu nhận diện từng dạng bài (chữ đậm trên nền nhạt, tương phản ≥ 4.5:1).
+ * chip: nút lọc khi chưa chọn; active: khi đang chọn; badge: nhãn trên thẻ; bar: viền trái thẻ; dot: chấm màu cạnh tiêu đề.
+ */
+export const CATEGORY_STYLE: Record<ExamCategory, { icon: string; chip: string; active: string; badge: string; bar: string; dot: string; heading: string }> = {
+  PHAT_AM: { icon: "🔊", chip: "border-violet-300 bg-violet-50 text-violet-900", active: "border-violet-700 bg-violet-700 text-white", badge: "border-violet-300 bg-violet-100 text-violet-900", bar: "border-l-violet-600", dot: "bg-violet-600", heading: "text-violet-900" },
+  KIEN_THUC: { icon: "🧩", chip: "border-sky-300 bg-sky-50 text-sky-900", active: "border-sky-700 bg-sky-700 text-white", badge: "border-sky-300 bg-sky-100 text-sky-900", bar: "border-l-sky-600", dot: "bg-sky-600", heading: "text-sky-900" },
+  DOC: { icon: "📖", chip: "border-emerald-300 bg-emerald-50 text-emerald-900", active: "border-emerald-700 bg-emerald-700 text-white", badge: "border-emerald-300 bg-emerald-100 text-emerald-900", bar: "border-l-emerald-600", dot: "bg-emerald-600", heading: "text-emerald-900" },
+  VIET: { icon: "✍️", chip: "border-amber-300 bg-amber-50 text-amber-900", active: "border-amber-700 bg-amber-700 text-white", badge: "border-amber-300 bg-amber-100 text-amber-900", bar: "border-l-amber-500", dot: "bg-amber-500", heading: "text-amber-900" },
+  BO_DE: { icon: "🏆", chip: "border-rose-300 bg-rose-50 text-rose-900", active: "border-rose-700 bg-rose-700 text-white", badge: "border-rose-300 bg-rose-100 text-rose-900", bar: "border-l-rose-600", dot: "bg-rose-600", heading: "text-rose-900" },
+};
