@@ -50,6 +50,13 @@ test("nội dung các phân hệ lấy từ CSDL", async ({ page }) => {
   await expect(page.getByTestId("exam-list").locator("li")).toHaveCount(10);
   await page.getByRole("link", { name: "Lớp 9" }).click();
   await expect(page.getByTestId("exam-list").locator("li")).toHaveCount(3);
+  // Chia theo dạng bài (không chia theo mức độ)
+  await expect(page.getByTestId("type-filter")).not.toContainText("Vận dụng");
+  await page.getByTestId("type-filter").getByRole("link", { name: /^Bộ đề/ }).click();
+  await expect(page).toHaveURL(/grade=9/);
+  await expect(page).toHaveURL(/type=BO_DE/);
+  await expect(page.getByTestId("type-section-BO_DE").locator("li")).toHaveCount(2);
+  await expect(page.getByTestId("type-section-VIET")).toHaveCount(0);
 });
 
 test("tra từ điển, lưu sổ tay → trang chủ và sổ tay cập nhật thật", async ({ page }) => {

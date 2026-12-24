@@ -1,3 +1,4 @@
+import { classifyExamSet, PHONETIC_SECTION_PATTERN, type PartCounts } from "@/lib/exam-category";
 import { and, asc, desc, eq, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, type AnswerMap } from "../db/schema";
@@ -38,10 +39,19 @@ export async function listExamSetsForStudent(db: DB, userId: string) {
       attemptCount: sql<number>`(select count(*)::int from ${examAttempts} a where a.exam_set_id = "exam_sets"."id" and a.user_id = ${userId} and a.status = 'SUBMITTED')`,
       bestScore: sql<number | null>`(select max(a.score)::int from ${examAttempts} a where a.exam_set_id = "exam_sets"."id" and a.user_id = ${userId} and a.status = 'SUBMITTED')`,
       inProgressId: sql<string | null>`(select a.id from ${examAttempts} a where a.exam_set_id = "exam_sets"."id" and a.user_id = ${userId} and a.status = 'IN_PROGRESS' order by a.started_at desc limit 1)`,
+      partCounts: sql<PartCounts>`(select json_build_object(
+          'listening', count(*) filter (where g.part = 'LISTENING'),
+          'language', count(*) filter (where g.part = 'LANGUAGE' or g.part is null),
+          'reading', count(*) filter (where g.part = 'READING'),
+          'writing', count(*) filter (where g.part = 'WRITING'),
+          'phonetics', count(*) filter (where (g.part = 'LANGUAGE' or g.part is null) and lower(q.section) ~ ${PHONETIC_SECTION_PATTERN}))
+        from ${examQuestions} q left join ${examQuestionGroups} g on g.id = q.group_id where q.exam_set_id = "exam_sets"."id")`,
     })
     .from(examSets)
     .orderBy(asc(examSets.code));
-  return sets.filter((s) => !hiddenFromStudents(s.status, s.questionCount)).map((s) => ({ ...s, takeable: isTakeable(s.status, s.questionCount) }));
+  return sets
+    .filter((s) => !hiddenFromStudents(s.status, s.questionCount))
+    .map(({ partCounts, ...s }) => ({ ...s, category: classifyExamSet(partCounts, s.title), takeable: isTakeable(s.status, s.questionCount) }));
 }
 
 async function getSetByCode(db: DB, code: string) {

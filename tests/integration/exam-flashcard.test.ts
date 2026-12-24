@@ -30,6 +30,10 @@ describe("Ôn luyện HSG – lượt làm bài", () => {
   it("chỉ đề có câu hỏi & đã qua biên soạn mới làm được", async () => {
     const sets = await exam.listExamSetsForStudent(db, studentId);
     expect(sets.filter((s) => s.takeable).map((s) => s.code).sort()).toEqual(["HSG6-01", "HSG8-01"]);
+    // Dạng bài suy ra từ câu hỏi: đề đủ 4 phần là "Bộ đề"; đề chưa có câu đoán theo tên
+    const cat = Object.fromEntries(sets.map((s) => [s.code, s.category]));
+    expect(cat["HSG6-01"]).toBe("BO_DE");
+    expect(cat["HSG9-01"]).toBe("VIET");
     await expect(exam.startAttempt(db, studentId, "HSG9-02")).rejects.toMatchObject({ status: 409 });
     await expect(exam.startAttempt(db, studentId, "KHONG-CO")).rejects.toMatchObject({ status: 404 });
   });
