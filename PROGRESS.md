@@ -10,6 +10,21 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.11.1** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Trang Ôn luyện HSG theo thiết kế D (25/12/2026)
+- **Đã làm:**
+  - đầu trang mới với số liệu thật;
+  - 3 lối tắt nổi lên đầu trang;
+  - khung lọc khối và dạng bài;
+  - thẻ bộ đề có nút cam; bộ đề luyện được xếp trước;
+  - thông báo cuối trang tách số bộ "đã phát hành" và "thử nghiệm". Nhãn "Bản thử nghiệm" chỉ hiện với bộ đang rà soát.
+- **Rà soát độc lập** (agent riêng) phát hiện 3 lỗi, đã sửa cả 3:
+  - tiêu đề lệch với E2E;
+  - câu "đang rà soát" sai với bộ đã phát hành;
+  - thiếu cập nhật PROGRESS.
+  - Tương phản màu, phân quyền và data-testid: đạt.
+- **Kiểm thử:** lint, typecheck; E2E các trang học sinh, làm bài, truy cập, điện thoại 390px.
+- **Còn thiếu:** biên soạn thêm bộ đề theo khối và dạng bài (bắt đầu lớp 9).
+
 ## Sửa lỗi đăng nhập trên máy chậm (23/12/2026)
 - Đã tái hiện lỗi: nếu bấm "Đăng nhập" trước khi JS tải xong, trình duyệt gửi `GET /login?identifier=…&password=…`, tức là mật khẩu hiện lên URL.
 - Đã sửa trong form đăng nhập và form đăng ký:

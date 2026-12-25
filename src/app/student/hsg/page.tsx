@@ -34,6 +34,8 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   const takeable = all.filter((s) => s.takeable).length;
 
   const planned = all.length - takeable;
+  const inReview = all.filter((s) => s.takeable && s.status === "IN_REVIEW").length;
+  const published = takeable - inReview;
 
   return (
     <>
@@ -48,7 +50,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
           <div className="flex items-start justify-between gap-4">
             <div className="flex flex-col gap-2">
               <span className="flex items-center gap-2 text-sm font-bold uppercase tracking-wide text-lua"><Trophy className="h-4 w-4" aria-hidden /> Ôn luyện học sinh giỏi</span>
-              <h1 id="hsg-title" className="font-headline text-3xl font-bold leading-tight sm:text-4xl">Ôn luyện Tiếng Anh &amp; HSG lớp 6–9</h1>
+              <h1 id="hsg-title" className="font-headline text-3xl font-bold leading-tight sm:text-4xl">Ôn luyện Tiếng Anh &amp; Học sinh giỏi lớp 6–9</h1>
               <p className="max-w-2xl text-base text-[#D3DCEC]">Chọn khối và dạng bài em muốn luyện. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại.</p>
             </div>
             <Hoi state="thinking" size={64} className="hidden shrink-0 sm:block sm:h-24 sm:w-24" />
@@ -161,9 +163,9 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                               <span className="flex items-center gap-1"><Timer className="h-4 w-4" aria-hidden /> {e.durationMinutes} phút</span>
                               <span className="flex items-center gap-1"><ListOrdered className="h-4 w-4" aria-hidden /> {e.takeable ? `${e.questionCount} câu` : `~${e.plannedQuestions} câu (dự kiến)`}</span>
                             </span>
-                            {e.takeable ? (
+                            {e.takeable && e.status === "IN_REVIEW" ? (
                               <span className="chip border border-amber-200 bg-amber-50 text-amber-900"><FlaskConical className="h-3 w-3" aria-hidden /> Bản thử nghiệm</span>
-                            ) : (
+                            ) : e.takeable ? null : (
                               <ContentStatus status={e.status} />
                             )}
                           </div>
@@ -185,7 +187,10 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
           </div>
         )}
         <PhaseNotice>
-          {takeable} bộ đề đang mở để luyện (bản thử nghiệm, giáo viên đang rà soát){planned > 0 ? `; ${planned} bộ đề đang soạn sẽ mở khi đủ câu hỏi` : ""}. Phần viết đoạn văn do giáo viên chấm.
+          {takeable === 0
+            ? "Chưa có bộ đề nào mở để luyện."
+            : [published > 0 && `${published} bộ đề đã phát hành`, inReview > 0 && `${inReview} bộ đề thử nghiệm (giáo viên đang rà soát)`].filter(Boolean).join(", ") + " đang mở để luyện."}
+          {planned > 0 && ` ${planned} bộ đề đang soạn sẽ mở khi đủ câu hỏi.`} Phần viết đoạn văn do giáo viên chấm.
         </PhaseNotice>
       </div>
     </>
