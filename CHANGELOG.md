@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Đề HSG lớp 9: thêm bộ Phát âm & trọng âm và bộ Kĩ năng viết
+- **HSG9-PA01 – Phát âm & trọng âm (30 câu):** biên soạn mới. Mỗi câu có phiên âm IPA của cả 4 từ, quy tắc cần nhớ và lý do từng phương án.
+- **HSG9-VT01 – Kĩ năng viết (18 câu):** viết lại câu, viết lại với từ cho sẵn, sắp xếp câu, và 1 đoạn văn do giáo viên chấm (có hướng dẫn chấm).
+- **Sửa chấm điểm:** khoảng trắng trước dấu câu ("… is ?", "you , I") không còn làm sai đáp án đúng. Có unit test.
+- **Phân loại:** unit test kiểm tra 4 bộ đề lớp 9 được xếp đúng dạng bài:
+  - PA01 → Phát âm, trọng âm;
+  - NP01 → Kiến thức ngôn ngữ;
+  - DH01 → Kĩ năng đọc;
+  - VT01 → Kĩ năng viết.
+- **Rà soát độc lập** (agent riêng) phát hiện 9 lỗi, đã sửa cả 9:
+  - 1 câu trọng âm có hai đáp án;
+  - 3 câu sắp xếp thiếu thứ tự đúng khác;
+  - 4 câu thiếu cách viết đúng;
+  - 2 lời giải thích chưa chính xác.
+- Hai bộ chưa nhập vào dữ liệu thật; khi nhập sẽ ở trạng thái Bản nháp.
+
 ## [Chưa phát hành] – Trang Ôn luyện HSG theo thiết kế D; thêm bước rà soát độc lập
 - **Đầu trang mới:**
   - nền chàm có dãy núi;
