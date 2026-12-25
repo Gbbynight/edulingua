@@ -1,5 +1,23 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Trang Ôn luyện HSG theo thiết kế D; thêm bước rà soát độc lập
+- **Đầu trang mới:**
+  - nền chàm có dãy núi;
+  - lời giới thiệu ngắn về cách luyện;
+  - 3 số liệu thật: bộ đề luyện được, câu cần ôn lại, bộ đề đang soạn;
+  - linh vật Hồi.
+- **3 lối tắt nổi lên đầu trang:**
+  - Khung chương trình;
+  - Kho câu làm sai, có huy hiệu đỏ báo số câu;
+  - Lịch sử làm bài.
+- **Bộ lọc** khối và dạng bài gom vào một khung trắng, có nhãn "Khối", "Dạng bài".
+- **Thẻ bộ đề:**
+  - tên to hơn, thông tin cỡ chữ thường;
+  - nút cam "Vào phòng thi" / "Tiếp tục bài";
+  - trong mỗi dạng bài, bộ đề luyện được xếp trước bộ đang soạn.
+- **Sửa nội dung:** thông báo cuối trang tự tính số bộ đề đang mở và đang soạn, thay câu viết cứng "8 bộ đề còn lại" đã lỗi thời.
+- **Quy trình (CLAUDE.md):** thêm bước "Rà soát độc lập trước khi mở PR". Một agent riêng đọc diff để tìm lỗi logic, bảo mật, nội dung và giao diện.
+
 ## [Chưa phát hành] – v0.12 phần 3: Trang chủ "Hôm nay" theo thiết kế D
 - **Đầu trang:**
   - nền chàm có dãy núi;
