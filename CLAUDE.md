@@ -38,5 +38,6 @@ Tài liệu này dành cho mọi lập trình viên/AI tham gia dự án. Đọc
 2. Viết/cập nhật migration (`npm run db:generate`) nếu đổi schema – **không sửa migration đã phát hành**.
 3. Viết test (unit/integration/E2E) cho hành vi mới, đặc biệt phân quyền.
 4. Chạy: `npm run lint && npm run typecheck && npm test && npm run build && npm run test:e2e`.
-5. Cập nhật `PROGRESS.md` (kết quả kiểm thử, cái đã chạy thật, cái còn thiếu) và `CHANGELOG.md`.
-6. Báo cáo trung thực: đã xong / chưa xong / hạn chế kỹ thuật.
+5. **Rà soát độc lập trước khi mở PR:** giao cho một agent riêng (chưa thấy quá trình làm) đọc diff để tìm lỗi logic, lỗ hổng bảo mật/phân quyền, sai nội dung học liệu (đáp án, giải thích, tiếng Anh) và lỗi giao diện (tràn chữ, tương phản, điện thoại 390px). Sửa hết lỗi xác nhận được; ghi tóm tắt kết quả rà soát vào mô tả PR. Không cài công cụ/skill bên ngoài cho bước này.
+6. Cập nhật `PROGRESS.md` (kết quả kiểm thử, cái đã chạy thật, cái còn thiếu) và `CHANGELOG.md`.
+7. Báo cáo trung thực: đã xong / chưa xong / hạn chế kỹ thuật.

@@ -4,7 +4,7 @@ import { Trophy, Timer, ListOrdered, ArrowRight, Bookmark, History, FlaskConical
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
-import { ModuleHero } from "@/components/student/ModuleHero";
+import { Hoi } from "@/components/brand/Hoi";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
 import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, isExamCategory, type ExamCategory } from "@/lib/exam-category";
 import { toTenScale } from "@/lib/grading";
@@ -24,7 +24,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   const sets = inGrade.filter((e) => !type || e.category === type);
   const countOf = (c: ExamCategory) => inGrade.filter((e) => e.category === c).length;
   // Không lọc dạng bài: hiện từng nhóm dạng bài có đề; có lọc: một nhóm.
-  const sections = (type ? [type] : CATEGORY_ORDER).map((c) => ({ c, items: sets.filter((e) => e.category === c) })).filter((x) => x.items.length > 0);
+  const sections = (type ? [type] : CATEGORY_ORDER).map((c) => ({ c, items: sets.filter((e) => e.category === c).sort((a, b) => Number(b.takeable) - Number(a.takeable)) })).filter((x) => x.items.length > 0);
   const q = (o: Record<string, string | number | null>) => {
     const p = new URLSearchParams();
     const merged = { grade: gradeParam ?? "all", type, ...o };
@@ -33,50 +33,74 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   };
   const takeable = all.filter((s) => s.takeable).length;
 
+  const planned = all.length - takeable;
+
   return (
     <>
-      <ModuleHero
-        theme="hsg"
-        eyebrow="Olympiad Prep • Phân hệ 1"
-        title="Ôn luyện Tiếng Anh & Học sinh giỏi Lớp 6–9"
-        subtitle="Đề luyện theo từng khối và từng dạng bài: phát âm – trọng âm, kiến thức ngôn ngữ, đọc, viết và bộ đề tổng hợp; chấm điểm, giải thích chi tiết."
-        Icon={Trophy}
-        assetKey="module-hsg"
-        stats={[
-          { label: "Bộ đề", value: all.length },
-          { label: "Làm được", value: takeable },
-          { label: "Câu cần ôn lại", value: mistakes.length },
-        ]}
-      />
-      <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 py-6 sm:px-6">
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-          <Link href="/student/hsg/curriculum" className="card flex items-center gap-3 p-4 hover:shadow-md" data-testid="curriculum-link">
-            <ListTree className="h-8 w-8 text-aurora-blue" aria-hidden />
-            <div>
-              <p className="font-headline text-sm font-extrabold">Khung chương trình</p>
-              <p className="text-xs text-ink-muted">Ngữ pháp trọng tâm từng Unit lớp 6–9</p>
+      {/* Đầu trang theo thiết kế D: nền chàm, dãy núi, số liệu thật */}
+      <section className="relative overflow-hidden bg-cham text-white" aria-labelledby="hsg-title">
+        <svg className="absolute inset-x-0 bottom-0 h-20 w-full" viewBox="0 0 390 100" preserveAspectRatio="none" aria-hidden>
+          <path d="M0 62 L70 26 L130 54 L200 12 L270 50 L330 26 L390 44 V100 H0Z" fill="#24406A" />
+          <path d="M0 82 L90 54 L170 78 L250 50 L330 78 L390 64 V100 H0Z" fill="#0E6B62" />
+          <path d="M0 96 L120 82 L240 94 L390 80 V100 H0Z" fill="#12857A" />
+        </svg>
+        <div className="relative mx-auto flex max-w-6xl flex-col gap-5 px-4 pb-24 pt-7 sm:px-6">
+          <div className="flex items-start justify-between gap-4">
+            <div className="flex flex-col gap-2">
+              <span className="flex items-center gap-2 text-sm font-bold uppercase tracking-wide text-lua"><Trophy className="h-4 w-4" aria-hidden /> Ôn luyện học sinh giỏi</span>
+              <h1 id="hsg-title" className="font-headline text-3xl font-bold leading-tight sm:text-4xl">Ôn luyện Tiếng Anh &amp; HSG lớp 6–9</h1>
+              <p className="max-w-2xl text-base text-[#D3DCEC]">Chọn khối và dạng bài em muốn luyện. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại.</p>
             </div>
+            <Hoi state="thinking" size={64} className="hidden shrink-0 sm:block sm:h-24 sm:w-24" />
+          </div>
+          <dl className="grid max-w-xl grid-cols-3 gap-3">
+            {[
+              { label: "Bộ đề luyện được", value: takeable },
+              { label: "Câu cần ôn lại", value: mistakes.length },
+              { label: "Bộ đề đang soạn", value: planned },
+            ].map((x) => (
+              <div key={x.label} className="rounded-2xl bg-cham-2 px-3 py-2.5">
+                <dt className="text-xs font-semibold text-[#D3DCEC] sm:text-sm">{x.label}</dt>
+                <dd className="font-headline text-2xl font-bold tabular">{x.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <div className="mx-auto flex max-w-6xl flex-col gap-7 px-4 pb-10 sm:px-6">
+        {/* Lối tắt: khung chương trình, kho câu sai, lịch sử */}
+        <div className="relative -mt-16 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <Link href="/student/hsg/curriculum" className="hover-lift flex items-center gap-4 rounded-3xl bg-white p-4 shadow-[0_2px_10px_rgb(27_42_74/0.15)]" data-testid="curriculum-link">
+            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-sky-100 text-sky-800"><ListTree className="h-6 w-6" aria-hidden /></span>
+            <span className="flex flex-col">
+              <span className="font-headline text-base font-semibold">Khung chương trình</span>
+              <span className="text-sm text-ink-muted">Ngữ pháp trọng tâm từng Unit lớp 6–9</span>
+            </span>
           </Link>
-          <Link href="/student/hsg/mistakes" className="card flex items-center gap-3 p-4 hover:shadow-md" data-testid="mistake-link">
-            <Bookmark className="h-8 w-8 text-rose-600" aria-hidden />
-            <div>
-              <p className="font-headline text-sm font-extrabold">Kho câu làm sai</p>
-              <p className="text-xs text-ink-muted">{mistakes.length} câu chưa khắc phục • ôn lại kèm giải thích</p>
-            </div>
+          <Link href="/student/hsg/mistakes" className="hover-lift flex items-center gap-4 rounded-3xl bg-white p-4 shadow-[0_2px_10px_rgb(27_42_74/0.15)]" data-testid="mistake-link">
+            <span className="relative grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-rose-100 text-rose-800">
+              <Bookmark className="h-6 w-6" aria-hidden />
+              {mistakes.length > 0 && <span className="absolute -right-1.5 -top-1.5 min-w-6 rounded-full bg-rose-700 px-1.5 text-center text-xs font-bold leading-6 text-white tabular">{mistakes.length}</span>}
+            </span>
+            <span className="flex flex-col">
+              <span className="font-headline text-base font-semibold">Kho câu làm sai</span>
+              <span className="text-sm text-ink-muted">{mistakes.length > 0 ? `${mistakes.length} câu chưa khắc phục · ôn lại kèm giải thích` : "Chưa có câu sai nào cần ôn"}</span>
+            </span>
           </Link>
-          <div className="card flex items-start gap-3 p-4">
-            <History className="h-8 w-8 shrink-0 text-aurora-blue" aria-hidden />
+          <div className="flex items-start gap-4 rounded-3xl bg-white p-4 shadow-[0_2px_10px_rgb(27_42_74/0.15)]">
+            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-emerald-100 text-emerald-800"><History className="h-6 w-6" aria-hidden /></span>
             <div className="min-w-0 flex-1">
-              <p className="font-headline text-sm font-extrabold">Lịch sử làm bài</p>
+              <p className="font-headline text-base font-semibold">Lịch sử làm bài</p>
               {recent.length === 0 ? (
-                <p className="text-xs text-ink-muted">Chưa có bài nào được nộp.</p>
+                <p className="text-sm text-ink-muted">Chưa có bài nào được nộp.</p>
               ) : (
-                <ul className="mt-1 flex flex-col gap-1 text-xs" data-testid="attempt-history">
+                <ul className="mt-1 flex flex-col gap-1 text-sm" data-testid="attempt-history">
                   {recent.map((a) => (
                     <li key={a.id}>
                       <Link href={`/student/hsg/result/${a.id}`} className="flex justify-between gap-2 hover:underline">
-                        <span className="truncate">{a.code} • {a.submittedAt ? fmt.format(a.submittedAt) : ""}</span>
-                        <span className="font-mono font-bold text-aurora-blue">{a.score}/{a.maxScore}</span>
+                        <span className="truncate">{a.code} · {a.submittedAt ? fmt.format(a.submittedAt) : ""}</span>
+                        <span className="font-bold text-ngoc-dam tabular">{a.score}/{a.maxScore}</span>
                       </Link>
                     </li>
                   ))}
@@ -86,15 +110,17 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
           </div>
         </div>
 
-        <div className="flex flex-col gap-3">
-          <nav aria-label="Lọc theo khối" className="flex flex-wrap gap-2">
+        <div className="flex flex-col gap-4 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
+          <p className="text-sm font-bold uppercase tracking-wide text-ink-muted">Khối</p>
+          <nav aria-label="Lọc theo khối" className="-mt-2 flex flex-wrap gap-2">
             {[null, 6, 7, 8, 9].map((g) => (
               <Link key={g ?? "all"} href={q({ grade: g ?? "all" })} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${gradeParam === g ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-300 bg-white text-ink"}`}>
                 {g ? `Lớp ${g}` : "Mọi khối"}
               </Link>
             ))}
           </nav>
-          <nav aria-label="Lọc theo dạng bài" className="flex flex-wrap gap-2" data-testid="type-filter">
+          <p className="text-sm font-bold uppercase tracking-wide text-ink-muted">Dạng bài</p>
+          <nav aria-label="Lọc theo dạng bài" className="-mt-2 flex flex-wrap gap-2" data-testid="type-filter">
             <Link href={q({ type: null })} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${!type ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-300 bg-white text-ink"}`}>Mọi dạng bài ({inGrade.length})</Link>
             {CATEGORY_ORDER.map((c) => (
               <Link key={c} href={q({ type: c })} aria-current={type === c ? "true" : undefined} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${type === c ? CATEGORY_STYLE[c].active : CATEGORY_STYLE[c].chip}`}>
@@ -119,21 +145,21 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                     const Wrapper = e.takeable ? Link : "div";
                     return (
                       <li key={e.id}>
-                        <Wrapper href={`/student/hsg/${e.code}`} className={`card flex h-full flex-col gap-3 border-l-[6px] p-5 ${CATEGORY_STYLE[e.category].bar} ${e.takeable ? "hover-lift hover:border-aurora-blue" : "opacity-80"}`} data-testid={`exam-${e.code}`}>
+                        <Wrapper href={`/student/hsg/${e.code}`} className={`flex h-full flex-col gap-3 rounded-3xl border-l-[6px] bg-white p-5 shadow-sm ${CATEGORY_STYLE[e.category].bar} ${e.takeable ? "hover-lift" : "opacity-85"}`} data-testid={`exam-${e.code}`}>
                           <div className="flex items-start justify-between gap-3">
                             <div>
-                              <span className="font-mono text-[11px] font-bold text-aurora-blue">{e.code} • Lớp {e.grade}</span>
-                              <h3 className="font-headline text-base font-extrabold">{e.title}</h3>
+                              <span className="text-sm font-bold text-ink-muted">{e.code} · Lớp {e.grade}</span>
+                              <h3 className="font-headline text-lg font-semibold leading-snug">{e.title}</h3>
                             </div>
                             <span className={`chip shrink-0 border font-bold ${CATEGORY_STYLE[e.category].badge}`}><span aria-hidden>{CATEGORY_STYLE[e.category].icon}</span> {EXAM_CATEGORIES[e.category]}</span>
                           </div>
                           <div className="flex flex-wrap gap-1.5">
-                            {e.skills.map((s) => <span key={s} className="chip border border-slate-200 bg-slate-50 text-ink-muted">{s}</span>)}
+                            {e.skills.map((s) => <span key={s} className="rounded-full bg-nen px-2.5 py-0.5 text-sm text-ink">{s}</span>)}
                           </div>
-                          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
-                            <span className="flex items-center gap-3 font-mono tabular">
-                              <span className="flex items-center gap-1"><Timer className="h-3.5 w-3.5" aria-hidden /> {e.durationMinutes} phút</span>
-                              <span className="flex items-center gap-1"><ListOrdered className="h-3.5 w-3.5" aria-hidden /> {e.takeable ? `${e.questionCount} câu` : `~${e.plannedQuestions} câu (dự kiến)`}</span>
+                          <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-ink-muted">
+                            <span className="flex items-center gap-3 tabular">
+                              <span className="flex items-center gap-1"><Timer className="h-4 w-4" aria-hidden /> {e.durationMinutes} phút</span>
+                              <span className="flex items-center gap-1"><ListOrdered className="h-4 w-4" aria-hidden /> {e.takeable ? `${e.questionCount} câu` : `~${e.plannedQuestions} câu (dự kiến)`}</span>
                             </span>
                             {e.takeable ? (
                               <span className="chip border border-amber-200 bg-amber-50 text-amber-900"><FlaskConical className="h-3 w-3" aria-hidden /> Bản thử nghiệm</span>
@@ -142,11 +168,11 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                             )}
                           </div>
                           {e.takeable && (
-                            <div className="mt-auto flex items-center justify-between border-t border-slate-100 pt-3 text-xs">
+                            <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-[#E6EAE2] pt-3 text-sm">
                               <span className="text-ink-muted">
-                                {e.attemptCount > 0 ? <>Đã làm {e.attemptCount} lần • cao nhất <strong className="font-mono text-ink">{toTenScale(e.bestScore ?? 0, e.questionCount)}/10</strong></> : "Chưa làm"}
+                                {e.attemptCount > 0 ? <>Đã làm {e.attemptCount} lần • cao nhất <strong className="text-ink tabular">{toTenScale(e.bestScore ?? 0, e.questionCount)}/10</strong></> : "Chưa làm"}
                               </span>
-                              <span className="flex items-center gap-1 font-bold text-aurora-blue">{e.inProgressId ? "Tiếp tục bài" : "Vào phòng thi"} <ArrowRight className="h-4 w-4" aria-hidden /></span>
+                              <span className="inline-flex min-h-10 items-center gap-1 rounded-xl bg-hoi px-4 font-extrabold text-cham shadow-[0_3px_0_#A8561A]">{e.inProgressId ? "Tiếp tục bài" : "Vào phòng thi"} <ArrowRight className="h-4 w-4" aria-hidden /></span>
                             </div>
                           )}
                         </Wrapper>
@@ -159,7 +185,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
           </div>
         )}
         <PhaseNotice>
-          Hai bộ đề HSG6-01 và HSG8-01 đủ 4 phần Nghe – Kiến thức ngôn ngữ – Đọc – Viết (tự soạn, chờ giáo viên rà soát). Bài viết đoạn văn do giáo viên chấm. 8 bộ đề còn lại sẽ bổ sung khi có câu hỏi.
+          {takeable} bộ đề đang mở để luyện (bản thử nghiệm, giáo viên đang rà soát){planned > 0 ? `; ${planned} bộ đề đang soạn sẽ mở khi đủ câu hỏi` : ""}. Phần viết đoạn văn do giáo viên chấm.
         </PhaseNotice>
       </div>
     </>
