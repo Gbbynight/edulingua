@@ -56,8 +56,7 @@ test("Khám phá Xứ Lạng hiển thị và dùng được: sơ đồ, hộ ch
   await q(`update stories set status = 'PUBLISHED', rights_confirmed = true where slug = 'ls-a-postcard-from-bac-son'`);
   try {
     await login(page, ACCOUNTS.student);
-    await page.goto("/student/stories");
-    await page.getByTestId("discover-entry").click();
+    await page.goto("/student/discover-lang-son");
     await expect(page.getByTestId("discover-map")).toBeVisible();
     await expect(page.getByTestId("passport")).toBeVisible();
     await page.getByTestId("map-point").filter({ hasText: "Bắc Sơn" }).click();

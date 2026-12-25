@@ -1,4 +1,5 @@
 import { House, Mountain, Target, Library, Sparkle, type LucideIcon } from "lucide-react";
+import { XU_LANG_APP_URL } from "./external-apps";
 
 export type LangMode = "vi" | "bi";
 export const LANG_COOKIE = "el_lang";
@@ -13,6 +14,8 @@ export type ModuleNavItem = {
   exact?: boolean;
   /** Các trang con thuộc mục này (đánh dấu mục đang chọn khi em ở trang con). */
   match?: string[];
+  /** Liên kết sang ứng dụng khác (mở tab mới). */
+  external?: boolean;
 };
 
 /**
@@ -28,14 +31,16 @@ export const STUDENT_NAV: ModuleNavItem[] = [
   },
   {
     href: "/student/library", vi: "Thư viện", bi: "Thư viện • Library", short: "Thư viện", Icon: Library, accent: "text-cham",
-    match: ["/student/stories", "/student/dictionary", "/student/notebook", "/student/downloads"],
+    match: ["/student/stories", "/student/dictionary", "/student/notebook", "/student/downloads", "/student/discover-lang-son"],
   },
-  { href: "/student/discover-lang-son", vi: "Xứ Lạng", bi: "Xứ Lạng • Lang Son", short: "Xứ Lạng", Icon: Sparkle, accent: "text-cham" },
+  // Xứ Lạng đã tách thành ứng dụng riêng: bấm vào mở ứng dụng Discover Lang Son AI ở tab mới.
+  { href: XU_LANG_APP_URL, vi: "Xứ Lạng", bi: "Xứ Lạng • Lang Son", short: "Xứ Lạng", Icon: Sparkle, accent: "text-cham", external: true },
 ];
 
 const under = (pathname: string, base: string) => pathname === base || pathname.startsWith(base + "/");
 
-export function isActive(pathname: string, item: { href: string; exact?: boolean; match?: string[] }) {
+export function isActive(pathname: string, item: { href: string; exact?: boolean; match?: string[]; external?: boolean }) {
+  if (item.external) return false;
   if (item.exact) return pathname === item.href;
   return under(pathname, item.href) || (item.match ?? []).some((m) => under(pathname, m));
 }

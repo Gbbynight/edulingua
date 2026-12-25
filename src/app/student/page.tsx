@@ -11,8 +11,7 @@ import { getStudentDashboard } from "@/server/services/student.service";
 import { JoinClassForm } from "@/components/student/JoinClassForm";
 import { callName, formatDue } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
-import { DiscoverEntry } from "@/components/discover/DiscoverEntry";
-import { discoverSummary } from "@/server/services/discover.service";
+import { XuLangAppEntry } from "@/components/discover/DiscoverEntry";
 
 export const metadata: Metadata = { title: "Hành trình học tập" };
 
@@ -37,7 +36,7 @@ const KIND_VI: Record<string, string> = {
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path, discover] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), discoverSummary(db, user)]);
+  const [d, path] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id)]);
   const firstName = callName(user.fullName);
 
   // Nhiệm vụ hôm nay = 3 đề xuất đầu của lộ trình cá nhân (đánh dấu theo hoạt động thật trong ngày)
@@ -213,7 +212,7 @@ export default async function StudentHome() {
         </div>
 
         {/* Khám phá Xứ Lạng */}
-        <DiscoverEntry published={discover.published} explored={discover.explored} />
+        <XuLangAppEntry />
 
         {/* Lối tắt vào 4 phân hệ */}
         <section className="flex flex-col gap-3" aria-labelledby="modules-title">
