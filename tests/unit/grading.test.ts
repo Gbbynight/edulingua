@@ -20,6 +20,9 @@ describe("chấm tự động", () => {
   });
   it("chuẩn hóa dấu nháy cong và khoảng trắng", () => {
     expect(normalizeText("I’m   FINE!")).toBe("i'm fine");
+    // Khoảng trắng trước dấu câu không làm sai đáp án (học sinh gõ "is ?" hoặc "you , I")
+    expect(normalizeText("Could you tell me where the station is ?")).toBe("could you tell me where the station is");
+    expect(normalizeText("were you , I would apologise")).toBe("were you, i would apologise");
   });
   it("tổng điểm & câu bỏ trống", () => {
     const r = gradeAttempt([mcq, text], { q1: 2 });

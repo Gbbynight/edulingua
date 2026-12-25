@@ -17,7 +17,9 @@ export function normalizeText(v: string): string {
     .replace(/[‘’ʼ`]/g, "'")
     .replace(/[“”]/g, '"')
     .trim()
+    .replace(/\s+([,.!?;:])/g, "$1") // "is ?" / "you , i" → "is?" / "you, i"
     .replace(/[.!?]+$/, "")
+    .trim()
     .replace(/\s+/g, " ")
     .toLowerCase();
 }

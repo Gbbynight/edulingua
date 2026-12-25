@@ -13,3 +13,16 @@
 - Sau khi bỏ trùng còn 1.575 câu, nhưng phần **Nghe (750 câu)** thực chất là **một kịch bản**, chỉ đổi tên, ngày và giá; phần **Đọc hiểu (500 câu)** cũng là **một bài đọc mẫu**. Cả hai có cùng 15 (nghe) và 10 (đọc) câu hỏi ở mọi đề.
 - Phần kiến thức ngôn ngữ có 125 câu khác nhau, dùng lại ở cả 50 đề. Phần điền từ có 20 đoạn văn.
 - Lỗi của file gốc: trong các đoạn điền từ, mọi chỗ trống đều ghi "(56)". Công cụ tách đã đánh số lại.
+
+## Bộ 3–4 (25/12/2026)
+- **HSG9-PA01 – Phát âm & trọng âm (30 câu):** 15 câu phát âm phần gạch chân và 15 câu trọng âm.
+  - Đề gốc không có dạng này nên biên soạn mới hoàn toàn.
+  - Chọn từ có cách đọc thống nhất giữa Anh – Anh và Anh – Mỹ, tránh câu có hai đáp án.
+- **HSG9-VT01 – Kĩ năng viết (18 câu):**
+  - 7 câu viết lại câu;
+  - 5 câu viết lại với từ cho sẵn;
+  - 5 câu sắp xếp từ thành câu;
+  - 1 đoạn văn 120–150 từ, giáo viên chấm theo thang 5 điểm.
+  - Dạng bài lấy theo đề gốc, câu chữ và ngữ cảnh viết lại.
+  - Mỗi câu tự luận ngắn liệt kê đủ các cách viết đúng (viết tắt, chính tả Anh/Mỹ, thứ tự khác vẫn đúng).
+- **Rà soát độc lập** phát hiện 9 lỗi, đã sửa cả 9. Có 1 câu trọng âm hai đáp án, đã thay từ Vietnamese/Portuguese bằng Taiwanese/Lebanese.

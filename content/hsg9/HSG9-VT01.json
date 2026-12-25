@@ -1,0 +1,367 @@
+{
+ "code": "HSG9-VT01",
+ "title": "HSG lớp 9 – Kĩ năng viết (Bộ 1)",
+ "grade": 9,
+ "difficulty": "VAN_DUNG",
+ "durationMinutes": 45,
+ "sourceNote": "Biên soạn theo dạng bài Viết của đề ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ và ngữ cảnh đã được viết lại; chờ giáo viên duyệt.",
+ "groups": [
+  {
+   "part": "WRITING",
+   "title": "Part 1. Sentence transformation",
+   "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
+   "questions": [
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "The last time I visited my grandparents in Cao Lộc was in July. → I haven't ___ since July.",
+     "accepted": [
+      "visited my grandparents in Cao Lộc",
+      "visited my grandparents in Cao Loc",
+      "visited my grandparents"
+     ],
+     "explanationVi": "Câu gốc: lần cuối làm gì là vào lúc… → hiện tại hoàn thành phủ định: S + haven't + V3 + since + mốc thời gian.",
+     "whyCorrect": "Đã có sẵn haven't, chỉ cần V3 visited và tân ngữ my grandparents (in Cao Lộc).",
+     "grammar": [
+      "The last time + S + V2 + was + thời gian = S + haven't/hasn't + V3 + since/for + thời gian."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "The rain was so heavy that the football match couldn't continue. → The rain was too heavy ___.",
+     "accepted": [
+      "for the football match to continue",
+      "for the match to continue"
+     ],
+     "explanationVi": "so + adj + that + S + couldn't + V = too + adj + (for O) + to V.",
+     "whyCorrect": "Chủ ngữ hai vế khác nhau (the rain / the match) nên cần for + the football match trước to continue.",
+     "grammar": [
+      "S + be + too + adj + (for somebody/something) + to V: quá… đến nỗi không thể…",
+      "Khi chủ ngữ hai vế khác nhau, thêm for + O trước to V."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "The concert had started before we found our seats. → By the time we found our seats, the concert ___.",
+     "accepted": [
+      "had started",
+      "had already started",
+      "had begun",
+      "had already begun"
+     ],
+     "explanationVi": "By the time + S + V2 (quá khứ đơn), S + had + V3 (quá khứ hoàn thành): hành động xảy ra trước.",
+     "whyCorrect": "Buổi hòa nhạc bắt đầu trước khi chúng tôi tìm được ghế → had started.",
+     "grammar": [
+      "By the time + quá khứ đơn, quá khứ hoàn thành."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Although the road was slippery, the farmers carried the rice home. → Despite ___, the farmers carried the rice home.",
+     "accepted": [
+      "the slippery road",
+      "the road being slippery",
+      "the road's being slippery",
+      "the slipperiness of the road",
+      "the road's slipperiness",
+      "the fact that the road was slippery"
+     ],
+     "explanationVi": "Although + mệnh đề = Despite + cụm danh từ / V-ing / the fact that + mệnh đề.",
+     "whyCorrect": "Sau Despite không dùng mệnh đề trực tiếp; đổi thành cụm danh từ the slippery road (hoặc the road being slippery).",
+     "grammar": [
+      "Although/Though + S + V = Despite/In spite of + N / V-ing / the fact that + S + V."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "I prefer walking to school to taking the bus. → I'd rather ___ the bus.",
+     "accepted": [
+      "walk to school than take",
+      "walk to school than catch",
+      "walk to school than ride"
+     ],
+     "explanationVi": "prefer + V-ing + to + V-ing = would rather + V (nguyên mẫu) + than + V (nguyên mẫu).",
+     "whyCorrect": "Sau would rather và than đều dùng động từ nguyên mẫu không to: walk … than take.",
+     "grammar": [
+      "S + would rather + V + than + V.",
+      "S + prefer + V-ing + to + V-ing."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "We didn't know the bridge was closed, so we didn't take another route. → If we ___ the bridge was closed, we would have taken another route.",
+     "accepted": [
+      "had known"
+     ],
+     "explanationVi": "Câu điều kiện loại 3 diễn tả điều trái với quá khứ: If + S + had + V3, S + would have + V3.",
+     "whyCorrect": "Sự thật trong quá khứ là 'không biết' → giả định ngược lại: had known.",
+     "grammar": [
+      "Điều kiện loại 3: If + S + had + V3, S + would/could have + V3."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "You should apologise to your sister. → If I ___ to my sister.",
+     "accepted": [
+      "were you, i would apologise",
+      "were you, i would apologize",
+      "were you, i'd apologise",
+      "were you, i'd apologize",
+      "were you i would apologise",
+      "were you i would apologize",
+      "were you i'd apologise",
+      "were you i'd apologize"
+     ],
+     "explanationVi": "Lời khuyên với should có thể viết lại bằng If I were you, I would + V (điều kiện loại 2).",
+     "whyCorrect": "Dùng were cho mọi ngôi trong câu giả định; vế chính would apologise.",
+     "grammar": [
+      "Khuyên: If I were you, I would/wouldn't + V = You should/shouldn't + V."
+     ],
+     "vocabulary": []
+    }
+   ]
+  },
+  {
+   "part": "WRITING",
+   "title": "Part 2. Key word transformation",
+   "instructions": "Dùng từ in hoa trong ngoặc (giữ nguyên, có thể chia) để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
+   "questions": [
+    {
+     "section": "Viết lại câu với từ cho sẵn",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "While cleaning the attic, my mother found an old letter by chance. (CAME) → While cleaning the attic, my mother ___ an old letter.",
+     "accepted": [
+      "came across",
+      "came upon"
+     ],
+     "explanationVi": "find something by chance = come across something (tình cờ tìm thấy).",
+     "whyCorrect": "Câu ở quá khứ nên chia came across.",
+     "grammar": [
+      "Cụm động từ: come across = tình cờ gặp/thấy."
+     ],
+     "vocabulary": [
+      {
+       "term": "come across",
+       "meaningVi": "tình cờ thấy, tình cờ gặp"
+      }
+     ]
+    },
+    {
+     "section": "Viết lại câu với từ cho sẵn",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Lan forgot to turn off the fan before leaving. (REMEMBER) → Lan didn't ___ the fan before leaving.",
+     "accepted": [
+      "remember to turn off",
+      "remember to switch off"
+     ],
+     "explanationVi": "forget to V = not remember to V (quên/không nhớ phải làm gì).",
+     "whyCorrect": "Hành động chưa làm (quên tắt quạt) → remember to V, không dùng remember V-ing (nhớ đã làm).",
+     "grammar": [
+      "remember/forget + to V: nhớ/quên phải làm (việc chưa làm).",
+      "remember/forget + V-ing: nhớ/quên đã làm (việc đã làm)."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu với từ cho sẵn",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "The teacher let the students use dictionaries in the test. (ALLOWED) → The students ___ dictionaries in the test.",
+     "accepted": [
+      "were allowed to use"
+     ],
+     "explanationVi": "let somebody do something = somebody be allowed to do something (bị động).",
+     "whyCorrect": "Câu gốc ở quá khứ, chủ ngữ số nhiều → were allowed to use.",
+     "grammar": [
+      "let + O + V (nguyên mẫu) → O + be allowed + to V."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu với từ cho sẵn",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Minh continued practising the guitar although his fingers hurt. (KEPT) → Minh ___ the guitar although his fingers hurt.",
+     "accepted": [
+      "kept practising",
+      "kept practicing",
+      "kept on practising",
+      "kept on practicing"
+     ],
+     "explanationVi": "continue + V-ing / to V = keep (on) + V-ing (tiếp tục làm gì).",
+     "whyCorrect": "Sau keep dùng V-ing; câu ở quá khứ nên kept practising.",
+     "grammar": [
+      "keep (on) + V-ing: tiếp tục làm gì."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Viết lại câu với từ cho sẵn",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Hoa looks and behaves very much like her mother. (TAKES) → Hoa ___ her mother.",
+     "accepted": [
+      "takes after"
+     ],
+     "explanationVi": "resemble / look like a parent = take after somebody (giống bố/mẹ, người lớn tuổi trong gia đình).",
+     "whyCorrect": "Chủ ngữ ngôi thứ ba số ít, hiện tại đơn → takes after.",
+     "grammar": [
+      "take after somebody = giống (người lớn tuổi trong gia đình)."
+     ],
+     "vocabulary": [
+      {
+       "term": "take after",
+       "meaningVi": "giống (cha mẹ, ông bà)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "WRITING",
+   "title": "Part 3. Sentence building",
+   "instructions": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh. Viết cả câu, không cần viết hoa chữ đầu và dấu câu cuối.",
+   "questions": [
+    {
+     "section": "Sắp xếp câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: been / we / have / Lạng Sơn / since / living / in / 2015",
+     "accepted": [
+      "we have been living in lạng sơn since 2015",
+      "we have been living in lang son since 2015",
+      "since 2015 we have been living in lạng sơn",
+      "since 2015 we have been living in lang son",
+      "since 2015, we have been living in lạng sơn",
+      "since 2015, we have been living in lang son"
+     ],
+     "explanationVi": "Hiện tại hoàn thành tiếp diễn: S + have/has + been + V-ing + since + mốc thời gian.",
+     "whyCorrect": "Trật tự: chủ ngữ we → have been living → nơi chốn in Lạng Sơn → thời gian since 2015.",
+     "grammar": [
+      "Trật tự câu: S + V + (O) + nơi chốn + thời gian."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Sắp xếp câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: the / is / girl / who / won / prize / my / cousin / the",
+     "accepted": [
+      "the girl who won the prize is my cousin",
+      "my cousin is the girl who won the prize",
+      "the girl who is my cousin won the prize"
+     ],
+     "explanationVi": "Mệnh đề quan hệ who won the prize bổ nghĩa cho the girl, đứng ngay sau danh từ đó.",
+     "whyCorrect": "Chủ ngữ: the girl who won the prize; động từ chính: is; bổ ngữ: my cousin.",
+     "grammar": [
+      "Mệnh đề quan hệ đứng ngay sau danh từ mà nó bổ nghĩa."
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Sắp xếp câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: interesting / such / an / it / was / film / that / twice / watched / I / it",
+     "accepted": [
+      "it was such an interesting film that i watched it twice"
+     ],
+     "explanationVi": "such + a/an + adj + N + that + mệnh đề kết quả.",
+     "whyCorrect": "such đứng trước an interesting film; mệnh đề kết quả that I watched it twice.",
+     "grammar": [
+      "such + (a/an) + adj + N + that…; so + adj/adv + that…"
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Sắp xếp câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: you / tell / could / me / station / the / where / is",
+     "accepted": [
+      "could you tell me where the station is"
+     ],
+     "explanationVi": "Câu hỏi gián tiếp: sau từ để hỏi (where), dùng trật tự câu kể S + V, không đảo.",
+     "whyCorrect": "Could you tell me + where + the station + is (không viết where is the station).",
+     "grammar": [
+      "Câu hỏi gián tiếp: Could you tell me + wh- + S + V?"
+     ],
+     "vocabulary": []
+    },
+    {
+     "section": "Sắp xếp câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: used / to / a / there / be / cinema / here",
+     "accepted": [
+      "there used to be a cinema here"
+     ],
+     "explanationVi": "used to + V diễn tả điều thường có/thường xảy ra trong quá khứ nay không còn.",
+     "whyCorrect": "Cấu trúc there used to be + N: từng có (nhưng nay không còn).",
+     "grammar": [
+      "there used to be + N: trước đây từng có."
+     ],
+     "vocabulary": []
+    }
+   ]
+  },
+  {
+   "part": "WRITING",
+   "title": "Part 4. Paragraph writing",
+   "instructions": "Viết đoạn văn 120–150 từ. Phần này do giáo viên chấm.",
+   "questions": [
+    {
+     "section": "Viết đoạn văn",
+     "skill": "Writing",
+     "type": "ESSAY",
+     "points": 5,
+     "prompt": "Write a paragraph (120–150 words) about a traditional festival or a special place in your hometown that you would like to introduce to foreign visitors. You should say what it is, what people do or see there, and why visitors should come.",
+     "rubric": "Thang 5 điểm. Nội dung (2đ): nêu rõ lễ hội/địa điểm, hoạt động hoặc điều đáng xem, lý do du khách nên đến; ý có ví dụ cụ thể. Bố cục (1đ): có câu chủ đề, các câu triển khai, câu kết; dùng từ nối (firstly, besides, moreover, in conclusion…). Ngôn ngữ (1,5đ): đúng thì, đa dạng cấu trúc (mệnh đề quan hệ, bị động, so sánh), từ vựng phù hợp chủ đề du lịch – văn hóa. Độ dài, chính tả (0,5đ): 120–150 từ, ít lỗi chính tả. Trừ điểm nếu chép nguyên văn bài mẫu.",
+     "explanationVi": "Gợi ý dàn ý: (1) Câu chủ đề giới thiệu lễ hội/địa điểm. (2) 2–3 câu mô tả thời gian, địa điểm, hoạt động hoặc cảnh đẹp. (3) 2 câu nêu lý do du khách nên đến (trải nghiệm văn hóa, món ăn, con người). (4) Câu kết mời gọi.",
+     "whyCorrect": "Bài đạt điểm cao khi trả lời đủ ba ý của đề, có câu chủ đề – triển khai – kết luận, dùng đúng ngữ pháp và từ nối.",
+     "grammar": [
+      "Mệnh đề quan hệ: Ky Lua Market, which is one of the oldest markets in the province, …",
+      "Bị động: The festival is held every spring.",
+      "Câu đề nghị: Visitors should…, Don't miss…"
+     ],
+     "vocabulary": [
+      {
+       "term": "take place",
+       "meaningVi": "diễn ra"
+      },
+      {
+       "term": "local speciality",
+       "meaningVi": "đặc sản địa phương"
+      },
+      {
+       "term": "breathtaking",
+       "meaningVi": "đẹp ngoạn mục"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

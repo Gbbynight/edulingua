@@ -36,3 +36,24 @@ describe("classifyByTitle", () => {
     ["Đề luyện Lớp 7 – Ngữ pháp trọng tâm", "KIEN_THUC"],
   ])("%s → %s", (t, want) => expect(classifyByTitle(t)).toBe(want));
 });
+
+import { readFileSync } from "node:fs";
+
+describe("bộ đề trong content/hsg9 được xếp đúng dạng bài", () => {
+  const counts = (file: string) => {
+    const d = JSON.parse(readFileSync(`content/hsg9/${file}`, "utf8")) as { groups: { part: string; questions: { section: string }[] }[] };
+    const c = { listening: 0, language: 0, reading: 0, writing: 0, phonetics: 0 };
+    for (const g of d.groups) for (const q of g.questions) {
+      const key = g.part.toLowerCase() as "listening" | "language" | "reading" | "writing";
+      c[key]++;
+      if (g.part === "LANGUAGE" && /^(ngữ âm|trọng âm|phát âm)/.test(q.section.toLowerCase())) c.phonetics++;
+    }
+    return c;
+  };
+  it.each([
+    ["HSG9-PA01.json", "PHAT_AM"],
+    ["HSG9-NP01.json", "KIEN_THUC"],
+    ["HSG9-DH01.json", "DOC"],
+    ["HSG9-VT01.json", "VIET"],
+  ])("%s → %s", (f, want) => expect(classifyExamSet(counts(f), "")).toBe(want));
+});
