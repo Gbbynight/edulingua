@@ -1,5 +1,25 @@
 # CHANGELOG
 
+## [Chưa phát hành] – Mục "Xứ Lạng" mở ứng dụng riêng Discover Lang Son AI
+- Theo quyết định của chủ dự án (25/12), Khám phá Xứ Lạng đã tách thành web riêng: https://discover-langson-ai.vercel.app
+- **Học sinh bấm vào ứng dụng ở tab mới:**
+  - mục "Xứ Lạng" trên thanh điều hướng (máy tính và điện thoại);
+  - thẻ "Khám phá Xứ Lạng" ở trang chủ và Kho truyện.
+- An toàn khi mở tab mới: có `rel="noopener noreferrer"`, không gửi thông tin học sinh trên địa chỉ, trình đọc màn hình đọc "(mở ứng dụng ở tab mới)".
+- **Không xóa dữ liệu:**
+  - các chặng Xứ Lạng cũ, bài nói đã nộp, hộ chiếu và trang giáo viên chấm vẫn giữ nguyên;
+  - học sinh vào lại từ Thư viện, mục "Chặng Xứ Lạng trong EduLingua", có số chặng đã khám phá thật.
+- **Kiểm thử:**
+  - unit test điều hướng;
+  - E2E kiểm tra liên kết ngoài (href, tab mới, rel) trên điện thoại, máy tính và thẻ trang chủ;
+  - E2E vẫn kiểm tra đầy đủ các chặng cũ.
+- **Rà soát độc lập** phát hiện 5 điểm cần sửa, đã sửa cả 5:
+  - các chặng cũ không còn lối vào cho học sinh;
+  - thiếu cập nhật tài liệu;
+  - mã thừa;
+  - trình đọc màn hình đọc "tab mới" hai lần;
+  - thiếu kiểm thử rel và điều hướng máy tính.
+
 ## [Chưa phát hành] – Đề HSG lớp 9: thêm bộ Phát âm & trọng âm và bộ Kĩ năng viết
 - **HSG9-PA01 – Phát âm & trọng âm (30 câu):** biên soạn mới. Mỗi câu có phiên âm IPA của cả 4 từ, quy tắc cần nhớ và lý do từng phương án.
 - **HSG9-VT01 – Kĩ năng viết (18 câu):** viết lại câu, viết lại với từ cho sẵn, sắp xếp câu, và 1 đoạn văn do giáo viên chấm (có hướng dẫn chấm).

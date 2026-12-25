@@ -18,8 +18,21 @@ test("học sinh: lối vào → sơ đồ → chặng → nộp bài nói; giá
   test.setTimeout(90_000);
   await login(page, ACCOUNTS.student);
   await page.goto("/student");
-  await page.getByTestId("discover-entry").click();
-  await expect(page).toHaveURL(/\/student\/discover-lang-son$/);
+  // Lối vào trên trang chủ mở ứng dụng Xứ Lạng riêng ở tab mới; trang cũ vẫn giữ để giáo viên chấm bài đã nộp
+  await expect(page.getByTestId("discover-entry")).toHaveAttribute("href", /^https:\/\/discover-langson-ai\.vercel\.app/);
+  await expect(page.getByTestId("discover-entry")).toHaveAttribute("target", "_blank");
+  await expect(page.getByTestId("discover-entry")).toHaveAttribute("rel", /noopener/);
+  // Thanh điều hướng máy tính: mục Xứ Lạng cũng mở ứng dụng riêng
+  const navXl = page.getByRole("navigation", { name: "Điều hướng chính" }).getByRole("link", { name: /Xứ Lạng/ });
+  if (await navXl.isVisible()) {
+    await expect(navXl).toHaveAttribute("href", /^https:\/\/discover-langson-ai\.vercel\.app/);
+    await expect(navXl).toHaveAttribute("target", "_blank");
+    await expect(navXl).toHaveAttribute("rel", /noopener/);
+  }
+  // Các chặng cũ vẫn vào được từ Thư viện
+  await page.goto("/student/library");
+  await expect(page.getByRole("link", { name: /Chặng Xứ Lạng trong EduLingua/ })).toHaveAttribute("href", "/student/discover-lang-son");
+  await page.goto("/student/discover-lang-son");
   await expect(page.getByRole("heading", { level: 1, name: "Discover Lang Son" })).toBeVisible();
   // Chỉ bài đã xuất bản hiện ra (4 bài còn chờ duyệt không có)
   await expect(page.getByTestId("map-point")).toHaveCount(1);

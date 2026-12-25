@@ -57,7 +57,7 @@ Ngày rà soát: 15/12/2026 • Nguồn: `project.zip` (giữ nguyên tại `des
 
 | Stitch | Đã điều chỉnh | Lý do |
 |---|---|---|
-| Thanh điều hướng 5 phân hệ (Hành trình, HSG, Luyện nói, Truyện, Từ điển); màu Aurora; chữ Plus Jakarta Sans | v0.12.0: 5 mục theo việc học (Hôm nay, Hành trình, Luyện, Thư viện, Xứ Lạng); màu Xứ Lạng; chữ Lexend; linh vật Hồi | Kết quả rà soát UX v0.12.0 và thiết kế chốt D đã được chủ dự án duyệt ngày 22/12/2026 |
+| Thanh điều hướng 5 phân hệ (Hành trình, HSG, Luyện nói, Truyện, Từ điển); màu Aurora; chữ Plus Jakarta Sans | v0.12.0: 5 mục theo việc học (Hôm nay, Hành trình, Luyện, Thư viện, Xứ Lạng); màu Xứ Lạng; chữ Lexend; linh vật Hồi. Từ 25/12/2026: mục "Xứ Lạng" mở ứng dụng riêng Discover Lang Son AI (tab mới) theo quyết định của chủ dự án; các chặng Xứ Lạng cũ và việc giáo viên chấm bài nói vẫn giữ, học sinh vào từ Thư viện | Kết quả rà soát UX v0.12.0 và thiết kế chốt D đã được chủ dự án duyệt ngày 22/12/2026 |
 | Form đăng nhập có nút chọn vai trò (HS/GV/Quản trị) | Bỏ; vai trò xác định từ tài khoản ở server | Người dùng tự chọn vai trò là lỗ hổng RBAC |
 | Nút "Tiếp tục với Google tài khoản trường" | Chưa đưa vào | Chưa có cấu hình OAuth của trường; không tạo nút chết |
 | Đăng ký mở cho mọi vai trò | Chỉ học sinh tự đăng ký; GV/Admin do quản trị cấp | RBAC (BRD 5.3) |
