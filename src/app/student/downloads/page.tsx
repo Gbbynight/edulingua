@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BackLink } from "@/components/ui/BackLink";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getStoryForReader, listStoriesFor } from "@/server/services/story.service";
@@ -14,6 +15,7 @@ export default async function DownloadsPage() {
   const versions = new Map(await Promise.all(list.map(async (s) => [s.slug, (await getStoryForReader(db, user, s.slug)).contentVersion] as const)));
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-4 px-4 py-6 sm:px-6">
+      <BackLink href="/student/library" label="Thư viện" />
       <div>
         <h1 className="font-headline text-2xl font-extrabold">Học ngoại tuyến</h1>
         <p className="text-sm text-ink-muted">Tải truyện (cả audio) về máy để đọc, nghe khi không có mạng. Tiến độ tự đồng bộ khi có mạng trở lại.</p>

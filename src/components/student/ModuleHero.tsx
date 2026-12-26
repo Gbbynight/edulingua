@@ -2,6 +2,13 @@ import type { LucideIcon } from "lucide-react";
 import type { MascotState } from "@/lib/mascot";
 import { MountainHero } from "@/components/brand/MountainHero";
 
+const BACK: Record<"hsg" | "speaking" | "stories" | "dictionary", { href: string; label: string }> = {
+  hsg: { href: "/student/practice", label: "Luyện" },
+  speaking: { href: "/student/practice", label: "Luyện" },
+  stories: { href: "/student/library", label: "Thư viện" },
+  dictionary: { href: "/student/library", label: "Thư viện" },
+};
+
 const MASCOT: Record<"hsg" | "speaking" | "stories" | "dictionary", MascotState> = {
   hsg: "thinking",
   speaking: "welcome",
@@ -33,7 +40,7 @@ export function ModuleHero({
   children?: React.ReactNode;
 }) {
   return (
-    <MountainHero id={`hero-${theme}`} eyebrow={eyebrow} Icon={Icon} title={title} subtitle={subtitle} stats={stats} mascot={MASCOT[theme]} maxWidth="max-w-7xl">
+    <MountainHero id={`hero-${theme}`} eyebrow={eyebrow} Icon={Icon} title={title} subtitle={subtitle} stats={stats} mascot={MASCOT[theme]} back={BACK[theme]} maxWidth="max-w-7xl">
       {children}
     </MountainHero>
   );

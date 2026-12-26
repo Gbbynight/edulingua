@@ -47,6 +47,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         title={<>Ôn luyện Tiếng Anh &amp; Học sinh giỏi lớp 6–9</>}
         subtitle="Chọn khối và dạng bài em muốn luyện. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại."
         mascot="thinking"
+        back={{ href: "/student/practice", label: "Luyện" }}
         overlap
         stats={[
           { label: "Bộ đề luyện được", value: takeable },

@@ -1,6 +1,7 @@
 import type { LucideIcon } from "lucide-react";
 import type { MascotState } from "@/lib/mascot";
 import { Hoi } from "./Hoi";
+import { BackLink } from "@/components/ui/BackLink";
 
 /** Dãy núi Xứ Lạng ở chân đầu trang (thiết kế D). Chỉ để trang trí. */
 export function Mountains({ className = "h-20" }: { className?: string }) {
@@ -29,6 +30,7 @@ export function MountainHero({
   mascot,
   overlap = false,
   maxWidth = "max-w-6xl",
+  back,
   children,
 }: {
   id: string;
@@ -40,12 +42,15 @@ export function MountainHero({
   mascot?: MascotState;
   overlap?: boolean;
   maxWidth?: string;
+  /** Đường quay lại trang mẹ, ví dụ { href: "/student/practice", label: "Luyện" }. */
+  back?: { href: string; label: string };
   children?: React.ReactNode;
 }) {
   return (
     <section className="relative overflow-hidden bg-cham text-white" aria-labelledby={id}>
       <Mountains />
-      <div className={`relative mx-auto flex ${maxWidth} flex-col gap-5 px-4 pt-7 sm:px-6 ${overlap ? "pb-24" : "pb-16"}`}>
+      <div className={`relative mx-auto flex ${maxWidth} flex-col gap-5 px-4 sm:px-6 ${back ? "pt-3" : "pt-7"} ${overlap ? "pb-24" : "pb-16"}`}>
+        {back && <BackLink href={back.href} label={back.label} tone="dark" />}
         <div className="flex items-start justify-between gap-4">
           <div className="flex min-w-0 flex-col gap-2">
             {eyebrow && (
