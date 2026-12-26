@@ -56,7 +56,8 @@ export function UserMenu({ name, subtitle, avatarSrc, tone = "dark" }: Props) {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-haspopup="menu"
-        className={`flex items-center gap-2 rounded-full py-1 pl-1.5 pr-2.5 ${dark ? "border border-white/15 bg-white/10 text-white" : "border border-slate-200 bg-white text-ink"}`}
+        aria-label={`Tài khoản: ${name}`}
+        className={`flex min-h-10 items-center gap-2 rounded-full py-1 pl-1.5 pr-2.5 ${dark ? "border border-white/15 bg-white/10 text-white" : "border border-slate-200 bg-white text-ink"}`}
       >
         {avatarSrc ? (
           // eslint-disable-next-line @next/next/no-img-element
