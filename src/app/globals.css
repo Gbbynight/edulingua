@@ -21,7 +21,8 @@
 
   /* Aurora & module accents (tên cũ giữ nguyên để không vỡ giao diện; navy = chàm) */
   --color-aurora-navy: #1b2a4a;
-  --color-aurora-blue: #1d4ed8;
+  /* v0.12: màu nhấn cũ "aurora-blue" chuyển sang chàm nhạt của thiết kế D (tương phản trên nền trắng ≈ 10:1) */
+  --color-aurora-blue: #24406a;
   --color-aurora-teal: #0f766e;
   --color-aurora-violet: #6d28d9;
   --color-accent-amber: #f59e0b;
@@ -99,37 +100,40 @@
   .tabular {
     font-variant-numeric: tabular-nums;
   }
+  /* v0.12 (thiết kế D): bỏ dải chuyển màu, dùng nền chàm đặc */
   .aurora {
-    background-image: linear-gradient(90deg, var(--color-aurora-navy), #1e3a8a 50%, #115e59);
+    background-color: var(--color-cham);
   }
   .aurora-diag {
-    background-image: linear-gradient(135deg, var(--color-aurora-navy), #1e3a8a 50%, #115e59);
+    background-color: var(--color-cham);
   }
   .field {
-    @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-ink placeholder:text-slate-400
-      focus:border-aurora-blue focus:outline-none focus:ring-2 focus:ring-aurora-blue/30
+    /* cỡ chữ 16px: iPhone không tự phóng to khi chạm vào ô nhập */
+    @apply min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-base text-ink placeholder:text-slate-500
+      focus:border-cham-2 focus:outline-none focus:ring-2 focus:ring-cham-2/30
       aria-[invalid=true]:border-error aria-[invalid=true]:ring-error/20;
   }
   .label {
-    @apply text-xs font-bold text-ink;
+    @apply text-sm font-bold text-ink;
   }
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-aurora-blue px-5 py-3 font-headline text-sm font-extrabold text-white shadow
-      transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl bg-cham px-5 py-3 font-headline text-base font-bold text-white shadow-sm
+      transition hover:bg-cham-2 disabled:cursor-not-allowed disabled:opacity-60;
   }
   .btn-quest {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-accent-orange to-accent-amber px-5 py-3 font-headline text-sm font-extrabold text-slate-950 shadow-lg
-      transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60;
+    /* Nút hành động chính (thiết kế D): cam quả hồi, đổ bóng "bấm xuống" */
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-hoi px-5 py-3 font-headline text-base font-extrabold text-cham shadow-[0_4px_0_var(--color-hoi-press)]
+      transition active:translate-y-[3px] active:shadow-[0_1px_0_var(--color-hoi-press)] disabled:cursor-not-allowed disabled:opacity-60;
   }
   .btn-ghost {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-bold text-ink transition hover:bg-slate-100
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-bold text-ink transition hover:bg-nen
       disabled:cursor-not-allowed disabled:opacity-60;
   }
   .card {
-    @apply rounded-3xl border border-slate-200 bg-surface shadow-sm;
+    @apply rounded-3xl border border-ke bg-surface shadow-sm;
   }
   .chip {
-    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold;
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold;
   }
 }
 

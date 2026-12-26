@@ -62,7 +62,7 @@ export default async function TeacherDashboard() {
         </section>
         <aside className="flex flex-col gap-4">
           <CreateClassForm defaultYear={currentSchoolYear()} />
-          <PhaseNotice>Kết quả bài thi HSG và xuất Excel/PDF: mở từng lớp → “Kết quả bài thi”. Duyệt &amp; hiệu chỉnh điểm AI, nghe bản ghi âm, đề xuất học liệu sẽ triển khai cùng phân hệ Luyện nói.</PhaseNotice>
+          <PhaseNotice>Kết quả bài thi HSG, xuất Excel/PDF: mở từng lớp → “Kết quả bài thi”. Nghe bản ghi âm đọc truyện của học sinh: mở lớp → “Kết quả đọc truyện”. Duyệt và hiệu chỉnh điểm phát âm do AI chấm, đề xuất học liệu theo lớp: chưa triển khai (chờ dịch vụ chấm phát âm).</PhaseNotice>
         </aside>
       </div>
     </div>

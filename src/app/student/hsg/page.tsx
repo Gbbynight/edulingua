@@ -4,7 +4,7 @@ import { Trophy, Timer, ListOrdered, ArrowRight, Bookmark, History, FlaskConical
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
-import { Hoi } from "@/components/brand/Hoi";
+import { MountainHero } from "@/components/brand/MountainHero";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
 import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, isExamCategory, type ExamCategory } from "@/lib/exam-category";
 import { toTenScale } from "@/lib/grading";
@@ -40,35 +40,20 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   return (
     <>
       {/* Đầu trang theo thiết kế D: nền chàm, dãy núi, số liệu thật */}
-      <section className="relative overflow-hidden bg-cham text-white" aria-labelledby="hsg-title">
-        <svg className="absolute inset-x-0 bottom-0 h-20 w-full" viewBox="0 0 390 100" preserveAspectRatio="none" aria-hidden>
-          <path d="M0 62 L70 26 L130 54 L200 12 L270 50 L330 26 L390 44 V100 H0Z" fill="#24406A" />
-          <path d="M0 82 L90 54 L170 78 L250 50 L330 78 L390 64 V100 H0Z" fill="#0E6B62" />
-          <path d="M0 96 L120 82 L240 94 L390 80 V100 H0Z" fill="#12857A" />
-        </svg>
-        <div className="relative mx-auto flex max-w-6xl flex-col gap-5 px-4 pb-24 pt-7 sm:px-6">
-          <div className="flex items-start justify-between gap-4">
-            <div className="flex flex-col gap-2">
-              <span className="flex items-center gap-2 text-sm font-bold uppercase tracking-wide text-lua"><Trophy className="h-4 w-4" aria-hidden /> Ôn luyện học sinh giỏi</span>
-              <h1 id="hsg-title" className="font-headline text-3xl font-bold leading-tight sm:text-4xl">Ôn luyện Tiếng Anh &amp; Học sinh giỏi lớp 6–9</h1>
-              <p className="max-w-2xl text-base text-[#D3DCEC]">Chọn khối và dạng bài em muốn luyện. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại.</p>
-            </div>
-            <Hoi state="thinking" size={64} className="hidden shrink-0 sm:block sm:h-24 sm:w-24" />
-          </div>
-          <dl className="grid max-w-xl grid-cols-3 gap-3">
-            {[
-              { label: "Bộ đề luyện được", value: takeable },
-              { label: "Câu cần ôn lại", value: mistakes.length },
-              { label: "Bộ đề đang soạn", value: planned },
-            ].map((x) => (
-              <div key={x.label} className="rounded-2xl bg-cham-2 px-3 py-2.5">
-                <dt className="text-xs font-semibold text-[#D3DCEC] sm:text-sm">{x.label}</dt>
-                <dd className="font-headline text-2xl font-bold tabular">{x.value}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
+      <MountainHero
+        id="hsg-title"
+        eyebrow="Ôn luyện học sinh giỏi"
+        Icon={Trophy}
+        title={<>Ôn luyện Tiếng Anh &amp; Học sinh giỏi lớp 6–9</>}
+        subtitle="Chọn khối và dạng bài em muốn luyện. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại."
+        mascot="thinking"
+        overlap
+        stats={[
+          { label: "Bộ đề luyện được", value: takeable },
+          { label: "Câu cần ôn lại", value: mistakes.length },
+          { label: "Bộ đề đang soạn", value: planned },
+        ]}
+      />
 
       <div className="mx-auto flex max-w-6xl flex-col gap-7 px-4 pb-10 sm:px-6">
         {/* Lối tắt: khung chương trình, kho câu sai, lịch sử */}
