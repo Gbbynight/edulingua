@@ -204,7 +204,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, groups, questions, in
       <header className="sticky top-0 z-30 border-b border-white/10 bg-aurora-navy text-white">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">
           <div className="min-w-0">
-            <span className="block font-mono text-[11px] font-bold text-amber-300">OLYMPIAD EXAM • {setCode}</span>
+            <span className="block text-xs font-bold uppercase tracking-wide text-lua">Phòng thi • {setCode}</span>
             <h1 className="truncate font-headline text-sm font-extrabold sm:text-base">{setTitle}</h1>
           </div>
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">

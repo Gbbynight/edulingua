@@ -8,7 +8,7 @@ import { storageStatus } from "@/server/storage";
 import { PERMISSIONS, ROLES, ROLE_LABEL_VI, ROLE_PERMISSIONS, type Permission } from "@/lib/rbac";
 import { PhaseNotice } from "@/components/ui/Status";
 
-export const metadata: Metadata = { title: "Admin Portal" };
+export const metadata: Metadata = { title: "Quản trị hệ thống" };
 
 export default async function AdminHome() {
   await requireRole(["ADMIN"], "/admin");
