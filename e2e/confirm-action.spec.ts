@@ -32,9 +32,14 @@ test("xác nhận: hủy, Esc, bấm lặp khi mạng chậm, lỗi máy chủ",
   await page.route("**/api/v1/admin/exams/HSG7-01/status", (r) => r.fulfill({ status: 500, contentType: "application/json", body: JSON.stringify({ error: { code: "INTERNAL", message: "Hệ thống gặp sự cố. Vui lòng thử lại sau." } }) }));
   await row.getByTestId("exam-set-ARCHIVED").click();
   await row.getByTestId("exam-set-ARCHIVED-confirm").click();
-  await expect(row.getByRole("alert")).toContainText("thử lại");
+  // Khung xác nhận giữ nguyên, báo lỗi; nút xác nhận dùng lại được và giữ con trỏ; trang cũng báo lỗi của máy chủ
+  await expect(row.getByTestId("exam-set-ARCHIVED-error")).toContainText("Chưa thực hiện được");
+  await expect(row.getByTestId("exam-set-ARCHIVED-confirm")).toBeEnabled();
+  await expect(row.getByTestId("exam-set-ARCHIVED-confirm")).toBeFocused();
+  await expect(row.getByText("Hệ thống gặp sự cố")).toBeVisible();
   await expect(row.getByTestId("exam-status")).toHaveText("Bản nháp");
-  await expect(row.getByTestId("exam-set-ARCHIVED")).toBeEnabled();
+  await page.keyboard.press("Escape");
+  await expect(row.getByTestId("exam-set-ARCHIVED-group")).toHaveCount(0);
   await page.unroute("**/api/v1/admin/exams/HSG7-01/status");
   puts.length = 0;
 
@@ -42,11 +47,10 @@ test("xác nhận: hủy, Esc, bấm lặp khi mạng chậm, lỗi máy chủ",
   await page.route("**/api/v1/admin/exams/HSG7-01/status", async (r) => { await new Promise((res) => setTimeout(res, 1500)); await r.continue(); });
   await row.getByTestId("exam-set-ARCHIVED").click();
   const confirm = row.getByTestId("exam-set-ARCHIVED-confirm");
-  await confirm.click();
+  // Hai cú bấm trong cùng một nhịp (trước khi React kịp khóa nút) – chỉ được gửi 1 yêu cầu
+  await confirm.evaluate((b) => { (b as HTMLButtonElement).click(); (b as HTMLButtonElement).click(); });
   await expect(confirm).toHaveText("Đang xử lý…");
   await expect(confirm).toBeDisabled();
-  await confirm.click({ force: true }).catch(() => {});
-  await confirm.dispatchEvent("click").catch(() => {});
   await expect(row.getByTestId("exam-status")).toHaveText("Lưu trữ");
   expect(puts).toHaveLength(1);
   await page.unroute("**/api/v1/admin/exams/HSG7-01/status");

@@ -35,8 +35,18 @@ Xem `docs/V0.12-AUDIT.md`, `docs/V0.12-TEST-REPORT.md`, `docs/V0.12-RELEASE-CHEC
 - Đầu trang học sinh vừa ở 1024px.
 - Vùng bấm ≥ 44px cho nút biểu tượng và liên kết quay lại.
 - Viền tiêu điểm vàng trên nền chàm.
+- Nút menu tài khoản có tên đọc được cho trình đọc màn hình ("Tài khoản: tên").
+- Không tràn ngang khi phóng to 200%.
 
-**Kiểm thử:** unit 255, tích hợp 185, E2E 117. Đều đạt.
+**Đợt hoàn thiện cuối**
+- Nút xác nhận (ConfirmAction): khóa nút và hiện "Đang xử lý…" trong lúc chờ máy chủ, bấm lặp không gửi thêm yêu cầu; lỗi thì báo lỗi và cho bấm lại.
+- Gợi ý cài ứng dụng chuyển xuống cuối trang chủ học sinh: trang không còn giật bố cục khi tải (CLS 0,091 → 0).
+- Nhãn tiếng Việt: "Phòng thi • mã đề" (thay "OLYMPIAD EXAM"), "Không gian Quản trị".
+- Đo Lighthouse 13.9.1 tại chỗ (xem `docs/V0.12-TEST-REPORT.md` §4): trang chủ, Kho truyện chưa đạt mục tiêu tham khảo ≥ 85 điểm trên điện thoại mô phỏng.
+
+**Kiểm thử:**
+- Thêm E2E: `confirm-action` (hủy, Esc, lỗi máy chủ, mạng chậm + bấm lặp), `account-switch` (hai học sinh dùng chung máy), `zoom-200` (phóng to 200%).
+- Kết quả chạy đầy đủ: xem `docs/V0.12-TEST-REPORT.md` và GitHub Actions của PR #21.
 
 ### Mục "Xứ Lạng" mở ứng dụng riêng Discover Lang Son AI
 - Theo quyết định của chủ dự án (25/12), Khám phá Xứ Lạng đã tách thành web riêng: https://discover-langson-ai.vercel.app

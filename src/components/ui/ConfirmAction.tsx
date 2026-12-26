@@ -8,6 +8,7 @@ import { useEffect, useRef, useState } from "react";
  * - Esc hoặc "Hủy" để bỏ qua; con trỏ bàn phím đặt sẵn ở "Hủy" (an toàn khi bấm Enter liên tiếp).
  * - Trong lúc chờ `onConfirm` (mạng chậm): khóa cả hai nút, hiện "Đang xử lý…", bấm lặp không gửi thêm yêu cầu.
  * - Xong: đóng câu hỏi, trả con trỏ về nút ban đầu. Lỗi (onConfirm ném lỗi): giữ câu hỏi, báo lỗi, cho thử lại.
+ *   Trang gọi tự bắt lỗi và hiện thông báo riêng thì câu hỏi đóng lại như khi xong (thông báo lỗi do trang gọi hiển thị).
  * - Nút xác nhận có data-testid `${testId}-confirm`.
  */
 export function ConfirmAction({
@@ -34,6 +35,7 @@ export function ConfirmAction({
   const [failed, setFailed] = useState(false);
   const running = useRef(false); // chặn bấm lặp ngay cả trước khi React kịp vẽ lại
   const cancelRef = useRef<HTMLButtonElement>(null);
+  const confirmRef = useRef<HTMLButtonElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const wasAsking = useRef(false);
   useEffect(() => {
@@ -52,10 +54,14 @@ export function ConfirmAction({
       setAsking(false);
     } catch {
       setFailed(true);
-    } finally {
       running.current = false;
       setPending(false);
+      // nút bị khóa lúc chờ làm mất con trỏ → đặt lại vào nút xác nhận để bấm lại / Esc vẫn dùng được
+      requestAnimationFrame(() => confirmRef.current?.focus());
+      return;
     }
+    running.current = false;
+    setPending(false);
   }
 
   if (!asking) {
@@ -76,6 +82,7 @@ export function ConfirmAction({
     >
       <span className="text-sm font-semibold text-[#6B2C08]">{question}</span>
       <button
+        ref={confirmRef}
         type="button"
         disabled={pending}
         onClick={() => void confirm()}

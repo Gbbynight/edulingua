@@ -7,7 +7,7 @@
  *  - Mất mạng khi mở trang → hiện trang "Học ngoại tuyến".
  */
 // Phiên bản bộ nhớ đệm = phiên bản ứng dụng (package.json). Đổi phiên bản → bộ đệm cũ bị xóa ở bước activate.
-// tests/unit/sw-version.test.ts bắt buộc hai số này khớp nhau.
+// tests/unit/pwa-safety.test.ts bắt buộc hai số này khớp nhau.
 const VERSION = "0.12.0";
 const STATIC_CACHE = `edulingua-static-${VERSION}`;
 const SHELL_CACHE = `edulingua-shell-${VERSION}`;
