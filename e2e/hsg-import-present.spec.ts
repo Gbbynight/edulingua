@@ -67,6 +67,7 @@ test("nhập đề, trình chiếu, phát hành; đáp án không lộ cho học
 
   // Dọn: lưu trữ bộ đề kiểm thử để không ảnh hưởng các kiểm thử đếm số đề (CSDL E2E dùng chung)
   await row.getByTestId("exam-set-DRAFT").click();
+  await row.getByTestId("exam-set-DRAFT-confirm").click(); // v0.12: ngừng phát hành cần xác nhận
   await expect(row.getByTestId("exam-status")).toHaveText("Bản nháp");
   await row.getByTestId("exam-set-ARCHIVED").click();
   await row.getByTestId("exam-set-ARCHIVED-confirm").click(); // v0.12: xác nhận trước khi lưu trữ
