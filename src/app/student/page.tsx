@@ -172,7 +172,7 @@ export default async function StudentHome() {
           <section className="flex flex-col gap-3 lg:col-span-3" aria-labelledby="skills-h" data-testid="placement-card">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h2 id="skills-h" className="font-headline text-2xl font-semibold">Kỹ năng</h2>
-              <Link href="/student/placement" className="text-sm font-bold text-ngoc-dam underline-offset-4 hover:underline">{path.hasProfile ? "Xem chi tiết / làm lại" : "Làm bài kiểm tra đầu vào"}</Link>
+              <Link href="/student/placement" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline underline-offset-4">{path.hasProfile ? "Xem chi tiết / làm lại" : "Làm bài kiểm tra đầu vào"}</Link>
             </div>
             <div className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
               {path.skills.length ? (
@@ -196,7 +196,7 @@ export default async function StudentHome() {
           <section className="flex flex-col gap-3 lg:col-span-2" aria-labelledby="path-title">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h2 id="path-title" className="font-headline text-2xl font-semibold">Dành cho em</h2>
-              <Link href="/student/notebook" className="text-sm font-bold text-ngoc-dam underline-offset-4 hover:underline">Sổ từ: {d.notebook.total} · {d.notebook.due} đến hạn</Link>
+              <Link href="/student/notebook" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline underline-offset-4">Sổ từ: {d.notebook.total} · {d.notebook.due} đến hạn</Link>
             </div>
             {moreRecs.length ? (
               <RecommendationList recs={moreRecs} />

@@ -32,7 +32,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   };
   return (
     <div className="flex flex-col gap-5">
-      <Link href="/admin/stories" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-teal hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kho truyện</Link>
+      <Link href="/admin/stories" className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-teal hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kho truyện</Link>
       <h1 className="font-headline text-2xl font-bold" lang="en">{story.title}</h1>
       <StorySyncManager story={story} services={services} canSync={can(user.role, "story.audio_sync")} />
     </div>

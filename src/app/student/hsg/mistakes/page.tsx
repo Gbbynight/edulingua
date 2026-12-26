@@ -16,11 +16,11 @@ export default async function MistakesPage() {
   const sets = [...new Set(items.map((i) => i.setCode))];
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-5 px-4 py-6 sm:px-6">
-      <Link href="/student/hsg" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Ngân hàng đề</Link>
+      <Link href="/student/hsg" className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Ngân hàng đề</Link>
       <h1 className="flex items-center gap-2 font-headline text-2xl font-extrabold"><Bookmark className="h-7 w-7 text-rose-600" aria-hidden /> Kho câu làm sai</h1>
       <p className="text-sm text-ink-muted">Câu làm sai được lưu tự động. Khi làm lại đề và trả lời đúng, câu sẽ được đánh dấu đã khắc phục và rời khỏi kho.</p>
       {items.length === 0 ? (
-        <p className="card p-6 text-sm text-ink-muted" data-testid="mistakes-empty">Chưa có câu sai nào cần ôn. Hãy làm thử một đề trong <Link href="/student/hsg" className="font-bold text-aurora-blue">Ngân hàng đề</Link>.</p>
+        <p className="card p-6 text-sm text-ink-muted" data-testid="mistakes-empty">Chưa có câu sai nào cần ôn. Hãy làm thử một đề trong <Link href="/student/hsg" className="font-bold text-aurora-blue underline">Ngân hàng đề</Link>.</p>
       ) : (
         <>
           <div className="flex flex-wrap gap-2">

@@ -93,7 +93,7 @@ export function InstallHint() {
     <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-teal-200 bg-teal-50 px-4 py-2.5 text-sm" data-testid="install-hint">
       <Download className="h-4 w-4 text-aurora-teal" aria-hidden />
       <span className="flex-1">Cài EduLingua lên màn hình chính để mở nhanh và học cả khi mất mạng.</span>
-      <a href="/install" className="font-bold text-aurora-teal underline">Xem cách cài</a>
+      <a href="/install" className="inline-flex min-h-11 items-center font-bold text-aurora-teal underline">Xem cách cài</a>
       <button type="button" className="min-h-9 px-2 text-xs text-ink-muted" onClick={() => { try { localStorage.setItem("edulingua:install-hint", "hidden"); } catch { /* bỏ qua */ } setShow(false); }}>Ẩn</button>
     </div>
   );

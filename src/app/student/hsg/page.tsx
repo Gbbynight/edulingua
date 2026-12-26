@@ -86,7 +86,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                 <ul className="mt-1 flex flex-col gap-1 text-sm" data-testid="attempt-history">
                   {recent.map((a) => (
                     <li key={a.id}>
-                      <Link href={`/student/hsg/result/${a.id}`} className="flex justify-between gap-2 hover:underline">
+                      <Link href={`/student/hsg/result/${a.id}`} className="flex min-h-8 items-center justify-between gap-2 hover:underline">
                         <span className="truncate">{a.code} · {a.submittedAt ? fmt.format(a.submittedAt) : ""}</span>
                         <span className="font-bold text-ngoc-dam tabular">{a.score}/{a.maxScore}</span>
                       </Link>
