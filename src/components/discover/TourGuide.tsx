@@ -198,7 +198,7 @@ export function TourGuide({ slug, guide, talks, userId }: { slug: string; guide:
                 {rec.restored && <p className="rounded-lg bg-amber-100 p-2 text-xs font-semibold text-amber-900" data-testid="talk-restored">Bản ghi chưa nộp, lưu trên máy lúc {new Date(rec.restored).toLocaleString("vi-VN")}. Em nghe lại rồi bấm Nộp nhé.</p>}
                 <audio controls src={rec.url} className="w-full" />
                 <label className="text-xs font-semibold text-ink-muted" htmlFor="talk-note">Ghi chú cho thầy cô (không bắt buộc, có thể dán dàn ý tiếng Anh)</label>
-                <textarea id="talk-note" className="field min-h-20 text-sm" maxLength={1500} value={note} onChange={(e) => setNote(e.target.value)} onBlur={() => persist(rec, level, note)} />
+                <textarea id="talk-note" className="field min-h-20" maxLength={1500} value={note} onChange={(e) => setNote(e.target.value)} onBlur={() => persist(rec, level, note)} />
                 <button type="button" className="btn-primary min-h-11 self-start" onClick={() => void submit()} disabled={state === "sending"} data-testid="talk-submit"><Send className="h-4 w-4" aria-hidden /> {state === "sending" ? progress ?? "Đang nộp…" : `${rec.restored || msg?.ok === false ? "Nộp lại" : "Nộp bài"} (${Math.round(rec.durationMs / 1000)} giây, trình độ ${level})`}</button>
                 <button type="button" className="self-start text-xs font-bold text-red-700 underline" onClick={() => void discard()} disabled={state === "sending"} data-testid="talk-discard">Bỏ bản ghi này</button>
               </div>

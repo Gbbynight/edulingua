@@ -21,8 +21,9 @@
 
   /* Aurora & module accents (tên cũ giữ nguyên để không vỡ giao diện; navy = chàm) */
   --color-aurora-navy: #1b2a4a;
-  /* v0.12: màu nhấn cũ "aurora-blue" chuyển sang chàm nhạt của thiết kế D (tương phản trên nền trắng ≈ 10:1) */
-  --color-aurora-blue: #24406a;
+  /* v0.12: màu nhấn cũ "aurora-blue" chuyển sang xanh ngọc đậm – màu liên kết của thiết kế D (6,4:1 trên nền trắng),
+     khác rõ với chữ chàm thường để liên kết không lẫn vào chữ */
+  --color-aurora-blue: #0e6b62;
   --color-aurora-teal: #0f766e;
   --color-aurora-violet: #6d28d9;
   --color-accent-amber: #f59e0b;
@@ -83,6 +84,11 @@
   :focus-visible {
     outline: 3px solid var(--color-thocam);
     outline-offset: 2px;
+  }
+  /* Trên nền chàm (đầu trang, thanh trên cùng) viền tím quá mờ → dùng vàng lửa (8,5:1) */
+  .bg-cham :focus-visible,
+  .bg-aurora-navy :focus-visible {
+    outline-color: var(--color-lua);
   }
 }
 

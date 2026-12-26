@@ -75,13 +75,14 @@ describe("Xác thực", () => {
     expect(ok.role).toBe("STUDENT");
   });
 
-  it("v0.12: quá nhiều lần đăng nhập sai từ một IP → tạm khóa đăng nhập từ IP đó", async () => {
+  it("v0.12: nhiều lần sai từ một IP chỉ làm chậm, không khóa người nhập đúng mật khẩu (cả trường dùng chung IP)", async () => {
     const { auditLogs } = await import("@/server/db/schema");
     const ip = "203.0.113.9";
-    await db.insert(auditLogs).values(Array.from({ length: svc.LOGIN_MAX_FAILURES_PER_IP }, (_, i) => ({ action: "auth.login_failed", subject: `u${i}@x.vn`, ip })));
-    await expect(svc.login(db, "hs.minhanh@edulingua.local", PW, { ...meta, ip })).rejects.toMatchObject({ status: 429 });
-    const r = await svc.login(db, "hs.minhanh@edulingua.local", PW, { ...meta, ip: "198.51.100.3" });
+    await db.insert(auditLogs).values(Array.from({ length: svc.LOGIN_SLOWDOWN_AFTER_IP_FAILURES }, (_, i) => ({ action: "auth.login_failed", subject: `u${i}@x.vn`, ip })));
+    const t0 = Date.now();
+    const r = await svc.login(db, "hs.minhanh@edulingua.local", PW, { ...meta, ip });
     expect(r.role).toBe("STUDENT");
+    expect(Date.now() - t0).toBeGreaterThanOrEqual(svc.IP_SLOWDOWN_MS - 50);
   });
 
   it("mã lớp sai không chặn tạo tài khoản", async () => {

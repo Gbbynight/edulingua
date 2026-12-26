@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
-import { useEffect } from "react";
+import { startTransition, useEffect } from "react";
+import { useRouter } from "next/navigation";
 import { RotateCcw } from "lucide-react";
 import { Hoi } from "@/components/brand/Hoi";
 
@@ -9,6 +10,7 @@ import { Hoi } from "@/components/brand/Hoi";
  * Không hiển thị thông tin kỹ thuật cho học sinh; chỉ ghi mã tham chiếu (digest) để thầy cô báo lại cho quản trị.
  */
 export default function ErrorPage({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
+  const router = useRouter();
   useEffect(() => {
     console.error("[trang lỗi]", error.digest ?? "");
   }, [error]);
@@ -20,7 +22,7 @@ export default function ErrorPage({ error, reset }: { error: Error & { digest?: 
         <p className="text-base text-ink-muted">Hệ thống đang gặp trục trặc hoặc mạng chập chờn. Bài làm và tiến độ đã lưu không bị mất. Em thử tải lại sau ít phút nhé.</p>
         {error.digest && <p className="text-sm text-ink-muted">Mã tham chiếu: <span className="font-mono">{error.digest}</span></p>}
         <div className="mt-2 flex flex-wrap justify-center gap-2">
-          <button type="button" onClick={reset} className="btn-quest"><RotateCcw className="h-5 w-5" aria-hidden /> Thử lại</button>
+          <button type="button" onClick={() => startTransition(() => { router.refresh(); reset(); })} className="btn-quest"><RotateCcw className="h-5 w-5" aria-hidden /> Thử lại</button>
           <Link href="/" className="btn-ghost">Về trang chủ</Link>
         </div>
       </div>
