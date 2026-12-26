@@ -4,7 +4,11 @@ import { useEffect, useRef, useState } from "react";
 /**
  * Nút cho thao tác quan trọng (xóa, khóa tài khoản, lưu trữ…): bấm lần đầu hiện câu hỏi xác nhận ngay tại chỗ,
  * bấm "Xác nhận" mới thực hiện. Không dùng hộp thoại của trình duyệt (dễ bị bấm nhầm, khó dùng trên điện thoại).
- * Esc hoặc "Hủy" để bỏ qua; con trỏ bàn phím đặt sẵn ở "Hủy". Nút xác nhận có data-testid `${testId}-confirm`.
+ *
+ * - Esc hoặc "Hủy" để bỏ qua; con trỏ bàn phím đặt sẵn ở "Hủy" (an toàn khi bấm Enter liên tiếp).
+ * - Trong lúc chờ `onConfirm` (mạng chậm): khóa cả hai nút, hiện "Đang xử lý…", bấm lặp không gửi thêm yêu cầu.
+ * - Xong: đóng câu hỏi, trả con trỏ về nút ban đầu. Lỗi (onConfirm ném lỗi): giữ câu hỏi, báo lỗi, cho thử lại.
+ * - Nút xác nhận có data-testid `${testId}-confirm`.
  */
 export function ConfirmAction({
   question,
@@ -26,16 +30,34 @@ export function ConfirmAction({
   children: React.ReactNode;
 }) {
   const [asking, setAsking] = useState(false);
+  const [pending, setPending] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const running = useRef(false); // chặn bấm lặp ngay cả trước khi React kịp vẽ lại
   const cancelRef = useRef<HTMLButtonElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const wasAsking = useRef(false);
-  // Mở câu hỏi: đặt con trỏ vào "Hủy" (lựa chọn an toàn, bấm Enter hai lần không xóa nhầm).
-  // Đóng câu hỏi: trả con trỏ về nút ban đầu để người dùng bàn phím/trình đọc màn hình không mất vị trí.
   useEffect(() => {
     if (asking) cancelRef.current?.focus();
     else if (wasAsking.current) triggerRef.current?.focus();
     wasAsking.current = asking;
   }, [asking]);
+
+  async function confirm() {
+    if (running.current) return;
+    running.current = true;
+    setPending(true);
+    setFailed(false);
+    try {
+      await onConfirm();
+      setAsking(false);
+    } catch {
+      setFailed(true);
+    } finally {
+      running.current = false;
+      setPending(false);
+    }
+  }
+
   if (!asking) {
     return (
       <button ref={triggerRef} type="button" disabled={disabled} onClick={() => setAsking(true)} className={className} data-testid={testId} aria-label={ariaLabel}>
@@ -44,23 +66,32 @@ export function ConfirmAction({
     );
   }
   return (
-    <span role="group" aria-label={question} className="inline-flex flex-wrap items-center gap-1.5 rounded-xl bg-[#FDF0E6] px-2 py-1" onKeyDown={(e) => e.key === "Escape" && setAsking(false)}>
+    <span
+      role="group"
+      aria-label={question}
+      aria-busy={pending}
+      className="inline-flex flex-wrap items-center gap-1.5 rounded-xl bg-[#FDF0E6] px-2 py-1"
+      onKeyDown={(e) => e.key === "Escape" && !pending && setAsking(false)}
+      data-testid={testId ? `${testId}-group` : undefined}
+    >
       <span className="text-sm font-semibold text-[#6B2C08]">{question}</span>
       <button
         type="button"
-        disabled={disabled}
-        onClick={async () => {
-          setAsking(false);
-          await onConfirm();
-        }}
-        className="inline-flex min-h-11 items-center rounded-xl bg-[#8F2A0B] px-3 text-sm font-bold text-white disabled:opacity-60"
+        disabled={pending}
+        onClick={() => void confirm()}
+        className="inline-flex min-h-11 items-center rounded-xl bg-[#8F2A0B] px-3 text-sm font-bold text-white disabled:opacity-70"
         data-testid={testId ? `${testId}-confirm` : undefined}
       >
-        {confirmLabel}
+        {pending ? "Đang xử lý…" : confirmLabel}
       </button>
-      <button ref={cancelRef} type="button" onClick={() => setAsking(false)} className="inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-bold text-ink underline-offset-4 hover:underline">
+      <button ref={cancelRef} type="button" disabled={pending} onClick={() => setAsking(false)} className="inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-bold text-ink underline-offset-4 hover:underline disabled:opacity-50">
         Hủy
       </button>
+      {failed && (
+        <span role="alert" className="w-full text-sm font-semibold text-[#8F2A0B]" data-testid={testId ? `${testId}-error` : undefined}>
+          Chưa thực hiện được. Kiểm tra mạng rồi bấm lại.
+        </span>
+      )}
     </span>
   );
 }
