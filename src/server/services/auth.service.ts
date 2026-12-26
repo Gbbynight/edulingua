@@ -5,18 +5,35 @@ import { users } from "../db/schema";
 import { hashPassword, verifyPassword, getDummyHash } from "../auth/password";
 import { createSession } from "../auth/session";
 import { ApiError } from "../http";
-import { audit, countRecent } from "./audit";
+import { audit, countRecent, countRecentByIp } from "./audit";
 import { joinClassByCode } from "./class.service";
 import type { registerStudentSchema } from "@/lib/validation";
 
 export const LOGIN_MAX_FAILURES = 5;
 export const LOGIN_WINDOW_MS = 15 * 60_000;
+/**
+ * Giới hạn theo IP. Cả lớp học ở phòng máy thường dùng chung 1 IP, nên ngưỡng đủ rộng cho một lớp
+ * (khoảng 45 em) nhưng chặn được việc tạo tài khoản hàng loạt hoặc dò mật khẩu nhiều tài khoản.
+ */
+export const REGISTER_MAX_PER_IP = 300;
+export const REGISTER_IP_WINDOW_MS = 60 * 60_000;
+/**
+ * Đăng nhập sai nhiều từ một IP: KHÔNG khóa cả IP (cả trường dùng chung IP sẽ bị khóa oan, một em cũng có thể cố tình gây ra),
+ * mà làm chậm mỗi lần thử thêm IP_SLOWDOWN_MS để việc dò mật khẩu hàng loạt mất rất nhiều thời gian.
+ * Khóa 15 phút vẫn áp dụng cho từng tài khoản sau LOGIN_MAX_FAILURES lần sai.
+ * Lưu ý: IP lấy từ x-forwarded-for do Vercel đặt; tự chạy máy chủ riêng thì cần proxy ghi đè header này.
+ */
+export const LOGIN_SLOWDOWN_AFTER_IP_FAILURES = 100;
+export const IP_SLOWDOWN_MS = Number(process.env.LOGIN_IP_SLOWDOWN_MS ?? 2000);
 
 export async function registerStudent(
   db: DB,
   input: z.infer<typeof registerStudentSchema>,
   meta: { ip?: string | null; userAgent?: string | null; ttlHours: number },
 ) {
+  if ((await countRecentByIp(db, "auth.register", meta.ip, REGISTER_IP_WINDOW_MS)) >= REGISTER_MAX_PER_IP) {
+    throw new ApiError(429, "TOO_MANY_REGISTRATIONS", "Có quá nhiều tài khoản được tạo từ mạng này. Vui lòng thử lại sau 1 giờ hoặc nhờ quản trị viên nhà trường tạo tài khoản.");
+  }
   const existing = await db
     .select({ id: users.id })
     .from(users)
@@ -66,6 +83,9 @@ export async function login(
   const failures = await countRecent(db, "auth.login_failed", key, LOGIN_WINDOW_MS);
   if (failures >= LOGIN_MAX_FAILURES) {
     throw new ApiError(429, "TOO_MANY_ATTEMPTS", "Bạn đã nhập sai quá nhiều lần. Vui lòng thử lại sau 15 phút.");
+  }
+  if ((await countRecentByIp(db, "auth.login_failed", meta.ip, LOGIN_WINDOW_MS)) >= LOGIN_SLOWDOWN_AFTER_IP_FAILURES && IP_SLOWDOWN_MS > 0) {
+    await new Promise((r) => setTimeout(r, IP_SLOWDOWN_MS));
   }
 
   const [user] = await db

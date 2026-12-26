@@ -224,7 +224,7 @@ export function StoryExercises({ slug, imageKey }: { slug: string; imageKey?: st
           </div>
         ) : (
           <input value={(answers[it.id] as string) ?? ""} onChange={(e) => setAnswers((a) => ({ ...a, [it.id]: e.target.value }))}
-            className="field h-10 max-w-xs font-mono text-sm" aria-label={`Điền từ: ${it.prompt}`} autoCapitalize="none" spellCheck={false} maxLength={60} />
+            className="field max-w-xs font-mono" aria-label={`Điền từ: ${it.prompt}`} autoCapitalize="none" spellCheck={false} maxLength={60} />
         )}
         {viewing && rv && (
           <div className="flex flex-col gap-1.5 rounded-xl bg-white/80 p-3 text-xs">

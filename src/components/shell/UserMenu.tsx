@@ -56,7 +56,7 @@ export function UserMenu({ name, subtitle, avatarSrc, tone = "dark" }: Props) {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-haspopup="menu"
-        className={`flex items-center gap-2 rounded-full py-1 pl-1.5 pr-2.5 ${dark ? "border border-white/15 bg-white/10 text-white" : "border border-slate-200 bg-white text-ink"}`}
+        className={`flex min-h-10 items-center gap-2 rounded-full py-1 pl-1.5 pr-2.5 ${dark ? "border border-white/15 bg-white/10 text-white" : "border border-slate-200 bg-white text-ink"}`}
       >
         {avatarSrc ? (
           // eslint-disable-next-line @next/next/no-img-element
@@ -66,7 +66,8 @@ export function UserMenu({ name, subtitle, avatarSrc, tone = "dark" }: Props) {
             {initials(name) || <UserRound className="h-4 w-4" />}
           </span>
         )}
-        <span className="hidden max-w-[160px] truncate text-xs font-bold md:inline">{name}</span>
+        <span className="sr-only">Tài khoản: </span>
+        <span className="sr-only max-w-[160px] truncate text-xs font-bold md:not-sr-only">{name}</span>
         <ChevronDown className="h-3.5 w-3.5 opacity-70" aria-hidden />
       </button>
       {open && (

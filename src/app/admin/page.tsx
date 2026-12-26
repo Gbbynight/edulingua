@@ -8,7 +8,7 @@ import { storageStatus } from "@/server/storage";
 import { PERMISSIONS, ROLES, ROLE_LABEL_VI, ROLE_PERMISSIONS, type Permission } from "@/lib/rbac";
 import { PhaseNotice } from "@/components/ui/Status";
 
-export const metadata: Metadata = { title: "Admin Portal" };
+export const metadata: Metadata = { title: "Quản trị hệ thống" };
 
 export default async function AdminHome() {
   await requireRole(["ADMIN"], "/admin");
@@ -52,7 +52,7 @@ export default async function AdminHome() {
       <section className="rounded-lg border border-outline-variant bg-surface" aria-labelledby="rbac-h">
         <h2 id="rbac-h" className="border-b border-outline-variant px-5 py-3 font-headline text-base font-bold">Ma trận phân quyền RBAC (đang áp dụng ở Backend)</h2>
         <div className="overflow-x-auto">
-          <table className="w-full text-left text-sm" data-testid="rbac-matrix">
+          <table className="w-full min-w-[640px] text-left text-sm" data-testid="rbac-matrix">
             <thead className="bg-surface-low text-xs text-ink-muted">
               <tr>
                 <th className="px-5 py-2 font-semibold">Quyền</th>

@@ -23,7 +23,7 @@ export default async function DictionaryPage({ searchParams }: { searchParams: P
     <>
       <ModuleHero
         theme="dictionary"
-        eyebrow="IPA & Flashcards • Phân hệ 4"
+        eyebrow="Từ điển và thẻ từ"
         title="Từ điển thông minh & Gia sư phát âm IPA"
         subtitle="Tra Anh–Việt 3.000 từ Oxford (A1–B2) và bộ từ lớp 6–9: phiên âm IPA, nghe phát âm chuẩn và chậm, lưu từ vào sổ tay để ôn tập ngắt quãng."
         Icon={AudioLines}

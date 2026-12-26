@@ -6,6 +6,7 @@ import { Check, Archive, Undo2, Save } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { MarkedText } from "@/components/ui/MarkedText";
 import { BANK_FLASH_EVENT } from "./BankFlash";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 export type BankItemView = {
   id: string;
@@ -117,7 +118,7 @@ export function BankItemCard({ item }: { item: BankItemView }) {
             {item.status !== "PUBLISHED" && <button type="button" className="btn-primary py-2" onClick={() => send({ status: "PUBLISHED" }, "Đã duyệt – câu sẽ dùng trong bài kiểm tra mới.")} disabled={busy} data-testid="bank-approve"><Check className="h-4 w-4" aria-hidden /> Duyệt</button>}
             <button type="button" className="btn-ghost" onClick={() => setEdit(true)} disabled={busy}>Sửa</button>
             {item.status === "PUBLISHED" && <button type="button" className="btn-ghost" onClick={() => send({ status: "IN_REVIEW" }, "Đã chuyển về chờ duyệt.")} disabled={busy}><Undo2 className="h-4 w-4" aria-hidden /> Bỏ duyệt</button>}
-            {item.status !== "ARCHIVED" && <button type="button" className="btn-ghost" onClick={() => send({ status: "ARCHIVED" }, "Đã bỏ câu này.")} disabled={busy}><Archive className="h-4 w-4" aria-hidden /> Bỏ câu</button>}
+            {item.status !== "ARCHIVED" && <ConfirmAction question="Bỏ câu này khỏi ngân hàng đề?" confirmLabel="Bỏ câu" onConfirm={() => send({ status: "ARCHIVED" }, "Đã bỏ câu này.")} disabled={busy} className="btn-ghost"><Archive className="h-4 w-4" aria-hidden /> Bỏ câu</ConfirmAction>}
           </>
         )}
         {msg && <span className={`text-xs font-bold ${msg.ok ? "text-emerald-700" : "text-red-700"}`}>{msg.text}</span>}

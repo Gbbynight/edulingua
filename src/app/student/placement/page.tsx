@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BackLink } from "@/components/ui/BackLink";
 import type { Metadata } from "next";
 import { ClipboardCheck } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
@@ -18,6 +19,7 @@ export default async function PlacementHome() {
   const latest = attempts.find((a) => a.status === "SUBMITTED");
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-5 px-4 py-6 sm:px-6">
+      <BackLink href="/student/practice" label="Luyện" />
       <div className="flex items-center gap-3">
         <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-50 text-aurora-blue"><ClipboardCheck className="h-6 w-6" aria-hidden /></span>
         <div>
