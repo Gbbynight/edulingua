@@ -5,18 +5,28 @@ import { users } from "../db/schema";
 import { hashPassword, verifyPassword, getDummyHash } from "../auth/password";
 import { createSession } from "../auth/session";
 import { ApiError } from "../http";
-import { audit, countRecent } from "./audit";
+import { audit, countRecent, countRecentByIp } from "./audit";
 import { joinClassByCode } from "./class.service";
 import type { registerStudentSchema } from "@/lib/validation";
 
 export const LOGIN_MAX_FAILURES = 5;
 export const LOGIN_WINDOW_MS = 15 * 60_000;
+/**
+ * Giới hạn theo IP. Cả lớp học ở phòng máy thường dùng chung 1 IP, nên ngưỡng đủ rộng cho một lớp
+ * (khoảng 45 em) nhưng chặn được việc tạo tài khoản hàng loạt hoặc dò mật khẩu nhiều tài khoản.
+ */
+export const REGISTER_MAX_PER_IP = 60;
+export const REGISTER_IP_WINDOW_MS = 60 * 60_000;
+export const LOGIN_MAX_FAILURES_PER_IP = 100;
 
 export async function registerStudent(
   db: DB,
   input: z.infer<typeof registerStudentSchema>,
   meta: { ip?: string | null; userAgent?: string | null; ttlHours: number },
 ) {
+  if ((await countRecentByIp(db, "auth.register", meta.ip, REGISTER_IP_WINDOW_MS)) >= REGISTER_MAX_PER_IP) {
+    throw new ApiError(429, "TOO_MANY_REGISTRATIONS", "Có quá nhiều tài khoản được tạo từ mạng này. Vui lòng thử lại sau 1 giờ hoặc nhờ thầy cô tạo tài khoản.");
+  }
   const existing = await db
     .select({ id: users.id })
     .from(users)
@@ -64,7 +74,7 @@ export async function login(
 ) {
   const key = identifier.trim().toLowerCase();
   const failures = await countRecent(db, "auth.login_failed", key, LOGIN_WINDOW_MS);
-  if (failures >= LOGIN_MAX_FAILURES) {
+  if (failures >= LOGIN_MAX_FAILURES || (await countRecentByIp(db, "auth.login_failed", meta.ip, LOGIN_WINDOW_MS)) >= LOGIN_MAX_FAILURES_PER_IP) {
     throw new ApiError(429, "TOO_MANY_ATTEMPTS", "Bạn đã nhập sai quá nhiều lần. Vui lòng thử lại sau 15 phút.");
   }
 

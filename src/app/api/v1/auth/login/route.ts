@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { api, clientIp, readJson } from "@/server/http";
 import { loginSchema } from "@/lib/validation";
 import { login } from "@/server/services/auth.service";
-import { SESSION_COOKIE, sessionCookieOptions } from "@/server/auth/session";
+import { SESSION_COOKIE, isSecureRequest, sessionCookieOptions } from "@/server/auth/session";
 import { safeNextPath } from "@/lib/learning";
 import { homePathFor, rolesForPath } from "@/lib/rbac";
 
@@ -18,6 +18,6 @@ export const POST = api({ public: true }, async ({ req, db }) => {
   const redirectTo = next && (!allowed || allowed.includes(r.role)) ? next : homePathFor(r.role);
 
   const res = NextResponse.json({ user: { id: r.userId, role: r.role, fullName: r.fullName }, redirectTo });
-  res.cookies.set(SESSION_COOKIE, r.session.token, sessionCookieOptions(r.session.expiresAt, process.env.COOKIE_SECURE === "true"));
+  res.cookies.set(SESSION_COOKIE, r.session.token, sessionCookieOptions(r.session.expiresAt, isSecureRequest(req)));
   return res;
 });

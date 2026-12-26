@@ -64,6 +64,26 @@ describe("Xác thực", () => {
     ).rejects.toMatchObject({ status: 409 });
   });
 
+  it("v0.12: giới hạn đăng ký theo IP (chống tạo tài khoản hàng loạt), IP khác vẫn đăng ký được", async () => {
+    const { auditLogs } = await import("@/server/db/schema");
+    const ip = "203.0.113.7";
+    await db.insert(auditLogs).values(Array.from({ length: svc.REGISTER_MAX_PER_IP }, (_, i) => ({ action: "auth.register", subject: `fake-${i}`, ip })));
+    await expect(
+      svc.registerStudent(db, { fullName: "Spam", email: "spam1@edulingua.local", password: "matkhau123", grade: 6, consent: true }, { ...meta, ip }),
+    ).rejects.toMatchObject({ status: 429, code: "TOO_MANY_REGISTRATIONS" });
+    const ok = await svc.registerStudent(db, { fullName: "Lê An", email: "lean@edulingua.local", password: "matkhau123", grade: 6, consent: true }, { ...meta, ip: "198.51.100.2" });
+    expect(ok.role).toBe("STUDENT");
+  });
+
+  it("v0.12: quá nhiều lần đăng nhập sai từ một IP → tạm khóa đăng nhập từ IP đó", async () => {
+    const { auditLogs } = await import("@/server/db/schema");
+    const ip = "203.0.113.9";
+    await db.insert(auditLogs).values(Array.from({ length: svc.LOGIN_MAX_FAILURES_PER_IP }, (_, i) => ({ action: "auth.login_failed", subject: `u${i}@x.vn`, ip })));
+    await expect(svc.login(db, "hs.minhanh@edulingua.local", PW, { ...meta, ip })).rejects.toMatchObject({ status: 429 });
+    const r = await svc.login(db, "hs.minhanh@edulingua.local", PW, { ...meta, ip: "198.51.100.3" });
+    expect(r.role).toBe("STUDENT");
+  });
+
   it("mã lớp sai không chặn tạo tài khoản", async () => {
     const r = await svc.registerStudent(db, { fullName: "Ngô Gia Bảo", email: "giabao@edulingua.local", password: "matkhau123", grade: 6, consent: true, classCode: "ZZZZZZZZ" }, meta);
     expect(r.classCodeRejected).toBe(true);
