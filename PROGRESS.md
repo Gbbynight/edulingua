@@ -34,7 +34,7 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.11.1** • Giai đoạn hiệ
   - điều hướng giáo viên trên điện thoại;
   - xác nhận trước thao tác quan trọng;
   - quét 9 độ rộng: không tràn.
-- **Kiểm thử (chạy thật):** lint, typecheck; unit 255/255; tích hợp 185/185; build; E2E Chromium 117/117.
+- **Kiểm thử (chạy thật):** lint, typecheck; unit 255/255; tích hợp 185/185; build; E2E Chromium 122/122 (lượt cuối, commit `3d254df`).
 - **Rà soát độc lập:** phát hiện 12 điểm, không có P0/P1. Đã sửa cả 12, trong đó có làm chậm đăng nhập theo IP thay vì khóa cả trường và nâng giới hạn đăng ký lên 300/giờ.
 - **Còn thiếu:**
   - chưa đo Lighthouse;
