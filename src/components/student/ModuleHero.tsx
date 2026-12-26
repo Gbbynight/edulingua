@@ -27,9 +27,12 @@ export function ModuleHero({
   subtitle,
   Icon,
   stats,
+  back,
   children,
 }: {
   theme: keyof typeof MASCOT;
+  /** Ghi đè đường quay lại mặc định của phân hệ (ví dụ trang chi tiết quay về danh sách). */
+  back?: { href: string; label: string };
   eyebrow: string;
   title: string;
   subtitle: string;
@@ -40,7 +43,7 @@ export function ModuleHero({
   children?: React.ReactNode;
 }) {
   return (
-    <MountainHero id={`hero-${theme}`} eyebrow={eyebrow} Icon={Icon} title={title} subtitle={subtitle} stats={stats} mascot={MASCOT[theme]} back={BACK[theme]} maxWidth="max-w-7xl">
+    <MountainHero id={`hero-${theme}`} eyebrow={eyebrow} Icon={Icon} title={title} subtitle={subtitle} stats={stats} mascot={MASCOT[theme]} back={back ?? BACK[theme]} maxWidth="max-w-7xl">
       {children}
     </MountainHero>
   );

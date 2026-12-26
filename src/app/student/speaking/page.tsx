@@ -27,7 +27,7 @@ export default async function SpeakingHub({ searchParams }: { searchParams: Prom
     <>
       <ModuleHero
         theme="speaking"
-        eyebrow="AI Speaking Studio • Phân hệ 2"
+        eyebrow="Luyện nói theo chủ đề"
         title="Luyện nói AI theo chủ đề – Quy trình 5 bước"
         subtitle="Chuẩn bị từ vựng, dàn ý, luyện nói theo mẫu rồi nói độc lập; AI phân tích phát âm, ngữ pháp và gợi ý nâng cấp."
         Icon={Mic}

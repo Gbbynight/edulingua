@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Mic, BookMarked } from "lucide-react";
+import { Mic, BookMarked } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getSpeakingTopic } from "@/server/services/content.service";
@@ -29,16 +29,12 @@ export default async function TopicPage({ params, searchParams }: { params: Prom
 
   return (
     <>
-      <ModuleHero theme="speaking" eyebrow={`Chủ đề luyện nói • ${topic.titleVi}`} title={topic.titleEn} subtitle={topic.descriptionVi} Icon={Mic} assetKey={topic.imageKey ?? "module-speaking"}>
+      <ModuleHero theme="speaking" eyebrow={`Chủ đề luyện nói • ${topic.titleVi}`} title={topic.titleEn} subtitle={topic.descriptionVi} Icon={Mic} back={{ href: "/student/speaking", label: "Tất cả chủ đề" }}>
         <div className="flex flex-wrap items-center gap-2">
           <ContentStatus status={topic.status} />
         </div>
       </ModuleHero>
       <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6">
-        <Link href="/student/speaking" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-violet hover:underline">
-          <ArrowLeft className="h-4 w-4" aria-hidden /> Tất cả chủ đề
-        </Link>
-
         <nav aria-label="Chọn cấp độ" className="flex flex-wrap gap-2">
           {topic.levels.map((l) => (
             <Link key={l.band} href={`?band=${l.band}`} aria-current={l.band === band ? "true" : undefined}
