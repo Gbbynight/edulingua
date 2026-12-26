@@ -10,6 +10,23 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.11.1** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## v0.12 – UI/UX, bảo mật, ổn định (26/12/2026, nhánh `feature/v0.12-ui-security-stabilization`)
+- **Đã làm:**
+  - kiểm kê (`docs/V0.12-AUDIT.md`);
+  - củng cố đăng nhập, đăng ký, cookie phiên, đăng xuất;
+  - trang lỗi thân thiện;
+  - đồng bộ thiết kế D ở thành phần dùng chung;
+  - điều hướng giáo viên trên điện thoại;
+  - xác nhận trước thao tác quan trọng;
+  - quét 9 độ rộng: không tràn.
+- **Kiểm thử (chạy thật):** lint, typecheck; unit 255/255; tích hợp 185/185; build; E2E Chromium 117/117.
+- **Rà soát độc lập:** phát hiện 12 điểm, không có P0/P1. Đã sửa cả 12, trong đó có làm chậm đăng nhập theo IP thay vì khóa cả trường và nâng giới hạn đăng ký lên 300/giờ.
+- **Còn thiếu:**
+  - chưa đo Lighthouse;
+  - bố cục riêng từng trang giáo viên, quản trị, phòng thi chưa làm lại theo thiết kế D (mới đồng bộ màu, nút, chữ);
+  - chưa thử Safari/iPhone thật và trình đọc màn hình.
+- **CSDL:** không đổi schema, không đụng dữ liệu thật.
+
 ## Mục "Xứ Lạng" mở ứng dụng riêng (25/12/2026)
 - **Đã làm:**
   - nav "Xứ Lạng" và thẻ trên trang chủ, Kho truyện mở https://discover-langson-ai.vercel.app ở tab mới;

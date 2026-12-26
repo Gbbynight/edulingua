@@ -1,5 +1,40 @@
 # CHANGELOG
 
+## [Chưa phát hành] – v0.12: hoàn thiện giao diện, củng cố bảo mật, ổn định hệ thống
+Xem `docs/V0.12-AUDIT.md`, `docs/V0.12-TEST-REPORT.md`, `docs/V0.12-RELEASE-CHECKLIST.md`.
+
+**Bảo mật**
+- Cookie phiên tự có cờ `Secure` khi chạy HTTPS, kể cả khi quên đặt `COOKIE_SECURE`.
+- Đăng xuất xóa thêm bộ nhớ đệm HTTP của trình duyệt (phù hợp máy dùng chung).
+- Giới hạn tạo tài khoản: tối đa 300 tài khoản/giờ từ một IP.
+- Đăng nhập sai nhiều từ một IP (≥ 100 lần/15 phút): mỗi lần thử bị làm chậm 2 giây. Không khóa cả IP, để trường học dùng chung mạng không bị khóa oan. Khóa 15 phút cho từng tài khoản sau 5 lần sai vẫn giữ.
+- Trang lỗi tiếng Việt thân thiện (`error.tsx`, `global-error.tsx`): không hiện thông tin kỹ thuật; nút "Thử lại" tải lại dữ liệu.
+
+**Giao diện theo thiết kế D**
+- Đổi ở thành phần dùng chung để mọi trang đồng bộ:
+  - màu nhấn và liên kết: xanh ngọc đậm;
+  - nút chính: chàm;
+  - nút hành động: cam quả hồi;
+  - bỏ dải chuyển màu;
+  - ô nhập chữ 16px, cao 44px (iPhone không tự phóng to);
+  - nhãn 12px.
+- Đầu trang chung `MountainHero` (nền chàm, dãy núi, linh vật Hồi, số liệu thật) cho Ôn luyện HSG, Luyện nói, Kho truyện, Từ điển. Nhãn phân hệ chuyển sang tiếng Việt.
+- Đường quay lại trang mẹ trên các trang phân hệ.
+- **Xác nhận tại chỗ** trước các thao tác quan trọng: khóa tài khoản; lưu trữ hoặc gỡ xuất bản truyện, đề, bài học; bỏ câu ngân hàng đề; xóa bản ghi âm, bài nói.
+
+**Giáo viên, quản trị**
+- Thanh điều hướng giáo viên hiện ở mọi độ rộng. Trước đây thanh này ẩn dưới 1024px và gãy chữ ở 1366px.
+- Bảng dữ liệu cuộn ngang trên điện thoại thay vì bóp cột.
+- Sửa thông báo lỗi thời trên trang tổng quan giáo viên.
+
+**Điện thoại, khả năng tiếp cận**
+- Không tràn ngang ở 9 độ rộng từ 320 đến 1920px.
+- Đầu trang học sinh vừa ở 1024px.
+- Vùng bấm ≥ 44px cho nút biểu tượng và liên kết quay lại.
+- Viền tiêu điểm vàng trên nền chàm.
+
+**Kiểm thử:** unit 255, tích hợp 185, E2E 117. Đều đạt.
+
 ## [Chưa phát hành] – Mục "Xứ Lạng" mở ứng dụng riêng Discover Lang Son AI
 - Theo quyết định của chủ dự án (25/12), Khám phá Xứ Lạng đã tách thành web riêng: https://discover-langson-ai.vercel.app
 - **Học sinh bấm vào ứng dụng ở tab mới:**
