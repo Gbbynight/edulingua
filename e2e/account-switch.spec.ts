@@ -18,9 +18,9 @@ test("chuyển tài khoản trên cùng máy: không lộ dữ liệu riêng, kh
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Minh Anh");
   // Tạo sẵn một kho ngoại tuyến của trang (giả lập học liệu đã tải / tiến độ chờ gửi) để kiểm tra không bị xóa
   await page.evaluate(async () => {
-    const c = await caches.open("edulingua-e2e-keep");
+    const c = await caches.open("e2e-keep-store");
     await c.put("/e2e-keep", new Response("ok"));
-    await new Promise<void>((res, rej) => { const r = indexedDB.open("edulingua-e2e-keep", 1); r.onupgradeneeded = () => r.result.createObjectStore("s"); r.onsuccess = () => { r.result.close(); res(); }; r.onerror = () => rej(r.error); });
+    await new Promise<void>((res, rej) => { const r = indexedDB.open("e2e-keep-store", 1); r.onupgradeneeded = () => r.result.createObjectStore("s"); r.onsuccess = () => { r.result.close(); res(); }; r.onerror = () => rej(r.error); });
   });
 
   // Đăng xuất bằng menu tài khoản
@@ -44,8 +44,8 @@ test("chuyển tài khoản trên cùng máy: không lộ dữ liệu riêng, kh
 
   // Dữ liệu ngoại tuyến trên máy vẫn còn (không xóa hàng loạt khi đăng xuất)
   const kept = await page.evaluate(async () => ({
-    cache: await (await caches.open("edulingua-e2e-keep")).match("/e2e-keep").then((r) => !!r),
-    idb: (await indexedDB.databases()).some((d) => d.name === "edulingua-e2e-keep"),
+    cache: await (await caches.open("e2e-keep-store")).match("/e2e-keep").then((r) => !!r),
+    idb: (await indexedDB.databases()).some((d) => d.name === "e2e-keep-store"),
   }));
   expect(kept).toEqual({ cache: true, idb: true });
 });

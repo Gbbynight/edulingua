@@ -10,6 +10,21 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.11.1** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## v0.12.0 – đợt hoàn thiện cuối (26/12/2026, tối)
+- **Đã làm:**
+  - ConfirmAction khóa nút trong lúc xử lý, chống gửi lặp, báo lỗi;
+  - E2E chuyển tài khoản trên cùng máy;
+  - phóng to 200% không tràn;
+  - Lighthouse đo thật (xem `docs/V0.12-TEST-REPORT.md` mục 4);
+  - nút menu tài khoản có tên đọc được;
+  - trang chủ hết giật bố cục;
+  - nhãn tiếng Việt cho phòng thi và quản trị;
+  - nâng phiên bản 0.12.0.
+- **Còn thiếu:**
+  - hiệu năng điện thoại trang chủ, Kho truyện chưa đạt mục tiêu tham khảo 85 điểm;
+  - chưa thử trình đọc màn hình;
+  - Firefox, WebKit, Safari chỉ chạy trên GitHub Actions.
+
 ## v0.12 – UI/UX, bảo mật, ổn định (26/12/2026, nhánh `feature/v0.12-ui-security-stabilization`)
 - **Đã làm:**
   - kiểm kê (`docs/V0.12-AUDIT.md`);
