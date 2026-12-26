@@ -9,7 +9,7 @@ export function StorySyncList({ rows, base }: { rows: Row[]; base: string }) {
   if (!rows.length) return <p className="text-sm text-ink-muted">Chưa có truyện nào có nội dung.</p>;
   return (
     <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
-      <table className="w-full text-left text-sm" data-testid="story-sync-table">
+      <table className="w-full min-w-[640px] text-left text-sm" data-testid="story-sync-table">
         <thead className="bg-slate-50 text-xs text-ink-muted">
           <tr><th className="px-4 py-2">Truyện</th><th className="px-4 py-2">Giọng đọc</th><th className="px-4 py-2">Bản dịch</th><th className="px-4 py-2" /></tr>
         </thead>

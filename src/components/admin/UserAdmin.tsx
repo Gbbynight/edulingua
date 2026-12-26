@@ -29,7 +29,7 @@ export function UserTable({ rows, selfId }: { rows: Row[]; selfId: string }) {
     <div className="rounded-lg border border-outline-variant bg-surface">
       {error && <p role="alert" className="border-b border-outline-variant bg-error-container px-5 py-2 text-sm text-on-error-container">{error}</p>}
       <div className="overflow-x-auto">
-        <table className="w-full text-left text-sm" data-testid="users-table">
+        <table className="w-full min-w-[720px] text-left text-sm" data-testid="users-table">
           <thead className="bg-surface-low text-xs text-ink-muted">
             <tr><th className="px-5 py-2 font-semibold">Tài khoản</th><th className="px-3 py-2 font-semibold">Vai trò</th><th className="px-3 py-2 font-semibold">Trạng thái</th><th className="px-3 py-2 font-semibold">Đăng nhập gần nhất</th><th className="px-3 py-2"></th></tr>
           </thead>

@@ -7,7 +7,7 @@ export function StoryAdminTable({ rows, moderate }: { rows: Row[]; moderate: boo
   if (!rows.length) return <p className="text-sm text-ink-muted">Chưa có truyện nào.</p>;
   return (
     <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
-      <table className="w-full text-left text-sm" data-testid="story-table">
+      <table className="w-full min-w-[760px] text-left text-sm" data-testid="story-table">
         <thead className="bg-slate-50 text-xs text-ink-muted">
           <tr><th className="px-4 py-2">Truyện</th><th className="px-4 py-2">Level</th><th className="px-4 py-2">Nguồn</th><th className="px-4 py-2">Audio</th><th className="px-4 py-2">Trạng thái</th>{moderate && <th className="px-4 py-2">Duyệt</th>}</tr>
         </thead>

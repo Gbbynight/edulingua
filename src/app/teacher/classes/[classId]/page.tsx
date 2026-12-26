@@ -64,7 +64,7 @@ export default async function ClassPage({ params }: { params: Promise<{ classId:
               <p className="p-5 text-sm text-ink-muted">Chưa có học sinh. Gửi mã <strong className="font-mono">{cls.joinCode}</strong> để học sinh tham gia.</p>
             ) : (
               <div className="overflow-x-auto">
-                <table className="w-full text-left text-sm" data-testid="members-table">
+                <table className="w-full min-w-[640px] text-left text-sm" data-testid="members-table">
                   <thead className="bg-surface-low text-xs text-ink-muted">
                     <tr><th className="px-5 py-2 font-semibold">Họ tên</th><th className="px-3 py-2 font-semibold">Khối</th><th className="px-3 py-2 font-semibold">Trình độ</th><th className="px-3 py-2 font-semibold">Tham gia</th></tr>
                   </thead>

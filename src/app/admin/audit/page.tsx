@@ -25,7 +25,7 @@ export default async function AuditPage() {
       <h1 className="font-headline text-2xl font-bold">Nhật ký hệ thống</h1>
       <p className="text-sm text-ink-muted">200 sự kiện gần nhất. Nhật ký phục vụ kiểm tra bảo mật; chính sách thời hạn lưu cần nhà trường phê duyệt.</p>
       <div className="overflow-x-auto rounded-lg border border-outline-variant bg-surface">
-        <table className="w-full text-left text-sm" data-testid="audit-table">
+        <table className="w-full min-w-[720px] text-left text-sm" data-testid="audit-table">
           <thead className="bg-surface-low text-xs text-ink-muted"><tr><th className="px-5 py-2">Thời gian</th><th className="px-3 py-2">Sự kiện</th><th className="px-3 py-2">Người thực hiện</th><th className="px-3 py-2">Đối tượng</th></tr></thead>
           <tbody className="divide-y divide-slate-100">
             {logs.map((l) => (
