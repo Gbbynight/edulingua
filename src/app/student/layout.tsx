@@ -24,7 +24,7 @@ export default async function StudentLayout({ children }: { children: React.Reac
           <div className="flex shrink-0 items-center gap-2">
             <LangToggle lang={lang} />
             <span
-              className="hidden items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-bold tabular sm:flex"
+              className="hidden items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-bold tabular sm:flex lg:hidden xl:flex"
               title="Chuỗi ngày học liên tục (tính từ hoạt động học thật)"
               data-testid="streak-chip"
             >
