@@ -8,6 +8,7 @@ import { draftDelete, draftGet, draftSet } from "@/lib/offline-store";
 import { newUploadId, partCount, pendingTalkKey, sendParts, sha256Hex, type PendingTalk } from "@/lib/chunked-upload";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { GUIDE_LEVELS, RUBRIC_KEYS, RUBRIC_VI, type GuideLevel, type LocalLessonMeta, type Rubric } from "@/lib/discover";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 type Talk = { id: string; level: string; durationMs: number | null; status: string; rubric: Rubric | null; total: number | null; commentVi: string | null; createdAt: string | Date; noteText: string | null };
 const MAX_MS = 180_000;
@@ -231,7 +232,7 @@ export function TourGuide({ slug, guide, talks, userId }: { slug: string; guide:
                   </dl>
                 )}
                 {t.commentVi && <p className="mt-2 rounded-lg bg-amber-50 p-2"><b>Thầy cô nhận xét:</b> {t.commentVi}</p>}
-                {t.status !== "REVIEWED" && <button type="button" className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-red-700 underline" onClick={() => void remove(t.id)}><Trash2 className="h-3.5 w-3.5" aria-hidden /> Xóa bài chưa chấm</button>}
+                {t.status !== "REVIEWED" && <ConfirmAction question="Xóa bài nói này? Không khôi phục được." confirmLabel="Xóa" onConfirm={() => remove(t.id)} className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-bold text-red-700 underline"><Trash2 className="h-4 w-4" aria-hidden /> Xóa bài chưa chấm</ConfirmAction>}
               </li>
             ))}
           </ul>

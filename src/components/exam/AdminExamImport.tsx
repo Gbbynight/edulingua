@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Upload, CheckCircle2, AlertTriangle } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 type Dup = { position: number; prompt: string; reason: "IN_FILE" | "IN_DATABASE"; otherRef: string };
 type Preview = { ok: true; code: string; title: string; codeExists: boolean; total: number; kept: number; duplicates: Dup[] } | { ok: false; errors: string[] };
@@ -104,9 +105,14 @@ export function ExamStatusActions({ code, status, questions }: { code: string; s
   };
   return (
     <>
-      {(NEXT[status] ?? []).filter((a) => a.to !== "PUBLISHED" || questions > 0).map((a) => (
-        <button key={a.to} type="button" disabled={busy} onClick={() => set(a.to)} className="btn-ghost min-h-11" data-testid={`exam-set-${a.to}`}>{a.label}</button>
-      ))}
+      {(NEXT[status] ?? []).filter((a) => a.to !== "PUBLISHED" || questions > 0).map((a) =>
+        // Lưu trữ / ngừng phát hành ảnh hưởng tới học sinh → hỏi xác nhận trước
+        a.to === "ARCHIVED" || (status === "PUBLISHED" && a.to === "DRAFT") ? (
+          <ConfirmAction key={a.to} question={a.to === "ARCHIVED" ? "Lưu trữ bộ đề này?" : "Ngừng phát hành? Học sinh sẽ không thấy bộ đề."} confirmLabel={a.label} disabled={busy} onConfirm={() => set(a.to)} className="btn-ghost min-h-11" testId={`exam-set-${a.to}`}>{a.label}</ConfirmAction>
+        ) : (
+          <button key={a.to} type="button" disabled={busy} onClick={() => set(a.to)} className="btn-ghost min-h-11" data-testid={`exam-set-${a.to}`}>{a.label}</button>
+        ),
+      )}
       {err && <span role="alert" className="text-xs text-error">{err}</span>}
     </>
   );

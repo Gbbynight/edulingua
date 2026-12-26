@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { UserPlus, Lock, Unlock } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 type Row = { id: string; email: string; fullName: string; role: "STUDENT" | "TEACHER" | "ADMIN"; status: "ACTIVE" | "LOCKED"; grade: number | null; lastLoginAt: string | null };
 const ROLE_VI = { STUDENT: "Học sinh", TEACHER: "Giáo viên", ADMIN: "Quản trị" } as const;
@@ -48,10 +49,18 @@ export function UserTable({ rows, selfId }: { rows: Row[]; selfId: string }) {
                 <td className="px-3 py-2.5 text-xs text-ink-muted">{u.lastLoginAt ? new Date(u.lastLoginAt).toLocaleString("vi-VN") : "–"}</td>
                 <td className="px-3 py-2.5 text-right">
                   {u.id !== selfId && (
-                    <button type="button" disabled={busy === u.id} onClick={() => patch(u.id, { status: u.status === "ACTIVE" ? "LOCKED" : "ACTIVE" })}
-                      className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2 py-1 text-xs font-bold hover:bg-slate-50 disabled:opacity-50">
-                      {u.status === "ACTIVE" ? <><Lock className="h-3.5 w-3.5" aria-hidden /> Khóa</> : <><Unlock className="h-3.5 w-3.5" aria-hidden /> Mở khóa</>}
-                    </button>
+                    u.status === "ACTIVE" ? (
+                      <ConfirmAction question={`Khóa ${u.fullName}? Tài khoản bị đăng xuất ngay.`} confirmLabel="Khóa tài khoản" disabled={busy === u.id}
+                        onConfirm={() => patch(u.id, { status: "LOCKED" })}
+                        className="inline-flex min-h-11 items-center gap-1 rounded-lg border border-slate-300 px-3 text-sm font-bold hover:bg-slate-50 disabled:opacity-50">
+                        <Lock className="h-4 w-4" aria-hidden /> Khóa
+                      </ConfirmAction>
+                    ) : (
+                      <button type="button" disabled={busy === u.id} onClick={() => patch(u.id, { status: "ACTIVE" })}
+                        className="inline-flex min-h-11 items-center gap-1 rounded-lg border border-slate-300 px-3 text-sm font-bold hover:bg-slate-50 disabled:opacity-50">
+                        <Unlock className="h-4 w-4" aria-hidden /> Mở khóa
+                      </button>
+                    )
                   )}
                 </td>
               </tr>

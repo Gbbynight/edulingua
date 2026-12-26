@@ -6,6 +6,7 @@ import { RecorderError, startRecording, type RecorderHandle } from "@/lib/record
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { PronunciationResultView, ScoreRing } from "./PronunciationResultView";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 /**
  * “Chạm để Nói” – thành phần dùng chung (Từ điển, Sổ tay, tra từ trong truyện, luyện đọc câu).
@@ -237,18 +238,18 @@ export function PronunciationPractice({ target, words, ipaUk, ipaUs, ai: initial
               <li key={h.id} className="flex items-center gap-2 rounded-xl bg-slate-50 px-2 py-1.5 text-xs">
                 {h.status === "ASSESSED" && h.assessment ? <ScoreRing value={h.assessment.overall.pron} size="sm" /> : <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-[3px] border-slate-200 text-[10px] text-ink-muted">{h.status === "FAILED" ? "lỗi" : "chờ"}</span>}
                 <span className="flex-1 text-ink-muted">{h.createdAt ? new Date(h.createdAt).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" }) : ""} • {h.accent === "en-GB" ? "Anh–Anh" : "Anh–Mỹ"}</span>
-                <button type="button" onClick={() => void new Audio(endpoints.audio(h.id)).play()} className="rounded-lg p-1.5 hover:bg-white" aria-label="Nghe lại bản ghi này"><Play className="h-3.5 w-3.5" aria-hidden /></button>
-                {h.status !== "ASSESSED" && ai.configured && <button type="button" onClick={() => void retry(h.id)} disabled={retrying} className="rounded-lg p-1.5 hover:bg-white" aria-label="Chấm lại bản ghi này"><RefreshCw className="h-3.5 w-3.5" aria-hidden /></button>}
-                {endpoints.remove && <button type="button" onClick={() => void remove(h.id)} className="rounded-lg p-1.5 text-error hover:bg-white" aria-label="Xóa bản ghi này"><Trash2 className="h-3.5 w-3.5" aria-hidden /></button>}
+                <button type="button" onClick={() => void new Audio(endpoints.audio(h.id)).play()} className="grid h-11 w-11 place-items-center rounded-lg hover:bg-white" aria-label="Nghe lại bản ghi này"><Play className="h-4 w-4" aria-hidden /></button>
+                {h.status !== "ASSESSED" && ai.configured && <button type="button" onClick={() => void retry(h.id)} disabled={retrying} className="grid h-11 w-11 place-items-center rounded-lg hover:bg-white" aria-label="Chấm lại bản ghi này"><RefreshCw className="h-4 w-4" aria-hidden /></button>}
+                {endpoints.remove && <ConfirmAction question="Xóa bản ghi?" confirmLabel="Xóa" onConfirm={() => remove(h.id)} className="grid h-11 w-11 place-items-center rounded-lg text-error hover:bg-white" ariaLabel="Xóa bản ghi này"><Trash2 className="h-4 w-4" aria-hidden /></ConfirmAction>}
               </li>
             ))}
           </ul>
         </section>
       )}
       {!endpoints.history && rec && endpoints.remove && (
-        <button type="button" onClick={() => void remove(rec.id)} className="self-start text-xs font-semibold text-error hover:underline" data-testid="delete-recording">
-          <Trash2 className="mr-1 inline h-3.5 w-3.5" aria-hidden /> Xóa bản ghi này
-        </button>
+        <ConfirmAction question="Xóa bản ghi này? Không khôi phục được." confirmLabel="Xóa" onConfirm={() => remove(rec.id)} className="inline-flex min-h-11 items-center self-start text-sm font-semibold text-error hover:underline" testId="delete-recording">
+          <Trash2 className="mr-1 inline h-4 w-4" aria-hidden /> Xóa bản ghi này
+        </ConfirmAction>
       )}
     </div>
   );

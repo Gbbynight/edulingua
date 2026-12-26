@@ -48,6 +48,7 @@ test("quản trị viên cấp tài khoản giáo viên, khóa / mở khóa, xem
   await expect(t).toHaveURL(/\/teacher$/);
 
   await row.getByRole("button", { name: "Khóa" }).click();
+  await row.getByRole("button", { name: "Khóa tài khoản" }).click(); // v0.12: xác nhận trước khi khóa
   await expect(row).toContainText("Đã khóa");
   await t.goto("/teacher");
   await expect(t).toHaveURL(/\/login/);

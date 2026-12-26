@@ -69,5 +69,6 @@ test("nhập đề, trình chiếu, phát hành; đáp án không lộ cho học
   await row.getByTestId("exam-set-DRAFT").click();
   await expect(row.getByTestId("exam-status")).toHaveText("Bản nháp");
   await row.getByTestId("exam-set-ARCHIVED").click();
+  await row.getByTestId("exam-set-ARCHIVED-confirm").click(); // v0.12: xác nhận trước khi lưu trữ
   await expect(row.getByTestId("exam-status")).toHaveText("Lưu trữ");
 });

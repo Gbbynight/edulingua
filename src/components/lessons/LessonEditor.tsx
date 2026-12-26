@@ -22,6 +22,7 @@ import {
   type LessonSkill,
 } from "@/lib/lessons";
 import { LessonPlayer } from "./LessonPlayer";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 type Meta = { title: string; description: string; grade: number | null; cefr: string | null; skill: LessonSkill; imageKey: string | null };
 type Status = "DRAFT" | "PUBLISHED" | "ARCHIVED" | "IN_REVIEW";
@@ -285,7 +286,7 @@ export function LessonEditor({
           ) : (
             <button type="button" className="btn-primary py-2.5" onClick={() => changeStatus("PUBLISHED")} disabled={busy || items.length === 0 || !check.success} data-testid="lesson-publish"><Upload className="h-4 w-4" aria-hidden /> Xuất bản</button>
           )}
-          <button type="button" className="btn-ghost" onClick={() => changeStatus("ARCHIVED")} disabled={busy}><Archive className="h-4 w-4" aria-hidden /> Lưu trữ</button>
+          <ConfirmAction question="Lưu trữ bài học? Học sinh sẽ không còn thấy." confirmLabel="Lưu trữ" onConfirm={() => changeStatus("ARCHIVED")} disabled={busy} className="btn-ghost"><Archive className="h-4 w-4" aria-hidden /> Lưu trữ</ConfirmAction>
         </span>
       </div>
     </div>

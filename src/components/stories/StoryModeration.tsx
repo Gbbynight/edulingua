@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 export function StoryStatusButtons({
   storyId, status, title, rightsConfirmed = true, source = null,
@@ -37,7 +38,7 @@ export function StoryStatusButtons({
       )}
       {status !== "PUBLISHED" && <button type="button" disabled={busy} onClick={() => set("PUBLISHED")} className="btn-primary px-3 py-1.5 text-xs" aria-label={`Xuất bản ${title}`}>Xuất bản</button>}
       {status === "PUBLISHED" && <button type="button" disabled={busy} onClick={() => set("IN_REVIEW")} className="btn-ghost px-3 py-1.5 text-xs" aria-label={`Gỡ xuất bản ${title}`}>Gỡ xuất bản</button>}
-      {status !== "ARCHIVED" && <button type="button" disabled={busy} onClick={() => set("ARCHIVED")} className="btn-ghost px-3 py-1.5 text-xs text-error" aria-label={`Lưu trữ ${title}`}>Lưu trữ</button>}
+      {status !== "ARCHIVED" && <ConfirmAction question="Lưu trữ truyện này? Học sinh sẽ không còn thấy." confirmLabel="Lưu trữ" disabled={busy} onConfirm={() => set("ARCHIVED")} className="btn-ghost px-3 py-1.5 text-xs text-error" ariaLabel={`Lưu trữ ${title}`}>Lưu trữ</ConfirmAction>}
       {err && <span className="text-xs text-error">{err}</span>}
     </div>
   );
