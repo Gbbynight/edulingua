@@ -183,9 +183,9 @@
 }
 
 /*
- * v0.8.11 – Mạng yếu: lần đầu mở ứng dụng, chữ hiện bằng phông của máy cho tới khi trang tải xong (sự kiện "load"),
- * rồi mới tải phông EduLingua (font-display: swap). Nhờ vậy băng thông dành cho mã điều khiển → bấm được sớm hơn.
- * Các lần sau (phông đã có trên máy) không áp dụng – xem đoạn script trong app/layout.tsx. Phiên âm IPA giữ phông riêng.
+ * Mạng yếu: lần đầu mở ứng dụng, trang đầu tiên hiển thị bằng phông của máy; phông EduLingua tải ngầm sau sự kiện "load"
+ * và được dùng từ trang kế tiếp (v0.12.1 – không đổi phông giữa lúc đang xem). Các lần sau (phông đã có trên máy) không
+ * áp dụng – xem app/layout.tsx, components/ui/FontsReady.tsx. Phiên âm IPA và đề thi giữ phông riêng.
  */
 html.fonts-pending,
 html.fonts-pending *:not(.ipa):not(.ipa *):not(.de-thi):not(.de-thi *) {
@@ -249,3 +249,14 @@ html.fonts-pending *:not(.ipa):not(.ipa *):not(.de-thi):not(.de-thi *) {
   color: var(--color-ink);
   cursor: pointer;
 }
+
+/* v0.12.1 – Thanh chuyển trang (components/shell/NavigationProgress.tsx) */
+@keyframes nav-progress {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(300%); }
+}
+.nav-progress-bar { animation: nav-progress 1.1s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .nav-progress-bar { animation: none; width: 100%; }
+}
+

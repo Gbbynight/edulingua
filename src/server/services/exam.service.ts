@@ -1,4 +1,5 @@
 import { classifyExamSet, PHONETIC_SECTION_PATTERN, type PartCounts } from "@/lib/exam-category";
+import { cache } from "react";
 import { and, asc, desc, eq, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, type AnswerMap } from "../db/schema";
@@ -23,7 +24,11 @@ export function hiddenFromStudents(status: string, questionCount: number) {
 }
 
 /** Danh sách đề kèm tiến độ của học sinh (số lượt, điểm cao nhất, lượt đang làm). */
-export async function listExamSetsForStudent(db: DB, userId: string) {
+/**
+ * Danh sách bộ đề cho học sinh. v0.12.1: dùng cache của React – trang chủ gọi qua getStudentDashboard và getStudentPath
+ * trong cùng một lượt tải, chỉ truy vấn một lần (ngoài Server Component, cache không lưu gì).
+ */
+export const listExamSetsForStudent = cache(async (db: DB, userId: string) => {
   const sets = await db
     .select({
       id: examSets.id,
@@ -52,7 +57,7 @@ export async function listExamSetsForStudent(db: DB, userId: string) {
   return sets
     .filter((s) => !hiddenFromStudents(s.status, s.questionCount))
     .map(({ partCounts, ...s }) => ({ ...s, category: classifyExamSet(partCounts, s.title), takeable: isTakeable(s.status, s.questionCount) }));
-}
+});
 
 async function getSetByCode(db: DB, code: string) {
   const [set] = await db.select().from(examSets).where(eq(examSets.code, code)).limit(1);

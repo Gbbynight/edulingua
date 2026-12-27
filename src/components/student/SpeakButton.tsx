@@ -40,7 +40,7 @@ export function SpeakButton({ text, rate = 1, accent = "en-GB", label }: { text:
       onClick={speak}
       disabled={supported === false}
       title={title}
-      aria-label={`${title}: ${text}`}
+      aria-label={`${slow ? "0.7x" : "1.0x"} – ${title}: ${text}`}
       className={`inline-flex h-8 items-center gap-1 rounded-lg border px-2 text-[11px] font-bold transition disabled:cursor-not-allowed disabled:opacity-40 ${
         speaking ? "border-accent-orange bg-orange-50 text-accent-orange" : "border-slate-200 bg-white text-ink-muted hover:border-accent-orange hover:text-accent-orange"
       }`}

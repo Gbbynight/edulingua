@@ -71,6 +71,10 @@ export async function check(page: Page, path: string, scale = 100) {
   await page.waitForLoadState("networkidle").catch(() => undefined);
   // Phông EduLingua (không phải phông tạm của máy) – đúng như lần mở thứ hai trở đi
   await page.evaluate(async (s) => {
+    // v0.12.1: phông dùng font-display: optional → tải xong phông rồi mới bỏ phông tạm, để trang hiển thị đúng phông EduLingua
+    // (bỏ trước thì trình duyệt có thể giữ phông dự phòng của máy cho tới khi tải lại trang)
+    const faces = ['400 1em "Be Vietnam Pro"', '500 1em "Be Vietnam Pro"', '600 1em "Be Vietnam Pro"', '700 1em "Be Vietnam Pro"', "500 1em Lexend", "600 1em Lexend", "700 1em Lexend", '500 1em "JetBrains Mono"', '700 1em "JetBrains Mono"'];
+    await Promise.all(faces.map((f) => document.fonts.load(f, "Aă")));
     document.documentElement.classList.remove("fonts-pending");
     if (s !== 100) document.documentElement.style.fontSize = `${s}%`;
     await document.fonts.ready;

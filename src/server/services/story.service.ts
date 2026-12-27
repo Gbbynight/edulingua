@@ -58,17 +58,20 @@ function readable(role: Role, s: { status: string; body: string | null }) {
 }
 
 export async function listStoriesFor(db: DB, user: Actor) {
-  const rows = await db
-    .select({
-      id: stories.id, slug: stories.slug, title: stories.title, titleVi: stories.titleVi, readingLevel: stories.readingLevel,
-      cefrRange: stories.cefrRange, targetWords: stories.targetWords, summaryVi: stories.summaryVi, imageKey: stories.imageKey,
-      status: stories.status,
-      // Chỉ cần biết CÓ nội dung/audio – không tải toàn văn truyện (v0.8.7)
-      hasBody: sql<boolean>`${stories.body} is not null`, hasAudio: sql<boolean>`${stories.audioPath} is not null`, createdBy: stories.createdBy,
-    })
-    .from(stories)
-    .orderBy(asc(stories.readingLevel), asc(stories.title));
-  const completions = user.role === "STUDENT" ? await studentCompletions(db, user.id) : new Map<string, StudentCompletion>();
+  // v0.12.1: danh sách truyện và tiến độ của học sinh không phụ thuộc nhau → truy vấn song song
+  const [rows, completions] = await Promise.all([
+    db
+      .select({
+        id: stories.id, slug: stories.slug, title: stories.title, titleVi: stories.titleVi, readingLevel: stories.readingLevel,
+        cefrRange: stories.cefrRange, targetWords: stories.targetWords, summaryVi: stories.summaryVi, imageKey: stories.imageKey,
+        status: stories.status,
+        // Chỉ cần biết CÓ nội dung/audio – không tải toàn văn truyện (v0.8.7)
+        hasBody: sql<boolean>`${stories.body} is not null`, hasAudio: sql<boolean>`${stories.audioPath} is not null`, createdBy: stories.createdBy,
+      })
+      .from(stories)
+      .orderBy(asc(stories.readingLevel), asc(stories.title)),
+    user.role === "STUDENT" ? studentCompletions(db, user.id) : Promise.resolve(new Map<string, StudentCompletion>()),
+  ]);
   return rows
     .filter((r) => user.role !== "STUDENT" || r.status === "PUBLISHED" || r.status === "DRAFT") // DRAFT = khung chưa có nội dung, hiển thị "đang biên soạn"
     .map((r) => {

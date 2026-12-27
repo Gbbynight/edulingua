@@ -329,7 +329,7 @@ export function StoryExercises({ slug, imageKey }: { slug: string; imageKey?: st
             className={`flex shrink-0 items-center gap-1.5 rounded-full px-4 py-1.5 text-sm font-bold transition motion-reduce:transition-none ${tab === k ? "bg-aurora-teal text-white" : "bg-slate-100 text-ink-muted hover:bg-slate-200"}`}>
             {label}
             {k !== "retell" ? (
-              <span className={`rounded-full px-1.5 font-mono text-[11px] ${tab === k ? "bg-white/25" : "bg-white"}`}>{sectionCount(k)}</span>
+              <span className={`rounded-full px-1.5 font-mono text-[11px] ${tab === k ? "bg-white text-aurora-teal" : "bg-white"}`}>{sectionCount(k)}</span>
             ) : retellOk || viewing ? (
               <CheckCircle2 className="h-3.5 w-3.5" aria-hidden />
             ) : null}

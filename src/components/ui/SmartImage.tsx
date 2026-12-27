@@ -8,6 +8,8 @@ type Props = {
   fallback: string; // tailwind gradient classes, vd "from-blue-800 to-indigo-900"
   className?: string;
   priority?: boolean;
+  /** v0.12.1: tải ngay cùng trang nhưng ưu tiên thấp (nhường CSS, chữ trên mạng 3G) – dùng cho ảnh bìa lớn ở đầu trang. */
+  eager?: boolean;
   label?: string;
   /** v0.8.11: ảnh trang trí – chỉ tải sau khi trang đã tải xong, nhường băng thông mạng yếu cho phần học. */
   afterLoad?: boolean;
@@ -17,7 +19,7 @@ type Props = {
  * Ảnh minh họa có khối dự phòng: khi mạng yếu hoặc liên kết Stitch hết hạn,
  * hiển thị nền gradient cùng màu phân hệ thay vì ảnh vỡ.
  */
-export function SmartImage({ src, alt, fallback, className = "", priority, label, afterLoad }: Props) {
+export function SmartImage({ src, alt, fallback, className = "", priority, eager, label, afterLoad }: Props) {
   const [failed, setFailed] = useState(!src);
   const [ready, setReady] = useState(!afterLoad);
   const ref = useRef<HTMLImageElement>(null);
@@ -59,9 +61,9 @@ export function SmartImage({ src, alt, fallback, className = "", priority, label
       alt={alt}
       // nền màu phân hệ hiển thị trong lúc ảnh đang tải (mạng yếu)
       className={`bg-gradient-to-br ${fallback} ${className}`}
-      loading={priority ? "eager" : "lazy"}
+      loading={priority || eager ? "eager" : "lazy"}
       decoding="async"
-      fetchPriority={priority ? "high" : "auto"}
+      fetchPriority={priority ? "high" : eager ? "low" : "auto"}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
     />

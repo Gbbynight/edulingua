@@ -35,8 +35,9 @@ export async function recentEvidence(db: DB, userId: string, since: Date): Promi
 export async function getStudentPath(db: DB, userId: string, now = new Date()) {
   const today = localDate(now);
   const startOfToday = new Date(`${today}T00:00:00+07:00`);
-  const [u] = await db.select({ grade: users.grade }).from(users).where(eq(users.id, userId)).limit(1);
-  const [prof, evidence, lessonList, storyRows, progress, exBest, nb, mistakes, assigns, exams, todayRows] = await Promise.all([
+  // v0.12.1: truy vấn khối lớp chạy song song với các truy vấn khác (trước đây chạy trước, thêm một lượt chờ CSDL)
+  const [[u], prof, evidence, lessonList, storyRows, progress, exBest, nb, mistakes, assigns, exams, todayRows] = await Promise.all([
+    db.select({ grade: users.grade }).from(users).where(eq(users.id, userId)).limit(1),
     latestProfile(db, userId),
     recentEvidence(db, userId, new Date(now.getTime() - 30 * DAY)),
     listStudentLessons(db, userId),

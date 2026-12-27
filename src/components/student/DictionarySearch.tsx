@@ -21,7 +21,9 @@ type Entry = {
   saved: boolean;
 };
 type Suggestion = { id: string; headword: string; partOfSpeech: string; meaningVi: string; cefr: string | null };
+export type DictionaryEntry = Entry;
 type Page = { results: Entry[]; total: number; page: number; hasMore: boolean };
+export type DictionaryResultPage = Page;
 
 const LEVELS = ["A1", "A2", "B1", "B2"] as const;
 const LEVEL_CLS: Record<string, string> = {
@@ -31,12 +33,16 @@ const LEVEL_CLS: Record<string, string> = {
   B2: "bg-rose-50 text-rose-700 border-rose-200",
 };
 
-export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string }) {
+/**
+ * initialData: trang kết quả đầu tiên do máy chủ trả sẵn (v0.12.1) – danh sách hiện ngay cùng trang, không phải chờ
+ * gọi API sau khi tải xong (trước đây danh sách chèn vào muộn làm phần bên dưới bị đẩy xuống, CLS 0,14).
+ */
+export function DictionarySearch({ initialQuery = "", initialData = null }: { initialQuery?: string; initialData?: Page | null }) {
   const [q, setQ] = useState(initialQuery);
   const [dir, setDir] = useState<"en" | "vi">("en");
   const [levels, setLevels] = useState<string[]>([]);
   const [pos, setPos] = useState<PosFilter | null>(null);
-  const [data, setData] = useState<Page | null>(null);
+  const [data, setData] = useState<Page | null>(initialData);
   const [state, setState] = useState<"idle" | "loading" | "more" | "error">("idle");
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState<string | null>(null);
@@ -46,6 +52,8 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const sugTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const reqId = useRef(0);
+  // Lần chạy đầu: đã có kết quả của máy chủ cho đúng từ khóa, bộ lọc mặc định → không gọi lại API
+  const skipFirstLoad = useRef(initialData !== null);
   const lastLogged = useRef("");
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -90,6 +98,10 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
 
   // Tải lại khi đổi từ khóa / bộ lọc (trễ 250 ms khi gõ)
   useEffect(() => {
+    if (skipFirstLoad.current) {
+      skipFirstLoad.current = false;
+      return;
+    }
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(() => void load(1), 250);
     return () => {
@@ -169,7 +181,7 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
         <div className="flex gap-2">
           <button type="button" onClick={() => setDir((d) => (d === "en" ? "vi" : "en"))} data-testid="dict-dir"
             className="flex h-12 shrink-0 items-center gap-1.5 rounded-xl border border-orange-200 bg-orange-50 px-3 text-xs font-extrabold text-accent-orange hover:bg-orange-100"
-            aria-label={`Đổi chiều tra: đang ${dir === "en" ? "Anh – Việt" : "Việt – Anh"}`}>
+            aria-label={`${dir === "en" ? "EN VI" : "VI EN"} – đổi chiều tra, đang ${dir === "en" ? "Anh – Việt" : "Việt – Anh"}`}>
             {dir === "en" ? "EN" : "VI"} <ArrowLeftRight className="h-3.5 w-3.5" aria-hidden /> {dir === "en" ? "VI" : "EN"}
           </button>
           <div className="relative flex-1">
@@ -267,11 +279,11 @@ export function DictionarySearch({ initialQuery = "" }: { initialQuery?: string 
             <li key={e.id} className="card flex flex-col gap-3 overflow-hidden p-5">
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div className="min-w-0">
-                  <h3 className="flex flex-wrap items-center gap-2 font-headline text-2xl font-extrabold" lang="en">
+                  <h2 className="flex flex-wrap items-center gap-2 font-headline text-2xl font-extrabold" lang="en">
                     {e.headword}
                     <span className="text-xs font-semibold italic text-ink-muted">{posLabel(e.partOfSpeech)}</span>
                     {e.cefr && <span className={`chip border text-[10px] ${LEVEL_CLS[e.cefr] ?? "border-slate-200"}`} data-testid="cefr">{e.cefr}</span>}
-                  </h3>
+                  </h2>
                   <p className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
                     {e.ipaUs ? (
                       <>

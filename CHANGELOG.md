@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## [0.12.1] – 27/12/2026 – Tối ưu tốc độ và trải nghiệm điện thoại
+Xem `docs/V0.12.1-PERFORMANCE-REPORT.md` (đo trước/sau, nguyên nhân, mục chưa đạt).
+
+**Tốc độ**
+- Khu học sinh không còn khung chờ khi mở trang: nội dung chính (lời chào, việc hôm nay, nút "Tiếp tục học") hiện cùng lúc với trang. Khi chuyển trang trên mạng chậm có thanh tiến trình mảnh ở đầu trang.
+- Phông chữ: chỉ bảng chữ Latin + tiếng Việt. Lần đầu mở, trang đang xem không đổi phông giữa chừng (hết vẽ lại cả trang); phông thiết kế D dùng từ trang kế tiếp và các lần sau.
+- Từ điển: danh sách từ có sẵn khi mở trang (hết xê dịch bố cục), phần "Chạm để Nói" chỉ tải khi mở.
+- Trình đọc truyện: ảnh bìa tải ngay cùng trang, ưu tiên thấp.
+- Trang chủ, Kho truyện: bớt truy vấn trùng, truy vấn độc lập chạy song song, không tải nội dung truyện chỉ để đếm.
+- Lighthouse điện thoại (trung vị 5 lần): trang chủ 82 → 98, Kho truyện 85 → 99, Ôn luyện HSG 85 → 98, Từ điển 87 → 96, Trình đọc 86 → 92; LCP trang chủ 3,89 → 0,90 giây.
+
+**Khả năng tiếp cận**
+- Trình đọc truyện, Từ điển đạt 100: nút nghe câu, luyện câu 24 px; độ tương phản số câu bài tập; tên đọc được của nút khớp chữ hiển thị; thứ tự tiêu đề.
+
+**Kiểm thử:** thêm unit (phông), tích hợp (truy vấn), E2E (`perf-regressions`, `pwa-upgrade-0.12`: cập nhật service worker 0.12.0 → 0.12.1 giữ truyện đã tải).
+
 ## [0.12.0] – 26/12/2026 – Giao diện thiết kế D, bảo mật, ổn định
 Gom toàn bộ thay đổi v0.12 (PR #9–#21). Các mục dưới đây theo thứ tự mới nhất trước.
 

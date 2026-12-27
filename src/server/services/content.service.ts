@@ -1,4 +1,4 @@
-import { asc, eq, inArray } from "drizzle-orm";
+import { asc, eq, inArray, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { examSets, speakingTopicLevels, speakingTopics, stories } from "../db/schema";
 
@@ -28,6 +28,15 @@ export async function getSpeakingTopic(db: DB, slug: string) {
     .where(eq(speakingTopicLevels.topicId, topic.id))
     .orderBy(asc(speakingTopicLevels.band));
   return { ...topic, levels };
+}
+
+/**
+ * v0.12.1: số truyện theo trạng thái (trang chủ, trang Luyện, Thư viện chỉ cần con số) – không tải nội dung truyện,
+ * bản dịch, mốc thời gian karaoke của mọi truyện như listStories.
+ */
+export async function storyStatusCounts(db: DB): Promise<Record<string, number>> {
+  const rows = await db.select({ status: stories.status, n: sql<number>`count(*)::int` }).from(stories).groupBy(stories.status);
+  return Object.fromEntries(rows.map((r) => [r.status, r.n]));
 }
 
 export async function listStories(db: DB) {
