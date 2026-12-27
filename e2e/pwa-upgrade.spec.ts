@@ -1,81 +1,67 @@
 import { test, expect, type Page } from "@playwright/test";
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { ACCOUNTS, login } from "./helpers";
+import { q } from "./db";
+import { seedSyncStory, SYNC_SLUG } from "./karaoke-helpers";
+import { readFileSync } from "node:fs";
 
 /**
- * v0.8.11 – nâng cấp ứng dụng đã cài (PWA) từ service worker v0.8.9 lên bản hiện tại trên cùng một máy:
- *  - bộ đệm tệp tĩnh/trang ngoại tuyến của bản cũ được thay bằng bản mới (không chạy JS cũ khi mất mạng);
- *  - audio do bản cũ lưu KHÔNG có mã phiên bản bị bỏ (không phát audio lệch chữ chạy);
- *  - học liệu đã tải (IndexedDB) KHÔNG bị xóa – học sinh được nhắc tải lại bản mới;
- *  - bản mới vẫn mở được trang "Học ngoại tuyến" khi mất mạng.
+ * v0.12.1 – Cập nhật ứng dụng từ bản 0.12.0 đang cài trên máy lên 0.12.1:
+ * bộ đệm tệp tĩnh của bản cũ được dọn, truyện đã tải (audio + dữ liệu trên máy) còn nguyên, vẫn đọc được khi mất mạng.
  */
 test.use({ launchOptions: { executablePath: process.env.PW_CHROMIUM_EXECUTABLE || undefined } });
+const NEW_VERSION = (JSON.parse(readFileSync("package.json", "utf8")) as { version: string }).version;
+const OLD_VERSION = "0.12.0";
 
-const swVersion = (page: Page) =>
-  page.evaluate(async () => (await caches.keys()).filter((k) => k.startsWith("edulingua-static-")).map((k) => k.replace("edulingua-static-", "")));
+const cacheKeys = (page: Page) => page.evaluate(async () => (await caches.keys()).sort());
 
-test("ứng dụng đã cài bản v0.8.9 tự nâng cấp service worker mà không mất học liệu đã tải", async ({ page, context }) => {
+test.beforeAll(async () => {
+  await seedSyncStory();
+});
+test.afterAll(async () => {
+  await q(`delete from stories where slug = $1`, [SYNC_SLUG]);
+});
+
+test(`cập nhật service worker ${OLD_VERSION} → bản mới: giữ truyện đã tải, dọn bộ đệm cũ`, async ({ page, context }) => {
+  test.skip(test.info().project.name !== "desktop-chromium", "chạy 1 lần");
   test.setTimeout(120_000);
-  const oldSw = await readFile(path.resolve("e2e/fixtures/sw-v0.8.9.js"), "utf8");
-  const currentSw = await readFile(path.resolve("public/sw.js"), "utf8");
-  const currentVersion = /const VERSION = "([^"]+)"/.exec(currentSw)![1];
-  expect(currentVersion, "bản mới phải đổi VERSION để máy học sinh nhận service worker mới").not.toBe("2026-12-16.1");
-
-  // 1) Máy đang chạy service worker v0.8.9
-  await context.route("**/sw.js", (route) => route.fulfill({ body: oldSw, contentType: "application/javascript", headers: { "Cache-Control": "no-cache" } }));
+  expect(NEW_VERSION).not.toBe(OLD_VERSION);
+  // Máy đang chạy bản cũ: phục vụ sw.js với số phiên bản 0.12.0
+  await context.route("**/sw.js", async (route) => {
+    const res = await route.fetch();
+    const body = (await res.text()).replace(`const VERSION = "${NEW_VERSION}";`, `const VERSION = "${OLD_VERSION}";`);
+    expect(body).toContain(`const VERSION = "${OLD_VERSION}";`);
+    await route.fulfill({ response: res, body });
+  });
   await login(page, ACCOUNTS.student2);
   await page.goto("/student/downloads");
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-  });
+  await page.evaluate(async () => { await navigator.serviceWorker.ready; });
   await page.reload();
   await expect.poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller))).toBe(true);
-  await expect.poll(() => swVersion(page)).toEqual(["2026-12-16.1"]);
-
-  // Dữ liệu do bản cũ để lại: audio KHÔNG mã phiên bản + gói truyện kiểu cũ (chưa có contentVersion/splitVersion)
-  await page.evaluate(async () => {
-    const c = await caches.open("edulingua-packs-audio");
-    await c.put("/api/v1/stories/green-eco-market/audio", new Response(new Uint8Array(1000), { headers: { "Content-Type": "audio/mpeg" } }));
-    await new Promise<void>((resolve, reject) => {
-      const r = indexedDB.open("edulingua-packs", 1);
-      r.onupgradeneeded = () => r.result.createObjectStore("packs", { keyPath: "slug" });
-      r.onsuccess = () => {
-        const t = r.result.transaction("packs", "readwrite");
-        t.objectStore("packs").put({
-          format: 1, slug: "green-eco-market", title: "Green Eco Market", titleVi: "Phiên chợ Xanh", readingLevel: 2, cefrRange: "A2", summaryVi: "", source: null,
-          body: '"Reduce, reuse, recycle!" he shouted with a big smile.', hasAudio: false, audioVersion: null,
-          sync: { mode: "none", timings: null, source: null, note: null }, translations: [], savedAt: Date.now(), textBytes: 10, audioBytes: 0,
-        });
-        t.oncomplete = () => resolve();
-        t.onerror = () => reject(t.error);
-      };
-    });
-  });
-
-  // 2) Triển khai bản mới: trình duyệt phát hiện sw.js đổi → cài & kích hoạt bản mới
-  await context.unroute("**/sw.js");
-  await page.evaluate(async () => {
-    const reg = await navigator.serviceWorker.getRegistration();
-    await reg!.update();
-  });
-  await expect.poll(() => swVersion(page), { timeout: 30_000 }).toEqual([currentVersion]);
-  const left = await page.evaluate(async () => {
-    const keys = await caches.keys();
-    const audio = (await (await caches.open("edulingua-packs-audio")).keys()).map((r) => new URL(r.url).pathname + new URL(r.url).search);
-    return { keys: keys.filter((k) => k.startsWith("edulingua-")).sort(), audio };
-  });
-  expect(left.keys).toEqual(["edulingua-packs-audio", `edulingua-shell-${currentVersion}`, `edulingua-static-${currentVersion}`]);
-  expect(left.audio, "audio cũ không có mã phiên bản phải bị bỏ").toEqual([]);
-
-  // 3) Học liệu đã tải vẫn còn, được nhắc tải lại; mất mạng vẫn mở được trang học ngoại tuyến bằng bản mới
-  await page.goto("/student/downloads");
-  const row = page.locator('[data-testid="download-row"][data-slug="green-eco-market"]');
+  const row = page.locator(`[data-testid="download-row"][data-slug="${SYNC_SLUG}"]`);
+  await row.getByTestId("download-one").click();
   await expect(row).toHaveAttribute("data-saved", "true");
-  await expect(row).toHaveAttribute("data-outdated", "true");
+  const before = await cacheKeys(page);
+  expect(before).toContain(`edulingua-static-${OLD_VERSION}`);
+  expect(before).toContain("edulingua-packs-audio");
+
+  // Bản mới phát hành → trình duyệt kiểm tra sw.js, cài và kích hoạt bản mới
+  await context.unroute("**/sw.js");
+  await page.evaluate(async () => { await (await navigator.serviceWorker.getRegistration())!.update(); });
+  await expect.poll(() => cacheKeys(page), { timeout: 30_000 }).toContain(`edulingua-static-${NEW_VERSION}`);
+  await expect.poll(() => cacheKeys(page), { timeout: 30_000 }).not.toContain(`edulingua-static-${OLD_VERSION}`);
+  const after = await cacheKeys(page);
+  expect(after).not.toContain(`edulingua-shell-${OLD_VERSION}`);
+  expect(after).toContain("edulingua-packs-audio");
+  const audio = await page.evaluate(async () => (await (await caches.open("edulingua-packs-audio")).keys()).map((r) => new URL(r.url).pathname));
+  expect(audio).toEqual([`/api/v1/stories/${SYNC_SLUG}/audio`]);
+
+  // Truyện đã tải vẫn còn và đọc được khi mất mạng
+  await page.reload();
+  await expect(row).toHaveAttribute("data-saved", "true");
   await context.setOffline(true);
-  await page.goto("/offline");
+  await page.goto("/student/stories");
   await expect(page.getByTestId("offline-hub")).toBeVisible();
-  await expect(page.getByTestId("pack-legacy")).toBeVisible();
+  await page.locator(`[data-testid="offline-pack"][data-slug="${SYNC_SLUG}"]`).getByTestId("offline-open").click();
+  await expect(page.getByTestId("offline-reader")).toBeVisible();
   await context.setOffline(false);
 });

@@ -19,7 +19,8 @@ export function NavigationProgress() {
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout> | undefined;
     const onClick = (e: MouseEvent) => {
-      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      // Nghe ở pha bắt (capture): next/link gọi preventDefault() trước khi sự kiện tới document, nên không dựa vào defaultPrevented
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!a || a.target === "_blank" || a.hasAttribute("download")) return;
       const url = new URL(a.href, location.href);
@@ -27,11 +28,11 @@ export function NavigationProgress() {
       if (url.pathname === location.pathname && url.search === location.search) return; // cùng trang (hoặc chỉ đổi #mục)
       setFrom(`${location.pathname}?${new URLSearchParams(location.search).toString()}`);
       clearTimeout(timer);
-      timer = setTimeout(() => setFrom(null), 15_000); // phòng khi trang không chuyển được (mất mạng)
+      timer = setTimeout(() => setFrom(null), 10_000); // phòng khi trang không chuyển được (mất mạng) hoặc liên kết không chuyển trang
     };
-    document.addEventListener("click", onClick);
+    document.addEventListener("click", onClick, true);
     return () => {
-      document.removeEventListener("click", onClick);
+      document.removeEventListener("click", onClick, true);
       clearTimeout(timer);
     };
   }, []);
