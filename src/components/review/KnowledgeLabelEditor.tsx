@@ -1,10 +1,12 @@
 "use client";
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { KNOWLEDGE_GROUP_ORDER, KNOWLEDGE_GROUPS, topicsOf, type KnowledgeGroup } from "@/lib/knowledge-tags";
 
 /** Ô chọn nhóm + chủ điểm cho một câu hỏi. "Theo đề (tự suy ra)" = xóa nhãn giáo viên, dùng nhãn suy ra từ mục/kỹ năng. */
 export function KnowledgeLabelEditor({ questionId, group, topic }: { questionId: string; group: string | null; topic: string | null }) {
+  const router = useRouter();
   const [g, setG] = useState<string>(group ?? "");
   const [t, setT] = useState<string>(topic ?? "");
   const [state, setState] = useState<"idle" | "saving" | "saved" | "error">("idle");
@@ -16,6 +18,7 @@ export function KnowledgeLabelEditor({ questionId, group, topic }: { questionId:
       await apiFetch(`/api/v1/teacher/questions/${questionId}/knowledge`, { method: "PUT", json: { group: g || null, topic: t || null } });
       setState("saved");
       setMsg("Đã lưu");
+      router.refresh();
     } catch (e) {
       setState("error");
       setMsg(e instanceof ClientApiError ? e.message : "Chưa lưu được, thử lại.");
