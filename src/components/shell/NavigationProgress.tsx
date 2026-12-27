@@ -14,6 +14,13 @@ export function NavigationProgress() {
   const here = `${pathname}?${search.toString()}`;
   // Trang đang mở lúc bấm; khi đã sang trang khác (here đổi) thanh tự tắt
   const [from, setFrom] = useState<string | null>(null);
+  // Đã sang trang khác → xóa mốc (cập nhật trạng thái ngay trong lúc hiển thị, theo hướng dẫn của React),
+  // để bấm "Quay lại" về đúng trang cũ không làm thanh hiện lại
+  const [prevHere, setPrevHere] = useState(here);
+  if (prevHere !== here) {
+    setPrevHere(here);
+    if (from !== null) setFrom(null);
+  }
   const busy = from !== null && from === here;
 
   useEffect(() => {

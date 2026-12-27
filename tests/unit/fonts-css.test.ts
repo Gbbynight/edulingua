@@ -41,8 +41,10 @@ describe("layout.tsx – tải phông lần đầu", () => {
     expect(script).toContain('classList.add("fonts-pending")');
     expect(script).not.toContain("classList.remove");
   });
-  it("chỉ đặt cờ đã có phông khi tải đủ phông", () => {
-    expect(script).toMatch(/if\(n>=L\.length\)try\{localStorage\.setItem\(k,"1"\)/);
+  it("chỉ đặt cờ đã có phông khi MỌI phông trong danh sách đều tải được, danh sách đủ 9 độ đậm", () => {
+    expect(script).toContain('if(!r[i].length)return;try{localStorage.setItem(k,"1")');
+    const list = script.match(/var L=\[([^\]]+)\]/)![1].split("','");
+    expect(list).toHaveLength(9);
   });
   it("không nạp lại các tệp phông Latin/tiếng Việt từ @fontsource (đã có trong fonts.css)", () => {
     expect(layout).not.toMatch(/@fontsource\/(be-vietnam-pro|lexend|jetbrains-mono)\//);

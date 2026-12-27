@@ -14,14 +14,24 @@ export const metadata: Metadata = { title: "Từ điển thông minh & Gia sư I
 
 const PAIRS = ["/θ/ – /s/", "/ʃ/ – /tʃ/", "/iː/ – /ɪ/", "/æ/ – /e/", "/str/", "/kts/"];
 
-export default async function DictionaryPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
-  const q = ((await searchParams).q ?? "").slice(0, 80);
+export default async function DictionaryPage({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
+  const raw = (await searchParams).q;
+  const q = (Array.isArray(raw) ? (raw[0] ?? "") : (raw ?? "")).slice(0, 80);
   const user = await requireRole(["STUDENT"], "/student/dictionary");
   const db = getDb();
   // Trang kết quả đầu tiên (từ khóa trên địa chỉ, bộ lọc mặc định) trả sẵn cùng trang – giống hệt /api/v1/dictionary/browse
-  const [stats, nb, first] = await Promise.all([dictionaryStats(db), notebookCounts(db, user.id), browseDictionary(db, dictionaryBrowseSchema.parse({ q }))]);
-  const saved = await savedEntryIds(db, user.id, first.results.map((x) => x.id));
-  const initialData = { ...first, results: first.results.map((x) => ({ ...x, saved: saved.has(x.id) })) };
+  // Lỗi khi tra trước → initialData = null: danh sách tự gọi API như trước (báo lỗi riêng ở danh sách, không hỏng cả trang)
+  const firstPage = async () => {
+    try {
+      const first = await browseDictionary(db, dictionaryBrowseSchema.parse({ q }));
+      const saved = await savedEntryIds(db, user.id, first.results.map((x) => x.id));
+      return { ...first, results: first.results.map((x) => ({ ...x, saved: saved.has(x.id) })) };
+    } catch (err) {
+      console.warn("[dictionary] không tra trước được trang đầu", err);
+      return null;
+    }
+  };
+  const [stats, nb, initialData] = await Promise.all([dictionaryStats(db), notebookCounts(db, user.id), firstPage()]);
   const ai = assessorStatus();
   return (
     <>

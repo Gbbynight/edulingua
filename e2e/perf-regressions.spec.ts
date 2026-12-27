@@ -41,6 +41,23 @@ test("chuyển trang trên mạng chậm: có thanh tiến trình, sang trang m�
   await expect(page).toHaveURL(/\/student\/library/);
   await expect(page.getByRole("heading", { level: 1, name: "Thư viện" })).toBeVisible();
   await expect(page.getByTestId("nav-progress")).toHaveCount(0);
+  // Bấm "Quay lại" về trang cũ: thanh không hiện lại
+  await page.goBack();
+  await expect(page).toHaveURL(/\/student$/);
+  await expect(page.getByTestId("next-card")).toBeVisible();
+  await expect(page.getByTestId("nav-progress")).toHaveCount(0);
+});
+
+test("lần đầu mở, phông chưa tải xong (mạng chậm, mất kết nối): chuyển trang vẫn giữ phông của máy, không lẫn phông", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.route(/\.woff2(\?|$)/, (route) => route.abort());
+  await page.evaluate(() => localStorage.removeItem("edulingua:fonts"));
+  await page.goto("/student");
+  await expect(page.locator("html")).toHaveClass(/fonts-pending/);
+  await libraryLink(page).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Thư viện" })).toBeVisible();
+  await expect(page.locator("html")).toHaveClass(/fonts-pending/);
+  expect(await page.evaluate(() => localStorage.getItem("edulingua:fonts"))).toBeNull();
 });
 
 test("lần đầu mở: trang đang xem không đổi phông giữa chừng; trang kế tiếp dùng phông thiết kế D", async ({ page }) => {
@@ -54,8 +71,8 @@ test("lần đầu mở: trang đang xem không đổi phông giữa chừng; tr
   await libraryLink(page).click();
   await expect(page).toHaveURL(/\/student\/library/);
   await expect(page.locator("html")).not.toHaveClass(/fonts-pending/);
-  const family = await page.getByRole("heading", { level: 1 }).first().evaluate((el) => getComputedStyle(el).fontFamily);
-  expect(family).toContain("Lexend");
+  // Phông Lexend thật sự đã có (không chỉ khai báo)
+  expect(await page.evaluate(() => document.fonts.check('700 1em Lexend', "Aă"))).toBe(true);
   // Lần mở sau: không còn phông tạm
   await page.goto("/student");
   await expect(page.locator("html")).not.toHaveClass(/fonts-pending/);

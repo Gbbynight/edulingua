@@ -6,10 +6,22 @@ import { PracticeDialog } from "./PracticeDialog";
 import type { AiStatus } from "./PronunciationPractice";
 
 // v0.12.1: phần ghi âm, chấm phát âm chỉ tải khi học sinh mở hộp "Chạm để Nói" – trang Từ điển, Sổ tay mở nhanh hơn.
-const PronunciationPractice = dynamic(() => import("./PronunciationPractice").then((m) => m.PronunciationPractice), {
+const PronunciationPractice = dynamic(
+  () =>
+    import("./PronunciationPractice")
+      .then((m) => m.PronunciationPractice)
+      // Mạng chập chờn không tải được phần này → báo ngay trong hộp, không làm hỏng cả trang
+      .catch(() => {
+        function LoadError() {
+          return <p className="py-6 text-center text-sm text-red-800" role="alert">Không tải được phần luyện phát âm. Kiểm tra mạng rồi mở lại.</p>;
+        }
+        return LoadError;
+      }),
+  {
   ssr: false,
   loading: () => <p className="py-6 text-center text-sm text-ink-muted" role="status">Đang mở phần luyện phát âm…</p>,
-});
+  },
+);
 
 export type PracticeEntry = { id: string; headword: string; ipaUk: string; ipaUs: string | null };
 
