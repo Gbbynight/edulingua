@@ -15,7 +15,7 @@ export default async function TeacherHsgPage() {
         <h1 className="font-headline text-2xl font-bold">Đề Ôn luyện HSG</h1>
         <p className="text-sm text-ink-muted">Trình chiếu từng câu trên lớp, hiện/ẩn đáp án và giải thích. Bộ đề “Bản nháp” chưa hiện cho học sinh – thầy/cô dùng chế độ này để rà soát trước khi phát hành.</p>
       </div>
-      <ExamSetTable rows={rows} presentBase="/teacher/hsg/present" />
+      <ExamSetTable rows={rows} presentBase="/teacher/hsg/present" labelsBase="/teacher/hsg/labels" />
     </div>
   );
 }
