@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { api, clientIp, readJson } from "@/server/http";
 import { registerStudentSchema } from "@/lib/validation";
 import { registerStudent } from "@/server/services/auth.service";
-import { SESSION_COOKIE, sessionCookieOptions } from "@/server/auth/session";
+import { SESSION_COOKIE, isSecureRequest, sessionCookieOptions } from "@/server/auth/session";
 
 /** Đăng ký tự phục vụ chỉ dành cho Học sinh. Tài khoản Giáo viên/Admin do Quản trị viên cấp. */
 export const POST = api({ public: true }, async ({ req, db }) => {
@@ -13,6 +13,6 @@ export const POST = api({ public: true }, async ({ req, db }) => {
     { user: { id: r.userId, role: r.role }, redirectTo: "/student", joinedClass: r.joinedClass, classCodeRejected: r.classCodeRejected },
     { status: 201 },
   );
-  res.cookies.set(SESSION_COOKIE, r.session.token, sessionCookieOptions(r.session.expiresAt, process.env.COOKIE_SECURE === "true"));
+  res.cookies.set(SESSION_COOKIE, r.session.token, sessionCookieOptions(r.session.expiresAt, isSecureRequest(req)));
   return res;
 });

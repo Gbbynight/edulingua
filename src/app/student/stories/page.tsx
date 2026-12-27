@@ -28,7 +28,7 @@ export default async function StoriesHub({ searchParams }: { searchParams: Promi
     <>
       <ModuleHero
         theme="stories"
-        eyebrow="Story Adventure • Phân hệ 3"
+        eyebrow="Kho truyện song ngữ"
         title="Kho đọc truyện Phiêu lưu – Thư viện song ngữ"
         subtitle="Đọc hiểu, tích lũy từ vựng tự nhiên, luyện nghe đa tốc độ và đọc thành tiếng có AI nhận xét."
         Icon={BookOpen}

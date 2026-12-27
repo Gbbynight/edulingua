@@ -62,7 +62,6 @@ export default async function StudentHome() {
 
   return (
     <>
-      <div className="mx-auto max-w-5xl px-4 pt-3 sm:px-6"><InstallHint /></div>
 
       {/* Đầu trang: lời chào + chuỗi ngày học (dữ liệu thật) */}
       <section className="relative overflow-hidden bg-cham text-white" aria-labelledby="hello">
@@ -172,7 +171,7 @@ export default async function StudentHome() {
           <section className="flex flex-col gap-3 lg:col-span-3" aria-labelledby="skills-h" data-testid="placement-card">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h2 id="skills-h" className="font-headline text-2xl font-semibold">Kỹ năng</h2>
-              <Link href="/student/placement" className="text-sm font-bold text-ngoc-dam underline-offset-4 hover:underline">{path.hasProfile ? "Xem chi tiết / làm lại" : "Làm bài kiểm tra đầu vào"}</Link>
+              <Link href="/student/placement" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline underline-offset-4">{path.hasProfile ? "Xem chi tiết / làm lại" : "Làm bài kiểm tra đầu vào"}</Link>
             </div>
             <div className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
               {path.skills.length ? (
@@ -196,7 +195,7 @@ export default async function StudentHome() {
           <section className="flex flex-col gap-3 lg:col-span-2" aria-labelledby="path-title">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h2 id="path-title" className="font-headline text-2xl font-semibold">Dành cho em</h2>
-              <Link href="/student/notebook" className="text-sm font-bold text-ngoc-dam underline-offset-4 hover:underline">Sổ từ: {d.notebook.total} · {d.notebook.due} đến hạn</Link>
+              <Link href="/student/notebook" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline underline-offset-4">Sổ từ: {d.notebook.total} · {d.notebook.due} đến hạn</Link>
             </div>
             {moreRecs.length ? (
               <RecommendationList recs={moreRecs} />
@@ -231,6 +230,8 @@ export default async function StudentHome() {
           </div>
         </section>
 
+        {/* Gợi ý cài ứng dụng: đặt cuối trang. Gợi ý chỉ hiện sau khi trình duyệt chạy JS, nếu đặt ở đầu sẽ đẩy cả trang xuống (giật bố cục, chậm LCP). */}
+        <InstallHint />
         <p className="flex items-center gap-2 rounded-2xl border border-dashed border-amber-300 bg-amber-50/60 p-3 text-sm text-on-warning-container">
           <Award className="h-4 w-4 shrink-0" aria-hidden />
           Chuỗi ngày học tính từ hoạt động học thật. Điểm XP, huy hiệu và thử thách đang ở mức thiết kế (chờ phê duyệt phạm vi) nên chưa được tính.

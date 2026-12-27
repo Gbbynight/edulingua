@@ -48,6 +48,7 @@ test("Chạm để Nói ở Từ điển & Sổ tay: chọn giọng, ghi âm, l�
   await expect(dlg.getByTestId("practice-history")).toContainText("Anh–Anh");
   await expect(dlg.getByTestId("practice-history")).toContainText("Chưa có lần nào được chấm điểm");
   await dlg.getByRole("button", { name: "Xóa bản ghi này" }).click();
+  await dlg.getByRole("button", { name: "Xóa", exact: true }).click(); // v0.12: xác nhận trước khi xóa
   await expect(dlg.getByTestId("practice-history")).toHaveCount(0);
   await page.getByRole("button", { name: "Đóng" }).click();
 

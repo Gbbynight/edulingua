@@ -9,7 +9,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     <div className="flex min-h-dvh flex-col">
       <StaffHeader
         title="EduLingua 6–9"
-        subtitle="Admin Portal"
+        subtitle="Không gian Quản trị"
         Icon={ShieldCheck}
         user={{ name: user.fullName, subtitle: `Quản trị viên • ${user.email}` }}
         items={[

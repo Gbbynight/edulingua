@@ -1,6 +1,54 @@
 # CHANGELOG
 
-## [Chưa phát hành] – Mục "Xứ Lạng" mở ứng dụng riêng Discover Lang Son AI
+## [0.12.0] – 26/12/2026 – Giao diện thiết kế D, bảo mật, ổn định
+Gom toàn bộ thay đổi v0.12 (PR #9–#21). Các mục dưới đây theo thứ tự mới nhất trước.
+
+### v0.12: hoàn thiện giao diện, củng cố bảo mật, ổn định hệ thống
+Xem `docs/V0.12-AUDIT.md`, `docs/V0.12-TEST-REPORT.md`, `docs/V0.12-RELEASE-CHECKLIST.md`.
+
+**Bảo mật**
+- Cookie phiên tự có cờ `Secure` khi chạy HTTPS, kể cả khi quên đặt `COOKIE_SECURE`.
+- Đăng xuất xóa thêm bộ nhớ đệm HTTP của trình duyệt (phù hợp máy dùng chung).
+- Giới hạn tạo tài khoản: tối đa 300 tài khoản/giờ từ một IP.
+- Đăng nhập sai nhiều từ một IP (≥ 100 lần/15 phút): mỗi lần thử bị làm chậm 2 giây. Không khóa cả IP, để trường học dùng chung mạng không bị khóa oan. Khóa 15 phút cho từng tài khoản sau 5 lần sai vẫn giữ.
+- Trang lỗi tiếng Việt thân thiện (`error.tsx`, `global-error.tsx`): không hiện thông tin kỹ thuật; nút "Thử lại" tải lại dữ liệu.
+
+**Giao diện theo thiết kế D**
+- Đổi ở thành phần dùng chung để mọi trang đồng bộ:
+  - màu nhấn và liên kết: xanh ngọc đậm;
+  - nút chính: chàm;
+  - nút hành động: cam quả hồi;
+  - bỏ dải chuyển màu;
+  - ô nhập chữ 16px, cao 44px (iPhone không tự phóng to);
+  - nhãn 12px.
+- Đầu trang chung `MountainHero` (nền chàm, dãy núi, linh vật Hồi, số liệu thật) cho Ôn luyện HSG, Luyện nói, Kho truyện, Từ điển. Nhãn phân hệ chuyển sang tiếng Việt.
+- Đường quay lại trang mẹ trên các trang phân hệ.
+- **Xác nhận tại chỗ** trước các thao tác quan trọng: khóa tài khoản; lưu trữ hoặc gỡ xuất bản truyện, đề, bài học; bỏ câu ngân hàng đề; xóa bản ghi âm, bài nói.
+
+**Giáo viên, quản trị**
+- Thanh điều hướng giáo viên hiện ở mọi độ rộng. Trước đây thanh này ẩn dưới 1024px và gãy chữ ở 1366px.
+- Bảng dữ liệu cuộn ngang trên điện thoại thay vì bóp cột.
+- Sửa thông báo lỗi thời trên trang tổng quan giáo viên.
+
+**Điện thoại, khả năng tiếp cận**
+- Không tràn ngang ở 9 độ rộng từ 320 đến 1920px.
+- Đầu trang học sinh vừa ở 1024px.
+- Vùng bấm ≥ 44px cho nút biểu tượng và liên kết quay lại.
+- Viền tiêu điểm vàng trên nền chàm.
+- Nút menu tài khoản có tên đọc được cho trình đọc màn hình ("Tài khoản: tên").
+- Không tràn ngang khi phóng to 200%.
+
+**Đợt hoàn thiện cuối**
+- Nút xác nhận (ConfirmAction): khóa nút và hiện "Đang xử lý…" trong lúc chờ máy chủ, bấm lặp không gửi thêm yêu cầu; lỗi thì báo lỗi và cho bấm lại.
+- Gợi ý cài ứng dụng chuyển xuống cuối trang chủ học sinh: trang không còn giật bố cục khi tải (CLS 0,091 → 0).
+- Nhãn tiếng Việt: "Phòng thi • mã đề" (thay "OLYMPIAD EXAM"), "Không gian Quản trị".
+- Đo Lighthouse 13.9.1 tại chỗ (xem `docs/V0.12-TEST-REPORT.md` §4): trang chủ, Kho truyện chưa đạt mục tiêu tham khảo ≥ 85 điểm trên điện thoại mô phỏng.
+
+**Kiểm thử:**
+- Thêm E2E: `confirm-action` (hủy, Esc, lỗi máy chủ, mạng chậm + bấm lặp), `account-switch` (hai học sinh dùng chung máy), `zoom-200` (phóng to 200%).
+- Kết quả chạy đầy đủ: xem `docs/V0.12-TEST-REPORT.md` và GitHub Actions của PR #21.
+
+### Mục "Xứ Lạng" mở ứng dụng riêng Discover Lang Son AI
 - Theo quyết định của chủ dự án (25/12), Khám phá Xứ Lạng đã tách thành web riêng: https://discover-langson-ai.vercel.app
 - **Học sinh bấm vào ứng dụng ở tab mới:**
   - mục "Xứ Lạng" trên thanh điều hướng (máy tính và điện thoại);
@@ -20,7 +68,7 @@
   - trình đọc màn hình đọc "tab mới" hai lần;
   - thiếu kiểm thử rel và điều hướng máy tính.
 
-## [Chưa phát hành] – Đề HSG lớp 9: thêm bộ Phát âm & trọng âm và bộ Kĩ năng viết
+### Đề HSG lớp 9: thêm bộ Phát âm & trọng âm và bộ Kĩ năng viết
 - **HSG9-PA01 – Phát âm & trọng âm (30 câu):** biên soạn mới. Mỗi câu có phiên âm IPA của cả 4 từ, quy tắc cần nhớ và lý do từng phương án.
 - **HSG9-VT01 – Kĩ năng viết (18 câu):** viết lại câu, viết lại với từ cho sẵn, sắp xếp câu, và 1 đoạn văn do giáo viên chấm (có hướng dẫn chấm).
 - **Sửa chấm điểm:** khoảng trắng trước dấu câu ("… is ?", "you , I") không còn làm sai đáp án đúng. Có unit test.
@@ -36,7 +84,7 @@
   - 2 lời giải thích chưa chính xác.
 - Hai bộ chưa nhập vào dữ liệu thật; khi nhập sẽ ở trạng thái Bản nháp.
 
-## [Chưa phát hành] – Trang Ôn luyện HSG theo thiết kế D; thêm bước rà soát độc lập
+### Trang Ôn luyện HSG theo thiết kế D; thêm bước rà soát độc lập
 - **Đầu trang mới:**
   - nền chàm có dãy núi;
   - lời giới thiệu ngắn về cách luyện;
@@ -54,7 +102,7 @@
 - **Sửa nội dung:** thông báo cuối trang tự tính số bộ đề đang mở và đang soạn, thay câu viết cứng "8 bộ đề còn lại" đã lỗi thời.
 - **Quy trình (CLAUDE.md):** thêm bước "Rà soát độc lập trước khi mở PR". Một agent riêng đọc diff để tìm lỗi logic, bảo mật, nội dung và giao diện.
 
-## [Chưa phát hành] – v0.12 phần 3: Trang chủ "Hôm nay" theo thiết kế D
+### v0.12 phần 3: Trang chủ "Hôm nay" theo thiết kế D
 - **Đầu trang:**
   - nền chàm có dãy núi;
   - ngày, lớp, lời chào "Chào {tên}!";
@@ -80,7 +128,7 @@
   - Khám phá Xứ Lạng, sổ từ.
 - **Kiểm thử:** 117 E2E đạt (cập nhật tiêu đề trang chủ trong `public-auth.spec`).
 
-## [Chưa phát hành] – Ôn luyện HSG: màu riêng cho từng dạng bài
+### Ôn luyện HSG: màu riêng cho từng dạng bài
 - Mỗi dạng bài có màu và biểu tượng riêng:
   - Phát âm, trọng âm: tím 🔊
   - Kiến thức ngôn ngữ: xanh dương 🧩
@@ -92,7 +140,7 @@
 - Chữ đậm trên nền nhạt, đủ tương phản. Biểu tượng không được đọc bằng trình đọc màn hình (`aria-hidden`).
 - Không tràn ngang trên điện thoại 390px.
 
-## [Chưa phát hành] – Ôn luyện HSG: chia theo khối và dạng bài, bỏ chia theo mức độ
+### Ôn luyện HSG: chia theo khối và dạng bài, bỏ chia theo mức độ
 - Theo góp ý giáo viên (24/12): bỏ bộ lọc mức độ (Nhận biết… Vận dụng cao), thay bằng 5 dạng bài:
   - Phát âm, trọng âm;
   - Kiến thức ngôn ngữ;
@@ -108,7 +156,7 @@
 - Thẻ bộ đề hiện dạng bài thay cho mức độ.
 - Kiểm thử: 12 unit test phân loại, kiểm tra tích hợp với CSDL, E2E lọc theo dạng bài.
 
-## [Chưa phát hành] – Đề thi: phông Times New Roman, tô đỏ cấu trúc, chữ rõ hơn
+### Đề thi: phông Times New Roman, tô đỏ cấu trúc, chữ rõ hơn
 - **Phông chữ:** nội dung đề (câu hỏi, phương án, bài đọc, lời giải) dùng Times New Roman.
   - Áp dụng ở các trang: làm bài, trình chiếu, kết quả, kho câu làm sai, bài làm của học sinh (giáo viên xem).
   - Máy không có Times New Roman (Android, Linux) dùng phông có chân tương đương.
@@ -131,7 +179,7 @@
   - Đã kiểm tra trên điện thoại 390px: không tràn ngang.
 - **Kiểm thử:** E2E kiểm tra phông của trang làm bài và trang trình chiếu; unit test cho phần tô đỏ cấu trúc và dạng sửa lỗi.
 
-## [Chưa phát hành] – Sửa lỗi bảo mật: mật khẩu có thể hiện trên thanh địa chỉ khi đăng nhập trên máy chậm
+### Sửa lỗi bảo mật: mật khẩu có thể hiện trên thanh địa chỉ khi đăng nhập trên máy chậm
 - **Lỗi (P1):** form đăng nhập có các ô `name="identifier"` và `name="password"` nhưng không khai báo phương thức gửi. Nếu em bấm "Đăng nhập" trước khi trang tải xong JS (máy yếu, mạng 3G), trình duyệt tự gửi form theo cách mặc định là `GET /login?identifier=…&password=…`. Khi đó:
   - mật khẩu nằm trên thanh địa chỉ, lịch sử trình duyệt và nhật ký máy chủ;
   - em vẫn không đăng nhập được.
@@ -143,7 +191,7 @@
   - chữ đã gõ trước khi JS tải xong được giữ lại, không bị xóa trắng.
 - **Kiểm thử:** E2E `login-hydration` giữ JS lại, gõ và bấm sớm, rồi kiểm tra nút bị khóa, chữ được giữ, đăng nhập thành công và URL không bao giờ chứa `password=`. Kiểm thử này hỏng trên code cũ và đạt trên code đã sửa.
 - **Việc nên làm thêm:** nếu đã có ai đăng nhập theo cách trên, mật khẩu có thể còn trong lịch sử trình duyệt hoặc nhật ký truy cập của Vercel. Nên nhắc học sinh dùng máy chung đổi mật khẩu.
-## [Chưa phát hành] – Đề HSG 9: 2 bộ thử biên soạn lại và công cụ tách đề từ HTML
+### Đề HSG 9: 2 bộ thử biên soạn lại và công cụ tách đề từ HTML
 - **`content/hsg9/`:** 2 bộ đề thử, biên soạn lại theo dạng đề tham khảo của nhà trường, không chứa văn bản gốc:
   - HSG9-NP01, ngữ pháp & từ vựng, 40 câu;
   - HSG9-DH01, đọc hiểu, 3 bài đọc viết mới, 24 câu.
@@ -153,11 +201,11 @@
 - **Kiểm thử:** 3 ca unit cho công cụ tách đề.
 - **Chưa nhập vào CSDL production.** Chờ giáo viên duyệt nội dung và chủ dự án đồng ý.
 
-## [Chưa phát hành] – Sửa thông báo "Đã duyệt" ở trang Đề đầu vào
+### Sửa thông báo "Đã duyệt" ở trang Đề đầu vào
 - Sau khi giáo viên bấm Duyệt, câu vừa duyệt rời khỏi danh sách "Chờ duyệt", kéo theo cả dòng thông báo trong thẻ câu hỏi. Lỗi này làm giáo viên không thấy xác nhận, và làm một kiểm thử E2E chập chờn (khoảng 1/4 lần chạy, lần đầu đỏ trên main sau PR #10).
 - Thông báo giờ hiện ở đầu trang (`BankFlash`), nằm ngoài danh sách, nên giữ được sau khi trang làm mới. Kiểm thử đã chạy lặp 10 lần, đều đạt.
 
-## [Chưa phát hành] – Ôn luyện HSG: nhập đề, giải thích chi tiết, chế độ trình chiếu
+### Ôn luyện HSG: nhập đề, giải thích chi tiết, chế độ trình chiếu
 **Cần nâng cấp CSDL** (`docs/sql/nang-cap-0015.sql`, migration `0015_hsg_explanation_detail`): thêm 3 cột và 1 chỉ mục, không xóa hay sửa dữ liệu cũ. Phải chạy **trước** khi gộp code.
 - **Nhập đề từ JSON** (khuôn `docs/HSG-IMPORT-FORMAT.md`, file mẫu `docs/samples/hsg-import-sample.json`):
   - mỗi câu bắt buộc có đáp án, giải thích tiếng Việt, lý do đúng và lý do sai của **từng** phương án sai; có thể kèm ngữ pháp và từ vựng liên quan;
@@ -176,7 +224,7 @@
   - E2E: một luồng từ quản trị nhập đề, giáo viên trình chiếu, học sinh bị chặn, đến phát hành.
 - **Sửa một kiểm thử chập chờn của v0.11.1:** ca dọn phần bài nói nộp dở trước đây đếm cả phần của các file kiểm thử khác chạy song song.
 
-## [Chưa phát hành] – v0.12.0 phần 1: nền tảng giao diện (thiết kế chốt D)
+### v0.12.0 phần 1: nền tảng giao diện (thiết kế chốt D)
 Thiết kế đã được duyệt ngày 22/12/2026: màu và linh vật của phương án C, nhịp điệu của A, bố cục gọn của B. Không thay đổi CSDL.
 - **Màu và chữ:** chàm, ngọc núi, hoa hồi, vàng lúa, tím thổ cẩm (token mới `cham`, `ngoc`, `ngoc-dam`, `hoi`, `hoi-press`, `lua`, `thocam`, `nen`, `ke`). Nền, chữ chính, chữ phụ và thanh trên đổi sang tông chàm. Tiêu đề dùng Lexend thay Plus Jakarta Sans. Viền tiêu điểm đổi sang tím thổ cẩm.
 - **Linh vật Hồi:** component `Hoi` vẽ bằng SVG, đủ 7 trạng thái. Mặc định là hình trang trí, không đọc ra cho trình đọc màn hình.

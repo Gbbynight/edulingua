@@ -86,7 +86,7 @@ export default async function ClassResultsPage({ params, searchParams }: { param
         <section className="rounded-lg border border-outline-variant bg-surface lg:col-span-2" aria-labelledby="students-h">
           <h2 id="students-h" className="border-b border-outline-variant px-5 py-3 font-headline text-base font-bold">Kết quả từng học sinh</h2>
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm" data-testid="results-table">
+            <table className="w-full min-w-[640px] text-left text-sm" data-testid="results-table">
               <thead className="bg-surface-low text-xs text-ink-muted">
                 <tr>
                   <th className="px-5 py-2 font-semibold">Học sinh</th>

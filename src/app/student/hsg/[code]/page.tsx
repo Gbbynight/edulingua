@@ -29,7 +29,7 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
   const { set } = intro;
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-5 px-4 py-6 sm:px-6">
-      <Link href="/student/hsg" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline">
+      <Link href="/student/hsg" className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline">
         <ArrowLeft className="h-4 w-4" aria-hidden /> Ngân hàng đề
       </Link>
       <div className="card flex flex-col gap-4 p-6">

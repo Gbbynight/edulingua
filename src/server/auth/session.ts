@@ -61,6 +61,17 @@ export async function purgeExpiredSessions(db: DB) {
   await db.delete(sessions).where(lt(sessions.expiresAt, new Date()));
 }
 
+/**
+ * Cookie phiên có cờ Secure khi COOKIE_SECURE=true HOẶC khi yêu cầu đến qua HTTPS (Vercel đặt x-forwarded-proto).
+ * Như vậy dù quên đặt biến môi trường trên máy chủ thật, cookie vẫn chỉ đi qua HTTPS.
+ * Chạy thử trên http://localhost (E2E) vẫn hoạt động vì yêu cầu không phải HTTPS.
+ */
+export function isSecureRequest(req: { headers: { get(name: string): string | null }; nextUrl?: { protocol: string } }): boolean {
+  if (process.env.COOKIE_SECURE === "true") return true;
+  const proto = req.headers.get("x-forwarded-proto")?.split(",")[0]?.trim().toLowerCase();
+  return proto === "https" || req.nextUrl?.protocol === "https:";
+}
+
 export function sessionCookieOptions(expiresAt: Date, secure: boolean) {
   return {
     httpOnly: true,

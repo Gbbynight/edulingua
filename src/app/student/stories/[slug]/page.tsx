@@ -27,7 +27,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
       {discover ? (
         <Link href={`/student/discover-lang-son/${story.slug}`} className="flex items-center gap-1 self-start text-sm font-bold text-emerald-800 hover:underline" data-testid="back-discover"><ArrowLeft className="h-4 w-4" aria-hidden /> Chặng khám phá Xứ Lạng (hướng dẫn viên, nguồn tham khảo)</Link>
       ) : (
-        <Link href="/student/stories" className="flex items-center gap-1 self-start text-sm font-bold text-aurora-teal hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kho truyện</Link>
+        <Link href="/student/stories" className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-teal hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Kho truyện</Link>
       )}
       <header className="relative overflow-hidden rounded-3xl bg-slate-900 text-white shadow-sm" id="story-top">
         {story.imageKey && <Illustration assetKey={story.imageKey} className="absolute inset-0 h-full w-full object-cover opacity-60" afterLoad />}

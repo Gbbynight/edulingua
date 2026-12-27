@@ -8,6 +8,7 @@ import { draftDelete, draftGet, draftSet } from "@/lib/offline-store";
 import { newUploadId, partCount, pendingTalkKey, sendParts, sha256Hex, type PendingTalk } from "@/lib/chunked-upload";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { GUIDE_LEVELS, RUBRIC_KEYS, RUBRIC_VI, type GuideLevel, type LocalLessonMeta, type Rubric } from "@/lib/discover";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 type Talk = { id: string; level: string; durationMs: number | null; status: string; rubric: Rubric | null; total: number | null; commentVi: string | null; createdAt: string | Date; noteText: string | null };
 const MAX_MS = 180_000;
@@ -197,7 +198,7 @@ export function TourGuide({ slug, guide, talks, userId }: { slug: string; guide:
                 {rec.restored && <p className="rounded-lg bg-amber-100 p-2 text-xs font-semibold text-amber-900" data-testid="talk-restored">Bản ghi chưa nộp, lưu trên máy lúc {new Date(rec.restored).toLocaleString("vi-VN")}. Em nghe lại rồi bấm Nộp nhé.</p>}
                 <audio controls src={rec.url} className="w-full" />
                 <label className="text-xs font-semibold text-ink-muted" htmlFor="talk-note">Ghi chú cho thầy cô (không bắt buộc, có thể dán dàn ý tiếng Anh)</label>
-                <textarea id="talk-note" className="field min-h-20 text-sm" maxLength={1500} value={note} onChange={(e) => setNote(e.target.value)} onBlur={() => persist(rec, level, note)} />
+                <textarea id="talk-note" className="field min-h-20" maxLength={1500} value={note} onChange={(e) => setNote(e.target.value)} onBlur={() => persist(rec, level, note)} />
                 <button type="button" className="btn-primary min-h-11 self-start" onClick={() => void submit()} disabled={state === "sending"} data-testid="talk-submit"><Send className="h-4 w-4" aria-hidden /> {state === "sending" ? progress ?? "Đang nộp…" : `${rec.restored || msg?.ok === false ? "Nộp lại" : "Nộp bài"} (${Math.round(rec.durationMs / 1000)} giây, trình độ ${level})`}</button>
                 <button type="button" className="self-start text-xs font-bold text-red-700 underline" onClick={() => void discard()} disabled={state === "sending"} data-testid="talk-discard">Bỏ bản ghi này</button>
               </div>
@@ -231,7 +232,7 @@ export function TourGuide({ slug, guide, talks, userId }: { slug: string; guide:
                   </dl>
                 )}
                 {t.commentVi && <p className="mt-2 rounded-lg bg-amber-50 p-2"><b>Thầy cô nhận xét:</b> {t.commentVi}</p>}
-                {t.status !== "REVIEWED" && <button type="button" className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-red-700 underline" onClick={() => void remove(t.id)}><Trash2 className="h-3.5 w-3.5" aria-hidden /> Xóa bài chưa chấm</button>}
+                {t.status !== "REVIEWED" && <ConfirmAction question="Xóa bài nói này? Không khôi phục được." confirmLabel="Xóa" onConfirm={() => remove(t.id)} className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-bold text-red-700 underline"><Trash2 className="h-4 w-4" aria-hidden /> Xóa bài chưa chấm</ConfirmAction>}
               </li>
             ))}
           </ul>

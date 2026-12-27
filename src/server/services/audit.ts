@@ -22,3 +22,13 @@ export async function countRecent(db: DB, action: string, subject: string, since
     .where(and(eq(auditLogs.action, action), eq(auditLogs.subject, subject), gt(auditLogs.createdAt, new Date(Date.now() - sinceMs))));
   return Number(row?.n ?? 0);
 }
+
+/** Đếm sự kiện gần đây theo địa chỉ IP (giới hạn tần suất đăng ký/đăng nhập theo IP). IP rỗng → 0. */
+export async function countRecentByIp(db: DB, action: string, ip: string | null | undefined, sinceMs: number): Promise<number> {
+  if (!ip) return 0;
+  const [row] = await db
+    .select({ n: count() })
+    .from(auditLogs)
+    .where(and(eq(auditLogs.action, action), eq(auditLogs.ip, ip), gt(auditLogs.createdAt, new Date(Date.now() - sinceMs))));
+  return Number(row?.n ?? 0);
+}
