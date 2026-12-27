@@ -12,3 +12,16 @@ coverage/
 
 # Nội dung gốc tách từ đề tham khảo (có thể có bản quyền) – không đưa lên GitHub
 content/raw/
+
+# Sao lưu CSDL / Storage – KHÔNG BAO GIỜ đưa lên GitHub (chứa dữ liệu học sinh)
+*.dump
+*.dump.sha256
+*.counts.csv
+*.meta.json
+*.report.txt
+storage-expected-*.csv
+manifest-sha256.csv
+EduLingua-SaoLuu/
+
+storage-*/
+restore-test-*.report.txt

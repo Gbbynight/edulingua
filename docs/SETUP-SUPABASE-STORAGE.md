@@ -92,12 +92,9 @@ Bản ghi giọng nói được **mã hóa trước khi cất vào kho** – c�
 | Health báo `"ok":false` | Thiếu một trong các biến trên | Đối chiếu bảng Bước 4 |
 | Nghe lại bản ghi báo lỗi giải mã | Đã đổi `RECORDING_ENCRYPTION_KEY` | Đặt lại đúng khóa cũ |
 
-## Sao lưu file định kỳ (khuyến nghị mỗi tháng)
-Trên máy có mã nguồn, file `.env` chứa đúng các biến ở Bước 4 và `DATABASE_URL`:
-```
-npm run storage:backup -- ./backup-file-2026-12
-```
-Lệnh tải toàn bộ file về thư mục (bản ghi vẫn mã hóa) kèm `manifest.json` để kiểm tra. Sao lưu CSDL cùng lúc theo `docs/BACKUP-RESTORE.md`. Khôi phục: `npm run storage:restore -- ./backup-file-2026-12`.
+## Sao lưu file định kỳ (khuyến nghị mỗi tháng và trước mỗi lần nâng cấp)
+Làm trên máy Windows của chủ dự án theo `docs/BACKUP-RESTORE.md`, **Phần F** (công cụ `scripts/windows/edulingua-backup.ps1`: lấy danh sách file từ CSDL, tải thủ công hoặc bằng rclone, kiểm tra đủ file + SHA-256). Bản ghi âm vẫn mã hóa; khóa `RECORDING_ENCRYPTION_KEY` cất riêng.
+Người phụ trách kỹ thuật (máy có mã nguồn và `.env`) vẫn có thể dùng `npm run storage:backup -- <thư-mục>` / `npm run storage:restore -- <thư-mục>`.
 
 ## Thời hạn lưu & quyền xóa
 - Học sinh tự xóa bản ghi của mình → file trên kho bị xóa ngay.
