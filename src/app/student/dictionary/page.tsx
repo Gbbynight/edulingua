@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 import { AudioLines, NotebookPen } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
-import { dictionaryStats, notebookCounts } from "@/server/services/dictionary.service";
+import { browseDictionary, dictionaryStats, notebookCounts, savedEntryIds } from "@/server/services/dictionary.service";
+import { dictionaryBrowseSchema } from "@/lib/validation";
 import { ModuleHero } from "@/components/student/ModuleHero";
 import { DictionarySearch } from "@/components/student/DictionarySearch";
 import { Illustration } from "@/components/ui/Illustration";
@@ -17,7 +18,10 @@ export default async function DictionaryPage({ searchParams }: { searchParams: P
   const q = ((await searchParams).q ?? "").slice(0, 80);
   const user = await requireRole(["STUDENT"], "/student/dictionary");
   const db = getDb();
-  const [stats, nb] = await Promise.all([dictionaryStats(db), notebookCounts(db, user.id)]);
+  // Trang kết quả đầu tiên (từ khóa trên địa chỉ, bộ lọc mặc định) trả sẵn cùng trang – giống hệt /api/v1/dictionary/browse
+  const [stats, nb, first] = await Promise.all([dictionaryStats(db), notebookCounts(db, user.id), browseDictionary(db, dictionaryBrowseSchema.parse({ q }))]);
+  const saved = await savedEntryIds(db, user.id, first.results.map((x) => x.id));
+  const initialData = { ...first, results: first.results.map((x) => ({ ...x, saved: saved.has(x.id) })) };
   const ai = assessorStatus();
   return (
     <>
@@ -36,7 +40,7 @@ export default async function DictionaryPage({ searchParams }: { searchParams: P
       />
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 py-6 sm:px-6 lg:grid-cols-3">
         <div className="lg:col-span-2">
-          <DictionarySearch initialQuery={q} />
+          <DictionarySearch initialQuery={q} initialData={initialData} />
         </div>
         <aside className="flex flex-col gap-4">
           <Link href="/student/notebook" className="card flex items-center gap-3 p-4 hover:shadow-md">

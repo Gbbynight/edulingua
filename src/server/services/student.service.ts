@@ -3,7 +3,7 @@ import { computeStreak, localDate } from "@/lib/learning";
 import { activityDays, moduleActivityCounts, resourceActivityCounts, todayKinds } from "./activity.service";
 import { listStudentAssignments, listStudentClasses } from "./class.service";
 import { notebookCounts, dictionaryStats } from "./dictionary.service";
-import { listSpeakingTopics, listStories } from "./content.service";
+import { listSpeakingTopics, storyStatusCounts } from "./content.service";
 import { listExamSetsForStudent } from "./exam.service";
 
 /**
@@ -21,7 +21,7 @@ export async function getStudentDashboard(db: DB, userId: string) {
     listStudentAssignments(db, userId, { upcomingOnly: true, limit: 5 }),
     listStudentClasses(db, userId),
     listSpeakingTopics(db),
-    listStories(db),
+    storyStatusCounts(db),
     listExamSetsForStudent(db, userId),
     dictionaryStats(db),
   ]);
@@ -34,8 +34,8 @@ export async function getStudentDashboard(db: DB, userId: string) {
     classes: classList,
     catalog: {
       speakingTopics: topics.map((t) => ({ slug: t.slug, titleEn: t.titleEn, titleVi: t.titleVi, status: t.status, imageKey: t.imageKey, activityCount: topicCounts[t.slug] ?? 0 })),
-      stories: storyList.length,
-      storiesPublished: storyList.filter((s) => s.status === "PUBLISHED").length,
+      stories: Object.values(storyList).reduce((n, c) => n + c, 0),
+      storiesPublished: storyList.PUBLISHED ?? 0,
       examSets: exams.length,
       examSetsOpen: exams.filter((e) => e.takeable).length,
       examsTaken: exams.reduce((n, e) => n + e.attemptCount, 0),

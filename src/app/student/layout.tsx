@@ -9,6 +9,8 @@ import { DesktopNav, BottomNav } from "@/components/shell/NavLinks";
 import { LangToggle } from "@/components/shell/LangToggle";
 import { UserMenu } from "@/components/shell/UserMenu";
 import { OfflineSync } from "@/components/shell/OfflineSync";
+import { NavigationProgress } from "@/components/shell/NavigationProgress";
+import { Suspense } from "react";
 
 export default async function StudentLayout({ children }: { children: React.ReactNode }) {
   const user = await requireRole(["STUDENT"], "/student");
@@ -17,6 +19,10 @@ export default async function StudentLayout({ children }: { children: React.Reac
 
   return (
     <div className="flex min-h-dvh flex-col pb-24 lg:pb-0">
+      {/* useSearchParams cần ranh giới Suspense; thanh không có nội dung khi mở trang nên không ảnh hưởng hiển thị */}
+      <Suspense fallback={null}>
+        <NavigationProgress />
+      </Suspense>
       <header className="sticky top-0 z-30 border-b border-white/10 bg-aurora-navy text-white">
         <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:h-16">
           <Logo href="/student" tinyIconOnly />

@@ -649,11 +649,11 @@ export function StoryReader({ slug, userId, body, hasAudio, initialRead, initial
                   )}
                   <span className="inline-flex translate-y-[-2px] gap-0.5 align-middle">
                     <button type="button" onClick={() => void playSentence(s.index)} disabled={!canPlay} aria-label={`Nghe câu ${s.index + 1}`} data-testid="play-sentence"
-                      className="rounded-full p-1 text-slate-400 hover:bg-teal-50 hover:text-aurora-teal disabled:opacity-30">
+                      className="grid h-6 w-6 place-items-center rounded-full text-slate-400 hover:bg-teal-50 hover:text-aurora-teal disabled:opacity-30">
                       <Play className="h-3.5 w-3.5" aria-hidden />
                     </button>
                     {!offline && <button type="button" onClick={() => setPractice({ sentence: s.index })} aria-label={`Luyện nói câu ${s.index + 1}`} data-testid="practice-sentence"
-                      className={`rounded-full p-1 hover:bg-orange-50 hover:text-accent-orange ${read.has(s.index) ? "text-aurora-teal" : "text-slate-400"}`}>
+                      className={`grid h-6 w-6 place-items-center rounded-full hover:bg-orange-50 hover:text-accent-orange ${read.has(s.index) ? "text-aurora-teal" : "text-slate-400"}`}>
                       <Mic className="h-3.5 w-3.5" aria-hidden />
                     </button>}
                     {tr && trMode === "on-demand" && (

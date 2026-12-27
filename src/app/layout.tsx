@@ -1,29 +1,12 @@
 import type { Metadata, Viewport } from "next";
-// v0.8.11: chỉ nạp bảng chữ Latin + tiếng Việt (bỏ latin-ext, cyrillic…) – giao diện không đổi, bớt ~65 KB khi mở lần đầu.
-// Phiên âm IPA cần ký hiệu mở rộng → Noto Sans Mono giữ đủ bộ chữ.
-import "@fontsource/be-vietnam-pro/latin-400.css";
-import "@fontsource/be-vietnam-pro/vietnamese-400.css";
-import "@fontsource/be-vietnam-pro/latin-500.css";
-import "@fontsource/be-vietnam-pro/vietnamese-500.css";
-import "@fontsource/be-vietnam-pro/latin-600.css";
-import "@fontsource/be-vietnam-pro/vietnamese-600.css";
-import "@fontsource/be-vietnam-pro/latin-700.css";
-import "@fontsource/be-vietnam-pro/vietnamese-700.css";
-// v0.12.0: tiêu đề dùng Lexend (dễ đọc, đủ dấu tiếng Việt) thay Plus Jakarta Sans.
-import "@fontsource/lexend/latin-500.css";
-import "@fontsource/lexend/vietnamese-500.css";
-import "@fontsource/lexend/latin-600.css";
-import "@fontsource/lexend/vietnamese-600.css";
-import "@fontsource/lexend/latin-700.css";
-import "@fontsource/lexend/vietnamese-700.css";
-import "@fontsource/jetbrains-mono/latin-500.css";
-import "@fontsource/jetbrains-mono/vietnamese-500.css";
-import "@fontsource/jetbrains-mono/latin-700.css";
-import "@fontsource/jetbrains-mono/vietnamese-700.css";
+// v0.12.1: phông giao diện khai báo trong fonts.css (Latin + tiếng Việt, font-display: optional).
+import "./fonts.css";
+// Phiên âm IPA cần ký hiệu mở rộng → Noto Sans Mono giữ đủ bộ chữ, font-display: swap.
 import "@fontsource/noto-sans-mono/500.css";
 import "./globals.css";
 import { NetworkStatus } from "@/components/ui/NetworkStatus";
 import { PwaRegister } from "@/components/pwa/PwaRegister";
+import { FontsReady } from "@/components/ui/FontsReady";
 
 export const metadata: Metadata = {
   title: { default: "EduLingua 6–9 – Học tiếng Anh & Ôn luyện HSG THCS", template: "%s – EduLingua 6–9" },
@@ -44,13 +27,18 @@ export const viewport: Viewport = {
   themeColor: "#1E1B4B",
 };
 
-const FONT_DEFER_SCRIPT = `(function(){var d=document.documentElement,k="edulingua:fonts";try{if(localStorage.getItem(k)==="1")return}catch(e){}d.classList.add("fonts-pending");function go(){d.classList.remove("fonts-pending");if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){try{localStorage.setItem(k,"1")}catch(e){}})}if(document.readyState==="complete")setTimeout(go,0);else addEventListener("load",function(){setTimeout(go,0)})})();`;
+/*
+ * Lần đầu mở (chưa có cờ "edulingua:fonts"): trang đầu tiên dùng phông của máy (html.fonts-pending, xem globals.css) để băng
+ * thông dành cho nội dung và mã điều khiển. Sau sự kiện "load", tải ngầm phông thiết kế D vào bộ nhớ đệm, KHÔNG đổi phông
+ * trên trang đang xem (v0.8.11 đổi phông ngay sau "load" làm vẽ lại cả trang → LCP 3,5–4,2 giây, đo ở v0.12.1).
+ * Trang kế tiếp (FontsReady) và các lần mở sau dùng phông thiết kế D.
+ */
+const FONT_DEFER_SCRIPT = `(function(){var d=document.documentElement,k="edulingua:fonts";try{if(localStorage.getItem(k)==="1")return}catch(e){}d.classList.add("fonts-pending");function go(){var F=document.fonts;if(!F||!F.load)return;var t="Aa\u0103\u00e2\u0111\u00ea\u00f4\u01a1\u01b0\u1ea1";var L=['400 1em "Be Vietnam Pro"','600 1em "Be Vietnam Pro"','700 1em "Be Vietnam Pro"','600 1em Lexend','700 1em Lexend','500 1em "JetBrains Mono"','700 1em "JetBrains Mono"'];Promise.all(L.map(function(x){return F.load(x,t)})).then(function(r){var n=0;for(var i=0;i<r.length;i++)n+=r[i].length;if(n>=L.length)try{localStorage.setItem(k,"1")}catch(e){}},function(){})}if(document.readyState==="complete")setTimeout(go,0);else addEventListener("load",function(){setTimeout(go,0)})})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="vi" suppressHydrationWarning>
       <head>
-        {/* v0.8.11: chỉ lần đầu (phông chưa có trên máy) mới hoãn tải phông tới khi trang tải xong – xem globals.css */}
         <script dangerouslySetInnerHTML={{ __html: FONT_DEFER_SCRIPT }} />
       </head>
       <body>
@@ -59,6 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <NetworkStatus />
         <PwaRegister />
+        <FontsReady />
         {children}
       </body>
     </html>

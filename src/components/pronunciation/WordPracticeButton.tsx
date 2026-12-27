@@ -1,8 +1,15 @@
 "use client";
 import { useState } from "react";
 import { Mic } from "lucide-react";
+import dynamic from "next/dynamic";
 import { PracticeDialog } from "./PracticeDialog";
-import { PronunciationPractice, type AiStatus } from "./PronunciationPractice";
+import type { AiStatus } from "./PronunciationPractice";
+
+// v0.12.1: phần ghi âm, chấm phát âm chỉ tải khi học sinh mở hộp "Chạm để Nói" – trang Từ điển, Sổ tay mở nhanh hơn.
+const PronunciationPractice = dynamic(() => import("./PronunciationPractice").then((m) => m.PronunciationPractice), {
+  ssr: false,
+  loading: () => <p className="py-6 text-center text-sm text-ink-muted" role="status">Đang mở phần luyện phát âm…</p>,
+});
 
 export type PracticeEntry = { id: string; headword: string; ipaUk: string; ipaUs: string | null };
 
@@ -33,7 +40,7 @@ export function WordPracticeButton({ entry, compact = false }: { entry: Practice
     <>
       <button type="button" onClick={() => setOpen(true)} data-testid="practice-entry"
         className={`inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 font-bold text-white shadow-sm shadow-orange-200 transition hover:brightness-110 motion-reduce:transition-none ${compact ? "h-8 px-2.5 text-[11px]" : "px-3.5 py-2 text-sm"}`}
-        aria-label={`Luyện phát âm từ ${entry.headword}`}>
+        aria-label={`Chạm để Nói – luyện phát âm từ ${entry.headword}`}>
         <Mic className={compact ? "h-3.5 w-3.5" : "h-4 w-4"} aria-hidden /> Chạm để Nói
       </button>
       {open && <WordPracticeDialog entry={entry} onClose={() => setOpen(false)} />}
