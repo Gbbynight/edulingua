@@ -298,3 +298,49 @@ describe("thống kê", () => {
     expect(filtered.items.every((i) => i.tagLabel.startsWith("Phát âm"))).toBe(true);
   });
 });
+
+describe("giáo viên: nhãn kiến thức, phân tích lỗi sai lớp", () => {
+  it("gắn nhãn chỉ đổi siêu dữ liệu (nội dung đề giữ nguyên), có ghi nhật ký; nhãn được dùng ngay trong Smart Review", async () => {
+    const know = await import("@/server/services/knowledge.service");
+    const teacherId = await idOf("gv.lananh@edulingua.local");
+    const q = qs.find((x) => x.section === "Ngữ âm")!;
+    const before = (await db.execute(sql`select prompt, options, answer, explanation_vi from exam_questions where id = ${q.id}`)).rows[0];
+    await expect(know.setQuestionKnowledge(db, teacherId, q.id, { group: "GRAMMAR", topic: "PRONUNCIATION.ENDING_ED" })).rejects.toMatchObject({ status: 422 });
+    await expect(know.setQuestionKnowledge(db, teacherId, q.id, { group: null, topic: "KHONG.CO" })).rejects.toMatchObject({ status: 422 });
+    expect(await know.setQuestionKnowledge(db, teacherId, q.id, { group: null, topic: "PRONUNCIATION.ENDING_ED" })).toEqual({ group: "PRONUNCIATION", topic: "PRONUNCIATION.ENDING_ED" });
+    expect((await db.execute(sql`select prompt, options, answer, explanation_vi from exam_questions where id = ${q.id}`)).rows[0]).toEqual(before);
+    const log = await db.execute(sql`select actor_id from audit_logs where action = 'question.knowledge_set' and subject = ${q.id}`);
+    expect((log.rows[0] as { actor_id: string }).actor_id).toBe(teacherId);
+    const list = await review.listReviewItems(db, studentId, { tab: "all", filters: { topic: "PRONUNCIATION.ENDING_ED" }, page: 1 });
+    expect(list.items.map((i) => i.questionId)).toEqual([q.id]);
+    expect(list.items[0].tagLabel).toBe("Phát âm – Đuôi ed");
+    await know.setQuestionKnowledge(db, teacherId, q.id, { group: null, topic: null }); // xóa nhãn → về nhãn suy ra
+    expect((await review.listReviewItems(db, studentId, { tab: "all", filters: { topic: "PRONUNCIATION.ENDING_ED" }, page: 1 })).total).toBe(0);
+  });
+
+  it("phân tích lớp: chỉ học sinh trong lớp, số liệu khớp đếm trực tiếp, danh sách sắp theo tên", async () => {
+    const cls = await import("@/server/services/class.service");
+    const teacherId = await idOf("gv.lananh@edulingua.local");
+    const classId = (await cls.listTeacherClasses(db, teacherId))[0].id;
+    const { members } = await cls.getTeacherClass(db, teacherId, classId);
+    const ids = members.map((m) => m.id);
+    expect(ids).toContain(studentId);
+    const a = await review.classMistakeAnalysis(db, ids, { days: null });
+    const direct = await db.execute(sql`
+      select count(*)::int n, count(*) filter (where not (r->>'correct')::boolean)::int w from exam_attempts a
+      cross join lateral jsonb_array_elements(a.results) r join exam_questions q on q.id = (r->>'questionId')::uuid
+      where a.user_id = any(${`{${ids.join(",")}}`}::uuid[]) and a.status = 'SUBMITTED' and q.type <> 'ESSAY' and coalesce((r->>'pending')::boolean, false) = false`);
+    const ev = await db.execute(sql`select count(*)::int n, count(*) filter (where not correct)::int w from review_events where user_id = any(${`{${ids.join(",")}}`}::uuid[])`);
+    const d = direct.rows[0] as { n: number; w: number };
+    const e = ev.rows[0] as { n: number; w: number };
+    expect(a.totals).toMatchObject({ answered: d.n + e.n, wrong: d.w + e.w, students: ids.length });
+    expect(a.topics.reduce((s, t) => s + t.answered, 0)).toBe(a.totals.answered);
+    expect(a.students.map((s) => s.fullName)).toEqual([...a.students.map((s) => s.fullName)].sort((x, y) => (x < y ? -1 : x > y ? 1 : 0)));
+    const me = a.students.find((s) => s.userId === studentId)!;
+    const sum = await review.reviewSummary(db, studentId);
+    expect(me).toMatchObject({ total: sum.total, toReview: sum.toReview, mastered: sum.masteredCount });
+    // Lớp của giáo viên khác: không truy cập được
+    await expect(cls.getTeacherClass(db, await idOf("gv.lananh@edulingua.local"), "00000000-0000-4000-8000-000000000000")).rejects.toMatchObject({ status: 404 });
+    expect(await review.classMistakeAnalysis(db, [], { days: 30 })).toMatchObject({ topics: [], students: [] });
+  });
+});

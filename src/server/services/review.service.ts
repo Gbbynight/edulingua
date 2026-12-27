@@ -1,6 +1,6 @@
 import { and, asc, eq, inArray, ne, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
+import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents, users, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
 import { ApiError } from "../http";
 import { isCorrect } from "@/lib/grading";
 import { recordActivity } from "./activity.service";
@@ -613,4 +613,112 @@ export async function weaknessAnalysis(db: DB, userId: string, now = new Date())
   const ORDER: MasteryLevel[] = ["NEEDS_WORK", "IMPROVING", "GOOD", "MASTERED", "INSUFFICIENT"];
   groups.sort((x, y) => ORDER.indexOf(x.level) - ORDER.indexOf(y.level) || (x.accuracy ?? 101) - (y.accuracy ?? 101) || x.label.localeCompare(y.label, "vi"));
   return { groups };
+}
+
+export type ClassAnalysisFilters = { days: 7 | 30 | 90 | null; group?: KnowledgeGroup; set?: string; grade?: number };
+
+/**
+ * v0.13 – "Phân tích lỗi sai" cho giáo viên: chỉ học sinh của lớp giáo viên phụ trách (kiểm tra ở nơi gọi bằng getTeacherClass).
+ * Lượt trả lời = câu khách quan trong bài thi đã nộp (trong khoảng thời gian) + lượt Smart Review/luyện thêm.
+ * Không xếp hạng học sinh; danh sách tiến độ sắp theo tên.
+ */
+export async function classMistakeAnalysis(db: DB, memberIds: string[], f: ClassAnalysisFilters, now = new Date()) {
+  const empty = { topics: [], questions: [], students: [], suggestions: [], totals: { answered: 0, wrong: 0, students: memberIds.length } };
+  if (!memberIds.length) return empty;
+  const from = f.days ? new Date(now.getTime() - f.days * 86_400_000) : new Date(0);
+  const ids = sql.join(memberIds.map((id) => sql`${id}::uuid`), sql`, `);
+  const examRows = (
+    await db.execute(sql`
+      select a.user_id as "userId", q.id as "questionId", q.position, q.prompt, q.skill, q.section, q.type, q.knowledge_group as "knowledgeGroup", q.knowledge_topic as "knowledgeTopic",
+             s.code as "setCode", s.grade, (r->>'correct')::boolean as correct
+      from ${examAttempts} a
+      join ${examSets} s on s.id = a.exam_set_id
+      cross join lateral jsonb_array_elements(coalesce(a.results, '[]'::jsonb)) r
+      join ${examQuestions} q on q.id = (r->>'questionId')::uuid
+      where a.user_id in (${ids}) and a.status = 'SUBMITTED' and a.submitted_at >= ${from} and q.type <> 'ESSAY'
+        and coalesce((r->>'pending')::boolean, false) = false`)
+  ).rows as { userId: string; questionId: string; position: number; prompt: string; skill: string; section: string; type: string; knowledgeGroup: string | null; knowledgeTopic: string | null; setCode: string; grade: number; correct: boolean }[];
+  const revRows = (
+    await db.execute(sql`
+      select e.user_id as "userId", q.id as "questionId", q.skill, q.section, q.type, q.knowledge_group as "knowledgeGroup", q.knowledge_topic as "knowledgeTopic", s.code as "setCode", s.grade, e.correct
+      from ${reviewEvents} e join ${examQuestions} q on q.id = e.question_id join ${examSets} s on s.id = q.exam_set_id
+      where e.user_id in (${ids}) and e.created_at >= ${from}`)
+  ).rows as { userId: string; questionId: string; skill: string; section: string; type: string; knowledgeGroup: string | null; knowledgeTopic: string | null; setCode: string; grade: number; correct: boolean }[];
+  const keep = (r: { setCode: string; grade: number }, tag: KnowledgeTag) => (!f.set || r.setCode === f.set) && (!f.grade || r.grade === f.grade) && (!f.group || tag.group === f.group);
+
+  type T = { key: string; label: string; group: KnowledgeGroup; answered: number; wrong: number; perStudent: Map<string, { a: number; c: number }> };
+  const topics = new Map<string, T>();
+  const add = (r: { userId: string; correct: boolean }, tag: KnowledgeTag) => {
+    const key = f.group ? tag.topic : tag.group;
+    let t = topics.get(key);
+    if (!t) topics.set(key, (t = { key, label: f.group ? tagLabel(tag) : tagLabel({ group: tag.group, topic: `${tag.group}.UNSPECIFIED` }), group: tag.group, answered: 0, wrong: 0, perStudent: new Map() }));
+    t.answered++;
+    if (!r.correct) t.wrong++;
+    const p = t.perStudent.get(r.userId) ?? { a: 0, c: 0 };
+    p.a++;
+    if (r.correct) p.c++;
+    t.perStudent.set(r.userId, p);
+  };
+  type QAgg = { questionId: string; setCode: string; position: number; prompt: string; tag: string; answered: number; wrong: number };
+  const qs = new Map<string, QAgg>();
+  let answered = 0;
+  let wrong = 0;
+  for (const r of examRows) {
+    const tag = tagOf(r);
+    if (!keep(r, tag)) continue;
+    add(r, tag);
+    answered++;
+    if (!r.correct) wrong++;
+    const q = qs.get(r.questionId) ?? { questionId: r.questionId, setCode: r.setCode, position: r.position, prompt: r.prompt.length > 120 ? `${r.prompt.slice(0, 117)}…` : r.prompt, tag: tagLabel(tag), answered: 0, wrong: 0 };
+    q.answered++;
+    if (!r.correct) q.wrong++;
+    qs.set(r.questionId, q);
+  }
+  for (const r of revRows) {
+    const tag = tagOf(r);
+    if (!keep(r, tag)) continue;
+    add(r, tag);
+    answered++;
+    if (!r.correct) wrong++;
+  }
+  const topicRows = [...topics.values()]
+    .map((t) => ({
+      key: t.key,
+      label: t.label,
+      group: t.group,
+      answered: t.answered,
+      wrong: t.wrong,
+      wrongRate: Math.round((t.wrong / t.answered) * 100),
+      studentsNeedWork: [...t.perStudent.values()].filter((p) => masteryLevel(p.a, p.c, 0) === "NEEDS_WORK").length,
+      studentsInsufficient: [...t.perStudent.values()].filter((p) => masteryLevel(p.a, p.c, 0) === "INSUFFICIENT").length,
+    }))
+    .sort((a, b) => b.wrongRate - a.wrongRate || b.answered - a.answered);
+  const questions = [...qs.values()]
+    .filter((q) => q.answered >= 3)
+    .map((q) => ({ ...q, wrongRate: Math.round((q.wrong / q.answered) * 100) }))
+    .filter((q) => q.wrongRate >= 50)
+    .sort((a, b) => b.wrongRate - a.wrongRate || b.answered - a.answered)
+    .slice(0, 10);
+
+  // Tiến độ Smart Review từng học sinh (toàn bộ, không phụ thuộc khoảng thời gian)
+  const todayStart = vnStartOfDayPlus(now, 0);
+  const progress = (
+    await db.execute(sql`
+      select u.id as "userId", u.full_name as "fullName",
+        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED')::int as total,
+        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is null and (m.review_stage = 0 or m.next_review_at <= ${now}))::int as "toReview",
+        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is null and m.review_stage > 0 and m.next_review_at < ${todayStart})::int as overdue,
+        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is not null)::int as mastered,
+        (select count(*)::int from ${reviewEvents} e where e.user_id = u.id and e.created_at >= ${new Date(now.getTime() - 7 * 86_400_000)}) as "reviews7d"
+      from ${users} u
+      left join ${mistakeEntries} m on m.user_id = u.id
+      left join ${examQuestions} q on q.id = m.question_id
+      left join ${examSets} s on s.id = q.exam_set_id
+      where u.id in (${ids})
+      group by u.id, u.full_name
+      order by u.full_name`)
+  ).rows as { userId: string; fullName: string; total: number; toReview: number; overdue: number; mastered: number; reviews7d: number }[];
+  const students = progress.map((p) => ({ ...p, done: p.total > 0 && p.toReview === 0 }));
+  const suggestions = topicRows.filter((t) => t.answered >= 10 && t.wrongRate >= 40).slice(0, 3);
+  return { topics: topicRows, questions, students, suggestions, totals: { answered, wrong, students: memberIds.length } };
 }
