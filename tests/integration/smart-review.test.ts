@@ -97,7 +97,8 @@ describe("thuật toán qua máy chủ", () => {
     for (let i = 0; i < 5; i++) {
       const fb = await answer(studentId, q, rightOf(q), now);
       expect(fb).toMatchObject({ correct: true, advanced: true, stageAfter: i + 1, mastered: false });
-      expect(fb.nextReviewAt).toBe(vnStartOfDayPlus(now, days[i]).toISOString());
+      // mốc 1: muộn hơn giữa 00:00 hôm sau và +20 giờ; mốc sau: ngày lịch giờ VN
+      expect(fb.nextReviewAt).toBe((i === 0 ? new Date(Math.max(vnStartOfDayPlus(now, 1).getTime(), now.getTime() + 20 * 3_600_000)) : vnStartOfDayPlus(now, days[i])).toISOString());
       // ôn lại ngay trong buổi: đúng nhưng chưa đến hạn → không tăng mốc
       const early = await answer(studentId, q, rightOf(q), new Date(now.getTime() + 60_000));
       expect(early).toMatchObject({ early: true, advanced: false, stageAfter: i + 1 });
@@ -133,12 +134,14 @@ describe("thuật toán qua máy chủ", () => {
     expect(fb).toMatchObject({ stageAfter: 2, nextReviewAt: vnStartOfDayPlus(late, 3).toISOString() });
   });
 
-  it("chuyển ngày theo giờ Việt Nam: 23:59 và 00:00 (giờ VN) cho hạn khác nhau", async () => {
+  it("chuyển ngày theo giờ Việt Nam: 23:59 và 00:00 (giờ VN); mốc 1 không sớm hơn 20 giờ", async () => {
     const [a, b] = qs.filter((x) => x.type === "MCQ").slice(5, 7);
     const before = await answer(studentId, a, rightOf(a), new Date("2027-12-31T16:59:00Z")); // 23:59 31/12 VN
     const after = await answer(studentId, b, rightOf(b), new Date("2027-12-31T17:00:00Z")); // 00:00 01/01/2028 VN
-    expect(before.nextReviewAt).toBe("2027-12-31T17:00:00.000Z"); // 00:00 01/01/2028
-    expect(after.nextReviewAt).toBe("2028-01-01T17:00:00.000Z"); // 00:00 02/01/2028
+    expect(before.nextReviewAt).toBe("2028-01-01T12:59:00.000Z"); // 19:59 01/01/2028 VN (20 giờ, muộn hơn 00:00)
+    expect(after.nextReviewAt).toBe("2028-01-01T17:00:00.000Z"); // 00:00 02/01/2028 VN (muộn hơn 20:00 01/01)
+    // 00:01 01/01 (VN): câu a chưa đến hạn → ôn sớm, không tăng mốc
+    expect(await answer(studentId, a, rightOf(a), new Date("2027-12-31T17:01:00Z"))).toMatchObject({ early: true, stageAfter: 1 });
   });
 });
 

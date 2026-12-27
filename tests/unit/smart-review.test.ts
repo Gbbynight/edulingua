@@ -7,6 +7,7 @@ import {
   isDue,
   isOverdue,
   MASTERED_STAGE,
+  nextReviewAfter,
   resetForMistake,
   vnDate,
   vnStartOfDayPlus,
@@ -28,12 +29,6 @@ describe("giờ Việt Nam", () => {
     expect(vnStartOfDayPlus(at("2028-02-28T03:00:00Z"), 1).toISOString()).toBe("2028-02-28T17:00:00.000Z"); // 29/02/2028
     expect(vnStartOfDayPlus(at("2027-12-20T03:00:00Z"), 14).toISOString()).toBe("2028-01-02T17:00:00.000Z"); // 03/01/2028 VN
   });
-  it("ôn lúc 23:50 tối (giờ VN): sáng hôm sau đã đến hạn mốc 1", () => {
-    const now = at("2026-12-27T16:50:00Z"); // 23:50 27/12 VN
-    const r = applyReview(fresh(now), true, now);
-    expect(r.state.stage).toBe(1);
-    expect(r.state.nextReviewAt!.toISOString()).toBe("2026-12-27T17:00:00.000Z"); // 00:00 28/12 VN
-  });
 });
 
 describe("đi qua các mốc 1–3–7–14–30 ngày rồi ghi nhớ", () => {
@@ -45,7 +40,8 @@ describe("đi qua các mốc 1–3–7–14–30 ngày rồi ghi nhớ", () => {
       const r = applyReview(s, true, now);
       expect(r.advanced).toBe(true);
       expect(r.state.stage).toBe(i + 1);
-      expect(r.state.nextReviewAt!.getTime()).toBe(vnStartOfDayPlus(now, expected[i]).getTime());
+      expect(r.state.nextReviewAt!.getTime()).toBe(nextReviewAfter(now, i + 1).getTime());
+      if (i > 0) expect(r.state.nextReviewAt!.getTime()).toBe(vnStartOfDayPlus(now, expected[i]).getTime());
       s = r.state;
       now = new Date(s.nextReviewAt!.getTime() + 3 * 3_600_000); // 03:00 VN ngày đến hạn
     }
@@ -154,5 +150,72 @@ describe("nhóm trạng thái và thứ tự phiên ôn", () => {
   it("thời gian ước tính: 1 phút mỗi câu", () => {
     expect(estimateMinutes(0)).toBe(0);
     expect(estimateMinutes(7)).toBe(7);
+  });
+});
+
+describe("mốc 1 ngày: muộn hơn giữa 00:00 hôm sau (giờ VN) và 20 giờ sau lần đúng", () => {
+  const vn = (iso: string) => new Date(`${iso}+07:00`);
+  it("đúng 23:59 ngày 27/12 → sớm nhất 19:59 ngày 28/12", () => {
+    const now = vn("2026-12-27T23:59:00");
+    const r = applyReview(fresh(now), true, now);
+    expect(r.state.stage).toBe(1);
+    expect(r.state.nextReviewAt!.getTime()).toBe(vn("2026-12-28T19:59:00").getTime());
+    // 00:01 ngày 28: chưa đến hạn → ôn sớm, không tăng mốc
+    const early = applyReview(r.state, true, vn("2026-12-28T00:01:00"));
+    expect(early).toMatchObject({ early: true, advanced: false });
+    expect(early.state.stage).toBe(1);
+    // 19:58 vẫn chưa đến hạn; 19:59 đến hạn → lên mốc 2
+    expect(isDue(r.state, vn("2026-12-28T19:58:59"))).toBe(false);
+    const due = applyReview(r.state, true, vn("2026-12-28T19:59:00"));
+    expect(due).toMatchObject({ advanced: true, early: false });
+    expect(due.state.stage).toBe(2);
+    expect(due.state.nextReviewAt!.getTime()).toBe(vn("2026-12-31T00:00:00").getTime()); // mốc 3 ngày theo ngày lịch
+  });
+  it("đúng 07:00 ngày 27/12 → sớm nhất 03:00 ngày 28/12", () => {
+    const now = vn("2026-12-27T07:00:00");
+    expect(applyReview(fresh(now), true, now).state.nextReviewAt!.getTime()).toBe(vn("2026-12-28T03:00:00").getTime());
+  });
+  it("đúng 00:00 đầu ngày → 20:00 cùng ngày hôm đó KHÔNG được, phải sang 00:00 hôm sau (muộn hơn)", () => {
+    const now = vn("2027-03-10T00:00:00");
+    expect(nextReviewAfter(now, 1).getTime()).toBe(vn("2027-03-11T00:00:00").getTime());
+  });
+  it("đúng 03:00: 00:00 hôm sau (21 giờ) muộn hơn 20 giờ → lấy 00:00", () => {
+    expect(nextReviewAfter(vn("2027-03-10T03:00:00"), 1).getTime()).toBe(vn("2027-03-11T00:00:00").getTime());
+    expect(nextReviewAfter(vn("2027-03-10T04:00:00"), 1).getTime()).toBe(vn("2027-03-11T00:00:00").getTime()); // đúng 20 giờ
+    expect(nextReviewAfter(vn("2027-03-10T04:01:00"), 1).getTime()).toBe(vn("2027-03-11T00:01:00").getTime());
+  });
+  it("cuối tháng, cuối năm, năm nhuận", () => {
+    expect(nextReviewAfter(vn("2027-01-31T22:30:00"), 1).getTime()).toBe(vn("2027-02-01T18:30:00").getTime());
+    expect(nextReviewAfter(vn("2026-12-31T23:00:00"), 1).getTime()).toBe(vn("2027-01-01T19:00:00").getTime());
+    expect(nextReviewAfter(vn("2028-02-28T23:30:00"), 1).getTime()).toBe(vn("2028-02-29T19:30:00").getTime());
+    // các mốc sau giữ ngày lịch giờ VN, kể cả qua năm
+    expect(nextReviewAfter(vn("2026-12-31T23:59:00"), 2).getTime()).toBe(vn("2027-01-03T00:00:00").getTime());
+    expect(nextReviewAfter(vn("2026-12-20T10:00:00"), 5).getTime()).toBe(vn("2027-01-19T00:00:00").getTime());
+  });
+  it("gửi trùng cùng thời điểm: áp dụng lại trên trạng thái mới chỉ là ôn sớm (mốc không nhảy 2 lần)", () => {
+    const now = vn("2026-12-27T23:59:00");
+    const once = applyReview(fresh(now), true, now);
+    const twice = applyReview(once.state, true, now);
+    expect(twice.early).toBe(true);
+    expect(twice.state.stage).toBe(1);
+  });
+});
+
+describe("lượt có hỗ trợ (vừa xem lời giải)", () => {
+  it("đúng, đúng hạn nhưng có hỗ trợ → ghi nhận, không tăng mốc; sai vẫn về mốc 0", () => {
+    const now = at("2027-01-05T02:00:00Z");
+    const s = fresh(now);
+    const r = applyReview(s, true, now, { assisted: true });
+    expect(r).toMatchObject({ advanced: false, assisted: true, early: false });
+    expect(r.state.stage).toBe(0);
+    expect(r.state.reviewCount).toBe(1);
+    const w = applyReview({ ...s, stage: 3 }, false, now, { assisted: true });
+    expect(w.state.stage).toBe(0);
+    expect(w.assisted).toBe(false);
+  });
+  it("chưa đến hạn thì báo ôn sớm (ưu tiên), không phải hỗ trợ", () => {
+    const now = at("2027-01-05T02:00:00Z");
+    const s1 = applyReview(fresh(now), true, now).state;
+    expect(applyReview(s1, true, now, { assisted: true })).toMatchObject({ early: true, assisted: false });
   });
 });

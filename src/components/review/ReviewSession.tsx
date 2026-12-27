@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { BookOpenText, CheckCircle2, Headphones, Repeat, Sparkles, XCircle } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
@@ -9,7 +9,8 @@ import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import type { AnswerFeedback, QuestionPayload } from "@/server/services/review.service";
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
-const fmt = new Intl.DateTimeFormat("vi-VN", { weekday: "long", day: "2-digit", month: "2-digit", year: "numeric", timeZone: "Asia/Ho_Chi_Minh" });
+const fmt = new Intl.DateTimeFormat("vi-VN", { weekday: "long", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Ho_Chi_Minh" });
+const STAGES = 6;
 
 type Item = { q: QuestionPayload; mode: "REVIEW" | "PRACTICE"; sourceQuestionId?: string };
 
@@ -31,7 +32,8 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
   const [similarMsg, setSimilarMsg] = useState<string | null>(null);
   const [similarBusy, setSimilarBusy] = useState(false);
   const [done, setDone] = useState(false);
-  const [tally, setTally] = useState({ answered: 0, correct: 0, mastered: 0, practice: 0 });
+  // Tổng kết phiên – chỉ từ phản hồi thật của máy chủ; lượt gửi lặp (duplicate) không đếm
+  const [tally, setTally] = useState({ answered: 0, correct: 0, wrong: 0, advanced: 0, mastered: 0, practice: 0, assisted: 0 });
   const requestId = useRef<string>(newId());
   const practiced = useRef(new Set<string>());
 
@@ -51,16 +53,25 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
   if (!item || done) {
     return (
       <section className="flex flex-col items-start gap-4 rounded-3xl bg-white p-6 shadow-sm" data-testid="review-summary" aria-live="polite">
-        <h2 className="font-headline text-2xl font-semibold">{tally.answered ? "Xong phiên ôn!" : "Phiên ôn đã kết thúc"}</h2>
-        {tally.answered > 0 && (
-          <p className="text-base">
-            Em đã trả lời <strong className="tabular">{tally.answered}</strong> câu, đúng <strong className="tabular text-ngoc-dam">{tally.correct}</strong> câu
-            {tally.practice > 0 ? <> (trong đó {tally.practice} câu luyện thêm)</> : null}
-            {tally.mastered > 0 ? <>, ghi nhớ thêm <strong className="tabular">{tally.mastered}</strong> câu</> : null}.
-          </p>
-        )}
-        <p className="text-sm text-ink-muted">Câu làm đúng sẽ quay lại theo lịch 1–3–7–14–30 ngày; câu còn sai được ôn lại sớm.</p>
-        <Link href={backHref} className="btn-primary" data-testid="review-back">Về Smart Review</Link>
+        <h2 className="font-headline text-2xl font-semibold">{tally.answered ? "Xong phiên ôn!" : initial.length === 0 ? "Hiện không có câu cần ôn" : "Phiên ôn đã kết thúc"}</h2>
+        {tally.answered > 0 ? (
+          <dl className="grid w-full grid-cols-2 gap-2 sm:grid-cols-3" data-testid="review-summary-stats">
+            <SumStat label="Câu đã hoàn thành" value={tally.answered} note={tally.practice ? `gồm ${tally.practice} câu luyện thêm` : undefined} testId="sum-answered" />
+            <SumStat label="Đúng" value={tally.correct} testId="sum-correct" />
+            <SumStat label="Sai" value={tally.wrong} testId="sum-wrong" />
+            <SumStat label="Được tăng mốc" value={tally.advanced} note={tally.assisted ? `${tally.assisted} lượt có hỗ trợ không tăng mốc` : undefined} testId="sum-advanced" />
+            <SumStat label="Đã ghi nhớ" value={tally.mastered} testId="sum-mastered" />
+            <SumStat label="Cần củng cố" value={tally.wrong} note="câu sai sẽ được ôn lại sớm" testId="sum-needwork" />
+          </dl>
+        ) : initial.length === 0 ? (
+          <p className="text-base text-ink-muted">Em đã ôn hết câu cần ôn lúc này. Câu đang củng cố sẽ quay lại đúng lịch.</p>
+        ) : null}
+        <p className="text-sm text-ink-muted">Câu làm đúng đúng hạn sẽ quay lại theo lịch 1–3–7–14–30 ngày; câu còn sai được ôn lại sớm. Câu luyện thêm không tính vào điểm thi.</p>
+        <div className="flex flex-wrap gap-2">
+          {initial.length > 0 && <a href="/student/review/session?n=10" className="btn-primary" data-testid="review-continue">Ôn tiếp</a>}
+          <Link href="/student" className={initial.length > 0 ? "btn-ghost" : "btn-primary"} data-testid="review-home">Về Hôm nay</Link>
+          <Link href={backHref} className="btn-ghost" data-testid="review-back">Về Smart Review</Link>
+        </div>
       </section>
     );
   }
@@ -78,7 +89,16 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
         json: { questionId: q.questionId, given, requestId: requestId.current, mode: item.mode, sourceQuestionId: item.sourceQuestionId ?? null },
       });
       setFeedback(fb);
-      if (!fb.duplicate) setTally((t) => ({ answered: t.answered + 1, correct: t.correct + (fb.correct ? 1 : 0), mastered: t.mastered + (fb.mastered && fb.advanced ? 1 : 0), practice: t.practice + (item.mode === "PRACTICE" ? 1 : 0) }));
+      if (!fb.duplicate)
+        setTally((t) => ({
+          answered: t.answered + 1,
+          correct: t.correct + (fb.correct ? 1 : 0),
+          wrong: t.wrong + (fb.correct ? 0 : 1),
+          advanced: t.advanced + (fb.advanced ? 1 : 0),
+          mastered: t.mastered + (fb.mastered && fb.advanced ? 1 : 0),
+          practice: t.practice + (item.mode === "PRACTICE" ? 1 : 0),
+          assisted: t.assisted + (fb.assisted ? 1 : 0),
+        }));
     } catch (e) {
       // Không ghi nhận gì khi lỗi: giữ câu trả lời, bấm "Kiểm tra" lại dùng đúng mã yêu cầu cũ
       setError(e instanceof ClientApiError ? (e.code === "NETWORK" ? "Mất kết nối – câu trả lời CHƯA được ghi. Kiểm tra mạng rồi bấm “Kiểm tra” lại." : e.message) : "Có lỗi xảy ra, em thử lại nhé.");
@@ -136,6 +156,10 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
           {item.mode === "PRACTICE" && <span className="chip bg-violet-100 text-violet-900">Câu tương tự</span>}
           <span className="chip bg-sky-50 text-sky-900">{q.tagLabel}</span>
           <span className="text-ink-muted">{q.setCode} · Lớp {q.grade} · {q.section}</span>
+          {item.mode === "REVIEW" && q.assisted && !feedback && <span className="chip bg-amber-50 text-[#7A3409]" data-testid="review-assisted">Lượt có hỗ trợ – không tăng mốc</span>}
+          {item.mode === "REVIEW" && q.stage !== null && (
+            <span className="chip bg-emerald-50 text-emerald-900" data-testid="review-stage">Ghi nhớ {Math.min(feedback?.stageAfter ?? q.stage, STAGES)}/{STAGES}</span>
+          )}
         </div>
         {q.context && (
           <div className="flex flex-col gap-2 rounded-2xl bg-slate-50 p-4">
@@ -188,7 +212,8 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
           ) : (
             <>
               <button type="button" onClick={next} className="btn-primary" data-testid="review-next">{idx + 1 >= items.length ? "Xem kết quả" : "Tiếp tục"}</button>
-              {!feedback.correct && (
+              {/* Câu tương tự chưa hỗ trợ bài nghe → không hiện nút */}
+              {!feedback.correct && !q.context?.listening && (
                 <button type="button" onClick={() => void loadSimilar()} disabled={similarBusy} className="btn-ghost" data-testid="review-similar">
                   <Repeat className="h-4 w-4" aria-hidden /> {similarBusy ? "Đang tìm…" : "Luyện thêm câu tương tự"}
                 </button>
@@ -203,8 +228,14 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
 }
 
 function FeedbackPanel({ fb }: { fb: AnswerFeedback }) {
+  const ref = useRef<HTMLElement>(null);
+  // Đưa phần phản hồi vào tầm nhìn (scroll-padding trong globals.css chừa chỗ cho thanh điều hướng dưới trên điện thoại)
+  useEffect(() => {
+    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    ref.current?.scrollIntoView({ block: "nearest", behavior: reduce ? "auto" : "smooth" });
+  }, []);
   return (
-    <section className={`flex flex-col gap-3 rounded-2xl border-l-[6px] p-4 ${fb.correct ? "border-l-emerald-600 bg-emerald-50/60" : "border-l-red-600 bg-red-50/60"}`} aria-live="polite" data-testid="review-feedback" data-correct={fb.correct}>
+    <section ref={ref} className={`flex flex-col gap-3 rounded-2xl border-l-[6px] p-4 ${fb.correct ? "border-l-emerald-600 bg-emerald-50/60" : "border-l-red-600 bg-red-50/60"}`} aria-live="polite" data-testid="review-feedback" data-correct={fb.correct}>
       <p className={`flex items-center gap-2 font-sans text-lg font-extrabold ${fb.correct ? "text-emerald-800" : "text-red-800"}`}>
         {fb.correct ? <CheckCircle2 className="h-6 w-6" aria-hidden /> : <XCircle className="h-6 w-6" aria-hidden />}
         {fb.correct ? "Đúng rồi!" : "Chưa đúng"}
@@ -225,12 +256,24 @@ function FeedbackPanel({ fb }: { fb: AnswerFeedback }) {
 
 function scheduleLine(fb: AnswerFeedback): string {
   if (fb.mode === "PRACTICE") return fb.correct ? "Câu luyện thêm – không tính vào điểm thi và lịch ôn." : "Câu luyện thêm làm sai đã được đưa vào Smart Review để em ôn lại.";
-  if (fb.mastered && fb.advanced) return "Em đã ghi nhớ câu này! Câu sẽ không còn trong lịch ôn (làm sai lại sẽ được ôn tiếp).";
-  if (fb.mastered) return "Câu này em đã ghi nhớ từ trước.";
-  if (!fb.correct) return fb.reactivated ? "Câu đã ghi nhớ bị sai lại – lịch ôn được mở lại, em ôn lại sớm nhé." : "Câu này quay về mốc đầu và được ôn lại sớm.";
+  if (fb.mastered && fb.advanced) return `Em đã ghi nhớ câu này (${STAGES}/${STAGES})! Câu rời lịch ôn; nếu sau này làm sai lại, câu sẽ được ôn tiếp.`;
+  if (fb.mastered) return "Câu này em đã ghi nhớ từ trước – lượt này không đổi lịch.";
   const when = fb.nextReviewAt ? fmt.format(new Date(fb.nextReviewAt)) : "";
-  if (fb.early) return `Ôn sớm – mốc ghi nhớ giữ nguyên. Lần ôn tiếp theo: ${when}.`;
-  return `Lần ôn tiếp theo: ${when}.`;
+  if (!fb.correct)
+    return `${fb.reactivated ? "Câu đã ghi nhớ bị sai lại – lịch ôn được mở lại." : "Câu này quay về mốc 0/6 và được ôn lại sớm."} Em vừa xem lời giải nên các lượt ôn câu này trong 12 giờ tới là lượt có hỗ trợ (không tăng mốc).`;
+  if (fb.early) return `Ôn sớm – chưa đến hạn nên mốc ghi nhớ giữ nguyên (${fb.stageAfter ?? 0}/${STAGES}). Lần ôn tiếp theo: ${when}.`;
+  if (fb.assisted) return `Lượt có hỗ trợ (em vừa xem lời giải câu này) – được ghi nhận nhưng không tăng mốc (${fb.stageAfter ?? 0}/${STAGES}). Hãy tự làm lại sau 12 giờ để lên mốc.`;
+  return `Lên mốc ${fb.stageAfter}/${STAGES}. Lần ôn tiếp theo: ${when} (giờ Việt Nam).`;
+}
+
+function SumStat({ label, value, note, testId }: { label: string; value: number; note?: string; testId: string }) {
+  return (
+    <div className="flex flex-col rounded-2xl bg-nen px-3 py-2" data-testid={testId}>
+      <dt className="text-xs font-bold uppercase tracking-wide text-ink-muted">{label}</dt>
+      <dd className="font-headline text-2xl font-bold tabular">{value}</dd>
+      {note && <dd className="text-xs font-semibold text-ink-muted">{note}</dd>}
+    </div>
+  );
 }
 
 function ListenBox({ questionId, audioUrl, hasTts }: { questionId: string; audioUrl: string | null; hasTts: boolean }) {

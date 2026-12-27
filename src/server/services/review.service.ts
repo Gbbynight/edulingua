@@ -1,11 +1,14 @@
-import { and, asc, eq, inArray, ne, sql } from "drizzle-orm";
+import { cache } from "react";
+import { and, asc, eq, inArray, ne, sql, type SQL, type SQLWrapper } from "drizzle-orm";
 import type { DB } from "../db/client";
 import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents, users, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
 import { ApiError } from "../http";
 import { isCorrect } from "@/lib/grading";
 import { recordActivity } from "./activity.service";
+import { mistakeReactivation, newMistakeSchedule } from "./mistake-schedule";
 import {
   applyReview,
+  ASSIST_WINDOW_MS,
   bucketOf,
   buildQueue,
   estimateMinutes,
@@ -25,6 +28,41 @@ import { isSpecificTopic, masteryLevel, normalizeSection, tagLabel, tagOf, trend
  */
 const UUID = /^[0-9a-f-]{36}$/i;
 
+/** Bộ đề học sinh được phép dùng (giống quy tắc hiển thị đề: không phải bản nháp chờ duyệt, không lưu trữ). */
+export const REVIEWABLE_SET_STATUSES = ["IN_REVIEW", "PUBLISHED"] as const;
+
+type EligibilityCols = { userId: SQLWrapper; type: SQLWrapper; setStatus: SQLWrapper; setId: SQLWrapper; enrolledAt: SQLWrapper; resolved: SQLWrapper };
+
+/**
+ * QUY TẮC DUY NHẤT "câu đủ điều kiện ôn" – dùng chung cho Hôm nay, Smart Review, Kho câu sai, Hành trình, phân tích của giáo viên:
+ *  1. câu khách quan (không phải tự luận);
+ *  2. bộ đề đang được phép dùng (IN_REVIEW / PUBLISHED) – đề về bản nháp hoặc lưu trữ: tạm rời Smart Review, dữ liệu giữ nguyên;
+ *  3. câu đã vào Smart Review (review_enrolled_at) HOẶC đang sai chưa khắc phục (resolved = false – gồm câu sai lại
+ *     do bản cũ ghi khi rollback). Câu cũ đã khắc phục trước khi có Smart Review (enrolled NULL, resolved true) chỉ còn trong lịch sử;
+ *  4. học sinh không đang làm dở bộ đề chứa câu (paused = true: lấy đúng các câu đang tạm ẩn vì lý do này).
+ */
+export function eligibleSql(c: EligibilityCols, paused = false): SQL {
+  return sql`${c.type} <> 'ESSAY' and ${c.setStatus} in ('IN_REVIEW', 'PUBLISHED') and (${c.enrolledAt} is not null or ${c.resolved} = false)
+    and ${paused ? sql`exists` : sql`not exists`} (select 1 from ${examAttempts} a where a.exam_set_id = ${c.setId} and a.user_id = ${c.userId} and a.status = 'IN_PROGRESS')`;
+}
+const ELIG = { userId: mistakeEntries.userId, type: examQuestions.type, setStatus: examSets.status, setId: examSets.id, enrolledAt: mistakeEntries.reviewEnrolledAt, resolved: mistakeEntries.resolved };
+
+/**
+ * Đồng bộ lịch ôn với các lần sai mà lịch chưa biết (wrong_count > synced_wrong_count): xảy ra khi bản cũ (v0.12.1) ghi câu sai
+ * sau migration / trong thời gian rollback (bản cũ không biết cột lịch ôn). Câu đó về mốc 0, ôn được ngay; đang có lịch thì tính là một lần quên.
+ * Không đụng câu không có thay đổi (điều kiện WHERE), chạy lại nhiều lần không đổi kết quả.
+ */
+export async function reconcileSchedules(db: DB, userIds: string[]) {
+  if (!userIds.length) return;
+  const ids = sql.join(userIds.map((id) => sql`${id}::uuid`), sql`, `);
+  await db.execute(sql`
+    update ${mistakeEntries} set
+      lapse_count = lapse_count + case when review_stage > 0 or mastered_at is not null then 1 else 0 end,
+      review_stage = 0, next_review_at = updated_at, mastered_at = null, correct_streak = 0,
+      review_enrolled_at = coalesce(review_enrolled_at, updated_at), synced_wrong_count = wrong_count
+    where user_id in (${ids}) and wrong_count <> synced_wrong_count`);
+}
+
 export type ReviewFilters = { group?: KnowledgeGroup; topic?: string; set?: string; grade?: number; minWrong?: number };
 
 type ItemRow = {
@@ -35,11 +73,14 @@ type ItemRow = {
   section: string;
   knowledgeGroup: string | null;
   knowledgeTopic: string | null;
+  position: number;
+  options: string[] | null;
   setCode: string;
   setTitle: string;
   grade: number;
   wrongCount: number;
   resolved: boolean;
+  assistedUntil: Date | null;
   stage: number;
   nextReviewAt: Date | null;
   masteredAt: Date | null;
@@ -53,6 +94,7 @@ type ItemRow = {
 
 /** Toàn bộ câu trong Smart Review của một học sinh (đã lọc câu không dùng được). Một học sinh có tối đa vài trăm câu. */
 async function loadItems(db: DB, userId: string): Promise<ItemRow[]> {
+  await reconcileSchedules(db, [userId]);
   const rows = await db
     .select({
       questionId: mistakeEntries.questionId,
@@ -62,11 +104,14 @@ async function loadItems(db: DB, userId: string): Promise<ItemRow[]> {
       section: examQuestions.section,
       knowledgeGroup: examQuestions.knowledgeGroup,
       knowledgeTopic: examQuestions.knowledgeTopic,
+      position: examQuestions.position,
+      options: examQuestions.options,
       setCode: examSets.code,
       setTitle: examSets.title,
       grade: examSets.grade,
       wrongCount: mistakeEntries.wrongCount,
       resolved: mistakeEntries.resolved,
+      assistedUntil: mistakeEntries.assistedUntil,
       stage: mistakeEntries.reviewStage,
       nextReviewAt: mistakeEntries.nextReviewAt,
       masteredAt: mistakeEntries.masteredAt,
@@ -80,14 +125,7 @@ async function loadItems(db: DB, userId: string): Promise<ItemRow[]> {
     .from(mistakeEntries)
     .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
     .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
-    .where(
-      and(
-        eq(mistakeEntries.userId, userId),
-        ne(examQuestions.type, "ESSAY"),
-        ne(examSets.status, "ARCHIVED"),
-        sql`not exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
-      ),
-    );
+    .where(and(eq(mistakeEntries.userId, userId), eligibleSql(ELIG)));
   return rows as ItemRow[];
 }
 
@@ -125,6 +163,7 @@ export type ReviewSummary = {
 
 /** Số liệu tổng hợp cho trang Hôm nay / Ôn luyện HSG. Nhóm không giao nhau: toReview = mới sai + đến hạn (quá hạn ⊂ đến hạn). */
 export async function reviewSummary(db: DB, userId: string, now = new Date()): Promise<ReviewSummary> {
+  await reconcileSchedules(db, [userId]);
   const todayStart = vnStartOfDayPlus(now, 0);
   const q1 = db
     .select({
@@ -138,33 +177,25 @@ export async function reviewSummary(db: DB, userId: string, now = new Date()): P
     .from(mistakeEntries)
     .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
     .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
-    .where(
-      and(
-        eq(mistakeEntries.userId, userId),
-        ne(examQuestions.type, "ESSAY"),
-        ne(examSets.status, "ARCHIVED"),
-        sql`not exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
-      ),
-    );
+    .where(and(eq(mistakeEntries.userId, userId), eligibleSql(ELIG)));
   const q2 = db
     .select({ code: examSets.code, n: sql<number>`count(*)::int` })
     .from(mistakeEntries)
     .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
     .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
-    .where(
-      and(
-        eq(mistakeEntries.userId, userId),
-        ne(examQuestions.type, "ESSAY"),
-        ne(examSets.status, "ARCHIVED"),
-        sql`exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
-      ),
-    )
+    .where(and(eq(mistakeEntries.userId, userId), eligibleSql(ELIG, true)))
     .groupBy(examSets.code);
   // Hai truy vấn độc lập chạy song song (trang chủ không thêm lượt chờ CSDL nối tiếp)
   const [[r], pausedRows] = await Promise.all([q1, q2]);
   const toReview = r.newCount + r.dueCount;
   return { ...r, toReview, minutes: estimateMinutes(toReview), paused: { count: pausedRows.reduce((s, x) => s + x.n, 0), sets: pausedRows.map((x) => x.code).sort() } };
 }
+
+/**
+ * Số liệu Smart Review dùng chung trong MỘT lượt tải trang (Hôm nay + Hành trình gọi cùng lúc → chỉ truy vấn một lần).
+ * Ngoài Server Component, cache của React không lưu gì (mỗi lần gọi là một truy vấn mới).
+ */
+export const reviewSummaryForRequest = cache((db: DB, userId: string) => reviewSummary(db, userId));
 
 export type ReviewTab = "today" | "new" | "learning" | "mastered" | "all";
 const TAB_BUCKETS: Record<ReviewTab, ReviewBucket[] | null> = { today: ["NEW", "DUE"], new: ["NEW"], learning: ["LEARNING"], mastered: ["MASTERED"], all: null };
@@ -187,6 +218,9 @@ export async function listReviewItems(db: DB, userId: string, opts: { tab: Revie
   const items = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE).map(({ r, tag, bucket }) => ({
     questionId: r.questionId,
     prompt: r.prompt.length > 160 ? `${r.prompt.slice(0, 157)}…` : r.prompt,
+    position: r.position,
+    // Phương án (KHÔNG phải đáp án) – để phân biệt các câu có cùng lời dẫn (phát âm, trọng âm)
+    options: r.type === "MCQ" ? r.options : null,
     setCode: r.setCode,
     grade: r.grade,
     section: r.section,
@@ -226,6 +260,8 @@ export type QuestionPayload = {
   grade: number;
   tagLabel: string;
   stage: number | null;
+  /** Lượt này là lượt có hỗ trợ (em vừa xem lời giải câu này trong 12 giờ qua). */
+  assisted?: boolean;
   context: { title: string; instructions: string; passage: string | null; listening: { audioUrl: string | null; hasTts: boolean } | null } | null;
 };
 
@@ -286,18 +322,20 @@ async function weakGroups(db: DB, userId: string): Promise<Set<KnowledgeGroup>> 
 }
 
 /** Bắt đầu phiên ôn: chọn câu theo thứ tự ưu tiên (lib/smart-review.ts buildQueue), trả câu hỏi không kèm đáp án. */
-export async function startSession(db: DB, userId: string, size: number | "all", filters: ReviewFilters, now = new Date()) {
+export async function startSession(db: DB, userId: string, size: number | "all", filters: ReviewFilters, now = new Date(), only?: string) {
   const [rows, weak] = await Promise.all([loadItems(db, userId), weakGroups(db, userId)]);
   const candidates = rows
     .map((r) => ({ r, tag: tagOf(r) }))
-    .filter((x) => matches(x.r, x.tag, filters))
+    // only: "Tự làm lại" một câu cụ thể từ Kho câu sai (vẫn phải là câu cần ôn)
+    .filter((x) => (only ? x.r.questionId === only : matches(x.r, x.tag, filters)))
     .map(({ r, tag }) => ({ questionId: r.questionId, stage: r.stage, nextReviewAt: r.nextReviewAt, masteredAt: r.masteredAt, wrongCount: r.wrongCount, lapseCount: r.lapseCount, topicWeak: weak.has(tag.group) }));
   const queue = buildQueue(candidates, now, size === "all" ? "all" : size);
   const payloads = await loadPayloads(db, queue.map((q) => q.questionId));
+  const assistedIds = new Set(rows.filter((r) => r.assistedUntil && r.assistedUntil.getTime() > now.getTime()).map((r) => r.questionId));
   return {
     questions: queue.flatMap((q) => {
       const p = payloads.get(q.questionId);
-      return p ? [{ ...p, stage: q.stage }] : [];
+      return p ? [{ ...p, stage: q.stage, assisted: assistedIds.has(q.questionId) }] : [];
     }),
     serverTime: now.toISOString(),
   };
@@ -320,6 +358,8 @@ export type AnswerFeedback = {
   stageAfter: number | null;
   advanced: boolean;
   early: boolean;
+  /** Lượt có hỗ trợ (vừa xem đáp án/lời giải) – không tăng mốc. */
+  assisted: boolean;
   mastered: boolean;
   reactivated: boolean;
   nextReviewAt: string | null;
@@ -366,6 +406,7 @@ function feedbackFrom(q: NonNullable<Awaited<ReturnType<typeof loadGradable>>>, 
     stageAfter: ev.stageAfter,
     advanced: ev.advanced,
     early: ev.early,
+    assisted: ev.assisted,
     mastered: extra.mastered,
     reactivated: extra.reactivated,
     nextReviewAt: ev.nextReviewAt ? ev.nextReviewAt.toISOString() : null,
@@ -392,7 +433,8 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
   const q = await loadGradable(db, input.questionId);
   if (!q) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu hỏi.");
   if (q.type === "ESSAY") throw new ApiError(400, "NOT_AUTO_GRADED", "Câu tự luận do giáo viên chấm, không ôn tự động.");
-  if (q.setStatus === "ARCHIVED") throw new ApiError(409, "QUESTION_UNAVAILABLE", "Câu hỏi này thuộc bộ đề đã ngừng sử dụng.");
+  // Bộ đề không còn được phép dùng (giáo viên chuyển về bản nháp hoặc lưu trữ, kể cả giữa phiên ôn) → không chấm, không đổi lịch
+  if (input.mode === "REVIEW" && !(REVIEWABLE_SET_STATUSES as readonly string[]).includes(q.setStatus)) throw new ApiError(409, "QUESTION_UNAVAILABLE", "Câu hỏi này thuộc bộ đề tạm ngừng sử dụng.");
   if (await hasOpenAttempt(db, userId, q.examSetId)) throw new ApiError(409, "EXAM_IN_PROGRESS", "Em đang làm dở bộ đề chứa câu này. Nộp bài xong rồi ôn tiếp nhé.");
   const given = input.given === null || input.given === "" ? null : input.given;
   if (given === null) throw new ApiError(422, "EMPTY_ANSWER", "Em chưa chọn hoặc nhập câu trả lời.");
@@ -410,14 +452,23 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
         .for("update")
         .limit(1);
       if (!row) throw new ApiError(404, "NOT_IN_REVIEW", "Câu này không có trong kho ôn tập của em.");
+      // Câu cũ đã khắc phục, chưa đưa vào lịch ôn → không thuộc Smart Review
+      if (row.reviewEnrolledAt === null && row.resolved) throw new ApiError(404, "NOT_IN_REVIEW", "Câu này không có trong lịch ôn của em.");
       const [dup] = await tx.select().from(reviewEvents).where(and(eq(reviewEvents.userId, userId), eq(reviewEvents.requestId, input.requestId))).limit(1);
       if (dup) {
         // Mã yêu cầu đã dùng cho câu/chế độ khác → từ chối, KHÔNG trả đáp án (chống dò đáp án bằng mã cũ)
         if (dup.questionId !== q.id || dup.mode !== "REVIEW") throw requestReused();
         return feedbackFrom(q, dup, { mastered: row.masteredAt !== null, reactivated: false, duplicate: true });
       }
-      const prev = stateOf({ stage: row.reviewStage, nextReviewAt: row.nextReviewAt, masteredAt: row.masteredAt, correctStreak: row.correctStreak, reviewCount: row.reviewCount, lapseCount: row.lapseCount, bestStage: row.bestStage });
-      const out = applyReview(prev, correct, now);
+      // Lần sai bản cũ ghi mà lịch chưa biết (rollback) → coi như vừa sai: mốc 0
+      const stale = row.wrongCount !== row.syncedWrongCount;
+      const prev = stateOf(
+        stale
+          ? { stage: 0, nextReviewAt: row.updatedAt, masteredAt: null, correctStreak: 0, reviewCount: row.reviewCount, lapseCount: row.lapseCount + (row.reviewStage > 0 || row.masteredAt ? 1 : 0), bestStage: row.bestStage }
+          : { stage: row.reviewStage, nextReviewAt: row.nextReviewAt, masteredAt: row.masteredAt, correctStreak: row.correctStreak, reviewCount: row.reviewCount, lapseCount: row.lapseCount, bestStage: row.bestStage },
+      );
+      const assisted = row.assistedUntil !== null && row.assistedUntil.getTime() > now.getTime();
+      const out = applyReview(prev, correct, now, { assisted });
       await tx
         .update(mistakeEntries)
         .set({
@@ -429,11 +480,14 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
           lapseCount: out.state.lapseCount,
           bestStage: out.state.bestStage,
           lastReviewedAt: now,
+          syncedWrongCount: row.wrongCount,
+          // Trả lời sai → phản hồi hiện đáp án, lời giải → các lượt trong 12 giờ tới là "có hỗ trợ" (không tăng mốc)
+          ...(correct ? {} : { assistedUntil: new Date(now.getTime() + ASSIST_WINDOW_MS) }),
         })
         .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, q.id)));
       const [ev] = await tx
         .insert(reviewEvents)
-        .values({ userId, questionId: q.id, requestId: input.requestId, mode: "REVIEW", given: givenText, correct, stageBefore: prev.stage, stageAfter: out.state.stage, advanced: out.advanced, early: out.early, nextReviewAt: out.state.nextReviewAt, createdAt: now })
+        .values({ userId, questionId: q.id, requestId: input.requestId, mode: "REVIEW", given: givenText, correct, stageBefore: prev.stage, stageAfter: out.state.stage, advanced: out.advanced, early: out.early, assisted: out.assisted, nextReviewAt: out.state.nextReviewAt, createdAt: now })
         .onConflictDoNothing({ target: [reviewEvents.userId, reviewEvents.requestId] })
         .returning();
       // Cùng mã yêu cầu gửi đồng thời cho một câu khác (khóa dòng khác) → hủy cả giao dịch, không đổi lịch
@@ -466,11 +520,8 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
     if (!correct) {
       await tx
         .insert(mistakeEntries)
-        .values({ userId, questionId: q.id, lastGiven: givenText, wrongCount: 1, nextReviewAt: now })
-        .onConflictDoUpdate({
-          target: [mistakeEntries.userId, mistakeEntries.questionId],
-          set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, lastGiven: givenText, resolved: false, updatedAt: now, reviewStage: 0, nextReviewAt: now, masteredAt: null, correctStreak: 0 },
-        });
+        .values({ userId, questionId: q.id, lastGiven: givenText, ...newMistakeSchedule(now) })
+        .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { ...mistakeReactivation(now), lastGiven: givenText } });
     }
     await recordActivity(tx as unknown as DB, userId, "HSG", "review.practice", { resourceRef: q.id });
     return feedbackFrom(q, ev, { mastered: false, reactivated: false, duplicate: false });
@@ -724,18 +775,19 @@ export async function classMistakeAnalysis(db: DB, memberIds: string[], f: Class
 
   // Tiến độ Smart Review từng học sinh (toàn bộ, không phụ thuộc khoảng thời gian)
   const todayStart = vnStartOfDayPlus(now, 0);
+  await reconcileSchedules(db, memberIds);
+  // Cùng quy tắc "đủ điều kiện ôn" với thẻ Hôm nay của học sinh (eligibleSql)
+  const elig = eligibleSql({ userId: sql`u.id`, type: sql`q.type`, setStatus: sql`s.status`, setId: sql`s.id`, enrolledAt: sql`m.review_enrolled_at`, resolved: sql`m.resolved` });
   const progress = (
     await db.execute(sql`
       select u.id as "userId", u.full_name as "fullName",
-        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED')::int as total,
-        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is null and (m.review_stage = 0 or m.next_review_at is null or m.next_review_at <= ${now}))::int as "toReview",
-        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is null and m.review_stage > 0 and m.next_review_at < ${todayStart})::int as overdue,
-        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is not null)::int as mastered,
+        count(m.question_id) filter (where ${elig})::int as total,
+        count(m.question_id) filter (where ${elig} and m.mastered_at is null and (m.review_stage = 0 or m.next_review_at is null or m.next_review_at <= ${now}))::int as "toReview",
+        count(m.question_id) filter (where ${elig} and m.mastered_at is null and m.review_stage > 0 and m.next_review_at < ${todayStart})::int as overdue,
+        count(m.question_id) filter (where ${elig} and m.mastered_at is not null)::int as mastered,
         (select count(*)::int from ${reviewEvents} e where e.user_id = u.id and e.created_at >= ${new Date(now.getTime() - 7 * 86_400_000)}) as "reviews7d"
       from ${users} u
       left join ${mistakeEntries} m on m.user_id = u.id
-        and not exists (select 1 from ${examQuestions} q2 join ${examAttempts} a on a.exam_set_id = q2.exam_set_id
-                        where q2.id = m.question_id and a.user_id = u.id and a.status = 'IN_PROGRESS')
       left join ${examQuestions} q on q.id = m.question_id
       left join ${examSets} s on s.id = q.exam_set_id
       where u.id in (${ids})
@@ -745,4 +797,123 @@ export async function classMistakeAnalysis(db: DB, memberIds: string[], f: Class
   const students = progress.map((p) => ({ ...p, done: p.total > 0 && p.toReview === 0 }));
   const suggestions = topicRows.filter((t) => t.answered >= 10 && t.wrongRate >= 40).slice(0, 3);
   return { topics: topicRows, questions, students, suggestions, totals: { answered, wrong, students: memberIds.length } };
+}
+
+/* ---------- Kho câu sai (trang cũ /student/hsg/mistakes) – thu gọn đáp án câu đang cần ôn ---------- */
+
+export type MistakeBankStatus = "NEEDS_REVIEW" | "PAUSED" | "SCHEDULED" | "MASTERED" | "NOT_REVIEWABLE";
+
+/**
+ * Dữ liệu trang Kho câu sai. Giữ nguyên danh sách cũ (câu sai chưa khắc phục) và thứ tự cũ.
+ * Câu ĐANG CẦN ÔN (mới sai / đến hạn) và câu thuộc đề em đang làm dở: KHÔNG gửi đáp án, lời giải xuống trình duyệt –
+ * học sinh chọn "Tự làm lại" hoặc "Xem đáp án và lời giải" (revealSolution, ghi nhận ở máy chủ).
+ * Câu khác (đang củng cố chưa đến hạn, đã ghi nhớ, tự luận, đề không còn dùng): hiện đáp án như trước.
+ * history: câu cũ đã khắc phục trước khi có Smart Review – chỉ còn lịch sử, có thể chủ động đưa vào lịch ôn.
+ */
+export async function mistakeBank(db: DB, userId: string, now = new Date()) {
+  await reconcileSchedules(db, [userId]);
+  const rows = await db
+    .select({
+      questionId: examQuestions.id,
+      prompt: examQuestions.prompt,
+      type: examQuestions.type,
+      options: examQuestions.options,
+      answer: examQuestions.answer,
+      explanationVi: examQuestions.explanationVi,
+      explanationDetail: examQuestions.explanationDetail,
+      section: examQuestions.section,
+      skill: examQuestions.skill,
+      position: examQuestions.position,
+      setCode: examSets.code,
+      setTitle: examSets.title,
+      wrongCount: mistakeEntries.wrongCount,
+      lastGiven: mistakeEntries.lastGiven,
+      updatedAt: mistakeEntries.updatedAt,
+      resolved: mistakeEntries.resolved,
+      enrolledAt: mistakeEntries.reviewEnrolledAt,
+      stage: mistakeEntries.reviewStage,
+      nextReviewAt: mistakeEntries.nextReviewAt,
+      masteredAt: mistakeEntries.masteredAt,
+      assistedUntil: mistakeEntries.assistedUntil,
+      eligible: sql<boolean>`(${eligibleSql(ELIG)})`,
+      paused: sql<boolean>`exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
+    })
+    .from(mistakeEntries)
+    .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .where(and(eq(mistakeEntries.userId, userId), sql`(${mistakeEntries.resolved} = false or ${mistakeEntries.reviewEnrolledAt} is null)`))
+    .orderBy(sql`${mistakeEntries.wrongCount} desc`, sql`${mistakeEntries.updatedAt} desc`);
+  const statusOf = (r: (typeof rows)[number]): MistakeBankStatus => {
+    if (r.paused && r.type !== "ESSAY") return "PAUSED";
+    if (!r.eligible) return "NOT_REVIEWABLE";
+    const b = bucketOf(r, now);
+    return b === "MASTERED" ? "MASTERED" : b === "LEARNING" ? "SCHEDULED" : "NEEDS_REVIEW";
+  };
+  const open = rows
+    .filter((r) => !r.resolved)
+    .map((r) => {
+      const status = statusOf(r);
+      const hidden = status === "NEEDS_REVIEW" || status === "PAUSED";
+      return {
+        questionId: r.questionId,
+        prompt: r.prompt,
+        type: r.type,
+        options: r.options,
+        section: r.section,
+        position: r.position,
+        setCode: r.setCode,
+        wrongCount: r.wrongCount,
+        lastGiven: r.lastGiven,
+        stage: r.stage,
+        nextReviewAt: r.nextReviewAt,
+        status,
+        assistedActive: r.assistedUntil !== null && r.assistedUntil.getTime() > now.getTime(),
+        // Đáp án, lời giải chỉ gửi kèm khi KHÔNG cần ẩn
+        solution: hidden ? null : { answer: r.answer, explanationVi: r.explanationVi, explanationDetail: r.explanationDetail ?? null },
+      };
+    });
+  const history = rows
+    .filter((r) => r.resolved && r.enrolledAt === null)
+    .map((r) => ({ questionId: r.questionId, prompt: r.prompt, type: r.type, options: r.options, section: r.section, position: r.position, setCode: r.setCode, wrongCount: r.wrongCount, canEnroll: r.type !== "ESSAY" }));
+  return { open, history };
+}
+
+async function ownMistake(db: DB, userId: string, questionId: string) {
+  if (!UUID.test(questionId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu hỏi.");
+  const [r] = await db
+    .select({ row: mistakeEntries, q: { id: examQuestions.id, type: examQuestions.type, options: examQuestions.options, answer: examQuestions.answer, explanationVi: examQuestions.explanationVi, explanationDetail: examQuestions.explanationDetail, examSetId: examQuestions.examSetId } })
+    .from(mistakeEntries)
+    .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
+    .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, questionId)))
+    .limit(1);
+  if (!r) throw new ApiError(404, "NOT_IN_REVIEW", "Câu này không có trong kho câu sai của em.");
+  return r;
+}
+
+/**
+ * "Xem đáp án và lời giải" ở Kho câu sai: trả đáp án + lời giải và ghi nhận ở MÁY CHỦ rằng học sinh vừa được hỗ trợ –
+ * trong 12 giờ (ASSIST_WINDOW_MS) các lượt đúng của câu này không tăng mốc. Hữu hạn: hết 12 giờ là tính bình thường.
+ * Không cho xem khi em đang làm dở bộ đề chứa câu (tránh lộ đáp án giữa giờ thi).
+ */
+export async function revealSolution(db: DB, userId: string, questionId: string, now = new Date()) {
+  const { q } = await ownMistake(db, userId, questionId);
+  if (await hasOpenAttempt(db, userId, q.examSetId)) throw new ApiError(409, "EXAM_IN_PROGRESS", "Em đang làm dở bộ đề chứa câu này. Nộp bài xong mới xem được lời giải.");
+  const assistedUntil = new Date(now.getTime() + ASSIST_WINDOW_MS);
+  await db
+    .update(mistakeEntries)
+    .set({ assistedUntil: sql`greatest(coalesce(${mistakeEntries.assistedUntil}, ${assistedUntil.toISOString()}::timestamptz), ${assistedUntil.toISOString()}::timestamptz)` })
+    .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, questionId)));
+  return { questionId, type: q.type, options: q.options ?? null, answer: q.answer, explanationVi: q.explanationVi, explanationDetail: q.explanationDetail ?? null, assistedUntil: assistedUntil.toISOString() };
+}
+
+/** Chủ động đưa một câu cũ đã khắc phục vào lịch ôn (mốc 0, ôn được ngay). Không đổi lịch sử, không đổi điểm thi. */
+export async function enrollForReview(db: DB, userId: string, questionId: string, now = new Date()) {
+  const { row, q } = await ownMistake(db, userId, questionId);
+  if (q.type === "ESSAY") throw new ApiError(400, "NOT_AUTO_GRADED", "Câu tự luận do giáo viên chấm, không ôn tự động.");
+  if (row.reviewEnrolledAt !== null) throw new ApiError(409, "ALREADY_IN_REVIEW", "Câu này đã có trong lịch ôn.");
+  await db
+    .update(mistakeEntries)
+    .set({ reviewEnrolledAt: now, reviewStage: 0, nextReviewAt: now, masteredAt: null, correctStreak: 0, syncedWrongCount: row.wrongCount })
+    .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, questionId), sql`${mistakeEntries.reviewEnrolledAt} is null`));
+  return { questionId, enrolledAt: now.toISOString() };
 }

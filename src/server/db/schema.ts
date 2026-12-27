@@ -571,6 +571,16 @@ export const mistakeEntries = pgTable(
     lapseCount: integer("lapse_count").notNull().default(0),
     bestStage: smallint("best_stage").notNull().default(0),
     masteredAt: timestamp("mastered_at", { withTimezone: true }),
+    // v0.13 (0017) – thời điểm câu vào Smart Review. NULL = câu cũ ĐÃ KHẮC PHỤC trước khi có Smart Review: chỉ còn trong lịch sử,
+    // không tự vào lịch ôn (trừ khi học sinh chủ động đưa vào, hoặc làm sai lại).
+    reviewEnrolledAt: timestamp("review_enrolled_at", { withTimezone: true }).defaultNow(),
+    // LEGACY = câu có trước khi triển khai Smart Review (migration 0017); LIVE = phát sinh sau đó.
+    reviewOrigin: varchar("review_origin", { length: 8 }).notNull().default("LIVE"),
+    // Số lần sai mà lịch ôn đã "biết". Nếu wrong_count lớn hơn (vd câu sai lại khi đang chạy bản cũ v0.12.1 sau rollback),
+    // bản v0.13 đưa câu về mốc 0 khi đọc (reconcileSchedules) – tiến độ không bị sai sau rollback.
+    syncedWrongCount: integer("synced_wrong_count").notNull().default(0),
+    // Học sinh vừa xem đáp án/lời giải câu này (Kho câu sai): lượt đúng trước thời điểm này là "có hỗ trợ", không tăng mốc.
+    assistedUntil: timestamp("assisted_until", { withTimezone: true }),
   },
   (t) => [
     primaryKey({ columns: [t.userId, t.questionId] }),
@@ -602,6 +612,8 @@ export const reviewEvents = pgTable(
     stageAfter: smallint("stage_after"),
     advanced: boolean("advanced").notNull().default(false),
     early: boolean("early").notNull().default(false),
+    // v0.13 (0017): lượt có hỗ trợ – học sinh vừa xem đáp án/lời giải; không tăng mốc.
+    assisted: boolean("assisted").notNull().default(false),
     nextReviewAt: timestamp("next_review_at", { withTimezone: true }),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },

@@ -12,7 +12,7 @@ import { JoinClassForm } from "@/components/student/JoinClassForm";
 import { callName, formatDue } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
 import { XuLangAppEntry } from "@/components/discover/DiscoverEntry";
-import { reviewSummary } from "@/server/services/review.service";
+import { reviewSummaryForRequest } from "@/server/services/review.service";
 import { ReviewTodayCard } from "@/components/review/ReviewTodayCard";
 
 export const metadata: Metadata = { title: "Hành trình học tập" };
@@ -38,7 +38,7 @@ const KIND_VI: Record<string, string> = {
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path, review] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummary(db, user.id)]);
+  const [d, path, review] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id)]);
   const firstName = callName(user.fullName);
 
   // Nhiệm vụ hôm nay = 3 đề xuất đầu của lộ trình cá nhân (đánh dấu theo hoạt động thật trong ngày)

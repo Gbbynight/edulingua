@@ -4,7 +4,7 @@ import { Trophy, Timer, ListOrdered, ArrowRight, Bookmark, History, FlaskConical
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
-import { reviewSummary } from "@/server/services/review.service";
+import { reviewSummaryForRequest } from "@/server/services/review.service";
 import { MountainHero } from "@/components/brand/MountainHero";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
 import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, isExamCategory, type ExamCategory } from "@/lib/exam-category";
@@ -18,7 +18,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   const user = await requireRole(["STUDENT"], "/student/hsg");
   const sp = await searchParams;
   const db = getDb();
-  const [all, mistakes, recent, review] = await Promise.all([listExamSetsForStudent(db, user.id), listMistakes(db, user.id), listRecentAttempts(db, user.id, 5), reviewSummary(db, user.id)]);
+  const [all, mistakes, recent, review] = await Promise.all([listExamSetsForStudent(db, user.id), listMistakes(db, user.id), listRecentAttempts(db, user.id, 5), reviewSummaryForRequest(db, user.id)]);
   const gradeParam = sp.grade === "all" ? null : Number(sp.grade ?? user.grade ?? 0) || null;
   const type: ExamCategory | null = isExamCategory(sp.type) ? sp.type : null;
   const inGrade = all.filter((e) => !gradeParam || e.grade === gradeParam);
@@ -52,7 +52,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         overlap
         stats={[
           { label: "Bộ đề luyện được", value: takeable },
-          { label: "Câu cần ôn lại", value: mistakes.length },
+          { label: "Cần ôn hôm nay", value: review.toReview },
           { label: "Bộ đề đang soạn", value: planned },
         ]}
       />

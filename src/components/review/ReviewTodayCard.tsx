@@ -23,9 +23,9 @@ export function ReviewTodayCard({ s }: { s: ReviewSummary }) {
       ) : (
         <>
           <dl className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-            <Stat label="Đến hạn" value={s.dueCount} testId="review-due" tone="bg-orange-50 text-[#7A3409]" />
-            <Stat label="Quá hạn" value={s.overdueCount} note="đã tính trong “Đến hạn”" testId="review-overdue" tone="bg-rose-50 text-rose-800" />
-            <Stat label="Mới làm sai" value={s.newCount} testId="review-new" tone="bg-sky-50 text-sky-900" />
+            <Stat label="Cần ôn hôm nay" value={s.toReview} note={s.overdueCount > 0 ? `trong đó ${s.overdueCount} câu quá hạn` : "mới sai + đến hạn"} testId="review-to-review" tone="bg-orange-50 text-[#7A3409]" />
+            <Stat label="Mới làm sai" value={s.newCount} note="đã tính trong “Cần ôn”" testId="review-new" tone="bg-sky-50 text-sky-900" />
+            <Stat label="Đang củng cố" value={s.learningCount} note="chưa đến hạn" testId="review-learning" tone="bg-violet-50 text-violet-900" />
             <Stat label="Đã ghi nhớ" value={s.masteredCount} testId="review-mastered" tone="bg-emerald-50 text-emerald-800" />
           </dl>
           {s.toReview > 0 ? (

@@ -7,6 +7,7 @@ import { ApiError } from "../http";
 import { gradeAttempt, SUBMIT_GRACE_MS } from "@/lib/grading";
 import { parseCurriculumRef } from "@/lib/curriculum";
 import { recordActivity } from "./activity.service";
+import { mistakeReactivation, newMistakeSchedule } from "./mistake-schedule";
 
 const TAKEABLE = new Set(["IN_REVIEW", "PUBLISHED"]);
 const UUID = /^[0-9a-f-]{36}$/i;
@@ -242,11 +243,11 @@ async function finalizeAttempt(db: DB, attemptId: string, userId: string, auto: 
     if (!r.correct) {
       await db
         .insert(mistakeEntries)
-        .values({ userId, questionId: r.questionId, lastAttemptId: attemptId, lastGiven: r.given === null ? null : String(r.given) })
+        .values({ userId, questionId: r.questionId, lastAttemptId: attemptId, lastGiven: r.given === null ? null : String(r.given), ...newMistakeSchedule(new Date()) })
         .onConflictDoUpdate({
           target: [mistakeEntries.userId, mistakeEntries.questionId],
           // v0.13: sai lại → lịch Smart Review về mốc 0, ôn được ngay; câu đã ghi nhớ được mở lại lịch ôn (lịch sử lượt ôn giữ nguyên)
-          set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, lastAttemptId: attemptId, lastGiven: r.given === null ? null : String(r.given), resolved: false, updatedAt: new Date(), reviewStage: 0, nextReviewAt: new Date(), masteredAt: null, correctStreak: 0 },
+          set: { ...mistakeReactivation(new Date()), lastAttemptId: attemptId, lastGiven: r.given === null ? null : String(r.given) },
         });
     } else {
       await db

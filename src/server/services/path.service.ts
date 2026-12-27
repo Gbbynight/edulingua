@@ -2,9 +2,10 @@
  * Lộ trình học cá nhân (v0.10.1): gom dữ liệu học tập THẬT của học sinh rồi áp quy tắc ở lib/path.ts.
  * Chỉ đọc dữ liệu của chính học sinh; không ghi gì.
  */
+import { reviewSummaryForRequest } from "./review.service";
 import { and, desc, eq, gte, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { learningActivities, lessonAttempts, mistakeEntries, notebookEntries, stories, storyExerciseAttempts, storyProgress, users } from "../db/schema";
+import { learningActivities, lessonAttempts, notebookEntries, stories, storyExerciseAttempts, storyProgress, users } from "../db/schema";
 import { localDate } from "@/lib/learning";
 import { buildPath, lessonSkillToPlacement, type SkillEvidence } from "@/lib/path";
 import { assignmentHref } from "@/lib/assignment-links";
@@ -57,7 +58,8 @@ export async function getStudentPath(db: DB, userId: string, now = new Date()) {
       })
       .from(notebookEntries)
       .where(eq(notebookEntries.userId, userId)),
-    db.select({ n: sql<number>`count(*)::int` }).from(mistakeEntries).where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.resolved, false))),
+    // v0.13: cùng quy tắc "câu cần ôn hôm nay" với thẻ Smart Review (không dùng resolved = false riêng)
+    reviewSummaryForRequest(db, userId).then((r) => [{ n: r.toReview }]),
     listStudentAssignments(db, userId, { upcomingOnly: true, limit: 10 }),
     listExamSetsForStudent(db, userId),
     db.select({ kind: learningActivities.kind, ref: learningActivities.resourceRef }).from(learningActivities).where(and(eq(learningActivities.userId, userId), eq(learningActivities.activityDate, today))),
