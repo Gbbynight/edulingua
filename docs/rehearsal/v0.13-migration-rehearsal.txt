@@ -1,5 +1,6 @@
 # Diễn tập migration v0.13 (0016 + 0017) – CSDL kiểm thử độc lập, dữ liệu mẫu, 2026-12-27
 # Lược đồ ban đầu: v0.12.1 (migration ≤ 0015, dữ liệu mẫu). Lệnh: scripts/rehearse-v013.ts + npm run db:migration-check
+# Ghi chú: ở các mục 'sau', dòng G1–G9 là số đếm SQL TRƯỚC khi v0.13 đọc; dòng summary/G… thụt lề là trạng thái theo service v0.13 (đã đồng bộ).
 === 1. Trước migration (v0.12.1) ===
 G1 Câu chưa khắc phục: {"n":5,"resolved":0,"wrong_sum":5}
 G2 Câu đã khắc phục: {"n":5,"resolved":5,"wrong_sum":5}
@@ -19,7 +20,9 @@ G6 Câu đang có lượt thi: {"n":3,"resolved":0,"wrong_sum":3}
 G7 Câu tự luận: {"n":1,"resolved":0,"wrong_sum":1}
 G9 Câu đã có lịch ôn và lịch sử ôn: {"n":3,"resolved":1,"wrong_sum":6}
 === 3. npm run db:migration-check (áp dụng 0017) ===
-word_recordings             0 → 0                   ✔ giữ nguyên
+exam_attempts               1 → 1                   ✔ giữ nguyên
+mistake_entries             27 → 27                 ✔ giữ nguyên
+review_events               6 → 6                   ✔ giữ nguyên
 Cột mới: mistake_entries.review_enrolled_at, mistake_entries.review_origin, mistake_entries.synced_wrong_count, mistake_entries.assisted_until, review_events.assisted
 ✔ Không mất, không thay đổi dữ liệu cũ. Có thể chạy migration trên production SAU KHI đã sao lưu.
 === sau 4. Sau 0017 – v0.13 đọc lần đầu ===
@@ -41,7 +44,7 @@ hs.minhanh@edulingua.local: summary {"toReview":8,"new":8,"due":0,"learning":3,"
    G7 Câu tự luận: {"smartReview":0,"bankOpen":1,"bankHidden":0,"history":0}
    G9 Câu đã có lịch ôn và lịch sử ôn: {"smartReview":3,"bankOpen":2,"bankHidden":0,"history":0}
 hs.baokhang@edulingua.local: summary {"toReview":0,"new":0,"due":0,"learning":0,"mastered":0,"total":0,"paused":{"count":0,"sets":[]}}
-Bản cũ ghi: 2 câu sai mới (hs.baokhang), 1 câu nhóm 9 bị sai lại (a87d7ee4…)
+Bản cũ ghi: 2 câu sai mới (hs.baokhang), 1 câu nhóm 9 bị sai lại (2d45791d…)
 === 5. Bản cũ v0.12.1 ghi thêm sau migration (trước khi v0.13 đọc) ===
 G1 Câu chưa khắc phục: {"n":5,"resolved":0,"wrong_sum":5,"in_schedule":5,"legacy":5,"stage0":5,"staged":0,"mastered":0,"unsynced":0}
 G2 Câu đã khắc phục: {"n":5,"resolved":5,"wrong_sum":5,"in_schedule":0,"legacy":5,"stage0":5,"staged":0,"mastered":0,"unsynced":0}

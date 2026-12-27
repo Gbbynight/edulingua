@@ -35,6 +35,8 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
   // Tổng kết phiên – chỉ từ phản hồi thật của máy chủ; lượt gửi lặp (duplicate) không đếm
   const [tally, setTally] = useState({ answered: 0, correct: 0, wrong: 0, advanced: 0, mastered: 0, practice: 0, assisted: 0 });
   const requestId = useRef<string>(newId());
+  // Câu ôn (REVIEW) còn sai ở lượt gần nhất trong phiên – "cần củng cố", mỗi câu đếm một lần
+  const [lastWrong, setLastWrong] = useState<Record<string, boolean>>({});
   const practiced = useRef(new Set<string>());
 
   const item = items[idx];
@@ -61,7 +63,7 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
             <SumStat label="Sai" value={tally.wrong} testId="sum-wrong" />
             <SumStat label="Được tăng mốc" value={tally.advanced} note={tally.assisted ? `${tally.assisted} lượt có hỗ trợ không tăng mốc` : undefined} testId="sum-advanced" />
             <SumStat label="Đã ghi nhớ" value={tally.mastered} testId="sum-mastered" />
-            <SumStat label="Cần củng cố" value={tally.wrong} note="câu sai sẽ được ôn lại sớm" testId="sum-needwork" />
+            <SumStat label="Cần củng cố" value={Object.values(lastWrong).filter(Boolean).length} note="câu ôn còn sai – sẽ quay lại sớm" testId="sum-needwork" />
           </dl>
         ) : initial.length === 0 ? (
           <p className="text-base text-ink-muted">Em đã ôn hết câu cần ôn lúc này. Câu đang củng cố sẽ quay lại đúng lịch.</p>
@@ -99,6 +101,7 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
           practice: t.practice + (item.mode === "PRACTICE" ? 1 : 0),
           assisted: t.assisted + (fb.assisted ? 1 : 0),
         }));
+      if (!fb.duplicate && item.mode === "REVIEW") setLastWrong((m) => ({ ...m, [q.questionId]: !fb.correct }));
     } catch (e) {
       // Không ghi nhận gì khi lỗi: giữ câu trả lời, bấm "Kiểm tra" lại dùng đúng mã yêu cầu cũ
       setError(e instanceof ClientApiError ? (e.code === "NETWORK" ? "Mất kết nối – câu trả lời CHƯA được ghi. Kiểm tra mạng rồi bấm “Kiểm tra” lại." : e.message) : "Có lỗi xảy ra, em thử lại nhé.");

@@ -49,7 +49,8 @@ const ELIG = { userId: mistakeEntries.userId, type: examQuestions.type, setStatu
 
 /**
  * Đồng bộ lịch ôn với các lần sai mà lịch chưa biết (wrong_count > synced_wrong_count): xảy ra khi bản cũ (v0.12.1) ghi câu sai
- * sau migration / trong thời gian rollback (bản cũ không biết cột lịch ôn). Câu đó về mốc 0, ôn được ngay; đang có lịch thì tính là một lần quên.
+ * sau migration / trong thời gian rollback (bản cũ không biết cột lịch ôn). Câu đó về mốc 0, ôn được ngay. Lần sai đã nằm trong wrong_count
+ * nên không cộng lapse_count (tránh đếm hai lần).
  * Không đụng câu không có thay đổi (điều kiện WHERE), chạy lại nhiều lần không đổi kết quả.
  */
 export async function reconcileSchedules(db: DB, userIds: string[]) {
@@ -57,7 +58,6 @@ export async function reconcileSchedules(db: DB, userIds: string[]) {
   const ids = sql.join(userIds.map((id) => sql`${id}::uuid`), sql`, `);
   await db.execute(sql`
     update ${mistakeEntries} set
-      lapse_count = lapse_count + case when review_stage > 0 or mastered_at is not null then 1 else 0 end,
       review_stage = 0, next_review_at = updated_at, mastered_at = null, correct_streak = 0,
       review_enrolled_at = coalesce(review_enrolled_at, updated_at), synced_wrong_count = wrong_count
     where user_id in (${ids}) and wrong_count <> synced_wrong_count`);
@@ -464,7 +464,7 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
       const stale = row.wrongCount !== row.syncedWrongCount;
       const prev = stateOf(
         stale
-          ? { stage: 0, nextReviewAt: row.updatedAt, masteredAt: null, correctStreak: 0, reviewCount: row.reviewCount, lapseCount: row.lapseCount + (row.reviewStage > 0 || row.masteredAt ? 1 : 0), bestStage: row.bestStage }
+          ? { stage: 0, nextReviewAt: row.updatedAt, masteredAt: null, correctStreak: 0, reviewCount: row.reviewCount, lapseCount: row.lapseCount, bestStage: row.bestStage }
           : { stage: row.reviewStage, nextReviewAt: row.nextReviewAt, masteredAt: row.masteredAt, correctStreak: row.correctStreak, reviewCount: row.reviewCount, lapseCount: row.lapseCount, bestStage: row.bestStage },
       );
       const assisted = row.assistedUntil !== null && row.assistedUntil.getTime() > now.getTime();
@@ -520,8 +520,14 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
     if (!correct) {
       await tx
         .insert(mistakeEntries)
-        .values({ userId, questionId: q.id, lastGiven: givenText, ...newMistakeSchedule(now) })
-        .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { ...mistakeReactivation(now), lastGiven: givenText } });
+        .values({ userId, questionId: q.id, lastGiven: givenText, ...newMistakeSchedule(now, { assisted: true }) })
+        .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { ...mistakeReactivation(now, { assisted: true }), lastGiven: givenText } });
+    } else {
+      // Phản hồi luyện thêm hiện đáp án, lời giải: nếu câu này cũng nằm trong lịch ôn của em thì 12 giờ tới là lượt có hỗ trợ
+      await tx
+        .update(mistakeEntries)
+        .set({ assistedUntil: sql`greatest(coalesce(${mistakeEntries.assistedUntil}, ${new Date(now.getTime() + ASSIST_WINDOW_MS).toISOString()}::timestamptz), ${new Date(now.getTime() + ASSIST_WINDOW_MS).toISOString()}::timestamptz)` })
+        .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, q.id)));
     }
     await recordActivity(tx as unknown as DB, userId, "HSG", "review.practice", { resourceRef: q.id });
     return feedbackFrom(q, ev, { mastered: false, reactivated: false, duplicate: false });

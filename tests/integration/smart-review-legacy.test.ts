@@ -104,7 +104,8 @@ describe("tương thích bản cũ (v0.12.1) và rollback", () => {
     expect(await row(q.id)).toMatchObject({ review_stage: 3 }); // chưa đồng bộ
     await review.reviewSummary(db, studentId); // bản mới đọc → đồng bộ
     const r = await row(q.id);
-    expect(r).toMatchObject({ review_stage: 0, lapse_count: 1, mastered_at: null });
+    // lần sai đã nằm trong wrong_count → không cộng thêm lapse_count (giao diện hiện wrong_count + lapse_count, không đếm hai lần)
+    expect(r).toMatchObject({ review_stage: 0, lapse_count: 0, mastered_at: null });
     expect(r!.synced_wrong_count).toBe(r!.wrong_count);
     expect(await row(untouched.id)).toEqual(beforeOther);
     // chạy lại nhiều lần không đổi kết quả
@@ -174,6 +175,37 @@ describe("lượt có hỗ trợ và Kho câu sai", () => {
       expect(item).toMatchObject({ status: "PAUSED", solution: null });
     } finally {
       await exam.submitAttempt(db, studentId, attemptId, {});
+    }
+  });
+});
+
+describe("luyện thêm không vượt quy tắc hỗ trợ", () => {
+  it("luyện thêm một câu cũng đang nằm trong lịch ôn (thấy lời giải ở phản hồi) → câu đó 12 giờ là lượt có hỗ trợ", async () => {
+    await db.execute(sql`update exam_sets set status = 'PUBLISHED' where code = 'HSG8-01'`);
+    try {
+      const src = qs.find((x) => x.type === "MCQ" && x.part !== "LISTENING" && x.position > 0 && qs.filter((y) => y.type === "MCQ").length > 0)!;
+      // tìm một câu gốc có câu tương tự
+      let pair: { src: Q; target: Q } | null = null;
+      for (const cand of qs.filter((x) => x.type === "MCQ" && x.part !== "LISTENING")) {
+        const r = await review.findSimilar(db, studentId, cand.id).catch(() => null);
+        if (r?.questions.length) {
+          pair = { src: cand, target: qs.find((x) => x.id === r.questions[0].questionId)! };
+          break;
+        }
+      }
+      expect(src).toBeTruthy();
+      expect(pair).not.toBeNull();
+      const { target } = pair!;
+      await db.execute(sql`update mistake_entries set assisted_until = null, review_stage = 0, mastered_at = null, resolved = false, review_enrolled_at = now(), synced_wrong_count = wrong_count where user_id = ${studentId} and question_id = ${target.id}`);
+      const t = new Date();
+      const p = await review.submitAnswer(db, studentId, { questionId: target.id, given: rightOf(target), requestId: randomUUID(), mode: "PRACTICE", sourceQuestionId: pair!.src.id }, t);
+      expect(p).toMatchObject({ mode: "PRACTICE", correct: true });
+      const r = await row(target.id);
+      expect(new Date(r!.assisted_until as string).getTime()).toBeGreaterThan(t.getTime());
+      await db.execute(sql`update exam_sets set status = 'IN_REVIEW' where code = 'HSG8-01'`);
+      expect(await answer(target, rightOf(target), new Date(t.getTime() + 60_000))).toMatchObject({ assisted: true, advanced: false });
+    } finally {
+      await db.execute(sql`update exam_sets set status = 'IN_REVIEW' where code = 'HSG8-01'`);
     }
   });
 });

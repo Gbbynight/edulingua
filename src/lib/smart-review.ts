@@ -15,7 +15,8 @@
  *  - Trả lời sai (đến hạn hay chưa, kể cả câu đã ghi nhớ) → về mốc 0, ôn lại ngay, bỏ trạng thái ghi nhớ.
  *    Lịch sử từng lượt vẫn giữ nguyên (bảng review_events), bestStage không giảm.
  *  - Hạn ôn tính theo NGÀY LỊCH giờ Việt Nam (Asia/Ho_Chi_Minh, UTC+7, không đổi giờ mùa hè):
- *    "sau N ngày" = 00:00 (giờ VN) của ngày (hôm nay theo giờ VN + N). Ôn lúc 23:50 tối thì sáng hôm sau đã đến hạn.
+ *    "sau N ngày" = 00:00 (giờ VN) của ngày (hôm nay theo giờ VN + N) – áp dụng cho mốc 3, 7, 14, 30 ngày.
+ *    Riêng mốc 1 ngày: muộn hơn giữa 00:00 hôm sau và 20 giờ sau lần đúng (đúng 23:50 → 19:50 hôm sau mới đến hạn).
  */
 export const REVIEW_INTERVAL_DAYS = [0, 1, 3, 7, 14, 30] as const; // theo mốc 0..5
 export const MASTERED_STAGE = 6;

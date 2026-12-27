@@ -29,8 +29,8 @@ Bản đang chạy: 0.13.0
 ✔ /student/review → 200
 ✔ /student/hsg/mistakes → 200
 Số liệu sau khi kích hoạt lại: {"toReview":38,"new":38,"learning":2,"total":40}
-✔ câu f4c2e195…: bản cũ ghi sai khi rollback → mốc 1 → 0, quên +1, đồng bộ số lần sai 3
-✔ câu 0a12876d…: bản cũ ghi sai khi rollback → mốc 1 → 0, quên +1, đồng bộ số lần sai 3
-✔ câu bbdd4599…: bản cũ ghi sai khi rollback → mốc 1 → 0, quên +1, đồng bộ số lần sai 3
+✔ câu d9d6ae09…: bản cũ ghi sai khi rollback → mốc 1 → 0, số lần sai 2 → 3 (đã đồng bộ, không đếm hai lần)
+✔ câu 94bbde19…: bản cũ ghi sai khi rollback → mốc 1 → 0, số lần sai 2 → 3 (đã đồng bộ, không đếm hai lần)
+✔ câu ae2e9846…: bản cũ ghi sai khi rollback → mốc 1 → 0, số lần sai 2 → 3 (đã đồng bộ, không đếm hai lần)
 ✔ 13 câu không bị bản cũ ghi: tiến độ giữ nguyên
 ✔ không còn dòng chưa đồng bộ

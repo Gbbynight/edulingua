@@ -21,6 +21,10 @@ const fail = (m) => {
   process.exitCode = 1;
 };
 const ok = (m) => console.log("✔ " + m);
+const check = (cond, okMsg, failMsg) => {
+  if (cond) ok(okMsg);
+  else fail(failMsg);
+};
 
 async function req(path, { method = "GET", json } = {}) {
   const res = await fetch(BASE + path, {
@@ -41,7 +45,7 @@ async function login(email) {
 async function pages(list) {
   for (const p of list) {
     const r = await req(p);
-    r.status === 200 ? ok(`${p} → 200`) : fail(`${p} → ${r.status}`);
+    check(r.status === 200, `${p} → 200`, `${p} → ${r.status}`);
   }
 }
 async function submitBlank(code) {
@@ -49,7 +53,7 @@ async function submitBlank(code) {
   if (!s.ok) return fail(`bắt đầu bài ${code} → ${s.status}`);
   const { attemptId } = await s.json();
   const r = await req(`/api/v1/attempts/${attemptId}/submit`, { method: "POST", json: { answers: {} } });
-  r.ok ? ok(`nộp bài ${code} (bỏ trống) → ${r.status}`) : fail(`nộp bài → ${r.status}`);
+  check(r.ok, `nộp bài ${code} (bỏ trống) → ${r.status}`, `nộp bài → ${r.status}`);
 }
 const minhanh = async () => (await q(`select id from users where email = 'hs.minhanh@edulingua.local'`))[0].id;
 const snap = async (uid) =>
@@ -81,7 +85,8 @@ if (phase === "old1" || phase === "old2") {
   for (const d of due) {
     const r = await req("/api/v1/review/answer", { method: "POST", json: { questionId: d.question_id, given: d.answer.correctIndex, requestId: crypto.randomUUID(), mode: "REVIEW" } });
     const { feedback } = await r.json();
-    feedback?.advanced ? advanced.push(d.question_id) : fail(`ôn câu ${d.question_id} không lên mốc: ${JSON.stringify(feedback ?? (await r.text()))}`);
+    if (feedback?.advanced) advanced.push(d.question_id);
+    else fail(`ôn câu ${d.question_id} không lên mốc: ${JSON.stringify(feedback ?? null)}`);
   }
   ok(`ôn đúng ${advanced.length} câu → mốc 1`);
   writeFileSync(STATE, JSON.stringify({ advanced, snap: await snap(uid) }));
@@ -97,16 +102,14 @@ if (phase === "old1" || phase === "old2") {
   const now = await snap(uid);
   for (const id of advanced) {
     const a = prev[id], b = now[id];
-    b.review_stage === 0 && b.lapse_count === a.lapse_count + 1 && b.synced_wrong_count === b.wrong_count && b.wrong_count === a.wrong_count + 1
-      ? ok(`câu ${id.slice(0, 8)}…: bản cũ ghi sai khi rollback → mốc ${a.review_stage} → 0, quên +1, đồng bộ số lần sai ${b.wrong_count}`)
-      : fail(`câu ${id.slice(0, 8)}… sai: trước ${JSON.stringify(a)} sau ${JSON.stringify(b)}`);
+    check(b.review_stage === 0 && b.lapse_count === a.lapse_count && b.synced_wrong_count === b.wrong_count && b.wrong_count === a.wrong_count + 1, `câu ${id.slice(0, 8)}…: bản cũ ghi sai khi rollback → mốc ${a.review_stage} → 0, số lần sai ${a.wrong_count} → ${b.wrong_count} (đã đồng bộ, không đếm hai lần)`, `câu ${id.slice(0, 8)}… sai: trước ${JSON.stringify(a)} sau ${JSON.stringify(b)}`);
   }
   // Câu không bị bản cũ đụng tới (bộ đề khác) giữ nguyên tiến độ
   const untouched = Object.keys(prev).filter((id) => prev[id].wrong_count === now[id]?.wrong_count && !advanced.includes(id));
   const changed = untouched.filter((id) => JSON.stringify(prev[id]) !== JSON.stringify(now[id]));
-  changed.length === 0 ? ok(`${untouched.length} câu không bị bản cũ ghi: tiến độ giữ nguyên`) : fail(`câu bị đổi ngoài ý muốn: ${changed.join(", ")}`);
+  check(changed.length === 0, `${untouched.length} câu không bị bản cũ ghi: tiến độ giữ nguyên`, `câu bị đổi ngoài ý muốn: ${changed.join(", ")}`);
   const unsynced = await q(`select count(*)::int n from mistake_entries where user_id = $1 and wrong_count <> synced_wrong_count`, [uid]);
-  unsynced[0].n === 0 ? ok("không còn dòng chưa đồng bộ") : fail(`${unsynced[0].n} dòng chưa đồng bộ`);
+  check(unsynced[0].n === 0, "không còn dòng chưa đồng bộ", `${unsynced[0].n} dòng chưa đồng bộ`);
 } else {
   throw new Error("phase: old1 | new1 | old2 | new2");
 }
