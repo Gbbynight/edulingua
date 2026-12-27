@@ -14,6 +14,8 @@ describe("nhãn kiến thức: nhãn giáo viên → siêu dữ liệu → chưa
     expect(t).toEqual({ group: "GRAMMAR", topic: "GRAMMAR.UNSPECIFIED", source: "METADATA" });
     expect(tagLabel(t)).toBe("Ngữ pháp");
     expect(tagOf({ skill: "Pronunciation", section: "Ngữ âm", type: "MCQ" }).topic).toBe("PRONUNCIATION.UNSPECIFIED");
+    // Mục "Ngữ âm" chứa câu trọng âm → theo kỹ năng, không gán nhầm Phát âm
+    expect(tagOf({ skill: "Stress", section: "Ngữ âm", type: "MCQ" }).group).toBe("STRESS");
   });
   it("không có căn cứ → Chưa phân loại", () => {
     const t = tagOf({ skill: "Mixed", section: "Phần A", type: "MCQ" });

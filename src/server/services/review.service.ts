@@ -129,7 +129,7 @@ export async function reviewSummary(db: DB, userId: string, now = new Date()): P
   const q1 = db
     .select({
       newCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} = 0)::int`,
-      dueCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} > 0 and ${mistakeEntries.nextReviewAt} <= ${now})::int`,
+      dueCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} > 0 and (${mistakeEntries.nextReviewAt} is null or ${mistakeEntries.nextReviewAt} <= ${now}))::int`,
       overdueCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} > 0 and ${mistakeEntries.nextReviewAt} < ${todayStart})::int`,
       learningCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} > 0 and ${mistakeEntries.nextReviewAt} > ${now})::int`,
       masteredCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is not null)::int`,
@@ -207,7 +207,12 @@ export async function listReviewItems(db: DB, userId: string, opts: { tab: Revie
     groups: [...new Set(withTag.map((x) => x.tag.group))],
     topics: [...new Map(withTag.filter((x) => isSpecificTopic(x.tag.topic)).map((x) => [x.tag.topic, tagLabel(x.tag)])).entries()],
   };
-  return { items, total: filtered.length, page, pages, facets };
+  // Số câu mỗi tab THEO BỘ LỌC đang chọn (khớp danh sách bên dưới)
+  const inFilter = withTag.filter((x) => matches(x.r, x.tag, opts.filters));
+  const tabCounts = Object.fromEntries(
+    (Object.keys(TAB_BUCKETS) as ReviewTab[]).map((t) => [t, inFilter.filter((x) => !TAB_BUCKETS[t] || TAB_BUCKETS[t]!.includes(x.bucket)).length]),
+  ) as Record<ReviewTab, number>;
+  return { items, total: filtered.length, page, pages, facets, tabCounts };
 }
 
 /** Dữ liệu câu hỏi gửi xuống trình duyệt KHÔNG có đáp án, lời giải. */
@@ -406,7 +411,11 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
         .limit(1);
       if (!row) throw new ApiError(404, "NOT_IN_REVIEW", "Câu này không có trong kho ôn tập của em.");
       const [dup] = await tx.select().from(reviewEvents).where(and(eq(reviewEvents.userId, userId), eq(reviewEvents.requestId, input.requestId))).limit(1);
-      if (dup) return feedbackFrom(q, dup, { mastered: row.masteredAt !== null, reactivated: false, duplicate: true });
+      if (dup) {
+        // Mã yêu cầu đã dùng cho câu/chế độ khác → từ chối, KHÔNG trả đáp án (chống dò đáp án bằng mã cũ)
+        if (dup.questionId !== q.id || dup.mode !== "REVIEW") throw requestReused();
+        return feedbackFrom(q, dup, { mastered: row.masteredAt !== null, reactivated: false, duplicate: true });
+      }
       const prev = stateOf({ stage: row.reviewStage, nextReviewAt: row.nextReviewAt, masteredAt: row.masteredAt, correctStreak: row.correctStreak, reviewCount: row.reviewCount, lapseCount: row.lapseCount, bestStage: row.bestStage });
       const out = applyReview(prev, correct, now);
       await tx
@@ -425,7 +434,10 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
       const [ev] = await tx
         .insert(reviewEvents)
         .values({ userId, questionId: q.id, requestId: input.requestId, mode: "REVIEW", given: givenText, correct, stageBefore: prev.stage, stageAfter: out.state.stage, advanced: out.advanced, early: out.early, nextReviewAt: out.state.nextReviewAt, createdAt: now })
+        .onConflictDoNothing({ target: [reviewEvents.userId, reviewEvents.requestId] })
         .returning();
+      // Cùng mã yêu cầu gửi đồng thời cho một câu khác (khóa dòng khác) → hủy cả giao dịch, không đổi lịch
+      if (!ev) throw requestReused();
       // Hoạt động học thật (chuỗi ngày học, nhiệm vụ "Ôn câu sai" hôm nay) – chỉ ghi khi lượt ôn được tính
       await recordActivity(tx as unknown as DB, userId, "HSG", "review.answer", { resourceRef: q.id });
       return feedbackFrom(q, ev, { mastered: out.state.masteredAt !== null, reactivated: out.reactivated, duplicate: false });
@@ -437,6 +449,8 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
   const [src] = await db.select({ q: mistakeEntries.questionId }).from(mistakeEntries).where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, input.sourceQuestionId))).limit(1);
   if (!src) throw new ApiError(404, "NOT_IN_REVIEW", "Câu gốc không có trong kho ôn tập của em.");
   if (q.setStatus !== PRACTICE_SET_STATUS || q.groupPart === "LISTENING" || q.id === input.sourceQuestionId) throw new ApiError(403, "NOT_PRACTICABLE", "Câu này chưa được phép luyện tự do.");
+  // Câu luyện phải đúng là một "câu tương tự" của câu gốc (cùng điều kiện như findSimilar), không chấm câu bất kỳ
+  if (!(await similarCandidates(db, userId, input.sourceQuestionId, q.id)).length) throw new ApiError(403, "NOT_PRACTICABLE", "Câu này không phải câu luyện thêm của câu gốc.");
   return db.transaction(async (tx) => {
     const [ev] = await tx
       .insert(reviewEvents)
@@ -445,6 +459,7 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
       .returning();
     if (!ev) {
       const [dup] = await tx.select().from(reviewEvents).where(and(eq(reviewEvents.userId, userId), eq(reviewEvents.requestId, input.requestId))).limit(1);
+      if (!dup || dup.questionId !== q.id || dup.mode !== "PRACTICE") throw requestReused();
       return feedbackFrom(q, dup, { mastered: false, reactivated: false, duplicate: true });
     }
     // Làm sai câu luyện thêm → câu đó vào kho ôn tập (mốc 0). Điểm thi không bị ảnh hưởng.
@@ -477,25 +492,28 @@ export async function reviewListenText(db: DB, userId: string, questionId: strin
   return { audioUrl: g.audioUrl, ttsText: g.audioUrl ? null : g.transcript };
 }
 
+const requestReused = () => new ApiError(409, "REQUEST_ID_REUSED", "Lượt gửi không hợp lệ. Em bấm “Kiểm tra” lại nhé.");
+
 /**
- * Câu tương tự (1–5 câu) cho câu gốc trong kho của học sinh. Chỉ từ ngân hàng đề hiện có, KHÔNG sinh câu mới:
- *  - bộ đề ĐÃ XUẤT BẢN, cùng khối lớp với câu gốc, học sinh không đang làm dở bộ đề đó;
- *  - không phải câu tự luận, không phải bài nghe (cần giới hạn số lần nghe của đề), khác câu gốc;
- *  - cùng chủ điểm kiến thức (nếu câu gốc đã rõ chủ điểm), hoặc cùng nhóm + cùng tên mục do giáo viên đặt;
- *  - ưu tiên cùng dạng câu (trắc nghiệm / điền), cùng mức độ bộ đề, câu chưa nằm trong kho của học sinh.
+ * Ứng viên "câu tương tự" của câu gốc trong kho học sinh. Chỉ từ ngân hàng đề hiện có, KHÔNG sinh câu mới. Điều kiện bắt buộc:
+ *  - câu gốc: trong kho của chính học sinh, không phải tự luận, bộ đề chưa lưu trữ, đã phân loại;
+ *  - bộ đề ĐÃ XUẤT BẢN, cùng khối lớp, học sinh ĐÃ NỘP bài bộ đề đó (không lộ đáp án đề em chưa làm) và không đang làm dở;
+ *  - không phải tự luận, không phải bài nghe, khác câu gốc;
+ *  - cùng dạng câu (trắc nghiệm / điền) và cùng mức độ bộ đề;
+ *  - cùng chủ điểm (nếu câu gốc rõ chủ điểm), hoặc cùng nhóm + cùng tên mục.
+ * onlyId: kiểm tra một câu cụ thể (dùng khi chấm lượt luyện thêm).
  */
-export async function findSimilar(db: DB, userId: string, sourceQuestionId: string, limit = 5) {
-  if (!UUID.test(sourceQuestionId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu hỏi.");
+async function similarCandidates(db: DB, userId: string, sourceQuestionId: string, onlyId?: string) {
   const [src] = await db
-    .select({ id: examQuestions.id, type: examQuestions.type, skill: examQuestions.skill, section: examQuestions.section, knowledgeGroup: examQuestions.knowledgeGroup, knowledgeTopic: examQuestions.knowledgeTopic, grade: examSets.grade, difficulty: examSets.difficulty })
+    .select({ id: examQuestions.id, type: examQuestions.type, skill: examQuestions.skill, section: examQuestions.section, knowledgeGroup: examQuestions.knowledgeGroup, knowledgeTopic: examQuestions.knowledgeTopic, grade: examSets.grade, difficulty: examSets.difficulty, status: examSets.status })
     .from(mistakeEntries)
     .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
     .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
     .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, sourceQuestionId)))
     .limit(1);
-  if (!src) throw new ApiError(404, "NOT_IN_REVIEW", "Câu này không có trong kho ôn tập của em.");
+  if (!src || src.type === "ESSAY" || src.status === "ARCHIVED") throw new ApiError(404, "NOT_IN_REVIEW", "Câu này không có trong kho ôn tập của em.");
   const srcTag = tagOf(src);
-  if (srcTag.group === "OTHER") return { questions: [], reason: "UNCLASSIFIED" as const };
+  if (srcTag.group === "OTHER") return Object.assign([] as { id: string; type: string; skill: string; section: string; knowledgeGroup: string | null; knowledgeTopic: string | null; inMyReview: boolean }[], { unclassified: true });
   const candidates = await db
     .select({
       id: examQuestions.id,
@@ -504,9 +522,6 @@ export async function findSimilar(db: DB, userId: string, sourceQuestionId: stri
       section: examQuestions.section,
       knowledgeGroup: examQuestions.knowledgeGroup,
       knowledgeTopic: examQuestions.knowledgeTopic,
-      difficulty: examSets.difficulty,
-      code: examSets.code,
-      position: examQuestions.position,
       inMyReview: sql<boolean>`exists (select 1 from ${mistakeEntries} m where m.question_id = ${examQuestions.id} and m.user_id = ${userId})`,
     })
     .from(examQuestions)
@@ -516,24 +531,31 @@ export async function findSimilar(db: DB, userId: string, sourceQuestionId: stri
       and(
         eq(examSets.status, PRACTICE_SET_STATUS),
         eq(examSets.grade, src.grade),
-        ne(examQuestions.type, "ESSAY"),
+        src.difficulty === null ? sql`${examSets.difficulty} is null` : eq(examSets.difficulty, src.difficulty),
+        eq(examQuestions.type, src.type),
         ne(examQuestions.id, src.id),
+        onlyId ? eq(examQuestions.id, onlyId) : undefined,
         sql`(${examQuestionGroups.part} is null or ${examQuestionGroups.part} <> 'LISTENING')`,
+        sql`exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'SUBMITTED')`,
         sql`not exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
       ),
     )
     .orderBy(asc(examSets.code), asc(examQuestions.position));
   const srcSection = normalizeSection(src.section);
-  const picked = candidates
-    .filter((c) => {
-      const t = tagOf(c);
-      return isSpecificTopic(srcTag.topic) ? t.topic === srcTag.topic : t.group === srcTag.group && normalizeSection(c.section) === srcSection;
-    })
-    .map((c) => ({ c, score: (c.type === src.type ? 0 : 4) + (c.difficulty === src.difficulty ? 0 : 2) + (c.inMyReview ? 1 : 0) }))
-    .sort((a, b) => a.score - b.score)
-    .slice(0, Math.min(Math.max(limit, 1), 5));
-  const payloads = await loadPayloads(db, picked.map((p) => p.c.id));
-  return { questions: picked.map((p) => ({ ...payloads.get(p.c.id)!, stage: null })), reason: picked.length ? null : ("NONE" as const) };
+  return candidates.filter((c) => {
+    const t = tagOf(c);
+    return isSpecificTopic(srcTag.topic) ? t.topic === srcTag.topic : t.group === srcTag.group && normalizeSection(c.section) === srcSection;
+  });
+}
+
+/** Câu tương tự (1–5 câu). Ưu tiên câu chưa có trong kho của học sinh. Không có thì báo rõ lý do. */
+export async function findSimilar(db: DB, userId: string, sourceQuestionId: string, limit = 5) {
+  if (!UUID.test(sourceQuestionId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu hỏi.");
+  const found = await similarCandidates(db, userId, sourceQuestionId);
+  if ("unclassified" in found) return { questions: [], reason: "UNCLASSIFIED" as const };
+  const picked = [...found].sort((a, b) => Number(a.inMyReview) - Number(b.inMyReview)).slice(0, Math.min(Math.max(limit, 1), 5));
+  const payloads = await loadPayloads(db, picked.map((p) => p.id));
+  return { questions: picked.map((p) => ({ ...payloads.get(p.id)!, stage: null })), reason: picked.length ? null : ("NONE" as const) };
 }
 
 type AnswerRow = { questionId: string; skill: string; section: string; type: string; knowledgeGroup: string | null; knowledgeTopic: string | null; correct: boolean; at: Date };
@@ -706,12 +728,14 @@ export async function classMistakeAnalysis(db: DB, memberIds: string[], f: Class
     await db.execute(sql`
       select u.id as "userId", u.full_name as "fullName",
         count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED')::int as total,
-        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is null and (m.review_stage = 0 or m.next_review_at <= ${now}))::int as "toReview",
+        count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is null and (m.review_stage = 0 or m.next_review_at is null or m.next_review_at <= ${now}))::int as "toReview",
         count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is null and m.review_stage > 0 and m.next_review_at < ${todayStart})::int as overdue,
         count(m.question_id) filter (where q.type <> 'ESSAY' and s.status <> 'ARCHIVED' and m.mastered_at is not null)::int as mastered,
         (select count(*)::int from ${reviewEvents} e where e.user_id = u.id and e.created_at >= ${new Date(now.getTime() - 7 * 86_400_000)}) as "reviews7d"
       from ${users} u
       left join ${mistakeEntries} m on m.user_id = u.id
+        and not exists (select 1 from ${examQuestions} q2 join ${examAttempts} a on a.exam_set_id = q2.exam_set_id
+                        where q2.id = m.question_id and a.user_id = u.id and a.status = 'IN_PROGRESS')
       left join ${examQuestions} q on q.id = m.question_id
       left join ${examSets} s on s.id = q.exam_set_id
       where u.id in (${ids})

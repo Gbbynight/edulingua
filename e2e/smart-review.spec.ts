@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import { ACCOUNTS, login } from "./helpers";
 import { q } from "./db";
-import { ensureStudent, ensureMistakes, uid, eventsOf } from "./review-helpers";
+import { ensureStudent, ensureMistakes, uid, eventsOf, REVIEW_CLASS_CODE } from "./review-helpers";
 
 /**
  * v0.13 Smart Review – luồng thật trên trình duyệt với tài khoản kiểm thử riêng (dữ liệu giả lập *@edulingua.local):
@@ -137,7 +137,7 @@ test("giáo viên: gắn nhãn kiến thức (chỉ siêu dữ liệu) và xem p
   expect((await saved).status()).toBe(200);
   await expect(row.getByTestId("label-effective")).toContainText("Các thì");
 
-  const [cls] = await q<{ id: string }>(`select id from classes where join_code = 'HSG8A1EL'`);
+  const [cls] = await q<{ id: string }>(`select id from classes where join_code = $1`, [REVIEW_CLASS_CODE]);
   await page.goto(`/teacher/classes/${cls.id}`);
   await page.getByTestId("mistake-analysis-link").click();
   await expect(page).toHaveURL(/\/mistakes$/);

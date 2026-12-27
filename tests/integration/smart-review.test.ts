@@ -231,6 +231,20 @@ describe("bộ đề ngừng xuất bản, câu tương tự", () => {
       expect(await row(studentId, target.id)).toMatchObject({ review_stage: 0, wrong_count: 1 });
       const a = await db.execute(sql`select score, results from exam_attempts where user_id = ${studentId} and status = 'SUBMITTED' order by submitted_at limit 1`);
       expect(a.rows[0]).toEqual(attemptScore);
+      // câu đã xuất bản nhưng KHÔNG phải câu tương tự của câu gốc → không chấm, không trả đáp án
+      const unrelated = qs.find((x) => x.section === "Đọc hiểu" && x.type === "MCQ")!;
+      await expect(review.submitAnswer(db, studentId, { questionId: unrelated.id, given: 0, requestId: randomUUID(), mode: "PRACTICE", sourceQuestionId: src.id })).rejects.toMatchObject({ status: 403 });
+      // dùng lại mã yêu cầu của câu khác để dò đáp án → 409, không có phản hồi, không ghi gì
+      const usedId = randomUUID();
+      await review.submitAnswer(db, studentId, { questionId: target.id, given: wrongOf(target), requestId: usedId, mode: "PRACTICE", sourceQuestionId: src.id });
+      const second = r.questions[1] ? qs.find((x) => x.id === r.questions[1].questionId)! : null;
+      if (second) await expect(review.submitAnswer(db, studentId, { questionId: second.id, given: 0, requestId: usedId, mode: "PRACTICE", sourceQuestionId: src.id })).rejects.toMatchObject({ status: 409, code: "REQUEST_ID_REUSED" });
+      const nEv = await db.execute(sql`select count(*)::int n from review_events where user_id = ${studentId} and request_id = ${usedId}`);
+      expect((nEv.rows[0] as { n: number }).n).toBe(1);
+      // học sinh chưa nộp bài bộ đề này → không được gợi ý câu của đề đó (không lộ đáp án đề chưa làm)
+      await db.execute(sql`insert into mistake_entries (user_id, question_id, last_given, wrong_count) values (${otherId}, ${src.id}, '0', 1) on conflict do nothing`);
+      expect(await review.findSimilar(db, otherId, src.id)).toEqual({ questions: [], reason: "NONE" });
+      await db.execute(sql`delete from mistake_entries where user_id = ${otherId}`);
       // câu bài nghe không được luyện tự do
       const listening = qs.find((x) => x.part === "LISTENING")!;
       await expect(review.submitAnswer(db, studentId, { questionId: listening.id, given: 0, requestId: randomUUID(), mode: "PRACTICE", sourceQuestionId: src.id })).rejects.toMatchObject({ status: 403 });
@@ -342,5 +356,17 @@ describe("giáo viên: nhãn kiến thức, phân tích lỗi sai lớp", () => 
     // Lớp của giáo viên khác: không truy cập được
     await expect(cls.getTeacherClass(db, await idOf("gv.lananh@edulingua.local"), "00000000-0000-4000-8000-000000000000")).rejects.toMatchObject({ status: 404 });
     expect(await review.classMistakeAnalysis(db, [], { days: 30 })).toMatchObject({ topics: [], students: [] });
+  });
+});
+
+describe("chống dò đáp án bằng mã yêu cầu cũ", () => {
+  it("mã yêu cầu đã dùng cho câu A gửi kèm câu B → 409, không trả đáp án, lịch câu B không đổi", async () => {
+    const items = (await review.listReviewItems(db, studentId, { tab: "all", filters: {}, page: 1 })).items.filter((i) => i.bucket !== "MASTERED");
+    const [a, b] = [qs.find((x) => x.id === items[0].questionId)!, qs.find((x) => x.id === items[1].questionId)!];
+    const rid = randomUUID();
+    await review.submitAnswer(db, studentId, { questionId: a.id, given: wrongOf(a), requestId: rid, mode: "REVIEW" });
+    const before = await row(studentId, b.id);
+    await expect(review.submitAnswer(db, studentId, { questionId: b.id, given: wrongOf(b), requestId: rid, mode: "REVIEW" })).rejects.toMatchObject({ status: 409, code: "REQUEST_ID_REUSED" });
+    expect(await row(studentId, b.id)).toEqual(before);
   });
 });

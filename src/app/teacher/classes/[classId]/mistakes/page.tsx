@@ -38,7 +38,6 @@ export default async function ClassMistakes({ params, searchParams }: { params: 
     grade: [6, 7, 8, 9].includes(Number(one(sp.grade))) ? Number(one(sp.grade)) : undefined,
   };
   const a = await classMistakeAnalysis(db, members.map((m) => m.id), f);
-  const setOptions = [...new Set(a.questions.map((q) => q.setCode))];
   return (
     <div className="flex flex-col gap-6">
       <BackLink href={`/teacher/classes/${classId}`} label={cls.name} />
@@ -55,8 +54,7 @@ export default async function ClassMistakes({ params, searchParams }: { params: 
         <Sel name="group" label="Chủ điểm (nhóm)" value={one(sp.group) ?? ""} options={[["", "Mọi nhóm"], ...KNOWLEDGE_GROUP_ORDER.map((g) => [g, KNOWLEDGE_GROUPS[g]] as [string, string])]} />
         <label className="flex flex-col gap-1 text-sm font-semibold">
           Bộ đề
-          <input name="set" defaultValue={f.set ?? ""} placeholder="VD: HSG8-01" className="field min-h-11 w-36 py-2" list="sets" />
-          <datalist id="sets">{setOptions.map((c) => <option key={c} value={c} />)}</datalist>
+          <input name="set" defaultValue={f.set ?? ""} placeholder="VD: HSG8-01" className="field min-h-11 w-36 py-2" />
         </label>
         <button type="submit" className="btn-primary">Xem</button>
       </form>
@@ -81,7 +79,7 @@ export default async function ClassMistakes({ params, searchParams }: { params: 
               <tbody>
                 {a.topics.map((t) => (
                   <tr key={t.key} className="border-t border-ke">
-                    <th scope="row" className="p-3 text-left font-semibold">{f.group ? t.label : <Link href={`?days=${daysRaw ?? "30"}&group=${t.group}`} className="hover:underline">{t.label}</Link>}</th>
+                    <th scope="row" className="p-3 text-left font-semibold">{f.group ? t.label : <Link href={`?${new URLSearchParams({ days: daysRaw ?? "30", group: t.group, ...(f.grade ? { grade: String(f.grade) } : {}), ...(f.set ? { set: f.set } : {}) })}`} className="hover:underline">{t.label}</Link>}</th>
                     <td className="p-3 text-right tabular">{t.answered}</td><td className="p-3 text-right tabular">{t.wrong}</td>
                     <td className="p-3 text-right font-bold tabular">{t.wrongRate}%</td><td className="p-3 text-right tabular">{t.studentsNeedWork}</td><td className="p-3 text-right tabular">{t.studentsInsufficient}</td>
                   </tr>

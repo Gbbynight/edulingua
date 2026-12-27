@@ -50,7 +50,7 @@ export default async function ReviewHub({ searchParams }: { searchParams: Promis
     }
     return `/student/review?${p.toString()}`;
   };
-  const tabCount: Record<ReviewTab, number> = { today: s.toReview, new: s.newCount, learning: s.learningCount, mastered: s.masteredCount, all: s.total };
+  const tabCount = list.tabCounts;
   const filtered = Object.keys(filters).length > 0;
 
   return (
@@ -94,7 +94,7 @@ export default async function ReviewHub({ searchParams }: { searchParams: Promis
                     {n === 5 ? "Ôn nhanh 5 câu" : `Ôn ${n} câu`}
                   </Link>
                 ))}
-                <Link href={`/student/review/session?n=all${filterQs ? `&${filterQs}` : ""}`} className="btn-ghost" data-testid="review-start-all">Ôn tất cả câu đến hạn</Link>
+                <Link href={`/student/review/session?n=all${filterQs ? `&${filterQs}` : ""}`} className="btn-ghost" data-testid="review-start-all">Ôn tất cả câu cần ôn</Link>
               </div>
             </>
           )}

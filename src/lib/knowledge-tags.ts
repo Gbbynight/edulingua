@@ -98,7 +98,7 @@ const SECTION_TOPIC: Record<string, string> = {
   "điền từ": "READING.CLOZE",
   "viết lại câu": "TRANSFORMATION.UNSPECIFIED",
   "nghe": "LISTENING.UNSPECIFIED",
-  "ngữ âm": "PRONUNCIATION.UNSPECIFIED",
+  // "Ngữ âm" không khớp cố định: mục này có thể gồm cả phát âm và trọng âm → để kỹ năng của câu quyết định
   "phát âm": "PRONUNCIATION.UNSPECIFIED",
   "trọng âm": "STRESS.UNSPECIFIED",
   "giao tiếp": "COMMUNICATION.UNSPECIFIED",
