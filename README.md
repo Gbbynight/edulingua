@@ -2,7 +2,7 @@
 
 > Khám phá – Luyện tập – Tiến bộ – Chinh phục.
 
-Website học tiếng Anh cho học sinh lớp 6–9, giáo viên và quản trị viên. Phiên bản hiện tại: **0.12.1** (tối ưu tốc độ và trải nghiệm điện thoại – xem [CHANGELOG.md](CHANGELOG.md)). Xem tiến độ chi tiết ở [PROGRESS.md](PROGRESS.md).
+Website học tiếng Anh cho học sinh lớp 6–9, giáo viên và quản trị viên. Phiên bản hiện tại: **0.13.0** (Smart Review – ôn tập thông minh, khắc phục lỗi sai cá nhân hóa – xem [CHANGELOG.md](CHANGELOG.md)). Xem tiến độ chi tiết ở [PROGRESS.md](PROGRESS.md).
 
 ## Công nghệ
 Next.js 16 (App Router) + React 19 + TypeScript • Tailwind CSS v4 • PostgreSQL 16 + Drizzle ORM • Argon2id • Vitest • Playwright. Chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
@@ -63,6 +63,11 @@ Mật khẩu mặc định: `EduLingua@2026` (đổi bằng biến `SEED_DEMO_PA
   Khi chưa điền, học sinh vẫn ghi âm, nghe lại và so với giọng mẫu; hệ thống báo “chưa cấu hình” và **không tạo điểm**. Cấu hình xong, bấm “Chấm lại” trên bản ghi cũ để chấm.
   Kiểm tra khóa thật trước khi dùng: `npm run azure:check -- mau.wav "The water was too low." en-US` (file WAV 16 kHz mono ghi giọng người đọc đúng câu).
 - **Bài tập truyện**: mỗi truyện có 5 câu đọc hiểu, 4 câu từ vựng (chấm tự động) và phần kể lại (viết và/hoặc ghi âm – giáo viên nhận xét, đánh giá 1–5 sao). Giáo viên xem ở *Lớp → Kết quả đọc truyện*: tiến độ, nghe bản ghi đọc/kể lại của học sinh lớp mình (mỗi lần nghe đều ghi nhật ký).
+
+## Smart Review – ôn tập thông minh (v0.13)
+- Học sinh: thẻ "Ôn tập thông minh" ở Hôm nay; trang `/student/review` (lịch ôn 1–3–7–14–30 ngày, tab, bộ lọc, "Kiến thức em cần củng cố", luyện thêm câu tương tự từ bộ đề đã xuất bản). Kho câu sai cũ giữ nguyên.
+- Giáo viên: *Đề HSG → Nhãn kiến thức* để gắn nhóm, chủ điểm cho câu hỏi; *Lớp → Phân tích lỗi sai* cho lớp mình.
+- Thuật toán và ngưỡng: `docs/V0.13-ALGORITHM.md`. Triển khai CSDL (chạy migration trước khi merge): `docs/V0.13-DATABASE-MIGRATION.md`.
 
 ## Từ điển & quản lý từ vựng
 - Học sinh: `/student/dictionary` – lọc CEFR/từ loại, tra Anh–Việt/Việt–Anh, gợi ý khi gõ, “Chạm để Nói” ở từng từ (cả trong Sổ tay và khi chạm từ trong truyện).

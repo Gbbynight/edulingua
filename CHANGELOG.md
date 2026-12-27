@@ -1,5 +1,23 @@
 # CHANGELOG
 
+## [0.13.0] – 27/12/2026 – Smart Review: ôn tập thông minh, khắc phục lỗi sai cá nhân hóa
+Xem `docs/V0.13-SMART-REVIEW.md`, `docs/V0.13-ALGORITHM.md`, `docs/V0.13-DATABASE-MIGRATION.md`, `docs/V0.13-TEST-REPORT.md`.
+
+**Học sinh**
+- Câu làm sai (bài thi, kiểm tra đầu vào, Kho câu sai cũ) được ôn lại theo lịch: ngay → 1 → 3 → 7 → 14 → 30 ngày. Đúng lần thứ 6 khi đến hạn thì "đã ghi nhớ". Sai thì ôn lại từ đầu, lịch sử vẫn giữ. Ôn sớm hay làm lại trong cùng buổi không nhảy mốc.
+- Hôm nay có thẻ "Ôn tập thông minh": Đến hạn, Quá hạn, Mới làm sai, Đã ghi nhớ, thời gian dự kiến, nút "Bắt đầu ôn tập".
+- Trang Smart Review: phiên 5/10/20/tất cả; tab và bộ lọc; bảng "Kiến thức em cần củng cố" có ngưỡng tính rõ ràng.
+- Phiên ôn mỗi màn hình một câu. Đáp án, giải thích chỉ hiện sau khi nộp. Có lần ôn tiếp theo theo giờ Việt Nam. Luyện thêm câu tương tự lấy từ bộ đề đã xuất bản, không tạo câu mới, không dùng AI.
+- Mất mạng khi nộp: câu trả lời không bị ghi, bấm lại chỉ tính một lần.
+
+**Giáo viên**
+- Gắn nhãn kiến thức (nhóm, chủ điểm) cho câu hỏi. Chỉ đổi nhãn, không sửa đề. Có nhật ký.
+- Trang "Phân tích lỗi sai" của lớp mình: nhóm hay sai, câu sai nhiều, tiến độ ôn từng học sinh (theo tên, không xếp hạng), gợi ý ôn cho cả lớp.
+
+**CSDL** (migration 0016, chỉ bổ sung): cột lịch ôn trên `mistake_entries`, cột nhãn trên `exam_questions`, bảng `review_events`. Dữ liệu cũ giữ nguyên. **Phải chạy migration trước khi merge** (xem tài liệu migration).
+
+**Kiểm thử:** thêm unit (thuật toán, phân loại, quyền), tích hợp (19 trường hợp), E2E (`smart-review`, `smart-review.mobile`).
+
 ## [0.12.1] – 27/12/2026 – Tối ưu tốc độ và trải nghiệm điện thoại
 Xem `docs/V0.12.1-PERFORMANCE-REPORT.md` (đo trước/sau, nguyên nhân, mục chưa đạt).
 
