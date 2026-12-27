@@ -32,6 +32,7 @@ test("tải trước liên kết không chạy trang chưa mở (không lấy d�
 test("chuyển trang trên mạng chậm: có thanh tiến trình, sang trang mới thì tắt", async ({ page }) => {
   await login(page, ACCOUNTS.student);
   await page.goto("/student");
+  await page.waitForLoadState("networkidle"); // trang đã sẵn sàng (bấm trước đó sẽ là tải lại cả trang, không qua thanh)
   await page.route("**/student/library**", async (route) => {
     if (route.request().headers()["rsc"]) await new Promise((r) => setTimeout(r, 1500));
     await route.continue();
@@ -48,20 +49,32 @@ test("chuyển trang trên mạng chậm: có thanh tiến trình, sang trang m�
   await expect(page.getByTestId("nav-progress")).toHaveCount(0);
 });
 
-test("lần đầu mở, phông chưa tải xong (mạng chậm, mất kết nối): chuyển trang vẫn giữ phông của máy, không lẫn phông", async ({ page }) => {
-  await login(page, ACCOUNTS.student);
-  await page.route(/\.woff2(\?|$)/, (route) => route.abort());
-  await page.evaluate(() => localStorage.removeItem("edulingua:fonts"));
-  await page.goto("/student");
-  await expect(page.locator("html")).toHaveClass(/fonts-pending/);
-  await libraryLink(page).click();
-  await expect(page.getByRole("heading", { level: 1, name: "Thư viện" })).toBeVisible();
-  await expect(page.locator("html")).toHaveClass(/fonts-pending/);
-  expect(await page.evaluate(() => localStorage.getItem("edulingua:fonts"))).toBeNull();
+test("lần đầu mở, phông chưa tải xong (mạng chậm, mất kết nối): chuyển trang vẫn giữ phông của máy, không lẫn phông", async ({ browser }) => {
+  // Chặn service worker: yêu cầu do service worker gửi đi không đi qua page.route, phông vẫn tải được
+  const ctx = await browser.newContext({ baseURL: test.info().project.use.baseURL, viewport: { width: 1280, height: 800 }, serviceWorkers: "block" });
+  try {
+    const page = await ctx.newPage();
+    // Chặn tệp phông ngay từ đầu (trước khi đăng nhập) → trình tải phông ngầm không thể đặt cờ
+    await page.route(/\.woff2(\?|$)/, (route) => route.abort());
+    await login(page, ACCOUNTS.student);
+    await page.evaluate(() => localStorage.removeItem("edulingua:fonts"));
+    await page.goto("/student");
+    await expect(page.locator("html")).toHaveClass(/fonts-pending/);
+    await page.waitForLoadState("networkidle");
+    await libraryLink(page).click();
+    await expect(page.getByRole("heading", { level: 1, name: "Thư viện" })).toBeVisible();
+    await expect(page.locator("html")).toHaveClass(/fonts-pending/);
+    expect(await page.evaluate(() => localStorage.getItem("edulingua:fonts"))).toBeNull();
+  } finally {
+    await ctx.close();
+  }
 });
 
 test("lần đầu mở: trang đang xem không đổi phông giữa chừng; trang kế tiếp dùng phông thiết kế D", async ({ page }) => {
   await login(page, ACCOUNTS.student);
+  // Chờ trình tải phông ngầm của trang trước xong (cờ đã đặt) rồi mới xóa cờ – tránh nó đặt lại cờ sau khi xóa
+  await expect.poll(() => page.evaluate(() => localStorage.getItem("edulingua:fonts")), { timeout: 15_000 }).toBe("1");
+  await page.reload(); // dừng mọi trình tải phông còn chạy của trang trước (trang có cờ không chạy trình tải mới)
   await page.evaluate(() => localStorage.removeItem("edulingua:fonts"));
   await page.goto("/student");
   await expect(page.locator("html")).toHaveClass(/fonts-pending/);
