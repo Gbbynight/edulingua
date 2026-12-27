@@ -150,7 +150,7 @@ export function buildPath(input: PathInput): { skills: SkillNow[]; recommendatio
       push({ id: "pron", kind: "PRONUNCIATION", title: "Luyện phát âm từ vựng", href: "/student/dictionary", skill: s.skill, reason: `${skillLine(s)} Nghe phát âm mẫu từng từ, ghi âm giọng mình rồi tự so sánh (hệ thống chưa chấm điểm phát âm).`, priority: base - 4 }, "pronunciation.practice|");
     }
     if ((s.skill === "GRAMMAR" || s.skill === "WRITING") && input.openMistakes > 0) {
-      push({ id: "mistakes", kind: "MISTAKES", title: `Ôn lại ${input.openMistakes} câu đã làm sai`, href: "/student/hsg/mistakes", skill: s.skill, reason: `${skillLine(s)} Làm lại câu mình từng sai là cách củng cố nhanh nhất.`, priority: base - 3 });
+      push({ id: "mistakes", kind: "MISTAKES", title: `Ôn lại ${input.openMistakes} câu đã làm sai`, href: "/student/review", skill: s.skill, reason: `${skillLine(s)} Làm lại câu mình từng sai là cách củng cố nhanh nhất.`, priority: base - 3 }, "review.answer|");
     }
   });
 
@@ -158,7 +158,7 @@ export function buildPath(input: PathInput): { skills: SkillNow[]; recommendatio
   if (skills.length && skills.every((s) => s.band === "STRONG") && input.hsgAvailable) {
     push({ id: "challenge", kind: "CHALLENGE", title: "Thử sức với đề HSG", href: "/student/hsg", reason: "Mọi kỹ năng của em đều từ 80% trở lên – thử đề học sinh giỏi để nâng cao.", priority: 50 }, "exam.submit|");
   } else if (input.openMistakes > 0 && !recs.some((r) => r.kind === "MISTAKES")) {
-    push({ id: "mistakes", kind: "MISTAKES", title: `Ôn lại ${input.openMistakes} câu đã làm sai`, href: "/student/hsg/mistakes", reason: `Em còn ${input.openMistakes} câu làm sai chưa ôn lại.`, priority: 40 });
+    push({ id: "mistakes", kind: "MISTAKES", title: `Ôn lại ${input.openMistakes} câu đã làm sai`, href: "/student/review", reason: `Em còn ${input.openMistakes} câu làm sai chưa ôn lại.`, priority: 40 }, "review.answer|");
   }
 
   const recommendations = recs.sort((a, b) => b.priority - a.priority).slice(0, 6);

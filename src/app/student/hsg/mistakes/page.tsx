@@ -19,6 +19,12 @@ export default async function MistakesPage() {
       <Link href="/student/hsg" className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Ngân hàng đề</Link>
       <h1 className="flex items-center gap-2 font-headline text-2xl font-extrabold"><Bookmark className="h-7 w-7 text-rose-600" aria-hidden /> Kho câu làm sai</h1>
       <p className="text-sm text-ink-muted">Câu làm sai được lưu tự động. Khi làm lại đề và trả lời đúng, câu sẽ được đánh dấu đã khắc phục và rời khỏi kho.</p>
+      {items.length > 0 && (
+        <Link href="/student/review" className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border-l-[6px] border-l-violet-600 bg-violet-50 p-4 text-sm font-semibold text-violet-900" data-testid="mistakes-review-link">
+          <span>Ôn từng câu theo lịch ghi nhớ 1–3–7–14–30 ngày trong Smart Review (đáp án chỉ hiện sau khi em trả lời).</span>
+          <span className="inline-flex min-h-11 items-center rounded-xl bg-violet-700 px-4 font-bold text-white">Mở Smart Review</span>
+        </Link>
+      )}
       {items.length === 0 ? (
         <p className="card p-6 text-sm text-ink-muted" data-testid="mistakes-empty">Chưa có câu sai nào cần ôn. Hãy làm thử một đề trong <Link href="/student/hsg" className="font-bold text-aurora-blue underline">Ngân hàng đề</Link>.</p>
       ) : (

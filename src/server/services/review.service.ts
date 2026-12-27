@@ -3,6 +3,7 @@ import type { DB } from "../db/client";
 import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
 import { ApiError } from "../http";
 import { isCorrect } from "@/lib/grading";
+import { recordActivity } from "./activity.service";
 import {
   applyReview,
   bucketOf,
@@ -109,12 +110,23 @@ function matches(r: ItemRow, tag: KnowledgeTag, f: ReviewFilters): boolean {
   return true;
 }
 
-export type ReviewSummary = { newCount: number; dueCount: number; overdueCount: number; learningCount: number; masteredCount: number; total: number; toReview: number; minutes: number };
+export type ReviewSummary = {
+  newCount: number;
+  dueCount: number;
+  overdueCount: number;
+  learningCount: number;
+  masteredCount: number;
+  total: number;
+  toReview: number;
+  minutes: number;
+  /** Câu tạm ẩn vì học sinh đang làm dở bộ đề chứa câu (nộp bài xong sẽ ôn được) – không tính vào các số trên. */
+  paused: { count: number; sets: string[] };
+};
 
 /** Số liệu tổng hợp cho trang Hôm nay / Ôn luyện HSG. Nhóm không giao nhau: toReview = mới sai + đến hạn (quá hạn ⊂ đến hạn). */
 export async function reviewSummary(db: DB, userId: string, now = new Date()): Promise<ReviewSummary> {
   const todayStart = vnStartOfDayPlus(now, 0);
-  const [r] = await db
+  const q1 = db
     .select({
       newCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} = 0)::int`,
       dueCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} > 0 and ${mistakeEntries.nextReviewAt} <= ${now})::int`,
@@ -134,8 +146,24 @@ export async function reviewSummary(db: DB, userId: string, now = new Date()): P
         sql`not exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
       ),
     );
+  const q2 = db
+    .select({ code: examSets.code, n: sql<number>`count(*)::int` })
+    .from(mistakeEntries)
+    .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .where(
+      and(
+        eq(mistakeEntries.userId, userId),
+        ne(examQuestions.type, "ESSAY"),
+        ne(examSets.status, "ARCHIVED"),
+        sql`exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
+      ),
+    )
+    .groupBy(examSets.code);
+  // Hai truy vấn độc lập chạy song song (trang chủ không thêm lượt chờ CSDL nối tiếp)
+  const [[r], pausedRows] = await Promise.all([q1, q2]);
   const toReview = r.newCount + r.dueCount;
-  return { ...r, toReview, minutes: estimateMinutes(toReview) };
+  return { ...r, toReview, minutes: estimateMinutes(toReview), paused: { count: pausedRows.reduce((s, x) => s + x.n, 0), sets: pausedRows.map((x) => x.code).sort() } };
 }
 
 export type ReviewTab = "today" | "new" | "learning" | "mastered" | "all";
@@ -398,6 +426,8 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
         .insert(reviewEvents)
         .values({ userId, questionId: q.id, requestId: input.requestId, mode: "REVIEW", given: givenText, correct, stageBefore: prev.stage, stageAfter: out.state.stage, advanced: out.advanced, early: out.early, nextReviewAt: out.state.nextReviewAt, createdAt: now })
         .returning();
+      // Hoạt động học thật (chuỗi ngày học, nhiệm vụ "Ôn câu sai" hôm nay) – chỉ ghi khi lượt ôn được tính
+      await recordActivity(tx as unknown as DB, userId, "HSG", "review.answer", { resourceRef: q.id });
       return feedbackFrom(q, ev, { mastered: out.state.masteredAt !== null, reactivated: out.reactivated, duplicate: false });
     });
   }
@@ -427,6 +457,7 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
           set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, lastGiven: givenText, resolved: false, updatedAt: now, reviewStage: 0, nextReviewAt: now, masteredAt: null, correctStreak: 0 },
         });
     }
+    await recordActivity(tx as unknown as DB, userId, "HSG", "review.practice", { resourceRef: q.id });
     return feedbackFrom(q, ev, { mastered: false, reactivated: false, duplicate: false });
   });
 }

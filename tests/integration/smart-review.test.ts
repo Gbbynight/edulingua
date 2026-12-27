@@ -182,7 +182,10 @@ describe("gửi lặp, hai tab, quyền", () => {
     const { attemptId } = await exam.startAttempt(db, studentId, "HSG8-01");
     try {
       await expect(answer(studentId, q, 0, new Date())).rejects.toMatchObject({ status: 409, code: "EXAM_IN_PROGRESS" });
-      expect((await review.reviewSummary(db, studentId)).total).toBe(0);
+      const paused = await review.reviewSummary(db, studentId);
+      expect(paused.total).toBe(0);
+      expect(paused.paused.sets).toEqual(["HSG8-01"]);
+      expect(paused.paused.count).toBeGreaterThan(0);
       expect((await review.startSession(db, studentId, "all", {})).questions).toHaveLength(0);
     } finally {
       await db.execute(sql`delete from exam_attempts where id = ${attemptId}`);
