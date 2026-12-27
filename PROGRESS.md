@@ -12,7 +12,7 @@ Cập nhật: **27/12/2026** • Phiên bản: **0.12.1** • Giai đoạn hiệ
 
 ## v0.12.1 – tối ưu tốc độ, điện thoại (27/12/2026, nhánh `perf/v0.12.1-mobile-optimization`)
 - **Đã làm:** đo trước/sau 8 trang × 5 lần (Lighthouse) và đo thật có giới hạn mạng/CPU; bỏ khung chờ khu học sinh + thanh chuyển trang; phông không đổi giữa chừng; Từ điển trả sẵn kết quả; ảnh bìa trình đọc tải sớm; bớt truy vấn trùng; khả năng tiếp cận 100 ở 8 trang; phiên bản 0.12.1. Chi tiết: `docs/V0.12.1-PERFORMANCE-REPORT.md`.
-- **Kiểm thử (chạy thật):** lint, typecheck; unit 261/261; tích hợp 188/188; build; E2E Chromium xem báo cáo mục 6.
+- **Kiểm thử (chạy thật):** lint, typecheck; unit 261/261; tích hợp 188/188; build; E2E Chromium 130/130 (có kiểm thử mới: hiệu năng, cập nhật service worker 0.12.0 → 0.12.1).
 - **Còn thiếu:** TBT trình đọc truyện (307 ms), Từ điển (214 ms), giáo viên (235 ms) chưa đạt ≤ 200 ms; chưa có ảnh bìa nhiều cỡ (srcset); chưa có số liệu người dùng thật.
 
 ## v0.12.0 – đợt hoàn thiện cuối (26/12/2026, tối)
