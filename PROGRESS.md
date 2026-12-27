@@ -10,6 +10,11 @@ Cập nhật: **20/12/2026** • Phiên bản: **0.11.1** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## v0.12.1 – tối ưu tốc độ, điện thoại (27/12/2026, nhánh `perf/v0.12.1-mobile-optimization`)
+- **Đã làm:** đo trước/sau 8 trang × 5 lần (Lighthouse) và đo thật có giới hạn mạng/CPU; bỏ khung chờ khu học sinh + thanh chuyển trang; phông không đổi giữa chừng; Từ điển trả sẵn kết quả; ảnh bìa trình đọc tải sớm; bớt truy vấn trùng; khả năng tiếp cận 100 ở 8 trang; phiên bản 0.12.1. Chi tiết: `docs/V0.12.1-PERFORMANCE-REPORT.md`.
+- **Kiểm thử (chạy thật):** lint, typecheck; unit 261/261; tích hợp 188/188; build; E2E Chromium xem báo cáo mục 6.
+- **Còn thiếu:** TBT trình đọc truyện (307 ms), Từ điển (214 ms), giáo viên (235 ms) chưa đạt ≤ 200 ms; chưa có ảnh bìa nhiều cỡ (srcset); chưa có số liệu người dùng thật.
+
 ## v0.12.0 – đợt hoàn thiện cuối (26/12/2026, tối)
 - **Đã làm:**
   - ConfirmAction khóa nút trong lúc xử lý, chống gửi lặp, báo lỗi;

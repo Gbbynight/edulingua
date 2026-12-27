@@ -2,7 +2,7 @@
 
 > Khám phá – Luyện tập – Tiến bộ – Chinh phục.
 
-Website học tiếng Anh cho học sinh lớp 6–9, giáo viên và quản trị viên. Phiên bản hiện tại: **0.12.0** (giao diện thiết kế D, củng cố bảo mật, ổn định – xem [CHANGELOG.md](CHANGELOG.md)). Xem tiến độ chi tiết ở [PROGRESS.md](PROGRESS.md).
+Website học tiếng Anh cho học sinh lớp 6–9, giáo viên và quản trị viên. Phiên bản hiện tại: **0.12.1** (tối ưu tốc độ và trải nghiệm điện thoại – xem [CHANGELOG.md](CHANGELOG.md)). Xem tiến độ chi tiết ở [PROGRESS.md](PROGRESS.md).
 
 ## Công nghệ
 Next.js 16 (App Router) + React 19 + TypeScript • Tailwind CSS v4 • PostgreSQL 16 + Drizzle ORM • Argon2id • Vitest • Playwright. Chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
