@@ -231,7 +231,7 @@ export async function submitPlacement(db: DB, userId: string, id: string, input:
         await tx
           .insert(mistakeEntries)
           .values({ userId, questionId: r.id, lastGiven: r.given === null ? null : String(r.given), wrongCount: 1 })
-          .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, resolved: false, lastGiven: r.given === null ? null : String(r.given), updatedAt: new Date() } });
+          .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, resolved: false, lastGiven: r.given === null ? null : String(r.given), updatedAt: new Date(), reviewStage: 0, nextReviewAt: new Date(), masteredAt: null, correctStreak: 0 } });
         mistakesAdded++;
       }
     }

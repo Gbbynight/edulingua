@@ -1,0 +1,585 @@
+import { and, asc, eq, inArray, ne, sql } from "drizzle-orm";
+import type { DB } from "../db/client";
+import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
+import { ApiError } from "../http";
+import { isCorrect } from "@/lib/grading";
+import {
+  applyReview,
+  bucketOf,
+  buildQueue,
+  estimateMinutes,
+  isOverdue,
+  vnStartOfDayPlus,
+  type ReviewBucket,
+  type ReviewState,
+} from "@/lib/smart-review";
+import { isSpecificTopic, masteryLevel, normalizeSection, tagLabel, tagOf, trendOf, type KnowledgeGroup, type KnowledgeTag, type MasteryLevel, type Trend } from "@/lib/knowledge-tags";
+
+/**
+ * v0.13 Smart Review – lịch ôn mở rộng trực tiếp trên mistake_entries (một nguồn câu sai duy nhất),
+ * lịch sử từng lượt trong review_events. Mọi thời điểm lấy từ máy chủ.
+ *
+ * Câu có thể ôn: câu khách quan (MCQ, TEXT) trong kho câu sai của chính học sinh, bộ đề chưa lưu trữ (ARCHIVED),
+ * và học sinh KHÔNG đang làm dở bộ đề đó (tránh lộ đáp án của đề đang mở).
+ */
+const UUID = /^[0-9a-f-]{36}$/i;
+
+export type ReviewFilters = { group?: KnowledgeGroup; topic?: string; set?: string; grade?: number; minWrong?: number };
+
+type ItemRow = {
+  questionId: string;
+  type: "MCQ" | "TEXT" | "ESSAY";
+  prompt: string;
+  skill: string;
+  section: string;
+  knowledgeGroup: string | null;
+  knowledgeTopic: string | null;
+  setCode: string;
+  setTitle: string;
+  grade: number;
+  wrongCount: number;
+  resolved: boolean;
+  stage: number;
+  nextReviewAt: Date | null;
+  masteredAt: Date | null;
+  lastReviewedAt: Date | null;
+  reviewCount: number;
+  lapseCount: number;
+  correctStreak: number;
+  bestStage: number;
+  updatedAt: Date;
+};
+
+/** Toàn bộ câu trong Smart Review của một học sinh (đã lọc câu không dùng được). Một học sinh có tối đa vài trăm câu. */
+async function loadItems(db: DB, userId: string): Promise<ItemRow[]> {
+  const rows = await db
+    .select({
+      questionId: mistakeEntries.questionId,
+      type: examQuestions.type,
+      prompt: examQuestions.prompt,
+      skill: examQuestions.skill,
+      section: examQuestions.section,
+      knowledgeGroup: examQuestions.knowledgeGroup,
+      knowledgeTopic: examQuestions.knowledgeTopic,
+      setCode: examSets.code,
+      setTitle: examSets.title,
+      grade: examSets.grade,
+      wrongCount: mistakeEntries.wrongCount,
+      resolved: mistakeEntries.resolved,
+      stage: mistakeEntries.reviewStage,
+      nextReviewAt: mistakeEntries.nextReviewAt,
+      masteredAt: mistakeEntries.masteredAt,
+      lastReviewedAt: mistakeEntries.lastReviewedAt,
+      reviewCount: mistakeEntries.reviewCount,
+      lapseCount: mistakeEntries.lapseCount,
+      correctStreak: mistakeEntries.correctStreak,
+      bestStage: mistakeEntries.bestStage,
+      updatedAt: mistakeEntries.updatedAt,
+    })
+    .from(mistakeEntries)
+    .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .where(
+      and(
+        eq(mistakeEntries.userId, userId),
+        ne(examQuestions.type, "ESSAY"),
+        ne(examSets.status, "ARCHIVED"),
+        sql`not exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
+      ),
+    );
+  return rows as ItemRow[];
+}
+
+const stateOf = (r: Pick<ItemRow, "stage" | "nextReviewAt" | "masteredAt" | "correctStreak" | "reviewCount" | "lapseCount" | "bestStage">): ReviewState => ({
+  stage: r.stage,
+  nextReviewAt: r.nextReviewAt,
+  masteredAt: r.masteredAt,
+  correctStreak: r.correctStreak,
+  reviewCount: r.reviewCount,
+  lapseCount: r.lapseCount,
+  bestStage: r.bestStage,
+});
+
+function matches(r: ItemRow, tag: KnowledgeTag, f: ReviewFilters): boolean {
+  if (f.group && tag.group !== f.group) return false;
+  if (f.topic && tag.topic !== f.topic) return false;
+  if (f.set && r.setCode !== f.set) return false;
+  if (f.grade && r.grade !== f.grade) return false;
+  if (f.minWrong && r.wrongCount + r.lapseCount < f.minWrong) return false;
+  return true;
+}
+
+export type ReviewSummary = { newCount: number; dueCount: number; overdueCount: number; learningCount: number; masteredCount: number; total: number; toReview: number; minutes: number };
+
+/** Số liệu tổng hợp cho trang Hôm nay / Ôn luyện HSG. Nhóm không giao nhau: toReview = mới sai + đến hạn (quá hạn ⊂ đến hạn). */
+export async function reviewSummary(db: DB, userId: string, now = new Date()): Promise<ReviewSummary> {
+  const todayStart = vnStartOfDayPlus(now, 0);
+  const [r] = await db
+    .select({
+      newCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} = 0)::int`,
+      dueCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} > 0 and ${mistakeEntries.nextReviewAt} <= ${now})::int`,
+      overdueCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} > 0 and ${mistakeEntries.nextReviewAt} < ${todayStart})::int`,
+      learningCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is null and ${mistakeEntries.reviewStage} > 0 and ${mistakeEntries.nextReviewAt} > ${now})::int`,
+      masteredCount: sql<number>`count(*) filter (where ${mistakeEntries.masteredAt} is not null)::int`,
+      total: sql<number>`count(*)::int`,
+    })
+    .from(mistakeEntries)
+    .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .where(
+      and(
+        eq(mistakeEntries.userId, userId),
+        ne(examQuestions.type, "ESSAY"),
+        ne(examSets.status, "ARCHIVED"),
+        sql`not exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
+      ),
+    );
+  const toReview = r.newCount + r.dueCount;
+  return { ...r, toReview, minutes: estimateMinutes(toReview) };
+}
+
+export type ReviewTab = "today" | "new" | "learning" | "mastered" | "all";
+const TAB_BUCKETS: Record<ReviewTab, ReviewBucket[] | null> = { today: ["NEW", "DUE"], new: ["NEW"], learning: ["LEARNING"], mastered: ["MASTERED"], all: null };
+export const PAGE_SIZE = 20;
+
+/** Danh sách câu cho trang Smart Review (phân trang, không kèm đáp án). */
+export async function listReviewItems(db: DB, userId: string, opts: { tab: ReviewTab; filters: ReviewFilters; page: number }, now = new Date()) {
+  const rows = await loadItems(db, userId);
+  const allowed = TAB_BUCKETS[opts.tab];
+  const withTag = rows.map((r) => ({ r, tag: tagOf(r), bucket: bucketOf(r, now) }));
+  const filtered = withTag
+    .filter((x) => matches(x.r, x.tag, opts.filters) && (!allowed || allowed.includes(x.bucket)))
+    .sort((a, b) => {
+      const ta = a.r.nextReviewAt?.getTime() ?? Number.MAX_SAFE_INTEGER;
+      const tb = b.r.nextReviewAt?.getTime() ?? Number.MAX_SAFE_INTEGER;
+      return ta - tb || b.r.wrongCount + b.r.lapseCount - (a.r.wrongCount + a.r.lapseCount) || (a.r.questionId < b.r.questionId ? -1 : 1);
+    });
+  const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const page = Math.min(Math.max(1, opts.page), pages);
+  const items = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE).map(({ r, tag, bucket }) => ({
+    questionId: r.questionId,
+    prompt: r.prompt.length > 160 ? `${r.prompt.slice(0, 157)}…` : r.prompt,
+    setCode: r.setCode,
+    grade: r.grade,
+    section: r.section,
+    tagLabel: tagLabel(tag),
+    bucket,
+    overdue: isOverdue(r, now),
+    stage: r.stage,
+    wrongCount: r.wrongCount,
+    lapseCount: r.lapseCount,
+    resolved: r.resolved,
+    nextReviewAt: r.nextReviewAt,
+    masteredAt: r.masteredAt,
+  }));
+  // Lựa chọn cho bộ lọc: chỉ những giá trị có trong kho của học sinh
+  const facets = {
+    grades: [...new Set(rows.map((r) => r.grade))].sort((a, b) => a - b),
+    sets: [...new Set(rows.map((r) => r.setCode))].sort(),
+    groups: [...new Set(withTag.map((x) => x.tag.group))],
+    topics: [...new Map(withTag.filter((x) => isSpecificTopic(x.tag.topic)).map((x) => [x.tag.topic, tagLabel(x.tag)])).entries()],
+  };
+  return { items, total: filtered.length, page, pages, facets };
+}
+
+/** Dữ liệu câu hỏi gửi xuống trình duyệt KHÔNG có đáp án, lời giải. */
+export type QuestionPayload = {
+  questionId: string;
+  type: "MCQ" | "TEXT";
+  prompt: string;
+  options: string[] | null;
+  section: string;
+  setCode: string;
+  grade: number;
+  tagLabel: string;
+  stage: number | null;
+  context: { title: string; instructions: string; passage: string | null; listening: { audioUrl: string | null; hasTts: boolean } | null } | null;
+};
+
+async function loadPayloads(db: DB, ids: string[]): Promise<Map<string, Omit<QuestionPayload, "stage">>> {
+  if (!ids.length) return new Map();
+  const rows = await db
+    .select({
+      id: examQuestions.id,
+      type: examQuestions.type,
+      prompt: examQuestions.prompt,
+      options: examQuestions.options,
+      section: examQuestions.section,
+      skill: examQuestions.skill,
+      knowledgeGroup: examQuestions.knowledgeGroup,
+      knowledgeTopic: examQuestions.knowledgeTopic,
+      setCode: examSets.code,
+      grade: examSets.grade,
+      gTitle: examQuestionGroups.title,
+      gInstr: examQuestionGroups.instructions,
+      gPassage: examQuestionGroups.passage,
+      gPart: examQuestionGroups.part,
+      gAudio: examQuestionGroups.audioUrl,
+      gHasTranscript: sql<boolean>`${examQuestionGroups.transcript} is not null`,
+    })
+    .from(examQuestions)
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .leftJoin(examQuestionGroups, eq(examQuestionGroups.id, examQuestions.groupId))
+    .where(inArray(examQuestions.id, ids));
+  return new Map(
+    rows.map((q) => [
+      q.id,
+      {
+        questionId: q.id,
+        type: q.type as "MCQ" | "TEXT",
+        prompt: q.prompt,
+        options: q.options ?? null,
+        section: q.section,
+        setCode: q.setCode,
+        grade: q.grade,
+        tagLabel: tagLabel(tagOf(q)),
+        context: q.gTitle
+          ? {
+              title: q.gTitle,
+              instructions: q.gInstr ?? "",
+              passage: q.gPassage,
+              listening: q.gPart === "LISTENING" ? { audioUrl: q.gAudio, hasTts: !q.gAudio && q.gHasTranscript } : null,
+            }
+          : null,
+      },
+    ]),
+  );
+}
+
+/** Nhóm kiến thức "cần củng cố" của học sinh (dùng để ưu tiên trong phiên ôn). */
+async function weakGroups(db: DB, userId: string): Promise<Set<KnowledgeGroup>> {
+  const a = await weaknessAnalysis(db, userId);
+  return new Set(a.groups.filter((g) => g.level === "NEEDS_WORK").map((g) => g.group));
+}
+
+/** Bắt đầu phiên ôn: chọn câu theo thứ tự ưu tiên (lib/smart-review.ts buildQueue), trả câu hỏi không kèm đáp án. */
+export async function startSession(db: DB, userId: string, size: number | "all", filters: ReviewFilters, now = new Date()) {
+  const [rows, weak] = await Promise.all([loadItems(db, userId), weakGroups(db, userId)]);
+  const candidates = rows
+    .map((r) => ({ r, tag: tagOf(r) }))
+    .filter((x) => matches(x.r, x.tag, filters))
+    .map(({ r, tag }) => ({ questionId: r.questionId, stage: r.stage, nextReviewAt: r.nextReviewAt, masteredAt: r.masteredAt, wrongCount: r.wrongCount, lapseCount: r.lapseCount, topicWeak: weak.has(tag.group) }));
+  const queue = buildQueue(candidates, now, size === "all" ? "all" : size);
+  const payloads = await loadPayloads(db, queue.map((q) => q.questionId));
+  return {
+    questions: queue.flatMap((q) => {
+      const p = payloads.get(q.questionId);
+      return p ? [{ ...p, stage: q.stage }] : [];
+    }),
+    serverTime: now.toISOString(),
+  };
+}
+
+/** Bộ đề có thể dùng cho LUYỆN THÊM (câu tương tự): chỉ bộ đề đã xuất bản. */
+const PRACTICE_SET_STATUS = "PUBLISHED";
+
+export type AnswerFeedback = {
+  questionId: string;
+  correct: boolean;
+  given: string | number | null;
+  type: "MCQ" | "TEXT";
+  options: string[] | null;
+  answer: QuestionAnswer;
+  explanationVi: string;
+  explanationDetail: ExplanationDetail | null;
+  mode: "REVIEW" | "PRACTICE";
+  stageBefore: number | null;
+  stageAfter: number | null;
+  advanced: boolean;
+  early: boolean;
+  mastered: boolean;
+  reactivated: boolean;
+  nextReviewAt: string | null;
+  duplicate: boolean;
+};
+
+type AnswerInput = { questionId: string; given: string | number | null; requestId: string; mode: "REVIEW" | "PRACTICE"; sourceQuestionId?: string | null };
+
+async function loadGradable(db: DB, questionId: string) {
+  const [q] = await db
+    .select({
+      id: examQuestions.id,
+      type: examQuestions.type,
+      points: examQuestions.points,
+      answer: examQuestions.answer,
+      options: examQuestions.options,
+      explanationVi: examQuestions.explanationVi,
+      explanationDetail: examQuestions.explanationDetail,
+      examSetId: examQuestions.examSetId,
+      setStatus: examSets.status,
+      groupPart: examQuestionGroups.part,
+    })
+    .from(examQuestions)
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .leftJoin(examQuestionGroups, eq(examQuestionGroups.id, examQuestions.groupId))
+    .where(eq(examQuestions.id, questionId))
+    .limit(1);
+  return q;
+}
+
+function feedbackFrom(q: NonNullable<Awaited<ReturnType<typeof loadGradable>>>, ev: typeof reviewEvents.$inferSelect, extra: { mastered: boolean; reactivated: boolean; duplicate: boolean }): AnswerFeedback {
+  const given = ev.given === null ? null : q.type === "MCQ" ? Number(ev.given) : ev.given;
+  return {
+    questionId: q.id,
+    correct: ev.correct,
+    given,
+    type: q.type as "MCQ" | "TEXT",
+    options: q.options ?? null,
+    answer: q.answer,
+    explanationVi: q.explanationVi,
+    explanationDetail: q.explanationDetail ?? null,
+    mode: ev.mode as "REVIEW" | "PRACTICE",
+    stageBefore: ev.stageBefore,
+    stageAfter: ev.stageAfter,
+    advanced: ev.advanced,
+    early: ev.early,
+    mastered: extra.mastered,
+    reactivated: extra.reactivated,
+    nextReviewAt: ev.nextReviewAt ? ev.nextReviewAt.toISOString() : null,
+    duplicate: extra.duplicate,
+  };
+}
+
+async function hasOpenAttempt(db: DB, userId: string, examSetId: string) {
+  const [a] = await db
+    .select({ id: examAttempts.id })
+    .from(examAttempts)
+    .where(and(eq(examAttempts.userId, userId), eq(examAttempts.examSetId, examSetId), eq(examAttempts.status, "IN_PROGRESS")))
+    .limit(1);
+  return !!a;
+}
+
+/**
+ * Chấm một câu trong phiên ôn / luyện thêm và cập nhật lịch – trong MỘT transaction:
+ *  khóa dòng mistake_entries (FOR UPDATE) → kiểm tra requestId đã ghi chưa (gửi lặp / hai tab) → chấm bằng lib/grading
+ *  → cập nhật lịch → ghi review_events. Đáp án, lời giải chỉ trả về sau khi chấm.
+ */
+export async function submitAnswer(db: DB, userId: string, input: AnswerInput, now = new Date()): Promise<AnswerFeedback> {
+  if (!UUID.test(input.questionId) || !UUID.test(input.requestId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu hỏi.");
+  const q = await loadGradable(db, input.questionId);
+  if (!q) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu hỏi.");
+  if (q.type === "ESSAY") throw new ApiError(400, "NOT_AUTO_GRADED", "Câu tự luận do giáo viên chấm, không ôn tự động.");
+  if (q.setStatus === "ARCHIVED") throw new ApiError(409, "QUESTION_UNAVAILABLE", "Câu hỏi này thuộc bộ đề đã ngừng sử dụng.");
+  if (await hasOpenAttempt(db, userId, q.examSetId)) throw new ApiError(409, "EXAM_IN_PROGRESS", "Em đang làm dở bộ đề chứa câu này. Nộp bài xong rồi ôn tiếp nhé.");
+  const given = input.given === null || input.given === "" ? null : input.given;
+  if (given === null) throw new ApiError(422, "EMPTY_ANSWER", "Em chưa chọn hoặc nhập câu trả lời.");
+  if (q.type === "MCQ" && (!Number.isInteger(Number(given)) || Number(given) < 0 || Number(given) >= (q.options?.length ?? 0))) throw new ApiError(422, "BAD_ANSWER", "Phương án không hợp lệ.");
+  if (q.type === "TEXT" && String(given).length > 500) throw new ApiError(422, "BAD_ANSWER", "Câu trả lời quá dài.");
+  const correct = isCorrect({ id: q.id, type: q.type, points: q.points, answer: q.answer }, given);
+  const givenText = String(given);
+
+  if (input.mode === "REVIEW") {
+    return db.transaction(async (tx) => {
+      const [row] = await tx
+        .select()
+        .from(mistakeEntries)
+        .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, q.id)))
+        .for("update")
+        .limit(1);
+      if (!row) throw new ApiError(404, "NOT_IN_REVIEW", "Câu này không có trong kho ôn tập của em.");
+      const [dup] = await tx.select().from(reviewEvents).where(and(eq(reviewEvents.userId, userId), eq(reviewEvents.requestId, input.requestId))).limit(1);
+      if (dup) return feedbackFrom(q, dup, { mastered: row.masteredAt !== null, reactivated: false, duplicate: true });
+      const prev = stateOf({ stage: row.reviewStage, nextReviewAt: row.nextReviewAt, masteredAt: row.masteredAt, correctStreak: row.correctStreak, reviewCount: row.reviewCount, lapseCount: row.lapseCount, bestStage: row.bestStage });
+      const out = applyReview(prev, correct, now);
+      await tx
+        .update(mistakeEntries)
+        .set({
+          reviewStage: out.state.stage,
+          nextReviewAt: out.state.nextReviewAt,
+          masteredAt: out.state.masteredAt,
+          correctStreak: out.state.correctStreak,
+          reviewCount: out.state.reviewCount,
+          lapseCount: out.state.lapseCount,
+          bestStage: out.state.bestStage,
+          lastReviewedAt: now,
+        })
+        .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, q.id)));
+      const [ev] = await tx
+        .insert(reviewEvents)
+        .values({ userId, questionId: q.id, requestId: input.requestId, mode: "REVIEW", given: givenText, correct, stageBefore: prev.stage, stageAfter: out.state.stage, advanced: out.advanced, early: out.early, nextReviewAt: out.state.nextReviewAt, createdAt: now })
+        .returning();
+      return feedbackFrom(q, ev, { mastered: out.state.masteredAt !== null, reactivated: out.reactivated, duplicate: false });
+    });
+  }
+
+  // LUYỆN THÊM: câu nguồn phải nằm trong kho của học sinh; câu luyện phải đủ điều kiện (đã xuất bản, không phải bài nghe/tự luận)
+  if (!input.sourceQuestionId || !UUID.test(input.sourceQuestionId)) throw new ApiError(422, "VALIDATION", "Thiếu câu gốc của lượt luyện thêm.");
+  const [src] = await db.select({ q: mistakeEntries.questionId }).from(mistakeEntries).where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, input.sourceQuestionId))).limit(1);
+  if (!src) throw new ApiError(404, "NOT_IN_REVIEW", "Câu gốc không có trong kho ôn tập của em.");
+  if (q.setStatus !== PRACTICE_SET_STATUS || q.groupPart === "LISTENING" || q.id === input.sourceQuestionId) throw new ApiError(403, "NOT_PRACTICABLE", "Câu này chưa được phép luyện tự do.");
+  return db.transaction(async (tx) => {
+    const [ev] = await tx
+      .insert(reviewEvents)
+      .values({ userId, questionId: q.id, requestId: input.requestId, mode: "PRACTICE", sourceQuestionId: input.sourceQuestionId, given: givenText, correct, createdAt: now })
+      .onConflictDoNothing({ target: [reviewEvents.userId, reviewEvents.requestId] })
+      .returning();
+    if (!ev) {
+      const [dup] = await tx.select().from(reviewEvents).where(and(eq(reviewEvents.userId, userId), eq(reviewEvents.requestId, input.requestId))).limit(1);
+      return feedbackFrom(q, dup, { mastered: false, reactivated: false, duplicate: true });
+    }
+    // Làm sai câu luyện thêm → câu đó vào kho ôn tập (mốc 0). Điểm thi không bị ảnh hưởng.
+    if (!correct) {
+      await tx
+        .insert(mistakeEntries)
+        .values({ userId, questionId: q.id, lastGiven: givenText, wrongCount: 1, nextReviewAt: now })
+        .onConflictDoUpdate({
+          target: [mistakeEntries.userId, mistakeEntries.questionId],
+          set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, lastGiven: givenText, resolved: false, updatedAt: now, reviewStage: 0, nextReviewAt: now, masteredAt: null, correctStreak: 0 },
+        });
+    }
+    return feedbackFrom(q, ev, { mastered: false, reactivated: false, duplicate: false });
+  });
+}
+
+/** Lời thoại bài nghe chưa có file audio (để trình duyệt đọc) – chỉ cho câu nằm trong kho ôn của chính học sinh. */
+export async function reviewListenText(db: DB, userId: string, questionId: string) {
+  if (!UUID.test(questionId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nghe.");
+  const items = await loadItems(db, userId);
+  if (!items.some((i) => i.questionId === questionId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nghe.");
+  const [g] = await db
+    .select({ audioUrl: examQuestionGroups.audioUrl, transcript: examQuestionGroups.transcript, part: examQuestionGroups.part })
+    .from(examQuestions)
+    .innerJoin(examQuestionGroups, eq(examQuestionGroups.id, examQuestions.groupId))
+    .where(eq(examQuestions.id, questionId))
+    .limit(1);
+  if (!g || g.part !== "LISTENING") throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nghe.");
+  return { audioUrl: g.audioUrl, ttsText: g.audioUrl ? null : g.transcript };
+}
+
+/**
+ * Câu tương tự (1–5 câu) cho câu gốc trong kho của học sinh. Chỉ từ ngân hàng đề hiện có, KHÔNG sinh câu mới:
+ *  - bộ đề ĐÃ XUẤT BẢN, cùng khối lớp với câu gốc, học sinh không đang làm dở bộ đề đó;
+ *  - không phải câu tự luận, không phải bài nghe (cần giới hạn số lần nghe của đề), khác câu gốc;
+ *  - cùng chủ điểm kiến thức (nếu câu gốc đã rõ chủ điểm), hoặc cùng nhóm + cùng tên mục do giáo viên đặt;
+ *  - ưu tiên cùng dạng câu (trắc nghiệm / điền), cùng mức độ bộ đề, câu chưa nằm trong kho của học sinh.
+ */
+export async function findSimilar(db: DB, userId: string, sourceQuestionId: string, limit = 5) {
+  if (!UUID.test(sourceQuestionId)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu hỏi.");
+  const [src] = await db
+    .select({ id: examQuestions.id, type: examQuestions.type, skill: examQuestions.skill, section: examQuestions.section, knowledgeGroup: examQuestions.knowledgeGroup, knowledgeTopic: examQuestions.knowledgeTopic, grade: examSets.grade, difficulty: examSets.difficulty })
+    .from(mistakeEntries)
+    .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .where(and(eq(mistakeEntries.userId, userId), eq(mistakeEntries.questionId, sourceQuestionId)))
+    .limit(1);
+  if (!src) throw new ApiError(404, "NOT_IN_REVIEW", "Câu này không có trong kho ôn tập của em.");
+  const srcTag = tagOf(src);
+  if (srcTag.group === "OTHER") return { questions: [], reason: "UNCLASSIFIED" as const };
+  const candidates = await db
+    .select({
+      id: examQuestions.id,
+      type: examQuestions.type,
+      skill: examQuestions.skill,
+      section: examQuestions.section,
+      knowledgeGroup: examQuestions.knowledgeGroup,
+      knowledgeTopic: examQuestions.knowledgeTopic,
+      difficulty: examSets.difficulty,
+      code: examSets.code,
+      position: examQuestions.position,
+      inMyReview: sql<boolean>`exists (select 1 from ${mistakeEntries} m where m.question_id = ${examQuestions.id} and m.user_id = ${userId})`,
+    })
+    .from(examQuestions)
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .leftJoin(examQuestionGroups, eq(examQuestionGroups.id, examQuestions.groupId))
+    .where(
+      and(
+        eq(examSets.status, PRACTICE_SET_STATUS),
+        eq(examSets.grade, src.grade),
+        ne(examQuestions.type, "ESSAY"),
+        ne(examQuestions.id, src.id),
+        sql`(${examQuestionGroups.part} is null or ${examQuestionGroups.part} <> 'LISTENING')`,
+        sql`not exists (select 1 from ${examAttempts} a where a.exam_set_id = ${examSets.id} and a.user_id = ${userId} and a.status = 'IN_PROGRESS')`,
+      ),
+    )
+    .orderBy(asc(examSets.code), asc(examQuestions.position));
+  const srcSection = normalizeSection(src.section);
+  const picked = candidates
+    .filter((c) => {
+      const t = tagOf(c);
+      return isSpecificTopic(srcTag.topic) ? t.topic === srcTag.topic : t.group === srcTag.group && normalizeSection(c.section) === srcSection;
+    })
+    .map((c) => ({ c, score: (c.type === src.type ? 0 : 4) + (c.difficulty === src.difficulty ? 0 : 2) + (c.inMyReview ? 1 : 0) }))
+    .sort((a, b) => a.score - b.score)
+    .slice(0, Math.min(Math.max(limit, 1), 5));
+  const payloads = await loadPayloads(db, picked.map((p) => p.c.id));
+  return { questions: picked.map((p) => ({ ...payloads.get(p.c.id)!, stage: null })), reason: picked.length ? null : ("NONE" as const) };
+}
+
+type AnswerRow = { questionId: string; skill: string; section: string; type: string; knowledgeGroup: string | null; knowledgeTopic: string | null; correct: boolean; at: Date };
+
+export type WeaknessRow = {
+  group: KnowledgeGroup;
+  label: string;
+  questionsDone: number; // số câu khác nhau đã làm
+  questionsWrong: number; // số câu khác nhau từng làm sai
+  answered: number; // số lượt trả lời hợp lệ
+  correct: number;
+  accuracy: number | null; // %
+  reviewing: number; // số câu đang ôn (chưa ghi nhớ)
+  mastered: number;
+  level: MasteryLevel;
+  trend: Trend;
+};
+
+/**
+ * "Kiến thức em cần củng cố" – theo nhóm kiến thức. Lượt trả lời hợp lệ =
+ * câu khách quan trong bài thi đã nộp (exam_attempts.results, không tính tự luận) + lượt Smart Review / luyện thêm (review_events).
+ * Không tính tỷ lệ chỉ từ kho câu sai. Công thức và ngưỡng: lib/knowledge-tags.ts masteryLevel / trendOf.
+ */
+export async function weaknessAnalysis(db: DB, userId: string, now = new Date()) {
+  const examRows = await db.execute(sql`
+    select q.id as "questionId", q.skill, q.section, q.type, q.knowledge_group as "knowledgeGroup", q.knowledge_topic as "knowledgeTopic",
+           (r->>'correct')::boolean as correct, a.submitted_at as at
+    from ${examAttempts} a
+    cross join lateral jsonb_array_elements(coalesce(a.results, '[]'::jsonb)) r
+    join ${examQuestions} q on q.id = (r->>'questionId')::uuid
+    where a.user_id = ${userId} and a.status = 'SUBMITTED' and q.type <> 'ESSAY' and coalesce((r->>'pending')::boolean, false) = false`);
+  const revRows = await db
+    .select({ questionId: reviewEvents.questionId, skill: examQuestions.skill, section: examQuestions.section, type: examQuestions.type, knowledgeGroup: examQuestions.knowledgeGroup, knowledgeTopic: examQuestions.knowledgeTopic, correct: reviewEvents.correct, at: reviewEvents.createdAt })
+    .from(reviewEvents)
+    .innerJoin(examQuestions, eq(examQuestions.id, reviewEvents.questionId))
+    .where(eq(reviewEvents.userId, userId));
+  const items = await loadItems(db, userId);
+  const answers = [...(examRows.rows as AnswerRow[]).map((r) => ({ ...r, at: new Date(r.at) })), ...(revRows as AnswerRow[])];
+  const cutoff = now.getTime() - 30 * 86_400_000;
+  type Acc = { done: Set<string>; wrong: Set<string>; answered: number; correct: number; recent: { answered: number; correct: number }; earlier: { answered: number; correct: number }; reviewing: number; mastered: number; pending: number };
+  const by = new Map<KnowledgeGroup, Acc>();
+  const acc = (g: KnowledgeGroup) => {
+    let a = by.get(g);
+    if (!a) by.set(g, (a = { done: new Set(), wrong: new Set(), answered: 0, correct: 0, recent: { answered: 0, correct: 0 }, earlier: { answered: 0, correct: 0 }, reviewing: 0, mastered: 0, pending: 0 }));
+    return a;
+  };
+  for (const r of answers) {
+    const a = acc(tagOf(r).group);
+    a.done.add(r.questionId);
+    if (!r.correct) a.wrong.add(r.questionId);
+    a.answered++;
+    if (r.correct) a.correct++;
+    const part = r.at.getTime() >= cutoff ? a.recent : a.earlier;
+    part.answered++;
+    if (r.correct) part.correct++;
+  }
+  for (const it of items) {
+    const a = acc(tagOf(it).group);
+    const b = bucketOf(it, now);
+    if (b === "MASTERED") a.mastered++;
+    else a.reviewing++;
+    if (b === "NEW" || b === "DUE") a.pending++;
+  }
+  const groups: WeaknessRow[] = [...by.entries()].map(([group, a]) => ({
+    group,
+    label: tagLabel({ group, topic: `${group}.UNSPECIFIED` }),
+    questionsDone: a.done.size,
+    questionsWrong: a.wrong.size,
+    answered: a.answered,
+    correct: a.correct,
+    accuracy: a.answered ? Math.round((a.correct / a.answered) * 100) : null,
+    reviewing: a.reviewing,
+    mastered: a.mastered,
+    level: masteryLevel(a.answered, a.correct, a.pending),
+    trend: trendOf(a.recent, a.earlier),
+  }));
+  const ORDER: MasteryLevel[] = ["NEEDS_WORK", "IMPROVING", "GOOD", "MASTERED", "INSUFFICIENT"];
+  groups.sort((x, y) => ORDER.indexOf(x.level) - ORDER.indexOf(y.level) || (x.accuracy ?? 101) - (y.accuracy ?? 101) || x.label.localeCompare(y.label, "vi"));
+  return { groups };
+}

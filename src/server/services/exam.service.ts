@@ -245,7 +245,8 @@ async function finalizeAttempt(db: DB, attemptId: string, userId: string, auto: 
         .values({ userId, questionId: r.questionId, lastAttemptId: attemptId, lastGiven: r.given === null ? null : String(r.given) })
         .onConflictDoUpdate({
           target: [mistakeEntries.userId, mistakeEntries.questionId],
-          set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, lastAttemptId: attemptId, lastGiven: r.given === null ? null : String(r.given), resolved: false, updatedAt: new Date() },
+          // v0.13: sai lại → lịch Smart Review về mốc 0, ôn được ngay; câu đã ghi nhớ được mở lại lịch ôn (lịch sử lượt ôn giữ nguyên)
+          set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, lastAttemptId: attemptId, lastGiven: r.given === null ? null : String(r.given), resolved: false, updatedAt: new Date(), reviewStage: 0, nextReviewAt: new Date(), masteredAt: null, correctStreak: 0 },
         });
     } else {
       await db
