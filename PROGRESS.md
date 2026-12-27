@@ -17,9 +17,18 @@ Cập nhật: **27/12/2026** • Phiên bản: **0.13.0** • Giai đoạn hiệ
   - thẻ Hôm nay, trang Smart Review (tab, bộ lọc, "Kiến thức em cần củng cố"), phiên ôn một câu một màn hình, câu tương tự từ bộ đề đã xuất bản;
   - giáo viên gắn nhãn kiến thức, phân tích lỗi sai của lớp mình;
   - phiên bản 0.13.0. Chi tiết: `docs/V0.13-SMART-REVIEW.md`.
+- **Đợt hoàn thiện cuối:**
+  - mốc 1 ngày ≥ 20 giờ;
+  - lượt có hỗ trợ;
+  - Kho câu sai thu gọn đáp án câu cần ôn;
+  - câu cũ đã khắc phục không tự vào lịch (migration 0017);
+  - đồng bộ sau rollback;
+  - quy tắc "câu đủ điều kiện ôn" dùng chung;
+  - hoàn thiện giao diện;
+  - diễn tập 9 nhóm dữ liệu và chạy thật tương thích v0.12.1 ↔ CSDL mới, có rollback (`docs/rehearsal/`).
 - **Kiểm thử (chạy thật):** xem `docs/V0.13-TEST-REPORT.md`.
 - **Chưa làm / hạn chế:**
-  - **chưa chạy migration production** (chờ phê duyệt, phải chạy trước khi merge);
+  - **chưa chạy migration production 0016 + 0017** (chờ phê duyệt, phải chạy trước khi merge);
   - nhiều câu chỉ có nhóm, chưa có chủ điểm chi tiết cho tới khi giáo viên gắn nhãn;
   - câu nghe chưa có "câu tương tự";
   - chưa có nhắc lịch ôn bằng thông báo.

@@ -14,7 +14,23 @@ Xem `docs/V0.13-SMART-REVIEW.md`, `docs/V0.13-ALGORITHM.md`, `docs/V0.13-DATABAS
 - Gắn nhãn kiến thức (nhóm, chủ điểm) cho câu hỏi. Chỉ đổi nhãn, không sửa đề. Có nhật ký.
 - Trang "Phân tích lỗi sai" của lớp mình: nhóm hay sai, câu sai nhiều, tiến độ ôn từng học sinh (theo tên, không xếp hạng), gợi ý ôn cho cả lớp.
 
-**CSDL** (migration 0016, chỉ bổ sung): cột lịch ôn trên `mistake_entries`, cột nhãn trên `exam_questions`, bảng `review_events`. Dữ liệu cũ giữ nguyên. **Phải chạy migration trước khi merge** (xem tài liệu migration).
+**Đợt hoàn thiện cuối (PR #23)**
+- Mốc 1 ngày: sớm nhất là thời điểm muộn hơn giữa 00:00 hôm sau và 20 giờ sau lần đúng (đúng 23:59 → 19:59 hôm sau mới lên mốc). Các mốc 3, 7, 14, 30 ngày giữ ngày lịch.
+- Kho câu sai giữ nguyên URL. Câu đang cần ôn thu gọn đáp án, có hai nút "Tự làm lại" và "Xem đáp án và lời giải". Xem lời giải (hoặc trả lời sai) thì các lượt trong 12 giờ là lượt có hỗ trợ: ghi nhận, không tăng mốc. Trạng thái này ghi ở máy chủ.
+- Câu sai cũ đã khắc phục trước Smart Review không tự vào lịch ôn. Chúng nằm trong lịch sử, có nút "Đưa vào lịch ôn"; làm sai lại thì tự kích hoạt. Câu đang có lịch ôn mà làm đúng lại trong bài thi vẫn giữ lịch.
+- Một quy tắc "câu đủ điều kiện ôn" dùng chung cho mọi màn hình. Bộ đề về bản nháp hoặc lưu trữ thì câu tạm rời Smart Review; nộp câu đó giữa phiên được trả 409, lịch không đổi.
+- Sau rollback về v0.12.1 rồi bật lại v0.13: câu bản cũ ghi sai được tự đưa về mốc 0.
+- Giao diện:
+  - thẻ Hôm nay: Cần ôn hôm nay, Mới làm sai, Đang củng cố, Đã ghi nhớ;
+  - danh sách câu có mã đề, số câu, phương án;
+  - bảng kiến thức tách số câu, lượt, lượt đúng, lượt sai (điện thoại: dạng thẻ);
+  - tiến độ x/6, ngày giờ ôn tiếp;
+  - tổng kết phiên có nút Ôn tiếp và Về Hôm nay;
+  - câu nghe không có nút câu tương tự;
+  - thanh điều hướng điện thoại không che nội dung (320–414px, phóng to 200%).
+- Migration bổ sung 0017 (không sửa 0016). Diễn tập 9 nhóm dữ liệu và kiểm tra tương thích, rollback: `docs/rehearsal/`.
+
+**CSDL** (migration 0016 + 0017, chỉ bổ sung): cột lịch ôn trên `mistake_entries`, cột nhãn trên `exam_questions`, bảng `review_events`; 0017: `review_enrolled_at`, `review_origin`, `synced_wrong_count`, `assisted_until`, `review_events.assisted`. Dữ liệu cũ giữ nguyên. **Phải chạy migration trước khi merge** (xem tài liệu migration).
 
 **Kiểm thử:** thêm unit (thuật toán, phân loại, quyền), tích hợp (19 trường hợp), E2E (`smart-review`, `smart-review.mobile`).
 

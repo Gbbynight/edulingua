@@ -48,9 +48,9 @@ export default async function MistakesPage() {
                 </div>
                 <p className="text-2xl font-semibold leading-normal"><PromptText text={m.prompt} fix={m.solution && m.type === "TEXT" ? m.solution.answer.accepted?.[0] : null} /></p>
                 {m.type === "MCQ" && m.options && !m.solution && (
-                  <ol className="grid gap-1 text-lg sm:grid-cols-2" data-testid="mistake-options">
-                    {m.options.map((o, i) => <li key={i}><span className="font-bold">{String.fromCharCode(65 + i)}.</span> <MarkedText text={o} /></li>)}
-                  </ol>
+                  <p className="grid gap-1 text-lg sm:grid-cols-2" data-testid="mistake-options">
+                    {m.options.map((o, i) => <span key={i}><span className="font-bold">{String.fromCharCode(65 + i)}.</span> <MarkedText text={o} /></span>)}
+                  </p>
                 )}
                 <p>Lần gần nhất em chọn: <strong className="text-error"><MarkedText text={answerLabel(m.options, m.type === "MCQ" && m.lastGiven !== null ? Number(m.lastGiven) : m.lastGiven)} /></strong></p>
                 {m.solution ? (

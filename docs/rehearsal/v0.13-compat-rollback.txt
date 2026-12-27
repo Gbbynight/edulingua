@@ -1,0 +1,36 @@
+# Tương thích v0.12.1 ↔ CSDL đã migration và rollback → kích hoạt lại v0.13 (CSDL diễn tập, 2026-12-27)
+# scripts/compat-rollback-v013.mjs; hai bản build chạy lần lượt trên cùng CSDL
+== Bước 1: v0.12.1 chạy với CSDL đã migration 0016+0017 ==
+Bản đang chạy: 0.12.1
+✔ /student → 200
+✔ /student/hsg → 200
+✔ /student/hsg/mistakes → 200
+✔ /api/v1/mistakes → 200
+✔ nộp bài HSG8-01 (bỏ trống) → 200
+Kho câu sai (bản cũ ghi): 27 → 50 dòng, tổng số lần sai 40 → 77
+== Bước 2: triển khai v0.13 trên CSDL đã migration ==
+Bản đang chạy: 0.13.0
+✔ /student → 200
+✔ /student/review → 200
+✔ /student/hsg/mistakes → 200
+✔ /api/v1/review/summary → 200
+✔ ôn đúng 3 câu → mốc 1
+== Bước 3: rollback mã nguồn về v0.12.1, học sinh tiếp tục làm bài ==
+Bản đang chạy: 0.12.1
+✔ /student → 200
+✔ /student/hsg → 200
+✔ /student/hsg/mistakes → 200
+✔ /api/v1/mistakes → 200
+✔ nộp bài HSG8-01 (bỏ trống) → 200
+Kho câu sai (bản cũ ghi): 50 → 50 dòng, tổng số lần sai 77 → 114
+== Bước 4: kích hoạt lại v0.13 ==
+Bản đang chạy: 0.13.0
+✔ /student → 200
+✔ /student/review → 200
+✔ /student/hsg/mistakes → 200
+Số liệu sau khi kích hoạt lại: {"toReview":38,"new":38,"learning":2,"total":40}
+✔ câu f4c2e195…: bản cũ ghi sai khi rollback → mốc 1 → 0, quên +1, đồng bộ số lần sai 3
+✔ câu 0a12876d…: bản cũ ghi sai khi rollback → mốc 1 → 0, quên +1, đồng bộ số lần sai 3
+✔ câu bbdd4599…: bản cũ ghi sai khi rollback → mốc 1 → 0, quên +1, đồng bộ số lần sai 3
+✔ 13 câu không bị bản cũ ghi: tiến độ giữ nguyên
+✔ không còn dòng chưa đồng bộ

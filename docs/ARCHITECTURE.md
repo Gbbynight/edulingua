@@ -86,7 +86,9 @@ Bảng chính: `users(role, status, grade, level, consent_accepted_at, guardian_
 | `GET /api/v1/attempts/:id` | `exam.take` | Đề + bài làm (không kèm đáp án khi chưa nộp); 404 nếu không phải bài của mình |
 | `PATCH /api/v1/attempts/:id` | `exam.take` | Tự lưu câu trả lời (409 TIME_UP / ALREADY_SUBMITTED) |
 | `POST /api/v1/attempts/:id/submit` | `exam.take` | Nộp & chấm (gọi lại an toàn) |
-| `GET /api/v1/mistakes` | `exam.take` | Kho câu làm sai |
+| `GET /api/v1/mistakes` | `exam.take` | Kho câu làm sai (v0.13: câu đang cần ôn không kèm đáp án) |
+| `GET /api/v1/review/summary`, `GET /api/v1/review/session`, `POST /api/v1/review/answer`, `GET /api/v1/review/similar`, `GET /api/v1/review/listen`, `POST /api/v1/review/reveal`, `POST /api/v1/review/enroll` | `exam.take` | Smart Review (v0.13) |
+| `PUT /api/v1/teacher/questions/[id]/knowledge` | `question.tag` | Gắn nhãn kiến thức (v0.13) |
 | `GET /api/v1/teacher/classes/:id/report?exam=CODE&format=json\|xlsx` | `report.export_own_class` | Kết quả đề của lớp; xlsx = tải Excel (404 nếu không phải lớp mình) |
 | `GET /api/v1/teacher/classes/:id/attempts/:attemptId` | `grading.review_own_class` | Bài làm chi tiết của HS trong lớp |
 | `GET/POST /api/v1/teacher/classes` | `class.manage_own` | Lớp của tôi / tạo lớp |

@@ -32,16 +32,22 @@ test("học sinh chưa có câu sai: trạng thái trống có lời động vi�
 test("câu sai từ bài thi vào Smart Review: số liệu Hôm nay khớp CSDL, tab và bộ lọc", async ({ page }) => {
   await login(page, SR.email);
   await ensureMistakes(page, SR.email);
-  const [db] = await q<{ fresh: string; total: string }>(
-    `select count(*) filter (where m.review_stage = 0 and m.mastered_at is null) fresh, count(*) total
+  // Cùng quy tắc "câu cần ôn" với máy chủ: câu khách quan, đề đang dùng, đã vào lịch hoặc chưa khắc phục; mới sai + đến hạn
+  const [db] = await q<{ fresh: string; due: string; learning: string; total: string }>(
+    `select count(*) filter (where m.review_stage = 0 and m.mastered_at is null) fresh,
+            count(*) filter (where m.review_stage > 0 and m.mastered_at is null and m.next_review_at <= now()) due,
+            count(*) filter (where m.review_stage > 0 and m.mastered_at is null and m.next_review_at > now()) learning,
+            count(*) total
      from mistake_entries m join exam_questions eq on eq.id = m.question_id join exam_sets s on s.id = eq.exam_set_id
-     where m.user_id = $1 and eq.type <> 'ESSAY' and s.status <> 'ARCHIVED'`,
+     where m.user_id = $1 and eq.type <> 'ESSAY' and s.status in ('IN_REVIEW', 'PUBLISHED') and (m.review_enrolled_at is not null or not m.resolved)`,
     [await uid(SR.email)],
   );
   expect(Number(db.total)).toBeGreaterThan(5);
   await page.goto("/student");
   const card = page.getByTestId("review-today");
+  await expect(card.getByTestId("review-to-review")).toContainText(String(Number(db.fresh) + Number(db.due)));
   await expect(card.getByTestId("review-new")).toContainText(db.fresh);
+  await expect(card.getByTestId("review-learning")).toContainText(db.learning);
   await expect(card.getByTestId("review-mastered")).toContainText("0");
   await expect(card.getByTestId("review-start")).toBeVisible();
 
@@ -156,4 +162,61 @@ test("giáo viên: gắn nhãn kiến thức (chỉ siêu dữ liệu) và xem p
   await login(page, SR.email);
   await page.goto(`/teacher/classes/${cls.id}/mistakes`);
   await expect(page).toHaveURL(/\/forbidden$/);
+});
+
+test("Kho câu sai: câu cần ôn thu gọn đáp án; Tự làm lại; Xem đáp án → lượt có hỗ trợ không tăng mốc", async ({ page }) => {
+  test.setTimeout(90_000);
+  await login(page, SR.email);
+  await ensureMistakes(page, SR.email);
+  await page.goto("/student/hsg/mistakes");
+  const item = page.locator('[data-testid="mistake-item"][data-status="NEEDS_REVIEW"]').first();
+  await expect(item.getByTestId("mistake-collapsed")).toBeVisible();
+  await expect(item).not.toContainText("Đáp án đúng");
+  // Tự làm lại → phiên ôn chỉ một câu
+  const retryHref = await item.getByTestId("mistake-retry").getAttribute("href");
+  const qid = new URL(retryHref!, "http://x").searchParams.get("q")!;
+  // Xem đáp án và lời giải → máy chủ ghi nhận
+  await item.getByTestId("mistake-reveal").click();
+  await expect(item.getByTestId("mistake-solution")).toContainText("Đáp án đúng");
+  await expect(item.getByTestId("assist-note")).toContainText("có hỗ trợ");
+  const [row] = await q<{ assisted: boolean }>(`select assisted_until > now() assisted from mistake_entries where question_id = $1 and user_id = $2`, [qid, await uid(SR.email)]);
+  expect(row.assisted).toBe(true);
+  await page.goto(retryHref!);
+  await expect(page.getByTestId("review-progress")).toContainText("1/1");
+  await expect(page.getByTestId("review-assisted")).toBeVisible();
+  const [ans] = await q<{ answer: { correctIndex?: number; accepted?: string[] }; type: string }>(`select answer, type from exam_questions where id = $1`, [qid]);
+  if (ans.type === "MCQ") await page.getByTestId("review-option").nth(ans.answer.correctIndex!).click();
+  else await page.getByTestId("review-input").fill(ans.answer.accepted![0]);
+  await page.getByTestId("review-check").click();
+  await expect(page.getByTestId("review-feedback")).toHaveAttribute("data-correct", "true");
+  await expect(page.getByTestId("review-next-time")).toContainText("Lượt có hỗ trợ");
+  await expect(page.getByTestId("review-stage")).toContainText("0/6");
+  await page.getByTestId("review-next").click();
+  await expect(page.getByTestId("sum-answered")).toContainText("1");
+  await expect(page.getByTestId("sum-advanced")).toContainText("0");
+  await expect(page.getByTestId("sum-advanced")).toContainText("1 lượt có hỗ trợ");
+  await expect(page.getByTestId("review-home")).toHaveAttribute("href", "/student");
+  await expect(page.getByTestId("review-continue")).toBeVisible();
+});
+
+test("tổng kết phiên ôn dùng số liệu thật; câu nghe không có nút luyện câu tương tự", async ({ page }) => {
+  test.setTimeout(90_000);
+  await login(page, SR.email);
+  await ensureMistakes(page, SR.email);
+  // Câu nghe đang cần ôn
+  const [lq] = await q<{ id: string }>(
+    `select q.id from mistake_entries m join exam_questions q on q.id = m.question_id join exam_question_groups g on g.id = q.group_id
+     where m.user_id = $1 and g.part = 'LISTENING' and q.type = 'MCQ' and m.review_stage = 0 and m.mastered_at is null limit 1`,
+    [await uid(SR.email)],
+  );
+  await page.goto(`/student/review/session?q=${lq.id}`);
+  const [ans] = await q<{ answer: { correctIndex: number }; options: string[] }>(`select answer, options from exam_questions where id = $1`, [lq.id]);
+  await page.getByTestId("review-option").nth((ans.answer.correctIndex + 1) % ans.options.length).click();
+  await page.getByTestId("review-check").click();
+  await expect(page.getByTestId("review-feedback")).toHaveAttribute("data-correct", "false");
+  await expect(page.getByTestId("review-similar")).toHaveCount(0);
+  await page.getByTestId("review-next").click();
+  await expect(page.getByTestId("sum-answered")).toContainText("1");
+  await expect(page.getByTestId("sum-wrong")).toContainText("1");
+  await expect(page.getByTestId("sum-needwork")).toContainText("1");
 });
