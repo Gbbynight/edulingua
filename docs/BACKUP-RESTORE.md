@@ -160,6 +160,7 @@ Dùng cùng chuỗi kết nối/mật khẩu như Phần B. Tạo `storage-expec
    powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode StorageVerify -StorageDir "…\EduLingua-SaoLuu\storage-YYYYMMDD-HHmm"
    ```
    Kết quả: **“SAO LƯU STORAGE ĐẠT”** + file `manifest-sha256.csv`.
+   Từ công cụ 1.3, `-Mode StorageList` ghi thêm **kích thước và MD5 (eTag) của từng file trên Supabase** (chỉ đọc); `-Mode StorageVerify` so từng file tải về với nguồn: “Đối chiếu nguồn: N/N file khớp kích thước + MD5”. File khác nguồn → báo **KHÁC NGUỒN**, tải lại file đó.
 
 **Cách 2 – tự động bằng rclone (khi nhiều file):**
 1. Tải rclone chính thức: https://rclone.org/downloads/ (Windows, Intel/AMD 64 bit) → giải nén `rclone.exe` vào `C:\EduLingua-CongCu`.
@@ -176,11 +177,33 @@ Dùng cùng chuỗi kết nối/mật khẩu như Phần B. Tạo `storage-expec
 - Bản ghi âm trong bản sao lưu vẫn **mã hóa**; mở lại cần `RECORDING_ENCRYPTION_KEY` (64 ký tự) – đã được tạo khi cấu hình Storage (`docs/SETUP-SUPABASE-STORAGE.md`, bước 3) và lưu trong két mật khẩu/sổ của nhà trường.
 - Kiểm tra két mật khẩu vẫn còn khóa này. Trên Vercel biến này là biến bí mật – có thể không xem lại được giá trị; **không** tạo khóa mới thay thế (khóa mới không mở được bản ghi cũ).
 - **Không** cất khóa trong thư mục sao lưu, không gửi qua chat. Mất khóa = các bản ghi âm đã lưu không mở lại được.
+- **Kiểm tra khóa đã cất là đúng (không hiển thị khóa):**
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode CheckRecordingKey -StorageDir "…\EduLingua-SaoLuu\storage-YYYYMMDD-HHmm"
+  ```
+  Dán khóa vào ô ẩn. Công cụ thử giải mã từng bản ghi trong bộ nhớ (AES-256-GCM có thẻ xác thực: khóa sai luôn bị từ chối), **không ghi file giải mã**, chỉ in “KHÓA ĐÚNG: mở được N/N” và 8 ký tự đầu của SHA-256 của khóa (để so các bản cất của cùng một khóa; không suy ra được khóa).
+- **Nếu chưa có bản cất riêng / khóa đã cất không mở được:** KHÔNG đổi, KHÔNG tạo lại khóa trên Vercel (website hiện vẫn mở được bản ghi cũ bằng khóa đang dùng). Xem Vercel → Settings → Environment Variables: biến không ở chế độ *Sensitive* thì có thể bấm hiện giá trị để chép vào két mật khẩu; ở chế độ *Sensitive* thì không đọc lại được – khi đó cần một phiên bản sau bổ sung chức năng chuyển bản ghi sang khóa mới (giải mã bằng khóa cũ ngay trên máy chủ, mã hóa lại bằng khóa mới mà nhà trường cất được) trước khi có bất kỳ thay đổi khóa nào. Bản ghi âm tự xóa sau thời hạn lưu (`RECORDING_RETENTION_DAYS`, mặc định 180 ngày).
 
 ---
 
-## Phần G – Diễn tập migration trên CSDL đã khôi phục (bước sau)
-Sau khi Phần B–D đạt và người phụ trách kỹ thuật xác nhận báo cáo, sẽ diễn tập file nâng cấp `docs/sql/nang-cap-0016-0017.sql` trên CSDL `edulingua_restore_test` (không phải production) theo hướng dẫn riêng của bản phát hành (`docs/V0.13-DATABASE-MIGRATION.md`).
+## Phần G – Diễn tập migration trên bản khôi phục (`-Mode RehearseMigration`, chỉ máy này)
+Cần: Phần B–D đạt; file `nang-cap-0016-0017.sql` tải nguyên file vào **cùng thư mục** với công cụ (SHA-256 `49123c60d32453ed2c8f407aad66aa093548310ce3a32f3e3020fbcf132297ca` – công cụ tự kiểm tra, sai thì dừng).
+```powershell
+powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode RehearseMigration -LocalPort 55432 -RestoreDbName edulingua_restore_test_c -BackupFile "C:\EduLingua-SaoLuu\edulingua-v0.12.1-YYYYMMDD-HHmm.dump" -OutDir C:\EduLingua-SaoLuu
+```
+- Hỏi **mật khẩu tài khoản `postgres` của PostgreSQL trên máy này** (không phải Supabase). Không kết nối Supabase.
+- Đóng pgAdmin/kết nối tới CSDL khôi phục thử trước khi chạy (công cụ sao CSDL đó làm mẫu, không sửa nó, không sửa file sao lưu).
+- Công cụ tự làm:
+  1. kiểm tra SHA-256 file sao lưu và file nâng cấp;
+  2. tạo CSDL diễn tập riêng `edulingua_restore_test_dientap` sao từ bản khôi phục, đối chiếu số liệu với file số liệu lúc sao lưu;
+  3. mô phỏng quyền production (bảng thuộc `edulingua_app`; người chạy như tài khoản `postgres` của Supabase: không phải quản trị, đọc dữ liệu qua `pg_read_all_data`, với `edulingua_app` chỉ có quyền quản trị – không SET);
+  4. ghi nhận trước: quyền, “dấu vân tay” từng bảng, số câu sai đã/chưa khắc phục;
+  5. thử `lock_timeout`: giữ khóa bảng câu sai rồi chạy file nâng cấp → phải dừng sau ~5 giây, không đổi gì (mỗi lần chờ khóa một bảng tối đa 5 giây);
+  6. chạy file nâng cấp; kiểm tra 16 → 18 migration, dữ liệu cũ giống hệt, các kiểm tra sau đều DAT, câu đã khắc phục ngoài lịch ôn / chưa khắc phục vào lịch ôn theo đúng số liệu, quyền cũ giữ nguyên, quyền tạm đã thu hồi;
+  7. chạy lại lần hai → bị từ chối, không đổi gì;
+  8. rollback ứng dụng: thử thao tác ghi của bản v0.12.1 trên CSDL mới trong giao dịch rồi hoàn tác;
+  9. xóa CSDL diễn tập và vai trò mô phỏng do công cụ tạo (thêm `-KeepRehearsalDb` để giữ lại xem).
+- Kết quả mong đợi: **“DIỄN TẬP ĐẠT: N/N bước”**, báo cáo `dien-tap-migration-YYYYMMDD-HHmm.report.txt` trong thư mục sao lưu (chỉ số đếm và mã băm).
 
 ## Phần H – Khôi phục production khi có sự cố (chỉ khi thật sự cần, có người phụ trách kỹ thuật)
 Khôi phục ghi đè dữ liệu hiện tại; dữ liệu phát sinh sau thời điểm sao lưu sẽ mất. Công cụ PowerShell **không** làm việc này (cố ý chặn mọi đích không phải máy này).

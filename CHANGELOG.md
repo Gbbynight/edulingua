@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## Chuẩn bị migration production v0.13 – 28/12/2026 (không đổi mã ứng dụng)
+- File nâng cấp `docs/sql/nang-cap-0016-0017.sql` sinh lại với `SET LOCAL lock_timeout = '5s'` (bảng bận → dừng sạch, không treo website). SHA-256 `49123c60d32453ed2c8f407aad66aa093548310ce3a32f3e3020fbcf132297ca`.
+- Thêm `docs/sql/kiem-tra-du-lieu-0016-0017.sql` (trước/sau) và `kiem-tra-sau-0016-0017.sql` (chỉ đọc).
+- Công cụ sao lưu v1.3: `-Mode RehearseMigration` – diễn tập file nâng cấp trên CSDL sao từ bản khôi phục, mô phỏng quyền production, thử lock_timeout, kiểm tra dữ liệu/quyền trước–sau, chạy lặp, rollback ứng dụng. CI chạy trên Windows PowerShell 5.1, PowerShell 7 và PostgreSQL 19.
+- Unit test: file nâng cấp trùng công cụ sinh, có lock_timeout, mã băm migration; công cụ dùng đúng SHA-256 và câu kiểm tra.
+- Công cụ v1.3: `-Mode CheckRecordingKey` (thử giải mã bản ghi đã sao lưu bằng khóa đã cất – không hiển thị khóa, không ghi bản giải mã; .NET AesGcm hoặc Windows CNG cho PowerShell 5.1, có mẫu chuẩn do Node.js tạo); `StorageList`/`StorageVerify` đối chiếu kích thước + MD5 với Supabase Storage.
+- `.gitattributes`: giữ nguyên byte các file `docs/sql/*.sql` khi checkout trên Windows.
+
 ## Công cụ sao lưu Windows v1.2 – 28/12/2026 (không đổi mã ứng dụng)
 - Sửa: mã kiểm tra bảng tính từ cách in bản ghi (`x::text`) phụ thuộc locale máy chủ → báo KHÁC giả khi khôi phục từ Supabase (Linux) vào PostgreSQL trên Windows (bảng có ô một từ như “nhà”). Nay dùng `row_to_json` từng dòng (json-v2); file số liệu cũ vẫn so bằng cách cũ, không tự coi là đạt.
 - Sao lưu đếm lại sau `pg_dump`; bảng thay đổi trong lúc sao lưu → bản sao lưu không đạt.

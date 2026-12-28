@@ -108,12 +108,40 @@ jobs:
           $major = [int]((& "$env:PGBIN\pg_dump.exe" --version) -replace '^\D*(\d+).*$', '$1')
           pwsh -NoProfile -File scripts\windows\edulingua-backup.ps1 -Mode SelfTest -PgBin $env:PGBIN -MinPgMajor $major
           if ($LASTEXITCODE -ne 0) { throw "SelfTest failed on PowerShell 7" }
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Rehearsal fixture (sample 0015 DB + backup, C-locale restore)
+        shell: powershell
+        env:
+          EDULINGUA_LOCAL_PGPASSWORD: root
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File scripts\ci\rehearsal-fixture.ps1 -PgBin $env:PGBIN -Port 5432 -WorkDir "$env:RUNNER_TEMP\dientap"
+          if ($LASTEXITCODE -ne 0) { throw "fixture failed" }
+      - name: RehearseMigration – Windows PowerShell 5.1
+        shell: powershell
+        env:
+          EDULINGUA_LOCAL_PGPASSWORD: root
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File scripts\windows\edulingua-backup.ps1 -Mode RehearseMigration -PgBin $env:PGBIN -LocalPort 5432 -RestoreDbName edulingua_restore_test_ci -BackupFile "$env:RUNNER_TEMP\dientap\edulingua-ci-0015.dump" -UpgradeSqlFile docs\sql\nang-cap-0016-0017.sql -OutDir "$env:RUNNER_TEMP\dientap\bao-cao" -KeepRehearsalDb
+          if ($LASTEXITCODE -ne 0) { throw "RehearseMigration failed on Windows PowerShell 5.1" }
+      - name: RehearseMigration – PowerShell 7 (second run, drops and recreates the kept rehearsal DB)
+        shell: pwsh
+        env:
+          EDULINGUA_LOCAL_PGPASSWORD: root
+        run: |
+          pwsh -NoProfile -File scripts/windows/edulingua-backup.ps1 -Mode RehearseMigration -PgBin $env:PGBIN -LocalPort 5432 -RestoreDbName edulingua_restore_test_ci -BackupFile "$env:RUNNER_TEMP/dientap/edulingua-ci-0015.dump" -UpgradeSqlFile docs/sql/nang-cap-0016-0017.sql -OutDir "$env:RUNNER_TEMP/dientap/bao-cao"
+          if ($LASTEXITCODE -ne 0) { throw "RehearseMigration failed on PowerShell 7" }
       - name: Upload SelfTest reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: backup-tool-selftest-reports
-          path: scripts/windows/edulingua-selftest-*.report.txt
+          path: |
+            scripts/windows/edulingua-selftest-*.report.txt
+            ${{ runner.temp }}/dientap/bao-cao/*.report.txt
           if-no-files-found: warn
 
   backup-tool-pg17-to-pg19:
@@ -142,10 +170,35 @@ jobs:
         run: |
           pwsh -NoProfile -File scripts/windows/edulingua-backup.ps1 -Mode SelfTest -PgBin /usr/lib/postgresql/19/bin -MinPgMajor 17 -LocalPort 5417 -RestorePort 5419
           if ($LASTEXITCODE -ne 0) { throw "SelfTest 17 -> 19 failed" }
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: RehearseMigration on PostgreSQL 19 (sample 0015 DB restored with C locale)
+        shell: pwsh
+        env:
+          EDULINGUA_LOCAL_PGPASSWORD: Ci-Pg-7f3a9c2e41
+        run: |
+          pwsh -NoProfile -File scripts/ci/rehearsal-fixture.ps1 -PgBin /usr/lib/postgresql/19/bin -Port 5419 -WorkDir "$env:RUNNER_TEMP/dientap"
+          if ($LASTEXITCODE -ne 0) { throw "fixture failed" }
+          pwsh -NoProfile -File scripts/windows/edulingua-backup.ps1 -Mode RehearseMigration -PgBin /usr/lib/postgresql/19/bin -LocalPort 5419 -RestoreDbName edulingua_restore_test_ci -BackupFile "$env:RUNNER_TEMP/dientap/edulingua-ci-0015.dump" -UpgradeSqlFile docs/sql/nang-cap-0016-0017.sql -OutDir "$env:RUNNER_TEMP/dientap/bao-cao"
+          if ($LASTEXITCODE -ne 0) { throw "RehearseMigration failed on PostgreSQL 19" }
+      - name: RehearseMigration on PostgreSQL 17 (same version as production)
+        shell: pwsh
+        env:
+          EDULINGUA_LOCAL_PGPASSWORD: Ci-Pg-7f3a9c2e41
+        run: |
+          pwsh -NoProfile -File scripts/ci/rehearsal-fixture.ps1 -PgBin /usr/lib/postgresql/19/bin -Port 5417 -WorkDir "$env:RUNNER_TEMP/dientap17"
+          if ($LASTEXITCODE -ne 0) { throw "fixture failed" }
+          pwsh -NoProfile -File scripts/windows/edulingua-backup.ps1 -Mode RehearseMigration -PgBin /usr/lib/postgresql/19/bin -LocalPort 5417 -RestoreDbName edulingua_restore_test_ci -BackupFile "$env:RUNNER_TEMP/dientap17/edulingua-ci-0015.dump" -UpgradeSqlFile docs/sql/nang-cap-0016-0017.sql -OutDir "$env:RUNNER_TEMP/dientap/bao-cao"
+          if ($LASTEXITCODE -ne 0) { throw "RehearseMigration failed on PostgreSQL 17" }
       - name: Upload SelfTest report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: backup-tool-selftest-pg17-to-pg19
-          path: scripts/windows/edulingua-selftest-*.report.txt
+          path: |
+            scripts/windows/edulingua-selftest-*.report.txt
+            ${{ runner.temp }}/dientap/bao-cao/*.report.txt
           if-no-files-found: warn

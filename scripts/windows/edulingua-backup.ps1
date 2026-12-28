@@ -16,6 +16,7 @@
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Check
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode SelfTest
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Compare -Table public.dictionary_entries
+  powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode RehearseMigration -LocalPort 55432 -RestoreDbName edulingua_restore_test_c -BackupFile "C:\EduLingua-SaoLuu\....dump" -OutDir C:\EduLingua-SaoLuu
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Backup
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Verify -BackupFile "D:\EduLingua-SaoLuu\edulingua-v0.12.1-20261228-2100.dump"
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode RestoreTest -BackupFile "D:\EduLingua-SaoLuu\edulingua-v0.12.1-20261228-2100.dump"
@@ -25,7 +26,7 @@
 #>
 [CmdletBinding()]
 param(
-  [ValidateSet("Check", "SelfTest", "Backup", "Verify", "RestoreTest", "Compare", "StorageList", "StorageBackup", "StorageVerify")]
+  [ValidateSet("Check", "SelfTest", "Backup", "Verify", "RestoreTest", "Compare", "RehearseMigration", "CheckRecordingKey", "StorageList", "StorageBackup", "StorageVerify")]
   [string]$Mode = "Check",
   # Thư mục cất bản sao lưu (nên nằm trên ổ đã bật BitLocker)
   [string]$OutDir = "",
@@ -54,14 +55,20 @@ param(
   [switch]$ShowKeys,
   # RestoreTest: locale của CSDL khôi phục thử. "C" = giống máy chủ Linux (dùng để so mã kiểu cũ của bản sao lưu tạo bằng công cụ 1.0–1.1)
   [ValidateSet("default", "C")]
-  [string]$RestoreLocale = "default"
+  [string]$RestoreLocale = "default",
+  # RehearseMigration: PostgreSQL trên máy này (dùng cùng -LocalPort), CSDL diễn tập riêng, file nâng cấp
+  [string]$LocalHost = "127.0.0.1",
+  [string]$LocalUser = "postgres",
+  [string]$RehearsalDbName = "edulingua_restore_test_dientap",
+  [string]$UpgradeSqlFile = "",
+  [switch]$KeepRehearsalDb
 )
 
 $ErrorActionPreference = "Stop"
 Set-StrictMode -Version 2.0
 try { [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 } catch { }
 $OnWindows = ($env:OS -eq "Windows_NT")
-$ScriptVersion = "1.2 (EduLingua v0.13)"
+$ScriptVersion = "1.3 (EduLingua v0.13)"
 # Mốc migration đã biết (drizzle.__drizzle_migrations.created_at → tên migration)
 $KnownMigrations = @{ "1797948810638" = "0015_hsg_explanation_detail"; "1798370162408" = "0016_smart_review"; "1798381195204" = "0017_review_legacy" }
 $RestoreMarker = "EduLingua: CSDL khoi phuc thu - duoc phep xoa"
@@ -198,16 +205,19 @@ function Invoke-Pg([hashtable]$conn, [string]$exe, [string[]]$arguments, [string
     foreach ($k in $old.Keys) { [Environment]::SetEnvironmentVariable($k, $old[$k], "Process") }
   }
 }
+# Thư mục tạm có chữ có dấu (tên tài khoản Windows có dấu) → psql không mở được; dùng thư mục không dấu
+function Get-AsciiTempDir {
+  $d = [IO.Path]::GetTempPath()
+  if ($d -match '[^\x20-\x7E]') {
+    $d = Join-Path $env:SystemDrive "EduLingua-Tmp"
+    if (-not (Test-Path -LiteralPath $d)) { New-Item -ItemType Directory -Path $d | Out-Null }
+  }
+  return $d
+}
 function Invoke-Sql([hashtable]$t, [hashtable]$conn, [string]$sql, [string]$sslmode = $SourceSslMode, [string]$db = "") {
   # Lệnh SQL đi qua file UTF-8 (không BOM), không qua dòng lệnh: Windows PowerShell 5.1 làm vỡ tham số có dấu "
   # và dòng lệnh Windows đổi chữ tiếng Việt sang bảng mã ANSI. File chỉ chứa câu lệnh, không có mật khẩu; xóa ngay sau khi chạy.
-  $sqlDir = [IO.Path]::GetTempPath()
-  if ($sqlDir -match '[^\x20-\x7E]') {
-    # Thư mục tạm có chữ có dấu (tên tài khoản Windows có dấu) → psql không mở được; dùng thư mục không dấu
-    $sqlDir = Join-Path $env:SystemDrive "EduLingua-Tmp"
-    if (-not (Test-Path -LiteralPath $sqlDir)) { New-Item -ItemType Directory -Path $sqlDir | Out-Null }
-  }
-  $sqlFile = Join-Path $sqlDir ("edulingua-sql-" + [Guid]::NewGuid().ToString("N") + ".sql")
+  $sqlFile = Join-Path (Get-AsciiTempDir) ("edulingua-sql-" + [Guid]::NewGuid().ToString("N") + ".sql")
   [IO.File]::WriteAllText($sqlFile, $sql, (New-Object System.Text.UTF8Encoding($false)))
   try {
     $r = Invoke-Pg $conn $t.Psql @("-X", "-q", "-A", "-t", "-F", "`t", "-v", "ON_ERROR_STOP=1", "-f", $sqlFile) $sslmode $db
@@ -750,19 +760,489 @@ function Do-Compare {
   else { Say "Có $n dòng khác về dữ liệu (xem báo cáo). Nếu updated_at ở nguồn sau thời điểm sao lưu thì đó là dữ liệu sửa sau khi sao lưu." "Yellow"; exit 1 }
 }
 
+# ---------------- Diễn tập migration trên bản khôi phục (RehearseMigration) – CHỈ PostgreSQL trên máy này ----------------
+# Tạo CSDL diễn tập RIÊNG (sao từ CSDL khôi phục thử đã xác minh, không sửa CSDL đó, không sửa file sao lưu), mô phỏng quyền như
+# production (bảng thuộc edulingua_app; người chạy giống tài khoản postgres của Supabase: CREATEROLE, đọc mọi dữ liệu qua
+# pg_read_all_data, với edulingua_app chỉ có quyền quản trị – không SET, không kế thừa), rồi chạy ĐÚNG file nâng cấp sẽ dùng
+# trên production và kiểm tra trước/sau. Không kết nối Supabase.
+$RehearsalMarker = "EduLingua: CSDL dien tap migration - duoc phep xoa"
+$RoleMarker = "EduLingua: vai tro dien tap - duoc phep xoa"
+$RunnerRole = "edulingua_dientap_postgres"
+$UpgradeSqlSha256 = "49123c60d32453ed2c8f407aad66aa093548310ce3a32f3e3020fbcf132297ca"
+$DataCheckSql = @'
+set timezone = 'UTC';
+with t as (
+  select tb.table_schema s, tb.table_name n,
+    case tb.table_name
+      when 'exam_questions' then array['knowledge_group','knowledge_topic','knowledge_set_by','knowledge_set_at']
+      when 'mistake_entries' then array['review_stage','next_review_at','last_reviewed_at','correct_streak','review_count','lapse_count','best_stage','mastered_at','review_enrolled_at','review_origin','synced_wrong_count','assisted_until']
+      else array[]::text[] end as cot_moi
+  from information_schema.tables tb
+  where tb.table_schema in ('public', 'drizzle') and tb.table_type = 'BASE TABLE'
+    and tb.table_name not in ('review_events', '__drizzle_migrations')
+), r as (
+  select s || '.' || n as bang, x
+  from t, lateral query_to_xml(format(
+    'select count(*) as n, md5(coalesce(string_agg(h, '''' order by h collate "C"), '''')) as h from (select md5((to_jsonb(x) - %L::text[])::text) as h from %I.%I x) q',
+    cot_moi, s, n), false, true, '') x
+)
+select bang, (xpath('/row/n/text()', x))[1]::text::int as so_dong, (xpath('/row/h/text()', x))[1]::text as dau_van_tay
+from r
+union all
+select 'drizzle.__drizzle_migrations', count(*)::int, 'cuối: ' || max(created_at)::text from drizzle.__drizzle_migrations
+union all
+select 'public.review_events (bảng mới)',
+  (xpath('/row/n/text()', query_to_xml('select count(*) as n from public.review_events', false, true, '')))[1]::text::int,
+  'có bảng'
+where to_regclass('public.review_events') is not null
+order by 1;
+'@
+$PostCheckSql = @'
+with me as (select * from public.mistake_entries)
+select 'So migration = 18, cuoi la 0017_review_legacy' as kiem_tra,
+  case when (select count(*) from drizzle.__drizzle_migrations) = 18 and (select max(created_at) from drizzle.__drizzle_migrations) = 1798381195204 then 'DAT' else 'KHONG DAT' end as ket_qua,
+  (select count(*)::text from drizzle.__drizzle_migrations) as chi_tiet
+union all select 'Bang review_events thuoc edulingua_app, 0 dong',
+  case when (select pg_get_userbyid(relowner) from pg_class where oid = 'public.review_events'::regclass) = 'edulingua_app' and (select count(*) from public.review_events) = 0 then 'DAT' else 'KHONG DAT' end,
+  (select count(*)::text from public.review_events)
+union all select 'Moi cau sai co truoc nang cap duoc danh dau LEGACY',
+  case when (select count(*) from me where review_origin <> 'LEGACY') = 0 then 'DAT' else 'KIEM TRA (co cau sai moi sau nang cap?)' end,
+  (select count(*) filter (where review_origin = 'LEGACY') || '/' || count(*) from me)
+union all select 'synced_wrong_count = wrong_count (cau LEGACY)',
+  case when (select count(*) from me where review_origin = 'LEGACY' and synced_wrong_count <> wrong_count) = 0 then 'DAT' else 'KHONG DAT' end,
+  (select count(*)::text from me where review_origin = 'LEGACY' and synced_wrong_count <> wrong_count)
+union all select 'Cau da khac phuc: khong tu vao lich on (review_enrolled_at rong)',
+  case when (select count(*) from me where review_origin = 'LEGACY' and resolved and review_enrolled_at is not null) = 0 then 'DAT' else 'KHONG DAT' end,
+  (select count(*) filter (where resolved) || ' cau da khac phuc' from me where review_origin = 'LEGACY')
+union all select 'Cau chua khac phuc: vao lich tu lan sai gan nhat',
+  case when (select count(*) from me where review_origin = 'LEGACY' and not resolved and (review_enrolled_at is distinct from updated_at or next_review_at is distinct from updated_at)) = 0 then 'DAT' else 'KHONG DAT' end,
+  (select count(*) filter (where not resolved) || ' cau chua khac phuc' from me where review_origin = 'LEGACY')
+union all select 'Moc on ban dau = 0, chua ghi nho',
+  case when (select count(*) from me where review_origin = 'LEGACY' and (review_stage <> 0 or mastered_at is not null or review_count <> 0)) = 0 then 'DAT' else 'KHONG DAT' end,
+  ''
+union all select 'Quyen tam thoi da thu hoi (tai khoan dang chay khong SET ROLE edulingua_app)',
+  case when not pg_has_role(current_user, 'edulingua_app', 'SET') then 'DAT' else 'KHONG DAT' end,
+  '';
+'@
+$PermSnapshotSql = @'
+select 'bang ' || n.nspname || '.' || c.relname || ' (' || c.relkind::text || ')' || chr(9) || pg_get_userbyid(c.relowner) || ' ' || coalesce(c.relacl::text, '-')
+from pg_class c join pg_namespace n on n.oid = c.relnamespace where n.nspname in ('public', 'drizzle') and c.relkind in ('r', 'p', 'S', 'v', 'm')
+union all select 'kieu ' || t.typname || chr(9) || pg_get_userbyid(t.typowner) || ' ' || coalesce(t.typacl::text, '-')
+from pg_type t join pg_namespace n on n.oid = t.typnamespace where n.nspname = 'public' and t.typtype = 'e'
+union all select 'schema ' || nspname || chr(9) || pg_get_userbyid(nspowner) || ' ' || coalesce(nspacl::text, '-') from pg_namespace where nspname in ('public', 'drizzle')
+union all select 'csdl' || chr(9) || coalesce(datacl::text, '-') from pg_database where datname = current_database()
+union all select 'mac dinh ' || pg_get_userbyid(defaclrole) || '/' || coalesce(n.nspname, '*') || '/' || defaclobjtype::text || chr(9) || defaclacl::text
+from pg_default_acl d left join pg_namespace n on n.oid = d.defaclnamespace
+union all select 'thanh vien ' || u.rolname || ' -> ' || g.rolname || chr(9) || 'admin=' || m.admin_option || ' inherit=' || m.inherit_option || ' set=' || m.set_option || ' cap_boi=' || pg_get_userbyid(m.grantor)
+from pg_auth_members m join pg_roles g on g.oid = m.roleid join pg_roles u on u.oid = m.member
+where u.rolname in ('edulingua_app', '__RUNNER__') or g.rolname = 'edulingua_app';
+'@
+
+function ConvertTo-KeyMap($lines) {
+  $map = @{}
+  foreach ($l in $lines) { $p = $l -split "`t", 2; if ($p.Count -eq 2) { $map[$p[0]] = $p[1] } }
+  return $map
+}
+
+# Chạy lệnh với danh nghĩa tài khoản mô phỏng (SET SESSION AUTHORIZATION – như đăng nhập bằng tài khoản đó)
+function Invoke-AsRole([hashtable]$t, [hashtable]$conn, [string]$db, [string]$role, [string]$sql) {
+  # Thông báo lỗi bằng tiếng Anh (không phụ thuộc ngôn ngữ cài đặt máy) để nhận đúng lỗi "lock timeout"
+  return Invoke-Sql $t $conn ("set lc_messages to 'C';`nset session authorization $role;`n" + $sql) "disable" $db
+}
+
+function Do-RehearseMigration {
+  Say "== DIỄN TẬP MIGRATION 0016 + 0017 TRÊN BẢN KHÔI PHỤC (chỉ PostgreSQL trên máy này) ==" "Cyan"
+  Say "Không kết nối Supabase. Không sửa file sao lưu và CSDL khôi phục thử đã xác minh – diễn tập trên một CSDL sao riêng."
+  $t = Get-Tools
+  $results = New-Object System.Collections.ArrayList
+  $script:rhStop = $false
+  function RStep([string]$name, [scriptblock]$body, [switch]$Critical) {
+    if ($script:rhStop) { [void]$results.Add([pscustomobject]@{ Buoc = $name; KetQua = "BỎ QUA"; GhiChu = "dừng do bước trước lỗi" }); return }
+    $script:QuietFail = $true
+    try { $note = & $body; $script:QuietFail = $false; [void]$results.Add([pscustomobject]@{ Buoc = $name; KetQua = "ĐẠT"; GhiChu = "$note" }); Ok "$name – $note" }
+    catch { $script:QuietFail = $false; [void]$results.Add([pscustomobject]@{ Buoc = $name; KetQua = "KHÔNG ĐẠT"; GhiChu = $_.Exception.Message }); Write-Host ("  [X] $name – " + $_.Exception.Message) -ForegroundColor Red; if ($Critical) { $script:rhStop = $true } }
+  }
+  if (-not $BackupFile) { Fail "Chỉ ra file sao lưu đã khôi phục thử đạt: -BackupFile `"C:\EduLingua-SaoLuu\....dump`"" }
+  $sqlFile = $UpgradeSqlFile; if (-not $sqlFile) { $sqlFile = Join-Path $PSScriptRoot "nang-cap-0016-0017.sql" }
+  $srcDb = $RestoreDbName
+  $dtDb = $RehearsalDbName
+  if ($srcDb -cnotmatch '^edulingua_restore_test[a-z0-9_]*$') { Fail "Tên CSDL khôi phục thử phải bắt đầu bằng 'edulingua_restore_test' (chữ thường, số, _)." }
+  if ($dtDb -cnotmatch '^edulingua_restore_test[a-z0-9_]*$' -or $dtDb -eq $srcDb) { Fail "Tên CSDL diễn tập phải bắt đầu bằng 'edulingua_restore_test' (chữ thường) và khác CSDL khôi phục thử." }
+  $dir = Get-OutDir
+  $pw = $null
+  if ($env:EDULINGUA_LOCAL_PGPASSWORD) { $pw = ConvertTo-SecureString $env:EDULINGUA_LOCAL_PGPASSWORD -AsPlainText -Force }
+  else { $pw = Read-Host "Mật khẩu tài khoản '$LocalUser' của PostgreSQL trên MÁY NÀY (cổng $LocalPort) – không phải mật khẩu Supabase" -AsSecureString }
+  $L = @{ Host = $LocalHost; Port = $LocalPort; User = $LocalUser; Db = "postgres"; Password = $pw }
+  $created = @{ Db = $false }
+  $before = @{}; $after = @{}
+  $sw = $null
+  try {
+    RStep "Máy chủ là PostgreSQL trên máy này, tài khoản quản trị" {
+      Assert-SafeTarget $L $null $dtDb
+      Assert-LocalServer $t $L
+      $r = (Invoke-Sql $t $L "select current_setting('server_version') || chr(9) || (select rolsuper::text from pg_roles where rolname = current_user)" "disable" "postgres")[0] -split "`t"
+      if ($r[1] -ne "true") { throw "tài khoản '$LocalUser' không phải quản trị (superuser) của PostgreSQL máy này – cần để mô phỏng quyền" }
+      if ([int](($r[0] -split '\.')[0]) -lt 16) { throw "cần PostgreSQL 16 trở lên trên máy này để mô phỏng quyền như Supabase (đang là $($r[0]))" }
+      "PostgreSQL $($r[0]) tại $($LocalHost):$LocalPort"
+    } -Critical
+    RStep "File sao lưu nguyên vẹn (SHA-256) – chỉ đọc" { $script:QuietFail = $true; Assert-BackupIntegrity $BackupFile; "khớp" } -Critical
+    RStep "File nâng cấp đúng bản đã kiểm duyệt (SHA-256)" {
+      if (-not (Test-Path -LiteralPath $sqlFile)) { throw "không thấy $sqlFile – tải nang-cap-0016-0017.sql vào cùng thư mục với công cụ" }
+      $h = (Get-FileHash -Algorithm SHA256 -LiteralPath $sqlFile).Hash.ToLower()
+      if ($h -ne $UpgradeSqlSha256) { throw "SHA-256 của file nâng cấp ($h) khác bản đã kiểm duyệt ($UpgradeSqlSha256) – tải lại đúng file" }
+      $c = [IO.File]::ReadAllText($sqlFile)
+      if ($c -notmatch "SET LOCAL lock_timeout = '5s';") { throw "file không có lock_timeout" }
+      "$($h.Substring(0,16))… có lock_timeout 5 giây"
+    } -Critical
+    RStep "CSDL khôi phục thử '$srcDb' (do công cụ tạo) có trên máy" {
+      $d = Invoke-Sql $t $L "select coalesce(shobj_description(oid, 'pg_database'), '') || chr(9) || datctype from pg_database where datname = '$srcDb'" "disable" "postgres"
+      if (-not $d -or ($d[0] -split "`t")[0] -ne $RestoreMarker) { throw "không thấy CSDL khôi phục thử '$srcDb' do công cụ tạo" }
+      "LC_CTYPE " + ($d[0] -split "`t")[1]
+    } -Critical
+    RStep "Tạo CSDL diễn tập riêng '$dtDb' sao từ '$srcDb'" {
+      $ex = Invoke-Sql $t $L "select coalesce(shobj_description(oid, 'pg_database'), '') from pg_database where datname = '$dtDb'" "disable" "postgres"
+      if ($ex) {
+        if ($ex[0] -ne $RehearsalMarker) { throw "CSDL '$dtDb' đã có nhưng không do công cụ diễn tập tạo – không xóa; chọn tên khác bằng -RehearsalDbName" }
+        $null = Invoke-Sql $t $L "drop database `"$dtDb`" with (force)" "disable" "postgres"
+      }
+      # Vai trò mô phỏng còn lại từ lần trước (do công cụ tạo) → xóa để làm lại từ trạng thái sạch
+      foreach ($rn in @($RunnerRole, "edulingua_app")) {
+        $rc = Invoke-Sql $t $L "select coalesce(shobj_description(oid, 'pg_authid'), '') from pg_roles where rolname = '$rn'" "disable" "postgres"
+        if ($rc -and $rc[0] -eq $RoleMarker) { try { $null = Invoke-Sql $t $L "drop role `"$rn`"" "disable" "postgres" } catch { } }
+      }
+      $busy = (Invoke-Sql $t $L "select count(*) from pg_stat_activity where datname = '$srcDb' and backend_type = 'client backend'" "disable" "postgres")[0]
+      if ($busy -ne "0") { throw "đang có $busy kết nối tới '$srcDb' (vd pgAdmin) – đóng lại rồi chạy lại; công cụ không ngắt kết nối của bạn" }
+      $null = Invoke-Sql $t $L "create database `"$dtDb`" with template = `"$srcDb`"" "disable" "postgres"
+      $created.Db = $true
+      $null = Invoke-Sql $t $L "comment on database `"$dtDb`" is '$RehearsalMarker'" "disable" "postgres"
+      "đã tạo (CSDL '$srcDb' không bị sửa)"
+    } -Critical
+    RStep "CSDL diễn tập giống hệt số liệu lúc sao lưu" {
+      $cf = [IO.Path]::ChangeExtension($BackupFile, ".counts.csv")
+      if (-not (Test-Path -LiteralPath $cf)) { throw "thiếu $(Split-Path $cf -Leaf)" }
+      $sc = @(Import-Csv -LiteralPath $cf)
+      $algo = "record-text"; if (($sc[0].PSObject.Properties.Name -contains "Algo") -and $sc[0].Algo) { $algo = $sc[0].Algo }
+      $now = Get-Counts $t $L "disable" $dtDb $algo
+      $d = Compare-CountSets $sc $now
+      if ($d.Count) { throw "khác ở: $($d -join ', ')" }
+      "$($sc.Count)/$($sc.Count) bảng, $((($sc | Measure-Object Rows -Sum).Sum)) dòng (mã $algo)"
+    } -Critical
+    RStep "Trạng thái trước: 16 migration, cuối là 0015, chưa có bảng mới" {
+      $r = (Invoke-Sql $t $L "select count(*) || chr(9) || max(created_at) || chr(9) || (to_regclass('public.review_events') is null)::text from drizzle.__drizzle_migrations" "disable" $dtDb)[0] -split "`t"
+      if ($r[0] -ne "16" -or $r[1] -ne "1797948810638" -or $r[2] -ne "true") { throw "trạng thái không như production: $($r -join ' | ')" }
+      "16 migration, cuối 0015"
+    } -Critical
+    RStep "Mô phỏng quyền production" {
+      # Vai trò trùng tên có sẵn mà không do công cụ tạo: không dùng (tránh cấp quyền lên vai trò của bạn); edulingua_app có sẵn phải giống production
+      $rr = Invoke-Sql $t $L "select coalesce(shobj_description(oid, 'pg_authid'), '') from pg_roles where rolname = '$RunnerRole'" "disable" "postgres"
+      if ($rr -and $rr[0] -ne $RoleMarker) { throw "đã có vai trò '$RunnerRole' không do công cụ tạo – không dùng; đổi tên hoặc xóa vai trò đó rồi chạy lại" }
+      $ea = Invoke-Sql $t $L "select rolsuper::text || chr(9) || rolbypassrls::text || chr(9) || rolcreaterole::text from pg_roles where rolname = 'edulingua_app'" "disable" "postgres"
+      if ($ea -and $ea[0] -ne "false`tfalse`tfalse") { throw "vai trò edulingua_app có sẵn trên máy này có quyền khác production (superuser/bypassrls/createrole) – kết quả diễn tập sẽ không đáng tin" }
+      $setup = @'
+do $$ begin
+  if not exists (select 1 from pg_roles where rolname = 'edulingua_app') then
+    create role edulingua_app nologin; comment on role edulingua_app is '__ROLE_MARKER__';
+  end if;
+  if not exists (select 1 from pg_roles where rolname = '__RUNNER__') then
+    create role __RUNNER__ nologin createrole; comment on role __RUNNER__ is '__ROLE_MARKER__';
+  end if;
+end $$;
+grant pg_read_all_data to __RUNNER__;
+grant edulingua_app to __RUNNER__ with admin true, inherit false, set false;
+alter schema drizzle owner to edulingua_app;
+grant usage, create on schema public to edulingua_app;
+grant create on database "__DB__" to edulingua_app;
+do $$ declare r record; begin
+  for r in select format('%I.%I', n.nspname, c.relname) q from pg_class c join pg_namespace n on n.oid = c.relnamespace where n.nspname in ('public', 'drizzle') and c.relkind in ('r', 'p') loop
+    execute 'alter table ' || r.q || ' owner to edulingua_app';
+  end loop;
+  for r in select format('%I.%I', n.nspname, t.typname) q from pg_type t join pg_namespace n on n.oid = t.typnamespace where n.nspname = 'public' and t.typtype = 'e' loop
+    execute 'alter type ' || r.q || ' owner to edulingua_app';
+  end loop;
+end $$;
+'@
+      $setup = $setup.Replace("__RUNNER__", $RunnerRole).Replace("__ROLE_MARKER__", $RoleMarker).Replace("__DB__", $dtDb)
+      $null = Invoke-Sql $t $L $setup "disable" $dtDb
+      $chk = (Invoke-Sql $t $L "select (select count(*) from pg_class c join pg_namespace n on n.oid = c.relnamespace where n.nspname in ('public','drizzle') and c.relkind = 'r' and pg_get_userbyid(c.relowner) <> 'edulingua_app') || chr(9) || pg_has_role('$RunnerRole', 'edulingua_app', 'SET')::text || chr(9) || pg_has_role('$RunnerRole', 'edulingua_app', 'USAGE')::text || chr(9) || (select rolsuper::text from pg_roles where rolname = '$RunnerRole')" "disable" $dtDb)[0] -split "`t"
+      if ($chk[0] -ne "0" -or $chk[1] -ne "false" -or $chk[2] -ne "false" -or $chk[3] -ne "false") { throw "mô phỏng chưa đúng: $($chk -join ' | ')" }
+      "mọi bảng thuộc edulingua_app; người chạy '$RunnerRole' không phải quản trị, không SET/không kế thừa edulingua_app, đọc dữ liệu qua pg_read_all_data"
+    } -Critical
+    RStep "Ghi nhận trước: quyền, dấu vân tay dữ liệu, câu sai đã/chưa khắc phục" {
+      $before.Perm = ConvertTo-KeyMap (Invoke-Sql $t $L $PermSnapshotSql.Replace("__RUNNER__", $RunnerRole) "disable" $dtDb)
+      $before.Data = ConvertTo-KeyMap ((Invoke-Sql $t $L $DataCheckSql "disable" $dtDb) | ForEach-Object { ($_ -split "`t", 2) -join "`t" })
+      $m = (Invoke-Sql $t $L "select count(*) || chr(9) || count(*) filter (where resolved) || chr(9) || count(*) filter (where not resolved) from public.mistake_entries" "disable" $dtDb)[0] -split "`t"
+      $before.Total = [int]$m[0]; $before.Resolved = [int]$m[1]; $before.Open = [int]$m[2]
+      $before.OldMig = (Invoke-Sql $t $L "select md5(string_agg(id || ':' || hash || ':' || created_at, '|' order by id)) from drizzle.__drizzle_migrations where created_at <= 1797948810638" "disable" $dtDb)[0]
+      if ($before.Data.Count -lt 2 -or $before.Perm.Count -lt 5) { throw "ảnh chụp trước quá ít mục ($($before.Data.Count) bảng, $($before.Perm.Count) quyền) – không đáng tin" }
+      "$($before.Perm.Count) mục quyền, $($before.Data.Count) bảng; câu sai: $($m[0]) (đã khắc phục $($m[1]), chưa $($m[2]))"
+    } -Critical
+    RStep "lock_timeout: bảng đang bị giữ khóa → file nâng cấp dừng sạch, không đổi gì" {
+      $holdSql = Join-Path (Get-AsciiTempDir) ("edulingua-khoa-" + [Guid]::NewGuid().ToString("N") + ".sql")
+      [IO.File]::WriteAllText($holdSql, "set application_name = 'edulingua-dientap-khoa';`nbegin;`nlock table public.mistake_entries in access share mode;`nselect pg_sleep(45);`nrollback;`n", (New-Object System.Text.UTF8Encoding($false)))
+      $old = @{}; foreach ($k in @("PGHOST", "PGPORT", "PGUSER", "PGDATABASE", "PGPASSWORD", "PGSSLMODE", "PGHOSTADDR", "PGSERVICE")) { $old[$k] = [Environment]::GetEnvironmentVariable($k, "Process") }
+      $proc = $null
+      try {
+        $env:PGHOSTADDR = $null; $env:PGSERVICE = $null
+        $env:PGHOST = $L.Host; $env:PGPORT = $L.Port; $env:PGUSER = $L.User; $env:PGDATABASE = $dtDb; $env:PGSSLMODE = "disable"; $env:PGPASSWORD = ConvertTo-Plain $L.Password
+        # Start-Process ghép tham số không đặt ngoặc → đường dẫn có dấu cách phải tự đặt trong ngoặc kép
+        $proc = Start-Process -FilePath $t.Psql -ArgumentList @("-X", "-q", "-f", "`"$holdSql`"") -PassThru -WindowStyle Hidden -ErrorAction Stop
+      } catch {
+        $proc = Start-Process -FilePath $t.Psql -ArgumentList @("-X", "-q", "-f", "`"$holdSql`"") -PassThru
+      } finally { foreach ($k in $old.Keys) { [Environment]::SetEnvironmentVariable($k, $old[$k], "Process") } }
+      try {
+        $held = $false
+        for ($i = 0; $i -lt 30 -and -not $held; $i++) {
+          Start-Sleep -Milliseconds 500
+          $n = (Invoke-Sql $t $L "select count(*) from pg_locks l join pg_stat_activity a on a.pid = l.pid where a.application_name = 'edulingua-dientap-khoa' and l.relation = 'public.mistake_entries'::regclass and l.granted" "disable" $dtDb)[0]
+          $held = ($n -ne "0")
+        }
+        if (-not $held) { throw "không tạo được phiên giữ khóa để thử" }
+        $refused = $false; $msg = ""
+        $sw0 = [Diagnostics.Stopwatch]::StartNew()
+        try { $null = Invoke-AsRole $t $L $dtDb $RunnerRole ([IO.File]::ReadAllText($sqlFile)) } catch { $refused = $true; $msg = $_.Exception.Message }
+        $sw0.Stop()
+        if (-not $refused) { throw "file nâng cấp KHÔNG dừng dù bảng đang bị giữ khóa" }
+        if ($msg -notmatch 'lock timeout|khóa') { throw "dừng nhưng không do lock_timeout: $msg" }
+      } finally {
+        try { $null = Invoke-Sql $t $L "select pg_terminate_backend(pid) from pg_stat_activity where application_name = 'edulingua-dientap-khoa'" "disable" "postgres" } catch { }
+        if ($proc -and -not $proc.HasExited) { try { $proc.Kill() } catch { } }
+        Remove-Item -LiteralPath $holdSql -Force -ErrorAction SilentlyContinue
+      }
+      $r = (Invoke-Sql $t $L "select count(*) || chr(9) || (to_regclass('public.review_events') is null)::text from drizzle.__drizzle_migrations" "disable" $dtDb)[0] -split "`t"
+      $p = ConvertTo-KeyMap (Invoke-Sql $t $L $PermSnapshotSql.Replace("__RUNNER__", $RunnerRole) "disable" $dtDb)
+      $permSame = ($p.Count -eq $before.Perm.Count) -and -not (@($before.Perm.Keys | Where-Object { $p[$_] -ne $before.Perm[$_] }).Count)
+      if ($r[0] -ne "16" -or $r[1] -ne "true" -or -not $permSame) { throw "sau khi dừng vẫn có thay đổi: $($r -join ' | '), quyền giữ nguyên: $permSame" }
+      "dừng sau $([math]::Round($sw0.Elapsed.TotalSeconds,1)) giây do lock timeout; vẫn 16 migration, quyền không đổi"
+    } -Critical
+    RStep "Chạy file nâng cấp (người chạy mô phỏng tài khoản postgres của Supabase)" {
+      $script:rhSw = [Diagnostics.Stopwatch]::StartNew()
+      $out = Invoke-AsRole $t $L $dtDb $RunnerRole ([IO.File]::ReadAllText($sqlFile))
+      $script:rhSw.Stop()
+      if (-not (@($out) -match 'Xong: đã nâng cấp 0016_smart_review, 0017_review_legacy').Count) { throw "không thấy thông báo hoàn tất: $(@($out) -join ' ')" }
+      "xong trong $([math]::Round($script:rhSw.Elapsed.TotalSeconds,2)) giây"
+    } -Critical
+    RStep "Sổ migration 16 → 18, cuối là 0017" {
+      $r = (Invoke-Sql $t $L "select count(*) || chr(9) || max(created_at) from drizzle.__drizzle_migrations" "disable" $dtDb)[0] -split "`t"
+      if ($r[0] -ne "18" -or $r[1] -ne "1798381195204") { throw "$($r -join ' | ')" }
+      "18 migration"
+    }
+    RStep "Dữ liệu cũ bảo toàn: mọi bảng cùng số dòng và dấu vân tay" {
+      $after.Data = ConvertTo-KeyMap ((Invoke-Sql $t $L $DataCheckSql "disable" $dtDb) | ForEach-Object { ($_ -split "`t", 2) -join "`t" })
+      $diff = @()
+      foreach ($k in $before.Data.Keys) { if ($k -ne "drizzle.__drizzle_migrations" -and $after.Data[$k] -ne $before.Data[$k]) { $diff += $k } }
+      $oldMig = (Invoke-Sql $t $L "select md5(string_agg(id || ':' || hash || ':' || created_at, '|' order by id)) from drizzle.__drizzle_migrations where created_at <= 1797948810638" "disable" $dtDb)[0]
+      if ($oldMig -ne $before.OldMig) { $diff += "16 bản ghi migration cũ" }
+      foreach ($k in $after.Data.Keys) { if (-not $before.Data.ContainsKey($k) -and $k -notlike "public.review_events*") { $diff += "$k (mới)" } }
+      if ($diff.Count) { throw "khác ở: $($diff -join ', ')" }
+      $re = @($after.Data.Keys | Where-Object { $_ -like "public.review_events*" })
+      if ($re.Count -ne 1 -or ($after.Data[$re[0]] -split "`t")[0] -ne "0") { throw "bảng review_events không như mong đợi" }
+      "$($before.Data.Count - 1)/$($before.Data.Count - 1) bảng cũ giống hệt; thêm review_events (0 dòng)"
+    }
+    RStep "Kiểm tra sau (kiem-tra-sau-0016-0017.sql, chạy như tài khoản postgres)" {
+      $rows = Invoke-AsRole $t $L $dtDb $RunnerRole $PostCheckSql
+      $bad = @($rows | Where-Object { ($_ -split "`t")[1] -ne "DAT" })
+      if ($bad.Count -or $rows.Count -lt 8) { throw ("không đạt: " + (($bad | ForEach-Object { ($_ -split "`t")[0] }) -join "; ")) }
+      "$($rows.Count)/$($rows.Count) DAT"
+    }
+    RStep "Câu đã/chưa khắc phục theo số liệu thật" {
+      $m = (Invoke-Sql $t $L "select count(*) filter (where review_origin = 'LEGACY') || chr(9) || count(*) filter (where review_enrolled_at is null) || chr(9) || count(*) filter (where review_enrolled_at is not null) || chr(9) || count(*) filter (where next_review_at is distinct from updated_at) || chr(9) || count(*) filter (where resolved and review_enrolled_at is not null) || chr(9) || count(*) filter (where not resolved and review_enrolled_at is null) from public.mistake_entries" "disable" $dtDb)[0] -split "`t"
+      if ([int]$m[0] -ne $before.Total -or [int]$m[1] -ne $before.Resolved -or [int]$m[2] -ne $before.Open -or $m[3] -ne "0" -or $m[4] -ne "0" -or $m[5] -ne "0") { throw "không khớp: LEGACY $($m[0])/$($before.Total), ngoài lịch $($m[1])/$($before.Resolved), vào lịch $($m[2])/$($before.Open), lệch next_review $($m[3])" }
+      "$($before.Total) câu LEGACY; $($before.Resolved) câu đã khắc phục ở ngoài lịch ôn; $($before.Open) câu chưa khắc phục vào lịch ôn ngay"
+    }
+    RStep "Quyền đã có trước được giữ nguyên; quyền tạm đã thu hồi" {
+      $after.Perm = ConvertTo-KeyMap (Invoke-Sql $t $L $PermSnapshotSql.Replace("__RUNNER__", $RunnerRole) "disable" $dtDb)
+      $chg = @($before.Perm.Keys | Where-Object { $after.Perm[$_] -ne $before.Perm[$_] })
+      $new = @($after.Perm.Keys | Where-Object { -not $before.Perm.ContainsKey($_) })
+      $badNew = @($new | Where-Object { $_ -ne "bang public.review_events (r)" })
+      if ($chg.Count -or $badNew.Count) { throw ("đổi: " + ($chg -join ', ') + " | mới ngoài dự kiến: " + ($badNew -join ', ')) }
+      if ($after.Perm["bang public.review_events (r)"] -ne "edulingua_app -") { throw "review_events: $($after.Perm['bang public.review_events (r)'])" }
+      if ((Invoke-Sql $t $L "select pg_has_role('$RunnerRole', 'edulingua_app', 'SET')::text" "disable" $dtDb)[0] -ne "false") { throw "quyền tạm SET chưa thu hồi" }
+      "$($before.Perm.Count) mục giữ nguyên; review_events thuộc edulingua_app; người chạy không còn SET"
+    }
+    RStep "Chạy lại lần hai bị từ chối, không đổi gì" {
+      $refused = $false; $msg = ""
+      try { $null = Invoke-AsRole $t $L $dtDb $RunnerRole ([IO.File]::ReadAllText($sqlFile)) } catch { $refused = $true; $msg = $_.Exception.Message }
+      if (-not $refused -or $msg -notmatch '0015_hsg_explanation_detail') { throw "không bị từ chối đúng cách: $msg" }
+      $d2 = ConvertTo-KeyMap ((Invoke-Sql $t $L $DataCheckSql "disable" $dtDb) | ForEach-Object { ($_ -split "`t", 2) -join "`t" })
+      $p2 = ConvertTo-KeyMap (Invoke-Sql $t $L $PermSnapshotSql.Replace("__RUNNER__", $RunnerRole) "disable" $dtDb)
+      if (@($after.Data.Keys | Where-Object { $d2[$_] -ne $after.Data[$_] }).Count -or @($after.Perm.Keys | Where-Object { $p2[$_] -ne $after.Perm[$_] }).Count) { throw "có thay đổi sau lần chạy thứ hai" }
+      "từ chối, dữ liệu và quyền không đổi"
+    }
+    RStep "Rollback ứng dụng: v0.12.1 ghi được trên CSDL mới (thử trong giao dịch, hoàn tác)" {
+      $nn = (Invoke-Sql $t $L "select count(*) from information_schema.columns where table_schema = 'public' and table_name in ('exam_questions', 'mistake_entries') and column_name in ('knowledge_group','knowledge_topic','knowledge_set_by','knowledge_set_at','review_stage','next_review_at','last_reviewed_at','correct_streak','review_count','lapse_count','best_stage','mastered_at','review_enrolled_at','review_origin','synced_wrong_count','assisted_until') and is_nullable = 'NO' and column_default is null" "disable" $dtDb)[0]
+      if ($nn -ne "0") { throw "$nn cột mới bắt buộc mà không có giá trị mặc định – bản v0.12.1 sẽ không thêm được dòng" }
+      $sim = @'
+begin;
+with u as (
+  update public.mistake_entries set wrong_count = wrong_count + 1, resolved = false, updated_at = now()
+  where (user_id, question_id) in (select user_id, question_id from public.mistake_entries limit 1) returning 1
+), i as (
+  insert into public.mistake_entries (user_id, question_id, wrong_count, last_given, resolved)
+  select us.id, q.id, 1, 'x', false from public.users us cross join public.exam_questions q
+  where not exists (select 1 from public.mistake_entries m where m.user_id = us.id and m.question_id = q.id) limit 1
+  returning review_origin, review_enrolled_at, next_review_at, review_stage
+)
+select (select count(*) from u) || chr(9) || (select count(*) from i) || chr(9) || (select count(*) from public.users us cross join public.exam_questions q where not exists (select 1 from public.mistake_entries m where m.user_id = us.id and m.question_id = q.id))::text || chr(9) ||
+  coalesce((select string_agg(review_origin || ',' || (review_enrolled_at is not null)::text || ',' || (next_review_at is not null)::text || ',' || review_stage::text, ';') from i), '-');
+rollback;
+'@
+      $r = (Invoke-AsRole $t $L $dtDb "edulingua_app" $sim)[0] -split "`t"
+      if ($before.Total -gt 0 -and $r[0] -ne "1") { throw "bản cũ không cập nhật được câu sai ($($r[0]) dòng)" }
+      $free = [int64]$r[2]
+      if ($free -gt 0 -and $r[1] -ne "1") { throw "bản cũ không thêm được câu sai mới" }
+      if ($r[1] -eq "1" -and $r[3] -ne "LIVE,true,true,0") { throw "dòng do bản cũ thêm có giá trị mặc định sai: $($r[3])" }
+      $d3 = ConvertTo-KeyMap ((Invoke-Sql $t $L $DataCheckSql "disable" $dtDb) | ForEach-Object { ($_ -split "`t", 2) -join "`t" })
+      if (@($after.Data.Keys | Where-Object { $d3[$_] -ne $after.Data[$_] }).Count) { throw "giao dịch thử chưa được hoàn tác" }
+      "mọi cột mới có giá trị mặc định/cho phép trống; bản cũ cập nhật $($r[0]) và thêm $($r[1]) câu sai được (câu mới: LIVE, vào lịch ôn); đã hoàn tác. Chạy thật 2 bản build: CI (compat-rollback-v013)"
+    }
+  } finally {
+    if ($created.Db -and -not $KeepRehearsalDb) {
+      try { $null = Invoke-Sql $t $L "drop database if exists `"$dtDb`" with (force)" "disable" "postgres" } catch { Warn "Không xóa được CSDL diễn tập $dtDb" }
+      foreach ($rn in @($RunnerRole, "edulingua_app")) {
+        try {
+          $rc = Invoke-Sql $t $L "select coalesce(shobj_description(oid, 'pg_authid'), '') from pg_roles where rolname = '$rn'" "disable" "postgres"
+          if ($rc -and $rc[0] -eq $RoleMarker) { $null = Invoke-Sql $t $L "drop role `"$rn`"" "disable" "postgres" }
+        } catch { Warn "Không xóa được vai trò mô phỏng $rn (có thể đang dùng ở CSDL khác) – vô hại, có thể để lại." }
+      }
+    }
+    try {
+      $still = (Invoke-Sql $t $L "select count(*) from pg_database where datname = '$srcDb'" "disable" "postgres")[0]
+      if ($still -eq "1") { [void]$results.Add([pscustomobject]@{ Buoc = "CSDL khôi phục thử '$srcDb' còn nguyên (chỉ dùng làm mẫu)"; KetQua = "ĐẠT"; GhiChu = "" }) }
+      else { [void]$results.Add([pscustomobject]@{ Buoc = "CSDL khôi phục thử '$srcDb' còn nguyên"; KetQua = "KHÔNG ĐẠT"; GhiChu = "không thấy" }) }
+    } catch { }
+  }
+  $fail = @($results | Where-Object { $_.KetQua -ne "ĐẠT" }).Count
+  $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
+  $rep = Join-Path $dir "dien-tap-migration-$stamp-ps$($PSVersionTable.PSVersion.Major).report.txt"
+  $lines = @("DIỄN TẬP MIGRATION 0016 + 0017 TRÊN BẢN KHÔI PHỤC – EDULINGUA", "Thời điểm: $((Get-Date).ToString('dd/MM/yyyy HH:mm:ss'))", "Công cụ: $ScriptVersion", "Máy chủ: PostgreSQL trên máy này ($($LocalHost):$LocalPort) – không kết nối Supabase", "Bản sao lưu: $(Split-Path $BackupFile -Leaf) | CSDL mẫu: $srcDb | CSDL diễn tập: $dtDb" + $(if ($KeepRehearsalDb) { " (giữ lại)" } else { " (đã xóa sau khi xong)" }), "File nâng cấp: $(Split-Path $sqlFile -Leaf) SHA-256 $UpgradeSqlSha256", "Kết quả: $($results.Count - $fail)/$($results.Count) bước đạt", "")
+  $lines += ($results | Format-Table -AutoSize -Wrap | Out-String -Width 250)
+  $lines += "Giới hạn mô phỏng: tài khoản postgres của Supabase còn là chủ CSDL/schema public và có event trigger, supautils – không tái tạo được trên máy; người chạy mô phỏng có ÍT quyền hơn (theo hướng an toàn)."
+  $lines += "Không chứa: mật khẩu, chuỗi kết nối, nội dung dữ liệu (chỉ số đếm và mã băm)."
+  $lines | Out-File -Encoding utf8 -FilePath $rep
+  Say ""
+  $results | Format-Table -AutoSize -Wrap | Out-String -Width 250 | Write-Host
+  Say "Báo cáo: $rep"
+  if ($fail -eq 0) { Say "DIỄN TẬP ĐẠT: $($results.Count)/$($results.Count) bước. Gửi file báo cáo cho người phụ trách kỹ thuật." "Green" }
+  else { Say "DIỄN TẬP CHƯA ĐẠT: $fail bước – gửi file báo cáo cho người phụ trách kỹ thuật. KHÔNG chạy migration production." "Red"; exit 1 }
+}
+
+# ---------------- Kiểm tra khóa mã hóa bản ghi âm (CheckRecordingKey) – không hiển thị khóa, không ghi bản giải mã ----------------
+# Bản ghi âm: "ELR1" + IV 12 byte + thẻ xác thực 16 byte + dữ liệu (AES-256-GCM, giống src/server/storage.ts).
+# Khóa đúng ⇔ giải mã được và thẻ xác thực khớp. Khóa sai → luôn báo lỗi thẻ (không thể "giải mã nhầm").
+$GcmNativeSrc = @'
+using System;
+using System.Runtime.InteropServices;
+public static class EduGcm {
+  [DllImport("bcrypt.dll")] static extern uint BCryptOpenAlgorithmProvider(out IntPtr h, [MarshalAs(UnmanagedType.LPWStr)] string alg, [MarshalAs(UnmanagedType.LPWStr)] string impl, uint flags);
+  [DllImport("bcrypt.dll")] static extern uint BCryptSetProperty(IntPtr h, [MarshalAs(UnmanagedType.LPWStr)] string prop, byte[] input, int len, int flags);
+  [DllImport("bcrypt.dll")] static extern uint BCryptGenerateSymmetricKey(IntPtr alg, out IntPtr key, IntPtr obj, int objLen, byte[] secret, int secretLen, uint flags);
+  [DllImport("bcrypt.dll")] static extern uint BCryptDecrypt(IntPtr key, byte[] input, int inLen, ref AUTH info, byte[] iv, int ivLen, byte[] output, int outLen, out int result, int flags);
+  [DllImport("bcrypt.dll")] static extern uint BCryptDestroyKey(IntPtr key);
+  [DllImport("bcrypt.dll")] static extern uint BCryptCloseAlgorithmProvider(IntPtr h, uint flags);
+  [StructLayout(LayoutKind.Sequential)]
+  struct AUTH {
+    public int cbSize; public int dwInfoVersion; public IntPtr pbNonce; public int cbNonce; public IntPtr pbAuthData; public int cbAuthData;
+    public IntPtr pbTag; public int cbTag; public IntPtr pbMacContext; public int cbMacContext; public int cbAAD; public long cbData; public int dwFlags;
+  }
+  // true = giải mã và xác thực đúng; false = sai khóa/dữ liệu hỏng
+  public static bool TryDecrypt(byte[] key, byte[] nonce, byte[] tag, byte[] cipher, byte[] plain) {
+    IntPtr alg, hKey = IntPtr.Zero;
+    if (BCryptOpenAlgorithmProvider(out alg, "AES", null, 0) != 0) throw new Exception("BCryptOpenAlgorithmProvider");
+    GCHandle hn = default(GCHandle), ht = default(GCHandle);
+    try {
+      byte[] mode = System.Text.Encoding.Unicode.GetBytes("ChainingModeGCM\0");
+      if (BCryptSetProperty(alg, "ChainingMode", mode, mode.Length, 0) != 0) throw new Exception("BCryptSetProperty");
+      if (BCryptGenerateSymmetricKey(alg, out hKey, IntPtr.Zero, 0, key, key.Length, 0) != 0) throw new Exception("BCryptGenerateSymmetricKey");
+      hn = GCHandle.Alloc(nonce, GCHandleType.Pinned); ht = GCHandle.Alloc(tag, GCHandleType.Pinned);
+      AUTH a = new AUTH();
+      a.cbSize = Marshal.SizeOf(typeof(AUTH)); a.dwInfoVersion = 1;
+      a.pbNonce = hn.AddrOfPinnedObject(); a.cbNonce = nonce.Length; a.pbTag = ht.AddrOfPinnedObject(); a.cbTag = tag.Length;
+      int res;
+      uint st = BCryptDecrypt(hKey, cipher, cipher.Length, ref a, null, 0, plain, plain.Length, out res, 0);
+      return st == 0;
+    } finally {
+      if (hn.IsAllocated) hn.Free(); if (ht.IsAllocated) ht.Free();
+      if (hKey != IntPtr.Zero) BCryptDestroyKey(hKey);
+      BCryptCloseAlgorithmProvider(alg, 0);
+    }
+  }
+}
+'@
+function Test-RecordingBlob([byte[]]$key, [byte[]]$blob) {
+  if ($blob.Length -lt 33 -or [Text.Encoding]::ASCII.GetString($blob, 0, 4) -ne "ELR1") { return "không đúng định dạng bản ghi mã hóa" }
+  $nonce = New-Object byte[] 12; [Array]::Copy($blob, 4, $nonce, 0, 12)
+  $tag = New-Object byte[] 16; [Array]::Copy($blob, 16, $tag, 0, 16)
+  $cipher = New-Object byte[] ($blob.Length - 32); [Array]::Copy($blob, 32, $cipher, 0, $cipher.Length)
+  $plain = New-Object byte[] $cipher.Length
+  $ok = $false
+  try {
+    if ("System.Security.Cryptography.AesGcm" -as [type]) {
+      $g = New-Object System.Security.Cryptography.AesGcm (, $key)
+      try { $g.Decrypt($nonce, $cipher, $tag, $plain); $ok = $true } catch { $ok = $false } finally { $g.Dispose() }
+    } else {
+      if (-not ("EduGcm" -as [type])) { Add-Type -TypeDefinition $GcmNativeSrc -Language CSharp }
+      $ok = [EduGcm]::TryDecrypt($key, $nonce, $tag, $cipher, $plain)
+    }
+  } finally { [Array]::Clear($plain, 0, $plain.Length) }
+  if ($ok) { return "" } else { return "không mở được (sai khóa hoặc file hỏng)" }
+}
+function ConvertFrom-KeyHex([Security.SecureString]$sec) {
+  $hex = (ConvertTo-Plain $sec).Trim()
+  try {
+    if ($hex -notmatch '^[0-9a-fA-F]{64}$') { Fail "Khóa phải gồm đúng 64 ký tự 0-9/a-f (như biến RECORDING_ENCRYPTION_KEY). Không hiển thị khóa." }
+    $b = New-Object byte[] 32
+    for ($i = 0; $i -lt 32; $i++) { $b[$i] = [Convert]::ToByte($hex.Substring($i * 2, 2), 16) }
+    return , $b
+  } finally { $hex = $null }
+}
+function Do-CheckRecordingKey {
+  Say "== KIỂM TRA KHÓA MÃ HÓA BẢN GHI ÂM (không hiển thị khóa, không ghi bản giải mã) ==" "Cyan"
+  if (-not $StorageDir -or -not (Test-Path -LiteralPath $StorageDir)) { Fail "Chỉ ra thư mục Storage đã sao lưu: -StorageDir `"C:\EduLingua-SaoLuu\storage-...`"" }
+  $files = @(Get-ChildItem -LiteralPath $StorageDir -Recurse -File | Where-Object { $_.Name -ne "manifest-sha256.csv" -and $_.Extension -ne ".csv" })
+  if (-not $files.Count) { Fail "Thư mục không có file bản ghi." }
+  $sec = $null
+  if ($env:EDULINGUA_TEST_RECORDING_KEY) { $sec = ConvertTo-SecureString $env:EDULINGUA_TEST_RECORDING_KEY -AsPlainText -Force }
+  else { $sec = Read-Host "Dán khóa RECORDING_ENCRYPTION_KEY từ nơi bạn cất riêng (ô ẩn, không hiện trên màn hình)" -AsSecureString }
+  $key = ConvertFrom-KeyHex $sec
+  try {
+    $sha = [Security.Cryptography.SHA256]::Create()
+    $fp = (-join ($sha.ComputeHash($key)[0..3] | ForEach-Object { $_.ToString("x2") }))
+    $ok = 0; $bad = @(); $plainFiles = 0
+    foreach ($f in $files) {
+      $blob = [IO.File]::ReadAllBytes($f.FullName)
+      # Chỉ bản ghi âm được mã hóa (bắt đầu "ELR1"); audio truyện, ảnh bìa lưu không mã hóa → bỏ qua, không tính là sai khóa
+      if ($blob.Length -lt 4 -or [Text.Encoding]::ASCII.GetString($blob, 0, 4) -ne "ELR1") { $plainFiles++; continue }
+      $err = Test-RecordingBlob $key $blob
+      if ($err) { $bad += "$($f.Name): $err" } else { $ok++ }
+    }
+  } finally { [Array]::Clear($key, 0, $key.Length) }
+  Say "Dấu vân tay khóa (8 ký tự đầu của SHA-256, KHÔNG phải khóa): $fp – dùng để so các bản cất khác nhau của cùng một khóa."
+  if ($plainFiles) { Say "Bỏ qua $plainFiles file không mã hóa (audio truyện, ảnh bìa)." }
+  if (($ok + $bad.Count) -eq 0) { Fail "Không có bản ghi âm mã hóa nào trong thư mục để kiểm tra khóa." }
+  foreach ($b in $bad) { Warn $b }
+  if ($bad.Count -eq 0) { Say "KHÓA ĐÚNG: mở được $ok/$ok bản ghi âm mã hóa đã sao lưu (chỉ kiểm tra, không lưu bản giải mã)." "Green" }
+  else { Fail "KHÓA CHƯA ĐÚNG hoặc bản ghi hỏng: mở được $ok/$($ok + $bad.Count) bản ghi mã hóa. Không đổi khóa trên Vercel; xem docs/BACKUP-RESTORE.md Phần F3." }
+}
+
 # ---------------- Storage ----------------
+# Danh sách file CSDL tham chiếu + kích thước và MD5 (eTag) do Supabase Storage lưu, để đối chiếu bản tải về (chỉ đọc)
 $StorageKeysSql = @'
-select 'story-audio', audio_path from public.stories where audio_path is not null
-union all select 'reading', file_path from public.story_recordings
-union all select 'word', file_path from public.word_recordings
-union all select 'retell', retell_audio_path from public.story_exercise_attempts where retell_audio_path is not null
-union all select 'tour-guide', file_path from public.tour_guide_talks
-union all select 'discover-cover', cover_path from public.local_lessons where cover_path is not null
-order by 1, 2;
+select k.kind || chr(9) || k.key || chr(9) || coalesce((o.metadata->>'size'), '') || chr(9) || coalesce(lower(replace(o.metadata->>'eTag', '"', '')), '')
+from (
+  select 'story-audio' kind, audio_path key from public.stories where audio_path is not null
+  union all select 'reading', file_path from public.story_recordings
+  union all select 'word', file_path from public.word_recordings
+  union all select 'retell', retell_audio_path from public.story_exercise_attempts where retell_audio_path is not null
+  union all select 'tour-guide', file_path from public.tour_guide_talks
+  union all select 'discover-cover', cover_path from public.local_lessons where cover_path is not null
+) k left join storage.objects o on o.bucket_id = '__BUCKET__' and o.name = k.key
+order by k.kind, k.key;
 '@
 function Get-StorageList([hashtable]$t, [hashtable]$src, [string]$dir) {
-  $rows = Invoke-Sql $t $src $StorageKeysSql
-  $list = @($rows | ForEach-Object { $p = $_ -split "`t"; [pscustomobject]@{ Kind = $p[0]; Key = $p[1] } })
+  if ($Bucket -notmatch '^[a-z0-9][a-z0-9._-]{0,62}$') { Fail "Tên bucket không hợp lệ." }
+  $rows = Invoke-Sql $t $src $StorageKeysSql.Replace("__BUCKET__", $Bucket)
+  # Md5 = eTag của Supabase (MD5 nội dung khi tải lên một lần; dạng "…-n" là tải nhiều phần → không dùng để so)
+  $list = @($rows | ForEach-Object { $p = $_ -split "`t"; $m = ""; if ($p.Count -ge 4 -and $p[3] -match '^[0-9a-f]{32}$') { $m = $p[3] }; $b = ""; if ($p.Count -ge 3) { $b = $p[2] }; [pscustomobject]@{ Kind = $p[0]; Key = $p[1]; Bytes = $b; Md5 = $m } })
   $csv = Join-Path $dir ("storage-expected-" + (Get-Date -Format "yyyyMMdd-HHmm") + ".csv")
   $list | Export-Csv -NoTypeInformation -Encoding UTF8 -Path $csv
   $byKind = $list | Group-Object Kind | ForEach-Object { "$($_.Name): $($_.Count)" }
@@ -811,16 +1291,29 @@ function Verify-StorageDir([string]$dir, [string]$csv) {
     if (-not $c) { Fail "Không thấy file storage-expected-*.csv (chạy -Mode StorageList trước)." }
     $csv = $c.FullName
   }
-  $exp = Import-Csv $csv
-  $man = @(); $missing = @()
+  $exp = @(Import-Csv -LiteralPath $csv)
+  $hasSrc = ($exp.Count -and ($exp[0].PSObject.Properties.Name -contains "Md5"))
+  $man = @(); $missing = @(); $mism = @(); $checked = 0
   foreach ($e in $exp) {
     $p = Join-Path $dir ($e.Key -replace '/', [IO.Path]::DirectorySeparatorChar)
-    if (Test-Path $p) { $man += [pscustomobject]@{ Kind = $e.Kind; Key = $e.Key; Bytes = (Get-Item $p).Length; Sha256 = (Get-FileHash -Algorithm SHA256 $p).Hash.ToLower() } }
-    else { $missing += $e.Key }
+    if (Test-Path -LiteralPath $p) {
+      $len = (Get-Item -LiteralPath $p).Length
+      $md5 = (Get-FileHash -Algorithm MD5 -LiteralPath $p).Hash.ToLower()
+      $man += [pscustomobject]@{ Kind = $e.Kind; Key = $e.Key; Bytes = $len; Sha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $p).Hash.ToLower(); Md5 = $md5 }
+      if ($hasSrc -and $e.Md5) {
+        $checked++
+        if ([string]$len -ne [string]$e.Bytes -or $md5 -ne $e.Md5) { $mism += $e.Key }
+      }
+    } else { $missing += $e.Key }
   }
   $man | Export-Csv -NoTypeInformation -Encoding UTF8 -Path (Join-Path $dir "manifest-sha256.csv")
   Ok "$($man.Count)/$($exp.Count) file có trong thư mục; mã SHA-256 lưu ở manifest-sha256.csv."
   if ($missing.Count) { Warn "$($missing.Count) file chưa có: $((($missing | Select-Object -First 5) -join ', '))"; Fail "Sao lưu Storage CHƯA ĐỦ." }
+  if (-not $hasSrc) { Warn "Danh sách tạo bằng công cụ cũ – chưa có kích thước/MD5 của nguồn. Chạy lại -Mode StorageList để đối chiếu nội dung với Supabase." }
+  else {
+    if ($mism.Count) { Fail "$($mism.Count) file KHÁC NGUỒN (kích thước hoặc MD5 khác Supabase): tải lại các file đó." }
+    Ok "Đối chiếu nguồn: $checked/$($exp.Count) file khớp kích thước + MD5 với Supabase Storage$(if ($checked -lt $exp.Count) { ' (file còn lại nguồn không có MD5 một phần)' })."
+  }
   Say "SAO LƯU STORAGE ĐẠT. Nhớ: bản ghi âm vẫn mã hóa – khóa RECORDING_ENCRYPTION_KEY phải được cất RIÊNG (xem Phần F)." "Green"
 }
 function Do-StorageVerify {
@@ -1069,6 +1562,22 @@ function Do-SelfTest {
     ExpectRefused "Storage: phát hiện thiếu file" { Verify-StorageDir $sdir $csv }
     [IO.File]::WriteAllText((Join-Path $sdir "recordings\words\mau-2.enc"), "du-lieu-mau-2")
     Step "Storage: đủ file, tạo manifest SHA-256" { Verify-StorageDir $sdir $csv; "2/2 file" }
+    # Đối chiếu nội dung với nguồn: danh sách có kích thước + MD5 (như eTag Supabase)
+    $csv2 = Join-Path $tmp "storage-expected-nguon.csv"
+    $m1 = (Get-FileHash -Algorithm MD5 -LiteralPath (Join-Path $sdir "recordings\words\mau-1.enc")).Hash.ToLower()
+    @([pscustomobject]@{ Kind = "word"; Key = "recordings/words/mau-1.enc"; Bytes = "13"; Md5 = $m1 }, [pscustomobject]@{ Kind = "word"; Key = "recordings/words/mau-2.enc"; Bytes = "13"; Md5 = "00000000000000000000000000000000" }) | Export-Csv -NoTypeInformation -Encoding UTF8 -Path $csv2
+    ExpectRefused "Storage: phát hiện file khác nguồn (MD5)" { Verify-StorageDir $sdir $csv2 } "KHÁC NGUỒN"
+    $m2 = (Get-FileHash -Algorithm MD5 -LiteralPath (Join-Path $sdir "recordings\words\mau-2.enc")).Hash.ToLower()
+    @([pscustomobject]@{ Kind = "word"; Key = "recordings/words/mau-1.enc"; Bytes = "13"; Md5 = $m1 }, [pscustomobject]@{ Kind = "word"; Key = "recordings/words/mau-2.enc"; Bytes = "13"; Md5 = $m2 }) | Export-Csv -NoTypeInformation -Encoding UTF8 -Path $csv2
+    Step "Storage: khớp kích thước + MD5 với nguồn" { Verify-StorageDir $sdir $csv2; "2/2 file khớp" }
+    # Khóa bản ghi âm: mẫu chuẩn do Node.js (giống máy chủ) tạo – AES-256-GCM, định dạng ELR1
+    $vecKeyHex = "0f8f9dacd28a08d97d861fb227158ca9d230c552133aa7cbf23621ec0f251a1b"
+    $vecBlobHex = "454c52310102030405060708090a0b0ce683879ddf023ce02820e5f282e6489685e8b06368d1310bb649c6d53a0d5190270b70450d2eec86d86039412d4178b629b747ba34aaacef4b33653101"
+    $hexBytes = { param($h) $b = New-Object byte[] ($h.Length / 2); for ($i = 0; $i -lt $b.Length; $i++) { $b[$i] = [Convert]::ToByte($h.Substring($i * 2, 2), 16) }; , $b }
+    $vk = & $hexBytes $vecKeyHex; $vb = & $hexBytes $vecBlobHex
+    Step "Khóa bản ghi âm đúng → mở được bản ghi mẫu ($(if ('System.Security.Cryptography.AesGcm' -as [type]) { 'AesGcm' } else { 'Windows CNG' }))" { $e = Test-RecordingBlob $vk $vb; if ($e) { throw $e }; "mở được" }
+    Step "Khóa sai → không mở được" { $wk = $vk.Clone(); $wk[0] = $wk[0] -bxor 1; $e = Test-RecordingBlob $wk $vb; if (-not $e) { throw "khóa sai vẫn mở được" }; "từ chối" }
+    Step "Bản ghi bị sửa 1 byte → không mở được" { $tb = $vb.Clone(); $tb[$tb.Length - 1] = $tb[$tb.Length - 1] -bxor 1; $e = Test-RecordingBlob $vk $tb; if (-not $e) { throw "file hỏng vẫn mở được" }; "từ chối" }
     Step "Không lộ mật khẩu trong mọi file đã tạo" {
       $hits = @(Get-ChildItem -LiteralPath $tmp -Recurse -File | Where-Object { $_.Extension -ne ".dump" } | Where-Object { $c = [IO.File]::ReadAllText($_.FullName); $c.IndexOf($plainForScan, [StringComparison]::Ordinal) -ge 0 })
       if ($plainForScan.Length -lt 4) { "mật khẩu quá ngắn để quét – bỏ qua" } elseif ($hits.Count) { throw "mật khẩu xuất hiện trong: $($hits.Name -join ', ')" } else { "không có" }
@@ -1123,6 +1632,8 @@ try {
     "Check" { Do-Check }
     "SelfTest" { Do-SelfTest }
     "Compare" { Do-Compare }
+    "RehearseMigration" { Do-RehearseMigration }
+    "CheckRecordingKey" { Do-CheckRecordingKey }
     "Backup" { Do-Backup }
     "Verify" { Do-Verify }
     "RestoreTest" { Do-RestoreTest }
