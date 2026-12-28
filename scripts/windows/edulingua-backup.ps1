@@ -14,6 +14,7 @@
 
 .EXAMPLE
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Check
+  powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode SelfTest
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Backup
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Verify -BackupFile "D:\EduLingua-SaoLuu\edulingua-v0.12.1-20261228-2100.dump"
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode RestoreTest -BackupFile "D:\EduLingua-SaoLuu\edulingua-v0.12.1-20261228-2100.dump"
@@ -23,7 +24,7 @@
 #>
 [CmdletBinding()]
 param(
-  [ValidateSet("Check", "Backup", "Verify", "RestoreTest", "StorageList", "StorageBackup", "StorageVerify")]
+  [ValidateSet("Check", "SelfTest", "Backup", "Verify", "RestoreTest", "StorageList", "StorageBackup", "StorageVerify")]
   [string]$Mode = "Check",
   # Thư mục cất bản sao lưu (nên nằm trên ổ đã bật BitLocker)
   [string]$OutDir = "",
@@ -41,14 +42,16 @@ param(
   [string]$Bucket = "edulingua-files",
   # Chế độ SSL khi nối máy chủ nguồn (Supabase bắt buộc SSL – chỉ đổi khi diễn tập trên máy thử)
   [ValidateSet("require", "verify-full", "prefer", "disable")]
-  [string]$SourceSslMode = "require"
+  [string]$SourceSslMode = "require",
+  # Cổng PostgreSQL trên máy này (dùng cho SelfTest)
+  [string]$LocalPort = "5432"
 )
 
 $ErrorActionPreference = "Stop"
 Set-StrictMode -Version 2.0
 try { [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 } catch { }
 $OnWindows = ($env:OS -eq "Windows_NT")
-$ScriptVersion = "1.0 (EduLingua v0.13)"
+$ScriptVersion = "1.1 (EduLingua v0.13)"
 # Mốc migration đã biết (drizzle.__drizzle_migrations.created_at → tên migration)
 $KnownMigrations = @{ "1797948810638" = "0015_hsg_explanation_detail"; "1798370162408" = "0016_smart_review"; "1798381195204" = "0017_review_legacy" }
 $RestoreMarker = "EduLingua: CSDL khoi phuc thu - duoc phep xoa"
@@ -56,7 +59,8 @@ $RestoreMarker = "EduLingua: CSDL khoi phuc thu - duoc phep xoa"
 function Say([string]$msg, [string]$color = "Gray") { Write-Host $msg -ForegroundColor $color }
 function Ok([string]$msg) { Write-Host ("  [OK] " + $msg) -ForegroundColor Green }
 function Warn([string]$msg) { Write-Host ("  [!] " + $msg) -ForegroundColor Yellow }
-function Fail([string]$msg) { Write-Host ("  [X] " + $msg) -ForegroundColor Red; throw $msg }
+$script:QuietFail = $false
+function Fail([string]$msg) { if (-not $script:QuietFail) { Write-Host ("  [X] " + $msg) -ForegroundColor Red }; throw $msg }
 
 # ---------------- Công cụ PostgreSQL ----------------
 function Find-PgBin {
@@ -223,14 +227,40 @@ function Get-OutDir {
   return (Resolve-Path $d).Path
 }
 function Protect-Folder([string]$d) {
-  if (-not $OnWindows) { return }
-  # Chỉ tài khoản Windows đang dùng (và hệ thống) được mở thư mục sao lưu
+  if (-not $OnWindows) { Warn "Không phải Windows – bỏ qua đặt quyền thư mục (chỉ dùng khi chạy thử)."; return }
+  # Chỉ tài khoản Windows đang dùng (và SYSTEM) được mở thư mục sao lưu. Không đặt được → DỪNG, không sao lưu.
   $sid = [Security.Principal.WindowsIdentity]::GetCurrent().User.Value
   $prev = $ErrorActionPreference; $ErrorActionPreference = "Continue"
   $null = & icacls $d /inheritance:r /grant:r "*${sid}:(OI)(CI)F" "*S-1-5-18:(OI)(CI)F" 2>&1
   $code = $LASTEXITCODE
   $ErrorActionPreference = $prev
-  if ($code -eq 0) { Ok "Đã giới hạn quyền thư mục: chỉ tài khoản Windows của bạn (và SYSTEM)." } else { Warn "Không đặt được quyền thư mục (ổ USB định dạng exFAT/FAT32 không hỗ trợ phân quyền – dùng ổ NTFS có BitLocker)." }
+  if ($code -ne 0) { Fail "Không đặt được quyền riêng cho thư mục '$d' (ổ exFAT/FAT32 hoặc ổ mạng không hỗ trợ phân quyền). Dừng, chưa sao lưu. Chọn thư mục trên ổ NTFS đã bật BitLocker." }
+  # Kiểm tra lại: không kế thừa quyền, chỉ còn đúng 2 chủ thể được phép
+  $acl = Get-Acl -Path $d
+  $allowed = @($sid, "S-1-5-18")
+  $others = @()
+  foreach ($rule in $acl.Access) {
+    $rsid = $null
+    try { $rsid = $rule.IdentityReference.Translate([Security.Principal.SecurityIdentifier]).Value } catch { $rsid = "$($rule.IdentityReference)" }
+    if ($allowed -notcontains $rsid) { $others += "$($rule.IdentityReference)" }
+  }
+  if (-not $acl.AreAccessRulesProtected -or $others.Count -gt 0) { Fail ("Quyền thư mục chưa riêng tư (còn: " + (($others | Select-Object -Unique) -join ", ") + "). Dừng, chưa sao lưu.") }
+  Ok "Đã giới hạn và kiểm tra quyền thư mục: chỉ tài khoản Windows của bạn (và SYSTEM)."
+}
+
+# Bắt buộc trước khi dùng file sao lưu: có file .sha256 và mã khớp
+function Assert-BackupIntegrity([string]$file) {
+  if (-not (Test-Path $file)) { Fail "Không thấy file sao lưu $file" }
+  $hf = "$file.sha256"
+  if (-not (Test-Path $hf)) { Fail "Thiếu file $(Split-Path $hf -Leaf) – không xác minh được toàn vẹn. Không dùng file này." }
+  $expected = ((Get-Content $hf -TotalCount 1) -split '\s+')[0].ToLower()
+  if ($expected -notmatch '^[0-9a-f]{64}$') { Fail "File $(Split-Path $hf -Leaf) không hợp lệ." }
+  $actual = (Get-FileHash -Algorithm SHA256 -Path $file).Hash.ToLower()
+  if ($expected -ne $actual) { Fail "SHA-256 KHÔNG khớp – file đã bị thay đổi hoặc hỏng. Không dùng file này." }
+  Ok "SHA-256 khớp – file nguyên vẹn."
+}
+function Assert-SourcePort([string]$port) {
+  if ($port -eq "6543") { Fail "Cổng 6543 là Transaction pooler – không dùng để sao lưu. Chọn 'Session pooler' (cổng 5432)." }
 }
 
 # ---------------- Các chế độ ----------------
@@ -256,7 +286,12 @@ function Do-Backup {
   if ($t.Major -lt $MinPgMajor) { Fail "pg_dump bản $($t.Major) < $MinPgMajor. Chạy -Mode Check để xem hướng dẫn." }
   $dir = Get-OutDir
   $src = Read-Connection "Kết nối CSDL Supabase cần sao lưu" "" "5432" "postgres" "postgres" -AllowUri
-  if ($src.Port -eq "6543") { Fail "Cổng 6543 là Transaction pooler – không dùng để sao lưu. Chọn 'Session pooler' (cổng 5432)." }
+  $null = Invoke-Backup $t $src $dir
+}
+
+# Lõi sao lưu (dùng cho -Mode Backup và SelfTest). Trả về đường dẫn file .dump.
+function Invoke-Backup([hashtable]$t, [hashtable]$src, [string]$dir) {
+  Assert-SourcePort $src.Port
   Say ""; Say "Đang kết nối $(Mask-Host $src.Host):$($src.Port) với tài khoản $(Mask-User $src.User)…"
   $info = Get-Info $t $src
   Ok "Máy chủ PostgreSQL $($info.ServerVersion); dung lượng $($info.Size); sổ migration: $($info.Migrations) bản ghi, cuối cùng: $($info.LastMigrationTag)"
@@ -312,6 +347,7 @@ function Do-Backup {
   } else {
     Fail "File sao lưu chưa đạt kiểm tra – xem báo cáo, KHÔNG dùng file này."
   }
+  return $file
 }
 
 function Test-BackupFile([hashtable]$t, [string]$file, $counts) {
@@ -337,39 +373,42 @@ function Do-Verify {
   if (-not $BackupFile -or -not (Test-Path $BackupFile)) { Fail "Chỉ ra file sao lưu: -BackupFile `"đường\dẫn\file.dump`"" }
   $t = Get-Tools
   Say "== Kiểm tra file $(Split-Path $BackupFile -Leaf) ==" "Cyan"
-  $hf = "$BackupFile.sha256"
-  if (Test-Path $hf) {
-    $expected = ((Get-Content $hf -TotalCount 1) -split '\s+')[0].ToLower()
-    $actual = (Get-FileHash -Algorithm SHA256 -Path $BackupFile).Hash.ToLower()
-    if ($expected -eq $actual) { Ok "SHA-256 khớp – file không bị hỏng/thay đổi." } else { Fail "SHA-256 KHÔNG khớp – file đã bị thay đổi hoặc hỏng." }
-  } else { Warn "Không có file .sha256 đi kèm – bỏ qua kiểm tra toàn vẹn." }
+  Assert-BackupIntegrity $BackupFile
   $countsFile = [IO.Path]::ChangeExtension($BackupFile, ".counts.csv")
   $counts = $null; if (Test-Path $countsFile) { $counts = Import-Csv $countsFile }
   $r = Test-BackupFile $t $BackupFile $counts
   if ($r.Readable -and $r.HasMigrations) { Say "FILE ĐẠT." "Green" } else { Fail "File chưa đạt." }
 }
 
-function Assert-SafeTarget([hashtable]$target, $meta) {
+function Assert-SafeTarget([hashtable]$target, $meta, [string]$dbName) {
   $h = $target.Host.ToLower()
   if ($h -match 'supabase\.(co|com)|pooler|neon\.tech|rds\.amazonaws|azure|render\.com|vercel') { Fail "Đích khôi phục '$h' là máy chủ trên mạng (có thể là production). Chỉ khôi phục thử vào PostgreSQL trên máy này." }
   if (@("localhost", "127.0.0.1", "::1") -notcontains $h) { Fail "Đích khôi phục phải là máy này (localhost). '$h' bị từ chối." }
-  if ($RestoreDbName -cnotmatch '^edulingua_restore_test[a-z0-9_]*$') { Fail "Tên CSDL khôi phục thử phải bắt đầu bằng 'edulingua_restore_test' (chỉ chữ thường, số, _)." }
+  if ($dbName -cnotmatch '^edulingua_restore_test[a-z0-9_]*$') { Fail "Tên CSDL khôi phục thử phải bắt đầu bằng 'edulingua_restore_test' (chỉ chữ thường, số, _)." }
   if ($meta -and $meta.sourceHost -and $meta.sourceHost.ToLower() -eq (Mask-Host $h)) { Fail "Đích trùng máy chủ nguồn của bản sao lưu – từ chối." }
 }
 
 function Do-RestoreTest {
   if (-not $BackupFile -or -not (Test-Path $BackupFile)) { Fail "Chỉ ra file sao lưu: -BackupFile `"đường\dẫn\file.dump`"" }
   $t = Get-Tools
+  Say "== Khôi phục thử $(Split-Path $BackupFile -Leaf) vào CSDL độc lập trên máy này ==" "Cyan"
+  # Kiểm tra toàn vẹn TRƯỚC khi hỏi thông tin hay đụng tới CSDL nào
+  Assert-BackupIntegrity $BackupFile
+  Say "Cần PostgreSQL Server cài trên máy này (xem docs/BACKUP-RESTORE.md, bước A2). KHÔNG dùng địa chỉ Supabase."
+  $target = Read-Connection "PostgreSQL trên máy này (đích khôi phục thử)" "localhost" "5432" "postgres" "postgres"
+  $null = Invoke-RestoreTest $t $target $BackupFile $RestoreDbName
+}
+
+# Lõi khôi phục thử (dùng cho -Mode RestoreTest và SelfTest). Trả về số bảng khác (0 = đạt).
+function Invoke-RestoreTest([hashtable]$t, [hashtable]$target, [string]$BackupFile, [string]$RestoreDbName, [switch]$AutoConfirm) {
+  Assert-BackupIntegrity $BackupFile
   $metaFile = [IO.Path]::ChangeExtension($BackupFile, ".meta.json")
   $countsFile = [IO.Path]::ChangeExtension($BackupFile, ".counts.csv")
   $meta = $null; if (Test-Path $metaFile) { $meta = Get-Content $metaFile -Raw -Encoding UTF8 | ConvertFrom-Json }
   if (-not (Test-Path $countsFile)) { Fail "Thiếu file số liệu nguồn $(Split-Path $countsFile -Leaf) (tạo cùng lúc sao lưu)." }
   if (-not $meta) { Warn "Thiếu file $(Split-Path $metaFile -Leaf) – sẽ không đối chiếu được số bản ghi migration." }
   $srcCounts = Import-Csv $countsFile
-  Say "== Khôi phục thử $(Split-Path $BackupFile -Leaf) vào CSDL độc lập trên máy này ==" "Cyan"
-  Say "Cần PostgreSQL Server cài trên máy này (xem docs/BACKUP-RESTORE.md, bước A3). KHÔNG dùng địa chỉ Supabase."
-  $target = Read-Connection "PostgreSQL trên máy này (đích khôi phục thử)" "localhost" "5432" "postgres" "postgres"
-  Assert-SafeTarget $target $meta
+  Assert-SafeTarget $target $meta $RestoreDbName
   $tinfoVer = (Invoke-Sql $t $target "select current_setting('server_version_num')" "disable" "postgres")[0]
   $tMajor = [int]([math]::Floor([int]$tinfoVer / 10000))
   Ok "Kết nối PostgreSQL máy này: bản $tMajor."
@@ -385,8 +424,10 @@ function Do-RestoreTest {
   if ($exists -ne "0") {
     $desc = (Invoke-Sql $t $target "select coalesce(shobj_description(oid, 'pg_database'), '') from pg_database where datname = '$RestoreDbName'" "disable" "postgres")
     if (-not $desc -or $desc[0] -ne $RestoreMarker) { Fail "CSDL '$RestoreDbName' đã có trên máy này nhưng KHÔNG do công cụ này tạo – không xóa. Chọn tên khác bằng -RestoreDbName edulingua_restore_test2." }
-    $ans = Read-Host "CSDL khôi phục thử '$RestoreDbName' (do công cụ này tạo lần trước) sẽ bị xóa và tạo lại. Gõ đúng tên CSDL để đồng ý"
-    if ($ans -ne $RestoreDbName) { Fail "Không xác nhận – dừng, không thay đổi gì." }
+    if (-not $AutoConfirm) {
+      $ans = Read-Host "CSDL khôi phục thử '$RestoreDbName' (do công cụ này tạo lần trước) sẽ bị xóa và tạo lại. Gõ đúng tên CSDL để đồng ý"
+      if ($ans -ne $RestoreDbName) { Fail "Không xác nhận – dừng, không thay đổi gì." }
+    }
     # WITH (FORCE): đóng các kết nối còn mở (vd pgAdmin) tới CSDL thử
     $null = Invoke-Sql $t $target "drop database `"$RestoreDbName`" with (force)" "disable" "postgres"
   }
@@ -437,6 +478,7 @@ function Do-RestoreTest {
     Fail "KHÔI PHỤC THỬ CHƯA ĐẠT: $bad bảng khác. Nếu có người dùng website trong lúc sao lưu, hãy sao lưu lại vào lúc vắng người rồi thử lại."
   }
   Say "Có thể xóa CSDL thử sau khi xong: chạy lại -Mode RestoreTest sẽ tự xóa/tạo lại, hoặc dùng pgAdmin."
+  return $bad
 }
 
 # ---------------- Storage ----------------
@@ -517,10 +559,180 @@ function Do-StorageVerify {
   Verify-StorageDir (Resolve-Path $StorageDir).Path ""
 }
 
+# ---------------- Tự kiểm tra (SelfTest) ----------------
+# Chạy toàn bộ quy trình trên PostgreSQL CỦA MÁY NÀY với dữ liệu mẫu tự tạo (không kết nối Supabase, không đụng dữ liệu thật):
+# công cụ, mã hóa file, quyền thư mục, sao lưu, SHA-256, file bị sửa/thiếu mã, khôi phục thử + so từng bảng, các lớp chặn nhầm production,
+# Storage, không lộ mật khẩu. Dọn sạch CSDL mẫu và thư mục tạm khi xong.
+$SelfTestSeedSql = @'
+create schema if not exists drizzle;
+create table drizzle.__drizzle_migrations (id serial primary key, hash text not null, created_at bigint);
+insert into drizzle.__drizzle_migrations (hash, created_at) values ('selftest-a', 1797948810638), ('selftest-b', 1798370162408);
+create type public.user_role as enum ('STUDENT', 'TEACHER', 'ADMIN');
+create table public.users (id uuid primary key default gen_random_uuid(), full_name text not null, role public.user_role not null, created_at timestamptz not null default now(), score numeric(6,2), meta jsonb, avatar bytea, ratio real);
+insert into public.users (full_name, role, score, meta, avatar, ratio, created_at) values
+  ('Nguyễn Thị Ánh Dương', 'STUDENT', 8.75, '{"lop": "8A1", "ghi_chu": "Học sinh mẫu – dữ liệu tự tạo 😀"}', '\x00ff10', 0.1, '2026-12-31 23:59:59+07'),
+  ('Trần Văn Bảo Khang', 'STUDENT', 6.5, '{"lop": "9A2"}', null, 1.0/3, '2027-01-01 00:00:00+07'),
+  ('Lê Thị Lan Anh', 'TEACHER', null, null, null, null, now());
+create table public.mistake_entries (id serial primary key, user_id uuid references public.users(id), prompt text, wrong_count int not null default 1, resolved boolean not null default false);
+insert into public.mistake_entries (user_id, prompt, wrong_count, resolved) select id, 'Câu ' || g || ': She ___ to school every day.', g, g % 2 = 0 from public.users, generate_series(1, 4) g where role = 'STUDENT';
+create table public.empty_table (id int);
+'@
+
+function Do-SelfTest {
+  Say "== TỰ KIỂM TRA CÔNG CỤ SAO LƯU EDULINGUA ($ScriptVersion) ==" "Cyan"
+  Say "Chỉ dùng PostgreSQL cài trên máy này và dữ liệu mẫu tự tạo. Không kết nối Supabase, không đụng dữ liệu thật."
+  $results = New-Object System.Collections.ArrayList
+  $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
+  $rand = -join ((48..57) + (97..122) | Get-Random -Count 6 | ForEach-Object { [char]$_ })
+  $srcDb = "edulingua_selftest_src_$rand"
+  $restoreDb = "edulingua_restore_test_selftest_$rand"
+  $foreignDb = "edulingua_restore_test_foreign_$rand"
+  $tmp = Join-Path ([IO.Path]::GetTempPath()) "edulingua-selftest-$stamp-$rand"
+  $created = @()
+  $plainForScan = $null
+  $script:SourceSslMode = "disable"
+
+  function Step([string]$name, [scriptblock]$body) {
+    try { $note = & $body; [void]$results.Add([pscustomobject]@{ Buoc = $name; KetQua = "ĐẠT"; GhiChu = "$note" }); Ok "$name" }
+    catch { [void]$results.Add([pscustomobject]@{ Buoc = $name; KetQua = "KHÔNG ĐẠT"; GhiChu = $_.Exception.Message }); Write-Host ("  [X] $name – " + $_.Exception.Message) -ForegroundColor Red }
+  }
+  # Bước mong đợi bị TỪ CHỐI: đạt khi lệnh báo lỗi
+  function ExpectRefused([string]$name, [scriptblock]$body) {
+    $script:QuietFail = $true
+    $refused = $false; $msg = ""
+    try { & $body | Out-Null } catch { $refused = $true; $msg = $_.Exception.Message }
+    $script:QuietFail = $false
+    if ($refused) { [void]$results.Add([pscustomobject]@{ Buoc = $name; KetQua = "ĐẠT"; GhiChu = "đã từ chối: $msg" }); Ok "$name (đã từ chối)" }
+    else { [void]$results.Add([pscustomobject]@{ Buoc = $name; KetQua = "KHÔNG ĐẠT"; GhiChu = "KHÔNG bị từ chối" }); Write-Host "  [X] $name – KHÔNG bị từ chối" -ForegroundColor Red }
+  }
+
+  $t = $null
+  Step "Công cụ PostgreSQL" {
+    $script:t = Get-Tools
+    "$($script:t.Versions -join ' | ')"
+  }
+  $t = $script:t
+  if (-not $t) { Say "Không có công cụ PostgreSQL – dừng tự kiểm tra." "Red"; exit 1 }
+  Step "pg_dump đủ mới cho Supabase (≥ $MinPgMajor)" { if ($t.Major -lt $MinPgMajor) { throw "pg_dump bản $($t.Major) < $MinPgMajor" }; "bản $($t.Major)" }
+  Step "PowerShell" { "$($PSVersionTable.PSEdition) $($PSVersionTable.PSVersion)" }
+  Step "File công cụ lưu UTF-8 có BOM (tiếng Việt đúng trong PowerShell 5.1)" {
+    $b = [IO.File]::ReadAllBytes($PSCommandPath)
+    if ($b.Length -lt 3 -or $b[0] -ne 0xEF -or $b[1] -ne 0xBB -or $b[2] -ne 0xBF) { throw "thiếu BOM – tải lại nguyên file, không sao chép–dán" }
+    "có BOM"
+  }
+
+  # Mật khẩu tài khoản postgres của PostgreSQL trên máy này (CI đặt qua biến môi trường riêng của SelfTest)
+  $pw = $null
+  if ($env:EDULINGUA_SELFTEST_PGPASSWORD) { $pw = ConvertTo-SecureString $env:EDULINGUA_SELFTEST_PGPASSWORD -AsPlainText -Force }
+  else { $pw = Read-Host "Mật khẩu tài khoản 'postgres' của PostgreSQL trên MÁY NÀY (đặt khi cài, bước A2)" -AsSecureString }
+  $localUser = "postgres"; if ($env:EDULINGUA_SELFTEST_PGUSER) { $localUser = $env:EDULINGUA_SELFTEST_PGUSER }
+  $local = @{ Host = "localhost"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+  $plainForScan = ConvertTo-Plain $pw
+
+  try {
+    New-Item -ItemType Directory -Path $tmp | Out-Null
+    Step "Quyền thư mục sao lưu riêng tư (bắt buộc trên Windows)" { Protect-Folder $tmp; if ($OnWindows) { "đã đặt và kiểm tra" } else { "không phải Windows – bỏ qua" } }
+    if ($OnWindows) {
+      ExpectRefused "Dừng sao lưu khi không đặt được quyền thư mục" {
+        # Thư mục không tồn tại → icacls lỗi → Protect-Folder phải dừng
+        Protect-Folder (Join-Path $tmp "khong-ton-tai\x")
+      }
+    }
+    Step "Kết nối PostgreSQL trên máy này" { (Invoke-Sql $t $local "select 'PostgreSQL ' || current_setting('server_version')" "disable" "postgres")[0] }
+    Step "Tạo CSDL mẫu (dữ liệu tự tạo, có tiếng Việt, jsonb, bytea, thời gian)" {
+      $null = Invoke-Sql $t $local "create database `"$srcDb`" with template = template0 encoding = 'UTF8'" "disable" "postgres"
+      $script:createdDbs += $srcDb
+      $null = Invoke-Sql $t $local $SelfTestSeedSql "disable" $srcDb
+      $srcDb
+    }
+    $src = @{ Host = "localhost"; Port = $LocalPort; User = $localUser; Db = $srcDb; Password = $pw }
+    $file = $null
+    Step "Sao lưu (pg_dump public + drizzle, SHA-256, báo cáo)" { $script:file = Invoke-Backup $t $src $tmp; Split-Path $script:file -Leaf }
+    $file = $script:file
+    if ($file) {
+      Step "Kiểm tra file sao lưu (SHA-256 + đọc được)" { Assert-BackupIntegrity $file; $r = Test-BackupFile $t $file $null; if (-not ($r.Readable -and $r.HasMigrations)) { throw "file không đạt" }; "$($r.DataEntries) bảng có dữ liệu" }
+      Step "Khôi phục thử vào CSDL độc lập + so từng bảng" {
+        $target = @{ Host = "127.0.0.1"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+        $script:createdDbs += $restoreDb
+        $bad = Invoke-RestoreTest $t $target $file $restoreDb -AutoConfirm
+        if ($bad -ne 0) { throw "$bad bảng khác" }
+        "mọi bảng giống hệt"
+      }
+      # File bị sửa 1 byte
+      $tampered = Join-Path $tmp "bi-sua.dump"
+      Copy-Item $file $tampered
+      "$((Get-Content "$file.sha256" -TotalCount 1).Split(' ')[0])  bi-sua.dump" | Out-File -Encoding ascii -FilePath "$tampered.sha256"
+      Copy-Item ([IO.Path]::ChangeExtension($file, ".counts.csv")) ([IO.Path]::ChangeExtension($tampered, ".counts.csv"))
+      Copy-Item ([IO.Path]::ChangeExtension($file, ".meta.json")) ([IO.Path]::ChangeExtension($tampered, ".meta.json"))
+      $fs = [IO.File]::Open($tampered, "Open", "ReadWrite"); $fs.Seek(200, "Begin") | Out-Null; $byte = $fs.ReadByte(); $fs.Seek(200, "Begin") | Out-Null; $fs.WriteByte(($byte + 1) % 256); $fs.Close()
+      ExpectRefused "File bị sửa 1 byte: kiểm tra SHA-256 báo hỏng" { Assert-BackupIntegrity $tampered }
+      $tamperDb = "edulingua_restore_test_tamper_$rand"
+      ExpectRefused "File bị sửa: khôi phục thử bị chặn TRƯỚC khi tạo CSDL" {
+        $target = @{ Host = "127.0.0.1"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+        Invoke-RestoreTest $t $target $tampered $tamperDb -AutoConfirm
+      }
+      Step "  … và không có CSDL nào được tạo" { $n = (Invoke-Sql $t $local "select count(*) from pg_database where datname = '$tamperDb'" "disable" "postgres")[0]; if ($n -ne "0") { $script:createdDbs += $tamperDb; throw "CSDL đã bị tạo" }; "không tạo" }
+      Remove-Item "$tampered.sha256"
+      ExpectRefused "Thiếu file .sha256: khôi phục thử bị chặn" {
+        $target = @{ Host = "127.0.0.1"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+        Invoke-RestoreTest $t $target $tampered $tamperDb -AutoConfirm
+      }
+      ExpectRefused "Chặn đích khôi phục là Supabase (pooler)" { Assert-SafeTarget @{ Host = "aws-0-ap-southeast-1.pooler.supabase.com" } $null "edulingua_restore_test" }
+      ExpectRefused "Chặn đích khôi phục là máy chủ mạng khác" { Assert-SafeTarget @{ Host = "10.0.0.5" } $null "edulingua_restore_test" }
+      ExpectRefused "Chặn đích trùng máy chủ nguồn của bản sao lưu" { Assert-SafeTarget @{ Host = "localhost" } ([pscustomobject]@{ sourceHost = "localhost" }) "edulingua_restore_test" }
+      ExpectRefused "Chặn tên CSDL sai quy ước (postgres)" { Assert-SafeTarget @{ Host = "localhost" } $null "postgres" }
+      ExpectRefused "Chặn tên CSDL viết hoa (EDULINGUA_RESTORE_TEST)" { Assert-SafeTarget @{ Host = "localhost" } $null "EDULINGUA_RESTORE_TEST" }
+      ExpectRefused "Chặn cổng 6543 (Transaction pooler) khi sao lưu" { Assert-SourcePort "6543" }
+      Step "Chuẩn bị CSDL có sẵn không do công cụ tạo" { $null = Invoke-Sql $t $local "create database `"$foreignDb`"" "disable" "postgres"; $script:createdDbs += $foreignDb; $foreignDb }
+      ExpectRefused "Không xóa CSDL có sẵn không do công cụ tạo" {
+        $target = @{ Host = "127.0.0.1"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+        Invoke-RestoreTest $t $target $file $foreignDb -AutoConfirm
+      }
+      Step "  … CSDL đó vẫn còn nguyên" { $n = (Invoke-Sql $t $local "select count(*) from pg_database where datname = '$foreignDb'" "disable" "postgres")[0]; if ($n -ne "1") { throw "CSDL đã bị xóa" }; "còn" }
+    }
+    # Storage: danh sách mong đợi + kiểm tra đủ file
+    $sdir = Join-Path $tmp "storage-selftest"
+    New-Item -ItemType Directory -Path (Join-Path $sdir "recordings\words") -Force | Out-Null
+    $csv = Join-Path $tmp "storage-expected-selftest.csv"
+    @([pscustomobject]@{ Kind = "word"; Key = "recordings/words/mau-1.enc" }, [pscustomobject]@{ Kind = "word"; Key = "recordings/words/mau-2.enc" }) | Export-Csv -NoTypeInformation -Encoding UTF8 -Path $csv
+    [IO.File]::WriteAllText((Join-Path $sdir "recordings\words\mau-1.enc"), "du-lieu-mau-1")
+    ExpectRefused "Storage: phát hiện thiếu file" { Verify-StorageDir $sdir $csv }
+    [IO.File]::WriteAllText((Join-Path $sdir "recordings\words\mau-2.enc"), "du-lieu-mau-2")
+    Step "Storage: đủ file, tạo manifest SHA-256" { Verify-StorageDir $sdir $csv; "2/2 file" }
+    Step "Không lộ mật khẩu trong mọi file đã tạo" {
+      $hits = @(Get-ChildItem $tmp -Recurse -File | Where-Object { $_.Extension -ne ".dump" } | Where-Object { (Get-Content $_.FullName -Raw -ErrorAction SilentlyContinue) -like "*$plainForScan*" })
+      if ($plainForScan.Length -lt 4) { "mật khẩu quá ngắn để quét – bỏ qua" } elseif ($hits.Count) { throw "mật khẩu xuất hiện trong: $($hits.Name -join ', ')" } else { "không có" }
+    }
+  } finally {
+    $plainForScan = $null
+    foreach ($db in ($script:createdDbs | Select-Object -Unique)) {
+      if ($db -match '^edulingua_(selftest_src|restore_test_selftest|restore_test_foreign|restore_test_tamper)_[a-z0-9]{6}$') {
+        try { $null = Invoke-Sql $t $local "drop database if exists `"$db`" with (force)" "disable" "postgres" } catch { Warn "Không xóa được CSDL mẫu $db" }
+      }
+    }
+    if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue }
+  }
+
+  $fail = @($results | Where-Object { $_.KetQua -ne "ĐẠT" }).Count
+  $repDir = Get-Location
+  $rep = Join-Path $repDir "edulingua-selftest-$stamp.report.txt"
+  $lines = @("TỰ KIỂM TRA CÔNG CỤ SAO LƯU EDULINGUA", "Thời điểm: $((Get-Date).ToString('dd/MM/yyyy HH:mm:ss'))", "Công cụ: $ScriptVersion", "PowerShell: $($PSVersionTable.PSEdition) $($PSVersionTable.PSVersion) | Windows: $OnWindows", "Kết quả: $($results.Count - $fail)/$($results.Count) bước đạt", "")
+  $lines += ($results | Format-Table -AutoSize -Wrap | Out-String -Width 220)
+  $lines += "Chỉ dùng dữ liệu mẫu tự tạo trên máy này; đã xóa CSDL mẫu và thư mục tạm. Không chứa mật khẩu."
+  $lines | Out-File -Encoding utf8 -FilePath $rep
+  Say ""
+  $results | Format-Table -AutoSize -Wrap | Out-String -Width 220 | Write-Host
+  Say "Báo cáo: $rep"
+  if ($fail -eq 0) { Say "TỰ KIỂM TRA ĐẠT: $($results.Count)/$($results.Count) bước. Công cụ sẵn sàng dùng với Supabase (-Mode Backup)." "Green" }
+  else { Say "TỰ KIỂM TRA CHƯA ĐẠT: $fail bước lỗi – gửi file báo cáo cho người phụ trách kỹ thuật, chưa sao lưu production." "Red"; exit 1 }
+}
+$script:createdDbs = @()
+
 # ---------------- Chạy ----------------
 try {
   switch ($Mode) {
     "Check" { Do-Check }
+    "SelfTest" { Do-SelfTest }
     "Backup" { Do-Backup }
     "Verify" { Do-Verify }
     "RestoreTest" { Do-RestoreTest }
