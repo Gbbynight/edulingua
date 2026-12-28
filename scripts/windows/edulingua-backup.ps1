@@ -984,7 +984,8 @@ function Do-SelfTest {
       $legacyDb = "edulingua_restore_test_legacy_$rand"
       $script:createdDbs += $legacyDb
       $defCtype = (Invoke-Sql $t $rlocal "select datctype from pg_database where datname = 'template0'" "disable" "postgres")[0]
-      $codePage = ($defCtype -match '\.\d+$')
+      # Chọn nhánh theo hành vi thật (phép thử in bản ghi trên CSDL locale mặc định), không theo tên locale
+      $codePage = (@((Invoke-Sql $t $rlocal $ProbeSql "disable" "postgres")[0] -split "`t" | Where-Object { $_.StartsWith('("') }).Count -gt 0)
       if ($codePage) {
         ExpectRefused "Tái hiện lỗi cũ: file số liệu kiểu cũ + đích locale Windows ($defCtype) báo KHÁC" {
           Invoke-RestoreTest $t $rlocal $legacy $legacyDb -AutoConfirm
