@@ -59,6 +59,12 @@ Dữ liệu gồm 3 phần, sao lưu riêng:
    ```
    Kết quả mong đợi: 3 dòng `[OK] pg_dump / pg_restore / psql (PostgreSQL) 17.x` và **“Sẵn sàng”**.
    (`-ExecutionPolicy Bypass` chỉ áp dụng cho lần chạy này, không đổi cài đặt máy.)
+5. **Tự kiểm tra toàn bộ công cụ (bắt buộc trước lần sao lưu đầu tiên):**
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode SelfTest
+   ```
+   Công cụ hỏi **mật khẩu tài khoản `postgres` của PostgreSQL trên máy này** (đặt khi cài ở A2 – *không phải* mật khẩu Supabase), rồi tự chạy khoảng 30 bước **chỉ trên máy này, với dữ liệu mẫu tự tạo** (không kết nối Supabase): kiểm tra công cụ và mã hóa file, đặt quyền thư mục riêng tư, sao lưu → kiểm tra SHA-256 → khôi phục thử và so từng bảng, file bị sửa/thiếu mã SHA-256 bị chặn, các lớp chặn nhầm production, Storage, không lộ mật khẩu. Xong tự xóa CSDL mẫu và thư mục tạm.
+   Kết quả mong đợi: **“TỰ KIỂM TRA ĐẠT: N/N bước”** và file `edulingua-selftest-YYYYMMDD-HHmmss.report.txt` cạnh file công cụ (`C:\EduLingua-CongCu`). Có bước **KHÔNG ĐẠT** → dừng, gửi file báo cáo đó cho người phụ trách kỹ thuật, chưa sao lưu production.
 
 ### A5. Chuẩn bị thông tin kết nối Supabase (không gửi cho ai)
 1. Mở https://supabase.com/dashboard → dự án **edulingua** → nút **Connect** (đầu trang).
@@ -74,7 +80,7 @@ Chọn lúc vắng người dùng (tối/cuối tuần) để số liệu không
 powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Backup
 ```
 Công cụ hỏi lần lượt:
-1. **Thư mục cất bản sao lưu** – Enter để dùng mặc định `C:\Users\<tên>\EduLingua-SaoLuu`, hoặc gõ thư mục trên ổ/USB đã bật BitLocker (vd `E:\EduLingua-SaoLuu`). Công cụ tự giới hạn quyền thư mục: chỉ tài khoản Windows của bạn mở được.
+1. **Thư mục cất bản sao lưu** – Enter để dùng mặc định `C:\Users\<tên>\EduLingua-SaoLuu`, hoặc gõ thư mục trên ổ/USB đã bật BitLocker (vd `E:\EduLingua-SaoLuu`). Tên thư mục phải **không dấu** (vd `C:\EduLingua-SaoLuu`) – công cụ PostgreSQL trên Windows không đọc được đường dẫn có chữ có dấu; nếu tên tài khoản Windows có dấu, đừng dùng mặc định mà gõ `C:\EduLingua-SaoLuu`. Công cụ tự giới hạn quyền thư mục: chỉ tài khoản Windows của bạn (và SYSTEM) mở được, rồi đọc lại quyền để kiểm tra. **Nếu không đặt được quyền** (ổ exFAT/FAT32, ổ mạng, thư mục bị khóa) công cụ **dừng, không sao lưu** – chọn thư mục trên ổ NTFS đã bật BitLocker.
 2. **Chuỗi kết nối** – ô ẩn: bấm chuột phải (hoặc Ctrl+V) để dán chuỗi ở A5 rồi Enter. Công cụ in lại máy chủ/tài khoản đã che mã dự án để bạn kiểm tra.
 3. **Mật khẩu CSDL** – ô ẩn, gõ hoặc dán rồi Enter.
 
@@ -100,12 +106,15 @@ Dòng cuối phải là **“SAO LƯU ĐẠT”**.
 powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Verify -BackupFile "C:\Users\<tên>\EduLingua-SaoLuu\edulingua-v0.12.1-YYYYMMDD-HHmm.dump"
 ```
 Mẹo: gõ `-BackupFile "` rồi kéo-thả file vào cửa sổ PowerShell để có đường dẫn. Kết quả: **“SHA-256 khớp”** và **“FILE ĐẠT”**.
+File `.dump.sha256` **bắt buộc** đi kèm, cùng thư mục: thiếu file này hoặc mã không khớp → công cụ báo lỗi và **không dùng** bản sao lưu.
 
 ## Phần D – Khôi phục thử trên CSDL độc lập (trên máy này)
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode RestoreTest -BackupFile "…\edulingua-v0.12.1-YYYYMMDD-HHmm.dump"
 ```
 Công cụ hỏi thông tin **PostgreSQL trên máy này** (cài ở A2): máy chủ `localhost` (Enter), cổng 5432 (Enter), tài khoản `postgres` (Enter), CSDL `postgres` (Enter), mật khẩu đặt ở A2.
+
+**Trước khi hỏi thông tin hay đụng tới bất kỳ CSDL nào**, công cụ kiểm tra SHA-256 của file sao lưu: thiếu file `.sha256` hoặc mã không khớp → **dừng, không khôi phục**.
 
 Các lớp chặn nhầm production:
 - đích phải là `localhost`/`127.0.0.1`; địa chỉ có `supabase`, `pooler` hoặc máy chủ mạng khác → **từ chối**;
@@ -177,6 +186,11 @@ Remove-Item (Get-PSReadLineOption).HistorySavePath
 ---
 
 ## Đã kiểm chứng
+- **28/12/2026 (công cụ v1.1)** – thêm `-Mode SelfTest`; SHA-256 bắt buộc trước khôi phục; dừng sao lưu nếu không đặt được quyền thư mục.
+  - SelfTest chạy tự động trong GitHub Actions trên **Windows thật (windows-latest)** bằng **Windows PowerShell 5.1** và **PowerShell 7**, với PostgreSQL cài sẵn trên máy CI và dữ liệu mẫu (job `windows-backup-tool`), mỗi lần cập nhật PR.
+  - Lần chạy Windows đầu tiên phát hiện và đã sửa: (1) Windows PowerShell 5.1 làm vỡ câu lệnh SQL có dấu `"` khi chuyển cho psql (ảnh hưởng cả v1.0) → nay câu lệnh đi qua file UTF-8; (2) thư mục còn quyền gán trực tiếp cho Administrators → nay gỡ mọi quyền gán trực tiếp của người khác rồi kiểm tra lại; (3) đọc kết quả psql đúng UTF-8.
+  - Chạy thêm bằng PowerShell 7 trên Linux: 29/29 bước đạt (trên Linux bỏ qua các bước quyền thư mục Windows).
+  - Chưa thử `-Mode StorageBackup` với rclone (không có Supabase Storage thử).
 - **27/12/2026 (v0.13)** – `edulingua-backup.ps1` chạy thử bằng PowerShell 7 trên máy thử với CSDL mô phỏng production (dữ liệu mẫu):
   - sao lưu 34 bảng (gồm sổ migration) → file đọc được, đủ bảng, SHA-256 ghi kèm;
   - khôi phục thử vào CSDL độc lập: **34/34 bảng giống hệt** (số dòng + md5), sổ migration đủ;

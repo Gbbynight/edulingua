@@ -32,6 +32,7 @@ Cập nhật: **27/12/2026** • Phiên bản: **0.13.0** • Giai đoạn hiệ
   - nhiều câu chỉ có nhóm, chưa có chủ điểm chi tiết cho tới khi giáo viên gắn nhãn;
   - câu nghe chưa có "câu tương tự";
   - chưa có nhắc lịch ôn bằng thông báo.
+- **Chuẩn bị production – công cụ sao lưu Windows v1.1 (28/12/2026):** SelfTest, SHA-256 bắt buộc trước khôi phục, dừng nếu không đặt được quyền thư mục; CI chạy SelfTest trên Windows PowerShell 5.1 + 7 (job `windows-backup-tool`). Chưa sao lưu production (chờ người dùng chạy trên máy Windows), chưa chạy migration, chưa merge.
 
 ## v0.12.1 – tối ưu tốc độ, điện thoại (27/12/2026, nhánh `perf/v0.12.1-mobile-optimization`)
 - **Đã làm:** đo trước/sau 8 trang × 5 lần (Lighthouse) và đo thật có giới hạn mạng/CPU; bỏ khung chờ khu học sinh + thanh chuyển trang; phông không đổi giữa chừng; Từ điển trả sẵn kết quả; ảnh bìa trình đọc tải sớm; bớt truy vấn trùng; khả năng tiếp cận 100 ở 8 trang; phiên bản 0.12.1. Chi tiết: `docs/V0.12.1-PERFORMANCE-REPORT.md`.

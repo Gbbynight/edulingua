@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Công cụ sao lưu Windows v1.1 – 28/12/2026 (không đổi mã ứng dụng)
+- `scripts/windows/edulingua-backup.ps1` v1.1: thêm `-Mode SelfTest` (tự kiểm tra toàn bộ quy trình trên PostgreSQL của máy, dữ liệu mẫu, tự dọn); kiểm tra SHA-256 **bắt buộc** trước khôi phục và khi kiểm tra file; **dừng sao lưu** nếu không đặt/kiểm tra được quyền riêng tư của thư mục.
+- CI: job `windows-backup-tool` chạy SelfTest trên Windows bằng Windows PowerShell 5.1 và PowerShell 7.
+- `docs/BACKUP-RESTORE.md`: thêm bước SelfTest (A4.5), quy tắc SHA-256 và quyền thư mục.
+
 ## [0.13.0] – 27/12/2026 – Smart Review: ôn tập thông minh, khắc phục lỗi sai cá nhân hóa
 Xem `docs/V0.13-SMART-REVIEW.md`, `docs/V0.13-ALGORITHM.md`, `docs/V0.13-DATABASE-MIGRATION.md`, `docs/V0.13-TEST-REPORT.md`.
 

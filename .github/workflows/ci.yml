@@ -82,9 +82,11 @@ jobs:
         shell: pwsh
         run: |
           $svc = Get-Service -Name "postgresql*" | Select-Object -First 1
+          if (-not $svc) { throw "No preinstalled PostgreSQL service found" }
           Set-Service -Name $svc.Name -StartupType Manual
           Start-Service -Name $svc.Name
           & "$env:PGBIN\pg_isready.exe" -h localhost -p 5432
+          if ($LASTEXITCODE -ne 0) { throw "PostgreSQL is not ready" }
           & "$env:PGBIN\pg_dump.exe" --version
       - name: SelfTest – Windows PowerShell 5.1
         shell: powershell
@@ -109,5 +111,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: backup-tool-selftest-reports
-          path: edulingua-selftest-*.report.txt
+          path: scripts/windows/edulingua-selftest-*.report.txt
           if-no-files-found: warn
