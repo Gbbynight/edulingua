@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## Công cụ sao lưu Windows v1.2 – 28/12/2026 (không đổi mã ứng dụng)
+- Sửa: mã kiểm tra bảng tính từ cách in bản ghi (`x::text`) phụ thuộc locale máy chủ → báo KHÁC giả khi khôi phục từ Supabase (Linux) vào PostgreSQL trên Windows (bảng có ô một từ như “nhà”). Nay dùng `row_to_json` từng dòng (json-v2); file số liệu cũ vẫn so bằng cách cũ, không tự coi là đạt.
+- Sao lưu đếm lại sau `pg_dump`; bảng thay đổi trong lúc sao lưu → bản sao lưu không đạt.
+- Thêm `-Mode Compare` (chỉ đọc): đối chiếu từng dòng theo khóa chính, mã từng cột, tách “khác thật” với “chỉ khác cách in”.
+- Thêm `-RestoreLocale C` để so đúng mã kiểu cũ của bản sao lưu tạo bằng công cụ 1.0–1.1.
+- SelfTest: nguồn locale C + dữ liệu một từ tiếng Việt/IPA; trên Windows tái hiện lỗi cũ và xác nhận bản sửa; CI thêm job tương thích PostgreSQL 17 → 19.
+
 ## Công cụ sao lưu Windows v1.1 – 28/12/2026 (không đổi mã ứng dụng)
 - `scripts/windows/edulingua-backup.ps1` v1.1: thêm `-Mode SelfTest` (tự kiểm tra toàn bộ quy trình trên PostgreSQL của máy, dữ liệu mẫu, tự dọn); kiểm tra SHA-256 **bắt buộc** trước khôi phục và khi kiểm tra file; **dừng sao lưu** nếu không đặt/kiểm tra được quyền riêng tư của thư mục.
 - CI: job `windows-backup-tool` chạy SelfTest trên Windows bằng Windows PowerShell 5.1 và PowerShell 7.

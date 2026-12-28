@@ -33,6 +33,7 @@ Cập nhật: **27/12/2026** • Phiên bản: **0.13.0** • Giai đoạn hiệ
   - câu nghe chưa có "câu tương tự";
   - chưa có nhắc lịch ôn bằng thông báo.
 - **Chuẩn bị production – công cụ sao lưu Windows v1.1 (28/12/2026):** SelfTest, SHA-256 bắt buộc trước khôi phục, dừng nếu không đặt được quyền thư mục; CI chạy SelfTest trên Windows PowerShell 5.1 + 7 (job `windows-backup-tool`). Chưa sao lưu production (chờ người dùng chạy trên máy Windows), chưa chạy migration, chưa merge.
+- **Công cụ sao lưu v1.2 (28/12/2026):** người dùng đã sao lưu + khôi phục thử trên Windows (PostgreSQL 19): 32/33 bảng giống, `dictionary_entries` báo KHÁC dù cùng 3.029 dòng. Nguyên nhân: mã kiểm tra kiểu cũ phụ thuộc locale (tái hiện trên Windows CI). Đã sửa (json-v2), thêm `-Mode Compare`, đếm lại sau `pg_dump`, job CI 17 → 19. RestoreTest của bản sao lưu đó **chưa đạt** – chờ người dùng chạy Compare và sao lưu lại bằng v1.2.
 
 ## v0.12.1 – tối ưu tốc độ, điện thoại (27/12/2026, nhánh `perf/v0.12.1-mobile-optimization`)
 - **Đã làm:** đo trước/sau 8 trang × 5 lần (Lighthouse) và đo thật có giới hạn mạng/CPU; bỏ khung chờ khu học sinh + thanh chuyển trang; phông không đổi giữa chừng; Từ điển trả sẵn kết quả; ảnh bìa trình đọc tải sớm; bớt truy vấn trùng; khả năng tiếp cận 100 ở 8 trang; phiên bản 0.12.1. Chi tiết: `docs/V0.12.1-PERFORMANCE-REPORT.md`.

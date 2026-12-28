@@ -74,6 +74,8 @@ jobs:
   windows-backup-tool:
     # Tự kiểm tra công cụ sao lưu trên Windows thật: Windows PowerShell 5.1 và PowerShell 7,
     # với PostgreSQL cài sẵn trên máy CI và dữ liệu mẫu tự tạo (không kết nối Supabase).
+    # Gồm hồi quy lỗi mã kiểm tra kiểu cũ: nguồn locale C → đích locale Windows (English_United States.1252) phải báo KHÁC,
+    # mã json-v2 và -RestoreLocale C phải khớp.
     runs-on: windows-latest
     timeout-minutes: 20
     steps:
@@ -115,16 +117,16 @@ jobs:
           if-no-files-found: warn
 
   backup-tool-pg17-to-pg19:
-    # Hồi quy: sao lưu từ PostgreSQL 17 (như Supabase) → khôi phục thử vào PostgreSQL 19 (như máy Windows của người dùng),
-    # nguồn locale C, đích locale mặc định; chạy SelfTest bằng PowerShell 7 với công cụ dòng lệnh PostgreSQL 19.
+    # Tương thích phiên bản: sao lưu từ PostgreSQL 17 (như Supabase) → khôi phục thử vào PostgreSQL 19 bằng công cụ dòng lệnh 19.
+    # (Lỗi mã kiểm tra phụ thuộc locale chỉ tái hiện được trên Windows – xem job windows-backup-tool; Linux không có locale gây lỗi.)
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: Start PostgreSQL 17 and 19 (host network, loopback only)
         run: |
-          docker run -d --name pg17 --network host -e POSTGRES_PASSWORD=selftest postgres:17 -c port=5417 -c listen_addresses=127.0.0.1
-          docker run -d --name pg19 --network host -e POSTGRES_PASSWORD=selftest postgres:19 -c port=5419 -c listen_addresses=127.0.0.1
+          docker run -d --name pg17 --network host -e POSTGRES_PASSWORD=Ci-Pg-7f3a9c2e41 postgres:17 -c port=5417 -c listen_addresses=127.0.0.1
+          docker run -d --name pg19 --network host -e POSTGRES_PASSWORD=Ci-Pg-7f3a9c2e41 postgres:19 -c port=5419 -c listen_addresses=127.0.0.1
           for p in 5417 5419; do for i in $(seq 1 60); do pg_isready -h 127.0.0.1 -p $p && break; sleep 1; done; done
           pg_isready -h 127.0.0.1 -p 5417 && pg_isready -h 127.0.0.1 -p 5419
       - name: Install PostgreSQL 19 client tools
@@ -136,7 +138,7 @@ jobs:
       - name: SelfTest – source 17 → restore 19
         shell: pwsh
         env:
-          EDULINGUA_SELFTEST_PGPASSWORD: selftest
+          EDULINGUA_SELFTEST_PGPASSWORD: Ci-Pg-7f3a9c2e41
         run: |
           pwsh -NoProfile -File scripts/windows/edulingua-backup.ps1 -Mode SelfTest -PgBin /usr/lib/postgresql/19/bin -MinPgMajor 17 -LocalPort 5417 -RestorePort 5419
           if ($LASTEXITCODE -ne 0) { throw "SelfTest 17 -> 19 failed" }

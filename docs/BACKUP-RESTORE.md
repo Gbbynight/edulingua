@@ -125,6 +125,18 @@ Các lớp chặn nhầm production:
 Công cụ tạo CSDL trống `edulingua_restore_test`, khôi phục, rồi so **từng bảng** với số liệu lúc sao lưu (số dòng + mã kiểm tra md5) và sổ migration. Kết quả mong đợi: **“KHÔI PHỤC THỬ ĐẠT: N/N bảng giống hệt nguồn”**, báo cáo `restore-test-YYYYMMDD-HHmm.report.txt`.
 Nếu có bảng “KHÁC”: thường do có người dùng website trong lúc sao lưu → sao lưu lại lúc vắng người và thử lại; vẫn khác → gửi báo cáo cho người phụ trách kỹ thuật.
 
+### D2. Đối chiếu từng dòng khi có bảng “KHÁC” (`-Mode Compare`, chỉ đọc)
+Dùng khi khôi phục thử báo bảng KHÁC mà số dòng bằng nhau. Công cụ đọc (không sửa) cả CSDL nguồn và bản khôi phục thử, ghép từng dòng theo **khóa chính**, so bằng biểu diễn thống nhất (đủ mọi cột, NULL khác chuỗi "null", không phụ thuộc ngôn ngữ máy chủ) và mã từng cột:
+```powershell
+powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Compare -Table public.dictionary_entries -BackupFile "…\edulingua-v0.12.1-YYYYMMDD-HHmm.dump" -RestoreDbName edulingua_restore_test
+```
+- `-Table "*"` để đối chiếu mọi bảng.
+- Kết quả cho từng bảng: số dòng mỗi phía, dòng chỉ có ở một phía, **dòng khác thật** (kèm tên cột khác), dòng **chỉ khác cách in kiểu cũ** (dữ liệu giống hệt), mã toàn cột; nếu dòng khác có `updated_at` ở nguồn sau thời điểm sao lưu thì đó là dữ liệu được sửa sau khi sao lưu.
+- Không in nội dung dữ liệu: chỉ số đếm, tên cột, mã băm của khóa. Báo cáo `compare-YYYYMMDD-HHmm.report.txt` cạnh file sao lưu.
+- Đây là chẩn đoán, **không thay** cho khôi phục thử đạt.
+
+**Mã kiểm tra từ công cụ 1.2 (json-v2).** Công cụ 1.0–1.1 tính mã từ cách PostgreSQL in cả dòng thành chữ. Khi in, PostgreSQL đặt dấu ngoặc kép quanh một ô nếu thấy “khoảng trắng” theo ngôn ngữ (locale) của máy chủ; trên Windows (bảng mã 1252/1258) byte 0xA0 – nằm trong chữ UTF-8 như “à” (“nhà”) hay dấu cách không ngắt – bị coi là khoảng trắng, trên máy chủ Linux của Supabase thì không. Vì vậy cùng dữ liệu nhưng mã khác ở bảng có ô một từ như `dictionary_entries`. Từ 1.2: mã tính từ `row_to_json` của từng dòng (không phụ thuộc locale); sau `pg_dump` công cụ đếm lại, bảng nào đổi trong lúc sao lưu thì bản sao lưu **không đạt**. File số liệu của bản sao lưu cũ vẫn được so bằng cách cũ (không tự coi là đạt). Để so đúng mã kiểu cũ trên Windows, khôi phục thử với `-RestoreLocale C` (CSDL thử dùng locale C như máy chủ Linux; chỉ đổi cách máy chủ phân loại ký tự, không đổi dữ liệu và không bỏ qua bảng/cột nào).
+
 ## Phần E – Gửi kết quả
 Gửi cho người phụ trách kỹ thuật **chỉ 2 file báo cáo**: `….report.txt` (sao lưu) và `restore-test-….report.txt` (khôi phục thử). **Không** gửi file `.dump`, `.counts.csv`, ảnh chụp màn hình có chuỗi kết nối.
 
@@ -186,6 +198,10 @@ Remove-Item (Get-PSReadLineOption).HistorySavePath
 ---
 
 ## Đã kiểm chứng
+- **28/12/2026 (công cụ v1.2)** – bảng `public.dictionary_entries` báo KHÁC (số dòng bằng nhau) khi khôi phục từ Supabase (Linux) vào PostgreSQL trên Windows:
+  - tái hiện trên Windows thật (CI, kiểm tra tự động mỗi lần cập nhật): nguồn LC_CTYPE `C` → đích `English_United States.1252`, mã kiểu cũ **KHÁC**, 2 dòng mẫu (“nhà”, dấu cách không ngắt) chỉ khác dấu ngoặc kép khi in, dữ liệu từng cột giống hệt; mã json-v2 **khớp**; mã kiểu cũ với `-RestoreLocale C` **khớp**;
+  - job CI tương thích phiên bản: sao lưu từ PostgreSQL 17 → khôi phục vào PostgreSQL 19 bằng công cụ dòng lệnh 19 (Linux không tái hiện được lỗi locale);
+  - `-Mode Compare` phát hiện đúng 1 dòng bị sửa và đúng cột trong dữ liệu mẫu.
 - **28/12/2026 (công cụ v1.1)** – thêm `-Mode SelfTest`; SHA-256 bắt buộc trước khôi phục; dừng sao lưu nếu không đặt được quyền thư mục.
   - SelfTest chạy tự động trong GitHub Actions trên **Windows thật (windows-latest)** bằng **Windows PowerShell 5.1** và **PowerShell 7**, với PostgreSQL cài sẵn trên máy CI và dữ liệu mẫu (job `windows-backup-tool`), mỗi lần cập nhật PR.
   - Lần chạy Windows đầu tiên phát hiện và đã sửa: (1) Windows PowerShell 5.1 làm vỡ câu lệnh SQL có dấu `"` khi chuyển cho psql (ảnh hưởng cả v1.0) → nay câu lệnh đi qua file UTF-8; (2) thư mục còn quyền gán trực tiếp cho Administrators → nay gỡ mọi quyền gán trực tiếp của người khác rồi kiểm tra lại; (3) đọc kết quả psql đúng UTF-8.
