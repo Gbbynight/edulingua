@@ -15,6 +15,7 @@
 .EXAMPLE
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Check
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode SelfTest
+  powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Compare -Table public.dictionary_entries
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Backup
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode Verify -BackupFile "D:\EduLingua-SaoLuu\edulingua-v0.12.1-20261228-2100.dump"
   powershell -ExecutionPolicy Bypass -File .\edulingua-backup.ps1 -Mode RestoreTest -BackupFile "D:\EduLingua-SaoLuu\edulingua-v0.12.1-20261228-2100.dump"
@@ -24,7 +25,7 @@
 #>
 [CmdletBinding()]
 param(
-  [ValidateSet("Check", "SelfTest", "Backup", "Verify", "RestoreTest", "StorageList", "StorageBackup", "StorageVerify")]
+  [ValidateSet("Check", "SelfTest", "Backup", "Verify", "RestoreTest", "Compare", "StorageList", "StorageBackup", "StorageVerify")]
   [string]$Mode = "Check",
   # Thư mục cất bản sao lưu (nên nằm trên ổ đã bật BitLocker)
   [string]$OutDir = "",
@@ -44,14 +45,20 @@ param(
   [ValidateSet("require", "verify-full", "prefer", "disable")]
   [string]$SourceSslMode = "require",
   # Cổng PostgreSQL trên máy này (dùng cho SelfTest)
-  [string]$LocalPort = "5432"
+  [string]$LocalPort = "5432",
+  # SelfTest: cổng máy chủ đích khôi phục (mặc định = LocalPort; CI dùng máy chủ khác phiên bản, vd 17 → 19)
+  [string]$RestorePort = "",
+  # Compare: bảng cần đối chiếu ("schema.bang", hoặc "*" = mọi bảng public + drizzle)
+  [string]$Table = "public.dictionary_entries",
+  # Compare: in khóa chính thật của dòng khác (mặc định chỉ in mã băm của khóa)
+  [switch]$ShowKeys
 )
 
 $ErrorActionPreference = "Stop"
 Set-StrictMode -Version 2.0
 try { [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 } catch { }
 $OnWindows = ($env:OS -eq "Windows_NT")
-$ScriptVersion = "1.1 (EduLingua v0.13)"
+$ScriptVersion = "1.2 (EduLingua v0.13)"
 # Mốc migration đã biết (drizzle.__drizzle_migrations.created_at → tên migration)
 $KnownMigrations = @{ "1797948810638" = "0015_hsg_explanation_detail"; "1798370162408" = "0016_smart_review"; "1798381195204" = "0017_review_legacy" }
 $RestoreMarker = "EduLingua: CSDL khoi phuc thu - duoc phep xoa"
@@ -207,27 +214,55 @@ function Invoke-Sql([hashtable]$t, [hashtable]$conn, [string]$sql, [string]$sslm
   return , @($r.Out | Where-Object { $_ -ne "" })
 }
 
-# Số dòng + mã kiểm tra md5 từng bảng (public, drizzle) – cố định múi giờ, định dạng ngày, thứ tự chữ để so được giữa hai máy chủ
-$CountsSql = @'
-set timezone = 'UTC'; set datestyle = 'ISO, YMD'; set intervalstyle = 'postgres'; set extra_float_digits = 1; set bytea_output = 'hex';
+# Số dòng + mã kiểm tra từng bảng (public, drizzle).
+# v2 ("json-v2", từ công cụ 1.2): mỗi dòng → row_to_json (đủ mọi cột, đúng thứ tự, NULL khác chuỗi "null"; không phụ thuộc
+# ngôn ngữ/locale của máy chủ) → md5 từng dòng → ghép các md5 đã sắp xếp → md5 của bảng.
+# v1 ("record-text", công cụ 1.0–1.1): dùng x::text. Khi in bản ghi, PostgreSQL thêm dấu ngoặc kép quanh một ô nếu hàm
+# isspace() theo LOCALE MÁY CHỦ coi một byte trong ô là khoảng trắng. Trên Windows (bảng mã 1252/1258…) byte 0x85, 0xA0
+# nằm trong chữ UTF-8 như "à", "ễ" bị coi là khoảng trắng, trên Linux thì không → cùng dữ liệu nhưng mã khác.
+# Chỉ giữ v1 để đọc file số liệu của bản sao lưu cũ.
+$CountsSqlPrefix = "set timezone = 'UTC'; set datestyle = 'ISO, YMD'; set intervalstyle = 'postgres'; set extra_float_digits = 1; set bytea_output = 'hex';"
+$CountsSqlV2 = $CountsSqlPrefix + @'
+
+select t.table_schema || '.' || t.table_name, (xpath('/row/n/text()', x))[1]::text, (xpath('/row/h/text()', x))[1]::text
+from information_schema.tables t,
+lateral query_to_xml(format('select count(*) as n, md5(coalesce(string_agg(h, '''' order by h collate "C"), '''')) as h from (select md5(row_to_json(x)::text) as h from %I.%I x) s', t.table_schema, t.table_name), false, true, '') x
+where t.table_schema in ('public', 'drizzle') and t.table_type = 'BASE TABLE'
+order by 1;
+'@
+$CountsSqlV1 = $CountsSqlPrefix + @'
+
 select t.table_schema || '.' || t.table_name, (xpath('/row/n/text()', x))[1]::text, (xpath('/row/h/text()', x))[1]::text
 from information_schema.tables t,
 lateral query_to_xml(format('select count(*) as n, md5(coalesce(string_agg(r, ''|'' order by r collate "C"), '''')) as h from (select x::text as r from %I.%I x) s', t.table_schema, t.table_name), false, true, '') x
 where t.table_schema in ('public', 'drizzle') and t.table_type = 'BASE TABLE'
 order by 1;
 '@
+$CountsAlgo = "json-v2"
 $InfoSql = @'
 select current_setting('server_version'), (select count(*) from drizzle.__drizzle_migrations), (select max(created_at) from drizzle.__drizzle_migrations), pg_size_pretty(pg_database_size(current_database()));
 '@
-function Get-Counts([hashtable]$t, [hashtable]$conn, [string]$sslmode = $SourceSslMode, [string]$db = "") {
-  $rows = Invoke-Sql $t $conn $CountsSql $sslmode $db
+function Get-Counts([hashtable]$t, [hashtable]$conn, [string]$sslmode = $SourceSslMode, [string]$db = "", [string]$algo = $CountsAlgo) {
+  $q = $CountsSqlV2; if ($algo -eq "record-text") { $q = $CountsSqlV1 }
+  $rows = Invoke-Sql $t $conn $q $sslmode $db
   $list = @()
   foreach ($line in $rows) {
     $p = $line -split "`t"
-    if ($p.Count -ge 3) { $list += [pscustomobject]@{ Table = $p[0]; Rows = [int64]$p[1]; Md5 = $p[2] } }
+    if ($p.Count -ge 3) { $list += [pscustomobject]@{ Table = $p[0]; Rows = [int64]$p[1]; Md5 = $p[2]; Algo = $algo } }
   }
   return $list
 }
+# Bảng có số dòng hoặc mã khác nhau giữa hai lần đếm
+function Compare-CountSets($a, $b) {
+  $diff = @()
+  foreach ($x in $a) {
+    $y = $b | Where-Object { $_.Table -eq $x.Table } | Select-Object -First 1
+    if (-not $y -or [string]$y.Rows -ne [string]$x.Rows -or $y.Md5 -ne $x.Md5) { $diff += $x.Table }
+  }
+  foreach ($y in $b) { if (-not ($a | Where-Object { $_.Table -eq $y.Table })) { $diff += $y.Table } }
+  return , @($diff | Select-Object -Unique)
+}
+$LocaleSql = "select pg_encoding_to_char(encoding) || chr(9) || datcollate || chr(9) || datctype || chr(9) || current_setting('server_version') from pg_database where datname = current_database()"
 function Get-Info([hashtable]$t, [hashtable]$conn, [string]$sslmode = $SourceSslMode, [string]$db = "") {
   $p = (Invoke-Sql $t $conn $InfoSql $sslmode $db)[0] -split "`t"
   $last = $p[2]; $tag = $KnownMigrations[$last]; if (-not $tag) { $tag = "không rõ" }
@@ -347,8 +382,9 @@ function Invoke-Backup([hashtable]$t, [hashtable]$src, [string]$dir) {
   $file = Join-Path $dir "$base.dump"
   Say "Đang đếm số dòng và tính mã kiểm tra từng bảng (trước khi sao lưu)…"
   $counts = Get-Counts $t $src
-  $counts | Export-Csv -NoTypeInformation -Encoding UTF8 -Path (Join-Path $dir "$base.counts.csv")
   if (@($counts).Count -eq 0) { Fail "Không đọc được danh sách bảng của CSDL nguồn – dừng." }
+  $counts | Export-Csv -NoTypeInformation -Encoding UTF8 -Path (Join-Path $dir "$base.counts.csv")
+  $srcLocale = (Invoke-Sql $t $src $LocaleSql)[0] -split "`t"
   Ok "$($counts.Count) bảng, $((($counts | Measure-Object Rows -Sum).Sum)) dòng."
 
   Say "Đang sao lưu (pg_dump: schema public + drizzle, gồm lịch sử migration)…"
@@ -357,13 +393,17 @@ function Invoke-Backup([hashtable]$t, [hashtable]$src, [string]$dir) {
   $sw.Stop()
   if ($r.Code -ne 0 -or -not (Test-Path $file)) { Fail ("pg_dump lỗi: " + (($r.Out | Select-Object -First 5) -join " | ")) }
   Ok "Đã tạo $(Split-Path $file -Leaf) ($([math]::Round((Get-Item $file).Length / 1KB)) KB) trong $([math]::Round($sw.Elapsed.TotalSeconds,1)) giây."
+  # Đếm lại SAU pg_dump: bảng nào đổi trong lúc sao lưu thì số liệu "trước" không chắc khớp với file → không dùng bản này
+  Say "Đang đếm lại sau khi sao lưu để chắc dữ liệu không đổi trong lúc chạy…"
+  $countsAfter = Get-Counts $t $src
+  $changed = Compare-CountSets $counts $countsAfter
 
   $ver = Test-BackupFile $t $file $counts
   $hash = (Get-FileHash -Algorithm SHA256 -Path $file).Hash.ToLower()
   "$hash  $(Split-Path $file -Leaf)" | Out-File -Encoding ascii -FilePath "$file.sha256"
   Ok "Mã SHA-256: $hash (lưu ở $(Split-Path "$file.sha256" -Leaf))"
 
-  $meta = [pscustomobject]@{ createdAt = (Get-Date).ToString("o"); appVersion = $AppVersion; sourceHost = (Mask-Host $src.Host); sourcePort = $src.Port; sourceDb = $src.Db; serverVersion = $info.ServerVersion; migrations = $info.Migrations; lastMigration = $info.LastMigrationTag }
+  $meta = [pscustomobject]@{ createdAt = (Get-Date).ToString("o"); appVersion = $AppVersion; toolVersion = $ScriptVersion; checksumAlgo = $CountsAlgo; sourceHost = (Mask-Host $src.Host); sourcePort = $src.Port; sourceDb = $src.Db; serverVersion = $info.ServerVersion; sourceEncoding = $srcLocale[0]; sourceCollate = $srcLocale[1]; sourceCtype = $srcLocale[2]; migrations = $info.Migrations; lastMigration = $info.LastMigrationTag; changedDuringBackup = @($changed) }
   $meta | ConvertTo-Json | Out-File -Encoding utf8 -FilePath (Join-Path $dir "$base.meta.json")
 
   $report = @()
@@ -375,6 +415,8 @@ function Invoke-Backup([hashtable]$t, [hashtable]$src, [string]$dir) {
   $report += "Công cụ: $($t.Versions -join ' | ')"
   $report += "File: $(Split-Path $file -Leaf) | $((Get-Item $file).Length) byte | SHA-256 $hash"
   $report += "Đọc được (pg_restore --list): $($ver.Readable) | Bảng có dữ liệu trong file: $($ver.DataEntries) / $($counts.Count) bảng nguồn | Có sổ migration: $($ver.HasMigrations)"
+  $report += "Mã kiểm tra: $CountsAlgo | Nguồn: mã hóa $($srcLocale[0]), LC_CTYPE $($srcLocale[2])"
+  if ($changed.Count) { $report += "DỮ LIỆU THAY ĐỔI TRONG LÚC SAO LƯU ở bảng: $($changed -join ', ') – bản sao lưu này KHÔNG đạt, sao lưu lại lúc vắng người dùng." } else { $report += "Đếm lại sau khi sao lưu: mọi bảng không đổi." }
   $report += ""
   $report += "Số dòng từng bảng (nguồn, ngay trước khi sao lưu):"
   foreach ($c in $counts) { $report += ("  {0,-40} {1,10}" -f $c.Table, $c.Rows) }
@@ -383,6 +425,9 @@ function Invoke-Backup([hashtable]$t, [hashtable]$src, [string]$dir) {
   $report | Out-File -Encoding utf8 -FilePath (Join-Path $dir "$base.report.txt")
   Ok "Báo cáo: $base.report.txt"
   Say ""
+  if ($changed.Count) {
+    Fail "Dữ liệu ở bảng $($changed -join ', ') thay đổi trong lúc sao lưu – số liệu kiểm tra không chắc khớp với file. Sao lưu lại vào lúc vắng người dùng (file này giữ lại, không dùng để khôi phục)."
+  }
   if ($ver.Readable -and $ver.HasMigrations -and $ver.DataEntries -ge $counts.Count) {
     Say "SAO LƯU ĐẠT. Bước tiếp theo: khôi phục thử (-Mode RestoreTest -BackupFile `"$file`")." "Green"
   } else {
@@ -456,9 +501,7 @@ function Invoke-RestoreTest([hashtable]$t, [hashtable]$target, [string]$BackupFi
   $tMajor = [int]([math]::Floor([int]$tinfoVer / 10000))
   Ok "Kết nối PostgreSQL máy này: bản $tMajor."
   # Chặn trường hợp "localhost" thật ra là đường hầm/chuyển cổng tới máy chủ khác (vd Supabase)
-  $probe = (Invoke-Sql $t $target "select coalesce(host(inet_server_addr()), 'socket') || chr(9) || (select count(*) from pg_namespace where nspname in ('auth','storage','supabase_functions','extensions','graphql','realtime'))" "disable" "postgres")[0] -split "`t"
-  if (@("socket", "127.0.0.1", "::1") -notcontains $probe[0]) { Fail "Máy chủ trả lời từ địa chỉ $($probe[0]) – không phải PostgreSQL cài trên máy này. Từ chối." }
-  if ($probe[1] -ne "0") { Fail "Máy chủ đích có các schema hệ thống của Supabase – có thể là máy chủ thật. Từ chối." }
+  Assert-LocalServer $t $target
   if ($meta) {
     $sMajor = [int](($meta.serverVersion -split '\.')[0])
     if ($tMajor -lt $sMajor) { Fail "PostgreSQL máy này (bản $tMajor) cũ hơn nguồn (bản $sMajor). Cài PostgreSQL $sMajor trở lên." }
@@ -495,8 +538,13 @@ function Invoke-RestoreTest([hashtable]$t, [hashtable]$target, [string]$BackupFi
   }
   Ok "Khôi phục xong trong $([math]::Round($sw.Elapsed.TotalSeconds,1)) giây."
 
-  Say "Đang so sánh số dòng và mã kiểm tra từng bảng…"
-  $after = Get-Counts $t $target "disable" $RestoreDbName
+  # File số liệu của bản sao lưu cũ (công cụ 1.0–1.1) không có cột Algo → mã kiểu cũ "record-text"
+  $srcAlgo = "record-text"
+  if (@($srcCounts).Count -and ($srcCounts[0].PSObject.Properties.Name -contains "Algo") -and $srcCounts[0].Algo) { $srcAlgo = $srcCounts[0].Algo }
+  $tLocale = (Invoke-Sql $t $target $LocaleSql "disable" $RestoreDbName)[0] -split "`t"
+  Say "Đang so sánh số dòng và mã kiểm tra từng bảng (cách tính: $srcAlgo)…"
+  if ($srcAlgo -eq "record-text") { Warn "Bản sao lưu tạo bằng công cụ cũ: mã kiểm tra kiểu cũ phụ thuộc ngôn ngữ (locale) của máy chủ, có thể báo KHÁC dù dữ liệu giống. Nếu có bảng KHÁC, dùng -Mode Compare để đối chiếu từng dòng, hoặc sao lưu lại bằng công cụ 1.2." }
+  $after = Get-Counts $t $target "disable" $RestoreDbName $srcAlgo
   $rows = @(); $bad = 0
   foreach ($s in $srcCounts) {
     $a = $after | Where-Object { $_.Table -eq $s.Table } | Select-Object -First 1
@@ -509,7 +557,7 @@ function Invoke-RestoreTest([hashtable]$t, [hashtable]$target, [string]$BackupFi
   $tinfo = Get-Info $t $target "disable" $RestoreDbName
   $stamp = Get-Date -Format "yyyyMMdd-HHmm"
   $rep = Join-Path (Split-Path $BackupFile -Parent) ("restore-test-$stamp.report.txt")
-  $lines = @("BÁO CÁO KHÔI PHỤC THỬ EDULINGUA", "Thời điểm: $((Get-Date).ToString('dd/MM/yyyy HH:mm:ss'))", "File: $(Split-Path $BackupFile -Leaf)", "Đích: $($target.Host) / $RestoreDbName (PostgreSQL $tMajor) – CSDL độc lập trên máy này", "Sổ migration sau khôi phục: $($tinfo.Migrations) bản ghi, cuối: $($tinfo.LastMigrationTag)", "Bảng: $($srcCounts.Count) nguồn; khác: $bad", "")
+  $lines = @("BÁO CÁO KHÔI PHỤC THỬ EDULINGUA", "Thời điểm: $((Get-Date).ToString('dd/MM/yyyy HH:mm:ss'))", "File: $(Split-Path $BackupFile -Leaf)", "Đích: $($target.Host) / $RestoreDbName (PostgreSQL $tMajor) – CSDL độc lập trên máy này", "Sổ migration sau khôi phục: $($tinfo.Migrations) bản ghi, cuối: $($tinfo.LastMigrationTag)", "Mã kiểm tra: $srcAlgo | Đích: mã hóa $($tLocale[0]), LC_CTYPE $($tLocale[2])", "Bảng: $($srcCounts.Count) nguồn; khác: $bad", "")
   $lines += ($rows | Format-Table -AutoSize | Out-String -Width 200)
   $lines | Out-File -Encoding utf8 -FilePath $rep
   Ok "Báo cáo: $(Split-Path $rep -Leaf)"
@@ -518,10 +566,161 @@ function Invoke-RestoreTest([hashtable]$t, [hashtable]$target, [string]$BackupFi
   } elseif ($bad -eq 0) {
     Say "KHÔI PHỤC THỬ ĐẠT: $($srcCounts.Count)/$($srcCounts.Count) bảng giống hệt nguồn." "Green"
   } else {
+    if ($srcAlgo -eq "record-text") { Fail "KHÔI PHỤC THỬ CHƯA ĐẠT: $bad bảng khác theo mã kiểm tra kiểu cũ (phụ thuộc locale). Chạy -Mode Compare để xác định dòng khác thật, hoặc sao lưu lại bằng công cụ 1.2." }
     Fail "KHÔI PHỤC THỬ CHƯA ĐẠT: $bad bảng khác. Nếu có người dùng website trong lúc sao lưu, hãy sao lưu lại vào lúc vắng người rồi thử lại."
   }
   Say "Có thể xóa CSDL thử sau khi xong: chạy lại -Mode RestoreTest sẽ tự xóa/tạo lại, hoặc dùng pgAdmin."
   return $bad
+}
+
+# ---------------- Đối chiếu từng dòng (Compare) – CHỈ ĐỌC cả hai phía ----------------
+# Nguồn (Supabase) và bản khôi phục thử (máy này). Mỗi dòng được nhận diện theo khóa chính và so bằng biểu diễn thống
+# nhất row_to_json (đủ mọi cột, không phụ thuộc locale), kèm mã từng cột. Song song tính mã kiểu cũ x::text để chỉ ra
+# dòng nào "chỉ khác cách in" chứ dữ liệu giống. Không in nội dung dữ liệu: chỉ số đếm, tên cột, mã băm của khóa.
+$TableListSql = @'
+select n.nspname || '.' || c.relname || chr(9) || format('%I.%I', n.nspname, c.relname) || chr(9) ||
+  coalesce((select string_agg(format('x.%I::text', a.attname), ' || chr(31) || ' order by k.ord)
+            from pg_index i cross join lateral unnest(i.indkey) with ordinality k(attnum, ord)
+            join pg_attribute a on a.attrelid = i.indrelid and a.attnum = k.attnum
+            where i.indrelid = c.oid and i.indisprimary), '')
+from pg_class c join pg_namespace n on n.oid = c.relnamespace
+where n.nspname in ('public', 'drizzle') and c.relkind in ('r', 'p')
+order by 1;
+'@
+$ProbeSql = "select row('nh' || chr(224))::text || chr(9) || row('d' || chr(7877))::text || chr(9) || row('a' || chr(160) || 'b')::text"
+
+function Get-TableList([hashtable]$t, [hashtable]$conn, [string]$ssl, [string]$db) {
+  $list = @()
+  foreach ($line in (Invoke-Sql $t $conn $TableListSql $ssl $db)) {
+    $p = $line -split "`t"
+    $pk = ""; if ($p.Count -ge 3) { $pk = $p[2] }
+    $list += [pscustomobject]@{ Name = $p[0]; Qualified = $p[1]; PkExpr = $pk }
+  }
+  return , $list
+}
+
+function Get-RowPrints([hashtable]$t, [hashtable]$conn, [string]$ssl, [string]$db, $tbl, [bool]$withKeys) {
+  $key = "md5(row_to_json(x)::text)"; if ($tbl.PkExpr) { $key = "md5(" + $tbl.PkExpr + ")" }
+  $raw = "''"; if ($withKeys -and $tbl.PkExpr) { $raw = "replace(" + $tbl.PkExpr + ", chr(31), '|')" }
+  $sql = "set session characteristics as transaction read only;`n" + $CountsSqlPrefix + "`n" +
+    "select $key || chr(9) || md5(row_to_json(x)::text) || chr(9) || md5(x::text) || chr(9) || (length(x::text) - length(replace(x::text, '`"', '')))::text || chr(9) || coalesce(row_to_json(x)->>'updated_at', '') || chr(9) || " +
+    "coalesce((select string_agg(e.key || chr(30) || md5(e.value::text), chr(31) order by e.key collate `"C`") from json_each(row_to_json(x)) e), '') || chr(9) || $raw from $($tbl.Qualified) x;"
+  $map = @{}
+  foreach ($line in (Invoke-Sql $t $conn $sql $ssl $db)) {
+    $p = $line -split "`t"
+    $k = $p[0]
+    if (-not $tbl.PkExpr) { $n = 1; while ($map.ContainsKey("$k#$n")) { $n++ }; $k = "$k#$n" }
+    $cols = @{}
+    if ($p[5]) { foreach ($c in ($p[5] -split [char]31)) { $kv = $c -split [char]30; $cols[$kv[0]] = $kv[1] } }
+    $map[$k] = [pscustomobject]@{ J = $p[1]; T = $p[2]; Q = [int]$p[3]; Upd = $p[4]; Cols = $cols; Raw = $p[6] }
+  }
+  return $map
+}
+
+# Trả về tổng số dòng khác thật (gồm dòng chỉ có ở một phía)
+function Invoke-Compare([hashtable]$t, [hashtable]$src, [string]$srcSsl, [string]$srcDb, [hashtable]$dst, [string]$dstDb, [string]$tableArg, $backupAt, [bool]$withKeys, [ref]$reportLines) {
+  $lines = New-Object System.Collections.ArrayList
+  foreach ($side in @(@{ N = "Nguồn"; C = $src; S = $srcSsl; D = $srcDb }, @{ N = "Khôi phục"; C = $dst; S = "disable"; D = $dstDb })) {
+    $l = (Invoke-Sql $t $side.C $LocaleSql $side.S $side.D)[0] -split "`t"
+    $pr = (Invoke-Sql $t $side.C $ProbeSql $side.S $side.D)[0] -split "`t"
+    $qc = @($pr | Where-Object { $_.StartsWith('("') }).Count
+    $msg = "$($side.N): PostgreSQL $($l[3]) | mã hóa $($l[0]) | LC_COLLATE $($l[1]) | LC_CTYPE $($l[2]) | phép thử in bản ghi (chuỗi mẫu cố định, không phải dữ liệu): $qc/3 mẫu bị thêm ngoặc kép"
+    [void]$lines.Add($msg)
+  }
+  $srcTables = Get-TableList $t $src $srcSsl $srcDb
+  $dstTables = Get-TableList $t $dst "disable" $dstDb
+  if ($tableArg -eq "*") { $sel = $srcTables } else {
+    $sel = @($srcTables | Where-Object { $_.Name -eq $tableArg })
+    if (-not $sel.Count) { Fail "Không có bảng '$tableArg' ở nguồn (viết dạng schema.bang, vd public.dictionary_entries, hoặc * cho mọi bảng)." }
+  }
+  $summary = @(); $totalReal = 0
+  foreach ($tb in $sel) {
+    $dt = $dstTables | Where-Object { $_.Name -eq $tb.Name } | Select-Object -First 1
+    if (-not $dt) { $summary += [pscustomobject]@{ Bang = $tb.Name; Nguon = "?"; KhoiPhuc = "THIẾU BẢNG"; ChiONguon = ""; ChiOKhoiPhuc = ""; KhacThat = ""; ChiKhacCachIn = ""; GiongHet = "" }; $totalReal++; continue }
+    if ($dt.PkExpr -ne $tb.PkExpr) { Warn "$($tb.Name): khóa chính hai phía khác nhau – so theo khóa của nguồn." }
+    $a = Get-RowPrints $t $src $srcSsl $srcDb $tb $withKeys
+    $b = Get-RowPrints $t $dst "disable" $dstDb $tb $withKeys
+    $onlyA = @(); $onlyB = @(); $real = @(); $textOnly = 0; $moreQuotes = 0; $same = 0
+    $colDiff = @{}
+    foreach ($k in $a.Keys) {
+      if (-not $b.ContainsKey($k)) { $onlyA += $k; continue }
+      $x = $a[$k]; $y = $b[$k]
+      if ($x.J -ne $y.J) {
+        $cols = @()
+        foreach ($c in (@($x.Cols.Keys) + @($y.Cols.Keys) | Select-Object -Unique)) { if ($x.Cols[$c] -ne $y.Cols[$c]) { $cols += $c; $colDiff[$c] = 1 + [int]$colDiff[$c] } }
+        $real += [pscustomobject]@{ Key = $k; Cols = ($cols -join ","); SrcUpd = $x.Upd; Raw = $x.Raw }
+      } elseif ($x.T -ne $y.T) { $textOnly++; if ($y.Q -ne $x.Q) { $moreQuotes++ } }
+      else { $same++ }
+    }
+    foreach ($k in $b.Keys) { if (-not $a.ContainsKey($k)) { $onlyB += $k } }
+    # Mã từng cột trên toàn bảng
+    $colAgg = @()
+    $allCols = @(); foreach ($v in @($a.Values) + @($b.Values)) { $allCols += $v.Cols.Keys }; $allCols = @($allCols | Select-Object -Unique | Sort-Object)
+    foreach ($c in $allCols) {
+      $ha = (@($a.Keys | Sort-Object | ForEach-Object { "$_=" + $a[$_].Cols[$c] }) -join ";")
+      $hb = (@($b.Keys | Sort-Object | ForEach-Object { "$_=" + $b[$_].Cols[$c] }) -join ";")
+      if ($ha -ne $hb) { $colAgg += $c }
+    }
+    $nReal = $real.Count + $onlyA.Count + $onlyB.Count
+    $totalReal += $nReal
+    $summary += [pscustomobject]@{ Bang = $tb.Name; Nguon = $a.Count; KhoiPhuc = $b.Count; ChiONguon = $onlyA.Count; ChiOKhoiPhuc = $onlyB.Count; KhacThat = $real.Count; ChiKhacCachIn = $textOnly; GiongHet = $same }
+    if ($textOnly) { [void]$lines.Add("$($tb.Name): $textOnly dòng chỉ khác cách in bản ghi kiểu cũ (x::text), dữ liệu từng cột giống hệt; $moreQuotes dòng trong đó có số dấu ngoặc kép khác nhau.") }
+    if ($colAgg.Count) { [void]$lines.Add("$($tb.Name): cột có mã toàn cột khác nhau: $($colAgg -join ', ')") } else { [void]$lines.Add("$($tb.Name): mã toàn cột: mọi cột giống hệt.") }
+    if ($nReal) {
+      [void]$lines.Add("$($tb.Name): số dòng khác theo cột: " + ((@($colDiff.Keys | Sort-Object | ForEach-Object { "$_=" + $colDiff[$_] })) -join ", "))
+      if ($backupAt) {
+        $late = @($real | Where-Object { $_.SrcUpd -and ([DateTimeOffset]::Parse($_.SrcUpd) -gt $backupAt) }).Count
+        [void]$lines.Add("$($tb.Name): trong $($real.Count) dòng khác thật, $late dòng có updated_at ở nguồn SAU thời điểm sao lưu (nguồn đã được sửa sau khi sao lưu).")
+      }
+      foreach ($r in ($real | Select-Object -First 20)) {
+        $id = $r.Key.Substring(0, 12); if ($withKeys -and $r.Raw) { $id = $r.Raw }
+        [void]$lines.Add("  khác: khóa $id | cột: $($r.Cols)")
+      }
+      foreach ($k in ($onlyA | Select-Object -First 10)) { [void]$lines.Add("  chỉ có ở nguồn: khóa $($k.Substring(0, 12))") }
+      foreach ($k in ($onlyB | Select-Object -First 10)) { [void]$lines.Add("  chỉ có ở khôi phục: khóa $($k.Substring(0, 12))") }
+    }
+  }
+  $tableText = ($summary | Format-Table -AutoSize | Out-String -Width 220)
+  Write-Host $tableText
+  foreach ($l in $lines) { Write-Host "  $l" }
+  $reportLines.Value = @($lines) + @("") + @($tableText)
+  return $totalReal
+}
+
+function Assert-LocalServer([hashtable]$t, [hashtable]$conn) {
+  $probe = (Invoke-Sql $t $conn "select coalesce(host(inet_server_addr()), 'socket') || chr(9) || (select count(*) from pg_namespace where nspname in ('auth','storage','supabase_functions','extensions','graphql','realtime'))" "disable" "postgres")[0] -split "`t"
+  if (@("socket", "127.0.0.1", "::1") -notcontains $probe[0]) { Fail "Máy chủ trả lời từ địa chỉ $($probe[0]) – không phải PostgreSQL cài trên máy này. Từ chối." }
+  if ($probe[1] -ne "0") { Fail "Máy chủ đích có các schema hệ thống của Supabase – có thể là máy chủ thật. Từ chối." }
+}
+
+function Do-Compare {
+  $t = Get-Tools
+  Say "== Đối chiếu từng dòng: CSDL nguồn ↔ bản khôi phục thử '$RestoreDbName' (CHỈ ĐỌC cả hai phía) ==" "Cyan"
+  Say "Bảng: $Table. Không in nội dung dữ liệu – chỉ số đếm, tên cột và mã băm của khóa."
+  $meta = $null; $backupAt = $null
+  if ($BackupFile) {
+    $mf = [IO.Path]::ChangeExtension($BackupFile, ".meta.json")
+    if (Test-Path -LiteralPath $mf) { $meta = Get-Content -LiteralPath $mf -Raw -Encoding UTF8 | ConvertFrom-Json; $backupAt = [DateTimeOffset]::Parse($meta.createdAt) }
+  }
+  $src = Read-Connection "Kết nối CSDL NGUỒN (Supabase) – chỉ đọc" "" "5432" "postgres" "postgres" -AllowUri
+  Assert-SourcePort $src.Port
+  Say "Bản khôi phục thử trên máy này (cùng thông tin đã dùng ở -Mode RestoreTest):"
+  $dst = Read-Connection "PostgreSQL trên máy này (bản khôi phục thử)" "localhost" "5432" "postgres" "postgres"
+  Assert-SafeTarget $dst $meta $RestoreDbName
+  Assert-LocalServer $t $dst
+  $desc = Invoke-Sql $t $dst "select coalesce(shobj_description(oid, 'pg_database'), '') from pg_database where datname = '$RestoreDbName'" "disable" "postgres"
+  if (-not $desc -or $desc[0] -ne $RestoreMarker) { Fail "Không thấy CSDL khôi phục thử '$RestoreDbName' do công cụ tạo trên máy này." }
+  $rl = $null
+  $n = Invoke-Compare $t $src $SourceSslMode $src.Db $dst $RestoreDbName $Table $backupAt ([bool]$ShowKeys) ([ref]$rl)
+  $stamp = Get-Date -Format "yyyyMMdd-HHmm"
+  $repDir = $PSScriptRoot; if ($BackupFile) { $repDir = Split-Path $BackupFile -Parent }
+  $rep = Join-Path $repDir "compare-$stamp.report.txt"
+  $head = @("ĐỐI CHIẾU TỪNG DÒNG EDULINGUA (chỉ đọc)", "Thời điểm: $((Get-Date).ToString('dd/MM/yyyy HH:mm:ss'))", "Công cụ: $ScriptVersion", "Nguồn: $(Mask-Host $src.Host) | Khôi phục: $($dst.Host) / $RestoreDbName | Bảng: $Table", "")
+  if ($meta) { $head += "Bản sao lưu: $(Split-Path $BackupFile -Leaf), tạo lúc $($meta.createdAt)"; $head += "" }
+  ($head + $rl + @("", "Không chứa: mật khẩu, chuỗi kết nối, nội dung dữ liệu (khóa chỉ in dạng mã băm trừ khi dùng -ShowKeys).")) | Out-File -Encoding utf8 -FilePath $rep
+  Say "Báo cáo: $rep"
+  if ($n -eq 0) { Say "KHÔNG có dòng khác về dữ liệu giữa nguồn HIỆN TẠI và bản khôi phục. (Đây là kết quả chẩn đoán, không thay cho -Mode RestoreTest.)" "Green" }
+  else { Say "Có $n dòng khác về dữ liệu (xem báo cáo). Nếu updated_at ở nguồn sau thời điểm sao lưu thì đó là dữ liệu sửa sau khi sao lưu." "Yellow"; exit 1 }
 }
 
 # ---------------- Storage ----------------
@@ -619,6 +818,16 @@ insert into public.users (full_name, role, score, meta, avatar, ratio, created_a
 create table public.mistake_entries (id serial primary key, user_id uuid references public.users(id), prompt text, wrong_count int not null default 1, resolved boolean not null default false);
 insert into public.mistake_entries (user_id, prompt, wrong_count, resolved) select id, 'Câu ' || g || ': She ___ to school every day.', g, g % 2 = 0 from public.users, generate_series(1, 4) g where role = 'STUDENT';
 create table public.empty_table (id int);
+-- Mục từ điển: ô một từ KHÔNG có dấu cách chứa byte 0x85/0xA0 trong UTF-8 ("nhà", "dễ"), IPA, NBSP, chuỗi "null" khác NULL,
+-- chuỗi rỗng, dấu ngoặc kép và gạch chéo ngược – đúng loại dữ liệu làm mã kiểu cũ (x::text) lệch giữa Linux và Windows
+create table public.dictionary_entries (id uuid primary key default gen_random_uuid(), headword varchar(80) not null, ipa_uk varchar(120) not null, ipa_us varchar(120), meaning_vi text not null, example text, grade smallint, reviewed boolean not null default false, updated_at timestamptz not null default '2026-12-28 10:00:00+00');
+insert into public.dictionary_entries (headword, ipa_uk, ipa_us, meaning_vi, example, grade, reviewed) values
+  ('house', '/haʊs/', '/haʊs/', 'nhà', null, 6, true),
+  ('easy', '/ˈiː.zi/', null, 'dễ', 'It is easy.', 6, false),
+  ('apple', '/ˈæp.əl/', '/ˈæp.əl/', 'táo', 'An apple a day.', 6, true),
+  ('space', '/speɪs/', 'a' || chr(160) || 'b', 'khoảng' || chr(160) || 'trống', '', 7, false),
+  ('null', '/nʌl/', null, 'null', '', 7, false),
+  ('quote', '/kwəʊt/', null, 'trích "dẫn"', E'a\\b', 8, true);
 '@
 
 function Do-SelfTest {
@@ -676,6 +885,9 @@ function Do-SelfTest {
   else { $pw = Read-Host "Mật khẩu tài khoản 'postgres' của PostgreSQL trên MÁY NÀY (đặt khi cài, bước A2)" -AsSecureString }
   $localUser = "postgres"; if ($env:EDULINGUA_SELFTEST_PGUSER) { $localUser = $env:EDULINGUA_SELFTEST_PGUSER }
   $local = @{ Host = "localhost"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+  # Máy chủ đích khôi phục: mặc định cùng máy chủ; CI dùng máy chủ khác phiên bản (vd nguồn 17 → đích 19)
+  $rp = $LocalPort; if ($RestorePort) { $rp = $RestorePort }
+  $rlocal = @{ Host = "127.0.0.1"; Port = $rp; User = $localUser; Db = "postgres"; Password = $pw }
   $plainForScan = ConvertTo-Plain $pw
 
   try {
@@ -702,15 +914,23 @@ function Do-SelfTest {
       $f = $r[0] -split "`t"
       if ($f[0] -ne "socket" -and $f[0] -ne "127.0.0.1" -and $f[0] -ne "::1") { throw "máy chủ trả lời từ $($f[0]) – không phải máy này" }
       if ($f[2] -ne "0") { throw "máy chủ có schema hệ thống Supabase – không chạy tự kiểm tra ở đây" }
+      if ($rp -ne $LocalPort) {
+        Assert-LocalServer $t $rlocal
+        $v2 = (Invoke-Sql $t $rlocal "select current_setting('server_version')" "disable" "postgres")[0]
+        return "nguồn PostgreSQL $($f[1]) (cổng $LocalPort) → đích PostgreSQL $v2 (cổng $rp)"
+      }
       "PostgreSQL $($f[1])"
     }
     Step "Tạo CSDL mẫu (dữ liệu tự tạo, có tiếng Việt, jsonb, bytea, thời gian)" {
-      $null = Invoke-Sql $t $local "create database `"$srcDb`" with template = template0 encoding = 'UTF8'" "disable" "postgres"
+      # Nguồn dùng locale C (như máy chủ Linux/Supabase: byte ≥ 0x80 không phải khoảng trắng); đích dùng locale mặc định của máy
+      $null = Invoke-Sql $t $local "create database `"$srcDb`" with template = template0 encoding = 'UTF8' lc_collate = 'C' lc_ctype = 'C'" "disable" "postgres"
       $script:createdDbs += $srcDb
       $null = Invoke-Sql $t $local $SelfTestSeedSql "disable" $srcDb
       $chk = (Invoke-Sql $t $local "select (select full_name from public.users order by full_name limit 1) || chr(9) || (select count(*) from public.users) || chr(9) || (select count(*) from public.mistake_entries) || chr(9) || (select meta->>'ghi_chu' from public.users where meta ? 'ghi_chu')" "disable" $srcDb)[0] -split "`t"
       if ($chk[0] -ne "Lê Thị Lan Anh" -or $chk[1] -ne "3" -or $chk[2] -ne "8" -or $chk[3] -notlike "*mẫu*😀") { throw "dữ liệu mẫu sai (tiếng Việt/emoji hỏng?): $($chk -join ' | ')" }
-      "$srcDb – 3 người dùng, 8 câu sai, tiếng Việt + emoji đúng"
+      $dn = (Invoke-Sql $t $local "select count(*) from public.dictionary_entries where meaning_vi in ('nhà', 'dễ')" "disable" $srcDb)[0]
+      if ($dn -ne "2") { throw "mục từ điển mẫu sai ($dn)" }
+      "$srcDb – 3 người dùng, 8 câu sai, 6 mục từ điển; tiếng Việt + emoji + IPA đúng"
     }
     $src = @{ Host = "localhost"; Port = $LocalPort; User = $localUser; Db = $srcDb; Password = $pw }
     $file = $null
@@ -719,13 +939,45 @@ function Do-SelfTest {
     if ($file) {
       Step "Kiểm tra file sao lưu (SHA-256 + đọc được)" { Assert-BackupIntegrity $file; $r = Test-BackupFile $t $file $null; if (-not ($r.Readable -and $r.HasMigrations -and $r.DataEntries -ge 3)) { throw "file không đạt ($($r.DataEntries) bảng có dữ liệu)" }; "$($r.DataEntries) bảng có dữ liệu" }
       Step "Khôi phục thử vào CSDL độc lập + so từng bảng" {
-        $target = @{ Host = "127.0.0.1"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+        $target = $rlocal
         $script:createdDbs += $restoreDb
         $bad = Invoke-RestoreTest $t $target $file $restoreDb -AutoConfirm
         if ($bad -ne 0) { throw "$bad bảng khác" }
-        $n = (Invoke-Sql $t $local "select count(*) from public.mistake_entries" "disable" $restoreDb)[0]
+        $n = (Invoke-Sql $t $rlocal "select count(*) from public.mistake_entries" "disable" $restoreDb)[0]
         if ($n -ne "8") { throw "CSDL khôi phục có $n câu sai, cần 8" }
-        "4/4 bảng giống hệt (số dòng + md5)"
+        $l1 = (Invoke-Sql $t $local $LocaleSql "disable" $srcDb)[0] -split "`t"; $l2 = (Invoke-Sql $t $rlocal $LocaleSql "disable" $restoreDb)[0] -split "`t"
+        "mọi bảng giống hệt theo json-v2 (nguồn LC_CTYPE $($l1[2]) → đích LC_CTYPE $($l2[2]))"
+      }
+      Step "Ghi nhận: mã kiểu cũ (x::text) của bảng từ điển giữa nguồn và đích" {
+        $o1 = Get-Counts $t $local "disable" $srcDb "record-text" | Where-Object { $_.Table -eq "public.dictionary_entries" }
+        $o2 = Get-Counts $t $rlocal "disable" $restoreDb "record-text" | Where-Object { $_.Table -eq "public.dictionary_entries" }
+        $p1 = @((Invoke-Sql $t $local $ProbeSql "disable" $srcDb)[0] -split "`t" | Where-Object { $_.StartsWith('("') }).Count
+        $p2 = @((Invoke-Sql $t $rlocal $ProbeSql "disable" $restoreDb)[0] -split "`t" | Where-Object { $_.StartsWith('("') }).Count
+        $same = "GIỐNG"; if ($o1.Md5 -ne $o2.Md5) { $same = "KHÁC (lỗi của công cụ 1.0–1.1 tái hiện được; json-v2 vẫn khớp)" }
+        "kiểu cũ: $same | phép thử in bản ghi: nguồn $p1/3, đích $p2/3 mẫu bị thêm ngoặc kép"
+      }
+      Step "Đối chiếu từng dòng (Compare) nguồn ↔ khôi phục, mọi bảng: không có dòng khác thật" {
+        $rl = $null
+        $srcConn = @{ Host = "localhost"; Port = $LocalPort; User = $localUser; Db = $srcDb; Password = $pw }
+        $n = Invoke-Compare $t $srcConn "disable" $srcDb $rlocal $restoreDb "*" $null $false ([ref]$rl)
+        if ($n -ne 0) { throw "$n dòng khác" }
+        "0 dòng khác"
+      }
+      Step "Compare phát hiện đúng 1 dòng sửa và đúng cột (sửa trên bản khôi phục mẫu)" {
+        $null = Invoke-Sql $t $rlocal "update public.dictionary_entries set meaning_vi = meaning_vi || '.' where headword = 'apple'" "disable" $restoreDb
+        $rl = $null
+        $srcConn = @{ Host = "localhost"; Port = $LocalPort; User = $localUser; Db = $srcDb; Password = $pw }
+        $n = Invoke-Compare $t $srcConn "disable" $srcDb $rlocal $restoreDb "public.dictionary_entries" $null $false ([ref]$rl)
+        $hit = @($rl | Where-Object { "$_" -like "*số dòng khác theo cột: meaning_vi=1*" }).Count
+        if ($n -ne 1 -or $hit -ne 1) { throw "phát hiện $n dòng, đúng cột: $hit" }
+        "1 dòng, cột meaning_vi"
+      }
+      Step "Phát hiện bảng thay đổi giữa hai lần đếm (trước/sau pg_dump)" {
+        $c1 = @([pscustomobject]@{ Table = "public.a"; Rows = 1; Md5 = "x" }, [pscustomobject]@{ Table = "public.b"; Rows = 2; Md5 = "y" })
+        $c2 = @([pscustomobject]@{ Table = "public.a"; Rows = 1; Md5 = "x" }, [pscustomobject]@{ Table = "public.b"; Rows = 2; Md5 = "z" })
+        $d = Compare-CountSets $c1 $c2
+        if ($d.Count -ne 1 -or $d[0] -ne "public.b") { throw "kết quả sai: $($d -join ',')" }
+        "phát hiện public.b"
       }
       # File bị sửa 1 byte
       $tampered = Join-Path $tmp "bi-sua.dump"
@@ -737,10 +989,10 @@ function Do-SelfTest {
       ExpectRefused "File bị sửa 1 byte: kiểm tra SHA-256 báo hỏng" { Assert-BackupIntegrity $tampered } "SHA-256 KHÔNG khớp"
       $tamperDb = "edulingua_restore_test_tamper_$rand"
       ExpectRefused "File bị sửa: khôi phục thử bị chặn TRƯỚC khi tạo CSDL" {
-        $target = @{ Host = "127.0.0.1"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+        $target = $rlocal
         Invoke-RestoreTest $t $target $tampered $tamperDb -AutoConfirm
       } "SHA-256 KHÔNG khớp"
-      Step "  … và không có CSDL nào được tạo" { $n = (Invoke-Sql $t $local "select count(*) from pg_database where datname = '$tamperDb'" "disable" "postgres")[0]; if ($n -ne "0") { $script:createdDbs += $tamperDb; throw "CSDL đã bị tạo" }; "không tạo" }
+      Step "  … và không có CSDL nào được tạo" { $n = (Invoke-Sql $t $rlocal "select count(*) from pg_database where datname = '$tamperDb'" "disable" "postgres")[0]; if ($n -ne "0") { $script:createdDbs += $tamperDb; throw "CSDL đã bị tạo" }; "không tạo" }
       # Bản sao lưu NGUYÊN VẸN nhưng thiếu .sha256 → vẫn phải bị chặn, và không tạo CSDL
       $nohash = Join-Path $tmp "thieu-ma.dump"
       Copy-Item $file $nohash
@@ -748,23 +1000,23 @@ function Do-SelfTest {
       Copy-Item ([IO.Path]::ChangeExtension($file, ".meta.json")) ([IO.Path]::ChangeExtension($nohash, ".meta.json"))
       $nohashDb = "edulingua_restore_test_tamper_$rand"
       ExpectRefused "Thiếu file .sha256 (file nguyên vẹn): khôi phục thử bị chặn" {
-        $target = @{ Host = "127.0.0.1"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+        $target = $rlocal
         Invoke-RestoreTest $t $target $nohash $nohashDb -AutoConfirm
       } "Thiếu file"
       ExpectRefused "Thiếu file .sha256: kiểm tra file (-Mode Verify) báo lỗi" { Assert-BackupIntegrity $nohash } "Thiếu file"
-      Step "  … và không có CSDL nào được tạo" { $n = (Invoke-Sql $t $local "select count(*) from pg_database where datname = '$nohashDb'" "disable" "postgres")[0]; if ($n -ne "0") { $script:createdDbs += $nohashDb; throw "CSDL đã bị tạo" }; "không tạo" }
+      Step "  … và không có CSDL nào được tạo" { $n = (Invoke-Sql $t $rlocal "select count(*) from pg_database where datname = '$nohashDb'" "disable" "postgres")[0]; if ($n -ne "0") { $script:createdDbs += $nohashDb; throw "CSDL đã bị tạo" }; "không tạo" }
       ExpectRefused "Chặn đích khôi phục là Supabase (pooler)" { Assert-SafeTarget @{ Host = "aws-0-ap-southeast-1.pooler.supabase.com" } $null "edulingua_restore_test" }
       ExpectRefused "Chặn đích khôi phục là máy chủ mạng khác" { Assert-SafeTarget @{ Host = "10.0.0.5" } $null "edulingua_restore_test" }
       ExpectRefused "Chặn đích trùng máy chủ nguồn của bản sao lưu" { Assert-SafeTarget @{ Host = "localhost" } ([pscustomobject]@{ sourceHost = "localhost" }) "edulingua_restore_test" }
       ExpectRefused "Chặn tên CSDL sai quy ước (postgres)" { Assert-SafeTarget @{ Host = "localhost" } $null "postgres" }
       ExpectRefused "Chặn tên CSDL viết hoa (EDULINGUA_RESTORE_TEST)" { Assert-SafeTarget @{ Host = "localhost" } $null "EDULINGUA_RESTORE_TEST" }
       ExpectRefused "Chặn cổng 6543 (Transaction pooler) khi sao lưu" { Assert-SourcePort "6543" }
-      Step "Chuẩn bị CSDL có sẵn không do công cụ tạo" { $null = Invoke-Sql $t $local "create database `"$foreignDb`"" "disable" "postgres"; $script:createdDbs += $foreignDb; $foreignDb }
+      Step "Chuẩn bị CSDL có sẵn không do công cụ tạo" { $null = Invoke-Sql $t $rlocal "create database `"$foreignDb`"" "disable" "postgres"; $script:createdDbs += $foreignDb; $foreignDb }
       ExpectRefused "Không xóa CSDL có sẵn không do công cụ tạo" {
-        $target = @{ Host = "127.0.0.1"; Port = $LocalPort; User = $localUser; Db = "postgres"; Password = $pw }
+        $target = $rlocal
         Invoke-RestoreTest $t $target $file $foreignDb -AutoConfirm
       }
-      Step "  … CSDL đó vẫn còn nguyên" { $n = (Invoke-Sql $t $local "select count(*) from pg_database where datname = '$foreignDb'" "disable" "postgres")[0]; if ($n -ne "1") { throw "CSDL đã bị xóa" }; "còn" }
+      Step "  … CSDL đó vẫn còn nguyên" { $n = (Invoke-Sql $t $rlocal "select count(*) from pg_database where datname = '$foreignDb'" "disable" "postgres")[0]; if ($n -ne "1") { throw "CSDL đã bị xóa" }; "còn" }
     }
     # Storage: danh sách mong đợi + kiểm tra đủ file
     $sdir = Join-Path $tmp "storage-selftest"
@@ -782,14 +1034,20 @@ function Do-SelfTest {
   } finally {
     $plainForScan = $null
     $left = @()
-    foreach ($db in ($script:createdDbs | Select-Object -Unique)) {
-      if ($db -match '^edulingua_(selftest_src|restore_test_selftest|restore_test_foreign|restore_test_tamper)_[a-z0-9]{6}$') {
-        try { $null = Invoke-Sql $t $local "drop database if exists `"$db`" with (force)" "disable" "postgres" } catch { }
+    $servers = @($local); if ($rp -ne $LocalPort) { $servers += $rlocal }
+    foreach ($srv in $servers) {
+      foreach ($db in ($script:createdDbs | Select-Object -Unique)) {
+        if ($db -match '^edulingua_(selftest_src|restore_test_selftest|restore_test_foreign|restore_test_tamper)_[a-z0-9]{6}$') {
+          try { $null = Invoke-Sql $t $srv "drop database if exists `"$db`" with (force)" "disable" "postgres" } catch { }
+        }
       }
     }
-    try {
-      $left = Invoke-Sql $t $local "select datname from pg_database where datname like 'edulingua%' and datname like '%$rand'" "disable" "postgres"
-    } catch { $left = @("(không kiểm tra được)") }
+    $left = @()
+    foreach ($srv in $servers) {
+      try {
+        $left += Invoke-Sql $t $srv "select datname from pg_database where datname like 'edulingua%' and datname like '%$rand'" "disable" "postgres"
+      } catch { $left += "(không kiểm tra được cổng $($srv.Port))" }
+    }
     if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue }
     if ($left.Count -eq 0 -and -not (Test-Path -LiteralPath $tmp)) {
       [void]$results.Add([pscustomobject]@{ Buoc = "Dọn dẹp: xóa CSDL mẫu và thư mục tạm"; KetQua = "ĐẠT"; GhiChu = "đã xóa hết" }); Ok "Dọn dẹp: đã xóa CSDL mẫu và thư mục tạm"
@@ -821,6 +1079,7 @@ try {
   switch ($Mode) {
     "Check" { Do-Check }
     "SelfTest" { Do-SelfTest }
+    "Compare" { Do-Compare }
     "Backup" { Do-Backup }
     "Verify" { Do-Verify }
     "RestoreTest" { Do-RestoreTest }

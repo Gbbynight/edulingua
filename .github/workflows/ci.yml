@@ -113,3 +113,37 @@ jobs:
           name: backup-tool-selftest-reports
           path: scripts/windows/edulingua-selftest-*.report.txt
           if-no-files-found: warn
+
+  backup-tool-pg17-to-pg19:
+    # Hồi quy: sao lưu từ PostgreSQL 17 (như Supabase) → khôi phục thử vào PostgreSQL 19 (như máy Windows của người dùng),
+    # nguồn locale C, đích locale mặc định; chạy SelfTest bằng PowerShell 7 với công cụ dòng lệnh PostgreSQL 19.
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start PostgreSQL 17 and 19 (host network, loopback only)
+        run: |
+          docker run -d --name pg17 --network host -e POSTGRES_PASSWORD=selftest postgres:17 -c port=5417 -c listen_addresses=127.0.0.1
+          docker run -d --name pg19 --network host -e POSTGRES_PASSWORD=selftest postgres:19 -c port=5419 -c listen_addresses=127.0.0.1
+          for p in 5417 5419; do for i in $(seq 1 60); do pg_isready -h 127.0.0.1 -p $p && break; sleep 1; done; done
+          pg_isready -h 127.0.0.1 -p 5417 && pg_isready -h 127.0.0.1 -p 5419
+      - name: Install PostgreSQL 19 client tools
+        run: |
+          sudo apt-get install -y postgresql-common
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y postgresql-client-19
+          /usr/lib/postgresql/19/bin/pg_dump --version
+      - name: SelfTest – source 17 → restore 19
+        shell: pwsh
+        env:
+          EDULINGUA_SELFTEST_PGPASSWORD: selftest
+        run: |
+          pwsh -NoProfile -File scripts/windows/edulingua-backup.ps1 -Mode SelfTest -PgBin /usr/lib/postgresql/19/bin -MinPgMajor 17 -LocalPort 5417 -RestorePort 5419
+          if ($LASTEXITCODE -ne 0) { throw "SelfTest 17 -> 19 failed" }
+      - name: Upload SelfTest report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backup-tool-selftest-pg17-to-pg19
+          path: scripts/windows/edulingua-selftest-*.report.txt
+          if-no-files-found: warn
