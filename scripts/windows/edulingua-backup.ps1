@@ -979,16 +979,18 @@ end $$;
     RStep "lock_timeout: bảng đang bị giữ khóa → file nâng cấp dừng sạch, không đổi gì" {
       $holdSql = Join-Path (Get-AsciiTempDir) ("edulingua-khoa-" + [Guid]::NewGuid().ToString("N") + ".sql")
       [IO.File]::WriteAllText($holdSql, "set application_name = 'edulingua-dientap-khoa';`nbegin;`nlock table public.mistake_entries in access share mode;`nselect pg_sleep(45);`nrollback;`n", (New-Object System.Text.UTF8Encoding($false)))
-      $old = @{}; foreach ($k in @("PGHOST", "PGPORT", "PGUSER", "PGDATABASE", "PGPASSWORD", "PGSSLMODE", "PGHOSTADDR", "PGSERVICE")) { $old[$k] = [Environment]::GetEnvironmentVariable($k, "Process") }
-      $proc = $null
-      try {
-        $env:PGHOSTADDR = $null; $env:PGSERVICE = $null
-        $env:PGHOST = $L.Host; $env:PGPORT = $L.Port; $env:PGUSER = $L.User; $env:PGDATABASE = $dtDb; $env:PGSSLMODE = "disable"; $env:PGPASSWORD = ConvertTo-Plain $L.Password
-        # Start-Process ghép tham số không đặt ngoặc → đường dẫn có dấu cách phải tự đặt trong ngoặc kép
-        $proc = Start-Process -FilePath $t.Psql -ArgumentList @("-X", "-q", "-f", "`"$holdSql`"") -PassThru -WindowStyle Hidden -ErrorAction Stop
-      } catch {
-        $proc = Start-Process -FilePath $t.Psql -ArgumentList @("-X", "-q", "-f", "`"$holdSql`"") -PassThru
-      } finally { foreach ($k in $old.Keys) { [Environment]::SetEnvironmentVariable($k, $old[$k], "Process") } }
+      # Phiên giữ khóa: tiến trình psql riêng; biến môi trường chỉ gán cho tiến trình con (không đổi môi trường của công cụ)
+      $psi = New-Object System.Diagnostics.ProcessStartInfo
+      $psi.FileName = $t.Psql
+      $psi.Arguments = "-X -q -f `"$holdSql`""
+      $psi.UseShellExecute = $false; $psi.CreateNoWindow = $true; $psi.RedirectStandardError = $true; $psi.RedirectStandardOutput = $true
+      foreach ($k in @("PGHOSTADDR", "PGSERVICE", "PGSERVICEFILE", "PGPASSFILE")) { if ($psi.EnvironmentVariables.ContainsKey($k)) { $psi.EnvironmentVariables.Remove($k) } }
+      $psi.EnvironmentVariables["PGHOST"] = $L.Host; $psi.EnvironmentVariables["PGPORT"] = $L.Port; $psi.EnvironmentVariables["PGUSER"] = $L.User
+      $psi.EnvironmentVariables["PGDATABASE"] = $dtDb; $psi.EnvironmentVariables["PGSSLMODE"] = "disable"; $psi.EnvironmentVariables["PGCONNECT_TIMEOUT"] = "20"
+      $psi.EnvironmentVariables["PGPASSWORD"] = ConvertTo-Plain $L.Password
+      $proc = [System.Diagnostics.Process]::Start($psi)
+      $psi.EnvironmentVariables["PGPASSWORD"] = ""
+      $errTask = $proc.StandardError.ReadToEndAsync(); $null = $proc.StandardOutput.ReadToEndAsync()
       try {
         $held = $false
         for ($i = 0; $i -lt 30 -and -not $held; $i++) {
@@ -996,7 +998,10 @@ end $$;
           $n = (Invoke-Sql $t $L "select count(*) from pg_locks l join pg_stat_activity a on a.pid = l.pid where a.application_name = 'edulingua-dientap-khoa' and l.relation = 'public.mistake_entries'::regclass and l.granted" "disable" $dtDb)[0]
           $held = ($n -ne "0")
         }
-        if (-not $held) { throw "không tạo được phiên giữ khóa để thử" }
+        if (-not $held) {
+          $why = ""; if ($proc.HasExited) { $why = " (psql đã thoát, mã $($proc.ExitCode): " + (($errTask.Result -split "`n" | Select-Object -First 2) -join " ") + ")" }
+          throw "không tạo được phiên giữ khóa để thử$why"
+        }
         $refused = $false; $msg = ""
         $sw0 = [Diagnostics.Stopwatch]::StartNew()
         try { $null = Invoke-AsRole $t $L $dtDb $RunnerRole ([IO.File]::ReadAllText($sqlFile)) } catch { $refused = $true; $msg = $_.Exception.Message }
