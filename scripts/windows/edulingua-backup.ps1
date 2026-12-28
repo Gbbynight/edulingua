@@ -191,7 +191,13 @@ function Invoke-Pg([hashtable]$conn, [string]$exe, [string[]]$arguments, [string
 function Invoke-Sql([hashtable]$t, [hashtable]$conn, [string]$sql, [string]$sslmode = $SourceSslMode, [string]$db = "") {
   # Lệnh SQL đi qua file UTF-8 (không BOM), không qua dòng lệnh: Windows PowerShell 5.1 làm vỡ tham số có dấu "
   # và dòng lệnh Windows đổi chữ tiếng Việt sang bảng mã ANSI. File chỉ chứa câu lệnh, không có mật khẩu; xóa ngay sau khi chạy.
-  $sqlFile = Join-Path ([IO.Path]::GetTempPath()) ("edulingua-sql-" + [Guid]::NewGuid().ToString("N") + ".sql")
+  $sqlDir = [IO.Path]::GetTempPath()
+  if ($sqlDir -match '[^\x20-\x7E]') {
+    # Thư mục tạm có chữ có dấu (tên tài khoản Windows có dấu) → psql không mở được; dùng thư mục không dấu
+    $sqlDir = Join-Path $env:SystemDrive "EduLingua-Tmp"
+    if (-not (Test-Path -LiteralPath $sqlDir)) { New-Item -ItemType Directory -Path $sqlDir | Out-Null }
+  }
+  $sqlFile = Join-Path $sqlDir ("edulingua-sql-" + [Guid]::NewGuid().ToString("N") + ".sql")
   [IO.File]::WriteAllText($sqlFile, $sql, (New-Object System.Text.UTF8Encoding($false)))
   try {
     $r = Invoke-Pg $conn $t.Psql @("-X", "-q", "-A", "-t", "-F", "`t", "-v", "ON_ERROR_STOP=1", "-f", $sqlFile) $sslmode $db
@@ -409,6 +415,7 @@ function Do-Verify {
   $t = Get-Tools
   Say "== Kiểm tra file $(Split-Path $BackupFile -Leaf) ==" "Cyan"
   Assert-BackupIntegrity $BackupFile
+  Assert-AsciiPath $BackupFile "Đường dẫn file sao lưu"
   $countsFile = [IO.Path]::ChangeExtension($BackupFile, ".counts.csv")
   $counts = $null; if (Test-Path $countsFile) { $counts = Import-Csv $countsFile }
   $r = Test-BackupFile $t $BackupFile $counts
