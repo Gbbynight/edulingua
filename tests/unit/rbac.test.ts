@@ -96,6 +96,14 @@ describe("Ôn luyện HSG – trình chiếu & nhập đề (v0.12)", () => {
     expect(can("ADMIN", "exam.present")).toBe(true);
     expect(can("STUDENT", "exam.present")).toBe(false);
   });
+  it("v0.13: gắn nhãn kiến thức – giáo viên, quản trị; phân tích lỗi sai lớp – chỉ giáo viên (lớp mình)", () => {
+    expect(can("TEACHER", "question.tag")).toBe(true);
+    expect(can("ADMIN", "question.tag")).toBe(true);
+    expect(can("STUDENT", "question.tag")).toBe(false);
+    expect(can("TEACHER", "review.analytics_own_class")).toBe(true);
+    expect(can("ADMIN", "review.analytics_own_class")).toBe(false);
+    expect(can("STUDENT", "review.analytics_own_class")).toBe(false);
+  });
   it("chỉ quản trị được nhập đề và phát hành (content.moderate)", () => {
     expect(can("ADMIN", "content.moderate")).toBe(true);
     expect(can("TEACHER", "content.moderate")).toBe(false);

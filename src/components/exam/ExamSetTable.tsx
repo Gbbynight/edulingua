@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { Presentation } from "lucide-react";
+import { Presentation, Tags } from "lucide-react";
 
 export type StaffExamRow = { code: string; title: string; grade: number; status: string; sourceNote: string | null; questions: number; attempts: number };
 
 export const STATUS_VI: Record<string, string> = { DRAFT: "Bản nháp", IN_REVIEW: "Thử nghiệm", PUBLISHED: "Đã phát hành", ARCHIVED: "Lưu trữ" };
 
 /** Bảng bộ đề cho giáo viên/quản trị; `actions` cho phép quản trị thêm nút đổi trạng thái. */
-export function ExamSetTable({ rows, presentBase, actions }: { rows: StaffExamRow[]; presentBase: string; actions?: (r: StaffExamRow) => React.ReactNode }) {
+export function ExamSetTable({ rows, presentBase, labelsBase, actions }: { rows: StaffExamRow[]; presentBase: string; labelsBase?: string; actions?: (r: StaffExamRow) => React.ReactNode }) {
   return (
     <div className="overflow-x-auto rounded-2xl bg-surface shadow-[0_1px_3px_rgb(27_42_74/0.12)]">
       <table className="w-full min-w-[640px] text-sm">
@@ -25,6 +25,9 @@ export function ExamSetTable({ rows, presentBase, actions }: { rows: StaffExamRo
                 <div className="flex flex-wrap gap-2">
                   {r.status !== "ARCHIVED" && r.questions > 0 && (
                     <Link href={`${presentBase}/${encodeURIComponent(r.code)}`} className="btn-ghost min-h-11"><Presentation className="h-4 w-4" aria-hidden /> Trình chiếu</Link>
+                  )}
+                  {labelsBase && r.questions > 0 && (
+                    <Link href={`${labelsBase}/${encodeURIComponent(r.code)}`} className="btn-ghost min-h-11" data-testid="labels-link"><Tags className="h-4 w-4" aria-hidden /> Nhãn kiến thức</Link>
                   )}
                   {actions?.(r)}
                 </div>

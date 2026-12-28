@@ -1,5 +1,9 @@
 import { NextResponse } from "next/server";
 import { api } from "@/server/http";
-import { listMistakes } from "@/server/services/exam.service";
+import { mistakeBank } from "@/server/services/review.service";
 
-export const GET = api({ permission: "exam.take" }, async ({ db, user }) => NextResponse.json({ mistakes: await listMistakes(db, user.id) }));
+/** Kho câu sai. v0.13: câu đang cần ôn / thuộc đề đang làm dở không kèm đáp án, lời giải (xem qua /api/v1/review/reveal). */
+export const GET = api({ permission: "exam.take" }, async ({ db, user }) => {
+  const { open } = await mistakeBank(db, user.id);
+  return NextResponse.json({ mistakes: open }, { headers: { "Cache-Control": "private, no-store" } });
+});

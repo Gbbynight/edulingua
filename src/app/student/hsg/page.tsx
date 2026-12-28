@@ -1,9 +1,10 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Trophy, Timer, ListOrdered, ArrowRight, Bookmark, History, FlaskConical, ListTree } from "lucide-react";
+import { Trophy, Timer, ListOrdered, ArrowRight, Bookmark, History, FlaskConical, ListTree, Brain } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
+import { reviewSummaryForRequest } from "@/server/services/review.service";
 import { MountainHero } from "@/components/brand/MountainHero";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
 import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, isExamCategory, type ExamCategory } from "@/lib/exam-category";
@@ -17,7 +18,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   const user = await requireRole(["STUDENT"], "/student/hsg");
   const sp = await searchParams;
   const db = getDb();
-  const [all, mistakes, recent] = await Promise.all([listExamSetsForStudent(db, user.id), listMistakes(db, user.id), listRecentAttempts(db, user.id, 5)]);
+  const [all, mistakes, recent, review] = await Promise.all([listExamSetsForStudent(db, user.id), listMistakes(db, user.id), listRecentAttempts(db, user.id, 5), reviewSummaryForRequest(db, user.id)]);
   const gradeParam = sp.grade === "all" ? null : Number(sp.grade ?? user.grade ?? 0) || null;
   const type: ExamCategory | null = isExamCategory(sp.type) ? sp.type : null;
   const inGrade = all.filter((e) => !gradeParam || e.grade === gradeParam);
@@ -51,7 +52,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         overlap
         stats={[
           { label: "Bộ đề luyện được", value: takeable },
-          { label: "Câu cần ôn lại", value: mistakes.length },
+          { label: "Cần ôn hôm nay", value: review.toReview },
           { label: "Bộ đề đang soạn", value: planned },
         ]}
       />
@@ -97,6 +98,21 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
             </div>
           </div>
         </div>
+
+        {/* v0.13 Smart Review */}
+        <Link href="/student/review" className="hover-lift flex flex-wrap items-center gap-4 rounded-3xl border-l-[6px] border-l-violet-600 bg-white p-4 shadow-sm sm:p-5" data-testid="review-link">
+          <span className="relative grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-violet-100 text-violet-800">
+            <Brain className="h-6 w-6" aria-hidden />
+            {review.toReview > 0 && <span className="absolute -right-1.5 -top-1.5 min-w-6 rounded-full bg-violet-700 px-1.5 text-center text-xs font-bold leading-6 text-white tabular">{review.toReview}</span>}
+          </span>
+          <span className="flex min-w-0 flex-1 flex-col">
+            <span className="font-headline text-base font-semibold">Smart Review – ôn tập thông minh</span>
+            <span className="text-sm text-ink-muted">
+              {review.total === 0 ? "Câu làm sai sẽ được ôn lại đúng lúc theo lịch 1–3–7–14–30 ngày" : review.toReview > 0 ? `${review.toReview} câu cần ôn hôm nay · khoảng ${review.minutes} phút · ${review.masteredCount} câu đã ghi nhớ` : `Hôm nay không có câu đến hạn · ${review.masteredCount} câu đã ghi nhớ`}
+            </span>
+          </span>
+          <ArrowRight className="h-5 w-5 shrink-0 text-violet-800" aria-hidden />
+        </Link>
 
         <div className="flex flex-col gap-4 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
           <p className="text-sm font-bold uppercase tracking-wide text-ink-muted">Khối</p>

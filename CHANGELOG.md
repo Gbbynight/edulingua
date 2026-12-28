@@ -1,5 +1,59 @@
 # CHANGELOG
 
+## Chuẩn bị migration production v0.13 – 28/12/2026 (không đổi mã ứng dụng)
+- File nâng cấp `docs/sql/nang-cap-0016-0017.sql` sinh lại với `SET LOCAL lock_timeout = '5s'` (bảng bận → dừng sạch, không treo website). SHA-256 `49123c60d32453ed2c8f407aad66aa093548310ce3a32f3e3020fbcf132297ca`.
+- Thêm `docs/sql/kiem-tra-du-lieu-0016-0017.sql` (trước/sau) và `kiem-tra-sau-0016-0017.sql` (chỉ đọc).
+- Công cụ sao lưu v1.3: `-Mode RehearseMigration` – diễn tập file nâng cấp trên CSDL sao từ bản khôi phục, mô phỏng quyền production, thử lock_timeout, kiểm tra dữ liệu/quyền trước–sau, chạy lặp, rollback ứng dụng. CI chạy trên Windows PowerShell 5.1, PowerShell 7 và PostgreSQL 19.
+- Unit test: file nâng cấp trùng công cụ sinh, có lock_timeout, mã băm migration; công cụ dùng đúng SHA-256 và câu kiểm tra.
+- Công cụ v1.3: `-Mode CheckRecordingKey` (thử giải mã bản ghi đã sao lưu bằng khóa đã cất – không hiển thị khóa, không ghi bản giải mã; .NET AesGcm hoặc Windows CNG cho PowerShell 5.1, có mẫu chuẩn do Node.js tạo); `StorageList`/`StorageVerify` đối chiếu kích thước + MD5 với Supabase Storage.
+- `.gitattributes`: giữ nguyên byte các file `docs/sql/*.sql` khi checkout trên Windows.
+
+## Công cụ sao lưu Windows v1.2 – 28/12/2026 (không đổi mã ứng dụng)
+- Sửa: mã kiểm tra bảng tính từ cách in bản ghi (`x::text`) phụ thuộc locale máy chủ → báo KHÁC giả khi khôi phục từ Supabase (Linux) vào PostgreSQL trên Windows (bảng có ô một từ như “nhà”). Nay dùng `row_to_json` từng dòng (json-v2); file số liệu cũ vẫn so bằng cách cũ, không tự coi là đạt.
+- Sao lưu đếm lại sau `pg_dump`; bảng thay đổi trong lúc sao lưu → bản sao lưu không đạt.
+- Thêm `-Mode Compare` (chỉ đọc): đối chiếu từng dòng theo khóa chính, mã từng cột, tách “khác thật” với “chỉ khác cách in”.
+- Thêm `-RestoreLocale C` để so đúng mã kiểu cũ của bản sao lưu tạo bằng công cụ 1.0–1.1.
+- SelfTest: nguồn locale C + dữ liệu một từ tiếng Việt/IPA; trên Windows tái hiện lỗi cũ và xác nhận bản sửa; CI thêm job tương thích PostgreSQL 17 → 19.
+
+## Công cụ sao lưu Windows v1.1 – 28/12/2026 (không đổi mã ứng dụng)
+- `scripts/windows/edulingua-backup.ps1` v1.1: thêm `-Mode SelfTest` (tự kiểm tra toàn bộ quy trình trên PostgreSQL của máy, dữ liệu mẫu, tự dọn); kiểm tra SHA-256 **bắt buộc** trước khôi phục và khi kiểm tra file; **dừng sao lưu** nếu không đặt/kiểm tra được quyền riêng tư của thư mục.
+- CI: job `windows-backup-tool` chạy SelfTest trên Windows bằng Windows PowerShell 5.1 và PowerShell 7.
+- `docs/BACKUP-RESTORE.md`: thêm bước SelfTest (A4.5), quy tắc SHA-256 và quyền thư mục.
+
+## [0.13.0] – 27/12/2026 – Smart Review: ôn tập thông minh, khắc phục lỗi sai cá nhân hóa
+Xem `docs/V0.13-SMART-REVIEW.md`, `docs/V0.13-ALGORITHM.md`, `docs/V0.13-DATABASE-MIGRATION.md`, `docs/V0.13-TEST-REPORT.md`.
+
+**Học sinh**
+- Câu làm sai (bài thi, kiểm tra đầu vào, Kho câu sai cũ) được ôn lại theo lịch: ngay → 1 → 3 → 7 → 14 → 30 ngày. Đúng lần thứ 6 khi đến hạn thì "đã ghi nhớ". Sai thì ôn lại từ đầu, lịch sử vẫn giữ. Ôn sớm hay làm lại trong cùng buổi không nhảy mốc.
+- Hôm nay có thẻ "Ôn tập thông minh": Đến hạn, Quá hạn, Mới làm sai, Đã ghi nhớ, thời gian dự kiến, nút "Bắt đầu ôn tập".
+- Trang Smart Review: phiên 5/10/20/tất cả; tab và bộ lọc; bảng "Kiến thức em cần củng cố" có ngưỡng tính rõ ràng.
+- Phiên ôn mỗi màn hình một câu. Đáp án, giải thích chỉ hiện sau khi nộp. Có lần ôn tiếp theo theo giờ Việt Nam. Luyện thêm câu tương tự lấy từ bộ đề đã xuất bản, không tạo câu mới, không dùng AI.
+- Mất mạng khi nộp: câu trả lời không bị ghi, bấm lại chỉ tính một lần.
+
+**Giáo viên**
+- Gắn nhãn kiến thức (nhóm, chủ điểm) cho câu hỏi. Chỉ đổi nhãn, không sửa đề. Có nhật ký.
+- Trang "Phân tích lỗi sai" của lớp mình: nhóm hay sai, câu sai nhiều, tiến độ ôn từng học sinh (theo tên, không xếp hạng), gợi ý ôn cho cả lớp.
+
+**Đợt hoàn thiện cuối (PR #23)**
+- Mốc 1 ngày: sớm nhất là thời điểm muộn hơn giữa 00:00 hôm sau và 20 giờ sau lần đúng (đúng 23:59 → 19:59 hôm sau mới lên mốc). Các mốc 3, 7, 14, 30 ngày giữ ngày lịch.
+- Kho câu sai giữ nguyên URL. Câu đang cần ôn thu gọn đáp án, có hai nút "Tự làm lại" và "Xem đáp án và lời giải". Xem lời giải (hoặc trả lời sai) thì các lượt trong 12 giờ là lượt có hỗ trợ: ghi nhận, không tăng mốc. Trạng thái này ghi ở máy chủ.
+- Câu sai cũ đã khắc phục trước Smart Review không tự vào lịch ôn. Chúng nằm trong lịch sử, có nút "Đưa vào lịch ôn"; làm sai lại thì tự kích hoạt. Câu đang có lịch ôn mà làm đúng lại trong bài thi vẫn giữ lịch.
+- Một quy tắc "câu đủ điều kiện ôn" dùng chung cho mọi màn hình. Bộ đề về bản nháp hoặc lưu trữ thì câu tạm rời Smart Review; nộp câu đó giữa phiên được trả 409, lịch không đổi.
+- Sau rollback về v0.12.1 rồi bật lại v0.13: câu bản cũ ghi sai được tự đưa về mốc 0.
+- Giao diện:
+  - thẻ Hôm nay: Cần ôn hôm nay, Mới làm sai, Đang củng cố, Đã ghi nhớ;
+  - danh sách câu có mã đề, số câu, phương án;
+  - bảng kiến thức tách số câu, lượt, lượt đúng, lượt sai (điện thoại: dạng thẻ);
+  - tiến độ x/6, ngày giờ ôn tiếp;
+  - tổng kết phiên có nút Ôn tiếp và Về Hôm nay;
+  - câu nghe không có nút câu tương tự;
+  - thanh điều hướng điện thoại không che nội dung (320–414px, phóng to 200%).
+- Migration bổ sung 0017 (không sửa 0016). Diễn tập 9 nhóm dữ liệu và kiểm tra tương thích, rollback: `docs/rehearsal/`.
+
+**CSDL** (migration 0016 + 0017, chỉ bổ sung): cột lịch ôn trên `mistake_entries`, cột nhãn trên `exam_questions`, bảng `review_events`; 0017: `review_enrolled_at`, `review_origin`, `synced_wrong_count`, `assisted_until`, `review_events.assisted`. Dữ liệu cũ giữ nguyên. **Phải chạy migration trước khi merge** (xem tài liệu migration).
+
+**Kiểm thử:** thêm unit (thuật toán, phân loại, quyền), tích hợp (19 trường hợp), E2E (`smart-review`, `smart-review.mobile`).
+
 ## [0.12.1] – 27/12/2026 – Tối ưu tốc độ và trải nghiệm điện thoại
 Xem `docs/V0.12.1-PERFORMANCE-REPORT.md` (đo trước/sau, nguyên nhân, mục chưa đạt).
 

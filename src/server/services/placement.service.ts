@@ -10,6 +10,7 @@ import type { DB } from "../db/client";
 import { classMembers, dictionaryEntries, examQuestionGroups, examQuestions, examSets, mistakeEntries, notebookEntries, placementAttempts, placementBankGroups, placementBankItems, users } from "../db/schema";
 import { ApiError } from "../http";
 import { recordActivity } from "./activity.service";
+import { mistakeReactivation, newMistakeSchedule } from "./mistake-schedule";
 import { getTeacherClass } from "./class.service";
 import {
   PLACEMENT_SKILLS,
@@ -230,8 +231,8 @@ export async function submitPlacement(db: DB, userId: string, id: string, input:
       for (const r of wrongExam.filter((x) => ok.has(x.id))) {
         await tx
           .insert(mistakeEntries)
-          .values({ userId, questionId: r.id, lastGiven: r.given === null ? null : String(r.given), wrongCount: 1 })
-          .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { wrongCount: sql`${mistakeEntries.wrongCount} + 1`, resolved: false, lastGiven: r.given === null ? null : String(r.given), updatedAt: new Date() } });
+          .values({ userId, questionId: r.id, lastGiven: r.given === null ? null : String(r.given), ...newMistakeSchedule(new Date()) })
+          .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { ...mistakeReactivation(new Date()), lastGiven: r.given === null ? null : String(r.given) } });
         mistakesAdded++;
       }
     }

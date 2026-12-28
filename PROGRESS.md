@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **27/12/2026** • Phiên bản: **0.12.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **27/12/2026** • Phiên bản: **0.13.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,33 @@ Cập nhật: **27/12/2026** • Phiên bản: **0.12.1** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.13.0 – Smart Review (27/12/2026, nhánh `feature/v0.13-smart-review`)
+- **Đã làm:**
+  - lịch ôn 1–3–7–14–30 ngày trên Kho câu sai (một nguồn dữ liệu), lịch sử `review_events`, migration 0016 chỉ bổ sung;
+  - API ôn tập chấm ở máy chủ, chống gửi lặp;
+  - thẻ Hôm nay, trang Smart Review (tab, bộ lọc, "Kiến thức em cần củng cố"), phiên ôn một câu một màn hình, câu tương tự từ bộ đề đã xuất bản;
+  - giáo viên gắn nhãn kiến thức, phân tích lỗi sai của lớp mình;
+  - phiên bản 0.13.0. Chi tiết: `docs/V0.13-SMART-REVIEW.md`.
+- **Đợt hoàn thiện cuối:**
+  - mốc 1 ngày ≥ 20 giờ;
+  - lượt có hỗ trợ;
+  - Kho câu sai thu gọn đáp án câu cần ôn;
+  - câu cũ đã khắc phục không tự vào lịch (migration 0017);
+  - đồng bộ sau rollback;
+  - quy tắc "câu đủ điều kiện ôn" dùng chung;
+  - hoàn thiện giao diện;
+  - diễn tập 9 nhóm dữ liệu và chạy thật tương thích v0.12.1 ↔ CSDL mới, có rollback (`docs/rehearsal/`).
+- **Kiểm thử (chạy thật):** xem `docs/V0.13-TEST-REPORT.md`.
+- **Chưa làm / hạn chế:**
+  - **chưa chạy migration production 0016 + 0017** (chờ phê duyệt, phải chạy trước khi merge);
+  - nhiều câu chỉ có nhóm, chưa có chủ điểm chi tiết cho tới khi giáo viên gắn nhãn;
+  - câu nghe chưa có "câu tương tự";
+  - chưa có nhắc lịch ôn bằng thông báo.
+- **Chuẩn bị production – công cụ sao lưu Windows v1.1 (28/12/2026):** SelfTest, SHA-256 bắt buộc trước khôi phục, dừng nếu không đặt được quyền thư mục; CI chạy SelfTest trên Windows PowerShell 5.1 + 7 (job `windows-backup-tool`). Chưa sao lưu production (chờ người dùng chạy trên máy Windows), chưa chạy migration, chưa merge.
+- **Công cụ sao lưu v1.2 (28/12/2026):** người dùng đã sao lưu + khôi phục thử trên Windows (PostgreSQL 19): 32/33 bảng giống, `dictionary_entries` báo KHÁC dù cùng 3.029 dòng. Nguyên nhân: mã kiểm tra kiểu cũ phụ thuộc locale (tái hiện trên Windows CI). Đã sửa (json-v2), thêm `-Mode Compare`, đếm lại sau `pg_dump`, job CI 17 → 19. RestoreTest của bản sao lưu đó **chưa đạt** – chờ người dùng chạy Compare và sao lưu lại bằng v1.2.
+- **Chuẩn bị cuối trước migration (28/12/2026, tối):** người dùng khôi phục thử bản sao lưu 18:45 bằng v1.2 với `-RestoreLocale C`: 33/33 bảng giống hệt, 16/16 migration. Kiểm tra chỉ đọc production: 16 migration khớp repo, tổng 3.634 dòng như lúc sao lưu, 0 dòng tạo/sửa sau 18:45 ở các bảng có cột thời gian; Storage 3 file ghi âm, 0 audio truyện. Thêm `docs/sql/kiem-tra-du-lieu-0016-0017.sql` và `kiem-tra-sau-0016-0017.sql` (chỉ đọc, đã chạy thử trên CSDL 0015 mẫu). Chưa chạy migration, chưa merge.
+- **Diễn tập migration trên bản khôi phục (28/12/2026, tối):** thêm `lock_timeout` vào file nâng cấp, công cụ v1.3 `-Mode RehearseMigration`; đạt 19/19 trên dữ liệu mẫu (cục bộ PG16; CI: Windows PS 5.1/7 + PostgreSQL 17/19 – xem kết quả CI của commit); phép thử ngược: file nâng cấp bị sửa để đổi dữ liệu cũ/quyền → bị phát hiện. Chủ dự án đã sao lưu Storage 3/3; chờ chạy diễn tập trên bản khôi phục thật, đối chiếu MD5 Storage và kiểm tra khóa ghi âm. Chưa chạy migration, chưa merge.
 
 ## v0.12.1 – tối ưu tốc độ, điện thoại (27/12/2026, nhánh `perf/v0.12.1-mobile-optimization`)
 - **Đã làm:** đo trước/sau 8 trang × 5 lần (Lighthouse) và đo thật có giới hạn mạng/CPU; bỏ khung chờ khu học sinh + thanh chuyển trang; phông không đổi giữa chừng; Từ điển trả sẵn kết quả; ảnh bìa trình đọc tải sớm; bớt truy vấn trùng; khả năng tiếp cận 100 ở 8 trang; phiên bản 0.12.1. Chi tiết: `docs/V0.12.1-PERFORMANCE-REPORT.md`.

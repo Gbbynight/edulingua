@@ -15,6 +15,7 @@
  *
  * File sinh ra:
  *  - chạy trong MỘT giao dịch: lỗi ở bất kỳ câu nào → không thay đổi gì;
+ *  - chờ khóa bảng tối đa 5 giây (lock_timeout): bảng đang bận thì dừng sạch, không làm treo website;
  *  - tự kiểm tra CSDL đang đúng ở migration ngay trước (nếu không → dừng, báo lỗi, không làm gì);
  *  - ghi sổ migration của drizzle (`drizzle.__drizzle_migrations`) giống hệt `npm run db:migrate`,
  *    để lần sau `db:migrate` không chạy lại.
@@ -51,6 +52,10 @@ const out: string[] = [];
 out.push(`-- EduLingua: nâng cấp CSDL ${pending.map((e) => e.tag).join(", ")}`);
 out.push(`-- Sinh bởi scripts/migration-sql.ts. Chạy MỘT lần trong Supabase → SQL Editor. Chỉ thêm bảng/cột/giá trị, không xóa dữ liệu.`);
 out.push("BEGIN;");
+// Website vẫn chạy trong lúc nâng cấp: mỗi lần chờ khóa một bảng tối đa 5 giây. Bảng đang bận (vd một giao dịch treo) thì dừng sạch,
+// không thay đổi gì, thay vì giữ hàng đợi khiến mọi truy vấn của website trên bảng đó bị treo theo.
+out.push("-- Mỗi lần chờ khóa một bảng tối đa 5 giây; quá hạn → dừng, KHÔNG thay đổi gì (báo 'lock timeout'): bấm Run lại lúc vắng người hơn.");
+out.push("SET LOCAL lock_timeout = '5s';");
 if (appRole) {
   // Tạm là thành viên của vai trò chủ sở hữu (nếu chưa), rồi chạy dưới vai trò đó trong giao dịch này
   out.push(`DO $$

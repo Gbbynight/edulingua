@@ -504,6 +504,12 @@ export const examQuestions = pgTable(
     // v0.12: dấu vân tay nội dung (sha256 của câu hỏi đã chuẩn hóa) để phát hiện câu trùng khi nhập đề
     contentHash: varchar("content_hash", { length: 64 }),
     points: smallint("points").notNull().default(1),
+    // v0.13: nhãn kiến thức do giáo viên gắn (ưu tiên hơn nhãn suy ra từ mục/kỹ năng – xem lib/knowledge-tags.ts).
+    // Chỉ là siêu dữ liệu, không thay đổi nội dung câu hỏi.
+    knowledgeGroup: varchar("knowledge_group", { length: 30 }),
+    knowledgeTopic: varchar("knowledge_topic", { length: 60 }),
+    knowledgeSetBy: uuid("knowledge_set_by").references(() => users.id, { onDelete: "set null" }),
+    knowledgeSetAt: timestamp("knowledge_set_at", { withTimezone: true }),
   },
   (t) => [uniqueIndex("exam_question_pos_uq").on(t.examSetId, t.position), index("exam_question_hash_idx").on(t.contentHash)],
 );
@@ -553,10 +559,69 @@ export const mistakeEntries = pgTable(
     lastAttemptId: uuid("last_attempt_id").references(() => examAttempts.id, { onDelete: "set null" }),
     wrongCount: smallint("wrong_count").notNull().default(1),
     lastGiven: text("last_given"),
+    // resolved = đã làm ĐÚNG LẠI trong một bài thi sau đó (giữ nguyên ý nghĩa cũ). Khác với "đã ghi nhớ" của Smart Review.
     resolved: boolean("resolved").notNull().default(false),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+    // v0.13 Smart Review – lịch ôn cách quãng (lib/smart-review.ts). Câu sai cũ: mốc 0, ôn được ngay, không tự đánh dấu ghi nhớ.
+    reviewStage: smallint("review_stage").notNull().default(0),
+    nextReviewAt: timestamp("next_review_at", { withTimezone: true }).defaultNow(),
+    lastReviewedAt: timestamp("last_reviewed_at", { withTimezone: true }),
+    correctStreak: smallint("correct_streak").notNull().default(0),
+    reviewCount: integer("review_count").notNull().default(0),
+    lapseCount: integer("lapse_count").notNull().default(0),
+    bestStage: smallint("best_stage").notNull().default(0),
+    masteredAt: timestamp("mastered_at", { withTimezone: true }),
+    // v0.13 (0017) – thời điểm câu vào Smart Review. NULL = câu cũ ĐÃ KHẮC PHỤC trước khi có Smart Review: chỉ còn trong lịch sử,
+    // không tự vào lịch ôn (trừ khi học sinh chủ động đưa vào, hoặc làm sai lại).
+    reviewEnrolledAt: timestamp("review_enrolled_at", { withTimezone: true }).defaultNow(),
+    // LEGACY = câu có trước khi triển khai Smart Review (migration 0017); LIVE = phát sinh sau đó.
+    reviewOrigin: varchar("review_origin", { length: 8 }).notNull().default("LIVE"),
+    // Số lần sai mà lịch ôn đã "biết". Nếu wrong_count lớn hơn (vd câu sai lại khi đang chạy bản cũ v0.12.1 sau rollback),
+    // bản v0.13 đưa câu về mốc 0 khi đọc (reconcileSchedules) – tiến độ không bị sai sau rollback.
+    syncedWrongCount: integer("synced_wrong_count").notNull().default(0),
+    // Học sinh vừa xem đáp án/lời giải câu này (Kho câu sai): lượt đúng trước thời điểm này là "có hỗ trợ", không tăng mốc.
+    assistedUntil: timestamp("assisted_until", { withTimezone: true }),
   },
-  (t) => [primaryKey({ columns: [t.userId, t.questionId] }), index("mistakes_user_idx").on(t.userId, t.resolved)],
+  (t) => [
+    primaryKey({ columns: [t.userId, t.questionId] }),
+    index("mistakes_user_idx").on(t.userId, t.resolved),
+    index("mistakes_review_due_idx").on(t.userId, t.nextReviewAt).where(sql`${t.masteredAt} is null`),
+  ],
+);
+
+/**
+ * v0.13 Smart Review – lịch sử từng lượt ôn / luyện thêm. Không bao giờ sửa hay xóa (chỉ thêm).
+ * requestId (do trình duyệt sinh cho mỗi lần bấm "Kiểm tra") + unique theo học sinh → gửi lặp chỉ ghi một lần.
+ */
+export const reviewEvents = pgTable(
+  "review_events",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    questionId: uuid("question_id")
+      .notNull()
+      .references(() => examQuestions.id, { onDelete: "cascade" }),
+    requestId: uuid("request_id").notNull(),
+    mode: varchar("mode", { length: 10 }).notNull(), // REVIEW | PRACTICE
+    sourceQuestionId: uuid("source_question_id").references(() => examQuestions.id, { onDelete: "set null" }),
+    given: text("given"),
+    correct: boolean("correct").notNull(),
+    stageBefore: smallint("stage_before"),
+    stageAfter: smallint("stage_after"),
+    advanced: boolean("advanced").notNull().default(false),
+    early: boolean("early").notNull().default(false),
+    // v0.13 (0017): lượt có hỗ trợ – học sinh vừa xem đáp án/lời giải; không tăng mốc.
+    assisted: boolean("assisted").notNull().default(false),
+    nextReviewAt: timestamp("next_review_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    uniqueIndex("review_events_request_uq").on(t.userId, t.requestId),
+    index("review_events_user_idx").on(t.userId, t.createdAt),
+    index("review_events_question_idx").on(t.questionId),
+  ],
 );
 
 export type User = typeof users.$inferSelect;

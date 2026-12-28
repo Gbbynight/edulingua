@@ -77,6 +77,13 @@
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;
+    /* v0.13: khi trình duyệt cuộn tới nút/ô đang chọn (bàn phím, neo), không để thanh trên dính và thanh điều hướng dưới che mất */
+    scroll-padding-top: 4.5rem;
+  }
+  @media (max-width: 1023.98px) {
+    html {
+      scroll-padding-bottom: 6.5rem;
+    }
   }
   body {
     @apply bg-canvas text-ink font-body antialiased;

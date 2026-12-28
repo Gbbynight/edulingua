@@ -12,6 +12,8 @@ import { JoinClassForm } from "@/components/student/JoinClassForm";
 import { callName, formatDue } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
 import { XuLangAppEntry } from "@/components/discover/DiscoverEntry";
+import { reviewSummaryForRequest } from "@/server/services/review.service";
+import { ReviewTodayCard } from "@/components/review/ReviewTodayCard";
 
 export const metadata: Metadata = { title: "Hành trình học tập" };
 
@@ -36,7 +38,7 @@ const KIND_VI: Record<string, string> = {
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id)]);
+  const [d, path, review] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id)]);
   const firstName = callName(user.fullName);
 
   // Nhiệm vụ hôm nay = 3 đề xuất đầu của lộ trình cá nhân (đánh dấu theo hoạt động thật trong ngày)
@@ -129,6 +131,9 @@ export default async function StudentHome() {
           ) : (
             <p className="rounded-3xl bg-white p-5 text-base text-ink-muted">Chưa có nhiệm vụ – em hãy làm bài kiểm tra đầu vào để hệ thống chọn bài phù hợp.</p>
           )}
+
+          {/* v0.13 Smart Review: câu sai đến hạn ôn (số liệu tổng hợp, không tải lịch sử) */}
+          <ReviewTodayCard s={review} />
 
           {/* Bài thầy cô giao */}
           <div className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
