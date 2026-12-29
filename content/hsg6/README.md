@@ -26,3 +26,6 @@
 | HSG6-BD18 | Bộ đề 18 (thêm bài viết câu theo gợi ý) | 63 | 6 |
 | HSG6-BD19 | Bộ đề 19 | 96 | 11 |
 | HSG6-BD20 | Bộ đề 20 (bỏ phần viết đoạn văn) | 78 | 8 |
+| HSG6-BD21 | Bộ đề 21 (đoạn văn tả người chuyển thành viết từng câu theo gợi ý) | 66 | 7 |
+| HSG6-BD22 | Bộ đề 22 | 84 | 9 |
+| HSG6-BD23 | Bộ đề 23 (bỏ phần viết đoạn văn) | 70 | 8 |

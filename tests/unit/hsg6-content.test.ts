@@ -87,6 +87,13 @@ describe("Chấm tự luận Bộ đề 6–8", () => {
     ["15", 3, 4, "cloud"], ["15", 4, 3, "Can rides"], ["16", 9, 7, "usually"], ["17", 1, 7, "gooses"], ["17", 9, 2, "hot for me to eat it"],
   ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
   it.each([
+    ["21", 1, 5, "leaves"], ["21", 3, 3, "neighbourhood"], ["21", 4, 5, "to"], ["21", 5, 7, "there a museum in your town"], ["21", 6, 2, "She's tall and has long black hair."], ["22", 5, 1, "can't"], ["22", 7, 1, "long, black hair"], ["22", 8, 8, "At five thirty, Hoa gets up and goes jogging"],
+    ["23", 2, 4, "businessman"], ["23", 5, 12, "in autumn it's cool and dry"], ["23", 7, 4, "nine"], ["23", 8, 5, "My uncle lives in a small flat in the city centre."],
+  ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
+  it.each([
+    ["21", 2, 6, "don't go"], ["21", 4, 7, "good"], ["21", 5, 2, "high mountain"], ["22", 3, 1, "Ours"], ["22", 7, 1, "a long black hair"], ["22", 8, 9, "Her office is on tenth the floor"], ["23", 2, 8, "careful"], ["23", 8, 4, "She has brown big eyes and white teeth"],
+  ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
+  it.each([
     ["18", 1, 2, "On"], ["18", 5, 3, "How much"], ["18", 6, 4, "We're going to go camping in the mountains next weekend."], ["19", 4, 3, "is...cooking"], ["19", 6, 4, "2"], ["19", 6, 5, "No, they don't"], ["19", 7, 9, "like some cold water"],
     ["20", 4, 10, "The bell rings at a quarter to seven"], ["20", 3, 9, "are going to have"], ["20", 6, 3, "My mother's cooking dinner at the moment so she can't talk to you."], ["20", 7, 9, "How heavy is Lan's bag"],
   ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
