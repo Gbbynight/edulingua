@@ -37,6 +37,7 @@ export async function getPracticeView(db: DB, userId: string, code: string) {
     groups: groups
       .map((g) => ({
         id: g.id,
+        position: g.position,
         title: g.title,
         instructions: g.instructions,
         passage: g.passage,

@@ -75,14 +75,14 @@ export function PracticeSession({ view, userId }: { view: PracticeView; userId: 
 
   return (
     <div className="flex flex-col gap-5" data-testid="practice-session">
-      <nav aria-label="Chọn bài" className="flex flex-wrap gap-2" data-testid="practice-tabs">
+      {view.groups.length > 1 && <nav aria-label="Chọn bài" className="flex flex-wrap gap-2" data-testid="practice-tabs">
         {view.groups.map((g, i) => (
           <button key={g.id} type="button" onClick={() => choose(i)} aria-current={i === active ? "true" : undefined}
             className={`min-h-11 rounded-xl border-2 px-3 text-sm font-bold ${i === active ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-300 bg-white text-ink"}`}>
             {g.title.split(".")[0]} <span className="tabular">({checked(g)}/{g.questions.length})</span>
           </button>
         ))}
-      </nav>
+      </nav>}
 
       <section className="flex flex-col gap-2 rounded-3xl bg-white p-5 shadow-sm">
         <h2 ref={heading} tabIndex={-1} className="font-headline text-xl font-extrabold outline-none">{group.title}</h2>

@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getPracticeView } from "@/server/services/exam-practice.service";
+import { listSkillLessons } from "@/server/services/skill-lessons.service";
+import { EXAM_CATEGORIES } from "@/lib/exam-category";
+import { lessonHref, nextLesson } from "@/lib/skill-lessons";
 import { ApiError } from "@/server/http";
 import { PracticeSession } from "@/components/exam/PracticeSession";
 
@@ -11,16 +14,42 @@ export async function generateMetadata({ params }: { params: Promise<{ code: str
   return { title: `Luyện từng câu ${decodeURIComponent((await params).code)}` };
 }
 
-export default async function PracticePage({ params }: { params: Promise<{ code: string }> }) {
+/** `?bai=N`: chỉ luyện một bài, mở từ mục kĩ năng. Không có `bai`: luyện cả bộ đề như trước. */
+export default async function PracticePage({ params, searchParams }: { params: Promise<{ code: string }>; searchParams: Promise<{ bai?: string }> }) {
   const code = decodeURIComponent((await params).code);
-  const user = await requireRole(["STUDENT"], `/student/hsg/${code}/practice`);
-  let view;
+  const { bai } = await searchParams;
+  const user = await requireRole(["STUDENT"], `/student/hsg/${code}/practice${typeof bai === "string" ? `?bai=${encodeURIComponent(bai)}` : ""}`);
+  let view, lessons;
   try {
-    view = await getPracticeView(getDb(), user.id, code);
+    [view, lessons] = await Promise.all([getPracticeView(getDb(), user.id, code), bai === undefined ? [] : listSkillLessons(getDb(), user.id)]);
   } catch (e) {
     if (e instanceof ApiError && e.status === 404) notFound();
     if (e instanceof ApiError && e.code === "EXAM_IN_PROGRESS") redirect(`/student/hsg/${encodeURIComponent(code)}`);
     throw e;
+  }
+  if (bai !== undefined) {
+    const lesson = lessons.find((l) => l.setCode === view.set.code && String(l.position) === bai);
+    const group = view.groups.find((g) => g.id === lesson?.groupId);
+    if (!lesson || !group) notFound();
+    const next = nextLesson(lessons, lesson);
+    return (
+      <div className="mx-auto flex max-w-4xl flex-col gap-5 px-4 py-6 sm:px-6">
+        <Link href={`/student/hsg?grade=${lesson.grade}&type=${lesson.category}`} className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline" data-testid="back-to-skill">
+          <ArrowLeft className="h-4 w-4" aria-hidden /> {EXAM_CATEGORIES[lesson.category]}
+        </Link>
+        <header>
+          <p className="text-sm font-bold text-aurora-blue">{EXAM_CATEGORIES[lesson.category]} • Lớp {lesson.grade}</p>
+          <h1 className="font-headline text-2xl font-extrabold">{lesson.kind}</h1>
+          <p className="mt-1 text-sm text-ink-muted" data-testid="lesson-source">Lấy từ {lesson.setName}, Bài {lesson.position}{lesson.inReview && " (bản thử nghiệm, giáo viên đang rà soát)"}. Phần đã làm chỉ giữ khi em còn mở thẻ trình duyệt này. Phần nghe dùng giọng máy của thiết bị.</p>
+        </header>
+        <PracticeSession key={lesson.groupId} view={{ ...view, groups: [group] }} userId={user.id} />
+        {next && (
+          <Link href={lessonHref(next)} className="btn-ghost self-start" data-testid="next-lesson">
+            Bài tiếp theo: {next.kind} – {next.setName}, Bài {next.position} <ArrowRight className="h-4 w-4 shrink-0" aria-hidden />
+          </Link>
+        )}
+      </div>
+    );
   }
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-5 px-4 py-6 sm:px-6">
