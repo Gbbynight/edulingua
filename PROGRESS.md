@@ -12,8 +12,8 @@ Cập nhật: **29/12/2026** • Phiên bản: **0.13.1** • Giai đoạn hiệ
 
 ## v0.13.1 – Bộ đề HSG lớp 6 (29/12/2026, nhánh `feature/v0.13.1-content`)
 - **Đã làm:** chế độ "Luyện từng câu" (đáp án, giải thích, dịch, phát âm từng câu; giải thích toàn bài); Bộ đề 1 (115 câu) và Bộ đề 2 (86 câu). Không có migration.
-- **Bộ đề 1–5 đã phát hành trên production (29/12/2026).** Bộ đề 3–5 đã rà soát 3 lượt và phát hành cùng ngày.
-- **Chưa làm:** Bộ đề 6–31.
+- **Bộ đề 1–8 đã phát hành trên production (29/12/2026).** Bộ đề 3–5 rà soát 3 lượt, Bộ đề 6–8 (267 câu) rà soát 2 lượt; Vitest 596 đạt.
+- **Chưa làm:** Bộ đề 9–31.
 - **Hạn chế:** phát âm là giọng máy của thiết bị, chưa phải người bản xứ; phần đã luyện chỉ giữ trong thẻ trình duyệt đang mở; đề gốc không có đáp án nên mọi đáp án do nhóm biên soạn làm.
 - **Quy trình:** soạn ở `content/hsg6/src/bdNN.py` (khuôn `dsl.py`) → sinh JSON → `tests/unit/hsg6-content.test.ts` kiểm tra khuôn, câu trùng → rà soát độc lập → giáo viên duyệt → nhập Bản nháp → phát hành.
 
