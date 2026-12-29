@@ -1112,8 +1112,10 @@
       "How much is this melon?",
       "What is the price of this melon?",
       "What is the cost of this melon?",
+      "What is this melon's price?",
       "What's the price of this melon?",
-      "What's the cost of this melon?"
+      "What's the cost of this melon?",
+      "What's this melon's price?"
      ],
      "explanationVi": "How much does X cost? = How much is X?",
      "whyCorrect": "Bỏ does … cost, dùng is.",
@@ -1130,7 +1132,8 @@
       "This tower is the tallest in the city.",
       "This tower is the tallest of all the buildings in the city.",
       "The tallest building in the city is this tower.",
-      "This tower is the tallest one in the city."
+      "This tower is the tallest one in the city.",
+      "This tower is the tallest of all buildings in the city."
      ],
      "explanationVi": "No … taller than X = X is the tallest …",
      "whyCorrect": "Đưa this tower lên làm chủ ngữ.",
@@ -1143,7 +1146,8 @@
      "type": "TEXT",
      "prompt": "Viết lại câu, dùng từ DON'T:\nWhat about going skating this Sunday?",
      "accepted": [
-      "Why don't we go skating this Sunday?"
+      "Why don't we go skating this Sunday?",
+      "This Sunday, why don't we go skating?"
      ],
      "explanationVi": "What about + V-ing? = Why don't we + V?",
      "whyCorrect": "going → go.",
@@ -1222,6 +1226,9 @@
       "They are on the plane to Hue now.",
       "They are taking the plane to Hue now.",
       "Now, they are going to Hue by plane.",
+      "They are flying to Hue by plane now.",
+      "Now they are traveling to Hue by plane.",
+      "Now they are travelling to Hue by plane.",
       "They're going to Hue by plane now.",
       "They're traveling to Hue by plane now.",
       "They're travelling to Hue by plane now.",
@@ -1240,7 +1247,10 @@
       "They're now travelling to Hue by plane.",
       "They're on the plane to Hue now.",
       "They're taking the plane to Hue now.",
-      "Now, they're going to Hue by plane."
+      "Now, they're going to Hue by plane.",
+      "They're flying to Hue by plane now.",
+      "Now they're traveling to Hue by plane.",
+      "Now they're travelling to Hue by plane."
      ],
      "explanationVi": "fly to = go/travel to … by plane.",
      "whyCorrect": "are flying → are going … by plane.",
@@ -1269,7 +1279,8 @@
      "type": "TEXT",
      "prompt": "Viết lại câu, dùng từ IS:\nMy uncle has a big nose.",
      "accepted": [
-      "My uncle's nose is big."
+      "My uncle's nose is big.",
+      "The nose of my uncle is big."
      ],
      "explanationVi": "S + has + a + adj + N = S's + N + is + adj.",
      "whyCorrect": "Dùng sở hữu cách: My uncle's nose.",
@@ -1813,7 +1824,8 @@
      "accepted": [
       "How long are they going to stay in Hue?",
       "How many days are they going to stay in Hue?",
-      "For how long are they going to stay in Hue?"
+      "For how long are they going to stay in Hue?",
+      "How long are they going to stay in Hue for?"
      ],
      "explanationVi": "How long: hỏi khoảng thời gian.",
      "whyCorrect": "for five days là khoảng thời gian → How long.",
@@ -1829,7 +1841,8 @@
       "How many classes does your brother have in the afternoon?",
       "How many classes does he have in the afternoon?",
       "How many classes has your brother got in the afternoon?",
-      "How many classes has he got in the afternoon?"
+      "How many classes has he got in the afternoon?",
+      "How many classes does my brother have in the afternoon?"
      ],
      "explanationVi": "How many + danh từ số nhiều.",
      "whyCorrect": "four là số lượng → How many classes; has → does … have.",
@@ -1900,6 +1913,9 @@
       "Which is the most expensive?",
       "What dress is the most expensive?",
       "Which dress is most expensive?",
+      "Which one is most expensive?",
+      "Which is most expensive?",
+      "Which is the most expensive one?",
       "What is the most expensive dress?",
       "What's the most expensive dress?"
      ],
@@ -1964,6 +1980,8 @@
       "How high is the tree?",
       "How high is it?",
       "What is its height?",
+      "How many meters tall is the tree?",
+      "How many metres tall is the tree?",
       "What's the height of the tree?",
       "What's its height?"
      ],
