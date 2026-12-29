@@ -16,6 +16,11 @@ Mỗi file JSON chứa **1 bộ đề**. Ví dụ đầy đủ: [`docs/samples/h
 - **Luôn vào ở trạng thái Bản nháp:** học sinh không thấy. Giáo viên trình chiếu để rà soát, quản trị bấm "Phát hành".
 - **Đáp án an toàn:** đáp án và giải thích chỉ gửi xuống máy học sinh **sau khi nộp bài**. Khi trình chiếu, đáp án của từng câu chỉ tải về khi giáo viên bấm "Hiện".
 
+## Nguyên tắc đáp án
+- **Trắc nghiệm:** chỉ một đáp án đúng nhất. Thử lần lượt từng phương án vào câu; phương án nào vẫn hiểu được thì thay phương án hoặc thêm ngữ cảnh.
+- **Tự luận ngắn:** chấp nhận đầy đủ các cách trả lời đúng ngữ pháp và tương đương về nghĩa (viết tắt, chính tả Anh/Mỹ, đại từ thay tên, trật tự khác vẫn đúng). Không nhận câu làm mất thông tin của đề, hoặc sai khi đặt vào chỗ trống.
+- **Điền một từ:** nếu còn từ khác cũng đúng thì thêm ngữ cảnh để chỉ còn một đáp án, không chỉ liệt kê thêm.
+
 ## Cấu trúc
 | Trường | Bắt buộc | Ghi chú |
 |---|---|---|
@@ -32,7 +37,7 @@ Mỗi file JSON chứa **1 bộ đề**. Ví dụ đầy đủ: [`docs/samples/h
   - bắt buộc: `explanationVi`, `whyCorrect`;
   - có thể có: `grammar[]` (chuỗi), `vocabulary[]` (`{ term, meaningVi, note? }`).
 - **MCQ:** cần `options[]` (2–6 phương án), `correctIndex` (đếm từ 0) và `wrongOptions[]` gồm một mục `{ index, why }` cho **mỗi** phương án sai.
-- **TEXT:** cần `accepted[]`, danh sách các đáp án được chấp nhận.
+- **TEXT:** cần `accepted[]` (1–200), danh sách **mọi** cách trả lời đúng ngữ pháp và tương đương về nghĩa; đáp án mẫu đặt đầu tiên.
 - **ESSAY:** cần `rubric`, gợi ý chấm cho giáo viên.
 - Quy ước `**chữ**` để gạch chân (bài phát âm), như các đề đang có.
 

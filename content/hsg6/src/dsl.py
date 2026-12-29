@@ -19,19 +19,36 @@ def _fill(prompt, ans):
 
 PAIRS = [("do not", "don't"), ("does not", "doesn't"), ("is not", "isn't"), ("are not", "aren't"), ("i am", "i'm"), ("it is", "it's"), ("he is", "he's"),
          ("she is", "she's"), ("they are", "they're"), ("we are", "we're"), ("you are", "you're"), ("what is", "what's"), ("where is", "where's"),
-         ("who is", "who's"), ("how is", "how's"), ("that is", "that's"), ("there is", "there's"), ("can not", "can't"), ("cannot", "can't")]
+         ("who is", "who's"), ("how is", "how's"), ("that is", "that's"), ("there is", "there's"), ("can not", "can't"), ("cannot", "can't"),
+         ("they will", "they'll"), ("we will", "we'll"), ("he will", "he'll"), ("she will", "she'll"), ("i will", "i'll")]
+
+SPELL = [("color", "colour"), ("favorite", "favourite"), ("neighbor", "neighbour"), ("Mr.", "Mr"), ("Mrs.", "Mrs")]
 
 def variants(acc):
-    out = []
-    for a in acc:
-        if a not in out: out.append(a)
-    for a in list(out):
-        for full, short in PAIRS:
+    """Thêm dạng viết tắt/đầy đủ và chính tả Anh–Mỹ; bản gốc đứng trước. Không viết tắt ở cuối câu (Yes, she is)."""
+    out, low = [], set()
+    def add(a):
+        if a.lower() not in low: low.add(a.lower()); out.append(a)
+    for a in acc: add(a)
+    k = 0
+    while k < len(out):
+        a = out[k]; k += 1
+        for full, short in PAIRS + SPELL:
             for x, y in ((full, short), (short, full)):
-                b = re.sub(rf"(?<![\w']){re.escape(x)}(?![\w'])", lambda k: y[0].upper() + y[1:] if k.group()[0].isupper() else y, a, flags=re.I)
-                if b.lower() != a.lower() and b.lower() not in [o.lower() for o in out]: out.append(b)
-    assert len(acc) <= 10, acc
-    return out[:10]
+                add(re.sub(rf"(?<![\w'.]){re.escape(x)}(?![\w'.])(?=\s|$)" if (full, short) in SPELL else rf"(?<![\w']){re.escape(x)}(?![\w'])(?=\s+\S)",
+                           lambda g: y[0].upper() + y[1:] if g.group()[0].isupper() else y, a, flags=re.I))
+    assert len(out) <= 200, (len(out), acc[0])
+    return out
+
+def chunks(sent, fixed, core):
+    """Bài sửa lỗi: nhận phần đã sửa, hoặc phần đã sửa kèm các từ liền kề, hoặc cả câu."""
+    clean = lambda ws: " ".join(ws).strip(" ,.?!")
+    fw, sw, cw = fixed.split(), sent.split(), core.split()
+    diff = next(i for i, w in enumerate(fw) if i >= len(sw) or sw[i] != w)
+    spots = [i for i in range(len(fw)) if clean(fw[i:i + len(cw)]).lower() == core.lower()]
+    p = min(spots, key=lambda i: 0 if i <= diff < i + len(cw) else 1 + abs(i - diff))
+    out = [core] + [clean(fw[a:b]) for a in range(p, -1, -1) for b in range(p + len(cw), len(fw) + 1)]
+    return out + [fixed]
 
 def ph(section, *words, ans):
     """Phát âm: mỗi từ 'c**a**p|kæp|æ|nghĩa'."""
@@ -69,10 +86,18 @@ def rewrite(orig, start, acc, rule, why, vi, full, voc=None):
     """Viết tiếp câu thứ hai, giữ nguyên nghĩa."""
     return t("Viết lại câu", f"{orig}\n→ {start} ___", acc, rule, why, vi, voc, full, skill="Writing")
 
-def fix(sent, wrong, acc, rule, why, vi, fixed, voc=None):
+def corrections(sent, fixed, acc, more=()):
+    """acc: các cách sửa thay được vào đúng chỗ acc[0] trong câu fixed; more: [(phần sửa, cả câu)] cho cách sửa khác."""
+    acc = [acc] if isinstance(acc, str) else acc
+    out = []
+    for core, full in [(a, re.sub(rf"(?<!\w){re.escape(acc[0])}(?!\w)", lambda _: a, fixed, count=1)) for a in acc] + list(more):
+        out += chunks(sent, full, core)
+    out += [x.replace(",", "") for x in out if "," in x]  # thiếu dấu phẩy sau trạng ngữ vẫn chấp nhận
+    return [*acc, *dict.fromkeys(out)]
+
+def fix(sent, wrong, acc, rule, why, vi, fixed, voc=None, more=()):
     """Tìm lỗi sai trong một câu riêng lẻ."""
-    acc = ([acc] if isinstance(acc, str) else acc) + [fixed]  # chấp nhận cả khi chép lại nguyên câu đã sửa
-    return t("Tìm lỗi sai", f"Câu sau có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.\n{sent}", acc, rule, why, vi, voc, fixed)
+    return t("Tìm lỗi sai", f"Câu sau có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.\n{sent}", corrections(sent, fixed, acc, more), rule, why, vi, voc, fixed)
 
 def order(words, acc, rule, why, vi):
     """Sắp xếp từ thành câu."""

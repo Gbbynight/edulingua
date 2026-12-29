@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CheckCircle2, Eye, RotateCcw, XCircle } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
-import { acceptedLabels, answerLabel, correctLabel } from "@/lib/exam-labels";
+import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 import { GroupSummary } from "@/components/exam/GroupSummary";
@@ -173,7 +173,7 @@ function PracticeQuestion({ code, q, n, done, draft, onDraft, onDone }: { code: 
             {fb.correct ? <CheckCircle2 className="h-6 w-6" aria-hidden /> : <XCircle className="h-6 w-6" aria-hidden />}
             {fb.correct ? "Đúng rồi!" : done?.given === null ? "Em đã xem đáp án" : "Chưa đúng"}
           </p>
-          <p>Đáp án đúng: <strong className="text-success"><MarkedText text={fb.answer.accepted ? acceptedLabels(fb.answer.accepted).slice(0, 3).join(" / ") : correctLabel(q.options, fb.answer)} /></strong></p>
+          <p>Đáp án đúng: <strong className="text-success"><MarkedText text={correctLabel(q.options, fb.answer)} /></strong></p>
           <p className="rounded-xl bg-slate-50 px-4 py-3">💡 <StructureText text={fb.explanationVi} /></p>
           <ExplanationDetailView detail={fb.detail} options={q.options} />
         </div>

@@ -20,7 +20,7 @@ export const importQuestionSchema = z
     prompt: text(2000),
     options: z.array(text(300)).min(2).max(6).optional(),
     correctIndex: z.number().int().min(0).optional(),
-    accepted: z.array(text(200)).min(1).max(10).optional(),
+    accepted: z.array(text(200)).min(1).max(200).optional(),
     points: z.number().int().min(1).max(20).default(1),
     curriculumRef: z.string().trim().regex(/^G[6-9]-U\d{1,2}$/).optional(),
     rubric: z.string().trim().max(2000).optional(),

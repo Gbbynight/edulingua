@@ -1176,7 +1176,7 @@
       "something",
       "nothing",
       "anything",
-      "one thing"
+      "everything"
      ],
      "correctIndex": 2,
      "explanationVi": "anything dùng trong câu phủ định; nothing đã mang nghĩa phủ định.",
@@ -1192,7 +1192,7 @@
       },
       {
        "index": 3,
-       "why": "Không diễn đạt nghĩa “không có gì”."
+       "why": "everything (mọi thứ) không diễn đạt nghĩa “không có gì”."
       }
      ],
      "vocabulary": [
@@ -1728,7 +1728,7 @@
       "many",
       "much",
       "a few",
-      "a"
+      "a lot"
      ],
      "correctIndex": 1,
      "explanationVi": "much + danh từ không đếm được, hay dùng trong câu phủ định và câu hỏi.",
@@ -1744,7 +1744,7 @@
       },
       {
        "index": 3,
-       "why": "Nói chung về lượng cà phê thì không dùng a."
+       "why": "a lot phải có of: a lot of coffee."
       }
      ],
      "vocabulary": [
@@ -1809,7 +1809,7 @@
       "can",
       "bar",
       "loaf",
-      "bowl"
+      "pair"
      ],
      "correctIndex": 1,
      "explanationVi": "Từ chỉ đơn vị: a bar of soap, a can of peas, a loaf of bread, a tube of toothpaste.",
@@ -1825,7 +1825,7 @@
       },
       {
        "index": 3,
-       "why": "bowl là cái bát."
+       "why": "pair là đôi, dùng cho giày, tất."
       }
      ],
      "vocabulary": [
@@ -2028,7 +2028,7 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Mr. Quang ___ an engineer. (be)",
+     "prompt": "Mr. Quang ___ an engineer now. (be)",
      "accepted": [
       "is"
      ],
@@ -2041,19 +2041,19 @@
        "note": "/ˌendʒɪˈnɪə(r)/"
       }
      ],
-     "translationVi": "Ông Quang là kỹ sư.",
-     "speakEn": "Mr. Quang is an engineer."
+     "translationVi": "Bây giờ ông Quang là kỹ sư.",
+     "speakEn": "Mr. Quang is an engineer now."
     },
     {
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "He ___ for a big company in the city. (work)",
+     "prompt": "He ___ for a big company in the city. He goes there every day from Monday to Friday. (work)",
      "accepted": [
       "works"
      ],
      "explanationVi": "Hiện tại đơn, khẳng định: he/she/it + V-s/es.",
-     "whyCorrect": "Diễn tả công việc thường ngày, chủ ngữ He → works.",
+     "whyCorrect": "every day chỉ thói quen, chủ ngữ He → works.",
      "vocabulary": [
       {
        "term": "company",
@@ -2061,8 +2061,8 @@
        "note": "/ˈkʌmpəni/"
       }
      ],
-     "translationVi": "Ông ấy làm việc cho một công ty lớn trong thành phố.",
-     "speakEn": "He works for a big company in the city."
+     "translationVi": "Ông ấy làm việc cho một công ty lớn trong thành phố. Ông đến đó mỗi ngày từ thứ Hai đến thứ Sáu.",
+     "speakEn": "He works for a big company in the city. He goes there every day from Monday to Friday."
     },
     {
      "section": "Chia động từ",
@@ -2074,7 +2074,11 @@
       "are going to visit",
       "will visit",
       "is visiting",
-      "are visiting"
+      "are visiting",
+      "will be visiting",
+      "'s going to visit",
+      "'s visiting",
+      "'ll visit"
      ],
      "explanationVi": "be going to + V: dự định trong tương lai, dấu hiệu next month.",
      "whyCorrect": "next month chỉ tương lai → is going to visit (family có thể dùng is hoặc are).",
@@ -2138,7 +2142,7 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "There ___ some orange juice on the table. (be)",
+     "prompt": "There ___ some orange juice on the table now. Would you like some? (be)",
      "accepted": [
       "is"
      ],
@@ -2151,8 +2155,8 @@
        "note": "/ˈɒrɪndʒ dʒuːs/"
       }
      ],
-     "translationVi": "Có một ít nước cam trên bàn.",
-     "speakEn": "There is some orange juice on the table."
+     "translationVi": "Bây giờ trên bàn có một ít nước cam. Bạn có muốn uống không?",
+     "speakEn": "There is some orange juice on the table now. Would you like some?"
     },
     {
      "section": "Chia động từ",
@@ -2492,21 +2496,21 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Many people live ___ Ha Noi. It is a big city.",
+     "prompt": "Sa Pa is a small town ___ the north of Viet Nam.",
      "accepted": [
       "in"
      ],
-     "explanationVi": "in + làng, thành phố, đất nước.",
-     "whyCorrect": "Trước tên thành phố dùng in.",
+     "explanationVi": "in + làng, thành phố, đất nước, vùng miền.",
+     "whyCorrect": "Trước the north of Viet Nam (miền Bắc Việt Nam) dùng in.",
      "vocabulary": [
       {
-       "term": "city",
-       "meaningVi": "thành phố",
-       "note": "/ˈsɪti/"
+       "term": "the north",
+       "meaningVi": "miền Bắc",
+       "note": "/ðə nɔːθ/"
       }
      ],
-     "translationVi": "Nhiều người sống ở Hà Nội. Đó là một thành phố lớn.",
-     "speakEn": "Many people live in Ha Noi. It is a big city."
+     "translationVi": "Sa Pa là một thị trấn nhỏ ở miền Bắc Việt Nam.",
+     "speakEn": "Sa Pa is a small town in the north of Viet Nam."
     },
     {
      "section": "Giới từ",
@@ -2622,12 +2626,12 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "The meeting starts ___ half past eight.",
+     "prompt": "“What time does the meeting start?” – “___ half past eight exactly.”",
      "accepted": [
-      "at"
+      "At"
      ],
      "explanationVi": "at + giờ cụ thể.",
-     "whyCorrect": "Trước giờ đồng hồ dùng at.",
+     "whyCorrect": "exactly cho biết đúng giờ đó nên dùng at.",
      "vocabulary": [
       {
        "term": "meeting",
@@ -2635,14 +2639,14 @@
        "note": "/ˈmiːtɪŋ/"
       }
      ],
-     "translationVi": "Cuộc họp bắt đầu lúc tám rưỡi.",
-     "speakEn": "The meeting starts at half past eight."
+     "translationVi": "“Cuộc họp bắt đầu lúc mấy giờ?” – “Đúng tám rưỡi.”",
+     "speakEn": "What time does the meeting start? At half past eight exactly."
     },
     {
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "There is a beautiful picture ___ the wall.",
+     "prompt": "A beautiful picture is hanging ___ the wall above my bed.",
      "accepted": [
       "on"
      ],
@@ -2653,10 +2657,15 @@
        "term": "wall",
        "meaningVi": "bức tường",
        "note": "/wɔːl/"
+      },
+      {
+       "term": "hang",
+       "meaningVi": "treo",
+       "note": "/hæŋ/"
       }
      ],
-     "translationVi": "Có một bức tranh đẹp trên tường.",
-     "speakEn": "There is a beautiful picture on the wall."
+     "translationVi": "Một bức tranh đẹp đang treo trên tường, phía trên giường của tôi.",
+     "speakEn": "A beautiful picture is hanging on the wall above my bed."
     }
    ]
   },
@@ -2673,7 +2682,11 @@
      "prompt": "Đặt câu hỏi cho phần gạch chân: Lan goes to school **by bike**.",
      "accepted": [
       "How does Lan go to school?",
-      "How does she go to school?"
+      "How does she go to school?",
+      "How does Lan get to school?",
+      "How does she get to school?",
+      "How does Lan travel to school?",
+      "How does she travel to school?"
      ],
      "explanationVi": "How: hỏi phương tiện.",
      "whyCorrect": "Phần gạch chân là phương tiện; chủ ngữ số ít nên dùng does + go nguyên mẫu.",
@@ -2687,7 +2700,11 @@
      "prompt": "Đặt câu hỏi cho phần gạch chân: They are in grade **7**.",
      "accepted": [
       "Which grade are they in?",
-      "What grade are they in?"
+      "What grade are they in?",
+      "Which class are they in?",
+      "What class are they in?",
+      "In which grade are they?",
+      "In what grade are they?"
      ],
      "explanationVi": "Which/What grade: hỏi khối lớp.",
      "whyCorrect": "Câu có to be are nên đảo are lên trước they, giữ in ở cuối câu.",
@@ -2701,7 +2718,8 @@
      "prompt": "Đặt câu hỏi cho phần gạch chân: There are **five** people in my family.",
      "accepted": [
       "How many people are there in your family?",
-      "How many people are in your family?"
+      "How many people are in your family?",
+      "How many people does your family have?"
      ],
      "explanationVi": "How many + danh từ số nhiều: hỏi số lượng.",
      "whyCorrect": "five là số lượng; đổi my thành your trong câu hỏi.",
@@ -2717,8 +2735,14 @@
       "What color is his hair?",
       "What colour is his hair?",
       "What is the color of his hair?",
-      "What is the colour of his hair?",
+      "What color hair does he have?",
+      "What hair color does he have?",
+      "What is his hair color?",
       "What's the color of his hair?",
+      "What is the colour of his hair?",
+      "What colour hair does he have?",
+      "What hair colour does he have?",
+      "What's his hair color?",
       "What's the colour of his hair?"
      ],
      "explanationVi": "What color/colour: hỏi màu sắc.",
@@ -2737,11 +2761,29 @@
       "What is the weather like in summer?",
       "How is the weather in summer?",
       "What is it like in the summer?",
+      "What is the summer weather like?",
+      "What is it like in summer?",
+      "What is the weather in the summer like?",
+      "What is the weather in summer like?",
+      "In the summer, what is the weather like?",
+      "In the summer what is the weather like?",
+      "In summer, what is the weather like?",
+      "In summer what is the weather like?",
+      "How is the summer weather?",
       "What's the weather like in the summer?",
       "How's the weather in the summer?",
       "What's the weather like in summer?",
       "How's the weather in summer?",
-      "What's it like in the summer?"
+      "What's it like in the summer?",
+      "What's the summer weather like?",
+      "What's it like in summer?",
+      "What's the weather in the summer like?",
+      "What's the weather in summer like?",
+      "In the summer, what's the weather like?",
+      "In the summer what's the weather like?",
+      "In summer, what's the weather like?",
+      "In summer what's the weather like?",
+      "How's the summer weather?"
      ],
      "explanationVi": "What … like? / How…?: hỏi thời tiết.",
      "whyCorrect": "hot and sunny tả thời tiết nên hỏi What's the weather like…?",
@@ -2755,7 +2797,9 @@
      "prompt": "Đặt câu hỏi cho phần gạch chân: The children are going **to the park**.",
      "accepted": [
       "Where are the children going?",
-      "Where are they going?"
+      "Where are they going?",
+      "Where are the children going to?",
+      "Where are they going to?"
      ],
      "explanationVi": "Where: hỏi nơi chốn.",
      "whyCorrect": "Câu ở hiện tại tiếp diễn: Where + are + S + V-ing?",
@@ -2770,7 +2814,13 @@
      "accepted": [
       "How does Mr. Nam feel?",
       "How does Mr Nam feel?",
-      "How does he feel?"
+      "How does he feel?",
+      "How is Mr. Nam feeling?",
+      "How is he feeling?",
+      "How's Mr. Nam feeling?",
+      "How is Mr Nam feeling?",
+      "How's he feeling?",
+      "How's Mr Nam feeling?"
      ],
      "explanationVi": "How … feel?: hỏi cảm giác.",
      "whyCorrect": "feels chia ngôi thứ ba nên mượn does và đưa feel về nguyên mẫu.",
@@ -2785,7 +2835,9 @@
      "accepted": [
       "What are these?",
       "What are they?",
-      "What are those?"
+      "What are those?",
+      "What vegetables are these?",
+      "What kind of vegetables are these?"
      ],
      "explanationVi": "What: hỏi đồ vật.",
      "whyCorrect": "These are… → What are these?",
@@ -2801,6 +2853,7 @@
       "How much is a bowl of noodles?",
       "How much does a bowl of noodles cost?",
       "What is the price of a bowl of noodles?",
+      "What does a bowl of noodles cost?",
       "What's the price of a bowl of noodles?"
      ],
      "explanationVi": "How much: hỏi giá tiền.",
@@ -2817,7 +2870,9 @@
       "What language does Kenji speak?",
       "Which language does Kenji speak?",
       "What language does he speak?",
-      "Which language does he speak?"
+      "Which language does he speak?",
+      "What does Kenji speak?",
+      "What does he speak?"
      ],
      "explanationVi": "What/Which language: hỏi ngôn ngữ.",
      "whyCorrect": "Japanese là ngôn ngữ; Kenji số ít nên dùng does + speak.",
@@ -2875,7 +2930,10 @@
      "type": "TEXT",
      "prompt": "My father drives to work.\n→ My father goes ___",
      "accepted": [
-      "to work by car"
+      "to work by car",
+      "to work in his car",
+      "by car to work",
+      "to his work by car"
      ],
      "explanationVi": "drive to = go to … by car.",
      "whyCorrect": "drive nghĩa là lái ô tô → goes to work by car.",
@@ -2890,7 +2948,14 @@
      "accepted": [
       "her favorite sport",
       "her favourite sport",
-      "the sport she likes best"
+      "the sport she likes best",
+      "the sport that she likes best",
+      "the sport she likes most",
+      "the sport that she likes most",
+      "the sport she likes the best",
+      "the sport that she likes the best",
+      "the sport she likes the most",
+      "the sport that she likes the most"
      ],
      "explanationVi": "like best = favorite/favourite (yêu thích nhất).",
      "whyCorrect": "Đổi she thành tính từ sở hữu her, thêm favorite sport.",
@@ -2934,7 +2999,12 @@
      "type": "TEXT",
      "prompt": "What is your mother's job?\n→ What does ___",
      "accepted": [
-      "your mother do"
+      "your mother do",
+      "she do",
+      "your mother do for a living",
+      "she do for a living",
+      "your mother work as",
+      "she work as"
      ],
      "explanationVi": "What is one's job? = What does S do?: hỏi nghề nghiệp.",
      "whyCorrect": "Đã có does nên động từ do ở nguyên mẫu.",
@@ -2968,7 +3038,8 @@
      "prompt": "The cinema is on the left of the hotel.\n→ The hotel is ___",
      "accepted": [
       "on the right of the cinema",
-      "to the right of the cinema"
+      "to the right of the cinema",
+      "on the right side of the cinema"
      ],
      "explanationVi": "A on the left of B = B on the right of A.",
      "whyCorrect": "Đổi vị trí hai địa điểm thì left thành right.",
@@ -2979,11 +3050,10 @@
      "section": "Viết lại câu",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Their house isn't near the bus stop.\n→ Their house is ___",
+     "prompt": "Their house isn't near the bus stop. (dùng từ far)\n→ Their house is ___",
      "accepted": [
       "far from the bus stop",
-      "far away from the bus stop",
-      "a long way from the bus stop"
+      "far away from the bus stop"
      ],
      "explanationVi": "not near = far from (xa).",
      "whyCorrect": "Câu mới ở thể khẳng định nên dùng từ trái nghĩa far from.",
@@ -3012,6 +3082,29 @@
      "prompt": "Câu (1) có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.\n(1) Miss Hoa live in a small flat with her parents.",
      "accepted": [
       "lives",
+      "lives in",
+      "lives in a",
+      "lives in a small",
+      "lives in a small flat",
+      "lives in a small flat with",
+      "lives in a small flat with her",
+      "lives in a small flat with her parents",
+      "Hoa lives",
+      "Hoa lives in",
+      "Hoa lives in a",
+      "Hoa lives in a small",
+      "Hoa lives in a small flat",
+      "Hoa lives in a small flat with",
+      "Hoa lives in a small flat with her",
+      "Hoa lives in a small flat with her parents",
+      "Miss Hoa lives",
+      "Miss Hoa lives in",
+      "Miss Hoa lives in a",
+      "Miss Hoa lives in a small",
+      "Miss Hoa lives in a small flat",
+      "Miss Hoa lives in a small flat with",
+      "Miss Hoa lives in a small flat with her",
+      "Miss Hoa lives in a small flat with her parents",
       "Miss Hoa lives in a small flat with her parents."
      ],
      "explanationVi": "Hiện tại đơn: chủ ngữ số ít + V-s/es.",
@@ -3026,7 +3119,37 @@
      "prompt": "Câu (2) có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.\n(2) Her flat is in the third floor of a tall building.",
      "accepted": [
       "on",
+      "on the",
+      "on the third",
       "on the third floor",
+      "on the third floor of",
+      "on the third floor of a",
+      "on the third floor of a tall",
+      "on the third floor of a tall building",
+      "is on",
+      "is on the",
+      "is on the third",
+      "is on the third floor",
+      "is on the third floor of",
+      "is on the third floor of a",
+      "is on the third floor of a tall",
+      "is on the third floor of a tall building",
+      "flat is on",
+      "flat is on the",
+      "flat is on the third",
+      "flat is on the third floor",
+      "flat is on the third floor of",
+      "flat is on the third floor of a",
+      "flat is on the third floor of a tall",
+      "flat is on the third floor of a tall building",
+      "Her flat is on",
+      "Her flat is on the",
+      "Her flat is on the third",
+      "Her flat is on the third floor",
+      "Her flat is on the third floor of",
+      "Her flat is on the third floor of a",
+      "Her flat is on the third floor of a tall",
+      "Her flat is on the third floor of a tall building",
       "Her flat is on the third floor of a tall building."
      ],
      "explanationVi": "on + the + số thứ tự + floor: ở tầng mấy.",
@@ -3043,7 +3166,32 @@
       "an",
       "an English",
       "an English teacher",
+      "an English teacher at",
+      "an English teacher at a",
+      "an English teacher at a secondary",
+      "an English teacher at a secondary school",
+      "is an",
+      "is an English",
+      "is an English teacher",
+      "is an English teacher at",
+      "is an English teacher at a",
+      "is an English teacher at a secondary",
+      "is an English teacher at a secondary school",
+      "She is an",
+      "She is an English",
+      "She is an English teacher",
+      "She is an English teacher at",
+      "She is an English teacher at a",
+      "She is an English teacher at a secondary",
+      "She is an English teacher at a secondary school",
       "She is an English teacher at a secondary school.",
+      "She's an",
+      "She's an English",
+      "She's an English teacher",
+      "She's an English teacher at",
+      "She's an English teacher at a",
+      "She's an English teacher at a secondary",
+      "She's an English teacher at a secondary school",
       "She's an English teacher at a secondary school."
      ],
      "explanationVi": "an + từ bắt đầu bằng nguyên âm.",
@@ -3059,6 +3207,44 @@
      "accepted": [
       "has",
       "has breakfast",
+      "has breakfast with",
+      "has breakfast with her",
+      "has breakfast with her family",
+      "and has",
+      "and has breakfast",
+      "and has breakfast with",
+      "and has breakfast with her",
+      "and has breakfast with her family",
+      "o'clock and has",
+      "o'clock and has breakfast",
+      "o'clock and has breakfast with",
+      "o'clock and has breakfast with her",
+      "o'clock and has breakfast with her family",
+      "six o'clock and has",
+      "six o'clock and has breakfast",
+      "six o'clock and has breakfast with",
+      "six o'clock and has breakfast with her",
+      "six o'clock and has breakfast with her family",
+      "at six o'clock and has",
+      "at six o'clock and has breakfast",
+      "at six o'clock and has breakfast with",
+      "at six o'clock and has breakfast with her",
+      "at six o'clock and has breakfast with her family",
+      "up at six o'clock and has",
+      "up at six o'clock and has breakfast",
+      "up at six o'clock and has breakfast with",
+      "up at six o'clock and has breakfast with her",
+      "up at six o'clock and has breakfast with her family",
+      "gets up at six o'clock and has",
+      "gets up at six o'clock and has breakfast",
+      "gets up at six o'clock and has breakfast with",
+      "gets up at six o'clock and has breakfast with her",
+      "gets up at six o'clock and has breakfast with her family",
+      "She gets up at six o'clock and has",
+      "She gets up at six o'clock and has breakfast",
+      "She gets up at six o'clock and has breakfast with",
+      "She gets up at six o'clock and has breakfast with her",
+      "She gets up at six o'clock and has breakfast with her family",
       "She gets up at six o'clock and has breakfast with her family."
      ],
      "explanationVi": "Hai động từ nối bằng and phải chia cùng thì, cùng chủ ngữ.",
@@ -3074,7 +3260,37 @@
      "accepted": [
       "by",
       "by motorbike",
-      "She goes to school by motorbike."
+      "school by",
+      "school by motorbike",
+      "to school by",
+      "to school by motorbike",
+      "goes to school by",
+      "goes to school by motorbike",
+      "She goes to school by",
+      "She goes to school by motorbike",
+      "She goes to school by motorbike.",
+      "on a",
+      "on a motorbike",
+      "school on a",
+      "school on a motorbike",
+      "to school on a",
+      "to school on a motorbike",
+      "goes to school on a",
+      "goes to school on a motorbike",
+      "She goes to school on a",
+      "She goes to school on a motorbike",
+      "She goes to school on a motorbike.",
+      "on her",
+      "on her motorbike",
+      "school on her",
+      "school on her motorbike",
+      "to school on her",
+      "to school on her motorbike",
+      "goes to school on her",
+      "goes to school on her motorbike",
+      "She goes to school on her",
+      "She goes to school on her motorbike",
+      "She goes to school on her motorbike."
      ],
      "explanationVi": "by + phương tiện.",
      "whyCorrect": "Đi bằng xe máy là by motorbike.",
@@ -3088,7 +3304,21 @@
      "prompt": "Câu (6) có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.\n(6) There are forty student in her class.",
      "accepted": [
       "students",
+      "students in",
+      "students in her",
+      "students in her class",
       "forty students",
+      "forty students in",
+      "forty students in her",
+      "forty students in her class",
+      "are forty students",
+      "are forty students in",
+      "are forty students in her",
+      "are forty students in her class",
+      "There are forty students",
+      "There are forty students in",
+      "There are forty students in her",
+      "There are forty students in her class",
       "There are forty students in her class."
      ],
      "explanationVi": "Số đếm từ hai trở lên + danh từ số nhiều.",
@@ -3104,6 +3334,10 @@
      "accepted": [
       "They",
       "They like",
+      "They like her",
+      "They like her lessons",
+      "They like her lessons very",
+      "They like her lessons very much",
       "They like her lessons very much."
      ],
      "explanationVi": "Chủ ngữ dùng đại từ I, you, he, she, it, we, they; tân ngữ dùng me, him, her, us, them.",
@@ -3118,11 +3352,43 @@
      "prompt": "Câu (8) có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.\n(8) In the afternoon, she often going to the library.",
      "accepted": [
       "goes",
-      "often goes",
-      "she often goes",
-      "often goes to the library",
+      "goes to",
+      "goes to the",
       "goes to the library",
-      "In the afternoon, she often goes to the library."
+      "often goes",
+      "often goes to",
+      "often goes to the",
+      "often goes to the library",
+      "she often goes",
+      "she often goes to",
+      "she often goes to the",
+      "she often goes to the library",
+      "afternoon, she often goes",
+      "afternoon, she often goes to",
+      "afternoon, she often goes to the",
+      "afternoon, she often goes to the library",
+      "the afternoon, she often goes",
+      "the afternoon, she often goes to",
+      "the afternoon, she often goes to the",
+      "the afternoon, she often goes to the library",
+      "In the afternoon, she often goes",
+      "In the afternoon, she often goes to",
+      "In the afternoon, she often goes to the",
+      "In the afternoon, she often goes to the library",
+      "In the afternoon, she often goes to the library.",
+      "afternoon she often goes",
+      "afternoon she often goes to",
+      "afternoon she often goes to the",
+      "afternoon she often goes to the library",
+      "the afternoon she often goes",
+      "the afternoon she often goes to",
+      "the afternoon she often goes to the",
+      "the afternoon she often goes to the library",
+      "In the afternoon she often goes",
+      "In the afternoon she often goes to",
+      "In the afternoon she often goes to the",
+      "In the afternoon she often goes to the library",
+      "In the afternoon she often goes to the library."
      ],
      "explanationVi": "Hiện tại đơn với trạng từ often: she + V-s/es; V-ing không đứng một mình làm động từ chính.",
      "whyCorrect": "often chỉ thói quen nên going → goes.",
@@ -3137,7 +3403,46 @@
      "accepted": [
       "listens to",
       "listens to music",
-      "In the evening, she listens to music or reads books."
+      "listens to music or",
+      "listens to music or reads",
+      "listens to music or reads books",
+      "she listens to",
+      "she listens to music",
+      "she listens to music or",
+      "she listens to music or reads",
+      "she listens to music or reads books",
+      "evening, she listens to",
+      "evening, she listens to music",
+      "evening, she listens to music or",
+      "evening, she listens to music or reads",
+      "evening, she listens to music or reads books",
+      "the evening, she listens to",
+      "the evening, she listens to music",
+      "the evening, she listens to music or",
+      "the evening, she listens to music or reads",
+      "the evening, she listens to music or reads books",
+      "In the evening, she listens to",
+      "In the evening, she listens to music",
+      "In the evening, she listens to music or",
+      "In the evening, she listens to music or reads",
+      "In the evening, she listens to music or reads books",
+      "In the evening, she listens to music or reads books.",
+      "evening she listens to",
+      "evening she listens to music",
+      "evening she listens to music or",
+      "evening she listens to music or reads",
+      "evening she listens to music or reads books",
+      "the evening she listens to",
+      "the evening she listens to music",
+      "the evening she listens to music or",
+      "the evening she listens to music or reads",
+      "the evening she listens to music or reads books",
+      "In the evening she listens to",
+      "In the evening she listens to music",
+      "In the evening she listens to music or",
+      "In the evening she listens to music or reads",
+      "In the evening she listens to music or reads books",
+      "In the evening she listens to music or reads books."
      ],
      "explanationVi": "listen to + danh từ.",
      "whyCorrect": "Thiếu giới từ to sau listens.",
@@ -3151,12 +3456,41 @@
      "prompt": "Câu (10) có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.\n(10) She doesn't goes to bed late on school nights.",
      "accepted": [
       "go",
-      "doesn't go",
+      "go to",
       "go to bed",
+      "go to bed late",
+      "go to bed late on",
+      "go to bed late on school",
+      "go to bed late on school nights",
+      "doesn't go",
+      "doesn't go to",
       "doesn't go to bed",
+      "doesn't go to bed late",
+      "doesn't go to bed late on",
+      "doesn't go to bed late on school",
+      "doesn't go to bed late on school nights",
+      "She doesn't go",
+      "She doesn't go to",
+      "She doesn't go to bed",
+      "She doesn't go to bed late",
+      "She doesn't go to bed late on",
+      "She doesn't go to bed late on school",
+      "She doesn't go to bed late on school nights",
       "She doesn't go to bed late on school nights.",
       "does not go",
+      "does not go to",
       "does not go to bed",
+      "does not go to bed late",
+      "does not go to bed late on",
+      "does not go to bed late on school",
+      "does not go to bed late on school nights",
+      "She does not go",
+      "She does not go to",
+      "She does not go to bed",
+      "She does not go to bed late",
+      "She does not go to bed late on",
+      "She does not go to bed late on school",
+      "She does not go to bed late on school nights",
       "She does not go to bed late on school nights."
      ],
      "explanationVi": "doesn't + động từ nguyên mẫu.",
@@ -3181,7 +3515,9 @@
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nlives / Mai / her / with / in / grandparents / Hue",
      "accepted": [
       "Mai lives with her grandparents in Hue.",
-      "Mai lives in Hue with her grandparents."
+      "Mai lives in Hue with her grandparents.",
+      "In Hue, Mai lives with her grandparents.",
+      "In Hue Mai lives with her grandparents."
      ],
      "explanationVi": "S + V + với ai + ở đâu (hai cụm có thể đổi chỗ).",
      "whyCorrect": "lives đi với with her grandparents và in Hue.",
@@ -3214,11 +3550,19 @@
       "What is the weather like in December in Da Lat?",
       "In December what is the weather like in Da Lat?",
       "In December, what is the weather like in Da Lat?",
+      "What is the weather in Da Lat in December like?",
+      "What is the weather in December like in Da Lat?",
+      "In Da Lat, what is the weather like in December?",
+      "In Da Lat what is the weather like in December?",
       "What's the weather like in Da Lat in December?",
       "What's the weather in Da Lat like in December?",
       "What's the weather like in December in Da Lat?",
       "In December what's the weather like in Da Lat?",
-      "In December, what's the weather like in Da Lat?"
+      "In December, what's the weather like in Da Lat?",
+      "What's the weather in Da Lat in December like?",
+      "What's the weather in December like in Da Lat?",
+      "In Da Lat, what's the weather like in December?",
+      "In Da Lat what's the weather like in December?"
      ],
      "explanationVi": "What is the weather like + nơi chốn + thời gian?: hỏi thời tiết.",
      "whyCorrect": "is đứng trước the weather vì là câu hỏi.",

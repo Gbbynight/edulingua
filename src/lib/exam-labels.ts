@@ -33,5 +33,9 @@ export function acceptedLabels(accepted: string[]): string[] {
 
 export function correctLabel(options: string[] | null, answer: { correctIndex?: number; accepted?: string[] }): string {
   if (answer.correctIndex !== undefined) return answerLabel(options, answer.correctIndex);
-  return acceptedLabels(answer.accepted ?? []).join(" / ");
+  const all = acceptedLabels(answer.accepted ?? []);
+  // Bài sửa lỗi nhận cả cụm chứa phần đã sửa ("lives", "lives in", cả câu) → chỉ hiện phần ngắn nhất
+  const labels = all.filter((a, i) => !all.slice(0, i).some((b) => ` ${a.toLowerCase()} `.includes(` ${b.toLowerCase()} `)));
+  const shown = labels.length > 4 ? labels.slice(0, 3) : labels;
+  return shown.join(" / ") + (shown.length < labels.length ? " (và các cách viết tương đương)" : "");
 }
