@@ -9,6 +9,7 @@
 
 **Học liệu** (`content/hsg6/`, chờ giáo viên duyệt, chưa nhập production)
 - HSG6-BD01 (Bộ đề 1, 115 câu), HSG6-BD02 (Bộ đề 2, 86 câu): biên soạn lại theo dạng bài của 31 đề do giáo viên cung cấp.
+- Bộ đề 1–2: sửa 11 điểm theo góp ý ngày 29/12 (câu nhiều đáp án, quy tắc -es và -ves, thống nhất cách chấm).
 
 **Kỹ thuật**
 - Khuôn nhập đề có thêm `translationVi`, `speakEn`, `summaryVi`, `passageVi` (không bắt buộc). Không có migration.

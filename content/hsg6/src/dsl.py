@@ -19,7 +19,7 @@ def _fill(prompt, ans):
 
 PAIRS = [("do not", "don't"), ("does not", "doesn't"), ("is not", "isn't"), ("are not", "aren't"), ("i am", "i'm"), ("it is", "it's"), ("he is", "he's"),
          ("she is", "she's"), ("they are", "they're"), ("we are", "we're"), ("you are", "you're"), ("what is", "what's"), ("where is", "where's"),
-         ("who is", "who's"), ("how is", "how's"), ("that is", "that's"), ("there is", "there's"), ("let us", "let's"), ("can not", "can't"), ("cannot", "can't")]
+         ("who is", "who's"), ("how is", "how's"), ("that is", "that's"), ("there is", "there's"), ("can not", "can't"), ("cannot", "can't")]
 
 def variants(acc):
     out = []

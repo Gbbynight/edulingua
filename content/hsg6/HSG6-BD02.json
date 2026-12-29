@@ -904,18 +904,18 @@
      "type": "MCQ",
      "prompt": "I can't play the piano, but my cousin ___.",
      "options": [
-      "does",
+      "has",
       "is",
       "can",
-      "plays"
+      "can't"
      ],
      "correctIndex": 2,
      "explanationVi": "Dùng lại trợ động từ để tránh lặp: can't → can.",
-     "whyCorrect": "Vế đầu dùng can't nên vế sau dùng can.",
+     "whyCorrect": "but nối hai ý trái ngược: tôi không biết chơi nhưng anh họ biết → can.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "does thay cho động từ ở hiện tại đơn, không thay cho can."
+       "why": "has không thay cho can play."
       },
       {
        "index": 1,
@@ -923,7 +923,7 @@
       },
       {
        "index": 3,
-       "why": "plays thiếu tân ngữ và không song song với can't."
+       "why": "but cần ý trái ngược; can't lại cùng ý với vế đầu."
       }
      ],
      "vocabulary": [
@@ -1056,7 +1056,7 @@
    "part": "LANGUAGE",
    "title": "Bài 3. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
-   "summaryVi": "Ngoài ba thì quen thuộc, bài này có hai cấu trúc cần nhớ:\n• can + V nguyên mẫu (can speak). • would like + to V (would like to drink).\nQuy tắc thêm -es: động từ tận cùng -ch, -sh, -s, -x, -o (watch → watches, go → goes).\nDấu hiệu của hiện tại tiếp diễn: Look!, Listen!, Be quiet!, now, at the moment.\nThere is/are chia theo danh từ đứng sau: There aren't any chairs.",
+   "summaryVi": "Ngoài ba thì quen thuộc, bài này có hai cấu trúc cần nhớ:\n• can + V nguyên mẫu (can speak). • would like + to V (would like to drink).\nQuy tắc thêm -es: động từ tận cùng -ch, -sh, -s, -x, -z, -o (watch → watches, buzz → buzzes, go → goes).\nDấu hiệu của hiện tại tiếp diễn: Look!, Listen!, Be quiet!, now, at the moment.\nThere is/are chia theo danh từ đứng sau: There aren't any chairs.",
    "questions": [
     {
      "section": "Chia động từ",
@@ -1190,7 +1190,7 @@
      "accepted": [
       "watches"
      ],
-     "explanationVi": "Động từ tận cùng -ch, -sh, -s, -x, -o thêm -es.",
+     "explanationVi": "Động từ tận cùng -ch, -sh, -s, -x, -z, -o thêm -es.",
      "whyCorrect": "Thói quen, chủ ngữ Tam số ít → watches.",
      "vocabulary": [
       {
@@ -1255,8 +1255,7 @@
       "does / clean",
       "does/clean",
       "does … clean",
-      "does ... clean",
-      "does your father clean"
+      "does ... clean"
      ],
      "explanationVi": "Câu hỏi hiện tại đơn: How often + does + S + V?",
      "whyCorrect": "your father số ít → does … clean.",
@@ -1302,12 +1301,12 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Tom is hiding ___ the big tree. I can only see his hat.",
+     "prompt": "Tom is standing ___ the big tree. The tree is between us, so I can only see his hat.",
      "accepted": [
       "behind"
      ],
      "explanationVi": "behind: ở phía sau.",
-     "whyCorrect": "Cái cây che gần hết Tom nên bạn ấy đứng sau cây → behind.",
+     "whyCorrect": "Cái cây ở giữa và che gần hết Tom nên bạn ấy đứng sau cây → behind.",
      "vocabulary": [
       {
        "term": "behind",
@@ -1315,13 +1314,13 @@
        "note": "/bɪˈhaɪnd/"
       },
       {
-       "term": "hide",
-       "meaningVi": "trốn",
-       "note": "/haɪd/"
+       "term": "hat",
+       "meaningVi": "cái mũ",
+       "note": "/hæt/"
       }
      ],
-     "translationVi": "Tom đang trốn sau cái cây to. Tôi chỉ nhìn thấy cái mũ của bạn ấy.",
-     "speakEn": "Tom is hiding behind the big tree. I can only see his hat."
+     "translationVi": "Tom đang đứng sau cái cây to. Cái cây ở giữa chúng tôi nên tôi chỉ nhìn thấy cái mũ của bạn ấy.",
+     "speakEn": "Tom is standing behind the big tree. The tree is between us, so I can only see his hat."
     },
     {
      "section": "Giới từ",
@@ -1490,7 +1489,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Cấu tạo từ",
    "instructions": "Dùng dạng đúng của từ trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Các dạng biến đổi trong bài:\n• beauty → beautiful (danh từ → tính từ). • business → businesswoman (chỉ người, chọn theo giới tính trong câu).\n• twelve → twelfth; cần nhớ thêm: five → fifth, nine → ninth, twenty → twentieth.\n• knife → knives; tương tự: leaf → leaves, wife → wives. • like + V-ing.",
+   "summaryVi": "Các dạng biến đổi trong bài:\n• beauty → beautiful (danh từ → tính từ). • business → businesswoman (chỉ người, chọn theo giới tính trong câu).\n• twelve → twelfth; cần nhớ thêm: five → fifth, nine → ninth, twenty → twentieth.\n• knife → knives; tương tự: leaf → leaves, wife → wives. Chỉ một số danh từ đổi như vậy; ngoại lệ: safe → safes, roof → roofs. • like + V-ing.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -1592,7 +1591,7 @@
      "accepted": [
       "knives"
      ],
-     "explanationVi": "Danh từ tận cùng -fe đổi thành -ves: knife → knives.",
+     "explanationVi": "Một số danh từ tận cùng -fe đổi thành -ves: knife → knives, wife → wives. Có ngoại lệ: safe (két sắt) → safes.",
      "whyCorrect": "Có some và are nên cần số nhiều → knives.",
      "vocabulary": [
       {
@@ -1850,7 +1849,9 @@
       "eats",
       "likes",
       "loves",
-      "enjoys"
+      "enjoys",
+      "prefers",
+      "has"
      ],
      "explanationVi": "Hiện tại đơn: she + V-s.",
      "whyCorrect": "but nối ý trái ngược: không ăn thịt nhưng ăn (thích) rau và cá.",
@@ -2019,8 +2020,6 @@
      "accepted": [
       "How much is this tube of toothpaste?",
       "How much does this tube of toothpaste cost?",
-      "How much is it?",
-      "How much does it cost?",
       "What is the price of this tube of toothpaste?",
       "What's the price of this tube of toothpaste?"
      ],
@@ -2037,8 +2036,10 @@
      "accepted": [
       "What color is the sky today?",
       "What colour is the sky today?",
-      "What color is the sky?",
-      "What colour is the sky?"
+      "What is the color of the sky today?",
+      "What is the colour of the sky today?",
+      "What's the color of the sky today?",
+      "What's the colour of the sky today?"
      ],
      "explanationVi": "What color/colour: hỏi màu sắc.",
      "whyCorrect": "the sky số ít nên dùng is.",

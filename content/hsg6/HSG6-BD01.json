@@ -1024,7 +1024,7 @@
       "a",
       "any",
       "an",
-      "the"
+      "much"
      ],
      "correctIndex": 1,
      "explanationVi": "any + danh từ số nhiều trong câu hỏi và câu phủ định.",
@@ -1040,7 +1040,7 @@
       },
       {
        "index": 3,
-       "why": "Hỏi có hay không nói chung, chưa xác định nên không dùng the."
+       "why": "much đi với danh từ không đếm được, còn flowers đếm được."
       }
      ],
      "vocabulary": [
@@ -2099,8 +2099,7 @@
       "are / going",
       "are/going",
       "are … going",
-      "are ... going",
-      "are the boys going"
+      "are ... going"
      ],
      "explanationVi": "Hiện tại tiếp diễn, câu hỏi: Wh- + am/is/are + S + V-ing?",
      "whyCorrect": "now → tiếp diễn; the boys số nhiều → are … going.",
@@ -2121,9 +2120,7 @@
      "prompt": "“Can you come out and play, Mai?” – “Sorry, I can't. I ___ the flowers now.” (water)",
      "accepted": [
       "am watering",
-      "'m watering",
-      "I'm watering",
-      "I am watering"
+      "'m watering"
      ],
      "explanationVi": "Hiện tại tiếp diễn: I + am + V-ing, dấu hiệu now.",
      "whyCorrect": "Mai đang bận làm việc ngay lúc nói → am watering.",
@@ -2164,9 +2161,7 @@
      "prompt": "Look at those black clouds! It ___. (rain)",
      "accepted": [
       "is going to rain",
-      "'s going to rain",
-      "it is going to rain",
-      "it's going to rain"
+      "'s going to rain"
      ],
      "explanationVi": "be going to + V: dự đoán có dấu hiệu nhìn thấy ngay trước mắt.",
      "whyCorrect": "Mây đen là dấu hiệu sắp mưa → is going to rain.",
@@ -2517,21 +2512,26 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Nga goes to school ___ her best friend every day.",
+     "prompt": "Nga and her best friend are neighbours. Nga goes to school ___ her every day, and they talk on the way.",
      "accepted": [
       "with"
      ],
      "explanationVi": "with + người: cùng với ai.",
-     "whyCorrect": "Đi cùng bạn thân → with.",
+     "whyCorrect": "Hai bạn vừa đi vừa nói chuyện, tức là đi cùng nhau → with.",
      "vocabulary": [
       {
        "term": "best friend",
        "meaningVi": "bạn thân nhất",
        "note": "/best frend/"
+      },
+      {
+       "term": "neighbour",
+       "meaningVi": "hàng xóm",
+       "note": "/ˈneɪbə(r)/"
       }
      ],
-     "translationVi": "Nga đi học cùng bạn thân mỗi ngày.",
-     "speakEn": "Nga goes to school with her best friend every day."
+     "translationVi": "Nga và bạn thân là hàng xóm. Nga đi học cùng bạn mỗi ngày và hai bạn nói chuyện trên đường.",
+     "speakEn": "Nga and her best friend are neighbours. Nga goes to school with her every day, and they talk on the way."
     },
     {
      "section": "Giới từ",
@@ -2934,8 +2934,7 @@
      "type": "TEXT",
      "prompt": "What is your mother's job?\n→ What does ___",
      "accepted": [
-      "your mother do",
-      "she do"
+      "your mother do"
      ],
      "explanationVi": "What is one's job? = What does S do?: hỏi nghề nghiệp.",
      "whyCorrect": "Đã có does nên động từ do ở nguyên mẫu.",
@@ -3123,7 +3122,6 @@
       "she often goes",
       "often goes to the library",
       "goes to the library",
-      "she goes",
       "In the afternoon, she often goes to the library."
      ],
      "explanationVi": "Hiện tại đơn với trạng từ often: she + V-s/es; V-ing không đứng một mình làm động từ chính.",
@@ -3173,7 +3171,7 @@
   {
    "part": "WRITING",
    "title": "Bài 9. Sắp xếp câu",
-   "instructions": "Sắp xếp các từ thành câu có nghĩa. Viết cả câu, không bắt buộc viết hoa và dấu câu cuối.",
+   "instructions": "Sắp xếp các từ thành câu có nghĩa. Viết cả câu, dùng hết các từ đã cho, không thêm, không bớt. Không bắt buộc viết hoa và dấu câu cuối. Dạng viết tắt (it's, we're, what's) vẫn được chấp nhận.",
    "summaryVi": "Cách sắp xếp câu: (1) tìm động từ và chủ ngữ; (2) nhìn từ hỏi hoặc trợ động từ để biết là câu kể hay câu hỏi; (3) ghép các cụm cố định (go swimming, next to, three times a week); (4) đặt nơi chốn trước, thời gian sau.\nDùng hết các từ cho sẵn, không thêm, không bớt.",
    "questions": [
     {
@@ -3231,11 +3229,14 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nmountain / highest / Vietnam / Fansipan / in / the / is",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nmountain / highest / Vietnam / Fansipan / in / the / is (câu kể)",
      "accepted": [
       "Fansipan is the highest mountain in Vietnam.",
       "The highest mountain in Vietnam is Fansipan.",
-      "In Vietnam, Fansipan is the highest mountain."
+      "In Vietnam, Fansipan is the highest mountain.",
+      "In Vietnam Fansipan is the highest mountain.",
+      "In Vietnam, the highest mountain is Fansipan.",
+      "In Vietnam the highest mountain is Fansipan."
      ],
      "explanationVi": "So sánh nhất: the + adj-est + N + in + nơi chốn.",
      "whyCorrect": "the highest mountain in Vietnam.",
@@ -3250,10 +3251,7 @@
      "accepted": [
       "Let's go swimming this afternoon.",
       "This afternoon let's go swimming.",
-      "This afternoon, let's go swimming.",
-      "Let us go swimming this afternoon.",
-      "This afternoon let us go swimming.",
-      "This afternoon, let us go swimming."
+      "This afternoon, let's go swimming."
      ],
      "explanationVi": "Let's + V; go + V-ing.",
      "whyCorrect": "Let's go swimming + thời gian.",
@@ -3308,7 +3306,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\naunt / to / my / visit / going / we / tomorrow / are",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\naunt / to / my / visit / going / we / tomorrow / are (câu kể)",
      "accepted": [
       "We are going to visit my aunt tomorrow.",
       "Tomorrow we are going to visit my aunt.",
@@ -3326,7 +3324,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nnext / the / is / to / bank / bakery / the",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nnext / the / is / to / bank / bakery / the (câu kể)",
      "accepted": [
       "The bakery is next to the bank.",
       "The bank is next to the bakery.",
