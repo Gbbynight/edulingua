@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Timer, ListOrdered, Save, WifiOff, ShieldCheck } from "lucide-react";
+import { ArrowLeft, Timer, ListOrdered, Save, WifiOff, ShieldCheck, ListChecks } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getExamIntro, listExamSetsForStudent } from "@/server/services/exam.service";
@@ -67,6 +67,18 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
         </ul>
         {intro.takeable ? (
           <>
+            {intro.practicable && (
+              <div className="flex flex-col gap-2 rounded-2xl border-2 border-emerald-300 bg-emerald-50 p-4" data-testid="practice-entry">
+                {mine?.inProgressId && !mine.inProgressExpired ? (
+                  <p className="text-sm font-semibold" data-testid="practice-blocked">Em đang làm dở bài thi của bộ đề này. Nộp bài xong em sẽ luyện được từng câu.</p>
+                ) : (
+                  <Link href={`/student/hsg/${encodeURIComponent(set.code)}/practice`} className="btn-primary self-start" data-testid="practice-link">
+                    <ListChecks className="h-5 w-5" aria-hidden /> Luyện từng câu
+                  </Link>
+                )}
+                <p className="text-sm text-ink-muted">Kiểm tra đáp án từng câu, xem giải thích, bản dịch và nghe phát âm. Không giới hạn thời gian, không tính điểm.</p>
+              </div>
+            )}
             <StartExamButton code={set.code} resume={Boolean(mine?.inProgressId)} />
             <p className="text-[11px] text-ink-muted">Bộ đề thử nghiệm: câu hỏi do nhóm phát triển biên soạn, đang chờ giáo viên rà soát chuyên môn.</p>
           </>

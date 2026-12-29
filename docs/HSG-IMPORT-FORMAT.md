@@ -36,6 +36,12 @@ Mỗi file JSON chứa **1 bộ đề**. Ví dụ đầy đủ: [`docs/samples/h
 - **ESSAY:** cần `rubric`, gợi ý chấm cho giáo viên.
 - Quy ước `**chữ**` để gạch chân (bài phát âm), như các đề đang có.
 
+**Luyện từng câu** (v0.13.1, không bắt buộc):
+- Câu hỏi: `translationVi` (bản dịch tiếng Việt), `speakEn` (câu tiếng Anh hoàn chỉnh để nghe bằng giọng máy).
+- Nhóm: `summaryVi` (giải thích chi tiết toàn bài), `passageVi` (bản dịch bài đọc).
+- Bộ đề mà **mọi** câu đều có `translationVi` sẽ có nút "Luyện từng câu": học sinh kiểm tra đáp án ngay sau mỗi câu. Đáp án của câu nào chỉ gửi xuống khi học sinh kiểm tra câu đó. Các bộ đề khác vẫn chỉ hiện đáp án sau khi nộp bài.
+- Các trường này lưu trong cột JSON `explanation_detail`, không cần thay đổi CSDL.
+
 ## Cách nhập
 - **Trên website:** Quản trị › Đề HSG › Chọn file .json. Màn hình xem trước báo lỗi khuôn và các câu trùng, rồi mới cho nhập.
 - **Trên máy phát triển:** `npm run exam:import -- de.json` để xem trước; thêm `--commit` để nhập vào CSDL đang cấu hình.

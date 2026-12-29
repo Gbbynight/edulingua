@@ -2,7 +2,7 @@ import { classifyExamSet, PHONETIC_SECTION_PATTERN, type PartCounts } from "@/li
 import { cache } from "react";
 import { and, asc, desc, eq, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, type AnswerMap } from "../db/schema";
+import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, type AnswerMap, type ExplanationDetail } from "../db/schema";
 import { ApiError } from "../http";
 import { gradeAttempt, SUBMIT_GRACE_MS } from "@/lib/grading";
 import { parseCurriculumRef } from "@/lib/curriculum";
@@ -22,6 +22,15 @@ export function isTakeable(status: string, questionCount: number) {
  */
 export function hiddenFromStudents(status: string, questionCount: number) {
   return status === "ARCHIVED" || (status === "DRAFT" && questionCount > 0);
+}
+
+/**
+ * v0.13.1: chỉ bộ đề biên soạn cho luyện từng câu (mọi câu có bản dịch) mới mở chế độ xem đáp án ngay.
+ * Các đề khác – kể cả đề dùng cho kiểm tra đầu vào – vẫn chỉ hiện đáp án sau khi nộp bài.
+ */
+export function isPracticable(questions: { type: string; explanationDetail: ExplanationDetail | null }[], hasListening: boolean) {
+  // Bài nghe chưa có trong màn hình luyện từng câu → đề có phần nghe chưa mở chế độ này
+  return questions.some((q) => q.type !== "ESSAY") && !hasListening && questions.every((q) => q.type === "ESSAY" || Boolean(q.explanationDetail?.translationVi));
 }
 
 /** Danh sách đề kèm tiến độ của học sinh (số lượt, điểm cao nhất, lượt đang làm). */
@@ -45,6 +54,7 @@ export const listExamSetsForStudent = cache(async (db: DB, userId: string) => {
       attemptCount: sql<number>`(select count(*)::int from ${examAttempts} a where a.exam_set_id = "exam_sets"."id" and a.user_id = ${userId} and a.status = 'SUBMITTED')`,
       bestScore: sql<number | null>`(select max(a.score)::int from ${examAttempts} a where a.exam_set_id = "exam_sets"."id" and a.user_id = ${userId} and a.status = 'SUBMITTED')`,
       inProgressId: sql<string | null>`(select a.id from ${examAttempts} a where a.exam_set_id = "exam_sets"."id" and a.user_id = ${userId} and a.status = 'IN_PROGRESS' order by a.started_at desc limit 1)`,
+      inProgressExpired: sql<boolean>`coalesce((select a.deadline_at < now() - make_interval(secs => ${SUBMIT_GRACE_MS / 1000}) from ${examAttempts} a where a.exam_set_id = "exam_sets"."id" and a.user_id = ${userId} and a.status = 'IN_PROGRESS' order by a.started_at desc limit 1), false)`,
       partCounts: sql<PartCounts>`(select json_build_object(
           'listening', count(*) filter (where g.part = 'LISTENING'),
           'language', count(*) filter (where g.part = 'LANGUAGE' or g.part is null),
@@ -81,7 +91,7 @@ export async function getExamIntro(db: DB, code: string) {
   const parts = [...new Set(groups.map((g) => g.part))];
   if (hiddenFromStudents(set.status, questions.length)) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bộ đề.");
   const maxScore = questions.reduce((n, q) => n + q.points, 0);
-  return { set, questionCount: questions.length, sections, parts, maxScore, hasEssay: questions.some((q) => q.type === "ESSAY"), takeable: isTakeable(set.status, questions.length) };
+  return { set, questionCount: questions.length, sections, parts, maxScore, hasEssay: questions.some((q) => q.type === "ESSAY"), takeable: isTakeable(set.status, questions.length), practicable: isPracticable(questions, parts.includes("LISTENING")) };
 }
 
 /** Bắt đầu (hoặc tiếp tục) lượt làm bài. Hạn nộp do server đặt, không tin đồng hồ máy học sinh. */

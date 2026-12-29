@@ -32,7 +32,11 @@ export function isCorrect(q: GradableQuestion, given: GivenAnswer): boolean {
     return Number.isInteger(idx) && idx === q.answer.correctIndex;
   }
   const g = normalizeText(String(given));
-  return (q.answer.accepted ?? []).some((a) => normalizeText(a) === g);
+  const accepted = (q.answer.accepted ?? []).map(normalizeText);
+  if (accepted.includes(g)) return true;
+  // Bài sửa lỗi: học sinh quen viết "từ sai → từ đúng" – chấm phần sau mũi tên
+  const fixed = g.match(/^.+?(?:→|⇒|[-–—=]+>)\s*(.+)$/)?.[1];
+  return fixed !== undefined && accepted.includes(normalizeText(fixed));
 }
 
 /**

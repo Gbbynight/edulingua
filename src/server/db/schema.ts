@@ -476,6 +476,12 @@ export type ExplanationDetail = {
   wrongOptions?: { index: number; why: string }[];
   grammar?: string[];
   vocabulary?: { term: string; meaningVi: string; note?: string }[];
+  /** Bản dịch tiếng Việt của câu (v0.13.1). */
+  translationVi?: string;
+  /** Câu tiếng Anh hoàn chỉnh để nghe phát âm bằng giọng máy (v0.13.1). Chứa đáp án → chỉ gửi sau khi kiểm tra/nộp bài. */
+  speakEn?: string;
+  /** Giải thích chung của cả bài (v0.13.1) – chỉ lưu ở câu đầu tiên của bài, không cần thêm cột trong CSDL. */
+  groupNotes?: { summaryVi?: string; passageVi?: string };
 };
 
 export const examQuestions = pgTable(
