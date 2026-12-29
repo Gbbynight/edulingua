@@ -20,3 +20,6 @@
 | HSG6-BD12 | Bộ đề 12 | 86 | 9 |
 | HSG6-BD13 | Bộ đề 13 (bỏ phần viết đoạn văn, thêm chia động từ và trắc nghiệm) | 48 | 5 |
 | HSG6-BD14 | Bộ đề 14 (thêm bài viết lại câu) | 60 | 5 |
+| HSG6-BD15 | Bộ đề 15 | 94 | 11 |
+| HSG6-BD16 | Bộ đề 16 (bỏ phần viết đoạn văn) | 77 | 10 |
+| HSG6-BD17 | Bộ đề 17 | 93 | 10 |
