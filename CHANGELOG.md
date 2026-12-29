@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 18–20 (không đổi mã ứng dụng, chưa phát hành)
+- Thêm Bộ đề 18 (63 câu), Bộ đề 19 (96 câu), Bộ đề 20 (78 câu) lớp 6; rà soát độc lập toàn bộ 237 câu.
+
 ## Học liệu Bộ đề 15–17 – phát hành 29/12/2026 (không đổi mã ứng dụng)
 - Thêm Bộ đề 15 (94 câu), Bộ đề 16 (77 câu), Bộ đề 17 (93 câu) lớp 6; rà soát độc lập toàn bộ 264 câu.
 

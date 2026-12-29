@@ -23,3 +23,6 @@
 | HSG6-BD15 | Bộ đề 15 | 94 | 11 |
 | HSG6-BD16 | Bộ đề 16 (bỏ phần viết đoạn văn) | 77 | 10 |
 | HSG6-BD17 | Bộ đề 17 | 93 | 10 |
+| HSG6-BD18 | Bộ đề 18 (thêm bài viết câu theo gợi ý) | 63 | 6 |
+| HSG6-BD19 | Bộ đề 19 | 96 | 11 |
+| HSG6-BD20 | Bộ đề 20 (bỏ phần viết đoạn văn) | 78 | 8 |

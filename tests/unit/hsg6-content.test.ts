@@ -87,6 +87,13 @@ describe("Chấm tự luận Bộ đề 6–8", () => {
     ["15", 3, 4, "cloud"], ["15", 4, 3, "Can rides"], ["16", 9, 7, "usually"], ["17", 1, 7, "gooses"], ["17", 9, 2, "hot for me to eat it"],
   ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
   it.each([
+    ["18", 1, 2, "On"], ["18", 5, 3, "How much"], ["18", 6, 4, "We're going to go camping in the mountains next weekend."], ["19", 4, 3, "is...cooking"], ["19", 6, 4, "2"], ["19", 6, 5, "No, they don't"], ["19", 7, 9, "like some cold water"],
+    ["20", 4, 10, "The bell rings at a quarter to seven"], ["20", 3, 9, "are going to have"], ["20", 6, 3, "My mother's cooking dinner at the moment so she can't talk to you."], ["20", 7, 9, "How heavy is Lan's bag"],
+  ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
+  it.each([
+    ["18", 1, 6, "listen"], ["18", 5, 5, "a"], ["19", 4, 12, "to stop"], ["19", 8, 4, "wolfs"], ["20", 3, 5, "washes"], ["20", 4, 1, "Mrs. Lan would like a dozen of eggs."], ["20", 7, 3, "How much classes does your brother have in the afternoon"],
+  ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
+  it.each([
     ["12", 3, 10, "times a week"], ["12", 6, 7, "When it is raining we play inside."], ["12", 7, 2, "doesn't live"], ["12", 7, 4, "They're"], ["12", 7, 9, "Minh speaks very good English"], ["12", 4, 7, "12 years old"], ["12", 8, 5, "There are some mice in the kitchen"], ["13", 1, 4, "This isn't Nam's bike"], ["13", 3, 3, "but"], ["14", 5, 7, "near my house"],
   ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
   it.each([
