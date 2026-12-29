@@ -2079,8 +2079,8 @@
   {
    "part": "READING",
    "title": "Bài 9. Sắp xếp hội thoại",
-   "instructions": "Sắp xếp các câu A–G thành đoạn hội thoại hợp lí ở cửa hàng hoa quả. Mỗi câu hỏi: chọn câu đứng ở vị trí được hỏi.",
-   "summaryVi": "Thứ tự đúng: C – D – F – A – B – E – G.\nCách làm: tìm câu mở đầu (lời chào của người bán), rồi ghép từng cặp hỏi – đáp:\nCan I help you? → Yes, please. | How many kilos? → Two kilos. | How much are they? → Sixty thousand dong. | Anything else? → No, that's all.\nCâu cảm ơn và chúc luôn đứng cuối.",
+   "instructions": "Sắp xếp các câu (1)–(7) thành đoạn hội thoại hợp lí ở cửa hàng hoa quả. Mỗi câu hỏi: chọn câu đứng ở vị trí được hỏi.",
+   "summaryVi": "Thứ tự đúng: (3) – (4) – (6) – (1) – (2) – (5) – (7).\nCách làm: tìm câu mở đầu (lời chào của người bán), rồi ghép từng cặp hỏi – đáp:\nCan I help you? → Yes, please. | How many kilos? → Two kilos. | How much are they? → Sixty thousand dong. | Anything else? → No, that's all.\nCâu cảm ơn và chúc luôn đứng cuối.",
    "questions": [
     {
      "section": "Sắp xếp hội thoại",
@@ -2088,10 +2088,10 @@
      "type": "MCQ",
      "prompt": "Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ 1?",
      "options": [
-      "A",
-      "C",
-      "G",
-      "E"
+      "(1) Two kilos, please. How much are they?",
+      "(3) Good morning. Can I help you?",
+      "(7) Thank you. Have a nice day!",
+      "(5) No, that's all. Here is the money."
      ],
      "correctIndex": 1,
      "explanationVi": "Người bán chào và hỏi khách trước.",
@@ -2099,15 +2099,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "A là lời khách nêu số lượng và hỏi giá, không hợp ở vị trí này."
+       "why": "Đây là lời khách nêu số lượng và hỏi giá, không hợp ở vị trí này."
       },
       {
        "index": 2,
-       "why": "G là lời cảm ơn và chúc của người bán, không hợp ở vị trí này."
+       "why": "Đây là lời cảm ơn và chúc của người bán, không hợp ở vị trí này."
       },
       {
        "index": 3,
-       "why": "E là lời khách trả tiền, không hợp ở vị trí này."
+       "why": "Đây là lời khách trả tiền, không hợp ở vị trí này."
       }
      ],
      "translationVi": "Chào cháu. Cô giúp gì được cho cháu?",
@@ -2119,26 +2119,26 @@
      "type": "MCQ",
      "prompt": "Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ 2?",
      "options": [
-      "B",
-      "F",
-      "E",
-      "D"
+      "(2) They are sixty thousand dong. Anything else?",
+      "(6) How many kilos would you like?",
+      "(5) No, that's all. Here is the money.",
+      "(4) Yes, please. I'd like some mangoes."
      ],
      "correctIndex": 3,
      "explanationVi": "Khách trả lời cho Can I help you? và nêu món cần mua.",
-     "whyCorrect": "D trả lời Yes, please và nói muốn mua xoài.",
+     "whyCorrect": "Khách trả lời Yes, please và nói muốn mua xoài.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "B là lời người bán báo giá, không hợp ở vị trí này."
+       "why": "Đây là lời người bán báo giá, không hợp ở vị trí này."
       },
       {
        "index": 1,
-       "why": "F là câu người bán hỏi số lượng, không hợp ở vị trí này."
+       "why": "Đây là câu người bán hỏi số lượng, không hợp ở vị trí này."
       },
       {
        "index": 2,
-       "why": "E là lời khách trả tiền, không hợp ở vị trí này."
+       "why": "Đây là lời khách trả tiền, không hợp ở vị trí này."
       }
      ],
      "translationVi": "Vâng ạ. Cháu muốn mua ít xoài.",
@@ -2150,10 +2150,10 @@
      "type": "MCQ",
      "prompt": "Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ 3?",
      "options": [
-      "F",
-      "B",
-      "A",
-      "G"
+      "(6) How many kilos would you like?",
+      "(2) They are sixty thousand dong. Anything else?",
+      "(1) Two kilos, please. How much are they?",
+      "(7) Thank you. Have a nice day!"
      ],
      "correctIndex": 0,
      "explanationVi": "Người bán hỏi số lượng.",
@@ -2161,15 +2161,15 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "B là lời người bán báo giá, không hợp ở vị trí này."
+       "why": "Đây là lời người bán báo giá, không hợp ở vị trí này."
       },
       {
        "index": 2,
-       "why": "A là lời khách nêu số lượng và hỏi giá, không hợp ở vị trí này."
+       "why": "Đây là lời khách nêu số lượng và hỏi giá, không hợp ở vị trí này."
       },
       {
        "index": 3,
-       "why": "G là lời cảm ơn và chúc của người bán, không hợp ở vị trí này."
+       "why": "Đây là lời cảm ơn và chúc của người bán, không hợp ở vị trí này."
       }
      ],
      "translationVi": "Cháu muốn mua mấy cân?",
@@ -2181,10 +2181,10 @@
      "type": "MCQ",
      "prompt": "Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ 4?",
      "options": [
-      "D",
-      "G",
-      "A",
-      "B"
+      "(4) Yes, please. I'd like some mangoes.",
+      "(7) Thank you. Have a nice day!",
+      "(1) Two kilos, please. How much are they?",
+      "(2) They are sixty thousand dong. Anything else?"
      ],
      "correctIndex": 2,
      "explanationVi": "Khách trả lời số lượng rồi hỏi giá.",
@@ -2192,15 +2192,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "D là lời khách nêu món muốn mua, không hợp ở vị trí này."
+       "why": "Đây là lời khách nêu món muốn mua, không hợp ở vị trí này."
       },
       {
        "index": 1,
-       "why": "G là lời cảm ơn và chúc của người bán, không hợp ở vị trí này."
+       "why": "Đây là lời cảm ơn và chúc của người bán, không hợp ở vị trí này."
       },
       {
        "index": 3,
-       "why": "B là lời người bán báo giá, không hợp ở vị trí này."
+       "why": "Đây là lời người bán báo giá, không hợp ở vị trí này."
       }
      ],
      "translationVi": "Cho cháu hai cân ạ. Bao nhiêu tiền ạ?",
@@ -2212,10 +2212,10 @@
      "type": "MCQ",
      "prompt": "Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ 5?",
      "options": [
-      "E",
-      "B",
-      "F",
-      "C"
+      "(5) No, that's all. Here is the money.",
+      "(2) They are sixty thousand dong. Anything else?",
+      "(6) How many kilos would you like?",
+      "(3) Good morning. Can I help you?"
      ],
      "correctIndex": 1,
      "explanationVi": "Người bán báo giá, hỏi mua thêm.",
@@ -2223,15 +2223,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "E là lời khách trả tiền, không hợp ở vị trí này."
+       "why": "Đây là lời khách trả tiền, không hợp ở vị trí này."
       },
       {
        "index": 2,
-       "why": "F là câu người bán hỏi số lượng, không hợp ở vị trí này."
+       "why": "Đây là câu người bán hỏi số lượng, không hợp ở vị trí này."
       },
       {
        "index": 3,
-       "why": "C là lời chào của người bán, không hợp ở vị trí này."
+       "why": "Đây là lời chào của người bán, không hợp ở vị trí này."
       }
      ],
      "translationVi": "Sáu mươi nghìn đồng. Cháu mua gì nữa không?",
@@ -2243,10 +2243,10 @@
      "type": "MCQ",
      "prompt": "Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ 6?",
      "options": [
-      "G",
-      "D",
-      "C",
-      "E"
+      "(7) Thank you. Have a nice day!",
+      "(4) Yes, please. I'd like some mangoes.",
+      "(3) Good morning. Can I help you?",
+      "(5) No, that's all. Here is the money."
      ],
      "correctIndex": 3,
      "explanationVi": "Khách trả lời không mua thêm và trả tiền.",
@@ -2254,15 +2254,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "G là lời cảm ơn và chúc của người bán, không hợp ở vị trí này."
+       "why": "Đây là lời cảm ơn và chúc của người bán, không hợp ở vị trí này."
       },
       {
        "index": 1,
-       "why": "D là lời khách nêu món muốn mua, không hợp ở vị trí này."
+       "why": "Đây là lời khách nêu món muốn mua, không hợp ở vị trí này."
       },
       {
        "index": 2,
-       "why": "C là lời chào của người bán, không hợp ở vị trí này."
+       "why": "Đây là lời chào của người bán, không hợp ở vị trí này."
       }
      ],
      "translationVi": "Không ạ, thế thôi. Cháu gửi tiền ạ.",
@@ -2274,10 +2274,10 @@
      "type": "MCQ",
      "prompt": "Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ 7?",
      "options": [
-      "G",
-      "A",
-      "D",
-      "F"
+      "(7) Thank you. Have a nice day!",
+      "(1) Two kilos, please. How much are they?",
+      "(4) Yes, please. I'd like some mangoes.",
+      "(6) How many kilos would you like?"
      ],
      "correctIndex": 0,
      "explanationVi": "Người bán cảm ơn, chào khách.",
@@ -2285,23 +2285,23 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "A là lời khách nêu số lượng và hỏi giá, không hợp ở vị trí này."
+       "why": "Đây là lời khách nêu số lượng và hỏi giá, không hợp ở vị trí này."
       },
       {
        "index": 2,
-       "why": "D là lời khách nêu món muốn mua, không hợp ở vị trí này."
+       "why": "Đây là lời khách nêu món muốn mua, không hợp ở vị trí này."
       },
       {
        "index": 3,
-       "why": "F là câu người bán hỏi số lượng, không hợp ở vị trí này."
+       "why": "Đây là câu người bán hỏi số lượng, không hợp ở vị trí này."
       }
      ],
      "translationVi": "Cảm ơn cháu. Chúc cháu một ngày tốt lành!",
      "speakEn": "Thank you. Have a nice day!"
     }
    ],
-   "passage": "A. Two kilos, please. How much are they?\nB. They are sixty thousand dong. Anything else?\nC. Good morning. Can I help you?\nD. Yes, please. I'd like some mangoes.\nE. No, that's all. Here is the money.\nF. How many kilos would you like?\nG. Thank you. Have a nice day!",
-   "passageVi": "C. Chào cháu. Cô giúp gì được cho cháu?\nD. Vâng ạ. Cháu muốn mua ít xoài.\nF. Cháu muốn mua mấy cân?\nA. Cho cháu hai cân ạ. Bao nhiêu tiền ạ?\nB. Sáu mươi nghìn đồng. Cháu mua gì nữa không?\nE. Không ạ, thế thôi. Cháu gửi tiền ạ.\nG. Cảm ơn cháu. Chúc cháu một ngày tốt lành!"
+   "passage": "(1) Two kilos, please. How much are they?\n(2) They are sixty thousand dong. Anything else?\n(3) Good morning. Can I help you?\n(4) Yes, please. I'd like some mangoes.\n(5) No, that's all. Here is the money.\n(6) How many kilos would you like?\n(7) Thank you. Have a nice day!",
+   "passageVi": "(3) Chào cháu. Cô giúp gì được cho cháu?\n(4) Vâng ạ. Cháu muốn mua ít xoài.\n(6) Cháu muốn mua mấy cân?\n(1) Cho cháu hai cân ạ. Bao nhiêu tiền ạ?\n(2) Sáu mươi nghìn đồng. Cháu mua gì nữa không?\n(5) Không ạ, thế thôi. Cháu gửi tiền ạ.\n(7) Cảm ơn cháu. Chúc cháu một ngày tốt lành!"
   }
  ]
 }

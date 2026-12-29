@@ -152,14 +152,16 @@ L = [("A", "Two kilos, please. How much are they?"), ("B", "They are sixty thous
 S = "CDFABEG"
 V = {"A": "Cho cháu hai cân ạ. Bao nhiêu tiền ạ?", "B": "Sáu mươi nghìn đồng. Cháu mua gì nữa không?", "C": "Chào cháu. Cô giúp gì được cho cháu?", "D": "Vâng ạ. Cháu muốn mua ít xoài.", "E": "Không ạ, thế thôi. Cháu gửi tiền ạ.", "F": "Cháu muốn mua mấy cân?", "G": "Cảm ơn cháu. Chúc cháu một ngày tốt lành!"}
 ROLE = {"A": "lời khách nêu số lượng và hỏi giá", "B": "lời người bán báo giá", "C": "lời chào của người bán", "D": "lời khách nêu món muốn mua", "E": "lời khách trả tiền", "F": "câu người bán hỏi số lượng", "G": "lời cảm ơn và chúc của người bán"}
-W = {1: ("Người bán chào và hỏi khách trước.", "Can I help you? luôn mở đầu hội thoại mua bán."), 2: ("Khách trả lời cho Can I help you? và nêu món cần mua.", "D trả lời Yes, please và nói muốn mua xoài."), 3: ("Người bán hỏi số lượng.", "Sau khi biết khách mua xoài, người bán hỏi mấy cân."),
+T = dict(L)
+NO = {a: k for k, (a, _) in enumerate(L, 1)}  # câu thoại đánh số (1)–(7) để không lẫn với phương án A–D
+W = {1: ("Người bán chào và hỏi khách trước.", "Can I help you? luôn mở đầu hội thoại mua bán."), 2: ("Khách trả lời cho Can I help you? và nêu món cần mua.", "Khách trả lời Yes, please và nói muốn mua xoài."), 3: ("Người bán hỏi số lượng.", "Sau khi biết khách mua xoài, người bán hỏi mấy cân."),
      4: ("Khách trả lời số lượng rồi hỏi giá.", "Two kilos trả lời cho How many kilos."), 5: ("Người bán báo giá, hỏi mua thêm.", "sixty thousand dong trả lời cho How much."), 6: ("Khách trả lời không mua thêm và trả tiền.", "No, that's all trả lời cho Anything else?"), 7: ("Người bán cảm ơn, chào khách.", "Lời cảm ơn và chúc kết thúc hội thoại.")}
-g9 = group("READING", "Bài 9. Sắp xếp hội thoại", "Sắp xếp các câu A–G thành đoạn hội thoại hợp lí ở cửa hàng hoa quả. Mỗi câu hỏi: chọn câu đứng ở vị trí được hỏi.", [
- (lambda right, opts: m(H, f"Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ {i}?", opts, opts.index(right), W[i][0], W[i][1], [f"{x} là {ROLE[x]}, không hợp ở vị trí này." for x in opts if x != right], V[right], None, dict(L)[right], skill="Reading"))(S[i - 1], o)
+g9 = group("READING", "Bài 9. Sắp xếp hội thoại", "Sắp xếp các câu (1)–(7) thành đoạn hội thoại hợp lí ở cửa hàng hoa quả. Mỗi câu hỏi: chọn câu đứng ở vị trí được hỏi.", [
+ (lambda right, opts: m(H, f"Hội thoại ở cửa hàng hoa quả: câu nào đứng ở vị trí thứ {i}?", [f"({NO[x]}) {T[x]}" for x in opts], opts.index(right), W[i][0], W[i][1], [f"Đây là {ROLE[x]}, không hợp ở vị trí này." for x in opts if x != right], V[right], None, dict(L)[right], skill="Reading"))(S[i - 1], o)
  for i, o in [(1, ["A", "C", "G", "E"]), (2, ["B", "F", "E", "D"]), (3, ["F", "B", "A", "G"]), (4, ["D", "G", "A", "B"]), (5, ["E", "B", "F", "C"]), (6, ["G", "D", "C", "E"]), (7, ["G", "A", "D", "F"])]
-], """Thứ tự đúng: C – D – F – A – B – E – G.
+], """Thứ tự đúng: (3) – (4) – (6) – (1) – (2) – (5) – (7).
 Cách làm: tìm câu mở đầu (lời chào của người bán), rồi ghép từng cặp hỏi – đáp:
 Can I help you? → Yes, please. | How many kilos? → Two kilos. | How much are they? → Sixty thousand dong. | Anything else? → No, that's all.
-Câu cảm ơn và chúc luôn đứng cuối.""", "\n".join(f"{a}. {b}" for a, b in L), "\n".join(f"{x}. {V[x]}" for x in S))
+Câu cảm ơn và chúc luôn đứng cuối.""", "\n".join(f"({NO[a]}) {b}" for a, b in L), "\n".join(f"({NO[x]}) {V[x]}" for x in S))
 
 exam(2, [g1, g2, g3, g4, g5, g6, g7, g8, g9])
