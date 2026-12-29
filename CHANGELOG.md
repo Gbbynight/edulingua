@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Học liệu Bộ đề 12–14 (không đổi mã ứng dụng, chưa phát hành)
+## Học liệu Bộ đề 12–14 – phát hành 29/12/2026 (không đổi mã ứng dụng)
 - Thêm Bộ đề 12 (86 câu), Bộ đề 13 (48 câu), Bộ đề 14 (60 câu) lớp 6; rà soát độc lập toàn bộ 194 câu.
 
 ## Học liệu Bộ đề 9–11 – phát hành 29/12/2026 (không đổi mã ứng dụng)
