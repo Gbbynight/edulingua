@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Học liệu Bộ đề 9–11 (không đổi mã ứng dụng, chưa phát hành)
+## Học liệu Bộ đề 9–11 – phát hành 29/12/2026 (không đổi mã ứng dụng)
 - Thêm Bộ đề 9 (100 câu), Bộ đề 10 (69 câu), Bộ đề 11 (52 câu) lớp 6; rà soát độc lập toàn bộ 221 câu.
 
 ## [0.13.3] – 29/12/2026 – Luyện theo kĩ năng
