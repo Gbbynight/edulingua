@@ -14,3 +14,6 @@
 | HSG6-BD06 | Bộ đề 6 | 110 | 10 |
 | HSG6-BD07 | Bộ đề 7 (đề gốc trùng nhiều với đề 4, 5 nên biên soạn câu mới) | 75 | 7 |
 | HSG6-BD08 | Bộ đề 8 | 82 | 11 |
+| HSG6-BD09 | Bộ đề 9 | 100 | 10 |
+| HSG6-BD10 | Bộ đề 10 (bỏ phần viết đoạn văn của đề gốc vì chưa tự chấm được) | 69 | 9 |
+| HSG6-BD11 | Bộ đề 11 (đề gốc lặp đề 9 nên biên soạn câu mới, thêm bài đọc hiểu) | 52 | 6 |
