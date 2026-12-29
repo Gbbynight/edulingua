@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu – 29/12/2026 (không đổi mã ứng dụng)
+- Thêm Bộ đề 3 (101 câu), Bộ đề 4 (74 câu), Bộ đề 5 (100 câu) lớp 6 ở `content/hsg6/`. Đã rà soát độc lập theo nguyên tắc: trắc nghiệm một đáp án đúng nhất, tự luận nhận đủ cách trả lời đúng tương đương.
+
 ## [0.13.1] – 29/12/2026 – Bộ đề HSG lớp 6 và "Luyện từng câu"
 **Học sinh**
 - Bộ đề mới có nút "Luyện từng câu": kiểm tra đáp án từng câu, xem giải thích chi tiết, bản dịch tiếng Việt, nghe phát âm (giọng máy, tốc độ 1.0x và 0.7x), phiên âm từ vựng. Kiểm tra hết các câu của một bài thì xem được giải thích chi tiết toàn bài (kèm bản dịch bài đọc).

@@ -37,6 +37,8 @@ def variants(acc):
             for x, y in ((full, short), (short, full)):
                 add(re.sub(rf"(?<![\w'.]){re.escape(x)}(?![\w'.])(?=\s|$)" if (full, short) in SPELL else rf"(?<![\w']){re.escape(x)}(?![\w'])(?=\s+\S)",
                            lambda g: y[0].upper() + y[1:] if g.group()[0].isupper() else y, a, flags=re.I))
+    for a in list(out):  # Hoa is going → Hoa's going; is washing → 's washing
+        add(re.sub(r"(?:(?<=[a-zA-Z]) |^)is(?= \w+ing\b)", "'s", a, count=1))
     assert len(out) <= 200, (len(out), acc[0])
     return out
 
@@ -111,6 +113,23 @@ def odd(*words, ans, topic, why):
             "wrongOptions": [{"index": i, "why": f"{w[0]} ({w[2]}) thuộc nhóm {topic}."} for i, w in enumerate(ws) if i != ans],
             "vocabulary": [{"term": w[0], "meaningVi": w[2], "note": f"/{w[1]}/"} for w in ws],
             "translationVi": "; ".join(f"{w[0]}: {w[2]}" for w in ws) + ".", "speakEn": ", ".join(w[0] for w in ws) + "."}
+
+def cues(words, acc, rule, why, vi, full=None):
+    """Viết câu hoàn chỉnh từ gợi ý, giữ nguyên thứ tự gợi ý."""
+    return t("Viết câu theo gợi ý", f"Dùng từ gợi ý viết thành câu hoàn chỉnh:\n{words}", acc, rule, why, vi, None, full or acc[0], skill="Writing")
+
+def two(a, b):
+    """Đáp án hai từ cho hai chỗ trống: nhận mọi cách ngăn cách thường gặp."""
+    return [a + sep + b for sep in (" ", ", ", " / ", "/", " … ", " ... ", " - ")]
+
+def pick(sent, ans, right, rule, why, vi, voc=None):
+    """Chọn phần gạch chân sai (A–D). sent có đúng bốn phần **…**; right là phần sửa đúng."""
+    parts = re.findall(r"\*\*(.+?)\*\*", sent)
+    assert len(parts) == 4 and len(set(parts)) == 4, sent
+    fixed = sent.replace(f"**{parts[ans]}**", right, 1).replace("**", "")
+    return {"section": "Tìm lỗi sai", "skill": "Language", "type": "MCQ", "prompt": f"Chọn phần gạch chân có lỗi sai:\n{sent}", "options": parts, "correctIndex": ans, "explanationVi": rule,
+            "whyCorrect": f"{why} Sửa: {parts[ans]} → {right}.", "wrongOptions": [{"index": i, "why": f"“{p}” dùng đúng trong câu này."} for i, p in enumerate(parts) if i != ans],
+            "vocabulary": _voc(voc), "translationVi": vi, "speakEn": fixed}
 
 def group(part, title, instructions, questions, summary, passage=None, passage_vi=None):
     g = {"part": part, "title": title, "instructions": instructions, "summaryVi": summary, "questions": questions}
