@@ -68,6 +68,34 @@ test("Bộ đề 1 lớp 6: vào từ mục Bộ đề, kiểm tra từng câu, 
   await expect(page.getByTestId("practice-session")).toContainText("Miss Hoa live in a small flat");
   expect(await overflowing(page, 390)).toEqual([]);
 
+  // v0.13.3: mục kĩ năng lấy bài từ Bộ đề; phần đã làm ở Bộ đề hiện lại khi luyện theo kĩ năng
+  await page.goto("/student/hsg?grade=6&type=PHAT_AM");
+  await expect(page.getByTestId("type-filter")).toContainText("Phát âm, trọng âm (1)");
+  await page.getByTestId(`lesson-${code}-1`).click();
+  await expect(page).toHaveURL(/practice\?bai=1$/);
+  await expect(page.getByTestId("lesson-source")).toContainText("Bộ đề 1, Bài 1");
+  await expect(page.getByTestId("practice-tabs")).toHaveCount(0);
+  await expect(page.getByTestId("practice-progress")).toContainText(`Đã kiểm tra ${g.questions.length}/${g.questions.length}`);
+  await page.getByTestId("back-to-skill").click();
+  await expect(page).toHaveURL(/type=PHAT_AM/);
+  await page.goto("/student/hsg?grade=6&type=VIET");
+  await expect(page.getByTestId("lesson-kind")).toHaveCount(3);
+  expect(await overflowing(page, 390)).toEqual([]);
+  await page.getByTestId(`lesson-${code}-6`).click();
+  await page.getByTestId("next-lesson").click();
+  await expect(page.getByTestId("lesson-source")).toBeVisible();
+  await expect(page).not.toHaveURL(/bai=6$/);
+  expect(await overflowing(page, 390)).toEqual([]);
+  for (const bad of ["bai=99", "bai=", "bai=07", "bai=1&bai=2"]) expect(await (await page.request.get(`/student/hsg/${code}/practice?${bad}`)).text()).not.toContain('data-testid="practice-session"');
+
+  // Đang thi dở Bộ đề 1: bài của bộ này tạm khóa ở mục kĩ năng, thi xong (hết giờ) mở lại
+  const start = await page.request.post(`/api/v1/exams/${code}/attempts`, { headers: { origin: new URL(page.url()).origin } });
+  expect(start.ok()).toBe(true);
+  await page.goto("/student/hsg?grade=6&type=PHAT_AM");
+  await expect(page.getByTestId(`lesson-${code}-1`)).toHaveAttribute("data-locked", "true");
+  await expect(page.getByTestId(`lesson-${code}-1`)).toContainText("Em đang thi dở bộ này");
+  await sql("delete from exam_attempts a using exam_sets s where s.id = a.exam_set_id and s.code = $1", [code]);
+
   // API: đề cũ không mở chế độ luyện
   const other = await sql<{ id: string }>("select q.id from exam_questions q join exam_sets s on s.id = q.exam_set_id where s.code = 'HSG6-01' limit 1");
   const res = await page.request.post("/api/v1/exams/HSG6-01/practice", { data: { questionId: other[0].id, given: 0 }, headers: { origin: new URL(page.url()).origin } });

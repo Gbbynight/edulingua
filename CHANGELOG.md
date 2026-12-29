@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.13.3] – 29/12/2026 – Luyện theo kĩ năng
+- Mục Phát âm – trọng âm, Kiến thức ngôn ngữ, Kĩ năng đọc, Kĩ năng viết tự lấy các bài từ những Bộ đề đang mở, gom theo dạng bài, ghi rõ nguồn (Bộ đề, Bài). Bộ đề giữ nguyên, không sao chép câu hỏi; Bộ đề phát hành sau tự có bài ở các mục này.
+- Mỗi bài mở chế độ "Luyện từng câu" của riêng bài đó, có nút sang bài tiếp theo cùng kĩ năng. Đang thi dở Bộ đề nào thì bài của bộ đó tạm khóa.
+- Không có migration.
+
 ## [0.13.2] – 29/12/2026
 - Trang Ôn luyện HSG: bỏ mục "Mọi dạng bài". Vào trang mở sẵn "Bộ đề" (đủ các dạng bài); 4 mục theo dạng bài giữ nguyên. Em đang làm dở đề dạng khác thì mở đúng dạng đó; khối chưa có Bộ đề làm được thì mở dạng bài đang có đề. Không có migration.
 
