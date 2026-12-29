@@ -55,3 +55,18 @@ describe("Chấm tự luận Bộ đề 1–2", () => {
     ["02", 8, 8, "What color is the sky?"], ["02", 8, 7, "How much is it?"], ["02", 6, 9, "more taller"], ["02", 8, 5, "How often is he going to stay in Da Lat?"],
   ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
 });
+
+describe("Chấm tự luận Bộ đề 3–5", () => {
+  const ok = (n: string, bai: number, cau: number, given: string) => {
+    const q = JSON.parse(readFileSync(path.join(dir, `HSG6-BD${n}.json`), "utf8")).groups[bai - 1].questions[cau - 1];
+    return isCorrect({ id: "q", type: "TEXT", points: 1, answer: { accepted: q.accepted } }, given);
+  };
+  it.each([
+    ["03", 10, 1, "There're many flowers behind our house."], ["03", 10, 3, "My aunt's a nurse in a big hospital."], ["03", 4, 2, "Does...go"], ["03", 6, 7, "I would like a bottle of milk please."],
+    ["03", 6, 10, "a lot of water"], ["03", 11, 1, "Hoa's going to the supermarket to buy vegetables now"], ["03", 11, 5, "She'd like one dozen eggs and a kilo of beef."],
+    ["04", 3, 5, "Are skipping"], ["04", 6, 4, "not as tall as Nam"], ["05", 1, 2, "fit"], ["05", 2, 10, "She'll visit her grandparents next week."], ["05", 5, 4, "taller than anybody else in my family"],
+  ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
+  it.each([
+    ["03", 4, 1, "He is repairing"], ["03", 6, 4, "car new"], ["04", 6, 4, "taller than Nam"], ["04", 3, 8, "goes"], ["05", 2, 10, "going visit"], ["05", 4, 1, "on"], ["05", 9, 11, "careful"],
+  ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
+});

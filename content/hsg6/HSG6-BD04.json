@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
-   "summaryVi": "Bài này ôn gần hết ngữ pháp học kỳ I lớp 6. Các cặp dễ nhầm:\n• Do you like…? (hỏi sở thích) khác Would you like…? (mời). • Why don't we + V; What about, How about + V-ing; Would you like + to V.\n• parent's (của một người) khác parents' (của cả bố và mẹ). • How much is…? – It is…; How much are…? – They are…\n• stay with + người; stay in/at + nơi. • late for; look at; on foot; on the wall.\n• Đơn vị: a packet of flour, a bar of chocolate, a loaf of bread.",
+   "summaryVi": "Bài này ôn nhiều điểm ngữ pháp quan trọng của lớp 6. Các cặp dễ nhầm:\n• Do you like…? (hỏi sở thích) khác Would you like…? (mời). • Why don't we + V; What about, How about + V-ing; Would you like + to V.\n• parent's (của một người) khác parents' (của cả bố và mẹ). • How much is…? – It is…; How much are…? – They are…\n• stay with + người; stay in/at + nơi. • late for; look at; on foot; on the wall.\n• Đơn vị: a packet of flour, a bar of chocolate, a loaf of bread.",
    "questions": [
     {
      "section": "Từ vựng – Ngữ pháp",
@@ -62,12 +62,12 @@
       "an woman old"
      ],
      "correctIndex": 1,
-     "explanationVi": "a/an + tính từ + danh từ số ít; an đứng trước nguyên âm.",
-     "whyCorrect": "old bắt đầu bằng nguyên âm → an old woman.",
+     "explanationVi": "a/an + tính từ + danh từ số ít; an đứng trước âm nguyên âm.",
+     "whyCorrect": "old bắt đầu bằng âm nguyên âm → an old woman.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "old bắt đầu bằng nguyên âm nên không dùng a."
+       "why": "old bắt đầu bằng âm nguyên âm nên không dùng a."
       },
       {
        "index": 2,
@@ -856,11 +856,11 @@
       },
       {
        "index": 2,
-       "why": "late không đi với with."
+       "why": "late không đi với with theo nghĩa này."
       },
       {
        "index": 3,
-       "why": "late không đi với on."
+       "why": "late không đi với on theo nghĩa này."
       }
      ],
      "vocabulary": [
@@ -1183,7 +1183,7 @@
    "part": "LANGUAGE",
    "title": "Bài 2. Cấu tạo từ",
    "instructions": "Dùng dạng đúng của từ trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Nhìn từ đứng trước chỗ trống:\n• is, very → tính từ: foggy, comfortable. • a, an + … → danh từ: a teacher, an artist. • Động từ thường + … → trạng từ: drives carefully.\n• than → so sánh hơn: faster than. • the … in → so sánh nhất: the cheapest. • Số từ + … → danh từ số nhiều: three women.\nSố thứ tự cần thuộc: first, second, third, fifth, eighth, ninth, twelfth.",
+   "summaryVi": "Nhìn từ đứng trước chỗ trống:\n• is, very → tính từ: foggy, comfortable. • a, an + … → danh từ: a teacher, an artist. • Động từ thường + … → trạng từ: drives carefully; riêng go + V-ing: goes swimming.\n• than → so sánh hơn: faster than. • the … in → so sánh nhất: the cheapest. • Số từ + … → danh từ số nhiều: three women.\nSố thứ tự cần thuộc: first, second, third, fifth, eighth, ninth, twelfth.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -1497,7 +1497,11 @@
       "Are/skipping",
       "Are … skipping",
       "Are ... skipping",
-      "Are - skipping"
+      "Are - skipping",
+      "Are…skipping",
+      "Are...skipping",
+      "Are,skipping",
+      "Are-skipping"
      ],
      "explanationVi": "Câu hỏi hiện tại tiếp diễn: Am/Is/Are + S + V-ing?",
      "whyCorrect": "now, the girls số nhiều → Are … skipping (gấp đôi p).",
@@ -1523,7 +1527,11 @@
       "Does/drink",
       "Does … drink",
       "Does ... drink",
-      "Does - drink"
+      "Does - drink",
+      "Does…drink",
+      "Does...drink",
+      "Does,drink",
+      "Does-drink"
      ],
      "explanationVi": "Câu hỏi hiện tại đơn: Does + he/she/it + V?",
      "whyCorrect": "often → hiện tại đơn; she → Does … drink.",
@@ -2157,7 +2165,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Đúng: em/anh trai Mai là Duc."
+       "why": "Đúng: anh (em) trai của Mai là Đức."
       },
       {
        "index": 2,
@@ -2265,7 +2273,8 @@
      "accepted": [
       "shorter than Nam",
       "not as tall as Nam",
-      "not so tall as Nam"
+      "not so tall as Nam",
+      "less tall than Nam"
      ],
      "explanationVi": "A is taller than B = B is shorter than A = B is not as tall as A.",
      "whyCorrect": "Đổi vị trí hai người nên tall → short.",

@@ -20,8 +20,8 @@
      "accepted": [
       "an"
      ],
-     "explanationVi": "an + danh từ bắt đầu bằng nguyên âm.",
-     "whyCorrect": "engineer bắt đầu bằng nguyên âm → an.",
+     "explanationVi": "an + danh từ bắt đầu bằng âm nguyên âm.",
+     "whyCorrect": "engineer bắt đầu bằng âm nguyên âm → an.",
      "translationVi": "Ông Khánh là kỹ sư trong một nhà máy lớn.",
      "speakEn": "Mr. Khanh is an engineer in a big factory."
     },
@@ -31,7 +31,10 @@
      "type": "TEXT",
      "prompt": "Điền một từ vào chỗ trống (2):\nHe is tall and very ___, so he can lift heavy boxes.",
      "accepted": [
-      "strong"
+      "strong",
+      "fit",
+      "muscular",
+      "powerful"
      ],
      "explanationVi": "strong: khỏe, có sức mạnh.",
      "whyCorrect": "Nâng được thùng nặng nên phải khỏe → strong.",
@@ -168,19 +171,16 @@
      "accepted": [
       "works",
       "works as",
-      "works as a",
       "works as a nurse",
       "works as a nurse in",
       "works as a nurse in Hue",
       "Linh works",
       "Linh works as",
-      "Linh works as a",
       "Linh works as a nurse",
       "Linh works as a nurse in",
       "Linh works as a nurse in Hue",
       "Miss Linh works",
       "Miss Linh works as",
-      "Miss Linh works as a",
       "Miss Linh works as a nurse",
       "Miss Linh works as a nurse in",
       "Miss Linh works as a nurse in Hue",
@@ -228,8 +228,8 @@
       "She's a tall woman with long black hair",
       "She's a tall woman with long black hair."
      ],
-     "explanationVi": "a + từ bắt đầu bằng phụ âm.",
-     "whyCorrect": "tall bắt đầu bằng phụ âm → a.",
+     "explanationVi": "a + từ bắt đầu bằng âm phụ âm.",
+     "whyCorrect": "tall bắt đầu bằng âm phụ âm → a.",
      "translationVi": "Cô là một phụ nữ cao, có mái tóc đen dài.",
      "speakEn": "She is a tall woman with long black hair."
     },
@@ -353,29 +353,27 @@
      "accepted": [
       "patients",
       "patients in",
-      "patients in the",
       "patients in the hospital",
       "of patients",
       "of patients in",
-      "of patients in the",
       "of patients in the hospital",
       "lot of patients",
       "lot of patients in",
-      "lot of patients in the",
       "lot of patients in the hospital",
       "a lot of patients",
       "a lot of patients in",
-      "a lot of patients in the",
       "a lot of patients in the hospital",
       "are a lot of patients",
       "are a lot of patients in",
-      "are a lot of patients in the",
       "are a lot of patients in the hospital",
       "There are a lot of patients",
       "There are a lot of patients in",
-      "There are a lot of patients in the",
       "There are a lot of patients in the hospital",
-      "There are a lot of patients in the hospital."
+      "There are a lot of patients in the hospital.",
+      "There're a lot of patients",
+      "There're a lot of patients in",
+      "There're a lot of patients in the hospital",
+      "There're a lot of patients in the hospital."
      ],
      "explanationVi": "a lot of + danh từ đếm được số nhiều.",
      "whyCorrect": "There are và a lot of → patients.",
@@ -523,6 +521,17 @@
       "She is visiting her grandparents next",
       "She is visiting her grandparents next week",
       "She is visiting her grandparents next week.",
+      "will visit",
+      "will visit her",
+      "will visit her grandparents",
+      "will visit her grandparents next",
+      "will visit her grandparents next week",
+      "She will visit",
+      "She will visit her",
+      "She will visit her grandparents",
+      "She will visit her grandparents next",
+      "She will visit her grandparents next week",
+      "She will visit her grandparents next week.",
       "She's going to visit",
       "She's going to visit her",
       "She's going to visit her grandparents",
@@ -536,6 +545,12 @@
       "She's visiting her grandparents next",
       "She's visiting her grandparents next week",
       "She's visiting her grandparents next week.",
+      "She'll visit",
+      "She'll visit her",
+      "She'll visit her grandparents",
+      "She'll visit her grandparents next",
+      "She'll visit her grandparents next week",
+      "She'll visit her grandparents next week.",
       "'s going to visit",
       "'s going to visit her",
       "'s going to visit her grandparents",
@@ -559,7 +574,7 @@
    "part": "LANGUAGE",
    "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Quy tắc trong bài:\n• g đứng trước a, o, u đọc /ɡ/ (game, garden); trước e, i, y có thể đọc /dʒ/ (giraffe, orange).\n• ow có hai cách đọc: /əʊ/ (know, slow, window) và /aʊ/ (now, cow, down, brown).\n• ai thường đọc /eɪ/ (rain, wait); ngoại lệ said đọc /e/.\n• Đuôi -es: đọc /ɪz/ sau âm /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (washes, dances, teaches); goes đọc /z/.\n• i trong âm tiết có e câm ở cuối đọc /aɪ/ (rice, kite, bike).",
+   "summaryVi": "Quy tắc trong bài:\n• g đứng trước a, o, u đọc /ɡ/ (game, garden); trước e, i, y có thể đọc /dʒ/ (giraffe, orange).\n• ow thường có hai cách đọc: /əʊ/ (know, slow, window) và /aʊ/ (now, cow, down, brown).\n• ai thường đọc /eɪ/ (rain, wait); ngoại lệ said đọc /e/.\n• Đuôi -es: đọc /ɪz/ sau âm /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (washes, dances, teaches); goes đọc /z/.\n• i trong âm tiết có e câm ở cuối thường đọc /aɪ/ (rice, kite, bike).",
    "questions": [
     {
      "section": "Phát âm",
@@ -1278,6 +1293,8 @@
       "the tallest member in my family",
       "taller than anyone else in my family",
       "taller than everyone else in my family",
+      "taller than anybody else in my family",
+      "taller than everybody else in my family",
       "taller than any other person in my family",
       "taller than any other member of my family"
      ],
@@ -2134,7 +2151,7 @@
        "why": "Câu này hỏi giờ mở cửa."
       }
      ],
-     "translationVi": "Hỏi đường đến nhà ga: “Làm ơn chỉ cho tôi đường đến nhà ga ạ?”",
+     "translationVi": "Hỏi đường đến nhà ga: “Làm ơn chỉ giúp tôi đường đến nhà ga được không ạ?”",
      "speakEn": "Could you tell me the way to the station, please?"
     },
     {
@@ -2165,7 +2182,7 @@
        "why": "Câu này rủ người khác cùng ra ngoài."
       }
      ],
-     "translationVi": "Xin phép ra ngoài trong giờ học: “Thưa thầy/cô, em xin phép ra ngoài ạ?”",
+     "translationVi": "Xin phép ra ngoài trong giờ học: “Thưa thầy/cô, em xin phép ra ngoài được không ạ?”",
      "speakEn": "May I go out, please?"
     },
     {
@@ -2348,7 +2365,7 @@
       },
       {
        "index": 3,
-       "why": "Câu này hỏi giá trị điện thoại."
+       "why": "Câu này hỏi điện thoại có đắt không."
       }
      ],
      "translationVi": "Hỏi số điện thoại: “Số điện thoại của bạn là gì?”",
@@ -2717,7 +2734,7 @@
        "note": "/ˈspɔːti/"
       }
      ],
-     "translationVi": "Anh trai tôi chơi bóng đá, quần vợt và cầu lông. Anh ấy rất năng động về thể thao.",
+     "translationVi": "Anh trai tôi chơi bóng đá, quần vợt và cầu lông. Anh ấy rất giỏi thể thao.",
      "speakEn": "My brother plays football, tennis and badminton. He is very sporty."
     },
     {
@@ -2748,7 +2765,7 @@
      "accepted": [
       "headache"
      ],
-     "explanationVi": "Bộ phận cơ thể + -ache → chứng đau: head → headache.",
+     "explanationVi": "Một số từ chỉ bộ phận cơ thể + -ache → chứng đau: head → headache.",
      "whyCorrect": "Không ra ngoài được vì bị đau đầu → headache.",
      "vocabulary": [
       {

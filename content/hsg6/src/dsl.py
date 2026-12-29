@@ -20,7 +20,7 @@ def _fill(prompt, ans):
 PAIRS = [("do not", "don't"), ("does not", "doesn't"), ("is not", "isn't"), ("are not", "aren't"), ("i am", "i'm"), ("it is", "it's"), ("he is", "he's"),
          ("she is", "she's"), ("they are", "they're"), ("we are", "we're"), ("you are", "you're"), ("what is", "what's"), ("where is", "where's"),
          ("who is", "who's"), ("how is", "how's"), ("that is", "that's"), ("there is", "there's"), ("can not", "can't"), ("cannot", "can't"),
-         ("they will", "they'll"), ("we will", "we'll"), ("he will", "he'll"), ("she will", "she'll"), ("i will", "i'll")]
+         ("they will", "they'll"), ("we will", "we'll"), ("he will", "he'll"), ("she will", "she'll"), ("i will", "i'll"), ("there are", "there're"), ("i would", "i'd"), ("she would", "she'd")]
 
 SPELL = [("color", "colour"), ("favorite", "favourite"), ("neighbor", "neighbour"), ("Mr.", "Mr"), ("Mrs.", "Mrs")]
 
@@ -49,7 +49,8 @@ def chunks(sent, fixed, core):
     diff = next(i for i, w in enumerate(fw) if i >= len(sw) or sw[i] != w)
     spots = [i for i in range(len(fw)) if clean(fw[i:i + len(cw)]).lower() == core.lower()]
     p = min(spots, key=lambda i: 0 if i <= diff < i + len(cw) else 1 + abs(i - diff))
-    out = [core] + [clean(fw[a:b]) for a in range(p, -1, -1) for b in range(p + len(cw), len(fw) + 1)]
+    out = [core] + [clean(fw[a:b]) for a in range(p, -1, -1) for b in range(p + len(cw), len(fw) + 1)
+                    if b == p + len(cw) or fw[b - 1] not in ("a", "an", "the")]  # bỏ cụm dừng ở mạo từ
     return out + [fixed]
 
 def ph(section, *words, ans):
@@ -120,7 +121,7 @@ def cues(words, acc, rule, why, vi, full=None):
 
 def two(a, b):
     """Đáp án hai từ cho hai chỗ trống: nhận mọi cách ngăn cách thường gặp."""
-    return [a + sep + b for sep in (" ", ", ", " / ", "/", " … ", " ... ", " - ")]
+    return [a + sep + b for sep in (" ", ", ", " / ", "/", " … ", " ... ", " - ", "…", "...", ",", "-")]
 
 def pick(sent, ans, right, rule, why, vi, voc=None):
     """Chọn phần gạch chân sai (A–D). sent có đúng bốn phần **…**; right là phần sửa đúng."""
