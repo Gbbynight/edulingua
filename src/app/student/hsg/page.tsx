@@ -7,7 +7,7 @@ import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/serv
 import { reviewSummaryForRequest } from "@/server/services/review.service";
 import { MountainHero } from "@/components/brand/MountainHero";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
-import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, isExamCategory, type ExamCategory } from "@/lib/exam-category";
+import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, defaultCategory, isExamCategory, type ExamCategory } from "@/lib/exam-category";
 import { toTenScale } from "@/lib/grading";
 
 export const metadata: Metadata = { title: "Ôn luyện Tiếng Anh & HSG" };
@@ -20,15 +20,16 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   const db = getDb();
   const [all, mistakes, recent, review] = await Promise.all([listExamSetsForStudent(db, user.id), listMistakes(db, user.id), listRecentAttempts(db, user.id, 5), reviewSummaryForRequest(db, user.id)]);
   const gradeParam = sp.grade === "all" ? null : Number(sp.grade ?? user.grade ?? 0) || null;
-  const type: ExamCategory | null = isExamCategory(sp.type) ? sp.type : null;
+  const chosen: ExamCategory | null = isExamCategory(sp.type) ? sp.type : null;
   const inGrade = all.filter((e) => !gradeParam || e.grade === gradeParam);
-  const sets = inGrade.filter((e) => !type || e.category === type);
+  const type = chosen ?? defaultCategory(inGrade.map((e) => ({ ...e, resumable: e.takeable && e.inProgressId !== null && !e.inProgressExpired })));
   const countOf = (c: ExamCategory) => inGrade.filter((e) => e.category === c).length;
-  // Không lọc dạng bài: hiện từng nhóm dạng bài có đề; có lọc: một nhóm.
-  const sections = (type ? [type] : CATEGORY_ORDER).map((c) => ({ c, items: sets.filter((e) => e.category === c).sort((a, b) => Number(b.takeable) - Number(a.takeable)) })).filter((x) => x.items.length > 0);
+  // Luôn xem một dạng bài; đề làm được đứng trước.
+  const sections = [{ c: type, items: inGrade.filter((e) => e.category === type).sort((a, b) => Number(b.takeable) - Number(a.takeable)) }].filter((x) => x.items.length > 0);
   const q = (o: Record<string, string | number | null>) => {
     const p = new URLSearchParams();
-    const merged = { grade: gradeParam ?? "all", type, ...o };
+    // Chỉ giữ dạng bài học sinh đã tự chọn; đổi khối khi chưa chọn thì khối mới tự mở dạng phù hợp.
+    const merged = { grade: gradeParam ?? "all", type: chosen, ...o };
     Object.entries(merged).forEach(([k, v]) => v !== null && v !== undefined && p.set(k, String(v)));
     return `/student/hsg?${p.toString()}`;
   };
@@ -125,7 +126,6 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
           </nav>
           <p className="text-sm font-bold uppercase tracking-wide text-ink-muted">Dạng bài</p>
           <nav aria-label="Lọc theo dạng bài" className="-mt-2 flex flex-wrap gap-2" data-testid="type-filter">
-            <Link href={q({ type: null })} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${!type ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-300 bg-white text-ink"}`}>Mọi dạng bài ({inGrade.length})</Link>
             {CATEGORY_ORDER.map((c) => (
               <Link key={c} href={q({ type: c })} aria-current={type === c ? "true" : undefined} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${type === c ? CATEGORY_STYLE[c].active : CATEGORY_STYLE[c].chip}`}>
                 <span aria-hidden>{CATEGORY_STYLE[c].icon}</span> {EXAM_CATEGORIES[c]} ({countOf(c)})

@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [0.13.2] – 29/12/2026
+- Trang Ôn luyện HSG: bỏ mục "Mọi dạng bài". Vào trang mở sẵn "Bộ đề" (đủ các dạng bài); 4 mục theo dạng bài giữ nguyên. Em đang làm dở đề dạng khác thì mở đúng dạng đó; khối chưa có Bộ đề làm được thì mở dạng bài đang có đề. Không có migration.
+
+## Học liệu – 29/12/2026 (không đổi mã ứng dụng)
+- Thêm Bộ đề 6 (110 câu), Bộ đề 7 (75 câu), Bộ đề 8 (82 câu) lớp 6; rà soát độc lập 2 lượt toàn bộ 267 câu.
+- Thêm Bộ đề 3 (101 câu), Bộ đề 4 (74 câu), Bộ đề 5 (100 câu) lớp 6 ở `content/hsg6/`. Đã rà soát độc lập theo nguyên tắc: trắc nghiệm một đáp án đúng nhất, tự luận nhận đủ cách trả lời đúng tương đương.
+
 ## [0.13.1] – 29/12/2026 – Bộ đề HSG lớp 6 và "Luyện từng câu"
 **Học sinh**
 - Bộ đề mới có nút "Luyện từng câu": kiểm tra đáp án từng câu, xem giải thích chi tiết, bản dịch tiếng Việt, nghe phát âm (giọng máy, tốc độ 1.0x và 0.7x), phiên âm từ vựng. Kiểm tra hết các câu của một bài thì xem được giải thích chi tiết toàn bài (kèm bản dịch bài đọc).

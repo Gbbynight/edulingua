@@ -25,8 +25,12 @@ test("nhập đề, trình chiếu, phát hành; đáp án không lộ cho học
   // Học sinh: chưa thấy bản nháp, không gọi được API đáp án
   const student = await (await browser.newContext()).newPage();
   await login(student, ACCOUNTS.student);
-  await student.goto("/student/hsg");
-  await expect(student.getByTestId(`exam-${code}`)).toHaveCount(0);
+  // Trang chỉ hiện một dạng bài mỗi lần → kiểm tra đủ cả 5 dạng
+  for (const type of ["PHAT_AM", "KIEN_THUC", "DOC", "VIET", "BO_DE"]) {
+    await student.goto(`/student/hsg?grade=all&type=${type}`);
+    await expect(student.getByTestId("type-filter").locator('[aria-current="true"]')).toHaveCount(1);
+    await expect(student.getByTestId(`exam-${code}`)).toHaveCount(0);
+  }
   const qid = await (async () => {
     const teacher = await (await browser.newContext()).newPage();
     await login(teacher, ACCOUNTS.teacher);

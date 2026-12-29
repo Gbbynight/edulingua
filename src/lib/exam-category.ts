@@ -17,7 +17,18 @@ export type ExamCategory = keyof typeof EXAM_CATEGORIES;
 export const CATEGORY_ORDER = Object.keys(EXAM_CATEGORIES) as ExamCategory[];
 
 export function isExamCategory(v: unknown): v is ExamCategory {
-  return typeof v === "string" && v in EXAM_CATEGORIES;
+  return typeof v === "string" && Object.prototype.hasOwnProperty.call(EXAM_CATEGORIES, v);
+}
+
+/**
+ * Dạng bài mở sẵn khi học sinh chưa chọn: đề đang làm dở (còn giờ) → Bộ đề (đủ các dạng bài).
+ * Khối chưa có Bộ đề làm được thì mở dạng đầu tiên có đề làm được, để không gặp trang trống.
+ */
+export function defaultCategory(sets: readonly { category: ExamCategory; takeable: boolean; resumable?: boolean }[]): ExamCategory {
+  const unfinished = sets.find((s) => s.resumable);
+  if (unfinished) return unfinished.category;
+  const preferred: ExamCategory[] = ["BO_DE", ...CATEGORY_ORDER.filter((c) => c !== "BO_DE")];
+  return preferred.find((c) => sets.some((s) => s.category === c && s.takeable)) ?? preferred.find((c) => sets.some((s) => s.category === c)) ?? "BO_DE";
 }
 
 export type PartCounts = { listening: number; language: number; reading: number; writing: number; phonetics: number };

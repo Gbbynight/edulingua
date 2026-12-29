@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { classifyByTitle, classifyExamSet } from "@/lib/exam-category";
+import { classifyByTitle, classifyExamSet, defaultCategory, isExamCategory } from "@/lib/exam-category";
 
 const c = (o: Partial<{ listening: number; language: number; reading: number; writing: number; phonetics: number }>) => ({ listening: 0, language: 0, reading: 0, writing: 0, phonetics: 0, ...o });
 
@@ -56,4 +56,20 @@ describe("bộ đề trong content/hsg9 được xếp đúng dạng bài", () =
     ["HSG9-DH01.json", "DOC"],
     ["HSG9-VT01.json", "VIET"],
   ])("%s → %s", (f, want) => expect(classifyExamSet(counts(f), "")).toBe(want));
+});
+
+describe("defaultCategory", () => {
+  const s = (category: "PHAT_AM" | "KIEN_THUC" | "DOC" | "VIET" | "BO_DE", takeable: boolean) => ({ category, takeable });
+  it("có Bộ đề làm được thì mở Bộ đề", () => expect(defaultCategory([s("PHAT_AM", true), s("BO_DE", true)])).toBe("BO_DE"));
+  it("Bộ đề chưa làm được thì mở dạng có đề làm được", () => expect(defaultCategory([s("BO_DE", false), s("DOC", false), s("PHAT_AM", true)])).toBe("PHAT_AM"));
+  it("đang làm dở đề dạng khác thì mở đúng dạng đó để làm tiếp", () => expect(defaultCategory([s("BO_DE", true), { ...s("DOC", true), resumable: true }])).toBe("DOC"));
+  it("giá trị lạ trên địa chỉ trang không được coi là dạng bài", () => {
+    for (const v of ["toString", "constructor", "all", "", undefined, ["BO_DE"]]) expect(isExamCategory(v)).toBe(false);
+    expect(isExamCategory("BO_DE")).toBe(true);
+  });
+  it("chưa có đề nào làm được thì ưu tiên Bộ đề đang soạn, rồi dạng có đề", () => {
+    expect(defaultCategory([s("VIET", false), s("BO_DE", false)])).toBe("BO_DE");
+    expect(defaultCategory([s("DOC", false)])).toBe("DOC");
+    expect(defaultCategory([])).toBe("BO_DE");
+  });
 });
