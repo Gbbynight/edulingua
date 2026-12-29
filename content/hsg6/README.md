@@ -11,3 +11,6 @@
 | HSG6-BD03 | Bộ đề 3 | 101 | 11 |
 | HSG6-BD04 | Bộ đề 4 (thêm bài đọc hiểu và viết lại câu, đề gốc chỉ có phần ngôn ngữ) | 74 | 6 |
 | HSG6-BD05 | Bộ đề 5 | 100 | 9 |
+| HSG6-BD06 | Bộ đề 6 | 110 | 10 |
+| HSG6-BD07 | Bộ đề 7 (đề gốc trùng nhiều với đề 4, 5 nên biên soạn câu mới) | 75 | 7 |
+| HSG6-BD08 | Bộ đề 8 | 82 | 11 |

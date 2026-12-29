@@ -70,3 +70,26 @@ describe("Chấm tự luận Bộ đề 3–5", () => {
     ["03", 4, 1, "He is repairing"], ["03", 6, 4, "car new"], ["04", 6, 4, "taller than Nam"], ["04", 3, 8, "goes"], ["05", 2, 10, "going visit"], ["05", 4, 1, "on"], ["05", 9, 11, "careful"],
   ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
 });
+
+describe("Chấm tự luận Bộ đề 6–8", () => {
+  const ok = (n: string, bai: number, cau: number, given: string) => {
+    const q = JSON.parse(readFileSync(path.join(dir, `HSG6-BD${n}.json`), "utf8")).groups[bai - 1].questions[cau - 1];
+    return isCorrect({ id: "q", type: "TEXT", points: 1, answer: { accepted: q.accepted } }, given);
+  };
+  it.each([
+    ["06", 7, 9, "a pupil of Mr Nam"], ["06", 8, 1, "There's"], ["06", 8, 9, "What's"], ["08", 6, 4, "flies her kite on the hill"], ["06", 9, 7, "There are a lot of beautiful beaches in Vietnam"], ["06", 10, 6, "Tomorrow, why don't we visit the cave?"], ["06", 10, 8, "Between the bank and the school is the bookstore"],
+    ["07", 4, 3, "not play chess this evening"], ["07", 4, 7, "me half an hour every day to do my homework"], ["08", 3, 5, "When do you have Maths?"], ["08", 6, 1, "In spring it often rains."], ["08", 6, 4, "In autumn she flies her kite on the hill"],
+  ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
+  it.each([
+    ["06", 10, 6, "Why do not we visit the cave tomorrow?"], ["06", 3, 4, "having"], ["07", 4, 5, "old is she"], ["08", 6, 2, "winter"], ["08", 5, 10, "is wanting"],
+  ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
+  it("đáp án chấp nhận không có từ lặp hoặc “What's is”", () => {
+    for (const f of files) {
+      for (const g of JSON.parse(readFileSync(path.join(dir, f), "utf8")).groups)
+        for (const q of g.questions) for (const a of q.accepted ?? []) expect(a, `${f}: ${q.prompt}`).not.toMatch(/\b(\w+) \1\b|'s is\b|'re are\b/i);
+    }
+  });
+  it("không bộ nào chấp nhận câu hỏi sai kiểu “Why do not we…”", () => {
+    for (const f of files) expect(readFileSync(path.join(dir, f), "utf8"), f).not.toMatch(/"[^"]*\b(do|does|is|are) not (we|you|they|he|she|it)\b/i);
+  });
+});

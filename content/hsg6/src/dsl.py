@@ -37,8 +37,14 @@ def variants(acc):
             for x, y in ((full, short), (short, full)):
                 add(re.sub(rf"(?<![\w'.]){re.escape(x)}(?![\w'.])(?=\s|$)" if (full, short) in SPELL else rf"(?<![\w']){re.escape(x)}(?![\w'])(?=\s+\S)",
                            lambda g: y[0].upper() + y[1:] if g.group()[0].isupper() else y, a, flags=re.I))
+    for a in list(out):  # hai cách viết tên riêng, Math/Maths
+        for x, y in (("Viet Nam", "Vietnam"), ("Ha Noi", "Hanoi")):
+            add(a.replace(x, y))
+        add(re.sub(r"\bMath\b", "Maths", a))
     for a in list(out):  # Hoa is going → Hoa's going; is washing → 's washing
         add(re.sub(r"(?:(?<=[a-zA-Z]) |^)is(?= \w+ing\b)", "'s", a, count=1))
+    # "Why don't we" không viết thành "Why do not we"
+    out = [a for a in out if not re.search(r"\b(do|does|is|are|am) not (we|you|they|he|she|it|i)\b", a, re.I)]
     assert len(out) <= 200, (len(out), acc[0])
     return out
 
@@ -114,6 +120,19 @@ def odd(*words, ans, topic, why):
             "wrongOptions": [{"index": i, "why": f"{w[0]} ({w[2]}) thuộc nhóm {topic}."} for i, w in enumerate(ws) if i != ans],
             "vocabulary": [{"term": w[0], "meaningVi": w[2], "note": f"/{w[1]}/"} for w in ws],
             "translationVi": "; ".join(f"{w[0]}: {w[2]}" for w in ws) + ".", "speakEn": ", ".join(w[0] for w in ws) + "."}
+
+def stress(*words, ans):
+    """Trọng âm: mỗi từ 'word|ipa|số thứ tự âm tiết nhấn|nghĩa'."""
+    ws = [w.split("|") for w in words]
+    base = next(w[2] for i, w in enumerate(ws) if i != ans)
+    assert all((w[2] == base) != (i == ans) for i, w in enumerate(ws)), words
+    nth = {"1": "thứ nhất", "2": "thứ hai", "3": "thứ ba"}
+    return {"section": "Trọng âm", "skill": "Pronunciation", "type": "MCQ", "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.", "options": [w[0] for w in ws], "correctIndex": ans,
+            "explanationVi": "Dấu ˈ trong phiên âm đứng ngay trước âm tiết mang trọng âm chính: " + "; ".join(f"{w[0]} /{w[1]}/" for w in ws) + ".",
+            "whyCorrect": f"{ws[ans][0]} có trọng âm ở âm tiết {nth[ws[ans][2]]}; ba từ còn lại có trọng âm ở âm tiết {nth[base]}.",
+            "wrongOptions": [{"index": i, "why": f"{w[0]} /{w[1]}/ – trọng âm ở âm tiết {nth[w[2]]}, giống hai từ khác."} for i, w in enumerate(ws) if i != ans],
+            "vocabulary": [{"term": w[0], "meaningVi": w[3], "note": f"/{w[1]}/"} for w in ws],
+            "translationVi": "; ".join(f"{w[0]}: {w[3]}" for w in ws) + ".", "speakEn": ", ".join(w[0] for w in ws) + "."}
 
 def cues(words, acc, rule, why, vi, full=None):
     """Viết câu hoàn chỉnh từ gợi ý, giữ nguyên thứ tự gợi ý."""

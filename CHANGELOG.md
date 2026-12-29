@@ -1,6 +1,7 @@
 # CHANGELOG
 
 ## Học liệu – 29/12/2026 (không đổi mã ứng dụng)
+- Thêm Bộ đề 6 (110 câu), Bộ đề 7 (75 câu), Bộ đề 8 (82 câu) lớp 6; rà soát độc lập 2 lượt toàn bộ 267 câu.
 - Thêm Bộ đề 3 (101 câu), Bộ đề 4 (74 câu), Bộ đề 5 (100 câu) lớp 6 ở `content/hsg6/`. Đã rà soát độc lập theo nguyên tắc: trắc nghiệm một đáp án đúng nhất, tự luận nhận đủ cách trả lời đúng tương đương.
 
 ## [0.13.1] – 29/12/2026 – Bộ đề HSG lớp 6 và "Luyện từng câu"
