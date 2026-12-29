@@ -1069,7 +1069,16 @@
       "My cousins often enjoy playing chess",
       "My cousins often enjoy playing chess after",
       "My cousins often enjoy playing chess after dinner",
-      "My cousins often enjoy playing chess after dinner."
+      "My cousins often enjoy playing chess after dinner.",
+      "cousins enjoy playing",
+      "cousins enjoy playing chess",
+      "cousins enjoy playing chess after",
+      "cousins enjoy playing chess after dinner",
+      "My cousins enjoy playing",
+      "My cousins enjoy playing chess",
+      "My cousins enjoy playing chess after",
+      "My cousins enjoy playing chess after dinner",
+      "My cousins enjoy playing chess after dinner."
      ],
      "explanationVi": "Hiện tại đơn: often + V.",
      "whyCorrect": "often chỉ thói quen, My cousins số nhiều → play.",
@@ -1592,7 +1601,8 @@
      "prompt": "Điền một từ vào chỗ trống (1):\nI'd love to, but I ___.",
      "accepted": [
       "can't",
-      "cannot"
+      "cannot",
+      "can not"
      ],
      "explanationVi": "I'd love to, but I can't: từ chối lịch sự.",
      "whyCorrect": "Dũng bận nên từ chối → can't.",
@@ -1618,7 +1628,8 @@
      "type": "TEXT",
      "prompt": "Điền một từ vào chỗ trống (3):\nHow ___ Tuesday?",
      "accepted": [
-      "about"
+      "about",
+      "is"
      ],
      "explanationVi": "How about + danh từ?: còn … thì sao.",
      "whyCorrect": "Mai gợi ý ngày khác → How about.",
@@ -1748,7 +1759,12 @@
       "Which city does she live in?",
       "What city does she live in?",
       "Which city does he live in?",
-      "What city does he live in?"
+      "What city does he live in?",
+      "In which city does her pen friend live?",
+      "In what city does her pen friend live?",
+      "In which city does she live?",
+      "In which city does he live?",
+      "Where does her penfriend live?"
      ],
      "explanationVi": "Where: hỏi nơi chốn.",
      "whyCorrect": "in London là nơi chốn → Where; lives → does … live.",
@@ -1816,6 +1832,7 @@
       "What would you like to drink?",
       "What would you like to have?",
       "What drink would you like?",
+      "What kind of drink would you like?",
       "What do you want?",
       "What do you want to drink?"
      ],
@@ -1851,7 +1868,8 @@
       "How often does he go to the gym?",
       "How many times a week does he go to the gym?",
       "How many times per week does he go to the gym?",
-      "How many times does he go to the gym a week?"
+      "How many times does he go to the gym a week?",
+      "How many times does he go to the gym per week?"
      ],
      "explanationVi": "How often: hỏi tần suất.",
      "whyCorrect": "twice a week là tần suất → How often.",
@@ -1911,7 +1929,8 @@
       "long black hair",
       "long, black hair",
       "long and black hair",
-      "got long black hair"
+      "got long black hair",
+      "got long, black hair"
      ],
      "explanationVi": "S's + N + is + adj = S + has + adj + N.",
      "whyCorrect": "hair không đếm được nên không dùng a.",
@@ -2095,7 +2114,8 @@
       "My grandparents live in a village near a river.",
       "My grandparents live near a river in a village.",
       "In a village near a river live my grandparents.",
-      "Near a river in a village live my grandparents."
+      "Near a river in a village live my grandparents.",
+      "In a village, my grandparents live near a river."
      ],
      "explanationVi": "S + live + in + nơi ở.",
      "whyCorrect": "in a village; near a river.",
@@ -2175,7 +2195,8 @@
      "type": "TEXT",
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nhospital / aunt / in / works / my / big / a (câu kể)",
      "accepted": [
-      "My aunt works in a big hospital."
+      "My aunt works in a big hospital.",
+      "In a big hospital works my aunt."
      ],
      "explanationVi": "S + work + in + nơi làm việc.",
      "whyCorrect": "a big hospital.",
