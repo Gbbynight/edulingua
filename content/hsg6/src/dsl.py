@@ -11,7 +11,7 @@ def _voc(items):
 
 def _fill(prompt, ans):
     """Câu tiếng Anh hoàn chỉnh để nghe: điền đáp án vào chỗ trống, bỏ gợi ý trong ngoặc."""
-    s = re.sub(r"\s*\((?:[a-z' /,-]+)\)\s*(?=[.?!]|$)", "", prompt)
+    s = re.sub(r"\s*\((?:[A-Za-z' /,-]+)\)\s*(?=[.?!]|$)", "", prompt)
     parts = re.split(r"\s*…|\s*/\s*", ans) if prompt.count("___") > 1 else [ans]
     for p in parts:
         s = s.replace("___", p, 1)
@@ -35,12 +35,13 @@ def variants(acc):
         a = out[k]; k += 1
         for full, short in PAIRS + SPELL:
             for x, y in ((full, short), (short, full)):
-                add(re.sub(rf"(?<![\w'.]){re.escape(x)}(?![\w'.])(?=\s|$)" if (full, short) in SPELL else rf"(?<![\w']){re.escape(x)}(?![\w'])(?=\s+\S)",
+                add(re.sub(rf"(?<![\w'.]){re.escape(x)}(?![\w'.])(?=[\s?!,]|$)" if (full, short) in SPELL else rf"(?<![\w']){re.escape(x)}(?![\w'])(?=\s+\S)",
                            lambda g: y[0].upper() + y[1:] if g.group()[0].isupper() else y, a, flags=re.I))
     for a in list(out):  # hai cách viết tên riêng, Math/Maths
         for x, y in (("Viet Nam", "Vietnam"), ("Ha Noi", "Hanoi")):
             add(a.replace(x, y))
         add(re.sub(r"\bMath\b", "Maths", a))
+        add(re.sub(r"\b(Mrs?)\. ", r"\1.", a))  # Mr.Khoa viết liền
     for a in list(out):  # Hoa is going → Hoa's going; is washing → 's washing
         add(re.sub(r"(?:(?<=[a-zA-Z]) |^)is(?= \w+ing\b)", "'s", a, count=1))
     # "Why don't we" không viết thành "Why do not we"

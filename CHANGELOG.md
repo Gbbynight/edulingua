@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 9–11 – phát hành 29/12/2026 (không đổi mã ứng dụng)
+- Thêm Bộ đề 9 (100 câu), Bộ đề 10 (69 câu), Bộ đề 11 (52 câu) lớp 6; rà soát độc lập toàn bộ 221 câu.
+
 ## [0.13.3] – 29/12/2026 – Luyện theo kĩ năng
 - Mục Phát âm – trọng âm, Kiến thức ngôn ngữ, Kĩ năng đọc, Kĩ năng viết tự lấy các bài từ những Bộ đề đang mở, gom theo dạng bài, ghi rõ nguồn (Bộ đề, Bài). Bộ đề giữ nguyên, không sao chép câu hỏi; Bộ đề phát hành sau tự có bài ở các mục này.
 - Mỗi bài mở chế độ "Luyện từng câu" của riêng bài đó, có nút sang bài tiếp theo cùng kĩ năng. Đang thi dở Bộ đề nào thì bài của bộ đó tạm khóa.

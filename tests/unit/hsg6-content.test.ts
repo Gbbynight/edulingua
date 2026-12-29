@@ -81,6 +81,12 @@ describe("Chấm tự luận Bộ đề 6–8", () => {
     ["07", 4, 3, "not play chess this evening"], ["07", 4, 7, "me half an hour every day to do my homework"], ["08", 3, 5, "When do you have Maths?"], ["08", 6, 1, "In spring it often rains."], ["08", 6, 4, "In autumn she flies her kite on the hill"],
   ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
   it.each([
+    ["09", 6, 3, "Her new school is about 2 km from her house."], ["09", 9, 2, "a bike to work"], ["09", 10, 3, "Is Mr.Long going to buy a new computer for his son?"], ["10", 6, 10, "home"], ["10", 8, 2, "the fastest of all students in our school"], ["11", 1, 7, "What country do they come from?"], ["11", 1, 1, "What's Mr Khoa doing"],
+  ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
+  it.each([
+    ["09", 4, 7, "invite"], ["09", 9, 2, "to work"], ["09", 7, 7, "dressed"], ["10", 5, 4, "two"], ["10", 9, 1, "My father likes coffee, but my mother not."], ["11", 2, 1, "cool in Da Lat"], ["11", 1, 5, "Who play basketball on Friday afternoons?"],
+  ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
+  it.each([
     ["06", 10, 6, "Why do not we visit the cave tomorrow?"], ["06", 3, 4, "having"], ["07", 4, 5, "old is she"], ["08", 6, 2, "winter"], ["08", 5, 10, "is wanting"],
   ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
   it("đáp án chấp nhận không có từ lặp hoặc “What's is”", () => {
