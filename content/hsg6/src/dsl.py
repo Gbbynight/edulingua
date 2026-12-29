@@ -123,7 +123,7 @@ def exam(n, groups, minutes=90):
         for q in g["questions"]:
             if not q.get("vocabulary"): q.pop("vocabulary", None)
     d = {"code": f"HSG6-BD{n:02d}", "title": f"Bộ đề {n} – Học sinh giỏi Tiếng Anh 6", "grade": 6, "difficulty": "VAN_DUNG", "durationMinutes": minutes,
-         "sourceNote": f"Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề {n}) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án. Chờ giáo viên duyệt.", "groups": groups}
+         "sourceNote": f"Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề {n}) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.", "groups": groups}
     p = pathlib.Path(__file__).resolve().parent.parent / f"{d['code']}.json"
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(d["code"], sum(len(g["questions"]) for g in groups), "câu,", len(groups), "bài")
