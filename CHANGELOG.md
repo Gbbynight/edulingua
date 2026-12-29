@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Học liệu Bộ đề 15–17 (không đổi mã ứng dụng, chưa phát hành)
+## Học liệu Bộ đề 15–17 – phát hành 29/12/2026 (không đổi mã ứng dụng)
 - Thêm Bộ đề 15 (94 câu), Bộ đề 16 (77 câu), Bộ đề 17 (93 câu) lớp 6; rà soát độc lập toàn bộ 264 câu.
 
 ## Học liệu Bộ đề 12–14 – phát hành 29/12/2026 (không đổi mã ứng dụng)
