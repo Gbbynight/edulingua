@@ -22,7 +22,20 @@ export function answerLabel(options: string[] | null, value: string | number | n
   return String(value);
 }
 
+/** Các cách trả lời đúng để hiển thị: bỏ bản chỉ khác dấu phẩy, gạch chéo, khoảng trắng ("does, clean" = "does clean"). */
+export function acceptedLabels(accepted: string[]): string[] {
+  const seen = new Set<string>();
+  return accepted.filter((a) => {
+    const k = a.toLowerCase().replace(/[\s,./…!?]+/g, "");
+    return !seen.has(k) && Boolean(seen.add(k));
+  });
+}
+
 export function correctLabel(options: string[] | null, answer: { correctIndex?: number; accepted?: string[] }): string {
   if (answer.correctIndex !== undefined) return answerLabel(options, answer.correctIndex);
-  return (answer.accepted ?? []).join(" / ");
+  const all = acceptedLabels(answer.accepted ?? []);
+  // Bài sửa lỗi nhận cả cụm chứa phần đã sửa ("lives", "lives in", cả câu) → chỉ hiện phần ngắn nhất
+  const labels = all.filter((a, i) => !all.slice(0, i).some((b) => ` ${a.toLowerCase()} `.includes(` ${b.toLowerCase()} `)));
+  const shown = labels.length > 4 ? labels.slice(0, 3) : labels;
+  return shown.join(" / ") + (shown.length < labels.length ? " (và các cách viết tương đương)" : "");
 }

@@ -65,3 +65,13 @@ describe("bài viết tự luận", () => {
     expect(wordCount("")).toBe(0);
   });
 });
+
+describe("Bài sửa lỗi viết dạng “sai → đúng” (v0.13.1)", () => {
+  const q = { id: "q", type: "TEXT" as const, points: 1, answer: { accepted: ["lives"] } };
+  it.each(["live → lives", "live->lives", "live => Lives.", "live –> lives", "lives"])("chấp nhận %s", (v) => expect(isCorrect(q, v)).toBe(true));
+  it.each(["lives → live", "live", "→ ", "live →"])("không chấp nhận %s", (v) => expect(isCorrect(q, v)).toBe(false));
+});
+
+it("nhãn đáp án bỏ các bản chỉ khác dấu câu", () => {
+  expect(correctLabel(null, { accepted: ["does clean", "does, clean", "does / clean", "cleans"] })).toBe("does clean / cleans");
+});

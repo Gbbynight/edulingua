@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **27/12/2026** • Phiên bản: **0.13.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **29/12/2026** • Phiên bản: **0.13.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,12 @@ Cập nhật: **27/12/2026** • Phiên bản: **0.13.0** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.13.1 – Bộ đề HSG lớp 6 (29/12/2026, nhánh `feature/v0.13.1-content`)
+- **Đã làm:** chế độ "Luyện từng câu" (đáp án, giải thích, dịch, phát âm từng câu; giải thích toàn bài); Bộ đề 1 (115 câu) và Bộ đề 2 (86 câu). Không có migration.
+- **Chưa làm:** Bộ đề 3–31.
+- **Hạn chế:** phát âm là giọng máy của thiết bị, chưa phải người bản xứ; phần đã luyện chỉ giữ trong thẻ trình duyệt đang mở; đề gốc không có đáp án nên mọi đáp án do nhóm biên soạn làm.
+- **Quy trình:** soạn ở `content/hsg6/src/bdNN.py` (khuôn `dsl.py`) → sinh JSON → `tests/unit/hsg6-content.test.ts` kiểm tra khuôn, câu trùng → rà soát độc lập → giáo viên duyệt → nhập Bản nháp → phát hành.
 
 ## v0.13.0 – Smart Review (27/12/2026, nhánh `feature/v0.13-smart-review`)
 - **Đã làm:**
@@ -36,6 +42,10 @@ Cập nhật: **27/12/2026** • Phiên bản: **0.13.0** • Giai đoạn hiệ
 - **Công cụ sao lưu v1.2 (28/12/2026):** người dùng đã sao lưu + khôi phục thử trên Windows (PostgreSQL 19): 32/33 bảng giống, `dictionary_entries` báo KHÁC dù cùng 3.029 dòng. Nguyên nhân: mã kiểm tra kiểu cũ phụ thuộc locale (tái hiện trên Windows CI). Đã sửa (json-v2), thêm `-Mode Compare`, đếm lại sau `pg_dump`, job CI 17 → 19. RestoreTest của bản sao lưu đó **chưa đạt** – chờ người dùng chạy Compare và sao lưu lại bằng v1.2.
 - **Chuẩn bị cuối trước migration (28/12/2026, tối):** người dùng khôi phục thử bản sao lưu 18:45 bằng v1.2 với `-RestoreLocale C`: 33/33 bảng giống hệt, 16/16 migration. Kiểm tra chỉ đọc production: 16 migration khớp repo, tổng 3.634 dòng như lúc sao lưu, 0 dòng tạo/sửa sau 18:45 ở các bảng có cột thời gian; Storage 3 file ghi âm, 0 audio truyện. Thêm `docs/sql/kiem-tra-du-lieu-0016-0017.sql` và `kiem-tra-sau-0016-0017.sql` (chỉ đọc, đã chạy thử trên CSDL 0015 mẫu). Chưa chạy migration, chưa merge.
 - **Diễn tập migration trên bản khôi phục (28/12/2026, tối):** thêm `lock_timeout` vào file nâng cấp, công cụ v1.3 `-Mode RehearseMigration`; đạt 19/19 trên dữ liệu mẫu (cục bộ PG16; CI: Windows PS 5.1/7 + PostgreSQL 17/19 – xem kết quả CI của commit); phép thử ngược: file nâng cấp bị sửa để đổi dữ liệu cũ/quyền → bị phát hiện. Chủ dự án đã sao lưu Storage 3/3; chờ chạy diễn tập trên bản khôi phục thật, đối chiếu MD5 Storage và kiểm tra khóa ghi âm. Chưa chạy migration, chưa merge.
+- **ĐÃ TRIỂN KHAI v0.13.0 (29/12/2026, 00:21–00:24):** chạy `nang-cap-0016-0017.sql` trên production (SHA-256 `49123c60…97ca`), sổ migration 16 → 18; vân tay 32 bảng cũ, 98 mục quyền và Storage giống hệt trước/sau; 16 câu sai: 10 ngoài lịch, 6 vào lịch; `kiem-tra-sau` đạt toàn bộ. Merge PR #23 (`d5b9ead`), CI main xanh, website báo 0.13.0.
+  - Đã thử trên production bằng tài khoản học sinh thử nghiệm: Smart Review (1 câu đúng, 1 câu sai), Kho câu sai, đề HSG, truyện, từ điển, chặn quyền giáo viên/quản trị.
+  - Chưa kiểm chứng trên production: đăng nhập giáo viên/quản trị, nghe lại 3 bản ghi âm cũ (khóa giải mã), ghi âm mới, bố cục 390px và 1440px.
+- **v0.13.1 (đang chuẩn bị):** rà soát HSG9-PA01 và HSG9-VT01, chờ giáo viên duyệt; chưa sửa file đề, chưa nhập production.
 
 ## v0.12.1 – tối ưu tốc độ, điện thoại (27/12/2026, nhánh `perf/v0.12.1-mobile-optimization`)
 - **Đã làm:** đo trước/sau 8 trang × 5 lần (Lighthouse) và đo thật có giới hạn mạng/CPU; bỏ khung chờ khu học sinh + thanh chuyển trang; phông không đổi giữa chừng; Từ điển trả sẵn kết quả; ảnh bìa trình đọc tải sớm; bớt truy vấn trùng; khả năng tiếp cận 100 ở 8 trang; phiên bản 0.12.1. Chi tiết: `docs/V0.12.1-PERFORMANCE-REPORT.md`.

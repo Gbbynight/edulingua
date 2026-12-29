@@ -55,6 +55,14 @@ async function checkWidth(page: Page, w: number, h: number, label: string) {
   await page.getByTestId("review-check").click();
   await expect(page.getByTestId("review-feedback")).toBeVisible();
   expect(await overflowing(page, w), `${label} phản hồi`).toEqual([]);
+  // Câu ôn chọn ngẫu nhiên → luôn thử thêm phương án 4 chữ dài nhất trong ngân hàng, in đậm như khi là đáp án đúng
+  if (await opts.count()) {
+    await opts.first().evaluate((el) => {
+      el.style.fontWeight = "700";
+      el.textContent = "B. every Friday afternoon";
+    });
+    expect(await overflowing(page, w), `${label} phương án dài in đậm`).toEqual([]);
+  }
   expect(await notUnderNav(page, "review-next-time"), label).toBeNull();
   expect(await notUnderNav(page, "review-next"), label).toBeNull();
   expect(await pageEndClear(page), `${label} cuối trang phiên ôn`).toBeNull();

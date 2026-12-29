@@ -20,7 +20,7 @@ export const importQuestionSchema = z
     prompt: text(2000),
     options: z.array(text(300)).min(2).max(6).optional(),
     correctIndex: z.number().int().min(0).optional(),
-    accepted: z.array(text(200)).min(1).max(10).optional(),
+    accepted: z.array(text(200)).min(1).max(200).optional(),
     points: z.number().int().min(1).max(20).default(1),
     curriculumRef: z.string().trim().regex(/^G[6-9]-U\d{1,2}$/).optional(),
     rubric: z.string().trim().max(2000).optional(),
@@ -29,6 +29,8 @@ export const importQuestionSchema = z
     wrongOptions: z.array(z.object({ index: z.number().int().min(0), why: text(600) })).max(5).optional(),
     grammar: z.array(text(300)).max(6).optional(),
     vocabulary: z.array(vocabSchema).max(10).optional(),
+    translationVi: z.string().trim().min(1).max(1000).optional(),
+    speakEn: z.string().trim().min(1).max(600).optional(),
   })
   .strict()
   .superRefine((q, ctx) => {
@@ -60,6 +62,8 @@ export const importGroupSchema = z
     passage: z.string().trim().max(8000).optional(),
     transcript: z.string().trim().max(8000).optional(),
     maxPlays: z.number().int().min(1).max(5).optional(),
+    summaryVi: z.string().trim().min(1).max(4000).optional(),
+    passageVi: z.string().trim().min(1).max(8000).optional(),
     questions: z.array(importQuestionSchema).min(1).max(60),
   })
   .strict();

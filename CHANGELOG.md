@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## [0.13.1] – 29/12/2026 – Bộ đề HSG lớp 6 và "Luyện từng câu"
+**Học sinh**
+- Bộ đề mới có nút "Luyện từng câu": kiểm tra đáp án từng câu, xem giải thích chi tiết, bản dịch tiếng Việt, nghe phát âm (giọng máy, tốc độ 1.0x và 0.7x), phiên âm từ vựng. Kiểm tra hết các câu của một bài thì xem được giải thích chi tiết toàn bài (kèm bản dịch bài đọc).
+- Đang thi dở bộ đề nào thì chế độ luyện của bộ đề đó tạm khóa. Luyện không tính điểm, không thêm câu vào Kho câu sai; câu đang có trong Kho câu sai được tính là lượt có hỗ trợ.
+- Trang kết quả cũng có bản dịch, phát âm và giải thích toàn bài.
+- Smart Review trên màn hình rất hẹp (320px): phương án dài không còn bị xuống dòng.
+- Bài sửa lỗi chấp nhận cách viết "từ sai → từ đúng".
+
+**Học liệu** (`content/hsg6/`, Bộ đề 1–2 được duyệt phát hành 29/12/2026)
+- HSG6-BD01 (Bộ đề 1, 115 câu), HSG6-BD02 (Bộ đề 2, 86 câu): biên soạn lại theo dạng bài của 31 đề do giáo viên cung cấp.
+- Bộ đề 1–2: sửa 11 điểm theo góp ý ngày 29/12 (câu nhiều đáp án, quy tắc -es và -ves, thống nhất cách chấm).
+- Rà lại 201 câu theo nguyên tắc: trắc nghiệm một đáp án đúng nhất; tự luận nhận đủ các cách trả lời đúng và tương đương (khuôn nhập đề cho tối đa 200 cách trả lời mỗi câu, trước là 10).
+
+**Kỹ thuật**
+- Khuôn nhập đề có thêm `translationVi`, `speakEn`, `summaryVi`, `passageVi` (không bắt buộc). Không có migration.
+- API `POST /api/v1/exams/{code}/practice`, `GET …/practice/summary`. Đề không có đủ bản dịch (kể cả HSG6-01 dùng cho kiểm tra đầu vào) không mở chế độ luyện.
+
 ## Chuẩn bị migration production v0.13 – 28/12/2026 (không đổi mã ứng dụng)
 - File nâng cấp `docs/sql/nang-cap-0016-0017.sql` sinh lại với `SET LOCAL lock_timeout = '5s'` (bảng bận → dừng sạch, không treo website). SHA-256 `49123c60d32453ed2c8f407aad66aa093548310ce3a32f3e3020fbcf132297ca`.
 - Thêm `docs/sql/kiem-tra-du-lieu-0016-0017.sql` (trước/sau) và `kiem-tra-sau-0016-0017.sql` (chỉ đọc).

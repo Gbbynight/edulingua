@@ -1,0 +1,57 @@
+import { readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import { describeIssues, findDuplicates, importExamSchema } from "@/lib/exam-import";
+import { classifyExamSet } from "@/lib/exam-category";
+import { isCorrect, normalizeText } from "@/lib/grading";
+
+const dir = path.resolve(__dirname, "../../content/hsg6");
+const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
+
+describe("Bộ đề HSG lớp 6 (content/hsg6)", () => {
+  const seen = new Map<string, string>();
+  it.each(files)("%s: đúng khuôn, đủ giải thích – dịch – phát âm – tổng kết, không trùng câu", (file) => {
+    const raw = JSON.parse(readFileSync(path.join(dir, file), "utf8"));
+    const parsed = importExamSchema.safeParse(raw);
+    expect(parsed.success ? [] : describeIssues(parsed.error)).toEqual([]);
+    if (!parsed.success) return;
+    const exam = parsed.data;
+    expect(`${exam.code}.json`).toBe(file);
+    const { keep, duplicates } = findDuplicates(exam, seen);
+    expect(duplicates).toEqual([]);
+    keep.forEach((k) => seen.set(k.hash, `${exam.code} câu ${k.position}`));
+    for (const g of exam.groups) {
+      expect(g.summaryVi, g.title).toBeTruthy();
+      if (g.passage) expect(g.passageVi, g.title).toBeTruthy();
+      for (const q of g.questions) {
+        if (q.type === "ESSAY") continue;
+        expect(q.translationVi, q.prompt).toBeTruthy();
+        expect(q.speakEn, q.prompt).toBeTruthy();
+        expect(q.speakEn, q.prompt).not.toMatch(/_|\*|→|\/ /);
+        // Câu có chỗ trống: câu để nghe phải chứa đáp án
+        if (/___/.test(q.prompt) && q.type === "MCQ")
+          for (const part of q.options![q.correctIndex!].split(" / ")) expect(normalizeText(q.speakEn!), q.prompt).toContain(normalizeText(part));
+      }
+    }
+    const n = (p: string) => exam.groups.filter((g) => g.part === p).reduce((s, g) => s + g.questions.length, 0);
+    expect(classifyExamSet({ listening: n("LISTENING"), language: n("LANGUAGE"), reading: n("READING"), writing: n("WRITING"), phonetics: 0 }, exam.title)).toBe("BO_DE");
+  });
+});
+
+/** Nguyên tắc: tự luận nhận đủ các cách trả lời đúng tương đương, không nhận câu sai hoặc mất thông tin. */
+describe("Chấm tự luận Bộ đề 1–2", () => {
+  const load = (n: string) => JSON.parse(readFileSync(path.join(dir, `HSG6-BD${n}.json`), "utf8"));
+  const ok = (n: string, bai: number, cau: number, given: string) => {
+    const q = load(n).groups[bai - 1].questions[cau - 1];
+    return isCorrect({ id: "q", type: "TEXT", points: 1, answer: { accepted: q.accepted } }, given);
+  };
+  it.each([
+    ["01", 6, 4, "What's the colour of his hair"], ["01", 6, 9, "What does a bowl of noodles cost?"], ["01", 8, 1, "Miss Hoa lives"], ["01", 8, 5, "She goes to school on a motorbike"],
+    ["01", 8, 8, "going → goes"], ["01", 9, 9, "tomorrow, we're going to visit my aunt."], ["02", 6, 6, "They'll visit their grandparents next Sunday."],
+    ["02", 6, 9, "is taller than"], ["02", 8, 2, "Who plays volleyball with Mai?"], ["02", 8, 5, "How long will he stay in Da Lat?"], ["01", 8, 1, "lives in a small flat"], ["01", 8, 8, "In the afternoon she often goes to the library"],
+  ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
+  it.each([
+    ["01", 3, 6, "I'm watering"], ["01", 3, 8, "it is going to rain"], ["01", 8, 8, "she goes"], ["01", 8, 1, "live in"], ["01", 9, 5, "Let us go swimming this afternoon."],
+    ["02", 8, 8, "What color is the sky?"], ["02", 8, 7, "How much is it?"], ["02", 6, 9, "more taller"], ["02", 8, 5, "How often is he going to stay in Da Lat?"],
+  ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
+});

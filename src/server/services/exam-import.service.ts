@@ -76,6 +76,14 @@ export async function importExam(db: DB, raw: unknown, actorId: string, ip?: str
         .returning({ id: examQuestionGroups.id });
       groupIds.set(gi, row.id);
     }
+    // Giải thích chung của cả bài đi kèm câu đầu tiên được nhập của bài đó
+    const notesPlaced = new Set<number>();
+    const groupNotes = (gi: number) => {
+      const { summaryVi, passageVi } = exam.groups[gi];
+      if (notesPlaced.has(gi) || (!summaryVi && !passageVi)) return {};
+      notesPlaced.add(gi);
+      return { groupNotes: { summaryVi, passageVi } };
+    };
     await tx.insert(examQuestions).values(
       p.plan.map(({ groupIndex, question: q, hash }, i) => ({
         examSetId: set.id,
@@ -90,7 +98,7 @@ export async function importExam(db: DB, raw: unknown, actorId: string, ip?: str
         options: q.options ?? null,
         answer: q.type === "MCQ" ? { correctIndex: q.correctIndex } : q.type === "TEXT" ? { accepted: q.accepted } : {},
         explanationVi: q.explanationVi,
-        explanationDetail: { whyCorrect: q.whyCorrect, wrongOptions: q.wrongOptions, grammar: q.grammar, vocabulary: q.vocabulary },
+        explanationDetail: { whyCorrect: q.whyCorrect, wrongOptions: q.wrongOptions, grammar: q.grammar, vocabulary: q.vocabulary, translationVi: q.translationVi, speakEn: q.speakEn, ...groupNotes(groupIndex) },
         contentHash: hash,
         points: q.points,
       })),

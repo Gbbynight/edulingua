@@ -11,6 +11,7 @@ import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import { toTenScale } from "@/lib/grading";
 import { EXAM_PARTS } from "@/lib/curriculum";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
+import { GroupSummary } from "@/components/exam/GroupSummary";
 
 export const metadata: Metadata = { title: "Kết quả & giải thích" };
 
@@ -163,6 +164,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
                 );
               })}
             </ol>
+            <GroupSummary notes={qs.find((q) => q.explanationDetail?.groupNotes)?.explanationDetail?.groupNotes} />
           </section>
         ))}
       </div>
