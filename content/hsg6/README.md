@@ -17,3 +17,6 @@
 | HSG6-BD09 | Bộ đề 9 | 100 | 10 |
 | HSG6-BD10 | Bộ đề 10 (bỏ phần viết đoạn văn của đề gốc vì chưa tự chấm được) | 69 | 9 |
 | HSG6-BD11 | Bộ đề 11 (đề gốc lặp đề 9 nên biên soạn câu mới, thêm bài đọc hiểu) | 52 | 6 |
+| HSG6-BD12 | Bộ đề 12 | 86 | 9 |
+| HSG6-BD13 | Bộ đề 13 (bỏ phần viết đoạn văn, thêm chia động từ và trắc nghiệm) | 48 | 5 |
+| HSG6-BD14 | Bộ đề 14 (thêm bài viết lại câu) | 60 | 5 |

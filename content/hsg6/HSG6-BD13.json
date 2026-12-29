@@ -1,0 +1,1042 @@
+{
+ "code": "HSG6-BD13",
+ "title": "Bộ đề 13 – Học sinh giỏi Tiếng Anh 6",
+ "grade": 6,
+ "difficulty": "VAN_DUNG",
+ "durationMinutes": 60,
+ "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 13) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
+ "groups": [
+  {
+   "part": "WRITING",
+   "title": "Bài 1. Viết câu theo gợi ý",
+   "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
+   "summaryVi": "Kiểm tra bốn việc khi viết câu từ gợi ý:\n1. To be hoặc trợ động từ: Is that …? Are there …? Does your brother …?\n2. Thì của động từ: now, at the moment → tiếp diễn; every day → hiện tại đơn.\n3. Giới từ: live with, travel to, by plane, on the roof, at the moment.\n4. Mạo từ, sở hữu: a motorbike, Nam's bike, his homework.",
+   "questions": [
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThat / your math teacher?",
+     "accepted": [
+      "Is that your math teacher?",
+      "Is that your maths teacher?"
+     ],
+     "explanationVi": "Is that + danh từ số ít?",
+     "whyCorrect": "Thêm Is lên đầu câu hỏi.",
+     "translationVi": "Kia có phải giáo viên Toán của bạn không?",
+     "speakEn": "Is that your math teacher?"
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThere / be / many / picture / your classroom?",
+     "accepted": [
+      "Are there many pictures in your classroom?"
+     ],
+     "explanationVi": "Are there many + danh từ số nhiều + in …?",
+     "whyCorrect": "picture → pictures; Are lên đầu; thêm in.",
+     "translationVi": "Trong lớp học của bạn có nhiều tranh không?",
+     "speakEn": "Are there many pictures in your classroom?"
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy sister / be / ten / and / my brother / be / fifteen.",
+     "accepted": [
+      "My sister is ten and my brother is fifteen.",
+      "My sister is ten, and my brother is fifteen.",
+      "My sister is ten years old and my brother is fifteen years old.",
+      "My sister is ten years old, and my brother is fifteen years old.",
+      "My sister is ten and my brother is fifteen years old.",
+      "My sister is ten, and my brother is fifteen years old.",
+      "My sister is ten years old and my brother is fifteen.",
+      "My sister is ten years old, and my brother is fifteen."
+     ],
+     "explanationVi": "S + be + số tuổi (years old).",
+     "whyCorrect": "Hai chủ ngữ số ít → is.",
+     "translationVi": "Em gái tôi mười tuổi và anh trai tôi mười lăm tuổi.",
+     "speakEn": "My sister is ten and my brother is fifteen."
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThis / not be / Nam / bike.",
+     "accepted": [
+      "This is not Nam's bike.",
+      "This isn't Nam's bike."
+     ],
+     "explanationVi": "This isn't + sở hữu cách + danh từ.",
+     "whyCorrect": "Xe của Nam → Nam's bike.",
+     "translationVi": "Đây không phải xe đạp của Nam.",
+     "speakEn": "This is not Nam's bike."
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nPhong / live / his brother / a flat / the city center.",
+     "accepted": [
+      "Phong lives with his brother in a flat in the city center.",
+      "Phong lives with his brother in a flat in the city centre.",
+      "Phong is living with his brother in a flat in the city center.",
+      "Phong is living with his brother in a flat in the city centre.",
+      "Phong's living with his brother in a flat in the city center.",
+      "Phong's living with his brother in a flat in the city centre."
+     ],
+     "explanationVi": "live with + người; in + nơi chốn.",
+     "whyCorrect": "live → lives; thêm with và hai giới từ in.",
+     "translationVi": "Phong sống với anh trai trong một căn hộ ở trung tâm thành phố.",
+     "speakEn": "Phong lives with his brother in a flat in the city center."
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMrs. Lien / and / her children / travel / Singapore / plane / now.",
+     "accepted": [
+      "Mrs. Lien and her children are traveling to Singapore by plane now.",
+      "Mrs. Lien and her children are travelling to Singapore by plane now.",
+      "Mrs Lien and her children are traveling to Singapore by plane now.",
+      "Mrs Lien and her children are travelling to Singapore by plane now.",
+      "Mrs.Lien and her children are traveling to Singapore by plane now.",
+      "Mrs.Lien and her children are travelling to Singapore by plane now."
+     ],
+     "explanationVi": "Hiện tại tiếp diễn: dấu hiệu now; travel to; by + phương tiện.",
+     "whyCorrect": "Chủ ngữ số nhiều → are traveling; thêm to, by.",
+     "translationVi": "Bây giờ cô Liên và các con đang đi Singapore bằng máy bay.",
+     "speakEn": "Mrs. Lien and her children are traveling to Singapore by plane now."
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy cousin / have / motorbike, / and / he / ride / it / work / every day.",
+     "accepted": [
+      "My cousin has a motorbike, and he rides it to work every day.",
+      "My cousin has a motorbike and he rides it to work every day."
+     ],
+     "explanationVi": "Hiện tại đơn: S số ít + V-s.",
+     "whyCorrect": "have → has a; ride → rides; thêm to trước work.",
+     "translationVi": "Anh họ tôi có một chiếc xe máy và ngày nào anh ấy cũng đi xe đó đi làm.",
+     "speakEn": "My cousin has a motorbike, and he rides it to work every day."
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe cats / sleep / the roof / the moment.",
+     "accepted": [
+      "The cats are sleeping on the roof at the moment."
+     ],
+     "explanationVi": "Hiện tại tiếp diễn: at the moment.",
+     "whyCorrect": "The cats số nhiều → are sleeping; thêm on, at.",
+     "translationVi": "Lúc này mấy con mèo đang ngủ trên mái nhà.",
+     "speakEn": "The cats are sleeping on the roof at the moment."
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nyour brother / do / homework / before / dinner?",
+     "accepted": [
+      "Does your brother do his homework before dinner?",
+      "Does your brother do homework before dinner?"
+     ],
+     "explanationVi": "Does + S số ít + V + …?",
+     "whyCorrect": "Thêm Does lên đầu và his trước homework.",
+     "translationVi": "Em trai bạn có làm bài tập trước bữa tối không?",
+     "speakEn": "Does your brother do his homework before dinner?"
+    },
+    {
+     "section": "Viết câu theo gợi ý",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhat / your father / cook / the kitchen / now?",
+     "accepted": [
+      "What is your father cooking in the kitchen now?",
+      "What's your father cooking in the kitchen now?"
+     ],
+     "explanationVi": "What + is + S số ít + V-ing?",
+     "whyCorrect": "now → is … cooking; thêm in.",
+     "translationVi": "Bây giờ bố bạn đang nấu gì trong bếp?",
+     "speakEn": "What is your father cooking in the kitchen now?"
+    }
+   ]
+  },
+  {
+   "part": "WRITING",
+   "title": "Bài 2. Viết lại câu",
+   "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
+   "summaryVi": "Các cặp câu tương đương:\nHow old is X? ↔ What is X's age?; How many … are there in X? ↔ How many … does X have?; What do they do? ↔ What are their jobs?; have a daughter, Vy ↔ are Vy's parents; X has ↔ There are … in X; opposite dùng cho cả hai chiều; ten thirty ↔ half past ten.",
+   "questions": [
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "How old is your grandmother?\n→ What is ___",
+     "accepted": [
+      "your grandmother's age",
+      "the age of your grandmother",
+      "your grandma's age"
+     ],
+     "explanationVi": "How old is X? = What is X's age?",
+     "whyCorrect": "Dùng sở hữu cách + age (tuổi).",
+     "vocabulary": [
+      {
+       "term": "age",
+       "meaningVi": "tuổi",
+       "note": "/eɪdʒ/"
+      }
+     ],
+     "translationVi": "Bà bạn bao nhiêu tuổi?",
+     "speakEn": "What is your grandmother's age?"
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "How many pages are there in this book?\n→ How many pages does ___",
+     "accepted": [
+      "this book have"
+     ],
+     "explanationVi": "How many + N + are there in X? = How many + N + does X have?",
+     "whyCorrect": "Đã có does nên dùng have nguyên mẫu.",
+     "vocabulary": [
+      {
+       "term": "page",
+       "meaningVi": "trang",
+       "note": "/peɪdʒ/"
+      }
+     ],
+     "translationVi": "Cuốn sách này có bao nhiêu trang?",
+     "speakEn": "How many pages does this book have?"
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "What do these people do?\n→ What are ___",
+     "accepted": [
+      "these people's jobs",
+      "the jobs of these people",
+      "these people's occupations"
+     ],
+     "explanationVi": "What do + S + do? = What are + sở hữu + jobs?",
+     "whyCorrect": "Số nhiều: people → people's jobs.",
+     "translationVi": "Những người này làm nghề gì?",
+     "speakEn": "What are these people's jobs?"
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Mr. and Mrs. Tan have a daughter, Vy.\n→ Mr. and Mrs. Tan are ___",
+     "accepted": [
+      "Vy's parents",
+      "the parents of Vy",
+      "Vy's father and mother",
+      "Vy's mother and father"
+     ],
+     "explanationVi": "A and B have a daughter, C = A and B are C's parents.",
+     "whyCorrect": "Hai người là bố mẹ của Vy → Vy's parents.",
+     "vocabulary": [
+      {
+       "term": "parents",
+       "meaningVi": "bố mẹ",
+       "note": "/ˈpeərənts/"
+      }
+     ],
+     "translationVi": "Ông bà Tân là bố mẹ của Vy.",
+     "speakEn": "Mr. and Mrs. Tan are Vy's parents."
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "My village has two schools.\n→ There are ___",
+     "accepted": [
+      "two schools in my village",
+      "2 schools in my village"
+     ],
+     "explanationVi": "X has + N = There are + N + in X.",
+     "whyCorrect": "Thêm in my village ở cuối.",
+     "translationVi": "Có hai ngôi trường ở làng tôi.",
+     "speakEn": "There are two schools in my village."
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "Nga's kite is colorful.\n→ Nga has ___",
+     "accepted": [
+      "a colorful kite",
+      "a colourful kite"
+     ],
+     "explanationVi": "S's + N + is + adj = S + has + a + adj + N.",
+     "whyCorrect": "colorful đứng trước kite, thêm a.",
+     "vocabulary": [
+      {
+       "term": "colorful",
+       "meaningVi": "nhiều màu sắc",
+       "note": "/ˈkʌləfl/"
+      }
+     ],
+     "translationVi": "Nga có một chiếc diều nhiều màu sắc.",
+     "speakEn": "Nga has a colorful kite."
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "The bus stop is opposite the hospital.\n→ The hospital is ___",
+     "accepted": [
+      "opposite the bus stop",
+      "across from the bus stop",
+      "across the street from the bus stop"
+     ],
+     "explanationVi": "A opposite B = B opposite A.",
+     "whyCorrect": "opposite dùng được cho cả hai chiều.",
+     "vocabulary": [
+      {
+       "term": "opposite",
+       "meaningVi": "đối diện",
+       "note": "/ˈɒpəzɪt/"
+      }
+     ],
+     "translationVi": "Bệnh viện đối diện bến xe buýt.",
+     "speakEn": "The hospital is opposite the bus stop."
+    },
+    {
+     "section": "Viết lại câu",
+     "skill": "Writing",
+     "type": "TEXT",
+     "prompt": "The film starts at ten thirty.\n→ The film starts at half ___",
+     "accepted": [
+      "past ten",
+      "past 10"
+     ],
+     "explanationVi": "giờ rưỡi = half past + giờ.",
+     "whyCorrect": "ten thirty = half past ten.",
+     "translationVi": "Bộ phim bắt đầu lúc mười rưỡi.",
+     "speakEn": "The film starts at half past ten."
+    }
+   ]
+  },
+  {
+   "part": "READING",
+   "title": "Bài 3. Điền một từ vào đoạn văn",
+   "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống. Chỗ có từ trong ngoặc thì cho dạng đúng của từ đó.",
+   "summaryVi": "Các cụm cần nhớ: an egg, play with friends, do homework, on TV, go to bed.\nĐại từ: his (của em ấy) đứng trước danh từ; it thay cho ice cream.\nChỗ (9): đọc cả vế sau (em không bao giờ ăn rau) mới biết em không thích rau → doesn't.",
+   "questions": [
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (1):\nI have a little brother. ___ name is Tit, and he is eight years old.",
+     "accepted": [
+      "His"
+     ],
+     "explanationVi": "Tính từ sở hữu: he → his.",
+     "whyCorrect": "Tên của em trai (he) → His.",
+     "translationVi": "Tôi có một em trai. Em tên là Tít, tám tuổi.",
+     "speakEn": "I have a little brother. His name is Tit, and he is eight years old."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (2):\nHe ___ (go) to school five days a week.",
+     "accepted": [
+      "goes"
+     ],
+     "explanationVi": "Hiện tại đơn: go → goes.",
+     "whyCorrect": "He số ít, five days a week → goes.",
+     "translationVi": "Em đi học năm ngày một tuần.",
+     "speakEn": "He goes to school five days a week."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (3):\nOn school days, he has lunch at school, ___ at the weekend he eats at home.",
+     "accepted": [
+      "but",
+      "and",
+      "while"
+     ],
+     "explanationVi": "but nối hai ý khác nhau.",
+     "whyCorrect": "Ngày đi học khác với cuối tuần → but (and, while cũng đúng).",
+     "translationVi": "Ngày đi học, em ăn trưa ở trường, nhưng cuối tuần em ăn ở nhà.",
+     "speakEn": "On school days, he has lunch at school, but at the weekend he eats at home."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (4):\nTit usually has noodles and ___ egg.",
+     "accepted": [
+      "an",
+      "one"
+     ],
+     "explanationVi": "an + âm nguyên âm.",
+     "whyCorrect": "egg bắt đầu bằng âm nguyên âm, số ít → an.",
+     "translationVi": "Tít thường ăn mì và một quả trứng.",
+     "speakEn": "Tit usually has noodles and an egg."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (5):\nHe loves ice cream, but he doesn't eat ___ every day.",
+     "accepted": [
+      "it"
+     ],
+     "explanationVi": "it thay cho danh từ không đếm được đã nhắc đến.",
+     "whyCorrect": "Thay cho ice cream → it.",
+     "translationVi": "Em rất thích kem nhưng không ăn kem hằng ngày.",
+     "speakEn": "He loves ice cream, but he doesn't eat it every day."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (6):\nAfter school, he plays football ___ his friends in the yard.",
+     "accepted": [
+      "with"
+     ],
+     "explanationVi": "play with + người: chơi cùng ai.",
+     "whyCorrect": "his friends là người chơi cùng → with.",
+     "translationVi": "Sau giờ học, em chơi bóng đá với các bạn ngoài sân.",
+     "speakEn": "After school, he plays football with his friends in the yard."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (7):\nIn the evening, he ___ (do) his homework.",
+     "accepted": [
+      "does"
+     ],
+     "explanationVi": "do one's homework: làm bài tập.",
+     "whyCorrect": "he số ít → does.",
+     "translationVi": "Buổi tối, em làm bài tập.",
+     "speakEn": "In the evening, he does his homework."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (8):\nHe watches cartoons ___ TV.",
+     "accepted": [
+      "on"
+     ],
+     "explanationVi": "on TV: trên ti vi.",
+     "whyCorrect": "Cụm cố định on TV.",
+     "translationVi": "Em xem phim hoạt hình trên ti vi.",
+     "speakEn": "He watches cartoons on TV."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (9):\nHe ___ like vegetables, so he never eats them.",
+     "accepted": [
+      "doesn't",
+      "does not"
+     ],
+     "explanationVi": "Phủ định hiện tại đơn: S số ít + doesn't + V.",
+     "whyCorrect": "Em không bao giờ ăn rau vì em không thích rau → doesn't.",
+     "translationVi": "Em không thích rau nên không bao giờ ăn rau.",
+     "speakEn": "He doesn't like vegetables, so he never eats them."
+    },
+    {
+     "section": "Đọc – Điền từ",
+     "skill": "Reading",
+     "type": "TEXT",
+     "prompt": "Điền một từ vào chỗ trống (10):\nHe goes ___ bed at nine o'clock.",
+     "accepted": [
+      "to"
+     ],
+     "explanationVi": "go to bed: đi ngủ.",
+     "whyCorrect": "Cụm cố định go to bed.",
+     "translationVi": "Em đi ngủ lúc chín giờ.",
+     "speakEn": "He goes to bed at nine o'clock."
+    }
+   ],
+   "passage": "I have a little brother. (1) ___ name is Tit, and he is eight years old. He (2) ___ (go) to school five days a week. On school days, he has lunch at school, (3) ___ at the weekend he eats at home.\nFor breakfast, Tit usually has noodles and (4) ___ egg. He loves ice cream, but he doesn't eat (5) ___ every day. After school, he plays football (6) ___ his friends in the yard. In the evening, he (7) ___ (do) his homework, and then he watches cartoons (8) ___ TV. He (9) ___ like vegetables, so he never eats them. He goes (10) ___ bed at nine o'clock.",
+   "passageVi": "Tôi có một em trai. Em tên là Tít, tám tuổi. Em đi học năm ngày một tuần. Ngày đi học, em ăn trưa ở trường, nhưng cuối tuần em ăn ở nhà.\nBữa sáng, Tít thường ăn mì và một quả trứng. Em rất thích kem nhưng không ăn kem hằng ngày. Sau giờ học, em chơi bóng đá với các bạn ngoài sân. Buổi tối, em làm bài tập, rồi xem phim hoạt hình trên ti vi. Em không thích rau nên không bao giờ ăn rau. Em đi ngủ lúc chín giờ."
+  },
+  {
+   "part": "LANGUAGE",
+   "title": "Bài 4. Chia động từ",
+   "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
+   "summaryVi": "• My sister and I = we → are. • Sự thật luôn đúng dùng hiện tại đơn: The moon goes around the Earth.\n• this Saturday (kế hoạch) → be going to. • Don't + V nguyên mẫu: Don't be late.\n• Sau giới từ (good at, interested in …) dùng V-ing.",
+   "questions": [
+    {
+     "section": "Chia động từ",
+     "skill": "Language",
+     "type": "TEXT",
+     "prompt": "My sister and I ___ the floor at the moment. (sweep)",
+     "accepted": [
+      "are sweeping"
+     ],
+     "explanationVi": "Hiện tại tiếp diễn: at the moment.",
+     "whyCorrect": "My sister and I = we → are sweeping.",
+     "vocabulary": [
+      {
+       "term": "sweep",
+       "meaningVi": "quét",
+       "note": "/swiːp/"
+      }
+     ],
+     "translationVi": "Lúc này chị tôi và tôi đang quét nhà.",
+     "speakEn": "My sister and I are sweeping the floor at the moment."
+    },
+    {
+     "section": "Chia động từ",
+     "skill": "Language",
+     "type": "TEXT",
+     "prompt": "___ your parents ___ tea or coffee in the morning? (drink) – Viết hai từ, cách nhau một dấu cách.",
+     "accepted": [
+      "Do drink",
+      "Do, drink",
+      "Do / drink",
+      "Do/drink",
+      "Do … drink",
+      "Do ... drink",
+      "Do - drink",
+      "Do…drink",
+      "Do...drink",
+      "Do,drink",
+      "Do-drink"
+     ],
+     "explanationVi": "Câu hỏi hiện tại đơn: Do + S số nhiều + V?",
+     "whyCorrect": "your parents số nhiều → Do … drink.",
+     "translationVi": "Buổi sáng bố mẹ bạn uống trà hay cà phê?",
+     "speakEn": "Do your parents drink tea or coffee in the morning?"
+    },
+    {
+     "section": "Chia động từ",
+     "skill": "Language",
+     "type": "TEXT",
+     "prompt": "The moon ___ around the Earth. (go)",
+     "accepted": [
+      "goes"
+     ],
+     "explanationVi": "Hiện tại đơn diễn tả sự thật.",
+     "whyCorrect": "The moon số ít → goes.",
+     "vocabulary": [
+      {
+       "term": "the Earth",
+       "meaningVi": "Trái Đất",
+       "note": "/ði ˈɜːθ/"
+      }
+     ],
+     "translationVi": "Mặt trăng quay quanh Trái Đất.",
+     "speakEn": "The moon goes around the Earth."
+    },
+    {
+     "section": "Chia động từ",
+     "skill": "Language",
+     "type": "TEXT",
+     "prompt": "Hoa can't come to the party because she ___ a cold. (have)",
+     "accepted": [
+      "has",
+      "has got",
+      "'s got"
+     ],
+     "explanationVi": "have a cold: bị cảm lạnh; she + has.",
+     "whyCorrect": "she số ít → has.",
+     "vocabulary": [
+      {
+       "term": "have a cold",
+       "meaningVi": "bị cảm lạnh",
+       "note": "/hæv ə ˈkəʊld/"
+      }
+     ],
+     "translationVi": "Hoa không đến dự tiệc được vì bạn ấy bị cảm lạnh.",
+     "speakEn": "Hoa can't come to the party because she has a cold."
+    },
+    {
+     "section": "Chia động từ",
+     "skill": "Language",
+     "type": "TEXT",
+     "prompt": "I ___ a new pair of shoes this Saturday. (buy)",
+     "accepted": [
+      "am going to buy",
+      "'m going to buy",
+      "will buy",
+      "'ll buy",
+      "am buying",
+      "'m buying"
+     ],
+     "explanationVi": "be going to + V: dự định.",
+     "whyCorrect": "this Saturday, chủ ngữ I → am going to buy.",
+     "vocabulary": [
+      {
+       "term": "a pair of shoes",
+       "meaningVi": "một đôi giày",
+       "note": "/ə ˌpeər əv ˈʃuːz/"
+      }
+     ],
+     "translationVi": "Thứ Bảy này tôi sẽ mua một đôi giày mới.",
+     "speakEn": "I am going to buy a new pair of shoes this Saturday."
+    },
+    {
+     "section": "Chia động từ",
+     "skill": "Language",
+     "type": "TEXT",
+     "prompt": "Don't ___ late for school! (be)",
+     "accepted": [
+      "be"
+     ],
+     "explanationVi": "Câu mệnh lệnh phủ định: Don't + V nguyên mẫu.",
+     "whyCorrect": "Sau Don't dùng be.",
+     "translationVi": "Đừng đi học muộn!",
+     "speakEn": "Don't be late for school!"
+    },
+    {
+     "section": "Chia động từ",
+     "skill": "Language",
+     "type": "TEXT",
+     "prompt": "Where ___ Mr. Hai ___ now? – To the bank. (go) – Viết hai từ, cách nhau một dấu cách.",
+     "accepted": [
+      "is going",
+      "is, going",
+      "is / going",
+      "is/going",
+      "is … going",
+      "is ... going",
+      "is - going",
+      "is…going",
+      "is...going",
+      "is,going",
+      "is-going",
+      "'s going"
+     ],
+     "explanationVi": "Câu hỏi hiện tại tiếp diễn: Where + is + S + V-ing?",
+     "whyCorrect": "now, Mr. Hai số ít → is … going.",
+     "translationVi": "Bây giờ chú Hải đang đi đâu? – Đến ngân hàng.",
+     "speakEn": "Where is Mr. Hai going now? To the bank."
+    },
+    {
+     "section": "Chia động từ",
+     "skill": "Language",
+     "type": "TEXT",
+     "prompt": "Lan is good at ___ stories. (tell)",
+     "accepted": [
+      "telling"
+     ],
+     "explanationVi": "good at + V-ing.",
+     "whyCorrect": "Sau giới từ at dùng V-ing → telling.",
+     "vocabulary": [
+      {
+       "term": "tell a story",
+       "meaningVi": "kể chuyện",
+       "note": "/ˌtel ə ˈstɔːri/"
+      }
+     ],
+     "translationVi": "Lan kể chuyện rất giỏi.",
+     "speakEn": "Lan is good at telling stories."
+    }
+   ]
+  },
+  {
+   "part": "LANGUAGE",
+   "title": "Bài 5. Chọn đáp án đúng",
+   "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
+   "summaryVi": "Các điểm chính:\n• mine = my + danh từ. • make meals; go to bed. • on Sunday. • some trong lời mời.\n• Từ hỏi: How far (khoảng cách), What time (giờ). • good → better. • How about + V-ing.\n• now → hiện tại tiếp diễn: isn't raining. • Xin phép: Can I …? – Sure. Here you are.",
+   "questions": [
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "“Is this your brother's ruler?” – “No, it's ___.”",
+     "options": [
+      "my",
+      "mine",
+      "me",
+      "I"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Đại từ sở hữu mine = my + danh từ.",
+     "whyCorrect": "Sau is không có danh từ → mine (= my ruler).",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "my cần danh từ theo sau."
+      },
+      {
+       "index": 2,
+       "why": "me chỉ người, không chỉ sở hữu."
+      },
+      {
+       "index": 3,
+       "why": "I là đại từ chủ ngữ."
+      }
+     ],
+     "translationVi": "“Đây có phải thước kẻ của em trai bạn không?” – “Không, nó là của tôi.”",
+     "speakEn": "“Is this your brother's ruler?” “No, it's mine.”"
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "My mother is a good cook. She always ___ delicious meals.",
+     "options": [
+      "makes",
+      "wears",
+      "plays",
+      "goes"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "make meals: nấu bữa ăn.",
+     "whyCorrect": "a good cook → makes delicious meals.",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "wear (mặc, đội, đi) đi với quần áo, giày dép."
+      },
+      {
+       "index": 2,
+       "why": "play đi với trò chơi, nhạc cụ."
+      },
+      {
+       "index": 3,
+       "why": "go không có tân ngữ meals."
+      }
+     ],
+     "vocabulary": [
+      {
+       "term": "meal",
+       "meaningVi": "bữa ăn",
+       "note": "/miːl/"
+      }
+     ],
+     "translationVi": "Mẹ tôi nấu ăn giỏi. Mẹ luôn nấu những bữa ăn ngon.",
+     "speakEn": "My mother is a good cook. She always makes delicious meals."
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "We don't have school ___ Sunday.",
+     "options": [
+      "in",
+      "at",
+      "to",
+      "on"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "on + thứ trong tuần.",
+     "whyCorrect": "Sunday là thứ → on.",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "in đi với tháng, năm, mùa, buổi."
+      },
+      {
+       "index": 1,
+       "why": "at đi với giờ."
+      },
+      {
+       "index": 2,
+       "why": "to chỉ hướng đi."
+      }
+     ],
+     "translationVi": "Chúng tôi không đi học vào Chủ nhật.",
+     "speakEn": "We don't have school on Sunday."
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "“___ is it from here to the post office?” – “About 500 meters.”",
+     "options": [
+      "How long",
+      "How much",
+      "How far",
+      "How often"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "How far: hỏi khoảng cách.",
+     "whyCorrect": "Trả lời 500 meters là khoảng cách → How far.",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "How long hỏi độ dài của vật hoặc khoảng thời gian."
+      },
+      {
+       "index": 1,
+       "why": "How much hỏi giá tiền, số lượng."
+      },
+      {
+       "index": 3,
+       "why": "How often hỏi tần suất."
+      }
+     ],
+     "translationVi": "“Từ đây đến bưu điện bao xa?” – “Khoảng 500 mét.”",
+     "speakEn": "“How far is it from here to the post office?” “About 500 meters.”"
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "Would you like ___ rice, Grandpa?",
+     "options": [
+      "some",
+      "many",
+      "a",
+      "an"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "some dùng trong lời mời.",
+     "whyCorrect": "rice không đếm được, câu mời → some.",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "many đi với danh từ đếm được số nhiều."
+      },
+      {
+       "index": 2,
+       "why": "a không đi với danh từ không đếm được."
+      },
+      {
+       "index": 3,
+       "why": "an không đi với danh từ không đếm được."
+      }
+     ],
+     "translationVi": "Ông dùng cơm không ạ?",
+     "speakEn": "Would you like some rice, Grandpa?"
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "It's eleven o'clock at night and I'm very tired. I want to go to ___.",
+     "options": [
+      "work",
+      "bed",
+      "school",
+      "class"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "go to bed: đi ngủ.",
+     "whyCorrect": "Khuya và mệt → muốn đi ngủ.",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không đi làm khi đã khuya và mệt."
+      },
+      {
+       "index": 2,
+       "why": "Mười một giờ đêm không đi học."
+      },
+      {
+       "index": 3,
+       "why": "Mười một giờ đêm không vào lớp."
+      }
+     ],
+     "translationVi": "Mười một giờ đêm rồi và tôi rất mệt. Tôi muốn đi ngủ.",
+     "speakEn": "It's eleven o'clock at night and I'm very tired. I want to go to bed."
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "My cousin is ___ at drawing than I am.",
+     "options": [
+      "good",
+      "best",
+      "better",
+      "gooder"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "So sánh hơn đặc biệt: good → better.",
+     "whyCorrect": "Có than → better.",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "good là dạng thường."
+      },
+      {
+       "index": 1,
+       "why": "best là so sánh nhất."
+      },
+      {
+       "index": 3,
+       "why": "Không có từ gooder."
+      }
+     ],
+     "translationVi": "Em họ tôi vẽ giỏi hơn tôi.",
+     "speakEn": "My cousin is better at drawing than I am."
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "How about ___ our grandparents this weekend?",
+     "options": [
+      "visit",
+      "to visit",
+      "visits",
+      "visiting"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "How about + V-ing?: gợi ý.",
+     "whyCorrect": "Sau How about dùng V-ing → visiting.",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sau about không dùng động từ nguyên mẫu trong cấu trúc này."
+      },
+      {
+       "index": 1,
+       "why": "Không dùng How about to V."
+      },
+      {
+       "index": 2,
+       "why": "visits là động từ đã chia."
+      }
+     ],
+     "translationVi": "Cuối tuần này mình đi thăm ông bà nhé?",
+     "speakEn": "How about visiting our grandparents this weekend?"
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "“___ there a park near your flat?” – “Yes, there is.”",
+     "options": [
+      "Is",
+      "Are",
+      "Do",
+      "Does"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Is there + danh từ số ít?",
+     "whyCorrect": "a park số ít, trả lời there is → Is.",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Are đi với danh từ số nhiều."
+      },
+      {
+       "index": 2,
+       "why": "Do không đi với there."
+      },
+      {
+       "index": 3,
+       "why": "Does không đi với there."
+      }
+     ],
+     "translationVi": "“Gần căn hộ của bạn có công viên không?” – “Có.”",
+     "speakEn": "“Is there a park near your flat?” “Yes, there is.”"
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "“___ does the film start?” – “At eight o'clock.”",
+     "options": [
+      "How long",
+      "What time",
+      "How often",
+      "What day"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "What time: hỏi giờ.",
+     "whyCorrect": "Trả lời At eight o'clock → What time.",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "How long hỏi khoảng thời gian."
+      },
+      {
+       "index": 2,
+       "why": "How often hỏi tần suất."
+      },
+      {
+       "index": 3,
+       "why": "What day hỏi ngày, thứ."
+      }
+     ],
+     "translationVi": "“Mấy giờ phim bắt đầu?” – “Lúc tám giờ.”",
+     "speakEn": "“What time does the film start?” “At eight o'clock.”"
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "“Can I use your pencil?” – “___”",
+     "options": [
+      "You're welcome.",
+      "No, it isn't.",
+      "Sure. Here you are.",
+      "Yes, I do."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Đáp lại lời xin phép: Sure.",
+     "whyCorrect": "Sure. Here you are. = Được chứ. Của bạn đây.",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "You're welcome đáp lại lời cảm ơn."
+      },
+      {
+       "index": 1,
+       "why": "No, it isn't trả lời câu hỏi Is it…?"
+      },
+      {
+       "index": 3,
+       "why": "Yes, I do trả lời câu hỏi Do you…?"
+      }
+     ],
+     "translationVi": "“Tôi dùng bút chì của bạn được không?” – “Được chứ. Của bạn đây.”",
+     "speakEn": "“Can I use your pencil?” “Sure. Here you are.”"
+    },
+    {
+     "section": "Chọn đáp án đúng",
+     "skill": "Language",
+     "type": "MCQ",
+     "prompt": "There are a lot of clouds in the sky, but it ___ now.",
+     "options": [
+      "doesn't rain",
+      "not raining",
+      "don't rain",
+      "isn't raining"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Phủ định hiện tại tiếp diễn: isn't + V-ing.",
+     "whyCorrect": "Có now → isn't raining.",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "now không dùng hiện tại đơn cho việc đang diễn ra."
+      },
+      {
+       "index": 1,
+       "why": "Thiếu to be."
+      },
+      {
+       "index": 2,
+       "why": "don't không đi với it, và now cần thì tiếp diễn."
+      }
+     ],
+     "vocabulary": [
+      {
+       "term": "cloud",
+       "meaningVi": "đám mây",
+       "note": "/klaʊd/"
+      }
+     ],
+     "translationVi": "Trên trời có nhiều mây nhưng bây giờ trời không mưa.",
+     "speakEn": "There are a lot of clouds in the sky, but it isn't raining now."
+    }
+   ]
+  }
+ ]
+}
