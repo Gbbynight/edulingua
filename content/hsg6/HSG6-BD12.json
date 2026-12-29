@@ -1635,6 +1635,8 @@
       "What is the weather in autumn like in your country?",
       "In autumn, what is the weather in your country like?",
       "In autumn what is the weather in your country like?",
+      "In your country, what is the weather in autumn like?",
+      "In your country what is the weather in autumn like?",
       "What's the weather like in your country in autumn?",
       "What's the weather like in autumn in your country?",
       "In autumn, what's the weather like in your country?",
@@ -1644,7 +1646,9 @@
       "What's the weather in your country like in autumn?",
       "What's the weather in autumn like in your country?",
       "In autumn, what's the weather in your country like?",
-      "In autumn what's the weather in your country like?"
+      "In autumn what's the weather in your country like?",
+      "In your country, what's the weather in autumn like?",
+      "In your country what's the weather in autumn like?"
      ],
      "explanationVi": "What is the weather like + in + nơi chốn + in + mùa?",
      "whyCorrect": "Cụm in your country và in autumn.",
@@ -1704,7 +1708,8 @@
      "type": "TEXT",
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nthese / are / sister's / your / glasses / reading (câu hỏi)",
      "accepted": [
-      "Are these your sister's reading glasses?"
+      "Are these your sister's reading glasses?",
+      "Are these reading glasses your sister's?"
      ],
      "explanationVi": "Are these + sở hữu + danh từ số nhiều?",
      "whyCorrect": "reading glasses: kính đọc sách, luôn ở số nhiều → Are these.",
@@ -2305,12 +2310,15 @@
       "How is he this morning?",
       "How does Mr. Long feel this morning?",
       "How is Mr. Long feeling this morning?",
+      "How does he feel this morning?",
+      "How is he feeling this morning?",
       "How's Mr. Long this morning?",
       "How is Mr Long this morning?",
       "How's he this morning?",
       "How does Mr Long feel this morning?",
       "How's Mr. Long feeling this morning?",
       "How is Mr Long feeling this morning?",
+      "How's he feeling this morning?",
       "How's Mr Long this morning?",
       "How's Mr Long feeling this morning?",
       "How is Mr.Long this morning?",
@@ -2363,7 +2371,8 @@
      "prompt": "Đặt câu hỏi cho phần gạch chân: My uncle's family lives **in the countryside**.",
      "accepted": [
       "Where does your uncle's family live?",
-      "Where do your uncle's family live?"
+      "Where do your uncle's family live?",
+      "Where do they live?"
      ],
      "explanationVi": "Where: hỏi nơi chốn.",
      "whyCorrect": "Phần gạch chân là nơi ở → Where; lives → does … live; my → your.",
@@ -2414,6 +2423,7 @@
       "Who does your mom go to the market with?",
       "Who does your mum go to the market with?",
       "Who does your mother go with to the market?",
+      "Who does she go with to the market?",
       "Who goes to the market with your mother?",
       "Who goes to the market with her?",
       "Who goes to the market with your mom?",
