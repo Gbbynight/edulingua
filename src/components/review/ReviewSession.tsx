@@ -189,7 +189,7 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
               const label = /^[A-D]\. /.test(opt) ? opt : `${LETTERS[i]}. ${opt}`;
               return (
                 <button key={i} type="button" role="radio" aria-checked={chosen} disabled={!!feedback || busy} onClick={() => setChoice(i)} data-testid="review-option"
-                  className={`min-h-14 rounded-xl px-4 py-3 text-left text-xl ${feedback ? (isRight ? "border-2 border-emerald-600 bg-emerald-50 font-bold text-emerald-900" : isWrongChoice ? "border-2 border-red-600 bg-red-50 font-bold text-red-800" : "border border-slate-200 bg-slate-50 opacity-70") : chosen ? "border-2 border-aurora-blue bg-blue-50 font-bold text-aurora-blue" : "border border-slate-200 bg-slate-50 font-medium hover:border-aurora-blue"}`}>
+                  className={`min-h-14 rounded-xl px-3 py-3 text-left text-lg min-[360px]:px-4 min-[360px]:text-xl ${feedback ? (isRight ? "border-2 border-emerald-600 bg-emerald-50 font-bold text-emerald-900" : isWrongChoice ? "border-2 border-red-600 bg-red-50 font-bold text-red-800" : "border border-slate-200 bg-slate-50 opacity-70") : chosen ? "border-2 border-aurora-blue bg-blue-50 font-bold text-aurora-blue" : "border border-slate-200 bg-slate-50 font-medium hover:border-aurora-blue"}`}>
                   <MarkedText text={label} />
                 </button>
               );

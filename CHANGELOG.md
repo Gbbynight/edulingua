@@ -5,6 +5,7 @@
 - Bộ đề mới có nút "Luyện từng câu": kiểm tra đáp án từng câu, xem giải thích chi tiết, bản dịch tiếng Việt, nghe phát âm (giọng máy, tốc độ 1.0x và 0.7x), phiên âm từ vựng. Kiểm tra hết các câu của một bài thì xem được giải thích chi tiết toàn bài (kèm bản dịch bài đọc).
 - Đang thi dở bộ đề nào thì chế độ luyện của bộ đề đó tạm khóa. Luyện không tính điểm, không thêm câu vào Kho câu sai; câu đang có trong Kho câu sai được tính là lượt có hỗ trợ.
 - Trang kết quả cũng có bản dịch, phát âm và giải thích toàn bài.
+- Smart Review trên màn hình rất hẹp (320px): phương án dài không còn bị xuống dòng.
 - Bài sửa lỗi chấp nhận cách viết "từ sai → từ đúng".
 
 **Học liệu** (`content/hsg6/`, Bộ đề 1–2 được duyệt phát hành 29/12/2026)
