@@ -47,9 +47,25 @@ test("nội dung các phân hệ lấy từ CSDL", async ({ page }) => {
   await expect(page.getByTestId("story-card")).toHaveCount(1);
 
   await page.goto("/student/hsg?grade=all");
-  await expect(page.getByTestId("exam-list").locator("li")).toHaveCount(10);
+  // Không có mục "Mọi dạng bài": 5 nút, mở sẵn Bộ đề; tổng số đề của 5 nút vẫn đủ
+  const filter = page.getByTestId("type-filter");
+  const total = async () => (await filter.getByRole("link").allInnerTexts()).reduce((n, t) => n + Number(t.match(/\((\d+)\)/)?.[1]), 0);
+  await expect(filter).not.toContainText("Mọi dạng bài");
+  await expect(filter.getByRole("link")).toHaveCount(5);
+  await expect(filter.locator('[aria-current="true"]')).toContainText("Bộ đề");
+  await expect(page.getByTestId("type-section-BO_DE")).toBeVisible();
+  expect(await total()).toBe(10);
+  let shown = 0;
+  for (const type of ["PHAT_AM", "KIEN_THUC", "DOC", "VIET", "BO_DE"]) {
+    await page.goto(`/student/hsg?grade=all&type=${type}`);
+    await expect(filter.locator('[aria-current="true"]')).toHaveCount(1);
+    shown += await page.getByTestId(`type-section-${type}`).locator("li").count();
+  }
+  expect(shown).toBe(10);
+  await page.goto("/student/hsg?grade=all");
   await page.getByRole("link", { name: "Lớp 9" }).click();
-  await expect(page.getByTestId("exam-list").locator("li")).toHaveCount(3);
+  await expect(page).toHaveURL(/grade=9$/);
+  expect(await total()).toBe(3);
   // Chia theo dạng bài (không chia theo mức độ)
   await expect(page.getByTestId("type-filter")).not.toContainText("Vận dụng");
   await page.getByTestId("type-filter").getByRole("link", { name: /^Bộ đề/ }).click();
