@@ -12,7 +12,7 @@ Cập nhật: **30/12/2026** • Phiên bản: **0.13.4** • Giai đoạn hiệ
 
 ## v0.13.4 – Bỏ dòng "Bộ đề thử nghiệm" ở bộ đề đã phát hành (30/12/2026, nhánh `feature/v0.13.4-review-notice`)
 - **Đã làm:** dòng "đang chờ giáo viên rà soát" chỉ hiện với bộ đề ở trạng thái Thử nghiệm (trang vào đề, phòng thi, báo cáo lớp, Excel); ghi chú nguồn bỏ cụm "chờ giáo viên duyệt" sau khi phát hành; quản trị thay được bản nháp chưa ai làm bằng file cùng mã. Không có migration.
-- **HSG9-NP01 (40 câu), HSG9-DH01 (24 câu):** rà soát độc lập 1 lượt, không sai đáp án; đã bổ sung cách trả lời đúng còn thiếu. Đã thay bản nháp và phát hành trên production ngày 30/12/2026 (chưa có xác nhận rà soát của giáo viên).
+- **HSG9-NP01 (40 câu), HSG9-DH01 (24 câu):** rà soát độc lập 1 lượt, không sai đáp án; đã bổ sung cách trả lời đúng còn thiếu. Đã thay bản nháp và phát hành trên production ngày 30/12/2026 (chưa có xác nhận rà soát của giáo viên). Bản có thêm bản dịch từng câu để mở "Luyện từng câu": đã soạn, **chờ duyệt, chưa lên web**.
 - **Theo yêu cầu của chủ dự án.** Việc giáo viên rà soát chuyên môn 31 bộ đề lớp 6 chưa có xác nhận; dòng nhắc được bỏ khỏi giao diện, không có nghĩa là đã rà soát xong.
 
 ## v0.13.3 – Luyện theo kĩ năng (29/12/2026, nhánh `feature/skill-practice`)
