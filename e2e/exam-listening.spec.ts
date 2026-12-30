@@ -84,4 +84,12 @@ test("thêm phần Nghe vào bộ đề đã phát hành, nghe được bằng f
   await expect(player.getByRole("button")).toHaveText("Nghe (lần 2)");
   expect(await student.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   await student.screenshot({ path: test.info().outputPath("nghe-390.png") });
+
+  // Dọn: lưu trữ bộ đề kiểm thử để không ảnh hưởng các kiểm thử đếm số đề (CSDL E2E dùng chung)
+  await row.getByTestId("exam-set-DRAFT").click();
+  await row.getByTestId("exam-set-DRAFT-confirm").click();
+  await expect(row.getByTestId("exam-status")).toHaveText("Bản nháp");
+  await row.getByTestId("exam-set-ARCHIVED").click();
+  await row.getByTestId("exam-set-ARCHIVED-confirm").click();
+  await expect(row.getByTestId("exam-status")).toHaveText("Lưu trữ");
 });
