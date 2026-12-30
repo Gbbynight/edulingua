@@ -133,7 +133,7 @@
             },
             {
               "index": 2,
-              "why": "Cô chưa học khóa nào khi được thầy phát hiện."
+              "why": "Bài không nói cô học khóa lặn nào."
             }
           ],
           "translationVi": "Maya phát hiện mình có năng khiếu như thế nào? – Một người thầy để ý thấy cô ở bến cảng.",
@@ -187,7 +187,9 @@
           "type": "TEXT",
           "prompt": "Linda's parents are always complaining about her ___.",
           "accepted": [
-            "hair"
+            "hair",
+            "hair colour",
+            "hair color"
           ],
           "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
           "whyCorrect": "Linda: “They're always complaining about my hair.”",

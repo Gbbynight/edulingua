@@ -80,6 +80,7 @@ describe("Thêm phần Nghe vào bộ đề đã phát hành (v0.13.9)", () => {
     const late = (await attempts()).find((a) => a.id === expired)!;
     expect(late).toMatchObject({ status: "SUBMITTED", max_score: 62 });
     expect(late.results).toHaveLength(62);
+    expect(await rows(sql`select activity_date::text d from learning_activities where user_id = ${other} and kind = 'exam.submit' order by created_at desc limit 1`)).not.toEqual([{ d: (await import("@/lib/learning")).localDate() }]);
     const listeningMistakes = await rows(sql`select 1 from mistake_entries m join exam_questions q on q.id = m.question_id join exam_question_groups g on g.id = q.group_id where g.part = 'LISTENING'`);
     expect(listeningMistakes).toHaveLength(0);
     expect(await mistakes()).not.toHaveLength(0);
@@ -117,7 +118,9 @@ describe("Thêm phần Nghe vào bộ đề đã phát hành (v0.13.9)", () => {
     const { attemptId } = await exam.startAttempt(db, student, "HSG9-BD17");
     const v = await exam.getAttemptView(db, student, attemptId);
     expect(v.questions).toHaveLength(73);
-    expect(v.groups[0]).toMatchObject({ part: "LISTENING", audioUrl: "/audio/hsg9/HSG9-BD17-1.mp3", maxPlays: 2 });
+    expect(v.groups[0]).toMatchObject({ part: "LISTENING", hasAudioFile: true, maxPlays: 2 });
+    expect(JSON.stringify(v)).not.toContain(".mp3");
+    expect(Math.round((v.attempt.deadlineAt.getTime() - v.attempt.startedAt.getTime()) / 60_000)).toBe(105);
     expect(JSON.stringify(v)).not.toContain(bd17.groups[0].transcript!.split("\n")[1]);
     expect(v.questions[0]).not.toHaveProperty("answer");
     for (const playsUsed of [1, 2]) expect(await exam.registerListen(db, student, attemptId, v.groups[0].id)).toEqual({ playsUsed, maxPlays: 2, audioUrl: "/audio/hsg9/HSG9-BD17-1.mp3", ttsText: null });

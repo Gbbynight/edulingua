@@ -179,7 +179,7 @@ Man: Yes, please paint the walls white. We don't like dark rooms.""",
  ln("Reason for leaving the old office: it is too ___.", "noisy", "Man: “we are near the airport, but it's too noisy.”", "Lí do rời văn phòng cũ: quá ồn."),
  ln("The new office must be near a railway ___.", "station", "Man: “it must be close to a railway station.”", "Văn phòng mới phải ở gần nhà ga."),
  ln("Number of staff now: ___", "45|forty-five|forty five", "Man: “There were thirty last year, but now there are forty-five.” Chú ý: ba mươi là số của năm ngoái.", "Số nhân viên hiện nay: 45."),
- ln("Special need: a ___ for a designer who uses a wheelchair", "lift", "Man: “One of our designers uses a wheelchair, so we need a lift.”", "Nhu cầu đặc biệt: thang máy cho một nhà thiết kế dùng xe lăn."),
+ ln("Special need: a ___ for a designer who uses a wheelchair", "lift|elevator", "Man: “One of our designers uses a wheelchair, so we need a lift.”", "Nhu cầu đặc biệt: thang máy cho một nhà thiết kế dùng xe lăn."),
  ln("Month of moving in: ___", "July", "Man: “I'd like to move in July.” Tháng Tám là hạn phải rời chỗ cũ.", "Tháng chuyển đến: tháng Bảy."),
  ln("The new office needs a big ___.", "kitchen", "Man: “the kitchen in the last place was tiny. We need a big one.” → one = kitchen.", "Văn phòng mới cần một gian bếp lớn."),
 ], """• close to = near. • staff: toàn thể nhân viên. • move in: dọn đến.

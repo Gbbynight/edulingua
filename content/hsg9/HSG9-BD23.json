@@ -156,7 +156,7 @@
           "wrongOptions": [
             {
               "index": 1,
-              "why": "Đại sảnh đang được sơn."
+              "why": "Hội trường đang được sơn."
             },
             {
               "index": 2,
@@ -231,7 +231,16 @@
           "accepted": [
             "2",
             "two",
-            "2 pm"
+            "2 o'clock",
+            "two o'clock",
+            "2 p.m.",
+            "2 pm",
+            "2pm",
+            "two p.m.",
+            "two pm",
+            "2:00",
+            "2.00",
+            "14:00"
           ],
           "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
           "whyCorrect": "“The hours are from seven in the morning until two.”",

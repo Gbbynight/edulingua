@@ -13,6 +13,7 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.13.9** • Giai đoạn hiệ
 ## v0.13.9 – Phần Nghe cho Bộ đề 13–22 lớp 9 (31/12/2026, nhánh `content/hsg9-tap2-listening`)
 - **Đã làm:** 20 bài nghe, 110 câu; 20 file MP3 tạo bằng `content/hsg9/src/make_audio.py` (mô hình Kokoro-82M, giấy phép Apache-2.0); chức năng thêm phần Nghe vào bộ đề đã phát hành (`exam-update.service.ts`). Không có migration.
 - **Đã kiểm tra:** cho máy nhận dạng giọng nói nghe lại cả 20 file và so với lời bài, khớp 95–100%, chỗ khác là cách viết số và chính tả.
+- **Rà soát độc lập (AI):** cả 110 câu nghe không sai đáp án; đã sửa đáp án nhận thiếu, một bản dịch, trình phát nghe và các lỗi nhỏ khác.
 - **Sau khi triển khai:** vào Quản trị › Đề HSG, chọn lại 10 file JSON để thêm phần Nghe.
 - **Còn thiếu:** giáo viên chưa nghe thử và xác nhận; giọng máy, chưa có bản thu người bản xứ.
 

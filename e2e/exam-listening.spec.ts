@@ -68,6 +68,20 @@ test("thêm phần Nghe vào bộ đề đã phát hành, nghe được bằng f
   expect(await player.locator("audio").evaluate((a: HTMLAudioElement) => a.duration)).toBeGreaterThan(50);
   await expect(student.getByTestId("plays-left")).toHaveText("1");
   await expect(player.getByRole("alert")).toHaveCount(0);
+  // Máy tự dừng (có cuộc gọi), rồi chuyển sang bài khác và quay lại: nghe tiếp từ chỗ dừng, số lượt vẫn đúng
+  await player.locator("audio").evaluate((a: HTMLAudioElement) => a.pause());
+  await expect(player.getByRole("button")).toHaveText("Nghe tiếp");
+  const tabs = student.getByTestId("part-tabs");
+  await tabs.getByRole("button", { name: /^Đọc/ }).click();
+  await expect(player).toHaveCount(0);
+  await tabs.getByRole("button", { name: /^Nghe/ }).click();
+  await expect(student.getByTestId("plays-left")).toHaveText("1");
+  await player.getByRole("button", { name: "Nghe tiếp" }).click();
+  await expect(player.getByRole("button")).toContainText("Đang phát");
+  expect(await player.locator("audio").evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThan(0.9);
+  // Nghe hết: trở về nút nghe lần 2
+  await player.locator("audio").evaluate((a: HTMLAudioElement) => { a.currentTime = a.duration - 0.3; });
+  await expect(player.getByRole("button")).toHaveText("Nghe (lần 2)");
   expect(await student.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   await student.screenshot({ path: test.info().outputPath("nghe-390.png") });
 });

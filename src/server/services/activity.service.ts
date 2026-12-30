@@ -9,7 +9,7 @@ export async function recordActivity(
   userId: string,
   module: LearningModule,
   kind: string,
-  opts: { resourceRef?: string; durationSeconds?: number } = {},
+  opts: { resourceRef?: string; durationSeconds?: number; at?: Date } = {},
 ) {
   await db.insert(learningActivities).values({
     userId,
@@ -17,7 +17,7 @@ export async function recordActivity(
     kind,
     resourceRef: opts.resourceRef ?? null,
     durationSeconds: Math.max(0, Math.round(opts.durationSeconds ?? 0)),
-    activityDate: localDate(),
+    activityDate: localDate(opts.at),
   });
 }
 

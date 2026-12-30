@@ -173,10 +173,10 @@ Woman: Mr Parker. He used to take photographs of animals for a magazine. His pic
 [
  ln("Class chosen: ___", "photography", "Người đàn ông muốn chụp ảnh đẹp hơn, chọn lớp cuối cùng; người phụ nữ xác nhận “Photography. Good choice.”", "Lớp đã chọn: nhiếp ảnh."),
  ln("Day of the class: ___", "Wednesday|Wednesdays", "“That was last year. It's Wednesday now.” Thứ Ba là lịch của năm ngoái.", "Ngày học: thứ Tư."),
- ln("Meeting place: the ___, on the second floor", "library", "“In the library, on the second floor.”", "Nơi học: thư viện, ở tầng hai."),
+ ln("Meeting place: the ___, on the second floor", "library", "“In the library, on the second floor.”", "Nơi học: thư viện, ở tầng ba (theo cách gọi của người Anh, ground floor là tầng một, second floor là tầng ba)."),
  ln("Price for ten weeks: ___ pounds", "60|sixty", "“It's sixty pounds for ten weeks. It was fifty, but the price went up.” Năm mươi là giá cũ.", "Giá cho mười tuần: 60 bảng."),
  ln("Bring a ___ to the first lesson.", "notebook", "“please bring a notebook to the first lesson.”", "Mang một quyển vở ghi tới buổi học đầu tiên."),
- ln("Mr Parker used to take photographs of ___.", "animals", "“He used to take photographs of animals for a magazine.”", "Thầy Parker từng chụp ảnh động vật."),
+ ln("For a magazine, Mr Parker took photographs of ___.", "animals", "“He used to take photographs of animals for a magazine.”", "Thầy Parker từng chụp ảnh động vật cho một tạp chí."),
 ], """• adult: người lớn. • go up: tăng (giá). • used to V: từng làm gì.
 Mẹo làm bài: khi nghe That was last year, It was … but …, hãy bỏ thông tin cũ và ghi thông tin mới.""")
 

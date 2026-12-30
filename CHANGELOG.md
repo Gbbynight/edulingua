@@ -5,7 +5,8 @@
 - Quản trị › Đề HSG: chọn file có phần Nghe để thêm vào bộ đề đã phát hành. Điểm, bài làm cũ và Kho câu sai giữ nguyên; bài cũ xem lại vẫn đúng số câu lúc làm. Đang có học sinh làm dở thì báo và chưa thêm.
 - Đề có phần Nghe vẫn mở "Luyện từng câu" và "Luyện theo kĩ năng" cho các bài khác; bài nghe làm trong bài thi.
 - Điểm cao nhất ở danh sách đề và báo cáo lớp tính theo điểm tối đa của chính lượt đó.
-- File nghe tải lỗi: báo rõ và cho nghe lại, không mất thêm lượt.
+- File nghe tải lỗi hoặc máy tự dừng (có cuộc gọi): cho nghe tiếp, không mất thêm lượt. Chuyển sang bài khác rồi quay lại, số lượt nghe hiện đúng.
+- Đường dẫn file nghe chỉ gửi khi bấm nghe; hai lần bấm cùng lúc không vượt số lượt.
 - Không có migration.
 
 ## Học liệu Bộ đề 13–22 lớp 9 – 31/12/2026 (không đổi mã ứng dụng)

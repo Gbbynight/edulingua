@@ -162,7 +162,7 @@ Helper: And how far would you like to run, Nina? There's a two-kilometre run and
 Nina: I'm not very fit, so the shorter one, please.
 Helper: No problem. Next, what size T-shirt do you wear? Small, medium or large?
 Nina: Small is usually too tight for me. Medium, please.
-Helper: Good. Whom should we ring if you have an accident?
+Helper: Good. Who should we ring if you have an accident?
 Nina: My sister. My parents are away on holiday.
 Helper: OK. How did you hear about us?
 Nina: I saw a poster at the dentist's.

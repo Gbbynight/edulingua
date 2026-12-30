@@ -112,10 +112,13 @@ export async function startAttempt(db: DB, userId: string, code: string) {
     if (open.deadlineAt.getTime() + SUBMIT_GRACE_MS > Date.now()) return { attemptId: open.id, resumed: true };
     await finalizeAttempt(db, open.id, userId, true);
   }
-  const [row] = await db
-    .insert(examAttempts)
-    .values({ userId, examSetId: set.id, deadlineAt: new Date(Date.now() + set.durationMinutes * 60_000) })
-    .returning({ id: examAttempts.id });
+  const row = await db.transaction(async (tx) => {
+    // Đọc lại thời gian làm bài sau khi có khóa: đề có thể vừa được thêm phần Nghe (đổi thời gian)
+    const [now] = await tx.select({ minutes: examSets.durationMinutes }).from(examSets).where(eq(examSets.id, set.id)).for("key share");
+    if (!now) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bộ đề.");
+    const [r] = await tx.insert(examAttempts).values({ userId, examSetId: set.id, deadlineAt: new Date(Date.now() + now.minutes * 60_000) }).returning({ id: examAttempts.id });
+    return r;
+  });
   return { attemptId: row.id, resumed: false };
 }
 
@@ -174,7 +177,8 @@ export async function getAttemptView(db: DB, userId: string, attemptId: string) 
       title: g.title,
       instructions: g.instructions,
       passage: g.passage,
-      audioUrl: g.audioUrl,
+      // Đường dẫn file nghe chỉ gửi khi bấm nghe (registerListen), để tính lượt
+      hasAudioFile: Boolean(g.audioUrl),
       hasTranscript: Boolean(g.transcript),
       maxPlays: g.maxPlays,
       playsUsed: attempt.listenCounts?.[g.id] ?? 0,
@@ -280,6 +284,7 @@ async function finalizeAttempt(db: DB, attemptId: string, userId: string, auto: 
   await recordActivity(db, userId, "HSG", "exam.submit", {
     resourceRef: set?.code,
     durationSeconds: Math.min((submittedAt.getTime() - attempt.startedAt.getTime()) / 1000, 4 * 3600),
+    at: submittedAt, // quá giờ mới nộp hộ: tính vào ngày làm bài, không phải hôm nay
   });
   return updated;
 }
@@ -317,7 +322,13 @@ export async function registerListen(db: DB, userId: string, attemptId: string, 
   const used = attempt.listenCounts?.[groupId] ?? 0;
   if (used >= g.maxPlays) throw new ApiError(409, "NO_PLAYS_LEFT", `Em đã nghe đủ ${g.maxPlays} lần cho bài này.`);
   const counts = { ...(attempt.listenCounts ?? {}), [groupId]: used + 1 };
-  await db.update(examAttempts).set({ listenCounts: counts }).where(eq(examAttempts.id, attemptId));
+  // Cập nhật có điều kiện để hai lần bấm cùng lúc không vượt số lượt
+  const done = await db
+    .update(examAttempts)
+    .set({ listenCounts: counts })
+    .where(and(eq(examAttempts.id, attemptId), sql`coalesce((${examAttempts.listenCounts}->>${groupId})::int, 0) = ${used}`))
+    .returning({ id: examAttempts.id });
+  if (!done.length) throw new ApiError(409, "RETRY", "Đang xử lý lượt nghe trước, em thử lại nhé.");
   return {
     playsUsed: used + 1,
     maxPlays: g.maxPlays,

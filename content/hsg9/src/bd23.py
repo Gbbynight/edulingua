@@ -145,7 +145,7 @@ Mr Grant: One more thing. The exam is not in the main hall this year. The hall i
  lq("What is the best way to learn a lesson, according to Mr Grant?", "Explaining it to another person|Reading the notes many times|Studying for six hours|Copying it into a new book", "“Close the book and try to explain the lesson to somebody.”", ("Thầy nói đọc đi đọc lại thì quên gần hết.", "Thầy nói hai tiếng tập trung tốt hơn sáu tiếng mệt mỏi.", "Bài không nhắc tới việc chép lại."), "Theo thầy Grant, cách học bài tốt nhất là gì? – Giảng lại cho người khác."),
  lq("Where should students keep their phones while they study?", "In a different room|In their pocket|Under a book|In the kitchen drawer", "“put your phone in another room.”", ("“not in your pocket.”", "“Not under the book.”", "Bài không nhắc tới ngăn kéo bếp."), "Khi học, học sinh nên để điện thoại ở đâu? – Ở một phòng khác."),
  lq("What should students do first in the exam room?", "Read every question|Answer the last question|Leave a space for each answer|Write down everything they remember", "“read all the questions first.”", ("Chỉ bắt đầu bằng câu cuối nếu thích câu đó.", "Chỉ để trống câu chưa biết.", "Bài không nhắc tới điều này."), "Vào phòng thi, việc đầu tiên nên làm là gì? – Đọc hết các câu hỏi."),
- lq("Where will the exam take place?", "In the gym|In the main hall|In the classroom|In the library", "“The hall is being painted, so we are using the gym.”", ("Đại sảnh đang được sơn.", "Bài không nhắc tới lớp học.", "Bài không nhắc tới thư viện."), "Kì thi diễn ra ở đâu? – Trong nhà thể chất."),
+ lq("Where will the exam take place?", "In the gym|In the main hall|In the classroom|In the library", "“The hall is being painted, so we are using the gym.”", ("Hội trường đang được sơn.", "Bài không nhắc tới lớp học.", "Bài không nhắc tới thư viện."), "Kì thi diễn ra ở đâu? – Trong nhà thể chất."),
 ], """• pale: xanh xao. • give up: bỏ cuộc. • gym: nhà thể chất.
 Mẹo làm bài: với First, Second, Third, hãy ghi nhanh một từ khóa cho mỗi lời khuyên.""")
 
@@ -168,7 +168,7 @@ Susan: I'll ask my history teacher today.""",
  ln("Last summer she worked in a ___.", "bookshop|bookstore", "“I worked in a bookshop last summer.”", "Hè năm ngoái cô ấy làm ở hiệu sách."),
  ln("Language she speaks very well: ___", "French", "“My French is excellent.” Tiếng Tây Ban Nha thì chưa giỏi.", "Ngôn ngữ nói rất tốt: tiếng Pháp."),
  ln("She can start on the ___ of June.", "15th|fifteenth|15", "“School finishes on the tenth of June, so I could start on the fifteenth.”", "Cô ấy có thể bắt đầu vào ngày 15 tháng Sáu."),
- ln("Working hours: from seven in the morning until ___", "2|two|2 pm", "“The hours are from seven in the morning until two.”", "Giờ làm: từ bảy giờ sáng tới 2 giờ chiều."),
+ ln("Working hours: from seven in the morning until ___", "2|two|2 o'clock|two o'clock|2 p.m.|2 pm|2pm|two p.m.|two pm|2:00|2.00|14:00", "“The hours are from seven in the morning until two.”", "Giờ làm: từ bảy giờ sáng tới 2 giờ chiều."),
  ln("She needs to have black ___.", "shoes", "“We give you a uniform, but you'll need black shoes.”", "Cô ấy cần có giày đen."),
  ln("She must send a letter from a ___.", "teacher", "“Please send me a letter from one of your teachers.”", "Cô ấy phải gửi thư giới thiệu của một giáo viên."),
 ], """• be used to V-ing: quen với. • front desk: quầy lễ tân. • uniform: đồng phục.
