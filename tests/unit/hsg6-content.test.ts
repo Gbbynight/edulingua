@@ -87,6 +87,13 @@ describe("Chấm tự luận Bộ đề 6–8", () => {
     ["15", 3, 4, "cloud"], ["15", 4, 3, "Can rides"], ["16", 9, 7, "usually"], ["17", 1, 7, "gooses"], ["17", 9, 2, "hot for me to eat it"],
   ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
   it.each([
+    ["27", 3, 4, "to close"], ["27", 4, 6, "5th"], ["27", 5, 3, "They have dinner at half past six"], ["27", 7, 2, "short, curly hair"], ["27", 8, 2, "is your brother"], ["27", 10, 6, "Which is faster, a train or a car?"], ["28", 4, 2, "business people"], ["28", 7, 10, "hearing"], ["28", 8, 7, "worse"], ["28", 9, 4, "In the fall we usually fly a kite in the afternoon"],
+    ["29", 4, 4, "won't visit"], ["29", 6, 2, "at 6 a.m."], ["29", 9, 4, "the deepest in the country"], ["29", 10, 1, "I'm staying in Phu Yen with my grandparents now."], ["29", 12, 5, "more comfortable"],
+  ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
+  it.each([
+    ["27", 3, 8, "to throw"], ["27", 4, 2, "tooths"], ["27", 8, 6, "foots"], ["28", 4, 2, "businessman"], ["28", 8, 4, "goodest"], ["28", 8, 7, "badder"], ["29", 4, 3, "building"], ["29", 11, 8, "one"], ["29", 12, 3, "easyer"], ["29", 9, 2, "round friendly face"],
+  ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
+  it.each([
     ["24", 4, 7, "an"], ["24", 8, 1, "Which street does your pen pal live on?"], ["24", 9, 2, "Vy has thin lips and a small nose."], ["24", 10, 3, "We're going to stay at a small hotel near the beach for four days."], ["25", 3, 9, "at"], ["25", 6, 1, "He's an engineer"], ["25", 10, 4, "most modern"], ["25", 11, 3, "My brother goes to school by bike every day."],
     ["26", 4, 8, "mine"], ["26", 5, 3, "in a small park near his office"], ["26", 8, 9, "near my house"], ["26", 9, 1, "Who does your father go fishing with?"], ["26", 10, 9, "Next month we're going to stay with our cousins"],
   ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
