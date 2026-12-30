@@ -1623,6 +1623,8 @@
       "His uncle Thanh is an engineer.",
       "Phuc's uncle works as an engineer.",
       "Thanh works as an engineer.",
+      "His uncle works as an engineer.",
+      "Uncle Thanh works as an engineer.",
       "He's an engineer."
      ],
      "explanationVi": "What does … do?: hỏi nghề nghiệp.",
@@ -1704,11 +1706,18 @@
       "His sister is in grade 2.",
       "Phuc's sister is in grade 2.",
       "in the 2nd grade",
+      "2nd grade",
+      "in 2nd grade",
+      "She is in 2nd grade.",
+      "She is in the 2nd grade.",
+      "Ngan is in the 2nd grade.",
       "second grade",
       "She's in grade 2.",
       "She's in grade two.",
       "She's in the second grade.",
-      "She's in second grade."
+      "She's in second grade.",
+      "She's in 2nd grade.",
+      "She's in the 2nd grade."
      ],
      "explanationVi": "What grade: hỏi khối lớp.",
      "whyCorrect": "Bài viết “She is in grade 2”.",
@@ -1728,6 +1737,8 @@
       "She wants to be a singer because she loves music.",
       "Ngan wants to be a singer because she loves music.",
       "Because she likes music.",
+      "Because Ngan likes music.",
+      "She wants to be a singer because she likes music.",
       "She likes music."
      ],
      "explanationVi": "Why: hỏi lý do, trả lời Because …",
@@ -1767,7 +1778,8 @@
      "accepted": [
       "The weather is usually hot in the summer.",
       "The weather is usually hot during the summer.",
-      "The weather is usually hot throughout the summer."
+      "The weather is usually hot throughout the summer.",
+      "The weather is usually hot over the summer."
      ],
      "explanationVi": "Trạng từ tần suất đứng sau to be; in + mùa.",
      "whyCorrect": "be → is; thêm in.",
@@ -1795,8 +1807,12 @@
      "accepted": [
       "There is a vegetable garden to the right of my school.",
       "There is a vegetable garden on the right of my school.",
+      "There is a vegetable garden on the right side of my school.",
+      "There is a vegetable garden to the right side of my school.",
       "There's a vegetable garden to the right of my school.",
-      "There's a vegetable garden on the right of my school."
+      "There's a vegetable garden on the right of my school.",
+      "There's a vegetable garden on the right side of my school.",
+      "There's a vegetable garden to the right side of my school."
      ],
      "explanationVi": "to/on the right of: ở bên phải.",
      "whyCorrect": "be → is; thêm to (hoặc on), of.",
@@ -2492,7 +2508,12 @@
       "My brother goes by bicycle to school every day.",
       "My brother goes to school every day by bicycle.",
       "Every day, my brother goes to school by bicycle.",
-      "Every day my brother goes to school by bicycle."
+      "Every day my brother goes to school by bicycle.",
+      "My brother travels to school every day by bicycle.",
+      "My brother gets to school every day by bicycle.",
+      "My brother travels by bicycle to school every day.",
+      "Every day, my brother travels to school by bike.",
+      "Every day, my brother travels to school by bicycle."
      ],
      "explanationVi": "ride a bike to = go to … by bike.",
      "whyCorrect": "rides his bike → goes … by bike.",
