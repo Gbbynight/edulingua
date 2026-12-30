@@ -180,7 +180,7 @@ export default async function ReviewHub({ searchParams }: { searchParams: Promis
               <Select name="grade" label="Khối lớp" value={filters.grade} options={list.facets.grades.map((g) => [String(g), `Lớp ${g}`])} />
               <Select name="group" label="Dạng bài" value={filters.group} options={list.facets.groups.map((g) => [g, KNOWLEDGE_GROUPS[g]])} />
               <Select name="topic" label="Chủ điểm" value={filters.topic} options={list.facets.topics} />
-              <Select name="set" label="Bộ đề" value={filters.set} options={list.facets.sets.map((c) => [c, c])} />
+              <Select name="set" label="Bộ đề" value={filters.set} options={list.facets.sets} />
               <Select name="minWrong" label="Số lần sai" value={filters.minWrong} options={[["2", "Từ 2 lần"], ["3", "Từ 3 lần"]]} />
               <button type="submit" className="btn-primary">Lọc</button>
               {filtered && <Link href={`/student/review?tab=${tab}`} className="btn-ghost">Bỏ lọc</Link>}
@@ -198,7 +198,7 @@ export default async function ReviewHub({ searchParams }: { searchParams: Promis
                       <span className="chip bg-rose-50 text-rose-800">Sai {i.wrongCount + i.lapseCount} lần</span>
                       {i.resolved && <span className="chip bg-emerald-50 text-emerald-800">Đã làm đúng lại trong bài thi</span>}
                     </div>
-                    <p className="font-mono text-xs font-bold text-ink-muted" data-testid="review-item-ref">{i.setCode} · Câu {i.position} · Lớp {i.grade} · {i.section}</p>
+                    <p className="font-mono text-xs font-bold text-ink-muted" data-testid="review-item-ref">{i.setName} · Câu {i.position} · Lớp {i.grade} · {i.section}</p>
                     <p className="de-thi line-clamp-3 whitespace-pre-line text-base font-semibold"><PromptText text={i.prompt} /></p>
                     {i.options && (
                       <p className="de-thi flex flex-wrap gap-x-4 gap-y-1 break-words text-base" data-testid="review-item-options">

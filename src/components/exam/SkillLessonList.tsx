@@ -7,7 +7,7 @@ import { groupByKind, lessonHref, type SkillLesson } from "@/lib/skill-lessons";
 export function SkillLessonList({ lessons, showGrade }: { lessons: SkillLesson[]; showGrade: boolean }) {
   return (
     <div className="flex flex-col gap-4" data-testid="skill-lessons">
-      <p className="text-sm text-ink-muted">Bài lấy từ các Bộ đề. Em kiểm tra đáp án từng câu, xem giải thích, bản dịch và nghe phát âm; không giới hạn giờ, không tính điểm. Muốn thi thử Bộ đề nào thì nên thi trước rồi hãy luyện bài của bộ đó.</p>
+      <p className="text-sm text-ink-muted">Bài lấy từ các Bộ đề và chuyên đề. Em kiểm tra đáp án từng câu, xem giải thích, bản dịch và nghe phát âm; không giới hạn giờ, không tính điểm. Muốn thi thử đề nào thì nên thi trước rồi hãy luyện bài của đề đó.</p>
       {groupByKind(lessons).map(({ kind, lessons: items }) => (
         <div key={kind} className={`rounded-3xl border-l-[6px] bg-white p-4 shadow-sm sm:p-5 ${CATEGORY_STYLE[items[0].category].bar}`} data-testid="lesson-kind">
           <h3 className="font-headline text-lg font-semibold">{kind} <span className="text-sm font-semibold text-ink-muted tabular">· {items.length} bài</span></h3>
@@ -19,7 +19,7 @@ export function SkillLessonList({ lessons, showGrade }: { lessons: SkillLesson[]
                     <span className="font-bold">{l.setName}</span>
                     <span className="text-sm text-ink-muted tabular">{showGrade && `Lớp ${l.grade} · `}Bài {l.position} · {l.questionCount} câu</span>
                     {l.inReview && <span className="text-sm font-semibold text-amber-900">Bản thử nghiệm</span>}
-                    {l.locked && <span className="text-sm font-semibold text-amber-900">Em đang thi dở bộ này</span>}
+                    {l.locked && <span className="text-sm font-semibold text-amber-900">Em đang thi dở đề này</span>}
                   </span>
                   {l.locked ? <Lock className="h-4 w-4 shrink-0 text-amber-900" aria-hidden /> : <ArrowRight className="h-4 w-4 shrink-0" aria-hidden />}
                 </>

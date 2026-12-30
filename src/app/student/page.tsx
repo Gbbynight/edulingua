@@ -49,7 +49,7 @@ export default async function StudentHome() {
   const cta = firstTodo ? { href: firstTodo.href, label: firstTodo.title } : { href: "/student/stories", label: "Đọc thêm một truyện" };
 
   const modules = [
-    { href: "/student/hsg", Icon: Trophy, tile: "bg-sky-100 text-sky-800", title: "Ôn luyện HSG", desc: `${d.catalog.examSets} bộ đề theo khối và dạng bài`, cta: "Vào phòng thi", ctaCls: "text-sky-800" },
+    { href: "/student/hsg", Icon: Trophy, tile: "bg-sky-100 text-sky-800", title: "Ôn luyện HSG", desc: `${d.catalog.examSets} đề theo khối và dạng bài`, cta: "Vào phòng thi", ctaCls: "text-sky-800" },
     { href: "/student/speaking", Icon: Mic, tile: "bg-violet-100 text-violet-800", title: "Luyện nói AI", desc: `${d.catalog.speakingTopics.length} chủ đề · phát âm IPA`, cta: "Chọn chủ đề", ctaCls: "text-violet-800" },
     { href: "/student/stories", Icon: BookOpen, tile: "bg-emerald-100 text-emerald-800", title: "Kho truyện", desc: `${d.catalog.storiesPublished} truyện kèm bài tập`, cta: "Đọc truyện", ctaCls: "text-emerald-800" },
     { href: "/student/dictionary", Icon: Languages, tile: "bg-orange-100 text-orange-800", title: "Từ điển IPA", desc: `${d.catalog.dictionaryEntries} mục từ`, cta: d.notebook.due > 0 ? `Ôn ${d.notebook.due} thẻ đến hạn` : `Sổ tay: ${d.notebook.total} từ`, ctaCls: "text-orange-800" },

@@ -11,9 +11,9 @@ describe("classifyExamSet", () => {
   it("bộ ngữ pháp có vài câu viết lại vẫn là Kiến thức ngôn ngữ", () => {
     expect(classifyExamSet(c({ language: 36, writing: 4 }), "HSG lớp 9 – Ngữ pháp & từ vựng")).toBe("KIEN_THUC");
   });
-  it("tên \"Bộ đề N\" luôn là Bộ đề, kể cả khi chỉ có một kĩ năng", () => {
-    expect(classifyExamSet(c({ reading: 24 }), "Bộ đề 1 – Đọc hiểu HSG lớp 9")).toBe("BO_DE");
-    expect(classifyExamSet(c({ reading: 24 }), "Đọc hiểu – Bộ đề 1")).toBe("DOC");
+  it("dưới 3 kĩ năng thì không phải Bộ đề, kể cả khi tên là \"Bộ đề N\"", () => {
+    expect(classifyExamSet(c({ reading: 24 }), "Bộ đề 1 – Đọc hiểu HSG lớp 9")).toBe("DOC");
+    expect(classifyExamSet(c({ language: 36, writing: 4 }), "Bộ đề 2 – Ngữ pháp")).toBe("KIEN_THUC");
   });
   it("bộ toàn câu ngữ âm, trọng âm", () => {
     expect(classifyExamSet(c({ language: 12, phonetics: 10 }), "x")).toBe("PHAT_AM");
@@ -24,6 +24,7 @@ describe("classifyExamSet", () => {
   });
   it("đề chỉ có Nghe xếp vào Bộ đề", () => {
     expect(classifyExamSet(c({ listening: 10 }), "x")).toBe("BO_DE");
+    expect(classifyExamSet(c({ listening: 20, reading: 15 }), "x")).toBe("DOC");
   });
   it("chưa có câu hỏi thì đoán theo tên", () => {
     expect(classifyExamSet(c({}), "Đề HSG Lớp 9 – Viết lại câu & Word form")).toBe("VIET");
@@ -35,13 +36,14 @@ describe("classifyByTitle", () => {
     ["Đề luyện Lớp 7 – 4 kỹ năng tổng hợp", "BO_DE"],
     ["Đề HSG Lớp 8 – Cấp Huyện (mô phỏng cấu trúc)", "BO_DE"],
     ["Đề luyện thi vào lớp 10 Chuyên Anh", "BO_DE"],
+    ["Chuyên đề Đọc hiểu – HSG lớp 9", "DOC"],
     ["Đề luyện Lớp 6 – Ngữ âm & Từ vựng cơ bản", "PHAT_AM"],
     ["Đề HSG Lớp 8 – Đọc điền từ & Tìm lỗi sai", "DOC"],
     ["Đề luyện Lớp 7 – Ngữ pháp trọng tâm", "KIEN_THUC"],
   ])("%s → %s", (t, want) => expect(classifyByTitle(t)).toBe(want));
 });
 
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 
 describe("bộ đề trong content/hsg9 được xếp đúng dạng bài", () => {
   const counts = (file: string) => {
@@ -55,13 +57,21 @@ describe("bộ đề trong content/hsg9 được xếp đúng dạng bài", () =
     return c;
   };
   it.each([
-    ["HSG9-PA01.json", "BO_DE"],
-    ["HSG9-NP01.json", "BO_DE"],
-    ["HSG9-DH01.json", "BO_DE"],
-    ["HSG9-VT01.json", "BO_DE"],
+    ["HSG9-PA01.json", "PHAT_AM"],
+    ["HSG9-NP01.json", "KIEN_THUC"],
+    ["HSG9-DH01.json", "DOC"],
+    ["HSG9-VT01.json", "VIET"],
     ["HSG9-BD05.json", "BO_DE"],
     ["HSG9-BD06.json", "BO_DE"],
   ])("%s → %s", (f, want) => expect(classifyExamSet(counts(f), JSON.parse(readFileSync(`content/hsg9/${f}`, "utf8")).title)).toBe(want));
+});
+
+describe("tên bộ đề khớp với số kĩ năng", () => {
+  const files = ["hsg6", "hsg9"].flatMap((d) => readdirSync(`content/${d}`).filter((f) => f.endsWith(".json")).map((f) => `content/${d}/${f}`));
+  it.each(files)("%s: tên \"Bộ đề\" khi và chỉ khi có từ 3 kĩ năng", (f) => {
+    const d = JSON.parse(readFileSync(f, "utf8")) as { title: string; groups: { part: string }[] };
+    expect(/^Bộ đề \d+/.test(d.title)).toBe(new Set(d.groups.map((g) => g.part)).size >= 3);
+  });
 });
 
 describe("defaultCategory", () => {

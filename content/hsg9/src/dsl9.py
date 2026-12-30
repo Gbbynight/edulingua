@@ -1,4 +1,4 @@
-"""Khuôn soạn bộ đề tổng hợp HSG lớp 9 (Bộ đề 5 trở đi). Dùng lại khuôn của lớp 6."""
+"""Khuôn soạn bộ đề tổng hợp HSG lớp 9 (mã BD05 trở đi; BD05 là Bộ đề 1, BD06 là Bộ đề 2). Dùng lại khuôn của lớp 6."""
 import json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "hsg6" / "src"))
 sys.dont_write_bytecode = True
@@ -28,7 +28,7 @@ def exam9(n, groups, minutes=90):
     for g in groups:
         for q in g["questions"]:
             if not q.get("vocabulary"): q.pop("vocabulary", None)
-    d = {"code": f"HSG9-BD{n:02d}", "title": f"Bộ đề {n} – Học sinh giỏi Tiếng Anh 9", "grade": 9, "difficulty": "VAN_DUNG_CAO", "durationMinutes": minutes,
+    d = {"code": f"HSG9-BD{n:02d}", "title": f"Bộ đề {n - 4} – Học sinh giỏi Tiếng Anh 9", "grade": 9, "difficulty": "VAN_DUNG_CAO", "durationMinutes": minutes,
          "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.", "groups": groups}
     p = pathlib.Path(__file__).resolve().parent.parent / f"{d['code']}.json"
     p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -93,7 +93,7 @@ test("Bộ đề 1 lớp 6: vào từ mục Bộ đề, kiểm tra từng câu, 
   expect(start.ok()).toBe(true);
   await page.goto("/student/hsg?grade=6&type=PHAT_AM");
   await expect(page.getByTestId(`lesson-${code}-1`)).toHaveAttribute("data-locked", "true");
-  await expect(page.getByTestId(`lesson-${code}-1`)).toContainText("Em đang thi dở bộ này");
+  await expect(page.getByTestId(`lesson-${code}-1`)).toContainText("Em đang thi dở đề này");
   await sql("delete from exam_attempts a using exam_sets s where s.id = a.exam_set_id and s.code = $1", [code]);
 
   // API: đề cũ không mở chế độ luyện

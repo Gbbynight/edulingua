@@ -1,6 +1,12 @@
 # CHANGELOG
 
-## [0.13.7] – 30/12/2026 – Bảng 44 âm IPA (chờ chủ dự án duyệt)
+## [0.13.8] – 30/12/2026 – Bộ đề phải có từ 3 kĩ năng trở lên
+- Mục Bộ đề chỉ còn đề có từ 3 kĩ năng. Bộ đề 1–4 lớp 9 (1–2 kĩ năng) đổi thành chuyên đề và chuyển sang mục kĩ năng: Đọc hiểu; Ngữ pháp, từ vựng (bài viết lại câu nằm ở Kĩ năng viết); Phát âm, trọng âm; Viết.
+- Đánh số lại Bộ đề lớp 9 từ 1: HSG9-BD05 là Bộ đề 1, HSG9-BD06 là Bộ đề 2 (mã đề giữ nguyên). Danh sách xếp theo số; giao diện gọi đề bằng tên thay cho mã.
+- Vẫn làm được cả chuyên đề có tính giờ, chấm điểm ở cuối mục kĩ năng tương ứng; kết quả cũ giữ nguyên.
+- Không có migration.
+
+## [0.13.7] – 30/12/2026 – Bảng 44 âm IPA (phát hành 30/12/2026)
 - Mục Luyện có thêm **Phát âm: bảng âm IPA**: 44 âm tiếng Anh, mỗi âm có mẹo khẩu hình, 3 từ mẫu (nghe thường, nghe chậm, Chạm để Nói).
 - **Nghe phân biệt 12 cặp âm dễ nhầm** (/l/ – /n/, /θ/ – /s/, /iː/ – /ɪ/…): nghe từ rồi chọn; không tính điểm, không lưu kết quả. Máy không có giọng tiếng Anh thì báo rõ, không chấm.
 - Trang Từ điển: các nhóm âm dễ nhầm bấm vào được, mở đúng phần luyện.

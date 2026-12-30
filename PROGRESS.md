@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **30/12/2026** • Phiên bản: **0.13.7** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **30/12/2026** • Phiên bản: **0.13.8** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -10,7 +10,11 @@ Cập nhật: **30/12/2026** • Phiên bản: **0.13.7** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## v0.13.7 – Bảng 44 âm IPA (30/12/2026, nhánh `feature/v0.13.7-ipa-sounds`) – chờ duyệt
+## v0.13.8 – Bộ đề phải có từ 3 kĩ năng (30/12/2026, nhánh `fix/v0.13.8-bo-de-3-skills`)
+- **Đã làm:** xếp loại theo số kĩ năng, không theo tên; 4 đề lớp 9 đổi tên thành chuyên đề; Bộ đề 5, 6 lớp 9 đánh số lại thành 1, 2, danh sách xếp theo số. Không có migration.
+- **Sau khi triển khai:** cập nhật tên 6 đề lớp 9 (DH01, NP01, PA01, VT01, BD05, BD06) trên trang Quản trị bằng "Cập nhật lời giải".
+
+## v0.13.7 – Bảng 44 âm IPA (30/12/2026, nhánh `feature/v0.13.7-ipa-sounds`) – đã phát hành
 - **Đã làm:** `/student/practice/sounds` (BRD R7.4: khẩu hình, luyện cặp âm); nội dung ở `src/lib/ipa-sounds.ts`. Không có migration.
 - **Còn thiếu:** từ mẫu do giọng máy đọc, chưa có bản thu người bản xứ; giáo viên chưa rà soát nội dung; chưa chấm điểm phát âm (chờ khóa Azure).
 

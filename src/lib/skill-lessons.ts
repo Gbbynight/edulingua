@@ -3,11 +3,11 @@ import type { ExamCategory } from "@/lib/exam-category";
 /** Dạng bài luyện theo kĩ năng: 4 mục, không tính "Bộ đề". */
 export type SkillCategory = Exclude<ExamCategory, "BO_DE">;
 
-/** Một bài trong Bộ đề, hiện ở mục kĩ năng. Bài vẫn nằm trong Bộ đề, không sao chép câu hỏi. */
+/** Một bài trong Bộ đề hoặc chuyên đề, hiện ở mục kĩ năng. Bài vẫn nằm trong Bộ đề, không sao chép câu hỏi. */
 export type SkillLesson = {
   groupId: string;
   setCode: string;
-  /** Tên ngắn của bộ đề, vd "Bộ đề 6". */
+  /** Tên ngắn, vd "Bộ đề 6", "Chuyên đề Đọc hiểu". */
   setName: string;
   grade: number;
   /** Số thứ tự bài trong bộ đề. */
@@ -27,6 +27,28 @@ export const lessonKind = (title: string) => title.replace(/^Bài\s+\d+\s*[.:]\s
 
 /** "Bộ đề 6 – Học sinh giỏi Tiếng Anh 6" → "Bộ đề 6". */
 export const shortSetName = (title: string) => title.split(" – ")[0].trim();
+
+/**
+ * Cách gọi một đề trên giao diện: "Bộ đề 1", "Chuyên đề Đọc hiểu"; đề chưa đặt tên theo hai kiểu này thì dùng mã.
+ * Mã đề (HSG9-BD05) không đổi khi đánh số lại, nên không hiện mã cạnh số thứ tự để học sinh khỏi nhầm.
+ */
+export const setRef = (s: { code: string; title: string }) => (/^(bộ đề \d+|chuyên đề) /i.test(s.title.normalize("NFC")) ? shortSetName(s.title) : s.code);
+
+/** Như setRef, kèm khối lớp – dùng ở nơi không ghi khối bên cạnh, vì mỗi khối đều có Bộ đề 1. */
+export const setRefGrade = (s: { code: string; title: string; grade: number }) => {
+  const name = setRef(s);
+  return name === s.code ? name : `${name} lớp ${s.grade}`;
+};
+
+const setNumber = (title: string) => Number(/^bộ đề (\d+)/i.exec(title.normalize("NFC"))?.[1] ?? Infinity);
+
+/** Thứ tự đề trong danh sách: đề làm được trước, theo khối, rồi Bộ đề 1, 2, 3…; đề không đánh số xếp sau. */
+export function compareSets(a: { code: string; title: string; grade: number; takeable: boolean }, b: typeof a): number {
+  if (a.takeable !== b.takeable) return a.takeable ? -1 : 1;
+  if (a.grade !== b.grade) return a.grade - b.grade;
+  const [x, y] = [setNumber(a.title), setNumber(b.title)];
+  return x === y ? a.code.localeCompare(b.code, "en", { numeric: true }) : x - y;
+}
 
 /** Xếp một bài vào kĩ năng. Bài tìm lỗi sai luôn là Kiến thức ngôn ngữ, kể cả khi lỗi nằm trong đoạn văn. */
 export function classifyLesson(g: { part: string; title: string; questionCount: number; phoneticCount: number }): SkillCategory | null {

@@ -158,7 +158,7 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
         <div className="flex flex-wrap items-center gap-2 font-sans text-xs font-bold">
           {item.mode === "PRACTICE" && <span className="chip bg-violet-100 text-violet-900">Câu tương tự</span>}
           <span className="chip bg-sky-50 text-sky-900">{q.tagLabel}</span>
-          <span className="text-ink-muted">{q.setCode} · Lớp {q.grade} · {q.section}</span>
+          <span className="text-ink-muted">{q.setName} · Lớp {q.grade} · {q.section}</span>
           {item.mode === "REVIEW" && q.assisted && !feedback && <span className="chip bg-amber-50 text-[#7A3409]" data-testid="review-assisted">Lượt có hỗ trợ – không tăng mốc</span>}
           {item.mode === "REVIEW" && q.stage !== null && (
             <span className="chip bg-emerald-50 text-emerald-900" data-testid="review-stage">Ghi nhớ {Math.min(feedback?.stageAfter ?? q.stage, STAGES)}/{STAGES}</span>

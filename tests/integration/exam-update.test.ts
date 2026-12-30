@@ -78,30 +78,30 @@ describe("Cập nhật lời giải của bộ đề đang có (v0.13.5)", () =>
     expect((await practice.getPracticeSummary(db, student, "HSG9-NP01", view.groups[3].id))?.summaryVi).toBe(np01.groups[3].summaryVi);
   });
 
-  it("bộ đề lớp 9 chia theo kĩ năng như lớp 6, Bộ đề giữ nguyên", async () => {
+  it("bộ đề lớp 9 dưới 3 kĩ năng là chuyên đề, từng bài vào đúng kĩ năng", async () => {
     await upd.updateExamExplanations(db, dh01, admin);
     const sets = (await exam.listExamSetsForStudent(db, student)).filter((s) => /^HSG9-(NP|DH)01$/.test(s.code));
-    expect(sets.map((s) => [s.code, s.category, s.questionCount])).toEqual([["HSG9-DH01", "BO_DE", 24], ["HSG9-NP01", "BO_DE", 40]]);
+    expect(sets.map((s) => [s.code, s.category, s.questionCount])).toEqual([["HSG9-DH01", "DOC", 24], ["HSG9-NP01", "KIEN_THUC", 40]]);
     const l = (await skills.listSkillLessons(db, student)).filter((x) => x.grade === 9);
     const of = (c: string) => l.filter((x) => x.category === c).map((x) => `${x.setName}: ${x.kind}`).sort();
-    expect(of("KIEN_THUC")).toEqual(["Bộ đề 2: Chọn đáp án đúng", "Bộ đề 2: Cấu tạo từ", "Bộ đề 2: Giới từ", "Bộ đề 2: Tìm và sửa lỗi sai"].sort());
-    expect(of("DOC")).toEqual(["Bộ đề 1: Đọc hiểu", "Bộ đề 1: Đọc hiểu", "Bộ đề 1: Đọc hiểu"]);
-    expect(of("VIET")).toEqual(["Bộ đề 2: Viết lại câu"]);
+    expect(of("KIEN_THUC")).toEqual(["Chuyên đề Ngữ pháp, từ vựng: Chọn đáp án đúng", "Chuyên đề Ngữ pháp, từ vựng: Cấu tạo từ", "Chuyên đề Ngữ pháp, từ vựng: Giới từ", "Chuyên đề Ngữ pháp, từ vựng: Tìm và sửa lỗi sai"].sort());
+    expect(of("DOC")).toEqual(["Chuyên đề Đọc hiểu: Đọc hiểu", "Chuyên đề Đọc hiểu: Đọc hiểu", "Chuyên đề Đọc hiểu: Đọc hiểu"]);
+    expect(of("VIET")).toEqual(["Chuyên đề Ngữ pháp, từ vựng: Viết lại câu"]);
     expect(l).toHaveLength(8);
   });
 
-  it("Bộ đề 3, 4 lớp 9: có mục Phát âm và Viết; phần viết đoạn văn do giáo viên chấm không nằm trong luyện từng câu", async () => {
+  it("Chuyên đề Phát âm, Viết lớp 9: có mục Phát âm và Viết; phần viết đoạn văn do giáo viên chấm không nằm trong luyện từng câu", async () => {
     for (const d of [pa01, vt01]) {
       await imp.importExam(db, d, admin);
       await imp.setExamStatus(db, d.code, "PUBLISHED", admin);
     }
     const l = (await skills.listSkillLessons(db, student)).filter((x) => ["HSG9-PA01", "HSG9-VT01"].includes(x.setCode));
     expect(l.map((x) => [x.setName, x.category, x.kind, x.questionCount]).sort()).toEqual([
-      ["Bộ đề 3", "PHAT_AM", "Phát âm", 15],
-      ["Bộ đề 3", "PHAT_AM", "Trọng âm", 15],
-      ["Bộ đề 4", "VIET", "Sắp xếp câu", 5],
-      ["Bộ đề 4", "VIET", "Viết lại câu", 7],
-      ["Bộ đề 4", "VIET", "Viết lại câu với từ cho sẵn", 5],
+      ["Chuyên đề Phát âm, trọng âm", "PHAT_AM", "Phát âm", 15],
+      ["Chuyên đề Phát âm, trọng âm", "PHAT_AM", "Trọng âm", 15],
+      ["Chuyên đề Viết", "VIET", "Sắp xếp câu", 5],
+      ["Chuyên đề Viết", "VIET", "Viết lại câu", 7],
+      ["Chuyên đề Viết", "VIET", "Viết lại câu với từ cho sẵn", 5],
     ].sort());
     expect((await practice.getPracticeView(db, student, "HSG9-VT01")).groups).toHaveLength(3);
   });

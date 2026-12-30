@@ -10,6 +10,7 @@ import { ApiError } from "@/server/http";
 import { PrintButton } from "@/components/teacher/PrintButton";
 import { MarkedText } from "@/components/ui/MarkedText";
 import { answerLabel, isTrial } from "@/lib/exam-labels";
+import { setRef } from "@/lib/skill-lessons";
 
 export const metadata: Metadata = { title: "Kết quả bài thi của lớp" };
 
@@ -63,7 +64,7 @@ export default async function ClassResultsPage({ params, searchParams }: { param
         {exams.map((e) => (
           <Link key={e.code} href={`?exam=${e.code}`} aria-current={e.code === code ? "true" : undefined}
             className={`chip border px-3 py-1 text-xs ${e.code === code ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-200 bg-white text-ink-muted"}`}>
-            {e.code} • Lớp {e.grade}
+            {setRef(e)} • Lớp {e.grade}
           </Link>
         ))}
       </nav>

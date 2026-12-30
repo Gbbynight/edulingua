@@ -12,6 +12,7 @@ import { toTenScale } from "@/lib/grading";
 import { EXAM_PARTS } from "@/lib/curriculum";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 import { GroupSummary } from "@/components/exam/GroupSummary";
+import { setRef } from "@/lib/skill-lessons";
 
 export const metadata: Metadata = { title: "Kết quả & giải thích" };
 
@@ -65,7 +66,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
     <div className="mx-auto flex max-w-4xl flex-col gap-5 px-4 py-6 sm:px-6">
       <section className="aurora-diag flex flex-col gap-4 rounded-3xl p-6 text-white sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <span className="font-mono text-xs font-bold text-amber-300">{set.code} • KẾT QUẢ</span>
+          <span className="font-mono text-xs font-bold text-amber-300">{setRef(set)} • KẾT QUẢ</span>
           <h1 className="font-headline text-2xl font-extrabold">{set.title}</h1>
           <p className="mt-1 flex items-center gap-1 text-sm text-slate-200"><Clock className="h-4 w-4" aria-hidden /> {mins ? `Làm trong ${mins} phút` : ""}{auto ? " • Hệ thống tự nộp khi hết giờ" : ""}</p>
         </div>
