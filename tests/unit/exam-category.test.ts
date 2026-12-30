@@ -55,10 +55,10 @@ describe("bộ đề trong content/hsg9 được xếp đúng dạng bài", () =
     return c;
   };
   it.each([
-    ["HSG9-PA01.json", "PHAT_AM"],
+    ["HSG9-PA01.json", "BO_DE"],
     ["HSG9-NP01.json", "BO_DE"],
     ["HSG9-DH01.json", "BO_DE"],
-    ["HSG9-VT01.json", "VIET"],
+    ["HSG9-VT01.json", "BO_DE"],
   ])("%s → %s", (f, want) => expect(classifyExamSet(counts(f), JSON.parse(readFileSync(`content/hsg9/${f}`, "utf8")).title)).toBe(want));
 });
 

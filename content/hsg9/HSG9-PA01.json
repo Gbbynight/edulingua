@@ -1,1015 +1,1709 @@
 {
- "code": "HSG9-PA01",
- "title": "HSG lớp 9 – Phát âm & trọng âm (Bộ 1)",
- "grade": 9,
- "difficulty": "VAN_DUNG",
- "durationMinutes": 20,
- "sourceNote": "Biên soạn mới theo dạng bài Ngữ âm – Trọng âm của đề ôn luyện HSG Tiếng Anh 9. Câu hỏi và từ do nhóm biên soạn tự chọn; chờ giáo viên duyệt.",
- "groups": [
-  {
-   "part": "LANGUAGE",
-   "title": "Part 1. Pronunciation",
-   "instructions": "Chọn từ có phần gạch chân được phát âm khác với ba từ còn lại.",
-   "questions": [
+  "code": "HSG9-PA01",
+  "title": "Bộ đề 3 – Phát âm, trọng âm HSG lớp 9",
+  "grade": 9,
+  "difficulty": "VAN_DUNG",
+  "durationMinutes": 20,
+  "sourceNote": "Biên soạn mới theo dạng bài Ngữ âm – Trọng âm của đề ôn luyện HSG Tiếng Anh 9. Câu hỏi và từ do nhóm biên soạn tự chọn.",
+  "groups": [
     {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "nak**ed**",
-      "wick**ed**",
-      "walk**ed**",
-      "ragg**ed**"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Đuôi -ed của một số TÍNH TỪ luôn đọc là /ɪd/ dù đứng sau âm nào: naked, wicked, ragged, crooked, rugged, beloved…",
-     "whyCorrect": "walked là động từ quá khứ, tận cùng bằng âm vô thanh /k/ nên -ed đọc /t/: /wɔːkt/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "naked /ɪd/ – đây là tính từ đặc biệt, -ed đọc /ɪd/."
-      },
-      {
-       "index": 1,
-       "why": "wicked /ɪd/ – đây là tính từ đặc biệt, -ed đọc /ɪd/."
-      },
-      {
-       "index": 3,
-       "why": "ragged /ɪd/ – đây là tính từ đặc biệt, -ed đọc /ɪd/."
-      }
-     ],
-     "grammar": [
-      "-ed đọc /ɪd/ sau /t/, /d/; /t/ sau âm vô thanh (/p/, /k/, /f/, /s/, /ʃ/, /tʃ/, /θ/); /d/ sau các âm còn lại.",
-      "Tính từ naked, wicked, ragged, crooked, rugged, sacred: -ed đọc /ɪd/."
-     ],
-     "vocabulary": []
+      "part": "LANGUAGE",
+      "title": "Bài 1. Phát âm",
+      "instructions": "Chọn từ có phần gạch chân được phát âm khác với ba từ còn lại.",
+      "questions": [
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "walk**ed**",
+            "wick**ed**",
+            "nak**ed**",
+            "ragg**ed**"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đuôi -ed của một số TÍNH TỪ luôn đọc là /ɪd/ dù đứng sau âm nào: naked, wicked, ragged, crooked, rugged, sacred…",
+          "whyCorrect": "walked là động từ quá khứ, tận cùng bằng âm vô thanh /k/ nên -ed đọc /t/: /wɔːkt/.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "wicked /ɪd/ – đây là tính từ đặc biệt, -ed đọc /ɪd/."
+            },
+            {
+              "index": 2,
+              "why": "naked /ɪd/ – đây là tính từ đặc biệt, -ed đọc /ɪd/."
+            },
+            {
+              "index": 3,
+              "why": "ragged /ɪd/ – đây là tính từ đặc biệt, -ed đọc /ɪd/."
+            }
+          ],
+          "grammar": [
+            "-ed đọc /ɪd/ sau /t/, /d/; /t/ sau âm vô thanh (/p/, /k/, /f/, /s/, /ʃ/, /tʃ/, /θ/); /d/ sau các âm còn lại.",
+            "Tính từ naked, wicked, ragged, crooked, rugged, sacred: -ed đọc /ɪd/."
+          ],
+          "vocabulary": [
+            {
+              "term": "walked",
+              "meaningVi": "đã đi bộ",
+              "note": "/wɔːkt/"
+            },
+            {
+              "term": "wicked",
+              "meaningVi": "độc ác",
+              "note": "/ˈwɪkɪd/"
+            },
+            {
+              "term": "naked",
+              "meaningVi": "trần, không mặc gì",
+              "note": "/ˈneɪkɪd/"
+            },
+            {
+              "term": "ragged",
+              "meaningVi": "rách rưới",
+              "note": "/ˈræɡɪd/"
+            }
+          ],
+          "translationVi": "walked: đã đi bộ; wicked: độc ác; naked: trần, không mặc gì; ragged: rách rưới.",
+          "speakEn": "walked, wicked, naked, ragged."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "stop**s**",
+            "myth**s**",
+            "book**s**",
+            "tomb**s**"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Đuôi -s đọc /s/ sau âm vô thanh /p/, /t/, /k/, /f/, /θ/; đọc /z/ sau âm hữu thanh (kể cả /m/).",
+          "whyCorrect": "tomb đọc /tuːm/ (chữ b câm), tận cùng là âm hữu thanh /m/ nên tombs /tuːmz/ – đuôi -s đọc /z/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "stops /s/ – tận cùng bằng âm vô thanh nên -s đọc /s/."
+            },
+            {
+              "index": 1,
+              "why": "myths /s/ – tận cùng bằng âm vô thanh nên -s đọc /s/."
+            },
+            {
+              "index": 2,
+              "why": "books /s/ – tận cùng bằng âm vô thanh nên -s đọc /s/."
+            }
+          ],
+          "grammar": [
+            "-s/-es: /s/ sau âm vô thanh; /ɪz/ sau /s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/; /z/ sau các âm còn lại.",
+            "Chữ b câm khi đứng sau m ở cuối từ: tomb, climb, bomb, thumb, comb."
+          ],
+          "vocabulary": [
+            {
+              "term": "stops",
+              "meaningVi": "điểm dừng, dừng lại",
+              "note": "/stɒps/"
+            },
+            {
+              "term": "myths",
+              "meaningVi": "truyện thần thoại",
+              "note": "/mɪθs/"
+            },
+            {
+              "term": "books",
+              "meaningVi": "quyển sách",
+              "note": "/bʊks/"
+            },
+            {
+              "term": "tombs",
+              "meaningVi": "ngôi mộ",
+              "note": "/tuːmz/"
+            }
+          ],
+          "translationVi": "stops: điểm dừng, dừng lại; myths: truyện thần thoại; books: quyển sách; tombs: ngôi mộ.",
+          "speakEn": "stops, myths, books, tombs."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "**ch**aos",
+            "**ch**emist",
+            "**ch**ampagne",
+            "**ch**orus"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Chữ ch trong từ gốc Hy Lạp thường đọc /k/ (chaos, chemist, chorus, character…); trong từ gốc Pháp thường đọc /ʃ/ (champagne, machine, chef…).",
+          "whyCorrect": "champagne là từ gốc Pháp, ch đọc /ʃ/: /ʃæmˈpeɪn/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "chaos /k/ – ch đọc /k/ (từ gốc Hy Lạp)."
+            },
+            {
+              "index": 1,
+              "why": "chemist /k/ – ch đọc /k/ (từ gốc Hy Lạp)."
+            },
+            {
+              "index": 3,
+              "why": "chorus /k/ – ch đọc /k/ (từ gốc Hy Lạp)."
+            }
+          ],
+          "grammar": [
+            "ch: /tʃ/ (child), /k/ (chemist – gốc Hy Lạp), /ʃ/ (machine – gốc Pháp)."
+          ],
+          "vocabulary": [
+            {
+              "term": "chaos",
+              "meaningVi": "sự hỗn loạn",
+              "note": "/ˈkeɪɒs/"
+            },
+            {
+              "term": "chemist",
+              "meaningVi": "nhà hóa học, dược sĩ",
+              "note": "/ˈkemɪst/"
+            },
+            {
+              "term": "champagne",
+              "meaningVi": "rượu sâm panh",
+              "note": "/ʃæmˈpeɪn/"
+            },
+            {
+              "term": "chorus",
+              "meaningVi": "điệp khúc, dàn hợp xướng",
+              "note": "/ˈkɔːrəs/"
+            }
+          ],
+          "translationVi": "chaos: sự hỗn loạn; chemist: nhà hóa học, dược sĩ; champagne: rượu sâm panh; chorus: điệp khúc, dàn hợp xướng.",
+          "speakEn": "chaos, chemist, champagne, chorus."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "br**ea**d",
+            "b**ea**k",
+            "m**ea**nt",
+            "h**ea**lth"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Cụm ea có hai cách đọc thường gặp: /iː/ (beak, teach, leaf) và /e/ (bread, health, meant, weather).",
+          "whyCorrect": "beak /biːk/ (mỏ chim) – ea đọc /iː/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "bread /e/ – ea đọc /e/."
+            },
+            {
+              "index": 2,
+              "why": "meant /e/ – ea đọc /e/."
+            },
+            {
+              "index": 3,
+              "why": "health /e/ – ea đọc /e/."
+            }
+          ],
+          "grammar": [
+            "ea đọc /e/ trong: bread, head, health, wealth, meant, dreamt /dremt/, weather, sweater."
+          ],
+          "vocabulary": [
+            {
+              "term": "bread",
+              "meaningVi": "bánh mì",
+              "note": "/bred/"
+            },
+            {
+              "term": "beak",
+              "meaningVi": "mỏ chim",
+              "note": "/biːk/"
+            },
+            {
+              "term": "meant",
+              "meaningVi": "có nghĩa là (quá khứ của mean)",
+              "note": "/ment/"
+            },
+            {
+              "term": "health",
+              "meaningVi": "sức khỏe",
+              "note": "/helθ/"
+            }
+          ],
+          "translationVi": "bread: bánh mì; beak: mỏ chim; meant: có nghĩa là (quá khứ của mean); health: sức khỏe.",
+          "speakEn": "bread, beak, meant, health."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "c**ou**ntry",
+            "c**ou**ple",
+            "t**ou**gh",
+            "sh**ou**lder"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Cụm ou có nhiều cách đọc: /ʌ/ (country, couple, tough, enough), /aʊ/ (house), /əʊ/ (shoulder, soul), /uː/ (soup).",
+          "whyCorrect": "shoulder /ˈʃəʊldə(r)/ – ou đọc /əʊ/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "country /ʌ/ – ou đọc /ʌ/."
+            },
+            {
+              "index": 1,
+              "why": "couple /ʌ/ – ou đọc /ʌ/."
+            },
+            {
+              "index": 2,
+              "why": "tough /ʌ/ – ou đọc /ʌ/."
+            }
+          ],
+          "grammar": [
+            "ou đọc /ʌ/: country, couple, cousin, double, tough, enough, trouble, young."
+          ],
+          "vocabulary": [
+            {
+              "term": "country",
+              "meaningVi": "đất nước, miền quê",
+              "note": "/ˈkʌntri/"
+            },
+            {
+              "term": "couple",
+              "meaningVi": "cặp, đôi",
+              "note": "/ˈkʌpl/"
+            },
+            {
+              "term": "tough",
+              "meaningVi": "khó khăn, dai, cứng rắn",
+              "note": "/tʌf/"
+            },
+            {
+              "term": "shoulder",
+              "meaningVi": "vai",
+              "note": "/ˈʃəʊldə(r)/"
+            }
+          ],
+          "translationVi": "country: đất nước, miền quê; couple: cặp, đôi; tough: khó khăn, dai, cứng rắn; shoulder: vai.",
+          "speakEn": "country, couple, tough, shoulder."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "**th**ough",
+            "**th**orough",
+            "**th**erefore",
+            "**th**ose"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "th đọc /ð/ trong nhiều từ chức năng (though, therefore, those, these, than…; nhưng through đọc /θ/); đọc /θ/ trong nhiều danh từ, tính từ (thorough, thick, theory…).",
+          "whyCorrect": "thorough /ˈθʌrə/ (kỹ lưỡng) – th đọc /θ/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "though /ð/ – th đọc /ð/."
+            },
+            {
+              "index": 2,
+              "why": "therefore /ð/ – th đọc /ð/."
+            },
+            {
+              "index": 3,
+              "why": "those /ð/ – th đọc /ð/."
+            }
+          ],
+          "grammar": [
+            "Phân biệt: though /ðəʊ/ – thorough /ˈθʌrə/ – through /θruː/ – thought /θɔːt/."
+          ],
+          "vocabulary": [
+            {
+              "term": "though",
+              "meaningVi": "mặc dù",
+              "note": "/ðəʊ/"
+            },
+            {
+              "term": "thorough",
+              "meaningVi": "kỹ lưỡng",
+              "note": "/ˈθʌrə/"
+            },
+            {
+              "term": "therefore",
+              "meaningVi": "vì vậy",
+              "note": "/ˈðeəfɔː(r)/"
+            },
+            {
+              "term": "those",
+              "meaningVi": "những cái kia",
+              "note": "/ðəʊz/"
+            }
+          ],
+          "translationVi": "though: mặc dù; thorough: kỹ lưỡng; therefore: vì vậy; those: những cái kia.",
+          "speakEn": "though, thorough, therefore, those."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "**h**onest",
+            "**h**our",
+            "**h**ospital",
+            "**h**eir"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Chữ h câm (không đọc) ở đầu một số từ: honest, hour, heir, honour. Vì vậy ta nói an hour, an honest man.",
+          "whyCorrect": "hospital /ˈhɒspɪtl/ – h được đọc là /h/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "honest (h câm) – chữ h câm, không đọc."
+            },
+            {
+              "index": 1,
+              "why": "hour (h câm) – chữ h câm, không đọc."
+            },
+            {
+              "index": 3,
+              "why": "heir (h câm) – chữ h câm, không đọc."
+            }
+          ],
+          "grammar": [
+            "h câm: honest, honour, hour, heir; vì vậy dùng mạo từ an: an hour, an honest boy."
+          ],
+          "vocabulary": [
+            {
+              "term": "honest",
+              "meaningVi": "trung thực",
+              "note": "/ˈɒnɪst/"
+            },
+            {
+              "term": "hour",
+              "meaningVi": "giờ, tiếng đồng hồ",
+              "note": "/ˈaʊə(r)/"
+            },
+            {
+              "term": "hospital",
+              "meaningVi": "bệnh viện",
+              "note": "/ˈhɒspɪtl/"
+            },
+            {
+              "term": "heir",
+              "meaningVi": "người thừa kế",
+              "note": "/eə(r)/"
+            }
+          ],
+          "translationVi": "honest: trung thực; hour: giờ, tiếng đồng hồ; hospital: bệnh viện; heir: người thừa kế.",
+          "speakEn": "honest, hour, hospital, heir."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "fl**oo**d",
+            "g**oo**d",
+            "w**oo**l",
+            "st**oo**d"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Cụm oo thường đọc /uː/ (food) hoặc /ʊ/ (good, wool, stood); đặc biệt flood và blood đọc /ʌ/.",
+          "whyCorrect": "flood /flʌd/ (lũ lụt) – oo đọc /ʌ/.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "good /ʊ/ – oo đọc /ʊ/."
+            },
+            {
+              "index": 2,
+              "why": "wool /ʊ/ – oo đọc /ʊ/."
+            },
+            {
+              "index": 3,
+              "why": "stood /ʊ/ – oo đọc /ʊ/."
+            }
+          ],
+          "grammar": [
+            "oo đọc /ʌ/ chỉ trong flood, blood."
+          ],
+          "vocabulary": [
+            {
+              "term": "flood",
+              "meaningVi": "lũ lụt",
+              "note": "/flʌd/"
+            },
+            {
+              "term": "good",
+              "meaningVi": "tốt",
+              "note": "/ɡʊd/"
+            },
+            {
+              "term": "wool",
+              "meaningVi": "len",
+              "note": "/wʊl/"
+            },
+            {
+              "term": "stood",
+              "meaningVi": "đã đứng",
+              "note": "/stʊd/"
+            }
+          ],
+          "translationVi": "flood: lũ lụt; good: tốt; wool: len; stood: đã đứng.",
+          "speakEn": "flood, good, wool, stood."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "**g**ym",
+            "**g**inger",
+            "**g**iraffe",
+            "**g**ift"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Chữ g trước e, i, y thường đọc /dʒ/ (gym, ginger, giraffe), nhưng có ngoại lệ đọc /ɡ/: gift, give, girl, get.",
+          "whyCorrect": "gift /ɡɪft/ – g đọc /ɡ/ dù đứng trước i.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "gym /dʒ/ – g đọc /dʒ/."
+            },
+            {
+              "index": 1,
+              "why": "ginger /dʒ/ – g đọc /dʒ/."
+            },
+            {
+              "index": 2,
+              "why": "giraffe /dʒ/ – g đọc /dʒ/."
+            }
+          ],
+          "grammar": [
+            "g + e/i/y thường đọc /dʒ/; ngoại lệ: get, give, gift, girl, begin, tiger."
+          ],
+          "vocabulary": [
+            {
+              "term": "gym",
+              "meaningVi": "phòng tập thể dục",
+              "note": "/dʒɪm/"
+            },
+            {
+              "term": "ginger",
+              "meaningVi": "gừng",
+              "note": "/ˈdʒɪndʒə(r)/"
+            },
+            {
+              "term": "giraffe",
+              "meaningVi": "hươu cao cổ",
+              "note": "/dʒəˈrɑːf/"
+            },
+            {
+              "term": "gift",
+              "meaningVi": "món quà",
+              "note": "/ɡɪft/"
+            }
+          ],
+          "translationVi": "gym: phòng tập thể dục; ginger: gừng; giraffe: hươu cao cổ; gift: món quà.",
+          "speakEn": "gym, ginger, giraffe, gift."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "n**a**tion",
+            "n**a**tural",
+            "n**a**ture",
+            "n**a**tive"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Khi thêm hậu tố, nguyên âm gốc có thể đổi cách đọc: nature /ˈneɪtʃə(r)/ nhưng natural /ˈnætʃrəl/.",
+          "whyCorrect": "natural /ˈnætʃrəl/ – a đọc /æ/, khác nature, nation, native (đều /eɪ/).",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "nation /eɪ/ – a đọc /eɪ/."
+            },
+            {
+              "index": 2,
+              "why": "nature /eɪ/ – a đọc /eɪ/."
+            },
+            {
+              "index": 3,
+              "why": "native /eɪ/ – a đọc /eɪ/."
+            }
+          ],
+          "grammar": [
+            "Từ cùng gốc nhưng đổi âm: nature /eɪ/ – natural /æ/; nation /eɪ/ – national /æ/."
+          ],
+          "vocabulary": [
+            {
+              "term": "nation",
+              "meaningVi": "quốc gia",
+              "note": "/ˈneɪʃn/"
+            },
+            {
+              "term": "natural",
+              "meaningVi": "tự nhiên",
+              "note": "/ˈnætʃrəl/"
+            },
+            {
+              "term": "nature",
+              "meaningVi": "thiên nhiên",
+              "note": "/ˈneɪtʃə(r)/"
+            },
+            {
+              "term": "native",
+              "meaningVi": "bản địa, bản xứ",
+              "note": "/ˈneɪtɪv/"
+            }
+          ],
+          "translationVi": "nation: quốc gia; natural: tự nhiên; nature: thiên nhiên; native: bản địa, bản xứ.",
+          "speakEn": "nation, natural, nature, native."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "ch**i**ldren",
+            "ch**i**ld",
+            "w**i**ld",
+            "m**i**ld"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "i trước -ld thường đọc /aɪ/ (mild, child, wild), nhưng children đọc /ˈtʃɪldrən/ với /ɪ/.",
+          "whyCorrect": "children /ˈtʃɪldrən/ – i đọc /ɪ/, khác số ít child /tʃaɪld/.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "child /aɪ/ – i đọc /aɪ/."
+            },
+            {
+              "index": 2,
+              "why": "wild /aɪ/ – i đọc /aɪ/."
+            },
+            {
+              "index": 3,
+              "why": "mild /aɪ/ – i đọc /aɪ/."
+            }
+          ],
+          "grammar": [
+            "child /aɪ/ – children /ɪ/: số nhiều bất quy tắc làm đổi cả nguyên âm."
+          ],
+          "vocabulary": [
+            {
+              "term": "children",
+              "meaningVi": "những đứa trẻ",
+              "note": "/ˈtʃɪldrən/"
+            },
+            {
+              "term": "child",
+              "meaningVi": "đứa trẻ",
+              "note": "/tʃaɪld/"
+            },
+            {
+              "term": "wild",
+              "meaningVi": "hoang dã",
+              "note": "/waɪld/"
+            },
+            {
+              "term": "mild",
+              "meaningVi": "nhẹ, ôn hòa",
+              "note": "/maɪld/"
+            }
+          ],
+          "translationVi": "children: những đứa trẻ; child: đứa trẻ; wild: hoang dã; mild: nhẹ, ôn hòa.",
+          "speakEn": "children, child, wild, mild."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "e**x**am",
+            "e**x**ist",
+            "e**x**ercise",
+            "e**x**act"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "x trong ex- + nguyên âm thường đọc /ɡz/ khi trọng âm rơi vào âm tiết sau (exam, exist, exact); đọc /ks/ khi trọng âm rơi vào ex- (exercise /ˈeksəsaɪz/).",
+          "whyCorrect": "exercise có trọng âm ở âm tiết đầu nên x đọc /ks/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "exam /ɡz/ – x đọc /ɡz/."
+            },
+            {
+              "index": 1,
+              "why": "exist /ɡz/ – x đọc /ɡz/."
+            },
+            {
+              "index": 3,
+              "why": "exact /ɡz/ – x đọc /ɡz/."
+            }
+          ],
+          "grammar": [
+            "ex- + nguyên âm, trọng âm sau: /ɪɡz/ (exam, exist, exact, example); trọng âm ở ex-: /eks/ (exercise, execute)."
+          ],
+          "vocabulary": [
+            {
+              "term": "exam",
+              "meaningVi": "kỳ thi",
+              "note": "/ɪɡˈzæm/"
+            },
+            {
+              "term": "exist",
+              "meaningVi": "tồn tại",
+              "note": "/ɪɡˈzɪst/"
+            },
+            {
+              "term": "exercise",
+              "meaningVi": "bài tập, tập thể dục",
+              "note": "/ˈeksəsaɪz/"
+            },
+            {
+              "term": "exact",
+              "meaningVi": "chính xác",
+              "note": "/ɪɡˈzækt/"
+            }
+          ],
+          "translationVi": "exam: kỳ thi; exist: tồn tại; exercise: bài tập, tập thể dục; exact: chính xác.",
+          "speakEn": "exam, exist, exercise, exact."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "**s**ugar",
+            "**s**ure",
+            "mi**ss**ion",
+            "**s**ince"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "s/ss đọc /ʃ/ trong một số từ: sugar, sure, mission, pressure.",
+          "whyCorrect": "since /sɪns/ – s đọc /s/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "sugar /ʃ/ – s/ss đọc /ʃ/."
+            },
+            {
+              "index": 1,
+              "why": "sure /ʃ/ – s/ss đọc /ʃ/."
+            },
+            {
+              "index": 2,
+              "why": "mission /ʃ/ – s/ss đọc /ʃ/."
+            }
+          ],
+          "grammar": [
+            "s đọc /ʃ/: sugar, sure, insurance; -ssion đọc /ʃn/: mission, permission."
+          ],
+          "vocabulary": [
+            {
+              "term": "sugar",
+              "meaningVi": "đường (ăn)",
+              "note": "/ˈʃʊɡə(r)/"
+            },
+            {
+              "term": "sure",
+              "meaningVi": "chắc chắn",
+              "note": "/ʃʊə(r)/"
+            },
+            {
+              "term": "mission",
+              "meaningVi": "nhiệm vụ, sứ mệnh",
+              "note": "/ˈmɪʃn/"
+            },
+            {
+              "term": "since",
+              "meaningVi": "kể từ khi",
+              "note": "/sɪns/"
+            }
+          ],
+          "translationVi": "sugar: đường (ăn); sure: chắc chắn; mission: nhiệm vụ, sứ mệnh; since: kể từ khi.",
+          "speakEn": "sugar, sure, mission, since."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "kn**ow**ledge",
+            "kn**ow**",
+            "sh**ow**",
+            "gr**ow**n"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "know đọc /nəʊ/ nhưng knowledge đọc /ˈnɒlɪdʒ/ – nguyên âm đổi khi thêm hậu tố.",
+          "whyCorrect": "knowledge /ˈnɒlɪdʒ/ – ow đọc /ɒ/.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "know /əʊ/ – ow đọc /əʊ/."
+            },
+            {
+              "index": 2,
+              "why": "show /əʊ/ – ow đọc /əʊ/."
+            },
+            {
+              "index": 3,
+              "why": "grown /əʊ/ – ow đọc /əʊ/."
+            }
+          ],
+          "grammar": [
+            "know /nəʊ/ – knowledge /ˈnɒlɪdʒ/ (chữ k câm ở cả hai từ)."
+          ],
+          "vocabulary": [
+            {
+              "term": "knowledge",
+              "meaningVi": "kiến thức",
+              "note": "/ˈnɒlɪdʒ/"
+            },
+            {
+              "term": "know",
+              "meaningVi": "biết",
+              "note": "/nəʊ/"
+            },
+            {
+              "term": "show",
+              "meaningVi": "cho xem, chỉ ra",
+              "note": "/ʃəʊ/"
+            },
+            {
+              "term": "grown",
+              "meaningVi": "đã trồng, đã lớn (V3 của grow)",
+              "note": "/ɡrəʊn/"
+            }
+          ],
+          "translationVi": "knowledge: kiến thức; know: biết; show: cho xem, chỉ ra; grown: đã trồng, đã lớn (V3 của grow).",
+          "speakEn": "knowledge, know, show, grown."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "p**u**t",
+            "p**u**nch",
+            "p**u**ll",
+            "p**u**sh"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "u thường đọc /ʌ/ (punch, sun, cut), nhưng đọc /ʊ/ trong put, push, pull, full, bush.",
+          "whyCorrect": "punch /pʌntʃ/ – u đọc /ʌ/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "put /ʊ/ – u đọc /ʊ/."
+            },
+            {
+              "index": 2,
+              "why": "pull /ʊ/ – u đọc /ʊ/."
+            },
+            {
+              "index": 3,
+              "why": "push /ʊ/ – u đọc /ʊ/."
+            }
+          ],
+          "grammar": [
+            "u đọc /ʊ/: put, push, pull, full, bull, bush, sugar."
+          ],
+          "vocabulary": [
+            {
+              "term": "put",
+              "meaningVi": "đặt, để",
+              "note": "/pʊt/"
+            },
+            {
+              "term": "punch",
+              "meaningVi": "đấm",
+              "note": "/pʌntʃ/"
+            },
+            {
+              "term": "pull",
+              "meaningVi": "kéo",
+              "note": "/pʊl/"
+            },
+            {
+              "term": "push",
+              "meaningVi": "đẩy",
+              "note": "/pʊʃ/"
+            }
+          ],
+          "translationVi": "put: đặt, để; punch: đấm; pull: kéo; push: đẩy.",
+          "speakEn": "put, punch, pull, push."
+        }
+      ],
+      "summaryVi": "• Đuôi -ed đọc /ɪd/ sau /t/, /d/ và trong các tính từ naked, wicked, ragged; đọc /t/ sau âm vô thanh (walked). • Đuôi -s đọc /s/ sau âm vô thanh (stops, myths), đọc /z/ sau âm hữu thanh (tombs, chữ b câm).\n• ch đọc /k/ trong từ gốc Hy Lạp (chaos, chemist), đọc /ʃ/ trong từ gốc Pháp (champagne). • g thường đọc /dʒ/ trước e, i, y (gym, ginger), nhưng gift đọc /ɡ/.\n• Một cách viết, nhiều cách đọc: ea (bread /e/, beak /iː/); ou (country /ʌ/, shoulder /əʊ/); oo (flood /ʌ/, good /ʊ/); u (put /ʊ/, punch /ʌ/).\n• s, ss đọc /ʃ/ trong sugar, sure, mission. • h câm: honest, hour, heir. • th đọc /ð/ trong though, those; đọc /θ/ trong thorough.\n• Nguyên âm đổi trong từ cùng gốc: nature – natural, child – children, know – knowledge. • x đọc /ɡz/ khi trọng âm rơi vào âm sau (exam), đọc /ks/ trong exercise."
     },
     {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "stop**s**",
-      "myth**s**",
-      "book**s**",
-      "tomb**s**"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Đuôi -s đọc /s/ sau âm vô thanh /p/, /t/, /k/, /f/, /θ/; đọc /z/ sau âm hữu thanh (kể cả /m/).",
-     "whyCorrect": "tomb đọc /tuːm/ (chữ b câm), tận cùng là âm hữu thanh /m/ nên tombs /tuːmz/ – đuôi -s đọc /z/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "stops /s/ – tận cùng bằng âm vô thanh nên -s đọc /s/."
-      },
-      {
-       "index": 1,
-       "why": "myths /s/ – tận cùng bằng âm vô thanh nên -s đọc /s/."
-      },
-      {
-       "index": 2,
-       "why": "books /s/ – tận cùng bằng âm vô thanh nên -s đọc /s/."
-      }
-     ],
-     "grammar": [
-      "-s/-es: /s/ sau âm vô thanh; /ɪz/ sau /s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/; /z/ sau các âm còn lại.",
-      "Chữ b câm sau m: tomb, climb, bomb, thumb, comb."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "**ch**aos",
-      "**ch**emist",
-      "**ch**ampagne",
-      "**ch**orus"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Chữ ch trong từ gốc Hy Lạp thường đọc /k/ (chaos, chemist, chorus, character…); trong từ gốc Pháp thường đọc /ʃ/ (champagne, machine, chef…).",
-     "whyCorrect": "champagne là từ gốc Pháp, ch đọc /ʃ/: /ʃæmˈpeɪn/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "chaos /k/ – ch đọc /k/ (từ gốc Hy Lạp)."
-      },
-      {
-       "index": 1,
-       "why": "chemist /k/ – ch đọc /k/ (từ gốc Hy Lạp)."
-      },
-      {
-       "index": 3,
-       "why": "chorus /k/ – ch đọc /k/ (từ gốc Hy Lạp)."
-      }
-     ],
-     "grammar": [
-      "ch: /tʃ/ (child), /k/ (chemist – gốc Hy Lạp), /ʃ/ (machine – gốc Pháp)."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "br**ea**d",
-      "h**ea**lth",
-      "m**ea**nt",
-      "b**ea**k"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Cụm ea có hai cách đọc thường gặp: /iː/ (beak, teach, leaf) và /e/ (bread, health, meant, weather).",
-     "whyCorrect": "beak /biːk/ (mỏ chim) – ea đọc /iː/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "bread /e/ – ea đọc /e/."
-      },
-      {
-       "index": 1,
-       "why": "health /e/ – ea đọc /e/."
-      },
-      {
-       "index": 2,
-       "why": "meant /e/ – ea đọc /e/."
-      }
-     ],
-     "grammar": [
-      "ea đọc /e/ trong: bread, head, health, wealth, meant, dreamt /dremt/, weather, sweater."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "c**ou**ntry",
-      "c**ou**ple",
-      "t**ou**gh",
-      "sh**ou**lder"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Cụm ou có nhiều cách đọc: /ʌ/ (country, couple, tough, enough), /aʊ/ (house), /əʊ/ (shoulder, soul), /uː/ (soup).",
-     "whyCorrect": "shoulder /ˈʃəʊldə(r)/ – ou đọc /əʊ/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "country /ʌ/ – ou đọc /ʌ/."
-      },
-      {
-       "index": 1,
-       "why": "couple /ʌ/ – ou đọc /ʌ/."
-      },
-      {
-       "index": 2,
-       "why": "tough /ʌ/ – ou đọc /ʌ/."
-      }
-     ],
-     "grammar": [
-      "ou đọc /ʌ/: country, couple, cousin, double, tough, enough, trouble, young."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "**th**ough",
-      "**th**orough",
-      "**th**erefore",
-      "**th**ose"
-     ],
-     "correctIndex": 1,
-     "explanationVi": "th đọc /ð/ trong các từ chức năng (though, therefore, those, these, than…); đọc /θ/ trong nhiều danh từ, tính từ (thorough, thick, theory…).",
-     "whyCorrect": "thorough /ˈθʌrə/ (kỹ lưỡng) – th đọc /θ/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "though /ð/ – th đọc /ð/."
-      },
-      {
-       "index": 2,
-       "why": "therefore /ð/ – th đọc /ð/."
-      },
-      {
-       "index": 3,
-       "why": "those /ð/ – th đọc /ð/."
-      }
-     ],
-     "grammar": [
-      "Phân biệt: though /ðəʊ/ – thorough /ˈθʌrə/ – through /θruː/ – thought /θɔːt/."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "**h**onest",
-      "**h**our",
-      "**h**eir",
-      "**h**ospital"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Chữ h câm (không đọc) ở đầu một số từ: honest, hour, heir, honour. Vì vậy ta nói an hour, an honest man.",
-     "whyCorrect": "hospital /ˈhɒspɪtl/ – h được đọc là /h/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "honest (h câm) – chữ h câm, không đọc."
-      },
-      {
-       "index": 1,
-       "why": "hour (h câm) – chữ h câm, không đọc."
-      },
-      {
-       "index": 2,
-       "why": "heir (h câm) – chữ h câm, không đọc."
-      }
-     ],
-     "grammar": [
-      "h câm: honest, honour, hour, heir; vì vậy dùng mạo từ an: an hour, an honest boy."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "fl**oo**d",
-      "g**oo**d",
-      "w**oo**l",
-      "st**oo**d"
-     ],
-     "correctIndex": 0,
-     "explanationVi": "Cụm oo thường đọc /uː/ (food) hoặc /ʊ/ (good, wool, stood); đặc biệt flood và blood đọc /ʌ/.",
-     "whyCorrect": "flood /flʌd/ (lũ lụt) – oo đọc /ʌ/.",
-     "wrongOptions": [
-      {
-       "index": 1,
-       "why": "good /ʊ/ – oo đọc /ʊ/."
-      },
-      {
-       "index": 2,
-       "why": "wool /ʊ/ – oo đọc /ʊ/."
-      },
-      {
-       "index": 3,
-       "why": "stood /ʊ/ – oo đọc /ʊ/."
-      }
-     ],
-     "grammar": [
-      "oo đọc /ʌ/ chỉ trong flood, blood."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "**g**ym",
-      "**g**inger",
-      "**g**iraffe",
-      "**g**ift"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Chữ g trước e, i, y thường đọc /dʒ/ (gym, ginger, giraffe), nhưng có ngoại lệ đọc /ɡ/: gift, give, girl, get.",
-     "whyCorrect": "gift /ɡɪft/ – g đọc /ɡ/ dù đứng trước i.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "gym /dʒ/ – g đọc /dʒ/."
-      },
-      {
-       "index": 1,
-       "why": "ginger /dʒ/ – g đọc /dʒ/."
-      },
-      {
-       "index": 2,
-       "why": "giraffe /dʒ/ – g đọc /dʒ/."
-      }
-     ],
-     "grammar": [
-      "g + e/i/y thường đọc /dʒ/; ngoại lệ: get, give, gift, girl, begin, tiger."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "n**a**tion",
-      "n**a**tural",
-      "n**a**ture",
-      "n**a**tive"
-     ],
-     "correctIndex": 1,
-     "explanationVi": "Khi thêm hậu tố, nguyên âm gốc có thể đổi cách đọc: nature /ˈneɪtʃə/ nhưng natural /ˈnætʃrəl/.",
-     "whyCorrect": "natural /ˈnætʃrəl/ – a đọc /æ/, khác nature, nation, native (đều /eɪ/).",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "nation /eɪ/ – a đọc /eɪ/."
-      },
-      {
-       "index": 2,
-       "why": "nature /eɪ/ – a đọc /eɪ/."
-      },
-      {
-       "index": 3,
-       "why": "native /eɪ/ – a đọc /eɪ/."
-      }
-     ],
-     "grammar": [
-      "Từ cùng gốc nhưng đổi âm: nature /eɪ/ – natural /æ/; nation /eɪ/ – national /æ/."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "m**i**ld",
-      "ch**i**ld",
-      "w**i**ld",
-      "ch**i**ldren"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "i trước -ld thường đọc /aɪ/ (mild, child, wild), nhưng children đọc /ˈtʃɪldrən/ với /ɪ/.",
-     "whyCorrect": "children /ˈtʃɪldrən/ – i đọc /ɪ/, khác số ít child /tʃaɪld/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "mild /aɪ/ – i đọc /aɪ/."
-      },
-      {
-       "index": 1,
-       "why": "child /aɪ/ – i đọc /aɪ/."
-      },
-      {
-       "index": 2,
-       "why": "wild /aɪ/ – i đọc /aɪ/."
-      }
-     ],
-     "grammar": [
-      "child /aɪ/ – children /ɪ/: số nhiều bất quy tắc làm đổi cả nguyên âm."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "e**x**am",
-      "e**x**ist",
-      "e**x**act",
-      "e**x**ercise"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "x trong ex- + nguyên âm thường đọc /ɡz/ khi trọng âm rơi vào âm tiết sau (exam, exist, exact); đọc /ks/ khi trọng âm rơi vào ex- (exercise /ˈeksəsaɪz/).",
-     "whyCorrect": "exercise có trọng âm ở âm tiết đầu nên x đọc /ks/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "exam /ɡz/ – x đọc /ɡz/."
-      },
-      {
-       "index": 1,
-       "why": "exist /ɡz/ – x đọc /ɡz/."
-      },
-      {
-       "index": 2,
-       "why": "exact /ɡz/ – x đọc /ɡz/."
-      }
-     ],
-     "grammar": [
-      "ex- + nguyên âm, trọng âm sau: /ɪɡz/ (exam, exist, exact, example); trọng âm ở ex-: /eks/ (exercise, excellent)."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "**s**ugar",
-      "**s**ure",
-      "mi**ss**ion",
-      "**s**ince"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "s/ss đọc /ʃ/ trong một số từ: sugar, sure, mission, pressure.",
-     "whyCorrect": "since /sɪns/ – s đọc /s/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "sugar /ʃ/ – s/ss đọc /ʃ/."
-      },
-      {
-       "index": 1,
-       "why": "sure /ʃ/ – s/ss đọc /ʃ/."
-      },
-      {
-       "index": 2,
-       "why": "mission /ʃ/ – s/ss đọc /ʃ/."
-      }
-     ],
-     "grammar": [
-      "s đọc /ʃ/: sugar, sure, insurance; -ssion đọc /ʃn/: mission, permission."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "kn**ow**ledge",
-      "kn**ow**",
-      "sh**ow**",
-      "gr**ow**n"
-     ],
-     "correctIndex": 0,
-     "explanationVi": "know đọc /nəʊ/ nhưng knowledge đọc /ˈnɒlɪdʒ/ – nguyên âm đổi khi thêm hậu tố.",
-     "whyCorrect": "knowledge /ˈnɒlɪdʒ/ – ow đọc /ɒ/.",
-     "wrongOptions": [
-      {
-       "index": 1,
-       "why": "know /əʊ/ – ow đọc /əʊ/."
-      },
-      {
-       "index": 2,
-       "why": "show /əʊ/ – ow đọc /əʊ/."
-      },
-      {
-       "index": 3,
-       "why": "grown /əʊ/ – ow đọc /əʊ/."
-      }
-     ],
-     "grammar": [
-      "know /nəʊ/ – knowledge /ˈnɒlɪdʒ/ (chữ k câm ở cả hai từ)."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Phát âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-     "options": [
-      "p**u**t",
-      "p**u**sh",
-      "p**u**ll",
-      "p**u**nch"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "u thường đọc /ʌ/ (punch, sun, cut), nhưng đọc /ʊ/ trong put, push, pull, full, bush.",
-     "whyCorrect": "punch /pʌntʃ/ – u đọc /ʌ/.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "put /ʊ/ – u đọc /ʊ/."
-      },
-      {
-       "index": 1,
-       "why": "push /ʊ/ – u đọc /ʊ/."
-      },
-      {
-       "index": 2,
-       "why": "pull /ʊ/ – u đọc /ʊ/."
-      }
-     ],
-     "grammar": [
-      "u đọc /ʊ/: put, push, pull, full, bull, bush, sugar."
-     ],
-     "vocabulary": []
+      "part": "LANGUAGE",
+      "title": "Bài 2. Trọng âm",
+      "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với ba từ còn lại.",
+      "questions": [
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "economy",
+            "ecology",
+            "economic",
+            "astronomy"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Từ tận cùng -y (economy, ecology, astronomy) thường nhấn âm thứ ba từ cuối lên; từ tận cùng -ic nhấn âm ngay trước -ic.",
+          "whyCorrect": "economic /ˌiːkəˈnɒmɪk/ nhấn âm 3 (ngay trước -ic); ba từ còn lại nhấn âm 2.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "economy /ɪˈkɒnəmi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 1,
+              "why": "ecology /iˈkɒlədʒi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "astronomy /əˈstrɒnəmi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-ic, -ical, -ion, -ity, -ian: trọng âm thường rơi vào âm tiết ngay trước hậu tố.",
+            "-y, -gy, -phy, -ate (từ 3 âm tiết trở lên): thường nhấn âm thứ ba tính từ cuối."
+          ],
+          "vocabulary": [
+            {
+              "term": "economy",
+              "meaningVi": "nền kinh tế",
+              "note": "/ɪˈkɒnəmi/"
+            },
+            {
+              "term": "ecology",
+              "meaningVi": "sinh thái học",
+              "note": "/iˈkɒlədʒi/"
+            },
+            {
+              "term": "economic",
+              "meaningVi": "thuộc về kinh tế",
+              "note": "/ˌiːkəˈnɒmɪk/"
+            },
+            {
+              "term": "astronomy",
+              "meaningVi": "thiên văn học",
+              "note": "/əˈstrɒnəmi/"
+            }
+          ],
+          "translationVi": "economy: nền kinh tế; ecology: sinh thái học; economic: thuộc về kinh tế; astronomy: thiên văn học.",
+          "speakEn": "economy, ecology, economic, astronomy."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "photograph",
+            "photographer",
+            "photography",
+            "biology"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Trong họ từ photograph, trọng âm di chuyển: PHO-to-graph (âm 1) → pho-TO-gra-pher, pho-TO-gra-phy (âm 2) → pho-to-GRA-phic (âm 3).",
+          "whyCorrect": "photograph /ˈfəʊtəɡrɑːf/ nhấn âm 1; ba từ còn lại nhấn âm 2.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "photographer /fəˈtɒɡrəfə(r)/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "photography /fəˈtɒɡrəfi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "biology /baɪˈɒlədʒi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "Thêm -er, -y vào photograph làm trọng âm dời về âm thứ ba từ cuối: PHO-to-graph → pho-TO-gra-pher / pho-TO-gra-phy."
+          ],
+          "vocabulary": [
+            {
+              "term": "photograph",
+              "meaningVi": "bức ảnh",
+              "note": "/ˈfəʊtəɡrɑːf/"
+            },
+            {
+              "term": "photographer",
+              "meaningVi": "nhiếp ảnh gia",
+              "note": "/fəˈtɒɡrəfə(r)/"
+            },
+            {
+              "term": "photography",
+              "meaningVi": "nghề chụp ảnh, nhiếp ảnh",
+              "note": "/fəˈtɒɡrəfi/"
+            },
+            {
+              "term": "biology",
+              "meaningVi": "sinh học",
+              "note": "/baɪˈɒlədʒi/"
+            }
+          ],
+          "translationVi": "photograph: bức ảnh; photographer: nhiếp ảnh gia; photography: nghề chụp ảnh, nhiếp ảnh; biology: sinh học.",
+          "speakEn": "photograph, photographer, photography, biology."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "volunteer",
+            "engineer",
+            "referee",
+            "coffee"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Từ tận cùng -eer, -ee thường nhận trọng âm vào chính âm tiết đó (volunteer, engineer, referee, employee). Ngoại lệ: coffee, committee.",
+          "whyCorrect": "coffee /ˈkɒfi/ nhấn âm 1 – ngoại lệ của quy tắc -ee.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "volunteer /ˌvɒlənˈtɪə(r)/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 1,
+              "why": "engineer /ˌendʒɪˈnɪə(r)/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "referee /ˌrefəˈriː/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "Đuôi thường nhận trọng âm: -ee, -eer, -ese, -ique, -esque, -ain (động từ), -oo, -oon; ngoại lệ: coffee, committee."
+          ],
+          "vocabulary": [
+            {
+              "term": "volunteer",
+              "meaningVi": "tình nguyện viên",
+              "note": "/ˌvɒlənˈtɪə(r)/"
+            },
+            {
+              "term": "engineer",
+              "meaningVi": "kỹ sư",
+              "note": "/ˌendʒɪˈnɪə(r)/"
+            },
+            {
+              "term": "referee",
+              "meaningVi": "trọng tài",
+              "note": "/ˌrefəˈriː/"
+            },
+            {
+              "term": "coffee",
+              "meaningVi": "cà phê",
+              "note": "/ˈkɒfi/"
+            }
+          ],
+          "translationVi": "volunteer: tình nguyện viên; engineer: kỹ sư; referee: trọng tài; coffee: cà phê.",
+          "speakEn": "volunteer, engineer, referee, coffee."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "interview",
+            "interfere",
+            "interested",
+            "internet"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "interfere là động từ tận cùng -ere nhận trọng âm cuối; các từ còn lại nhấn vào inter- ở âm đầu.",
+          "whyCorrect": "interfere /ˌɪntəˈfɪə(r)/ nhấn âm 3.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "interview /ˈɪntəvjuː/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "interested /ˈɪntrəstɪd/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "internet /ˈɪntənet/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "Động từ tận cùng -ere thường nhấn âm cuối: interfere, persevere."
+          ],
+          "vocabulary": [
+            {
+              "term": "interview",
+              "meaningVi": "cuộc phỏng vấn",
+              "note": "/ˈɪntəvjuː/"
+            },
+            {
+              "term": "interfere",
+              "meaningVi": "can thiệp",
+              "note": "/ˌɪntəˈfɪə(r)/"
+            },
+            {
+              "term": "interested",
+              "meaningVi": "quan tâm, thích thú",
+              "note": "/ˈɪntrəstɪd/"
+            },
+            {
+              "term": "internet",
+              "meaningVi": "mạng internet",
+              "note": "/ˈɪntənet/"
+            }
+          ],
+          "translationVi": "interview: cuộc phỏng vấn; interfere: can thiệp; interested: quan tâm, thích thú; internet: mạng internet.",
+          "speakEn": "interview, interfere, interested, internet."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "enjoy",
+            "agree",
+            "promise",
+            "prefer"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Động từ hai âm tiết thường nhấn âm 2 (enjoy, agree, prefer), nhưng có nhiều ngoại lệ nhấn âm 1: promise, answer, visit, offer, happen.",
+          "whyCorrect": "promise /ˈprɒmɪs/ nhấn âm 1.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "enjoy /ɪnˈdʒɔɪ/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 1,
+              "why": "agree /əˈɡriː/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "prefer /prɪˈfɜː(r)/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "Động từ 2 âm tiết: thường nhấn âm 2; ngoại lệ hay gặp: promise, answer, enter, offer, open, happen, visit, listen."
+          ],
+          "vocabulary": [
+            {
+              "term": "enjoy",
+              "meaningVi": "thích, tận hưởng",
+              "note": "/ɪnˈdʒɔɪ/"
+            },
+            {
+              "term": "agree",
+              "meaningVi": "đồng ý",
+              "note": "/əˈɡriː/"
+            },
+            {
+              "term": "promise",
+              "meaningVi": "hứa",
+              "note": "/ˈprɒmɪs/"
+            },
+            {
+              "term": "prefer",
+              "meaningVi": "thích hơn",
+              "note": "/prɪˈfɜː(r)/"
+            }
+          ],
+          "translationVi": "enjoy: thích, tận hưởng; agree: đồng ý; promise: hứa; prefer: thích hơn.",
+          "speakEn": "enjoy, agree, promise, prefer."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "compete",
+            "competition",
+            "competitive",
+            "competitor"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Hậu tố -tion kéo trọng âm về âm tiết ngay trước nó: com-pe-TI-tion.",
+          "whyCorrect": "competition /ˌkɒmpəˈtɪʃn/ nhấn âm 3.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "compete /kəmˈpiːt/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "competitive /kəmˈpetətɪv/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "competitor /kəmˈpetɪtə(r)/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-tion, -sion: thường nhấn âm tiết ngay trước hậu tố (competition, decision, education); ngoại lệ: television."
+          ],
+          "vocabulary": [
+            {
+              "term": "compete",
+              "meaningVi": "thi đấu, cạnh tranh",
+              "note": "/kəmˈpiːt/"
+            },
+            {
+              "term": "competition",
+              "meaningVi": "cuộc thi",
+              "note": "/ˌkɒmpəˈtɪʃn/"
+            },
+            {
+              "term": "competitive",
+              "meaningVi": "có tính cạnh tranh",
+              "note": "/kəmˈpetətɪv/"
+            },
+            {
+              "term": "competitor",
+              "meaningVi": "đối thủ, thí sinh",
+              "note": "/kəmˈpetɪtə(r)/"
+            }
+          ],
+          "translationVi": "compete: thi đấu, cạnh tranh; competition: cuộc thi; competitive: có tính cạnh tranh; competitor: đối thủ, thí sinh.",
+          "speakEn": "compete, competition, competitive, competitor."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "curious",
+            "delicious",
+            "ambitious",
+            "suspicious"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đuôi -cious, -tious (đọc /ʃəs/) kéo trọng âm về âm tiết ngay trước: de-LI-cious, am-BI-tious, sus-PI-cious. curious không có đuôi này.",
+          "whyCorrect": "curious /ˈkjʊəriəs/ nhấn âm 1.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "delicious /dɪˈlɪʃəs/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "ambitious /æmˈbɪʃəs/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "suspicious /səˈspɪʃəs/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-ious (/ʃəs/ trong -cious, -tious): nhấn âm tiết ngay trước."
+          ],
+          "vocabulary": [
+            {
+              "term": "curious",
+              "meaningVi": "tò mò",
+              "note": "/ˈkjʊəriəs/"
+            },
+            {
+              "term": "delicious",
+              "meaningVi": "ngon",
+              "note": "/dɪˈlɪʃəs/"
+            },
+            {
+              "term": "ambitious",
+              "meaningVi": "tham vọng",
+              "note": "/æmˈbɪʃəs/"
+            },
+            {
+              "term": "suspicious",
+              "meaningVi": "nghi ngờ, đáng ngờ",
+              "note": "/səˈspɪʃəs/"
+            }
+          ],
+          "translationVi": "curious: tò mò; delicious: ngon; ambitious: tham vọng; suspicious: nghi ngờ, đáng ngờ.",
+          "speakEn": "curious, delicious, ambitious, suspicious."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "Japanese",
+            "Taiwanese",
+            "Portugal",
+            "Lebanese"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Hậu tố -ese luôn nhận trọng âm: Ja-pa-NESE, Tai-wa-NESE, Le-ba-NESE. Portugal là tên nước, không có hậu tố này.",
+          "whyCorrect": "Portugal /ˈpɔːtʃʊɡl/ nhấn âm 1; ba từ còn lại nhấn âm 3.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Japanese /ˌdʒæpəˈniːz/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 1,
+              "why": "Taiwanese /ˌtaɪwəˈniːz/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "Lebanese /ˌlebəˈniːz/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-ese nhận trọng âm: Japanese, Chinese, Vietnamese. So sánh: PORtugal → PortuGUESE."
+          ],
+          "vocabulary": [
+            {
+              "term": "Japanese",
+              "meaningVi": "người Nhật, tiếng Nhật",
+              "note": "/ˌdʒæpəˈniːz/"
+            },
+            {
+              "term": "Taiwanese",
+              "meaningVi": "người Đài Loan",
+              "note": "/ˌtaɪwəˈniːz/"
+            },
+            {
+              "term": "Portugal",
+              "meaningVi": "nước Bồ Đào Nha",
+              "note": "/ˈpɔːtʃʊɡl/"
+            },
+            {
+              "term": "Lebanese",
+              "meaningVi": "người Li-băng",
+              "note": "/ˌlebəˈniːz/"
+            }
+          ],
+          "translationVi": "Japanese: người Nhật, tiếng Nhật; Taiwanese: người Đài Loan; Portugal: nước Bồ Đào Nha; Lebanese: người Li-băng.",
+          "speakEn": "Japanese, Taiwanese, Portugal, Lebanese."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "understand",
+            "entertain",
+            "recommend",
+            "comfortable"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nhiều động từ ba âm tiết nhấn âm 3 (understand, entertain, recommend). comfortable là tính từ, nhấn âm 1.",
+          "whyCorrect": "comfortable /ˈkʌmftəbl/ nhấn âm 1 (thường chỉ đọc 3 âm tiết).",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "understand /ˌʌndəˈstænd/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 1,
+              "why": "entertain /ˌentəˈteɪn/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "recommend /ˌrekəˈmend/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-able thường không làm đổi trọng âm của từ gốc: comfort → comfortable (âm 1); ngoại lệ: prefer → preferable."
+          ],
+          "vocabulary": [
+            {
+              "term": "understand",
+              "meaningVi": "hiểu",
+              "note": "/ˌʌndəˈstænd/"
+            },
+            {
+              "term": "entertain",
+              "meaningVi": "giải trí, tiếp đãi",
+              "note": "/ˌentəˈteɪn/"
+            },
+            {
+              "term": "recommend",
+              "meaningVi": "giới thiệu, khuyên",
+              "note": "/ˌrekəˈmend/"
+            },
+            {
+              "term": "comfortable",
+              "meaningVi": "thoải mái",
+              "note": "/ˈkʌmftəbl/"
+            }
+          ],
+          "translationVi": "understand: hiểu; entertain: giải trí, tiếp đãi; recommend: giới thiệu, khuyên; comfortable: thoải mái.",
+          "speakEn": "understand, entertain, recommend, comfortable."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "environment",
+            "environmental",
+            "development",
+            "experiment"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Thêm hậu tố -al vào danh từ -ment làm trọng âm dời sang -men-: en-vi-ron-MEN-tal.",
+          "whyCorrect": "environmental /ɪnˌvaɪrənˈmentl/ nhấn âm 4.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "environment /ɪnˈvaɪrənmənt/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "development /dɪˈveləpmənt/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "experiment /ɪkˈsperɪmənt/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-ment thường không đổi trọng âm từ gốc; -mental nhấn vào -men- (environmental, experimental)."
+          ],
+          "vocabulary": [
+            {
+              "term": "environment",
+              "meaningVi": "môi trường",
+              "note": "/ɪnˈvaɪrənmənt/"
+            },
+            {
+              "term": "environmental",
+              "meaningVi": "thuộc về môi trường",
+              "note": "/ɪnˌvaɪrənˈmentl/"
+            },
+            {
+              "term": "development",
+              "meaningVi": "sự phát triển",
+              "note": "/dɪˈveləpmənt/"
+            },
+            {
+              "term": "experiment",
+              "meaningVi": "thí nghiệm",
+              "note": "/ɪkˈsperɪmənt/"
+            }
+          ],
+          "translationVi": "environment: môi trường; environmental: thuộc về môi trường; development: sự phát triển; experiment: thí nghiệm.",
+          "speakEn": "environment, environmental, development, experiment."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "politician",
+            "magician",
+            "musician",
+            "physician"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đuôi -ian / -cian kéo trọng âm về âm tiết ngay trước: mu-SI-cian, ma-GI-cian, phy-SI-cian, po-li-TI-cian.",
+          "whyCorrect": "politician /ˌpɒləˈtɪʃn/ có 4 âm tiết, âm -ti- (âm 3) mang trọng âm; ba từ còn lại có 3 âm tiết nên nhấn âm 2.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "magician /məˈdʒɪʃn/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "musician /mjuˈzɪʃn/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "physician /fɪˈzɪʃn/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-ian, -cian: nhấn âm tiết ngay trước hậu tố."
+          ],
+          "vocabulary": [
+            {
+              "term": "politician",
+              "meaningVi": "chính trị gia",
+              "note": "/ˌpɒləˈtɪʃn/"
+            },
+            {
+              "term": "magician",
+              "meaningVi": "ảo thuật gia",
+              "note": "/məˈdʒɪʃn/"
+            },
+            {
+              "term": "musician",
+              "meaningVi": "nhạc sĩ",
+              "note": "/mjuˈzɪʃn/"
+            },
+            {
+              "term": "physician",
+              "meaningVi": "bác sĩ (nội khoa)",
+              "note": "/fɪˈzɪʃn/"
+            }
+          ],
+          "translationVi": "politician: chính trị gia; magician: ảo thuật gia; musician: nhạc sĩ; physician: bác sĩ (nội khoa).",
+          "speakEn": "politician, magician, musician, physician."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "technical",
+            "mechanic",
+            "technician",
+            "technique"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "technical nhấn âm 1 (TECH-ni-cal); mechanic, technician nhấn âm ngay trước -ic/-cian; technique có hậu tố -ique nhận trọng âm.",
+          "whyCorrect": "technical /ˈteknɪkl/ nhấn âm 1.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "mechanic /məˈkænɪk/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "technician /tekˈnɪʃn/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "technique /tekˈniːk/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-ique nhận trọng âm: technique, unique, antique."
+          ],
+          "vocabulary": [
+            {
+              "term": "technical",
+              "meaningVi": "thuộc về kỹ thuật",
+              "note": "/ˈteknɪkl/"
+            },
+            {
+              "term": "mechanic",
+              "meaningVi": "thợ máy",
+              "note": "/məˈkænɪk/"
+            },
+            {
+              "term": "technician",
+              "meaningVi": "kỹ thuật viên",
+              "note": "/tekˈnɪʃn/"
+            },
+            {
+              "term": "technique",
+              "meaningVi": "kỹ thuật, phương pháp",
+              "note": "/tekˈniːk/"
+            }
+          ],
+          "translationVi": "technical: thuộc về kỹ thuật; mechanic: thợ máy; technician: kỹ thuật viên; technique: kỹ thuật, phương pháp.",
+          "speakEn": "technical, mechanic, technician, technique."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "celebrate",
+            "decorate",
+            "determine",
+            "separate"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Động từ ba âm tiết tận cùng -ate thường nhấn âm thứ ba từ cuối (âm 1): CE-le-brate, DE-co-rate, SE-pa-rate.",
+          "whyCorrect": "determine /dɪˈtɜːmɪn/ không có đuôi -ate, nhấn âm 2.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "celebrate /ˈselɪbreɪt/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 1,
+              "why": "decorate /ˈdekəreɪt/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "separate /ˈsepəreɪt/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "Động từ có đúng 3 âm tiết tận cùng -ate: thường nhấn âm 1 – celebrate, decorate, separate, educate."
+          ],
+          "vocabulary": [
+            {
+              "term": "celebrate",
+              "meaningVi": "tổ chức kỷ niệm, ăn mừng",
+              "note": "/ˈselɪbreɪt/"
+            },
+            {
+              "term": "decorate",
+              "meaningVi": "trang trí",
+              "note": "/ˈdekəreɪt/"
+            },
+            {
+              "term": "determine",
+              "meaningVi": "xác định, quyết định",
+              "note": "/dɪˈtɜːmɪn/"
+            },
+            {
+              "term": "separate",
+              "meaningVi": "tách ra, chia ra",
+              "note": "/ˈsepəreɪt/"
+            }
+          ],
+          "translationVi": "celebrate: tổ chức kỷ niệm, ăn mừng; decorate: trang trí; determine: xác định, quyết định; separate: tách ra, chia ra.",
+          "speakEn": "celebrate, decorate, determine, separate."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "scientific",
+            "economic",
+            "electronic",
+            "athletic"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Đuôi -ic kéo trọng âm về âm tiết ngay trước. Từ 4 âm tiết như scientific nhấn âm 3; athletic chỉ có 3 âm tiết nên nhấn âm 2.",
+          "whyCorrect": "athletic /æθˈletɪk/ nhấn âm 2; ba từ còn lại nhấn âm 3.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "scientific /ˌsaɪənˈtɪfɪk/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 1,
+              "why": "economic /ˌiːkəˈnɒmɪk/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "electronic /ɪˌlekˈtrɒnɪk/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "-ic: nhấn âm tiết ngay trước; đếm số âm tiết để xác định vị trí."
+          ],
+          "vocabulary": [
+            {
+              "term": "scientific",
+              "meaningVi": "thuộc về khoa học",
+              "note": "/ˌsaɪənˈtɪfɪk/"
+            },
+            {
+              "term": "economic",
+              "meaningVi": "thuộc về kinh tế",
+              "note": "/ˌiːkəˈnɒmɪk/"
+            },
+            {
+              "term": "electronic",
+              "meaningVi": "thuộc về điện tử",
+              "note": "/ɪˌlekˈtrɒnɪk/"
+            },
+            {
+              "term": "athletic",
+              "meaningVi": "thuộc về điền kinh, khỏe mạnh",
+              "note": "/æθˈletɪk/"
+            }
+          ],
+          "translationVi": "scientific: thuộc về khoa học; economic: thuộc về kinh tế; electronic: thuộc về điện tử; athletic: thuộc về điền kinh, khỏe mạnh.",
+          "speakEn": "scientific, economic, electronic, athletic."
+        },
+        {
+          "section": "Trọng âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
+          "options": [
+            "adventure",
+            "adverb",
+            "advantage",
+            "advanced"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Danh từ hai âm tiết thường nhấn âm 1 (ADverb). Ở ba từ còn lại, âm tiết đầu ad- không nhận trọng âm, trọng âm rơi vào âm 2.",
+          "whyCorrect": "adverb /ˈædvɜːb/ nhấn âm 1.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "adventure /ədˈventʃə(r)/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 2,
+              "why": "advantage /ədˈvɑːntɪdʒ/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            },
+            {
+              "index": 3,
+              "why": "advanced /ədˈvɑːnst/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
+            }
+          ],
+          "grammar": [
+            "Danh từ, tính từ 2 âm tiết thường nhấn âm 1; âm tiết đầu ad-, a-, be-, de-, re- thường không nhận trọng âm."
+          ],
+          "vocabulary": [
+            {
+              "term": "adventure",
+              "meaningVi": "cuộc phiêu lưu",
+              "note": "/ədˈventʃə(r)/"
+            },
+            {
+              "term": "adverb",
+              "meaningVi": "trạng từ",
+              "note": "/ˈædvɜːb/"
+            },
+            {
+              "term": "advantage",
+              "meaningVi": "lợi thế",
+              "note": "/ədˈvɑːntɪdʒ/"
+            },
+            {
+              "term": "advanced",
+              "meaningVi": "tiên tiến, nâng cao",
+              "note": "/ədˈvɑːnst/"
+            }
+          ],
+          "translationVi": "adventure: cuộc phiêu lưu; adverb: trạng từ; advantage: lợi thế; advanced: tiên tiến, nâng cao.",
+          "speakEn": "adventure, adverb, advantage, advanced."
+        }
+      ],
+      "summaryVi": "• Nhấn ngay trước hậu tố -ic, -tion, -cian, -cious, -tious: economic, competition, musician, delicious, ambitious. Đếm số âm tiết để biết vị trí: athletic (âm 2), scientific (âm 3).\n• Nhấn vào chính hậu tố -eer, -ee, -ese, -ique: engineer, referee, Japanese, technique. Ngoại lệ: coffee.\n• Từ dài tận cùng -y (-graphy, -logy, -nomy) nhấn âm thứ ba từ cuối: photography, biology, economy.\n• Động từ hai âm tiết thường nhấn âm 2: enjoy, agree, prefer; ngoại lệ promise. Động từ ba âm tiết tận cùng -ate nhấn âm 1: celebrate, decorate.\n• Họ từ đổi trọng âm: photograph – photographer; compete – competition; environment – environmental."
     }
-   ]
-  },
-  {
-   "part": "LANGUAGE",
-   "title": "Part 2. Word stress",
-   "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với ba từ còn lại.",
-   "questions": [
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "economy",
-      "ecology",
-      "economic",
-      "geography"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Từ tận cùng -y (economy, ecology, geography) thường nhấn âm thứ ba từ cuối lên; từ tận cùng -ic nhấn âm ngay trước -ic.",
-     "whyCorrect": "economic /ˌiːkəˈnɒmɪk/ nhấn âm 3 (ngay trước -ic); ba từ còn lại nhấn âm 2.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "economy /ɪˈkɒnəmi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "ecology /iˈkɒlədʒi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "geography /dʒiˈɒɡrəfi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-ic, -ical, -ion, -ity, -ian: trọng âm rơi vào âm tiết ngay trước hậu tố.",
-      "-y, -gy, -phy, -ate (từ 3 âm tiết trở lên): nhấn âm thứ ba tính từ cuối."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "photograph",
-      "photographer",
-      "photography",
-      "biology"
-     ],
-     "correctIndex": 0,
-     "explanationVi": "Trong họ từ photograph, trọng âm di chuyển: PHO-to-graph (âm 1) → pho-TO-gra-pher, pho-TO-gra-phy (âm 2) → pho-to-GRA-phic (âm 3).",
-     "whyCorrect": "photograph /ˈfəʊtəɡrɑːf/ nhấn âm 1; ba từ còn lại nhấn âm 2.",
-     "wrongOptions": [
-      {
-       "index": 1,
-       "why": "photographer /fəˈtɒɡrəfə(r)/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 2,
-       "why": "photography /fəˈtɒɡrəfi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "biology /baɪˈɒlədʒi/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "Thêm -er, -y vào photograph làm trọng âm dời về âm thứ ba từ cuối: PHO-to-graph → pho-TO-gra-pher / pho-TO-gra-phy."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "volunteer",
-      "engineer",
-      "referee",
-      "coffee"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Từ tận cùng -eer, -ee thường nhận trọng âm vào chính âm tiết đó (volunteer, engineer, referee, employee). Ngoại lệ: coffee, committee.",
-     "whyCorrect": "coffee /ˈkɒfi/ nhấn âm 1 – ngoại lệ của quy tắc -ee.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "volunteer /ˌvɒlənˈtɪə(r)/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "engineer /ˌendʒɪˈnɪə(r)/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 2,
-       "why": "referee /ˌrefəˈriː/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "Hậu tố nhận trọng âm: -ee, -eer, -ese, -ique, -esque, -ain (động từ), -oo, -oon."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "interview",
-      "interfere",
-      "interested",
-      "internet"
-     ],
-     "correctIndex": 1,
-     "explanationVi": "interfere là động từ tận cùng -ere nhận trọng âm cuối; các từ còn lại nhấn vào inter- ở âm đầu.",
-     "whyCorrect": "interfere /ˌɪntəˈfɪə(r)/ nhấn âm 3.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "interview /ˈɪntəvjuː/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 2,
-       "why": "interested /ˈɪntrəstɪd/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "internet /ˈɪntənet/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "enjoy",
-      "agree",
-      "promise",
-      "prefer"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Động từ hai âm tiết thường nhấn âm 2 (enjoy, agree, prefer), nhưng có nhiều ngoại lệ nhấn âm 1: promise, answer, visit, offer, happen.",
-     "whyCorrect": "promise /ˈprɒmɪs/ nhấn âm 1.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "enjoy /ɪnˈdʒɔɪ/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "agree /əˈɡriː/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "prefer /prɪˈfɜː(r)/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "Động từ 2 âm tiết: thường nhấn âm 2; ngoại lệ hay gặp: promise, answer, enter, offer, open, happen, visit, listen."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "compete",
-      "competitive",
-      "competition",
-      "competitor"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Hậu tố -tion kéo trọng âm về âm tiết ngay trước nó: com-pe-TI-tion.",
-     "whyCorrect": "competition /ˌkɒmpəˈtɪʃn/ nhấn âm 3.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "compete /kəmˈpiːt/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "competitive /kəmˈpetətɪv/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "competitor /kəmˈpetɪtə(r)/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-tion, -sion: nhấn âm tiết ngay trước hậu tố (competition, decision, education)."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "curious",
-      "delicious",
-      "ambitious",
-      "suspicious"
-     ],
-     "correctIndex": 0,
-     "explanationVi": "Đuôi -cious, -tious (đọc /ʃəs/) kéo trọng âm về âm tiết ngay trước: de-LI-cious, am-BI-tious, sus-PI-cious. curious không có đuôi này.",
-     "whyCorrect": "curious /ˈkjʊəriəs/ nhấn âm 1.",
-     "wrongOptions": [
-      {
-       "index": 1,
-       "why": "delicious /dɪˈlɪʃəs/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 2,
-       "why": "ambitious /æmˈbɪʃəs/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "suspicious /səˈspɪʃəs/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-ious (/ʃəs/ trong -cious, -tious): nhấn âm tiết ngay trước."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "Japanese",
-      "Taiwanese",
-      "Chinese",
-      "Lebanese"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Hậu tố -ese luôn nhận trọng âm: Ja-pa-NESE, Tai-wa-NESE, Le-ba-NESE, Chi-NESE.",
-     "whyCorrect": "Chinese /ˌtʃaɪˈniːz/ chỉ có 2 âm tiết nên trọng âm ở âm 2; ba từ còn lại có 3 âm tiết, nhấn âm 3. (Cả bốn đều nhấn vào -ese, nhưng vị trí âm tiết khác nhau. Lưu ý: khi đứng trước danh từ, Chinese có thể dời trọng âm lên đầu – CHInese food; ở đây xét từ đứng riêng.)",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "Japanese /ˌdʒæpəˈniːz/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "Taiwanese /ˌtaɪwəˈniːz/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "Lebanese /ˌlebəˈniːz/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-ese nhận trọng âm; đếm âm tiết để biết vị trí: Chi-NESE (âm 2), Japa-NESE (âm 3)."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "understand",
-      "entertain",
-      "recommend",
-      "comfortable"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Nhiều động từ ba âm tiết nhấn âm 3 (understand, entertain, recommend). comfortable là tính từ, nhấn âm 1.",
-     "whyCorrect": "comfortable /ˈkʌmftəbl/ nhấn âm 1 (thường chỉ đọc 3 âm tiết).",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "understand /ˌʌndəˈstænd/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "entertain /ˌentəˈteɪn/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 2,
-       "why": "recommend /ˌrekəˈmend/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-able không làm đổi trọng âm của từ gốc: comfort → comfortable (âm 1)."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "environment",
-      "environmental",
-      "development",
-      "experiment"
-     ],
-     "correctIndex": 1,
-     "explanationVi": "Thêm hậu tố -al vào danh từ -ment làm trọng âm dời sang -men-: en-vi-ron-MEN-tal.",
-     "whyCorrect": "environmental /ɪnˌvaɪrənˈmentl/ nhấn âm 4.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "environment /ɪnˈvaɪrənmənt/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 2,
-       "why": "development /dɪˈveləpmənt/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "experiment /ɪkˈsperɪmənt/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-ment không đổi trọng âm từ gốc; -mental nhấn vào -men- (environmental, experimental)."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "musician",
-      "magician",
-      "politician",
-      "physician"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Đuôi -ian / -cian kéo trọng âm về âm tiết ngay trước: mu-SI-cian, ma-GI-cian, phy-SI-cian, po-li-TI-cian.",
-     "whyCorrect": "politician /ˌpɒləˈtɪʃn/ có 4 âm tiết, âm -ti- (âm 3) mang trọng âm; ba từ còn lại có 3 âm tiết nên nhấn âm 2.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "musician /mjuˈzɪʃn/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "magician /məˈdʒɪʃn/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "physician /fɪˈzɪʃn/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-ian, -cian: nhấn âm tiết ngay trước hậu tố."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "technical",
-      "mechanic",
-      "technician",
-      "technique"
-     ],
-     "correctIndex": 0,
-     "explanationVi": "technical nhấn âm 1 (TECH-ni-cal); mechanic, technician nhấn âm ngay trước -ic/-ician; technique có hậu tố -ique nhận trọng âm.",
-     "whyCorrect": "technical /ˈteknɪkl/ nhấn âm 1.",
-     "wrongOptions": [
-      {
-       "index": 1,
-       "why": "mechanic /məˈkænɪk/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 2,
-       "why": "technician /tekˈnɪʃn/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "technique /tekˈniːk/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-ique nhận trọng âm: technique, unique, antique."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "celebrate",
-      "decorate",
-      "determine",
-      "separate"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Động từ ba âm tiết tận cùng -ate thường nhấn âm thứ ba từ cuối (âm 1): CE-le-brate, DE-co-rate, SE-pa-rate.",
-     "whyCorrect": "determine /dɪˈtɜːmɪn/ không có đuôi -ate, nhấn âm 2.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "celebrate /ˈselɪbreɪt/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "decorate /ˈdekəreɪt/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "separate /ˈsepəreɪt/ – âm 1 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-ate (từ 3 âm tiết): nhấn âm 1 – celebrate, decorate, separate, educate."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "scientific",
-      "economic",
-      "electronic",
-      "athletic"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Đuôi -ic kéo trọng âm về âm tiết ngay trước. Từ 4 âm tiết như scientific nhấn âm 3; athletic chỉ có 3 âm tiết nên nhấn âm 2.",
-     "whyCorrect": "athletic /æθˈletɪk/ nhấn âm 2; ba từ còn lại nhấn âm 3.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "scientific /ˌsaɪənˈtɪfɪk/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "economic /ˌiːkəˈnɒmɪk/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 2,
-       "why": "electronic /ɪˌlekˈtrɒnɪk/ – âm 3 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "-ic: nhấn âm tiết ngay trước; đếm số âm tiết để xác định vị trí."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Trọng âm",
-     "skill": "Pronunciation",
-     "type": "MCQ",
-     "prompt": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
-     "options": [
-      "adventure",
-      "advantage",
-      "adverb",
-      "advanced"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Danh từ hai âm tiết thường nhấn âm 1 (ADverb). Các từ còn lại có tiền tố ad- không nhận trọng âm.",
-     "whyCorrect": "adverb /ˈædvɜːb/ nhấn âm 1.",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "adventure /ədˈventʃə(r)/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 1,
-       "why": "advantage /ədˈvɑːntɪdʒ/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      },
-      {
-       "index": 3,
-       "why": "advanced /ədˈvɑːnst/ – âm 2 – vị trí trọng âm giống các từ còn lại, không phải từ khác biệt."
-      }
-     ],
-     "grammar": [
-      "Danh từ, tính từ 2 âm tiết thường nhấn âm 1; tiền tố ad-, a-, be-, de-, re- thường không nhận trọng âm."
-     ],
-     "vocabulary": []
-    }
-   ]
-  }
- ]
+  ]
 }

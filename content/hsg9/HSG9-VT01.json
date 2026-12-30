@@ -1,367 +1,615 @@
 {
- "code": "HSG9-VT01",
- "title": "HSG lớp 9 – Kĩ năng viết (Bộ 1)",
- "grade": 9,
- "difficulty": "VAN_DUNG",
- "durationMinutes": 45,
- "sourceNote": "Biên soạn theo dạng bài Viết của đề ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ và ngữ cảnh đã được viết lại; chờ giáo viên duyệt.",
- "groups": [
-  {
-   "part": "WRITING",
-   "title": "Part 1. Sentence transformation",
-   "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
-   "questions": [
+  "code": "HSG9-VT01",
+  "title": "Bộ đề 4 – Kĩ năng viết HSG lớp 9",
+  "grade": 9,
+  "difficulty": "VAN_DUNG",
+  "durationMinutes": 45,
+  "sourceNote": "Biên soạn theo dạng bài Viết của đề ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ và ngữ cảnh đã được viết lại.",
+  "groups": [
     {
-     "section": "Viết lại câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "The last time I visited my grandparents in Cao Lộc was in July. → I haven't ___ since July.",
-     "accepted": [
-      "visited my grandparents in Cao Lộc",
-      "visited my grandparents in Cao Loc",
-      "visited my grandparents"
-     ],
-     "explanationVi": "Câu gốc: lần cuối làm gì là vào lúc… → hiện tại hoàn thành phủ định: S + haven't + V3 + since + mốc thời gian.",
-     "whyCorrect": "Đã có sẵn haven't, chỉ cần V3 visited và tân ngữ my grandparents (in Cao Lộc).",
-     "grammar": [
-      "The last time + S + V2 + was + thời gian = S + haven't/hasn't + V3 + since/for + thời gian."
-     ],
-     "vocabulary": []
+      "part": "WRITING",
+      "title": "Bài 1. Viết lại câu",
+      "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
+      "questions": [
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "The last time I visited my grandparents in Cao Lộc was in July. → I haven't ___ since July.",
+          "accepted": [
+            "visited my grandparents in Cao Lộc",
+            "visited my grandparents in Cao Loc",
+            "visited my grandparents",
+            "been to visit my grandparents",
+            "been to visit my grandparents in Cao Lộc",
+            "been to visit my grandparents in Cao Loc",
+            "gone to visit my grandparents",
+            "paid a visit to my grandparents",
+            "paid a visit to my grandparents in Cao Lộc",
+            "paid a visit to my grandparents in Cao Loc",
+            "visited them",
+            "seen my grandparents",
+            "seen my grandparents in Cao Lộc",
+            "seen my grandparents in Cao Loc",
+            "gone to visit my grandparents in Cao Lộc",
+            "gone to visit my grandparents in Cao Loc",
+            "been to see my grandparents",
+            "been to see my grandparents in Cao Lộc",
+            "been to see my grandparents in Cao Loc",
+            "gone to see my grandparents",
+            "gone to see my grandparents in Cao Lộc",
+            "gone to see my grandparents in Cao Loc",
+            "paid my grandparents a visit",
+            "seen them",
+            "been to Cao Lộc to visit my grandparents",
+            "been to Cao Lộc to see my grandparents",
+            "been to Cao Loc to visit my grandparents",
+            "been to Cao Loc to see my grandparents",
+            "visited them in Cao Lộc",
+            "visited them in Cao Loc",
+            "been to visit them",
+            "been to see them",
+            "gone to visit them",
+            "gone to see them",
+            "paid them a visit",
+            "paid a visit to them"
+          ],
+          "explanationVi": "Câu gốc: lần cuối làm gì là vào lúc… → hiện tại hoàn thành phủ định: S + haven't + V3 + since + mốc thời gian.",
+          "whyCorrect": "Đã có sẵn haven't, chỉ cần V3 visited và tân ngữ my grandparents (in Cao Lộc).",
+          "grammar": [
+            "The last time + S + V2 + was + thời gian = S + haven't/hasn't + V3 + since/for + thời gian."
+          ],
+          "vocabulary": [],
+          "speakEn": "I haven't visited my grandparents in Cao Lộc since July.",
+          "translationVi": "Lần cuối tôi đến thăm ông bà ở Cao Lộc là vào tháng Bảy. → Từ tháng Bảy đến nay tôi chưa đến thăm ông bà ở Cao Lộc."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "The rain was so heavy that the football match couldn't continue. → The rain was too heavy ___.",
+          "accepted": [
+            "for the football match to continue",
+            "for the match to continue",
+            "for the football match to go on",
+            "for the match to go on",
+            "to continue the football match",
+            "to continue the match",
+            "for the football match to be continued",
+            "for the match to be continued",
+            "for them to continue the football match",
+            "for them to continue the match",
+            "for the players to continue the football match",
+            "for the players to continue the match",
+            "for the football match to carry on",
+            "for the football match to keep going",
+            "for the match to carry on",
+            "for the match to keep going",
+            "for us to continue the match",
+            "for us to continue the football match",
+            "to carry on with the match",
+            "to carry on with the football match",
+            "to go on with the match",
+            "to go on with the football match",
+            "for the game to continue",
+            "for the game to go on",
+            "for the game to carry on",
+            "to continue the game"
+          ],
+          "explanationVi": "so + adj + that + S + couldn't + V = too + adj + (for O) + to V.",
+          "whyCorrect": "Chủ ngữ hai vế khác nhau (the rain / the match) nên thường thêm for + the football match trước to continue; cũng có thể viết to continue the match.",
+          "grammar": [
+            "S + be + too + adj + (for somebody/something) + to V: quá… đến nỗi không thể…",
+            "Khi chủ ngữ hai vế khác nhau, thường thêm for + O trước to V."
+          ],
+          "vocabulary": [],
+          "speakEn": "The rain was too heavy for the football match to continue.",
+          "translationVi": "Mưa to đến nỗi trận bóng đá không thể tiếp tục. → Mưa quá to nên trận bóng đá không thể tiếp tục."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "The concert started before we found our seats. → By the time we found our seats, the concert ___.",
+          "accepted": [
+            "had started",
+            "had already started",
+            "had begun",
+            "had already begun",
+            "had started already",
+            "had begun already"
+          ],
+          "explanationVi": "By the time + S + V2 (quá khứ đơn), S + had + V3 (quá khứ hoàn thành): hành động xảy ra trước.",
+          "whyCorrect": "Buổi hòa nhạc bắt đầu trước khi chúng tôi tìm được ghế → had started.",
+          "grammar": [
+            "By the time + quá khứ đơn, quá khứ hoàn thành."
+          ],
+          "vocabulary": [],
+          "speakEn": "By the time we found our seats, the concert had started.",
+          "translationVi": "Buổi hòa nhạc đã bắt đầu trước khi chúng tôi tìm được chỗ ngồi. → Lúc chúng tôi tìm được chỗ ngồi thì buổi hòa nhạc đã bắt đầu."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Although the road was slippery, the farmers carried the rice home. → Despite ___, the farmers carried the rice home.",
+          "accepted": [
+            "the slippery road",
+            "the road being slippery",
+            "the road's being slippery",
+            "the slipperiness of the road",
+            "the road's slipperiness",
+            "the fact that the road was slippery",
+            "the slippery road conditions",
+            "the slippery condition of the road",
+            "the slippery conditions of the road",
+            "the slippery state of the road",
+            "the slippery surface of the road",
+            "the slippery road surface",
+            "the road having been slippery",
+            "the fact the road was slippery",
+            "slippery road conditions",
+            "the road's slippery surface",
+            "the road's slippery condition",
+            "the road's slippery conditions",
+            "the road surface being slippery",
+            "how slippery the road was",
+            "the slippery conditions",
+            "slippery conditions",
+            "the slippery surface",
+            "the slippery roads",
+            "slippery roads"
+          ],
+          "explanationVi": "Although + mệnh đề = Despite + cụm danh từ / V-ing / the fact that + mệnh đề.",
+          "whyCorrect": "Sau Despite không dùng mệnh đề trực tiếp; đổi thành cụm danh từ the slippery road (hoặc the road being slippery).",
+          "grammar": [
+            "Although/Though + S + V = Despite/In spite of + N / V-ing / the fact that + S + V."
+          ],
+          "vocabulary": [],
+          "speakEn": "Despite the slippery road, the farmers carried the rice home.",
+          "translationVi": "Mặc dù đường trơn, những người nông dân vẫn gánh lúa về nhà. → Bất chấp đường trơn, những người nông dân vẫn gánh lúa về nhà."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "I prefer walking to school to taking the bus. → I'd rather ___ the bus.",
+          "accepted": [
+            "walk to school than take",
+            "walk to school than catch",
+            "walk to school than ride",
+            "walk to school than get",
+            "walk to school than go on",
+            "walk to school than use",
+            "walk to school than travel on",
+            "walk than take",
+            "go to school on foot than take",
+            "go to school on foot than catch",
+            "go to school on foot than ride",
+            "go to school on foot than get",
+            "walk than catch",
+            "walk than ride",
+            "walk than get",
+            "walk than go on",
+            "walk than use",
+            "walk than travel on",
+            "go to school on foot than go on",
+            "go to school on foot than use",
+            "go to school on foot than travel on",
+            "go on foot than take",
+            "go on foot than catch",
+            "go on foot than ride",
+            "go on foot than get",
+            "go on foot than go on",
+            "go on foot than use",
+            "go on foot than travel on"
+          ],
+          "explanationVi": "prefer + V-ing + to + V-ing = would rather + V (nguyên mẫu) + than + V (nguyên mẫu).",
+          "whyCorrect": "Sau would rather và than đều dùng động từ nguyên mẫu không to: walk … than take.",
+          "grammar": [
+            "S + would rather + V + than + V.",
+            "S + prefer + V-ing + to + V-ing."
+          ],
+          "vocabulary": [],
+          "speakEn": "I'd rather walk to school than take the bus.",
+          "translationVi": "Tôi thích đi bộ đến trường hơn đi xe buýt. → Tôi thà đi bộ đến trường còn hơn đi xe buýt."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "We didn't know the bridge was closed, so we didn't take another route. → If we ___ the bridge was closed, we would have taken another route.",
+          "accepted": [
+            "had known",
+            "had known that",
+            "'d known",
+            "'d known that",
+            "had known about the fact that",
+            "had realised",
+            "had realized",
+            "had realised that",
+            "had realized that",
+            "had been aware that",
+            "had been aware",
+            "had been aware of the fact that",
+            "had found out",
+            "had found out that",
+            "had learned that",
+            "had learnt that",
+            "had learned",
+            "had learnt",
+            "'d realised",
+            "'d realised that",
+            "'d realized",
+            "'d realized that",
+            "'d been aware",
+            "'d been aware that",
+            "'d found out",
+            "'d found out that",
+            "'d learned",
+            "'d learned that",
+            "'d learnt",
+            "'d learnt that"
+          ],
+          "explanationVi": "Câu điều kiện loại 3 diễn tả điều trái với quá khứ: If + S + had + V3, S + would have + V3.",
+          "whyCorrect": "Sự thật trong quá khứ là 'không biết' → giả định ngược lại: had known.",
+          "grammar": [
+            "Điều kiện loại 3: If + S + had + V3, S + would/could have + V3."
+          ],
+          "vocabulary": [],
+          "speakEn": "If we had known the bridge was closed, we would have taken another route.",
+          "translationVi": "Chúng tôi không biết cây cầu bị đóng nên đã không đi đường khác. → Nếu biết cây cầu bị đóng, chúng tôi đã đi đường khác."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "You should apologise to Lan. → If I ___ to Lan.",
+          "accepted": [
+            "were you, I would apologise",
+            "were you, I would apologize",
+            "were you, I would say sorry",
+            "were you, I'd apologise",
+            "were you, I'd apologize",
+            "were you, I'd say sorry",
+            "were you I would apologise",
+            "were you I would apologize",
+            "were you I would say sorry",
+            "were you I'd apologise",
+            "were you I'd apologize",
+            "were you I'd say sorry",
+            "were in your shoes, I would apologise",
+            "were in your shoes, I would apologize",
+            "were in your shoes, I would say sorry",
+            "were in your shoes, I'd apologise",
+            "were in your shoes, I'd apologize",
+            "were in your shoes, I'd say sorry",
+            "were in your shoes I would apologise",
+            "were in your shoes I would apologize",
+            "were in your shoes I would say sorry",
+            "were in your shoes I'd apologise",
+            "were in your shoes I'd apologize",
+            "were in your shoes I'd say sorry",
+            "were in your place, I would apologise",
+            "were in your place, I would apologize",
+            "were in your place, I would say sorry",
+            "were in your place, I'd apologise",
+            "were in your place, I'd apologize",
+            "were in your place, I'd say sorry",
+            "were in your place I would apologise",
+            "were in your place I would apologize",
+            "were in your place I would say sorry",
+            "were in your place I'd apologise",
+            "were in your place I'd apologize",
+            "were in your place I'd say sorry",
+            "were in your position, I would apologise",
+            "were in your position, I would apologize",
+            "were in your position, I would say sorry",
+            "were in your position, I'd apologise",
+            "were in your position, I'd apologize",
+            "were in your position, I'd say sorry",
+            "were in your position I would apologise",
+            "were in your position I would apologize",
+            "were in your position I would say sorry",
+            "were in your position I'd apologise",
+            "were in your position I'd apologize",
+            "were in your position I'd say sorry",
+            "were you, I would make an apology",
+            "were you, I'd make an apology",
+            "were you I would make an apology",
+            "were you I'd make an apology",
+            "were in your shoes, I would make an apology",
+            "were in your shoes, I'd make an apology",
+            "were in your shoes I would make an apology",
+            "were in your shoes I'd make an apology",
+            "were in your place, I would make an apology",
+            "were in your place, I'd make an apology",
+            "were in your place I would make an apology",
+            "were in your place I'd make an apology",
+            "were in your position, I would make an apology",
+            "were in your position, I'd make an apology",
+            "were in your position I would make an apology",
+            "were in your position I'd make an apology",
+            "were you, I would offer an apology",
+            "were you, I'd offer an apology",
+            "were you I would offer an apology",
+            "were you I'd offer an apology",
+            "were in your shoes, I would offer an apology",
+            "were in your shoes, I'd offer an apology",
+            "were in your shoes I would offer an apology",
+            "were in your shoes I'd offer an apology",
+            "were in your place, I would offer an apology",
+            "were in your place, I'd offer an apology",
+            "were in your place I would offer an apology",
+            "were in your place I'd offer an apology",
+            "were in your position, I would offer an apology",
+            "were in your position, I'd offer an apology",
+            "were in your position I would offer an apology",
+            "were in your position I'd offer an apology"
+          ],
+          "explanationVi": "Lời khuyên với should có thể viết lại bằng If I were you, I would + V (điều kiện loại 2).",
+          "whyCorrect": "Dùng were cho mọi ngôi trong câu giả định; vế chính would apologise.",
+          "grammar": [
+            "Khuyên: If I were you, I would/wouldn't + V = You should/shouldn't + V."
+          ],
+          "vocabulary": [],
+          "speakEn": "If I were you, I would apologise to Lan.",
+          "translationVi": "Bạn nên xin lỗi Lan. → Nếu tôi là bạn, tôi sẽ xin lỗi Lan."
+        }
+      ],
+      "summaryVi": "• The last time … was in July → haven't + V3 + since July. • so … that … couldn't → too + tính từ + for O + to V.\n• By the time + quá khứ đơn → had + V3. • Although + mệnh đề → Despite + cụm danh từ / V-ing.\n• prefer V-ing to V-ing → would rather + V + than + V. • didn't know … so … → If + had + V3, would have + V3. • should → If I were you, I would …."
     },
     {
-     "section": "Viết lại câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "The rain was so heavy that the football match couldn't continue. → The rain was too heavy ___.",
-     "accepted": [
-      "for the football match to continue",
-      "for the match to continue"
-     ],
-     "explanationVi": "so + adj + that + S + couldn't + V = too + adj + (for O) + to V.",
-     "whyCorrect": "Chủ ngữ hai vế khác nhau (the rain / the match) nên cần for + the football match trước to continue.",
-     "grammar": [
-      "S + be + too + adj + (for somebody/something) + to V: quá… đến nỗi không thể…",
-      "Khi chủ ngữ hai vế khác nhau, thêm for + O trước to V."
-     ],
-     "vocabulary": []
+      "part": "WRITING",
+      "title": "Bài 2. Viết lại câu với từ cho sẵn",
+      "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
+      "questions": [
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "While cleaning the attic, my mother found an old letter by chance. (CAME) → While cleaning the attic, my mother ___ an old letter.",
+          "accepted": [
+            "came across",
+            "came upon"
+          ],
+          "explanationVi": "find something by chance = come across something (tình cờ tìm thấy).",
+          "whyCorrect": "Câu ở quá khứ nên chia came across.",
+          "grammar": [
+            "Cụm động từ: come across = tình cờ gặp/thấy."
+          ],
+          "vocabulary": [
+            {
+              "term": "come across",
+              "meaningVi": "tình cờ thấy, tình cờ gặp"
+            }
+          ],
+          "speakEn": "While cleaning the attic, my mother came across an old letter.",
+          "translationVi": "Trong lúc dọn gác xép, mẹ tôi tình cờ tìm thấy một bức thư cũ."
+        },
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Lan forgot to turn off the fan before leaving. (REMEMBER) → Lan didn't ___ the fan before leaving.",
+          "accepted": [
+            "remember to turn off",
+            "remember to switch off"
+          ],
+          "explanationVi": "forget to V = not remember to V (quên/không nhớ phải làm gì).",
+          "whyCorrect": "Hành động chưa làm (quên tắt quạt) → remember to V, không dùng remember V-ing (nhớ đã làm).",
+          "grammar": [
+            "remember/forget + to V: nhớ/quên phải làm (việc chưa làm).",
+            "remember/forget + V-ing: nhớ/quên đã làm (việc đã làm)."
+          ],
+          "vocabulary": [],
+          "speakEn": "Lan didn't remember to turn off the fan before leaving.",
+          "translationVi": "Lan quên tắt quạt trước khi đi. → Lan không nhớ tắt quạt trước khi đi."
+        },
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "The teacher let the students use dictionaries in the test. (ALLOWED) → The students ___ dictionaries in the test.",
+          "accepted": [
+            "were allowed to use",
+            "were allowed by the teacher to use"
+          ],
+          "explanationVi": "let somebody do something = somebody be allowed to do something (bị động).",
+          "whyCorrect": "Câu gốc ở quá khứ, chủ ngữ số nhiều → were allowed to use.",
+          "grammar": [
+            "let + O + V (nguyên mẫu) → O + be allowed + to V."
+          ],
+          "vocabulary": [],
+          "speakEn": "The students were allowed to use dictionaries in the test.",
+          "translationVi": "Giáo viên cho học sinh dùng từ điển trong bài kiểm tra. → Học sinh được phép dùng từ điển trong bài kiểm tra."
+        },
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Minh continued practising the guitar although his fingers hurt. (KEPT) → Minh ___ the guitar although his fingers hurt.",
+          "accepted": [
+            "kept practising",
+            "kept practicing",
+            "kept on practising",
+            "kept on practicing"
+          ],
+          "explanationVi": "continue + V-ing / to V = keep (on) + V-ing (tiếp tục làm gì).",
+          "whyCorrect": "Sau keep dùng V-ing; câu ở quá khứ nên kept practising.",
+          "grammar": [
+            "keep (on) + V-ing: tiếp tục làm gì."
+          ],
+          "vocabulary": [],
+          "speakEn": "Minh kept practising the guitar although his fingers hurt.",
+          "translationVi": "Minh vẫn tiếp tục tập đàn ghi-ta mặc dù các ngón tay bị đau."
+        },
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Hoa looks and behaves very much like her mother. (TAKES) → Hoa ___ her mother.",
+          "accepted": [
+            "takes after"
+          ],
+          "explanationVi": "resemble / look like a parent = take after somebody (giống bố/mẹ, người lớn tuổi trong gia đình).",
+          "whyCorrect": "Chủ ngữ ngôi thứ ba số ít, hiện tại đơn → takes after.",
+          "grammar": [
+            "take after somebody = giống (người lớn tuổi trong gia đình)."
+          ],
+          "vocabulary": [
+            {
+              "term": "take after",
+              "meaningVi": "giống (cha mẹ, ông bà)"
+            }
+          ],
+          "speakEn": "Hoa takes after her mother.",
+          "translationVi": "Hoa trông rất giống mẹ và cư xử cũng giống mẹ. → Hoa giống mẹ."
+        }
+      ],
+      "summaryVi": "• find by chance = come across. • forget to V = not remember to V (việc chưa làm). • let somebody do = be allowed to do.\n• continue V-ing = keep (on) V-ing. • look and behave like (bố mẹ, ông bà) = take after.\nTừ in hoa phải có trong câu trả lời, ở đúng dạng đã cho."
     },
     {
-     "section": "Viết lại câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "The concert had started before we found our seats. → By the time we found our seats, the concert ___.",
-     "accepted": [
-      "had started",
-      "had already started",
-      "had begun",
-      "had already begun"
-     ],
-     "explanationVi": "By the time + S + V2 (quá khứ đơn), S + had + V3 (quá khứ hoàn thành): hành động xảy ra trước.",
-     "whyCorrect": "Buổi hòa nhạc bắt đầu trước khi chúng tôi tìm được ghế → had started.",
-     "grammar": [
-      "By the time + quá khứ đơn, quá khứ hoàn thành."
-     ],
-     "vocabulary": []
+      "part": "WRITING",
+      "title": "Bài 3. Sắp xếp câu",
+      "instructions": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh. Viết cả câu, không cần viết hoa chữ đầu và dấu câu cuối.",
+      "questions": [
+        {
+          "section": "Sắp xếp câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: been / we / have / Lạng Sơn / since / living / in / 2015 (câu kể)",
+          "accepted": [
+            "we have been living in lạng sơn since 2015",
+            "we have been living in lang son since 2015",
+            "since 2015 we have been living in lạng sơn",
+            "since 2015 we have been living in lang son",
+            "since 2015, we have been living in lạng sơn",
+            "since 2015, we have been living in lang son"
+          ],
+          "explanationVi": "Hiện tại hoàn thành tiếp diễn: S + have/has + been + V-ing + since + mốc thời gian.",
+          "whyCorrect": "Trật tự: chủ ngữ we → have been living → nơi chốn in Lạng Sơn → thời gian since 2015.",
+          "grammar": [
+            "Trật tự câu: S + V + (O) + nơi chốn + thời gian."
+          ],
+          "vocabulary": [],
+          "speakEn": "We have been living in Lạng Sơn since 2015.",
+          "translationVi": "Chúng tôi sống ở Lạng Sơn từ năm 2015 đến nay."
+        },
+        {
+          "section": "Sắp xếp câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: the / is / girl / who / won / prize / my / cousin / the (câu kể)",
+          "accepted": [
+            "the girl who won the prize is my cousin",
+            "my cousin is the girl who won the prize",
+            "the girl who is my cousin won the prize",
+            "the girl is my cousin who won the prize"
+          ],
+          "explanationVi": "Mệnh đề quan hệ who won the prize bổ nghĩa cho the girl, đứng ngay sau danh từ đó.",
+          "whyCorrect": "Chủ ngữ: the girl who won the prize; động từ chính: is; bổ ngữ: my cousin.",
+          "grammar": [
+            "Mệnh đề quan hệ đứng ngay sau danh từ mà nó bổ nghĩa."
+          ],
+          "vocabulary": [],
+          "speakEn": "The girl who won the prize is my cousin.",
+          "translationVi": "Cô gái đoạt giải là em họ tôi."
+        },
+        {
+          "section": "Sắp xếp câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: interesting / such / an / it / was / film / that / twice / watched / I / it (câu kể)",
+          "accepted": [
+            "it was such an interesting film that i watched it twice",
+            "it was such an interesting film that i twice watched it"
+          ],
+          "explanationVi": "such + a/an + adj + N + that + mệnh đề kết quả.",
+          "whyCorrect": "such đứng trước an interesting film; mệnh đề kết quả that I watched it twice.",
+          "grammar": [
+            "such + (a/an) + adj + N + that…; so + adj/adv + that…"
+          ],
+          "vocabulary": [],
+          "speakEn": "It was such an interesting film that I watched it twice.",
+          "translationVi": "Bộ phim hay đến nỗi tôi đã xem hai lần."
+        },
+        {
+          "section": "Sắp xếp câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: you / tell / could / me / station / the / where / is (câu hỏi)",
+          "accepted": [
+            "could you tell me where the station is"
+          ],
+          "explanationVi": "Câu hỏi gián tiếp: sau từ để hỏi (where), dùng trật tự câu kể S + V, không đảo.",
+          "whyCorrect": "Could you tell me + where + the station + is (không viết where is the station).",
+          "grammar": [
+            "Câu hỏi gián tiếp: Could you tell me + wh- + S + V?"
+          ],
+          "vocabulary": [],
+          "speakEn": "Could you tell me where the station is?",
+          "translationVi": "Bạn có thể cho tôi biết nhà ga ở đâu không?"
+        },
+        {
+          "section": "Sắp xếp câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: used / to / a / there / be / cinema / here (câu kể)",
+          "accepted": [
+            "there used to be a cinema here",
+            "here there used to be a cinema",
+            "here, there used to be a cinema"
+          ],
+          "explanationVi": "used to + V diễn tả điều thường có/thường xảy ra trong quá khứ nay không còn.",
+          "whyCorrect": "Cấu trúc there used to be + N: từng có (nhưng nay không còn).",
+          "grammar": [
+            "there used to be + N: trước đây từng có."
+          ],
+          "vocabulary": [],
+          "speakEn": "There used to be a cinema here.",
+          "translationVi": "Ở đây từng có một rạp chiếu phim."
+        }
+      ],
+      "summaryVi": "Tìm chủ ngữ và động từ chính trước, rồi ghép các cụm:\n• have been living … since 2015. • the girl who won the prize: mệnh đề quan hệ đứng ngay sau danh từ. • such + an + tính từ + danh từ + that ….\n• Could you tell me where the station is? Câu hỏi gián tiếp không đảo động từ. • There used to be …: trước đây từng có."
     },
     {
-     "section": "Viết lại câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Although the road was slippery, the farmers carried the rice home. → Despite ___, the farmers carried the rice home.",
-     "accepted": [
-      "the slippery road",
-      "the road being slippery",
-      "the road's being slippery",
-      "the slipperiness of the road",
-      "the road's slipperiness",
-      "the fact that the road was slippery"
-     ],
-     "explanationVi": "Although + mệnh đề = Despite + cụm danh từ / V-ing / the fact that + mệnh đề.",
-     "whyCorrect": "Sau Despite không dùng mệnh đề trực tiếp; đổi thành cụm danh từ the slippery road (hoặc the road being slippery).",
-     "grammar": [
-      "Although/Though + S + V = Despite/In spite of + N / V-ing / the fact that + S + V."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Viết lại câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "I prefer walking to school to taking the bus. → I'd rather ___ the bus.",
-     "accepted": [
-      "walk to school than take",
-      "walk to school than catch",
-      "walk to school than ride"
-     ],
-     "explanationVi": "prefer + V-ing + to + V-ing = would rather + V (nguyên mẫu) + than + V (nguyên mẫu).",
-     "whyCorrect": "Sau would rather và than đều dùng động từ nguyên mẫu không to: walk … than take.",
-     "grammar": [
-      "S + would rather + V + than + V.",
-      "S + prefer + V-ing + to + V-ing."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Viết lại câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "We didn't know the bridge was closed, so we didn't take another route. → If we ___ the bridge was closed, we would have taken another route.",
-     "accepted": [
-      "had known"
-     ],
-     "explanationVi": "Câu điều kiện loại 3 diễn tả điều trái với quá khứ: If + S + had + V3, S + would have + V3.",
-     "whyCorrect": "Sự thật trong quá khứ là 'không biết' → giả định ngược lại: had known.",
-     "grammar": [
-      "Điều kiện loại 3: If + S + had + V3, S + would/could have + V3."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Viết lại câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "You should apologise to your sister. → If I ___ to my sister.",
-     "accepted": [
-      "were you, i would apologise",
-      "were you, i would apologize",
-      "were you, i'd apologise",
-      "were you, i'd apologize",
-      "were you i would apologise",
-      "were you i would apologize",
-      "were you i'd apologise",
-      "were you i'd apologize"
-     ],
-     "explanationVi": "Lời khuyên với should có thể viết lại bằng If I were you, I would + V (điều kiện loại 2).",
-     "whyCorrect": "Dùng were cho mọi ngôi trong câu giả định; vế chính would apologise.",
-     "grammar": [
-      "Khuyên: If I were you, I would/wouldn't + V = You should/shouldn't + V."
-     ],
-     "vocabulary": []
+      "part": "WRITING",
+      "title": "Bài 4. Viết đoạn văn",
+      "instructions": "Viết đoạn văn 120–150 từ. Phần này do giáo viên chấm.",
+      "questions": [
+        {
+          "section": "Viết đoạn văn",
+          "skill": "Writing",
+          "type": "ESSAY",
+          "points": 5,
+          "prompt": "Write a paragraph (120–150 words) about a traditional festival or a special place in your hometown that you would like to introduce to foreign visitors. You should say what it is, what people do or see there, and why visitors should come.",
+          "rubric": "Thang 5 điểm. Nội dung (2đ): nêu rõ lễ hội/địa điểm, hoạt động hoặc điều đáng xem, lý do du khách nên đến; ý có ví dụ cụ thể. Bố cục (1đ): có câu chủ đề, các câu triển khai, câu kết; dùng từ nối (firstly, besides, moreover, in conclusion…). Ngôn ngữ (1,5đ): đúng thì, đa dạng cấu trúc (mệnh đề quan hệ, bị động, so sánh), từ vựng phù hợp chủ đề du lịch – văn hóa. Độ dài, chính tả (0,5đ): 120–150 từ, ít lỗi chính tả. Trừ điểm nếu chép nguyên văn từ tài liệu có sẵn.",
+          "explanationVi": "Gợi ý dàn ý: (1) Câu chủ đề giới thiệu lễ hội/địa điểm. (2) 2–3 câu mô tả thời gian, địa điểm, hoạt động hoặc cảnh đẹp. (3) 2 câu nêu lý do du khách nên đến (trải nghiệm văn hóa, món ăn, con người). (4) Câu kết mời gọi.",
+          "whyCorrect": "Bài đạt điểm cao khi trả lời đủ ba ý của đề, có câu chủ đề – triển khai – kết luận, dùng đúng ngữ pháp và từ nối.",
+          "grammar": [
+            "Mệnh đề quan hệ: Ky Lua Market, which is one of the oldest markets in the province, …",
+            "Bị động: The festival is held every spring.",
+            "Câu đề nghị: Visitors should…, Don't miss…"
+          ],
+          "vocabulary": [
+            {
+              "term": "take place",
+              "meaningVi": "diễn ra"
+            },
+            {
+              "term": "local speciality",
+              "meaningVi": "đặc sản địa phương"
+            },
+            {
+              "term": "breathtaking",
+              "meaningVi": "đẹp ngoạn mục"
+            }
+          ],
+          "translationVi": "Viết một đoạn văn (120–150 từ) về một lễ hội truyền thống hoặc một địa điểm đặc biệt ở quê em mà em muốn giới thiệu với du khách nước ngoài. Em nên nêu đó là lễ hội hay địa điểm gì, mọi người làm gì hoặc xem gì ở đó, và vì sao du khách nên đến."
+        }
+      ],
+      "summaryVi": "Đoạn văn cần đủ ba ý của đề: là gì, có gì để làm hoặc xem, vì sao nên đến.\nMở bằng một câu chủ đề, mỗi ý có ví dụ cụ thể, dùng từ nối và kết bằng một câu mời gọi. Viết xong, đếm lại số từ và soát thì, chính tả."
     }
-   ]
-  },
-  {
-   "part": "WRITING",
-   "title": "Part 2. Key word transformation",
-   "instructions": "Dùng từ in hoa trong ngoặc (giữ nguyên, có thể chia) để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
-   "questions": [
-    {
-     "section": "Viết lại câu với từ cho sẵn",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "While cleaning the attic, my mother found an old letter by chance. (CAME) → While cleaning the attic, my mother ___ an old letter.",
-     "accepted": [
-      "came across",
-      "came upon"
-     ],
-     "explanationVi": "find something by chance = come across something (tình cờ tìm thấy).",
-     "whyCorrect": "Câu ở quá khứ nên chia came across.",
-     "grammar": [
-      "Cụm động từ: come across = tình cờ gặp/thấy."
-     ],
-     "vocabulary": [
-      {
-       "term": "come across",
-       "meaningVi": "tình cờ thấy, tình cờ gặp"
-      }
-     ]
-    },
-    {
-     "section": "Viết lại câu với từ cho sẵn",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Lan forgot to turn off the fan before leaving. (REMEMBER) → Lan didn't ___ the fan before leaving.",
-     "accepted": [
-      "remember to turn off",
-      "remember to switch off"
-     ],
-     "explanationVi": "forget to V = not remember to V (quên/không nhớ phải làm gì).",
-     "whyCorrect": "Hành động chưa làm (quên tắt quạt) → remember to V, không dùng remember V-ing (nhớ đã làm).",
-     "grammar": [
-      "remember/forget + to V: nhớ/quên phải làm (việc chưa làm).",
-      "remember/forget + V-ing: nhớ/quên đã làm (việc đã làm)."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Viết lại câu với từ cho sẵn",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "The teacher let the students use dictionaries in the test. (ALLOWED) → The students ___ dictionaries in the test.",
-     "accepted": [
-      "were allowed to use"
-     ],
-     "explanationVi": "let somebody do something = somebody be allowed to do something (bị động).",
-     "whyCorrect": "Câu gốc ở quá khứ, chủ ngữ số nhiều → were allowed to use.",
-     "grammar": [
-      "let + O + V (nguyên mẫu) → O + be allowed + to V."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Viết lại câu với từ cho sẵn",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Minh continued practising the guitar although his fingers hurt. (KEPT) → Minh ___ the guitar although his fingers hurt.",
-     "accepted": [
-      "kept practising",
-      "kept practicing",
-      "kept on practising",
-      "kept on practicing"
-     ],
-     "explanationVi": "continue + V-ing / to V = keep (on) + V-ing (tiếp tục làm gì).",
-     "whyCorrect": "Sau keep dùng V-ing; câu ở quá khứ nên kept practising.",
-     "grammar": [
-      "keep (on) + V-ing: tiếp tục làm gì."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Viết lại câu với từ cho sẵn",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Hoa looks and behaves very much like her mother. (TAKES) → Hoa ___ her mother.",
-     "accepted": [
-      "takes after"
-     ],
-     "explanationVi": "resemble / look like a parent = take after somebody (giống bố/mẹ, người lớn tuổi trong gia đình).",
-     "whyCorrect": "Chủ ngữ ngôi thứ ba số ít, hiện tại đơn → takes after.",
-     "grammar": [
-      "take after somebody = giống (người lớn tuổi trong gia đình)."
-     ],
-     "vocabulary": [
-      {
-       "term": "take after",
-       "meaningVi": "giống (cha mẹ, ông bà)"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "part": "WRITING",
-   "title": "Part 3. Sentence building",
-   "instructions": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh. Viết cả câu, không cần viết hoa chữ đầu và dấu câu cuối.",
-   "questions": [
-    {
-     "section": "Sắp xếp câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: been / we / have / Lạng Sơn / since / living / in / 2015",
-     "accepted": [
-      "we have been living in lạng sơn since 2015",
-      "we have been living in lang son since 2015",
-      "since 2015 we have been living in lạng sơn",
-      "since 2015 we have been living in lang son",
-      "since 2015, we have been living in lạng sơn",
-      "since 2015, we have been living in lang son"
-     ],
-     "explanationVi": "Hiện tại hoàn thành tiếp diễn: S + have/has + been + V-ing + since + mốc thời gian.",
-     "whyCorrect": "Trật tự: chủ ngữ we → have been living → nơi chốn in Lạng Sơn → thời gian since 2015.",
-     "grammar": [
-      "Trật tự câu: S + V + (O) + nơi chốn + thời gian."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Sắp xếp câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: the / is / girl / who / won / prize / my / cousin / the",
-     "accepted": [
-      "the girl who won the prize is my cousin",
-      "my cousin is the girl who won the prize",
-      "the girl who is my cousin won the prize"
-     ],
-     "explanationVi": "Mệnh đề quan hệ who won the prize bổ nghĩa cho the girl, đứng ngay sau danh từ đó.",
-     "whyCorrect": "Chủ ngữ: the girl who won the prize; động từ chính: is; bổ ngữ: my cousin.",
-     "grammar": [
-      "Mệnh đề quan hệ đứng ngay sau danh từ mà nó bổ nghĩa."
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Sắp xếp câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: interesting / such / an / it / was / film / that / twice / watched / I / it",
-     "accepted": [
-      "it was such an interesting film that i watched it twice"
-     ],
-     "explanationVi": "such + a/an + adj + N + that + mệnh đề kết quả.",
-     "whyCorrect": "such đứng trước an interesting film; mệnh đề kết quả that I watched it twice.",
-     "grammar": [
-      "such + (a/an) + adj + N + that…; so + adj/adv + that…"
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Sắp xếp câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: you / tell / could / me / station / the / where / is",
-     "accepted": [
-      "could you tell me where the station is"
-     ],
-     "explanationVi": "Câu hỏi gián tiếp: sau từ để hỏi (where), dùng trật tự câu kể S + V, không đảo.",
-     "whyCorrect": "Could you tell me + where + the station + is (không viết where is the station).",
-     "grammar": [
-      "Câu hỏi gián tiếp: Could you tell me + wh- + S + V?"
-     ],
-     "vocabulary": []
-    },
-    {
-     "section": "Sắp xếp câu",
-     "skill": "Writing",
-     "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh: used / to / a / there / be / cinema / here",
-     "accepted": [
-      "there used to be a cinema here"
-     ],
-     "explanationVi": "used to + V diễn tả điều thường có/thường xảy ra trong quá khứ nay không còn.",
-     "whyCorrect": "Cấu trúc there used to be + N: từng có (nhưng nay không còn).",
-     "grammar": [
-      "there used to be + N: trước đây từng có."
-     ],
-     "vocabulary": []
-    }
-   ]
-  },
-  {
-   "part": "WRITING",
-   "title": "Part 4. Paragraph writing",
-   "instructions": "Viết đoạn văn 120–150 từ. Phần này do giáo viên chấm.",
-   "questions": [
-    {
-     "section": "Viết đoạn văn",
-     "skill": "Writing",
-     "type": "ESSAY",
-     "points": 5,
-     "prompt": "Write a paragraph (120–150 words) about a traditional festival or a special place in your hometown that you would like to introduce to foreign visitors. You should say what it is, what people do or see there, and why visitors should come.",
-     "rubric": "Thang 5 điểm. Nội dung (2đ): nêu rõ lễ hội/địa điểm, hoạt động hoặc điều đáng xem, lý do du khách nên đến; ý có ví dụ cụ thể. Bố cục (1đ): có câu chủ đề, các câu triển khai, câu kết; dùng từ nối (firstly, besides, moreover, in conclusion…). Ngôn ngữ (1,5đ): đúng thì, đa dạng cấu trúc (mệnh đề quan hệ, bị động, so sánh), từ vựng phù hợp chủ đề du lịch – văn hóa. Độ dài, chính tả (0,5đ): 120–150 từ, ít lỗi chính tả. Trừ điểm nếu chép nguyên văn bài mẫu.",
-     "explanationVi": "Gợi ý dàn ý: (1) Câu chủ đề giới thiệu lễ hội/địa điểm. (2) 2–3 câu mô tả thời gian, địa điểm, hoạt động hoặc cảnh đẹp. (3) 2 câu nêu lý do du khách nên đến (trải nghiệm văn hóa, món ăn, con người). (4) Câu kết mời gọi.",
-     "whyCorrect": "Bài đạt điểm cao khi trả lời đủ ba ý của đề, có câu chủ đề – triển khai – kết luận, dùng đúng ngữ pháp và từ nối.",
-     "grammar": [
-      "Mệnh đề quan hệ: Ky Lua Market, which is one of the oldest markets in the province, …",
-      "Bị động: The festival is held every spring.",
-      "Câu đề nghị: Visitors should…, Don't miss…"
-     ],
-     "vocabulary": [
-      {
-       "term": "take place",
-       "meaningVi": "diễn ra"
-      },
-      {
-       "term": "local speciality",
-       "meaningVi": "đặc sản địa phương"
-      },
-      {
-       "term": "breathtaking",
-       "meaningVi": "đẹp ngoạn mục"
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

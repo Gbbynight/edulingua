@@ -18,6 +18,7 @@ export function normalizeText(v: string): string {
     .replace(/[“”]/g, '"')
     .trim()
     .replace(/\s+([,.!?;:])/g, "$1") // "is ?" / "you , i" → "is?" / "you, i"
+    .replace(/,(?=\p{L})/gu, ", ") // "2015,we" → "2015, we"; không đụng "1,000"
     .replace(/[.!?]+$/, "")
     .trim()
     .replace(/\s+/g, " ")
