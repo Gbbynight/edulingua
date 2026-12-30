@@ -15,10 +15,10 @@
 - Lỗi của file gốc: trong các đoạn điền từ, mọi chỗ trống đều ghi "(56)". Công cụ tách đã đánh số lại.
 
 ## Bộ 3–4 (25/12/2026)
-- **HSG9-PA01 – Phát âm & trọng âm (30 câu):** 15 câu phát âm phần gạch chân và 15 câu trọng âm.
+- **HSG9-PA01 – Bộ đề 3, Phát âm, trọng âm (30 câu):** 15 câu phát âm phần gạch chân và 15 câu trọng âm.
   - Đề gốc không có dạng này nên biên soạn mới hoàn toàn.
   - Chọn từ có cách đọc thống nhất giữa Anh – Anh và Anh – Mỹ, tránh câu có hai đáp án.
-- **HSG9-VT01 – Kĩ năng viết (18 câu):**
+- **HSG9-VT01 – Bộ đề 4, Kĩ năng viết (18 câu):**
   - 7 câu viết lại câu;
   - 5 câu viết lại với từ cho sẵn;
   - 5 câu sắp xếp từ thành câu;

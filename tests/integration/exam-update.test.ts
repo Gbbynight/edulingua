@@ -102,7 +102,7 @@ describe("Cập nhật lời giải của bộ đề đang có (v0.13.5)", () =>
       ["Bộ đề 4", "VIET", "Sắp xếp câu", 5],
       ["Bộ đề 4", "VIET", "Viết lại câu", 7],
       ["Bộ đề 4", "VIET", "Viết lại câu với từ cho sẵn", 5],
-    ]);
+    ].sort());
     expect((await practice.getPracticeView(db, student, "HSG9-VT01")).groups).toHaveLength(3);
   });
 
