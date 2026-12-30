@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 30–31 – chờ duyệt (không đổi mã ứng dụng)
+- Thêm Bộ đề 30 (97 câu), Bộ đề 31 (99 câu) lớp 6; rà soát độc lập toàn bộ 196 câu. Đủ 31 Bộ đề từ tài liệu nguồn.
+
 ## Học liệu Bộ đề 27–29 – phát hành 30/12/2026 (không đổi mã ứng dụng)
 - Thêm Bộ đề 27 (102 câu), Bộ đề 28 (71 câu), Bộ đề 29 (82 câu) lớp 6; rà soát độc lập toàn bộ 255 câu.
 
