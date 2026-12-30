@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { api, clientIp, readJson } from "@/server/http";
 import { importExam, previewImport } from "@/server/services/exam-import.service";
+import { previewExamUpdate, updateExamExplanations } from "@/server/services/exam-update.service";
+
+export const maxDuration = 60;
 
 const MAX = 1_500_000; // ~1,5 MB JSON cho 1 bộ đề (dưới giới hạn 4,5 MB của Vercel)
 
@@ -13,10 +16,12 @@ export const POST = api({ permission: "content.moderate" }, async ({ req, db, us
     if (e instanceof SyntaxError) return NextResponse.json({ ok: false, errors: ["File không phải JSON hợp lệ."] }, { status: 422 });
     throw e;
   }
+  if (req.nextUrl.searchParams.get("update") === "1") return NextResponse.json(await updateExamExplanations(db, body, user.id, clientIp(req)));
   if (req.nextUrl.searchParams.get("commit") === "1") {
     return NextResponse.json(await importExam(db, body, user.id, clientIp(req), { replaceDraft: req.nextUrl.searchParams.get("replace") === "1" }), { status: 201 });
   }
   const p = await previewImport(db, body);
   if (!p.ok) return NextResponse.json(p, { status: 422 });
-  return NextResponse.json({ ok: true, code: p.exam.code, title: p.exam.title, codeExists: p.codeExists, replaceable: p.replaceable, total: p.total, kept: p.kept, duplicates: p.duplicates });
+  const update = p.codeExists ? await previewExamUpdate(db, p.exam) : null;
+  return NextResponse.json({ ok: true, code: p.exam.code, title: p.exam.title, codeExists: p.codeExists, replaceable: p.replaceable, update, total: p.total, kept: p.kept, duplicates: p.duplicates });
 });

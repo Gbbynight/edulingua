@@ -80,6 +80,22 @@ test("nhập đề, trình chiếu, phát hành; đáp án không lộ cho học
   await expect(student.getByTestId("source-note")).toContainText("tự soạn");
   await expect(student.getByTestId("trial-note")).toHaveCount(0); // v0.13.4: đã phát hành thì không còn dòng "đang chờ rà soát"
 
+  // v0.13.5: bộ đã phát hành → không thay được, nhưng cập nhật được lời giải; đổi câu hỏi thì bị từ chối kèm lý do
+  const better = JSON.parse(JSON.stringify(fixed));
+  better.groups[0].questions[0].explanationVi = "Lời giải mới sau khi thầy cô góp ý.";
+  const pick = (d: unknown) => admin.getByTestId("exam-import-file").setInputFiles({ name: "de.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(d)) });
+  await pick(better);
+  await expect(admin.getByTestId("import-update-box")).toContainText("1 câu có thay đổi về lời giải");
+  await expect(admin.getByTestId("import-replace")).toHaveCount(0);
+  await admin.getByTestId("import-update").click();
+  await admin.getByTestId("import-update-confirm").click();
+  await expect(admin.getByRole("status")).toContainText(`Đã cập nhật lời giải bộ đề ${code} (1 câu)`);
+  await expect(row.getByTestId("exam-status")).toHaveText("Đã phát hành");
+  better.groups[0].questions[0].prompt += " (đổi)";
+  await pick(better);
+  await expect(admin.getByTestId("import-update-errors")).toContainText("Câu 1: nội dung câu hỏi bị đổi");
+  await expect(admin.getByTestId("import-update")).toHaveCount(0);
+
   // Dọn: lưu trữ bộ đề kiểm thử để không ảnh hưởng các kiểm thử đếm số đề (CSDL E2E dùng chung)
   await row.getByTestId("exam-set-DRAFT").click();
   await row.getByTestId("exam-set-DRAFT-confirm").click(); // v0.12: ngừng phát hành cần xác nhận

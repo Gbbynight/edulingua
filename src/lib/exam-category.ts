@@ -1,6 +1,7 @@
 /**
  * Dạng bài của một bộ đề (theo góp ý giáo viên 24/12: chia theo dạng bài, không chia theo mức độ).
  * Tự suy ra từ câu hỏi trong bộ đề, không cần thêm cột trong CSDL:
+ *  - tên bắt đầu bằng "Bộ đề N" → Bộ đề (v0.13.5: các bài bên trong tự hiện ở mục kĩ năng, xem skill-lessons);
  *  - có câu hỏi ở ít nhất 3 trong 4 phần (Nghe, Kiến thức ngôn ngữ, Đọc, Viết) → Bộ đề (đề tổng hợp);
  *  - còn lại → dạng chiếm nhiều câu nhất. Câu thuộc mục Ngữ âm / Trọng âm / Phát âm tính là "Phát âm, trọng âm".
  * Bộ đề chưa có câu hỏi (đang soạn) thì đoán theo tên.
@@ -36,6 +37,7 @@ export type PartCounts = { listening: number; language: number; reading: number;
 export function classifyExamSet(c: PartCounts, title: string): ExamCategory {
   const total = c.listening + c.language + c.reading + c.writing;
   if (total === 0) return classifyByTitle(title);
+  if (/^bộ đề\s+\d+/i.test(title.normalize("NFC"))) return "BO_DE";
   const partsUsed = [c.listening, c.language, c.reading, c.writing].filter((n) => n > 0).length;
   if (partsUsed >= 3) return "BO_DE";
   const scores: [ExamCategory, number][] = [
