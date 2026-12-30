@@ -39,7 +39,7 @@ test("giao diện học sinh không tràn ngang ở 360/390/768/1366px", async (
   for (const w of WIDTHS) {
     const page = await (await browser.newContext({ viewport: { width: w, height: 800 } })).newPage();
     await login(page, ACCOUNTS.student2);
-    for (const path of ["/student", "/student/stories", "/student/stories/the-gift-of-the-magi", "/student/dictionary", "/student/hsg", "/student/notebook"]) {
+    for (const path of ["/student", "/student/stories", "/student/stories/the-gift-of-the-magi", "/student/dictionary", "/student/practice/sounds", "/student/hsg", "/student/notebook"]) {
       await page.goto(path);
       await page.waitForLoadState("networkidle");
       await noOverflow(page, `${w}px ${path}`);

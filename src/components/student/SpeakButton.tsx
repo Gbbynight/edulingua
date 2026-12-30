@@ -1,6 +1,7 @@
 "use client";
 import { useState, useSyncExternalStore } from "react";
 import { Volume2, Snail } from "lucide-react";
+import { speakEnglish } from "@/lib/speech";
 
 /**
  * Text-to-Speech bằng Web Speech API của trình duyệt (miễn phí, chạy trên máy
@@ -9,7 +10,7 @@ import { Volume2, Snail } from "lucide-react";
  */
 const noop = () => () => {};
 
-export function SpeakButton({ text, rate = 1, accent = "en-GB", label }: { text: string; rate?: number; accent?: "en-GB" | "en-US"; label?: string }) {
+export function SpeakButton({ text, rate = 1, accent = "en-GB", label, touch = false }: { text: string; rate?: number; accent?: "en-GB" | "en-US"; label?: string; /** Nút cao 44px cho màn hình chạm */ touch?: boolean }) {
   const supported = useSyncExternalStore(
     noop,
     () => "speechSynthesis" in window,
@@ -19,17 +20,8 @@ export function SpeakButton({ text, rate = 1, accent = "en-GB", label }: { text:
 
   function speak() {
     if (!supported) return;
-    const synth = window.speechSynthesis;
-    synth.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = accent;
-    u.rate = rate;
-    const voice = synth.getVoices().find((v) => v.lang === accent) ?? synth.getVoices().find((v) => v.lang.startsWith("en"));
-    if (voice) u.voice = voice;
-    u.onend = () => setSpeaking(false);
-    u.onerror = () => setSpeaking(false);
     setSpeaking(true);
-    synth.speak(u);
+    speakEnglish(text, { rate, accent, onEnd: () => setSpeaking(false) });
   }
 
   const slow = rate < 1;
@@ -41,7 +33,7 @@ export function SpeakButton({ text, rate = 1, accent = "en-GB", label }: { text:
       disabled={supported === false}
       title={title}
       aria-label={`${slow ? "0.7x" : "1.0x"} – ${title}: ${text}`}
-      className={`inline-flex h-8 items-center gap-1 rounded-lg border px-2 text-[11px] font-bold transition disabled:cursor-not-allowed disabled:opacity-40 ${
+      className={`inline-flex items-center gap-1 rounded-lg border font-bold ${touch ? "h-11 px-3 text-xs" : "h-8 px-2 text-[11px]"} transition disabled:cursor-not-allowed disabled:opacity-40 ${
         speaking ? "border-accent-orange bg-orange-50 text-accent-orange" : "border-slate-200 bg-white text-ink-muted hover:border-accent-orange hover:text-accent-orange"
       }`}
     >

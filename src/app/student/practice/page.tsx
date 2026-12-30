@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Trophy, Mic, GraduationCap, ClipboardCheck } from "lucide-react";
+import { Trophy, Mic, GraduationCap, ClipboardCheck, AudioLines } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getStudentDashboard } from "@/server/services/student.service";
+import { SOUND_COUNT, SOUND_PAIRS } from "@/lib/ipa-sounds";
 import { HubHeader, HubList } from "@/components/student/HubList";
 
 export const metadata: Metadata = { title: "Luyện" };
@@ -21,6 +22,7 @@ export default async function PracticeHub() {
           { href: "/student/lessons", title: "Bài học của thầy cô", note: hasClass ? `Lớp ${d.classes.map((c) => c.name).join(", ")}` : "Nhập mã lớp để nhận bài của thầy cô", Icon: GraduationCap, tint: "bg-[#FBE4D2] text-[#7A3409]" },
           { href: "/student/hsg", title: "Ôn luyện HSG", note: `${d.catalog.examSets} bộ đề · thi thử 4 kỹ năng`, Icon: Trophy, tint: "bg-[#F1E3F4] text-[#6A2C77]" },
           { href: "/student/speaking", title: "Luyện nói theo chủ đề", note: `${d.catalog.speakingTopics.length} chủ đề · quy trình 5 bước`, Icon: Mic, tint: "bg-[#DDEFEC] text-[#0A524B]" },
+          { href: "/student/practice/sounds", title: "Phát âm: bảng âm IPA", note: `${SOUND_COUNT} âm tiếng Anh · ${SOUND_PAIRS.length} cặp âm dễ nhầm`, Icon: AudioLines, tint: "bg-[#FBE4D2] text-[#7A3409]" },
           { href: "/student/placement", title: "Kiểm tra đầu vào", note: "Biết em mạnh, yếu ở kỹ năng nào", Icon: ClipboardCheck, tint: "bg-[#ECEEF2] text-cham" },
         ]}
       />

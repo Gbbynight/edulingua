@@ -24,7 +24,7 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R7.1 | Từ điển Anh–Việt/Anh–Anh, từ loại, IPA UK/US, ví dụ | Từ điển IPA | `/student/dictionary`, `/api/v1/dictionary/browse`, `/suggest` | ✅ 3.027 mục, lọc CEFR/từ loại, Anh–Việt/Việt–Anh (không dấu), gợi ý, phân trang; định nghĩa/ví dụ/IPA US mới có ở ~125 mục | unit, integration `vocabulary`, E2E `dictionary.spec` |
 | R7.2 | Nghe chuẩn 1.0x & chậm 0.7x | Từ điển IPA | `SpeakButton` (Web Speech API) | 🟡 giọng máy | thủ công |
 | R7.3 | Lưu từ vào sổ tay | Từ điển IPA | `/api/v1/notebook` | ✅ | integration, E2E |
-| R7.4 | Chạm để nói, chấm %, tô màu âm vị, khẩu hình, cụm âm khó | Từ điển IPA | `PronunciationPractice` (Từ điển, Sổ tay, truyện), `pronunciation.service.ts`, Azure adapter | 🟡 ghi âm, nghe lại, lịch sử, xóa, kết quả từ/âm tiết/âm vị + mẹo khẩu hình ✅; **chấm thật chưa kiểm thử với khóa Azure** | unit, integration `pronunciation`, E2E `dictionary.spec` |
+| R7.4 | Chạm để nói, chấm %, tô màu âm vị, khẩu hình, cụm âm khó | Từ điển IPA | `/student/practice/sounds` (44 âm, khẩu hình, 12 cặp âm dễ nhầm), `PronunciationPractice` (Từ điển, Sổ tay, truyện), `pronunciation.service.ts`, Azure adapter | 🟡 ghi âm, nghe lại, lịch sử, xóa, kết quả từ/âm tiết/âm vị + mẹo khẩu hình ✅; **chấm thật chưa kiểm thử với khóa Azure** | unit, integration `pronunciation`, E2E `dictionary.spec` |
 | R8.1 | Sổ tay + lặp lại ngắt quãng 1-3-7-30 | Sổ tay Flashcard | `/student/notebook`, `/student/notebook/review` | ✅ | unit, integration, E2E |
 | R8.2 | Placement Test 20 phút | Placement | – | ⏳ GĐ4 | – |
 | R8.3 | Mistake Bank, lịch sử, thống kê | – | Kho câu sai, lịch sử bài thi ở `/student/hsg` | 🟡 thống kê tổng hợp ⏳ | integration, E2E |
