@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 5, 6 lớp 9 – chờ chủ dự án duyệt (không đổi mã ứng dụng)
+- HSG9-BD05 → Bộ đề 5, HSG9-BD06 → Bộ đề 6: hai đề tổng hợp, mỗi đề 69 câu trong 10 bài (Phát âm, Trọng âm, Chọn đáp án đúng, Cấu tạo từ, Tìm và sửa lỗi sai, Giới từ, Điền từ vào đoạn văn, Đọc hiểu, Viết lại câu, Viết lại câu với từ cho sẵn); rà soát độc lập 3 lượt.
+
 ## [0.13.6] – 30/12/2026 – Bộ đề 3, 4 lớp 9 (phát hành 30/12/2026); chấm câu viết thiếu dấu cách sau dấu phẩy
 - HSG9-PA01 → Bộ đề 3 – Phát âm, trọng âm (30 câu); HSG9-VT01 → Bộ đề 4 – Kĩ năng viết (18 câu, có 1 bài viết đoạn văn do giáo viên chấm): thêm bản dịch, phiên âm, câu đọc mẫu, giải thích toàn bài, bổ sung cách trả lời đúng; rà soát độc lập 3 lượt.
 - Chấm tự động: "2015,we have" được coi như "2015, we have".
