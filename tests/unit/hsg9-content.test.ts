@@ -33,6 +33,6 @@ describe("HSG9-NP01: câu tự luận nhận các cách viết đúng tương đ
     if (x.type !== "TEXT") throw new Error(`Câu ${n} không phải câu tự luận`);
     return isCorrect({ id: "x", points: 1, type: "TEXT", answer: { accepted: x.accepted } }, given);
   };
-  it.each([[33, "for"], [33, "on"], [38, "has been learning to play"], [38, "Has learnt"], [31, "that we should read"], [40, "'d listened"]] as const)("câu %i nhận: %s", (n, g) => expect(ok(n, g)).toBe(true));
+  it.each([[33, "for"], [33, "on"], [38, "has been learning to play"], [38, "Has learnt"], [31, "that we should read"], [40, "'d listened"], [32, "since"], [36, "about"], [31, "that I read"]] as const)("câu %i nhận: %s", (n, g) => expect(ok(n, g)).toBe(true));
   it.each([[33, "about"], [38, "learned"], [31, "to read"], [40, "listened"], [30, "are"]] as const)("câu %i không nhận: %s", (n, g) => expect(ok(n, g)).toBe(false));
 });

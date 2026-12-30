@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Học liệu lớp 9: bản dịch và câu đọc mẫu – chờ duyệt (không đổi mã ứng dụng)
+## Học liệu lớp 9: bản dịch và câu đọc mẫu – chủ dự án duyệt 30/12/2026 (không đổi mã ứng dụng)
 - HSG9-NP01 (40 câu), HSG9-DH01 (24 câu): thêm bản dịch từng câu, câu đọc mẫu, bản dịch 3 bài đọc và giải thích toàn bài cho 8 phần, đủ điều kiện mở "Luyện từng câu".
 
 ## [0.13.4] – 30/12/2026 – Bỏ dòng "Bộ đề thử nghiệm" ở bộ đề đã phát hành
