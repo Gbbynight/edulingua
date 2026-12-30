@@ -2,7 +2,7 @@
 
 - Các file JSON ở đây là **bản biên soạn lại** theo dạng đề tham khảo của nhà trường, tuân theo khuôn `docs/HSG-IMPORT-FORMAT.md`: đổi câu chữ, ngữ cảnh và phương án; bài đọc viết mới. **Không** chứa văn bản gốc.
 - File gốc (HTML) **không** đưa lên GitHub. Lệnh `npm run exam:extract -- <file.html>` tách ra JSON thô vào `content/raw/` (đã gitignore) để làm tư liệu biên soạn.
-- Trạng thái: HSG9-DH01, NP01, PA01, VT01 phát hành ngày 30/12/2026 theo yêu cầu của chủ dự án, chưa có xác nhận rà soát của giáo viên. HSG9-BD05, BD06: **chờ duyệt**. Nhập trên trang Quản trị › Đề HSG (luôn vào ở trạng thái Bản nháp).
+- Trạng thái: HSG9-DH01, NP01, PA01, VT01, BD05, BD06 phát hành ngày 30/12/2026 theo yêu cầu của chủ dự án, chưa có xác nhận rà soát của giáo viên. Nhập trên trang Quản trị › Đề HSG (luôn vào ở trạng thái Bản nháp).
 
 | Mã | Nội dung | Số câu |
 |---|---|---:|
