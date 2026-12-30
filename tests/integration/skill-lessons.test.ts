@@ -4,6 +4,8 @@ import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
 import bd01 from "../../content/hsg6/HSG6-BD01.json";
 import bd08 from "../../content/hsg6/HSG6-BD08.json";
+import np01 from "../../content/hsg9/HSG9-NP01.json";
+import vt01 from "../../content/hsg9/HSG9-VT01.json";
 
 let db: DB;
 let svc: typeof import("@/server/services/skill-lessons.service");
@@ -77,5 +79,21 @@ describe("Luyện theo kĩ năng – lấy bài từ Bộ đề", () => {
     expect((await svc.listSkillLessons(db, student)).some((l) => l.setCode === "HSG6-BD08")).toBe(false);
     await imp.setExamStatus(db, "HSG6-BD01", "ARCHIVED", admin);
     expect(await svc.listSkillLessons(db, student)).toEqual([]);
+  });
+});
+
+describe("Chuyên đề dưới 3 kĩ năng (v0.13.8)", () => {
+  it("không nằm trong mục Bộ đề; từng bài vào đúng kĩ năng; bài viết đoạn văn chỉ có khi làm cả đề", async () => {
+    for (const set of [np01, vt01]) {
+      await imp.importExam(db, set, admin);
+      await imp.setExamStatus(db, set.code, "PUBLISHED", admin);
+    }
+    const sets = await exam.listExamSetsForStudent(db, student);
+    expect(sets.filter((s) => s.code === "HSG9-NP01" || s.code === "HSG9-VT01").map((s) => [s.code, s.category, s.takeable])).toEqual([["HSG9-NP01", "KIEN_THUC", true], ["HSG9-VT01", "VIET", true]]);
+    const lessons = await svc.listSkillLessons(db, student);
+    const of = (code: string) => lessons.filter((l) => l.setCode === code).sort((a, b) => a.position - b.position).map((l) => [l.position, l.category]);
+    expect(of("HSG9-NP01")).toEqual([[1, "KIEN_THUC"], [2, "KIEN_THUC"], [3, "KIEN_THUC"], [4, "KIEN_THUC"], [5, "VIET"]]);
+    expect(of("HSG9-VT01")).toEqual([[1, "VIET"], [2, "VIET"], [3, "VIET"]]);
+    expect(lessons.find((l) => l.setCode === "HSG9-NP01")!.setName).toBe("Chuyên đề Ngữ pháp, từ vựng");
   });
 });

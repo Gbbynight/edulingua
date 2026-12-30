@@ -3,11 +3,11 @@ import type { ExamCategory } from "@/lib/exam-category";
 /** Dạng bài luyện theo kĩ năng: 4 mục, không tính "Bộ đề". */
 export type SkillCategory = Exclude<ExamCategory, "BO_DE">;
 
-/** Một bài trong Bộ đề, hiện ở mục kĩ năng. Bài vẫn nằm trong Bộ đề, không sao chép câu hỏi. */
+/** Một bài trong Bộ đề hoặc chuyên đề, hiện ở mục kĩ năng. Bài vẫn nằm trong Bộ đề, không sao chép câu hỏi. */
 export type SkillLesson = {
   groupId: string;
   setCode: string;
-  /** Tên ngắn của bộ đề, vd "Bộ đề 6". */
+  /** Tên ngắn, vd "Bộ đề 6", "Chuyên đề Đọc hiểu". */
   setName: string;
   grade: number;
   /** Số thứ tự bài trong bộ đề. */

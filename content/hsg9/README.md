@@ -4,12 +4,14 @@
 - File gốc (HTML) **không** đưa lên GitHub. Lệnh `npm run exam:extract -- <file.html>` tách ra JSON thô vào `content/raw/` (đã gitignore) để làm tư liệu biên soạn.
 - Trạng thái: HSG9-DH01, NP01, PA01, VT01, BD05, BD06 phát hành ngày 30/12/2026 theo yêu cầu của chủ dự án, chưa có xác nhận rà soát của giáo viên. Nhập trên trang Quản trị › Đề HSG (luôn vào ở trạng thái Bản nháp).
 
+Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ, Đọc, Viết) mới gọi là Bộ đề. Bốn đề DH01, NP01, PA01, VT01 (trước đây là Bộ đề 1–4) đổi thành chuyên đề, nằm ở mục kĩ năng.
+
 | Mã | Nội dung | Số câu |
 |---|---|---:|
-| HSG9-NP01 | Bộ đề 2 – Ngữ pháp, từ vựng: 20 trắc nghiệm, 8 biến đổi từ, 4 sửa lỗi, 4 giới từ, 4 viết lại câu | 40 |
-| HSG9-DH01 | Bộ đề 1 – Đọc hiểu: 3 bài đọc mới × 8 câu | 24 |
-| HSG9-PA01 | Bộ đề 3 – Phát âm, trọng âm | 30 |
-| HSG9-VT01 | Bộ đề 4 – Kĩ năng viết | 18 |
+| HSG9-NP01 | Chuyên đề Ngữ pháp, từ vựng: 20 trắc nghiệm, 8 biến đổi từ, 4 sửa lỗi, 4 giới từ, 4 viết lại câu | 40 |
+| HSG9-DH01 | Chuyên đề Đọc hiểu: 3 bài đọc mới × 8 câu | 24 |
+| HSG9-PA01 | Chuyên đề Phát âm, trọng âm | 30 |
+| HSG9-VT01 | Chuyên đề Viết | 18 |
 | HSG9-BD05, HSG9-BD06 | Bộ đề 5, 6 – đề tổng hợp 10 bài: phát âm 5, trọng âm 5, trắc nghiệm 15, cấu tạo từ 8, sửa lỗi 5, giới từ 6, điền từ vào đoạn văn 8, đọc hiểu 6, viết lại câu 6, viết lại với từ cho sẵn 5 | 69 mỗi bộ |
 
 ## Ghi nhận khi phân tích file gốc (5 file, 50 đề × 95 câu = 4.750 câu)

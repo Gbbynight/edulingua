@@ -57,9 +57,9 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         back={{ href: "/student/practice", label: "Luyện" }}
         overlap
         stats={[
-          { label: "Bộ đề luyện được", value: takeable },
+          { label: "Bộ đề luyện được", value: all.filter((s) => s.takeable && s.category === "BO_DE").length },
           { label: "Cần ôn hôm nay", value: review.toReview },
-          { label: "Bộ đề đang soạn", value: planned },
+          { label: "Đề đang soạn", value: planned },
         ]}
       />
 
@@ -150,6 +150,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                   <span aria-hidden>{CATEGORY_STYLE[c].icon}</span> {EXAM_CATEGORIES[c]} <span className="text-sm font-semibold text-ink-muted">· {[lessons.length > 0 && `${lessons.length} bài`, items.length > 0 && `${items.length} ${c === "BO_DE" ? "bộ" : "đề riêng"}`].filter(Boolean).join(" · ")}</span>
                 </h2>
                 {lessons.length > 0 && <SkillLessonList lessons={lessons} showGrade={!gradeParam} />}
+                {c !== "BO_DE" && lessons.length > 0 && items.some((e) => e.takeable) && <h3 className="mt-2 font-headline text-lg font-semibold">Làm cả đề, có tính giờ và chấm điểm</h3>}
                 {items.length > 0 && <ul className="grid grid-cols-1 gap-4 md:grid-cols-2">
                   {items.map((e) => {
                     const Wrapper = e.takeable ? Link : "div";
@@ -197,8 +198,8 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         <PhaseNotice>
           {takeable === 0
             ? "Chưa có bộ đề nào mở để luyện."
-            : [published > 0 && `${published} bộ đề đã phát hành`, inReview > 0 && `${inReview} bộ đề thử nghiệm (giáo viên đang rà soát)`].filter(Boolean).join(", ") + " đang mở để luyện."}
-          {planned > 0 && ` ${planned} bộ đề đang soạn sẽ mở khi đủ câu hỏi.`} Phần viết đoạn văn do giáo viên chấm.
+            : [published > 0 && `${published} đề đã phát hành`, inReview > 0 && `${inReview} đề thử nghiệm (giáo viên đang rà soát)`].filter(Boolean).join(", ") + " đang mở để luyện."}
+          {planned > 0 && ` ${planned} đề đang soạn sẽ mở khi đủ câu hỏi.`} Phần viết đoạn văn do giáo viên chấm.
         </PhaseNotice>
       </div>
     </>

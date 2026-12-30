@@ -7,12 +7,13 @@ import { classifyLesson, lessonKind, shortSetName, type SkillLesson } from "@/li
 import { listExamSetsForStudent } from "./exam.service";
 
 /**
- * Luyện theo kĩ năng: các bài trong những Bộ đề học sinh đang làm được, xếp vào 4 kĩ năng.
+ * Luyện theo kĩ năng: các bài trong những Bộ đề và chuyên đề học sinh đang làm được, xếp vào 4 kĩ năng.
+ * Chuyên đề (đề dưới 3 kĩ năng, v0.13.8) cũng chia bài như Bộ đề; mỗi bài vào đúng kĩ năng của nó.
  * Chỉ đọc – không sao chép câu hỏi, Bộ đề giữ nguyên; phát hành thêm Bộ đề thì bài tự có mặt ở đây.
  * Điều kiện mở giống isPracticable (đủ bản dịch, không có bài nghe) nên mọi bài liệt kê đều mở được chế độ luyện từng câu.
  */
 export const listSkillLessons = cache(async (db: DB, userId: string): Promise<SkillLesson[]> => {
-  const sets = (await listExamSetsForStudent(db, userId)).filter((s) => s.takeable && s.category === "BO_DE");
+  const sets = (await listExamSetsForStudent(db, userId)).filter((s) => s.takeable);
   if (sets.length === 0) return [];
   const byId = new Map(sets.map((s) => [s.id, s]));
   const rows = await db
