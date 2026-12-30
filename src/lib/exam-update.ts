@@ -10,7 +10,7 @@ export type CurrentExam = {
   grade: number;
   difficulty: string;
   durationMinutes: number;
-  groups: { id: string; part: string; title: string; instructions: string; passage: string | null; transcript: string | null; maxPlays: number }[];
+  groups: { id: string; part: string; title: string; instructions: string; passage: string | null; transcript: string | null; audioUrl: string | null; maxPlays: number }[];
   questions: { id: string; groupId: string | null; section: string; skill: string; curriculumRef: string | null; rubric: string | null; type: string; prompt: string; options: string[] | null; answer: QuestionAnswer; points: number; explanationVi: string; explanationDetail: ExplanationDetail | null }[];
 };
 
@@ -18,8 +18,12 @@ export type ExamUpdatePlan = {
   /** Lý do không cập nhật được (rỗng = cập nhật được). */
   errors: string[];
   set: { title: string; sourceNote: string } | null;
-  groups: { id: string; title: string; instructions: string }[];
+  groups: { id: string; title: string; instructions: string; audioUrl: string | null }[];
   questions: { id: string; answer: QuestionAnswer; explanationVi: string; explanationDetail: ExplanationDetail }[];
+  /** Bài nghe thêm vào bộ đề chưa có phần Nghe (v0.13.9): vị trí của bài trong file, đếm từ 0. */
+  added: number[];
+  /** Thời gian làm bài mới – chỉ đổi được khi thêm phần Nghe. */
+  durationMinutes: number | null;
 };
 
 const plain = <T,>(v: T): T => JSON.parse(JSON.stringify(v ?? null));
@@ -29,11 +33,14 @@ const letter = (i?: number) => (i === undefined ? "?" : String.fromCharCode(65 +
 /**
  * So file với bộ đề đang có để cập nhật LỜI GIẢI tại chỗ (v0.13.5): giải thích, bản dịch, câu đọc mẫu, tên bài, hướng dẫn,
  * tên và ghi chú bộ đề, thêm cách trả lời đúng. Mã câu hỏi giữ nguyên nên kết quả, Kho câu sai và lịch sử ôn tập còn nguyên.
+ * Bộ đề CHƯA có phần Nghe thì file được thêm bài nghe (v0.13.9): các bài khác vẫn phải khớp như trên.
  * Mọi thứ làm thay đổi ý nghĩa của kết quả đã có (câu hỏi, phương án, đáp án, điểm, bài đọc, bớt cách trả lời đúng) → báo lỗi, không cập nhật.
  */
-export function planExamUpdate(cur: CurrentExam, exam: ImportExam): ExamUpdatePlan {
+export function planExamUpdate(cur: CurrentExam, file: ImportExam): ExamUpdatePlan {
+  const added = cur.groups.some((g) => g.part === "LISTENING") ? [] : file.groups.flatMap((g, i) => (g.part === "LISTENING" ? [i] : []));
+  const exam = added.length ? { ...file, durationMinutes: cur.durationMinutes, groups: file.groups.filter((_, i) => !added.includes(i)) } : file;
   const errors: string[] = [];
-  const plan: ExamUpdatePlan = { errors, set: null, groups: [], questions: [] };
+  const plan: ExamUpdatePlan = { errors, set: null, groups: [], questions: [], added, durationMinutes: file.durationMinutes !== exam.durationMinutes ? file.durationMinutes : null };
   const next = exam.groups.flatMap((g, gi) => g.questions.map((q, i) => ({ q, gi, first: i === 0 })));
   if (exam.grade !== cur.grade) errors.push(`Khác khối lớp: đang có lớp ${cur.grade}, file là lớp ${exam.grade}.`);
   if (exam.groups.length !== cur.groups.length) errors.push(`Khác số bài: đang có ${cur.groups.length}, file có ${exam.groups.length}.`);
@@ -48,7 +55,9 @@ export function planExamUpdate(cur: CurrentExam, exam: ImportExam): ExamUpdatePl
     if ((g.passage ?? "") !== (c.passage ?? "").trim()) errors.push(`Bài ${i + 1}: bài đọc bị đổi.`);
     if ((g.transcript ?? "") !== (c.transcript ?? "").trim()) errors.push(`Bài ${i + 1}: lời bài nghe bị đổi.`);
     if ((g.maxPlays ?? 2) !== c.maxPlays) errors.push(`Bài ${i + 1}: số lượt nghe bị đổi.`);
-    if (g.title !== c.title || g.instructions !== c.instructions) plan.groups.push({ id: c.id, title: g.title, instructions: g.instructions });
+    if (c.audioUrl && !g.audioUrl) errors.push(`Bài ${i + 1}: file thiếu file nghe mà bộ đề đang có.`);
+    const audioUrl = g.audioUrl ?? null;
+    if (g.title !== c.title || g.instructions !== c.instructions || audioUrl !== c.audioUrl) plan.groups.push({ id: c.id, title: g.title, instructions: g.instructions, audioUrl });
   });
 
   next.forEach(({ q, gi, first }, i) => {
@@ -91,7 +100,7 @@ export function planExamUpdate(cur: CurrentExam, exam: ImportExam): ExamUpdatePl
     if (q.explanationVi !== c.explanationVi || !same(answer, c.answer) || !same(explanationDetail, old)) plan.questions.push({ id: c.id, answer, explanationVi: q.explanationVi, explanationDetail });
   });
   if (exam.title !== cur.title || exam.sourceNote !== cur.sourceNote) plan.set = { title: exam.title, sourceNote: exam.sourceNote };
-  return errors.length > 0 ? { errors, set: null, groups: [], questions: [] } : plan;
+  return errors.length > 0 ? { errors, set: null, groups: [], questions: [], added: [], durationMinutes: null } : plan;
 }
 
-export const hasChanges = (p: ExamUpdatePlan) => p.set !== null || p.groups.length > 0 || p.questions.length > 0;
+export const hasChanges = (p: ExamUpdatePlan) => p.set !== null || p.groups.length > 0 || p.questions.length > 0 || p.added.length > 0;

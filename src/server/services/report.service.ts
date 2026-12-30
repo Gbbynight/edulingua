@@ -3,7 +3,7 @@ import type { DB } from "../db/client";
 import { classMembers, classes, examAttempts, examQuestions, examSets, users } from "../db/schema";
 import { ApiError } from "../http";
 import { getTeacherClass } from "./class.service";
-import { isTakeable } from "./exam.service";
+import { isTakeable, questionsOfAttempt } from "./exam.service";
 import { composeScore, toTenScale } from "@/lib/grading";
 import { audit } from "./audit";
 import { summarizeClassResults, type StudentAttemptRow } from "@/lib/class-report";
@@ -56,16 +56,19 @@ export async function getClassExamReport(db: DB, teacherId: string, classId: str
   ]);
   if (!set) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bộ đề.");
 
+  // So theo tỉ lệ: các lượt có thể khác điểm tối đa nếu bộ đề được thêm phần Nghe
+  const ratio = (a: { score: number | null; maxScore: number | null }) => (a.score ?? 0) / (a.maxScore || 1);
   const rows: StudentAttemptRow[] = members.map((m) => {
     const mine = attempts.filter((a) => a.userId === m.id);
     const latest = mine[0];
-    const best = mine.reduce<(typeof mine)[number] | undefined>((b, a) => (!b || (a.score ?? 0) > (b.score ?? 0) ? a : b), undefined);
+    const best = mine.reduce<(typeof mine)[number] | undefined>((b, a) => (!b || ratio(a) > ratio(b) ? a : b), undefined);
     return {
       studentId: m.id,
       fullName: m.fullName,
       email: m.email,
       attempts: mine.length,
       bestScore: best?.score ?? null,
+      bestMaxScore: best?.maxScore ?? questions.length,
       latestScore: latest?.score ?? null,
       maxScore: latest?.maxScore ?? questions.length,
       latestAttemptId: latest?.id ?? null,
@@ -86,7 +89,7 @@ export async function getClassExamReport(db: DB, teacherId: string, classId: str
     cls: { id: cls.id, name: cls.name, grade: cls.grade, schoolYear: cls.schoolYear },
     exam: { code: set.code, title: set.title, grade: set.grade, status: set.status, durationMinutes: set.durationMinutes, questionCount: questions.length },
     questions: questions.map((q) => ({ id: q.id, position: q.position, section: q.section, skill: q.skill, prompt: q.prompt, options: q.options })),
-    rows: rows.map((r) => ({ ...r, bestTen: r.bestScore === null ? null : toTenScale(r.bestScore, r.maxScore), latestTen: r.latestScore === null ? null : toTenScale(r.latestScore, r.maxScore) })),
+    rows: rows.map((r) => ({ ...r, bestTen: r.bestScore === null ? null : toTenScale(r.bestScore, r.bestMaxScore ?? r.maxScore), latestTen: r.latestScore === null ? null : toTenScale(r.latestScore, r.maxScore) })),
     summary,
   };
 }
@@ -111,7 +114,7 @@ export async function getStudentAttemptForTeacher(db: DB, teacherId: string, cla
   if (!row) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài làm.");
   const [set] = await db.select().from(examSets).where(eq(examSets.id, row.attempt.examSetId)).limit(1);
   const questions = await db.select().from(examQuestions).where(eq(examQuestions.examSetId, set.id)).orderBy(asc(examQuestions.position));
-  return { studentName: row.studentName, attempt: row.attempt, set, questions };
+  return { studentName: row.studentName, attempt: row.attempt, set, questions: questionsOfAttempt(questions, row.attempt.results) };
 }
 
 /** Tiến độ nộp bài cho các bài tập giao đề HSG (assignment.module = HSG, resourceRef = mã đề). */

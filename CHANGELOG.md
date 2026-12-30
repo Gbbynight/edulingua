@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## [0.13.9] – 31/12/2026 – Phần Nghe cho Bộ đề 13–22 lớp 9
+- Mười đề HSG9-BD17 … HSG9-BD26 có thêm 2 bài nghe (5 câu trắc nghiệm, 6 câu điền từ): 73 câu, đủ 4 kĩ năng, 105 phút. Lời bài nghe tự viết, giọng máy đọc sẵn thành file MP3 (`public/audio/hsg9`); không dùng bản thu của tài liệu gốc.
+- Quản trị › Đề HSG: chọn file có phần Nghe để thêm vào bộ đề đã phát hành. Điểm, bài làm cũ và Kho câu sai giữ nguyên; bài cũ xem lại vẫn đúng số câu lúc làm. Đang có học sinh làm dở thì báo và chưa thêm.
+- Đề có phần Nghe vẫn mở "Luyện từng câu" và "Luyện theo kĩ năng" cho các bài khác; bài nghe làm trong bài thi.
+- Điểm cao nhất ở danh sách đề và báo cáo lớp tính theo điểm tối đa của chính lượt đó.
+- File nghe tải lỗi hoặc máy tự dừng (có cuộc gọi): cho nghe tiếp, không mất thêm lượt. Chuyển sang bài khác rồi quay lại, số lượt nghe hiện đúng.
+- Đường dẫn file nghe chỉ gửi khi bấm nghe; hai lần bấm cùng lúc không vượt số lượt.
+- Không có migration.
+
+## Học liệu Bộ đề 13–22 lớp 9 – 31/12/2026 (không đổi mã ứng dụng)
+- HSG9-BD17 … HSG9-BD26 → Bộ đề 13 … 22: mười đề tổng hợp, mỗi đề 62 câu trong 9 bài, đủ 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu; rà soát độc lập cả 620 câu. Phần Nghe bổ sung sau.
+
 ## Học liệu Bộ đề 3–12 lớp 9 – 30/12/2026 (không đổi mã ứng dụng)
 - HSG9-BD07 … HSG9-BD16 → Bộ đề 3 … 12: mười đề tổng hợp, mỗi đề 62 câu trong 9 bài, đủ 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu; rà soát độc lập cả 620 câu.
 

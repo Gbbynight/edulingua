@@ -29,7 +29,7 @@ export default async function ExamRoom({ params }: { params: Promise<{ attemptId
       setCode={setRef(view.set)}
       setTitle={view.set.title}
       trial={isTrial(view.set.status)}
-      groups={view.groups.map((g) => ({ id: g.id, part: g.part, title: g.title, instructions: g.instructions, passage: g.passage, audioUrl: g.audioUrl, hasTranscript: g.hasTranscript, maxPlays: g.maxPlays, playsUsed: g.playsUsed }))}
+      groups={view.groups.map((g) => ({ id: g.id, part: g.part, title: g.title, instructions: g.instructions, passage: g.passage, hasAudioFile: g.hasAudioFile, hasTranscript: g.hasTranscript, maxPlays: g.maxPlays, playsUsed: g.playsUsed }))}
       questions={view.questions.map((q) => ({ id: q.id, position: q.position, section: q.section, skill: q.skill, type: q.type, prompt: q.prompt, options: q.options, points: q.points, groupId: q.groupId }))}
       initialAnswers={view.attempt.answers}
       deadlineAt={view.attempt.deadlineAt.toISOString()}

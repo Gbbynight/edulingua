@@ -10,7 +10,7 @@ import { listExamSetsForStudent } from "./exam.service";
  * Luyện theo kĩ năng: các bài trong những Bộ đề và chuyên đề học sinh đang làm được, xếp vào 4 kĩ năng.
  * Chuyên đề (đề dưới 3 kĩ năng, v0.13.8) cũng chia bài như Bộ đề; mỗi bài vào đúng kĩ năng của nó.
  * Chỉ đọc – không sao chép câu hỏi, Bộ đề giữ nguyên; phát hành thêm Bộ đề thì bài tự có mặt ở đây.
- * Điều kiện mở giống isPracticable (đủ bản dịch, không có bài nghe) nên mọi bài liệt kê đều mở được chế độ luyện từng câu.
+ * Bài nghe không liệt kê (classifyLesson trả null). Điều kiện mở giống isPracticable (đủ bản dịch) nên mọi bài liệt kê đều mở được chế độ luyện từng câu.
  */
 export const listSkillLessons = cache(async (db: DB, userId: string): Promise<SkillLesson[]> => {
   const sets = (await listExamSetsForStudent(db, userId)).filter((s) => s.takeable);
@@ -33,7 +33,6 @@ export const listSkillLessons = cache(async (db: DB, userId: string): Promise<Sk
       and(
         inArray(examSets.id, [...byId.keys()]),
         sql`${examQuestions.type} <> 'ESSAY'`,
-        sql`not exists (select 1 from exam_question_groups lg where lg.exam_set_id = ${examSets.id} and lg.part = 'LISTENING')`,
         sql`not exists (select 1 from exam_questions uq where uq.exam_set_id = ${examSets.id} and uq.type <> 'ESSAY' and coalesce(uq.explanation_detail->>'translationVi', '') = '')`,
       ),
     )

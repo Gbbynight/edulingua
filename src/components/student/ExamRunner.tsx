@@ -26,7 +26,7 @@ export type RunnerGroup = {
   title: string;
   instructions: string;
   passage: string | null;
-  audioUrl: string | null;
+  hasAudioFile: boolean;
   hasTranscript: boolean;
   maxPlays: number;
   playsUsed: number;
@@ -78,7 +78,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, trial, groups, questi
     () =>
       groups.length
         ? groups
-        : [{ id: "_all", part: "LANGUAGE", title: setTitle, instructions: "", passage: null, audioUrl: null, hasTranscript: false, maxPlays: 0, playsUsed: 0 }],
+        : [{ id: "_all", part: "LANGUAGE", title: setTitle, instructions: "", passage: null, hasAudioFile: false, hasTranscript: false, maxPlays: 0, playsUsed: 0 }],
     [groups, setTitle],
   );
   const groupOf = useCallback((q: RunnerQuestion) => (groups.length ? (q.groupId ?? groups[0].id) : "_all"), [groups]);
@@ -250,7 +250,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, trial, groups, questi
             </div>
             {group.instructions && <p className="text-sm text-ink-muted">{group.instructions}</p>}
             {group.part === "LISTENING" && (
-              <ListeningPlayer key={group.id} attemptId={attemptId} groupId={group.id} maxPlays={group.maxPlays} initialPlays={group.playsUsed} hasAudioFile={Boolean(group.audioUrl)} />
+              <ListeningPlayer key={group.id} attemptId={attemptId} groupId={group.id} maxPlays={group.maxPlays} initialPlays={group.playsUsed} hasAudioFile={group.hasAudioFile} />
             )}
             {group.passage && (
               <article className="max-h-[50vh] overflow-y-auto whitespace-pre-line rounded-2xl border border-slate-200 bg-slate-50 p-6 text-xl leading-loose" data-testid="passage" aria-label="Bài đọc">

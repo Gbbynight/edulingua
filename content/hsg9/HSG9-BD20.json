@@ -1,0 +1,1700 @@
+{
+  "code": "HSG9-BD20",
+  "title": "Bộ đề 16 – Học sinh giỏi Tiếng Anh 9",
+  "grade": 9,
+  "difficulty": "VAN_DUNG_CAO",
+  "durationMinutes": 105,
+  "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+  "groups": [
+    {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe người phụ trách trại hè nói với các bạn học sinh trong ngày đầu tiên. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• homesick: nhớ nhà. • mend = repair: sửa. • pack a lunch: chuẩn bị bữa trưa mang đi.\nMẹo làm bài: chú ý except (trừ), but not (nhưng không) – phương án sai thường bỏ qua các từ này.",
+      "transcript": "Mrs Bell: Good morning, everybody, and welcome to our summer school. My name is Mrs Bell, and I look after all the students here.\nMrs Bell: I know that some of you arrived very late last night, so I'll be quick.\nMrs Bell: Lessons start at nine every day except today. Today you have a short test at ten, so that we can put you in the right class.\nMrs Bell: Please don't worry about it. Nobody can fail, and your parents won't see the result.\nMrs Bell: In the afternoons you can choose what you do. Swimming is the most popular activity, but the pool is closed this week because we are mending the roof.\nMrs Bell: So for the first few days, you can play tennis, or join the drama group in the hall.\nMrs Bell: Now, a word about phones. You may use them in your free time, but not in class and not at meals.\nMrs Bell: We want you to talk to one another, and that's how you'll learn English fastest.\nMrs Bell: On Saturday there is a trip to the seaside. Bring a warm jacket. It may be July, but the wind there is terribly cold.\nMrs Bell: You don't need to bring any food, because the kitchen will pack a lunch for everyone.\nMrs Bell: Finally, if you feel ill or homesick, come and see me. My room is next to the front door, and it's always open.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD20-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will the students do at ten o'clock today?",
+          "options": [
+            "Take a test",
+            "Have their first lesson",
+            "Meet their parents",
+            "Go swimming"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Today you have a short test at ten.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Hôm nay không có tiết học như mọi ngày (except today)."
+            },
+            {
+              "index": 2,
+              "why": "Phụ huynh chỉ được nhắc khi nói về kết quả."
+            },
+            {
+              "index": 3,
+              "why": "Bể bơi đang đóng cửa."
+            }
+          ],
+          "translationVi": "Mười giờ hôm nay học sinh làm gì? – Làm một bài kiểm tra.",
+          "speakEn": "What will the students do at ten o'clock today? Take a test."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why can't the students swim this week?",
+          "options": [
+            "The water is too cold.",
+            "Too many people want to swim.",
+            "The roof of the pool is being repaired.",
+            "There is no swimming teacher."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“the pool is closed this week because we are mending the roof.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Gió lạnh là ở bãi biển."
+            },
+            {
+              "index": 1,
+              "why": "Bơi được yêu thích nhất, nhưng đó không phải lí do."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới giáo viên dạy bơi."
+            }
+          ],
+          "translationVi": "Vì sao tuần này học sinh không bơi được? – Mái bể bơi đang được sửa.",
+          "speakEn": "Why can't the students swim this week? The roof of the pool is being repaired."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "When can the students use their phones?",
+          "options": [
+            "During meals",
+            "In their free time",
+            "In class",
+            "Only on Saturday"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“You may use them in your free time, but not in class and not at meals.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Không được dùng trong bữa ăn."
+            },
+            {
+              "index": 2,
+              "why": "Không được dùng trong lớp."
+            },
+            {
+              "index": 3,
+              "why": "Thứ Bảy là ngày đi biển."
+            }
+          ],
+          "translationVi": "Học sinh được dùng điện thoại khi nào? – Vào lúc rảnh.",
+          "speakEn": "When can the students use their phones? In their free time."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What should the students bring on Saturday?",
+          "options": [
+            "A packed lunch",
+            "A swimsuit",
+            "An umbrella",
+            "A jacket"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Bring a warm jacket … the wind there is terribly cold.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Nhà bếp chuẩn bị bữa trưa cho mọi người."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới đồ bơi."
+            },
+            {
+              "index": 2,
+              "why": "Bài nói tới gió, không nói tới mưa."
+            }
+          ],
+          "translationVi": "Thứ Bảy học sinh nên mang gì? – Áo khoác.",
+          "speakEn": "What should the students bring on Saturday? A jacket."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Who should see Mrs Bell?",
+          "options": [
+            "A student who fails the test",
+            "A student who misses home",
+            "A student who is late for lunch",
+            "A student who wants a new room"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“if you feel ill or homesick, come and see me.” homesick = nhớ nhà.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Không ai trượt bài kiểm tra này."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới việc trễ bữa trưa."
+            },
+            {
+              "index": 3,
+              "why": "Phòng được nhắc tới là phòng của cô Bell."
+            }
+          ],
+          "translationVi": "Ai nên tới gặp cô Bell? – Học sinh nhớ nhà.",
+          "speakEn": "Who should see Mrs Bell? A student who misses home."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một du khách báo mất đồ ở đồn cảnh sát. Hoàn thành tờ khai, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• purse: ví phụ nữ. • leather: da. • beard: râu.\nMẹo làm bài: khi người nói tự sửa lời (No, wait …), đáp án là thông tin nói sau.",
+      "transcript": "Officer: Good afternoon, madam. Please sit down. What has happened?\nAnna: Somebody has taken my bag. I was on the bus, and when I got off, it was gone.\nOfficer: I'm sorry to hear that. What number was the bus?\nAnna: Number fifteen. No, wait. I took the fifteen this morning. This was the twelve.\nOfficer: The twelve. Thank you. And what does the bag look like?\nAnna: It's a small leather bag. It's green, with a gold button.\nOfficer: What was in it?\nAnna: My purse, my keys and my camera. The purse was nearly empty, but the camera was a present from my husband.\nOfficer: And your passport?\nAnna: Luckily I left that at the hotel.\nOfficer: Good. Did you notice anyone near you?\nAnna: There was a tall young man with a beard. He was standing very close to me.\nOfficer: That's useful. Where are you staying, madam?\nAnna: At the Park Hotel. I'm leaving on Sunday.\nOfficer: Then we'll call you before that if we find anything.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD20-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Number of the bus: ___",
+          "accepted": [
+            "12",
+            "twelve"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I took the fifteen this morning. This was the twelve.” Mười lăm là chuyến buổi sáng.",
+          "translationVi": "Số xe buýt: 12.",
+          "speakEn": "Number of the bus: 12"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Colour of the bag: ___",
+          "accepted": [
+            "green"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“It's green, with a gold button.” Vàng là màu chiếc cúc.",
+          "translationVi": "Màu túi: xanh lá cây.",
+          "speakEn": "Colour of the bag: green"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "In the bag: a purse, some keys and a ___",
+          "accepted": [
+            "camera"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“My purse, my keys and my camera.”",
+          "translationVi": "Trong túi: ví, chìa khóa và máy ảnh.",
+          "speakEn": "In the bag: a purse, some keys and a camera"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The ___ is safe at the hotel.",
+          "accepted": [
+            "passport"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“And your passport?” – “Luckily I left that at the hotel.”",
+          "translationVi": "Hộ chiếu vẫn an toàn ở khách sạn.",
+          "speakEn": "The passport is safe at the hotel."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Man seen near her: tall, young, with a ___",
+          "accepted": [
+            "beard"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“There was a tall young man with a beard.”",
+          "translationVi": "Người đàn ông đứng gần: cao, trẻ, có râu quai nón.",
+          "speakEn": "Man seen near her: tall, young, with a beard"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Day she leaves: ___",
+          "accepted": [
+            "Sunday"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I'm leaving on Sunday.”",
+          "translationVi": "Ngày rời đi: Chủ nhật.",
+          "speakEn": "Day she leaves: Sunday"
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Bài 3. Chọn đáp án đúng",
+      "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
+      "summaryVi": "• make oneself heard/understood. • That + mệnh đề làm chủ ngữ. • Nothing …, was it? • to whose + danh từ. • twice as much as. • have somebody V. • take over: mua lại; blend in with; without fail.",
+      "questions": [
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "The music was so loud that I couldn't make myself ___.",
+          "options": [
+            "hear",
+            "hearing",
+            "to hear",
+            "heard"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "make oneself + V3: làm cho mình được (nghe, hiểu).",
+          "whyCorrect": "Tôi được nghe thấy → heard.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Thiếu nghĩa bị động."
+            },
+            {
+              "index": 1,
+              "why": "Sau make oneself dùng V3."
+            },
+            {
+              "index": 2,
+              "why": "make không đi với to V ở dạng chủ động."
+            }
+          ],
+          "translationVi": "Nhạc to đến mức tôi nói mà không ai nghe thấy.",
+          "speakEn": "The music was so loud that I couldn't make myself heard."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "___ the bridge was closed surprised every driver in town.",
+          "options": [
+            "What",
+            "Which",
+            "That",
+            "It"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "That + mệnh đề làm chủ ngữ: việc … (chỉ sự việc).",
+          "whyCorrect": "Việc cây cầu bị đóng → That.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "What làm chủ ngữ hoặc tân ngữ trong mệnh đề; ở đây mệnh đề đã đủ thành phần."
+            },
+            {
+              "index": 1,
+              "why": "Which không mở đầu mệnh đề danh từ với nghĩa này."
+            },
+            {
+              "index": 3,
+              "why": "Câu sẽ có hai động từ chính."
+            }
+          ],
+          "translationVi": "Việc cây cầu bị đóng khiến mọi tài xế trong thị trấn ngạc nhiên.",
+          "speakEn": "That the bridge was closed surprised every driver in town."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "Nothing was stolen from the shop, ___?",
+          "options": [
+            "wasn't it",
+            "was it",
+            "were they",
+            "weren't they"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Chủ ngữ nothing: câu hỏi đuôi dùng it, thể khẳng định.",
+          "whyCorrect": "Nothing was … → was it?",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Nothing đã mang nghĩa phủ định nên đuôi phải khẳng định."
+            },
+            {
+              "index": 2,
+              "why": "they dùng cho nobody, everyone."
+            },
+            {
+              "index": 3,
+              "why": "Sai cả đại từ lẫn thể."
+            }
+          ],
+          "translationVi": "Không có gì bị lấy trộm khỏi cửa hàng, đúng không?",
+          "speakEn": "Nothing was stolen from the shop, was it?"
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "I'd like you to meet the doctor ___ skill my father owes his life.",
+          "options": [
+            "to whose",
+            "whose",
+            "to whom",
+            "of which"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "owe something to something; whose + danh từ, giới từ đưa lên trước.",
+          "whyCorrect": "owes his life to the doctor's skill → to whose skill.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Thiếu giới từ to."
+            },
+            {
+              "index": 2,
+              "why": "Sau whom không đi thẳng danh từ skill."
+            },
+            {
+              "index": 3,
+              "why": "which không dùng cho người; owe đi với to."
+            }
+          ],
+          "translationVi": "Tôi muốn bạn gặp vị bác sĩ mà nhờ tay nghề của ông, bố tôi được cứu sống.",
+          "speakEn": "I'd like you to meet the doctor to whose skill my father owes his life."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "My new bicycle cost almost ___ my old one.",
+          "options": [
+            "twice as many as",
+            "twice more than",
+            "twice as much as",
+            "as twice much as"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Số lần + as much as (tiền, không đếm được).",
+          "whyCorrect": "cost … twice as much as.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "many dùng cho danh từ đếm được."
+            },
+            {
+              "index": 1,
+              "why": "Không nói twice more than."
+            },
+            {
+              "index": 3,
+              "why": "Từ chỉ số lần đứng trước as."
+            }
+          ],
+          "translationVi": "Chiếc xe đạp mới của tôi giá gần gấp đôi chiếc cũ.",
+          "speakEn": "My new bicycle cost almost twice as much as my old one."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "I can't read Chinese, so I'll have my neighbour ___ this letter for me.",
+          "options": [
+            "translate",
+            "to translate",
+            "translating",
+            "translated"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "have + người + V nguyên mẫu: nhờ ai làm gì.",
+          "whyCorrect": "have my neighbour translate.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "get somebody to V, còn have somebody V."
+            },
+            {
+              "index": 2,
+              "why": "Không nhấn mạnh quá trình."
+            },
+            {
+              "index": 3,
+              "why": "V3 dùng khi tân ngữ là vật."
+            }
+          ],
+          "translationVi": "Tôi không đọc được tiếng Trung nên sẽ nhờ bác hàng xóm dịch giúp bức thư này.",
+          "speakEn": "I can't read Chinese, so I'll have my neighbour translate this letter for me."
+        },
+        {
+          "section": "Từ vựng",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "The old map was so faded that the names of the villages were ___.",
+          "options": [
+            "inedible",
+            "unspoken",
+            "inaudible",
+            "illegible"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "illegible: không đọc được.",
+          "whyCorrect": "Bản đồ phai màu, tên làng không đọc nổi → illegible.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "inedible: không ăn được."
+            },
+            {
+              "index": 1,
+              "why": "unspoken: không nói ra."
+            },
+            {
+              "index": 2,
+              "why": "inaudible: không nghe được."
+            }
+          ],
+          "vocabulary": [
+            {
+              "term": "illegible",
+              "meaningVi": "không đọc được",
+              "note": "/ɪˈledʒəbl/"
+            }
+          ],
+          "translationVi": "Tấm bản đồ cũ phai màu đến mức không đọc được tên các làng.",
+          "speakEn": "The old map was so faded that the names of the villages were illegible."
+        },
+        {
+          "section": "Từ vựng",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "A large hotel group is going to ___ the small guest house by the lake.",
+          "options": [
+            "take after",
+            "take over",
+            "take up",
+            "take in"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "take over: mua lại, tiếp quản.",
+          "whyCorrect": "Tập đoàn mua lại nhà khách → take over.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "take after: giống (người thân)."
+            },
+            {
+              "index": 2,
+              "why": "take up: bắt đầu (sở thích)."
+            },
+            {
+              "index": 3,
+              "why": "take in: lừa, hoặc hiểu."
+            }
+          ],
+          "translationVi": "Một tập đoàn khách sạn lớn sắp mua lại nhà khách nhỏ bên hồ.",
+          "speakEn": "A large hotel group is going to take over the small guest house by the lake."
+        },
+        {
+          "section": "Từ vựng",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "Military service is ___ in some countries: every young man has to do it.",
+          "options": [
+            "compulsory",
+            "optional",
+            "voluntary",
+            "temporary"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "compulsory: bắt buộc.",
+          "whyCorrect": "every young man has to → compulsory.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "optional: tùy chọn."
+            },
+            {
+              "index": 2,
+              "why": "voluntary: tự nguyện."
+            },
+            {
+              "index": 3,
+              "why": "temporary: tạm thời."
+            }
+          ],
+          "translationVi": "Ở một số nước, nghĩa vụ quân sự là bắt buộc: thanh niên nào cũng phải thực hiện.",
+          "speakEn": "Military service is compulsory in some countries: every young man has to do it."
+        },
+        {
+          "section": "Từ vựng",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "The wooden classrooms ___ in beautifully with the trees around them.",
+          "options": [
+            "get",
+            "blend",
+            "join",
+            "come"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "blend in with: hòa hợp với.",
+          "whyCorrect": "Lớp học bằng gỗ hòa với cây cối → blend.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "get in: vào (xe, nhà)."
+            },
+            {
+              "index": 2,
+              "why": "join in: tham gia."
+            },
+            {
+              "index": 3,
+              "why": "come in: đi vào."
+            }
+          ],
+          "translationVi": "Những lớp học bằng gỗ hòa hợp tuyệt đẹp với cây cối xung quanh.",
+          "speakEn": "The wooden classrooms blend in beautifully with the trees around them."
+        },
+        {
+          "section": "Từ vựng",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "My aunt rings us every Sunday evening without ___.",
+          "options": [
+            "miss",
+            "stop",
+            "fail",
+            "doubt"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "without fail: đều đặn, không sót lần nào.",
+          "whyCorrect": "Tối Chủ nhật nào cũng gọi → without fail.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Không nói without miss."
+            },
+            {
+              "index": 1,
+              "why": "without stop: liên tục không nghỉ, không hợp nghĩa."
+            },
+            {
+              "index": 3,
+              "why": "without doubt: không nghi ngờ gì."
+            }
+          ],
+          "translationVi": "Dì tôi gọi điện cho chúng tôi mỗi tối Chủ nhật, không sót tuần nào.",
+          "speakEn": "My aunt rings us every Sunday evening without fail."
+        },
+        {
+          "section": "Giao tiếp",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "“I'm sorry, I've spilt juice on your notebook.” – “___”",
+          "options": [
+            "You're welcome.",
+            "With pleasure.",
+            "The same to you.",
+            "Never mind. It's an old one."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Đáp lại lời xin lỗi: Never mind, That's all right.",
+          "whyCorrect": "Câu sau nói vở cũ rồi → không sao.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đáp lời cảm ơn."
+            },
+            {
+              "index": 1,
+              "why": "Đáp lời nhờ giúp đỡ."
+            },
+            {
+              "index": 2,
+              "why": "Đáp lời chúc."
+            }
+          ],
+          "translationVi": "“Xin lỗi, mình làm đổ nước quả lên vở của bạn rồi.” – “Không sao. Vở cũ rồi mà.”",
+          "speakEn": "“I'm sorry, I've spilt juice on your notebook.” “Never mind. It's an old one.”"
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Bài 4. Cấu tạo từ",
+      "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+      "summaryVi": "• Tính từ: outspoken, industrious, overweight, picturesque. • Động từ: befriend. • Danh từ: pollutants, difference, expectations.\nPhân biệt industrious (cần cù) với industrial (thuộc công nghiệp).",
+      "questions": [
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "Chi is the most ___ girl in our class; she always says exactly what she thinks. (SPEAK)",
+          "accepted": [
+            "outspoken"
+          ],
+          "explanationVi": "speak → outspoken: thẳng thắn.",
+          "whyCorrect": "always says exactly what she thinks → outspoken.",
+          "vocabulary": [
+            {
+              "term": "outspoken",
+              "meaningVi": "thẳng thắn",
+              "note": "/aʊtˈspəʊkən/"
+            }
+          ],
+          "translationVi": "Chi là bạn gái thẳng tính nhất lớp; bạn ấy luôn nói đúng điều mình nghĩ.",
+          "speakEn": "Chi is the most outspoken girl in our class; she always says exactly what she thinks."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "The farmers in this valley are so ___ that they are in the fields before sunrise. (INDUSTRY)",
+          "accepted": [
+            "industrious"
+          ],
+          "explanationVi": "industry → industrious: cần cù (khác industrial: thuộc công nghiệp).",
+          "whyCorrect": "Ra đồng trước bình minh → cần cù.",
+          "vocabulary": [
+            {
+              "term": "industrious",
+              "meaningVi": "cần cù",
+              "note": "/ɪnˈdʌstriəs/"
+            }
+          ],
+          "translationVi": "Nông dân ở thung lũng này cần cù đến mức ra đồng trước khi mặt trời mọc.",
+          "speakEn": "The farmers in this valley are so industrious that they are in the fields before sunrise."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "On his first day, Long was ___ by a kind boy who showed him around the school. (FRIEND)",
+          "accepted": [
+            "befriended"
+          ],
+          "explanationVi": "friend → befriend: kết bạn, giúp đỡ; bị động → befriended.",
+          "whyCorrect": "was … by → cần V3 của befriend.",
+          "vocabulary": [
+            {
+              "term": "befriend",
+              "meaningVi": "kết bạn, giúp đỡ",
+              "note": "/bɪˈfrend/"
+            }
+          ],
+          "translationVi": "Ngày đầu tiên, Long được một bạn trai tốt bụng kết bạn và dẫn đi xem trường.",
+          "speakEn": "On his first day, Long was befriended by a kind boy who showed him around the school."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "My suitcase was ___, so I had to take out two books and a pair of boots. (WEIGHT)",
+          "accepted": [
+            "overweight"
+          ],
+          "explanationVi": "weight → overweight: quá cân.",
+          "whyCorrect": "Phải bỏ bớt đồ → quá cân.",
+          "vocabulary": [
+            {
+              "term": "overweight",
+              "meaningVi": "quá cân",
+              "note": "/ˌəʊvəˈweɪt/"
+            }
+          ],
+          "translationVi": "Va li của tôi quá cân, nên tôi phải bỏ ra hai cuốn sách và một đôi ủng.",
+          "speakEn": "My suitcase was overweight, so I had to take out two books and a pair of boots."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "We stopped in a ___ village with stone houses and a little bridge. (PICTURE)",
+          "accepted": [
+            "picturesque"
+          ],
+          "explanationVi": "picture → picturesque: đẹp như tranh.",
+          "whyCorrect": "Trước danh từ village → tính từ.",
+          "vocabulary": [
+            {
+              "term": "picturesque",
+              "meaningVi": "đẹp như tranh",
+              "note": "/ˌpɪktʃəˈresk/"
+            }
+          ],
+          "translationVi": "Chúng tôi dừng ở một ngôi làng đẹp như tranh với những ngôi nhà đá và một cây cầu nhỏ.",
+          "speakEn": "We stopped in a picturesque village with stone houses and a little bridge."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "The new filter removes most of the ___ from the smoke of the factory. (POLLUTE)",
+          "accepted": [
+            "pollutants",
+            "pollution"
+          ],
+          "explanationVi": "pollute → pollutant: chất gây ô nhiễm; most of the → số nhiều.",
+          "whyCorrect": "Bộ lọc loại bỏ chất gây ô nhiễm → pollutants (pollution, không đếm được, cũng đúng).",
+          "vocabulary": [
+            {
+              "term": "pollutant",
+              "meaningVi": "chất gây ô nhiễm",
+              "note": "/pəˈluːtənt/"
+            }
+          ],
+          "translationVi": "Bộ lọc mới loại bỏ phần lớn chất gây ô nhiễm khỏi khói nhà máy.",
+          "speakEn": "The new filter removes most of the pollutants from the smoke of the factory."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "From this distance, it is hard to see any ___ between the twins. (DIFFER)",
+          "accepted": [
+            "difference",
+            "differences"
+          ],
+          "explanationVi": "differ → difference: sự khác nhau.",
+          "whyCorrect": "Sau any cần danh từ → difference.",
+          "vocabulary": [
+            {
+              "term": "difference",
+              "meaningVi": "sự khác nhau",
+              "note": "/ˈdɪfrəns/"
+            }
+          ],
+          "translationVi": "Từ khoảng cách này, khó nhận ra sự khác nhau nào giữa hai chị em sinh đôi.",
+          "speakEn": "From this distance, it is hard to see any difference between the twins."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "The new timetable didn't live up to our ___; the buses are still late. (EXPECT)",
+          "accepted": [
+            "expectations"
+          ],
+          "explanationVi": "expect → expectation: sự mong đợi; live up to one's expectations.",
+          "whyCorrect": "Cụm cố định, số nhiều → expectations.",
+          "vocabulary": [
+            {
+              "term": "expectation",
+              "meaningVi": "sự mong đợi",
+              "note": "/ˌekspekˈteɪʃn/"
+            }
+          ],
+          "translationVi": "Lịch chạy xe mới không như chúng tôi mong đợi; xe buýt vẫn trễ.",
+          "speakEn": "The new timetable didn't live up to our expectations; the buses are still late."
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
+      "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
+      "summaryVi": "• encourage somebody to V. • a thirty-metre bridge. • either … or …. • awareness of. • get/become + tính từ.",
+      "questions": [
+        {
+          "section": "Sửa lỗi",
+          "skill": "Grammar",
+          "type": "TEXT",
+          "prompt": "My parents have always encouraged me [asking] questions.",
+          "accepted": [
+            "to ask"
+          ],
+          "explanationVi": "encourage somebody to V: khuyến khích ai làm gì.",
+          "whyCorrect": "→ to ask.",
+          "translationVi": "Bố mẹ luôn khuyến khích tôi đặt câu hỏi.",
+          "speakEn": "My parents have always encouraged me to ask questions."
+        },
+        {
+          "section": "Sửa lỗi",
+          "skill": "Grammar",
+          "type": "TEXT",
+          "prompt": "They have built a [thirty-metres] bridge over the stream.",
+          "accepted": [
+            "thirty-metre",
+            "30-metre",
+            "thirty-meter",
+            "thirty metre",
+            "thirty meter",
+            "30 metre",
+            "30-meter",
+            "30 meter",
+            "thirty-metre-long",
+            "thirty-meter-long"
+          ],
+          "explanationVi": "Số + danh từ làm tính từ ghép: danh từ ở số ít.",
+          "whyCorrect": "a thirty-metre bridge.",
+          "translationVi": "Họ đã xây một cây cầu dài ba mươi mét bắc qua con suối.",
+          "speakEn": "They have built a thirty-metre bridge over the stream."
+        },
+        {
+          "section": "Sửa lỗi",
+          "skill": "Grammar",
+          "type": "TEXT",
+          "prompt": "You can pay either in cash [and] by card at this shop.",
+          "accepted": [
+            "or"
+          ],
+          "explanationVi": "either … or …: hoặc … hoặc ….",
+          "whyCorrect": "either đi với or.",
+          "translationVi": "Ở cửa hàng này bạn có thể trả bằng tiền mặt hoặc bằng thẻ.",
+          "speakEn": "You can pay either in cash or by card at this shop."
+        },
+        {
+          "section": "Sửa lỗi",
+          "skill": "Grammar",
+          "type": "TEXT",
+          "prompt": "The children showed little [aware] of the danger.",
+          "accepted": [
+            "awareness"
+          ],
+          "explanationVi": "Sau little cần danh từ: awareness of.",
+          "whyCorrect": "aware (tính từ) → awareness.",
+          "translationVi": "Lũ trẻ tỏ ra ít nhận thức được mối nguy hiểm.",
+          "speakEn": "The children showed little awareness of the danger."
+        },
+        {
+          "section": "Sửa lỗi",
+          "skill": "Grammar",
+          "type": "TEXT",
+          "prompt": "The flood is getting more [seriously] every hour.",
+          "accepted": [
+            "serious"
+          ],
+          "explanationVi": "get + tính từ.",
+          "whyCorrect": "getting more serious.",
+          "translationVi": "Trận lụt mỗi giờ một nghiêm trọng hơn.",
+          "speakEn": "The flood is getting more serious every hour."
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Bài 6. Giới từ",
+      "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
+      "summaryVi": "• put through to: nối máy; a decrease in; find out; worry about; set up: thành lập.",
+      "questions": [
+        {
+          "section": "Giới từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "Could you put me ___ to the head teacher, please? I've been waiting on the line for ten minutes.",
+          "accepted": [
+            "through"
+          ],
+          "explanationVi": "put somebody through to: nối máy cho ai.",
+          "whyCorrect": "Gọi điện nhờ nối máy → through.",
+          "translationVi": "Làm ơn nối máy cho tôi gặp thầy hiệu trưởng được không? Tôi đã chờ máy mười phút rồi.",
+          "speakEn": "Could you put me through to the head teacher, please? I've been waiting on the line for ten minutes."
+        },
+        {
+          "section": "Giới từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "There has been a sharp decrease ___ the number of fish in the river.",
+          "accepted": [
+            "in"
+          ],
+          "explanationVi": "a decrease in: sự giảm về.",
+          "whyCorrect": "decrease đi với in.",
+          "translationVi": "Số lượng cá trong sông đã giảm mạnh.",
+          "speakEn": "There has been a sharp decrease in the number of fish in the river."
+        },
+        {
+          "section": "Giới từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "The detective finally found ___ where the painting was hidden.",
+          "accepted": [
+            "out"
+          ],
+          "explanationVi": "find out: tìm ra (thông tin).",
+          "whyCorrect": "found out where ….",
+          "translationVi": "Cuối cùng thám tử cũng tìm ra nơi giấu bức tranh.",
+          "speakEn": "The detective finally found out where the painting was hidden."
+        },
+        {
+          "section": "Giới từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "Don't worry ___ the tickets. I've already booked them.",
+          "accepted": [
+            "about",
+            "over"
+          ],
+          "explanationVi": "worry about: lo lắng về.",
+          "whyCorrect": "worry đi với about.",
+          "translationVi": "Đừng lo chuyện vé. Tôi đặt rồi.",
+          "speakEn": "Don't worry about the tickets. I've already booked them."
+        },
+        {
+          "section": "Giới từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "The two schools have set ___ a joint football club for girls.",
+          "accepted": [
+            "up"
+          ],
+          "explanationVi": "set up: thành lập.",
+          "whyCorrect": "Lập câu lạc bộ → set up.",
+          "translationVi": "Hai trường đã cùng lập một câu lạc bộ bóng đá nữ.",
+          "speakEn": "The two schools have set up a joint football club for girls."
+        }
+      ]
+    },
+    {
+      "part": "READING",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
+      "instructions": "Đọc bài về cây xanh trong thành phố và chọn phương án đúng nhất cho mỗi chỗ trống.",
+      "summaryVi": "• feel the difference; give off: tỏa ra; provide shade; as + mệnh đề, like + danh từ; look after; hardly any: hầu như không có.",
+      "questions": [
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (1): You will feel the ___ at once.",
+          "options": [
+            "difference",
+            "different",
+            "differ",
+            "distinction"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "feel the difference: cảm nhận sự khác biệt.",
+          "whyCorrect": "Kết hợp từ, sau the cần danh từ → difference.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "different là tính từ."
+            },
+            {
+              "index": 2,
+              "why": "differ là động từ."
+            },
+            {
+              "index": 3,
+              "why": "distinction: sự phân biệt giữa hai khái niệm, không dùng để nói cảm giác nóng mát."
+            }
+          ],
+          "translationVi": "Bạn sẽ cảm nhận ngay sự khác biệt.",
+          "speakEn": "You will feel the difference at once."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (2): Cities are usually warmer than the countryside, because roads and buildings take in heat during the day and give it ___ slowly at night.",
+          "options": [
+            "up",
+            "off",
+            "in",
+            "away with"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "give off: tỏa ra (nhiệt, mùi).",
+          "whyCorrect": "Nhiệt tỏa ra → give it off.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "give up: từ bỏ."
+            },
+            {
+              "index": 2,
+              "why": "give in: nhượng bộ."
+            },
+            {
+              "index": 3,
+              "why": "Không có cụm give it away with."
+            }
+          ],
+          "translationVi": "Thành phố thường nóng hơn nông thôn, vì đường sá và nhà cửa hấp thụ nhiệt vào ban ngày và tỏa ra từ từ vào ban đêm.",
+          "speakEn": "Cities are usually warmer than the countryside, because roads and buildings take in heat during the day and give it off slowly at night."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (3): The first is easy to see: their leaves ___ shade.",
+          "options": [
+            "require",
+            "prevent",
+            "provide",
+            "borrow"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "provide: cung cấp.",
+          "whyCorrect": "Lá cho bóng mát → provide.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "require: cần có."
+            },
+            {
+              "index": 1,
+              "why": "prevent: ngăn cản."
+            },
+            {
+              "index": 3,
+              "why": "borrow: mượn."
+            }
+          ],
+          "translationVi": "Cách thứ nhất rất dễ thấy: lá cây cho bóng mát.",
+          "speakEn": "The first is easy to see: their leaves provide shade."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (4): This cools the air, just ___ sweat cools your skin.",
+          "options": [
+            "alike",
+            "than",
+            "so",
+            "as"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "as + mệnh đề: giống như.",
+          "whyCorrect": "sweat cools your skin là mệnh đề → as.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "alike không đứng trước mệnh đề."
+            },
+            {
+              "index": 1,
+              "why": "than dùng trong so sánh hơn."
+            },
+            {
+              "index": 2,
+              "why": "just so không nối hai mệnh đề theo nghĩa này."
+            }
+          ],
+          "translationVi": "Việc này làm mát không khí, giống như mồ hôi làm mát da bạn.",
+          "speakEn": "This cools the air, just as sweat cools your skin."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (5): ___, planting trees is not as simple as digging a hole.",
+          "options": [
+            "However",
+            "Therefore",
+            "For example",
+            "As a result"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "However: tuy nhiên.",
+          "whyCorrect": "Đoạn trước nói lợi ích, đoạn này nói khó khăn → However.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Therefore: vì vậy."
+            },
+            {
+              "index": 2,
+              "why": "For example: ví dụ."
+            },
+            {
+              "index": 3,
+              "why": "As a result: do đó."
+            }
+          ],
+          "translationVi": "Tuy nhiên, trồng cây không đơn giản như đào một cái hố.",
+          "speakEn": "However, planting trees is not as simple as digging a hole."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (6): A young tree needs regular water for its first few years, and many die because nobody looks ___ them.",
+          "options": [
+            "for",
+            "into",
+            "after",
+            "up to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "look after: chăm sóc.",
+          "whyCorrect": "Cây chết vì không ai chăm → look after.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "look for: tìm kiếm."
+            },
+            {
+              "index": 1,
+              "why": "look into: điều tra."
+            },
+            {
+              "index": 3,
+              "why": "look up to: kính trọng."
+            }
+          ],
+          "translationVi": "Cây non cần được tưới đều trong vài năm đầu, và nhiều cây chết vì không ai chăm sóc.",
+          "speakEn": "A young tree needs regular water for its first few years, and many die because nobody looks after them."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (7): In ___ cities the richest areas have the most trees, while the poorest streets, where people cannot afford air conditioning, have (8) … any.",
+          "options": [
+            "much",
+            "many",
+            "every",
+            "a lot"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "many + danh từ đếm được số nhiều.",
+          "whyCorrect": "many cities.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "much đi với danh từ không đếm được."
+            },
+            {
+              "index": 2,
+              "why": "every đi với danh từ số ít."
+            },
+            {
+              "index": 3,
+              "why": "a lot thiếu of."
+            }
+          ],
+          "translationVi": "Ở nhiều thành phố, khu giàu nhất có nhiều cây nhất, còn những con phố nghèo nhất, nơi người ta không đủ tiền lắp điều hòa, hầu như không có cây nào.",
+          "speakEn": "In many cities the richest areas have the most trees, while the poorest streets, where people cannot afford air conditioning, have hardly any."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (8): In (7) … cities the richest areas have the most trees, while the poorest streets, where people cannot afford air conditioning, have ___ any.",
+          "options": [
+            "almost",
+            "hardly",
+            "nearly",
+            "not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "hardly any: hầu như không có.",
+          "whyCorrect": "Phố nghèo hầu như không có cây → hardly any.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Không nói almost any với nghĩa hầu như không có."
+            },
+            {
+              "index": 2,
+              "why": "Không nói nearly any."
+            },
+            {
+              "index": 3,
+              "why": "have not any thiếu trợ động từ và không phải cách nói thường dùng."
+            }
+          ],
+          "translationVi": "Ở nhiều thành phố, khu giàu nhất có nhiều cây nhất, còn những con phố nghèo nhất, nơi người ta không đủ tiền lắp điều hòa, hầu như không có cây nào.",
+          "speakEn": "In many cities the richest areas have the most trees, while the poorest streets, where people cannot afford air conditioning, have hardly any."
+        }
+      ],
+      "passage": "On a hot afternoon, walk from a street without trees into a park. You will feel the (1) ___ at once. Cities are usually warmer than the countryside, because roads and buildings take in heat during the day and give it (2) ___ slowly at night.\n\nTrees fight this in two ways. The first is easy to see: their leaves (3) ___ shade. The second is less obvious. Water from the soil rises through the tree and leaves it through tiny holes in the leaves. This cools the air, just (4) ___ sweat cools your skin.\n\n(5) ___, planting trees is not as simple as digging a hole. A young tree needs regular water for its first few years, and many die because nobody looks (6) ___ them. It also matters where they are planted. In (7) ___ cities the richest areas have the most trees, while the poorest streets, where people cannot afford air conditioning, have (8) ___ any. The people who need shade most are often the last to get it.",
+      "passageVi": "Vào một buổi chiều nóng, hãy đi từ một con phố không có cây vào công viên. Bạn sẽ cảm nhận ngay sự khác biệt. Thành phố thường nóng hơn nông thôn, vì đường sá và nhà cửa hấp thụ nhiệt vào ban ngày và tỏa ra từ từ vào ban đêm.\n\nCây xanh chống lại điều này theo hai cách. Cách thứ nhất rất dễ thấy: lá cây cho bóng mát. Cách thứ hai ít rõ hơn. Nước từ đất dâng lên qua thân cây rồi thoát ra qua những lỗ li ti trên lá. Việc này làm mát không khí, giống như mồ hôi làm mát da bạn.\n\nTuy nhiên, trồng cây không đơn giản như đào một cái hố. Cây non cần được tưới đều trong vài năm đầu, và nhiều cây chết vì không ai chăm sóc. Trồng ở đâu cũng quan trọng. Ở nhiều thành phố, khu giàu nhất có nhiều cây nhất, còn những con phố nghèo nhất, nơi người ta không đủ tiền lắp điều hòa, hầu như không có cây nào. Những người cần bóng mát nhất thường lại là những người cuối cùng có được nó."
+    },
+    {
+      "part": "READING",
+      "title": "Bài 8. Đọc hiểu",
+      "instructions": "Đọc bài về đường trong thức ăn và chọn phương án đúng nhất cho mỗi câu hỏi.",
+      "summaryVi": "• fibre: chất xơ. • run on something: chạy bằng, hoạt động nhờ. • a treat: món ngon thỉnh thoảng mới ăn.\nMẹo làm bài: từ Yet, But, The trouble is … thường mở đầu ý quan trọng.",
+      "questions": [
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "What is the main point of the first paragraph?",
+          "options": [
+            "We eat sugar in foods where we don't expect it.",
+            "Teenagers eat too many sweets and cakes.",
+            "Bread and yoghurt are bad for teenagers.",
+            "Teenagers know a lot about sugar."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Tìm ý chính: câu cuối đoạn, sau Yet.",
+          "whyCorrect": "Đường tới từ những món không ngọt lắm → ta ăn đường mà không ngờ tới.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Đó chỉ là điều các bạn nghĩ tới đầu tiên."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói bánh mì, sữa chua là có hại."
+            },
+            {
+              "index": 3,
+              "why": "Ít bạn kể đúng nguồn đường, tức là chưa biết nhiều."
+            }
+          ],
+          "translationVi": "Ý chính của đoạn một là gì? – Ta ăn phải đường trong những món không ngờ tới.",
+          "speakEn": "What is the main point of the first paragraph? We eat sugar in foods where we don't expect it."
+        },
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Why is it hard for shoppers to know how much sugar is in a food?",
+          "options": [
+            "Companies refuse to print the amount.",
+            "Sugar is listed under several different names.",
+            "The information is only on the internet.",
+            "The labels are written in another language."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Tìm ý: The trouble is that ….",
+          "whyCorrect": "“the names are many” – glucose, honey, corn syrup … đều là đường.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“None of this is secret: the amount is printed on the back of the jar.”"
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới internet."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới tiếng nước ngoài."
+            }
+          ],
+          "translationVi": "Vì sao người mua khó biết món ăn có bao nhiêu đường? – Đường được ghi dưới nhiều tên khác nhau.",
+          "speakEn": "Why is it hard for shoppers to know how much sugar is in a food? Sugar is listed under several different names."
+        },
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "What does the word “it” in the sentence “the brain runs on it” refer to?",
+          "options": [
+            "the body",
+            "fibre",
+            "fruit",
+            "sugar"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Đại từ thay cho danh từ đứng gần phía trước.",
+          "whyCorrect": "“Our bodies do need sugar, because the brain runs on it” → it = sugar.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bộ não không chạy bằng cơ thể."
+            },
+            {
+              "index": 1,
+              "why": "fibre xuất hiện ở câu sau."
+            },
+            {
+              "index": 2,
+              "why": "fruit xuất hiện ở câu sau."
+            }
+          ],
+          "translationVi": "Từ it trong câu “the brain runs on it” chỉ cái gì? – Đường.",
+          "speakEn": "What does the word “it” in the sentence “the brain runs on it” refer to? sugar."
+        },
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Why is a whole orange better than orange juice?",
+          "options": [
+            "A whole orange has no sugar.",
+            "The juice has no taste.",
+            "The fibre makes the sugar enter the blood more slowly.",
+            "An orange is cheaper than a glass of juice."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Tìm ý: so sánh ở đoạn 3.",
+          "whyCorrect": "“its sugar enters the blood slowly, since the orange is full of fibre.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Cam nguyên quả vẫn có đường."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói nước cam không có vị."
+            },
+            {
+              "index": 3,
+              "why": "Bài không so sánh giá cam và nước cam."
+            }
+          ],
+          "translationVi": "Vì sao ăn cả quả cam tốt hơn uống nước cam? – Chất xơ làm đường vào máu chậm hơn.",
+          "speakEn": "Why is a whole orange better than orange juice? The fibre makes the sugar enter the blood more slowly."
+        },
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "What do doctors advise us to do?",
+          "options": [
+            "Stop eating cake completely",
+            "Have a small treat with every meal",
+            "Drink juice when we are thirsty",
+            "Read the label before we buy something"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Tìm ý: turn the jar round.",
+          "whyCorrect": "Xoay lọ lại để đọc mặt sau, nơi in lượng đường → đọc nhãn trước khi mua.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“Doctors do not ask us to give up birthday cake.”"
+            },
+            {
+              "index": 1,
+              "why": "Ăn kèm mỗi bữa thì không còn là món đặc biệt nữa."
+            },
+            {
+              "index": 2,
+              "why": "Lời khuyên là uống nước và ăn quả thay vì uống nước quả."
+            }
+          ],
+          "translationVi": "Bác sĩ khuyên ta làm gì? – Đọc nhãn trước khi mua.",
+          "speakEn": "What do doctors advise us to do? Read the label before we buy something."
+        }
+      ],
+      "passage": "Ask a class of teenagers how much sugar they eat, and most will think of sweets and cakes. Few will mention bread, tomato sauce or yoghurt. Yet a good part of the sugar we eat comes from foods that do not taste very sweet at all.\n\nWhy do companies put sugar in a jar of sauce? It makes the taste softer and helps the colour to stay bright. It is also cheap. None of this is secret: the amount is printed on the back of the jar. The trouble is that the numbers are small, and the names are many. Glucose, honey, corn syrup and fruit juice concentrate may all appear on the same list, and all of them are sugar.\n\nOur bodies do need sugar, because the brain runs on it. But we can make all we need from rice, beans or fruit. When we eat a whole orange, its sugar enters the blood slowly, since the orange is full of fibre. When we drink a glass of orange juice, most of the fibre is gone, and we may swallow the sugar of three oranges in one minute.\n\nDoctors do not ask us to give up birthday cake. Their advice is less dramatic: drink water when you are thirsty, choose the fruit instead of the juice, and turn the jar round before you put it in your basket. A treat, after all, is something special. If you have it with every meal, it is not a treat any more.",
+      "passageVi": "Hãy hỏi một lớp học tuổi teen xem các bạn ăn bao nhiêu đường, và hầu hết sẽ nghĩ tới kẹo và bánh ngọt. Ít bạn nhắc tới bánh mì, sốt cà chua hay sữa chua. Thế nhưng một phần đáng kể lượng đường ta ăn lại đến từ những món không hề ngọt lắm.\n\nVì sao các công ty cho đường vào một lọ nước sốt? Đường làm vị dịu hơn và giúp giữ màu tươi. Nó cũng rẻ. Chẳng có gì bí mật cả: lượng đường được in ở mặt sau của lọ. Rắc rối là chữ số thì nhỏ, còn tên gọi thì nhiều. Glucose, mật ong, si-rô ngô và nước quả cô đặc có thể cùng xuất hiện trong một danh sách, và tất cả đều là đường.\n\nCơ thể chúng ta đúng là cần đường, vì bộ não hoạt động nhờ nó. Nhưng ta có thể tạo ra đủ lượng cần thiết từ cơm, đậu hay trái cây. Khi ta ăn cả quả cam, đường vào máu từ từ, vì cam có nhiều chất xơ. Khi ta uống một cốc nước cam, phần lớn chất xơ đã mất, và ta có thể nuốt lượng đường của ba quả cam chỉ trong một phút.\n\nBác sĩ không yêu cầu ta từ bỏ bánh sinh nhật. Lời khuyên của họ nhẹ nhàng hơn: uống nước khi khát, chọn trái cây thay vì nước quả, và xoay cái lọ lại xem trước khi bỏ vào giỏ. Xét cho cùng, món ngon đặc biệt là thứ thỉnh thoảng mới có. Nếu bữa nào cũng ăn thì nó không còn đặc biệt nữa."
+    },
+    {
+      "part": "READING",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
+      "instructions": "Đọc bài về an toàn trong nhà và điền MỘT từ thích hợp vào mỗi chỗ trống.",
+      "summaryVi": "• think of … as; could be prevented; even if; catch fire; cover … with; clear of; what to do.",
+      "questions": [
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "TEXT",
+          "prompt": "Chỗ trống (1): Most of us think of home ___ the safest place in the world.",
+          "accepted": [
+            "as"
+          ],
+          "explanationVi": "think of A as B: coi A là B.",
+          "whyCorrect": "think of home as the safest place.",
+          "translationVi": "Hầu hết chúng ta coi nhà là nơi an toàn nhất thế giới.",
+          "speakEn": "Most of us think of home as the safest place in the world."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "TEXT",
+          "prompt": "Chỗ trống (2): In fact, a surprising number of accidents happen there, and many of them could easily ___ prevented.",
+          "accepted": [
+            "be"
+          ],
+          "explanationVi": "Bị động với could: could be + V3.",
+          "whyCorrect": "could easily be prevented.",
+          "translationVi": "Thật ra, số tai nạn xảy ra ở đó nhiều đến bất ngờ, và nhiều vụ có thể dễ dàng phòng tránh.",
+          "speakEn": "In fact, a surprising number of accidents happen there, and many of them could easily be prevented."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "TEXT",
+          "prompt": "Chỗ trống (3): Never leave a pan of hot oil on the cooker, ___ if you are only going to answer the door.",
+          "accepted": [
+            "even"
+          ],
+          "explanationVi": "even if: ngay cả khi.",
+          "whyCorrect": "even if you are only going to answer the door.",
+          "translationVi": "Đừng bao giờ để chảo dầu nóng trên bếp, kể cả khi bạn chỉ đi ra mở cửa.",
+          "speakEn": "Never leave a pan of hot oil on the cooker, even if you are only going to answer the door."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "TEXT",
+          "prompt": "Chỗ trống (4): If the oil catches ___, do not throw water on it, because this will make the flames bigger.",
+          "accepted": [
+            "fire",
+            "light"
+          ],
+          "explanationVi": "catch fire: bắt lửa.",
+          "whyCorrect": "If the oil catches fire.",
+          "translationVi": "Nếu dầu bắt lửa, đừng hắt nước vào, vì như thế ngọn lửa sẽ bùng to hơn.",
+          "speakEn": "If the oil catches fire, do not throw water on it, because this will make the flames bigger."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "TEXT",
+          "prompt": "Chỗ trống (5): Turn off the gas and cover the pan ___ a lid.",
+          "accepted": [
+            "with"
+          ],
+          "explanationVi": "cover A with B: đậy A bằng B.",
+          "whyCorrect": "cover the pan with a lid.",
+          "translationVi": "Hãy tắt ga và đậy chảo bằng một cái vung.",
+          "speakEn": "Turn off the gas and cover the pan with a lid."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "TEXT",
+          "prompt": "Chỗ trống (6): Keep the stairs clear ___ toys and shoes, and make sure there is enough light.",
+          "accepted": [
+            "of"
+          ],
+          "explanationVi": "clear of: không vướng.",
+          "whyCorrect": "Keep the stairs clear of toys.",
+          "translationVi": "Đừng để đồ chơi và giày dép trên cầu thang, và nhớ để đủ ánh sáng.",
+          "speakEn": "Keep the stairs clear of toys and shoes, and make sure there is enough light."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "TEXT",
+          "prompt": "Chỗ trống (7): Medicines should be kept in a high cupboard ___ small children cannot reach them.",
+          "accepted": [
+            "where",
+            "so"
+          ],
+          "explanationVi": "where: nơi mà (hoặc so = so that: để).",
+          "whyCorrect": "a high cupboard where small children cannot reach them.",
+          "translationVi": "Thuốc nên được cất trong tủ cao, nơi trẻ nhỏ không với tới.",
+          "speakEn": "Medicines should be kept in a high cupboard where small children cannot reach them."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "TEXT",
+          "prompt": "Chỗ trống (8): Knowing ___ to do in the first five minutes can save a life.",
+          "accepted": [
+            "what"
+          ],
+          "explanationVi": "what to do: làm gì.",
+          "whyCorrect": "Knowing what to do.",
+          "translationVi": "Biết phải làm gì trong năm phút đầu tiên có thể cứu một mạng người.",
+          "speakEn": "Knowing what to do in the first five minutes can save a life."
+        }
+      ],
+      "passage": "Most of us think of home (1) ___ the safest place in the world. In fact, a surprising number of accidents happen there, and many of them could easily (2) ___ prevented.\n\nThe kitchen is the most dangerous room. Never leave a pan of hot oil on the cooker, (3) ___ if you are only going to answer the door. If the oil catches (4) ___, do not throw water on it, because this will make the flames bigger. Turn off the gas and cover the pan (5) ___ a lid.\n\nFalls are another common problem, especially for old people. Keep the stairs clear (6) ___ toys and shoes, and make sure there is enough light. Medicines should be kept in a high cupboard (7) ___ small children cannot reach them.\n\nFinally, learn a little first aid. Knowing (8) ___ to do in the first five minutes can save a life.",
+      "passageVi": "Hầu hết chúng ta coi nhà là nơi an toàn nhất thế giới. Thật ra, số tai nạn xảy ra ở đó nhiều đến bất ngờ, và nhiều vụ có thể dễ dàng phòng tránh.\n\nBếp là căn phòng nguy hiểm nhất. Đừng bao giờ để chảo dầu nóng trên bếp, kể cả khi bạn chỉ đi ra mở cửa. Nếu dầu bắt lửa, đừng hắt nước vào, vì như thế ngọn lửa sẽ bùng to hơn. Hãy tắt ga và đậy chảo bằng một cái vung.\n\nNgã là một vấn đề phổ biến khác, nhất là với người già. Đừng để đồ chơi và giày dép trên cầu thang, và nhớ để đủ ánh sáng. Thuốc nên được cất trong tủ cao, nơi trẻ nhỏ không với tới.\n\nCuối cùng, hãy học một chút sơ cứu. Biết phải làm gì trong năm phút đầu tiên có thể cứu một mạng người."
+    },
+    {
+      "part": "WRITING",
+      "title": "Bài 10. Viết lại câu",
+      "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
+      "summaryVi": "• The more …, the better …. • It is … since + quá khứ đơn. • No matter how + adv. • can't help V-ing. • be thought to have been V3. • Only if … will you ….",
+      "questions": [
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "If you practise more, you will play better. → The more ___.",
+          "accepted": [
+            "you practise, the better you will play",
+            "you practice, the better you will play",
+            "you practise, the better you'll play",
+            "you practice, the better you'll play",
+            "you practise, the better you play",
+            "you practice, the better you play"
+          ],
+          "explanationVi": "The + so sánh hơn + S + V, the + so sánh hơn + S + V.",
+          "whyCorrect": "more → The more you practise; better → the better you will play.",
+          "translationVi": "Bạn càng luyện tập nhiều thì chơi càng hay.",
+          "speakEn": "The more you practise, the better you will play."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "My father hasn't ridden a horse for twenty years. → It is twenty years since ___ a horse.",
+          "accepted": [
+            "my father last rode",
+            "my father rode",
+            "he last rode",
+            "he rode"
+          ],
+          "explanationVi": "It is + khoảng thời gian + since + S + (last) + quá khứ đơn.",
+          "whyCorrect": "hasn't ridden → last rode.",
+          "translationVi": "Đã hai mươi năm kể từ lần cuối bố tôi cưỡi ngựa.",
+          "speakEn": "It is twenty years since my father last rode a horse."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "However hard you push this door, it won't open. → No matter ___, it won't open.",
+          "accepted": [
+            "how hard you push this door",
+            "how hard you push the door"
+          ],
+          "explanationVi": "No matter how + adj/adv = However + adj/adv.",
+          "whyCorrect": "However hard → No matter how hard.",
+          "translationVi": "Dù bạn đẩy mạnh đến đâu, cánh cửa này cũng không mở.",
+          "speakEn": "No matter how hard you push this door, it won't open."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "It was impossible for us not to cry at the end of the film. → We couldn't help ___ at the end of the film.",
+          "accepted": [
+            "crying",
+            "but cry"
+          ],
+          "explanationVi": "can't help + V-ing (= can't help but + V): không nhịn được.",
+          "whyCorrect": "→ couldn't help crying.",
+          "translationVi": "Chúng tôi không kìm được nước mắt ở cuối phim.",
+          "speakEn": "We couldn't help crying at the end of the film."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "People think that the statue was made in China. → The statue is thought ___ in China.",
+          "accepted": [
+            "to have been made"
+          ],
+          "explanationVi": "S + is thought + to have been + V3 (việc xảy ra trước).",
+          "whyCorrect": "was made (quá khứ) → to have been made.",
+          "translationVi": "Người ta cho rằng bức tượng được làm ở Trung Quốc.",
+          "speakEn": "The statue is thought to have been made in China."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "You will be allowed to enter only if you show your ticket. → Only if you show your ticket ___ to enter.",
+          "accepted": [
+            "will you be allowed",
+            "will you be permitted",
+            "are you allowed"
+          ],
+          "explanationVi": "Only if + mệnh đề, trợ động từ + S + V (đảo ngữ mệnh đề chính).",
+          "whyCorrect": "→ will you be allowed.",
+          "translationVi": "Chỉ khi xuất trình vé bạn mới được vào.",
+          "speakEn": "Only if you show your ticket will you be allowed to enter."
+        }
+      ]
+    },
+    {
+      "part": "WRITING",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
+      "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
+      "summaryVi": "• take after. • under the weather. • like a fish out of water. • make a contribution to. • have a tendency to V.",
+      "questions": [
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Nam doesn't look like his mother at all. (TAKE) → Nam ___ his mother at all.",
+          "accepted": [
+            "doesn't take after",
+            "does not take after"
+          ],
+          "explanationVi": "take after: giống (người thân).",
+          "whyCorrect": "doesn't look like → doesn't take after.",
+          "translationVi": "Nam chẳng giống mẹ chút nào.",
+          "speakEn": "Nam doesn't take after his mother at all."
+        },
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Grandma is not feeling very well today. (WEATHER) → Grandma is ___ today.",
+          "accepted": [
+            "under the weather",
+            "a bit under the weather",
+            "a little under the weather",
+            "feeling under the weather",
+            "feeling a bit under the weather",
+            "feeling a little under the weather",
+            "slightly under the weather"
+          ],
+          "explanationVi": "under the weather: hơi mệt, không khỏe.",
+          "whyCorrect": "→ under the weather.",
+          "translationVi": "Hôm nay bà hơi mệt.",
+          "speakEn": "Grandma is under the weather today."
+        },
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "On her first day in the city, Mai felt very uncomfortable. (FISH) → On her first day in the city, Mai felt like ___.",
+          "accepted": [
+            "a fish out of water"
+          ],
+          "explanationVi": "like a fish out of water: lạc lõng, như cá ra khỏi nước.",
+          "whyCorrect": "very uncomfortable → like a fish out of water.",
+          "translationVi": "Ngày đầu ở thành phố, Mai thấy lạc lõng như cá ra khỏi nước.",
+          "speakEn": "On her first day in the city, Mai felt like a fish out of water."
+        },
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "The volunteers contributed enormously to the clean-up. (MADE) → The volunteers ___ to the clean-up.",
+          "accepted": [
+            "made an enormous contribution",
+            "made enormous contributions",
+            "made a huge contribution",
+            "made a great contribution"
+          ],
+          "explanationVi": "make a contribution to: đóng góp cho.",
+          "whyCorrect": "contributed enormously → made an enormous contribution.",
+          "translationVi": "Các tình nguyện viên đã đóng góp rất lớn cho đợt dọn vệ sinh.",
+          "speakEn": "The volunteers made an enormous contribution to the clean-up."
+        },
+        {
+          "section": "Viết lại câu với từ cho sẵn",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "My brother tends to talk in his sleep. (TENDENCY) → My brother has ___ in his sleep.",
+          "accepted": [
+            "a tendency to talk",
+            "the tendency to talk"
+          ],
+          "explanationVi": "have a tendency to V = tend to V: hay, có xu hướng.",
+          "whyCorrect": "→ a tendency to talk.",
+          "translationVi": "Anh tôi hay nói mơ khi ngủ.",
+          "speakEn": "My brother has a tendency to talk in his sleep."
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 """Khuôn gọn cho Bộ đề 3 trở đi (mã BD07+): 9 dạng bài. Phương án đúng luôn viết đầu tiên, kit tự rải vị trí A–D.
 Đoạn văn điền từ đánh dấu chỗ trống bằng {1}, {2}…; bản dịch đặt cùng dấu trong câu tương ứng để kit lấy câu dịch."""
 import random, re
-from dsl9 import m, group, wf, br, pre, rw, kw, rd, gap, og, exam9
+from dsl9 import t as m_t, m, group, wf, br, pre, rw, kw, rd, gap, og, exam9
 
 G, V, C = "Ngữ pháp", "Từ vựng", "Giao tiếp"
 _state = {"rng": random.Random(9), "bag": []}
@@ -12,10 +12,10 @@ def _pos():
         _state["rng"].shuffle(_state["bag"])
     return _state["bag"].pop()
 
-def _place(opts, wrong):
+def _place(opts, wrong, k=None):
     o = [x.strip() for x in opts.split("|")]
     assert len(o) == 4 and len(wrong) == 3, opts
-    k = _pos()
+    k = _pos() if k is None else k
     rest = o[1:]
     return rest[:k] + [o[0]] + rest[k:], k, list(wrong)
 
@@ -77,16 +77,51 @@ def cloze(title, instructions, text, items, summary, text_vi):
     shown = re.sub(r"\{(\d+)\}", r"(\1) ___", text)
     return group("READING", title, instructions, qs, summary, shown, re.sub(r"\{\d+\}", "", text_vi))
 
-def build(n, mcq, wfs, errors, preps, cl, reading, op, rws, kws):
-    """Mỗi phần: (câu hỏi…, tổng kết). cl/op: (hướng dẫn, đoạn, items, tổng kết, dịch). reading: (hướng dẫn, đoạn, câu, tổng kết, dịch)."""
-    exam9(n, [
-        group("LANGUAGE", "Bài 1. Chọn đáp án đúng", "Chọn phương án đúng nhất để hoàn thành câu.", *mcq),
-        group("LANGUAGE", "Bài 2. Cấu tạo từ", "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.", *wfs),
-        group("LANGUAGE", "Bài 3. Tìm và sửa lỗi sai", "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.", *errors),
-        group("LANGUAGE", "Bài 4. Giới từ", "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.", *preps),
-        cloze("Bài 5. Đọc và chọn từ điền vào chỗ trống", *cl),
-        group("READING", "Bài 6. Đọc hiểu", reading[0], reading[2], reading[3], _curl(reading[1]), _curl(reading[4])),
-        cloze("Bài 7. Điền một từ vào đoạn văn", *op),
-        group("WRITING", "Bài 8. Viết lại câu", "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.", *rws),
-        group("WRITING", "Bài 9. Viết lại câu với từ cho sẵn", "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.", *kws),
-    ])
+_ears = {"rng": None, "bag": []}  # bộ tráo riêng: thêm bài nghe không làm đổi phương án của các bài khác
+
+def lq(prompt, opts, why, wrong, vi):
+    """Câu nghe trắc nghiệm. why: câu làm chứng trong lời bài nghe và cách suy ra đáp án."""
+    if not _ears["bag"]:
+        _ears["rng"] = _ears["rng"] or random.Random(prompt)  # gieo theo câu đầu của đề, để mỗi đề có thứ tự đáp án riêng
+        _ears["bag"] = [0, 1, 2, 3]
+        _ears["rng"].shuffle(_ears["bag"])
+    o, k, w = _place(opts, wrong, _ears["bag"].pop())
+    a = o[k]
+    say = prompt.replace("___", a) if "___" in prompt else f"{prompt} {a}{'' if a[-1] in '.!?' else '.'}"
+    return m("Nghe hiểu", prompt, o, k, "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.", why, w, vi, None, say, skill="Listening")
+
+def ln(prompt, acc, why, vi):
+    """Câu nghe điền từ: prompt là một dòng ghi chú có ___."""
+    acc = _acc(acc)
+    return m_t("Nghe điền từ", prompt, acc, "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.", why, vi, None, prompt.replace("___", acc[0]), skill="Listening")
+
+def listen(title, instructions, script, qs, summary):
+    """Bài nghe: mỗi dòng một lượt nói ngắn "Tên: lời" (giọng máy đổi giọng theo tên). Dòng dài dễ bị trình duyệt ngắt giữa chừng."""
+    script = "\n".join(x.strip() for x in script.strip().split("\n"))
+    for line in script.split("\n"):
+        who, _, said = line.partition(": ")
+        assert said and len(who) <= 20 and len(said) <= 230 and ":" not in said and not re.search(r"\d", said), line  # số viết bằng chữ để giọng máy đọc đúng
+    g = group("LISTENING", title, instructions, qs, summary)
+    return {**{k: v for k, v in g.items() if k != "questions"}, "transcript": script, "maxPlays": 2, "questions": g["questions"]}
+
+def _with_audio(n, i, g):
+    """Gắn file nghe do make_audio.py tạo."""
+    qs = g.pop("questions")
+    return {**g, "audioUrl": f"/audio/hsg9/HSG9-BD{n}-{i}.mp3", "questions": qs}
+
+def build(n, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la=None, lb=None):
+    """Mỗi phần: (câu hỏi…, tổng kết). cl/op: (hướng dẫn, đoạn, items, tổng kết, dịch). reading: (hướng dẫn, đoạn, câu, tổng kết, dịch).
+    la, lb (mã BD17+): (tên dạng, hướng dẫn, lời bài nghe, câu hỏi, tổng kết) – hai bài nghe đứng đầu đề."""
+    ls = [_with_audio(n, i, listen(f"Bài {i}. {x[0]}", x[1], x[2], x[3], x[4])) for i, x in enumerate((la, lb), 1) if x]
+    b = lambda i: f"Bài {i + len(ls)}."
+    exam9(n, ls + [
+        group("LANGUAGE", b(1) + " Chọn đáp án đúng", "Chọn phương án đúng nhất để hoàn thành câu.", *mcq),
+        group("LANGUAGE", b(2) + " Cấu tạo từ", "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.", *wfs),
+        group("LANGUAGE", b(3) + " Tìm và sửa lỗi sai", "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.", *errors),
+        group("LANGUAGE", b(4) + " Giới từ", "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.", *preps),
+        cloze(b(5) + " Đọc và chọn từ điền vào chỗ trống", *cl),
+        group("READING", b(6) + " Đọc hiểu", reading[0], reading[2], reading[3], _curl(reading[1]), _curl(reading[4])),
+        cloze(b(7) + " Điền một từ vào đoạn văn", *op),
+        group("WRITING", b(8) + " Viết lại câu", "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.", *rws),
+        group("WRITING", b(9) + " Viết lại câu với từ cho sẵn", "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.", *kws),
+    ], 105 if ls else 90)

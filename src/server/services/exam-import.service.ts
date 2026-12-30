@@ -3,12 +3,12 @@ import type { DB } from "../db/client";
 import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents } from "../db/schema";
 import { ApiError } from "../http";
 import { audit } from "./audit";
-import { describeIssues, findDuplicates, importExamSchema, questionHash, type ImportExam } from "@/lib/exam-import";
+import { describeIssues, findDuplicates, importExamSchema, questionHash, type ImportExam, type ImportQuestion } from "@/lib/exam-import";
 
-const PART_SKILL: Record<string, string> = { LISTENING: "Listening", LANGUAGE: "Language", READING: "Reading", WRITING: "Writing" };
+export const PART_SKILL: Record<string, string> = { LISTENING: "Listening", LANGUAGE: "Language", READING: "Reading", WRITING: "Writing" };
 
 /** Map dấu vân tay → "MÃ-ĐỀ câu N" của mọi câu đã có trong CSDL (kể cả câu cũ chưa lưu hash). */
-async function existingHashes(db: DB, exceptSetId?: string) {
+export async function existingHashes(db: DB, exceptSetId?: string) {
   const rows = await db
     .select({ prompt: examQuestions.prompt, options: examQuestions.options, hash: examQuestions.contentHash, position: examQuestions.position, code: examSets.code })
     .from(examQuestions)
@@ -18,6 +18,25 @@ async function existingHashes(db: DB, exceptSetId?: string) {
   for (const r of rows) map.set(r.hash ?? questionHash({ prompt: r.prompt, options: r.options }), `${r.code} câu ${r.position}`);
   return map;
 }
+
+/** Dòng dữ liệu của một bài khi ghi vào CSDL. */
+export const groupRow = (g: ImportExam["groups"][number]) => ({ part: g.part, title: g.title, instructions: g.instructions, passage: g.passage ?? null, transcript: g.transcript ?? null, audioUrl: g.audioUrl ?? null, maxPlays: g.maxPlays ?? 2 });
+
+/** Dòng dữ liệu của một câu. `notes`: giải thích chung của cả bài, chỉ truyền cho câu đầu tiên được nhập của bài đó. */
+export const questionRow = (q: ImportQuestion, notes?: { summaryVi?: string; passageVi?: string }) => ({
+  curriculumRef: q.curriculumRef ?? null,
+  rubric: q.rubric ?? null,
+  section: q.section,
+  skill: q.skill,
+  type: q.type,
+  prompt: q.prompt,
+  options: q.options ?? null,
+  answer: q.type === "MCQ" ? { correctIndex: q.correctIndex } : q.type === "TEXT" ? { accepted: q.accepted } : {},
+  explanationVi: q.explanationVi,
+  explanationDetail: { whyCorrect: q.whyCorrect, wrongOptions: q.wrongOptions, grammar: q.grammar, vocabulary: q.vocabulary, translationVi: q.translationVi, speakEn: q.speakEn, ...(notes?.summaryVi || notes?.passageVi ? { groupNotes: { summaryVi: notes.summaryVi, passageVi: notes.passageVi } } : {}) },
+  contentHash: questionHash(q),
+  points: q.points,
+});
 
 export type ImportPreview =
   | { ok: false; errors: string[] }
@@ -110,36 +129,19 @@ export async function importExam(db: DB, raw: unknown, actorId: string, ip?: str
       const g = exam.groups[gi];
       const [row] = await tx
         .insert(examQuestionGroups)
-        .values({ examSetId: set.id, position: i + 1, part: g.part, title: g.title, instructions: g.instructions, passage: g.passage ?? null, transcript: g.transcript ?? null, maxPlays: g.maxPlays ?? 2 })
+        .values({ examSetId: set.id, position: i + 1, ...groupRow(g) })
         .returning({ id: examQuestionGroups.id });
       groupIds.set(gi, row.id);
     }
     // Giải thích chung của cả bài đi kèm câu đầu tiên được nhập của bài đó
     const notesPlaced = new Set<number>();
     const groupNotes = (gi: number) => {
-      const { summaryVi, passageVi } = exam.groups[gi];
-      if (notesPlaced.has(gi) || (!summaryVi && !passageVi)) return {};
+      if (notesPlaced.has(gi)) return undefined;
       notesPlaced.add(gi);
-      return { groupNotes: { summaryVi, passageVi } };
+      return exam.groups[gi];
     };
     await tx.insert(examQuestions).values(
-      p.plan.map(({ groupIndex, question: q, hash }, i) => ({
-        examSetId: set.id,
-        position: i + 1,
-        groupId: groupIds.get(groupIndex)!,
-        curriculumRef: q.curriculumRef ?? null,
-        rubric: q.rubric ?? null,
-        section: q.section,
-        skill: q.skill,
-        type: q.type,
-        prompt: q.prompt,
-        options: q.options ?? null,
-        answer: q.type === "MCQ" ? { correctIndex: q.correctIndex } : q.type === "TEXT" ? { accepted: q.accepted } : {},
-        explanationVi: q.explanationVi,
-        explanationDetail: { whyCorrect: q.whyCorrect, wrongOptions: q.wrongOptions, grammar: q.grammar, vocabulary: q.vocabulary, translationVi: q.translationVi, speakEn: q.speakEn, ...groupNotes(groupIndex) },
-        contentHash: hash,
-        points: q.points,
-      })),
+      p.plan.map(({ groupIndex, question }, i) => ({ examSetId: set.id, position: i + 1, groupId: groupIds.get(groupIndex)!, ...questionRow(question, groupNotes(groupIndex)) })),
     );
     // Nhật ký nằm trong cùng giao dịch: đã thay bản nháp thì chắc chắn có dấu vết
     await audit(tx as unknown as DB, { actorId, action: replacing ? "exam.replace_draft" : "exam.import", subject: exam.code, meta: { total: p.total, imported: p.kept, duplicates: p.duplicates.length, ...(replaced && { replaced }) }, ip });

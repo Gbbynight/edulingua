@@ -1,15 +1,16 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { importExamSchema } from "@/lib/exam-import";
 import { isCorrect } from "@/lib/grading";
 
 const load = (code: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/hsg9/${code}.json`, "utf8")));
 
-/** Bộ đề 3–12: cùng một khuôn 9 bài, 62 câu. */
-const SETS_FROM_TAP_1 = ["07", "08", "09", "10", "11", "12", "13", "14", "15", "16"].map((n) => `HSG9-BD${n}`);
+/** Bộ đề 3–22 (mã BD07–BD26): cùng một khuôn 9 bài, 62 câu. Bộ đề 13–22 (BD17–BD26) có thêm 2 bài nghe, 11 câu ở đầu đề. */
+const NINE_PART_SETS = Array.from({ length: 20 }, (_, i) => `HSG9-BD${String(i + 7).padStart(2, "0")}`);
+const LISTENING_SETS = NINE_PART_SETS.slice(10);
 
 /** Các bộ lớp 9 mở chế độ "Luyện từng câu": câu nào cũng phải có bản dịch và câu đọc mẫu, bài nào cũng có giải thích chung. */
-describe.each([["HSG9-DH01", 24], ["HSG9-NP01", 40], ["HSG9-PA01", 30], ["HSG9-VT01", 18], ["HSG9-BD05", 69], ["HSG9-BD06", 69], ...SETS_FROM_TAP_1.map((c) => [c, 62] as const)] as const)("%s", (code, total) => {
+describe.each([["HSG9-DH01", 24], ["HSG9-NP01", 40], ["HSG9-PA01", 30], ["HSG9-VT01", 18], ["HSG9-BD05", 69], ["HSG9-BD06", 69], ...NINE_PART_SETS.map((c) => [c, LISTENING_SETS.includes(c) ? 73 : 62] as const)] as const)("%s", (code, total) => {
   const exam = load(code);
   const questions = exam.groups.flatMap((g) => g.questions);
   it("đủ dữ liệu để luyện từng câu", () => {
@@ -56,7 +57,7 @@ describe("HSG9-PA01: phát âm, trọng âm", () => {
   });
 });
 
-describe.each(["HSG9-BD05", "HSG9-BD06", ...SETS_FROM_TAP_1])("%s: đề tổng hợp", (code) => {
+describe.each(["HSG9-BD05", "HSG9-BD06", ...NINE_PART_SETS])("%s: đề tổng hợp", (code) => {
   const groups = load(code).groups;
   it("đáp án trắc nghiệm rải đều A–D, không lặp phương án", () => {
     const mcq = groups.flatMap((g) => g.questions).filter((x) => x.type === "MCQ");
@@ -80,5 +81,40 @@ describe("HSG9-BD07–BD16: câu tự luận nhận cách trả lời đúng tư
   it.each([["HSG9-BD07", 2, 7, "farther"], ["HSG9-BD08", 2, 2, "undecided"], ["HSG9-BD09", 8, 3, "should learn"], ["HSG9-BD10", 4, 4, "during"], ["HSG9-BD12", 8, 1, "although the shoes are"], ["HSG9-BD15", 8, 2, "although he is"], ["HSG9-BD16", 8, 3, "don't park"]] as const)("%s bài %i câu %i không nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(false));
   it("câu có hai chỗ trống không để lộ đáp án của chỗ trống kia", () => {
     expect(load("HSG9-BD11").groups[6].questions[0].prompt).toContain("(2) …");
+  });
+});
+
+describe("HSG9-BD17–BD26: câu tự luận nhận cách trả lời đúng tương đương", () => {
+  const ok = (code: string, group: number, n: number, given: string) => isCorrect({ id: "x", points: 1, type: "TEXT", answer: { accepted: load(code).groups[group - 1].questions[n - 1].accepted } }, given);
+  it.each([["HSG9-BD17", 10, 5, "him on playing"], ["HSG9-BD18", 6, 4, "out"], ["HSG9-BD19", 11, 1, "on the verge of giving"], ["HSG9-BD20", 10, 4, "but cry"], ["HSG9-BD21", 11, 5, "jump to conclusions"], ["HSG9-BD22", 9, 6, "to"], ["HSG9-BD23", 10, 5, "the fact that he strongly dislikes"], ["HSG9-BD24", 11, 5, "only I'd followed"], ["HSG9-BD25", 11, 4, "makes up stories"], ["HSG9-BD26", 10, 1, "though it looks"]] as const)("%s bài %i câu %i nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(true));
+  it.each([["HSG9-BD17", 10, 6, "had repaired"], ["HSG9-BD19", 10, 4, "Hoa thought"], ["HSG9-BD20", 4, 2, "industrial"], ["HSG9-BD21", 10, 5, "a surprising news"], ["HSG9-BD22", 10, 3, "you didn't tell"], ["HSG9-BD23", 4, 6, "beneficiary"], ["HSG9-BD24", 4, 7, "social"], ["HSG9-BD25", 5, 5, "get"], ["HSG9-BD26", 10, 5, "there was"]] as const)("%s bài %i câu %i không nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(false));
+});
+
+describe.each(LISTENING_SETS)("%s: phần Nghe", (code) => {
+  const [a, b, ...rest] = load(code).groups;
+  it("hai bài nghe đứng đầu đề, có lời bài nghe và file nghe", () => {
+    expect([a.part, b.part]).toEqual(["LISTENING", "LISTENING"]);
+    expect(rest.some((g) => g.part === "LISTENING")).toBe(false);
+    [a, b].forEach((g, i) => {
+      expect(g.audioUrl).toBe(`/audio/hsg9/${code}-${i + 1}.mp3`);
+      expect(existsSync(`public${g.audioUrl}`)).toBe(true);
+      expect(statSync(`public${g.audioUrl}`).size).toBeGreaterThan(200_000);
+    });
+    expect([a.questions.length, b.questions.length]).toEqual([5, 6]);
+  });
+  it("từ cần điền có trong lời bài nghe, theo đúng thứ tự nghe", () => {
+    const said = b.transcript!.toLowerCase();
+    let from = 0;
+    for (const q of b.questions) {
+      const at = Math.min(...q.accepted!.map((x) => said.indexOf(x.toLowerCase(), from)).filter((i) => i >= 0));
+      expect(at, q.prompt).toBeLessThan(Infinity);
+      from = at;
+    }
+  });
+  it("câu trích trong phần giải thích đúng nguyên văn lời bài nghe", () => {
+    const said = [a, b].map((g) => g.transcript!.split("\n").map((l) => l.slice(l.indexOf(": ") + 2)).join(" ").toLowerCase());
+    [a, b].forEach((g, i) => {
+      for (const q of g.questions) for (const m of q.whyCorrect.matchAll(/“([^”]+)”/g)) for (const part of m[1].split("…")) expect(said[i], q.prompt).toContain(part.trim().toLowerCase().replace(/[.,]$/, ""));
+    });
   });
 });
