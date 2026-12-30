@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Học liệu Bộ đề 27–29 (không đổi mã ứng dụng, chưa phát hành)
+## Học liệu Bộ đề 27–29 – phát hành 30/12/2026 (không đổi mã ứng dụng)
 - Thêm Bộ đề 27 (102 câu), Bộ đề 28 (71 câu), Bộ đề 29 (82 câu) lớp 6; rà soát độc lập toàn bộ 255 câu.
 
 ## Học liệu Bộ đề 24–26 – phát hành 30/12/2026 (không đổi mã ứng dụng)
