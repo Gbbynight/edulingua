@@ -129,4 +129,49 @@ kws = ([
  key("In dry months we should use water sparingly. (ECONOMISE) → In dry months we ___ water.", ["should economise on"], "economise on: tiết kiệm.", "use sparingly → economise on.", "Vào những tháng khô hạn, chúng ta nên tiết kiệm nước."),
 ], """• turn down: từ chối. • would rather + S + quá khứ đơn. • talk somebody out of V-ing. • No matter how. • economise on: tiết kiệm.""")
 
-build(23, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe thầy Grant dặn học sinh trước kì thi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Mr Grant: Good morning, class. The exams begin in two weeks, and some of you look rather pale. So here is my advice.
+Mr Grant: First, make a plan, but make a small one. Last year a student showed me a plan of fourteen hours a day. He gave up on the second day.
+Mr Grant: Two good hours are better than six tired ones.
+Mr Grant: Second, don't just read your notes again and again. It feels like work, but you forget most of it.
+Mr Grant: Close the book and try to explain the lesson to somebody. Your grandmother will do very well. If she understands you, you know it.
+Mr Grant: Third, put your phone in another room. Not under the book, not in your pocket. In another room.
+Mr Grant: Now, the night before the exam. Many of you will want to study until two in the morning. Please don't. Sleep helps you to remember.
+Mr Grant: In the exam room, read all the questions first, and start with one that you like, even if it is the last one on the page.
+Mr Grant: And if you don't know an answer, leave a space and come back to it later.
+Mr Grant: One more thing. The exam is not in the main hall this year. The hall is being painted, so we are using the gym. Good luck!""",
+[
+ lq("Why does Mr Grant talk about last year's student?", "To show that a big plan does not work|To show that hard work brings success|To praise a very good student|To explain when the exams start", "Kế hoạch mười bốn tiếng một ngày, bỏ cuộc ngay ngày thứ hai → kế hoạch quá lớn không hiệu quả.", ("Bạn học sinh đó đã bỏ cuộc.", "Thầy không khen bạn đó.", "Ngày thi được nói ở câu đầu, không liên quan."), "Vì sao thầy Grant kể về học sinh năm ngoái? – Để cho thấy kế hoạch quá lớn không hiệu quả."),
+ lq("What is the best way to learn a lesson, according to Mr Grant?", "Explaining it to another person|Reading the notes many times|Studying for six hours|Copying it into a new book", "“Close the book and try to explain the lesson to somebody.”", ("Thầy nói đọc đi đọc lại thì quên gần hết.", "Thầy nói hai tiếng tập trung tốt hơn sáu tiếng mệt mỏi.", "Bài không nhắc tới việc chép lại."), "Theo thầy Grant, cách học bài tốt nhất là gì? – Giảng lại cho người khác."),
+ lq("Where should students keep their phones while they study?", "In a different room|In their pocket|Under a book|In the kitchen drawer", "“put your phone in another room.”", ("“not in your pocket.”", "“Not under the book.”", "Bài không nhắc tới ngăn kéo bếp."), "Khi học, học sinh nên để điện thoại ở đâu? – Ở một phòng khác."),
+ lq("What should students do first in the exam room?", "Read every question|Answer the last question|Leave a space for each answer|Write down everything they remember", "“read all the questions first.”", ("Chỉ bắt đầu bằng câu cuối nếu thích câu đó.", "Chỉ để trống câu chưa biết.", "Bài không nhắc tới điều này."), "Vào phòng thi, việc đầu tiên nên làm là gì? – Đọc hết các câu hỏi."),
+ lq("Where will the exam take place?", "In the gym|In the main hall|In the classroom|In the library", "“The hall is being painted, so we are using the gym.”", ("Đại sảnh đang được sơn.", "Bài không nhắc tới lớp học.", "Bài không nhắc tới thư viện."), "Kì thi diễn ra ở đâu? – Trong nhà thể chất."),
+], """• pale: xanh xao. • give up: bỏ cuộc. • gym: nhà thể chất.
+Mẹo làm bài: với First, Second, Third, hãy ghi nhanh một từ khóa cho mỗi lời khuyên.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một cuộc phỏng vấn xin việc qua điện thoại. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Manager: Hello, is that Susan? This is Mr Reed from the Riverside Hotel.
+Susan: Oh, good morning, Mr Reed. Thank you for calling.
+Manager: You wrote to us about a summer job. Have you ever worked in a hotel before?
+Susan: Not in a hotel, but I worked in a bookshop last summer, so I'm used to talking to customers.
+Manager: Good. Do you speak any foreign languages?
+Susan: I'm learning Spanish, but it isn't very good yet. My French is excellent. My grandmother is from Paris.
+Manager: That's very useful. Many of our guests come from there. When could you start?
+Susan: School finishes on the tenth of June, so I could start on the fifteenth.
+Manager: Perfect. We need someone to welcome guests at the front desk. The hours are from seven in the morning until two.
+Susan: That's fine. I like getting up early.
+Manager: We give you a uniform, but you'll need black shoes. And lunch is free.
+Susan: Great. Do you need anything else from me?
+Manager: Yes. Please send me a letter from one of your teachers.
+Susan: I'll ask my history teacher today.""",
+[
+ ln("Last summer she worked in a ___.", "bookshop|bookstore", "“I worked in a bookshop last summer.”", "Hè năm ngoái cô ấy làm ở hiệu sách."),
+ ln("Language she speaks very well: ___", "French", "“My French is excellent.” Tiếng Tây Ban Nha thì chưa giỏi.", "Ngôn ngữ nói rất tốt: tiếng Pháp."),
+ ln("She can start on the ___ of June.", "15th|fifteenth|15", "“School finishes on the tenth of June, so I could start on the fifteenth.”", "Cô ấy có thể bắt đầu vào ngày 15 tháng Sáu."),
+ ln("Working hours: from seven in the morning until ___", "2|two|2 pm", "“The hours are from seven in the morning until two.”", "Giờ làm: từ bảy giờ sáng tới 2 giờ chiều."),
+ ln("She needs to have black ___.", "shoes", "“We give you a uniform, but you'll need black shoes.”", "Cô ấy cần có giày đen."),
+ ln("She must send a letter from a ___.", "teacher", "“Please send me a letter from one of your teachers.”", "Cô ấy phải gửi thư giới thiệu của một giáo viên."),
+], """• be used to V-ing: quen với. • front desk: quầy lễ tân. • uniform: đồng phục.
+Mẹo làm bài: hai ngày tháng cùng xuất hiện (the tenth, the fifteenth) – xem kĩ câu hỏi hỏi ngày nào.""")
+
+build(23, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

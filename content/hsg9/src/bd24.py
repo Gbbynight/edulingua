@@ -129,4 +129,54 @@ kws = ([
  key("I'm sorry that I didn't follow your advice. (ONLY) → If ___ your advice!", ["only I had followed", "only I had taken", "only I had listened to", "only I'd followed", "only I'd taken", "only I'd listened to"], "If only + quá khứ hoàn thành: giá mà đã.", "didn't follow (quá khứ) → If only I had followed.", "Giá mà tôi đã nghe lời khuyên của bạn!"),
 ], """• avoid being V3. • pay attention to. • bring home the bacon: kiếm tiền nuôi cả nhà. • the spitting image of: giống hệt. • If only + had V3.""")
 
-build(24, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe Mark và Lucy nói chuyện về một trận bóng đá. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Lucy: Hi, Mark. Did you go to the match yesterday?
+Mark: Yes, I did, and I'm still tired. We stood in the rain for two hours.
+Lucy: Poor you! I watched it at home with my dad. Who did you go with?
+Mark: My cousin was going to come, but he had a cold. So I took my neighbour. She's seventy-one!
+Lucy: Seventy-one! Did she enjoy it?
+Mark: She shouted louder than anyone. She's been a fan since she was a girl.
+Lucy: The first half was awful, wasn't it? Nobody could keep the ball.
+Mark: The grass was too wet. But the second half was brilliant. We were losing by one goal, and then we scored twice in five minutes.
+Lucy: I missed the last goal. My dad was so excited that he knocked over the television!
+Mark: Oh no! Is it broken?
+Lucy: I'm afraid so. Mum isn't speaking to him.
+Mark: Well, you can watch the next match with us. It's on Saturday, not Sunday this time.
+Lucy: I'd love to, but I'm working in my aunt's café all weekend.
+Mark: What a pity! I'll ring you and tell you every goal.""",
+[
+ lq("Who went to the match with Mark?", "His neighbour|His cousin|His father|Lucy", "“My cousin was going to come, but he had a cold. So I took my neighbour.”", ("Anh họ bị cảm nên không đi.", "Người bố được nhắc tới là bố của Lucy.", "Lucy xem ở nhà."), "Ai đi xem trận đấu cùng Mark? – Người hàng xóm."),
+ lq("Why was the first half bad?", "The ground was too wet.|The players were too old.|Too many people were shouting.|The match started late.", "“The grass was too wet.”", ("Bảy mươi mốt tuổi là bà hàng xóm.", "Bà hàng xóm hét to, nhưng không phải lí do.", "Bài không nói trận đấu bắt đầu muộn."), "Vì sao hiệp một dở? – Mặt sân quá ướt."),
+ lq("How did the match end?", "Mark's team won by one goal.|Mark's team lost by one goal.|Neither team won.|The match was stopped by the rain.", "Đang thua một bàn, sau đó ghi hai bàn → thắng cách biệt một bàn.", ("Họ thua một bàn ở giữa hiệp hai, rồi lật ngược.", "Ghi hai bàn thì đã vượt lên.", "Trận đấu vẫn diễn ra tới cuối."), "Trận đấu kết thúc thế nào? – Đội của Mark thắng cách biệt một bàn."),
+ lq("Why didn't Lucy see the last goal?", "The television fell over.|Her mother turned it off.|She fell asleep.|She went out with her dad.", "“he knocked over the television!”", ("Mẹ chỉ giận bố, không tắt ti vi.", "Bài không nói Lucy ngủ quên.", "Lucy xem ở nhà cùng bố."), "Vì sao Lucy không xem được bàn cuối? – Ti vi bị đổ."),
+ lq("What will Lucy do on Saturday?", "Work in a café|Go to the match|Buy a new television|Visit Mark's cousin", "“I'm working in my aunt's café all weekend.”", ("Lucy rất muốn đi nhưng bận.", "Bài không nói mua ti vi mới.", "Bài không nhắc tới việc thăm anh họ Mark."), "Thứ Bảy Lucy làm gì? – Làm việc ở quán cà phê."),
+], """• knock over: làm đổ. • score: ghi bàn. • What a pity!: Tiếc quá!
+Mẹo làm bài: câu hỏi về kết quả trận đấu cần tính: thua một bàn, rồi ghi hai bàn.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người đăng kí chạy bộ trong công viên. Hoàn thành phiếu đăng kí, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Helper: Hello! Would you like to join our Saturday park run?
+Nina: Yes, please. It's my first time. What do I have to do?
+Helper: Just answer a few questions for this form. Your name?
+Nina: Nina Fox. Fox, like the animal.
+Helper: And how far would you like to run, Nina? There's a two-kilometre run and a five-kilometre one.
+Nina: I'm not very fit, so the shorter one, please.
+Helper: No problem. Next, what size T-shirt do you wear? Small, medium or large?
+Nina: Small is usually too tight for me. Medium, please.
+Helper: Good. Whom should we ring if you have an accident?
+Nina: My sister. My parents are away on holiday.
+Helper: OK. How did you hear about us?
+Nina: I saw a poster at the dentist's.
+Helper: Great. The run starts at half past eight, but please come at eight. We meet by the lake.
+Nina: By the lake at eight. Do I have to pay?
+Helper: No, it's free. But bring a bottle of water, because it's going to be hot.""",
+[
+ ln("Family name: ___", "Fox", "“Nina Fox. Fox, like the animal.”", "Họ: Fox."),
+ ln("Distance: ___ kilometres", "2|two", "Có hai cự li hai và năm ki-lô-mét; Nina chọn “the shorter one”.", "Cự li: 2 ki-lô-mét."),
+ ln("Size of T-shirt: ___", "medium|M", "“Small is usually too tight for me. Medium, please.”", "Cỡ áo: vừa (M)."),
+ ln("Person to ring: her ___", "sister", "“My sister. My parents are away on holiday.”", "Người cần gọi: chị (em) gái."),
+ ln("Meeting place: by the ___", "lake", "“We meet by the lake.”", "Nơi gặp: bên hồ."),
+ ln("Bring: a bottle of ___", "water", "“bring a bottle of water, because it's going to be hot.”", "Mang theo: một chai nước."),
+], """• fit: khỏe mạnh, dẻo dai. • tight: chật. • poster: áp phích.
+Mẹo làm bài: đáp án có khi không được nói thẳng: the shorter one = two kilometres.""")
+
+build(24, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

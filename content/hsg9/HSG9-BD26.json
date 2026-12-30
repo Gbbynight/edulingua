@@ -3,12 +3,271 @@
   "title": "Bộ đề 22 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe Ben kể với chị Helen về buổi phỏng vấn xin việc. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• a disaster: thảm họa, tệ hại. • should have V3: đáng lẽ nên. • a good sign: dấu hiệu tốt.\nMẹo làm bài: phân biệt điều nhân vật ĐÃ nói với điều người khác khuyên NÊN nói (You should have told them …).",
+      "transcript": "Helen: So, Ben, how was the interview at the sports shop?\nBen: Don't ask. It was a disaster.\nHelen: Oh dear. Were you late?\nBen: No, I was twenty minutes early. But they asked me what I knew about the shop, and I had no idea what to say.\nHelen: Didn't you look at their website?\nBen: I was going to do it last night, but I fell asleep. Then they asked me why I wanted the job.\nHelen: And what did you say?\nBen: I said that I needed money for a guitar.\nHelen: Ben! You should have told them that you love sport.\nBen: I know. And while I was talking, my phone rang. It was Mum, asking how the interview was going!\nHelen: Oh no! What did they do?\nBen: Well, the strange thing is that they laughed. The manager said that I was the first honest person all day.\nHelen: So did you get the job?\nBen: They're going to ring me on Friday. But they've already asked me to come back and help on Saturday, just to try.\nHelen: That's a very good sign. Now go and read their website!\nBen: I'm doing it right now.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD26-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why couldn't Ben answer the first question?",
+          "options": [
+            "He had not prepared for it.",
+            "He arrived too late.",
+            "He was too tired to speak.",
+            "He didn't hear it."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Họ hỏi về cửa hàng, nhưng Ben chưa xem trang web (ngủ quên).",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Ben tới sớm hai mươi phút."
+            },
+            {
+              "index": 2,
+              "why": "Ben ngủ quên tối hôm trước, không phải mệt trong buổi phỏng vấn."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói Ben không nghe rõ."
+            }
+          ],
+          "translationVi": "Vì sao Ben không trả lời được câu đầu? – Cậu ấy chưa chuẩn bị.",
+          "speakEn": "Why couldn't Ben answer the first question? He had not prepared for it."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What reason did Ben give for wanting the job?",
+          "options": [
+            "He loved sport.",
+            "He lived near the shop.",
+            "He wanted to buy a guitar.",
+            "His mother told him to apply."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I said that I needed money for a guitar.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đó là điều Helen nói cậu nên trả lời."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới nơi ở."
+            },
+            {
+              "index": 3,
+              "why": "Mẹ chỉ gọi điện hỏi thăm."
+            }
+          ],
+          "translationVi": "Ben nêu lí do gì khi xin việc? – Cậu muốn mua đàn ghi-ta.",
+          "speakEn": "What reason did Ben give for wanting the job? He wanted to buy a guitar."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Who rang during the interview?",
+          "options": [
+            "Helen",
+            "The manager",
+            "A customer",
+            "Ben's mother"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“my phone rang. It was Mum.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Helen chỉ nghe kể lại."
+            },
+            {
+              "index": 1,
+              "why": "Người quản lí sẽ gọi vào thứ Sáu."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới khách hàng."
+            }
+          ],
+          "translationVi": "Ai gọi điện trong lúc phỏng vấn? – Mẹ của Ben.",
+          "speakEn": "Who rang during the interview? Ben's mother."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What did the manager think of Ben?",
+          "options": [
+            "He was rude.",
+            "He was honest.",
+            "He was boring.",
+            "He was too young."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The manager said that I was the first honest person all day.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Họ cười, không giận."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói vậy."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới tuổi."
+            }
+          ],
+          "translationVi": "Người quản lí nghĩ gì về Ben? – Cậu ấy trung thực.",
+          "speakEn": "What did the manager think of Ben? He was honest."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will Ben do on Saturday?",
+          "options": [
+            "Have another interview",
+            "Work in the shop",
+            "Buy a guitar",
+            "Wait for a phone call"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“they've already asked me to come back and help on Saturday, just to try.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Cậu tới làm thử, không phải phỏng vấn lại."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói cậu mua đàn vào thứ Bảy."
+            },
+            {
+              "index": 3,
+              "why": "Cuộc gọi sẽ tới vào thứ Sáu."
+            }
+          ],
+          "translationVi": "Thứ Bảy Ben làm gì? – Làm việc ở cửa hàng.",
+          "speakEn": "What will Ben do on Saturday? Work in the shop."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một khách du lịch hỏi mua vé xe buýt và các chuyến đi trong ngày. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• pass: vé dùng nhiều lần. • included: đã gồm trong giá. • cave: hang động.\nMẹo làm bài: đọc kĩ ghi chú hỏi vé tuần hay vé ngày trước khi nghe giá.",
+      "transcript": "Clerk: Good morning. Tourist Information. How can I help you?\nLaura: Hi. I'm here for a week. Is there a cheap way to travel around the city?\nClerk: You could buy a bus pass. A day pass costs four euros, and a pass for the whole week is eighteen.\nLaura: I'll take the one for the week, please.\nClerk: Certainly. I'll need a photo of you. Have you got one?\nLaura: Yes, here you are.\nClerk: Thank you. The pass is good on all the buses, but not on the boats.\nLaura: OK. I'd also like to visit somewhere outside the city.\nClerk: There's a trip to the old caves on Monday, and one to an island on Thursday.\nLaura: I'm afraid of dark places, so the island sounds better.\nClerk: It's beautiful. The bus leaves from the museum at eight o'clock.\nLaura: From the museum. And is lunch included?\nClerk: It isn't, so take some sandwiches. But the guide is free.\nLaura: Great. Is there anything special that I should bring?\nClerk: Bring a hat. There are no trees there at all.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD26-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Price of the week pass: ___ euros",
+          "accepted": [
+            "18",
+            "eighteen"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“A day pass costs four euros, and a pass for the whole week is eighteen.”",
+          "translationVi": "Giá vé tuần: 18 euro.",
+          "speakEn": "Price of the week pass: 18 euros"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "To get the pass, she needs a ___.",
+          "accepted": [
+            "photo",
+            "photograph",
+            "picture"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I'll need a photo of you.”",
+          "translationVi": "Để làm vé, cô ấy cần một tấm ảnh.",
+          "speakEn": "To get the pass, she needs a photo."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The pass cannot be used on the ___.",
+          "accepted": [
+            "boats",
+            "boat"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The pass is good on all the buses, but not on the boats.”",
+          "translationVi": "Vé không dùng được trên thuyền.",
+          "speakEn": "The pass cannot be used on the boats."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Trip on Thursday: to an ___",
+          "accepted": [
+            "island"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Laura sợ chỗ tối nên không đi hang mà chọn “the island”.",
+          "translationVi": "Chuyến đi thứ Năm: tới một hòn đảo.",
+          "speakEn": "Trip on Thursday: to an island"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The bus leaves from the ___.",
+          "accepted": [
+            "museum"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The bus leaves from the museum at eight o'clock.”",
+          "translationVi": "Xe buýt khởi hành từ bảo tàng.",
+          "speakEn": "The bus leaves from the museum."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "She should bring a ___, because there are no trees.",
+          "accepted": [
+            "hat"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Bring a hat. There are no trees there at all.”",
+          "translationVi": "Cô ấy nên mang mũ vì ở đó không có cây.",
+          "speakEn": "She should bring a hat, because there are no trees."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• never → câu hỏi đuôi khẳng định. • recommend that + S + V nguyên mẫu. • to whom. • so little + danh từ không đếm được + that. • now that. • Câu hỏi gián tiếp không đảo ngữ. • take into account; no point in; worth; with difficulty.",
       "questions": [
@@ -395,7 +654,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Phủ định dis-: dishonest, dissatisfied. • Tính từ: competitive, courageous. • Trạng từ: surprisingly. • Danh từ: unreliability, assistants (người), description.",
       "questions": [
@@ -564,7 +823,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• tell somebody not to V. • After + V-ing. • Động từ song song: runs and freezes. • knowledge không đếm được. • protect from V-ing.",
       "questions": [
@@ -653,7 +912,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• apologise to somebody for; under the impression that; cut down on; within three days; set one's heart on.",
       "questions": [
@@ -729,7 +988,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về cuộc sống trên Trạm Vũ trụ Quốc tế và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• travel around; stay healthy; are not used; far too … to V; What … breathe out; than what; depend on.",
       "questions": [
@@ -987,7 +1246,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về làm việc tại nhà và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• raise one's eyebrows: nhướng mày (ngạc nhiên, nghi ngờ). • as if a stranger had moved in: như thể có người lạ dọn vào. • worse still: tệ hơn nữa. • torn: rách.\nMẹo làm bài: cảm xúc của nhân vật thường được thể hiện qua hành động (nhướng mày, nhìn thật lâu), không nói thẳng ra.",
       "questions": [
@@ -1152,7 +1411,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc bài về một buổi dọn bãi biển và điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• the first Sunday of every month; two hours later; , who; full of; besides V-ing; take part in; not making it: việc không tạo ra nó.",
       "questions": [
@@ -1273,7 +1532,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• Adj + as/though + S + V. • criticise somebody for not V-ing. • But for = Without. • Điều kiện hỗn hợp: … would be … now. • At no time was there …. • suggest that S (should) V.",
       "questions": [
@@ -1373,7 +1632,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• have an objection to V-ing. • be thought to have made up. • may have broken into. • hate being laughed at. • a decision must be made.",
       "questions": [

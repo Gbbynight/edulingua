@@ -1,0 +1,73 @@
+import { test, expect } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import { ACCOUNTS, login } from "./helpers";
+
+// v0.13.9: thêm phần Nghe vào bộ đề đã phát hành; học sinh nghe bằng file MP3, kết quả cũ còn nguyên.
+test("thêm phần Nghe vào bộ đề đã phát hành, nghe được bằng file", async ({ browser }) => {
+  test.skip(test.info().project.name !== "desktop-chromium", "luồng nhiều vai, chạy 1 lần");
+  test.setTimeout(150_000);
+  const code = `NGHE${Date.now().toString(36).toUpperCase()}`.slice(0, 20);
+  const full = JSON.parse(readFileSync("content/hsg9/HSG9-BD19.json", "utf8"));
+  full.code = code;
+  full.title = `Đề nghe ${code}`;
+  for (const g of full.groups) for (const q of g.questions) q.prompt = `${q.prompt} [${code}]`;
+  const old = JSON.parse(JSON.stringify(full));
+  old.groups = old.groups.filter((g: { part: string }) => g.part !== "LISTENING");
+  old.durationMinutes = 90;
+
+  const admin = await (await browser.newContext()).newPage();
+  await login(admin, ACCOUNTS.admin);
+  await admin.goto("/admin/hsg");
+  const pick = (d: unknown) => admin.getByTestId("exam-import-file").setInputFiles({ name: "de.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(d)) });
+  await pick(old);
+  await admin.getByTestId("import-commit").click();
+  const row = admin.getByTestId("exam-row").filter({ hasText: code });
+  await row.getByTestId("exam-set-PUBLISHED").click();
+  await expect(row.getByTestId("exam-status")).toHaveText("Đã phát hành");
+
+  const student = await (await browser.newContext({ viewport: { width: 390, height: 844 } })).newPage();
+  await login(student, ACCOUNTS.student);
+  const start = async () => {
+    const r = await student.request.post(`/api/v1/exams/${code}/attempts`, { headers: { origin: new URL(student.url()).origin } });
+    expect(r.ok(), await r.text()).toBe(true);
+    return (await r.json()).attemptId as string;
+  };
+  const first = await start();
+
+  // Đang có học sinh làm dở → báo rõ lý do, chưa thêm
+  await pick(full);
+  await expect(admin.getByTestId("import-update-box")).toContainText("File thêm 11 câu nghe");
+  await admin.getByTestId("import-update").click();
+  await admin.getByTestId("import-update-confirm").click();
+  await expect(admin.getByText("lượt làm dở")).toBeVisible();
+
+  const done = await student.request.post(`/api/v1/attempts/${first}/submit`, { data: { answers: {} }, headers: { origin: new URL(student.url()).origin } });
+  expect(done.ok(), await done.text()).toBe(true);
+  await pick(full);
+  await admin.getByTestId("import-update").click();
+  await admin.getByTestId("import-update-confirm").click();
+  await expect(admin.getByRole("status")).toContainText("thêm 11 câu nghe");
+
+  await student.goto(`/student/hsg/result/${first}`);
+  await expect(student.getByTestId("score")).toContainText("0/62");
+  await expect(student.getByTestId("transcript")).toHaveCount(0);
+
+  await student.goto(`/exam/${await start()}`);
+  const player = student.getByTestId("listening-player");
+  await expect(player).toBeVisible();
+  await expect(player).not.toContainText("giọng máy của trình duyệt");
+  // Mạng hỏng: báo lỗi, nghe lại không mất thêm lượt
+  await student.route("**/audio/hsg9/*.mp3", (r) => r.abort());
+  await player.getByRole("button").click();
+  await expect(player.getByRole("alert")).toContainText("không mất thêm lượt");
+  await expect(student.getByTestId("plays-left")).toHaveText("1");
+  await student.unroute("**/audio/hsg9/*.mp3");
+  await player.getByRole("button", { name: "Nghe lại" }).click();
+  await expect(player.getByRole("button")).toContainText("Đang phát");
+  await expect.poll(() => player.locator("audio").evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThan(1);
+  expect(await player.locator("audio").evaluate((a: HTMLAudioElement) => a.duration)).toBeGreaterThan(50);
+  await expect(student.getByTestId("plays-left")).toHaveText("1");
+  await expect(player.getByRole("alert")).toHaveCount(0);
+  expect(await student.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+  await student.screenshot({ path: test.info().outputPath("nghe-390.png") });
+});

@@ -6,6 +6,8 @@ export type StudentAttemptRow = {
   email: string;
   attempts: number;
   bestScore: number | null;
+  /** Điểm tối đa của lượt cao nhất (bỏ trống = maxScore). */
+  bestMaxScore?: number;
   latestScore: number | null;
   maxScore: number;
   latestAttemptId: string | null;
@@ -35,7 +37,7 @@ function round2(n: number) {
  */
 export function summarizeClassResults(rows: StudentAttemptRow[], questionIds: string[]) {
   const done = rows.filter((r) => r.attempts > 0);
-  const bestTens = done.map((r) => toTenScale(r.bestScore ?? 0, r.maxScore));
+  const bestTens = done.map((r) => toTenScale(r.bestScore ?? 0, r.bestMaxScore ?? r.maxScore));
   const latestTens = done.map((r) => toTenScale(r.latestScore ?? 0, r.maxScore));
   const avg = (xs: number[]) => (xs.length ? round2(xs.reduce((a, b) => a + b, 0) / xs.length) : null);
 

@@ -3,12 +3,270 @@
   "title": "Bộ đề 21 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe bố và Jenny nói chuyện về hóa đơn tiền nước. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• bill: hóa đơn. • pipe: ống nước. • well: giếng. • barrel: thùng lớn. • twice as much as: gấp đôi.\nMẹo làm bài: câu hỏi How long có khi phải tính: in at seven, out at half past → thirty minutes.",
+      "transcript": "Dad: Jenny, can you come here for a moment? The water bill has just arrived.\nJenny: Is it bad?\nDad: It's twice as much as last month. I thought there was a hole in one of the pipes, so I checked them all. They're fine.\nJenny: Maybe it's the washing machine.\nDad: I don't think so. How long do you spend in the shower?\nJenny: Not long. About ten minutes.\nDad: I looked at the clock this morning. You went in at seven and came out at half past.\nJenny: Really? I listen to music in there, so I don't notice the time.\nDad: Your grandfather washed in a bowl when he was a boy. He carried the water from a well.\nJenny: You tell me that every month, Dad! OK, I have an idea. I'll listen to just two songs. When they finish, I'll get out.\nDad: That sounds fair. And I'll stop washing the car every weekend. Once a month is enough.\nJenny: What about the garden? You water it even when it rains.\nDad: Hmm. You're right. We could keep the rain in a big barrel and use that for the flowers.\nJenny: Good! And if the next bill is lower, can we go out for pizza?\nDad: If it's lower, I'll make you one myself.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD25-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What did Dad think at first?",
+          "options": [
+            "A pipe was broken.",
+            "The bill was for another house.",
+            "Somebody was stealing water.",
+            "The clock was wrong."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I thought there was a hole in one of the pipes.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Bài không nói hóa đơn nhầm nhà."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới việc lấy trộm nước."
+            },
+            {
+              "index": 3,
+              "why": "Đồng hồ giúp bố biết Jenny tắm bao lâu."
+            }
+          ],
+          "translationVi": "Lúc đầu bố nghĩ gì? – Một đường ống bị hỏng.",
+          "speakEn": "What did Dad think at first? A pipe was broken."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How long was Jenny in the shower this morning?",
+          "options": [
+            "Ten minutes",
+            "Seven minutes",
+            "Two minutes",
+            "Thirty minutes"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“You went in at seven and came out at half past.” → ba mươi phút.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đó là thời gian Jenny tưởng."
+            },
+            {
+              "index": 1,
+              "why": "Bảy là giờ bạn ấy vào tắm."
+            },
+            {
+              "index": 2,
+              "why": "Hai là số bài hát."
+            }
+          ],
+          "translationVi": "Sáng nay Jenny tắm bao lâu? – Ba mươi phút.",
+          "speakEn": "How long was Jenny in the shower this morning? Thirty minutes."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will Jenny do to save water?",
+          "options": [
+            "Wash in a bowl",
+            "Stop listening to music",
+            "Leave the shower after two songs",
+            "Have a shower once a week"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I'll listen to just two songs. When they finish, I'll get out.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Rửa bằng chậu là chuyện của ông."
+            },
+            {
+              "index": 1,
+              "why": "Bạn ấy vẫn nghe nhạc, nhưng chỉ hai bài."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói vậy."
+            }
+          ],
+          "translationVi": "Jenny sẽ làm gì để tiết kiệm nước? – Ra khỏi phòng tắm sau hai bài hát.",
+          "speakEn": "What will Jenny do to save water? Leave the shower after two songs."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Jenny say about her father?",
+          "options": [
+            "He never washes the car.",
+            "He wastes water in the garden.",
+            "He sings in the shower.",
+            "He forgets to pay the bill."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“You water it even when it rains.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bố rửa xe mỗi cuối tuần."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói bố hát."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói bố quên trả tiền."
+            }
+          ],
+          "translationVi": "Jenny nói gì về bố? – Bố lãng phí nước tưới vườn.",
+          "speakEn": "What does Jenny say about her father? He wastes water in the garden."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will happen if the next bill is lower?",
+          "options": [
+            "They will eat at a restaurant.",
+            "Dad will cook a pizza.",
+            "Dad will buy a new car.",
+            "Jenny will get some money."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“If it's lower, I'll make you one myself.” one = a pizza.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Jenny muốn đi ăn ngoài, nhưng bố nói sẽ tự làm."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói mua xe."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới tiền thưởng."
+            }
+          ],
+          "translationVi": "Nếu hóa đơn sau thấp hơn thì sao? – Bố sẽ làm bánh pizza.",
+          "speakEn": "What will happen if the next bill is lower? Dad will cook a pizza."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe thông báo về một cuộc thi viết truyện ngắn trên đài. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• judge: giám khảo. • by hand: viết tay. • make up: bịa ra, tưởng tượng ra. • librarian: thủ thư.\nMẹo làm bài: Last year …, This year … – chỉ ghi thông tin của năm nay.",
+      "transcript": "Presenter: And now, some news for our young writers. The City Library is holding a short story competition.\nPresenter: It is open to anyone between twelve and sixteen years old.\nPresenter: Last year, the stories were about animals. This year, you have to write about a journey. It can be a real one, or one that you have made up.\nPresenter: Your story must not be longer than eight hundred words. The judges will stop reading after that!\nPresenter: Please type it. We can't accept stories written by hand, because last year some of them were impossible to read.\nPresenter: Send your story to the library by email before the thirtieth of April. The winners will hear from us in May.\nPresenter: Now, the prizes. The first prize is a new laptop. Second and third prizes are boxes of books.\nPresenter: And that's not all. The ten best stories will be read on this radio station by a famous actor.\nPresenter: You may send only one story each, so choose your best one. If you have any questions, talk to any of the librarians. Good luck!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD25-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Age of the writers: twelve to ___",
+          "accepted": [
+            "16",
+            "sixteen"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“between twelve and sixteen years old.”",
+          "translationVi": "Tuổi người dự thi: mười hai đến 16.",
+          "speakEn": "Age of the writers: twelve to 16"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Subject this year: a ___",
+          "accepted": [
+            "journey"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“This year, you have to write about a journey.” Động vật là chủ đề năm ngoái.",
+          "translationVi": "Chủ đề năm nay: một chuyến đi.",
+          "speakEn": "Subject this year: a journey"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Longest story allowed: ___ words",
+          "accepted": [
+            "800",
+            "eight hundred"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“must not be longer than eight hundred words.”",
+          "translationVi": "Độ dài tối đa: 800 từ.",
+          "speakEn": "Longest story allowed: 800 words"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Send the story by ___.",
+          "accepted": [
+            "email",
+            "e-mail"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Send your story to the library by email.”",
+          "translationVi": "Gửi truyện qua thư điện tử.",
+          "speakEn": "Send the story by email."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "First prize: a ___",
+          "accepted": [
+            "laptop"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The first prize is a new laptop.”",
+          "translationVi": "Giải nhất: một máy tính xách tay.",
+          "speakEn": "First prize: a laptop"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The best stories will be read by an ___.",
+          "accepted": [
+            "actor"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“will be read on this radio station by a famous actor.”",
+          "translationVi": "Những truyện hay nhất sẽ được một diễn viên đọc.",
+          "speakEn": "The best stories will be read by an actor."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• would rather + S + quá khứ đơn. • At last khác Lastly. • It was not until … that …. • those of. • in case + hiện tại đơn. • Neither A nor B: chia theo B. • look up; spoil; deserted; come up with; the cost of living.",
       "questions": [
@@ -395,7 +653,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: renewal, appearance, rehearsal, efficiency, prosperity, leadership. • Trạng từ: logically. • Tính từ phủ định: displeased.",
       "questions": [
@@ -564,7 +822,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• those of. • Trạng từ bổ nghĩa cho động từ. • along with: chia theo chủ ngữ đầu. • Of all the …. • be used to V-ing.",
       "questions": [
@@ -640,7 +898,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• concentrate on; break into: đột nhập; in the possession of; preoccupied with; sell out of: bán hết.",
       "questions": [
@@ -715,7 +973,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về chiếc máy bơm nước chạy bằng xe đạp và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• by hand; break down: hỏng; take off; fill the tank; since = because; the latest technology; themselves; in the same way.",
       "questions": [
@@ -973,7 +1231,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về cây tre trong xây dựng và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• arch: vòm. • rib: xương sườn. • last: bền, tồn tại lâu. • decade: thập kỉ. • afford: đủ tiền mua.\nMẹo làm bài: từ quen như last có thể mang nghĩa khác; hãy thử thay nghĩa vào câu xem có hợp không.",
       "questions": [
@@ -1138,7 +1396,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc bài về việc bỏ một thói quen xấu và điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• bad for; go on: tiếp tục; think about; change A for B; instead; start again; for six months; enough money to V.",
       "questions": [
@@ -1260,7 +1518,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• advise somebody to V. • prevent somebody from V-ing. • the fastest in. • It was only when … that …. • It came as no surprise to me to V. • never … without V-ing: hễ … là.",
       "questions": [
@@ -1367,7 +1625,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• be considered (to be). • burst into tears: òa khóc. • be used to V-ing. • make up stories: bịa chuyện. • make no difference to.",
       "questions": [

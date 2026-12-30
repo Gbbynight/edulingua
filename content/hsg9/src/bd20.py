@@ -134,4 +134,51 @@ kws = ([
  key("My brother tends to talk in his sleep. (TENDENCY) → My brother has ___ in his sleep.", ["a tendency to talk", "the tendency to talk"], "have a tendency to V = tend to V: hay, có xu hướng.", "→ a tendency to talk.", "Anh tôi hay nói mơ khi ngủ."),
 ], """• take after. • under the weather. • like a fish out of water. • make a contribution to. • have a tendency to V.""")
 
-build(20, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe người phụ trách trại hè nói với các bạn học sinh trong ngày đầu tiên. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Mrs Bell: Good morning, everybody, and welcome to our summer school. My name is Mrs Bell, and I look after all the students here.
+Mrs Bell: I know that some of you arrived very late last night, so I'll be quick.
+Mrs Bell: Lessons start at nine every day except today. Today you have a short test at ten, so that we can put you in the right class.
+Mrs Bell: Please don't worry about it. Nobody can fail, and your parents won't see the result.
+Mrs Bell: In the afternoons you can choose what you do. Swimming is the most popular activity, but the pool is closed this week because we are mending the roof.
+Mrs Bell: So for the first few days, you can play tennis, or join the drama group in the hall.
+Mrs Bell: Now, a word about phones. You may use them in your free time, but not in class and not at meals.
+Mrs Bell: We want you to talk to one another, and that's how you'll learn English fastest.
+Mrs Bell: On Saturday there is a trip to the seaside. Bring a warm jacket. It may be July, but the wind there is terribly cold.
+Mrs Bell: You don't need to bring any food, because the kitchen will pack a lunch for everyone.
+Mrs Bell: Finally, if you feel ill or homesick, come and see me. My room is next to the front door, and it's always open.""",
+[
+ lq("What will the students do at ten o'clock today?", "Take a test|Have their first lesson|Meet their parents|Go swimming", "“Today you have a short test at ten.”", ("Hôm nay không có tiết học như mọi ngày (except today).", "Phụ huynh chỉ được nhắc khi nói về kết quả.", "Bể bơi đang đóng cửa."), "Mười giờ hôm nay học sinh làm gì? – Làm một bài kiểm tra."),
+ lq("Why can't the students swim this week?", "The roof of the pool is being repaired.|The water is too cold.|Too many people want to swim.|There is no swimming teacher.", "“the pool is closed this week because we are mending the roof.”", ("Gió lạnh là ở bãi biển.", "Bơi được yêu thích nhất, nhưng đó không phải lí do.", "Bài không nhắc tới giáo viên dạy bơi."), "Vì sao tuần này học sinh không bơi được? – Mái bể bơi đang được sửa."),
+ lq("When can the students use their phones?", "In their free time|During meals|In class|Only on Saturday", "“You may use them in your free time, but not in class and not at meals.”", ("Không được dùng trong bữa ăn.", "Không được dùng trong lớp.", "Thứ Bảy là ngày đi biển."), "Học sinh được dùng điện thoại khi nào? – Vào lúc rảnh."),
+ lq("What should the students bring on Saturday?", "A jacket|A packed lunch|A swimsuit|An umbrella", "“Bring a warm jacket … the wind there is terribly cold.”", ("Nhà bếp chuẩn bị bữa trưa cho mọi người.", "Bài không nhắc tới đồ bơi.", "Bài nói tới gió, không nói tới mưa."), "Thứ Bảy học sinh nên mang gì? – Áo khoác."),
+ lq("Who should see Mrs Bell?", "A student who misses home|A student who fails the test|A student who is late for lunch|A student who wants a new room", "“if you feel ill or homesick, come and see me.” homesick = nhớ nhà.", ("Không ai trượt bài kiểm tra này.", "Bài không nhắc tới việc trễ bữa trưa.", "Phòng được nhắc tới là phòng của cô Bell."), "Ai nên tới gặp cô Bell? – Học sinh nhớ nhà."),
+], """• homesick: nhớ nhà. • mend = repair: sửa. • pack a lunch: chuẩn bị bữa trưa mang đi.
+Mẹo làm bài: chú ý except (trừ), but not (nhưng không) – phương án sai thường bỏ qua các từ này.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một du khách báo mất đồ ở đồn cảnh sát. Hoàn thành tờ khai, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Officer: Good afternoon, madam. Please sit down. What has happened?
+Anna: Somebody has taken my bag. I was on the bus, and when I got off, it was gone.
+Officer: I'm sorry to hear that. What number was the bus?
+Anna: Number fifteen. No, wait. I took the fifteen this morning. This was the twelve.
+Officer: The twelve. Thank you. And what does the bag look like?
+Anna: It's a small leather bag. It's green, with a gold button.
+Officer: What was in it?
+Anna: My purse, my keys and my camera. The purse was nearly empty, but the camera was a present from my husband.
+Officer: And your passport?
+Anna: Luckily I left that at the hotel.
+Officer: Good. Did you notice anyone near you?
+Anna: There was a tall young man with a beard. He was standing very close to me.
+Officer: That's useful. Where are you staying, madam?
+Anna: At the Park Hotel. I'm leaving on Sunday.
+Officer: Then we'll call you before that if we find anything.""",
+[
+ ln("Number of the bus: ___", "12|twelve", "“I took the fifteen this morning. This was the twelve.” Mười lăm là chuyến buổi sáng.", "Số xe buýt: 12."),
+ ln("Colour of the bag: ___", "green", "“It's green, with a gold button.” Vàng là màu chiếc cúc.", "Màu túi: xanh lá cây."),
+ ln("In the bag: a purse, some keys and a ___", "camera", "“My purse, my keys and my camera.”", "Trong túi: ví, chìa khóa và máy ảnh."),
+ ln("The ___ is safe at the hotel.", "passport", "“And your passport?” – “Luckily I left that at the hotel.”", "Hộ chiếu vẫn an toàn ở khách sạn."),
+ ln("Man seen near her: tall, young, with a ___", "beard", "“There was a tall young man with a beard.”", "Người đàn ông đứng gần: cao, trẻ, có râu quai nón."),
+ ln("Day she leaves: ___", "Sunday", "“I'm leaving on Sunday.”", "Ngày rời đi: Chủ nhật."),
+], """• purse: ví phụ nữ. • leather: da. • beard: râu.
+Mẹo làm bài: khi người nói tự sửa lời (No, wait …), đáp án là thông tin nói sau.""")
+
+build(20, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

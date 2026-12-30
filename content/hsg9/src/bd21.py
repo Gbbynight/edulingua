@@ -129,4 +129,52 @@ kws = ([
  key("Don't decide that he is guilty before you know the facts. (CONCLUSIONS) → Don't ___ before you know the facts.", ["jump to conclusions", "jump to any conclusions", "leap to conclusions", "draw conclusions", "draw any conclusions", "rush to conclusions", "come to conclusions", "leap to any conclusions"], "jump to conclusions: vội kết luận.", "→ jump to conclusions.", "Đừng vội kết luận khi chưa biết rõ sự việc."),
 ], """• come up to one's expectations. • have a good command of. • have a word with. • talk over: bàn kĩ. • jump to conclusions: vội kết luận.""")
 
-build(21, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe hướng dẫn viên giới thiệu một tòa lâu đài. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Guide: Welcome to Marden Castle. Before we go in, let me tell you a little about it.
+Guide: Many visitors think that a king built this castle. In fact, it was built by a rich widow called Lady Alice, who wanted to protect the village from robbers.
+Guide: It took her eleven years. When it was finished, she lived here for only two winters. She said that it was too cold!
+Guide: Look up at the tower on the left. It leans a little, doesn't it? People say that a storm did that.
+Guide: The truth is less exciting. The ground under it is soft, and the tower has been sinking slowly ever since it was built.
+Guide: Inside, you'll see the great hall, the kitchen and the library. I'm afraid that the bedrooms are closed today, because a film company is using them.
+Guide: You may take photographs everywhere except in the library. The light is bad for the old books.
+Guide: At the end of the tour, please don't miss the garden. Lady Alice grew plants there to make medicine, and we still grow the same ones.
+Guide: The tour takes an hour. After that, you can buy tea and cakes in the old stable, where the horses used to live.
+Guide: Now, please mind your heads. People were shorter in those days, and so are the doors!""",
+[
+ lq("Why did Lady Alice build the castle?", "To keep the village safe|To please the king|To make films there|To grow plants", "“who wanted to protect the village from robbers.”", ("Bài nói vua không xây lâu đài này.", "Hãng phim chỉ mượn phòng ngủ hôm nay.", "Bà có trồng cây, nhưng đó không phải lí do xây lâu đài."), "Vì sao phu nhân Alice xây lâu đài? – Để bảo vệ ngôi làng."),
+ lq("Why does the tower lean to one side?", "The ground under it is soft.|It was hit by a storm.|It was built too quickly.|Robbers damaged it.", "“The ground under it is soft, and the tower has been sinking slowly.”", ("Đó chỉ là lời đồn: “People say that a storm did that.”", "Lâu đài xây trong mười một năm.", "Bài không nói bọn cướp phá tháp."), "Vì sao tòa tháp bị nghiêng? – Nền đất bên dưới mềm."),
+ lq("Which part of the castle can't the visitors see today?", "The bedrooms|The kitchen|The great hall|The garden", "“the bedrooms are closed today, because a film company is using them.”", ("Nhà bếp nằm trong chuyến tham quan.", "Đại sảnh nằm trong chuyến tham quan.", "Khu vườn ở cuối chuyến tham quan."), "Hôm nay khách không xem được phần nào? – Các phòng ngủ."),
+ lq("Where are photographs not allowed?", "In the library|In the garden|In the tower|In the stable", "“You may take photographs everywhere except in the library.”", ("Chỉ thư viện mới cấm chụp ảnh.", "Chỉ thư viện mới cấm chụp ảnh.", "Chỉ thư viện mới cấm chụp ảnh."), "Không được chụp ảnh ở đâu? – Trong thư viện."),
+ lq("What is the old stable used for now?", "Selling food and drink|Keeping horses|Making medicine|Showing old books", "“you can buy tea and cakes in the old stable, where the horses used to live.”", ("Trước đây mới nuôi ngựa (used to).", "Thuốc làm từ cây trong vườn.", "Sách cổ ở thư viện."), "Chuồng ngựa cũ nay dùng làm gì? – Bán đồ ăn, thức uống."),
+], """• widow: góa phụ. • lean: nghiêng. • stable: chuồng ngựa. • mind your head: cẩn thận kẻo cộc đầu.
+Mẹo làm bài: Many visitors think …, People say … thường mở đầu một điều KHÔNG đúng; chờ In fact, The truth is ….""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một bệnh nhân đăng kí ở phòng khám. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Nurse: Good morning. Is this your first visit to our clinic?
+David: Yes, it is. We moved here last month.
+Nurse: Then I need a few details. What's your first name?
+David: It's David.
+Nurse: And what do you do, David?
+David: I was a waiter in my old town, but now I'm a baker.
+Nurse: Lovely. How old are you?
+David: I'll be thirty next week, so I'm still twenty-nine.
+Nurse: Happy birthday for next week! Now, what's the trouble?
+David: It's my back. It hurts when I lift heavy boxes.
+Nurse: How long have you had the pain?
+David: It started about ten days ago. My wife told me to come sooner, but I was busy.
+Nurse: I see. Are you taking any medicine?
+David: No, but I should tell you that I can't eat eggs. They make me ill.
+Nurse: Thank you, I'll write that down. The doctor can see you on Thursday at four.
+David: I finish work at four. Could it be a little later?
+Nurse: Five o'clock, then.""",
+[
+ ln("Job: ___", "baker", "“I was a waiter in my old town, but now I'm a baker.”", "Nghề nghiệp: thợ làm bánh."),
+ ln("Age: ___", "29|twenty-nine|twenty nine", "“I'll be thirty next week, so I'm still twenty-nine.”", "Tuổi: 29."),
+ ln("Problem: pain in his ___", "back", "“It's my back. It hurts when I lift heavy boxes.”", "Vấn đề: đau lưng."),
+ ln("The pain started about ___ days ago.", "10|ten", "“It started about ten days ago.”", "Cơn đau bắt đầu khoảng 10 ngày trước."),
+ ln("Food that makes him ill: ___", "eggs|egg", "“I can't eat eggs. They make me ill.”", "Món ăn khiến anh ấy bị ốm: trứng."),
+ ln("Time of the appointment on Thursday: ___ o'clock", "5|five", "Bốn giờ anh ấy mới tan làm nên y tá đổi “Five o'clock, then.”", "Giờ hẹn thứ Năm: 5 giờ."),
+], """• clinic: phòng khám. • details: thông tin chi tiết. • appointment: cuộc hẹn.
+Mẹo làm bài: giờ hẹn thường bị đổi ở cuối đoạn hội thoại, hãy nghe tới câu cuối cùng.""")
+
+build(21, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

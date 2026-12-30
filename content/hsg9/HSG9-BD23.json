@@ -3,12 +3,272 @@
   "title": "Bộ đề 19 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe thầy Grant dặn học sinh trước kì thi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• pale: xanh xao. • give up: bỏ cuộc. • gym: nhà thể chất.\nMẹo làm bài: với First, Second, Third, hãy ghi nhanh một từ khóa cho mỗi lời khuyên.",
+      "transcript": "Mr Grant: Good morning, class. The exams begin in two weeks, and some of you look rather pale. So here is my advice.\nMr Grant: First, make a plan, but make a small one. Last year a student showed me a plan of fourteen hours a day. He gave up on the second day.\nMr Grant: Two good hours are better than six tired ones.\nMr Grant: Second, don't just read your notes again and again. It feels like work, but you forget most of it.\nMr Grant: Close the book and try to explain the lesson to somebody. Your grandmother will do very well. If she understands you, you know it.\nMr Grant: Third, put your phone in another room. Not under the book, not in your pocket. In another room.\nMr Grant: Now, the night before the exam. Many of you will want to study until two in the morning. Please don't. Sleep helps you to remember.\nMr Grant: In the exam room, read all the questions first, and start with one that you like, even if it is the last one on the page.\nMr Grant: And if you don't know an answer, leave a space and come back to it later.\nMr Grant: One more thing. The exam is not in the main hall this year. The hall is being painted, so we are using the gym. Good luck!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD23-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why does Mr Grant talk about last year's student?",
+          "options": [
+            "To show that a big plan does not work",
+            "To show that hard work brings success",
+            "To praise a very good student",
+            "To explain when the exams start"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Kế hoạch mười bốn tiếng một ngày, bỏ cuộc ngay ngày thứ hai → kế hoạch quá lớn không hiệu quả.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Bạn học sinh đó đã bỏ cuộc."
+            },
+            {
+              "index": 2,
+              "why": "Thầy không khen bạn đó."
+            },
+            {
+              "index": 3,
+              "why": "Ngày thi được nói ở câu đầu, không liên quan."
+            }
+          ],
+          "translationVi": "Vì sao thầy Grant kể về học sinh năm ngoái? – Để cho thấy kế hoạch quá lớn không hiệu quả.",
+          "speakEn": "Why does Mr Grant talk about last year's student? To show that a big plan does not work."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What is the best way to learn a lesson, according to Mr Grant?",
+          "options": [
+            "Reading the notes many times",
+            "Studying for six hours",
+            "Explaining it to another person",
+            "Copying it into a new book"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Close the book and try to explain the lesson to somebody.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Thầy nói đọc đi đọc lại thì quên gần hết."
+            },
+            {
+              "index": 1,
+              "why": "Thầy nói hai tiếng tập trung tốt hơn sáu tiếng mệt mỏi."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới việc chép lại."
+            }
+          ],
+          "translationVi": "Theo thầy Grant, cách học bài tốt nhất là gì? – Giảng lại cho người khác.",
+          "speakEn": "What is the best way to learn a lesson, according to Mr Grant? Explaining it to another person."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Where should students keep their phones while they study?",
+          "options": [
+            "In their pocket",
+            "Under a book",
+            "In the kitchen drawer",
+            "In a different room"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“put your phone in another room.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“not in your pocket.”"
+            },
+            {
+              "index": 1,
+              "why": "“Not under the book.”"
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới ngăn kéo bếp."
+            }
+          ],
+          "translationVi": "Khi học, học sinh nên để điện thoại ở đâu? – Ở một phòng khác.",
+          "speakEn": "Where should students keep their phones while they study? In a different room."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What should students do first in the exam room?",
+          "options": [
+            "Answer the last question",
+            "Read every question",
+            "Leave a space for each answer",
+            "Write down everything they remember"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“read all the questions first.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Chỉ bắt đầu bằng câu cuối nếu thích câu đó."
+            },
+            {
+              "index": 2,
+              "why": "Chỉ để trống câu chưa biết."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới điều này."
+            }
+          ],
+          "translationVi": "Vào phòng thi, việc đầu tiên nên làm là gì? – Đọc hết các câu hỏi.",
+          "speakEn": "What should students do first in the exam room? Read every question."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Where will the exam take place?",
+          "options": [
+            "In the gym",
+            "In the main hall",
+            "In the classroom",
+            "In the library"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The hall is being painted, so we are using the gym.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Đại sảnh đang được sơn."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới lớp học."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới thư viện."
+            }
+          ],
+          "translationVi": "Kì thi diễn ra ở đâu? – Trong nhà thể chất.",
+          "speakEn": "Where will the exam take place? In the gym."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một cuộc phỏng vấn xin việc qua điện thoại. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• be used to V-ing: quen với. • front desk: quầy lễ tân. • uniform: đồng phục.\nMẹo làm bài: hai ngày tháng cùng xuất hiện (the tenth, the fifteenth) – xem kĩ câu hỏi hỏi ngày nào.",
+      "transcript": "Manager: Hello, is that Susan? This is Mr Reed from the Riverside Hotel.\nSusan: Oh, good morning, Mr Reed. Thank you for calling.\nManager: You wrote to us about a summer job. Have you ever worked in a hotel before?\nSusan: Not in a hotel, but I worked in a bookshop last summer, so I'm used to talking to customers.\nManager: Good. Do you speak any foreign languages?\nSusan: I'm learning Spanish, but it isn't very good yet. My French is excellent. My grandmother is from Paris.\nManager: That's very useful. Many of our guests come from there. When could you start?\nSusan: School finishes on the tenth of June, so I could start on the fifteenth.\nManager: Perfect. We need someone to welcome guests at the front desk. The hours are from seven in the morning until two.\nSusan: That's fine. I like getting up early.\nManager: We give you a uniform, but you'll need black shoes. And lunch is free.\nSusan: Great. Do you need anything else from me?\nManager: Yes. Please send me a letter from one of your teachers.\nSusan: I'll ask my history teacher today.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD23-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Last summer she worked in a ___.",
+          "accepted": [
+            "bookshop",
+            "bookstore"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I worked in a bookshop last summer.”",
+          "translationVi": "Hè năm ngoái cô ấy làm ở hiệu sách.",
+          "speakEn": "Last summer she worked in a bookshop."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Language she speaks very well: ___",
+          "accepted": [
+            "French"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“My French is excellent.” Tiếng Tây Ban Nha thì chưa giỏi.",
+          "translationVi": "Ngôn ngữ nói rất tốt: tiếng Pháp.",
+          "speakEn": "Language she speaks very well: French"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "She can start on the ___ of June.",
+          "accepted": [
+            "15th",
+            "fifteenth",
+            "15"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“School finishes on the tenth of June, so I could start on the fifteenth.”",
+          "translationVi": "Cô ấy có thể bắt đầu vào ngày 15 tháng Sáu.",
+          "speakEn": "She can start on the 15th of June."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Working hours: from seven in the morning until ___",
+          "accepted": [
+            "2",
+            "two",
+            "2 pm"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The hours are from seven in the morning until two.”",
+          "translationVi": "Giờ làm: từ bảy giờ sáng tới 2 giờ chiều.",
+          "speakEn": "Working hours: from seven in the morning until 2"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "She needs to have black ___.",
+          "accepted": [
+            "shoes"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“We give you a uniform, but you'll need black shoes.”",
+          "translationVi": "Cô ấy cần có giày đen.",
+          "speakEn": "She needs to have black shoes."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "She must send a letter from a ___.",
+          "accepted": [
+            "teacher"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Please send me a letter from one of your teachers.”",
+          "translationVi": "Cô ấy phải gửi thư giới thiệu của một giáo viên.",
+          "speakEn": "She must send a letter from a teacher."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• By the time …, will have V3. • a three-day trip. • V-ing rút gọn mệnh đề quan hệ. • What the doctor said …. • at which. • allow V-ing / allow somebody to V. • on account of: vì; check-up; donation; participant; Either will do.",
       "questions": [
@@ -395,7 +655,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: livelihood, breadwinner, benefactor, individuality. • Tính từ: unattended, indestructible. • Động từ: underestimate. • Trạng từ: systematically (đuôi -ally).\nPhân biệt benefactor (nhà hảo tâm) với beneficiary (người được hưởng).",
       "questions": [
@@ -564,7 +824,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• most = almost all. • so … that; too … to. • together with: chia động từ theo chủ ngữ đầu. • who (they think) + V. • one of the + danh từ số nhiều.",
       "questions": [
@@ -643,7 +903,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• warn against; vouch for: bảo đảm cho; hand in: nộp; do with; put off: hoãn.",
       "questions": [
@@ -720,7 +980,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về lớp học máy tính cho người già và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• V3 rút gọn mệnh đề quan hệ bị động (a class run by …); , which; remember khác remind; from one week to the next; in simple words; since + quá khứ đơn, hiện tại hoàn thành.",
       "questions": [
@@ -978,7 +1238,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về một ngôi làng trên núi và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• pack: thu dọn hành lí. • condition: điều kiện. • within three years: trong vòng ba năm. • I doubt it: tôi không tin là vậy.\nMẹo làm bài: chi tiết nhỏ ở cuối bài (vài cái ghế) thường nói lên ý lớn; hãy tự hỏi vì sao người viết nhắc đến nó.",
       "questions": [
@@ -1143,7 +1403,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc bài về thời tiết Đà Lạt và điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• kilometres from; The reason is …; the higher …, the cooler …; from … to …; go out for a walk; popular with; cold enough; as soon as.",
       "questions": [
@@ -1263,7 +1523,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• The sooner …, the earlier …. • a sharp fall in. • suggest V-ing. • Provided (that): miễn là. • Despite + N/V-ing. • be thought to have been V3.",
       "questions": [
@@ -1379,7 +1639,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• turn down: từ chối. • would rather + S + quá khứ đơn. • talk somebody out of V-ing. • No matter how. • economise on: tiết kiệm.",
       "questions": [

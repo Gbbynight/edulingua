@@ -3,12 +3,268 @@
   "title": "Bộ đề 18 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe Kate nói chuyện với bạn về một sở thích khác thường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• hooked: mê, nghiện. • can't stand: không chịu nổi, rất ghét. • van: xe tải nhỏ. • crisps: khoai tây chiên lát.\nMẹo làm bài: To be honest, In fact thường báo trước một điều bất ngờ, hay được hỏi.",
+      "transcript": "Peter: Kate, is it true that you make cakes that look like buildings?\nKate: Yes! Last month I made the old railway station. It was a metre long.\nPeter: That's amazing. How did it all begin?\nKate: My little brother wanted a birthday cake like a castle. The shops were too expensive, so I tried it myself.\nPeter: Was it good?\nKate: It was terrible! One side fell down before the party. But my brother loved it, and I was hooked.\nPeter: Did you take lessons?\nKate: No. I read a few books, but I learned most of it from my own mistakes.\nPeter: What's the most difficult part? The baking?\nKate: Baking is easy. Carrying the cake is the real problem. Once I sat in the back of a van for two hours, holding a bridge.\nPeter: Do you sell them?\nKate: People often ask me to, but I say no. If it became a job, I think I'd stop enjoying it. I make them for friends, and for the children's hospital.\nPeter: And do you like eating them?\nKate: To be honest, I can't stand sweet things. Give me a bag of crisps any day!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD22-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did Kate make her first cake?",
+          "options": [
+            "She wanted to win a prize.",
+            "Her brother asked her to teach him.",
+            "She was opening a shop.",
+            "Cakes in the shops cost too much."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The shops were too expensive, so I tried it myself.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nhắc tới giải thưởng."
+            },
+            {
+              "index": 1,
+              "why": "Em trai muốn có bánh, không muốn học làm bánh."
+            },
+            {
+              "index": 2,
+              "why": "Kate không bán bánh."
+            }
+          ],
+          "translationVi": "Vì sao Kate làm chiếc bánh đầu tiên? – Bánh ở cửa hàng quá đắt.",
+          "speakEn": "Why did Kate make her first cake? Cakes in the shops cost too much."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How did Kate learn to make these cakes?",
+          "options": [
+            "By taking lessons",
+            "By working in a bakery",
+            "By trying and making mistakes",
+            "By watching her mother"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I learned most of it from my own mistakes.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Kate không đi học lớp nào."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói Kate làm ở tiệm bánh."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới mẹ."
+            }
+          ],
+          "translationVi": "Kate học làm bánh bằng cách nào? – Vừa làm vừa rút kinh nghiệm từ lỗi sai.",
+          "speakEn": "How did Kate learn to make these cakes? By trying and making mistakes."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Kate find most difficult?",
+          "options": [
+            "Moving the cakes",
+            "Baking the cakes",
+            "Drawing the buildings",
+            "Finding cheap sugar"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Baking is easy. Carrying the cake is the real problem.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Kate nói nướng bánh thì dễ."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới việc vẽ."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới đường."
+            }
+          ],
+          "translationVi": "Kate thấy điều gì khó nhất? – Vận chuyển bánh.",
+          "speakEn": "What does Kate find most difficult? Moving the cakes."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why doesn't Kate sell her cakes?",
+          "options": [
+            "Nobody wants to buy them.",
+            "She is afraid that it would be less fun.",
+            "They fall down too easily.",
+            "She doesn't have a shop."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“If it became a job, I think I'd stop enjoying it.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Nhiều người muốn mua."
+            },
+            {
+              "index": 2,
+              "why": "Chỉ chiếc bánh đầu tiên bị đổ một bên."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói đó là lí do."
+            }
+          ],
+          "translationVi": "Vì sao Kate không bán bánh? – Cô ấy sợ sẽ mất vui.",
+          "speakEn": "Why doesn't Kate sell her cakes? She is afraid that it would be less fun."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Kate say about sweet food?",
+          "options": [
+            "She eats it every day.",
+            "She only eats it at parties.",
+            "She prefers it to crisps.",
+            "She doesn't like it."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I can't stand sweet things.” can't stand = rất ghét.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Trái với bài."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói vậy."
+            },
+            {
+              "index": 2,
+              "why": "Kate thích khoai tây chiên lát hơn."
+            }
+          ],
+          "translationVi": "Kate nói gì về đồ ngọt? – Cô ấy không thích.",
+          "speakEn": "What does Kate say about sweet food? She doesn't like it."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một cuộc khảo sát du khách. Hoàn thành phiếu khảo sát, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• without a doubt: chắc chắn, không nghi ngờ gì. • sign: biển chỉ dẫn. • improve: cải thiện.\nMẹo làm bài: chú ý câu hỏi về ai (vợ ông, hay mẹ ông) để không điền nhầm.",
+      "transcript": "Girl: Excuse me, sir. I'm a student, and I'm asking tourists a few questions. Do you have two minutes?\nMan: Sure. I'm just waiting for my wife.\nGirl: Thank you. Where do you come from?\nMan: I was born in Ireland, but we live in Canada now.\nGirl: And how long are you staying in our town?\nMan: We planned to stay for three days, but we like it so much that we've changed it to six.\nGirl: That's wonderful. How did you travel here?\nMan: By train. We wanted to see the mountains on the way.\nGirl: What do you like best about the town?\nMan: The market, without a doubt. The fruit is delicious, and everybody is so friendly.\nGirl: Is there anything that we should improve?\nMan: Well, it's hard to find our way. You need more signs in English.\nGirl: That's a good point. Last question. What are you going to buy to take home?\nMan: My wife wants a scarf, but I'd like some honey for my mother.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD22-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Country where he lives: ___",
+          "accepted": [
+            "Canada"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I was born in Ireland, but we live in Canada now.”",
+          "translationVi": "Nước đang sống: Canada.",
+          "speakEn": "Country where he lives: Canada"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Length of stay: ___ days",
+          "accepted": [
+            "6",
+            "six"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“We planned to stay for three days, but … we've changed it to six.”",
+          "translationVi": "Thời gian ở lại: 6 ngày.",
+          "speakEn": "Length of stay: 6 days"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Travelled by: ___",
+          "accepted": [
+            "train"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“By train. We wanted to see the mountains on the way.”",
+          "translationVi": "Phương tiện: tàu hỏa.",
+          "speakEn": "Travelled by: train"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Likes best: the ___",
+          "accepted": [
+            "market"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The market, without a doubt.”",
+          "translationVi": "Thích nhất: khu chợ.",
+          "speakEn": "Likes best: the market"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The town needs more ___ in English.",
+          "accepted": [
+            "signs"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“You need more signs in English.”",
+          "translationVi": "Thị trấn cần thêm biển chỉ dẫn bằng tiếng Anh.",
+          "speakEn": "The town needs more signs in English."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Present for his mother: ___",
+          "accepted": [
+            "honey"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I'd like some honey for my mother.” Khăn quàng là thứ vợ ông muốn mua.",
+          "translationVi": "Quà cho mẹ: mật ong.",
+          "speakEn": "Present for his mother: honey"
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• should have V3: đáng lẽ đã. • Adj + as + S + be: mặc dù. • none of which. • Having V3. • Trạng từ + V3 + danh từ. • On + V-ing. • get across; green fingers; insufficient; pour with rain; worthless khác priceless.",
       "questions": [
@@ -402,7 +658,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: membership, danger, conservation. • Tính từ: troublesome, irresponsible, inconsistent. • Động từ: disqualify (loại), reorganise (tổ chức lại).\nTiền tố phủ định: ir- (irresponsible), in- (inconsistent), dis- (disqualify).",
       "questions": [
@@ -571,7 +827,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• without fail. • some trong câu khẳng định. • wish + were. • millions of. • by + V-ing.",
       "questions": [
@@ -656,7 +912,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• make up one's mind; succeed in V-ing; approve of; blame something on; a source of.",
       "questions": [
@@ -729,7 +985,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về cái bắt tay và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• wonder why; hold out a hand: chìa tay; more than; while: còn; each other; follow somebody's example: làm theo ai.",
       "questions": [
@@ -987,7 +1243,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về một tuyến phố trước cổng trường và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• engines running: máy vẫn nổ. • cough: ho. • by a third: một phần ba. • for oneself: tự mình.\nMẹo làm bài: To their surprise, More surprisingly báo hiệu kết quả khác với dự đoán, rất hay được hỏi.",
       "questions": [
@@ -1152,7 +1408,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc bài về thói quen vận động và điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• enough time; as good as; get off; instead of; be likely to V; What matters is …, not ….",
       "questions": [
@@ -1275,7 +1531,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• apologise for V-ing. • It's high time + quá khứ đơn. • would rather + S + had V3. • can't have V3. • Only by V-ing can you …. • No sooner had … than ….",
       "questions": [
@@ -1380,7 +1636,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• have something V3. • be in contact with. • make sense of. • be prevented from V-ing. • boast about.",
       "questions": [

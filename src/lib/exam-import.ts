@@ -62,11 +62,14 @@ export const importGroupSchema = z
     passage: z.string().trim().max(8000).optional(),
     transcript: z.string().trim().max(8000).optional(),
     maxPlays: z.number().int().min(1).max(5).optional(),
+    /** File nghe đặt sẵn trong thư mục public/audio của web (v0.13.9). Không nhận đường dẫn ra trang khác. */
+    audioUrl: z.string().regex(/^\/audio\/[a-z0-9-]+\/[A-Za-z0-9-]+\.mp3$/, "audioUrl phải có dạng /audio/<thư mục>/<tên file>.mp3").optional(),
     summaryVi: z.string().trim().min(1).max(4000).optional(),
     passageVi: z.string().trim().min(1).max(8000).optional(),
     questions: z.array(importQuestionSchema).min(1).max(60),
   })
-  .strict();
+  .strict()
+  .refine((g) => !g.audioUrl || (g.part === "LISTENING" && g.transcript), { message: "audioUrl chỉ dùng cho bài nghe có lời bài nghe (transcript)", path: ["audioUrl"] });
 
 export const importExamSchema = z
   .object({

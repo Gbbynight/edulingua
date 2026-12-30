@@ -58,6 +58,7 @@ export default async function PracticePage({ params, searchParams }: { params: P
         <p className="font-mono text-xs font-bold text-aurora-blue">{setRef(view.set)} • Lớp {view.set.grade} • Luyện từng câu</p>
         <h1 className="font-headline text-2xl font-extrabold">{view.set.title}</h1>
         <p className="mt-1 text-sm text-ink-muted">Làm từng câu rồi bấm “Kiểm tra”. Kiểm tra hết các câu của một bài, em sẽ xem được giải thích chi tiết toàn bài. Phần nghe dùng giọng máy của thiết bị.</p>
+        {view.hasListening && <p className="mt-1 text-sm text-ink-muted" data-testid="practice-no-listening">Bài nghe không có ở đây. Em làm phần Nghe khi bấm “Bắt đầu làm bài” ở trang bộ đề nhé.</p>}
       </header>
       <PracticeSession view={view} userId={user.id} />
     </div>

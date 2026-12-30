@@ -129,4 +129,49 @@ kws = ([
  key("I don't mind whether we eat inside or outside. (DIFFERENCE) → It ___ to me whether we eat inside or outside.", ["makes no difference", "doesn't make any difference", "does not make any difference", "doesn't make much difference", "does not make much difference", "doesn't make a difference", "does not make a difference"], "make no difference to somebody: không quan trọng với ai.", "don't mind → makes no difference.", "Với tôi, ăn trong nhà hay ngoài trời đều như nhau."),
 ], """• be considered (to be). • burst into tears: òa khóc. • be used to V-ing. • make up stories: bịa chuyện. • make no difference to.""")
 
-build(25, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe bố và Jenny nói chuyện về hóa đơn tiền nước. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Dad: Jenny, can you come here for a moment? The water bill has just arrived.
+Jenny: Is it bad?
+Dad: It's twice as much as last month. I thought there was a hole in one of the pipes, so I checked them all. They're fine.
+Jenny: Maybe it's the washing machine.
+Dad: I don't think so. How long do you spend in the shower?
+Jenny: Not long. About ten minutes.
+Dad: I looked at the clock this morning. You went in at seven and came out at half past.
+Jenny: Really? I listen to music in there, so I don't notice the time.
+Dad: Your grandfather washed in a bowl when he was a boy. He carried the water from a well.
+Jenny: You tell me that every month, Dad! OK, I have an idea. I'll listen to just two songs. When they finish, I'll get out.
+Dad: That sounds fair. And I'll stop washing the car every weekend. Once a month is enough.
+Jenny: What about the garden? You water it even when it rains.
+Dad: Hmm. You're right. We could keep the rain in a big barrel and use that for the flowers.
+Jenny: Good! And if the next bill is lower, can we go out for pizza?
+Dad: If it's lower, I'll make you one myself.""",
+[
+ lq("What did Dad think at first?", "A pipe was broken.|The bill was for another house.|Somebody was stealing water.|The clock was wrong.", "“I thought there was a hole in one of the pipes.”", ("Bài không nói hóa đơn nhầm nhà.", "Bài không nhắc tới việc lấy trộm nước.", "Đồng hồ giúp bố biết Jenny tắm bao lâu."), "Lúc đầu bố nghĩ gì? – Một đường ống bị hỏng."),
+ lq("How long was Jenny in the shower this morning?", "Thirty minutes|Ten minutes|Seven minutes|Two minutes", "“You went in at seven and came out at half past.” → ba mươi phút.", ("Đó là thời gian Jenny tưởng.", "Bảy là giờ bạn ấy vào tắm.", "Hai là số bài hát."), "Sáng nay Jenny tắm bao lâu? – Ba mươi phút."),
+ lq("What will Jenny do to save water?", "Leave the shower after two songs|Wash in a bowl|Stop listening to music|Have a shower once a week", "“I'll listen to just two songs. When they finish, I'll get out.”", ("Rửa bằng chậu là chuyện của ông.", "Bạn ấy vẫn nghe nhạc, nhưng chỉ hai bài.", "Bài không nói vậy."), "Jenny sẽ làm gì để tiết kiệm nước? – Ra khỏi phòng tắm sau hai bài hát."),
+ lq("What does Jenny say about her father?", "He wastes water in the garden.|He never washes the car.|He sings in the shower.|He forgets to pay the bill.", "“You water it even when it rains.”", ("Bố rửa xe mỗi cuối tuần.", "Bài không nói bố hát.", "Bài không nói bố quên trả tiền."), "Jenny nói gì về bố? – Bố lãng phí nước tưới vườn."),
+ lq("What will happen if the next bill is lower?", "Dad will cook a pizza.|They will eat at a restaurant.|Dad will buy a new car.|Jenny will get some money.", "“If it's lower, I'll make you one myself.” one = a pizza.", ("Jenny muốn đi ăn ngoài, nhưng bố nói sẽ tự làm.", "Bài không nói mua xe.", "Bài không nhắc tới tiền thưởng."), "Nếu hóa đơn sau thấp hơn thì sao? – Bố sẽ làm bánh pizza."),
+], """• bill: hóa đơn. • pipe: ống nước. • well: giếng. • barrel: thùng lớn. • twice as much as: gấp đôi.
+Mẹo làm bài: câu hỏi How long có khi phải tính: in at seven, out at half past → thirty minutes.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe thông báo về một cuộc thi viết truyện ngắn trên đài. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Presenter: And now, some news for our young writers. The City Library is holding a short story competition.
+Presenter: It is open to anyone between twelve and sixteen years old.
+Presenter: Last year, the stories were about animals. This year, you have to write about a journey. It can be a real one, or one that you have made up.
+Presenter: Your story must not be longer than eight hundred words. The judges will stop reading after that!
+Presenter: Please type it. We can't accept stories written by hand, because last year some of them were impossible to read.
+Presenter: Send your story to the library by email before the thirtieth of April. The winners will hear from us in May.
+Presenter: Now, the prizes. The first prize is a new laptop. Second and third prizes are boxes of books.
+Presenter: And that's not all. The ten best stories will be read on this radio station by a famous actor.
+Presenter: You may send only one story each, so choose your best one. If you have any questions, talk to any of the librarians. Good luck!""",
+[
+ ln("Age of the writers: twelve to ___", "16|sixteen", "“between twelve and sixteen years old.”", "Tuổi người dự thi: mười hai đến 16."),
+ ln("Subject this year: a ___", "journey", "“This year, you have to write about a journey.” Động vật là chủ đề năm ngoái.", "Chủ đề năm nay: một chuyến đi."),
+ ln("Longest story allowed: ___ words", "800|eight hundred", "“must not be longer than eight hundred words.”", "Độ dài tối đa: 800 từ."),
+ ln("Send the story by ___.", "email|e-mail", "“Send your story to the library by email.”", "Gửi truyện qua thư điện tử."),
+ ln("First prize: a ___", "laptop", "“The first prize is a new laptop.”", "Giải nhất: một máy tính xách tay."),
+ ln("The best stories will be read by an ___.", "actor", "“will be read on this radio station by a famous actor.”", "Những truyện hay nhất sẽ được một diễn viên đọc."),
+], """• judge: giám khảo. • by hand: viết tay. • make up: bịa ra, tưởng tượng ra. • librarian: thủ thư.
+Mẹo làm bài: Last year …, This year … – chỉ ghi thông tin của năm nay.""")
+
+build(25, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

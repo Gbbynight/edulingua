@@ -6,7 +6,7 @@ import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 type Dup = { position: number; prompt: string; reason: "IN_FILE" | "IN_DATABASE"; otherRef: string };
-type Preview = { ok: true; code: string; title: string; codeExists: boolean; replaceable: boolean; update: { errors: string[]; changed: boolean; questions: number } | null; total: number; kept: number; duplicates: Dup[] } | { ok: false; errors: string[] };
+type Preview = { ok: true; code: string; title: string; codeExists: boolean; replaceable: boolean; update: { errors: string[]; changed: boolean; questions: number; added: number } | null; total: number; kept: number; duplicates: Dup[] } | { ok: false; errors: string[] };
 
 /** Nhập bộ đề từ file JSON: xem trước (lỗi, câu trùng) rồi mới ghi – luôn ở trạng thái Bản nháp. */
 export function AdminExamImport() {
@@ -54,8 +54,8 @@ export function AdminExamImport() {
   const update = async () => {
     setBusy(true); setMsg(null);
     try {
-      const r = await apiFetch<{ code: string; updated: number }>("/api/v1/admin/exams/import?update=1", { method: "POST", json: raw });
-      setMsg({ ok: true, text: `Đã cập nhật lời giải bộ đề ${r.code}${r.updated > 0 ? ` (${r.updated} câu)` : ""}. Câu hỏi và kết quả đã có giữ nguyên. Cách trả lời đúng mới thêm chỉ áp dụng cho lượt nộp sau, điểm cũ không tính lại.` });
+      const r = await apiFetch<{ code: string; updated: number; added: number }>("/api/v1/admin/exams/import?update=1", { method: "POST", json: raw });
+      setMsg({ ok: true, text: `Đã cập nhật lời giải bộ đề ${r.code}${r.updated > 0 ? ` (${r.updated} câu)` : ""}${r.added > 0 ? ` và thêm ${r.added} câu nghe` : ""}. Câu hỏi và kết quả đã có giữ nguyên. Cách trả lời đúng mới thêm chỉ áp dụng cho lượt nộp sau, điểm cũ không tính lại.` });
       setPreview(null); setRaw(null);
       router.refresh();
     } catch (e) {
@@ -89,8 +89,8 @@ export function AdminExamImport() {
           )}
           {preview.update && preview.update.errors.length === 0 && preview.update.changed && (
             <div className="flex flex-col gap-2" data-testid="import-update-box">
-              <p>Mã đề {preview.code} đã có. Câu hỏi và đáp án trong file khớp với bộ đề đang có, {preview.update.questions > 0 ? <><strong>{preview.update.questions}</strong> câu có thay đổi về lời giải hoặc cách trả lời đúng</> : "chỉ khác tên hoặc hướng dẫn"}.</p>
-              <ConfirmAction question={`Cập nhật lời giải bộ đề ${preview.code}? Kết quả đã có giữ nguyên, điểm cũ không tính lại.`} confirmLabel="Cập nhật" disabled={busy} onConfirm={update} className="btn-primary min-h-11 w-fit" testId="import-update">Cập nhật lời giải</ConfirmAction>
+              <p>Mã đề {preview.code} đã có. {preview.update.added > 0 && <>File thêm <strong>{preview.update.added}</strong> câu nghe vào bộ đề. </>}Câu hỏi và đáp án {preview.update.added > 0 ? "của các bài đang có vẫn khớp" : "trong file khớp với bộ đề đang có"}, {preview.update.questions > 0 ? <><strong>{preview.update.questions}</strong> câu có thay đổi về lời giải hoặc cách trả lời đúng</> : "chỉ khác tên hoặc hướng dẫn"}.</p>
+              <ConfirmAction question={`${preview.update.added > 0 ? "Cập nhật và thêm phần Nghe cho" : "Cập nhật lời giải"} bộ đề ${preview.code}? Kết quả đã có giữ nguyên, điểm cũ không tính lại.`} confirmLabel="Cập nhật" disabled={busy} onConfirm={update} className="btn-primary min-h-11 w-fit" testId="import-update">{preview.update.added > 0 ? `Thêm ${preview.update.added} câu nghe` : "Cập nhật lời giải"}</ConfirmAction>
             </div>
           )}
           {preview.codeExists && !preview.replaceable ? (

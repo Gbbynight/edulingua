@@ -133,4 +133,55 @@ kws = ([
  key("I never thought that the shy girl could be a singer. (CROSSED) → It never ___ the shy girl could be a singer.", ["crossed my mind that", "crossed my mind"], "cross one's mind: chợt nghĩ tới.", "never thought → never crossed my mind.", "Tôi chưa bao giờ nghĩ cô bé nhút nhát ấy có thể làm ca sĩ."),
 ], """• keep an eye on: trông chừng. • take no notice of: không để ý. • accuse somebody of V-ing. • with a view to V-ing. • cross one's mind.""")
 
-build(17, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe Maya nói về môn lặn tự do. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Maya: Hello, everyone. My name is Maya, and I'd like to tell you about free-diving.
+Maya: Free-diving means going under water on a single breath, without a tank of air on your back.
+Maya: People call it a new and dangerous sport, but it is really thousands of years old.
+Maya: Long ago, divers on many coasts went down like this to collect shellfish for their families to eat.
+Maya: Today there are competitions all over the world, and the rules are strict.
+Maya: You never go into the water alone. A partner always watches you from the surface.
+Maya: My own story begins on a small island. My father repaired boats, and my mother ran a cafe on the beach.
+Maya: They were busy all day, so my brothers and I spent our time swimming and looking for shells.
+Maya: I didn't know I was any good until I was nineteen.
+Maya: A diving teacher saw me pick up a lost key from the bottom of the harbour, and he couldn't believe his eyes.
+Maya: How do I train now? You may be surprised. I only dive twice a week.
+Maya: Every morning, though, I do an hour of yoga, because a calm body needs less air.
+Maya: If you want to try, please don't practise by yourself in a swimming pool. That is how accidents happen.
+Maya: Join a club, and let a trained teacher show you how to breathe first.""",
+[
+ lq("Why did people practise free-diving long ago?", "To get food|To win prizes|To repair boats|To look for lost keys", "Maya nói: “divers … went down like this to collect shellfish for their families to eat” → để lấy thức ăn.", ("Các cuộc thi chỉ được nhắc tới khi nói về ngày nay.", "Sửa thuyền là nghề của bố Maya.", "Chiếc chìa khóa là chuyện của riêng Maya."), "Ngày xưa người ta lặn tự do để làm gì? – Để kiếm thức ăn."),
+ lq("According to Maya, what must a free-diver always have?", "A partner who is watching|A tank of air|A boat nearby|A warm suit", "“You never go into the water alone. A partner always watches you from the surface.” → phải có bạn lặn theo dõi.", ("Lặn tự do không mang bình khí.", "Maya không nói cần thuyền.", "Bài không nhắc tới đồ lặn giữ ấm."), "Theo Maya, người lặn tự do luôn phải có gì? – Một người bạn lặn theo dõi mình."),
+ lq("How did Maya spend much of her childhood?", "Playing in and near the sea|Helping in the cafe|Learning to repair boats|Travelling with her father", "“my brothers and I spent our time swimming and looking for shells” → chơi ở biển.", ("Quán cà phê là việc của mẹ.", "Sửa thuyền là việc của bố.", "Bài không nói Maya đi xa cùng bố."), "Maya dành phần lớn tuổi thơ làm gì? – Chơi đùa dưới biển và gần biển."),
+ lq("How did Maya discover that she had a talent?", "A teacher noticed her in the harbour.|She won a competition at nineteen.|Her brothers told her.|She took a diving course.", "“A diving teacher saw me pick up a lost key from the bottom of the harbour, and he couldn't believe his eyes.”", ("Mười chín là tuổi lúc cô được phát hiện, không phải lúc thắng giải.", "Các anh em chỉ chơi cùng cô.", "Cô chưa học khóa nào khi được thầy phát hiện."), "Maya phát hiện mình có năng khiếu như thế nào? – Một người thầy để ý thấy cô ở bến cảng."),
+ lq("What does Maya do every day?", "Yoga|Diving|Running|Teaching", "“Every morning, though, I do an hour of yoga” – còn lặn thì chỉ hai lần một tuần.", ("Cô chỉ lặn hai lần một tuần.", "Bài không nhắc tới chạy bộ.", "Bài không nói Maya đi dạy."), "Ngày nào Maya cũng làm gì? – Tập yoga."),
+], """• on a single breath: chỉ bằng một hơi thở. • can't believe one's eyes: không tin vào mắt mình. • by yourself = alone.
+Mẹo làm bài: phương án sai hay nhắc lại từ có trong bài (boats, competition, nineteen) nhưng gắn với người hoặc việc khác.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe cuộc nói chuyện giữa Tom và Linda. Điền vào mỗi chỗ trống KHÔNG QUÁ BA TỪ. Em được nghe hai lần.",
+"""Tom: Hi, Linda. You don't look very happy. What's up?
+Linda: It's my parents again. They're always complaining about my hair.
+Tom: Your hair? I think it looks great.
+Linda: They say the colour is too bright for school. They'd like me to look more natural.
+Tom: I see. When did you dye it?
+Linda: On Saturday. It cost me all my birthday money.
+Tom: Perhaps they are thinking of the school rules, not of you.
+Linda: Maybe. What about you? Do you ever argue with your parents?
+Tom: Not about clothes or hair. We argue about my phone. They take it away at nine o'clock every evening.
+Linda: Nine o'clock! That's early. Why?
+Tom: They say I need more sleep. And my mother worries about my eyes.
+Linda: Well, she has a point. You do look tired in the mornings.
+Tom: I know. But I use my phone to learn Spanish. It isn't only for games.
+Linda: Then show them. Let them see one of your lessons.
+Tom: That's a good idea. And you could offer to pay for the next haircut yourself.
+Linda: All right. Let's both talk to our parents at the weekend.""",
+[
+ ln("Linda's parents are always complaining about her ___.", "hair", "Linda: “They're always complaining about my hair.”", "Bố mẹ Linda lúc nào cũng phàn nàn về mái tóc của bạn ấy."),
+ ln("They would like Linda to look more ___.", "natural", "Linda: “They'd like me to look more natural.”", "Họ muốn Linda trông tự nhiên hơn."),
+ ln("Linda paid for the hair colour with her ___ money.", "birthday", "Linda: “It cost me all my birthday money.”", "Linda trả tiền nhuộm tóc bằng tiền mừng sinh nhật."),
+ ln("Tom's parents take his phone away at ___ every evening.", "nine o'clock|nine|9 o'clock|9|9 p.m.|9 pm|9pm|nine p.m.|nine pm|9:00|9.00|21:00", "Tom: “They take it away at nine o'clock every evening.”", "Bố mẹ Tom cất điện thoại của bạn ấy lúc chín giờ mỗi tối."),
+ ln("Tom's mother is worried about his ___.", "eyes|eyesight", "Tom: “And my mother worries about my eyes.”", "Mẹ Tom lo cho mắt của bạn ấy."),
+ ln("Tom uses his phone to learn ___.", "Spanish", "Tom: “But I use my phone to learn Spanish.”", "Tom dùng điện thoại để học tiếng Tây Ban Nha."),
+], """• be always + V-ing: lúc nào cũng (phàn nàn, tỏ ý khó chịu). • have a point: nói có lí. • dye: nhuộm.
+Mẹo làm bài: đọc trước dòng ghi chú để biết cần danh từ, tính từ hay giờ giấc; chép đúng từ nghe được, không tự đổi.""")
+
+build(17, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

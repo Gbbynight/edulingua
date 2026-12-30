@@ -9,6 +9,7 @@ import { isPracticable, isTakeable, loadGroups } from "./exam.service";
 /**
  * Luyện từng câu (v0.13.1): học sinh kiểm tra đáp án ngay sau mỗi câu, không giới hạn giờ.
  * - Chỉ mở với bộ đề đã phát hành/đang rà soát và có đủ bản dịch (isPracticable).
+ * - Bài nghe chưa có trong màn hình này (nghe trong bài thi, có giới hạn lượt): không liệt kê, không trả đáp án.
  * - Trang tải về KHÔNG kèm đáp án; đáp án của câu nào chỉ gửi khi học sinh bấm kiểm tra câu đó.
  * - Đang làm dở lượt thi của chính bộ đề này thì không mở (tránh lộ đáp án giữa giờ thi). Lượt đã hết giờ không chặn,
  *   vì câu trả lời của lượt đó không sửa được nữa.
@@ -20,19 +21,21 @@ async function loadPracticeSet(db: DB, userId: string, code: string) {
   if (!set) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bộ đề.");
   const questions = await db.select().from(examQuestions).where(eq(examQuestions.examSetId, set.id)).orderBy(asc(examQuestions.position));
   const groups = await loadGroups(db, set.id);
-  if (!isTakeable(set.status, questions.length) || !isPracticable(questions, groups.some((g) => g.part === "LISTENING"))) throw new ApiError(404, "NOT_FOUND", "Bộ đề này chưa có chế độ luyện từng câu.");
+  if (!isTakeable(set.status, questions.length) || !isPracticable(questions)) throw new ApiError(404, "NOT_FOUND", "Bộ đề này chưa có chế độ luyện từng câu.");
   const [open] = await db
     .select({ id: examAttempts.id })
     .from(examAttempts)
     .where(and(eq(examAttempts.userId, userId), eq(examAttempts.examSetId, set.id), eq(examAttempts.status, "IN_PROGRESS"), gt(examAttempts.deadlineAt, new Date(Date.now() - SUBMIT_GRACE_MS))))
     .limit(1);
   if (open) throw new ApiError(409, "EXAM_IN_PROGRESS", "Em đang làm dở bài thi của bộ đề này. Nộp bài xong rồi luyện từng câu nhé.");
-  return { set, questions, groups };
+  const listening = new Set(groups.filter((g) => g.part === "LISTENING").map((g) => g.id));
+  return { set, questions: questions.filter((q) => !q.groupId || !listening.has(q.groupId)), groups: groups.filter((g) => !listening.has(g.id)), hasListening: listening.size > 0 };
 }
 
 export async function getPracticeView(db: DB, userId: string, code: string) {
-  const { set, questions, groups } = await loadPracticeSet(db, userId, code);
+  const { set, questions, groups, hasListening } = await loadPracticeSet(db, userId, code);
   return {
+    hasListening,
     set: { code: set.code, title: set.title, grade: set.grade },
     groups: groups
       .map((g) => ({

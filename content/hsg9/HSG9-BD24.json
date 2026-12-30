@@ -3,12 +3,269 @@
   "title": "Bộ đề 20 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe Mark và Lucy nói chuyện về một trận bóng đá. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• knock over: làm đổ. • score: ghi bàn. • What a pity!: Tiếc quá!\nMẹo làm bài: câu hỏi về kết quả trận đấu cần tính: thua một bàn, rồi ghi hai bàn.",
+      "transcript": "Lucy: Hi, Mark. Did you go to the match yesterday?\nMark: Yes, I did, and I'm still tired. We stood in the rain for two hours.\nLucy: Poor you! I watched it at home with my dad. Who did you go with?\nMark: My cousin was going to come, but he had a cold. So I took my neighbour. She's seventy-one!\nLucy: Seventy-one! Did she enjoy it?\nMark: She shouted louder than anyone. She's been a fan since she was a girl.\nLucy: The first half was awful, wasn't it? Nobody could keep the ball.\nMark: The grass was too wet. But the second half was brilliant. We were losing by one goal, and then we scored twice in five minutes.\nLucy: I missed the last goal. My dad was so excited that he knocked over the television!\nMark: Oh no! Is it broken?\nLucy: I'm afraid so. Mum isn't speaking to him.\nMark: Well, you can watch the next match with us. It's on Saturday, not Sunday this time.\nLucy: I'd love to, but I'm working in my aunt's café all weekend.\nMark: What a pity! I'll ring you and tell you every goal.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD24-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Who went to the match with Mark?",
+          "options": [
+            "His cousin",
+            "His neighbour",
+            "His father",
+            "Lucy"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“My cousin was going to come, but he had a cold. So I took my neighbour.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Anh họ bị cảm nên không đi."
+            },
+            {
+              "index": 2,
+              "why": "Người bố được nhắc tới là bố của Lucy."
+            },
+            {
+              "index": 3,
+              "why": "Lucy xem ở nhà."
+            }
+          ],
+          "translationVi": "Ai đi xem trận đấu cùng Mark? – Người hàng xóm.",
+          "speakEn": "Who went to the match with Mark? His neighbour."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why was the first half bad?",
+          "options": [
+            "The ground was too wet.",
+            "The players were too old.",
+            "Too many people were shouting.",
+            "The match started late."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The grass was too wet.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Bảy mươi mốt tuổi là bà hàng xóm."
+            },
+            {
+              "index": 2,
+              "why": "Bà hàng xóm hét to, nhưng không phải lí do."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói trận đấu bắt đầu muộn."
+            }
+          ],
+          "translationVi": "Vì sao hiệp một dở? – Mặt sân quá ướt.",
+          "speakEn": "Why was the first half bad? The ground was too wet."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How did the match end?",
+          "options": [
+            "Mark's team lost by one goal.",
+            "Neither team won.",
+            "The match was stopped by the rain.",
+            "Mark's team won by one goal."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Đang thua một bàn, sau đó ghi hai bàn → thắng cách biệt một bàn.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Họ thua một bàn ở giữa hiệp hai, rồi lật ngược."
+            },
+            {
+              "index": 1,
+              "why": "Ghi hai bàn thì đã vượt lên."
+            },
+            {
+              "index": 2,
+              "why": "Trận đấu vẫn diễn ra tới cuối."
+            }
+          ],
+          "translationVi": "Trận đấu kết thúc thế nào? – Đội của Mark thắng cách biệt một bàn.",
+          "speakEn": "How did the match end? Mark's team won by one goal."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why didn't Lucy see the last goal?",
+          "options": [
+            "Her mother turned it off.",
+            "She fell asleep.",
+            "The television fell over.",
+            "She went out with her dad."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“he knocked over the television!”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Mẹ chỉ giận bố, không tắt ti vi."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói Lucy ngủ quên."
+            },
+            {
+              "index": 3,
+              "why": "Lucy xem ở nhà cùng bố."
+            }
+          ],
+          "translationVi": "Vì sao Lucy không xem được bàn cuối? – Ti vi bị đổ.",
+          "speakEn": "Why didn't Lucy see the last goal? The television fell over."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will Lucy do on Saturday?",
+          "options": [
+            "Go to the match",
+            "Buy a new television",
+            "Work in a café",
+            "Visit Mark's cousin"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I'm working in my aunt's café all weekend.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Lucy rất muốn đi nhưng bận."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói mua ti vi mới."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới việc thăm anh họ Mark."
+            }
+          ],
+          "translationVi": "Thứ Bảy Lucy làm gì? – Làm việc ở quán cà phê.",
+          "speakEn": "What will Lucy do on Saturday? Work in a café."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người đăng kí chạy bộ trong công viên. Hoàn thành phiếu đăng kí, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• fit: khỏe mạnh, dẻo dai. • tight: chật. • poster: áp phích.\nMẹo làm bài: đáp án có khi không được nói thẳng: the shorter one = two kilometres.",
+      "transcript": "Helper: Hello! Would you like to join our Saturday park run?\nNina: Yes, please. It's my first time. What do I have to do?\nHelper: Just answer a few questions for this form. Your name?\nNina: Nina Fox. Fox, like the animal.\nHelper: And how far would you like to run, Nina? There's a two-kilometre run and a five-kilometre one.\nNina: I'm not very fit, so the shorter one, please.\nHelper: No problem. Next, what size T-shirt do you wear? Small, medium or large?\nNina: Small is usually too tight for me. Medium, please.\nHelper: Good. Whom should we ring if you have an accident?\nNina: My sister. My parents are away on holiday.\nHelper: OK. How did you hear about us?\nNina: I saw a poster at the dentist's.\nHelper: Great. The run starts at half past eight, but please come at eight. We meet by the lake.\nNina: By the lake at eight. Do I have to pay?\nHelper: No, it's free. But bring a bottle of water, because it's going to be hot.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD24-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Family name: ___",
+          "accepted": [
+            "Fox"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Nina Fox. Fox, like the animal.”",
+          "translationVi": "Họ: Fox.",
+          "speakEn": "Family name: Fox"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Distance: ___ kilometres",
+          "accepted": [
+            "2",
+            "two"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Có hai cự li hai và năm ki-lô-mét; Nina chọn “the shorter one”.",
+          "translationVi": "Cự li: 2 ki-lô-mét.",
+          "speakEn": "Distance: 2 kilometres"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Size of T-shirt: ___",
+          "accepted": [
+            "medium",
+            "M"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Small is usually too tight for me. Medium, please.”",
+          "translationVi": "Cỡ áo: vừa (M).",
+          "speakEn": "Size of T-shirt: medium"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Person to ring: her ___",
+          "accepted": [
+            "sister"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“My sister. My parents are away on holiday.”",
+          "translationVi": "Người cần gọi: chị (em) gái.",
+          "speakEn": "Person to ring: her sister"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Meeting place: by the ___",
+          "accepted": [
+            "lake"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“We meet by the lake.”",
+          "translationVi": "Nơi gặp: bên hồ.",
+          "speakEn": "Meeting place: by the lake"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Bring: a bottle of ___",
+          "accepted": [
+            "water"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“bring a bottle of water, because it's going to be hot.”",
+          "translationVi": "Mang theo: một chai nước.",
+          "speakEn": "Bring: a bottle of water"
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• However + adj + S + V. • can't have been. • get somebody to V. • V-ing rút gọn mệnh đề quan hệ. • The more …, the less + adj. • as if + were. • allowance; on purpose; charge; make advances; make a complaint.",
       "questions": [
@@ -395,7 +652,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Trạng từ: mysteriously, repeatedly. • Danh từ: significance, cancellation, disagreement. • Tính từ: unsatisfactory, sociable, frightening (gây sợ) khác frightened (cảm thấy sợ).",
       "questions": [
@@ -565,7 +822,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• resemble + O. • Cấu trúc song song: physics and chemistry. • while V-ing. • information không đếm được. • consisting of.",
       "questions": [
@@ -647,7 +904,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• anxious about; against the law; ashamed of; by chance; wait for.",
       "questions": [
@@ -721,7 +978,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về loài chó và khả năng hiểu con người, rồi chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• smile at; hear khác listen to; match A with B; , which; alongside: cùng với; quá khứ hoàn thành; fear of.",
       "questions": [
@@ -979,7 +1236,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về loài lạc đà và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• hump: bướu. • sweat: đổ mồ hôi. • eyelash: lông mi. • sink: lún. • depend on: dựa vào.\nMẹo làm bài: với câu hỏi NOT, tìm từng phương án trong bài và loại dần; phương án không có trong bài là đáp án.",
       "questions": [
@@ -1144,7 +1401,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc bài về việc ở nhà dân khi đi du lịch và điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• in which; at the same table; make mistakes; take off your shoes; the same as; leave as a friend.",
       "questions": [
@@ -1271,7 +1528,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• a dramatic rise in. • not as well as. • have something V3. • It is … since + quá khứ đơn. • Hardly had … when …. • scold somebody for not V-ing.",
       "questions": [
@@ -1368,7 +1625,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• avoid being V3. • pay attention to. • bring home the bacon: kiếm tiền nuôi cả nhà. • the spitting image of: giống hệt. • If only + had V3.",
       "questions": [

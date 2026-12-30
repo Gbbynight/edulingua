@@ -61,7 +61,7 @@ describe("Cập nhật lời giải của bộ đề đang có (v0.13.5)", () =>
     expect((before[1] as unknown[]).length).toBeGreaterThan(0);
 
     expect(await imp.previewImport(db, np01)).toMatchObject({ codeExists: true, replaceable: false });
-    expect(await upd.updateExamExplanations(db, np01, admin)).toEqual({ code: "HSG9-NP01", updated: 40 });
+    expect(await upd.updateExamExplanations(db, np01, admin)).toEqual({ code: "HSG9-NP01", updated: 40, added: 0 });
     expect([await attempts(), await mistakes(), await snapshot("HSG9-NP01")]).toEqual(before);
     const s = (await db.execute(sql`select title, status from exam_sets where code = 'HSG9-NP01'`)).rows[0];
     expect(s).toEqual({ title: np01.title, status: "PUBLISHED" });

@@ -3,12 +3,272 @@
   "title": "Bộ đề 17 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe hướng dẫn viên giới thiệu một tòa lâu đài. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• widow: góa phụ. • lean: nghiêng. • stable: chuồng ngựa. • mind your head: cẩn thận kẻo cộc đầu.\nMẹo làm bài: Many visitors think …, People say … thường mở đầu một điều KHÔNG đúng; chờ In fact, The truth is ….",
+      "transcript": "Guide: Welcome to Marden Castle. Before we go in, let me tell you a little about it.\nGuide: Many visitors think that a king built this castle. In fact, it was built by a rich widow called Lady Alice, who wanted to protect the village from robbers.\nGuide: It took her eleven years. When it was finished, she lived here for only two winters. She said that it was too cold!\nGuide: Look up at the tower on the left. It leans a little, doesn't it? People say that a storm did that.\nGuide: The truth is less exciting. The ground under it is soft, and the tower has been sinking slowly ever since it was built.\nGuide: Inside, you'll see the great hall, the kitchen and the library. I'm afraid that the bedrooms are closed today, because a film company is using them.\nGuide: You may take photographs everywhere except in the library. The light is bad for the old books.\nGuide: At the end of the tour, please don't miss the garden. Lady Alice grew plants there to make medicine, and we still grow the same ones.\nGuide: The tour takes an hour. After that, you can buy tea and cakes in the old stable, where the horses used to live.\nGuide: Now, please mind your heads. People were shorter in those days, and so are the doors!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD21-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did Lady Alice build the castle?",
+          "options": [
+            "To keep the village safe",
+            "To please the king",
+            "To make films there",
+            "To grow plants"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“who wanted to protect the village from robbers.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Bài nói vua không xây lâu đài này."
+            },
+            {
+              "index": 2,
+              "why": "Hãng phim chỉ mượn phòng ngủ hôm nay."
+            },
+            {
+              "index": 3,
+              "why": "Bà có trồng cây, nhưng đó không phải lí do xây lâu đài."
+            }
+          ],
+          "translationVi": "Vì sao phu nhân Alice xây lâu đài? – Để bảo vệ ngôi làng.",
+          "speakEn": "Why did Lady Alice build the castle? To keep the village safe."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why does the tower lean to one side?",
+          "options": [
+            "It was hit by a storm.",
+            "It was built too quickly.",
+            "Robbers damaged it.",
+            "The ground under it is soft."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The ground under it is soft, and the tower has been sinking slowly.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đó chỉ là lời đồn: “People say that a storm did that.”"
+            },
+            {
+              "index": 1,
+              "why": "Lâu đài xây trong mười một năm."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói bọn cướp phá tháp."
+            }
+          ],
+          "translationVi": "Vì sao tòa tháp bị nghiêng? – Nền đất bên dưới mềm.",
+          "speakEn": "Why does the tower lean to one side? The ground under it is soft."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Which part of the castle can't the visitors see today?",
+          "options": [
+            "The kitchen",
+            "The bedrooms",
+            "The great hall",
+            "The garden"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“the bedrooms are closed today, because a film company is using them.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Nhà bếp nằm trong chuyến tham quan."
+            },
+            {
+              "index": 2,
+              "why": "Đại sảnh nằm trong chuyến tham quan."
+            },
+            {
+              "index": 3,
+              "why": "Khu vườn ở cuối chuyến tham quan."
+            }
+          ],
+          "translationVi": "Hôm nay khách không xem được phần nào? – Các phòng ngủ.",
+          "speakEn": "Which part of the castle can't the visitors see today? The bedrooms."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Where are photographs not allowed?",
+          "options": [
+            "In the garden",
+            "In the tower",
+            "In the library",
+            "In the stable"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“You may take photographs everywhere except in the library.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Chỉ thư viện mới cấm chụp ảnh."
+            },
+            {
+              "index": 1,
+              "why": "Chỉ thư viện mới cấm chụp ảnh."
+            },
+            {
+              "index": 3,
+              "why": "Chỉ thư viện mới cấm chụp ảnh."
+            }
+          ],
+          "translationVi": "Không được chụp ảnh ở đâu? – Trong thư viện.",
+          "speakEn": "Where are photographs not allowed? In the library."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What is the old stable used for now?",
+          "options": [
+            "Keeping horses",
+            "Selling food and drink",
+            "Making medicine",
+            "Showing old books"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“you can buy tea and cakes in the old stable, where the horses used to live.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Trước đây mới nuôi ngựa (used to)."
+            },
+            {
+              "index": 2,
+              "why": "Thuốc làm từ cây trong vườn."
+            },
+            {
+              "index": 3,
+              "why": "Sách cổ ở thư viện."
+            }
+          ],
+          "translationVi": "Chuồng ngựa cũ nay dùng làm gì? – Bán đồ ăn, thức uống.",
+          "speakEn": "What is the old stable used for now? Selling food and drink."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một bệnh nhân đăng kí ở phòng khám. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• clinic: phòng khám. • details: thông tin chi tiết. • appointment: cuộc hẹn.\nMẹo làm bài: giờ hẹn thường bị đổi ở cuối đoạn hội thoại, hãy nghe tới câu cuối cùng.",
+      "transcript": "Nurse: Good morning. Is this your first visit to our clinic?\nDavid: Yes, it is. We moved here last month.\nNurse: Then I need a few details. What's your first name?\nDavid: It's David.\nNurse: And what do you do, David?\nDavid: I was a waiter in my old town, but now I'm a baker.\nNurse: Lovely. How old are you?\nDavid: I'll be thirty next week, so I'm still twenty-nine.\nNurse: Happy birthday for next week! Now, what's the trouble?\nDavid: It's my back. It hurts when I lift heavy boxes.\nNurse: How long have you had the pain?\nDavid: It started about ten days ago. My wife told me to come sooner, but I was busy.\nNurse: I see. Are you taking any medicine?\nDavid: No, but I should tell you that I can't eat eggs. They make me ill.\nNurse: Thank you, I'll write that down. The doctor can see you on Thursday at four.\nDavid: I finish work at four. Could it be a little later?\nNurse: Five o'clock, then.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD21-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Job: ___",
+          "accepted": [
+            "baker"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I was a waiter in my old town, but now I'm a baker.”",
+          "translationVi": "Nghề nghiệp: thợ làm bánh.",
+          "speakEn": "Job: baker"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Age: ___",
+          "accepted": [
+            "29",
+            "twenty-nine",
+            "twenty nine"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I'll be thirty next week, so I'm still twenty-nine.”",
+          "translationVi": "Tuổi: 29.",
+          "speakEn": "Age: 29"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Problem: pain in his ___",
+          "accepted": [
+            "back"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“It's my back. It hurts when I lift heavy boxes.”",
+          "translationVi": "Vấn đề: đau lưng.",
+          "speakEn": "Problem: pain in his back"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The pain started about ___ days ago.",
+          "accepted": [
+            "10",
+            "ten"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“It started about ten days ago.”",
+          "translationVi": "Cơn đau bắt đầu khoảng 10 ngày trước.",
+          "speakEn": "The pain started about 10 days ago."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Food that makes him ill: ___",
+          "accepted": [
+            "eggs",
+            "egg"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I can't eat eggs. They make me ill.”",
+          "translationVi": "Món ăn khiến anh ấy bị ốm: trứng.",
+          "speakEn": "Food that makes him ill: eggs"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Time of the appointment on Thursday: ___ o'clock",
+          "accepted": [
+            "5",
+            "five"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Bốn giờ anh ấy mới tan làm nên y tá đổi “Five o'clock, then.”",
+          "translationVi": "Giờ hẹn thứ Năm: 5 giờ.",
+          "speakEn": "Time of the appointment on Thursday: 5 o'clock"
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• needn't have V3. • Never having V3. • wish + quá khứ đơn. • However + adj + S + V. • Số tiền + động từ số ít. • But for + N. • lose sight of; prolific; at risk; come into use. • You can say that again!: hoàn toàn đồng ý.",
       "questions": [
@@ -395,7 +655,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Tiền tố out-: outcome (kết quả), outnumber (đông hơn). • mis-: misunderstanding. • Trạng từ: disastrously, confidently. • Danh từ: accessibility, insecurity. • unpolluted.",
       "questions": [
@@ -563,7 +823,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• be used to V (được dùng để) khác be used to V-ing (quen với). • have difficulty V-ing. • One of … + động từ số ít. • most of the. • safer than.",
       "questions": [
@@ -637,7 +897,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• lie down; go up by; the cause of; turn out to be: hóa ra; keen on.",
       "questions": [
@@ -710,7 +970,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về tái chế thủy tinh và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• which sau dấu phẩy; without V-ing; break into pieces; mix with; end up: rốt cuộc; cost (vật) khác spend, pay (người); sort rubbish: phân loại rác.",
       "questions": [
@@ -968,7 +1228,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về loài bạch tuộc và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• squeeze through: lách qua. • in spite of all this: bất chấp tất cả. • nerve cell: tế bào thần kinh. • guard: canh giữ.\nMẹo làm bài: câu hỏi từ vựng phải dựa vào ngữ cảnh, đừng chọn ngay nghĩa quen thuộc nhất.",
       "questions": [
@@ -1133,7 +1393,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc bài về một chuyến tàu đêm và điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• in a hurry; , which (thay cho cả ý trước); divide into; on each side; as soon as; not at all; while/whereas: còn.",
       "questions": [
@@ -1257,7 +1517,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• There's no point (in) V-ing. • prevent somebody (from) V-ing. • criticise somebody for V-ing. • Should you need …. • such + adj + news (không đếm được). • pride oneself on.",
       "questions": [
@@ -1351,7 +1611,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• come up to one's expectations. • have a good command of. • have a word with. • talk over: bàn kĩ. • jump to conclusions: vội kết luận.",
       "questions": [

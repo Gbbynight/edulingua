@@ -3,12 +3,268 @@
   "title": "Bộ đề 16 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe người phụ trách trại hè nói với các bạn học sinh trong ngày đầu tiên. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• homesick: nhớ nhà. • mend = repair: sửa. • pack a lunch: chuẩn bị bữa trưa mang đi.\nMẹo làm bài: chú ý except (trừ), but not (nhưng không) – phương án sai thường bỏ qua các từ này.",
+      "transcript": "Mrs Bell: Good morning, everybody, and welcome to our summer school. My name is Mrs Bell, and I look after all the students here.\nMrs Bell: I know that some of you arrived very late last night, so I'll be quick.\nMrs Bell: Lessons start at nine every day except today. Today you have a short test at ten, so that we can put you in the right class.\nMrs Bell: Please don't worry about it. Nobody can fail, and your parents won't see the result.\nMrs Bell: In the afternoons you can choose what you do. Swimming is the most popular activity, but the pool is closed this week because we are mending the roof.\nMrs Bell: So for the first few days, you can play tennis, or join the drama group in the hall.\nMrs Bell: Now, a word about phones. You may use them in your free time, but not in class and not at meals.\nMrs Bell: We want you to talk to one another, and that's how you'll learn English fastest.\nMrs Bell: On Saturday there is a trip to the seaside. Bring a warm jacket. It may be July, but the wind there is terribly cold.\nMrs Bell: You don't need to bring any food, because the kitchen will pack a lunch for everyone.\nMrs Bell: Finally, if you feel ill or homesick, come and see me. My room is next to the front door, and it's always open.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD20-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will the students do at ten o'clock today?",
+          "options": [
+            "Take a test",
+            "Have their first lesson",
+            "Meet their parents",
+            "Go swimming"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Today you have a short test at ten.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Hôm nay không có tiết học như mọi ngày (except today)."
+            },
+            {
+              "index": 2,
+              "why": "Phụ huynh chỉ được nhắc khi nói về kết quả."
+            },
+            {
+              "index": 3,
+              "why": "Bể bơi đang đóng cửa."
+            }
+          ],
+          "translationVi": "Mười giờ hôm nay học sinh làm gì? – Làm một bài kiểm tra.",
+          "speakEn": "What will the students do at ten o'clock today? Take a test."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why can't the students swim this week?",
+          "options": [
+            "The water is too cold.",
+            "Too many people want to swim.",
+            "The roof of the pool is being repaired.",
+            "There is no swimming teacher."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“the pool is closed this week because we are mending the roof.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Gió lạnh là ở bãi biển."
+            },
+            {
+              "index": 1,
+              "why": "Bơi được yêu thích nhất, nhưng đó không phải lí do."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới giáo viên dạy bơi."
+            }
+          ],
+          "translationVi": "Vì sao tuần này học sinh không bơi được? – Mái bể bơi đang được sửa.",
+          "speakEn": "Why can't the students swim this week? The roof of the pool is being repaired."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "When can the students use their phones?",
+          "options": [
+            "During meals",
+            "In their free time",
+            "In class",
+            "Only on Saturday"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“You may use them in your free time, but not in class and not at meals.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Không được dùng trong bữa ăn."
+            },
+            {
+              "index": 2,
+              "why": "Không được dùng trong lớp."
+            },
+            {
+              "index": 3,
+              "why": "Thứ Bảy là ngày đi biển."
+            }
+          ],
+          "translationVi": "Học sinh được dùng điện thoại khi nào? – Vào lúc rảnh.",
+          "speakEn": "When can the students use their phones? In their free time."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What should the students bring on Saturday?",
+          "options": [
+            "A packed lunch",
+            "A swimsuit",
+            "An umbrella",
+            "A jacket"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Bring a warm jacket … the wind there is terribly cold.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Nhà bếp chuẩn bị bữa trưa cho mọi người."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới đồ bơi."
+            },
+            {
+              "index": 2,
+              "why": "Bài nói tới gió, không nói tới mưa."
+            }
+          ],
+          "translationVi": "Thứ Bảy học sinh nên mang gì? – Áo khoác.",
+          "speakEn": "What should the students bring on Saturday? A jacket."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Who should see Mrs Bell?",
+          "options": [
+            "A student who fails the test",
+            "A student who misses home",
+            "A student who is late for lunch",
+            "A student who wants a new room"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“if you feel ill or homesick, come and see me.” homesick = nhớ nhà.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Không ai trượt bài kiểm tra này."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới việc trễ bữa trưa."
+            },
+            {
+              "index": 3,
+              "why": "Phòng được nhắc tới là phòng của cô Bell."
+            }
+          ],
+          "translationVi": "Ai nên tới gặp cô Bell? – Học sinh nhớ nhà.",
+          "speakEn": "Who should see Mrs Bell? A student who misses home."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một du khách báo mất đồ ở đồn cảnh sát. Hoàn thành tờ khai, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• purse: ví phụ nữ. • leather: da. • beard: râu.\nMẹo làm bài: khi người nói tự sửa lời (No, wait …), đáp án là thông tin nói sau.",
+      "transcript": "Officer: Good afternoon, madam. Please sit down. What has happened?\nAnna: Somebody has taken my bag. I was on the bus, and when I got off, it was gone.\nOfficer: I'm sorry to hear that. What number was the bus?\nAnna: Number fifteen. No, wait. I took the fifteen this morning. This was the twelve.\nOfficer: The twelve. Thank you. And what does the bag look like?\nAnna: It's a small leather bag. It's green, with a gold button.\nOfficer: What was in it?\nAnna: My purse, my keys and my camera. The purse was nearly empty, but the camera was a present from my husband.\nOfficer: And your passport?\nAnna: Luckily I left that at the hotel.\nOfficer: Good. Did you notice anyone near you?\nAnna: There was a tall young man with a beard. He was standing very close to me.\nOfficer: That's useful. Where are you staying, madam?\nAnna: At the Park Hotel. I'm leaving on Sunday.\nOfficer: Then we'll call you before that if we find anything.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD20-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Number of the bus: ___",
+          "accepted": [
+            "12",
+            "twelve"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I took the fifteen this morning. This was the twelve.” Mười lăm là chuyến buổi sáng.",
+          "translationVi": "Số xe buýt: 12.",
+          "speakEn": "Number of the bus: 12"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Colour of the bag: ___",
+          "accepted": [
+            "green"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“It's green, with a gold button.” Vàng là màu chiếc cúc.",
+          "translationVi": "Màu túi: xanh lá cây.",
+          "speakEn": "Colour of the bag: green"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "In the bag: a purse, some keys and a ___",
+          "accepted": [
+            "camera"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“My purse, my keys and my camera.”",
+          "translationVi": "Trong túi: ví, chìa khóa và máy ảnh.",
+          "speakEn": "In the bag: a purse, some keys and a camera"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The ___ is safe at the hotel.",
+          "accepted": [
+            "passport"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“And your passport?” – “Luckily I left that at the hotel.”",
+          "translationVi": "Hộ chiếu vẫn an toàn ở khách sạn.",
+          "speakEn": "The passport is safe at the hotel."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Man seen near her: tall, young, with a ___",
+          "accepted": [
+            "beard"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“There was a tall young man with a beard.”",
+          "translationVi": "Người đàn ông đứng gần: cao, trẻ, có râu quai nón.",
+          "speakEn": "Man seen near her: tall, young, with a beard"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Day she leaves: ___",
+          "accepted": [
+            "Sunday"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I'm leaving on Sunday.”",
+          "translationVi": "Ngày rời đi: Chủ nhật.",
+          "speakEn": "Day she leaves: Sunday"
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• make oneself heard/understood. • That + mệnh đề làm chủ ngữ. • Nothing …, was it? • to whose + danh từ. • twice as much as. • have somebody V. • take over: mua lại; blend in with; without fail.",
       "questions": [
@@ -395,7 +651,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Tính từ: outspoken, industrious, overweight, picturesque. • Động từ: befriend. • Danh từ: pollutants, difference, expectations.\nPhân biệt industrious (cần cù) với industrial (thuộc công nghiệp).",
       "questions": [
@@ -565,7 +821,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• encourage somebody to V. • a thirty-metre bridge. • either … or …. • awareness of. • get/become + tính từ.",
       "questions": [
@@ -647,7 +903,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• put through to: nối máy; a decrease in; find out; worry about; set up: thành lập.",
       "questions": [
@@ -721,7 +977,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về cây xanh trong thành phố và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• feel the difference; give off: tỏa ra; provide shade; as + mệnh đề, like + danh từ; look after; hardly any: hầu như không có.",
       "questions": [
@@ -979,7 +1235,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về đường trong thức ăn và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• fibre: chất xơ. • run on something: chạy bằng, hoạt động nhờ. • a treat: món ngon thỉnh thoảng mới ăn.\nMẹo làm bài: từ Yet, But, The trouble is … thường mở đầu ý quan trọng.",
       "questions": [
@@ -1144,7 +1400,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc bài về an toàn trong nhà và điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• think of … as; could be prevented; even if; catch fire; cover … with; clear of; what to do.",
       "questions": [
@@ -1260,7 +1516,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• The more …, the better …. • It is … since + quá khứ đơn. • No matter how + adv. • can't help V-ing. • be thought to have been V3. • Only if … will you ….",
       "questions": [
@@ -1358,7 +1614,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• take after. • under the weather. • like a fish out of water. • make a contribution to. • have a tendency to V.",
       "questions": [

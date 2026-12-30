@@ -129,4 +129,56 @@ kws = ([
  key("We must decide by Friday. (DECISION) → A ___ by Friday.", ["decision must be made", "decision must be taken", "decision has to be made", "decision has to be taken", "decision needs to be made", "decision needs to be taken", "decision must be reached", "decision has to be reached"], "make a decision → bị động: a decision must be made.", "We must decide → A decision must be made.", "Chậm nhất là thứ Sáu phải có quyết định."),
 ], """• have an objection to V-ing. • be thought to have made up. • may have broken into. • hate being laughed at. • a decision must be made.""")
 
-build(26, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe Ben kể với chị Helen về buổi phỏng vấn xin việc. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Helen: So, Ben, how was the interview at the sports shop?
+Ben: Don't ask. It was a disaster.
+Helen: Oh dear. Were you late?
+Ben: No, I was twenty minutes early. But they asked me what I knew about the shop, and I had no idea what to say.
+Helen: Didn't you look at their website?
+Ben: I was going to do it last night, but I fell asleep. Then they asked me why I wanted the job.
+Helen: And what did you say?
+Ben: I said that I needed money for a guitar.
+Helen: Ben! You should have told them that you love sport.
+Ben: I know. And while I was talking, my phone rang. It was Mum, asking how the interview was going!
+Helen: Oh no! What did they do?
+Ben: Well, the strange thing is that they laughed. The manager said that I was the first honest person all day.
+Helen: So did you get the job?
+Ben: They're going to ring me on Friday. But they've already asked me to come back and help on Saturday, just to try.
+Helen: That's a very good sign. Now go and read their website!
+Ben: I'm doing it right now.""",
+[
+ lq("Why couldn't Ben answer the first question?", "He had not prepared for it.|He arrived too late.|He was too tired to speak.|He didn't hear it.", "Họ hỏi về cửa hàng, nhưng Ben chưa xem trang web (ngủ quên).", ("Ben tới sớm hai mươi phút.", "Ben ngủ quên tối hôm trước, không phải mệt trong buổi phỏng vấn.", "Bài không nói Ben không nghe rõ."), "Vì sao Ben không trả lời được câu đầu? – Cậu ấy chưa chuẩn bị."),
+ lq("What reason did Ben give for wanting the job?", "He wanted to buy a guitar.|He loved sport.|He lived near the shop.|His mother told him to apply.", "“I said that I needed money for a guitar.”", ("Đó là điều Helen nói cậu nên trả lời.", "Bài không nhắc tới nơi ở.", "Mẹ chỉ gọi điện hỏi thăm."), "Ben nêu lí do gì khi xin việc? – Cậu muốn mua đàn ghi-ta."),
+ lq("Who rang during the interview?", "Ben's mother|Helen|The manager|A customer", "“my phone rang. It was Mum.”", ("Helen chỉ nghe kể lại.", "Người quản lí sẽ gọi vào thứ Sáu.", "Bài không nhắc tới khách hàng."), "Ai gọi điện trong lúc phỏng vấn? – Mẹ của Ben."),
+ lq("What did the manager think of Ben?", "He was honest.|He was rude.|He was boring.|He was too young.", "“The manager said that I was the first honest person all day.”", ("Họ cười, không giận.", "Bài không nói vậy.", "Bài không nhắc tới tuổi."), "Người quản lí nghĩ gì về Ben? – Cậu ấy trung thực."),
+ lq("What will Ben do on Saturday?", "Work in the shop|Have another interview|Buy a guitar|Wait for a phone call", "“they've already asked me to come back and help on Saturday, just to try.”", ("Cậu tới làm thử, không phải phỏng vấn lại.", "Bài không nói cậu mua đàn vào thứ Bảy.", "Cuộc gọi sẽ tới vào thứ Sáu."), "Thứ Bảy Ben làm gì? – Làm việc ở cửa hàng."),
+], """• a disaster: thảm họa, tệ hại. • should have V3: đáng lẽ nên. • a good sign: dấu hiệu tốt.
+Mẹo làm bài: phân biệt điều nhân vật ĐÃ nói với điều người khác khuyên NÊN nói (You should have told them …).""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một khách du lịch hỏi mua vé xe buýt và các chuyến đi trong ngày. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Clerk: Good morning. Tourist Information. How can I help you?
+Laura: Hi. I'm here for a week. Is there a cheap way to travel around the city?
+Clerk: You could buy a bus pass. A day pass costs four euros, and a pass for the whole week is eighteen.
+Laura: I'll take the one for the week, please.
+Clerk: Certainly. I'll need a photo of you. Have you got one?
+Laura: Yes, here you are.
+Clerk: Thank you. The pass is good on all the buses, but not on the boats.
+Laura: OK. I'd also like to visit somewhere outside the city.
+Clerk: There's a trip to the old caves on Monday, and one to an island on Thursday.
+Laura: I'm afraid of dark places, so the island sounds better.
+Clerk: It's beautiful. The bus leaves from the museum at eight o'clock.
+Laura: From the museum. And is lunch included?
+Clerk: It isn't, so take some sandwiches. But the guide is free.
+Laura: Great. Is there anything special that I should bring?
+Clerk: Bring a hat. There are no trees there at all.""",
+[
+ ln("Price of the week pass: ___ euros", "18|eighteen", "“A day pass costs four euros, and a pass for the whole week is eighteen.”", "Giá vé tuần: 18 euro."),
+ ln("To get the pass, she needs a ___.", "photo|photograph|picture", "“I'll need a photo of you.”", "Để làm vé, cô ấy cần một tấm ảnh."),
+ ln("The pass cannot be used on the ___.", "boats|boat", "“The pass is good on all the buses, but not on the boats.”", "Vé không dùng được trên thuyền."),
+ ln("Trip on Thursday: to an ___", "island", "Laura sợ chỗ tối nên không đi hang mà chọn “the island”.", "Chuyến đi thứ Năm: tới một hòn đảo."),
+ ln("The bus leaves from the ___.", "museum", "“The bus leaves from the museum at eight o'clock.”", "Xe buýt khởi hành từ bảo tàng."),
+ ln("She should bring a ___, because there are no trees.", "hat", "“Bring a hat. There are no trees there at all.”", "Cô ấy nên mang mũ vì ở đó không có cây."),
+], """• pass: vé dùng nhiều lần. • included: đã gồm trong giá. • cave: hang động.
+Mẹo làm bài: đọc kĩ ghi chú hỏi vé tuần hay vé ngày trước khi nghe giá.""")
+
+build(26, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

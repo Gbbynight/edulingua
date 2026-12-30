@@ -130,4 +130,59 @@ kws = ([
  key("Phong regrets not listening to his grandfather. (ONLY) → If ___ to his grandfather!", ["only Phong had listened", "only he had listened"], "If only + quá khứ hoàn thành: giá mà.", "regrets not listening → If only Phong had listened.", "Giá mà Phong đã nghe lời ông."),
 ], """• put up with: chịu đựng. • approve of me V-ing. • call off: hủy. • needn't have V3. • If only + quá khứ hoàn thành.""")
 
-build(18, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe Tom gọi điện cho Bob để nói về chuyến đi sắp tới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Tom: Hi, Bob. Are you all ready for your trip?
+Bob: Nearly. I still can't believe it. My first time in Canada!
+Tom: Really? I thought you came here with your parents once.
+Bob: No, that was my sister. I stayed at home with a broken leg.
+Tom: Well, you'll love it. Now, about your clothes. The days are lovely and warm at the moment.
+Bob: Great. I'll just bring shorts and T-shirts, then.
+Tom: Wait a minute! It gets really cold after dark, so put in a thick jumper too.
+Bob: OK. Shall I bring anything for your family?
+Tom: You don't have to. But my mum loves green tea, and it's hard to find a good one here.
+Bob: No problem. My grandmother grows it. I'll bring a big packet.
+Tom: She'll be so pleased. Are you worried about the flight?
+Bob: Not worried, no. But fourteen hours in a chair! I'll be bored to death.
+Tom: Take a good book. Oh, and there's one more thing. I can't come to the airport on Friday.
+Bob: Oh no! Why not? Have you got a basketball match?
+Tom: The season is over. No, I've got a piano exam that afternoon, and I can't change it.
+Bob: So who's going to pick me up? Your mum?
+Tom: She'll be at work. My brother Jack will be there. He's very tall, and he'll be holding a red umbrella.
+Bob: A red umbrella. Got it. See you on Friday evening!""",
+[
+ lq("How many times has Bob been to Canada?", "Never|Once|Twice|Three times", "Bob nói: “My first time in Canada!” → chưa từng tới. Người đã đi cùng bố mẹ là em (chị) gái Bob.", ("Người từng đi là chị em gái của Bob.", "Bài không nhắc tới hai lần.", "Bài không nhắc tới ba lần."), "Bob đã tới Canada mấy lần? – Chưa lần nào."),
+ lq("What does Tom say about the weather?", "The nights are much colder than the days.|It is cold all day long.|It is hot day and night.|It rains every evening.", "“The days are lovely and warm … It gets really cold after dark” → ngày ấm, đêm lạnh.", ("Ban ngày trời ấm.", "Ban đêm trời lạnh.", "Chiếc ô đỏ chỉ để nhận ra Jack, không phải vì trời mưa."), "Tom nói gì về thời tiết? – Đêm lạnh hơn ngày nhiều."),
+ lq("What will Bob bring for Tom's mother?", "Some tea|A jumper|A book|An umbrella", "“my mum loves green tea …” – “I'll bring a big packet.”", ("Áo len là để Bob mặc.", "Sách là để Bob đọc trên máy bay.", "Chiếc ô là của Jack."), "Bob sẽ mang gì cho mẹ Tom? – Một ít trà."),
+ lq("What does Bob think about the flight?", "It will be boring.|It will be frightening.|It will be comfortable.|It will be too expensive.", "“fourteen hours in a chair! I'll be bored to death” → chán.", ("Bob nói: “Not worried, no.”", "Bob phàn nàn phải ngồi một chỗ mười bốn tiếng.", "Bài không nói tới giá vé."), "Bob nghĩ gì về chuyến bay? – Sẽ rất chán."),
+ lq("Why can't Tom meet Bob at the airport?", "He has a music exam.|He has a basketball match.|He has to work.|He is going out with his brother.", "“I've got a piano exam that afternoon” → thi đàn.", ("Mùa bóng rổ đã kết thúc.", "Người phải đi làm là mẹ Tom.", "Jack ra sân bay đón Bob một mình."), "Vì sao Tom không ra sân bay đón Bob được? – Bạn ấy có bài thi âm nhạc."),
+], """• bored to death: chán chết đi được. • pick somebody up: đón ai. • after dark: khi trời tối.
+Mẹo làm bài: chú ý ai làm gì (my sister, my mum, my brother) – phương án sai hay tráo người.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người gọi điện tìm thuê văn phòng. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Woman: Good morning. Green Door Offices. How can I help you?
+Man: Good morning. My name is Rick, and I'm looking for a new office for my company.
+Woman: Certainly. What kind of company is it?
+Man: We make computer games. At the moment we are near the airport, but it's too noisy.
+Woman: So where would you like to be?
+Man: In the city centre, if possible. And it must be close to a railway station, because most of our staff come by train.
+Woman: I see. How many people work for you?
+Man: There were thirty last year, but now there are forty-five.
+Woman: Do you have any special needs?
+Man: Yes. One of our designers uses a wheelchair, so we need a lift.
+Woman: That's no problem. All our buildings have one. When would you like to move in?
+Man: We have to leave our old office at the end of August, so I'd like to move in July.
+Woman: And would you like us to change anything before you come?
+Man: Well, the kitchen in the last place was tiny. We need a big one, because we all have lunch together.
+Woman: Lovely. Anything else?
+Man: Yes, please paint the walls white. We don't like dark rooms.""",
+[
+ ln("Reason for leaving the old office: it is too ___.", "noisy", "Man: “we are near the airport, but it's too noisy.”", "Lí do rời văn phòng cũ: quá ồn."),
+ ln("The new office must be near a railway ___.", "station", "Man: “it must be close to a railway station.”", "Văn phòng mới phải ở gần nhà ga."),
+ ln("Number of staff now: ___", "45|forty-five|forty five", "Man: “There were thirty last year, but now there are forty-five.” Chú ý: ba mươi là số của năm ngoái.", "Số nhân viên hiện nay: 45."),
+ ln("Special need: a ___ for a designer who uses a wheelchair", "lift", "Man: “One of our designers uses a wheelchair, so we need a lift.”", "Nhu cầu đặc biệt: thang máy cho một nhà thiết kế dùng xe lăn."),
+ ln("Month of moving in: ___", "July", "Man: “I'd like to move in July.” Tháng Tám là hạn phải rời chỗ cũ.", "Tháng chuyển đến: tháng Bảy."),
+ ln("The new office needs a big ___.", "kitchen", "Man: “the kitchen in the last place was tiny. We need a big one.” → one = kitchen.", "Văn phòng mới cần một gian bếp lớn."),
+], """• close to = near. • staff: toàn thể nhân viên. • move in: dọn đến.
+Mẹo làm bài: khi nghe thấy hai con số hoặc hai tháng, chờ đến khi người nói xác nhận (but now …, so I'd like …) rồi mới viết.""")
+
+build(18, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

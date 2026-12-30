@@ -182,7 +182,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                           {e.takeable && (
                             <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-[#E6EAE2] pt-3 text-sm">
                               <span className="text-ink-muted">
-                                {e.attemptCount > 0 ? <>Đã làm {e.attemptCount} lần • cao nhất <strong className="text-ink tabular">{toTenScale(e.bestScore ?? 0, e.questionCount)}/10</strong></> : "Chưa làm"}
+                                {e.attemptCount > 0 ? <>Đã làm {e.attemptCount} lần • cao nhất <strong className="text-ink tabular">{toTenScale(e.bestRatio ?? 0, 1)}/10</strong></> : "Chưa làm"}
                               </span>
                               <span className="inline-flex min-h-10 items-center gap-1 rounded-xl bg-hoi px-4 font-extrabold text-cham shadow-[0_3px_0_#A8561A]">{e.inProgressId ? "Tiếp tục bài" : "Vào phòng thi"} <ArrowRight className="h-4 w-4" aria-hidden /></span>
                             </div>

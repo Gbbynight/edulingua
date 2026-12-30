@@ -129,4 +129,55 @@ kws = ([
  key("Even when it rains all day, Aunt Hai is optimistic. (BRIGHT) → Even when it rains all day, Aunt Hai looks on ___.", ["the bright side", "the bright side of things", "the bright side of life"], "look on the bright side: nhìn vào mặt tích cực.", "is optimistic → looks on the bright side.", "Ngay cả khi trời mưa cả ngày, dì Hai vẫn lạc quan."),
 ], """• on the verge of V-ing. • talk somebody into V-ing. • put somebody up: cho ở nhờ. • take one's mind off. • look on the bright side.""")
 
-build(19, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe một chương trình phát thanh phỏng vấn Emma, một sinh viên đang thực tập ở đài truyền hình. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Host: Today I'm talking to Emma, who has spent the summer working at a television station. Emma, how did you get the job?
+Emma: Well, I didn't see an advertisement or anything. I just wrote a letter to the station and asked if they needed help.
+Host: That was brave. And do they pay you?
+Emma: They pay for my bus ticket and my lunch, but I don't get a salary. I knew that from the beginning.
+Host: So what does a normal day look like?
+Emma: I thought I would meet famous people all day. In fact, I spend most of my time checking facts for the news team.
+Host: Checking facts?
+Emma: Yes. If a reporter says that a bridge is fifty years old, I have to find out whether that is true.
+Host: Is it boring?
+Emma: Not at all. It's like being a detective. The hard part is getting up. I have to be at my desk at five in the morning.
+Host: Five! What was your worst moment?
+Emma: I once carried a tray of coffee into the studio while they were filming. The whole country saw me!
+Host: Oh dear! And what's next for you?
+Emma: I used to dream of being on screen. Now I'd rather work behind the camera, as a writer. I'm going back to university in October to finish my course.
+Host: Good luck, Emma!""",
+[
+ lq("How did Emma get her job at the television station?", "She wrote to the station herself.|She answered an advertisement.|A teacher spoke to the station.|She won a competition.", "“I just wrote a letter to the station and asked if they needed help.”", ("Emma nói: “I didn't see an advertisement.”", "Bài không nhắc tới giáo viên.", "Bài không nhắc tới cuộc thi."), "Emma có được công việc bằng cách nào? – Cô ấy tự viết thư cho đài."),
+ lq("What does the station give Emma?", "Money for travel and food|A small salary|A free course|Nothing at all", "“They pay for my bus ticket and my lunch, but I don't get a salary.”", ("Emma không có lương.", "Khóa học là ở trường đại học của Emma.", "Đài trả tiền xe buýt và bữa trưa."), "Đài trả cho Emma khoản gì? – Tiền đi lại và tiền ăn."),
+ lq("What does Emma do most of the time?", "She finds out if information is correct.|She meets famous people.|She makes coffee for the reporters.|She repairs the cameras.", "“I spend most of my time checking facts for the news team.”", ("Đó là điều Emma tưởng trước khi vào làm.", "Khay cà phê chỉ là một lần gặp sự cố.", "Bài không nói tới việc sửa máy quay."), "Phần lớn thời gian Emma làm gì? – Kiểm tra xem thông tin có đúng không."),
+ lq("What does Emma find difficult?", "Starting work very early|Doing boring work|Talking to detectives|Writing long letters", "“The hard part is getting up. I have to be at my desk at five in the morning.”", ("Emma nói công việc không chán chút nào.", "Emma chỉ ví công việc của mình như thám tử.", "Emma viết một bức thư xin việc, không nói là khó."), "Emma thấy điều gì khó? – Bắt đầu làm việc rất sớm."),
+ lq("What would Emma like to be in the future?", "A television writer|A news reader|A detective|A university teacher", "“Now I'd rather work behind the camera, as a writer.”", ("Lên hình là ước mơ trước đây.", "detective chỉ là cách so sánh.", "Emma quay lại đại học để học cho xong."), "Sau này Emma muốn làm gì? – Người viết kịch bản truyền hình."),
+], """• salary: lương. • behind the camera: ở hậu trường. • would rather + V: thích … hơn.
+Mẹo làm bài: chú ý I thought …, In fact …; I used to …, Now … – thông tin đúng nằm ở vế sau.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người gọi điện hỏi về lớp học buổi tối dành cho người lớn. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Woman: Good evening. Hillside Evening School. Can I help you?
+Man: Hello. I'd like some information about your classes for adults, please.
+Woman: Of course. Which class are you interested in? We have cooking, drawing and photography.
+Man: I'd love to take better pictures, so the last one, please.
+Woman: Photography. Good choice. That class is on Wednesday evenings.
+Man: Oh. I thought it was on Tuesdays.
+Woman: That was last year. It's Wednesday now, from seven to nine.
+Man: That's fine. Where do you meet?
+Woman: In the library, on the second floor.
+Man: And how much is it?
+Woman: It's sixty pounds for ten weeks. It was fifty, but the price went up in the spring.
+Man: OK. Do I have to buy an expensive camera?
+Woman: No, you can use your phone. But please bring a notebook to the first lesson.
+Man: Great. Who's the teacher?
+Woman: Mr Parker. He used to take photographs of animals for a magazine. His pictures of birds are wonderful.""",
+[
+ ln("Class chosen: ___", "photography", "Người đàn ông muốn chụp ảnh đẹp hơn, chọn lớp cuối cùng; người phụ nữ xác nhận “Photography. Good choice.”", "Lớp đã chọn: nhiếp ảnh."),
+ ln("Day of the class: ___", "Wednesday|Wednesdays", "“That was last year. It's Wednesday now.” Thứ Ba là lịch của năm ngoái.", "Ngày học: thứ Tư."),
+ ln("Meeting place: the ___, on the second floor", "library", "“In the library, on the second floor.”", "Nơi học: thư viện, ở tầng hai."),
+ ln("Price for ten weeks: ___ pounds", "60|sixty", "“It's sixty pounds for ten weeks. It was fifty, but the price went up.” Năm mươi là giá cũ.", "Giá cho mười tuần: 60 bảng."),
+ ln("Bring a ___ to the first lesson.", "notebook", "“please bring a notebook to the first lesson.”", "Mang một quyển vở ghi tới buổi học đầu tiên."),
+ ln("Mr Parker used to take photographs of ___.", "animals", "“He used to take photographs of animals for a magazine.”", "Thầy Parker từng chụp ảnh động vật."),
+], """• adult: người lớn. • go up: tăng (giá). • used to V: từng làm gì.
+Mẹo làm bài: khi nghe That was last year, It was … but …, hãy bỏ thông tin cũ và ghi thông tin mới.""")
+
+build(19, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

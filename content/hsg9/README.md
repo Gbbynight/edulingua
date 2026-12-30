@@ -14,7 +14,7 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 | HSG9-VT01 | Chuyên đề Viết | 18 |
 | HSG9-BD05, HSG9-BD06 | Bộ đề 1, 2 (đánh số lại 30/12/2026, trước là 5, 6; mã giữ nguyên) – đề tổng hợp 10 bài: phát âm 5, trọng âm 5, trắc nghiệm 15, cấu tạo từ 8, sửa lỗi 5, giới từ 6, điền từ vào đoạn văn 8, đọc hiểu 6, viết lại câu 6, viết lại với từ cho sẵn 5 | 69 mỗi bộ |
 | HSG9-BD07 … HSG9-BD16 | Bộ đề 3 … 12 – đề tổng hợp 9 bài: trắc nghiệm 12, cấu tạo từ 8, sửa lỗi 5, giới từ 5, điền từ trắc nghiệm 8, đọc hiểu 5, điền một từ 8, viết lại câu 6, viết lại với từ cho sẵn 5 | 62 mỗi bộ |
-| HSG9-BD17 … HSG9-BD26 | Bộ đề 13 … 22 – đề tổng hợp 9 bài: trắc nghiệm 12, cấu tạo từ 8, sửa lỗi 5, giới từ 5, điền từ trắc nghiệm 8, đọc hiểu 5, điền một từ 8, viết lại câu 6, viết lại với từ cho sẵn 5 | 62 mỗi bộ |
+| HSG9-BD17 … HSG9-BD26 | Bộ đề 13 … 22 – đề tổng hợp 11 bài: nghe trắc nghiệm 5, nghe điền từ 6, trắc nghiệm 12, cấu tạo từ 8, sửa lỗi 5, giới từ 5, điền từ trắc nghiệm 8, đọc hiểu 5, điền một từ 8, viết lại câu 6, viết lại với từ cho sẵn 5 | 73 mỗi bộ |
 
 ## Ghi nhận khi phân tích file gốc (5 file, 50 đề × 95 câu = 4.750 câu)
 - Sau khi bỏ trùng còn 1.575 câu, nhưng phần **Nghe (750 câu)** thực chất là **một kịch bản**, chỉ đổi tên, ngày và giá; phần **Đọc hiểu (500 câu)** cũng là **một bài đọc mẫu**. Cả hai có cùng 15 (nghe) và 10 (đọc) câu hỏi ở mọi đề.
@@ -46,5 +46,5 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 
 ## HSG9-BD17 … BD26 – Bộ đề 13–22 (31/12/2026)
 - Cùng khuôn và cách soạn với Bộ đề 3–12, theo dạng bài và điểm kiến thức của một tài liệu tham khảo 10 đề khác; câu, ngữ cảnh, phương án, 30 bài đọc viết mới. Đã so chuỗi 5 từ liên tiếp với tài liệu gốc: chỉ trùng cụm cố định, thành ngữ và câu lệnh.
-- Phần Nghe chưa có: chưa rõ quyền đăng lại bản thu gốc nên **không** dùng; sẽ viết bài nghe mới.
+- Phần Nghe (v0.13.9): chưa rõ quyền đăng lại bản thu gốc nên **không** dùng. Lời bài nghe viết mới, giọng máy đọc (Kokoro-82M, giấy phép Apache-2.0) thành file trong `public/audio/hsg9`. Đổi lời bài nghe thì chạy lại `src/make_audio.py`; giọng từng nhân vật khai báo ở `src/voices9.py`.
 - Rà soát độc lập (AI) cả 620 câu: không sai đáp án; đã thay các phương án nhiễu có thể đúng, bổ sung cách trả lời đúng còn thiếu, sửa vài câu văn và bản dịch.

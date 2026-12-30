@@ -134,4 +134,53 @@ kws = ([
  key("Mr Tam always talks proudly about his grandson. (BOASTS) → Mr Tam ___ his grandson.", ["always boasts about", "always boasts of", "boasts about", "boasts of"], "boast about/of: khoe khoang về.", "talks proudly → boasts about.", "Ông Tâm lúc nào cũng khoe cháu trai."),
 ], """• have something V3. • be in contact with. • make sense of. • be prevented from V-ing. • boast about.""")
 
-build(22, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe Kate nói chuyện với bạn về một sở thích khác thường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Peter: Kate, is it true that you make cakes that look like buildings?
+Kate: Yes! Last month I made the old railway station. It was a metre long.
+Peter: That's amazing. How did it all begin?
+Kate: My little brother wanted a birthday cake like a castle. The shops were too expensive, so I tried it myself.
+Peter: Was it good?
+Kate: It was terrible! One side fell down before the party. But my brother loved it, and I was hooked.
+Peter: Did you take lessons?
+Kate: No. I read a few books, but I learned most of it from my own mistakes.
+Peter: What's the most difficult part? The baking?
+Kate: Baking is easy. Carrying the cake is the real problem. Once I sat in the back of a van for two hours, holding a bridge.
+Peter: Do you sell them?
+Kate: People often ask me to, but I say no. If it became a job, I think I'd stop enjoying it. I make them for friends, and for the children's hospital.
+Peter: And do you like eating them?
+Kate: To be honest, I can't stand sweet things. Give me a bag of crisps any day!""",
+[
+ lq("Why did Kate make her first cake?", "Cakes in the shops cost too much.|She wanted to win a prize.|Her brother asked her to teach him.|She was opening a shop.", "“The shops were too expensive, so I tried it myself.”", ("Bài không nhắc tới giải thưởng.", "Em trai muốn có bánh, không muốn học làm bánh.", "Kate không bán bánh."), "Vì sao Kate làm chiếc bánh đầu tiên? – Bánh ở cửa hàng quá đắt."),
+ lq("How did Kate learn to make these cakes?", "By trying and making mistakes|By taking lessons|By working in a bakery|By watching her mother", "“I learned most of it from my own mistakes.”", ("Kate không đi học lớp nào.", "Bài không nói Kate làm ở tiệm bánh.", "Bài không nhắc tới mẹ."), "Kate học làm bánh bằng cách nào? – Vừa làm vừa rút kinh nghiệm từ lỗi sai."),
+ lq("What does Kate find most difficult?", "Moving the cakes|Baking the cakes|Drawing the buildings|Finding cheap sugar", "“Baking is easy. Carrying the cake is the real problem.”", ("Kate nói nướng bánh thì dễ.", "Bài không nhắc tới việc vẽ.", "Bài không nhắc tới đường."), "Kate thấy điều gì khó nhất? – Vận chuyển bánh."),
+ lq("Why doesn't Kate sell her cakes?", "She is afraid that it would be less fun.|Nobody wants to buy them.|They fall down too easily.|She doesn't have a shop.", "“If it became a job, I think I'd stop enjoying it.”", ("Nhiều người muốn mua.", "Chỉ chiếc bánh đầu tiên bị đổ một bên.", "Bài không nói đó là lí do."), "Vì sao Kate không bán bánh? – Cô ấy sợ sẽ mất vui."),
+ lq("What does Kate say about sweet food?", "She doesn't like it.|She eats it every day.|She only eats it at parties.|She prefers it to crisps.", "“I can't stand sweet things.” can't stand = rất ghét.", ("Trái với bài.", "Bài không nói vậy.", "Kate thích khoai tây chiên lát hơn."), "Kate nói gì về đồ ngọt? – Cô ấy không thích."),
+], """• hooked: mê, nghiện. • can't stand: không chịu nổi, rất ghét. • van: xe tải nhỏ. • crisps: khoai tây chiên lát.
+Mẹo làm bài: To be honest, In fact thường báo trước một điều bất ngờ, hay được hỏi.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một cuộc khảo sát du khách. Hoàn thành phiếu khảo sát, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Girl: Excuse me, sir. I'm a student, and I'm asking tourists a few questions. Do you have two minutes?
+Man: Sure. I'm just waiting for my wife.
+Girl: Thank you. Where do you come from?
+Man: I was born in Ireland, but we live in Canada now.
+Girl: And how long are you staying in our town?
+Man: We planned to stay for three days, but we like it so much that we've changed it to six.
+Girl: That's wonderful. How did you travel here?
+Man: By train. We wanted to see the mountains on the way.
+Girl: What do you like best about the town?
+Man: The market, without a doubt. The fruit is delicious, and everybody is so friendly.
+Girl: Is there anything that we should improve?
+Man: Well, it's hard to find our way. You need more signs in English.
+Girl: That's a good point. Last question. What are you going to buy to take home?
+Man: My wife wants a scarf, but I'd like some honey for my mother.""",
+[
+ ln("Country where he lives: ___", "Canada", "“I was born in Ireland, but we live in Canada now.”", "Nước đang sống: Canada."),
+ ln("Length of stay: ___ days", "6|six", "“We planned to stay for three days, but … we've changed it to six.”", "Thời gian ở lại: 6 ngày."),
+ ln("Travelled by: ___", "train", "“By train. We wanted to see the mountains on the way.”", "Phương tiện: tàu hỏa."),
+ ln("Likes best: the ___", "market", "“The market, without a doubt.”", "Thích nhất: khu chợ."),
+ ln("The town needs more ___ in English.", "signs", "“You need more signs in English.”", "Thị trấn cần thêm biển chỉ dẫn bằng tiếng Anh."),
+ ln("Present for his mother: ___", "honey", "“I'd like some honey for my mother.” Khăn quàng là thứ vợ ông muốn mua.", "Quà cho mẹ: mật ong."),
+], """• without a doubt: chắc chắn, không nghi ngờ gì. • sign: biển chỉ dẫn. • improve: cải thiện.
+Mẹo làm bài: chú ý câu hỏi về ai (vợ ông, hay mẹ ông) để không điền nhầm.""")
+
+build(22, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

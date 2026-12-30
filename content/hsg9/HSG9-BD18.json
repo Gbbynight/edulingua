@@ -3,12 +3,269 @@
   "title": "Bộ đề 14 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe Tom gọi điện cho Bob để nói về chuyến đi sắp tới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• bored to death: chán chết đi được. • pick somebody up: đón ai. • after dark: khi trời tối.\nMẹo làm bài: chú ý ai làm gì (my sister, my mum, my brother) – phương án sai hay tráo người.",
+      "transcript": "Tom: Hi, Bob. Are you all ready for your trip?\nBob: Nearly. I still can't believe it. My first time in Canada!\nTom: Really? I thought you came here with your parents once.\nBob: No, that was my sister. I stayed at home with a broken leg.\nTom: Well, you'll love it. Now, about your clothes. The days are lovely and warm at the moment.\nBob: Great. I'll just bring shorts and T-shirts, then.\nTom: Wait a minute! It gets really cold after dark, so put in a thick jumper too.\nBob: OK. Shall I bring anything for your family?\nTom: You don't have to. But my mum loves green tea, and it's hard to find a good one here.\nBob: No problem. My grandmother grows it. I'll bring a big packet.\nTom: She'll be so pleased. Are you worried about the flight?\nBob: Not worried, no. But fourteen hours in a chair! I'll be bored to death.\nTom: Take a good book. Oh, and there's one more thing. I can't come to the airport on Friday.\nBob: Oh no! Why not? Have you got a basketball match?\nTom: The season is over. No, I've got a piano exam that afternoon, and I can't change it.\nBob: So who's going to pick me up? Your mum?\nTom: She'll be at work. My brother Jack will be there. He's very tall, and he'll be holding a red umbrella.\nBob: A red umbrella. Got it. See you on Friday evening!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD18-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How many times has Bob been to Canada?",
+          "options": [
+            "Once",
+            "Twice",
+            "Three times",
+            "Never"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Bob nói: “My first time in Canada!” → chưa từng tới. Người đã đi cùng bố mẹ là em (chị) gái Bob.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Người từng đi là chị em gái của Bob."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới hai lần."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới ba lần."
+            }
+          ],
+          "translationVi": "Bob đã tới Canada mấy lần? – Chưa lần nào.",
+          "speakEn": "How many times has Bob been to Canada? Never."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Tom say about the weather?",
+          "options": [
+            "The nights are much colder than the days.",
+            "It is cold all day long.",
+            "It is hot day and night.",
+            "It rains every evening."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The days are lovely and warm … It gets really cold after dark” → ngày ấm, đêm lạnh.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Ban ngày trời ấm."
+            },
+            {
+              "index": 2,
+              "why": "Ban đêm trời lạnh."
+            },
+            {
+              "index": 3,
+              "why": "Chiếc ô đỏ chỉ để nhận ra Jack, không phải vì trời mưa."
+            }
+          ],
+          "translationVi": "Tom nói gì về thời tiết? – Đêm lạnh hơn ngày nhiều.",
+          "speakEn": "What does Tom say about the weather? The nights are much colder than the days."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will Bob bring for Tom's mother?",
+          "options": [
+            "A jumper",
+            "Some tea",
+            "A book",
+            "An umbrella"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“my mum loves green tea …” – “I'll bring a big packet.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Áo len là để Bob mặc."
+            },
+            {
+              "index": 2,
+              "why": "Sách là để Bob đọc trên máy bay."
+            },
+            {
+              "index": 3,
+              "why": "Chiếc ô là của Jack."
+            }
+          ],
+          "translationVi": "Bob sẽ mang gì cho mẹ Tom? – Một ít trà.",
+          "speakEn": "What will Bob bring for Tom's mother? Some tea."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Bob think about the flight?",
+          "options": [
+            "It will be frightening.",
+            "It will be comfortable.",
+            "It will be boring.",
+            "It will be too expensive."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“fourteen hours in a chair! I'll be bored to death” → chán.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bob nói: “Not worried, no.”"
+            },
+            {
+              "index": 1,
+              "why": "Bob phàn nàn phải ngồi một chỗ mười bốn tiếng."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói tới giá vé."
+            }
+          ],
+          "translationVi": "Bob nghĩ gì về chuyến bay? – Sẽ rất chán.",
+          "speakEn": "What does Bob think about the flight? It will be boring."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why can't Tom meet Bob at the airport?",
+          "options": [
+            "He has a music exam.",
+            "He has a basketball match.",
+            "He has to work.",
+            "He is going out with his brother."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I've got a piano exam that afternoon” → thi đàn.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Mùa bóng rổ đã kết thúc."
+            },
+            {
+              "index": 2,
+              "why": "Người phải đi làm là mẹ Tom."
+            },
+            {
+              "index": 3,
+              "why": "Jack ra sân bay đón Bob một mình."
+            }
+          ],
+          "translationVi": "Vì sao Tom không ra sân bay đón Bob được? – Bạn ấy có bài thi âm nhạc.",
+          "speakEn": "Why can't Tom meet Bob at the airport? He has a music exam."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người gọi điện tìm thuê văn phòng. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• close to = near. • staff: toàn thể nhân viên. • move in: dọn đến.\nMẹo làm bài: khi nghe thấy hai con số hoặc hai tháng, chờ đến khi người nói xác nhận (but now …, so I'd like …) rồi mới viết.",
+      "transcript": "Woman: Good morning. Green Door Offices. How can I help you?\nMan: Good morning. My name is Rick, and I'm looking for a new office for my company.\nWoman: Certainly. What kind of company is it?\nMan: We make computer games. At the moment we are near the airport, but it's too noisy.\nWoman: So where would you like to be?\nMan: In the city centre, if possible. And it must be close to a railway station, because most of our staff come by train.\nWoman: I see. How many people work for you?\nMan: There were thirty last year, but now there are forty-five.\nWoman: Do you have any special needs?\nMan: Yes. One of our designers uses a wheelchair, so we need a lift.\nWoman: That's no problem. All our buildings have one. When would you like to move in?\nMan: We have to leave our old office at the end of August, so I'd like to move in July.\nWoman: And would you like us to change anything before you come?\nMan: Well, the kitchen in the last place was tiny. We need a big one, because we all have lunch together.\nWoman: Lovely. Anything else?\nMan: Yes, please paint the walls white. We don't like dark rooms.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD18-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Reason for leaving the old office: it is too ___.",
+          "accepted": [
+            "noisy"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Man: “we are near the airport, but it's too noisy.”",
+          "translationVi": "Lí do rời văn phòng cũ: quá ồn.",
+          "speakEn": "Reason for leaving the old office: it is too noisy."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The new office must be near a railway ___.",
+          "accepted": [
+            "station"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Man: “it must be close to a railway station.”",
+          "translationVi": "Văn phòng mới phải ở gần nhà ga.",
+          "speakEn": "The new office must be near a railway station."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Number of staff now: ___",
+          "accepted": [
+            "45",
+            "forty-five",
+            "forty five"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Man: “There were thirty last year, but now there are forty-five.” Chú ý: ba mươi là số của năm ngoái.",
+          "translationVi": "Số nhân viên hiện nay: 45.",
+          "speakEn": "Number of staff now: 45"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Special need: a ___ for a designer who uses a wheelchair",
+          "accepted": [
+            "lift"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Man: “One of our designers uses a wheelchair, so we need a lift.”",
+          "translationVi": "Nhu cầu đặc biệt: thang máy cho một nhà thiết kế dùng xe lăn.",
+          "speakEn": "Special need: a lift for a designer who uses a wheelchair"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Month of moving in: ___",
+          "accepted": [
+            "July"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Man: “I'd like to move in July.” Tháng Tám là hạn phải rời chỗ cũ.",
+          "translationVi": "Tháng chuyển đến: tháng Bảy.",
+          "speakEn": "Month of moving in: July"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The new office needs a big ___.",
+          "accepted": [
+            "kitchen"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Man: “the kitchen in the last place was tiny. We need a big one.” → one = kitchen.",
+          "translationVi": "Văn phòng mới cần một gian bếp lớn.",
+          "speakEn": "The new office needs a big kitchen."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• By the end of … for …: will have been V-ing. • otherwise + would have V3. • need to be V3. • V3 đầu câu: nghĩa bị động. • Ý kiến – tuổi – chất liệu. • as patient a coach as. • uphold rules; make excuses; take in: lừa; play tricks on; put aside.",
       "questions": [
@@ -402,7 +659,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Tính từ: apologetic, considerate, negligent, speechless. • Danh từ: warmth, planting. • Phủ định: unendurable, dissimilar.\nPhân biệt considerate (chu đáo) với considerable (đáng kể).",
       "questions": [
@@ -571,7 +828,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• the first … to V. • tell somebody / say to somebody. • watch something being carried. • be supposed to. • Cấu trúc song song: tính từ and tính từ.",
       "questions": [
@@ -650,7 +907,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• indebted to; disregard for; sympathetic to/about; turn up: đến; go off: ôi, hỏng.",
       "questions": [
@@ -730,7 +987,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về loài nhạn Bắc Cực và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• spare a thought for; come across: tình cờ thấy; hardly notice; not … but …; the same distance as; What … is …; do most of the work.",
       "questions": [
@@ -988,7 +1245,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về cách giữ thức ăn trước khi có tủ lạnh và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• keep: để được lâu (không hỏng). • grow to love: dần dần yêu thích. • as if + quá khứ hoàn thành. • Câu hỏi đại từ: thay thử danh từ vào câu xem có hợp nghĩa không.",
       "questions": [
@@ -1153,7 +1410,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về cách nói chuyện với bạn tuổi mới lớn. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• ask how school was; mean to V; tired of being asked; when; more than; straight away; as well; after all.",
       "questions": [
@@ -1273,7 +1530,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• threaten to V. • Hardly had … when …. • object to being V3. • But for + N, would have V3. • So + adj + be + S + that. • have no intention of V-ing.",
       "questions": [
@@ -1385,7 +1642,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• put up with: chịu đựng. • approve of me V-ing. • call off: hủy. • needn't have V3. • If only + quá khứ hoàn thành.",
       "questions": [

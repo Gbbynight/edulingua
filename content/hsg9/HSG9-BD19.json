@@ -3,12 +3,269 @@
   "title": "Bộ đề 15 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe một chương trình phát thanh phỏng vấn Emma, một sinh viên đang thực tập ở đài truyền hình. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• salary: lương. • behind the camera: ở hậu trường. • would rather + V: thích … hơn.\nMẹo làm bài: chú ý I thought …, In fact …; I used to …, Now … – thông tin đúng nằm ở vế sau.",
+      "transcript": "Host: Today I'm talking to Emma, who has spent the summer working at a television station. Emma, how did you get the job?\nEmma: Well, I didn't see an advertisement or anything. I just wrote a letter to the station and asked if they needed help.\nHost: That was brave. And do they pay you?\nEmma: They pay for my bus ticket and my lunch, but I don't get a salary. I knew that from the beginning.\nHost: So what does a normal day look like?\nEmma: I thought I would meet famous people all day. In fact, I spend most of my time checking facts for the news team.\nHost: Checking facts?\nEmma: Yes. If a reporter says that a bridge is fifty years old, I have to find out whether that is true.\nHost: Is it boring?\nEmma: Not at all. It's like being a detective. The hard part is getting up. I have to be at my desk at five in the morning.\nHost: Five! What was your worst moment?\nEmma: I once carried a tray of coffee into the studio while they were filming. The whole country saw me!\nHost: Oh dear! And what's next for you?\nEmma: I used to dream of being on screen. Now I'd rather work behind the camera, as a writer. I'm going back to university in October to finish my course.\nHost: Good luck, Emma!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD19-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How did Emma get her job at the television station?",
+          "options": [
+            "She wrote to the station herself.",
+            "She answered an advertisement.",
+            "A teacher spoke to the station.",
+            "She won a competition."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I just wrote a letter to the station and asked if they needed help.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Emma nói: “I didn't see an advertisement.”"
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới giáo viên."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới cuộc thi."
+            }
+          ],
+          "translationVi": "Emma có được công việc bằng cách nào? – Cô ấy tự viết thư cho đài.",
+          "speakEn": "How did Emma get her job at the television station? She wrote to the station herself."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does the station give Emma?",
+          "options": [
+            "A small salary",
+            "A free course",
+            "Nothing at all",
+            "Money for travel and food"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“They pay for my bus ticket and my lunch, but I don't get a salary.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Emma không có lương."
+            },
+            {
+              "index": 1,
+              "why": "Khóa học là ở trường đại học của Emma."
+            },
+            {
+              "index": 2,
+              "why": "Đài trả tiền xe buýt và bữa trưa."
+            }
+          ],
+          "translationVi": "Đài trả cho Emma khoản gì? – Tiền đi lại và tiền ăn.",
+          "speakEn": "What does the station give Emma? Money for travel and food."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Emma do most of the time?",
+          "options": [
+            "She meets famous people.",
+            "She finds out if information is correct.",
+            "She makes coffee for the reporters.",
+            "She repairs the cameras."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I spend most of my time checking facts for the news team.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đó là điều Emma tưởng trước khi vào làm."
+            },
+            {
+              "index": 2,
+              "why": "Khay cà phê chỉ là một lần gặp sự cố."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói tới việc sửa máy quay."
+            }
+          ],
+          "translationVi": "Phần lớn thời gian Emma làm gì? – Kiểm tra xem thông tin có đúng không.",
+          "speakEn": "What does Emma do most of the time? She finds out if information is correct."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Emma find difficult?",
+          "options": [
+            "Doing boring work",
+            "Talking to detectives",
+            "Starting work very early",
+            "Writing long letters"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The hard part is getting up. I have to be at my desk at five in the morning.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Emma nói công việc không chán chút nào."
+            },
+            {
+              "index": 1,
+              "why": "Emma chỉ ví công việc của mình như thám tử."
+            },
+            {
+              "index": 3,
+              "why": "Emma viết một bức thư xin việc, không nói là khó."
+            }
+          ],
+          "translationVi": "Emma thấy điều gì khó? – Bắt đầu làm việc rất sớm.",
+          "speakEn": "What does Emma find difficult? Starting work very early."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What would Emma like to be in the future?",
+          "options": [
+            "A news reader",
+            "A detective",
+            "A television writer",
+            "A university teacher"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Now I'd rather work behind the camera, as a writer.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Lên hình là ước mơ trước đây."
+            },
+            {
+              "index": 1,
+              "why": "detective chỉ là cách so sánh."
+            },
+            {
+              "index": 3,
+              "why": "Emma quay lại đại học để học cho xong."
+            }
+          ],
+          "translationVi": "Sau này Emma muốn làm gì? – Người viết kịch bản truyền hình.",
+          "speakEn": "What would Emma like to be in the future? A television writer."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người gọi điện hỏi về lớp học buổi tối dành cho người lớn. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• adult: người lớn. • go up: tăng (giá). • used to V: từng làm gì.\nMẹo làm bài: khi nghe That was last year, It was … but …, hãy bỏ thông tin cũ và ghi thông tin mới.",
+      "transcript": "Woman: Good evening. Hillside Evening School. Can I help you?\nMan: Hello. I'd like some information about your classes for adults, please.\nWoman: Of course. Which class are you interested in? We have cooking, drawing and photography.\nMan: I'd love to take better pictures, so the last one, please.\nWoman: Photography. Good choice. That class is on Wednesday evenings.\nMan: Oh. I thought it was on Tuesdays.\nWoman: That was last year. It's Wednesday now, from seven to nine.\nMan: That's fine. Where do you meet?\nWoman: In the library, on the second floor.\nMan: And how much is it?\nWoman: It's sixty pounds for ten weeks. It was fifty, but the price went up in the spring.\nMan: OK. Do I have to buy an expensive camera?\nWoman: No, you can use your phone. But please bring a notebook to the first lesson.\nMan: Great. Who's the teacher?\nWoman: Mr Parker. He used to take photographs of animals for a magazine. His pictures of birds are wonderful.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD19-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Class chosen: ___",
+          "accepted": [
+            "photography"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Người đàn ông muốn chụp ảnh đẹp hơn, chọn lớp cuối cùng; người phụ nữ xác nhận “Photography. Good choice.”",
+          "translationVi": "Lớp đã chọn: nhiếp ảnh.",
+          "speakEn": "Class chosen: photography"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Day of the class: ___",
+          "accepted": [
+            "Wednesday",
+            "Wednesdays"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“That was last year. It's Wednesday now.” Thứ Ba là lịch của năm ngoái.",
+          "translationVi": "Ngày học: thứ Tư.",
+          "speakEn": "Day of the class: Wednesday"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Meeting place: the ___, on the second floor",
+          "accepted": [
+            "library"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“In the library, on the second floor.”",
+          "translationVi": "Nơi học: thư viện, ở tầng hai.",
+          "speakEn": "Meeting place: the library, on the second floor"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Price for ten weeks: ___ pounds",
+          "accepted": [
+            "60",
+            "sixty"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“It's sixty pounds for ten weeks. It was fifty, but the price went up.” Năm mươi là giá cũ.",
+          "translationVi": "Giá cho mười tuần: 60 bảng.",
+          "speakEn": "Price for ten weeks: 60 pounds"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Bring a ___ to the first lesson.",
+          "accepted": [
+            "notebook"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“please bring a notebook to the first lesson.”",
+          "translationVi": "Mang một quyển vở ghi tới buổi học đầu tiên.",
+          "speakEn": "Bring a notebook to the first lesson."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Mr Parker used to take photographs of ___.",
+          "accepted": [
+            "animals"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“He used to take photographs of animals for a magazine.”",
+          "translationVi": "Thầy Parker từng chụp ảnh động vật.",
+          "speakEn": "Mr Parker used to take photographs of animals."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• Điều kiện hỗn hợp: If + had V3 …, would V (now). • the first … to be V3. • insist on V-ing. • be about to V. • V3 làm tính từ bị động. • hit the headlines; hang on every word; to the best of my ability; get over; common knowledge.",
       "questions": [
@@ -395,7 +652,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Phủ định: insecure, unthinkable, unprofitable. • Trạng từ: accidentally. • Danh từ: certainty, advertisement, competitors. • Tiền tố pre-: prehistoric (trước khi có lịch sử thành văn).",
       "questions": [
@@ -565,7 +822,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• The more carefully …, the fewer …. • Hòa hợp chủ ngữ và động từ khi có mệnh đề xen giữa. • can be V3. • different from.",
       "questions": [
@@ -640,7 +897,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• by + tác giả; an answer to; at first sight; go off: reo; break up: tan rã.",
       "questions": [
@@ -714,7 +971,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về nhà văn, họa sĩ Beatrix Potter và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• instead: thay vào đó; spend time V-ing; cheer somebody up; turn A into B; have something V3; turn somebody down: từ chối; leave something to somebody.",
       "questions": [
@@ -972,7 +1229,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về một năm du học của Minh Anh và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• host mother: người mẹ trong gia đình bản xứ mà du học sinh ở cùng. • as hard as she had feared: khó đúng như đã lo. • at the right moment: đúng lúc.\nMẹo làm bài: cấu trúc not because … but because … luôn đưa lí do thật ở vế sau.",
       "questions": [
@@ -1137,7 +1394,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc bài về công việc làm thêm đầu tiên và điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• look for; good at; a few minutes; look somebody in the eye; afraid of; how many; give up.",
       "questions": [
@@ -1255,7 +1512,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• If only + would / quá khứ đơn. • a strong distrust of. • Only after … can you …; At no time did …. • But for + N, would have V3. • V-ing làm chủ ngữ số ít.",
       "questions": [
@@ -1374,7 +1631,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• on the verge of V-ing. • talk somebody into V-ing. • put somebody up: cho ở nhờ. • take one's mind off. • look on the bright side.",
       "questions": [
