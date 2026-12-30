@@ -203,3 +203,16 @@ export async function listReviewCards(db: DB, userId: string, includeNotDue = fa
 }
 
 export { importVocabulary } from "../db/vocab-import";
+
+/** Mục từ điển của các từ cho sẵn (trùng khớp cả từ), để mở "Chạm để Nói" từ trang bảng âm. Một từ nhiều mục → lấy mục do nhóm biên soạn trước. */
+export async function entriesByHeadword(db: DB, words: readonly string[]) {
+  if (!words.length) return new Map<string, { id: string; headword: string; ipaUk: string; ipaUs: string | null }>();
+  const rows = await db
+    .select({ id: dictionaryEntries.id, headword: dictionaryEntries.headword, ipaUk: dictionaryEntries.ipaUk, ipaUs: dictionaryEntries.ipaUs })
+    .from(dictionaryEntries)
+    .where(inArray(sql`lower(${dictionaryEntries.headword})`, [...words]))
+    .orderBy(sql`${dictionaryEntries.source} is not null`, asc(dictionaryEntries.partOfSpeech), asc(dictionaryEntries.id));
+  const out = new Map<string, (typeof rows)[number]>();
+  for (const r of rows) if (!out.has(r.headword.toLowerCase())) out.set(r.headword.toLowerCase(), r);
+  return out;
+}

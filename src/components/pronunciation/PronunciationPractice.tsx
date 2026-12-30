@@ -36,6 +36,8 @@ type Props = {
   words?: string[];
   ipaUk?: string | null;
   ipaUs?: string | null;
+  /** Giọng chọn sẵn; bỏ trống = theo phiên âm hiện có. */
+  defaultAccent?: Accent;
   ai: AiStatus;
   endpoints: PracticeEndpoints;
   onRecorded?: () => void;
@@ -46,10 +48,10 @@ type Props = {
 
 type Accent = "en-GB" | "en-US";
 
-export function PronunciationPractice({ target, words, ipaUk, ipaUs, ai: initialAi, endpoints, onRecorded, onPracticeWord, onBeforeRecord, maxMs }: Props) {
+export function PronunciationPractice({ target, words, ipaUk, ipaUs, defaultAccent, ai: initialAi, endpoints, onRecorded, onPracticeWord, onBeforeRecord, maxMs }: Props) {
   const isWord = !words || words.length <= 1;
   const targetWords = words && words.length ? words : [target];
-  const [accent, setAccent] = useState<Accent>(ipaUs || !ipaUk ? "en-US" : "en-GB");
+  const [accent, setAccent] = useState<Accent>(defaultAccent ?? (ipaUs || !ipaUk ? "en-US" : "en-GB"));
   const [phase, setPhase] = useState<"idle" | "recording" | "uploading">("idle");
   const [error, setError] = useState<string | null>(null);
   const [rec, setRec] = useState<RecordingDto | null>(null);

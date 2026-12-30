@@ -8,11 +8,10 @@ import { dictionaryBrowseSchema } from "@/lib/validation";
 import { ModuleHero } from "@/components/student/ModuleHero";
 import { DictionarySearch } from "@/components/student/DictionarySearch";
 import { Illustration } from "@/components/ui/Illustration";
+import { SOUND_COUNT, SOUND_PAIRS } from "@/lib/ipa-sounds";
 import { assessorStatus } from "@/server/ai/pronunciation";
 
 export const metadata: Metadata = { title: "Từ điển thông minh & Gia sư IPA" };
-
-const PAIRS = ["/θ/ – /s/", "/ʃ/ – /tʃ/", "/iː/ – /ɪ/", "/æ/ – /e/", "/str/", "/kts/"];
 
 export default async function DictionaryPage({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
   const raw = (await searchParams).q;
@@ -67,10 +66,11 @@ export default async function DictionaryPage({ searchParams }: { searchParams: P
               <p className="text-xs text-ink-muted">Có ở mọi từ trong từ điển, sổ tay và khi chạm vào từ trong truyện.</p>
               <p className="text-xs text-ink-muted">Luyện các nhóm âm dễ nhầm lẫn:</p>
               <div className="flex flex-wrap gap-1.5">
-                {PAIRS.map((p) => (
-                  <span key={p} className="ipa rounded-lg border border-orange-200 bg-orange-50 px-2 py-1 text-xs font-bold text-accent-orange">{p}</span>
+                {SOUND_PAIRS.slice(0, 6).map((x) => (
+                  <Link key={x.id} href={`/student/practice/sounds#${x.id}`} className="ipa inline-flex min-h-11 items-center rounded-lg border border-orange-200 bg-orange-50 px-2.5 text-xs font-bold text-accent-orange hover:bg-orange-100">/{x.a}/ – /{x.b}/</Link>
                 ))}
               </div>
+              <Link href="/student/practice/sounds" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline-offset-4 hover:underline" data-testid="ipa-link">Mở bảng {SOUND_COUNT} âm IPA</Link>
             </div>
           </div>
           <p className="text-[11px] leading-relaxed text-ink-muted" data-testid="dict-credit">

@@ -1,6 +1,13 @@
 # CHANGELOG
 
-## Học liệu Bộ đề 5, 6 lớp 9 – chờ chủ dự án duyệt (không đổi mã ứng dụng)
+## [0.13.7] – 30/12/2026 – Bảng 44 âm IPA (chờ chủ dự án duyệt)
+- Mục Luyện có thêm **Phát âm: bảng âm IPA**: 44 âm tiếng Anh, mỗi âm có mẹo khẩu hình, 3 từ mẫu (nghe thường, nghe chậm, Chạm để Nói).
+- **Nghe phân biệt 12 cặp âm dễ nhầm** (/l/ – /n/, /θ/ – /s/, /iː/ – /ɪ/…): nghe từ rồi chọn; không tính điểm, không lưu kết quả. Máy không có giọng tiếng Anh thì báo rõ, không chấm.
+- Trang Từ điển: các nhóm âm dễ nhầm bấm vào được, mở đúng phần luyện.
+- Nút "Chạm để Nói" đổi sang màu cam đậm để chữ dễ đọc hơn.
+- Không có migration.
+
+## Học liệu Bộ đề 5, 6 lớp 9 – phát hành 30/12/2026 (không đổi mã ứng dụng)
 - HSG9-BD05 → Bộ đề 5, HSG9-BD06 → Bộ đề 6: hai đề tổng hợp, mỗi đề 69 câu trong 10 bài (Phát âm, Trọng âm, Chọn đáp án đúng, Cấu tạo từ, Tìm và sửa lỗi sai, Giới từ, Điền từ vào đoạn văn, Đọc hiểu, Viết lại câu, Viết lại câu với từ cho sẵn); rà soát độc lập 3 lượt.
 
 ## [0.13.6] – 30/12/2026 – Bộ đề 3, 4 lớp 9 (phát hành 30/12/2026); chấm câu viết thiếu dấu cách sau dấu phẩy

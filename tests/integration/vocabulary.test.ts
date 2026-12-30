@@ -86,6 +86,17 @@ describe("Tra & duyệt từ điển", () => {
   });
 });
 
+describe("Tìm mục từ điển theo từ (trang bảng âm)", () => {
+  it("khớp cả từ, ưu tiên mục do nhóm biên soạn, từ không có thì bỏ qua, danh sách rỗng không lỗi", async () => {
+    const m = await dict.entriesByHeadword(db, ["fish", "teacher", "khong-co-tu-nay"]);
+    expect([...m.keys()].sort()).toEqual(["fish", "teacher"]);
+    expect(m.get("fish")!.headword).toBe("fish");
+    // Bộ từ Oxford không có phiên âm Anh – Mỹ; có ipaUs nghĩa là lấy đúng mục của nhóm biên soạn
+    expect(m.get("teacher")!.ipaUs).toBeTruthy();
+    expect((await dict.entriesByHeadword(db, [])).size).toBe(0);
+  });
+});
+
 describe("Quản lý học liệu", () => {
   it("phân quyền: học sinh không quản lý, giáo viên không duyệt", async () => {
     await expect(admin.listVocabulary(db, S(), { q: "", page: 1, pageSize: 10 } as never)).rejects.toMatchObject({ status: 403 });
