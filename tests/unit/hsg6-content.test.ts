@@ -87,6 +87,13 @@ describe("Chấm tự luận Bộ đề 6–8", () => {
     ["15", 3, 4, "cloud"], ["15", 4, 3, "Can rides"], ["16", 9, 7, "usually"], ["17", 1, 7, "gooses"], ["17", 9, 2, "hot for me to eat it"],
   ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
   it.each([
+    ["24", 4, 7, "an"], ["24", 8, 1, "Which street does your pen pal live on?"], ["24", 9, 2, "Vy has thin lips and a small nose."], ["24", 10, 3, "We're going to stay at a small hotel near the beach for four days."], ["25", 3, 9, "at"], ["25", 6, 1, "He's an engineer"], ["25", 10, 4, "most modern"], ["25", 11, 3, "My brother goes to school by bike every day."],
+    ["26", 4, 8, "mine"], ["26", 5, 3, "in a small park near his office"], ["26", 8, 9, "near my house"], ["26", 9, 1, "Who does your father go fishing with?"], ["26", 10, 9, "Next month we're going to stay with our cousins"],
+  ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));
+  it.each([
+    ["24", 3, 3, "like"], ["24", 4, 8, "an"], ["25", 5, 7, "goes"], ["25", 10, 5, "biger"], ["25", 10, 9, "deliciouser"], ["26", 4, 7, "mouses"], ["26", 6, 8, "nineth"], ["26", 8, 4, "a big brown eyes"], ["26", 8, 9, "not far from my house"],
+  ] as const)("BD%s bài %i câu %i không nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(false));
+  it.each([
     ["21", 1, 5, "leaves"], ["21", 3, 3, "neighbourhood"], ["21", 4, 5, "to"], ["21", 5, 7, "there a museum in your town"], ["21", 6, 2, "She's tall and has long black hair."], ["22", 5, 1, "can't"], ["22", 7, 1, "long, black hair"], ["22", 8, 8, "At five thirty, Hoa gets up and goes jogging"],
     ["23", 2, 4, "businessman"], ["23", 5, 12, "in autumn it's cool and dry"], ["23", 7, 4, "nine"], ["23", 8, 5, "My uncle lives in a small flat in the city centre."],
   ] as const)("BD%s bài %i câu %i nhận: %s", (n, b, c, given) => expect(ok(n, b, c, given)).toBe(true));

@@ -1,7 +1,7 @@
 # Bộ đề HSG lớp 6 (Bộ đề 1–31)
 
 - Nguồn: file 31 đề do giáo viên cung cấp (không đưa lên GitHub). Mỗi bộ được **biên soạn lại**: giữ dạng bài và điểm kiến thức, đổi câu, ngữ cảnh, phương án. Đề gốc không có đáp án, mọi đáp án do nhóm biên soạn làm.
-- Trạng thái: Bộ đề 1–23 được chủ dự án duyệt phát hành ngày 29/12/2026. Bộ mới nhập ở Quản trị › Đề HSG, luôn vào ở trạng thái Bản nháp.
+- Trạng thái: Bộ đề 1–26 được chủ dự án duyệt phát hành ngày 29–30/12/2026. Bộ mới nhập ở Quản trị › Đề HSG, luôn vào ở trạng thái Bản nháp.
 - Sửa nội dung ở `src/bdNN.py`, rồi chạy `cd content/hsg6/src && python3 bdNN.py` để sinh lại JSON. Không sửa tay file JSON. Bộ đề đã phát hành thì **không sinh lại** (web không ghi đè đề cũ, file phải khớp nội dung đang đăng).
 
 | Mã | Tên | Số câu | Số bài |
@@ -29,3 +29,6 @@
 | HSG6-BD21 | Bộ đề 21 (đoạn văn tả người chuyển thành viết từng câu theo gợi ý) | 66 | 7 |
 | HSG6-BD22 | Bộ đề 22 | 84 | 9 |
 | HSG6-BD23 | Bộ đề 23 (bỏ phần viết đoạn văn) | 70 | 8 |
+| HSG6-BD24 | Bộ đề 24 (đoạn văn kế hoạch hè chuyển thành viết từng câu theo gợi ý) | 74 | 10 |
+| HSG6-BD25 | Bộ đề 25 | 117 | 13 |
+| HSG6-BD26 | Bộ đề 26 (thay phần phát âm vì đề gốc mất chữ) | 93 | 10 |
