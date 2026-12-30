@@ -5,5 +5,8 @@ CAST = {
     "Host": M1, "Emma": F2, "Mrs Bell": F1, "Officer": M1, "Anna": F2, "Guide": M2, "Nurse": F1, "David": M2,
     "Peter": M1, "Kate": F2, "Girl": F2, "Mr Grant": M1, "Manager": M2, "Susan": F2, "Lucy": F1, "Mark": M1,
     "Helper": M2, "Nina": F2, "Dad": M1, "Jenny": F2, "Presenter": F1, "Helen": F1, "Ben": M2, "Clerk": M1, "Laura": F2,
+    "Olivia": F1, "Paul": M2, "Rosa": F2, "Grace": F1, "Sam": M2, "Waiter": M1, "Clara": F2, "Daniel": M2, "Teacher": M1,
+    "Captain": M1, "Baker": F1, "Oliver": M2, "Amy": F2, "Miss Hall": F1, "Ruby": F2, "Leo": M2, "Diana": F1, "Ryan": M2,
+    "Organiser": F1, "Ivan": M1, "Mr Cole": M2, "Carol": F1, "Nora": F1, "Martin": M1, "Ella": F2, "Jack": M2, "Mr Shaw": M1, "Lily": F2,
 }
 def voice_of(n, i, who): return CAST[who]

@@ -3,12 +3,269 @@
   "title": "Bộ đề 3 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe Sam nói chuyện với bạn cũ Grace về nơi ở mới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• put on two kilos: tăng hai cân. • be in a hurry: vội. • fishing rod: cần câu.\nMẹo làm bài: used to nói về thói quen cũ, Now nói về hiện tại. Đọc kĩ câu hỏi hỏi thời nào.",
+      "transcript": "Grace: Sam! I haven't seen you for ages. How's the new flat?\nSam: The flat is great. It's bigger than the old one, and I've got my own room at last.\nGrace: You don't sound very happy, though.\nSam: Well, it's the noise. There's a bakery under us, and they start work at three in the morning.\nGrace: Three! But it must smell wonderful.\nSam: It does. My dad has put on two kilos since we moved.\nGrace: Have you made any friends yet?\nSam: Not really. I say hello to a boy on the second floor, but he's always in a hurry.\nGrace: Why don't you take him some cakes from downstairs?\nSam: That's not a bad idea! He plays the drums, you know. I can hear him every evening.\nGrace: And what about school? Is it far?\nSam: It's nearer than before. I used to take two buses. Now I walk, and it takes ten minutes.\nGrace: Lucky you! So is there anything that you miss?\nSam: The river. I used to go fishing with my grandfather after school. Here there's only a car park.\nGrace: Come and stay with us next weekend, then. You can bring your fishing rod.\nSam: Really? I'd love to. I'll bring some bread, too!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD07-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Sam like about the new flat?",
+          "options": [
+            "It is very quiet.",
+            "It is near a river.",
+            "He doesn't have to share a room.",
+            "It has a garden."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I've got my own room at last.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Sam than phiền vì ồn."
+            },
+            {
+              "index": 1,
+              "why": "Con sông ở nơi ở cũ."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới vườn."
+            }
+          ],
+          "translationVi": "Sam thích điều gì ở căn hộ mới? – Cậu không phải ở chung phòng.",
+          "speakEn": "What does Sam like about the new flat? He doesn't have to share a room."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why is Sam woken up early?",
+          "options": [
+            "His neighbour plays the drums.",
+            "Cars make a lot of noise.",
+            "His father gets up at three.",
+            "People are working in the bakery."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“There's a bakery under us, and they start work at three in the morning.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Cậu hàng xóm chơi trống vào buổi tối."
+            },
+            {
+              "index": 1,
+              "why": "Bài chỉ nói có bãi đỗ xe, không nói xe ồn."
+            },
+            {
+              "index": 2,
+              "why": "Ba giờ là giờ tiệm bánh bắt đầu làm."
+            }
+          ],
+          "translationVi": "Vì sao Sam bị đánh thức sớm? – Tiệm bánh bắt đầu làm việc.",
+          "speakEn": "Why is Sam woken up early? People are working in the bakery."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Grace suggest that Sam should do?",
+          "options": [
+            "Give his neighbour some cakes",
+            "Learn to play the drums",
+            "Move to another flat",
+            "Buy a new fishing rod"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Why don't you take him some cakes from downstairs?”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Người chơi trống là cậu hàng xóm."
+            },
+            {
+              "index": 2,
+              "why": "Grace không khuyên chuyển nhà."
+            },
+            {
+              "index": 3,
+              "why": "Grace bảo mang cần câu tới, không bảo mua."
+            }
+          ],
+          "translationVi": "Grace gợi ý Sam làm gì? – Mang bánh sang cho cậu hàng xóm.",
+          "speakEn": "What does Grace suggest that Sam should do? Give his neighbour some cakes."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How does Sam go to school now?",
+          "options": [
+            "By bus",
+            "On foot",
+            "By car",
+            "By bicycle"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Now I walk, and it takes ten minutes.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Trước đây Sam đi hai chuyến xe buýt."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói Sam đi ô tô."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới xe đạp."
+            }
+          ],
+          "translationVi": "Bây giờ Sam đi học bằng gì? – Đi bộ.",
+          "speakEn": "How does Sam go to school now? On foot."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will Sam probably do next weekend?",
+          "options": [
+            "Work in the bakery",
+            "Visit his grandfather",
+            "Go fishing",
+            "Look for a new school"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Grace mời Sam tới chơi: “You can bring your fishing rod.” Sam trả lời: “I'd love to.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Sam chỉ định mang bánh mì tới."
+            },
+            {
+              "index": 1,
+              "why": "Cậu tới nhà Grace, không phải nhà ông."
+            },
+            {
+              "index": 3,
+              "why": "Trường mới gần hơn trường cũ."
+            }
+          ],
+          "translationVi": "Cuối tuần tới có lẽ Sam sẽ làm gì? – Đi câu cá.",
+          "speakEn": "What will Sam probably do next weekend? Go fishing."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người gọi điện đặt bàn ở nhà hàng. Hoàn thành phiếu đặt bàn, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• book a table: đặt bàn. • terrace: sân hiên ngoài trời. • occasion: dịp.\nMẹo làm bài: đáp án có khi phải suy ra: six và half past eight, the earlier time là six.",
+      "transcript": "Waiter: Good afternoon. The Olive Tree Restaurant.\nClara: Hello. I'd like to book a table for Saturday evening, please.\nWaiter: Certainly. How many people will there be?\nClara: Six. Oh, wait. My cousin is bringing her baby and her husband, so that makes eight.\nWaiter: Eight people. And what time would you like to come?\nClara: Is seven o'clock possible?\nWaiter: I'm sorry, we're full at seven. I can give you a table at half past eight, or at six.\nClara: With a baby, the earlier time is better.\nWaiter: Fine. Would you like to sit inside, or on the terrace?\nClara: On the terrace, please, if it doesn't rain.\nWaiter: Of course. Is it a special occasion?\nClara: Yes. My parents got married thirty years ago. We'd like to surprise them.\nWaiter: How lovely! Shall we put some flowers on the table?\nClara: That's kind of you. Yes, please. One more thing. My father can't eat nuts.\nWaiter: Thank you for telling me. I'll let the cook know. May I have your name?\nClara: It's Clara Woods.\nWaiter: Thank you, Miss Woods. We close the car park on Saturdays, so please use the one behind the bank.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD07-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Table for ___ people",
+          "accepted": [
+            "8",
+            "eight"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Six. Oh, wait. My cousin is bringing her baby and her husband, so that makes eight.”",
+          "translationVi": "Bàn cho 8 người.",
+          "speakEn": "Table for 8 people"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Time of the booking: ___ o'clock",
+          "accepted": [
+            "6",
+            "six"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Nhà hàng còn chỗ lúc tám rưỡi hoặc sáu giờ; Clara chọn “the earlier time”.",
+          "translationVi": "Giờ đặt bàn: 6 giờ.",
+          "speakEn": "Time of the booking: 6 o'clock"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Place: a table on the ___",
+          "accepted": [
+            "terrace"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“On the terrace, please, if it doesn't rain.”",
+          "translationVi": "Chỗ ngồi: một bàn ngoài sân hiên.",
+          "speakEn": "Place: a table on the terrace"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Put some ___ on the table.",
+          "accepted": [
+            "flowers"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Shall we put some flowers on the table?” – “Yes, please.”",
+          "translationVi": "Đặt hoa lên bàn.",
+          "speakEn": "Put some flowers on the table."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "One guest cannot eat ___.",
+          "accepted": [
+            "nuts"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“My father can't eat nuts.”",
+          "translationVi": "Một vị khách không ăn được các loại hạt.",
+          "speakEn": "One guest cannot eat nuts."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Guests can park behind the ___.",
+          "accepted": [
+            "bank"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“please use the one behind the bank.” one = the car park.",
+          "translationVi": "Khách có thể đỗ xe phía sau ngân hàng.",
+          "speakEn": "Guests can park behind the bank."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• If only + quá khứ hoàn thành (tiếc việc đã qua). • whose + danh từ. • Trật tự tính từ: ý kiến – kích cỡ – màu – chất liệu. • had better …, hadn't …? • insist that + S + V nguyên mẫu.\n• By the time + hiện tại đơn, tương lai hoàn thành. • otherwise: nếu không thì. • Adj + as + S + be: mặc dù. • overcome a fear; count your chickens.",
       "questions": [
@@ -430,7 +687,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Trạng từ: attractively. • Tính từ: knowledgeable, inaccessible (in- phủ định). • Danh từ: inspiration, herbicides (-cide: diệt), enrichment. • So sánh hơn: healthier, further.\nXem từ đứng trước và sau chỗ trống để biết cần loại từ nào.",
       "questions": [
@@ -586,7 +843,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• Neither A nor B: chia theo B. • The number of + N số nhiều + V số ít. • look forward to + V-ing; used to + V. • so + adj + that; such + cụm danh từ + that.",
       "questions": [
@@ -659,7 +916,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• look down on: coi thường. • slow down: chậm lại. • break down: hỏng máy. • drop out of: bỏ học. • get through to: liên lạc được qua điện thoại.",
       "questions": [
@@ -733,7 +990,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về đài phát thanh của trường và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• turn into; at once; conduct an interview; switch off; have an effect on; meet a deadline. • since + mệnh đề: vì. • so that + S + can: để mà.\nHãy học các cụm từ đi liền nhau thay vì học từng từ riêng lẻ.",
       "questions": [
@@ -991,7 +1248,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về đèn năng lượng mặt trời ở một bản vùng cao và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• Câu hỏi ý chính: chọn ý bao trùm cả bài, tránh ý chỉ đúng một đoạn. • Từ vựng: dim = not bright. • Câu hỏi lý do: tìm however, because (đoạn 3). • Câu hỏi suy luận: so sánh used to … với now ….",
       "questions": [
@@ -1156,7 +1413,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về gia đình ba thế hệ. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• older than. • ask me if/whether. • get up; at work; look after; such as. • as much as: nhiều như. • the time when ….\nĐọc cả từ đứng trước lẫn từ đứng sau: such … → as; … much as → as.",
       "questions": [
@@ -1272,7 +1529,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• compliment somebody on something. • can't have + V3: chắc chắn đã không. • so + adj + that = such + a/an + adj + N + that. • It is + thời gian + since + quá khứ đơn. • be made to do. • In spite of + V-ing/N.",
       "questions": [
@@ -1424,7 +1681,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• come down with + bệnh. • can't wait to V. • have little/nothing in common. • be on the point of + V-ing. • put up with = tolerate.\nTừ in hoa phải có trong câu trả lời, ở đúng dạng đã cho.",
       "questions": [

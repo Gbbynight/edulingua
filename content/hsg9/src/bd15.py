@@ -130,4 +130,58 @@ kws = ([
  key("The team tried again and again, but they couldn't start the engine. (SUCCEED) → The team tried again and again, but they ___ the engine.", ["didn't succeed in starting", "did not succeed in starting", "failed to succeed in starting"] + ["couldn't succeed in starting", "could not succeed in starting"], "succeed in + V-ing: thành công trong việc.", "couldn't start → didn't succeed in starting.", "Đội đã thử đi thử lại nhưng không khởi động được động cơ."),
 ], """• It is forbidden to V. • have a good command of. • take up: bắt đầu một môn. • make no difference to. • succeed in + V-ing (giữ nguyên dạng SUCCEED → didn't succeed).""")
 
-build(15, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe hai bạn Ella và Jack bàn về bài thuyết trình nhóm. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Ella: Jack, our talk about recycling is on Monday. How much have you done?
+Jack: Er, I've chosen the pictures. They're really good.
+Ella: Only the pictures? You said that you would write the introduction!
+Jack: I know, and I'm sorry. My computer broke down on Tuesday, and I lost everything.
+Ella: Why didn't you tell me? I could have lent you mine.
+Jack: I didn't want you to think that it was an excuse.
+Ella: Well, we've still got three days. Let's meet at the library tomorrow.
+Jack: The library closes at noon on Saturdays. Come to my place. My parents will be out, so it'll be quiet.
+Ella: All right. Now, I've been thinking about the beginning. A talk full of numbers is boring.
+Jack: So what do you suggest?
+Ella: Let's bring in a bag of rubbish, and empty it on the teacher's desk!
+Jack: Ella! Mrs Dean will be furious.
+Ella: Not if it's clean. I'll wash everything first. Then we'll ask the class what can be used again.
+Jack: I love it. They'll never forget that.
+Ella: And you can speak first, because you've got a loud voice.
+Jack: OK. But you answer the questions at the end. I always get nervous.""",
+[
+ lq("Why hasn't Jack written the introduction?", "He had a problem with his computer.|He forgot about it.|He was ill on Tuesday.|He didn't understand the topic.", "“My computer broke down on Tuesday, and I lost everything.”", ("Jack biết mình phải viết phần mở đầu.", "Thứ Ba là ngày máy tính hỏng.", "Bài không nói Jack không hiểu chủ đề."), "Vì sao Jack chưa viết phần mở đầu? – Máy tính của cậu bị hỏng."),
+ lq("Where will they work tomorrow?", "At Jack's home|At the library|At Ella's home|In the classroom", "“Come to my place. My parents will be out, so it'll be quiet.”", ("Thư viện đóng cửa lúc mười hai giờ trưa thứ Bảy.", "Người mời tới nhà là Jack.", "Lớp học là nơi thuyết trình."), "Ngày mai họ làm việc ở đâu? – Ở nhà Jack."),
+ lq("How does Ella want to begin the talk?", "By showing the class some rubbish|By giving a lot of numbers|By showing a film|By asking the teacher a question", "“Let's bring in a bag of rubbish, and empty it on the teacher's desk!”", ("Ella nói bài nhiều con số thì chán.", "Bài không nhắc tới phim.", "Họ sẽ hỏi cả lớp, không hỏi cô giáo."), "Ella muốn mở đầu bài nói thế nào? – Cho cả lớp xem một túi rác."),
+ lq("What does Jack worry about at first?", "The teacher may be angry.|The class may be bored.|The rubbish may be too heavy.|The talk may be too long.", "“Mrs Dean will be furious.” furious = rất tức giận.", ("Ella là người sợ lớp chán.", "Bài không nhắc tới cân nặng.", "Bài không nhắc tới độ dài."), "Lúc đầu Jack lo điều gì? – Cô giáo có thể nổi giận."),
+ lq("What will Ella do during the talk?", "Answer the questions|Speak first|Choose the pictures|Clean the desk", "“you answer the questions at the end. I always get nervous.”", ("Jack nói trước vì có giọng to.", "Jack đã chọn tranh xong.", "Ella rửa sạch rác trước buổi nói, không phải lau bàn."), "Trong buổi thuyết trình, Ella sẽ làm gì? – Trả lời câu hỏi."),
+], """• recycling: tái chế. • introduction: phần mở đầu. • excuse: cái cớ. • furious: rất tức giận.
+Mẹo làm bài: đại từ you, I đổi người theo lượt nói: Jack nói you answer thì người trả lời là Ella.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người gọi điện hỏi mua lại chiếc đàn piano cũ. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Mr Shaw: Hello?
+Lily: Hello. I'm calling about the piano that you're selling. Is it still for sale?
+Mr Shaw: Yes, it is. You're the first person to ring.
+Lily: Oh, good. How old is it?
+Mr Shaw: It belonged to my aunt. She bought it sixty years ago, but it still plays beautifully.
+Lily: What is it made of?
+Mr Shaw: Dark wood. Walnut, I think. There's a small scratch on the lid, because our cat jumped on it.
+Lily: That doesn't matter. Do all the keys work?
+Mr Shaw: All except one, at the very top. You'll hardly notice it.
+Lily: Does it come with a chair?
+Mr Shaw: Not a chair, but there's a nice bench, and you can keep your music inside it.
+Lily: Lovely. And how much do you want for it?
+Mr Shaw: I was asking for three hundred pounds, but we're moving soon, so you can have it for two hundred and fifty.
+Lily: That sounds fair. When can I see it?
+Mr Shaw: Any evening this week. We're at number nine, Station Road, above the chemist's.
+Lily: Above the chemist's? Then how will I get it down?
+Mr Shaw: Ah. You'll need four strong friends!""",
+[
+ ln("First owner of the piano: Mr Shaw's ___", "aunt", "“It belonged to my aunt.”", "Chủ đầu tiên của chiếc đàn: cô (dì) của ông Shaw."),
+ ln("Age of the piano: ___ years", "60|sixty", "“She bought it sixty years ago.”", "Tuổi của chiếc đàn: 60 năm."),
+ ln("The lid was scratched by a ___.", "cat", "“There's a small scratch on the lid, because our cat jumped on it.”", "Nắp đàn bị một con mèo làm xước."),
+ ln("The piano comes with a ___.", "bench", "“Not a chair, but there's a nice bench.”", "Đàn bán kèm một chiếc ghế băng."),
+ ln("Price now: ___ pounds", "250|two hundred and fifty", "“I was asking for three hundred pounds, but we're moving soon, so you can have it for two hundred and fifty.”", "Giá hiện nay: 250 bảng."),
+ ln("The flat is above the ___.", "chemist's|chemist|chemists", "“We're at number nine, Station Road, above the chemist's.”", "Căn hộ ở phía trên hiệu thuốc."),
+], """• for sale: để bán. • scratch: vết xước. • lid: nắp. • bench: ghế băng. • chemist's: hiệu thuốc.
+Mẹo làm bài: Not a chair, but … a bench – từ đứng sau Not là bẫy.""")
+
+build(15, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

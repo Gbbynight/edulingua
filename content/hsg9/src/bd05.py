@@ -1,4 +1,5 @@
 from dsl9 import *
+from kit9 import ear_keys, lq, ln, with_listening
 
 G = "Ngữ pháp"; V = "Từ vựng"
 g1 = group("LANGUAGE", "Bài 1. Phát âm", "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.", [
@@ -136,4 +137,57 @@ g10 = group("WRITING", "Bài 10. Viết lại câu với từ cho sẵn", "Dùng
 ], """• can't wait to V = look forward to V-ing. • because + mệnh đề = because of + cụm danh từ. • have something stolen: bị mất trộm. • I'm sure … was = must have been. • have no … left = have run out of.
 Từ in hoa phải có trong câu trả lời, ở đúng dạng đã cho.""")
 
-exam9(5, [g1, g2, g3, g4, g5, g6, g7, g8, g9, g10])
+ear_keys([3, 2, 0, 2, 0])
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe cuộc phỏng vấn Olivia, người chăm sóc chim cánh cụt ở vườn thú. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Host: Olivia, you look after penguins. Did you always want to work with animals?
+Olivia: No, I didn't. I studied to be an accountant, and I worked in an office for three years.
+Host: So what made you change?
+Olivia: I came to this zoo with my niece one Sunday. I watched the keepers feeding the penguins, and I thought that they looked happier than anyone in my office.
+Host: What time does your day begin?
+Olivia: At half past seven. People think that I feed the birds first, but in fact I wash the floor. It takes an hour, and it smells terrible!
+Host: Do the penguins know you?
+Olivia: Oh, yes. They don't recognise my face, but they know my boots. If I wear different ones, they run away.
+Host: Is there a penguin that you like best?
+Olivia: There's one called Button. He isn't the prettiest, and he bites. But he was very ill last year, and I sat up with him for four nights.
+Host: What do visitors ask you most often?
+Olivia: They ask if the penguins are cold. Actually, ours come from a warm country, so in winter we have to heat their house.
+Host: And what would you say to someone who wants your job?
+Olivia: Don't wait until you leave school. Come and help us at weekends. That's how we find most of our new keepers.""",
+[
+ lq("What did Olivia do before she worked at the zoo?", "She had an office job.|She taught children.|She sold boots.|She was a nurse.", "“I studied to be an accountant, and I worked in an office for three years.”", ("Bài chỉ nhắc tới cháu gái của Olivia.", "Đôi ủng là thứ Olivia đi khi làm việc ở vườn thú.", "Olivia chăm một con chim ốm, không phải y tá."), "Trước khi làm ở vườn thú, Olivia làm gì? – Cô ấy làm việc văn phòng."),
+ lq("What does Olivia do first every morning?", "She cleans the floor.|She feeds the penguins.|She talks to visitors.|She heats the house.", "“People think that I feed the birds first, but in fact I wash the floor.”", ("Đó là điều mọi người tưởng.", "Bài không nói đây là việc đầu tiên.", "Việc này chỉ làm vào mùa đông."), "Mỗi sáng việc đầu tiên Olivia làm là gì? – Lau rửa sàn."),
+ lq("How do the penguins recognise Olivia?", "By her boots|By her face|By her voice|By her smell", "“They don't recognise my face, but they know my boots.”", ("Olivia nói chúng không nhận ra mặt cô.", "Bài không nhắc tới giọng nói.", "Mùi hôi là của sàn chuồng."), "Chim cánh cụt nhận ra Olivia nhờ đâu? – Nhờ đôi ủng của cô."),
+ lq("Why is Button special to Olivia?", "She looked after him when he was sick.|He is the prettiest penguin.|He never bites anybody.|He was born last year.", "“he was very ill last year, and I sat up with him for four nights.”", ("Olivia nói nó không phải con đẹp nhất.", "Olivia nói nó hay cắn.", "Năm ngoái nó bị ốm, không phải mới sinh."), "Vì sao Button đặc biệt với Olivia? – Cô đã chăm nó khi nó ốm."),
+ lq("What is Olivia's advice to people who want her job?", "Help at the zoo while still at school|Finish school before coming to the zoo|Study to be an accountant|Travel to a warm country", "“Don't wait until you leave school. Come and help us at weekends.”", ("Trái với lời khuyên của Olivia.", "Đó là ngành Olivia từng học.", "Xứ ấm là quê của loài chim này."), "Olivia khuyên người muốn làm nghề này điều gì? – Đến giúp vườn thú ngay khi còn đi học."),
+], """• accountant: kế toán. • niece: cháu gái (con của anh, chị, em). • sit up with somebody: thức trông ai.
+Mẹo làm bài: in fact, actually thường đi trước thông tin đúng, còn People think … đi trước điều nhầm tưởng.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người đàn ông đến trung tâm cứu hộ để xin nuôi chó. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Woman: Good morning. Are you here about one of our dogs?
+Paul: Yes. I saw a picture of Rusty on your website, and I'd love to give him a home.
+Woman: Wonderful. I need to ask you a few questions first. Do you live in a house or a flat?
+Paul: We had a flat until May, but now we have a small house.
+Woman: And is there a garden?
+Paul: Yes, there is, with a high wall around it.
+Woman: Good. Who else lives with you?
+Paul: My wife and our two sons. They've been asking for a dog for years.
+Woman: Do you have any other pets?
+Paul: Only a rabbit. It lives in the kitchen.
+Woman: That should be all right. Rusty is used to small animals. Now, who will be with him during the day?
+Paul: My wife will. She's a writer, so she works at home.
+Woman: Perfect. You should know that Rusty is afraid of thunder. When there's a storm, he hides under the table.
+Paul: Poor thing! We'll look after him.
+Woman: There's a fee of forty pounds, which pays for his injections.
+Paul: That's fine. When can we take him?
+Woman: Someone will visit your home on Friday. If all is well, he's yours.""",
+[
+ ln("The family now lives in a small ___.", "house", "“We had a flat until May, but now we have a small house.”", "Hiện nay gia đình sống trong một ngôi nhà nhỏ."),
+ ln("Around the garden there is a high ___.", "wall", "“Yes, there is, with a high wall around it.”", "Quanh vườn có một bức tường cao."),
+ ln("Other pet in the family: a ___", "rabbit", "“Only a rabbit. It lives in the kitchen.”", "Vật nuôi khác trong nhà: một con thỏ."),
+ ln("Paul's wife works at home as a ___.", "writer", "“She's a writer, so she works at home.”", "Vợ Paul làm việc ở nhà, là nhà văn."),
+ ln("Rusty is afraid of ___.", "thunder", "“Rusty is afraid of thunder.”", "Rusty sợ sấm."),
+ ln("The fee is ___ pounds.", "40|forty", "“There's a fee of forty pounds, which pays for his injections.”", "Khoản phí là 40 bảng."),
+], """• give somebody a home: nhận nuôi. • injection: mũi tiêm. • be used to: quen với.
+Mẹo làm bài: until May, but now … – ghi thông tin của hiện tại, không ghi thông tin cũ.""")
+
+exam9(5, with_listening(5, la, lb, [g1, g2, g3, g4, g5, g6, g7, g8, g9, g10]), 105)

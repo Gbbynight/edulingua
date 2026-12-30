@@ -130,4 +130,58 @@ kws = ([
  key("Don't say anything about the surprise to Mum. (WORD) → Don't ___ about the surprise to Mum.", ["breathe a word", "say a word", "utter a word", "speak a word", "breathe a single word", "say a single word", "say one word", "mention a word"], "not breathe/say a word (about something to somebody): không hé răng nửa lời.", "Don't say anything → Don't breathe a word.", "Đừng hé răng với mẹ về điều bất ngờ này."),
 ], """• must have + V3. • At no time + đảo ngữ. • second to none. • be in the mood for. • not breathe a word.""")
 
-build(14, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe cuộc phỏng vấn Nora, người từng sống một năm trên hòn đảo nhỏ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Host: Nora, you spent a whole year on an island with only nine other people. Why?
+Nora: I'm a nurse, and I was tired of the city. I saw that the island needed someone to look after the birds. It was my chance.
+Host: What was the house like?
+Nora: It was made of stone, and it had no electricity after eight in the evening. I read a lot of books by candlelight.
+Host: Were you ever lonely?
+Nora: I had expected to be, but I wasn't. We had dinner together every night. In the city, I didn't even know my neighbours.
+Host: What did you eat?
+Nora: Fish, potatoes, and more fish. A boat brought flour and fruit once a month, when the sea was calm.
+Host: And if it wasn't calm?
+Nora: Then we waited. Once we had no sugar and no tea for seven weeks. People became quite bad-tempered!
+Host: What was the hardest thing about the life there?
+Nora: It wasn't the cold, and it wasn't the work. My sister had a baby, and I couldn't go home to see her.
+Host: Did the island change you?
+Nora: Yes. I used to buy things all the time. When I came back, I looked at my clothes and gave half of them away.
+Host: Would you go back?
+Nora: For a holiday, yes. But not to live. I love that place, but I also love hot baths!""",
+[
+ lq("What did Nora do on the island?", "She took care of the birds.|She worked as a nurse.|She taught children.|She built a stone house.", "“the island needed someone to look after the birds. It was my chance.”", ("Nora là y tá khi còn ở thành phố.", "Bài không nhắc tới việc dạy học.", "Ngôi nhà đá đã có sẵn."), "Nora làm gì trên đảo? – Chăm sóc chim."),
+ lq("What does Nora say about the people on the island?", "They spent time together every day.|They were not friendly.|They did not know one another.|They wanted to leave.", "“We had dinner together every night.”", ("Họ chỉ cáu kỉnh khi hết đường và trà.", "Người không quen hàng xóm là Nora khi ở thành phố.", "Bài không nói vậy."), "Nora nói gì về người trên đảo? – Ngày nào họ cũng quây quần với nhau."),
+ lq("Why did the islanders sometimes have no tea?", "The boat could not come.|They sold all of it.|Tea was too expensive.|The shop was closed.", "Thuyền chỉ đến “when the sea was calm”; biển động thì họ phải chờ.", ("Bài không nói họ bán trà.", "Bài không nhắc tới giá trà.", "Bài không nhắc tới cửa hàng."), "Vì sao đôi khi dân đảo không có trà? – Thuyền không đến được."),
+ lq("What was most difficult for Nora?", "Being away from her family|The cold weather|The hard work|Eating fish every day", "“My sister had a baby, and I couldn't go home to see her.”", ("“It wasn't the cold.”", "“it wasn't the work.”", "Nora kể ăn nhiều cá nhưng không nói đó là điều khó nhất."), "Điều khó khăn nhất với Nora là gì? – Phải xa gia đình."),
+ lq("How is Nora different now?", "She owns fewer things.|She lives alone.|She buys more clothes.|She never takes holidays.", "“I looked at my clothes and gave half of them away.”", ("Bài không nói Nora sống một mình.", "Trước đây Nora mới hay mua sắm.", "Nora muốn quay lại đảo để nghỉ."), "Bây giờ Nora khác trước thế nào? – Cô có ít đồ đạc hơn."),
+], """• by candlelight: dưới ánh nến. • bad-tempered: cáu kỉnh. • give away: cho đi. • calm: lặng, êm.
+Mẹo làm bài: It wasn't …, and it wasn't … loại bỏ phương án sai trước khi nêu đáp án.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người đăng kí thẻ thành viên bể bơi. Hoàn thành phiếu đăng kí, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Woman: Hello. Welcome to Sunny Side Swimming Pool.
+Martin: Hi. I'd like to become a member, please.
+Woman: Lovely. We have a card for a month, and one for a year. The year card is cheaper in the end.
+Martin: I'm only here until the winter, so I'll take the card for a month.
+Woman: Fine. That's twenty-four pounds. Are you a student?
+Martin: Yes, I am. I'm studying law.
+Woman: Then it's only eighteen for you. May I see your student card?
+Martin: Here it is. When is the pool quiet?
+Woman: Early in the morning. In the afternoon the schools use it.
+Martin: I see. Can I leave my things somewhere?
+Woman: Yes. There are lockers in the changing room, but you need a coin to use them.
+Martin: OK. Do I have to wear a cap?
+Woman: Yes, everybody does. If you forget yours, you can buy one from the machine.
+Martin: And are you open every day?
+Woman: Every day except Tuesday. That's when we clean the pool.
+Martin: Great. Do you have a sauna as well?
+Woman: No, but there's a nice café upstairs.""",
+[
+ ln("Martin will buy a card for one ___.", "month", "“I'll take the card for a month.”", "Martin sẽ mua thẻ một tháng."),
+ ln("Martin pays ___ pounds, because he is a student.", "18|eighteen", "“Then it's only eighteen for you.” Hai mươi tư là giá thường.", "Martin trả 18 bảng vì là sinh viên."),
+ ln("In the afternoon the pool is used by ___.", "schools", "“In the afternoon the schools use it.”", "Buổi chiều, các trường học dùng bể bơi."),
+ ln("To use a locker, you need a ___.", "coin", "“you need a coin to use them.” them = lockers.", "Muốn dùng tủ đựng đồ cần một đồng xu."),
+ ln("Every swimmer must wear a ___.", "cap", "“Do I have to wear a cap?” – “Yes, everybody does.”", "Người bơi nào cũng phải đội mũ bơi."),
+ ln("The pool is closed on ___.", "Tuesday|Tuesdays", "“Every day except Tuesday. That's when we clean the pool.”", "Bể bơi đóng cửa vào thứ Ba."),
+], """• member: thành viên. • locker: tủ có khóa. • law: luật. • except: trừ.
+Mẹo làm bài: open every day except Tuesday = closed on Tuesday.""")
+
+build(14, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

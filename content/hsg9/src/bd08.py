@@ -130,4 +130,56 @@ kws = ([
  key("The two brothers have the same love of music. (COMMON) → The two brothers have a ___.", ["love of music in common", "love for music in common", "common love of music", "common love for music", "passion for music in common", "common passion for music"], "have something in common: có chung điều gì.", "have the same love of music → have a love of music in common.", "Hai anh em có chung niềm yêu âm nhạc."),
 ], """• have no difficulty (in) + V-ing. • warn somebody not to do / against doing. • wish + quá khứ hoàn thành. • There is no point in + V-ing. • have … in common.""")
 
-build(8, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe cuộc phỏng vấn Daniel, một tình nguyện viên cứu hộ trên núi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Host: Daniel, you belong to a mountain rescue team. Is that your full-time job?
+Daniel: No, I'm a maths teacher. None of us is paid for the rescue work. We do it in our free time.
+Host: How did you become interested in it?
+Daniel: When I was fifteen, I got lost in the fog with my brother. A team found us at midnight. I wanted to be like them.
+Host: What kind of people do you help?
+Daniel: You might think of climbers, but most of them are ordinary walkers. They set off too late, in the wrong shoes.
+Host: What was your most difficult rescue?
+Daniel: Two winters ago we carried a man down in the snow for nine hours. He told us jokes all the way, although his leg was broken.
+Host: That's amazing! Do you use any special equipment?
+Daniel: We have radios and ropes, of course. But the best member of our team has four legs. Bess, our dog, can find a person under two metres of snow.
+Host: And what do people forget to take with them?
+Daniel: A torch. Everybody has a phone, but the battery dies quickly in the cold. Then they are in the dark, and they can't call us.
+Host: Does your family worry about you?
+Daniel: My wife used to. Then she joined the team herself. Now it's our daughter who tells us to be careful!""",
+[
+ lq("What do we learn about Daniel's rescue work?", "He does it without pay.|It is his only job.|He started it last winter.|He does it at midnight only.", "“None of us is paid for the rescue work. We do it in our free time.”", ("Daniel là giáo viên dạy toán.", "Hai mùa đông trước là lần cứu hộ khó nhất.", "Nửa đêm là lúc đội cứu hộ tìm thấy Daniel hồi nhỏ."), "Ta biết gì về việc cứu hộ của Daniel? – Anh ấy làm không lương."),
+ lq("Why did Daniel want to join the team?", "A rescue team once saved him.|His brother was in the team.|He was a famous climber.|His wife asked him to.", "“When I was fifteen, I got lost in the fog with my brother. A team found us at midnight.”", ("Anh trai (em trai) bị lạc cùng Daniel.", "Bài không nói Daniel là nhà leo núi nổi tiếng.", "Vợ Daniel vào đội sau anh."), "Vì sao Daniel muốn vào đội? – Một đội cứu hộ từng cứu anh."),
+ lq("Who does the team help most often?", "People who are out walking|Experienced climbers|Children on school trips|Skiers", "“most of them are ordinary walkers.”", ("Đó là điều người ta tưởng (You might think of climbers).", "Bài không nhắc tới chuyến đi của trường.", "Bài không nhắc tới người trượt tuyết."), "Đội thường giúp ai nhất? – Những người đi bộ dã ngoại."),
+ lq("What does Daniel say about the man in the snow?", "He was cheerful in spite of his injury.|He walked down the mountain.|He was found by the dog.|He complained for nine hours.", "“He told us jokes all the way, although his leg was broken.”", ("Đội phải khiêng ông ấy xuống.", "Bài không nói chú chó tìm ra người này.", "Ông ấy kể chuyện cười, không than phiền."), "Daniel nói gì về người đàn ông trong tuyết? – Ông ấy vẫn vui vẻ dù bị thương."),
+ lq("According to Daniel, what should walkers carry?", "A torch|A radio|A rope|A second pair of shoes", "Người ta hay quên “A torch.” vì điện thoại nhanh hết pin khi trời lạnh.", ("Bộ đàm là đồ của đội cứu hộ.", "Dây thừng là đồ của đội cứu hộ.", "Daniel chỉ nói nhiều người đi sai loại giày."), "Theo Daniel, người đi bộ nên mang gì? – Đèn pin."),
+], """• rescue: cứu hộ. • fog: sương mù. • equipment: trang thiết bị. • torch: đèn pin.
+Mẹo làm bài: phương án đúng thường diễn đạt lại: told jokes although his leg was broken = cheerful in spite of his injury.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người gọi điện hỏi về lớp học đàn. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Teacher: Hello, Bright Notes Music School. Tim speaking.
+Helen: Good evening. I'd like to ask about guitar lessons.
+Teacher: Are they for you?
+Helen: No, they're for my nephew. He's eleven.
+Teacher: And has he played before?
+Helen: He had piano lessons for a year, but he gave up because he found them boring.
+Teacher: That's a pity, but it will help him to read music. Does he have his own guitar?
+Helen: Not yet. Should I buy one?
+Teacher: Don't buy one now. He can borrow one from the school for the first month.
+Helen: That's very helpful. Which days do you teach?
+Teacher: Beginners come on Mondays or Thursdays.
+Helen: He plays football on Mondays, so it will have to be the other day.
+Teacher: No problem. Each lesson is forty minutes long, and there are four children in a group.
+Helen: How much do you charge?
+Teacher: Nine pounds a lesson. The first one is free.
+Helen: Great. And do the children ever play in front of people?
+Teacher: Yes. We have a concert every December, in the town hall.""",
+[
+ ln("The lessons are for Helen's ___.", "nephew", "“No, they're for my nephew. He's eleven.”", "Các buổi học dành cho cháu trai của Helen."),
+ ln("He has already had lessons on the ___.", "piano", "“He had piano lessons for a year.”", "Cậu bé từng học đàn piano."),
+ ln("He can ___ a guitar for the first month.", "borrow", "“He can borrow one from the school for the first month.”", "Cậu bé có thể mượn đàn ghi-ta trong tháng đầu."),
+ ln("His lessons will be on ___.", "Thursdays|Thursday", "Lớp học vào “Mondays or Thursdays”; thứ Hai cậu bé đá bóng nên học ngày còn lại.", "Buổi học của cậu bé vào thứ Năm."),
+ ln("Each lesson lasts ___ minutes.", "40|forty", "“Each lesson is forty minutes long.”", "Mỗi buổi học kéo dài 40 phút."),
+ ln("Every December the school gives a ___.", "concert", "“We have a concert every December, in the town hall.”", "Tháng Mười hai hằng năm, trường tổ chức một buổi hòa nhạc."),
+], """• nephew: cháu trai (con của anh, chị, em). • give up: bỏ dở. • charge: tính tiền.
+Mẹo làm bài: khi nghe the other day, hãy nhớ lại hai ngày vừa nêu và loại ngày bận.""")
+
+build(8, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

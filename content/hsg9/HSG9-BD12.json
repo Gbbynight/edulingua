@@ -3,12 +3,270 @@
   "title": "Bộ đề 8 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe cuộc phỏng vấn Ryan, một nhà sáng chế trẻ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• invent: sáng chế. • walk into something: đâm phải. • handle: tay cầm. • blind: mù, khiếm thị.\nMẹo làm bài: phương án sai thường ghép đúng tên người với sai việc, ví dụ giáo viên cho dụng cụ, không cho tiền.",
+      "transcript": "Host: With me today is Ryan, who is fifteen. He has invented a walking stick that can talk. Ryan, who did you make it for?\nRyan: For my neighbour, Mr Lane. He can't see very well, and one day he walked into a new road sign. I felt that I had to do something.\nHost: How does the stick work?\nRyan: There's a small box near the handle. When something is in front of you, it says how many steps away it is.\nHost: Did it work the first time?\nRyan: No! The first one spoke so fast that nobody could understand it. The second one was too heavy.\nHost: How did you pay for all the parts?\nRyan: I didn't want to ask my parents, so I washed cars for a whole summer. Our science teacher gave me the tools.\nHost: And what did Mr Lane think of it?\nRyan: He was pleased, but he didn't like the voice. He said that it sounded like an angry dentist. So I used my sister's voice instead.\nHost: You've just won a prize for young inventors. What are you going to do with the money?\nRyan: I'd like to make twenty more sticks and give them to a club for blind people.\nHost: Won't you sell them?\nRyan: Not now. A company has written to me, but I want to finish school first. I still have to learn a lot.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD12-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What gave Ryan the idea for his invention?",
+          "options": [
+            "A lesson at school",
+            "A letter from a company",
+            "An accident that his neighbour had",
+            "A visit to the dentist"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“one day he walked into a new road sign. I felt that I had to do something.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Giáo viên chỉ cho Ryan dụng cụ."
+            },
+            {
+              "index": 1,
+              "why": "Công ty viết thư sau khi Ryan đã có sáng chế."
+            },
+            {
+              "index": 3,
+              "why": "Nha sĩ chỉ là cách so sánh giọng nói."
+            }
+          ],
+          "translationVi": "Điều gì khiến Ryan nảy ra ý tưởng? – Tai nạn của người hàng xóm.",
+          "speakEn": "What gave Ryan the idea for his invention? An accident that his neighbour had."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does the stick tell the person who uses it?",
+          "options": [
+            "How far away something is",
+            "What time it is",
+            "Which road to take",
+            "Who is coming"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“it says how many steps away it is.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Bài không nói cây gậy báo giờ."
+            },
+            {
+              "index": 2,
+              "why": "Cây gậy không chỉ đường."
+            },
+            {
+              "index": 3,
+              "why": "Cây gậy không nhận ra người."
+            }
+          ],
+          "translationVi": "Cây gậy báo cho người dùng điều gì? – Vật phía trước cách bao xa.",
+          "speakEn": "What does the stick tell the person who uses it? How far away something is."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How did Ryan get the money for the parts?",
+          "options": [
+            "His parents gave it to him.",
+            "He had a summer job.",
+            "His teacher lent it to him.",
+            "He sold his first stick."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I washed cars for a whole summer.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“I didn't want to ask my parents.”"
+            },
+            {
+              "index": 2,
+              "why": "Giáo viên cho dụng cụ, không cho mượn tiền."
+            },
+            {
+              "index": 3,
+              "why": "Ryan không bán gậy."
+            }
+          ],
+          "translationVi": "Ryan có tiền mua linh kiện bằng cách nào? – Cậu làm thêm mùa hè.",
+          "speakEn": "How did Ryan get the money for the parts? He had a summer job."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What did Ryan change after Mr Lane tried the stick?",
+          "options": [
+            "The colour",
+            "The handle",
+            "The weight",
+            "The voice"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“he didn't like the voice … So I used my sister's voice instead.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nhắc tới màu."
+            },
+            {
+              "index": 1,
+              "why": "Bài chỉ nói chiếc hộp ở gần tay cầm."
+            },
+            {
+              "index": 2,
+              "why": "Cây gậy thứ hai nặng quá là chuyện trước đó."
+            }
+          ],
+          "translationVi": "Sau khi ông Lane dùng thử, Ryan thay đổi điều gì? – Giọng nói.",
+          "speakEn": "What did Ryan change after Mr Lane tried the stick? The voice."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Ryan plan to do with the prize money?",
+          "options": [
+            "Start a company",
+            "Pay for his school",
+            "Help blind people for free",
+            "Buy his sister a present"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I'd like to make twenty more sticks and give them to a club for blind people.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Ryan chưa muốn làm việc với công ty."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói cậu dùng tiền đóng học phí."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới quà cho chị (em)."
+            }
+          ],
+          "translationVi": "Ryan định dùng tiền thưởng làm gì? – Giúp người khiếm thị miễn phí.",
+          "speakEn": "What does Ryan plan to do with the prize money? Help blind people for free."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người đăng kí tham gia dọn rác bãi biển. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• clean-up: buổi dọn dẹp. • lighthouse: hải đăng. • crowded: đông đúc. • with joy: vì vui sướng.\nMẹo làm bài: Last time …, This time … – đọc kĩ câu hỏi hỏi lần nào.",
+      "transcript": "Organiser: Hello! Thanks for calling Clean Coast.\nIvan: Hi. I read about your beach clean-up in the newspaper. Can I still join?\nOrganiser: Yes, please do! It's this Sunday, on Pebble Beach.\nIvan: Great. What time do you start?\nOrganiser: We used to start at nine, but the beach gets crowded in summer, so now it's seven.\nIvan: That's early, but I'll be there. Where shall I meet you?\nOrganiser: At the lighthouse. We'll have a big green tent.\nIvan: What do I have to bring?\nOrganiser: We'll give you bags and a stick for picking things up. Just bring your own gloves.\nIvan: OK. How many people are coming?\nOrganiser: Last time there were only thirty. This time we already have fifty-five names.\nIvan: Fantastic! What do you usually find?\nOrganiser: Mostly plastic bottles. But last spring somebody found a wedding ring!\nIvan: Really? Did you find the owner?\nOrganiser: We did, and she cried with joy. By the way, there's a free breakfast when we finish.\nIvan: Even better. Can I bring my son? He's eight.\nOrganiser: Of course, but children must stay with an adult.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD12-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The clean-up starts at ___ o'clock.",
+          "accepted": [
+            "7",
+            "seven"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“We used to start at nine, but the beach gets crowded in summer, so now it's seven.”",
+          "translationVi": "Buổi dọn rác bắt đầu lúc 7 giờ.",
+          "speakEn": "The clean-up starts at 7 o'clock."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Meet at the ___.",
+          "accepted": [
+            "lighthouse"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“At the lighthouse. We'll have a big green tent.”",
+          "translationVi": "Gặp nhau ở ngọn hải đăng.",
+          "speakEn": "Meet at the lighthouse."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Bring your own ___.",
+          "accepted": [
+            "gloves"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Just bring your own gloves.”",
+          "translationVi": "Tự mang theo găng tay.",
+          "speakEn": "Bring your own gloves."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Number of people this time: ___",
+          "accepted": [
+            "55",
+            "fifty-five",
+            "fifty five"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Last time there were only thirty. This time we already have fifty-five names.”",
+          "translationVi": "Số người lần này: 55.",
+          "speakEn": "Number of people this time: 55"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Last spring somebody found a wedding ___.",
+          "accepted": [
+            "ring"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“last spring somebody found a wedding ring!”",
+          "translationVi": "Mùa xuân năm ngoái, có người tìm thấy một chiếc nhẫn cưới.",
+          "speakEn": "Last spring somebody found a wedding ring."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "At the end there is a free ___.",
+          "accepted": [
+            "breakfast"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“there's a free breakfast when we finish.”",
+          "translationVi": "Cuối buổi có bữa sáng miễn phí.",
+          "speakEn": "At the end there is a free breakfast."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• who làm chủ ngữ. • shouldn't have + V3: đáng lẽ không nên. • insist on + V-ing. • Rarely + trợ động từ + S + V. • turn down; virtually; detract from; fall out; guarantee; with difficulty; foretell.\n• What a shame! dùng khi nghe tin buồn.",
       "questions": [
@@ -430,7 +688,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: disappearance, independence, inventions. • Trạng từ: traditionally. • Tiền tố: inter- (giữa các), un- (unbelievable, unreasonable), in- (inexperienced).",
       "questions": [
@@ -577,7 +835,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• hard khác hardly. • found: được tìm thấy (rút gọn quan hệ). • No sooner … than; Hardly … when. • Chia động từ theo danh từ chính. • A, together with B: chia theo A.",
       "questions": [
@@ -652,7 +910,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• out of breath; get through: vượt qua; carry out: tiến hành; blame … for; on the move.",
       "questions": [
@@ -727,7 +985,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về một cách khuyến khích học sinh đọc sách và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• encourage somebody to V (khác make/let somebody V). • as soon as; without + N; to his surprise; borrow from / lend to; keen on, interested in, fond of, excited about; put down; finally.",
       "questions": [
@@ -985,7 +1243,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về việc giải mã một loại chữ viết cổ và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• Bài theo dòng thời gian: ghi năm và tên người (1900 Evans – 1940s Kober – 1952 Ventris). • Phân biệt ai phát hiện điều gì. • astonishment = great surprise. • Nevertheless: tuy nhiên, thường mở ra ý quan trọng.",
       "questions": [
@@ -1150,7 +1408,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về những con khỉ tinh ranh ở một ngôi chùa. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• warn somebody not to V. • easy to V. • while + tiếp diễn. • interested in; give back; too + adj; because + mệnh đề; the best way to V.",
       "questions": [
@@ -1272,7 +1530,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• Cheap as the shoes are = Although the shoes are cheap. • Should there be = If there is. • Cụm chỉ hướng + V + S. • pride oneself on = be proud of. • object to + V-ing. • such + a/an + adj + N + that.",
       "questions": [
@@ -1379,7 +1637,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• give somebody the cold shoulder: phớt lờ. • keep one's head: giữ bình tĩnh. • be believed to have + V3. • ban somebody from + V-ing. • talk somebody into + V-ing.",
       "questions": [

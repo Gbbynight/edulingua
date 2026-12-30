@@ -134,4 +134,56 @@ kws = ([
  key("My aunt persuaded me to join the swimming club. (TALKED) → My aunt ___ the swimming club.", ["talked me into joining", "talked me into becoming a member of"], "talk somebody into + V-ing = persuade somebody to V.", "persuaded me to join → talked me into joining.", "Dì thuyết phục tôi tham gia câu lạc bộ bơi."),
 ], """• give somebody the cold shoulder: phớt lờ. • keep one's head: giữ bình tĩnh. • be believed to have + V3. • ban somebody from + V-ing. • talk somebody into + V-ing.""")
 
-build(12, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe cuộc phỏng vấn Ryan, một nhà sáng chế trẻ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Host: With me today is Ryan, who is fifteen. He has invented a walking stick that can talk. Ryan, who did you make it for?
+Ryan: For my neighbour, Mr Lane. He can't see very well, and one day he walked into a new road sign. I felt that I had to do something.
+Host: How does the stick work?
+Ryan: There's a small box near the handle. When something is in front of you, it says how many steps away it is.
+Host: Did it work the first time?
+Ryan: No! The first one spoke so fast that nobody could understand it. The second one was too heavy.
+Host: How did you pay for all the parts?
+Ryan: I didn't want to ask my parents, so I washed cars for a whole summer. Our science teacher gave me the tools.
+Host: And what did Mr Lane think of it?
+Ryan: He was pleased, but he didn't like the voice. He said that it sounded like an angry dentist. So I used my sister's voice instead.
+Host: You've just won a prize for young inventors. What are you going to do with the money?
+Ryan: I'd like to make twenty more sticks and give them to a club for blind people.
+Host: Won't you sell them?
+Ryan: Not now. A company has written to me, but I want to finish school first. I still have to learn a lot.""",
+[
+ lq("What gave Ryan the idea for his invention?", "An accident that his neighbour had|A lesson at school|A letter from a company|A visit to the dentist", "“one day he walked into a new road sign. I felt that I had to do something.”", ("Giáo viên chỉ cho Ryan dụng cụ.", "Công ty viết thư sau khi Ryan đã có sáng chế.", "Nha sĩ chỉ là cách so sánh giọng nói."), "Điều gì khiến Ryan nảy ra ý tưởng? – Tai nạn của người hàng xóm."),
+ lq("What does the stick tell the person who uses it?", "How far away something is|What time it is|Which road to take|Who is coming", "“it says how many steps away it is.”", ("Bài không nói cây gậy báo giờ.", "Cây gậy không chỉ đường.", "Cây gậy không nhận ra người."), "Cây gậy báo cho người dùng điều gì? – Vật phía trước cách bao xa."),
+ lq("How did Ryan get the money for the parts?", "He had a summer job.|His parents gave it to him.|His teacher lent it to him.|He sold his first stick.", "“I washed cars for a whole summer.”", ("“I didn't want to ask my parents.”", "Giáo viên cho dụng cụ, không cho mượn tiền.", "Ryan không bán gậy."), "Ryan có tiền mua linh kiện bằng cách nào? – Cậu làm thêm mùa hè."),
+ lq("What did Ryan change after Mr Lane tried the stick?", "The voice|The colour|The handle|The weight", "“he didn't like the voice … So I used my sister's voice instead.”", ("Bài không nhắc tới màu.", "Bài chỉ nói chiếc hộp ở gần tay cầm.", "Cây gậy thứ hai nặng quá là chuyện trước đó."), "Sau khi ông Lane dùng thử, Ryan thay đổi điều gì? – Giọng nói."),
+ lq("What does Ryan plan to do with the prize money?", "Help blind people for free|Start a company|Pay for his school|Buy his sister a present", "“I'd like to make twenty more sticks and give them to a club for blind people.”", ("Ryan chưa muốn làm việc với công ty.", "Bài không nói cậu dùng tiền đóng học phí.", "Bài không nhắc tới quà cho chị (em)."), "Ryan định dùng tiền thưởng làm gì? – Giúp người khiếm thị miễn phí."),
+], """• invent: sáng chế. • walk into something: đâm phải. • handle: tay cầm. • blind: mù, khiếm thị.
+Mẹo làm bài: phương án sai thường ghép đúng tên người với sai việc, ví dụ giáo viên cho dụng cụ, không cho tiền.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người đăng kí tham gia dọn rác bãi biển. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Organiser: Hello! Thanks for calling Clean Coast.
+Ivan: Hi. I read about your beach clean-up in the newspaper. Can I still join?
+Organiser: Yes, please do! It's this Sunday, on Pebble Beach.
+Ivan: Great. What time do you start?
+Organiser: We used to start at nine, but the beach gets crowded in summer, so now it's seven.
+Ivan: That's early, but I'll be there. Where shall I meet you?
+Organiser: At the lighthouse. We'll have a big green tent.
+Ivan: What do I have to bring?
+Organiser: We'll give you bags and a stick for picking things up. Just bring your own gloves.
+Ivan: OK. How many people are coming?
+Organiser: Last time there were only thirty. This time we already have fifty-five names.
+Ivan: Fantastic! What do you usually find?
+Organiser: Mostly plastic bottles. But last spring somebody found a wedding ring!
+Ivan: Really? Did you find the owner?
+Organiser: We did, and she cried with joy. By the way, there's a free breakfast when we finish.
+Ivan: Even better. Can I bring my son? He's eight.
+Organiser: Of course, but children must stay with an adult.""",
+[
+ ln("The clean-up starts at ___ o'clock.", "7|seven", "“We used to start at nine, but the beach gets crowded in summer, so now it's seven.”", "Buổi dọn rác bắt đầu lúc 7 giờ."),
+ ln("Meet at the ___.", "lighthouse", "“At the lighthouse. We'll have a big green tent.”", "Gặp nhau ở ngọn hải đăng."),
+ ln("Bring your own ___.", "gloves", "“Just bring your own gloves.”", "Tự mang theo găng tay."),
+ ln("Number of people this time: ___", "55|fifty-five|fifty five", "“Last time there were only thirty. This time we already have fifty-five names.”", "Số người lần này: 55."),
+ ln("Last spring somebody found a wedding ___.", "ring", "“last spring somebody found a wedding ring!”", "Mùa xuân năm ngoái, có người tìm thấy một chiếc nhẫn cưới."),
+ ln("At the end there is a free ___.", "breakfast", "“there's a free breakfast when we finish.”", "Cuối buổi có bữa sáng miễn phí."),
+], """• clean-up: buổi dọn dẹp. • lighthouse: hải đăng. • crowded: đông đúc. • with joy: vì vui sướng.
+Mẹo làm bài: Last time …, This time … – đọc kĩ câu hỏi hỏi lần nào.""")
+
+build(12, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

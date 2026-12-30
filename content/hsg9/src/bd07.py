@@ -134,4 +134,58 @@ kws = ([
 ], """• come down with + bệnh. • can't wait to V. • have little/nothing in common. • be on the point of + V-ing. • put up with = tolerate.
 Từ in hoa phải có trong câu trả lời, ở đúng dạng đã cho.""")
 
-build(7, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe Sam nói chuyện với bạn cũ Grace về nơi ở mới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Grace: Sam! I haven't seen you for ages. How's the new flat?
+Sam: The flat is great. It's bigger than the old one, and I've got my own room at last.
+Grace: You don't sound very happy, though.
+Sam: Well, it's the noise. There's a bakery under us, and they start work at three in the morning.
+Grace: Three! But it must smell wonderful.
+Sam: It does. My dad has put on two kilos since we moved.
+Grace: Have you made any friends yet?
+Sam: Not really. I say hello to a boy on the second floor, but he's always in a hurry.
+Grace: Why don't you take him some cakes from downstairs?
+Sam: That's not a bad idea! He plays the drums, you know. I can hear him every evening.
+Grace: And what about school? Is it far?
+Sam: It's nearer than before. I used to take two buses. Now I walk, and it takes ten minutes.
+Grace: Lucky you! So is there anything that you miss?
+Sam: The river. I used to go fishing with my grandfather after school. Here there's only a car park.
+Grace: Come and stay with us next weekend, then. You can bring your fishing rod.
+Sam: Really? I'd love to. I'll bring some bread, too!""",
+[
+ lq("What does Sam like about the new flat?", "He doesn't have to share a room.|It is very quiet.|It is near a river.|It has a garden.", "“I've got my own room at last.”", ("Sam than phiền vì ồn.", "Con sông ở nơi ở cũ.", "Bài không nhắc tới vườn."), "Sam thích điều gì ở căn hộ mới? – Cậu không phải ở chung phòng."),
+ lq("Why is Sam woken up early?", "People are working in the bakery.|His neighbour plays the drums.|Cars make a lot of noise.|His father gets up at three.", "“There's a bakery under us, and they start work at three in the morning.”", ("Cậu hàng xóm chơi trống vào buổi tối.", "Bài chỉ nói có bãi đỗ xe, không nói xe ồn.", "Ba giờ là giờ tiệm bánh bắt đầu làm."), "Vì sao Sam bị đánh thức sớm? – Tiệm bánh bắt đầu làm việc."),
+ lq("What does Grace suggest that Sam should do?", "Give his neighbour some cakes|Learn to play the drums|Move to another flat|Buy a new fishing rod", "“Why don't you take him some cakes from downstairs?”", ("Người chơi trống là cậu hàng xóm.", "Grace không khuyên chuyển nhà.", "Grace bảo mang cần câu tới, không bảo mua."), "Grace gợi ý Sam làm gì? – Mang bánh sang cho cậu hàng xóm."),
+ lq("How does Sam go to school now?", "On foot|By bus|By car|By bicycle", "“Now I walk, and it takes ten minutes.”", ("Trước đây Sam đi hai chuyến xe buýt.", "Bài không nói Sam đi ô tô.", "Bài không nhắc tới xe đạp."), "Bây giờ Sam đi học bằng gì? – Đi bộ."),
+ lq("What will Sam probably do next weekend?", "Go fishing|Work in the bakery|Visit his grandfather|Look for a new school", "Grace mời Sam tới chơi: “You can bring your fishing rod.” Sam trả lời: “I'd love to.”", ("Sam chỉ định mang bánh mì tới.", "Cậu tới nhà Grace, không phải nhà ông.", "Trường mới gần hơn trường cũ."), "Cuối tuần tới có lẽ Sam sẽ làm gì? – Đi câu cá."),
+], """• put on two kilos: tăng hai cân. • be in a hurry: vội. • fishing rod: cần câu.
+Mẹo làm bài: used to nói về thói quen cũ, Now nói về hiện tại. Đọc kĩ câu hỏi hỏi thời nào.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người gọi điện đặt bàn ở nhà hàng. Hoàn thành phiếu đặt bàn, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Waiter: Good afternoon. The Olive Tree Restaurant.
+Clara: Hello. I'd like to book a table for Saturday evening, please.
+Waiter: Certainly. How many people will there be?
+Clara: Six. Oh, wait. My cousin is bringing her baby and her husband, so that makes eight.
+Waiter: Eight people. And what time would you like to come?
+Clara: Is seven o'clock possible?
+Waiter: I'm sorry, we're full at seven. I can give you a table at half past eight, or at six.
+Clara: With a baby, the earlier time is better.
+Waiter: Fine. Would you like to sit inside, or on the terrace?
+Clara: On the terrace, please, if it doesn't rain.
+Waiter: Of course. Is it a special occasion?
+Clara: Yes. My parents got married thirty years ago. We'd like to surprise them.
+Waiter: How lovely! Shall we put some flowers on the table?
+Clara: That's kind of you. Yes, please. One more thing. My father can't eat nuts.
+Waiter: Thank you for telling me. I'll let the cook know. May I have your name?
+Clara: It's Clara Woods.
+Waiter: Thank you, Miss Woods. We close the car park on Saturdays, so please use the one behind the bank.""",
+[
+ ln("Table for ___ people", "8|eight", "“Six. Oh, wait. My cousin is bringing her baby and her husband, so that makes eight.”", "Bàn cho 8 người."),
+ ln("Time of the booking: ___ o'clock", "6|six", "Nhà hàng còn chỗ lúc tám rưỡi hoặc sáu giờ; Clara chọn “the earlier time”.", "Giờ đặt bàn: 6 giờ."),
+ ln("Place: a table on the ___", "terrace", "“On the terrace, please, if it doesn't rain.”", "Chỗ ngồi: một bàn ngoài sân hiên."),
+ ln("Put some ___ on the table.", "flowers", "“Shall we put some flowers on the table?” – “Yes, please.”", "Đặt hoa lên bàn."),
+ ln("One guest cannot eat ___.", "nuts", "“My father can't eat nuts.”", "Một vị khách không ăn được các loại hạt."),
+ ln("Guests can park behind the ___.", "bank", "“please use the one behind the bank.” one = the car park.", "Khách có thể đỗ xe phía sau ngân hàng."),
+], """• book a table: đặt bàn. • terrace: sân hiên ngoài trời. • occasion: dịp.
+Mẹo làm bài: đáp án có khi phải suy ra: six và half past eight, the earlier time là six.""")
+
+build(7, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

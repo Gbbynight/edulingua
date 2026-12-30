@@ -130,4 +130,45 @@ kws = ([
  key("It was wrong of you to open my letter. (OUGHT) → You ___ my letter.", ["oughtn't to have opened", "ought not to have opened", "ought never to have opened", "ought to not have opened", "ought not have opened"], "ought not to have + V3: đáng lẽ không nên làm.", "wrong of you to open (đã mở) → ought not to have opened.", "Bạn đáng lẽ không nên mở thư của tôi."),
 ], """• put off = postpone. • What is the depth …? = how deep …. • It takes somebody + thời gian + to V. • accuse somebody of + V-ing. • ought not to have + V3.""")
 
-build(10, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe bạn Amy nói trước lớp về một tháng không dùng điện thoại thông minh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Amy: Hi, everyone. Today I want to tell you about my month without a smartphone.
+Amy: It wasn't my idea. My phone fell into a swimming pool in June, and my parents said that I had to save up for a new one.
+Amy: My mum gave me her old phone. It could make calls and send messages, and that was all.
+Amy: The first week was awful. I kept putting my hand in my pocket, even when I was asleep, my sister says!
+Amy: The strangest thing was the bus. I had never really looked out of the window before. I discovered that we pass a pond with swans in it every day.
+Amy: I was afraid that my friends would forget about me. In fact, they started coming to my house, because it was easier than sending me messages.
+Amy: My marks didn't get better, I must say. But I began to sleep well, and I stopped having headaches.
+Amy: Now for the bad side. I got lost twice, because I couldn't use a map on the screen. And I missed a football practice when the time was changed online.
+Amy: At the end of July, I had enough money. Did I buy a new smartphone? Yes, I did.
+Amy: But I leave it in the kitchen at night, and on Sundays I don't switch it on. Try it for one day, and tell me what you see from the bus!""",
+[
+ lq("Why did Amy stop using her smartphone?", "It was damaged by water.|Her teacher asked her to.|She had bad marks.|She wanted to try something new.", "“My phone fell into a swimming pool in June.”", ("Bài không nhắc tới giáo viên.", "Điểm số được nhắc tới sau đó, không phải lí do.", "“It wasn't my idea.”"), "Vì sao Amy ngừng dùng điện thoại thông minh? – Máy bị hỏng vì nước."),
+ lq("What did Amy discover on the bus?", "Something interesting on the way to school|A new way to use her phone|A friend from her class|Her sister's old phone", "“we pass a pond with swans in it every day.” – một điều thú vị trên đường đi.", ("Chiếc điện thoại cũ chỉ gọi và nhắn tin.", "Bài không nói Amy gặp bạn cùng lớp trên xe.", "Điện thoại cũ là của mẹ."), "Amy phát hiện ra điều gì trên xe buýt? – Một cảnh thú vị trên đường đi học."),
+ lq("What happened to Amy's friendships?", "Her friends visited her more.|Her friends forgot her.|She quarrelled with her friends.|She made friends online.", "“they started coming to my house, because it was easier than sending me messages.”", ("Đó chỉ là điều Amy lo sợ.", "Bài không nhắc tới cãi nhau.", "Amy không dùng mạng trong tháng đó."), "Tình bạn của Amy ra sao? – Các bạn tới nhà chơi nhiều hơn."),
+ lq("Which of these got better during the month?", "Amy's sleep|Amy's marks|Amy's football|Amy's map reading", "“I began to sleep well, and I stopped having headaches.”", ("“My marks didn't get better.”", "Amy lỡ một buổi tập bóng.", "Amy bị lạc hai lần."), "Trong tháng đó, điều gì tốt lên? – Giấc ngủ của Amy."),
+ lq("What does Amy do now?", "She has a day each week without her phone.|She has no smartphone.|She keeps her phone in her bedroom.|She only uses her mother's phone.", "“on Sundays I don't switch it on.”", ("Amy đã mua điện thoại mới.", "Ban đêm Amy để điện thoại ở bếp.", "Amy chỉ dùng máy của mẹ trong tháng đó."), "Bây giờ Amy làm gì? – Mỗi tuần có một ngày không dùng điện thoại."),
+], """• save up: để dành tiền. • pond: ao. • swan: thiên nga. • headache: đau đầu.
+Mẹo làm bài: I was afraid that … nói về nỗi lo, In fact … mới nói về điều đã xảy ra.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe cô giáo dặn học sinh về chuyến đi thăm trang trại. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Miss Hall: Listen carefully, please, everybody. This is about our visit to Green Farm.
+Miss Hall: We were going to go this Tuesday, but the farmer has asked us to change the day. We are now going on Wednesday.
+Miss Hall: The bus will leave at a quarter past eight, so please be here by eight o'clock. We can't wait for anybody.
+Miss Hall: At the farm, we'll work in two groups. The first group will collect the eggs, and the second group will feed the goats.
+Miss Hall: After an hour, you'll change over, so everybody will do both.
+Miss Hall: At twelve, we'll have lunch in the barn. The farmer's wife is making soup for us, so you only need to bring some bread and fruit.
+Miss Hall: In the afternoon, you'll learn how to make butter, and you can take some home.
+Miss Hall: Now, clothes. It rained all last week, and there is mud everywhere. Please wear boots, not trainers.
+Miss Hall: You mustn't bring any food for the animals. Last year somebody gave a cow some chocolate, and it was ill for days.
+Miss Hall: Finally, I need a letter from your parents. Please give it to me by Monday.""",
+[
+ ln("New day of the visit: ___", "Wednesday", "“We were going to go this Tuesday” nhưng “We are now going on Wednesday.”", "Ngày đi mới: thứ Tư."),
+ ln("The first group will collect the ___.", "eggs", "“The first group will collect the eggs.”", "Nhóm một sẽ nhặt trứng."),
+ ln("Lunch at the farm: ___ made by the farmer's wife", "soup", "“The farmer's wife is making soup for us.”", "Bữa trưa ở trang trại: món súp do vợ người nông dân nấu."),
+ ln("In the afternoon, students will learn to make ___.", "butter", "“In the afternoon, you'll learn how to make butter.”", "Buổi chiều, học sinh học làm bơ."),
+ ln("Students should wear ___.", "boots", "“Please wear boots, not trainers.”", "Học sinh nên đi ủng."),
+ ln("Give Miss Hall a letter from your parents by ___.", "Monday", "“I need a letter from your parents. Please give it to me by Monday.”", "Nộp cho cô Hall thư của phụ huynh trước thứ Hai."),
+], """• barn: nhà kho ở trang trại. • mud: bùn. • trainers: giày thể thao. • change over: đổi cho nhau.
+Mẹo làm bài: We were going to … nói về kế hoạch cũ đã đổi, đáp án nằm ở câu sau.""")
+
+build(10, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

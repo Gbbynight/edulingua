@@ -1,4 +1,5 @@
 from dsl9 import *
+from kit9 import ear_keys, lq, ln, with_listening
 
 G = "Ngữ pháp"; V = "Từ vựng"
 g1 = group("LANGUAGE", "Bài 1. Phát âm", "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.", [
@@ -134,4 +135,51 @@ g10 = group("WRITING", "Bài 10. Viết lại câu với từ cho sẵn", "Dùng
 ], """• too young = not old enough. • stop doing = give up doing. • prefer somebody to V = would rather somebody + quá khứ đơn. • because of + cụm danh từ. • It is possible that … (quá khứ) = might have + V3.
 Từ in hoa phải có trong câu trả lời, ở đúng dạng đã cho.""")
 
-exam9(6, [g1, g2, g3, g4, g5, g6, g7, g8, g9, g10])
+ear_keys([1, 2, 0, 2, 1])
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe câu chuyện trên đài về một bức thư đến muộn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Presenter: Here is a story from a small town in the north. Last month, a postman knocked on the door of Mrs Ellen Marsh, who is eighty-two.
+Presenter: He gave her a letter. It was yellow and dirty, and the stamp was from another age. It had been posted fifty-one years before.
+Presenter: Where had it been all that time? Workers found it when they were pulling down the old post office. It had fallen behind a wooden cupboard.
+Presenter: The letter was from a young man called Frank. He and Ellen had worked in the same shoe factory, and he wanted to say goodbye before he went to Australia.
+Presenter: He wrote that he was sorry they had quarrelled, and he asked her to write back.
+Presenter: Mrs Marsh had never understood why he left without a word. She had been angry with him for half her life.
+Presenter: When she read the letter, she didn't cry, she told us. She laughed until her neighbour came to see what was wrong.
+Presenter: Her granddaughter then spent an evening on the internet. She found Frank in less than an hour. He is a grandfather now, and he grows oranges.
+Presenter: They have not met yet, because neither of them likes flying. But every Sunday they talk on the telephone.
+Presenter: And the post office? It has written to say sorry, and it has given Mrs Marsh a book of free stamps. She says that she is going to use every one of them.""",
+[
+ lq("Where was the letter all those years?", "Behind a piece of furniture|In a shoe factory|In Australia|In a neighbour's house", "“It had fallen behind a wooden cupboard.” cupboard là một đồ gỗ trong nhà (furniture).", ("Nhà máy giày là nơi hai người từng làm việc.", "Úc là nơi Frank chuyển tới.", "Người hàng xóm chỉ sang xem có chuyện gì."), "Suốt những năm ấy bức thư ở đâu? – Phía sau một chiếc tủ."),
+ lq("Why did Frank write the letter?", "To say goodbye and make peace|To ask for a job|To ask Ellen for some money|To say he was coming home", "“he wanted to say goodbye before he went to Australia” và “he was sorry they had quarrelled”.", ("Bài không nói Frank xin việc.", "Bài không nhắc tới tiền.", "Frank sắp đi xa, không phải trở về."), "Vì sao Frank viết thư? – Để từ biệt và làm lành."),
+ lq("How had Mrs Marsh felt about Frank before she got the letter?", "Angry|Grateful|Frightened|Proud", "“She had been angry with him for half her life.”", ("Bài không nói bà biết ơn.", "Bài không nói bà sợ.", "Bài không nói bà tự hào."), "Trước khi nhận thư, bà Marsh nghĩ thế nào về Frank? – Bà giận ông."),
+ lq("Who found Frank?", "Mrs Marsh's granddaughter|The postman|A neighbour|A worker at the post office", "“Her granddaughter then spent an evening on the internet. She found Frank in less than an hour.”", ("Người đưa thư chỉ giao bức thư.", "Người hàng xóm sang vì nghe tiếng cười.", "Công nhân tìm thấy bức thư, không phải tìm thấy Frank."), "Ai đã tìm ra Frank? – Cháu gái của bà Marsh."),
+ lq("What do Frank and Mrs Marsh do now?", "They talk by phone every week.|They write to each other every day.|They travel together.|They grow oranges together.", "“every Sunday they talk on the telephone.”", ("Bài không nói họ viết thư hằng ngày.", "Họ chưa gặp nhau vì đều không thích đi máy bay.", "Chỉ có Frank trồng cam."), "Bây giờ hai người làm gì? – Tuần nào cũng nói chuyện điện thoại."),
+], """• pull down: phá dỡ. • quarrel: cãi nhau. • without a word: không một lời.
+Mẹo làm bài: bài kể chuyện có nhiều nhân vật, hãy ghi ai làm việc gì để không chọn nhầm người.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một du khách hỏi mua vé đi thuyền trên hồ. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Man: Good morning. Blue Lake Boat Trips. What can I do for you?
+Rosa: Hello. I'd like to know about the boat trips, please. How long does one take?
+Man: The short trip takes one hour. The long one takes three, and you stop at a village.
+Rosa: The long one sounds nice. What can we do in the village?
+Man: You can visit an old mill, where they still make flour.
+Rosa: Lovely. How much are the tickets?
+Man: Twelve dollars for adults, and children pay half price.
+Rosa: So that's six for my daughter. When does the boat leave?
+Man: Usually at ten, but tomorrow it leaves at eleven, because there's a boat race in the morning.
+Rosa: That suits us. We're not early birds. Where do we get on?
+Man: By the bridge. You'll see a red flag.
+Rosa: Can we buy something to eat on board?
+Man: Only ice cream and drinks, I'm afraid.
+Rosa: Then I'll make a picnic. Is there anything else that we should know?
+Man: Yes. It's sunny, but it's windy on the water, so take a jumper.""",
+[
+ ln("The long trip takes ___ hours.", "3|three", "“The short trip takes one hour. The long one takes three, and you stop at a village.”", "Chuyến dài kéo dài 3 tiếng."),
+ ln("In the village, visitors can see an old ___.", "mill", "“You can visit an old mill, where they still make flour.”", "Trong làng, du khách có thể xem một cối xay cổ."),
+ ln("Tomorrow the boat leaves at ___ o'clock.", "11|eleven", "“Usually at ten, but tomorrow it leaves at eleven.”", "Ngày mai thuyền khởi hành lúc 11 giờ."),
+ ln("Get on the boat by the ___.", "bridge", "“By the bridge. You'll see a red flag.”", "Lên thuyền ở cạnh cây cầu."),
+ ln("Food sold on the boat: ice ___ only", "cream", "“Only ice cream and drinks, I'm afraid.”", "Đồ ăn bán trên thuyền: chỉ có kem."),
+ ln("Rosa should take a ___, because it is windy.", "jumper", "“it's windy on the water, so take a jumper.”", "Rosa nên mang áo len vì trời có gió."),
+], """• mill: cối xay. • flour: bột mì. • early bird: người hay dậy sớm. • jumper: áo len chui đầu.
+Mẹo làm bài: Usually …, but tomorrow … – câu hỏi hỏi ngày mai thì chọn thông tin sau but.""")
+
+exam9(6, with_listening(6, la, lb, [g1, g2, g3, g4, g5, g6, g7, g8, g9, g10]), 105)

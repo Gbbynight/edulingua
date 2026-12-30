@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu phần Nghe cho Bộ đề 1–12 lớp 9 – 31/12/2026 (không đổi mã ứng dụng)
+- HSG9-BD05 … HSG9-BD16 có thêm 2 bài nghe (5 câu trắc nghiệm, 6 câu điền từ): Bộ đề 1, 2 có 80 câu, Bộ đề 3–12 có 73 câu, đủ 4 kĩ năng, 105 phút. Lời bài nghe tự viết, giọng máy đọc sẵn thành 24 file MP3. Câu hỏi cũ giữ nguyên. Cả 22 Bộ đề lớp 9 đều đã có phần Nghe.
+
 ## [0.13.9] – 31/12/2026 – Phần Nghe cho Bộ đề 13–22 lớp 9
 - Mười đề HSG9-BD17 … HSG9-BD26 có thêm 2 bài nghe (5 câu trắc nghiệm, 6 câu điền từ): 73 câu, đủ 4 kĩ năng, 105 phút. Lời bài nghe tự viết, giọng máy đọc sẵn thành file MP3 (`public/audio/hsg9`); không dùng bản thu của tài liệu gốc.
 - Quản trị › Đề HSG: chọn file có phần Nghe để thêm vào bộ đề đã phát hành. Điểm, bài làm cũ và Kho câu sai giữ nguyên; bài cũ xem lại vẫn đúng số câu lúc làm. Đang có học sinh làm dở thì báo và chưa thêm.

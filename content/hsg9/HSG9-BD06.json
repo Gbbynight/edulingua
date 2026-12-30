@@ -3,12 +3,269 @@
   "title": "Bộ đề 2 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe câu chuyện trên đài về một bức thư đến muộn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• pull down: phá dỡ. • quarrel: cãi nhau. • without a word: không một lời.\nMẹo làm bài: bài kể chuyện có nhiều nhân vật, hãy ghi ai làm việc gì để không chọn nhầm người.",
+      "transcript": "Presenter: Here is a story from a small town in the north. Last month, a postman knocked on the door of Mrs Ellen Marsh, who is eighty-two.\nPresenter: He gave her a letter. It was yellow and dirty, and the stamp was from another age. It had been posted fifty-one years before.\nPresenter: Where had it been all that time? Workers found it when they were pulling down the old post office. It had fallen behind a wooden cupboard.\nPresenter: The letter was from a young man called Frank. He and Ellen had worked in the same shoe factory, and he wanted to say goodbye before he went to Australia.\nPresenter: He wrote that he was sorry they had quarrelled, and he asked her to write back.\nPresenter: Mrs Marsh had never understood why he left without a word. She had been angry with him for half her life.\nPresenter: When she read the letter, she didn't cry, she told us. She laughed until her neighbour came to see what was wrong.\nPresenter: Her granddaughter then spent an evening on the internet. She found Frank in less than an hour. He is a grandfather now, and he grows oranges.\nPresenter: They have not met yet, because neither of them likes flying. But every Sunday they talk on the telephone.\nPresenter: And the post office? It has written to say sorry, and it has given Mrs Marsh a book of free stamps. She says that she is going to use every one of them.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD06-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Where was the letter all those years?",
+          "options": [
+            "In a shoe factory",
+            "Behind a piece of furniture",
+            "In Australia",
+            "In a neighbour's house"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“It had fallen behind a wooden cupboard.” cupboard là một đồ gỗ trong nhà (furniture).",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Nhà máy giày là nơi hai người từng làm việc."
+            },
+            {
+              "index": 2,
+              "why": "Úc là nơi Frank chuyển tới."
+            },
+            {
+              "index": 3,
+              "why": "Người hàng xóm chỉ sang xem có chuyện gì."
+            }
+          ],
+          "translationVi": "Suốt những năm ấy bức thư ở đâu? – Phía sau một chiếc tủ.",
+          "speakEn": "Where was the letter all those years? Behind a piece of furniture."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did Frank write the letter?",
+          "options": [
+            "To ask for a job",
+            "To ask Ellen for some money",
+            "To say goodbye and make peace",
+            "To say he was coming home"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“he wanted to say goodbye before he went to Australia” và “he was sorry they had quarrelled”.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nói Frank xin việc."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới tiền."
+            },
+            {
+              "index": 3,
+              "why": "Frank sắp đi xa, không phải trở về."
+            }
+          ],
+          "translationVi": "Vì sao Frank viết thư? – Để từ biệt và làm lành.",
+          "speakEn": "Why did Frank write the letter? To say goodbye and make peace."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How had Mrs Marsh felt about Frank before she got the letter?",
+          "options": [
+            "Angry",
+            "Grateful",
+            "Frightened",
+            "Proud"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“She had been angry with him for half her life.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Bài không nói bà biết ơn."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói bà sợ."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói bà tự hào."
+            }
+          ],
+          "translationVi": "Trước khi nhận thư, bà Marsh nghĩ thế nào về Frank? – Bà giận ông.",
+          "speakEn": "How had Mrs Marsh felt about Frank before she got the letter? Angry."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Who found Frank?",
+          "options": [
+            "The postman",
+            "A neighbour",
+            "Mrs Marsh's granddaughter",
+            "A worker at the post office"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Her granddaughter then spent an evening on the internet. She found Frank in less than an hour.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Người đưa thư chỉ giao bức thư."
+            },
+            {
+              "index": 1,
+              "why": "Người hàng xóm sang vì nghe tiếng cười."
+            },
+            {
+              "index": 3,
+              "why": "Công nhân tìm thấy bức thư, không phải tìm thấy Frank."
+            }
+          ],
+          "translationVi": "Ai đã tìm ra Frank? – Cháu gái của bà Marsh.",
+          "speakEn": "Who found Frank? Mrs Marsh's granddaughter."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What do Frank and Mrs Marsh do now?",
+          "options": [
+            "They write to each other every day.",
+            "They talk by phone every week.",
+            "They travel together.",
+            "They grow oranges together."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“every Sunday they talk on the telephone.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nói họ viết thư hằng ngày."
+            },
+            {
+              "index": 2,
+              "why": "Họ chưa gặp nhau vì đều không thích đi máy bay."
+            },
+            {
+              "index": 3,
+              "why": "Chỉ có Frank trồng cam."
+            }
+          ],
+          "translationVi": "Bây giờ hai người làm gì? – Tuần nào cũng nói chuyện điện thoại.",
+          "speakEn": "What do Frank and Mrs Marsh do now? They talk by phone every week."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một du khách hỏi mua vé đi thuyền trên hồ. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• mill: cối xay. • flour: bột mì. • early bird: người hay dậy sớm. • jumper: áo len chui đầu.\nMẹo làm bài: Usually …, but tomorrow … – câu hỏi hỏi ngày mai thì chọn thông tin sau but.",
+      "transcript": "Man: Good morning. Blue Lake Boat Trips. What can I do for you?\nRosa: Hello. I'd like to know about the boat trips, please. How long does one take?\nMan: The short trip takes one hour. The long one takes three, and you stop at a village.\nRosa: The long one sounds nice. What can we do in the village?\nMan: You can visit an old mill, where they still make flour.\nRosa: Lovely. How much are the tickets?\nMan: Twelve dollars for adults, and children pay half price.\nRosa: So that's six for my daughter. When does the boat leave?\nMan: Usually at ten, but tomorrow it leaves at eleven, because there's a boat race in the morning.\nRosa: That suits us. We're not early birds. Where do we get on?\nMan: By the bridge. You'll see a red flag.\nRosa: Can we buy something to eat on board?\nMan: Only ice cream and drinks, I'm afraid.\nRosa: Then I'll make a picnic. Is there anything else that we should know?\nMan: Yes. It's sunny, but it's windy on the water, so take a jumper.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD06-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The long trip takes ___ hours.",
+          "accepted": [
+            "3",
+            "three"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The short trip takes one hour. The long one takes three, and you stop at a village.”",
+          "translationVi": "Chuyến dài kéo dài 3 tiếng.",
+          "speakEn": "The long trip takes 3 hours."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "In the village, visitors can see an old ___.",
+          "accepted": [
+            "mill"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“You can visit an old mill, where they still make flour.”",
+          "translationVi": "Trong làng, du khách có thể xem một cối xay cổ.",
+          "speakEn": "In the village, visitors can see an old mill."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Tomorrow the boat leaves at ___ o'clock.",
+          "accepted": [
+            "11",
+            "eleven"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Usually at ten, but tomorrow it leaves at eleven.”",
+          "translationVi": "Ngày mai thuyền khởi hành lúc 11 giờ.",
+          "speakEn": "Tomorrow the boat leaves at 11 o'clock."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Get on the boat by the ___.",
+          "accepted": [
+            "bridge"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“By the bridge. You'll see a red flag.”",
+          "translationVi": "Lên thuyền ở cạnh cây cầu.",
+          "speakEn": "Get on the boat by the bridge."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Food sold on the boat: ice ___ only",
+          "accepted": [
+            "cream"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Only ice cream and drinks, I'm afraid.”",
+          "translationVi": "Đồ ăn bán trên thuyền: chỉ có kem.",
+          "speakEn": "Food sold on the boat: ice cream only"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Rosa should take a ___, because it is windy.",
+          "accepted": [
+            "jumper"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“it's windy on the water, so take a jumper.”",
+          "translationVi": "Rosa nên mang áo len vì trời có gió.",
+          "speakEn": "Rosa should take a jumper, because it is windy."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Phát âm",
+      "title": "Bài 3. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
       "summaryVi": "• i đọc /aɪ/ trong decide, invite, arrive; đọc /ɪ/ trong continue. • Đuôi -s/-es đọc /ɪz/ sau các âm /s/, /z/, /ʃ/, /tʃ/, /ʒ/, /dʒ/ (washes, bridges, boxes). Từ state kết thúc bằng âm vô thanh /t/ nên đuôi của states đọc /s/.\n• ch thường đọc /tʃ/; trong character đọc /k/. • ou đọc /aʊ/ trong mountain, around, thousand; đọc /uː/ trong soup. • s giữa hai nguyên âm có thể đọc /z/ (desert, visit, result) hoặc /s/ (basic), nên học theo từng từ.",
       "questions": [
@@ -281,7 +538,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Trọng âm",
+      "title": "Bài 4. Trọng âm",
       "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
       "summaryVi": "• Danh từ hai âm tiết thường nhấn âm 1 (village, mountain, weather); machine là ngoại lệ, nhấn âm 2. • Trọng âm rơi ngay trước -tion, -ic, -ical, -ity (education, celebration, optimistic, historical, activity). • Từ tận cùng -graphy nhấn âm tiết thứ ba từ cuối lên (geography).\n• Tiền tố re-, con-, dis- trong remember, consider, discover không mang trọng âm. • Danh từ ghép supermarket nhấn âm 1.",
       "questions": [
@@ -554,7 +811,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Chọn đáp án đúng",
+      "title": "Bài 5. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• Had + S + V3 = If + S + had + V3. • neither of whom. • as if + quá khứ đơn (trái với hiện tại). • Cụm nơi chốn đứng đầu + động từ chỉ vị trí hoặc chuyển động (stand, lie, come …) + chủ ngữ là danh từ. • Let's …, shall we?\n• recommend that + S + V nguyên mẫu. • remember being + V3. • without + V-ing. • Of the two … the + so sánh hơn. • put out a fire; pay attention to; die out; as fit as a fiddle.",
       "questions": [
@@ -1074,7 +1331,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Cấu tạo từ",
+      "title": "Bài 6. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: invention, distance, generosity. • Động từ: widen (-en: làm cho). • Trạng từ: fortunately. • Tính từ: endangered.\n• Tiền tố phủ định: illegal (il- trước l), disorganised.\nCâu đứng sau thường cho biết nghĩa khẳng định hay phủ định.",
       "questions": [
@@ -1244,7 +1501,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 5. Tìm và sửa lỗi sai",
+      "title": "Bài 7. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• Would you mind + V-ing. • many + danh từ đếm được số nhiều. • If I were you, I would …. • Động từ thường + trạng từ: sings beautifully.\n• ago đi với quá khứ đơn; vật chịu tác động → bị động: was built.",
       "questions": [
@@ -1327,7 +1584,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 6. Giới từ",
+      "title": "Bài 8. Giới từ",
       "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
       "summaryVi": "Học giới từ theo cả cụm: pleased with/about, insist on + V-ing, good at, rich in, arrive at (nhà ga, sân bay) – arrive in (thành phố, đất nước), absent from.",
       "questions": [
@@ -1416,7 +1673,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về người nuôi ong. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• for + khoảng thời gian. • know nothing about. • because/as/since/for chỉ lý do. • louder than usual. • instead of + V-ing. • from one … to another. • much/far + so sánh hơn. • Since that day → has + V3.\nMỗi chỗ trống chỉ điền một từ; hãy đọc cả câu trước và sau chỗ trống.",
       "questions": [
@@ -1546,7 +1803,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 8. Đọc hiểu",
+      "title": "Bài 10. Đọc hiểu",
       "instructions": "Đọc bài về chuyến xe buýt buổi sáng và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• Câu hỏi về giờ: ghi các mốc ra giấy rồi tính (6.35 → 7.10 = 35 phút; 5.45 + 30 phút = 6.15). • Con số có trong bài chưa chắc là đáp án: 50 phút là thời gian xe chạy.\n• Hiểu lầm: mỗi bên tưởng bên kia chọn giờ. • Bài học: đo đạc, ghi chép trước rồi mới trình bày.",
       "questions": [
@@ -1742,7 +1999,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu",
+      "title": "Bài 11. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• Câu hỏi Yes/No gián tiếp: if/whether + S + V lùi thì. • Bị động tương lai: will be + V3. • No other … as popular as = the most popular. • The + so sánh hơn …, the + so sánh hơn ….\n• not … anyone = no one / nobody. • Câu cảm thán: How careless of Nam ….",
       "questions": [
@@ -1888,7 +2145,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 10. Viết lại câu với từ cho sẵn",
+      "title": "Bài 12. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• too young = not old enough. • stop doing = give up doing. • prefer somebody to V = would rather somebody + quá khứ đơn. • because of + cụm danh từ. • It is possible that … (quá khứ) = might have + V3.\nTừ in hoa phải có trong câu trả lời, ở đúng dạng đã cho.",
       "questions": [

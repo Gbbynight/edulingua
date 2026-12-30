@@ -3,12 +3,269 @@
   "title": "Bộ đề 4 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe cuộc phỏng vấn Daniel, một tình nguyện viên cứu hộ trên núi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• rescue: cứu hộ. • fog: sương mù. • equipment: trang thiết bị. • torch: đèn pin.\nMẹo làm bài: phương án đúng thường diễn đạt lại: told jokes although his leg was broken = cheerful in spite of his injury.",
+      "transcript": "Host: Daniel, you belong to a mountain rescue team. Is that your full-time job?\nDaniel: No, I'm a maths teacher. None of us is paid for the rescue work. We do it in our free time.\nHost: How did you become interested in it?\nDaniel: When I was fifteen, I got lost in the fog with my brother. A team found us at midnight. I wanted to be like them.\nHost: What kind of people do you help?\nDaniel: You might think of climbers, but most of them are ordinary walkers. They set off too late, in the wrong shoes.\nHost: What was your most difficult rescue?\nDaniel: Two winters ago we carried a man down in the snow for nine hours. He told us jokes all the way, although his leg was broken.\nHost: That's amazing! Do you use any special equipment?\nDaniel: We have radios and ropes, of course. But the best member of our team has four legs. Bess, our dog, can find a person under two metres of snow.\nHost: And what do people forget to take with them?\nDaniel: A torch. Everybody has a phone, but the battery dies quickly in the cold. Then they are in the dark, and they can't call us.\nHost: Does your family worry about you?\nDaniel: My wife used to. Then she joined the team herself. Now it's our daughter who tells us to be careful!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD08-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What do we learn about Daniel's rescue work?",
+          "options": [
+            "He does it without pay.",
+            "It is his only job.",
+            "He started it last winter.",
+            "He does it at midnight only."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“None of us is paid for the rescue work. We do it in our free time.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Daniel là giáo viên dạy toán."
+            },
+            {
+              "index": 2,
+              "why": "Hai mùa đông trước là lần cứu hộ khó nhất."
+            },
+            {
+              "index": 3,
+              "why": "Nửa đêm là lúc đội cứu hộ tìm thấy Daniel hồi nhỏ."
+            }
+          ],
+          "translationVi": "Ta biết gì về việc cứu hộ của Daniel? – Anh ấy làm không lương.",
+          "speakEn": "What do we learn about Daniel's rescue work? He does it without pay."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did Daniel want to join the team?",
+          "options": [
+            "His brother was in the team.",
+            "A rescue team once saved him.",
+            "He was a famous climber.",
+            "His wife asked him to."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“When I was fifteen, I got lost in the fog with my brother. A team found us at midnight.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Anh trai (em trai) bị lạc cùng Daniel."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói Daniel là nhà leo núi nổi tiếng."
+            },
+            {
+              "index": 3,
+              "why": "Vợ Daniel vào đội sau anh."
+            }
+          ],
+          "translationVi": "Vì sao Daniel muốn vào đội? – Một đội cứu hộ từng cứu anh.",
+          "speakEn": "Why did Daniel want to join the team? A rescue team once saved him."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Who does the team help most often?",
+          "options": [
+            "Experienced climbers",
+            "Children on school trips",
+            "People who are out walking",
+            "Skiers"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“most of them are ordinary walkers.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đó là điều người ta tưởng (You might think of climbers)."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới chuyến đi của trường."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới người trượt tuyết."
+            }
+          ],
+          "translationVi": "Đội thường giúp ai nhất? – Những người đi bộ dã ngoại.",
+          "speakEn": "Who does the team help most often? People who are out walking."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Daniel say about the man in the snow?",
+          "options": [
+            "He walked down the mountain.",
+            "He was found by the dog.",
+            "He complained for nine hours.",
+            "He was cheerful in spite of his injury."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“He told us jokes all the way, although his leg was broken.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đội phải khiêng ông ấy xuống."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói chú chó tìm ra người này."
+            },
+            {
+              "index": 2,
+              "why": "Ông ấy kể chuyện cười, không than phiền."
+            }
+          ],
+          "translationVi": "Daniel nói gì về người đàn ông trong tuyết? – Ông ấy vẫn vui vẻ dù bị thương.",
+          "speakEn": "What does Daniel say about the man in the snow? He was cheerful in spite of his injury."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "According to Daniel, what should walkers carry?",
+          "options": [
+            "A radio",
+            "A rope",
+            "A torch",
+            "A second pair of shoes"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Người ta hay quên “A torch.” vì điện thoại nhanh hết pin khi trời lạnh.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bộ đàm là đồ của đội cứu hộ."
+            },
+            {
+              "index": 1,
+              "why": "Dây thừng là đồ của đội cứu hộ."
+            },
+            {
+              "index": 3,
+              "why": "Daniel chỉ nói nhiều người đi sai loại giày."
+            }
+          ],
+          "translationVi": "Theo Daniel, người đi bộ nên mang gì? – Đèn pin.",
+          "speakEn": "According to Daniel, what should walkers carry? A torch."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người gọi điện hỏi về lớp học đàn. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• nephew: cháu trai (con của anh, chị, em). • give up: bỏ dở. • charge: tính tiền.\nMẹo làm bài: khi nghe the other day, hãy nhớ lại hai ngày vừa nêu và loại ngày bận.",
+      "transcript": "Teacher: Hello, Bright Notes Music School. Tim speaking.\nHelen: Good evening. I'd like to ask about guitar lessons.\nTeacher: Are they for you?\nHelen: No, they're for my nephew. He's eleven.\nTeacher: And has he played before?\nHelen: He had piano lessons for a year, but he gave up because he found them boring.\nTeacher: That's a pity, but it will help him to read music. Does he have his own guitar?\nHelen: Not yet. Should I buy one?\nTeacher: Don't buy one now. He can borrow one from the school for the first month.\nHelen: That's very helpful. Which days do you teach?\nTeacher: Beginners come on Mondays or Thursdays.\nHelen: He plays football on Mondays, so it will have to be the other day.\nTeacher: No problem. Each lesson is forty minutes long, and there are four children in a group.\nHelen: How much do you charge?\nTeacher: Nine pounds a lesson. The first one is free.\nHelen: Great. And do the children ever play in front of people?\nTeacher: Yes. We have a concert every December, in the town hall.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD08-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The lessons are for Helen's ___.",
+          "accepted": [
+            "nephew"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“No, they're for my nephew. He's eleven.”",
+          "translationVi": "Các buổi học dành cho cháu trai của Helen.",
+          "speakEn": "The lessons are for Helen's nephew."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "He has already had lessons on the ___.",
+          "accepted": [
+            "piano"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“He had piano lessons for a year.”",
+          "translationVi": "Cậu bé từng học đàn piano.",
+          "speakEn": "He has already had lessons on the piano."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "He can ___ a guitar for the first month.",
+          "accepted": [
+            "borrow"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“He can borrow one from the school for the first month.”",
+          "translationVi": "Cậu bé có thể mượn đàn ghi-ta trong tháng đầu.",
+          "speakEn": "He can borrow a guitar for the first month."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "His lessons will be on ___.",
+          "accepted": [
+            "Thursdays",
+            "Thursday"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "Lớp học vào “Mondays or Thursdays”; thứ Hai cậu bé đá bóng nên học ngày còn lại.",
+          "translationVi": "Buổi học của cậu bé vào thứ Năm.",
+          "speakEn": "His lessons will be on Thursdays."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Each lesson lasts ___ minutes.",
+          "accepted": [
+            "40",
+            "forty"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Each lesson is forty minutes long.”",
+          "translationVi": "Mỗi buổi học kéo dài 40 phút.",
+          "speakEn": "Each lesson lasts 40 minutes."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Every December the school gives a ___.",
+          "accepted": [
+            "concert"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“We have a concert every December, in the town hall.”",
+          "translationVi": "Tháng Mười hai hằng năm, trường tổ chức một buổi hòa nhạc.",
+          "speakEn": "Every December the school gives a concert."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• many of which (vật), many of whom (người). • What + V …: điều mà. • It was + trạng ngữ + that …. • It is essential that + S + be + V3. • either side = cả hai bên (danh từ số ít).\n• pretend to be V-ing. • take effect; make excuses; breakthrough; spectators (xem trực tiếp) khác viewers (xem ti vi). • Let's …, shall we?",
       "questions": [
@@ -444,7 +701,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Phủ định: unmanageable, indecisive, unexpectedly. • Danh từ: encouragement, effectiveness. • Tính từ: compulsory, breathtaking (từ ghép). • Phân từ sau be: accompanied by.",
       "questions": [
@@ -612,7 +869,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• Each of + N số nhiều + V số ít. • the more …, the more confident …. • be made to V. • since + mốc thời gian, for + khoảng thời gian. • would rather + V + than + V.",
       "questions": [
@@ -686,7 +943,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• show off: khoe khoang. • deal with: xử lí. • come across: tình cờ thấy. • put aside/away/by: để dành. • draw up: soạn thảo.",
       "questions": [
@@ -762,7 +1019,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về một thành phố ven biển (hư cấu) và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• describe … as; offer a choice; depend on; bring … with them; grow up. • Even so: dù vậy (đối lập). • amount of + không đếm được, number of + đếm được. • get + tính từ: get rich.",
       "questions": [
@@ -1020,7 +1277,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về việc học bằng cách dạy lại cho người khác và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• Ý chính thường nằm ở câu mở đầu và được nhắc lại ở cuối bài. • Chú ý mốc thời gian to begin with … By the end of the year, however …: thái độ thay đổi. • Hình ảnh ẩn dụ: lamp = nguồn kiến thức.",
       "questions": [
@@ -1185,7 +1442,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về một cuộc khảo sát trong lớp. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• carry out a survey; find out why; give something to somebody; half of the. • not enough time; too … for somebody to V. • do something about; make a difference.",
       "questions": [
@@ -1303,7 +1560,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• because of + cụm danh từ. • have been + V3. • be said to V. • Should + S + V: nếu. • had better not + V. • such + a/an + adj + N + that.",
       "questions": [
@@ -1415,7 +1672,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• have no difficulty (in) + V-ing. • warn somebody not to do / against doing. • wish + quá khứ hoàn thành. • There is no point in + V-ing. • have … in common.",
       "questions": [

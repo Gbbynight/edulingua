@@ -1,5 +1,5 @@
 """Tạo file nghe MP3 cho các bài LISTENING từ lời bài nghe trong JSON, bằng mô hình giọng đọc Kokoro-82M (giấy phép Apache-2.0).
-Cách chạy: python3 make_audio.py <kokoro-v1.0.onnx> <voices-v1.0.bin> 17 18 … (cần pip install kokoro-onnx soundfile, và ffmpeg).
+Cách chạy: python3 make_audio.py <kokoro-v1.0.onnx> <voices-v1.0.bin> 05 17 18 … (cần pip install kokoro-onnx soundfile, và ffmpeg).
 Kết quả: public/audio/hsg9/<mã đề>-<số bài>.mp3. Đổi lời bài nghe thì phải chạy lại để file nghe khớp với lời."""
 import json, pathlib, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
