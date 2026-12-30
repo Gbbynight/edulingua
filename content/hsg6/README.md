@@ -29,3 +29,6 @@
 | HSG6-BD21 | Bộ đề 21 (đoạn văn tả người chuyển thành viết từng câu theo gợi ý) | 66 | 7 |
 | HSG6-BD22 | Bộ đề 22 | 84 | 9 |
 | HSG6-BD23 | Bộ đề 23 (bỏ phần viết đoạn văn) | 70 | 8 |
+| HSG6-BD24 | Bộ đề 24 (đoạn văn kế hoạch hè chuyển thành viết từng câu theo gợi ý) | 74 | 10 |
+| HSG6-BD25 | Bộ đề 25 | 117 | 13 |
+| HSG6-BD26 | Bộ đề 26 (thay phần phát âm vì đề gốc mất chữ) | 93 | 10 |
