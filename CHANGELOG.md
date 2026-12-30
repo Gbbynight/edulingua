@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## [0.13.6] – 30/12/2026 – Bộ đề 3, 4 lớp 9 (chờ duyệt); chấm câu viết thiếu dấu cách sau dấu phẩy
+## [0.13.6] – 30/12/2026 – Bộ đề 3, 4 lớp 9 (phát hành 30/12/2026); chấm câu viết thiếu dấu cách sau dấu phẩy
 - HSG9-PA01 → Bộ đề 3 – Phát âm, trọng âm (30 câu); HSG9-VT01 → Bộ đề 4 – Kĩ năng viết (18 câu, có 1 bài viết đoạn văn do giáo viên chấm): thêm bản dịch, phiên âm, câu đọc mẫu, giải thích toàn bài, bổ sung cách trả lời đúng; rà soát độc lập 3 lượt.
 - Chấm tự động: "2015,we have" được coi như "2015, we have".
 - Không có migration.

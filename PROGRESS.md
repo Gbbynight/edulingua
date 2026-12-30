@@ -11,7 +11,7 @@ Cập nhật: **30/12/2026** • Phiên bản: **0.13.6** • Giai đoạn hiệ
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
 ## v0.13.6 – Bộ đề 3, 4 lớp 9 (30/12/2026, nhánh `feature/hsg9-sets-3-4`)
-- **Đã làm:** HSG9-PA01 (30 câu), HSG9-VT01 (18 câu) đủ bản dịch, phiên âm, giải thích toàn bài; 3 lượt rà soát độc lập (AI). **Chờ duyệt, chưa lên web.**
+- **Đã làm:** HSG9-PA01 (30 câu), HSG9-VT01 (18 câu) đủ bản dịch, phiên âm, giải thích toàn bài; 3 lượt rà soát độc lập (AI). Đã phát hành trên production ngày 30/12/2026 theo yêu cầu của chủ dự án. Lớp 9 có 4 bộ đề, 112 câu.
 - **Chấm tự động** không còn tính sai khi thiếu dấu cách sau dấu phẩy.
 
 ## v0.13.5 – Cập nhật lời giải tại chỗ; bộ đề lớp 9 chia theo kĩ năng (30/12/2026, nhánh `feature/v0.13.5-update-explanations`)
