@@ -35,3 +35,5 @@
 | HSG6-BD27 | Bộ đề 27 (phần trắc nghiệm rút từ 40 còn 24 câu) | 102 | 10 |
 | HSG6-BD28 | Bộ đề 28 (đoạn văn về thời tiết chuyển thành viết từng câu theo gợi ý) | 71 | 9 |
 | HSG6-BD29 | Bộ đề 29 | 82 | 12 |
+| HSG6-BD30 | Bộ đề 30 (phần trắc nghiệm rút từ 30 còn 20 câu) | 97 | 11 |
+| HSG6-BD31 | Bộ đề 31 (phần viết đoạn chuyển thành viết câu theo gợi ý) | 99 | 12 |
