@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Học liệu Bộ đề 21–23 (không đổi mã ứng dụng, chưa phát hành)
+## Học liệu Bộ đề 21–23 – phát hành 30/12/2026 (không đổi mã ứng dụng)
 - Thêm Bộ đề 21 (66 câu), Bộ đề 22 (84 câu), Bộ đề 23 (70 câu) lớp 6; rà soát độc lập toàn bộ 220 câu.
 
 ## Học liệu Bộ đề 18–20 – phát hành 29/12/2026 (không đổi mã ứng dụng)
