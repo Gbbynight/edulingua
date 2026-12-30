@@ -32,3 +32,6 @@
 | HSG6-BD24 | Bộ đề 24 (đoạn văn kế hoạch hè chuyển thành viết từng câu theo gợi ý) | 74 | 10 |
 | HSG6-BD25 | Bộ đề 25 | 117 | 13 |
 | HSG6-BD26 | Bộ đề 26 (thay phần phát âm vì đề gốc mất chữ) | 93 | 10 |
+| HSG6-BD27 | Bộ đề 27 (phần trắc nghiệm rút từ 40 còn 24 câu) | 102 | 10 |
+| HSG6-BD28 | Bộ đề 28 (đoạn văn về thời tiết chuyển thành viết từng câu theo gợi ý) | 71 | 9 |
+| HSG6-BD29 | Bộ đề 29 | 82 | 12 |
