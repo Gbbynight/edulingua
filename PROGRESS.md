@@ -11,7 +11,7 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.13.8** • Giai đoạn hiệ
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
 ## Bộ đề 13–22 lớp 9 (31/12/2026, nhánh `content/hsg9-bd17-bd26`)
-- **Đã làm:** mười đề tổng hợp, 620 câu, soạn bằng `content/hsg9/src/`; rà soát độc lập (AI) một lượt cả 620 câu, đã sửa lỗi; nhập thử vào CSDL thử.
+- **Đã làm:** mười đề tổng hợp, 620 câu, soạn bằng `content/hsg9/src/`; rà soát độc lập (AI) một lượt cả 620 câu, đã sửa lỗi; kiểm tra nhập thử (xem trước) đủ 620 câu, không trùng.
 - **Còn thiếu:** phần Nghe (không dùng bản thu gốc; sẽ viết bài nghe mới, giọng máy đọc, thêm sau theo yêu cầu của chủ dự án); giáo viên chưa xác nhận rà soát chuyên môn.
 
 ## Bộ đề 3–12 lớp 9 (30/12/2026, nhánh `content/hsg9-bd07-bd16`)
