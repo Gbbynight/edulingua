@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 3–12 lớp 9 – 30/12/2026 (không đổi mã ứng dụng)
+- HSG9-BD07 … HSG9-BD16 → Bộ đề 3 … 12: mười đề tổng hợp, mỗi đề 62 câu trong 9 bài, đủ 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu; rà soát độc lập cả 620 câu.
+
 ## [0.13.8] – 30/12/2026 – Bộ đề phải có từ 3 kĩ năng trở lên
 - Mục Bộ đề chỉ còn đề có từ 3 kĩ năng. Bộ đề 1–4 lớp 9 (1–2 kĩ năng) đổi thành chuyên đề và chuyển sang mục kĩ năng: Đọc hiểu; Ngữ pháp, từ vựng (bài viết lại câu nằm ở Kĩ năng viết); Phát âm, trọng âm; Viết.
 - Đánh số lại Bộ đề lớp 9 từ 1: HSG9-BD05 là Bộ đề 1, HSG9-BD06 là Bộ đề 2 (mã đề giữ nguyên). Danh sách xếp theo số; giao diện gọi đề bằng tên thay cho mã.

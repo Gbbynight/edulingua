@@ -63,6 +63,8 @@ describe("bộ đề trong content/hsg9 được xếp đúng dạng bài", () =
     ["HSG9-VT01.json", "VIET"],
     ["HSG9-BD05.json", "BO_DE"],
     ["HSG9-BD06.json", "BO_DE"],
+    ["HSG9-BD07.json", "BO_DE"],
+    ["HSG9-BD16.json", "BO_DE"],
   ])("%s → %s", (f, want) => expect(classifyExamSet(counts(f), JSON.parse(readFileSync(`content/hsg9/${f}`, "utf8")).title)).toBe(want));
 });
 
