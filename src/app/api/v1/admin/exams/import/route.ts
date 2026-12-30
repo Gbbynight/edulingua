@@ -14,9 +14,9 @@ export const POST = api({ permission: "content.moderate" }, async ({ req, db, us
     throw e;
   }
   if (req.nextUrl.searchParams.get("commit") === "1") {
-    return NextResponse.json(await importExam(db, body, user.id, clientIp(req)), { status: 201 });
+    return NextResponse.json(await importExam(db, body, user.id, clientIp(req), { replaceDraft: req.nextUrl.searchParams.get("replace") === "1" }), { status: 201 });
   }
   const p = await previewImport(db, body);
   if (!p.ok) return NextResponse.json(p, { status: 422 });
-  return NextResponse.json({ ok: true, code: p.exam.code, title: p.exam.title, codeExists: p.codeExists, total: p.total, kept: p.kept, duplicates: p.duplicates });
+  return NextResponse.json({ ok: true, code: p.exam.code, title: p.exam.title, codeExists: p.codeExists, replaceable: p.replaceable, total: p.total, kept: p.kept, duplicates: p.duplicates });
 });

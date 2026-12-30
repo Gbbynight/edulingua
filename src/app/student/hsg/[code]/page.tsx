@@ -7,7 +7,7 @@ import { getExamIntro, listExamSetsForStudent } from "@/server/services/exam.ser
 import { ApiError } from "@/server/http";
 import { StartExamButton } from "@/components/student/StartExamButton";
 import { ContentStatus } from "@/components/ui/Status";
-import { DIFFICULTY } from "@/lib/exam-labels";
+import { DIFFICULTY, isTrial, sourceNoteFor } from "@/lib/exam-labels";
 import { EXAM_PARTS } from "@/lib/curriculum";
 
 export async function generateMetadata({ params }: { params: Promise<{ code: string }> }) {
@@ -27,6 +27,7 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
   }
   const mine = (await listExamSetsForStudent(db, user.id)).find((s) => s.code === code);
   const { set } = intro;
+  const sourceNote = sourceNoteFor(set.sourceNote, set.status);
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-5 px-4 py-6 sm:px-6">
       <Link href="/student/hsg" className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline">
@@ -35,7 +36,7 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
       <div className="card flex flex-col gap-4 p-6">
         <span className="font-mono text-xs font-bold text-aurora-blue">{set.code} • Lớp {set.grade}</span>
         <h1 className="font-headline text-2xl font-extrabold">{set.title}</h1>
-        {set.sourceNote && <p className="text-sm text-ink-muted" data-testid="source-note">{set.sourceNote}</p>}
+        {sourceNote && <p className="text-sm text-ink-muted" data-testid="source-note">{sourceNote}</p>}
         <div className="flex flex-wrap gap-2">
           <span className={`chip border ${DIFFICULTY[set.difficulty]?.cls}`}>{DIFFICULTY[set.difficulty]?.label}</span>
           {set.skills.map((s) => <span key={s} className="chip border border-slate-200 bg-slate-50 text-ink-muted">{s}</span>)}
@@ -80,7 +81,7 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
               </div>
             )}
             <StartExamButton code={set.code} resume={Boolean(mine?.inProgressId)} />
-            <p className="text-[11px] text-ink-muted">Bộ đề thử nghiệm: câu hỏi do nhóm phát triển biên soạn, đang chờ giáo viên rà soát chuyên môn.</p>
+            {isTrial(set.status) && <p className="text-[11px] text-ink-muted" data-testid="trial-note">Bộ đề thử nghiệm: câu hỏi do nhóm phát triển biên soạn, đang chờ giáo viên rà soát chuyên môn.</p>}
           </>
         ) : (
           <div className="flex items-center gap-2 text-sm text-ink-muted"><ContentStatus status={set.status} /> Bộ đề chưa mở làm bài.</div>

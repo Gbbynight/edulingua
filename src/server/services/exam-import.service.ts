@@ -1,6 +1,6 @@
-import { asc, count, eq, inArray } from "drizzle-orm";
+import { asc, count, eq, inArray, ne, or } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { examAttempts, examQuestionGroups, examQuestions, examSets } from "../db/schema";
+import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents } from "../db/schema";
 import { ApiError } from "../http";
 import { audit } from "./audit";
 import { describeIssues, findDuplicates, importExamSchema, questionHash, type ImportExam } from "@/lib/exam-import";
@@ -8,11 +8,12 @@ import { describeIssues, findDuplicates, importExamSchema, questionHash, type Im
 const PART_SKILL: Record<string, string> = { LISTENING: "Listening", LANGUAGE: "Language", READING: "Reading", WRITING: "Writing" };
 
 /** Map dấu vân tay → "MÃ-ĐỀ câu N" của mọi câu đã có trong CSDL (kể cả câu cũ chưa lưu hash). */
-async function existingHashes(db: DB) {
+async function existingHashes(db: DB, exceptSetId?: string) {
   const rows = await db
     .select({ prompt: examQuestions.prompt, options: examQuestions.options, hash: examQuestions.contentHash, position: examQuestions.position, code: examSets.code })
     .from(examQuestions)
-    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId));
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .where(exceptSetId ? ne(examSets.id, exceptSetId) : undefined);
   const map = new Map<string, string>();
   for (const r of rows) map.set(r.hash ?? questionHash({ prompt: r.prompt, options: r.options }), `${r.code} câu ${r.position}`);
   return map;
@@ -24,35 +25,72 @@ export type ImportPreview =
       ok: true;
       exam: ImportExam;
       codeExists: boolean;
+      existingId: string | null;
+      /** Mã đã có nhưng là bản nháp chưa có dữ liệu của học sinh → thay được bằng file mới. */
+      replaceable: boolean;
       total: number;
       kept: number;
       duplicates: ReturnType<typeof findDuplicates>["duplicates"];
       plan: ReturnType<typeof findDuplicates>["keep"];
     };
 
+/**
+ * Bộ đề đã có dữ liệu của học sinh chưa: lượt làm bài, Kho câu sai hoặc lịch sử ôn tập. Bài kiểm tra đầu vào lấy câu từ
+ * bộ đề mà không tạo lượt làm bài, nên chỉ đếm exam_attempts là chưa đủ (xóa câu hỏi sẽ xóa theo hai bảng kia).
+ */
+async function hasStudentData(db: Pick<DB, "select">, setId: string) {
+  const inSet = db.select({ id: examQuestions.id }).from(examQuestions).where(eq(examQuestions.examSetId, setId));
+  const [a] = await db.select({ id: examAttempts.id }).from(examAttempts).where(eq(examAttempts.examSetId, setId)).limit(1);
+  if (a) return true;
+  const [m] = await db.select({ id: mistakeEntries.questionId }).from(mistakeEntries).where(inArray(mistakeEntries.questionId, inSet)).limit(1);
+  if (m) return true;
+  const [r] = await db.select({ id: reviewEvents.id }).from(reviewEvents).where(or(inArray(reviewEvents.questionId, inSet), inArray(reviewEvents.sourceQuestionId, inSet))).limit(1);
+  return Boolean(r);
+}
+
+const notReplaceable = (code: string) => `Chỉ thay được bản nháp chưa có dữ liệu làm bài, ôn tập của học sinh. ${code} không thay được.`;
+
 /** Kiểm tra file nhập (không ghi gì): khuôn dữ liệu, mã đề đã có chưa, câu trùng trong file và với CSDL. */
 export async function previewImport(db: DB, raw: unknown): Promise<ImportPreview> {
   const parsed = importExamSchema.safeParse(raw);
   if (!parsed.success) return { ok: false, errors: describeIssues(parsed.error) };
   const exam = parsed.data;
-  const [[exists], hashes] = await Promise.all([db.select({ id: examSets.id }).from(examSets).where(eq(examSets.code, exam.code)).limit(1), existingHashes(db)]);
+  const [exists] = await db.select({ id: examSets.id, status: examSets.status }).from(examSets).where(eq(examSets.code, exam.code)).limit(1);
+  const replaceable = Boolean(exists && exists.status === "DRAFT" && !(await hasStudentData(db, exists.id)));
+  // Thay bản nháp: câu của chính bản nháp đó không tính là trùng
+  const hashes = await existingHashes(db, replaceable ? exists.id : undefined);
   const { keep, duplicates } = findDuplicates(exam, hashes);
   const total = exam.groups.reduce((n, g) => n + g.questions.length, 0);
-  return { ok: true, exam, codeExists: Boolean(exists), total, kept: keep.length, duplicates, plan: keep };
+  return { ok: true, exam, codeExists: Boolean(exists), existingId: exists?.id ?? null, replaceable, total, kept: keep.length, duplicates, plan: keep };
 }
 
 /**
  * Nhập 1 bộ đề. Luôn tạo ở trạng thái DRAFT (học sinh không thấy) – giáo viên/quản trị duyệt rồi mới phát hành.
- * Không ghi đè bộ đề đã có (tránh làm sai kết quả các lượt làm bài cũ).
+ * Không ghi đè bộ đề đã có (tránh làm sai kết quả các lượt làm bài cũ). Ngoại lệ (v0.13.4): `replaceDraft` thay một
+ * bản nháp CHƯA có dữ liệu nào của học sinh; bản nháp cũ bị xóa trong cùng giao dịch, lỗi giữa chừng thì giữ nguyên bản cũ.
  */
-export async function importExam(db: DB, raw: unknown, actorId: string, ip?: string | null) {
+export async function importExam(db: DB, raw: unknown, actorId: string, ip?: string | null, opts: { replaceDraft?: boolean } = {}) {
   const p = await previewImport(db, raw);
   if (!p.ok) throw new ApiError(422, "INVALID_IMPORT", p.errors.join("\n"));
-  if (p.codeExists) throw new ApiError(409, "CODE_EXISTS", `Mã đề ${p.exam.code} đã có. Hãy đặt mã mới – không ghi đè đề cũ.`);
+  const replacing = p.codeExists && Boolean(opts.replaceDraft);
+  if (replacing && !p.replaceable) throw new ApiError(409, "NOT_REPLACEABLE", notReplaceable(p.exam.code));
+  if (p.codeExists && !replacing) throw new ApiError(409, "CODE_EXISTS", `Mã đề ${p.exam.code} đã có. Hãy đặt mã mới – không ghi đè đề cũ.`);
   if (p.kept === 0) throw new ApiError(422, "ALL_DUPLICATES", "Mọi câu trong file đều trùng với câu đã có.");
   const { exam } = p;
   const usedGroups = [...new Set(p.plan.map((k) => k.groupIndex))];
+  let replaced: { setId: string; questions: number } | undefined;
   const setId = await db.transaction(async (tx) => {
+    if (replacing) {
+      // Khóa dòng rồi kiểm tra lại: từ lúc xem trước tới giờ bộ đề có thể đã phát hành hoặc có người làm
+      const [old] = await tx.select({ id: examSets.id, status: examSets.status }).from(examSets).where(eq(examSets.code, exam.code)).for("update");
+      // Danh sách câu trùng tính theo bản nháp lúc xem trước → bản nháp đã bị thay thì phải kiểm tra lại từ đầu
+      if (!old || old.id !== p.existingId) throw new ApiError(409, "DRAFT_CHANGED", "Bản nháp vừa được thay đổi. Hãy chọn lại file.");
+      // Khóa cả câu hỏi: chặn ghi mới vào Kho câu sai và lịch sử ôn tập trong lúc kiểm tra
+      const oldQuestions = await tx.select({ id: examQuestions.id }).from(examQuestions).where(eq(examQuestions.examSetId, old.id)).for("update");
+      if (old.status !== "DRAFT" || (await hasStudentData(tx, old.id))) throw new ApiError(409, "NOT_REPLACEABLE", notReplaceable(exam.code));
+      replaced = { setId: old.id, questions: oldQuestions.length };
+      await tx.delete(examSets).where(eq(examSets.id, old.id));
+    }
     const [set] = await tx
       .insert(examSets)
       .values({
@@ -103,9 +141,10 @@ export async function importExam(db: DB, raw: unknown, actorId: string, ip?: str
         points: q.points,
       })),
     );
+    // Nhật ký nằm trong cùng giao dịch: đã thay bản nháp thì chắc chắn có dấu vết
+    await audit(tx as unknown as DB, { actorId, action: replacing ? "exam.replace_draft" : "exam.import", subject: exam.code, meta: { total: p.total, imported: p.kept, duplicates: p.duplicates.length, ...(replaced && { replaced }) }, ip });
     return set.id;
   });
-  await audit(db, { actorId, action: "exam.import", subject: exam.code, meta: { total: p.total, imported: p.kept, duplicates: p.duplicates.length }, ip });
   return { id: setId, code: exam.code, imported: p.kept, duplicates: p.duplicates };
 }
 
@@ -131,7 +170,8 @@ export async function setExamStatus(db: DB, code: string, status: (typeof EXAM_S
     const [{ n }] = await db.select({ n: count() }).from(examQuestions).where(eq(examQuestions.examSetId, set.id));
     if (Number(n) === 0) throw new ApiError(422, "EMPTY", "Bộ đề chưa có câu hỏi");
   }
-  await db.update(examSets).set({ status, updatedAt: new Date() }).where(eq(examSets.id, set.id));
+  const done = await db.update(examSets).set({ status, updatedAt: new Date() }).where(eq(examSets.id, set.id)).returning({ id: examSets.id });
+  if (done.length === 0) throw new ApiError(409, "DRAFT_CHANGED", "Bộ đề vừa được thay bằng bản khác. Hãy tải lại trang.");
   await audit(db, { actorId, action: "exam.status", subject: code, meta: { from: set.status, to: status }, ip });
   return { code, status };
 }

@@ -1,4 +1,5 @@
 import ExcelJS from "exceljs";
+import { isTrial } from "@/lib/exam-labels";
 import type { ClassExamReport } from "./report.service";
 
 const HEADER_FILL: ExcelJS.Fill = { type: "pattern", pattern: "solid", fgColor: { argb: "FF1E1B4B" } };
@@ -86,7 +87,7 @@ export async function buildClassReportWorkbook(report: ClassExamReport, exported
   ws.getColumn(6).numFmt = "0.00";
   const note = startRow + rows.length + 2;
   ws.mergeCells(`A${note}:J${note}`);
-  ws.getCell(`A${note}`).value = "Ghi chú: điểm chấm tự động phần trắc nghiệm & điền từ. Bộ đề đang ở trạng thái thử nghiệm, đáp án chờ giáo viên rà soát.";
+  ws.getCell(`A${note}`).value = `Ghi chú: điểm chấm tự động phần trắc nghiệm & điền từ.${isTrial(exam.status) ? " Bộ đề đang ở trạng thái thử nghiệm, đáp án chờ giáo viên rà soát." : ""}`;
   ws.getCell(`A${note}`).font = { italic: true, size: 9, color: { argb: "FF475569" } };
 
   // 2. Theo câu hỏi

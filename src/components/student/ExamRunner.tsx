@@ -36,6 +36,8 @@ type Props = {
   attemptId: string;
   setCode: string;
   setTitle: string;
+  /** Bộ đề đang ở trạng thái Thử nghiệm (giáo viên còn rà soát). */
+  trial: boolean;
   groups: RunnerGroup[];
   questions: RunnerQuestion[];
   initialAnswers: Answers;
@@ -55,7 +57,7 @@ function fmtClock(sec: number) {
   return `${h ? `${h}:` : ""}${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-export function ExamRunner({ attemptId, setCode, setTitle, groups, questions, initialAnswers, deadlineAt, serverNow }: Props) {
+export function ExamRunner({ attemptId, setCode, setTitle, trial, groups, questions, initialAnswers, deadlineAt, serverNow }: Props) {
   const router = useRouter();
   const draftKey = `attempt:${attemptId}`;
   const [answers, setAnswers] = useState<Answers>(initialAnswers);
@@ -337,7 +339,7 @@ export function ExamRunner({ attemptId, setCode, setTitle, groups, questions, in
             {(save.kind === "offline" || save.kind === "error") && <><CloudOff className="h-4 w-4 text-warning" aria-hidden /> {save.message}</>}
             {save.kind === "idle" && <span className="text-ink-muted">Bài làm tự động lưu sau mỗi lần trả lời.</span>}
           </p>
-          <p className="text-[11px] text-ink-muted">Bộ đề thử nghiệm – câu hỏi đang chờ giáo viên rà soát chuyên môn.</p>
+          {trial && <p className="text-[11px] text-ink-muted" data-testid="trial-note">Bộ đề thử nghiệm – câu hỏi đang chờ giáo viên rà soát chuyên môn.</p>}
         </aside>
       </main>
 

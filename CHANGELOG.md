@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [0.13.4] – 30/12/2026 – Bỏ dòng "Bộ đề thử nghiệm" ở bộ đề đã phát hành
+- Trang vào đề, phòng thi, báo cáo lớp của giáo viên và file Excel trước đây luôn ghi "đang chờ giáo viên rà soát", kể cả khi bộ đề đã phát hành. Nay chỉ hiện với bộ đề ở trạng thái "Thử nghiệm".
+- Ghi chú nguồn của bộ đề đã phát hành không còn cụm "chờ giáo viên duyệt".
+- Trang Quản trị › Đề HSG: nhập lại file cùng mã để **thay một bản nháp chưa có dữ liệu của học sinh** (có hỏi xác nhận, ghi nhật ký). Bộ đã phát hành hoặc đã có lượt làm bài vẫn không ghi đè được.
+- HSG9-NP01, HSG9-DH01: bổ sung cách trả lời đúng còn thiếu, xếp lại vị trí đáp án của 5 câu trắc nghiệm, sửa lời giải.
+- Không có migration.
+
 ## Học liệu Bộ đề 30–31 – phát hành 30/12/2026 (không đổi mã ứng dụng)
 - Thêm Bộ đề 30 (97 câu), Bộ đề 31 (99 câu) lớp 6; rà soát độc lập toàn bộ 196 câu. Đủ 31 Bộ đề từ tài liệu nguồn.
 

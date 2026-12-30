@@ -84,7 +84,7 @@ export async function getClassExamReport(db: DB, teacherId: string, classId: str
 
   return {
     cls: { id: cls.id, name: cls.name, grade: cls.grade, schoolYear: cls.schoolYear },
-    exam: { code: set.code, title: set.title, grade: set.grade, durationMinutes: set.durationMinutes, questionCount: questions.length },
+    exam: { code: set.code, title: set.title, grade: set.grade, status: set.status, durationMinutes: set.durationMinutes, questionCount: questions.length },
     questions: questions.map((q) => ({ id: q.id, position: q.position, section: q.section, skill: q.skill, prompt: q.prompt, options: q.options })),
     rows: rows.map((r) => ({ ...r, bestTen: r.bestScore === null ? null : toTenScale(r.bestScore, r.maxScore), latestTen: r.latestScore === null ? null : toTenScale(r.latestScore, r.maxScore) })),
     summary,

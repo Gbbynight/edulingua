@@ -9,7 +9,7 @@ import { getClassExamReport, listReportableExams } from "@/server/services/repor
 import { ApiError } from "@/server/http";
 import { PrintButton } from "@/components/teacher/PrintButton";
 import { MarkedText } from "@/components/ui/MarkedText";
-import { answerLabel } from "@/lib/exam-labels";
+import { answerLabel, isTrial } from "@/lib/exam-labels";
 
 export const metadata: Metadata = { title: "Kết quả bài thi của lớp" };
 
@@ -175,7 +175,7 @@ export default async function ClassResultsPage({ params, searchParams }: { param
             </li>
           ))}
         </ol>
-        <p className="mt-3 text-xs text-ink-muted">Điểm chấm tự động phần trắc nghiệm & điền từ. Bộ đề thử nghiệm – đáp án chờ giáo viên rà soát.</p>
+        <p className="mt-3 text-xs text-ink-muted">Điểm chấm tự động phần trắc nghiệm & điền từ.{isTrial(r.exam.status) && " Bộ đề thử nghiệm – đáp án chờ giáo viên rà soát."}</p>
       </section>
     </div>
   );
