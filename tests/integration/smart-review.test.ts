@@ -187,7 +187,7 @@ describe("gửi lặp, hai tab, quyền", () => {
       await expect(answer(studentId, q, 0, new Date())).rejects.toMatchObject({ status: 409, code: "EXAM_IN_PROGRESS" });
       const paused = await review.reviewSummary(db, studentId);
       expect(paused.total).toBe(0);
-      expect(paused.paused.sets).toEqual(["HSG8-01"]);
+      expect(paused.paused.sets).toEqual([{ code: "HSG8-01", name: "HSG8-01" }]);
       expect(paused.paused.count).toBeGreaterThan(0);
       expect((await review.startSession(db, studentId, "all", {})).questions).toHaveLength(0);
     } finally {

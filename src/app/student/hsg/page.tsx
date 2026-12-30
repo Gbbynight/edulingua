@@ -10,7 +10,7 @@ import { MountainHero } from "@/components/brand/MountainHero";
 import { SkillLessonList } from "@/components/exam/SkillLessonList";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
 import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, defaultCategory, isExamCategory, type ExamCategory } from "@/lib/exam-category";
-import { compareSets, setRef } from "@/lib/skill-lessons";
+import { compareSets, setRef, setRefGrade } from "@/lib/skill-lessons";
 import { toTenScale } from "@/lib/grading";
 
 export const metadata: Metadata = { title: "Ôn luyện Tiếng Anh & HSG" };
@@ -95,7 +95,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                   {recent.map((a) => (
                     <li key={a.id}>
                       <Link href={`/student/hsg/result/${a.id}`} className="flex min-h-8 items-center justify-between gap-2 hover:underline">
-                        <span className="truncate">{setRef(a)} · {a.submittedAt ? fmt.format(a.submittedAt) : ""}</span>
+                        <span className="truncate">{setRefGrade(a)} · {a.submittedAt ? fmt.format(a.submittedAt) : ""}</span>
                         <span className="font-bold text-ngoc-dam tabular">{a.score}/{a.maxScore}</span>
                       </Link>
                     </li>

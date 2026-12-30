@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { PHONETIC_SECTION_PATTERN } from "@/lib/exam-category";
-import { classifyLesson, groupByKind, lessonKind, compareSets, nextLesson, setRef, shortSetName, type SkillLesson } from "@/lib/skill-lessons";
+import { classifyLesson, groupByKind, lessonKind, compareSets, nextLesson, setRef, setRefGrade, shortSetName, type SkillLesson } from "@/lib/skill-lessons";
 
 const g = (part: string, title: string, questionCount = 10, phoneticCount = 0) => ({ part, title, questionCount, phoneticCount });
 const L = (o: Partial<SkillLesson>): SkillLesson => ({ groupId: `${o.setCode}-${o.position}`, setCode: "HSG6-BD01", setName: "Bộ đề 1", grade: 6, position: 1, kind: "Viết lại câu", category: "VIET", questionCount: 10, locked: false, inReview: false, ...o });
@@ -24,6 +24,8 @@ describe("Luyện theo kĩ năng", () => {
     expect(setRef({ code: "HSG9-BD05", title: "Bộ đề 1 – Học sinh giỏi Tiếng Anh 9" })).toBe("Bộ đề 1");
     expect(setRef({ code: "HSG9-DH01", title: "Chuyên đề Đọc hiểu – HSG lớp 9" })).toBe("Chuyên đề Đọc hiểu");
     expect(setRef({ code: "HSG8-01", title: "Đề HSG Lớp 8 – Đề số 1" })).toBe("HSG8-01");
+    expect(setRefGrade({ code: "HSG9-BD05", title: "Bộ đề 1 – Học sinh giỏi Tiếng Anh 9", grade: 9 })).toBe("Bộ đề 1 lớp 9");
+    expect(setRefGrade({ code: "HSG8-01", title: "Đề HSG Lớp 8 – Đề số 1", grade: 8 })).toBe("HSG8-01");
   });
   it("thứ tự: làm được trước, theo khối, Bộ đề theo số, đề không đánh số sau", () => {
     const s = (code: string, title: string, grade: number, takeable = true) => ({ code, title, grade, takeable });

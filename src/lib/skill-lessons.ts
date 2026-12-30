@@ -34,6 +34,12 @@ export const shortSetName = (title: string) => title.split(" – ")[0].trim();
  */
 export const setRef = (s: { code: string; title: string }) => (/^(bộ đề \d+|chuyên đề) /i.test(s.title.normalize("NFC")) ? shortSetName(s.title) : s.code);
 
+/** Như setRef, kèm khối lớp – dùng ở nơi không ghi khối bên cạnh, vì mỗi khối đều có Bộ đề 1. */
+export const setRefGrade = (s: { code: string; title: string; grade: number }) => {
+  const name = setRef(s);
+  return name === s.code ? name : `${name} lớp ${s.grade}`;
+};
+
 const setNumber = (title: string) => Number(/^bộ đề (\d+)/i.exec(title.normalize("NFC"))?.[1] ?? Infinity);
 
 /** Thứ tự đề trong danh sách: đề làm được trước, theo khối, rồi Bộ đề 1, 2, 3…; đề không đánh số xếp sau. */

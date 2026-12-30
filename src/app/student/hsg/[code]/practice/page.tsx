@@ -10,9 +10,7 @@ import { lessonHref, nextLesson, setRef } from "@/lib/skill-lessons";
 import { ApiError } from "@/server/http";
 import { PracticeSession } from "@/components/exam/PracticeSession";
 
-export async function generateMetadata({ params }: { params: Promise<{ code: string }> }) {
-  return { title: `Luyện từng câu ${decodeURIComponent((await params).code)}` };
-}
+export const metadata = { title: "Luyện từng câu" };
 
 /** `?bai=N`: chỉ luyện một bài, mở từ mục kĩ năng. Không có `bai`: luyện cả bộ đề như trước. */
 export default async function PracticePage({ params, searchParams }: { params: Promise<{ code: string }>; searchParams: Promise<{ bai?: string }> }) {

@@ -18,7 +18,7 @@ import {
   type ReviewState,
 } from "@/lib/smart-review";
 import { isSpecificTopic, masteryLevel, normalizeSection, tagLabel, tagOf, trendOf, type KnowledgeGroup, type KnowledgeTag, type MasteryLevel, type Trend } from "@/lib/knowledge-tags";
-import { setRef } from "@/lib/skill-lessons";
+import { setRef, setRefGrade } from "@/lib/skill-lessons";
 
 /**
  * v0.13 Smart Review – lịch ôn mở rộng trực tiếp trên mistake_entries (một nguồn câu sai duy nhất),
@@ -159,7 +159,7 @@ export type ReviewSummary = {
   toReview: number;
   minutes: number;
   /** Câu tạm ẩn vì học sinh đang làm dở bộ đề chứa câu (nộp bài xong sẽ ôn được) – không tính vào các số trên. */
-  paused: { count: number; sets: string[] };
+  paused: { count: number; sets: { code: string; name: string }[] };
 };
 
 /** Số liệu tổng hợp cho trang Hôm nay / Ôn luyện HSG. Nhóm không giao nhau: toReview = mới sai + đến hạn (quá hạn ⊂ đến hạn). */
@@ -180,16 +180,16 @@ export async function reviewSummary(db: DB, userId: string, now = new Date()): P
     .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
     .where(and(eq(mistakeEntries.userId, userId), eligibleSql(ELIG)));
   const q2 = db
-    .select({ code: examSets.code, n: sql<number>`count(*)::int` })
+    .select({ code: examSets.code, title: examSets.title, grade: examSets.grade, n: sql<number>`count(*)::int` })
     .from(mistakeEntries)
     .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
     .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
     .where(and(eq(mistakeEntries.userId, userId), eligibleSql(ELIG, true)))
-    .groupBy(examSets.code);
+    .groupBy(examSets.code, examSets.title, examSets.grade);
   // Hai truy vấn độc lập chạy song song (trang chủ không thêm lượt chờ CSDL nối tiếp)
   const [[r], pausedRows] = await Promise.all([q1, q2]);
   const toReview = r.newCount + r.dueCount;
-  return { ...r, toReview, minutes: estimateMinutes(toReview), paused: { count: pausedRows.reduce((s, x) => s + x.n, 0), sets: pausedRows.map((x) => x.code).sort() } };
+  return { ...r, toReview, minutes: estimateMinutes(toReview), paused: { count: pausedRows.reduce((s, x) => s + x.n, 0), sets: pausedRows.map((x) => ({ code: x.code, name: setRefGrade(x) })).sort((a, b) => a.code.localeCompare(b.code)) } };
 }
 
 /**
@@ -838,6 +838,7 @@ export async function mistakeBank(db: DB, userId: string, now = new Date()) {
       position: examQuestions.position,
       setCode: examSets.code,
       setTitle: examSets.title,
+      grade: examSets.grade,
       wrongCount: mistakeEntries.wrongCount,
       lastGiven: mistakeEntries.lastGiven,
       updatedAt: mistakeEntries.updatedAt,
@@ -874,7 +875,7 @@ export async function mistakeBank(db: DB, userId: string, now = new Date()) {
         section: r.section,
         position: r.position,
         setCode: r.setCode,
-        setName: setRef({ code: r.setCode, title: r.setTitle }),
+        setName: setRefGrade({ code: r.setCode, title: r.setTitle, grade: r.grade }),
         wrongCount: r.wrongCount,
         lastGiven: r.lastGiven,
         stage: r.stage,
@@ -887,7 +888,7 @@ export async function mistakeBank(db: DB, userId: string, now = new Date()) {
     });
   const history = rows
     .filter((r) => r.resolved && r.enrolledAt === null)
-    .map((r) => ({ questionId: r.questionId, prompt: r.prompt, type: r.type, options: r.options, section: r.section, position: r.position, setCode: r.setCode, setName: setRef({ code: r.setCode, title: r.setTitle }), wrongCount: r.wrongCount, canEnroll: r.type !== "ESSAY" }));
+    .map((r) => ({ questionId: r.questionId, prompt: r.prompt, type: r.type, options: r.options, section: r.section, position: r.position, setCode: r.setCode, setName: setRefGrade({ code: r.setCode, title: r.setTitle, grade: r.grade }), wrongCount: r.wrongCount, canEnroll: r.type !== "ESSAY" }));
   return { open, history };
 }
 

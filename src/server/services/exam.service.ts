@@ -339,6 +339,7 @@ export async function listRecentAttempts(db: DB, userId: string, limit = 10) {
       id: examAttempts.id,
       code: examSets.code,
       title: examSets.title,
+      grade: examSets.grade,
       score: examAttempts.score,
       maxScore: examAttempts.maxScore,
       submittedAt: examAttempts.submittedAt,

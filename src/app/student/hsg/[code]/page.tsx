@@ -11,9 +11,7 @@ import { DIFFICULTY, isTrial, sourceNoteFor } from "@/lib/exam-labels";
 import { EXAM_PARTS } from "@/lib/curriculum";
 import { setRef } from "@/lib/skill-lessons";
 
-export async function generateMetadata({ params }: { params: Promise<{ code: string }> }) {
-  return { title: `Đề ${decodeURIComponent((await params).code)}` };
-}
+export const metadata = { title: "Thông tin đề" };
 
 export default async function ExamIntro({ params }: { params: Promise<{ code: string }> }) {
   const code = decodeURIComponent((await params).code);
