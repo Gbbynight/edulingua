@@ -15,7 +15,7 @@ export const metadata: Metadata = { title: "Kho câu làm sai" };
 export default async function MistakesPage() {
   const user = await requireRole(["STUDENT"], "/student/hsg/mistakes");
   const { open: items, history } = await mistakeBank(getDb(), user.id);
-  const sets = [...new Set(items.map((i) => i.setCode))];
+  const sets = [...new Map(items.map((i) => [i.setCode, i.setName])).entries()];
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-5 px-4 py-6 sm:px-6">
       <Link href="/student/hsg" className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> Ngân hàng đề</Link>
@@ -32,13 +32,13 @@ export default async function MistakesPage() {
       ) : (
         <>
           <div className="flex flex-wrap gap-2">
-            {sets.map((c) => <Link key={c} href={`/student/hsg/${c}`} className="btn-ghost">Làm lại đề {c}</Link>)}
+            {sets.map(([c, name]) => <Link key={c} href={`/student/hsg/${c}`} className="btn-ghost">Làm lại {name === c ? `đề ${c}` : name}</Link>)}
           </div>
           <ul className="de-thi flex flex-col gap-4" data-testid="mistake-list">
             {items.map((m) => (
               <li key={m.questionId} className="card flex flex-col gap-4 p-6" data-testid="mistake-item" data-status={m.status}>
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                  <span className="font-mono font-bold text-aurora-blue">{m.setCode} • Câu {m.position} • {m.section}</span>
+                  <span className="font-mono font-bold text-aurora-blue">{m.setName} • Câu {m.position} • {m.section}</span>
                   <span className="flex flex-wrap gap-1.5">
                     {m.status === "NEEDS_REVIEW" && <span className="chip bg-violet-50 text-violet-800">Cần ôn</span>}
                     {m.status === "SCHEDULED" && <span className="chip bg-sky-50 text-sky-800">Đang củng cố {m.stage}/{MASTERED_STAGE}</span>}
@@ -75,7 +75,7 @@ export default async function MistakesPage() {
             {history.map((h) => (
               <li key={h.questionId} className="flex flex-wrap items-center justify-between gap-3 border-t border-ke pt-3" data-testid="history-item">
                 <span className="min-w-0 flex-1">
-                  <span className="block font-mono text-xs font-bold text-aurora-blue">{h.setCode} • Câu {h.position} • {h.section}</span>
+                  <span className="block font-mono text-xs font-bold text-aurora-blue">{h.setName} • Câu {h.position} • {h.section}</span>
                   <span className="de-thi block break-words text-lg"><PromptText text={h.prompt} /></span>
                 </span>
                 {h.canEnroll && <EnrollButton questionId={h.questionId} />}

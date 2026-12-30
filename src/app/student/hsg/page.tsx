@@ -10,6 +10,7 @@ import { MountainHero } from "@/components/brand/MountainHero";
 import { SkillLessonList } from "@/components/exam/SkillLessonList";
 import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
 import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, defaultCategory, isExamCategory, type ExamCategory } from "@/lib/exam-category";
+import { compareSets, setRef } from "@/lib/skill-lessons";
 import { toTenScale } from "@/lib/grading";
 
 export const metadata: Metadata = { title: "Ôn luyện Tiếng Anh & HSG" };
@@ -29,8 +30,8 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   const lessonsInGrade = allLessons.filter((l) => !gradeParam || l.grade === gradeParam);
   const lessons = lessonsInGrade.filter((l) => l.category === type);
   const countOf = (c: ExamCategory) => inGrade.filter((e) => e.category === c).length + lessonsInGrade.filter((l) => l.category === c).length;
-  // Luôn xem một dạng bài; đề làm được đứng trước.
-  const sections = [{ c: type, items: inGrade.filter((e) => e.category === type).sort((a, b) => Number(b.takeable) - Number(a.takeable)) }].filter((x) => x.items.length > 0 || lessons.length > 0);
+  // Luôn xem một dạng bài; đề làm được đứng trước, Bộ đề theo số thứ tự.
+  const sections = [{ c: type, items: inGrade.filter((e) => e.category === type).sort(compareSets) }].filter((x) => x.items.length > 0 || lessons.length > 0);
   const q = (o: Record<string, string | number | null>) => {
     const p = new URLSearchParams();
     // Chỉ giữ dạng bài học sinh đã tự chọn; đổi khối khi chưa chọn thì khối mới tự mở dạng phù hợp.
@@ -94,7 +95,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                   {recent.map((a) => (
                     <li key={a.id}>
                       <Link href={`/student/hsg/result/${a.id}`} className="flex min-h-8 items-center justify-between gap-2 hover:underline">
-                        <span className="truncate">{a.code} · {a.submittedAt ? fmt.format(a.submittedAt) : ""}</span>
+                        <span className="truncate">{setRef(a)} · {a.submittedAt ? fmt.format(a.submittedAt) : ""}</span>
                         <span className="font-bold text-ngoc-dam tabular">{a.score}/{a.maxScore}</span>
                       </Link>
                     </li>
@@ -159,7 +160,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                         <Wrapper href={`/student/hsg/${e.code}`} className={`flex h-full flex-col gap-3 rounded-3xl border-l-[6px] bg-white p-5 shadow-sm ${CATEGORY_STYLE[e.category].bar} ${e.takeable ? "hover-lift" : "opacity-85"}`} data-testid={`exam-${e.code}`}>
                           <div className="flex items-start justify-between gap-3">
                             <div>
-                              <span className="text-sm font-bold text-ink-muted">{e.code} · Lớp {e.grade}</span>
+                              <span className="text-sm font-bold text-ink-muted">{setRef(e)} · Lớp {e.grade}</span>
                               <h3 className="font-headline text-lg font-semibold leading-snug">{e.title}</h3>
                             </div>
                             <span className={`chip shrink-0 border font-bold ${CATEGORY_STYLE[e.category].badge}`}><span aria-hidden>{CATEGORY_STYLE[e.category].icon}</span> {EXAM_CATEGORIES[e.category]}</span>

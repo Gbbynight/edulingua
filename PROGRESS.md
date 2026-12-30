@@ -11,8 +11,8 @@ Cập nhật: **30/12/2026** • Phiên bản: **0.13.8** • Giai đoạn hiệ
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
 ## v0.13.8 – Bộ đề phải có từ 3 kĩ năng (30/12/2026, nhánh `fix/v0.13.8-bo-de-3-skills`)
-- **Đã làm:** xếp loại theo số kĩ năng, không theo tên; 4 đề lớp 9 đổi tên thành chuyên đề. Không có migration.
-- **Sau khi triển khai:** cập nhật tên 4 đề trên trang Quản trị bằng "Cập nhật lời giải".
+- **Đã làm:** xếp loại theo số kĩ năng, không theo tên; 4 đề lớp 9 đổi tên thành chuyên đề; Bộ đề 5, 6 lớp 9 đánh số lại thành 1, 2, danh sách xếp theo số. Không có migration.
+- **Sau khi triển khai:** cập nhật tên 6 đề lớp 9 (DH01, NP01, PA01, VT01, BD05, BD06) trên trang Quản trị bằng "Cập nhật lời giải".
 
 ## v0.13.7 – Bảng 44 âm IPA (30/12/2026, nhánh `feature/v0.13.7-ipa-sounds`) – đã phát hành
 - **Đã làm:** `/student/practice/sounds` (BRD R7.4: khẩu hình, luyện cặp âm); nội dung ở `src/lib/ipa-sounds.ts`. Không có migration.

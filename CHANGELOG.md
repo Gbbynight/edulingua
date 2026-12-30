@@ -2,6 +2,7 @@
 
 ## [0.13.8] – 30/12/2026 – Bộ đề phải có từ 3 kĩ năng trở lên
 - Mục Bộ đề chỉ còn đề có từ 3 kĩ năng. Bộ đề 1–4 lớp 9 (1–2 kĩ năng) đổi thành chuyên đề và chuyển sang mục kĩ năng: Đọc hiểu; Ngữ pháp, từ vựng (bài viết lại câu nằm ở Kĩ năng viết); Phát âm, trọng âm; Viết.
+- Đánh số lại Bộ đề lớp 9 từ 1: HSG9-BD05 là Bộ đề 1, HSG9-BD06 là Bộ đề 2 (mã đề giữ nguyên). Danh sách xếp theo số; giao diện gọi đề bằng tên thay cho mã.
 - Vẫn làm được cả chuyên đề có tính giờ, chấm điểm ở cuối mục kĩ năng tương ứng; kết quả cũ giữ nguyên.
 - Không có migration.
 

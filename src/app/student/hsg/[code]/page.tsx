@@ -9,6 +9,7 @@ import { StartExamButton } from "@/components/student/StartExamButton";
 import { ContentStatus } from "@/components/ui/Status";
 import { DIFFICULTY, isTrial, sourceNoteFor } from "@/lib/exam-labels";
 import { EXAM_PARTS } from "@/lib/curriculum";
+import { setRef } from "@/lib/skill-lessons";
 
 export async function generateMetadata({ params }: { params: Promise<{ code: string }> }) {
   return { title: `Đề ${decodeURIComponent((await params).code)}` };
@@ -34,7 +35,7 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
         <ArrowLeft className="h-4 w-4" aria-hidden /> Ngân hàng đề
       </Link>
       <div className="card flex flex-col gap-4 p-6">
-        <span className="font-mono text-xs font-bold text-aurora-blue">{set.code} • Lớp {set.grade}</span>
+        <span className="font-mono text-xs font-bold text-aurora-blue">{setRef(set)} • Lớp {set.grade}</span>
         <h1 className="font-headline text-2xl font-extrabold">{set.title}</h1>
         {sourceNote && <p className="text-sm text-ink-muted" data-testid="source-note">{sourceNote}</p>}
         <div className="flex flex-wrap gap-2">

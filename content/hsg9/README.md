@@ -12,7 +12,7 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 | HSG9-DH01 | Chuyên đề Đọc hiểu: 3 bài đọc mới × 8 câu | 24 |
 | HSG9-PA01 | Chuyên đề Phát âm, trọng âm | 30 |
 | HSG9-VT01 | Chuyên đề Viết | 18 |
-| HSG9-BD05, HSG9-BD06 | Bộ đề 5, 6 – đề tổng hợp 10 bài: phát âm 5, trọng âm 5, trắc nghiệm 15, cấu tạo từ 8, sửa lỗi 5, giới từ 6, điền từ vào đoạn văn 8, đọc hiểu 6, viết lại câu 6, viết lại với từ cho sẵn 5 | 69 mỗi bộ |
+| HSG9-BD05, HSG9-BD06 | Bộ đề 1, 2 (đánh số lại 30/12/2026, trước là 5, 6; mã giữ nguyên) – đề tổng hợp 10 bài: phát âm 5, trọng âm 5, trắc nghiệm 15, cấu tạo từ 8, sửa lỗi 5, giới từ 6, điền từ vào đoạn văn 8, đọc hiểu 6, viết lại câu 6, viết lại với từ cho sẵn 5 | 69 mỗi bộ |
 
 ## Ghi nhận khi phân tích file gốc (5 file, 50 đề × 95 câu = 4.750 câu)
 - Sau khi bỏ trùng còn 1.575 câu, nhưng phần **Nghe (750 câu)** thực chất là **một kịch bản**, chỉ đổi tên, ngày và giá; phần **Đọc hiểu (500 câu)** cũng là **một bài đọc mẫu**. Cả hai có cùng 15 (nghe) và 10 (đọc) câu hỏi ở mọi đề.
@@ -20,10 +20,10 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 - Lỗi của file gốc: trong các đoạn điền từ, mọi chỗ trống đều ghi "(56)". Công cụ tách đã đánh số lại.
 
 ## Bộ 3–4 (25/12/2026)
-- **HSG9-PA01 – Bộ đề 3, Phát âm, trọng âm (30 câu):** 15 câu phát âm phần gạch chân và 15 câu trọng âm.
+- **HSG9-PA01 – Chuyên đề Phát âm, trọng âm (30 câu):** 15 câu phát âm phần gạch chân và 15 câu trọng âm.
   - Đề gốc không có dạng này nên biên soạn mới hoàn toàn.
   - Chọn từ có cách đọc thống nhất giữa Anh – Anh và Anh – Mỹ, tránh câu có hai đáp án.
-- **HSG9-VT01 – Bộ đề 4, Kĩ năng viết (18 câu):**
+- **HSG9-VT01 – Chuyên đề Viết (18 câu):**
   - 7 câu viết lại câu;
   - 5 câu viết lại với từ cho sẵn;
   - 5 câu sắp xếp từ thành câu;
@@ -32,6 +32,6 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
   - Mỗi câu tự luận ngắn liệt kê đủ các cách viết đúng (viết tắt, chính tả Anh/Mỹ, thứ tự khác vẫn đúng).
 - **Rà soát độc lập** phát hiện 9 lỗi, đã sửa cả 9. Có 1 câu trọng âm hai đáp án, đã thay từ Vietnamese/Portuguese bằng Taiwanese/Lebanese.
 
-## Bộ 5–6 (30/12/2026)
+## HSG9-BD05, BD06 – Bộ đề 1, 2 (30/12/2026)
 - Đề tổng hợp, soạn bằng `content/hsg9/src/bd05.py`, `bd06.py` (khuôn `dsl9.py`, dùng chung khuôn lớp 6). Sửa nội dung thì sửa file `.py` rồi chạy `python3 bd05.py`.
 - Dạng bài và mức độ theo đề gốc, trừ hai bài Phát âm, Trọng âm (đề gốc không có, biên soạn mới) và Bài 7 của BD05 (đổi từ điền một từ sang trắc nghiệm); câu, ngữ cảnh, bài đọc viết mới. Phần Nghe chưa có vì đề gốc chỉ có một kịch bản và chưa có file âm thanh.

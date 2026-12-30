@@ -18,6 +18,7 @@ import {
   type ReviewState,
 } from "@/lib/smart-review";
 import { isSpecificTopic, masteryLevel, normalizeSection, tagLabel, tagOf, trendOf, type KnowledgeGroup, type KnowledgeTag, type MasteryLevel, type Trend } from "@/lib/knowledge-tags";
+import { setRef } from "@/lib/skill-lessons";
 
 /**
  * v0.13 Smart Review – lịch ôn mở rộng trực tiếp trên mistake_entries (một nguồn câu sai duy nhất),
@@ -222,6 +223,7 @@ export async function listReviewItems(db: DB, userId: string, opts: { tab: Revie
     // Phương án (KHÔNG phải đáp án) – để phân biệt các câu có cùng lời dẫn (phát âm, trọng âm)
     options: r.type === "MCQ" ? r.options : null,
     setCode: r.setCode,
+    setName: setRef({ code: r.setCode, title: r.setTitle }),
     grade: r.grade,
     section: r.section,
     tagLabel: tagLabel(tag),
@@ -237,7 +239,7 @@ export async function listReviewItems(db: DB, userId: string, opts: { tab: Revie
   // Lựa chọn cho bộ lọc: chỉ những giá trị có trong kho của học sinh
   const facets = {
     grades: [...new Set(rows.map((r) => r.grade))].sort((a, b) => a - b),
-    sets: [...new Set(rows.map((r) => r.setCode))].sort(),
+    sets: [...new Map(rows.map((r) => [r.setCode, `${setRef({ code: r.setCode, title: r.setTitle })} · Lớp ${r.grade}`])).entries()].sort((a, b) => a[0].localeCompare(b[0], "en", { numeric: true })),
     groups: [...new Set(withTag.map((x) => x.tag.group))],
     topics: [...new Map(withTag.filter((x) => isSpecificTopic(x.tag.topic)).map((x) => [x.tag.topic, tagLabel(x.tag)])).entries()],
   };
@@ -257,6 +259,8 @@ export type QuestionPayload = {
   options: string[] | null;
   section: string;
   setCode: string;
+  /** Cách gọi đề trên giao diện, vd "Bộ đề 1". */
+  setName: string;
   grade: number;
   tagLabel: string;
   stage: number | null;
@@ -278,6 +282,7 @@ async function loadPayloads(db: DB, ids: string[]): Promise<Map<string, Omit<Que
       knowledgeGroup: examQuestions.knowledgeGroup,
       knowledgeTopic: examQuestions.knowledgeTopic,
       setCode: examSets.code,
+      setTitle: examSets.title,
       grade: examSets.grade,
       gTitle: examQuestionGroups.title,
       gInstr: examQuestionGroups.instructions,
@@ -300,6 +305,7 @@ async function loadPayloads(db: DB, ids: string[]): Promise<Map<string, Omit<Que
         options: q.options ?? null,
         section: q.section,
         setCode: q.setCode,
+        setName: setRef({ code: q.setCode, title: q.setTitle }),
         grade: q.grade,
         tagLabel: tagLabel(tagOf(q)),
         context: q.gTitle
@@ -868,6 +874,7 @@ export async function mistakeBank(db: DB, userId: string, now = new Date()) {
         section: r.section,
         position: r.position,
         setCode: r.setCode,
+        setName: setRef({ code: r.setCode, title: r.setTitle }),
         wrongCount: r.wrongCount,
         lastGiven: r.lastGiven,
         stage: r.stage,
@@ -880,7 +887,7 @@ export async function mistakeBank(db: DB, userId: string, now = new Date()) {
     });
   const history = rows
     .filter((r) => r.resolved && r.enrolledAt === null)
-    .map((r) => ({ questionId: r.questionId, prompt: r.prompt, type: r.type, options: r.options, section: r.section, position: r.position, setCode: r.setCode, wrongCount: r.wrongCount, canEnroll: r.type !== "ESSAY" }));
+    .map((r) => ({ questionId: r.questionId, prompt: r.prompt, type: r.type, options: r.options, section: r.section, position: r.position, setCode: r.setCode, setName: setRef({ code: r.setCode, title: r.setTitle }), wrongCount: r.wrongCount, canEnroll: r.type !== "ESSAY" }));
   return { open, history };
 }
 
