@@ -10,8 +10,12 @@ Cập nhật: **30/12/2026** • Phiên bản: **0.13.6** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Bộ đề 5, 6 lớp 9 (30/12/2026, nhánh `feature/hsg9-sets-5-6`) – chờ duyệt
+- **Đã làm:** hai đề tổng hợp, mỗi đề 69 câu trong 10 bài, soạn bằng `content/hsg9/src/`; 3 lượt rà soát độc lập (AI). Chưa nhập lên production.
+- **Còn thiếu:** phần Nghe (đề gốc chỉ có một kịch bản, chưa có file âm thanh); giáo viên chưa xác nhận rà soát chuyên môn. 5 file nén "Bán TẬP 1–5" trên Drive chưa mở được từ đây (vượt 10 MB).
+
 ## v0.13.6 – Bộ đề 3, 4 lớp 9 (30/12/2026, nhánh `feature/hsg9-sets-3-4`)
-- **Đã làm:** HSG9-PA01 (30 câu), HSG9-VT01 (18 câu) đủ bản dịch, phiên âm, giải thích toàn bài; 3 lượt rà soát độc lập (AI). **Chờ duyệt, chưa lên web.**
+- **Đã làm:** HSG9-PA01 (30 câu), HSG9-VT01 (18 câu) đủ bản dịch, phiên âm, giải thích toàn bài; 3 lượt rà soát độc lập (AI). Đã phát hành trên production ngày 30/12/2026 theo yêu cầu của chủ dự án. Lớp 9 có 4 bộ đề, 112 câu.
 - **Chấm tự động** không còn tính sai khi thiếu dấu cách sau dấu phẩy.
 
 ## v0.13.5 – Cập nhật lời giải tại chỗ; bộ đề lớp 9 chia theo kĩ năng (30/12/2026, nhánh `feature/v0.13.5-update-explanations`)

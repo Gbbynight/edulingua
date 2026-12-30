@@ -6,7 +6,7 @@ import { isCorrect } from "@/lib/grading";
 const load = (code: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/hsg9/${code}.json`, "utf8")));
 
 /** Các bộ lớp 9 mở chế độ "Luyện từng câu": câu nào cũng phải có bản dịch và câu đọc mẫu, bài nào cũng có giải thích chung. */
-describe.each([["HSG9-DH01", 24], ["HSG9-NP01", 40], ["HSG9-PA01", 30], ["HSG9-VT01", 18]] as const)("%s", (code, total) => {
+describe.each([["HSG9-DH01", 24], ["HSG9-NP01", 40], ["HSG9-PA01", 30], ["HSG9-VT01", 18], ["HSG9-BD05", 69], ["HSG9-BD06", 69]] as const)("%s", (code, total) => {
   const exam = load(code);
   const questions = exam.groups.flatMap((g) => g.questions);
   it("đủ dữ liệu để luyện từng câu", () => {
@@ -51,4 +51,22 @@ describe("HSG9-PA01: phát âm, trọng âm", () => {
     for (const x of groups.flatMap((g) => g.questions)) expect(x.vocabulary?.map((v) => v.term), x.speakEn).toEqual(x.options!.map((o) => o.replaceAll("**", "")));
     for (const g of groups) for (const k of [0, 1, 2, 3]) expect(g.questions.filter((x) => x.correctIndex === k).length).toBeGreaterThanOrEqual(3);
   });
+});
+
+describe.each(["HSG9-BD05", "HSG9-BD06"])("%s: đề tổng hợp", (code) => {
+  const groups = load(code).groups;
+  it("đáp án trắc nghiệm rải đều A–D, không lặp phương án", () => {
+    const mcq = groups.flatMap((g) => g.questions).filter((x) => x.type === "MCQ");
+    for (const k of [0, 1, 2, 3]) expect(mcq.filter((x) => x.correctIndex === k).length).toBeGreaterThanOrEqual(Math.floor(mcq.length / 4)); // BD05: 39 câu, BD06: 31 câu
+    for (const x of mcq) expect(new Set(x.options).size, x.prompt).toBe(4);
+  });
+  it("mỗi câu trắc nghiệm giải thích đủ ba phương án sai", () => {
+    for (const x of groups.flatMap((g) => g.questions)) if (x.type === "MCQ") expect(x.wrongOptions?.map((w) => w.index), x.prompt).toEqual([0, 1, 2, 3].filter((i) => i !== x.correctIndex));
+  });
+});
+
+describe("HSG9-BD05, BD06: câu tự luận nhận cách trả lời đúng tương đương", () => {
+  const ok = (code: string, group: number, n: number, given: string) => isCorrect({ id: "x", points: 1, type: "TEXT", answer: { accepted: load(code).groups[group - 1].questions[n - 1].accepted } }, given);
+  it.each([["HSG9-BD05", 9, 1, "tried durian"], ["HSG9-BD05", 9, 2, "not to touch"], ["HSG9-BD05", 9, 3, "have to bring"], ["HSG9-BD05", 9, 5, "you leave now you'll miss"], ["HSG9-BD05", 5, 1, "to apologize"], ["HSG9-BD05", 10, 4, "must've been"], ["HSG9-BD06", 9, 1, "whether I'd locked"], ["HSG9-BD06", 9, 5, "nobody"], ["HSG9-BD06", 10, 3, "'d rather you stayed"], ["HSG9-BD06", 7, 7, "far"], ["HSG9-BD06", 5, 3, "was"]] as const)("%s bài %i câu %i nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(true));
+  it.each([["HSG9-BD05", 9, 5, "you don't leave now, you will miss"], ["HSG9-BD05", 10, 3, "had stolen her bicycle"], ["HSG9-BD05", 6, 2, "in"], ["HSG9-BD06", 9, 1, "did I lock"], ["HSG9-BD06", 10, 1, "old enough to ride"], ["HSG9-BD06", 7, 1, "since"], ["HSG9-BD06", 7, 8, "had"]] as const)("%s bài %i câu %i không nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(false));
 });

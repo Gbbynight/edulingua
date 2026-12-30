@@ -2,12 +2,15 @@
 
 - Các file JSON ở đây là **bản biên soạn lại** theo dạng đề tham khảo của nhà trường, tuân theo khuôn `docs/HSG-IMPORT-FORMAT.md`: đổi câu chữ, ngữ cảnh và phương án; bài đọc viết mới. **Không** chứa văn bản gốc.
 - File gốc (HTML) **không** đưa lên GitHub. Lệnh `npm run exam:extract -- <file.html>` tách ra JSON thô vào `content/raw/` (đã gitignore) để làm tư liệu biên soạn.
-- Trạng thái: HSG9-NP01, HSG9-DH01 phát hành ngày 30/12/2026 theo yêu cầu của chủ dự án, chưa có xác nhận rà soát của giáo viên. Các bộ còn lại: **bản thử, chờ giáo viên duyệt**. Nhập trên trang Quản trị › Đề HSG (luôn vào ở trạng thái Bản nháp).
+- Trạng thái: HSG9-DH01, NP01, PA01, VT01 phát hành ngày 30/12/2026 theo yêu cầu của chủ dự án, chưa có xác nhận rà soát của giáo viên. HSG9-BD05, BD06: **chờ duyệt**. Nhập trên trang Quản trị › Đề HSG (luôn vào ở trạng thái Bản nháp).
 
 | Mã | Nội dung | Số câu |
 |---|---|---:|
 | HSG9-NP01 | Bộ đề 2 – Ngữ pháp, từ vựng: 20 trắc nghiệm, 8 biến đổi từ, 4 sửa lỗi, 4 giới từ, 4 viết lại câu | 40 |
 | HSG9-DH01 | Bộ đề 1 – Đọc hiểu: 3 bài đọc mới × 8 câu | 24 |
+| HSG9-PA01 | Bộ đề 3 – Phát âm, trọng âm | 30 |
+| HSG9-VT01 | Bộ đề 4 – Kĩ năng viết | 18 |
+| HSG9-BD05, HSG9-BD06 | Bộ đề 5, 6 – đề tổng hợp 10 bài: phát âm 5, trọng âm 5, trắc nghiệm 15, cấu tạo từ 8, sửa lỗi 5, giới từ 6, điền từ vào đoạn văn 8, đọc hiểu 6, viết lại câu 6, viết lại với từ cho sẵn 5 | 69 mỗi bộ |
 
 ## Ghi nhận khi phân tích file gốc (5 file, 50 đề × 95 câu = 4.750 câu)
 - Sau khi bỏ trùng còn 1.575 câu, nhưng phần **Nghe (750 câu)** thực chất là **một kịch bản**, chỉ đổi tên, ngày và giá; phần **Đọc hiểu (500 câu)** cũng là **một bài đọc mẫu**. Cả hai có cùng 15 (nghe) và 10 (đọc) câu hỏi ở mọi đề.
@@ -26,3 +29,7 @@
   - Dạng bài lấy theo đề gốc, câu chữ và ngữ cảnh viết lại.
   - Mỗi câu tự luận ngắn liệt kê đủ các cách viết đúng (viết tắt, chính tả Anh/Mỹ, thứ tự khác vẫn đúng).
 - **Rà soát độc lập** phát hiện 9 lỗi, đã sửa cả 9. Có 1 câu trọng âm hai đáp án, đã thay từ Vietnamese/Portuguese bằng Taiwanese/Lebanese.
+
+## Bộ 5–6 (30/12/2026)
+- Đề tổng hợp, soạn bằng `content/hsg9/src/bd05.py`, `bd06.py` (khuôn `dsl9.py`, dùng chung khuôn lớp 6). Sửa nội dung thì sửa file `.py` rồi chạy `python3 bd05.py`.
+- Dạng bài và mức độ theo đề gốc, trừ hai bài Phát âm, Trọng âm (đề gốc không có, biên soạn mới) và Bài 7 của BD05 (đổi từ điền một từ sang trắc nghiệm); câu, ngữ cảnh, bài đọc viết mới. Phần Nghe chưa có vì đề gốc chỉ có một kịch bản và chưa có file âm thanh.
