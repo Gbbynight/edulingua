@@ -57,6 +57,49 @@ describe("Nhập đề HSG (v0.12)", () => {
     await expect(imp.importExam(db, again, ids["admin"])).rejects.toMatchObject({ status: 422 });
   });
 
+  it("thay bản nháp chưa ai làm: nội dung mới, không nhân đôi, có nhật ký; lỗi khuôn thì giữ bản cũ", async () => {
+    const next = clone(); next.title = "Bản đã sửa"; next.groups[0].questions[0].explanationVi = "Giải thích đã sửa.";
+    expect(await imp.previewImport(db, next)).toMatchObject({ ok: true, codeExists: true, replaceable: true, kept: 3 });
+    const bad = clone(); delete bad.groups[0].questions[0].whyCorrect;
+    await expect(imp.importExam(db, bad, ids["admin"], null, { replaceDraft: true })).rejects.toMatchObject({ status: 422 });
+    expect((await imp.importExam(db, next, ids["admin"], null, { replaceDraft: true })).imported).toBe(3);
+    const r = await db.execute(sql`select s.title, s.status, count(q.id)::int n, bool_or(q.explanation_vi = 'Giải thích đã sửa.') fixed from exam_sets s join exam_questions q on q.exam_set_id = s.id where s.code = 'MAU-HSG9' group by s.id`);
+    expect(r.rows).toEqual([{ title: "Bản đã sửa", status: "DRAFT", n: 3, fixed: true }]);
+    const log = await db.execute(sql`select 1 from audit_logs where action = 'exam.replace_draft' and subject = 'MAU-HSG9'`);
+    expect(log.rows).toHaveLength(1);
+    await imp.importExam(db, sample, ids["admin"], null, { replaceDraft: true });
+  });
+
+  it("không thay được bộ đã phát hành hoặc bản nháp đã có lượt làm bài", async () => {
+    await imp.setExamStatus(db, "MAU-HSG9", "PUBLISHED", ids["admin"]);
+    expect(await imp.previewImport(db, sample)).toMatchObject({ codeExists: true, replaceable: false });
+    await expect(imp.importExam(db, sample, ids["admin"], null, { replaceDraft: true })).rejects.toMatchObject({ status: 409, code: "NOT_REPLACEABLE" });
+    const { attemptId } = await exam.startAttempt(db, ids["hs.minhanh"], "MAU-HSG9");
+    await imp.setExamStatus(db, "MAU-HSG9", "DRAFT", ids["admin"]);
+    await expect(imp.importExam(db, sample, ids["admin"], null, { replaceDraft: true })).rejects.toMatchObject({ status: 409, code: "NOT_REPLACEABLE" });
+    const kept = await db.execute(sql`select 1 from exam_attempts where id = ${attemptId}`);
+    expect(kept.rows).toHaveLength(1);
+    await db.execute(sql`delete from exam_attempts where id = ${attemptId}`);
+  });
+
+  it("không thay bản nháp có câu nằm trong Kho câu sai của học sinh (bài đầu vào không tạo lượt làm bài)", async () => {
+    const q = await db.execute(sql`select q.id from exam_questions q join exam_sets s on s.id = q.exam_set_id where s.code = 'MAU-HSG9' order by q.position limit 1`);
+    const qid = (q.rows[0] as { id: string }).id;
+    await db.execute(sql`insert into mistake_entries (user_id, question_id) values (${ids["hs.minhanh"]}, ${qid})`);
+    expect(await imp.previewImport(db, sample)).toMatchObject({ codeExists: true, replaceable: false });
+    await expect(imp.importExam(db, sample, ids["admin"], null, { replaceDraft: true })).rejects.toMatchObject({ status: 409, code: "NOT_REPLACEABLE" });
+    expect((await db.execute(sql`select 1 from mistake_entries where question_id = ${qid}`)).rows).toHaveLength(1);
+    await db.execute(sql`delete from mistake_entries where question_id = ${qid}`);
+  });
+
+  it("hai người cùng thay một bản nháp: không mất câu hỏi", async () => {
+    const run = () => imp.importExam(db, sample, ids["admin"], null, { replaceDraft: true });
+    const r = await Promise.allSettled([run(), run()]);
+    expect(r.some((x) => x.status === "fulfilled")).toBe(true);
+    const n = await db.execute(sql`select count(q.id)::int n, count(distinct s.id)::int sets from exam_sets s join exam_questions q on q.exam_set_id = s.id where s.code = 'MAU-HSG9'`);
+    expect(n.rows[0]).toEqual({ n: 3, sets: 1 });
+  });
+
   it("phát hiện trùng với cả đề cũ (chưa lưu dấu vân tay)", async () => {
     const old = await db.execute(sql`select prompt, options from exam_questions q join exam_sets s on s.id = q.exam_set_id where s.code <> 'MAU-HSG9' and q.type = 'MCQ' and jsonb_array_length(q.options) = 4 order by s.code, position limit 1`);
     const o = old.rows[0] as { prompt: string; options: string[] };

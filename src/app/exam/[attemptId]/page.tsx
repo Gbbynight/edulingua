@@ -4,6 +4,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getAttemptView } from "@/server/services/exam.service";
 import { ApiError } from "@/server/http";
+import { isTrial } from "@/lib/exam-labels";
 import { ExamRunner } from "@/components/student/ExamRunner";
 
 export const metadata: Metadata = { title: "Phòng thi" };
@@ -26,6 +27,7 @@ export default async function ExamRoom({ params }: { params: Promise<{ attemptId
       attemptId={attemptId}
       setCode={view.set.code}
       setTitle={view.set.title}
+      trial={isTrial(view.set.status)}
       groups={view.groups.map((g) => ({ id: g.id, part: g.part, title: g.title, instructions: g.instructions, passage: g.passage, audioUrl: g.audioUrl, hasTranscript: g.hasTranscript, maxPlays: g.maxPlays, playsUsed: g.playsUsed }))}
       questions={view.questions.map((q) => ({ id: q.id, position: q.position, section: q.section, skill: q.skill, type: q.type, prompt: q.prompt, options: q.options, points: q.points, groupId: q.groupId }))}
       initialAnswers={view.attempt.answers}

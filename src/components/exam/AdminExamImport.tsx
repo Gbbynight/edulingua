@@ -6,7 +6,7 @@ import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
 type Dup = { position: number; prompt: string; reason: "IN_FILE" | "IN_DATABASE"; otherRef: string };
-type Preview = { ok: true; code: string; title: string; codeExists: boolean; total: number; kept: number; duplicates: Dup[] } | { ok: false; errors: string[] };
+type Preview = { ok: true; code: string; title: string; codeExists: boolean; replaceable: boolean; total: number; kept: number; duplicates: Dup[] } | { ok: false; errors: string[] };
 
 /** Nhập bộ đề từ file JSON: xem trước (lỗi, câu trùng) rồi mới ghi – luôn ở trạng thái Bản nháp. */
 export function AdminExamImport() {
@@ -34,11 +34,11 @@ export function AdminExamImport() {
     } finally { setBusy(false); }
   };
 
-  const commit = async () => {
+  const commit = async (replace = false) => {
     setBusy(true); setMsg(null);
     try {
-      const r = await apiFetch<{ code: string; imported: number }>("/api/v1/admin/exams/import?commit=1", { method: "POST", json: raw });
-      setMsg({ ok: true, text: `Đã nhập ${r.imported} câu vào bộ đề ${r.code} (Bản nháp). Hãy trình chiếu để rà soát trước khi phát hành.` });
+      const r = await apiFetch<{ code: string; imported: number }>(`/api/v1/admin/exams/import?commit=1${replace ? "&replace=1" : ""}`, { method: "POST", json: raw });
+      setMsg({ ok: true, text: `${replace ? `Đã thay bản nháp ${r.code} bằng ${r.imported} câu mới.` : `Đã nhập ${r.imported} câu vào bộ đề ${r.code} (Bản nháp).`} Hãy trình chiếu để rà soát trước khi phát hành.` });
       setPreview(null); setRaw(null);
       router.refresh();
     } catch (e) {
@@ -52,7 +52,7 @@ export function AdminExamImport() {
       <p className="text-sm text-ink-muted">Theo khuôn trong <code>docs/HSG-IMPORT-FORMAT.md</code>. Hệ thống kiểm tra đủ đáp án, giải thích, lý do sai của từng phương án và bỏ câu trùng (trong file và với đề đã có). Đề mới luôn ở trạng thái Bản nháp.</p>
       <label className="btn-ghost min-h-11 w-fit cursor-pointer">
         <Upload className="h-4 w-4" aria-hidden /> Chọn file .json
-        <input type="file" accept="application/json,.json" className="sr-only" onChange={(e) => onFile(e.target.files?.[0])} data-testid="exam-import-file" />
+        <input type="file" accept="application/json,.json" className="sr-only" onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; void onFile(f); }} data-testid="exam-import-file" />
       </label>
       {fileName && <p className="text-sm">File: <strong>{fileName}</strong>{busy ? " – đang kiểm tra…" : ""}</p>}
       {preview && !preview.ok && (
@@ -70,11 +70,18 @@ export function AdminExamImport() {
               {preview.duplicates.map((d) => <li key={d.position}>Câu {d.position} trùng {d.reason === "IN_DATABASE" ? d.otherRef : d.otherRef}: “{d.prompt}”</li>)}
             </ul>
           )}
-          {preview.codeExists ? (
+          {preview.kept === 0 ? (
+            <p className="font-bold text-[#6B2C08]">Mọi câu trong file đều trùng với câu đã có – không có gì để nhập.</p>
+          ) : preview.codeExists && preview.replaceable ? (
+            <>
+              <p>Mã đề {preview.code} đang là bản nháp, chưa có dữ liệu của học sinh. Có thể thay bằng file này.</p>
+              <ConfirmAction question={`Thay toàn bộ bản nháp ${preview.code}? Bản nháp cũ và nhãn kiến thức đã gắn sẽ bị xóa.`} confirmLabel="Thay bản nháp" disabled={busy} onConfirm={() => commit(true)} className="btn-ghost min-h-11 w-fit" testId="import-replace">Thay bản nháp bằng {preview.kept} câu mới</ConfirmAction>
+            </>
+          ) : preview.codeExists ? (
             <p className="font-bold text-[#6B2C08]">Mã đề {preview.code} đã có – đổi mã trong file rồi chọn lại (không ghi đè đề cũ).</p>
-          ) : preview.kept > 0 ? (
-            <button type="button" onClick={commit} disabled={busy} className="btn-primary min-h-11 w-fit" data-testid="import-commit">Nhập {preview.kept} câu (Bản nháp)</button>
-          ) : null}
+          ) : (
+            <button type="button" onClick={() => commit()} disabled={busy} className="btn-primary min-h-11 w-fit" data-testid="import-commit">Nhập {preview.kept} câu (Bản nháp)</button>
+          )}
         </div>
       )}
       {msg && (

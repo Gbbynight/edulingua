@@ -39,3 +39,13 @@ export function correctLabel(options: string[] | null, answer: { correctIndex?: 
   const shown = labels.length > 4 ? labels.slice(0, 3) : labels;
   return shown.join(" / ") + (shown.length < labels.length ? " (và các cách viết tương đương)" : "");
 }
+
+/** Câu nhắc "đang chờ rà soát" chỉ đúng với bộ đề ở trạng thái Thử nghiệm; bộ đã phát hành thì không hiện. */
+export const isTrial = (status: string) => status === "IN_REVIEW";
+
+/** Ghi chú nguồn của bộ đề. Bộ đã phát hành (hoặc lưu trữ sau đó): bỏ cụm "chờ giáo viên duyệt" ghi từ lúc còn là bản nháp. */
+export function sourceNoteFor(note: string | null, status: string): string | null {
+  if (!note || status === "DRAFT" || isTrial(status)) return note;
+  const rest = note.replace(/\s*\(\s*(?:đang )?chờ giáo viên duyệt\s*\)/i, "").replace(/\s*[;,.–-]?\s*(?:đang )?chờ giáo viên duyệt(?=\s*(?:\.|$))/i, "").trim();
+  return /\p{L}/u.test(rest) ? rest : null;
+}

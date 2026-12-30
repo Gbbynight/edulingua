@@ -7,7 +7,7 @@ import { getDb } from "@/server/db/client";
 import { getAttemptView } from "@/server/services/exam.service";
 import { ApiError } from "@/server/http";
 import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
-import { answerLabel, correctLabel } from "@/lib/exam-labels";
+import { answerLabel, correctLabel, isTrial, sourceNoteFor } from "@/lib/exam-labels";
 import { toTenScale } from "@/lib/grading";
 import { EXAM_PARTS } from "@/lib/curriculum";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
@@ -27,6 +27,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
   }
   if (view.attempt.status !== "SUBMITTED") redirect(`/exam/${attemptId}`);
   const { attempt, set, questions, groups } = view;
+  const sourceNote = sourceNoteFor(set.sourceNote, set.status);
   const results = new Map((attempt.results ?? []).map((r) => [r.questionId, r]));
   const manual = attempt.manualScores ?? {};
   const score = attempt.score ?? 0;
@@ -94,7 +95,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
         {wrong > 0 && <Link href="/student/hsg/mistakes" className="btn-ghost"><Bookmark className="h-4 w-4" aria-hidden /> Ôn {wrong} câu sai trong Kho câu sai</Link>}
         <Link href="/student/hsg" className="btn-ghost">Ngân hàng đề</Link>
       </div>
-      <p className="text-xs text-ink-muted">Trắc nghiệm và điền từ được chấm tự động; bài viết đoạn văn do giáo viên chấm.{set.status === "IN_REVIEW" ? " Bộ đề thử nghiệm – đáp án đang chờ giáo viên rà soát." : ""}{set.sourceNote ? ` ${set.sourceNote}` : ""}</p>
+      <p className="text-xs text-ink-muted">Trắc nghiệm và điền từ được chấm tự động; bài viết đoạn văn do giáo viên chấm.{isTrial(set.status) ? " Bộ đề thử nghiệm – đáp án đang chờ giáo viên rà soát." : ""}{sourceNote ? ` ${sourceNote}` : ""}</p>
 
       <div className="flex flex-col gap-6" data-testid="result-list">
         {sections.map(({ g, qs }) => (

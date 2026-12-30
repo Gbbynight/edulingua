@@ -22,6 +22,16 @@ test("nhập đề, trình chiếu, phát hành; đáp án không lộ cho học
   const row = admin.getByTestId("exam-row").filter({ hasText: code });
   await expect(row.getByTestId("exam-status")).toHaveText("Bản nháp");
 
+  // v0.13.4: nhập lại cùng mã khi còn là bản nháp → thay được, phải xác nhận
+  const fixed = { ...data, title: `${data.title} (đã sửa)` };
+  await admin.getByTestId("exam-import-file").setInputFiles({ name: "de.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify(fixed)) });
+  await expect(admin.getByTestId("import-commit")).toHaveCount(0);
+  await admin.getByTestId("import-replace").click();
+  await admin.getByTestId("import-replace-confirm").click();
+  await expect(admin.getByRole("status")).toContainText(`Đã thay bản nháp ${code} bằng 3 câu mới`);
+  await expect(row).toHaveCount(1);
+  await expect(row).toContainText("(đã sửa)");
+
   // Học sinh: chưa thấy bản nháp, không gọi được API đáp án
   const student = await (await browser.newContext()).newPage();
   await login(student, ACCOUNTS.student);
@@ -68,6 +78,7 @@ test("nhập đề, trình chiếu, phát hành; đáp án không lộ cho học
   await expect(row.getByTestId("exam-status")).toHaveText("Đã phát hành");
   await student.goto(`/student/hsg/${code}`);
   await expect(student.getByTestId("source-note")).toContainText("tự soạn");
+  await expect(student.getByTestId("trial-note")).toHaveCount(0); // v0.13.4: đã phát hành thì không còn dòng "đang chờ rà soát"
 
   // Dọn: lưu trữ bộ đề kiểm thử để không ảnh hưởng các kiểm thử đếm số đề (CSDL E2E dùng chung)
   await row.getByTestId("exam-set-DRAFT").click();

@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight, Eye, EyeOff, Maximize, Minimize, Lightbulb }
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
-import { answerLabel, correctLabel } from "@/lib/exam-labels";
+import { answerLabel, correctLabel, sourceNoteFor } from "@/lib/exam-labels";
 import type { ExplanationDetail, QuestionAnswer } from "@/server/db/schema";
 
 type Group = { id: string; part: string; title: string; instructions: string; passage: string | null };
@@ -86,7 +86,7 @@ export function Presenter({ code, title, sourceNote, status, groups, questions }
         <div className="min-w-0">
           <p className="text-sm font-bold text-ngoc-dam">{code}{status === "DRAFT" ? " · Bản nháp – học sinh chưa thấy" : status === "IN_REVIEW" ? " · Thử nghiệm – đáp án đang chờ rà soát" : ""}</p>
           <h1 className="font-headline text-xl font-bold sm:text-2xl">{title}</h1>
-          {sourceNote && <p className="text-xs text-ink-muted">{sourceNote}</p>}
+          {sourceNoteFor(sourceNote, status) && <p className="text-xs text-ink-muted">{sourceNoteFor(sourceNote, status)}</p>}
         </div>
         <button type="button" onClick={toggleFull} className="btn-ghost min-h-11" data-testid="present-fullscreen">
           {full ? <Minimize className="h-4 w-4" aria-hidden /> : <Maximize className="h-4 w-4" aria-hidden />} {full ? "Thoát toàn màn hình" : "Toàn màn hình"}
