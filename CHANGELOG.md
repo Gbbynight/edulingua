@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.13.6] – 30/12/2026 – Bộ đề 3, 4 lớp 9 (chờ duyệt); chấm câu viết thiếu dấu cách sau dấu phẩy
+- HSG9-PA01 → Bộ đề 3 – Phát âm, trọng âm (30 câu); HSG9-VT01 → Bộ đề 4 – Kĩ năng viết (18 câu, có 1 bài viết đoạn văn do giáo viên chấm): thêm bản dịch, phiên âm, câu đọc mẫu, giải thích toàn bài, bổ sung cách trả lời đúng; rà soát độc lập 3 lượt.
+- Chấm tự động: "2015,we have" được coi như "2015, we have".
+- Không có migration.
+
 ## [0.13.5] – 30/12/2026 – Cập nhật lời giải tại chỗ; bộ đề lớp 9 chia theo kĩ năng
 - Trang Quản trị › Đề HSG: chọn lại file của bộ đề đã có để **cập nhật lời giải** (giải thích, bản dịch, câu đọc mẫu, tên bài, thêm cách trả lời đúng), kể cả bộ đã phát hành và đã có học sinh làm. Câu hỏi, phương án, đáp án, điểm, bài đọc không đổi được; kết quả, Kho câu sai, lịch sử ôn tập giữ nguyên. Điểm các lượt đã nộp không tính lại.
 - Bộ đề tên "Bộ đề N" luôn nằm ở mục Bộ đề, các bài bên trong tự hiện ở mục kĩ năng. Hai bộ lớp 9 đổi tên thành Bộ đề 1 (Đọc hiểu), Bộ đề 2 (Ngữ pháp, từ vựng), chia thành 8 bài: Kiến thức ngôn ngữ 4, Đọc 3, Viết 1.

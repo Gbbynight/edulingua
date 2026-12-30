@@ -4,6 +4,8 @@ import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
 import np01 from "../../content/hsg9/HSG9-NP01.json";
 import dh01 from "../../content/hsg9/HSG9-DH01.json";
+import pa01 from "../../content/hsg9/HSG9-PA01.json";
+import vt01 from "../../content/hsg9/HSG9-VT01.json";
 
 let db: DB;
 let imp: typeof import("@/server/services/exam-import.service");
@@ -86,6 +88,22 @@ describe("Cập nhật lời giải của bộ đề đang có (v0.13.5)", () =>
     expect(of("DOC")).toEqual(["Bộ đề 1: Đọc hiểu", "Bộ đề 1: Đọc hiểu", "Bộ đề 1: Đọc hiểu"]);
     expect(of("VIET")).toEqual(["Bộ đề 2: Viết lại câu"]);
     expect(l).toHaveLength(8);
+  });
+
+  it("Bộ đề 3, 4 lớp 9: có mục Phát âm và Viết; phần viết đoạn văn do giáo viên chấm không nằm trong luyện từng câu", async () => {
+    for (const d of [pa01, vt01]) {
+      await imp.importExam(db, d, admin);
+      await imp.setExamStatus(db, d.code, "PUBLISHED", admin);
+    }
+    const l = (await skills.listSkillLessons(db, student)).filter((x) => ["HSG9-PA01", "HSG9-VT01"].includes(x.setCode));
+    expect(l.map((x) => [x.setName, x.category, x.kind, x.questionCount]).sort()).toEqual([
+      ["Bộ đề 3", "PHAT_AM", "Phát âm", 15],
+      ["Bộ đề 3", "PHAT_AM", "Trọng âm", 15],
+      ["Bộ đề 4", "VIET", "Sắp xếp câu", 5],
+      ["Bộ đề 4", "VIET", "Viết lại câu", 7],
+      ["Bộ đề 4", "VIET", "Viết lại câu với từ cho sẵn", 5],
+    ]);
+    expect((await practice.getPracticeView(db, student, "HSG9-VT01")).groups).toHaveLength(3);
   });
 
   it("file giống hệt → báo không có gì thay đổi; mã chưa có → 404; file sai khuôn → 422", async () => {

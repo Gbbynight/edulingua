@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **30/12/2026** • Phiên bản: **0.13.5** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **30/12/2026** • Phiên bản: **0.13.6** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -10,10 +10,14 @@ Cập nhật: **30/12/2026** • Phiên bản: **0.13.5** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## v0.13.6 – Bộ đề 3, 4 lớp 9 (30/12/2026, nhánh `feature/hsg9-sets-3-4`)
+- **Đã làm:** HSG9-PA01 (30 câu), HSG9-VT01 (18 câu) đủ bản dịch, phiên âm, giải thích toàn bài; 3 lượt rà soát độc lập (AI). **Chờ duyệt, chưa lên web.**
+- **Chấm tự động** không còn tính sai khi thiếu dấu cách sau dấu phẩy.
+
 ## v0.13.5 – Cập nhật lời giải tại chỗ; bộ đề lớp 9 chia theo kĩ năng (30/12/2026, nhánh `feature/v0.13.5-update-explanations`)
 - **Đã làm:** `src/lib/exam-update.ts` (so file với bộ đề đang có), `exam-update.service.ts` (ghi trong một giao dịch, có nhật ký), nút "Cập nhật lời giải" ở trang Quản trị; "Bộ đề N" lớp 9 chia vào 3 mục kĩ năng. Không có migration.
 - **Hạn chế:** không sửa được câu hỏi hoặc đáp án sai của bộ đã phát hành; điểm lượt đã nộp không tính lại.
-- **Lớp 9 chưa có mục Phát âm:** HSG9-PA01 (30 câu), HSG9-VT01 (18 câu) đã soạn, chưa có bản dịch, chưa đưa lên web.
+- **Đã cập nhật trên web ngày 30/12/2026:** HSG9-NP01 (Bộ đề 2, 40 câu), HSG9-DH01 (Bộ đề 1).
 
 ## v0.13.4 – Bỏ dòng "Bộ đề thử nghiệm" ở bộ đề đã phát hành (30/12/2026, nhánh `feature/v0.13.4-review-notice`)
 - **Đã làm:** dòng "đang chờ giáo viên rà soát" chỉ hiện với bộ đề ở trạng thái Thử nghiệm (trang vào đề, phòng thi, báo cáo lớp, Excel); ghi chú nguồn bỏ cụm "chờ giáo viên duyệt" sau khi phát hành; quản trị thay được bản nháp chưa ai làm bằng file cùng mã. Không có migration.
