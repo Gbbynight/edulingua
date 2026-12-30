@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu lớp 9: bản dịch và câu đọc mẫu – chủ dự án duyệt 30/12/2026 (không đổi mã ứng dụng)
+- HSG9-NP01 (40 câu), HSG9-DH01 (24 câu): thêm bản dịch từng câu, câu đọc mẫu, bản dịch 3 bài đọc và giải thích toàn bài cho 8 phần, đủ điều kiện mở "Luyện từng câu".
+
 ## [0.13.4] – 30/12/2026 – Bỏ dòng "Bộ đề thử nghiệm" ở bộ đề đã phát hành
 - Trang vào đề, phòng thi, báo cáo lớp của giáo viên và file Excel trước đây luôn ghi "đang chờ giáo viên rà soát", kể cả khi bộ đề đã phát hành. Nay chỉ hiện với bộ đề ở trạng thái "Thử nghiệm".
 - Ghi chú nguồn của bộ đề đã phát hành không còn cụm "chờ giáo viên duyệt".
