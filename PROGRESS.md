@@ -10,6 +10,10 @@ Cập nhật: **30/12/2026** • Phiên bản: **0.13.8** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Bộ đề 3–12 lớp 9 (30/12/2026, nhánh `content/hsg9-bd07-bd16`)
+- **Đã làm:** mười đề tổng hợp, 620 câu, soạn bằng `content/hsg9/src/`; rà soát độc lập (AI) một lượt cả 620 câu, đã sửa lỗi; nhập thử đủ 620 câu vào CSDL thử, không trùng câu đã có.
+- **Còn thiếu:** phần Nghe (bản thu gốc có bản quyền); giáo viên chưa xác nhận rà soát chuyên môn.
+
 ## v0.13.8 – Bộ đề phải có từ 3 kĩ năng (30/12/2026, nhánh `fix/v0.13.8-bo-de-3-skills`)
 - **Đã làm:** xếp loại theo số kĩ năng, không theo tên; 4 đề lớp 9 đổi tên thành chuyên đề; Bộ đề 5, 6 lớp 9 đánh số lại thành 1, 2, danh sách xếp theo số. Không có migration.
 - **Sau khi triển khai:** cập nhật tên 6 đề lớp 9 (DH01, NP01, PA01, VT01, BD05, BD06) trên trang Quản trị bằng "Cập nhật lời giải".
