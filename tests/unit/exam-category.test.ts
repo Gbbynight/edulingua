@@ -11,6 +11,10 @@ describe("classifyExamSet", () => {
   it("bộ ngữ pháp có vài câu viết lại vẫn là Kiến thức ngôn ngữ", () => {
     expect(classifyExamSet(c({ language: 36, writing: 4 }), "HSG lớp 9 – Ngữ pháp & từ vựng")).toBe("KIEN_THUC");
   });
+  it("tên \"Bộ đề N\" luôn là Bộ đề, kể cả khi chỉ có một kĩ năng", () => {
+    expect(classifyExamSet(c({ reading: 24 }), "Bộ đề 1 – Đọc hiểu HSG lớp 9")).toBe("BO_DE");
+    expect(classifyExamSet(c({ reading: 24 }), "Đọc hiểu – Bộ đề 1")).toBe("DOC");
+  });
   it("bộ toàn câu ngữ âm, trọng âm", () => {
     expect(classifyExamSet(c({ language: 12, phonetics: 10 }), "x")).toBe("PHAT_AM");
   });
@@ -52,10 +56,10 @@ describe("bộ đề trong content/hsg9 được xếp đúng dạng bài", () =
   };
   it.each([
     ["HSG9-PA01.json", "PHAT_AM"],
-    ["HSG9-NP01.json", "KIEN_THUC"],
-    ["HSG9-DH01.json", "DOC"],
+    ["HSG9-NP01.json", "BO_DE"],
+    ["HSG9-DH01.json", "BO_DE"],
     ["HSG9-VT01.json", "VIET"],
-  ])("%s → %s", (f, want) => expect(classifyExamSet(counts(f), "")).toBe(want));
+  ])("%s → %s", (f, want) => expect(classifyExamSet(counts(f), JSON.parse(readFileSync(`content/hsg9/${f}`, "utf8")).title)).toBe(want));
 });
 
 describe("defaultCategory", () => {

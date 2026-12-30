@@ -12,6 +12,7 @@ Mỗi file JSON chứa **1 bộ đề**. Ví dụ đầy đủ: [`docs/samples/h
 
   Nên có thêm phần ngữ pháp (`grammar`) và từ vựng (`vocabulary`). Thiếu phần bắt buộc thì cả file bị từ chối và hệ thống chỉ rõ câu nào thiếu.
 - **Không ghi đè:** mã đề (`code`) đã có thì không nhập. Muốn nhập bản mới, đặt mã khác. Riêng **bản nháp chưa có dữ liệu của học sinh** thì thay được: chọn lại file cùng mã, bấm "Thay bản nháp" và xác nhận.
+- **Cập nhật lời giải (v0.13.5):** bộ đề đã có, kể cả đã phát hành và đã có học sinh làm: chọn lại file cùng mã, bấm "Cập nhật lời giải". Chỉ đổi được giải thích, bản dịch, câu đọc mẫu, tên và hướng dẫn bài, tên và ghi chú bộ đề, thêm cách trả lời đúng. File đổi câu hỏi, phương án, đáp án, điểm, bài đọc hoặc bớt cách trả lời đúng thì bị từ chối kèm lý do.
 - **Chống trùng:** câu trùng với câu khác trong file, hoặc với câu đã có trong mọi bộ đề, bị bỏ qua và được liệt kê. Hai câu bị coi là trùng khi giống nhau sau khi bỏ dấu câu, khoảng trắng thừa, chữ hoa/thường và thứ tự phương án.
 - **Luôn vào ở trạng thái Bản nháp:** học sinh không thấy. Giáo viên trình chiếu để rà soát, quản trị bấm "Phát hành".
 - **Đáp án an toàn:** đáp án và giải thích chỉ gửi xuống máy học sinh **sau khi nộp bài**. Khi trình chiếu, đáp án của từng câu chỉ tải về khi giáo viên bấm "Hiện".

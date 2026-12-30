@@ -1,6 +1,6 @@
 {
   "code": "HSG9-NP01",
-  "title": "HSG lớp 9 – Ngữ pháp & từ vựng (Bộ 1)",
+  "title": "Bộ đề 2 – Ngữ pháp, từ vựng HSG lớp 9",
   "grade": 9,
   "difficulty": "VAN_DUNG",
   "durationMinutes": 40,
@@ -8,7 +8,7 @@
   "groups": [
     {
       "part": "LANGUAGE",
-      "title": "Part 1. Choose the best answer",
+      "title": "Bài 1. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất (A, B, C hoặc D) để hoàn thành mỗi câu.",
       "questions": [
         {
@@ -791,7 +791,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Part 2. Word form",
+      "title": "Bài 2. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "questions": [
         {
@@ -975,7 +975,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Part 3. Correct the word in brackets",
+      "title": "Bài 3. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ/cụm từ trong ngoặc vuông bị sai. Viết dạng đúng.",
       "questions": [
         {
@@ -1042,24 +1042,24 @@
           "skill": "Grammar",
           "type": "TEXT",
           "curriculumRef": "G9-U1",
-          "prompt": "We have known each other [for] 2022.",
+          "prompt": "We have known each other [since] three years.",
           "accepted": [
-            "since"
+            "for"
           ],
-          "explanationVi": "Trước mốc thời gian (2022) dùng since; for đi với khoảng thời gian.",
-          "whyCorrect": "2022 là mốc thời gian bắt đầu → since 2022.",
+          "explanationVi": "Trước khoảng thời gian (three years) dùng for; since đi với mốc thời gian.",
+          "whyCorrect": "three years là khoảng thời gian → for three years.",
           "grammar": [
             "for + khoảng thời gian (for two weeks); since + mốc (since 2020, since Monday)."
           ],
-          "speakEn": "We have known each other since 2022.",
-          "translationVi": "Chúng tôi quen nhau từ năm 2022."
+          "speakEn": "We have known each other for three years.",
+          "translationVi": "Chúng tôi quen nhau được ba năm rồi."
         }
       ],
-      "summaryVi": "• So sánh nhất với tính từ dài: the most hard-working, dấu hiệu Of all the students.\n• Neither of + danh từ số nhiều: văn trang trọng dùng động từ số ít (is).\n• suggest + V-ing, hoặc suggest that + S + (should) + V. Không dùng suggest to V.\n• since + mốc thời gian (2022); for + khoảng thời gian (three years)."
+      "summaryVi": "• So sánh nhất với tính từ dài: the most hard-working, dấu hiệu Of all the students.\n• Neither of + danh từ số nhiều: văn trang trọng dùng động từ số ít (is).\n• suggest + V-ing, hoặc suggest that + S + (should) + V. Không dùng suggest to V.\n• for + khoảng thời gian (three years); since + mốc thời gian (2022)."
     },
     {
       "part": "LANGUAGE",
-      "title": "Part 4. Prepositions",
+      "title": "Bài 4. Giới từ",
       "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
       "questions": [
         {
@@ -1151,7 +1151,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Part 5. Sentence transformation",
+      "title": "Bài 5. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "questions": [
         {
