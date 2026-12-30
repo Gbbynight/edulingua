@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 13–22 lớp 9 – 31/12/2026 (không đổi mã ứng dụng)
+- HSG9-BD17 … HSG9-BD26 → Bộ đề 13 … 22: mười đề tổng hợp, mỗi đề 62 câu trong 9 bài, đủ 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu; rà soát độc lập cả 620 câu. Phần Nghe bổ sung sau.
+
 ## Học liệu Bộ đề 3–12 lớp 9 – 30/12/2026 (không đổi mã ứng dụng)
 - HSG9-BD07 … HSG9-BD16 → Bộ đề 3 … 12: mười đề tổng hợp, mỗi đề 62 câu trong 9 bài, đủ 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu; rà soát độc lập cả 620 câu.
 
