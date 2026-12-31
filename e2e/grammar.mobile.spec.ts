@@ -104,3 +104,29 @@ test("chuyên đề về thì: mỗi chuyên đề có công thức, biểu đ�
     }
   }
 });
+
+test("so sánh: đổi kiểu so sánh, ghép câu sai rồi đúng", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/grammar/6/comparatives");
+  const builder = page.getByTestId("comparison-builder");
+  await expect(builder.getByTestId("comparison-sentence")).toHaveText("My dog is bigger than your dog.");
+  await builder.getByRole("button", { name: "Bằng", exact: true }).click();
+  await builder.getByRole("button", { name: "intelligent" }).click();
+  await expect(builder.getByTestId("comparison-sentence")).toHaveText("My dog is as intelligent as your dog.");
+  const puzzle = page.getByTestId("sentence-puzzle");
+  const pick = async (words: string[]) => { for (const w of words) await puzzle.getByTestId("puzzle-tiles").getByRole("button", { name: w, exact: true }).click(); };
+  await pick(["Elephants", "are", "more", "bigger", "than", "horses."]);
+  await puzzle.getByRole("button", { name: "Kiểm tra" }).click();
+  await expect(puzzle.getByTestId("puzzle-result")).toContainText("không thêm more");
+  await puzzle.getByRole("button", { name: "Bỏ more" }).click();
+  await puzzle.getByRole("button", { name: "Kiểm tra" }).click();
+  await expect(puzzle.getByTestId("puzzle-result")).toContainText("Elephants are bigger than horses.");
+  await puzzle.getByRole("button", { name: "Câu tiếp theo" }).click();
+  await expect(puzzle).toContainText("Câu 2/6");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+  await page.goto("/student/grammar/6/superlatives");
+  await expect(page.getByTestId("comparison-sentence")).toHaveText("My dog is the biggest of the three.");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+  await page.goto("/student/grammar/6/present-simple");
+  await expect(page.getByTestId("sentence-puzzle")).toHaveCount(0);
+});

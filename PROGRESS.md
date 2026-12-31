@@ -16,6 +16,11 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.16.0** • Giai đoạn hiệ
 - **Còn thiếu:** giáo viên chưa rà soát chuyên môn. Ngữ pháp lớp 8, 9 chưa soạn. Âm thanh là giọng máy của thiết bị.
 - **Bổ sung sau khi gộp v0.15.1:** sáu chuyên đề về thì có công thức ghép mảnh, biểu đồ, bài giải mẫu (`grade7-cong-thuc.json`); rà soát độc lập (AI) đã sửa 6 chỗ (một đề mẫu có hai đáp án, thiếu cách chia be, thiếu câu trả lời ngắn).
 
+## v0.15.2 – Ghép câu so sánh (31/12/2026, nhánh `claude/comparison-builder`)
+- **Đã làm:** hai chuyên đề So sánh hơn và So sánh nhất lớp 6 có thêm bảng đổi kiểu so sánh, trò ghép từ thành câu (12 câu) và mục lý thuyết so sánh bằng, không bằng. Trò ghép từ không ghi kết quả học tập. Không có migration.
+- **Đã kiểm tra:** 2.085 kiểm thử đơn vị và tích hợp đạt sau khi ghép với v0.15.1; E2E chạy theo từng phần trên máy phát triển, desktop và 390 px, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6 ở mục Kiến thức ngôn ngữ). Rà soát độc lập (AI): sửa một câu ghép đúng bị chấm sai, ba lời nhắc chưa chuẩn, tiêu điểm bàn phím.
+- **Còn thiếu:** giáo viên chưa rà soát chuyên môn. Chưa có so sánh của trạng từ và so sánh số lượng (more books than).
+
 ## v0.15.1 – Công thức và biểu đồ chặng Các thì lớp 6 (31/12/2026, nhánh `claude/grammar-tense-formulas`)
 - **Đã làm:** công thức ghép mảnh, biểu đồ, bài giải mẫu cho sáu chuyên đề 12–17 (`content/grammar/src/grade6-cong-thuc.json`, `TenseVisual.tsx`). Không đổi bài tập, không có migration.
 - **Đã kiểm tra:** 2.072 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt 3, bỏ qua 1 (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI) nội dung và mã: đã sửa thứ tự quy tắc thêm -ing (lie → lying), điều kiện gấp đôi phụ âm, bổ sung ngoại lệ, sửa chỗ dễ hiểu nhầm ở công thức trạng từ tần suất và biểu đồ, thay một ví dụ trùng đáp án bài tập, gắn nhãn tiếng Anh cho máy đọc màn hình.
