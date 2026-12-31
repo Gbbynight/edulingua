@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **01/01/2027** • Phiên bản: **0.17.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **01/01/2027** • Phiên bản: **0.17.2** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -10,10 +10,15 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.17.1** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## v0.17.2 – So sánh trạng từ lớp 8 (01/01/2027, nhánh `claude/comparison-grade-8`)
+- **Đã làm:** hai chuyên đề so sánh trạng từ lớp 8 có bảng đổi kiểu so sánh (10 trạng từ), trò ghép từ thành câu (12 câu); chuyên đề trạng từ ngắn thêm lý thuyết bằng, không bằng và nhất. Trò ghép từ không ghi kết quả học tập. Không đổi bài tập, không có migration.
+- **Đã kiểm tra:** 2.370 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): sửa một câu đúng bị chấm sai, một câu trùng ví dụ công thức, hai chỗ lời giải thích dễ hiểu nhầm.
+- **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
+
 ## v0.17.1 – So sánh lớp 7 (01/01/2027, nhánh `claude/comparison-grade-7`)
 - **Đã làm:** hai chuyên đề so sánh lớp 7 có bảng đổi kiểu so sánh (thêm bảng số lượng: as many, as much, more, the most), trò ghép từ thành câu (12 câu) và ba mục lý thuyết: less ... than, so sánh số lượng hơn, kém, bằng nhau. Trò ghép từ không ghi kết quả học tập. Không đổi bài tập, không có migration.
 - **Đã kiểm tra:** 2.357 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): sửa một câu đúng bị chấm sai, một câu trùng đáp án bài tập, hai chỗ lý thuyết dễ hiểu nhầm, nhãn cho trình đọc màn hình.
-- **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn. Lớp 8 đã có lý thuyết so sánh trạng từ, chưa có bảng và trò ghép câu.
+- **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
 
 ## v0.17.0 – Ôn luyện ngữ pháp lớp 8, lớp 9 (31/12/2026, nhánh `claude/grammar-grade-7`, chung yêu cầu gộp với v0.16.0)
 - **Đã làm:** lớp 8 và lớp 9, mỗi khối 25 chuyên đề trong 5 chặng, 825 câu luyện tập, 375 câu kiểm tra, 50 câu ôn tập cuối chặng. Không gộp hay tách chuyên đề, chỉ đổi thứ tự học. Lớp 8 chọn 750 câu khác nhau nhất từ tài liệu gốc và thêm 75 câu tự điền. Lớp 9: câu gốc chỉ thay tên người, danh từ nên viết mới cả 1.125 câu trắc nghiệm theo đúng 5 kĩ năng của mỗi chuyên đề. Mười một chuyên đề về thì có công thức ghép mảnh, biểu đồ, bài giải mẫu. Không có migration.

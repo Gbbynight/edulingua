@@ -160,3 +160,21 @@ test("so sánh lớp 7: bảng số lượng, ghép câu và không tràn ngang"
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${slug} ${width}px`).toBeLessThanOrEqual(1);
   }
 });
+
+test("so sánh trạng từ lớp 8: bảng đổi câu, ghép câu và không tràn ngang", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/grammar/8/comparative-adverbs-long-irregular");
+  const builder = page.getByTestId("comparison-builder");
+  await expect(builder.getByTestId("comparison-sentence")).toHaveText("Nam eats more quickly than Long.");
+  await builder.getByRole("button", { name: "Không bằng" }).click();
+  await expect(builder.getByTestId("comparison-sentence")).toHaveText("Nam doesn't eat as quickly as Long.");
+  for (const slug of ["comparative-adverbs-long-irregular", "comparative-adverbs-short"]) for (const width of [360, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto(`/student/grammar/8/${slug}`);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${slug} ${width}px`).toBeLessThanOrEqual(1);
+  }
+  const puzzle = page.getByTestId("sentence-puzzle");
+  for (const w of ["Rabbits", "run", "faster", "than", "tortoises."]) await puzzle.getByTestId("puzzle-tiles").getByRole("button", { name: w, exact: true }).click();
+  await puzzle.getByRole("button", { name: "Kiểm tra" }).click();
+  await expect(puzzle.getByTestId("puzzle-result")).toContainText("Rabbits run faster than tortoises.");
+});

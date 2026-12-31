@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { BUILDERS, checkPuzzle, PUZZLES, RELATIONS, SETS, type Relation } from "@/lib/comparison";
 import grade6 from "../../content/grammar/grade6.json";
 import grade7 from "../../content/grammar/grade7.json";
+import grade8 from "../../content/grammar/grade8.json";
 
 const en = (set: keyof typeof SETS, rel: Relation, word: string) => SETS[set].compare(rel, word).en.replaceAll("*", "");
 
@@ -24,8 +25,18 @@ describe("ghép câu so sánh", () => {
     expect(SETS.quantity.compare("lower", "books").note).toContain("fewer books than");
     expect(SETS.quantity.compare("lower", "money").note).toContain("less money than");
   });
+  it("so sánh của trạng từ: động từ chia đúng, câu phủ định dùng nguyên thể", () => {
+    expect(en("shortAdverbs", "higher", "early")).toBe("Nam gets up earlier than Long.");
+    expect(en("shortAdverbs", "lower", "late")).toBe("Nam doesn't go to bed as late as Long.");
+    expect(en("shortAdverbs", "top", "hard")).toBe("Nam works the hardest in the class.");
+    expect(en("longAdverbs", "equal", "quickly")).toBe("Nam eats as quickly as Long.");
+    expect(en("longAdverbs", "higher", "well")).toBe("Nam sings better than Long.");
+    expect(en("longAdverbs", "top", "carefully")).toBe("Nam writes the most carefully in the class.");
+    expect(SETS.longAdverbs.compare("lower", "clearly").note).toContain("Nam speaks less clearly than Long.");
+    expect(SETS.longAdverbs.compare("lower", "well").note).not.toContain("less");
+  });
   it("mỗi chuyên đề có bảng và trò ghép câu đều có thật; mọi câu đánh dấu đủ cặp", () => {
-    const slugs = [...grade6.topics, ...grade7.topics].map((t) => t.slug);
+    const slugs = [...grade6.topics, ...grade7.topics, ...grade8.topics].map((t) => t.slug);
     expect(Object.keys(BUILDERS)).toEqual(Object.keys(PUZZLES));
     for (const s of Object.keys(BUILDERS)) expect(slugs).toContain(s);
     for (const s of Object.values(SETS)) {

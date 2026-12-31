@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.17.2] – 01/01/2027 – So sánh trạng từ lớp 8
+- Hai chuyên đề So sánh hơn của trạng từ ngắn, So sánh trạng từ dài và bất quy tắc (lớp 8) có bảng đổi kiểu so sánh và trò ghép từ thành câu, 12 câu mới.
+- Chuyên đề trạng từ ngắn có thêm lý thuyết bằng, không bằng và nhất (as high as, the highest). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.
+
 ## [0.17.1] – 01/01/2027 – So sánh lớp 7
 - Chuyên đề So sánh hơn và so sánh nhất, So sánh bằng và không bằng (lớp 7) có bảng đổi kiểu so sánh và trò ghép từ thành câu như lớp 6, 12 câu mới. Chuyên đề so sánh bằng có thêm bảng so sánh số lượng (as many, as much, more, the most).
 - Thêm lý thuyết: kém hơn (less ... than), so sánh số lượng với danh từ (more, fewer, less; as many, as much ... as). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.
