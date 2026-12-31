@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.17.1] – 01/01/2027 – So sánh lớp 7
+- Chuyên đề So sánh hơn và so sánh nhất, So sánh bằng và không bằng (lớp 7) có bảng đổi kiểu so sánh và trò ghép từ thành câu như lớp 6, 12 câu mới. Chuyên đề so sánh bằng có thêm bảng so sánh số lượng (as many, as much, more, the most).
+- Thêm lý thuyết: kém hơn (less ... than), so sánh số lượng với danh từ (more, fewer, less; as many, as much ... as). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.
+
 ## [0.17.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 8, lớp 9
 - Thêm khối lớp 8 và lớp 9, mỗi khối 25 chuyên đề xếp thành 5 chặng, đủ các phần như lớp 7: 33 câu luyện tập chia ba mức, bài kiểm tra 15 câu có xếp loại cho mỗi chuyên đề, bài ôn tập 10 câu cho mỗi chặng.
 - Mười một chuyên đề về thì (lớp 8: 5, lớp 9: 6) có công thức cần nhớ, biểu đồ, công thức ghép mảnh và bài giải mẫu như lớp 6. Biểu đồ có thêm các kiểu: đang dở dang trong quá khứ, việc xen vào, kéo dài đến nay, trải nghiệm, kết quả bây giờ.
