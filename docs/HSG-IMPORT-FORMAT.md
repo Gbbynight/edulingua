@@ -27,7 +27,7 @@ Mỗi file JSON chứa **1 bộ đề**. Ví dụ đầy đủ: [`docs/samples/h
 | Trường | Bắt buộc | Ghi chú |
 |---|---|---|
 | `code` | ✔ | 3–20 ký tự, chữ in hoa, số, gạch nối, vd `HSG9-BS01` |
-| `title`, `grade` (6–9), `difficulty` | ✔ | `difficulty`: `NHAN_BIET`, `THONG_HIEU`, `VAN_DUNG` hoặc `VAN_DUNG_CAO` |
+| `title`, `grade` (6–9; 10 = Ôn thi vào 10 THPT), `difficulty` | ✔ | `difficulty`: `NHAN_BIET`, `THONG_HIEU`, `VAN_DUNG` hoặc `VAN_DUNG_CAO` |
 | `durationMinutes` | ✔ | 5–180 |
 | `sourceNote` | ✔ | Ghi nguồn hoặc "Biên soạn theo dạng đề…" |
 | `groups[]` | ✔ | Mỗi nhóm có `part` (`LISTENING`, `LANGUAGE`, `READING` hoặc `WRITING`), `title`, `instructions`, có thể kèm `passage`, `transcript`, `maxPlays`, `audioUrl` và `questions[]` |

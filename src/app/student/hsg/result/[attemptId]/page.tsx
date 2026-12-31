@@ -13,6 +13,7 @@ import { EXAM_PARTS } from "@/lib/curriculum";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 import { GroupSummary } from "@/components/exam/GroupSummary";
 import { setRef } from "@/lib/skill-lessons";
+import { examHubHref } from "@/lib/exam-grade";
 
 export const metadata: Metadata = { title: "Kết quả & giải thích" };
 
@@ -94,7 +95,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
       <div className="flex flex-wrap gap-2">
         <Link href={`/student/hsg/${set.code}`} className="btn-primary"><RotateCcw className="h-4 w-4" aria-hidden /> Làm lại đề</Link>
         {wrong > 0 && <Link href="/student/hsg/mistakes" className="btn-ghost"><Bookmark className="h-4 w-4" aria-hidden /> Ôn {wrong} câu sai trong Kho câu sai</Link>}
-        <Link href="/student/hsg" className="btn-ghost">Ngân hàng đề</Link>
+        <Link href={examHubHref(set.grade)} className="btn-ghost">Ngân hàng đề</Link>
       </div>
       <p className="text-xs text-ink-muted">Trắc nghiệm và điền từ được chấm tự động; bài viết đoạn văn do giáo viên chấm.{isTrial(set.status) ? " Bộ đề thử nghiệm – đáp án đang chờ giáo viên rà soát." : ""}{sourceNote ? ` ${sourceNote}` : ""}</p>
 

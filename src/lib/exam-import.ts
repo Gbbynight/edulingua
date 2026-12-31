@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { z } from "zod";
+import { ENTRANCE_GRADE } from "@/lib/exam-grade";
 
 /**
  * Khuôn JSON nhập đề Ôn luyện HSG (v0.12). Mỗi file = 1 bộ đề.
@@ -75,7 +76,7 @@ export const importExamSchema = z
   .object({
     code: z.string().trim().regex(/^[A-Z0-9-]{3,20}$/, "Mã đề chỉ gồm chữ in hoa, số, gạch nối (3–20 ký tự)"),
     title: text(160),
-    grade: z.number().int().min(6).max(9),
+    grade: z.number().int().min(6).max(ENTRANCE_GRADE),
     difficulty: z.enum(["NHAN_BIET", "THONG_HIEU", "VAN_DUNG", "VAN_DUNG_CAO"]),
     durationMinutes: z.number().int().min(5).max(180),
     sourceNote: text(300),

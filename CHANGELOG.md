@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.14.0] – 31/12/2026 – Nhánh Ôn thi vào 10 THPT
+- Thêm nhánh "Ôn thi vào 10 THPT" ngang hàng với Ôn HSG lớp 6, 7, 8, 9: mục riêng ở trang Luyện, nút lọc riêng ở ngân hàng đề, nhãn "Vào 10 THPT" ở trang đề, kho câu sai và báo cáo của giáo viên. Bộ đề của nhánh có `grade = 10`; tài khoản, lớp học và bài học vẫn là lớp 6–9. Không có migration.
+- V10-BD01 … V10-BD08 → Bộ đề 1 … 8 của nhánh: mỗi đề 40 câu, 60 phút, 3 kĩ năng, biên soạn lại theo cấu trúc đề tuyển sinh năm học 2015–2016 đến 2020–2021, có đáp án, giải thích, bản dịch và câu đọc mẫu.
+- Bài kiểm tra đầu vào không lấy câu của nhánh này.
+- Bài ôn luyện được giáo viên giao mở thẳng bộ đề đó, thay vì mở ngân hàng đề.
+
 ## Học liệu Bộ đề 43–52 lớp 9 – 31/12/2026 (không đổi mã ứng dụng)
 - HSG9-BD47 … HSG9-BD56 → Bộ đề 43 … 52: mười đề tổng hợp, mỗi đề 73 câu trong 11 bài, đủ 4 kĩ năng, 105 phút, có đáp án, giải thích, bản dịch và câu đọc mẫu. Lời bài nghe tự viết, giọng máy đọc sẵn thành 20 file MP3; không dùng bản thu của tài liệu gốc.
 

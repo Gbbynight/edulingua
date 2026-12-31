@@ -10,6 +10,7 @@ import { BackLink } from "@/components/ui/BackLink";
 import { PromptText } from "@/components/ui/MarkedText";
 import { KNOWLEDGE_GROUP_ORDER, KNOWLEDGE_GROUPS, isKnowledgeGroup } from "@/lib/knowledge-tags";
 import { can } from "@/lib/rbac";
+import { EXAM_GRADES, gradeLabel } from "@/lib/exam-grade";
 
 export const metadata: Metadata = { title: "Phân tích lỗi sai của lớp" };
 
@@ -35,7 +36,7 @@ export default async function ClassMistakes({ params, searchParams }: { params: 
     days: daysRaw === "all" ? null : daysRaw === "7" ? 7 : daysRaw === "90" ? 90 : 30,
     group: isKnowledgeGroup(one(sp.group)) ? (one(sp.group) as ClassAnalysisFilters["group"]) : undefined,
     set: /^[A-Za-z0-9_-]{1,20}$/.test(one(sp.set) ?? "") ? one(sp.set) : undefined,
-    grade: [6, 7, 8, 9].includes(Number(one(sp.grade))) ? Number(one(sp.grade)) : undefined,
+    grade: (EXAM_GRADES as readonly number[]).includes(Number(one(sp.grade))) ? Number(one(sp.grade)) : undefined,
   };
   const a = await classMistakeAnalysis(db, members.map((m) => m.id), f);
   return (
@@ -50,7 +51,7 @@ export default async function ClassMistakes({ params, searchParams }: { params: 
 
       <form method="get" className="flex flex-wrap items-end gap-3 rounded-2xl bg-white p-4 shadow-sm" data-testid="analysis-filters">
         <Sel name="days" label="Khoảng thời gian" value={daysRaw ?? "30"} options={[["7", "7 ngày"], ["30", "30 ngày"], ["90", "90 ngày"], ["all", "Toàn bộ"]]} />
-        <Sel name="grade" label="Khối" value={one(sp.grade) ?? ""} options={[["", "Mọi khối"], ["6", "Lớp 6"], ["7", "Lớp 7"], ["8", "Lớp 8"], ["9", "Lớp 9"]]} />
+        <Sel name="grade" label="Khối" value={one(sp.grade) ?? ""} options={[["", "Mọi khối"], ...EXAM_GRADES.map((g): [string, string] => [String(g), gradeLabel(g)])]} />
         <Sel name="group" label="Chủ điểm (nhóm)" value={one(sp.group) ?? ""} options={[["", "Mọi nhóm"], ...KNOWLEDGE_GROUP_ORDER.map((g) => [g, KNOWLEDGE_GROUPS[g]] as [string, string])]} />
         <label className="flex flex-col gap-1 text-sm font-semibold">
           Bộ đề

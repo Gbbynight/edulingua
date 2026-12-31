@@ -12,8 +12,11 @@ import { ContentStatus, PhaseNotice } from "@/components/ui/Status";
 import { CATEGORY_ORDER, CATEGORY_STYLE, EXAM_CATEGORIES, defaultCategory, isExamCategory, type ExamCategory } from "@/lib/exam-category";
 import { compareSets, setRef, setRefGrade } from "@/lib/skill-lessons";
 import { toTenScale } from "@/lib/grading";
+import { ENTRANCE_GRADE, EXAM_GRADES, gradeLabel } from "@/lib/exam-grade";
 
-export const metadata: Metadata = { title: "Ôn luyện Tiếng Anh & HSG" };
+export async function generateMetadata({ searchParams }: { searchParams: Promise<{ grade?: string }> }): Promise<Metadata> {
+  return { title: Number((await searchParams).grade) === ENTRANCE_GRADE ? "Ôn thi vào 10 THPT" : "Ôn luyện Tiếng Anh & HSG" };
+}
 
 const fmt = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Asia/Ho_Chi_Minh" });
 
@@ -22,6 +25,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   const sp = await searchParams;
   const db = getDb();
   const [all, allLessons, mistakes, recent, review] = await Promise.all([listExamSetsForStudent(db, user.id), listSkillLessons(db, user.id), listMistakes(db, user.id), listRecentAttempts(db, user.id, 5), reviewSummaryForRequest(db, user.id)]);
+  const entrance = Number(sp.grade) === ENTRANCE_GRADE;
   const gradeParam = sp.grade === "all" ? null : Number(sp.grade ?? user.grade ?? 0) || null;
   const chosen: ExamCategory | null = isExamCategory(sp.type) ? sp.type : null;
   const inGrade = all.filter((e) => !gradeParam || e.grade === gradeParam);
@@ -39,10 +43,12 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
     Object.entries(merged).forEach(([k, v]) => v !== null && v !== undefined && p.set(k, String(v)));
     return `/student/hsg?${p.toString()}`;
   };
-  const takeable = all.filter((s) => s.takeable).length;
+  // Số liệu của nhánh đang xem: vào 10 tính riêng, không lẫn với HSG lớp 6–9
+  const track = all.filter((s) => (s.grade === ENTRANCE_GRADE) === entrance);
+  const takeable = track.filter((s) => s.takeable).length;
 
-  const planned = all.length - takeable;
-  const inReview = all.filter((s) => s.takeable && s.status === "IN_REVIEW").length;
+  const planned = track.length - takeable;
+  const inReview = track.filter((s) => s.takeable && s.status === "IN_REVIEW").length;
   const published = takeable - inReview;
 
   return (
@@ -50,15 +56,15 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
       {/* Đầu trang theo thiết kế D: nền chàm, dãy núi, số liệu thật */}
       <MountainHero
         id="hsg-title"
-        eyebrow="Ôn luyện học sinh giỏi"
+        eyebrow={entrance ? "Ôn thi tuyển sinh" : "Ôn luyện học sinh giỏi"}
         Icon={Trophy}
-        title={<>Ôn luyện Tiếng Anh &amp; Học sinh giỏi lớp 6–9</>}
-        subtitle="Chọn khối và dạng bài em muốn luyện. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại."
+        title={entrance ? <>Ôn thi vào 10 THPT – Tiếng Anh</> : <>Ôn luyện Tiếng Anh &amp; Học sinh giỏi lớp 6–9</>}
+        subtitle={entrance ? "Đề theo cấu trúc thi tuyển sinh lớp 10: 40 câu, 60 phút. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại." : "Chọn khối và dạng bài em muốn luyện. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại."}
         mascot="thinking"
         back={{ href: "/student/practice", label: "Luyện" }}
         overlap
         stats={[
-          { label: "Bộ đề luyện được", value: all.filter((s) => s.takeable && s.category === "BO_DE").length },
+          { label: "Bộ đề luyện được", value: track.filter((s) => s.takeable && s.category === "BO_DE").length },
           { label: "Cần ôn hôm nay", value: review.toReview },
           { label: "Đề đang soạn", value: planned },
         ]}
@@ -124,9 +130,9 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         <div className="flex flex-col gap-4 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
           <p className="text-sm font-bold uppercase tracking-wide text-ink-muted">Khối</p>
           <nav aria-label="Lọc theo khối" className="-mt-2 flex flex-wrap gap-2">
-            {[null, 6, 7, 8, 9].map((g) => (
+            {[null, ...EXAM_GRADES].map((g) => (
               <Link key={g ?? "all"} href={q({ grade: g ?? "all" })} className={`chip border-2 px-3.5 py-1.5 text-sm font-bold ${gradeParam === g ? "border-aurora-blue bg-aurora-blue text-white" : "border-slate-300 bg-white text-ink"}`}>
-                {g ? `Lớp ${g}` : "Mọi khối"}
+                {g === ENTRANCE_GRADE ? "Ôn thi vào 10 THPT" : g ? gradeLabel(g) : "Mọi khối"}
               </Link>
             ))}
           </nav>
@@ -160,7 +166,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                         <Wrapper href={`/student/hsg/${e.code}`} className={`flex h-full flex-col gap-3 rounded-3xl border-l-[6px] bg-white p-5 shadow-sm ${CATEGORY_STYLE[e.category].bar} ${e.takeable ? "hover-lift" : "opacity-85"}`} data-testid={`exam-${e.code}`}>
                           <div className="flex items-start justify-between gap-3">
                             <div>
-                              <span className="text-sm font-bold text-ink-muted">{setRef(e)} · Lớp {e.grade}</span>
+                              <span className="text-sm font-bold text-ink-muted">{setRef(e)} · {gradeLabel(e.grade)}</span>
                               <h3 className="font-headline text-lg font-semibold leading-snug">{e.title}</h3>
                             </div>
                             <span className={`chip shrink-0 border font-bold ${CATEGORY_STYLE[e.category].badge}`}><span aria-hidden>{CATEGORY_STYLE[e.category].icon}</span> {EXAM_CATEGORIES[e.category]}</span>
@@ -200,7 +206,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
           {takeable === 0
             ? "Chưa có bộ đề nào mở để luyện."
             : [published > 0 && `${published} đề đã phát hành`, inReview > 0 && `${inReview} đề thử nghiệm (giáo viên đang rà soát)`].filter(Boolean).join(", ") + " đang mở để luyện."}
-          {planned > 0 && ` ${planned} đề đang soạn sẽ mở khi đủ câu hỏi.`} Phần viết đoạn văn do giáo viên chấm.
+          {planned > 0 && ` ${planned} đề đang soạn sẽ mở khi đủ câu hỏi.`}{!entrance && " Phần viết đoạn văn do giáo viên chấm."}
         </PhaseNotice>
       </div>
     </>

@@ -1,4 +1,5 @@
 import type { ExamCategory } from "@/lib/exam-category";
+import { gradeSuffix } from "@/lib/exam-grade";
 
 /** Dạng bài luyện theo kĩ năng: 4 mục, không tính "Bộ đề". */
 export type SkillCategory = Exclude<ExamCategory, "BO_DE">;
@@ -37,7 +38,7 @@ export const setRef = (s: { code: string; title: string }) => (/^(bộ đề \d+
 /** Như setRef, kèm khối lớp – dùng ở nơi không ghi khối bên cạnh, vì mỗi khối đều có Bộ đề 1. */
 export const setRefGrade = (s: { code: string; title: string; grade: number }) => {
   const name = setRef(s);
-  return name === s.code ? name : `${name} lớp ${s.grade}`;
+  return name === s.code ? name : `${name} ${gradeSuffix(s.grade)}`;
 };
 
 const setNumber = (title: string) => Number(/^bộ đề (\d+)/i.exec(title.normalize("NFC"))?.[1] ?? Infinity);

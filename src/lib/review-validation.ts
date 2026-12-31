@@ -1,12 +1,13 @@
 import { z } from "zod";
 import { isKnowledgeGroup, isTopic } from "./knowledge-tags";
+import { ENTRANCE_GRADE } from "@/lib/exam-grade";
 
 /** v0.13 Smart Review – kiểm tra dữ liệu ở máy chủ. userId luôn lấy từ phiên đăng nhập, không nhận từ trình duyệt. */
 export const reviewFiltersSchema = z.object({
   group: z.string().refine(isKnowledgeGroup).optional(),
   topic: z.string().refine(isTopic).optional(),
   set: z.string().regex(/^[A-Za-z0-9_-]{1,20}$/).optional(),
-  grade: z.coerce.number().int().min(6).max(9).optional(),
+  grade: z.coerce.number().int().min(6).max(ENTRANCE_GRADE).optional(),
   minWrong: z.coerce.number().int().min(1).max(20).optional(),
 });
 

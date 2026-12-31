@@ -7,6 +7,7 @@ import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedTex
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import type { AnswerFeedback, QuestionPayload } from "@/server/services/review.service";
+import { gradeLabel } from "@/lib/exam-grade";
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
 const fmt = new Intl.DateTimeFormat("vi-VN", { weekday: "long", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Ho_Chi_Minh" });
@@ -158,7 +159,7 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
         <div className="flex flex-wrap items-center gap-2 font-sans text-xs font-bold">
           {item.mode === "PRACTICE" && <span className="chip bg-violet-100 text-violet-900">Câu tương tự</span>}
           <span className="chip bg-sky-50 text-sky-900">{q.tagLabel}</span>
-          <span className="text-ink-muted">{q.setName} · Lớp {q.grade} · {q.section}</span>
+          <span className="text-ink-muted">{q.setName} · {gradeLabel(q.grade)} · {q.section}</span>
           {item.mode === "REVIEW" && q.assisted && !feedback && <span className="chip bg-amber-50 text-[#7A3409]" data-testid="review-assisted">Lượt có hỗ trợ – không tăng mốc</span>}
           {item.mode === "REVIEW" && q.stage !== null && (
             <span className="chip bg-emerald-50 text-emerald-900" data-testid="review-stage">Ghi nhớ {Math.min(feedback?.stageAfter ?? q.stage, STAGES)}/{STAGES}</span>

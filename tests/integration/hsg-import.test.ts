@@ -1,4 +1,5 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
 import { sql } from "drizzle-orm";
 import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
@@ -55,6 +56,16 @@ describe("Nhập đề HSG (v0.12)", () => {
     expect(p).toMatchObject({ ok: true, kept: 0 });
     if (p.ok) expect(p.duplicates.every((d) => d.reason === "IN_DATABASE" && d.otherRef.startsWith("MAU-HSG9 câu"))).toBe(true);
     await expect(imp.importExam(db, again, ids["admin"])).rejects.toMatchObject({ status: 422 });
+  });
+
+  it("nhánh Ôn thi vào 10 THPT: nhập được grade 10, phát hành xong học sinh có đề khối 10 trong danh sách; khối 11 bị từ chối", async () => {
+    const v10 = JSON.parse(readFileSync("content/vao10/V10-BD01.json", "utf8"));
+    expect(await imp.previewImport(db, { ...v10, grade: 11 })).toMatchObject({ ok: false });
+    expect(await imp.previewImport(db, v10)).toMatchObject({ ok: true, total: 40, kept: 40 });
+    expect((await imp.importExam(db, v10, ids["admin"])).imported).toBe(40);
+    await db.execute(sql`update exam_sets set status = 'PUBLISHED' where code = 'V10-BD01'`);
+    const list = await exam.listExamSetsForStudent(db, ids["hs.minhanh"]);
+    expect(list.find((x: { code: string }) => x.code === "V10-BD01")).toMatchObject({ grade: 10, category: "BO_DE", takeable: true });
   });
 
   it("thay bản nháp chưa ai làm: nội dung mới, không nhân đôi, có nhật ký; lỗi khuôn thì giữ bản cũ", async () => {

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Lock } from "lucide-react";
 import { CATEGORY_STYLE } from "@/lib/exam-category";
 import { groupByKind, lessonHref, type SkillLesson } from "@/lib/skill-lessons";
+import { gradeLabel, gradeSuffix } from "@/lib/exam-grade";
 
 /** Danh sách bài luyện của một kĩ năng, gom theo dạng bài; ghi rõ bài lấy từ Bộ đề nào. */
 export function SkillLessonList({ lessons, showGrade }: { lessons: SkillLesson[]; showGrade: boolean }) {
@@ -17,7 +18,7 @@ export function SkillLessonList({ lessons, showGrade }: { lessons: SkillLesson[]
                 <>
                   <span className="flex min-w-0 flex-col">
                     <span className="font-bold">{l.setName}</span>
-                    <span className="text-sm text-ink-muted tabular">{showGrade && `Lớp ${l.grade} · `}Bài {l.position} · {l.questionCount} câu</span>
+                    <span className="text-sm text-ink-muted tabular">{showGrade && `${gradeLabel(l.grade)} · `}Bài {l.position} · {l.questionCount} câu</span>
                     {l.inReview && <span className="text-sm font-semibold text-amber-900">Bản thử nghiệm</span>}
                     {l.locked && <span className="text-sm font-semibold text-amber-900">Em đang thi dở đề này</span>}
                   </span>
@@ -30,7 +31,7 @@ export function SkillLessonList({ lessons, showGrade }: { lessons: SkillLesson[]
                   {l.locked ? (
                     <div className={`${cls} border-amber-200 bg-amber-50`} data-testid={`lesson-${l.setCode}-${l.position}`} data-locked="true">{body}</div>
                   ) : (
-                    <Link href={lessonHref(l)} prefetch={false} aria-label={`${kind}, ${l.setName}, ${showGrade ? `lớp ${l.grade}, ` : ""}bài ${l.position}, ${l.questionCount} câu${l.inReview ? ", bản thử nghiệm" : ""}`} className={`${cls} border-slate-200 bg-white hover:border-aurora-blue`} data-testid={`lesson-${l.setCode}-${l.position}`}>{body}</Link>
+                    <Link href={lessonHref(l)} prefetch={false} aria-label={`${kind}, ${l.setName}, ${showGrade ? `${gradeSuffix(l.grade)}, ` : ""}bài ${l.position}, ${l.questionCount} câu${l.inReview ? ", bản thử nghiệm" : ""}`} className={`${cls} border-slate-200 bg-white hover:border-aurora-blue`} data-testid={`lesson-${l.setCode}-${l.position}`}>{body}</Link>
                   )}
                 </li>
               );

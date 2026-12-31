@@ -1,0 +1,63 @@
+"""Khuôn soạn Bộ đề ôn thi vào 10 THPT (mã V10-BD01 trở đi): 7 bài, 40 câu, 60 phút như đề thi tuyển sinh.
+Dùng lại khuôn lớp 9 (kit9): phương án đúng luôn viết đầu tiên, kit tự rải vị trí A–D."""
+import itertools, json, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "hsg9" / "src"))
+sys.dont_write_bytecode = True
+from dsl9 import ph  # noqa: E402
+from kit9 import G, V, C, mc, ask, fw, cloze, group, m_t, _pos, _curl  # noqa: E402,F401
+
+def ex(pattern):
+    """"I {am|was} here || Here I am" → mọi cách viết. Bản đầu tiên là đáp án mẫu; câu có dấu phẩy nhận cả bản thiếu phẩy."""
+    out = []
+    for alt in pattern.split("||"):
+        parts = re.split(r"\{([^{}]*)\}", alt.strip())
+        slots = [[x] if i % 2 == 0 else x.split("|") for i, x in enumerate(parts)]
+        out += [re.sub(r"\s+", " ", "".join(c)).replace(" ,", ",").strip() for c in itertools.product(*slots)]
+    return list(dict.fromkeys(out + [x.replace(",", "") for x in out if "," in x]))
+
+def p(odd, *same):
+    """Phát âm: từ khác âm viết đầu tiên. Mỗi từ 'c**a**p|kæp|æ|nghĩa'."""
+    k = _pos()
+    ws = list(same)
+    ws.insert(k, odd)
+    return ph("Phát âm", *ws, ans=k)
+
+def rw(orig, start, acc, rule, why, vi):
+    """Viết lại câu: học sinh viết phần còn thiếu; viết cả câu cũng được tính đúng."""
+    acc = ex(acc)
+    return m_t("Viết lại câu", f"{orig}\n→ {start} ___", acc + [f"{start} {a}" for a in acc], rule, why, vi, None, f"{start} {acc[0]}{'' if acc[0][-1] in '.?!' else '.'}", skill="Writing")
+
+def cu(words, acc, rule, why, vi):
+    """Viết câu hoàn chỉnh từ gợi ý."""
+    acc = ex(acc)
+    acc = [acc[0] + "."] + acc[1:]
+    return m_t("Viết câu theo gợi ý", f"Dùng từ gợi ý viết thành câu hoàn chỉnh:\n{words}", acc, rule, why, vi, None, acc[0], skill="Writing")
+
+def _cloze(title, instructions, text, items, summary, text_vi):
+    """Như cloze của kit9, thêm số chỗ trống (1)–(5) vào bản dịch đoạn văn và bỏ khoảng trắng thừa."""
+    g = cloze(title, instructions, text, items, summary, text_vi)
+    g["passageVi"] = re.sub(r"\{(\d+)\}", r"(\1)", _curl(text_vi))
+    for q in g["questions"]: q["translationVi"] = re.sub(r"\s+", " ", q["translationVi"]).strip()
+    return g
+
+def build(n, source, phon, mcq, wfs, cl, reading, rws, cues, grammar_first=False):
+    """cl: (đoạn, items, tổng kết, dịch). reading: (đoạn, câu hỏi, tổng kết, dịch). Các phần khác: (câu hỏi, tổng kết)."""
+    a = [("LANGUAGE", "Phát âm", "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.", *phon),
+         ("LANGUAGE", "Chọn đáp án đúng", "Chọn phương án đúng nhất để hoàn thành câu.", *mcq)]
+    if grammar_first: a.reverse()
+    groups = [group(k, f"Bài {i}. {title}", ins, qs, summ) for i, (k, title, ins, qs, summ) in enumerate(a, 1)]
+    groups += [
+        group("LANGUAGE", "Bài 3. Cấu tạo từ", "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.", *wfs),
+        _cloze("Bài 4. Đọc và chọn từ điền vào chỗ trống", "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.", *cl),
+        group("READING", "Bài 5. Đọc hiểu", "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.", reading[1], reading[2], _curl(reading[0]), _curl(reading[3])),
+        group("WRITING", "Bài 6. Viết lại câu", "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.", *rws),
+        group("WRITING", "Bài 7. Viết câu theo gợi ý", "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.", *cues),
+    ]
+    assert [len(g["questions"]) for g in groups] == ([10, 5] if grammar_first else [5, 10]) + [5] * 5
+    for q in (q for g in groups for q in g["questions"]):
+        if not q.get("vocabulary"): q.pop("vocabulary", None)
+    d = {"code": f"V10-BD{n:02d}", "title": f"Bộ đề {n} – Ôn thi vào 10 THPT môn Tiếng Anh", "grade": 10, "difficulty": "THONG_HIEU", "durationMinutes": 60,
+         "sourceNote": f"Biên soạn theo cấu trúc đề thi tuyển sinh lớp 10 THPT {source}. Câu chữ, ngữ cảnh và bài đọc được viết mới.", "groups": groups}
+    f = pathlib.Path(__file__).resolve().parent.parent / f"{d['code']}.json"
+    f.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(d["code"], sum(len(g["questions"]) for g in groups), "câu,", len(groups), "bài")
