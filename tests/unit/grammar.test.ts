@@ -45,6 +45,24 @@ describe("học liệu ngữ pháp lớp 6", () => {
   });
 });
 
+describe("công thức và biểu đồ của chặng Các thì", () => {
+  const topics = book.stages[2].topics.map((slug) => book.topics.find((t) => t.slug === slug)!);
+  it.each(topics.map((t) => [t.slug, t] as const))("%s: có biểu đồ, công thức, bài giải mẫu không trùng bài tập", (_, t) => {
+    const v = t.visual!;
+    expect(v.groups.flatMap((g) => g.rows).length).toBeGreaterThanOrEqual(4);
+    expect(v.solved.steps).toHaveLength(3);
+    // Câu mẫu không trùng đáp án của bài tập trong chuyên đề và bài ôn tập của chặng
+    const shown = [v.solved.answer, ...v.groups.flatMap((g) => g.rows.map((r) => r.example)), ...(v.chart.type === "timeline" ? v.chart.lanes.map((l) => l.example) : [])].map(normalizeAnswer);
+    for (const q of [...t.questions, ...book.stages[2].review.questions]) {
+      expect(normalizeAnswer(q.prompt)).not.toBe(normalizeAnswer(v.solved.problem));
+      for (const a of isChoice(q) ? [q.options.find((o) => o.id === q.answer)!.text] : q.accept) expect(shown, q.id).not.toContain(normalizeAnswer(a));
+    }
+    for (const s of [v.key.note, v.cases?.note ?? "", ...v.solved.steps.map((x) => x.do), ...v.groups.flatMap((g) => g.rows.map((r) => r.note))]) expect(s.split("*").length % 2, s).toBe(1);
+    // Mục đã chuyển thành bảng hoặc biểu đồ không còn lặp lại ở phần lý thuyết
+    if (v.cases) expect(t.theory.map((x) => x.title)).not.toContain(v.cases.title);
+  });
+});
+
 describe("chấm và lưu kết quả ngữ pháp", () => {
   it("câu tự điền bỏ qua hoa thường, khoảng trắng, dấu nháy cong, dấu kết câu", () => {
     expect(normalizeAnswer("  Doesn’t   have . ")).toBe("doesn't have");
