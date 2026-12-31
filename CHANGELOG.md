@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.16.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 7
+- Thêm khối lớp 7: 25 chuyên đề xếp thành 4 chặng (Câu và danh từ; Các thì; Hỏi đáp và lời khuyên; So sánh và nối câu), đủ các phần như lớp 6. Mỗi chuyên đề có 33 câu luyện tập chia ba mức và bài kiểm tra 15 câu riêng; mỗi chặng có bài ôn tập 10 câu.
+- Bài kiểm tra chuyên đề có xếp loại: đạt khi đúng từ 12/15 câu và mỗi mức đúng từ 3/5 câu.
+- Đề HSG lớp 7, mục Kiến thức ngôn ngữ, có lối sang ngữ pháp lớp 7. Không có migration.
+
 ## [0.15.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 6
 - Thêm mục "Ôn luyện ngữ pháp" ở trang Luyện, ngang hàng với Ôn luyện HSG; có lối sang từ mục Kiến thức ngôn ngữ của đề HSG lớp 6. Hiện có lớp 6; lớp 7, 8, 9 chưa có học liệu nên chưa hiện nút chọn.
 - 25 chuyên đề xếp thành 5 chặng từ dễ đến khó. Mỗi chuyên đề có sơ đồ tóm tắt, lý thuyết, công thức, ví dụ song ngữ có nút nghe, từ cần đọc đúng (IPA), lỗi sai thường gặp và bài tập ba mức. Mỗi chặng có bài ôn tập 10 câu.

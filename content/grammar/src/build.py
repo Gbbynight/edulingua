@@ -1,8 +1,9 @@
-"""Ráp học liệu ngữ pháp: grade6-source.json (tài liệu gốc) + grade6-*.txt (phần biên soạn thêm) -> ../grade6.json
-Chạy: python3 -I content/grammar/src/build.py   |  Định dạng file .txt: xem ../README.md"""
+"""Ráp học liệu ngữ pháp: gradeN-source.json (tài liệu gốc) + gradeN-*.txt (phần biên soạn thêm) -> ../gradeN.json
+Chạy: python3 -I content/grammar/src/build.py 6|7   |  Định dạng file .txt: xem ../README.md"""
 import json, pathlib, re, sys
+from collections import Counter
 HERE = pathlib.Path(__file__).resolve().parent
-G = 6
+G = int(sys.argv[1])
 src = {t["order"]: t for t in json.loads((HERE / f"grade{G}-source.json").read_text("utf-8"))["topics"]}
 LEVEL = {"R": "recognition", "U": "understanding", "A": "application"}
 plain = lambda s: s.replace("*", "")
@@ -108,9 +109,101 @@ def build(n):
     for l in LEVEL.values(): t["questions"] += [q for q in qs.values() if q["level"] == l] + [q for q in typed if q["level"] == l]
     return t
 
+def bank_prompt(q, hint, wrong="Câu này sai"):
+    """Đề mẫu trong tài liệu lớp 7 gồm 2 dòng: lời dẫn (có thể kèm gợi ý nghĩa) và câu cần làm."""
+    a, b = q["prompt"].split("\n")
+    if q["level"] == "recognition": extra, text = a.removeprefix("Chọn phương án điền vào chỗ trống."), b
+    elif q["level"] == "understanding":
+        extra = a.removeprefix("Chọn câu sửa đúng, giữ ý định diễn đạt.")
+        text = f"{wrong}: “{b.removeprefix('Câu cần sửa: ')}” Chọn câu đã sửa đúng."
+    else:
+        extra, sit = "", a.removeprefix("Tình huống: ").rstrip(".")
+        text = f"{sit}. Chọn câu đúng, dùng các từ: {b.removeprefix('Chọn câu hoàn chỉnh từ các cụm từ gợi ý: ')}"
+    if re.search(r"\b[ap]\.m$", text): text += "."
+    extra = " ".join(x for x in (extra.strip().rstrip("."), hint) if x)
+    return text + (f" ({extra})" if extra else "")
+
+TERMS = {"N": "danh từ", "adj": "tính từ", "adv": "trạng từ", "pronoun": "đại từ", "Wh": "Từ hỏi", "distance": "khoảng cách", "place": "nơi chốn"}
+def vi_terms(s): return re.sub(r"\b(" + "|".join(TERMS) + r")\b", lambda m: TERMS[m[1]], s)
+def tidy(s): return re.sub(r" +([.,?!])", r"\1", re.sub(r"  +", " ", s)).strip()
+
+# Tài liệu lớp 7 soạn theo mẫu, nhiều câu na ná nhau: mỗi mức chỉ dùng 10 trong 20 câu, 2 câu khác nhau nhất cho mỗi kĩ năng. Sửa danh sách ở đây.
+CHOSEN = json.loads((HERE / f"grade{G}-chon.json").read_text("utf-8")) if G > 6 else {}
+
+def build_bank(n):
+    """Tài liệu dạng ngân hàng câu (lớp 7): mỗi mức 20 câu theo 5 kĩ năng -> chọn 10 câu, thêm 1 câu tự điền; bài kiểm tra 15 câu giữ nguyên."""
+    s = src[n]
+    t = dict(id=s["id"], slug=s["slug"], titleVi=s["title_vi"], titleEn=s["title_en"], core=s["scope"] == "core", units=s["unit_refs"],
+             goal=" ".join(s["learning_objectives_vi"]), theory=[dict(title=x["heading_vi"], items=[x["content_vi"]]) for x in s["theory"]],
+             formulas=[], examples=[], words=[], errors=[dict(wrong=x["incorrect"], right=x["correct"], why=x["explanation_vi"]) for x in s["common_errors"]], questions=[])
+    raw = {}
+    for part, q in [("", q) for q in s["exercises"]] + [("test", q) for q in s["mastery_test"]["questions"]]:
+        raw[q["id"].split("-")[-1]] = dict(id=q["id"], level=q["level"], test=part, skill=q["skill"], prompt=q["prompt"], options=[dict(o) for o in q["options"]], answer=q["correct_option_id"])
+    # Câu sửa lỗi: câu sai trong đề cũng là một lựa chọn, sửa lựa chọn thì đề đổi theo
+    bad = {k: next(o for o in q["options"] if tidy(o["text"]) == tidy(q["prompt"].split("Câu cần sửa: ")[1])) for k, q in raw.items() if q["level"] == "understanding"}
+    signals, rule, hint, lead, typed, patches = [], {}, {}, {}, [], []
+    skills = {q["skill"] for q in raw.values()}
+    for h, r, w in blocks[str(n)]:
+        p = split(r)
+        if h == "M": t["map"] = parse_map(r, w)
+        elif h == "S": signals = split(r, "|")
+        elif h == "T": t["theory"].append(dict(title=p[0], items=split(p[1], "|")))
+        elif h[0] == "O": t["theory"][int(h[1:]) - 1] = dict(title=p[0], items=split(p[1], "|"))
+        elif h[0] == "D": t["errors"][int(h[1:]) - 1]["why"] = r
+        elif h[0] == "Z": a = split(p[0], "->"); t["errors"][int(h[1:]) - 1] = dict(wrong=a[0], right=a[1], why=p[1])
+        elif h == "F":
+            i = len(t["formulas"]); f = s["formulas"][i]
+            need(len(p) in (1, 3), w, "F cần 1 hoặc 3 phần")
+            t["formulas"].append(dict(pattern=p[0], use=p[1], example=p[2]) if len(p) == 3 else dict(pattern=vi_terms(f["pattern"]), use=f["meaning_vi"].replace("Nghi vấn", "Câu hỏi"), example=p[0]))
+        elif h == "V": t["examples"].append(dict(en=p[0], vi=p[1], **(dict(say=p[2]) if len(p) == 3 else {})))
+        elif h == "K": t["words"] += [dict(zip(("word", "ipa"), re.fullmatch(r"(.+?) (/.+/)", x).groups())) for x in split(r, ";")]
+        elif h == "E": a = split(p[0], "->"); need(len(a) == 2 and len(p) == 2, w, "E sai dạng"); t["errors"].append(dict(wrong=a[0], right=a[1], why=p[1]))
+        elif h == "L": need(p[0] in skills, w, f"không có kĩ năng {p[0]}"); rule[p[0]] = p[1]
+        elif h == "H": need(p[0] in skills, w, f"không có kĩ năng {p[0]}"); hint[p[0]] = p[1]
+        elif h == "Y": need(p[0] in skills, w, f"không có kĩ năng {p[0]}"); lead[p[0]] = p[1]
+        elif h == "P":
+            q, new = r.split(".prompt ", 1); q = raw[q]; q["prompt"] = q["prompt"].split("\n")[0] + "\n" + new
+        elif h == "G":
+            m = re.fullmatch(r"(.+?) ::\s+(.*?) =>\s*(.*?)\s*::\s+(.+)", r); need(m and (m[1] in skills or m[1] == "@"), w, "G sai dạng hoặc sai kĩ năng")
+            patches.append((m[1], m[2].strip(), m[3], m[4].replace("@opt", "").split(), "@opt" in m[4], w))
+        elif h in LEVEL: need(len(p) == 3, w, "câu tự điền cần 3 phần"); typed.append(dict(id=f"{s['id']}-t{len(typed)+1}", level=LEVEL[h], prompt=p[0], accept=split(p[1], "||"), explain=p[2]))
+        else: sys.exit(f"{w}: không hiểu {h}")
+    for skill, old, new, ids, only_options, w in patches:
+        rx = re.compile(f"^{re.escape(old[1:])}$") if old[0] == "^" else re.compile((r"(?<!\w)" if re.match(r"\w", old) else "") + re.escape(old) + (r"(?!\w)" if re.search(r"\w$", old) else "")); hits = 0
+        for k, q in raw.items():
+            if skill not in ("@", q["skill"]) or (ids != ["*"] and k not in ids): continue
+            here = 0
+            if not only_options: q["prompt"], c = rx.subn(lambda _: new, q["prompt"]); here += c
+            for o in q["options"]:
+                if only_options and o["id"] == q["answer"]: continue
+                o["text"], c = rx.subn(lambda _: new, o["text"]); here += c
+            hits += here; need(here or ids == ["*"], w, f"{k} không có “{old}”")
+        need(hits, w, f"không thay được “{old}”")
+    need(set(rule) == skills, s["id"], f"thiếu giải thích kĩ năng {skills - set(rule)}")
+    for k, o in bad.items(): raw[k]["prompt"] = raw[k]["prompt"].split("Câu cần sửa: ")[0] + "Câu cần sửa: " + o["text"]
+    for q in raw.values():
+        for o in q["options"]: o["text"] = tidy(o["text"])
+        need(len({o["text"] for o in q["options"]}) == 4, q["id"], "trùng lựa chọn")
+        q["prompt"] = tidy(re.sub(r" *\n", "\n", q["prompt"])); q["prompt"] = bank_prompt(q, hint.get(q["skill"], ""), lead.get(q["skill"], "Câu này sai"))
+        q["explain"] = rule[q["skill"]]
+    clean = lambda q, **k: dict(id=q["id"], level=q["level"], prompt=q["prompt"], options=q["options"], answer=q["answer"], explain=q["explain"]) | k
+    w = s["id"]
+    if signals: t["theory"].append(dict(title="Dấu hiệu nhận biết", items=signals))
+    need(len(t["formulas"]) == len(s["formulas"]), w, "thiếu công thức"); need(len(t["examples"]) == 8, w, "cần 8 ví dụ")
+    for a, b in zip(s["bilingual_examples"], t["examples"]):
+        if plain(b["en"]) != a["en"] or b["vi"] != a["vi"]: print(w, "ví dụ khác bản gốc:", a, b)
+    need(len(t["errors"]) == 6, w, "cần 6 lỗi sai"); need([x["level"] for x in typed] == list(LEVEL.values()), w, "cần 3 câu tự điền")
+    pick = [raw[k] for k in CHOSEN[str(n)]]
+    for l in LEVEL.values():
+        qs = [q for q in pick if q["level"] == l]; need(sorted(Counter(q["skill"] for q in qs).values()) == [2] * 5, w, f"{l}: cần 2 câu cho mỗi kĩ năng")
+        t["questions"] += [clean(q) for q in qs] + [q for q in typed if q["level"] == l]
+    t["questions"] += [clean(q, level="test", of=q["level"]) for q in raw.values() if q["test"]]
+    return t
+
 # Thứ tự học và chia chặng: chỉ cần sửa file này để đổi thứ tự, gộp hay tách chuyên đề.
 path = json.loads((HERE / f"grade{G}-path.json").read_text("utf-8"))
-make = lambda n: build(n) if isinstance(n, int) else combine(n, path["combined"][n])
+one = build if G == 6 else build_bank
+make = lambda n: one(n) if isinstance(n, int) else combine(n, path["combined"][n])
 stages, topics, slugs = [], [], set()
 for st in path["stages"]:
     ts = [make(n) for n in st["topics"]]; topics += ts; slugs |= {t["slug"] for t in ts}

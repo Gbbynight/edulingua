@@ -1,9 +1,10 @@
 # Học liệu Ôn luyện ngữ pháp
 
-- `grade6.json`: bản ứng dụng đọc. **Không sửa tay**; sửa trong `src/` rồi chạy `python3 -I content/grammar/src/build.py`.
+- `grade6.json`, `grade7.json`: bản ứng dụng đọc. **Không sửa tay**; sửa trong `src/` rồi chạy `python3 -I content/grammar/src/build.py 6` (hoặc `7`).
 - `src/grade6-source.json`: tài liệu gốc (25 chuyên đề, 225 câu trắc nghiệm).
-- `src/grade6-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
-- `src/grade6-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
+- `src/grade7-source.json`: tài liệu gốc (25 chuyên đề, mỗi chuyên đề 60 câu luyện tập và 15 câu kiểm tra). `src/grade7-chon.json`: 30 câu luyện tập được chọn cho mỗi chuyên đề, 2 câu cho mỗi kĩ năng ở mỗi mức.
+- `src/grade6-path.json`, `src/grade7-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
+- `src/grade6-*.txt`, `src/grade7-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
 
 ## Định dạng file .txt
 Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. Mỗi dòng: mã, dấu cách, nội dung. Phần ngăn bằng ` :: `, ý ngăn bằng ` | `.
@@ -22,5 +23,17 @@ Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. M�
 | `R` / `U` / `A` | Câu tự điền nhận biết / thông hiểu / vận dụng: đề :: đáp án \|\| đáp án khác :: giải thích |
 | `CR` / `CU` / `CA` | Câu trắc nghiệm thêm (khối gộp): đề :: `*đúng \| sai ~ lý do` :: giải thích |
 | `C` / `Y` | Trong khối `on-tap-n`: trắc nghiệm / tự điền, phần đầu là slug chuyên đề để xem lại |
+
+Riêng lớp 7 (tài liệu dạng ngân hàng câu, giải thích theo kĩ năng thay cho `Wn`, `Xn`):
+
+| Mã | Ý nghĩa |
+|---|---|
+| `S` | Dấu hiệu nhận biết |
+| `Zn` | Thay lỗi sai gốc thứ n: câu sai -> câu đúng :: lý do |
+| `F` một phần | Giữ công thức gốc, chỉ thêm ví dụ |
+| `L` | Kĩ năng :: giải thích dùng cho mọi câu của kĩ năng |
+| `H` / `Y` | Kĩ năng :: gợi ý trong ngoặc sau đề / lời dẫn thay cho "Câu này sai" |
+| `P qNN.prompt` | Thay câu trong đề |
+| `G` | Kĩ năng (hoặc `@`) :: cũ => mới :: các câu cần sửa (`*` là tất cả). `^cũ` chỉ khớp cả lựa chọn; `@opt` chỉ sửa lựa chọn không đúng |
 
 `build.py` dừng và báo dòng lỗi khi thiếu phần, trùng lựa chọn, thiếu lý do sai hoặc lệch ví dụ gốc.

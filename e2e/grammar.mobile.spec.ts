@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import grade6 from "../content/grammar/grade6.json";
+import grade7 from "../content/grammar/grade7.json";
 import { ACCOUNTS, login } from "./helpers";
 
 const topic = grade6.topics.find((t) => t.slug === "present-simple")!;
@@ -63,6 +64,22 @@ test("ôn tập cuối chặng: câu sai có đường dẫn xem lại chuyên �
   await quiz.getByRole("button", { name: "Nộp luôn" }).click();
   await quiz.getByRole("link", { name: "Xem lại: Đại từ nhân xưng" }).first().click();
   await expect(page.getByTestId("grammar-map")).toContainText("Đại từ đứng ở đâu?");
+});
+
+test("lớp 7: đổi khối, làm bài kiểm tra, xem xếp loại", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/grammar?grade=6");
+  await page.getByRole("link", { name: "Lớp 7", exact: true }).click();
+  await expect(page.getByTestId("grammar-stage")).toHaveCount(4);
+  await page.getByTestId("grammar-topic").and(page.locator('a[href="/student/grammar/7/although-though"]')).click();
+  const quiz = page.getByTestId("grammar-quiz");
+  await quiz.getByRole("button", { name: "Kiểm tra" }).click();
+  const tests = grade7.topics.find((t) => t.slug === "although-though")!.questions.filter((q) => q.level === "test") as { answer?: string }[];
+  for (const [i, q] of tests.entries()) await quiz.getByTestId("grammar-question").nth(i).locator(`input[value="${q.answer}"]`).check();
+  await quiz.getByRole("button", { name: "Nộp bài" }).click();
+  await expect(quiz.getByTestId("grammar-score")).toContainText("Kiểm tra: em đúng 15/15 câu");
+  await expect(quiz.getByTestId("grammar-verdict")).toContainText("Đạt");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
 });
 
 test("đề HSG lớp 6, mục Kiến thức ngôn ngữ có lối sang ngữ pháp", async ({ page }) => {

@@ -1,10 +1,9 @@
 import { describe, expect, it } from "vitest";
 import grade6 from "../../content/grammar/grade6.json";
-import { bestScores, gradeQuestion, GRAMMAR_LEVEL_ORDER, isChoice, markedParts, normalizeAnswer, scoreRef, toPublic, type GrammarBook } from "@/lib/grammar";
+import grade7 from "../../content/grammar/grade7.json";
+import { bestScores, gradeQuestion, GRAMMAR_LEVEL_ORDER, isChoice, markedParts, normalizeAnswer, scoreRef, testVerdict, toPublic, type GrammarBook } from "@/lib/grammar";
 
-const book = grade6 as unknown as GrammarBook;
-
-describe("học liệu ngữ pháp lớp 6", () => {
+describe.each([grade6, grade7] as unknown as GrammarBook[])("học liệu ngữ pháp lớp $grade", (book) => {
   it("các chặng chứa đủ mọi chuyên đề, đúng thứ tự, không trùng", () => {
     expect(book.stages.flatMap((s) => s.topics)).toEqual(book.topics.map((t) => t.slug));
     expect(new Set(book.topics.map((t) => t.slug)).size).toBe(book.topics.length);
@@ -35,13 +34,30 @@ describe("học liệu ngữ pháp lớp 6", () => {
       expect(q.explain, q.id).toBeTruthy();
       if (isChoice(q)) {
         expect(new Set(q.options.map((o) => o.text)).size, q.id).toBe(4);
-        expect(Object.keys(q.why).sort(), q.id).toEqual(q.options.map((o) => o.id).filter((o) => o !== q.answer).sort());
+        if (q.why) expect(Object.keys(q.why).sort(), q.id).toEqual(q.options.map((o) => o.id).filter((o) => o !== q.answer).sort());
         expect(q.options.filter((o) => gradeQuestion(q, o.id).correct).map((o) => o.id), q.id).toEqual([q.answer]);
       } else for (const a of q.accept) expect(gradeQuestion(q, a).correct, q.id).toBe(true);
       expect(gradeQuestion(q, undefined).correct).toBe(false);
       expect(Object.keys(toPublic(q)).filter((k) => !["id", "level", "prompt", "options"].includes(k))).toEqual([]);
     }
     for (const l of GRAMMAR_LEVEL_ORDER) expect(scoreRef(`g${book.grade}-${slug}`, l, 99, 99).length).toBeLessThanOrEqual(80);
+  });
+});
+
+describe("bài kiểm tra chuyên đề lớp 7", () => {
+  const book = grade7 as unknown as GrammarBook;
+  it.each(book.topics.map((t) => [t.slug, t] as const))("%s: 11 câu mỗi mức, 15 câu kiểm tra không trùng câu luyện tập", (_, t) => {
+    for (const l of GRAMMAR_LEVEL_ORDER) {
+      expect(t.questions.filter((q) => q.level === l)).toHaveLength(11);
+      expect(t.questions.filter((q) => q.level === "test" && q.of === l)).toHaveLength(5);
+    }
+    const text = (q: (typeof t.questions)[number]) => `${q.prompt} ${isChoice(q) ? q.options.map((o) => o.text).sort().join("|") : ""}`;
+    expect(new Set(t.questions.map(text)).size).toBe(t.questions.length);
+    for (const q of t.questions) expect(q.prompt, q.id).not.toMatch(/ {2}|\n|(?<!\.)\.\.(?!\.)|=>|::/);
+  });
+  it("xếp loại: từ 12 câu và mỗi mức từ 3 câu là đạt", () => {
+    const run = (r: number, u: number, a: number) => testVerdict(GRAMMAR_LEVEL_ORDER.flatMap((of, i) => Array.from({ length: 5 }, (_, k) => ({ of, correct: k < [r, u, a][i] }))));
+    expect([run(5, 4, 3), run(5, 5, 2), run(5, 3, 3), run(3, 3, 2), run(3, 3, 1)]).toEqual(["mastered", "improving", "improving", "improving", "review"]);
   });
 });
 

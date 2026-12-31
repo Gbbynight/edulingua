@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **31/12/2026** • Phiên bản: **0.15.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **31/12/2026** • Phiên bản: **0.16.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,11 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.15.0** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.16.0 – Ôn luyện ngữ pháp lớp 7 (31/12/2026, nhánh `claude/grammar-grade-7`)
+- **Đã làm:** 25 chuyên đề lớp 7 trong 4 chặng, 825 câu luyện tập, 375 câu kiểm tra, 40 câu ôn tập cuối chặng. Không gộp hay tách chuyên đề, chỉ đổi thứ tự học. Tài liệu gốc có 1.500 câu luyện tập soạn theo mẫu nên nhiều câu na ná nhau; chỉ dùng 750 câu khác nhau nhất và thêm 75 câu tự điền. Đã sửa câu có hai lựa chọn cùng đúng, câu vô nghĩa, lời dẫn không khớp đáp án và viết lại toàn bộ giải thích. Không có migration.
+- **Đã kiểm tra:** 2.120 kiểm thử đơn vị và tích hợp đạt; 153 kiểm thử E2E đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6 ở mục Kiến thức ngôn ngữ); xem ảnh chụp ở 390 px và 1200 px. Rà soát độc lập (AI) toàn bộ nội dung và mã: không có đáp án sai; đã sửa khoảng 60 chỗ gồm lựa chọn nhiễu cũng đúng, câu thiếu tự nhiên, lời dẫn lệch đáp án, giải thích chưa nói tới lựa chọn trong câu.
+- **Còn thiếu:** giáo viên chưa rà soát chuyên môn. Ngữ pháp lớp 8, 9 chưa soạn. Âm thanh là giọng máy của thiết bị.
 
 ## v0.15.0 – Ôn luyện ngữ pháp lớp 6 (31/12/2026, nhánh `claude/grammar-grade-6`)
 - **Đã làm:** mục Ôn luyện ngữ pháp ở trang Luyện: 25 chuyên đề lớp 6 trong 5 chặng, 312 câu bài tập và 50 câu ôn tập cuối chặng. Tài liệu gốc 25 chuyên đề, 225 câu; đã gộp hai chuyên đề sở hữu, tách chuyên đề câu ghép và câu điều kiện, sửa các chỗ giải thích sai hoặc lộ đáp án. Không có migration.
