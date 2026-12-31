@@ -16,6 +16,7 @@ describe("điều hướng học sinh v0.12.0", () => {
     ["/student/practice", "Luyện"],
     ["/student/hsg", "Luyện"],
     ["/student/hsg/abc", "Luyện"],
+    ["/student/grammar/6/present-simple", "Luyện"],
     ["/student/speaking/environment", "Luyện"],
     ["/student/placement", "Luyện"],
     ["/student/lessons/123", "Luyện"],

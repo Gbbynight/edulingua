@@ -1,0 +1,26 @@
+{
+  "stages": [
+    { "title": "Nền tảng", "note": "Từ loại và những viên gạch đầu tiên của câu", "review": "on-tap-1", "topics": [11, 6, 7, 8, 10, 9] },
+    { "title": "Miêu tả người và vật", "note": "Nói về của ai, như thế nào, ở đâu, khi nào", "review": "on-tap-2", "topics": ["12+13", 14, 15, 19, 20] },
+    { "title": "Các thì", "note": "Nói về hiện tại, quá khứ và tương lai", "review": "on-tap-3", "topics": [1, 18, 2, 5, 3, 4] },
+    { "title": "Đặt câu", "note": "Hỏi, trả lời, yêu cầu và khuyên nhủ", "review": "on-tap-4", "topics": [23, 22, 24, 21] },
+    { "title": "So sánh và nối câu", "note": "So sánh sự vật và viết câu dài hơn", "review": "on-tap-5", "topics": [16, 17, "25a", "25b"] }
+  ],
+  "combined": {
+    "12+13": {
+      "id": "g6-grammar-12-13", "slug": "possessives", "titleVi": "Tính từ sở hữu và đại từ sở hữu", "titleEn": "Possessive Adjectives and Pronouns", "core": true, "units": [9],
+      "goal": "Dùng đúng my và mine, your và yours, her và hers... để nói vật thuộc về ai.",
+      "from": { "12": { "formulas": [1, 2, 3], "examples": [1, 2, 3, 4, 5, 7], "errors": [1, 2, 3, 4, 5], "words": [1, 4, 5], "questions": "all" }, "13": { "formulas": [1, 2, 3], "examples": [1, 2, 3, 4, 5, 7], "errors": [1, 2, 3, 5, 6], "words": [1, 5, 6], "questions": "all" } }
+    },
+    "25a": {
+      "id": "g6-grammar-25a", "slug": "conjunctions-simple-compound-sentences", "titleVi": "Liên từ, câu đơn và câu ghép", "titleEn": "Conjunctions, Simple and Compound Sentences", "core": true, "units": [7],
+      "goal": "Nối ý bằng and, but, or, so, because; phân biệt câu đơn và câu ghép.",
+      "from": { "25": { "formulas": [1, 2, 3], "examples": [1, 2], "errors": [1], "words": [], "questions": ["q01", "q02", "q04", "q05", "q06", "q07", "t1", "t3"] } }
+    },
+    "25b": {
+      "id": "g6-grammar-25b", "slug": "first-conditional", "titleVi": "Câu điều kiện loại 1", "titleEn": "First Conditional", "core": true, "units": [11],
+      "goal": "Nói về điều có thể xảy ra và kết quả của nó bằng If + hiện tại đơn, will + V.",
+      "from": { "25": { "formulas": [4, 5], "examples": [3], "errors": [2, 3], "words": [], "questions": ["q03", "q08", "q09", "t2"] } }
+    }
+  }
+}

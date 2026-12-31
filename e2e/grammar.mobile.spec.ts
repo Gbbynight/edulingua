@@ -1,0 +1,75 @@
+import { test, expect } from "@playwright/test";
+import grade6 from "../content/grammar/grade6.json";
+import { ACCOUNTS, login } from "./helpers";
+
+const topic = grade6.topics.find((t) => t.slug === "present-simple")!;
+const qs = topic.questions.filter((q) => q.level === "recognition") as { id: string; answer?: string; accept?: string[] }[];
+
+test("ngữ pháp: từ Luyện vào chuyên đề, nghe ví dụ, nộp bài, xem giải thích, lưu kết quả", async ({ page }) => {
+  await page.addInitScript(() => {
+    const spoken: string[] = [];
+    Object.defineProperty(window, "__spoken", { value: spoken });
+    Object.defineProperty(window, "speechSynthesis", { value: { cancel() {}, getVoices: () => [], speak: (u: SpeechSynthesisUtterance) => { spoken.push(u.text); } } });
+  });
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/practice");
+  await page.getByRole("link", { name: /Ôn luyện ngữ pháp/ }).click();
+  await expect(page.getByTestId("grammar-topic")).toHaveCount(grade6.topics.length);
+  await page.getByTestId("grammar-topic").filter({ hasText: "Thì hiện tại đơn" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(topic.titleVi);
+
+  await page.getByTestId("grammar-example").nth(3).getByRole("button").first().click();
+  expect(await page.evaluate(() => (window as unknown as { __spoken: string[] }).__spoken.at(-1))).toBe("Water boils at one hundred degrees Celsius.");
+  await page.getByTestId("subject-switcher").getByRole("button", { name: "They" }).click();
+  await expect(page.getByTestId("subject-switcher")).toContainText("They don't play chess.");
+
+  const quiz = page.getByTestId("grammar-quiz");
+  await quiz.getByRole("button", { name: "Nộp bài" }).click();
+  await expect(quiz.getByRole("alert")).toContainText("chưa làm câu nào");
+  // Đáp án không có sẵn trong trang trước khi nộp
+  await expect(quiz.getByTestId("grammar-explain")).toHaveCount(0);
+  expect(await page.content()).not.toContain("go thêm -es");
+  const cards = quiz.getByTestId("grammar-question");
+  for (const [i, q] of qs.entries()) {
+    if (q.accept) await cards.nth(i).getByRole("textbox").fill(` ${q.accept[0].toUpperCase()}. `);
+    else await cards.nth(i).locator(`input[value="${i === 0 ? "D" : q.answer}"]`).check();
+  }
+  await quiz.getByRole("button", { name: "Nộp bài" }).click();
+  await expect(quiz.getByTestId("grammar-score")).toContainText(`${qs.length - 1}/${qs.length}`);
+  await expect(cards.nth(0)).toHaveAttribute("data-correct", "false");
+  await expect(cards.nth(0)).toContainText("Em chọn, chưa đúng.");
+  await expect(quiz.getByTestId("grammar-explain")).toHaveCount(qs.length);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+
+  // Quay lại bằng nút Back vẫn phải thấy kết quả mới
+  await page.goBack();
+  await expect(page.getByTestId("grammar-topic").filter({ hasText: `Nhận biết ${qs.length - 1}/${qs.length}` })).toHaveCount(1);
+});
+
+test("ôn tập cuối chặng: câu sai có đường dẫn xem lại chuyên đề", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/grammar?grade=6");
+  await page.getByTestId("grammar-review").first().click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Ôn tập chặng 1");
+  const quiz = page.getByTestId("grammar-quiz");
+  await quiz.getByTestId("grammar-question").first().locator('input[value="A"]').check();
+  // Enter trong ô tự điền không nộp bài; nộp khi còn câu trống phải bấm lần hai
+  await quiz.getByRole("textbox").first().fill("xyz");
+  await quiz.getByRole("textbox").first().press("Enter");
+  await expect(quiz.getByRole("alert")).toHaveCount(0);
+  await quiz.getByRole("button", { name: "Nộp bài" }).click();
+  await expect(quiz.getByRole("alert")).toContainText("Em còn 8 câu chưa làm");
+  await expect(quiz.getByTestId("grammar-score")).toHaveCount(0);
+  await quiz.getByRole("button", { name: "Nộp luôn" }).click();
+  await quiz.getByRole("link", { name: "Xem lại: Đại từ nhân xưng" }).first().click();
+  await expect(page.getByTestId("grammar-map")).toContainText("Đại từ đứng ở đâu?");
+});
+
+test("đề HSG lớp 6, mục Kiến thức ngôn ngữ có lối sang ngữ pháp", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/hsg?grade=6&type=KIEN_THUC");
+  const link = page.getByTestId("grammar-link");
+  if ((await link.count()) === 0) test.skip(true, "Dữ liệu mẫu chưa có đề lớp 6 ở mục này");
+  await link.click();
+  await expect(page).toHaveURL(/\/student\/grammar\?grade=6/);
+});

@@ -5,6 +5,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
 import { listSkillLessons } from "@/server/services/skill-lessons.service";
+import { GRAMMAR_GRADES } from "@/server/services/grammar.service";
 import { reviewSummaryForRequest } from "@/server/services/review.service";
 import { MountainHero } from "@/components/brand/MountainHero";
 import { SkillLessonList } from "@/components/exam/SkillLessonList";
@@ -156,6 +157,12 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                   <span className={`h-6 w-1.5 rounded-full ${CATEGORY_STYLE[c].dot}`} aria-hidden />
                   <span aria-hidden>{CATEGORY_STYLE[c].icon}</span> {EXAM_CATEGORIES[c]} <span className="text-sm font-semibold text-ink-muted">· {[lessons.length > 0 && `${lessons.length} bài`, items.length > 0 && `${items.length} ${c === "BO_DE" ? "bộ" : "đề riêng"}`].filter(Boolean).join(" · ")}</span>
                 </h2>
+                {c === "KIEN_THUC" && gradeParam !== null && GRAMMAR_GRADES.includes(gradeParam) && (
+                  <Link href={`/student/grammar?grade=${gradeParam}`} className="flex min-h-14 items-center justify-between gap-3 rounded-3xl bg-white p-4 shadow-sm hover:bg-[#FBFCF9]" data-testid="grammar-link">
+                    <span><strong className="font-headline">Chưa chắc lý thuyết?</strong> <span className="text-ink-muted">Xem các chuyên đề ngữ pháp lớp {gradeParam} trước khi luyện.</span></span>
+                    <ArrowRight className="h-5 w-5 shrink-0 text-thocam" aria-hidden />
+                  </Link>
+                )}
                 {lessons.length > 0 && <SkillLessonList lessons={lessons} showGrade={!gradeParam} />}
                 {c !== "BO_DE" && lessons.length > 0 && items.some((e) => e.takeable) && <h3 className="mt-2 font-headline text-lg font-semibold">Làm cả đề, có tính giờ và chấm điểm</h3>}
                 {items.length > 0 && <ul className="grid grid-cols-1 gap-4 md:grid-cols-2">

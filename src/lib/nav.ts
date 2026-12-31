@@ -27,7 +27,7 @@ export const STUDENT_NAV: ModuleNavItem[] = [
   { href: "/student/journey", vi: "Hành trình", bi: "Hành trình • Journey", short: "Hành trình", Icon: Mountain, accent: "text-cham" },
   {
     href: "/student/practice", vi: "Luyện", bi: "Luyện • Practice", short: "Luyện", Icon: Target, accent: "text-cham",
-    match: ["/student/hsg", "/student/speaking", "/student/placement", "/student/lessons"],
+    match: ["/student/hsg", "/student/grammar", "/student/speaking", "/student/placement", "/student/lessons"],
   },
   {
     href: "/student/library", vi: "Thư viện", bi: "Thư viện • Library", short: "Thư viện", Icon: Library, accent: "text-cham",
