@@ -11,6 +11,10 @@ export type VocabWord = {
   image?: string;
   /** Cách viết khác cũng được chấp nhận khi tự viết. */
   accept?: string[];
+  /** Họ từ, mẫu câu đi kèm, gợi ý liên tưởng: chỉ có khi từ đó thật sự có. */
+  family?: { word: string; pos: VocabWord["pos"]; meaning: string }[];
+  patterns?: { en: string; vi: string }[];
+  hint?: string;
 };
 export type VocabGroup = { title: string; words: VocabWord[] };
 export type VocabTopic = { slug: string; unit: number; titleEn: string; titleVi: string; groups: VocabGroup[] };
@@ -32,7 +36,7 @@ export const VOCAB_REVIEW_DAYS = [1, 3, 7, 14, 30] as const;
 export const VOCAB_PASS = 0.8;
 export type WriteAttempt = { date: string; correct: number; total: number };
 /** `due` null: đã ôn xong cả 5 lần. `reviews`: số lần ôn đạt. */
-export type VocabSchedule = { due: string | null; reviews: number; best: { correct: number; total: number } };
+export type VocabSchedule = { /** Ngày học lần đầu. */ started: string; due: string | null; reviews: number; best: { correct: number; total: number } };
 
 export const isPass = (a: { correct: number; total: number }) => a.total > 0 && a.correct / a.total >= VOCAB_PASS;
 
@@ -45,7 +49,7 @@ export function vocabSchedule(attempts: WriteAttempt[]): VocabSchedule | null {
   for (const a of attempts) {
     const score = { correct: a.correct, total: a.total };
     if (!s) {
-      s = { due: addDays(a.date, VOCAB_REVIEW_DAYS[0]), reviews: 0, best: score };
+      s = { started: a.date, due: addDays(a.date, VOCAB_REVIEW_DAYS[0]), reviews: 0, best: score };
       continue;
     }
     if (a.correct / a.total > s.best.correct / s.best.total) s.best = score;
@@ -84,3 +88,47 @@ export function buildDrill(words: VocabWord[], canListen: boolean, random: () =>
     options: shuffle([word.word, ...shuffle(words.filter((w) => w !== word), random).slice(0, 3).map((w) => w.word)], random),
   }));
 }
+
+/* ---------- Bước 4: nghe chép chính tả, không tính điểm ---------- */
+export const DICTATION_COUNT = 3;
+const tokens = (s: string) => norm(s).replace(/[.,?!;:"]/g, " ").split(" ").filter(Boolean);
+/** So từng từ theo thứ tự (dãy con chung dài nhất) để chỉ ra từ em nghe thiếu hoặc viết sai. */
+export function checkDictation(sentence: string, given: string): { words: { text: string; ok: boolean }[]; correct: boolean } {
+  const shown = sentence.split(/\s+/).filter(Boolean);
+  const a = shown.map((w) => tokens(w).join(" ")), b = tokens(given);
+  const len = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0));
+  for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) len[i][j] = a[i] === b[j] ? len[i + 1][j + 1] + 1 : Math.max(len[i + 1][j], len[i][j + 1]);
+  const words = shown.map((text) => ({ text, ok: false }));
+  for (let i = 0, j = 0; i < a.length && j < b.length; ) {
+    if (a[i] === b[j]) { words[i].ok = true; i++; j++; }
+    else if (len[i + 1][j] >= len[i][j + 1]) i++;
+    else j++;
+  }
+  return { words, correct: words.every((w) => w.ok) && b.length === a.length };
+}
+
+/* ---------- Bài kiểm tra cuối chủ đề: làm lại không giới hạn, giữ điểm cao nhất ---------- */
+export const TEST_SIZE = 15;
+export type TestKind = "gap" | "meaning" | "listen";
+/** Đề được trộn theo `seed`, nên máy chủ dựng lại đúng đề em vừa làm để chấm. */
+export function pickTest(topic: VocabTopic, seed: number): { word: VocabWord; kind: TestKind }[] {
+  let x = (seed >>> 0) + 0x6d2b79f5;
+  const random = () => {
+    x = (x + 0x6d2b79f5) | 0;
+    let t = Math.imul(x ^ (x >>> 15), 1 | x);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  const kinds: TestKind[] = ["gap", "meaning", "listen"];
+  return shuffle(topic.groups.flatMap((g) => g.words), random).slice(0, TEST_SIZE).map((word, i) => ({ word, kind: kinds[i % 3] }));
+}
+export const testRef = (grade: number, slug: string, correct: number, total: number) => `g${grade}-${slug}:test:${correct}/${total}`;
+export function parseTestRef(ref: string | null) {
+  const m = ref?.match(/^g(\d+)-([a-z0-9-]+):test:(\d+)\/(\d+)$/);
+  return m && Number(m[4]) > 0 ? { grade: Number(m[1]), slug: m[2], correct: Number(m[3]), total: Number(m[4]) } : null;
+}
+
+/* ---------- Mục tiêu mỗi ngày: số nhóm từ mới, nhớ trên thiết bị ---------- */
+export const VOCAB_GOAL_COOKIE = "el_vocab_goal";
+export const VOCAB_GOALS = [1, 2] as const;
+export const readGoal = (v: string | undefined) => VOCAB_GOALS.find((g) => String(g) === v) ?? 1;

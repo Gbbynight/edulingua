@@ -17,7 +17,15 @@
        "meaning": "máy tính bỏ túi",
        "example": "You can use a *calculator* in this maths lesson.",
        "exampleVi": "Trong tiết toán này, các em được dùng máy tính bỏ túi.",
-       "image": "calculator"
+       "image": "calculator",
+       "family": [
+        {
+         "word": "calculate",
+         "pos": "v",
+         "meaning": "tính toán"
+        }
+       ],
+       "hint": "calculate (tính) + -or (máy làm việc đó) = máy tính."
       },
       {
        "word": "compass",
@@ -29,7 +37,14 @@
        "image": "compass",
        "accept": [
         "compasses"
-       ]
+       ],
+       "patterns": [
+        {
+         "en": "draw a circle with a compass",
+         "vi": "vẽ hình tròn bằng com-pa"
+        }
+       ],
+       "hint": "\"Com-pa\" trong tiếng Việt cùng gốc với compass, em nhớ thêm hai chữ s ở cuối."
       },
       {
        "word": "pencil case",
@@ -38,7 +53,8 @@
        "meaning": "hộp bút",
        "example": "There are three pens in my *pencil case*.",
        "exampleVi": "Có ba cái bút trong hộp bút của tớ.",
-       "image": "pencil-case"
+       "image": "pencil-case",
+       "hint": "pencil (bút chì) + case (hộp, bao đựng) = hộp bút."
       },
       {
        "word": "rubber",
@@ -50,7 +66,15 @@
        "image": "rubber",
        "accept": [
         "eraser"
-       ]
+       ],
+       "family": [
+        {
+         "word": "rub",
+         "pos": "v",
+         "meaning": "chà, xát"
+        }
+       ],
+       "hint": "rub (chà) + -er = đồ để chà cho sạch. Người Mỹ gọi là eraser."
       },
       {
        "word": "school bag",
@@ -62,7 +86,14 @@
        "image": "school-bag",
        "accept": [
         "schoolbag"
-       ]
+       ],
+       "patterns": [
+        {
+         "en": "carry a school bag",
+         "vi": "mang cặp sách"
+        }
+       ],
+       "hint": "school (trường) + bag (túi) = cặp đi học."
       },
       {
        "word": "textbook",
@@ -71,7 +102,8 @@
        "meaning": "sách giáo khoa",
        "example": "Open your *textbook* at page ten, please.",
        "exampleVi": "Các em mở sách giáo khoa trang mười.",
-       "image": "textbook"
+       "image": "textbook",
+       "hint": "text (bài đọc) + book (sách) = sách có bài học."
       },
       {
        "word": "uniform",
@@ -81,7 +113,14 @@
        "example": "We wear our *uniform* on Mondays.",
        "exampleVi": "Chúng tớ mặc đồng phục vào thứ Hai.",
        "cefr": "A2",
-       "image": "uniform"
+       "image": "uniform",
+       "patterns": [
+        {
+         "en": "wear a uniform",
+         "vi": "mặc đồng phục"
+        }
+       ],
+       "hint": "uni- (một) + form (kiểu dáng): cả trường mặc cùng một kiểu."
       },
       {
        "word": "art",
@@ -91,7 +130,19 @@
        "example": "We have *art* on Friday morning.",
        "exampleVi": "Chúng tớ học mĩ thuật vào sáng thứ Sáu.",
        "cefr": "A1",
-       "image": "art"
+       "image": "art",
+       "family": [
+        {
+         "word": "artist",
+         "pos": "n",
+         "meaning": "họa sĩ, nghệ sĩ"
+        },
+        {
+         "word": "artistic",
+         "pos": "adj",
+         "meaning": "có tính nghệ thuật"
+        }
+       ]
       }
      ]
     },
@@ -106,7 +157,20 @@
        "example": "I often read books in the *library*.",
        "exampleVi": "Tớ thường đọc sách ở thư viện.",
        "cefr": "A1",
-       "image": "library"
+       "image": "library",
+       "family": [
+        {
+         "word": "librarian",
+         "pos": "n",
+         "meaning": "người làm ở thư viện"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "borrow a book from the library",
+         "vi": "mượn sách ở thư viện"
+        }
+       ]
       },
       {
        "word": "playground",
@@ -115,7 +179,21 @@
        "meaning": "sân chơi",
        "example": "The children are running around the *playground*.",
        "exampleVi": "Bọn trẻ đang chạy quanh sân chơi.",
-       "image": "playground"
+       "image": "playground",
+       "family": [
+        {
+         "word": "play",
+         "pos": "v",
+         "meaning": "chơi"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "in the playground",
+         "vi": "ở sân chơi"
+        }
+       ],
+       "hint": "play (chơi) + ground (mặt đất) = khoảng sân để chơi."
       },
       {
        "word": "swimming pool",
@@ -124,7 +202,19 @@
        "meaning": "bể bơi",
        "example": "Our school has a big *swimming pool*.",
        "exampleVi": "Trường tớ có một bể bơi lớn.",
-       "image": "swimming-pool"
+       "image": "swimming-pool",
+       "family": [
+        {
+         "word": "swim",
+         "pos": "v",
+         "meaning": "bơi"
+        },
+        {
+         "word": "swimmer",
+         "pos": "n",
+         "meaning": "người bơi"
+        }
+       ]
       },
       {
        "word": "computer room",
@@ -133,7 +223,8 @@
        "meaning": "phòng máy tính",
        "example": "There are thirty computers in the *computer room*.",
        "exampleVi": "Có ba mươi chiếc máy tính trong phòng máy tính.",
-       "image": "computer-room"
+       "image": "computer-room",
+       "hint": "computer (máy tính) + room (phòng)."
       },
       {
        "word": "school garden",
@@ -142,7 +233,19 @@
        "meaning": "vườn trường",
        "example": "We grow vegetables in the *school garden*.",
        "exampleVi": "Chúng tớ trồng rau trong vườn trường.",
-       "image": "school-garden"
+       "image": "school-garden",
+       "family": [
+        {
+         "word": "gardener",
+         "pos": "n",
+         "meaning": "người làm vườn"
+        },
+        {
+         "word": "gardening",
+         "pos": "n",
+         "meaning": "việc làm vườn"
+        }
+       ]
       },
       {
        "word": "boarding school",
@@ -151,7 +254,15 @@
        "meaning": "trường nội trú",
        "example": "Nam lives and studies at a *boarding school*.",
        "exampleVi": "Nam ăn ở và học tại một trường nội trú.",
-       "image": "school"
+       "image": "school",
+       "family": [
+        {
+         "word": "boarder",
+         "pos": "n",
+         "meaning": "học sinh nội trú"
+        }
+       ],
+       "hint": "board ở đây nghĩa là ăn ở trọ: trường cho học sinh ăn ở luôn tại đó."
       },
       {
        "word": "classmate",
@@ -160,7 +271,8 @@
        "meaning": "bạn cùng lớp",
        "example": "Mai is my new *classmate*.",
        "exampleVi": "Mai là bạn cùng lớp mới của tớ.",
-       "image": "classmate"
+       "image": "classmate",
+       "hint": "class (lớp) + mate (bạn). Tương tự: roommate là bạn cùng phòng."
       },
       {
        "word": "international",
@@ -170,7 +282,20 @@
        "example": "Students from ten countries study at this *international* school.",
        "exampleVi": "Học sinh từ mười nước học ở ngôi trường quốc tế này.",
        "cefr": "A2",
-       "image": "international"
+       "image": "international",
+       "family": [
+        {
+         "word": "nation",
+         "pos": "n",
+         "meaning": "quốc gia"
+        },
+        {
+         "word": "national",
+         "pos": "adj",
+         "meaning": "thuộc về quốc gia"
+        }
+       ],
+       "hint": "inter- (giữa) + national (quốc gia) = giữa nhiều nước."
       }
      ]
     },
@@ -184,7 +309,30 @@
        "meaning": "hoạt động",
        "example": "Singing is a fun *activity* for the whole class.",
        "exampleVi": "Ca hát là một hoạt động vui cho cả lớp.",
-       "cefr": "A1"
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "act",
+         "pos": "v",
+         "meaning": "hành động"
+        },
+        {
+         "word": "active",
+         "pos": "adj",
+         "meaning": "năng động"
+        },
+        {
+         "word": "actively",
+         "pos": "adv",
+         "meaning": "một cách tích cực"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "take part in an activity",
+         "vi": "tham gia một hoạt động"
+        }
+       ]
       },
       {
        "word": "interview",
@@ -194,7 +342,25 @@
        "example": "I have an *interview* with the school newspaper.",
        "exampleVi": "Tớ có một cuộc phỏng vấn với báo trường.",
        "cefr": "A1",
-       "image": "interview"
+       "image": "interview",
+       "family": [
+        {
+         "word": "interview",
+         "pos": "v",
+         "meaning": "phỏng vấn"
+        },
+        {
+         "word": "interviewer",
+         "pos": "n",
+         "meaning": "người phỏng vấn"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "have an interview with sb",
+         "vi": "có cuộc phỏng vấn với ai"
+        }
+       ]
       },
       {
        "word": "knock",
@@ -204,7 +370,14 @@
        "example": "Please *knock* on the door before you come in.",
        "exampleVi": "Hãy gõ cửa trước khi vào.",
        "cefr": "A2",
-       "image": "knock"
+       "image": "knock",
+       "patterns": [
+        {
+         "en": "knock on the door",
+         "vi": "gõ cửa"
+        }
+       ],
+       "hint": "Chữ k đứng đầu không đọc, giống know, knee."
       },
       {
        "word": "remember",
@@ -213,7 +386,17 @@
        "meaning": "nhớ, ghi nhớ",
        "example": "I can't *remember* her name.",
        "exampleVi": "Tớ không nhớ được tên bạn ấy.",
-       "cefr": "A1"
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "remember to do sth",
+         "vi": "nhớ phải làm gì"
+        },
+        {
+         "en": "remember doing sth",
+         "vi": "nhớ là đã làm gì"
+        }
+       ]
       },
       {
        "word": "share",
@@ -222,7 +405,14 @@
        "meaning": "chia sẻ, dùng chung",
        "example": "Let's *share* this book.",
        "exampleVi": "Chúng mình dùng chung quyển sách này nhé.",
-       "cefr": "A1"
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "share sth with sb",
+         "vi": "chia sẻ cái gì với ai"
+        }
+       ],
+       "hint": "Tưởng tượng em bẻ đôi chiếc bánh mì đưa cho bạn."
       },
       {
        "word": "help",
@@ -231,7 +421,29 @@
        "meaning": "giúp đỡ",
        "example": "My friends always *help* me with my homework.",
        "exampleVi": "Các bạn luôn giúp tớ làm bài tập về nhà.",
-       "cefr": "A1"
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "helpful",
+         "pos": "adj",
+         "meaning": "có ích, hay giúp đỡ"
+        },
+        {
+         "word": "helper",
+         "pos": "n",
+         "meaning": "người giúp đỡ"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "help sb with sth",
+         "vi": "giúp ai việc gì"
+        },
+        {
+         "en": "help sb (to) do sth",
+         "vi": "giúp ai làm gì"
+        }
+       ]
       },
       {
        "word": "favourite",
@@ -244,7 +456,14 @@
        "image": "favourite",
        "accept": [
         "favorite"
-       ]
+       ],
+       "patterns": [
+        {
+         "en": "my favourite subject",
+         "vi": "môn học tớ thích nhất"
+        }
+       ],
+       "hint": "Đã có nghĩa \"nhất\" nên không thêm the most phía trước."
       },
       {
        "word": "smart",
@@ -253,7 +472,20 @@
        "meaning": "gọn gàng, lịch sự (trang phục)",
        "example": "You look *smart* in your new uniform.",
        "exampleVi": "Bạn mặc đồng phục mới trông thật gọn gàng.",
-       "image": "smart"
+       "image": "smart",
+       "family": [
+        {
+         "word": "smartly",
+         "pos": "adv",
+         "meaning": "một cách gọn gàng"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "look smart",
+         "vi": "trông gọn gàng, lịch sự"
+        }
+       ]
       }
      ]
     }

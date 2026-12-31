@@ -1,12 +1,15 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ChevronRight, CalendarClock } from "lucide-react";
+import { cookies } from "next/headers";
+import { ChevronRight, CalendarClock, Lightbulb } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { VOCAB_GRADES, vocabBook, vocabProgress } from "@/server/services/vocab-topics.service";
 import { localDate } from "@/lib/learning";
 import { BackLink } from "@/components/ui/BackLink";
 import { PhaseNotice } from "@/components/ui/Status";
+import { readGoal, VOCAB_GOAL_COOKIE } from "@/lib/vocab-topics";
+import { GoalPicker } from "@/components/vocab-topics/GoalPicker";
 import { WordPicture } from "@/components/vocab-topics/WordPicture";
 
 export const metadata: Metadata = { title: "Từ vựng theo chủ đề" };
@@ -18,6 +21,8 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
   const book = vocabBook(grade)!;
   const progress = await vocabProgress(getDb(), user.id, grade);
   const today = localDate();
+  const goal = readGoal((await cookies()).get(VOCAB_GOAL_COOKIE)?.value);
+  const newToday = book.topics.flatMap((t) => t.groups.filter((_, i) => progress[`${t.slug}/${i + 1}`]?.started === today));
   const due = book.topics.flatMap((t) => t.groups.map((g, i) => ({ t, g, n: i + 1, s: progress[`${t.slug}/${i + 1}`] }))).filter((x) => x.s?.due && x.s.due <= today);
   const pending = [6, 7, 8, 9].filter((g) => !VOCAB_GRADES.includes(g));
   return (
@@ -26,6 +31,7 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
         <BackLink href="/student/practice" label="Luyện" />
         <h1 className="font-headline text-2xl font-extrabold sm:text-3xl">Từ vựng theo chủ đề</h1>
         <p className="text-ink-muted">Mỗi chủ đề chia thành nhóm 6 đến 8 từ. Mỗi ngày em học một nhóm mới, rồi ôn lại nhóm cũ khi đến hạn.</p>
+        <Link href="/student/vocab/cach-hoc" className="btn-ghost self-start"><Lightbulb className="h-4 w-4 text-accent-orange" aria-hidden /> Cách học từ vựng</Link>
       </div>
       <nav aria-label="Chọn khối" className="flex flex-wrap gap-2">
         {VOCAB_GRADES.map((g) => (
@@ -48,6 +54,7 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
           </ul>
         </section>
       )}
+      <GoalPicker goal={goal} done={newToday.length} words={newToday.reduce((n, g) => n + g.words.length, 0)} />
       <ul className="grid grid-cols-1 gap-3 md:grid-cols-2" aria-label={`Chủ đề lớp ${grade}`}>
         {book.topics.map((t) => {
           const learned = t.groups.filter((_, i) => progress[`${t.slug}/${i + 1}`]).length;

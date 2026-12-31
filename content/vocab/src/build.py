@@ -5,6 +5,7 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parents[2]
 grade = int(sys.argv[1])
+POS = ("n", "v", "adj", "adv", "prep", "phr")
 topics, words = [], set()
 
 
@@ -24,11 +25,23 @@ for n, line in enumerate((SRC / f"grade{grade}.txt").read_text("utf-8").splitlin
             fail(n, "slug sai hoặc trùng")
         topics.append({"slug": slug, "unit": int(unit), "titleEn": en, "titleVi": vi, "groups": []})
         continue
+    if line[:2] in ("~ ", "= ", "? "):
+        w = topics[-1]["groups"][-1]["words"][-1]
+        f = [x.strip() for x in line[2:].split(" | ")]
+        if line[0] == "?" and len(f) == 1:
+            w["hint"] = f[0]
+        elif line[0] == "=" and len(f) == 2:
+            w.setdefault("patterns", []).append({"en": f[0], "vi": f[1]})
+        elif line[0] == "~" and len(f) == 3 and f[1] in POS:
+            w.setdefault("family", []).append({"word": f[0], "pos": f[1], "meaning": f[2]})
+        else:
+            fail(n, "dòng bổ sung sai định dạng")
+        continue
     f = [x.strip() for x in line.split(" | ")]
     if len(f) not in (8, 9):
         fail(n, f"cần 8 hoặc 9 cột, đang có {len(f)}")
     word, pos, ipa, meaning, cefr, image, example, vi = f[:8]
-    if pos not in ("n", "v", "adj", "adv", "prep", "phr"):
+    if pos not in POS:
         fail(n, "từ loại lạ")
     if not re.fullmatch(r"/[^/]+/", ipa):
         fail(n, "phiên âm phải nằm giữa hai dấu /")

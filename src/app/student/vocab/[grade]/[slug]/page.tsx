@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Printer } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
-import { vocabProgress, vocabTopic } from "@/server/services/vocab-topics.service";
+import { vocabProgress, vocabTests, vocabTopic } from "@/server/services/vocab-topics.service";
 import { localDate } from "@/lib/learning";
 import { VOCAB_REVIEW_DAYS } from "@/lib/vocab-topics";
 import { BackLink } from "@/components/ui/BackLink";
@@ -24,7 +24,8 @@ export default async function VocabTopicPage({ params }: Params) {
   const user = await requireRole(["STUDENT"], `/student/vocab/${encodeURIComponent(g)}/${encodeURIComponent(slug)}`);
   const topic = vocabTopic(grade, slug);
   if (!topic) notFound();
-  const progress = await vocabProgress(getDb(), user.id, grade);
+  const [progress, tests] = await Promise.all([vocabProgress(getDb(), user.id, grade), vocabTests(getDb(), user.id, grade)]);
+  const best = tests[slug];
   const today = localDate();
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-6 sm:px-6">
@@ -61,6 +62,10 @@ export default async function VocabTopicPage({ params }: Params) {
           );
         })}
       </ol>
+      <section className="card flex flex-wrap items-center justify-between gap-3 p-4 sm:p-5">
+        <div><h2 className="font-headline text-lg font-bold">Kiểm tra cả chủ đề</h2><p className={best ? "text-sm font-semibold text-ngoc-dam" : "text-sm text-ink-muted"}>{best ? `Điểm cao nhất ${best.correct}/${best.total}. Em được làm lại.` : `Làm sau khi học xong ${topic.groups.length} nhóm. Được làm lại, lấy điểm cao nhất.`}</p></div>
+        <Link href={`/student/vocab/${grade}/${slug}/kiem-tra`} className="btn-ghost">Vào kiểm tra</Link>
+      </section>
       <Link href={`/student/vocab/${grade}/${slug}/phieu`} className="btn-ghost self-start"><Printer className="h-4 w-4" aria-hidden /> Phiếu giấy để in</Link>
       <p className="text-sm text-ink-muted">Âm thanh là giọng máy Anh – Anh trên thiết bị. Học liệu tự biên soạn, chưa có xác nhận rà soát của giáo viên bộ môn.</p>
     </div>

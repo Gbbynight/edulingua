@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import grade6 from "../../content/vocab/grade6.json";
-import { buildDrill, isRightWord, parseWriteRef, vocabSchedule, writeRef, type VocabBook } from "@/lib/vocab-topics";
+import { buildDrill, checkDictation, parseTestRef, pickTest, readGoal, testRef, isRightWord, parseWriteRef, vocabSchedule, writeRef, type VocabBook } from "@/lib/vocab-topics";
 
 const book = grade6 as unknown as VocabBook;
 const at = (date: string, correct: number) => ({ date, correct, total: 8 });
@@ -29,7 +29,7 @@ describe("từ vựng theo chủ đề", () => {
     const run = [at("2026-12-31", 6)];
     expect(vocabSchedule(run)).toMatchObject({ due: "2027-01-01", reviews: 0 });
     run.push(at("2026-12-31", 8));
-    expect(vocabSchedule(run)).toEqual({ due: "2027-01-01", reviews: 0, best: { correct: 8, total: 8 } });
+    expect(vocabSchedule(run)).toEqual({ started: "2026-12-31", due: "2027-01-01", reviews: 0, best: { correct: 8, total: 8 } });
     run.push(at("2027-01-01", 7));
     expect(vocabSchedule(run)).toMatchObject({ due: "2027-01-04", reviews: 1 });
     expect(vocabSchedule([...run, at("2027-01-04", 6)])).toMatchObject({ due: "2027-01-05", reviews: 0 });
@@ -47,5 +47,26 @@ describe("từ vựng theo chủ đề", () => {
     expect(new Set(drill.map((q) => q.word.word)).size).toBe(words.length);
     for (const q of drill) { expect(q.options).toContain(q.word.word); expect(new Set(q.options).size).toBe(4); }
     expect(buildDrill(words, false).some((q) => q.kind === "listen")).toBe(false);
+  });
+
+  it("chép chính tả: bỏ qua dấu câu, hoa thường; chỉ đúng từ thiếu, thừa", () => {
+    const s = "Can I borrow your rubber, please?";
+    expect(checkDictation(s, " can i borrow your rubber please ").correct).toBe(true);
+    const miss = checkDictation(s, "Can I borrow rubber please");
+    expect(miss.correct).toBe(false);
+    expect(miss.words.filter((w) => !w.ok).map((w) => w.text)).toEqual(["your"]);
+    expect(checkDictation(s, "Can I borrow your red rubber, please?").correct).toBe(false);
+    expect(checkDictation("I can't remember her name.", "I can’t remember her name").correct).toBe(true);
+    for (const t of book.topics) for (const g of t.groups) for (const w of g.words) { const x = w.example.replaceAll("*", ""); expect(checkDictation(x, x).correct, x).toBe(true); }
+  });
+
+  it("đề kiểm tra: cùng seed cùng đề, 15 từ khác nhau, đủ ba kiểu; điểm và mục tiêu đọc lại được", () => {
+    const t = book.topics[0], a = pickTest(t, 42);
+    expect(pickTest(t, 42)).toEqual(a);
+    expect(new Set(a.map((q) => q.word.word)).size).toBe(15);
+    expect(new Set(a.map((q) => q.kind)).size).toBe(3);
+    expect(pickTest(t, 43).map((q) => q.word.word)).not.toEqual(a.map((q) => q.word.word));
+    expect(parseTestRef(testRef(6, "my-new-school", 12, 15))).toEqual({ grade: 6, slug: "my-new-school", correct: 12, total: 15 });
+    expect([readGoal("2"), readGoal("99"), readGoal(undefined)]).toEqual([2, 1, 1]);
   });
 });
