@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.18.0] – 01/01/2027 – Tọa độ thì (lớp 9)
+- Thêm chuyên đề "Tọa độ thì: tổng hợp các thì" cuối chặng Các thì lớp 9 (khối 9 có 26 chuyên đề): chọn thì bằng hai câu hỏi, mốc ở đâu và nhìn việc đó thế nào. Có bảng bấm được đủ 12 thì, chủ động và bị động, kèm hình, công thức, ví dụ có nút nghe; 33 câu luyện tập và bài kiểm tra 15 câu.
+- Bài ôn tập chặng 1 lớp 9 thay một câu since/for bằng một câu của chuyên đề mới. Kết quả đã lưu giữ nguyên. Không có migration.
+
 ## [0.17.1] – 01/01/2027 – So sánh lớp 7
 - Chuyên đề So sánh hơn và so sánh nhất, So sánh bằng và không bằng (lớp 7) có bảng đổi kiểu so sánh và trò ghép từ thành câu như lớp 6, 12 câu mới. Chuyên đề so sánh bằng có thêm bảng so sánh số lượng (as many, as much, more, the most).
 - Thêm lý thuyết: kém hơn (less ... than), so sánh số lượng với danh từ (more, fewer, less; as many, as much ... as). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.

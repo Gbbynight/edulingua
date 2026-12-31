@@ -9,7 +9,7 @@ const TENSE_TOPICS: Record<number, string[]> = {
   6: (grade6 as unknown as GrammarBook).stages[2].topics,
   7: ["present-simple", "present-continuous", "present-simple-vs-continuous", "past-simple", "regular-irregular-verbs", "future-simple"],
   8: ["adverbs-frequency", "present-simple-future-schedules", "future-simple", "past-continuous", "past-simple-vs-continuous"],
-  9: ["past-simple-review", "past-continuous", "past-simple-vs-continuous", "present-perfect", "present-perfect-vs-past-simple", "perfect-time-markers"],
+  9: ["past-simple-review", "past-continuous", "past-simple-vs-continuous", "present-perfect", "present-perfect-vs-past-simple", "perfect-time-markers", "tense-coordinates"],
 };
 
 describe.each([grade6, grade7, grade8, grade9] as unknown as GrammarBook[])("học liệu ngữ pháp lớp $grade", (book) => {

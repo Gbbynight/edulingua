@@ -13,6 +13,7 @@ import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
 import { SummaryMap } from "@/components/grammar/SummaryMap";
 import { ComparisonBuilder } from "@/components/grammar/ComparisonBuilder";
 import { SentencePuzzle } from "@/components/grammar/SentencePuzzle";
+import { TenseGrid } from "@/components/grammar/TenseGrid";
 import { TenseVisual } from "@/components/grammar/TenseVisual";
 import { SubjectSwitcher } from "@/components/grammar/SubjectSwitcher";
 
@@ -69,6 +70,7 @@ export default async function GrammarTopicPage({ params }: Params) {
 
       <section aria-labelledby="ly-thuyet" className="flex flex-col gap-4">
         <h2 id="ly-thuyet" className={h2}>Lý thuyết, công thức và cách dùng</h2>
+        {slug === "tense-coordinates" && <TenseGrid />}
         {t.visual && <TenseVisual visual={t.visual} />}
         {slug === "present-simple" && <SubjectSwitcher />}
         {BUILDERS[slug]?.map((b) => <ComparisonBuilder key={`${slug}/${b.set}`} {...b} />)}

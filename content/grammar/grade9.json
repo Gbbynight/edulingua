@@ -10,7 +10,8 @@
     "past-simple-vs-continuous",
     "present-perfect",
     "present-perfect-vs-past-simple",
-    "perfect-time-markers"
+    "perfect-time-markers",
+    "tense-coordinates"
    ],
    "review": {
     "slug": "on-tap-1",
@@ -235,12 +236,12 @@
      {
       "id": "g9-on-tap-1-10",
       "level": "review",
-      "prompt": "Điền since hoặc for: Lan hasn't eaten meat _____ she was twelve.",
+      "prompt": "Điền dạng đúng của động từ: The telephone (invent) _____ in 1876.",
       "accept": [
-       "since"
+       "was invented"
       ],
-      "explain": "She was twelve là mốc bắt đầu.",
-      "topic": "perfect-time-markers"
+      "explain": "In 1876 là mốc đã khép lại; the telephone chịu tác động nên dùng was + V3.",
+      "topic": "tense-coordinates"
      }
     ]
    }
@@ -10471,6 +10472,1720 @@
       {
        "ask": "Chọn từ",
        "do": "Mốc bắt đầu đi với *since*."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g9-grammar-26",
+   "slug": "tense-coordinates",
+   "titleVi": "Tọa độ thì: tổng hợp các thì",
+   "titleEn": "Tense Review: Time and View",
+   "core": true,
+   "units": [
+    4,
+    5
+   ],
+   "goal": "Xác định mốc và góc nhìn để chọn đúng thì, ghép đúng dạng động từ ở cả chủ động và bị động.",
+   "theory": [
+    {
+     "title": "Mốc và góc nhìn",
+     "items": [
+      "Mốc là thời điểm em đang nói tới: quá khứ, hiện tại hay tương lai.",
+      "Góc nhìn là cách em nhìn việc đó từ mốc: nhìn trọn, nhìn giữa, nhìn lại, hoặc nhìn lại cả quá trình khi việc kéo dài liên tục.",
+      "Mỗi thì là một cặp mốc và góc nhìn, giống một điểm có hai tọa độ."
+     ]
+    },
+    {
+     "title": "Chỗ dễ nhầm giữa các góc nhìn",
+     "items": [
+      "Thói quen, sự thật: nhìn trọn (hiện tại đơn). Đang dở dang: nhìn giữa (tiếp diễn).",
+      "Mốc đã khép lại (yesterday, in 2015, two days ago): quá khứ đơn.",
+      "Chưa khép lại, tính đến bây giờ (since, just, yet): hiện tại hoàn thành.",
+      "For đi với cả hai: I have lived here for two years (đến nay vẫn ở); I lived there for two years (đã kết thúc)."
+     ]
+    },
+    {
+     "title": "Những chỗ không theo bảng",
+     "items": [
+      "Know, like, want, believe, need thường không dùng V-ing: I know him, không nói I am knowing him.",
+      "Sau when, before, after, until, as soon as nói về tương lai: dùng hiện tại đơn, không dùng will.",
+      "Lịch tàu xe, giờ mở cửa: dùng hiện tại đơn dù việc ở tương lai.",
+      "Dự định có sẵn: be going to + V hoặc hiện tại tiếp diễn: We are going to visit Hue. We are leaving tomorrow.",
+      "Động từ không có tân ngữ như arrive, happen, sleep không có dạng bị động."
+     ]
+    },
+    {
+     "title": "Dấu hiệu nhận biết",
+     "items": [
+      "yesterday, ago, last, in + năm đã qua: mốc quá khứ",
+      "every day, usually: hiện tại, nhìn trọn",
+      "now, at the moment, Look!: hiện tại, nhìn giữa",
+      "since, for, just, already, yet, ever, never: thường là hiện tại, nhìn lại",
+      "tomorrow, next, in the future: mốc tương lai",
+      "Dấu hiệu chỉ để kiểm tra lại, hãy đọc nghĩa cả câu trước"
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "Thì = mốc + góc nhìn",
+     "use": "Trả lời hai câu hỏi rồi mới chia động từ.",
+     "example": "They have finished."
+    },
+    {
+     "pattern": "Mốc + (have + V3) + (be + V-ing) + (be + V3)",
+     "use": "Thứ tự ghép mảnh; không cần mảnh nào thì bỏ mảnh đó.",
+     "example": "It has been raining."
+    },
+    {
+     "pattern": "Bị động = be chia theo thì + V3",
+     "use": "Chủ ngữ chịu tác động của hành động.",
+     "example": "The cake was eaten."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The museum *opens* at nine every morning.",
+     "vi": "Bảo tàng mở cửa lúc chín giờ mỗi sáng."
+    },
+    {
+     "en": "Dad *is fixing* the washing machine now.",
+     "vi": "Bố đang sửa máy giặt."
+    },
+    {
+     "en": "We *have known* each other since primary school.",
+     "vi": "Chúng tôi quen nhau từ hồi tiểu học."
+    },
+    {
+     "en": "She *has been learning* the piano for six months.",
+     "vi": "Bạn ấy học đàn piano được sáu tháng rồi."
+    },
+    {
+     "en": "The storm *destroyed* many houses last year.",
+     "vi": "Năm ngoái cơn bão phá hỏng nhiều ngôi nhà."
+    },
+    {
+     "en": "I *was walking* home when I saw the rainbow.",
+     "vi": "Tôi đang đi bộ về nhà thì nhìn thấy cầu vồng."
+    },
+    {
+     "en": "We *will be staying* with my aunt this time next week.",
+     "vi": "Giờ này tuần sau chúng tôi đang ở nhà dì."
+    },
+    {
+     "en": "Rice *is grown* in many parts of Vietnam.",
+     "vi": "Lúa được trồng ở nhiều nơi tại Việt Nam."
+    }
+   ],
+   "words": [
+    {
+     "word": "grown",
+     "ipa": "/ɡrəʊn/"
+    },
+    {
+     "word": "known",
+     "ipa": "/nəʊn/"
+    },
+    {
+     "word": "written",
+     "ipa": "/ˈrɪtn/"
+    },
+    {
+     "word": "built",
+     "ipa": "/bɪlt/"
+    },
+    {
+     "word": "stolen",
+     "ipa": "/ˈstəʊlən/"
+    },
+    {
+     "word": "finished",
+     "ipa": "/ˈfɪnɪʃt/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "I have seen this film last week.",
+     "right": "I saw this film last week.",
+     "why": "Last week đã khép lại nên dùng quá khứ đơn."
+    },
+    {
+     "wrong": "She lives here since 2020.",
+     "right": "She has lived here since 2020.",
+     "why": "Since tính từ năm 2020 đến nay nên dùng hiện tại hoàn thành."
+    },
+    {
+     "wrong": "I will phone you when I will arrive.",
+     "right": "I will phone you when I arrive.",
+     "why": "Sau when nói về tương lai dùng hiện tại đơn."
+    },
+    {
+     "wrong": "He has went to the market.",
+     "right": "He has gone to the market.",
+     "why": "Sau has dùng V3 (gone), không dùng V2 (went)."
+    },
+    {
+     "wrong": "My house built in 1990.",
+     "right": "My house was built in 1990.",
+     "why": "Ngôi nhà chịu tác động nên cần was + V3."
+    },
+    {
+     "wrong": "They are play football now.",
+     "right": "They are playing football now.",
+     "why": "Nhìn giữa cần đủ hai mảnh: be và V-ing."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g9-grammar-26-q01",
+     "level": "recognition",
+     "prompt": "Listen! Someone _____ the flute next door.",
+     "options": [
+      {
+       "id": "A",
+       "text": "play"
+      },
+      {
+       "id": "B",
+       "text": "are playing"
+      },
+      {
+       "id": "C",
+       "text": "is playing"
+      },
+      {
+       "id": "D",
+       "text": "plays"
+      }
+     ],
+     "answer": "C",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q02",
+     "level": "recognition",
+     "prompt": "The phone rang while I _____ a shower.",
+     "options": [
+      {
+       "id": "A",
+       "text": "were taking"
+      },
+      {
+       "id": "B",
+       "text": "take"
+      },
+      {
+       "id": "C",
+       "text": "was taking"
+      },
+      {
+       "id": "D",
+       "text": "am taking"
+      }
+     ],
+     "answer": "C",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q03",
+     "level": "recognition",
+     "prompt": "We _____ here since 2018.",
+     "options": [
+      {
+       "id": "A",
+       "text": "live"
+      },
+      {
+       "id": "B",
+       "text": "have lived"
+      },
+      {
+       "id": "C",
+       "text": "are living"
+      },
+      {
+       "id": "D",
+       "text": "lived"
+      }
+     ],
+     "answer": "B",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3."
+    },
+    {
+     "id": "g9-grammar-26-q04",
+     "level": "recognition",
+     "prompt": "I think it _____ tomorrow.",
+     "options": [
+      {
+       "id": "A",
+       "text": "will rain"
+      },
+      {
+       "id": "B",
+       "text": "will raining"
+      },
+      {
+       "id": "C",
+       "text": "has rained"
+      },
+      {
+       "id": "D",
+       "text": "rained"
+      }
+     ],
+     "answer": "A",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will."
+    },
+    {
+     "id": "g9-grammar-26-q05",
+     "level": "recognition",
+     "prompt": "This bridge _____ thirty years ago.",
+     "options": [
+      {
+       "id": "A",
+       "text": "were built"
+      },
+      {
+       "id": "B",
+       "text": "built"
+      },
+      {
+       "id": "C",
+       "text": "was built"
+      },
+      {
+       "id": "D",
+       "text": "is built"
+      }
+     ],
+     "answer": "C",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3."
+    },
+    {
+     "id": "g9-grammar-26-q06",
+     "level": "recognition",
+     "prompt": "My uncle usually _____ to the factory.",
+     "options": [
+      {
+       "id": "A",
+       "text": "cycle"
+      },
+      {
+       "id": "B",
+       "text": "is cycling"
+      },
+      {
+       "id": "C",
+       "text": "cycling"
+      },
+      {
+       "id": "D",
+       "text": "cycles"
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q07",
+     "level": "recognition",
+     "prompt": "We _____ to Lang Son five years ago.",
+     "options": [
+      {
+       "id": "A",
+       "text": "have moved"
+      },
+      {
+       "id": "B",
+       "text": "are moving"
+      },
+      {
+       "id": "C",
+       "text": "move"
+      },
+      {
+       "id": "D",
+       "text": "moved"
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q08",
+     "level": "recognition",
+     "prompt": "I _____ Hue three years ago.",
+     "options": [
+      {
+       "id": "A",
+       "text": "has visited"
+      },
+      {
+       "id": "B",
+       "text": "visited"
+      },
+      {
+       "id": "C",
+       "text": "have visited"
+      },
+      {
+       "id": "D",
+       "text": "visit"
+      }
+     ],
+     "answer": "B",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3."
+    },
+    {
+     "id": "g9-grammar-26-q09",
+     "level": "recognition",
+     "prompt": "I will call you when I _____ home.",
+     "options": [
+      {
+       "id": "A",
+       "text": "will get"
+      },
+      {
+       "id": "B",
+       "text": "got"
+      },
+      {
+       "id": "C",
+       "text": "getting"
+      },
+      {
+       "id": "D",
+       "text": "get"
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will."
+    },
+    {
+     "id": "g9-grammar-26-q10",
+     "level": "recognition",
+     "prompt": "English _____ in many countries.",
+     "options": [
+      {
+       "id": "A",
+       "text": "is spoken"
+      },
+      {
+       "id": "B",
+       "text": "speaks"
+      },
+      {
+       "id": "C",
+       "text": "are spoken"
+      },
+      {
+       "id": "D",
+       "text": "is speaking"
+      }
+     ],
+     "answer": "A",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3."
+    },
+    {
+     "id": "g9-grammar-26-t1",
+     "level": "recognition",
+     "prompt": "Điền dạng đúng của động từ: Look at those boys! They (climb) _____ the tree.",
+     "accept": [
+      "are climbing",
+      "'re climbing"
+     ],
+     "explain": "Look! cho biết việc đang dở dang ở hiện tại: are + V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Don't turn off the computer. I uses it right now.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Don't turn off the computer. I am using it right now."
+      },
+      {
+       "id": "B",
+       "text": "Don't turn off the computer. I using it right now."
+      },
+      {
+       "id": "C",
+       "text": "Don't turn off the computer. I use it right now."
+      },
+      {
+       "id": "D",
+       "text": "Don't turn off the computer. I uses it right now."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “At nine o'clock last night, I have done my homework.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "At nine o'clock last night, I am doing my homework."
+      },
+      {
+       "id": "B",
+       "text": "At nine o'clock last night, I was doing my homework."
+      },
+      {
+       "id": "C",
+       "text": "At nine o'clock last night, I were doing my homework."
+      },
+      {
+       "id": "D",
+       "text": "At nine o'clock last night, I have done my homework."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “They hasn't arrived yet.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They don't arrived yet."
+      },
+      {
+       "id": "B",
+       "text": "They didn't arrived yet."
+      },
+      {
+       "id": "C",
+       "text": "They haven't arrived yet."
+      },
+      {
+       "id": "D",
+       "text": "They hasn't arrived yet."
+      }
+     ],
+     "answer": "C",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3."
+    },
+    {
+     "id": "g9-grammar-26-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “This time tomorrow, we are fly to Da Nang.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This time tomorrow, we flew to Da Nang."
+      },
+      {
+       "id": "B",
+       "text": "This time tomorrow, we will flying to Da Nang."
+      },
+      {
+       "id": "C",
+       "text": "This time tomorrow, we are fly to Da Nang."
+      },
+      {
+       "id": "D",
+       "text": "This time tomorrow, we will be flying to Da Nang."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will."
+    },
+    {
+     "id": "g9-grammar-26-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The milk are delivered every morning.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The milk is delivering every morning."
+      },
+      {
+       "id": "B",
+       "text": "The milk is delivered every morning."
+      },
+      {
+       "id": "C",
+       "text": "The milk delivers every morning."
+      },
+      {
+       "id": "D",
+       "text": "The milk are delivered every morning."
+      }
+     ],
+     "answer": "B",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3."
+    },
+    {
+     "id": "g9-grammar-26-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The sun rise in the east every day.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The sun rise in the east every day."
+      },
+      {
+       "id": "B",
+       "text": "The sun rising in the east every day."
+      },
+      {
+       "id": "C",
+       "text": "The sun is rising in the east every day."
+      },
+      {
+       "id": "D",
+       "text": "The sun rises in the east every day."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Nam was break his leg two weeks ago.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nam broke his leg two weeks ago."
+      },
+      {
+       "id": "B",
+       "text": "Nam was break his leg two weeks ago."
+      },
+      {
+       "id": "C",
+       "text": "Nam breaks his leg two weeks ago."
+      },
+      {
+       "id": "D",
+       "text": "Nam has broken his leg two weeks ago."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My grandparents have got married fifty years ago.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandparents got married fifty years ago."
+      },
+      {
+       "id": "B",
+       "text": "My grandparents have got married fifty years ago."
+      },
+      {
+       "id": "C",
+       "text": "My grandparents get married fifty years ago."
+      },
+      {
+       "id": "D",
+       "text": "My grandparents has got married fifty years ago."
+      }
+     ],
+     "answer": "A",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3."
+    },
+    {
+     "id": "g9-grammar-26-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Wait here until the rain stopped.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Wait here until the rain stopped."
+      },
+      {
+       "id": "B",
+       "text": "Wait here until the rain stopping."
+      },
+      {
+       "id": "C",
+       "text": "Wait here until the rain will stop."
+      },
+      {
+       "id": "D",
+       "text": "Wait here until the rain stops."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will."
+    },
+    {
+     "id": "g9-grammar-26-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The results will be announcing next week.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The results will be announcing next week."
+      },
+      {
+       "id": "B",
+       "text": "The results will announced next week."
+      },
+      {
+       "id": "C",
+       "text": "The results will be announced next week."
+      },
+      {
+       "id": "D",
+       "text": "The results will be announce next week."
+      }
+     ],
+     "answer": "C",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3."
+    },
+    {
+     "id": "g9-grammar-26-t2",
+     "level": "understanding",
+     "prompt": "Điền dạng đúng của động từ: I (not / see) _____ him since last Monday.",
+     "accept": [
+      "haven't seen",
+      "have not seen",
+      "'ve not seen"
+     ],
+     "explain": "Since tính từ thứ Hai tuần trước đến nay: haven't + V3."
+    },
+    {
+     "id": "g9-grammar-26-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chị tôi thường nghe nhạc trước khi ngủ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My sister often listen to music before bed."
+      },
+      {
+       "id": "B",
+       "text": "My sister often is listening to music before bed."
+      },
+      {
+       "id": "C",
+       "text": "My sister often listens to music before bed."
+      },
+      {
+       "id": "D",
+       "text": "My sister often listening to music before bed."
+      }
+     ],
+     "answer": "C",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Khi tôi đến, họ đang ăn trưa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "They are having lunch when I arrived."
+      },
+      {
+       "id": "B",
+       "text": "They was having lunch when I arrived."
+      },
+      {
+       "id": "C",
+       "text": "They have lunch when I arrived."
+      },
+      {
+       "id": "D",
+       "text": "They were having lunch when I arrived."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi chưa bao giờ đi máy bay.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I am never travelled by plane."
+      },
+      {
+       "id": "B",
+       "text": "I has never travelled by plane."
+      },
+      {
+       "id": "C",
+       "text": "I have never travelled by plane."
+      },
+      {
+       "id": "D",
+       "text": "I never travelling by plane."
+      }
+     ],
+     "answer": "C",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3."
+    },
+    {
+     "id": "g9-grammar-26-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Đừng lo, tôi sẽ giúp bạn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Don't worry. I will helping you."
+      },
+      {
+       "id": "B",
+       "text": "Don't worry. I helped you."
+      },
+      {
+       "id": "C",
+       "text": "Don't worry. I will help you."
+      },
+      {
+       "id": "D",
+       "text": "Don't worry. I will to help you."
+      }
+     ],
+     "answer": "C",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will."
+    },
+    {
+     "id": "g9-grammar-26-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tối qua xe đạp của tôi bị lấy trộm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My bike was stolen last night."
+      },
+      {
+       "id": "B",
+       "text": "My bike was stealing last night."
+      },
+      {
+       "id": "C",
+       "text": "My bike were stolen last night."
+      },
+      {
+       "id": "D",
+       "text": "My bike stole last night."
+      }
+     ],
+     "answer": "A",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3."
+    },
+    {
+     "id": "g9-grammar-26-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bây giờ bố tôi đang sửa mái nhà.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father has repairing the roof now."
+      },
+      {
+       "id": "B",
+       "text": "My father is repairing the roof now."
+      },
+      {
+       "id": "C",
+       "text": "My father repairs the roof now."
+      },
+      {
+       "id": "D",
+       "text": "My father repair the roof now."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hôm qua trời mưa to.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "It rains heavily yesterday."
+      },
+      {
+       "id": "B",
+       "text": "It rained heavily yesterday."
+      },
+      {
+       "id": "C",
+       "text": "It has rained heavily yesterday."
+      },
+      {
+       "id": "D",
+       "text": "It is raining heavily yesterday."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing."
+    },
+    {
+     "id": "g9-grammar-26-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Năm ngoái cô ấy đã giành giải nhất.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "She wins first prize last year."
+      },
+      {
+       "id": "B",
+       "text": "She won first prize last year."
+      },
+      {
+       "id": "C",
+       "text": "She have won first prize last year."
+      },
+      {
+       "id": "D",
+       "text": "She has won first prize last year."
+      }
+     ],
+     "answer": "B",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3."
+    },
+    {
+     "id": "g9-grammar-26-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ông sẽ kể chuyện sau khi chúng ta ăn tối xong.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Grandpa will tell us a story after we finishing dinner."
+      },
+      {
+       "id": "B",
+       "text": "Grandpa will tell us a story after we will finish dinner."
+      },
+      {
+       "id": "C",
+       "text": "Grandpa will tell us a story after we finished dinner."
+      },
+      {
+       "id": "D",
+       "text": "Grandpa will tell us a story after we finish dinner."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will."
+    },
+    {
+     "id": "g9-grammar-26-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bài tập đã được làm xong rồi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The homework has been done."
+      },
+      {
+       "id": "B",
+       "text": "The homework has done."
+      },
+      {
+       "id": "C",
+       "text": "The homework have been done."
+      },
+      {
+       "id": "D",
+       "text": "The homework has been doing."
+      }
+     ],
+     "answer": "A",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3."
+    },
+    {
+     "id": "g9-grammar-26-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: Someone cleaned these rooms yesterday. → These rooms _____ yesterday.",
+     "accept": [
+      "were cleaned",
+      "were cleaned by someone"
+     ],
+     "explain": "These rooms chịu tác động, mốc quá khứ, số nhiều: were + V3."
+    },
+    {
+     "id": "g9-grammar-26-m01",
+     "level": "test",
+     "prompt": "Look! The children _____ kites on the hill.",
+     "options": [
+      {
+       "id": "A",
+       "text": "flies"
+      },
+      {
+       "id": "B",
+       "text": "are flying"
+      },
+      {
+       "id": "C",
+       "text": "is flying"
+      },
+      {
+       "id": "D",
+       "text": "fly"
+      }
+     ],
+     "answer": "B",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-26-m02",
+     "level": "test",
+     "prompt": "The students _____ for the concert when the teacher came in.",
+     "options": [
+      {
+       "id": "A",
+       "text": "was practising"
+      },
+      {
+       "id": "B",
+       "text": "were practising"
+      },
+      {
+       "id": "C",
+       "text": "are practising"
+      },
+      {
+       "id": "D",
+       "text": "practise"
+      }
+     ],
+     "answer": "B",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-26-m03",
+     "level": "test",
+     "prompt": "Mr Hung _____ at this hospital for ten years, and he still enjoys his job.",
+     "options": [
+      {
+       "id": "A",
+       "text": "works"
+      },
+      {
+       "id": "B",
+       "text": "is working"
+      },
+      {
+       "id": "C",
+       "text": "have worked"
+      },
+      {
+       "id": "D",
+       "text": "has worked"
+      }
+     ],
+     "answer": "D",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-26-m04",
+     "level": "test",
+     "prompt": "At 8 a.m. next Monday, the students _____ their exam.",
+     "options": [
+      {
+       "id": "A",
+       "text": "will be taking"
+      },
+      {
+       "id": "B",
+       "text": "will taking"
+      },
+      {
+       "id": "C",
+       "text": "took"
+      },
+      {
+       "id": "D",
+       "text": "were taking"
+      }
+     ],
+     "answer": "A",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-26-m05",
+     "level": "test",
+     "prompt": "These cakes _____ by my grandmother yesterday.",
+     "options": [
+      {
+       "id": "A",
+       "text": "was made"
+      },
+      {
+       "id": "B",
+       "text": "made"
+      },
+      {
+       "id": "C",
+       "text": "were making"
+      },
+      {
+       "id": "D",
+       "text": "were made"
+      }
+     ],
+     "answer": "D",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-26-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “I knows the answer to your question now.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I know the answer to your question now."
+      },
+      {
+       "id": "B",
+       "text": "I am knowing the answer to your question now."
+      },
+      {
+       "id": "C",
+       "text": "I knows the answer to your question now."
+      },
+      {
+       "id": "D",
+       "text": "I knowing the answer to your question now."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-26-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “She was leave the party at ten o'clock last night.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She has left the party at ten o'clock last night."
+      },
+      {
+       "id": "B",
+       "text": "She left the party at ten o'clock last night."
+      },
+      {
+       "id": "C",
+       "text": "She was leave the party at ten o'clock last night."
+      },
+      {
+       "id": "D",
+       "text": "She leaves the party at ten o'clock last night."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-26-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “Lan have just finished her project.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Lan has just finish her project."
+      },
+      {
+       "id": "B",
+       "text": "Lan has just finished her project."
+      },
+      {
+       "id": "C",
+       "text": "Lan have just finished her project."
+      },
+      {
+       "id": "D",
+       "text": "Lan is just finish her project."
+      }
+     ],
+     "answer": "B",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-26-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “We will start the meeting as soon as Ms Lan arrived.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We will start the meeting as soon as Ms Lan will arrive."
+      },
+      {
+       "id": "B",
+       "text": "We will start the meeting as soon as Ms Lan arrived."
+      },
+      {
+       "id": "C",
+       "text": "We will start the meeting as soon as Ms Lan arriving."
+      },
+      {
+       "id": "D",
+       "text": "We will start the meeting as soon as Ms Lan arrives."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-26-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “The road are being repaired at the moment.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The road is being repaired at the moment."
+      },
+      {
+       "id": "B",
+       "text": "The road is being repair at the moment."
+      },
+      {
+       "id": "C",
+       "text": "The road are being repaired at the moment."
+      },
+      {
+       "id": "D",
+       "text": "The road is repairing at the moment."
+      }
+     ],
+     "answer": "A",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-26-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Cửa hàng này mở cửa lúc tám giờ mỗi ngày.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This shop opening at eight o'clock every day."
+      },
+      {
+       "id": "B",
+       "text": "This shop open at eight o'clock every day."
+      },
+      {
+       "id": "C",
+       "text": "This shop opens at eight o'clock every day."
+      },
+      {
+       "id": "D",
+       "text": "This shop is opening at eight o'clock every day."
+      }
+     ],
+     "answer": "C",
+     "explain": "Mốc hiện tại. Thói quen, sự thật, lịch cố định thì nhìn trọn: V(s/es). Việc đang dở dang lúc nói thì nhìn giữa: am/is/are + V-ing. Know, like, want thường không dùng V-ing.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-26-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tám giờ tối qua, cả nhà tôi đang xem phim.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My family is watching a film at eight o'clock last night."
+      },
+      {
+       "id": "B",
+       "text": "My family watches a film at eight o'clock last night."
+      },
+      {
+       "id": "C",
+       "text": "My family has watched a film at eight o'clock last night."
+      },
+      {
+       "id": "D",
+       "text": "My family was watching a film at eight o'clock last night."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mốc quá khứ. Việc đã khép lại thì nhìn trọn: V2/V-ed. Việc đang dở dang lúc đó thì nhìn giữa: was/were + V-ing.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-26-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi làm mất chìa khoá nên bây giờ không vào nhà được.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I lose my key, so I can't get in now."
+      },
+      {
+       "id": "B",
+       "text": "I am losing my key, so I can't get in now."
+      },
+      {
+       "id": "C",
+       "text": "I have lost my key, so I can't get in now."
+      },
+      {
+       "id": "D",
+       "text": "I has lost my key, so I can't get in now."
+      }
+     ],
+     "answer": "C",
+     "explain": "Thời gian đã khép lại (ago, last year, yesterday) thì dùng quá khứ đơn. Tính từ trước đến bây giờ (since, for, just, yet, never) hoặc kết quả còn ở hiện tại thì nhìn lại: have/has + V3.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-26-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Giờ này tuần sau, chúng tôi đang nằm trên bãi biển.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This time next week, we have lain on the beach."
+      },
+      {
+       "id": "B",
+       "text": "This time next week, we will lying on the beach."
+      },
+      {
+       "id": "C",
+       "text": "This time next week, we will be lying on the beach."
+      },
+      {
+       "id": "D",
+       "text": "This time next week, we were lying on the beach."
+      }
+     ],
+     "answer": "C",
+     "explain": "Mốc tương lai. Dự đoán, lời hứa, quyết định lúc nói: will + V. Đang dở dang tại một giờ ở tương lai: will be + V-ing. Sau when, after, until, as soon as nói về tương lai thì dùng hiện tại đơn, không dùng will.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-26-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Năm tới một bệnh viện mới sẽ được xây ở đây.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "A new hospital will built here next year."
+      },
+      {
+       "id": "B",
+       "text": "A new hospital will be building here next year."
+      },
+      {
+       "id": "C",
+       "text": "A new hospital will be built here next year."
+      },
+      {
+       "id": "D",
+       "text": "A new hospital will be build here next year."
+      }
+     ],
+     "answer": "C",
+     "explain": "Chủ ngữ chịu tác động thì thêm be + V3, trong đó be chia theo thì: am/is/are, was/were, will be, have/has been. Việc đang được làm dở: am/is/are being + V3.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Hai câu hỏi để chọn thì, thêm một câu cho bị động",
+    "branches": [
+     {
+      "when": "Mốc ở đâu?",
+      "use": "quá khứ, hiện tại, tương lai",
+      "example": "yesterday, now, tomorrow"
+     },
+     {
+      "when": "Chỉ nêu việc đó?",
+      "use": "nhìn trọn: dạng đơn",
+      "example": "She writes every day."
+     },
+     {
+      "when": "Việc đang dở dang tại mốc?",
+      "use": "nhìn giữa: be + V-ing",
+      "example": "She is writing now."
+     },
+     {
+      "when": "Tính từ trước đến mốc thì sao?",
+      "use": "nhìn lại: have + V3",
+      "example": "She has written two letters."
+     },
+     {
+      "when": "Chủ ngữ chịu tác động?",
+      "use": "bị động: thêm be + V3",
+      "example": "The letter was written yesterday."
+     }
+    ]
+   },
+   "visual": {
+    "key": {
+     "equations": [
+      "thì = mốc + góc nhìn",
+      "mốc → have + V3 → be + V-ing → be + V3"
+     ],
+     "note": "Dòng dưới là thứ tự ghép mảnh; không cần mảnh nào thì bỏ, thứ tự giữ nguyên. Từ đầu tiên chia theo mốc và chủ ngữ, mỗi mảnh quyết định dạng của từ đứng ngay sau: *has been written*."
+    },
+    "chart": {
+     "type": "timeline",
+     "lanes": [
+      {
+       "label": "Nhìn trọn",
+       "shape": "repeat",
+       "note": "chỉ nêu việc đó: thói quen, sự thật",
+       "example": "Mai writes in her diary every night."
+      },
+      {
+       "label": "Nhìn giữa",
+       "shape": "span",
+       "note": "đang dở dang tại mốc",
+       "example": "Mai is writing in her diary now."
+      },
+      {
+       "label": "Nhìn lại",
+       "shape": "result",
+       "note": "xảy ra hoặc bắt đầu trước mốc, còn liên quan đến mốc",
+       "example": "Mai has written three pages."
+      },
+      {
+       "label": "Nhìn lại quá trình",
+       "shape": "untilnow",
+       "note": "kéo dài liên tục đến mốc",
+       "example": "Mai has been writing for an hour."
+      }
+     ],
+     "caption": "Bốn góc nhìn từ mốc hiện tại. Dời vạch mốc sang quá khứ hoặc tương lai thì ba hình dưới giữ nguyên dạng; hàng 1 thường chỉ còn một chấm vì nói về một việc."
+    },
+    "groups": [
+     {
+      "title": "Bốn góc nhìn (mốc hiện tại)",
+      "rows": [
+       {
+        "sign": "1",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V(s/es)"
+         }
+        ],
+        "example": "The library closes at five.",
+        "note": "Nhìn trọn."
+       },
+       {
+        "sign": "2",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         }
+        ],
+        "example": "The librarian is locking the door.",
+        "note": "Nhìn giữa."
+       },
+       {
+        "sign": "3",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "have/has"
+         },
+         {
+          "kind": "v",
+          "text": "V3"
+         }
+        ],
+        "example": "The library has already closed.",
+        "note": "Nhìn lại."
+       },
+       {
+        "sign": "4",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "have/has"
+         },
+         {
+          "kind": "x",
+          "text": "been"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         }
+        ],
+        "example": "They have been reading since noon.",
+        "note": "Nhìn lại quá trình."
+       }
+      ]
+     },
+     {
+      "title": "Đổi mốc: chỉ đổi phần đầu",
+      "rows": [
+       {
+        "sign": "1",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "was/were"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         }
+        ],
+        "example": "Minh was cooking at six yesterday.",
+        "note": "Mốc quá khứ."
+       },
+       {
+        "sign": "2",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "will be"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         }
+        ],
+        "example": "Minh will be cooking at six tomorrow.",
+        "note": "Mốc tương lai: *will* + nguyên thể *be*."
+       },
+       {
+        "sign": "3",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "had"
+         },
+         {
+          "kind": "v",
+          "text": "V3"
+         }
+        ],
+        "example": "The bus had left before we got there.",
+        "note": "Mốc quá khứ, nhìn lại việc xảy ra trước đó."
+       }
+      ]
+     },
+     {
+      "title": "Bị động: thêm be + V3 vào cuối",
+      "rows": [
+       {
+        "sign": "1",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "v",
+          "text": "V3"
+         }
+        ],
+        "example": "The room is cleaned every day.",
+        "note": "Nhìn trọn."
+       },
+       {
+        "sign": "2",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "x",
+          "text": "being"
+         },
+         {
+          "kind": "v",
+          "text": "V3"
+         }
+        ],
+        "example": "The room is being cleaned now.",
+        "note": "Nhìn giữa."
+       },
+       {
+        "sign": "3",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "have/has"
+         },
+         {
+          "kind": "x",
+          "text": "been"
+         },
+         {
+          "kind": "v",
+          "text": "V3"
+         }
+        ],
+        "example": "The room has been cleaned.",
+        "note": "Nhìn lại."
+       }
+      ]
+     },
+     {
+      "title": "Phủ định và câu hỏi",
+      "rows": [
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "o",
+          "text": "từ đầu tiên"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "o",
+          "text": "phần còn lại"
+         }
+        ],
+        "example": "The room hasn't been cleaned.",
+        "note": "Hiện tại đơn và quá khứ đơn chủ động chưa có be hay trợ động từ thì mượn *do, does, did*."
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "o",
+          "text": "Từ đầu tiên"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "o",
+          "text": "phần còn lại"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Has the room been cleaned?",
+        "note": ""
+       }
+      ]
+     }
+    ],
+    "cases": {
+     "title": "Chọn góc nhìn",
+     "left": "Góc nhìn",
+     "rows": [
+      {
+       "result": "Nhìn lại quá trình: have been + V-ing",
+       "when": "nếu nói việc kéo dài bao lâu đến mốc và muốn nhấn mạnh quá trình liên tục",
+       "example": "He has been running for an hour."
+      },
+      {
+       "result": "Nhìn lại: have + V3",
+       "when": "nếu tính từ trước đến mốc: trải nghiệm, kết quả, khoảng thời gian chưa khép lại",
+       "example": "We have been to Hue twice."
+      },
+      {
+       "result": "Nhìn giữa: be + V-ing",
+       "when": "nếu việc đang dở dang tại mốc, không nói đã kéo dài bao lâu",
+       "example": "She was sleeping at ten."
+      },
+      {
+       "result": "Nhìn trọn: dạng đơn",
+       "when": "các trường hợp còn lại",
+       "example": "They play chess on Sundays."
+      }
+     ],
+     "note": "Với *know, like, want* và các động từ chỉ trạng thái, bỏ qua hai dạng có V-ing: *I have known her for years.*"
+    },
+    "solved": {
+     "problem": "Lan (live) _____ in Hanoi since 2019, but last summer she (spend) _____ two months in Hue.",
+     "answer": "Lan has lived in Hanoi since 2019, but last summer she spent two months in Hue.",
+     "steps": [
+      {
+       "ask": "Mốc ở đâu?",
+       "do": "Vế 1 có *since 2019*, tính đến nay: mốc hiện tại. Vế 2 có *last summer*: mốc quá khứ."
+      },
+      {
+       "ask": "Góc nhìn nào?",
+       "do": "Vế 1 tính từ trước đến mốc: nhìn lại. Vế 2 đã khép lại, chỉ nêu việc đó: nhìn trọn."
+      },
+      {
+       "ask": "Ghép mảnh",
+       "do": "Vế 1: *has + lived*. Vế 2: *spend* đổi thành V2 là *spent*."
       }
      ]
     }
