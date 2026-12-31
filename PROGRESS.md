@@ -10,6 +10,12 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.14.0** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Bộ đề 39 Ôn thi vào 10 THPT (31/12/2026, nhánh `content/vao10-bd39`)
+- **Đã làm:** V10-BD39 (40 câu, 7 bài) theo cấu trúc đề tuyển sinh tỉnh Lạng Sơn năm học 2024–2025. Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** kiểm thử tự động; rà soát độc lập (AI) cả 40 câu, không có đáp án sai, đã bổ sung cách viết đúng còn thiếu.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập V10-BD39.json rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
+
 ## Bộ đề 38 Ôn thi vào 10 THPT (31/12/2026, nhánh `content/vao10-bd38`)
 - **Đã làm:** V10-BD38 (40 câu, 8 bài) theo cấu trúc đề tuyển sinh tỉnh Lạng Sơn năm học 2026–2027. Không đổi mã ứng dụng, không có migration.
 - **Đã kiểm tra:** kiểm thử tự động; rà soát độc lập (AI) cả 40 câu, đã sửa một bản dịch, một câu tiếng Anh chưa tự nhiên và cách viết đúng còn thiếu.
