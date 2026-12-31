@@ -1,0 +1,81 @@
+from kit10 import *
+seed(10)
+
+phon = ([
+ p("m**i**ne|maɪn|aɪ|của tôi", "f**i**nish|ˈfɪnɪʃ|ɪ|hoàn thành", "act**i**ve|ˈæktɪv|ɪ|năng động", "m**i**nute|ˈmɪnɪt|ɪ|phút"),
+ p("d**o**ctor|ˈdɒktə|ɒ|bác sĩ", "ph**o**to|ˈfəʊtəʊ|əʊ|ảnh", "**o**pen|ˈəʊpən|əʊ|mở", "h**o**tel|həʊˈtel|əʊ|khách sạn"),
+ p("**s**ugar|ˈʃʊɡə|ʃ|đường ăn", "**s**alad|ˈsæləd|s|món xa lát", "**s**econd|ˈsekənd|s|thứ hai; giây", "**s**ummer|ˈsʌmə|s|mùa hè"),
+ p("nam**es**|neɪmz|z|cái tên", "pag**es**|ˈpeɪdʒɪz|ɪz|trang giấy", "ros**es**|ˈrəʊzɪz|ɪz|hoa hồng", "match**es**|ˈmætʃɪz|ɪz|trận đấu; que diêm"),
+ p("wick**ed**|ˈwɪkɪd|ɪd|độc ác", "fix**ed**|fɪkst|t|đã sửa chữa", "kiss**ed**|kɪst|t|đã hôn", "brush**ed**|brʌʃt|t|đã chải"),
+], """• i trong mine, kite đọc /aɪ/; trong finish, minute đọc /ɪ/. • o trong photo, open, hotel đọc /əʊ/; trong doctor đọc /ɒ/.
+• s trong sugar, sure đọc /ʃ/. • -es sau /dʒ, z, tʃ/ đọc /ɪz/; names tận cùng âm /m/ → /z/.
+• Tính từ wicked, naked đọc -ed là /ɪd/, dù đứng sau âm /k/.""")
+
+mcq = ([
+ mc(G, "The nurse asked me if I ___ breakfast every morning.", "had|having|am having|will have", "Câu tường thuật với động từ tường thuật ở quá khứ: lùi một thì.", "“Do you have breakfast?” → asked me if I had breakfast.", ("Thiếu động từ chia thì.", "Thói quen (every morning) không dùng tiếp diễn, và chưa lùi thì.", "Sai thì, không hợp với every morning."), "Cô y tá hỏi tôi có ăn sáng mỗi ngày không."),
+ mc(G, "Your parents are going to repair the kitchen, ___?", "aren't they|are they|won't they|don't they", "Câu hỏi đuôi dùng lại trợ động từ của vế trước.", "are going to → aren't they.", ("Vế trước khẳng định nên đuôi phải phủ định.", "Vế trước không có will.", "Vế trước dùng are, không dùng do."), "Bố mẹ bạn sắp sửa bếp, đúng không?"),
+ mc(V, "My little sister can say the whole poem ___ heart.", "by|with|on|from", "learn/know something by heart: thuộc lòng.", "Cụm cố định by heart.", ("Không nói with heart với nghĩa này.", "Không nói on heart.", "from the heart: từ đáy lòng, khác nghĩa."), "Em gái tôi đọc thuộc lòng được cả bài thơ.", ["by heart|baɪ hɑːt|thuộc lòng"]),
+ mc(G, "The boat could not leave the island ___ the strong wind.", "because of|because|although|in spite", "because of + danh từ; because + mệnh đề.", "the strong wind là cụm danh từ, chỉ lí do → because of.", ("because cần mệnh đề theo sau.", "although cần mệnh đề và nêu ý trái ngược.", "Phải là in spite of, và sai nghĩa."), "Con thuyền không thể rời đảo vì gió mạnh."),
+ mc(G, "If my grandmother had a smartphone, she ___ call us every day.", "could|can|will|is able to", "Câu điều kiện loại 2: If + quá khứ đơn, would/could + V.", "had → could call.", ("can dùng trong câu loại 1.", "will dùng trong câu loại 1.", "Không hợp với had ở mệnh đề if."), "Nếu bà tôi có điện thoại thông minh, bà có thể gọi cho chúng tôi mỗi ngày."),
+ mc(G, "Mai suggested ___ a card for our teacher.", "making|make|to make|made", "suggest + V-ing: gợi ý làm gì.", "Sau suggested → making.", ("Thiếu -ing.", "suggest không đi với to V.", "Sai dạng động từ."), "Mai gợi ý làm một tấm thiệp tặng cô giáo."),
+ mc(G, "The old bridge ___ by a flood in 2008.", "was destroyed|destroyed|is destroyed|has destroyed", "Bị động quá khứ đơn: was/were + V3.", "in 2008, by a flood → was destroyed.", ("Thiếu was, thành câu chủ động.", "Sai thì vì có in 2008.", "Chủ động và sai thì."), "Cây cầu cũ bị một trận lũ phá hủy năm 2008."),
+ mc(G, "I still remember the teacher ___ taught me to read.", "who|which|where|whose", "who thay cho người, làm chủ ngữ.", "the teacher làm chủ ngữ của taught → who.", ("which thay cho vật.", "where chỉ nơi chốn.", "whose cần danh từ theo sau."), "Tôi vẫn nhớ người thầy đã dạy tôi đọc."),
+ mc(V, "If you don't know the address, you can look it ___ on the map.", "up|after|for|into", "look up: tra cứu.", "Tra địa chỉ trên bản đồ → look it up.", ("look after: chăm sóc.", "look for: tìm; không nói look it for.", "look into: điều tra; không nói look it into."), "Nếu không biết địa chỉ, bạn có thể tra trên bản đồ.", ["look up|lʊk ʌp|tra cứu"]),
+ mc(G, "It's so cold today. I wish it ___ summer.", "were|is|be|will be", "wish + quá khứ đơn (were): ước trái với hiện tại.", "Hiện tại không phải mùa hè → were.", ("Sau wish không dùng hiện tại đơn.", "Động từ chưa chia.", "Sau wish không dùng will be với nghĩa này."), "Hôm nay lạnh quá. Ước gì bây giờ là mùa hè."),
+], """• asked if + lùi thì. • đuôi aren't they. • by heart. • because of + danh từ. • điều kiện loại 2 với could. • suggest + V-ing. • was destroyed. • who. • look up. • wish + were.""")
+
+wfs = ([
+ fw("Smoke from old buses is one cause of air ___. (POLLUTE)", "pollution", "pollute → pollution (danh từ): sự ô nhiễm.", "Cụm danh từ air pollution.", "Khói từ xe buýt cũ là một nguyên nhân gây ô nhiễm không khí.", ["pollution|pəˈluːʃn|sự ô nhiễm"]),
+ fw("This phone is the company's ___ model. It came out only last week. (LATE)", "latest", "late → latest (tính từ): mới nhất.", "the company's + tính từ + model; vừa ra tuần trước → latest.", "Chiếc điện thoại này là mẫu mới nhất của công ty. Nó mới ra tuần trước.", ["latest|ˈleɪtɪst|mới nhất"]),
+ fw("The school's birthday ___ included songs, games and a big cake. (CELEBRATE)", "celebration|celebrations", "celebrate → celebration (danh từ): lễ kỉ niệm.", "Cụm chủ ngữ cần danh từ → celebration.", "Lễ kỉ niệm ngày thành lập trường có ca hát, trò chơi và một chiếc bánh lớn.", ["celebration|ˌselɪˈbreɪʃn|lễ kỉ niệm"]),
+ fw("The two brothers look alike, but their characters are ___ different. (COMPLETE)", "completely", "complete → completely (trạng từ): hoàn toàn.", "Bổ nghĩa cho tính từ different → trạng từ.", "Hai anh em trông giống nhau nhưng tính cách hoàn toàn khác.", ["completely|kəmˈpliːtli|hoàn toàn"]),
+ fw("My grandfather is not used to ___ messages on a phone. (TYPE)", "typing", "be used to + V-ing: quen với việc làm gì.", "Sau is not used to → typing.", "Ông tôi không quen gõ tin nhắn trên điện thoại.", ["type|taɪp|gõ chữ"]),
+], """• -ion tạo danh từ. • latest: mới nhất. • trạng từ + tính từ. • be used to + V-ing (khác used to + V).""")
+
+cl = ("""Water covers most of the Earth, so many people think that we will always have enough of it. In fact, only a small part of this water is fresh, and our clean water {1} are limited. In many countries, people have to walk for hours to get it.
+
+We should therefore use water more {2}. According {3} engineers, a tap that drips all day can waste many litres of water. If your tap drips, repair it soon. We can also begin {4} rainwater in large jars and use it for the garden. Another good idea is to take short showers instead of baths. These habits are easy, and they help to protect our {5} environment.""", [
+ ("resources|sources of|electricity|power", "natural resources: tài nguyên; water resources: nguồn nước.", "clean water + danh từ số nhiều + are → resources.", ("Thừa of, sau đó thiếu danh từ.", "electricity: điện, không hợp nghĩa và không đi với are.", "power: năng lượng, không đi với are.")),
+ ("carefully|careful|care|careless", "Trạng từ bổ nghĩa cho động từ.", "use water + trạng từ → carefully.", ("Tính từ không bổ nghĩa cho động từ use.", "care là danh từ hoặc động từ.", "careless: cẩu thả, là tính từ và trái nghĩa.")),
+ ("to|with|by|for", "according to: theo (ai, nguồn nào).", "Cụm cố định according to.", ("Không nói according with.", "Không nói according by.", "Không nói according for.")),
+ ("collecting|collect|collected|collects", "begin + V-ing hoặc to V: bắt đầu làm gì.", "Sau begin → collecting.", ("Thiếu to hoặc -ing.", "Dạng quá khứ không đứng sau begin.", "Động từ chia theo ngôi không đứng sau begin.")),
+ ("natural|nature|naturally|unnatural", "Tính từ đứng trước danh từ.", "natural environment: môi trường tự nhiên.", ("nature là danh từ.", "naturally là trạng từ.", "unnatural: không tự nhiên, trái nghĩa.")),
+], """• water resources. • use + trạng từ. • according to. • begin + V-ing. • tính từ + danh từ.""",
+"""Nước bao phủ phần lớn Trái Đất, nên nhiều người nghĩ chúng ta sẽ luôn có đủ nước. Thực ra, chỉ một phần nhỏ lượng nước này là nước ngọt, và {1} nguồn nước sạch của chúng ta có hạn. Ở nhiều nước, người dân phải đi bộ hàng giờ để lấy nước.
+
+Vì vậy chúng ta nên dùng nước {2} cẩn thận hơn. {3} Theo các kĩ sư, một vòi nước nhỏ giọt cả ngày có thể lãng phí nhiều lít nước. Nếu vòi nước nhà bạn nhỏ giọt, hãy sửa sớm. Chúng ta cũng có thể bắt đầu {4} hứng nước mưa vào chum lớn và dùng để tưới vườn. Một ý hay nữa là tắm vòi sen nhanh thay vì tắm bồn. Những thói quen này rất dễ, và chúng góp phần bảo vệ môi trường {5} tự nhiên của chúng ta.""")
+
+reading = ("""Ten years ago, our school library was almost always empty. It had a lot of books, but most of them were old, and the room was dark and dusty. Students borrowed a book only when a teacher told them to.
+
+The head teacher asked students why they did not use the library, and they gave three main reasons. First, there were very few new books. Second, it was open only during lessons, so nobody had time to visit it. Third, there was nowhere comfortable to sit.
+
+The school decided to make some changes. Parents helped to paint the walls and put in bigger windows. Each class chose twenty new books. The library now stays open until five o'clock, and older students take turns to look after it. On Fridays, there is a reading club where students talk about the stories they like. Today more than a hundred students visit the library every day. “We didn't buy expensive machines,” says the head teacher. “We just listened to our students.”""", [
+ ask("The passage is mainly about ___.", "how a school library became popular|how to choose a good book|the history of libraries|why students hate reading", "Hỏi ý chính: đọc câu mở đầu và câu kết của bài.", "Thư viện từ chỗ vắng người đến hơn một trăm học sinh mỗi ngày nhờ thay đổi.", ("Bài không dạy cách chọn sách.", "Bài chỉ nói về một thư viện của trường.", "Học sinh không ghét đọc, chỉ là thư viện bất tiện."), "Bài đọc chủ yếu nói về việc một thư viện trường trở nên đông bạn đọc như thế nào."),
+ ask("Ten years ago, students borrowed books only when ___.", "their teachers told them to|the library was painted|they had a reading club|their parents asked them to", "Đọc câu cuối đoạn 1.", "Đoạn 1: only when a teacher told them to.", ("Việc sơn tường diễn ra sau này.", "Câu lạc bộ đọc sách có sau này.", "Phụ huynh giúp sửa thư viện, không giao việc đọc sách."), "Mười năm trước, học sinh chỉ mượn sách khi thầy cô yêu cầu."),
+ ask("How many reasons did the students give for not using the library?", "Three.|Two.|Twenty.|A hundred.", "Đếm các từ First, Second, Third ở đoạn 2.", "Đoạn 2: three main reasons.", ("Bài có First, Second, Third.", "20 là số sách mới mỗi lớp chọn.", "Hơn 100 là số học sinh đến thư viện mỗi ngày."), "Học sinh nêu mấy lí do không dùng thư viện? – Ba."),
+ ask("Which of the following is TRUE about the library now?", "It is open until five o'clock.|It has many expensive machines.|Only teachers look after it.|It is closed on Fridays.", "Đối chiếu từng phương án với đoạn 3.", "Đoạn 3: The library now stays open until five o'clock.", ("Thầy hiệu trưởng nói không mua máy móc đắt tiền.", "Học sinh lớn thay nhau trông thư viện.", "Thứ Sáu có câu lạc bộ đọc sách."), "Điều nào đúng về thư viện hiện nay? – Mở cửa đến năm giờ."),
+ ask("What does the head teacher think was the most important thing?", "Listening to the students.|Buying new machines.|Having bigger windows.|Asking parents for money.", "Đọc lời thầy hiệu trưởng ở cuối bài.", "Câu cuối: We just listened to our students.", ("Thầy nói trường không mua máy đắt tiền.", "Cửa sổ chỉ là một thay đổi.", "Bài chỉ nói phụ huynh giúp sửa chữa."), "Thầy hiệu trưởng cho rằng điều gì quan trọng nhất? – Lắng nghe học sinh."),
+], """Bài đọc kể một thư viện trường thay đổi ra sao: trước đây → lí do → cách làm → kết quả. Các từ First, Second, Third giúp đếm số ý.""",
+"""Mười năm trước, thư viện trường tôi gần như lúc nào cũng vắng. Thư viện có nhiều sách, nhưng phần lớn đã cũ, còn căn phòng thì tối và bụi. Học sinh chỉ mượn sách khi thầy cô yêu cầu.
+
+Thầy hiệu trưởng hỏi học sinh vì sao không đến thư viện, và các em nêu ba lí do chính. Thứ nhất, có rất ít sách mới. Thứ hai, thư viện chỉ mở trong giờ học nên không ai có thời gian đến. Thứ ba, không có chỗ ngồi thoải mái.
+
+Nhà trường quyết định thay đổi. Phụ huynh giúp sơn tường và lắp cửa sổ lớn hơn. Mỗi lớp chọn hai mươi cuốn sách mới. Thư viện nay mở cửa đến năm giờ, và học sinh lớn thay nhau trông coi. Vào thứ Sáu có câu lạc bộ đọc sách, nơi học sinh nói về những câu chuyện mình thích. Ngày nay, hơn một trăm học sinh đến thư viện mỗi ngày. “Chúng tôi không mua máy móc đắt tiền,” thầy hiệu trưởng nói. “Chúng tôi chỉ lắng nghe học sinh.”""")
+
+rws = ([
+ rw("It's five years since I last visited Da Nang.", "I haven't", "visited Da Nang {for|in} {five|5} years || been to Da Nang {for|in} {five|5} years", "It's + thời gian + since + quá khứ đơn = haven't + V3 + for + thời gian.", "since I last visited → haven't visited … for five years.", "Năm năm rồi tôi chưa đến Đà Nẵng."),
+ rw("The animal is the elephant. The animal has the longest nose.", "The animal which", "has the longest nose is the elephant", "Dùng which nối hai câu có danh từ chung chỉ vật.", "The animal which has … is the elephant.", "Con vật có cái mũi dài nhất là con voi."),
+ rw("“You should wear a helmet when you ride a motorbike,” the policeman said to us.", "The policeman suggested", "{that |}we {should wear|wear|wore} {a helmet|helmets} when we {rode|ride} {a motorbike|motorbikes} || wearing {a helmet|helmets} when {we rode|we ride|riding} {a motorbike|motorbikes}" + " || {that |}we should wear {a helmet|helmets} when riding {a motorbike|motorbikes}", "suggest that + S + (should) + V.", "You should wear → suggested that we should wear.", "Chú cảnh sát gợi ý chúng tôi nên đội mũ bảo hiểm khi đi xe máy."),
+ rw("You must return these books before Friday.", "These books", "must be returned {|by you }before Friday || must be returned before Friday by you", "Bị động với động từ khuyết thiếu: must be + V3.", "must return → must be returned.", "Những cuốn sách này phải được trả trước thứ Sáu."),
+ rw("Although he had a bad cold, he went to school.", "In spite of", "{his|the|a|having a} bad cold, he went to school || the fact that he had a bad cold, he went to school", "Although + mệnh đề = In spite of + danh từ/V-ing.", "he had a bad cold → his bad cold.", "Mặc dù bị cảm nặng, cậu ấy vẫn đi học."),
+], """• haven't V3 for. • mệnh đề which. • suggested that … should. • must be V3. • In spite of + danh từ.""")
+
+cues = ([
+ cu("I / find / exciting / play / basketball.", "I find it {|very }exciting to play basketball || I {find|found} playing basketball {|very }exciting || I found it exciting to play basketball", "find it + tính từ + to V: thấy làm gì thế nào.", "find it exciting to play.", "Tôi thấy chơi bóng rổ rất thú vị."),
+ cu("It / be / such / heavy box / we / can / not / lift / it.", "It was such a heavy box {that |}we {could not|couldn't} lift it || It is such a heavy box that we {cannot|can't} lift it", "such + a/an + tính từ + danh từ + that: đến nỗi mà.", "such a heavy box that.", "Chiếc hộp nặng đến nỗi chúng tôi không nhấc nổi."),
+ cu("It / take / Lan / three days / read / that novel / last week.", "It took Lan {three|3} days to read that novel last week", "It takes + sb + thời gian + to V; last week → took.", "It took Lan three days to read.", "Tuần trước Lan mất ba ngày để đọc cuốn tiểu thuyết đó."),
+ cu("If / I / be / you, / I / apologise / her / at once.", "If I {were|was} you, I would apologise to her at once || If I {were|was} you, I would apologize to her at once", "If I were you, I would + V: lời khuyên; apologise to somebody.", "were; would apologise to her.", "Nếu tôi là bạn, tôi sẽ xin lỗi cô ấy ngay."),
+ cu("My father / ask / me / close / the windows / before / the storm.", "My father {asked|asks|has asked} me to close the windows before the storm {|came}", "ask somebody to V: bảo, nhờ ai làm gì.", "asked me to close.", "Bố bảo tôi đóng cửa sổ trước cơn bão."),
+], """• find it + adj + to V. • such a … that. • It took sb … to V. • If I were you, I would. • ask sb to V.""")
+
+build(10, Y21, phon, mcq, wfs, cl, reading, rws, cues)

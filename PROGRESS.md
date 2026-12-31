@@ -10,6 +10,12 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.14.0** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Bộ đề 9–37 Ôn thi vào 10 THPT (31/12/2026, nhánh `content/vao10-bd09-bd37`)
+- **Đã làm:** 29 bộ đề V10-BD09 … BD37 (1.160 câu) soạn bằng `content/vao10/src/`. Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** so chuỗi 6 từ với đề tham khảo; không câu nào trùng đề lớp 6, 9 và Bộ đề 1–8; rà soát độc lập (AI) cả 1.160 câu, đã sửa phương án có hai đáp án, cách viết đúng còn thiếu, bản dịch và chi tiết sai trong bài đọc.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 29 file JSON rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Bộ tài liệu tham khảo thiếu đề số 12 nên chỉ có 29 đề. Chưa có phần Nghe.
+
 ## v0.14.0 – Nhánh Ôn thi vào 10 THPT (31/12/2026, nhánh `feature/v0.14.0-vao-10`)
 - **Đã làm:** nhánh đề mới (`grade = 10`), 8 bộ đề V10-BD01 … BD08 (320 câu) soạn bằng `content/vao10/src/`. Không có migration.
 - **Đã kiểm tra:** 1.475 kiểm thử đơn vị và tích hợp, 150 kiểm thử trình duyệt đạt; so câu chữ với đề gốc và với đề lớp 6, 9; xem màn hình 390px và 1280px; rà soát độc lập (AI) cả 320 câu và phần mã, đã sửa 2 câu có hai đáp án, bản dịch đoạn văn thiếu số chỗ trống, các cách viết đúng còn thiếu và đường dẫn bài được giao.
