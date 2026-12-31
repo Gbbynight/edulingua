@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 38 Ôn thi vào 10 THPT – 31/12/2026 (không đổi mã ứng dụng)
+- V10-BD38 → Bộ đề 38: 40 câu, 60 phút, theo cấu trúc đề tuyển sinh tỉnh Lạng Sơn năm học 2026–2027 (8 bài, thêm dạng tìm phần gạch chân sai và chọn câu viết đúng), có đáp án, giải thích, bản dịch và câu đọc mẫu.
+
 ## Học liệu Bộ đề 9–37 Ôn thi vào 10 THPT – 31/12/2026 (không đổi mã ứng dụng)
 - V10-BD09 … V10-BD37 → Bộ đề 9 … 37: hai mươi chín đề, mỗi đề 40 câu, 60 phút, 3 kĩ năng, biên soạn lại theo cấu trúc đề ôn luyện năm học 2020–2021 và 2021–2022, có đáp án, giải thích, bản dịch và câu đọc mẫu.
 

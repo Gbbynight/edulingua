@@ -5,7 +5,9 @@
 - Đề gốc không có phần Nghe nên bộ đề cũng không có. Mỗi đề có 3 kĩ năng: Kiến thức ngôn ngữ, Đọc, Viết.
 - Chưa có xác nhận rà soát chuyên môn của giáo viên.
 
-Mỗi bộ đề 40 câu, 60 phút: phát âm 5, trắc nghiệm 10, cấu tạo từ 5, điền từ vào đoạn văn 5, đọc hiểu 5, viết lại câu 5, viết câu theo gợi ý 5.
+Bộ đề 38 theo cấu trúc mới (năm học 2026–2027), 40 câu, 60 phút: phát âm 4, trắc nghiệm 8, cấu tạo từ 4, điền từ vào đoạn văn 6, đọc hiểu 6, tìm phần gạch chân sai 4, chọn câu viết đúng 4, viết lại câu 4.
+
+Bộ đề 1–37, mỗi đề 40 câu, 60 phút: phát âm 5, trắc nghiệm 10, cấu tạo từ 5, điền từ vào đoạn văn 5, đọc hiểu 5, viết lại câu 5, viết câu theo gợi ý 5.
 
 | Mã | Tên | Theo cấu trúc đề |
 |---|---|---|
@@ -46,5 +48,6 @@ Mỗi bộ đề 40 câu, 60 phút: phát âm 5, trắc nghiệm 10, cấu tạo
 | V10-BD35 | Bộ đề 35 | Đề ôn luyện 2020–2021 |
 | V10-BD36 | Bộ đề 36 | Đề ôn luyện 2021–2022 |
 | V10-BD37 | Bộ đề 37 | Đề ôn luyện 2020–2021 |
+| V10-BD38 | Bộ đề 38 | Đề tuyển sinh Lạng Sơn 2026–2027 (8 bài) |
 
 Tạo lại file: `cd content/vao10/src && python3 v01.py` (tương tự với các đề khác). Khuôn chung ở `kit10.py`, dùng lại `content/hsg9/src/kit9.py`.
