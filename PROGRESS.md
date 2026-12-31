@@ -10,6 +10,12 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.13.10** • Giai đoạn hi�
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Bộ đề 43–52 lớp 9 (31/12/2026, nhánh `content/hsg9-bd47-bd56`)
+- **Đã làm:** mười đề tổng hợp, 730 câu (110 câu nghe), 20 file MP3 giọng máy, soạn bằng `content/hsg9/src/`. Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** so chuỗi 5 từ với tài liệu tham khảo; máy nhận dạng giọng nói nghe lại cả 20 file; rà soát độc lập (AI) cả 730 câu, đã sửa lỗi.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 10 file JSON rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn và chưa nghe thử.
+
 ## Bộ đề 33–42 lớp 9 (31/12/2026, nhánh `content/hsg9-bd37-bd46`)
 - **Đã làm:** mười đề tổng hợp, 730 câu (110 câu nghe), 20 file MP3 giọng máy, soạn bằng `content/hsg9/src/`. Không đổi mã ứng dụng, không có migration.
 - **Đã kiểm tra:** so chuỗi 5 từ với tài liệu tham khảo; máy nhận dạng giọng nói nghe lại cả 20 file; rà soát độc lập (AI) cả 730 câu, đã sửa lỗi.
