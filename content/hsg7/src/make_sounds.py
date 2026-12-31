@@ -1,9 +1,10 @@
-"""Ghép sẵn 5 câu phát âm và 5 câu trọng âm cho mỗi bộ đề lớp 7 → sounds7.json.
+"""Ghép sẵn 5 câu phát âm và 5 câu trọng âm cho mỗi bộ đề lớp 7 (sounds7.json) hoặc lớp 8 (python make_sounds.py 8 → hsg8/src/sounds8.json).
 Ngân hàng từ: bank7.json (chữ → âm → từ, lấy từ các đề đã soát của lớp 6, 9 và vào 10), stress7.txt (từ|phiên âm|âm tiết nhấn|nghĩa).
 Chỉ chạy lại khi muốn đổi toàn bộ hai bài này."""
-import collections, glob, json, pathlib, random, re
+import collections, glob, json, pathlib, random, re, sys
 here = pathlib.Path(__file__).resolve().parent
-rng = random.Random(7)
+GRADE = int(sys.argv[1]) if len(sys.argv) > 1 else 7
+rng = random.Random(GRADE)
 bank = json.loads((here / "bank7.json").read_text(encoding="utf-8"))
 # Cặp âm dễ gây tranh cãi giữa các giọng, không dùng trong cùng một câu
 CLASH = [{"i", "ɪ"}, {"uː", "juː"}, {"ɒ", "ɑː"}, {"ə", "ɪ"}, {"ɒ", "ɔː"}, {"ʊ", "uː"}, {"ɪə", "iː"}, {"æ", "ɑː"}]
@@ -14,7 +15,7 @@ bank["s"] = {s: {w: v for w, v in ws.items() if not final(w)} for s, ws in bank[
 used = collections.Counter()
 seen = set()
 key = lambda ws: tuple(sorted(w.replace("**", "").lower() + w for w in ws))
-for f in glob.glob(str(here.parents[1] / "hsg[69]" / "*.json")) + glob.glob(str(here.parents[1] / "vao10" / "*.json")):
+for f in glob.glob(str(here.parents[1] / ("hsg[69]" if GRADE == 7 else "hsg[679]") / "*.json")) + glob.glob(str(here.parents[1] / "vao10" / "*.json")):
     for g in json.loads(pathlib.Path(f).read_text(encoding="utf-8"))["groups"]:
         for q in g["questions"]:
             if q.get("options"): seen.add(key(q["options"]))
@@ -60,7 +61,7 @@ common = ["s cuối", "ed", "ea", "th", "ch", "a", "i", "u", "o", "ou", "ow", "o
 rare = [g for g in bank if g not in common]
 out = {}
 bag = []
-for n in range(1, 51):
+for n in range(1, 51 if GRADE == 7 else 57):
     qs, gs = [], []
     while len(qs) < 5:
         if not bag: bag = common * 2 + rng.sample(rare, min(4, len(rare))); rng.shuffle(bag)
@@ -71,7 +72,7 @@ for n in range(1, 51):
         q = quad(g)
         if q and not have & {x.split("|")[0].replace("**", "") for x in q}: qs.append(q); gs.append(g)
     out[n] = {"phon": qs, "stress": [squad(k) for k in (2, 2, 3, 3, 4)]}
-(here / "sounds7.json").write_text(json.dumps(out, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+(here.parents[1] / f"hsg{GRADE}" / "src" / f"sounds{GRADE}.json").write_text(json.dumps(out, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
 if __name__ == "__main__":
     for n, d in out.items():
         print(n, " ; ".join(" ".join(x.split("|")[0] + "/" + x.split("|")[2] for x in q) for q in d["phon"]))

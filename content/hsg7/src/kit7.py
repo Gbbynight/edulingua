@@ -10,6 +10,7 @@ from dsl9 import stress  # noqa: E402
 HERE = pathlib.Path(__file__).resolve().parent
 SOUNDS = json.loads((HERE / "sounds7.json").read_text(encoding="utf-8"))
 N = int(re.search(r"(\d+)", pathlib.Path(sys.argv[0]).stem)[1])
+GRADE = 7  # kit8 đổi GRADE, HERE, SOUNDS rồi dùng lại toàn bộ khuôn
 _state.update(rng=random.Random(700 + N), bag=[])
 
 TIPS = {
@@ -106,8 +107,8 @@ def build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues, minutes=75):
     for q in (q for g in groups for q in g["questions"]):
         if q.get("accepted"): q["accepted"] = [a for a in q["accepted"] if not re.search(r",? \w+ ?not (I|you|he|she|it|we|they)\?$", a)]
         if not q.get("vocabulary"): q.pop("vocabulary", None)
-    d = {"code": f"HSG7-BD{N:02d}", "title": f"Bộ đề {N} – Học sinh giỏi Tiếng Anh 7", "grade": 7, "difficulty": "VAN_DUNG", "durationMinutes": minutes,
-         "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.", "groups": groups}
+    d = {"code": f"HSG{GRADE}-BD{N:02d}", "title": f"Bộ đề {N} – Học sinh giỏi Tiếng Anh {GRADE}", "grade": GRADE, "difficulty": "VAN_DUNG", "durationMinutes": minutes,
+         "sourceNote": f"Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh {GRADE} (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.", "groups": groups}
     f = HERE.parent / f"{d['code']}.json"
     f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(d["code"], sum(len(g["questions"]) for g in groups), "câu,", len(groups), "bài")

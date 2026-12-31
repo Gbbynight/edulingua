@@ -10,6 +10,12 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.14.0** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Bộ đề 1–56 lớp 8 (31/12/2026, nhánh `content/hsg8-sets-1-56`)
+- **Đã làm:** HSG8-BD01 … HSG8-BD56 (56 đề, mỗi đề 60 câu, 11 bài, 75 phút, 3 kĩ năng), biên soạn lại theo cấu trúc tài liệu đề ôn luyện HSG lớp 8 (101 file, chọn 56 đề không trùng nhau). Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, không trùng câu với đề lớp 6, 7, 9 và vào 10); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 3.360 câu và soát lại phần đã sửa.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 56 file trong `content/hsg8` rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
+
 ## Bộ đề 1–50 lớp 7 (31/12/2026, nhánh `content/hsg7-sets-1-50`)
 - **Đã làm:** HSG7-BD01 … HSG7-BD50 (50 đề, mỗi đề 60 câu, 11 bài, 75 phút, 3 kĩ năng), biên soạn lại theo cấu trúc tài liệu 50 đề ôn luyện HSG lớp 7. Đề số 23 của tài liệu gốc để trống nên Bộ đề 23 tự soạn. Không đổi mã ứng dụng, không có migration.
 - **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, không trùng câu với đề lớp 6, lớp 9 và vào 10); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 3.000 câu, đã sửa các câu có thể hiểu hai cách, chi tiết chưa chính xác trong bài đọc và bổ sung cách viết đúng còn thiếu.
