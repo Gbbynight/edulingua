@@ -9,7 +9,7 @@ import { setRefGrade } from "@/lib/skill-lessons";
 
 const load = (dir: string, file: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/${dir}/${file}`, "utf8")));
 const files = (dir: string) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).sort();
-const CODES = Array.from({ length: 8 }, (_, i) => `V10-BD0${i + 1}`);
+const CODES = Array.from({ length: 37 }, (_, i) => `V10-BD${String(i + 1).padStart(2, "0")}`);
 
 describe("Nhánh Ôn thi vào 10 THPT", () => {
   it("tên khối", () => {

@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 9–37 Ôn thi vào 10 THPT – 31/12/2026 (không đổi mã ứng dụng)
+- V10-BD09 … V10-BD37 → Bộ đề 9 … 37: hai mươi chín đề, mỗi đề 40 câu, 60 phút, 3 kĩ năng, biên soạn lại theo cấu trúc đề ôn luyện năm học 2020–2021 và 2021–2022, có đáp án, giải thích, bản dịch và câu đọc mẫu.
+
 ## [0.14.0] – 31/12/2026 – Nhánh Ôn thi vào 10 THPT
 - Thêm nhánh "Ôn thi vào 10 THPT" ngang hàng với Ôn HSG lớp 6, 7, 8, 9: mục riêng ở trang Luyện, nút lọc riêng ở ngân hàng đề, nhãn "Vào 10 THPT" ở trang đề, kho câu sai và báo cáo của giáo viên. Bộ đề của nhánh có `grade = 10`; tài khoản, lớp học và bài học vẫn là lớp 6–9. Không có migration.
 - V10-BD01 … V10-BD08 → Bộ đề 1 … 8 của nhánh: mỗi đề 40 câu, 60 phút, 3 kĩ năng, biên soạn lại theo cấu trúc đề tuyển sinh năm học 2015–2016 đến 2020–2021, có đáp án, giải thích, bản dịch và câu đọc mẫu.
