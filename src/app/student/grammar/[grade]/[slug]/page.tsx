@@ -6,7 +6,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { grammarBook, grammarProgress, grammarReview, grammarTopic } from "@/server/services/grammar.service";
 import { textLang, GRAMMAR_LEVEL_ORDER, markedParts, toPublic } from "@/lib/grammar";
-import { PUZZLES } from "@/lib/comparison";
+import { BUILDERS, PUZZLES } from "@/lib/comparison";
 import { BackLink } from "@/components/ui/BackLink";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
@@ -71,7 +71,7 @@ export default async function GrammarTopicPage({ params }: Params) {
         <h2 id="ly-thuyet" className={h2}>Lý thuyết, công thức và cách dùng</h2>
         {t.visual && <TenseVisual visual={t.visual} />}
         {slug === "present-simple" && <SubjectSwitcher />}
-        {PUZZLES[slug] && <ComparisonBuilder start={slug === "superlatives" ? "top" : "higher"} />}
+        {BUILDERS[slug]?.map((b) => <ComparisonBuilder key={`${slug}/${b.set}`} {...b} />)}
         <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-2">
           {t.theory.map((x) => (
             <div key={x.title} className="card h-full p-4 sm:p-5">
