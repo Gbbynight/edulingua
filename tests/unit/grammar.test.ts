@@ -3,6 +3,11 @@ import grade6 from "../../content/grammar/grade6.json";
 import grade7 from "../../content/grammar/grade7.json";
 import { bestScores, gradeQuestion, GRAMMAR_LEVEL_ORDER, isChoice, markedParts, normalizeAnswer, scoreRef, testVerdict, toPublic, type GrammarBook } from "@/lib/grammar";
 
+const TENSE_TOPICS: Record<number, string[]> = {
+  6: (grade6 as unknown as GrammarBook).stages[2].topics,
+  7: ["present-simple", "present-continuous", "present-simple-vs-continuous", "past-simple", "regular-irregular-verbs", "future-simple"],
+};
+
 describe.each([grade6, grade7] as unknown as GrammarBook[])("học liệu ngữ pháp lớp $grade", (book) => {
   it("các chặng chứa đủ mọi chuyên đề, đúng thứ tự, không trùng", () => {
     expect(book.stages.flatMap((s) => s.topics)).toEqual(book.topics.map((t) => t.slug));
@@ -23,7 +28,8 @@ describe.each([grade6, grade7] as unknown as GrammarBook[])("học liệu ngữ 
   });
   it.each(book.topics.map((t) => [t.slug, t] as const))("%s: đủ 5 phần, ba mức, đáp án và giải thích", (slug, t) => {
     expect(t.map.branches.length).toBeGreaterThanOrEqual(3);
-    expect(t.theory.length).toBeGreaterThanOrEqual(4);
+    // Chuyên đề về thì chuyển một phần lý thuyết sang bảng công thức
+    expect(t.theory.length + (t.visual?.groups.length ?? 0)).toBeGreaterThanOrEqual(4);
     expect(t.formulas.length).toBeGreaterThanOrEqual(3);
     expect(t.examples.length).toBeGreaterThanOrEqual(8);
     expect(t.words.length).toBeGreaterThanOrEqual(4);
@@ -58,6 +64,27 @@ describe("bài kiểm tra chuyên đề lớp 7", () => {
   it("xếp loại: từ 12 câu và mỗi mức từ 3 câu là đạt", () => {
     const run = (r: number, u: number, a: number) => testVerdict(GRAMMAR_LEVEL_ORDER.flatMap((of, i) => Array.from({ length: 5 }, (_, k) => ({ of, correct: k < [r, u, a][i] }))));
     expect([run(5, 4, 3), run(5, 5, 2), run(5, 3, 3), run(3, 3, 2), run(3, 3, 1)]).toEqual(["mastered", "improving", "improving", "improving", "review"]);
+  });
+});
+
+describe.each([grade6, grade7] as unknown as GrammarBook[])("công thức và biểu đồ của các chuyên đề về thì lớp $grade", (book) => {
+  const topics = book.topics.filter((t) => t.visual);
+  it("có ở mọi chuyên đề về thì", () => {
+    expect(topics.map((t) => t.slug)).toEqual(TENSE_TOPICS[book.grade]);
+  });
+  it.each(topics.map((t) => [t.slug, t] as const))("%s: có biểu đồ, công thức, bài giải mẫu không trùng bài tập", (_, t) => {
+    const v = t.visual!;
+    expect(v.groups.flatMap((g) => g.rows).length).toBeGreaterThanOrEqual(4);
+    expect(v.solved.steps).toHaveLength(3);
+    // Câu mẫu không trùng đáp án của bài tập trong chuyên đề và bài ôn tập của chặng
+    const shown = [v.solved.answer, ...v.groups.flatMap((g) => g.rows.map((r) => r.example)), ...(v.chart.type === "timeline" ? v.chart.lanes.map((l) => l.example) : [])].map(normalizeAnswer);
+    for (const q of [...t.questions, ...book.stages.flatMap((s) => s.review.questions)]) {
+      expect(normalizeAnswer(q.prompt)).not.toBe(normalizeAnswer(v.solved.problem));
+      for (const a of isChoice(q) ? [q.options.find((o) => o.id === q.answer)!.text] : q.accept) expect(shown, q.id).not.toContain(normalizeAnswer(a));
+    }
+    for (const s of [v.key.note, v.cases?.note ?? "", ...v.solved.steps.map((x) => x.do), ...v.groups.flatMap((g) => g.rows.map((r) => r.note))]) expect(s.split("*").length % 2, s).toBe(1);
+    // Mục đã chuyển thành bảng hoặc biểu đồ không còn lặp lại ở phần lý thuyết
+    if (v.cases) expect(t.theory.map((x) => x.title)).not.toContain(v.cases.title);
   });
 });
 

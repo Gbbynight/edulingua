@@ -6,6 +6,8 @@
 - `src/grade6-path.json`, `src/grade7-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
 - `src/grade6-*.txt`, `src/grade7-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
 
+- `src/gradeN-cong-thuc.json`: công thức ghép, biểu đồ, bài giải mẫu của các chuyên đề về thì (khóa là số chuyên đề gốc). Mảnh ghép: `s` chủ ngữ, `x` be/trợ động từ, `n` not, `v` động từ, `a` trạng từ, `w` từ để hỏi, `o` phần còn lại, `q` dấu hỏi. Trong ghi chú và lời giải, phần tiếng Anh đặt trong `*...*`.
+
 ## Định dạng file .txt
 Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. Mỗi dòng: mã, dấu cách, nội dung. Phần ngăn bằng ` :: `, ý ngăn bằng ` | `.
 

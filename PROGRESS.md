@@ -14,6 +14,12 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.16.0** • Giai đoạn hiệ
 - **Đã làm:** 25 chuyên đề lớp 7 trong 4 chặng, 825 câu luyện tập, 375 câu kiểm tra, 40 câu ôn tập cuối chặng. Không gộp hay tách chuyên đề, chỉ đổi thứ tự học. Tài liệu gốc có 1.500 câu luyện tập soạn theo mẫu nên nhiều câu na ná nhau; chỉ dùng 750 câu khác nhau nhất và thêm 75 câu tự điền. Đã sửa câu có hai lựa chọn cùng đúng, câu vô nghĩa, lời dẫn không khớp đáp án và viết lại toàn bộ giải thích. Không có migration.
 - **Đã kiểm tra:** 2.120 kiểm thử đơn vị và tích hợp đạt; 153 kiểm thử E2E đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6 ở mục Kiến thức ngôn ngữ); xem ảnh chụp ở 390 px và 1200 px. Rà soát độc lập (AI) toàn bộ nội dung và mã: không có đáp án sai; đã sửa khoảng 60 chỗ gồm lựa chọn nhiễu cũng đúng, câu thiếu tự nhiên, lời dẫn lệch đáp án, giải thích chưa nói tới lựa chọn trong câu.
 - **Còn thiếu:** giáo viên chưa rà soát chuyên môn. Ngữ pháp lớp 8, 9 chưa soạn. Âm thanh là giọng máy của thiết bị.
+- **Bổ sung sau khi gộp v0.15.1:** sáu chuyên đề về thì có công thức ghép mảnh, biểu đồ, bài giải mẫu (`grade7-cong-thuc.json`); rà soát độc lập (AI) đã sửa 6 chỗ (một đề mẫu có hai đáp án, thiếu cách chia be, thiếu câu trả lời ngắn).
+
+## v0.15.1 – Công thức và biểu đồ chặng Các thì lớp 6 (31/12/2026, nhánh `claude/grammar-tense-formulas`)
+- **Đã làm:** công thức ghép mảnh, biểu đồ, bài giải mẫu cho sáu chuyên đề 12–17 (`content/grammar/src/grade6-cong-thuc.json`, `TenseVisual.tsx`). Không đổi bài tập, không có migration.
+- **Đã kiểm tra:** 2.072 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt 3, bỏ qua 1 (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI) nội dung và mã: đã sửa thứ tự quy tắc thêm -ing (lie → lying), điều kiện gấp đôi phụ âm, bổ sung ngoại lệ, sửa chỗ dễ hiểu nhầm ở công thức trạng từ tần suất và biểu đồ, thay một ví dụ trùng đáp án bài tập, gắn nhãn tiếng Anh cho máy đọc màn hình.
+- **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
 
 ## v0.15.0 – Ôn luyện ngữ pháp lớp 6 (31/12/2026, nhánh `claude/grammar-grade-6`)
 - **Đã làm:** mục Ôn luyện ngữ pháp ở trang Luyện: 25 chuyên đề lớp 6 trong 5 chặng, 312 câu bài tập và 50 câu ôn tập cuối chặng. Tài liệu gốc 25 chuyên đề, 225 câu; đã gộp hai chuyên đề sở hữu, tách chuyên đề câu ghép và câu điều kiện, sửa các chỗ giải thích sai hoặc lộ đáp án. Không có migration.

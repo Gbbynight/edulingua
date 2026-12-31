@@ -13,6 +13,19 @@ export type ChoiceQuestion = Base & { options: { id: string; text: string }[]; a
 export type TypedQuestion = Base & { accept: string[] };
 export type GrammarQuestion = ChoiceQuestion | TypedQuestion;
 
+/** Mảnh ghép công thức: s chủ ngữ, x be/trợ động từ, n not, v động từ, a trạng từ, w từ để hỏi, o phần còn lại, q dấu hỏi. */
+export type TileKind = "s" | "x" | "n" | "v" | "a" | "w" | "o" | "q";
+/** repeat: lặp lại; span: đang dở dang quanh lúc nói; past: đã xong; future: chưa xảy ra. */
+export type TimeLane = { label: string; shape: "repeat" | "span" | "past" | "future"; note: string; example: string };
+/** Công thức, biểu đồ, bài giải mẫu: chỉ có ở các chuyên đề về thì. Trong ghi chú, phần tiếng Anh đánh dấu bằng *...*. */
+export type GrammarVisual = {
+  key: { equations: string[]; note: string };
+  chart: { type: "timeline"; lanes: TimeLane[]; caption: string } | { type: "scale"; levels: [string, string, number][]; caption: string };
+  groups: { title: string; rows: { sign: string; tiles: { kind: TileKind; text: string }[]; example: string; note: string }[] }[];
+  cases?: { title: string; left: string; rows: { result: string; when: string; example: string }[]; note?: string };
+  solved: { problem: string; steps: { ask: string; do: string }[]; answer: string };
+};
+
 export type GrammarTopic = {
   id: string; slug: string; titleVi: string; titleEn: string; core: boolean; units: number[]; goal: string;
   /** Sơ đồ tóm tắt: một câu hỏi và các nhánh "khi nào → dùng gì → ví dụ". */
@@ -24,6 +37,7 @@ export type GrammarTopic = {
   words: { word: string; ipa: string }[];
   errors: { wrong: string; right: string; why: string }[];
   questions: GrammarQuestion[];
+  visual?: GrammarVisual;
 };
 export type GrammarBook = { grade: number; stages: { title: string; note: string; topics: string[]; review: { slug: string; questions: GrammarQuestion[] } }[]; topics: GrammarTopic[] };
 

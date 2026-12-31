@@ -10,6 +10,7 @@ import { BackLink } from "@/components/ui/BackLink";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
 import { SummaryMap } from "@/components/grammar/SummaryMap";
+import { TenseVisual } from "@/components/grammar/TenseVisual";
 import { SubjectSwitcher } from "@/components/grammar/SubjectSwitcher";
 
 type Params = { params: Promise<{ grade: string; slug: string }> };
@@ -65,6 +66,7 @@ export default async function GrammarTopicPage({ params }: Params) {
 
       <section aria-labelledby="ly-thuyet" className="flex flex-col gap-4">
         <h2 id="ly-thuyet" className={h2}>Lý thuyết, công thức và cách dùng</h2>
+        {t.visual && <TenseVisual visual={t.visual} />}
         {slug === "present-simple" && <SubjectSwitcher />}
         <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-2">
           {t.theory.map((x) => (
@@ -74,7 +76,7 @@ export default async function GrammarTopicPage({ params }: Params) {
             </div>
           ))}
         </div>
-        <div className="card p-4 sm:p-5">
+        {!t.visual && <div className="card p-4 sm:p-5">
           <h3 className="font-headline font-semibold">Công thức</h3>
           <dl className="mt-1 divide-y divide-ke">
             {t.formulas.map((f) => (
@@ -85,7 +87,7 @@ export default async function GrammarTopicPage({ params }: Params) {
             ))}
           </dl>
           <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V (V1): động từ nguyên thể. V-ing: động từ thêm -ing. V2/V-ed: động từ ở quá khứ đơn. O: tân ngữ.</p>
-        </div>
+        </div>}
       </section>
 
       <section aria-labelledby="vi-du" className="flex flex-col gap-4">

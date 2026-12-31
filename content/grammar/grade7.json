@@ -10583,33 +10583,6 @@
      ]
     },
     {
-     "title": "Động từ thường",
-     "items": [
-      "I, you, we, they và chủ ngữ số nhiều: giữ V nguyên thể",
-      "He, she, it và chủ ngữ số ít: V thêm -s hoặc -es",
-      "Tận cùng -s, -sh, -ch, -x, -z, -o thêm -es: watch → watches, go → goes",
-      "Phụ âm + y đổi thành -ies: study → studies",
-      "Nguyên âm + y chỉ thêm -s: play → plays",
-      "have → has"
-     ]
-    },
-    {
-     "title": "Phủ định và câu hỏi",
-     "items": [
-      "Phủ định: don't/doesn't + V nguyên thể: He doesn't like tea.",
-      "Câu hỏi: Do/Does + S + V nguyên thể? Does he like tea?",
-      "Đã có does thì động từ không thêm -s nữa."
-     ]
-    },
-    {
-     "title": "Động từ be",
-     "items": [
-      "I am; he/she/it is; you/we/they are",
-      "Phủ định: thêm not sau be: She isn't tired.",
-      "Câu hỏi: đưa be lên trước chủ ngữ: Is she tired?"
-     ]
-    },
-    {
      "title": "Cách đọc đuôi -s / -es",
      "items": [
       "Đọc là /s/ sau âm /p, t, k, f, θ/: collects, likes",
@@ -11927,6 +11900,209 @@
       "example": "They are ready."
      }
     ]
+   },
+   "visual": {
+    "key": {
+     "equations": [
+      "watches = does + watch",
+      "watch = do + watch"
+     ],
+     "note": "Dùng để đổi sang phủ định và câu hỏi: tách *does* ra thì động từ trở về nguyên thể. *Does she watch TV? She doesn't watch TV.* Câu khẳng định bình thường vẫn viết *She watches TV*. Không dùng cho động từ to be."
+    },
+    "chart": {
+     "type": "timeline",
+     "lanes": [
+      {
+       "label": "Hiện tại đơn",
+       "shape": "repeat",
+       "note": "lặp đi lặp lại: *every day, usually, on Mondays*",
+       "example": "Hoa plays badminton after school."
+      }
+     ],
+     "caption": "Mỗi chấm là một lần việc đó xảy ra. Việc lặp lại ở cả trước và sau hôm nay nên là thói quen."
+    },
+    "groups": [
+     {
+      "title": "Động từ thường",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V(s/es)"
+         }
+        ],
+        "example": "Hoa plays badminton after school.",
+        "note": "He, she, it, số ít dùng V-s/es; I, you, we, they dùng V."
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "do/does"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         }
+        ],
+        "example": "Hoa doesn't play badminton after school.",
+        "note": "*do not* viết gọn là *don't*, *does not* là *doesn't*."
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Do/Does"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Does Hoa play badminton after school?",
+        "note": "Trả lời ngắn: *Yes, she does. / No, she doesn't.*"
+       }
+      ]
+     },
+     {
+      "title": "Động từ to be",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "o",
+          "text": "tính từ / danh từ"
+         }
+        ],
+        "example": "My hobbies are simple.",
+        "note": "I: am. He, she, it, số ít: is. You, we, they, số nhiều: are."
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "o",
+          "text": "tính từ / danh từ"
+         }
+        ],
+        "example": "My hobbies aren't simple.",
+        "note": ""
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Am/Is/Are"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "o",
+          "text": "tính từ / danh từ"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Are your hobbies simple?",
+        "note": ""
+       }
+      ]
+     }
+    ],
+    "cases": {
+     "title": "Cách thêm -s / -es",
+     "left": "V-s/es",
+     "rows": [
+      {
+       "result": "V + es",
+       "when": "nếu tận cùng -o, -s, -x, -z, -sh, -ch",
+       "example": "go → goes, fix → fixes"
+      },
+      {
+       "result": "bỏ y + ies",
+       "when": "nếu tận cùng phụ âm + y",
+       "example": "study → studies"
+      },
+      {
+       "result": "has",
+       "when": "riêng động từ have",
+       "example": "have → has"
+      },
+      {
+       "result": "V + s",
+       "when": "các trường hợp còn lại",
+       "example": "collect → collects, play → plays"
+      }
+     ]
+    },
+    "solved": {
+     "problem": "My uncle (not / go) _____ jogging in winter.",
+     "answer": "My uncle doesn't go jogging in winter.",
+     "steps": [
+      {
+       "ask": "Chủ ngữ là ai?",
+       "do": "*My uncle* = *he*, số ít, nên trợ động từ là *does*."
+      },
+      {
+       "ask": "Câu loại gì?",
+       "do": "Có not, là câu phủ định: S + does + not + V."
+      },
+      {
+       "ask": "Thay vào công thức",
+       "do": "*My uncle + does + not + go.* Đã có *does* nên *go* không thêm -es."
+      }
+     ]
+    }
    }
   },
   {
@@ -13299,29 +13475,6 @@
      ]
     },
     {
-     "title": "Khẳng định",
-     "items": [
-      "S + am/is/are + V-ing; chọn am, is, are theo chủ ngữ: They are playing.",
-      "Không được bỏ am, is, are."
-     ]
-    },
-    {
-     "title": "Phủ định và câu hỏi",
-     "items": [
-      "Phủ định: thêm not sau be: He isn't sleeping.",
-      "Câu hỏi: đưa be lên trước chủ ngữ: Is he sleeping?"
-     ]
-    },
-    {
-     "title": "Cách thêm -ing",
-     "items": [
-      "Phần lớn thêm -ing: read → reading",
-      "Bỏ e câm: take → taking",
-      "Gấp đôi phụ âm cuối: sit → sitting, put → putting",
-      "Đổi ie thành y: lie → lying"
-     ]
-    },
-    {
      "title": "Dấu hiệu nhận biết",
      "items": [
       "now, right now, at the moment, Look!, Listen!",
@@ -14639,6 +14792,220 @@
       "example": "What are you doing?"
      }
     ]
+   },
+   "visual": {
+    "key": {
+     "equations": [
+      "đang + V = am/is/are + V-ing"
+     ],
+     "note": "Hai mảnh luôn đi cùng nhau. Thiếu be hoặc thiếu -ing là sai: *He is cooking*, không viết He cooking hay He is cook."
+    },
+    "chart": {
+     "type": "timeline",
+     "lanes": [
+      {
+       "label": "Hiện tại tiếp diễn",
+       "shape": "span",
+       "note": "đang dở dang lúc nói: *now, at the moment, Look!*",
+       "example": "They are installing solar panels now."
+      }
+     ],
+     "caption": "Thanh màu là việc đã bắt đầu trước lúc nói và chưa kết thúc."
+    },
+    "groups": [
+     {
+      "title": "Ghép câu",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         }
+        ],
+        "example": "They are installing solar panels.",
+        "note": ""
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         }
+        ],
+        "example": "They aren't installing solar panels.",
+        "note": ""
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Am/Is/Are"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Are they installing solar panels?",
+        "note": "Trả lời ngắn: *Yes, they are. / No, they aren't.*"
+       },
+       {
+        "sign": "Wh",
+        "tiles": [
+         {
+          "kind": "w",
+          "text": "Wh"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "What are they installing?",
+        "note": "Wh là từ để hỏi: What, Where, Why..."
+       }
+      ]
+     },
+     {
+      "title": "Chọn be theo chủ ngữ",
+      "rows": [
+       {
+        "sign": "1",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "I"
+         },
+         {
+          "kind": "x",
+          "text": "am"
+         }
+        ],
+        "example": "I am saving water.",
+        "note": ""
+       },
+       {
+        "sign": "2",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "He, she, it, số ít"
+         },
+         {
+          "kind": "x",
+          "text": "is"
+         }
+        ],
+        "example": "It is raining.",
+        "note": ""
+       },
+       {
+        "sign": "3",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "You, we, they, số nhiều"
+         },
+         {
+          "kind": "x",
+          "text": "are"
+         }
+        ],
+        "example": "We are waiting.",
+        "note": ""
+       }
+      ]
+     }
+    ],
+    "cases": {
+     "title": "Cách thêm -ing",
+     "left": "V-ing",
+     "rows": [
+      {
+       "result": "đổi ie thành y + ing",
+       "when": "nếu tận cùng ie",
+       "example": "lie → lying"
+      },
+      {
+       "result": "bỏ e + ing",
+       "when": "nếu tận cùng e câm",
+       "example": "take → taking, use → using"
+      },
+      {
+       "result": "gấp đôi phụ âm cuối + ing",
+       "when": "nếu động từ có một âm tiết và tận cùng là đúng một nguyên âm + một phụ âm (trừ w, x, y)",
+       "example": "sit → sitting, put → putting"
+      },
+      {
+       "result": "V + ing",
+       "when": "các trường hợp còn lại",
+       "example": "read → reading, fix → fixing"
+      }
+     ],
+     "note": "Ngoại lệ cần nhớ: *begin → beginning, travel → travelling*."
+    },
+    "solved": {
+     "problem": "Listen! My brother (put) _____ his bike in the garage.",
+     "answer": "Listen! My brother is putting his bike in the garage.",
+     "steps": [
+      {
+       "ask": "Việc xảy ra khi nào?",
+       "do": "*Listen!* cho biết việc đang diễn ra, nên dùng be + V-ing."
+      },
+      {
+       "ask": "Chọn be",
+       "do": "*My brother* = *he*, số ít, nên be là *is*."
+      },
+      {
+       "ask": "Đổi động từ",
+       "do": "*put* tận cùng là một nguyên âm + một phụ âm, gấp đôi t: *putting*."
+      }
+     ]
+    }
    }
   },
   {
@@ -15995,6 +16362,189 @@
       "example": "I know the answer."
      }
     ]
+   },
+   "visual": {
+    "key": {
+     "equations": [
+      "thói quen, sự thật → V(s/es)",
+      "đang diễn ra, tạm thời → am/is/are + V-ing"
+     ],
+     "note": "Hỏi “Việc này lặp lại hay đang diễn ra?” trước, sau đó mới nhìn dấu hiệu như *every day, now*. Các động từ *like, need, know* thường dùng hiện tại đơn, kể cả khi nói về lúc này."
+    },
+    "chart": {
+     "type": "timeline",
+     "lanes": [
+      {
+       "label": "Hiện tại đơn",
+       "shape": "repeat",
+       "note": "lặp lại, thói quen",
+       "example": "My father cooks lunch on Sundays."
+      },
+      {
+       "label": "Hiện tại tiếp diễn",
+       "shape": "span",
+       "note": "đang dở dang lúc nói",
+       "example": "My father is cooking lunch now."
+      }
+     ],
+     "caption": "Cùng một việc nấu ăn: nhiều chấm rời nhau là thói quen, một thanh liền qua vạch “Bây giờ” là đang diễn ra."
+    },
+    "groups": [
+     {
+      "title": "Hiện tại đơn",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V(s/es)"
+         }
+        ],
+        "example": "My father cooks lunch on Sundays.",
+        "note": "He, she, it, số ít dùng V-s/es; I, you, we, they dùng V."
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "do/does"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         }
+        ],
+        "example": "My father doesn't cook lunch on Sundays.",
+        "note": ""
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Do/Does"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Does your father cook lunch on Sundays?",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "title": "Hiện tại tiếp diễn",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         }
+        ],
+        "example": "My father is cooking lunch now.",
+        "note": ""
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "am/is/are"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         }
+        ],
+        "example": "My father isn't cooking lunch now.",
+        "note": ""
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Am/Is/Are"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V-ing"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Is your father cooking lunch now?",
+        "note": ""
+       }
+      ]
+     }
+    ],
+    "solved": {
+     "problem": "Hoa often (take) _____ the bus, but this week she (walk) _____ to school.",
+     "answer": "Hoa often takes the bus, but this week she is walking to school.",
+     "steps": [
+      {
+       "ask": "Việc lặp lại hay tạm thời?",
+       "do": "Vế 1 có *often*, là thói quen. Vế 2 chỉ riêng tuần này, là tạm thời."
+      },
+      {
+       "ask": "Động từ này có dùng tiếp diễn không?",
+       "do": "*take, walk* chỉ hành động nên dùng được cả hai thì."
+      },
+      {
+       "ask": "Thay vào công thức",
+       "do": "Vế 1: *take + s*. Vế 2: *is + walking*."
+      }
+     ]
+    }
    }
   },
   {
@@ -16012,27 +16562,6 @@
      "title": "Cách dùng",
      "items": [
       "Dùng cho việc đã xảy ra và kết thúc trong quá khứ, thường có mốc thời gian: We visited Hue last summer."
-     ]
-    },
-    {
-     "title": "Khẳng định",
-     "items": [
-      "Động từ thường dùng V-ed hoặc dạng quá khứ bất quy tắc (go → went, see → saw)."
-     ]
-    },
-    {
-     "title": "Phủ định và câu hỏi",
-     "items": [
-      "Phủ định: didn't + V nguyên thể: They didn't go.",
-      "Câu hỏi: Did + S + V nguyên thể? Did they go?"
-     ]
-    },
-    {
-     "title": "Động từ be ở quá khứ",
-     "items": [
-      "I/he/she/it was; you/we/they were",
-      "Phủ định thêm not: He wasn't at home.",
-      "Câu hỏi đưa was/were lên trước chủ ngữ: Were you at home?"
      ]
     },
     {
@@ -17351,6 +17880,183 @@
       "example": "They were happy."
      }
     ]
+   },
+   "visual": {
+    "key": {
+     "equations": [
+      "cleaned = did + clean",
+      "gave = did + give"
+     ],
+     "note": "Dùng để đổi sang phủ định và câu hỏi: tách *did* ra thì động từ trở về nguyên thể. *Did he give it? He didn't give it.* Câu khẳng định bình thường vẫn viết *He gave it*. Không dùng cho động từ to be."
+    },
+    "chart": {
+     "type": "timeline",
+     "lanes": [
+      {
+       "label": "Quá khứ đơn",
+       "shape": "past",
+       "note": "đã xong: *yesterday, last week, two days ago*",
+       "example": "We gave clothes to street children last month."
+      }
+     ],
+     "caption": "Chấm nằm hẳn bên trái vạch “Bây giờ”: việc đã kết thúc trong quá khứ."
+    },
+    "groups": [
+     {
+      "title": "Động từ thường",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V-ed / V2"
+         }
+        ],
+        "example": "We gave clothes to street children.",
+        "note": "Dùng giống nhau cho mọi chủ ngữ."
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "did"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         }
+        ],
+        "example": "We didn't give clothes to street children.",
+        "note": "*did not* viết gọn là *didn't*."
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Did"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Did you give clothes to street children?",
+        "note": "Trả lời ngắn: *Yes, we did. / No, we didn't.*"
+       }
+      ]
+     },
+     {
+      "title": "Động từ to be",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "was/were"
+         },
+         {
+          "kind": "o",
+          "text": "tính từ / danh từ"
+         }
+        ],
+        "example": "The volunteers were friendly.",
+        "note": "I, he, she, it, số ít: was. You, we, they, số nhiều: were."
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "was/were"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "o",
+          "text": "tính từ / danh từ"
+         }
+        ],
+        "example": "The volunteers weren't friendly.",
+        "note": ""
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Was/Were"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "o",
+          "text": "tính từ / danh từ"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Were the volunteers friendly?",
+        "note": ""
+       }
+      ]
+     }
+    ],
+    "solved": {
+     "problem": "Mai (not / take) _____ any photos last weekend.",
+     "answer": "Mai didn't take any photos last weekend.",
+     "steps": [
+      {
+       "ask": "Việc xảy ra khi nào?",
+       "do": "*last weekend* cho biết việc đã xong trong quá khứ."
+      },
+      {
+       "ask": "Câu loại gì?",
+       "do": "Có not, động từ thường: S + did + not + V."
+      },
+      {
+       "ask": "Thay vào công thức",
+       "do": "*Mai + did + not + take.* Đã có *did* nên không đổi *take* thành *took*."
+      }
+     ]
+    }
    }
   },
   {
@@ -17364,16 +18070,6 @@
    ],
    "goal": "Viết đúng dạng V2 của động từ thường gặp. Phân biệt V1, V2 và V3; dùng V1 sau did.",
    "theory": [
-    {
-     "title": "Động từ có quy tắc",
-     "items": [
-      "Phần lớn thêm -ed: visit → visited",
-      "Tận cùng e chỉ thêm -d: live → lived",
-      "Phụ âm + y đổi thành -ied: study → studied; nguyên âm + y giữ nguyên: play → played",
-      "Động từ một âm tiết kết thúc bằng một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối: stop → stopped",
-      "Không gấp đôi w, x, y: fix → fixed"
-     ]
-    },
     {
      "title": "Động từ bất quy tắc",
      "items": [
@@ -18718,6 +19414,184 @@
       "example": "write → wrote"
      }
     ]
+   },
+   "visual": {
+    "key": {
+     "equations": [
+      "có quy tắc: V2 = V-ed",
+      "bất quy tắc: V2 học thuộc"
+     ],
+     "note": "V2 chỉ dùng trong câu khẳng định của quá khứ đơn. Sau *did, didn't* luôn dùng V1: *They came. Did they come? They didn't come.*"
+    },
+    "chart": {
+     "type": "timeline",
+     "lanes": [
+      {
+       "label": "Có quy tắc",
+       "shape": "past",
+       "note": "thêm đuôi -ed",
+       "example": "The rain stopped at noon."
+      },
+      {
+       "label": "Bất quy tắc",
+       "shape": "past",
+       "note": "đổi cách viết",
+       "example": "The train came at noon."
+      }
+     ],
+     "caption": "Cả hai loại động từ đều nói việc đã xong trước “Bây giờ”, chỉ khác cách viết."
+    },
+    "groups": [
+     {
+      "title": "V2 hay V1?",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V2"
+         }
+        ],
+        "example": "The train came at noon.",
+        "note": "V2 là dạng quá khứ: *V-ed* hoặc dạng bất quy tắc."
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "did"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "v",
+          "text": "V1"
+         }
+        ],
+        "example": "The train didn't come at noon.",
+        "note": "V1 là động từ nguyên thể."
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Did"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V1"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Did the train come at noon?",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "title": "Các nhóm bất quy tắc hay gặp",
+      "rows": [
+       {
+        "sign": "1",
+        "tiles": [
+         {
+          "kind": "v",
+          "text": "V1 = V2"
+         }
+        ],
+        "example": "cut → cut, put → put",
+        "note": "Không đổi."
+       },
+       {
+        "sign": "2",
+        "tiles": [
+         {
+          "kind": "v",
+          "text": "đổi nguyên âm"
+         }
+        ],
+        "example": "come → came, drink → drank, write → wrote",
+        "note": "Phụ âm đầu và cuối giữ nguyên."
+       },
+       {
+        "sign": "3",
+        "tiles": [
+         {
+          "kind": "v",
+          "text": "-ought / -aught"
+         }
+        ],
+        "example": "buy → bought, think → thought, teach → taught",
+        "note": "*ought* và *aught* đọc giống nhau."
+       }
+      ]
+     }
+    ],
+    "cases": {
+     "title": "Cách thêm -ed",
+     "left": "V-ed",
+     "rows": [
+      {
+       "result": "V + d",
+       "when": "nếu tận cùng e",
+       "example": "move → moved"
+      },
+      {
+       "result": "bỏ y + ied",
+       "when": "nếu tận cùng phụ âm + y",
+       "example": "carry → carried"
+      },
+      {
+       "result": "gấp đôi phụ âm cuối + ed",
+       "when": "nếu động từ có một âm tiết và tận cùng là đúng một nguyên âm + một phụ âm (trừ w, x, y)",
+       "example": "drop → dropped"
+      },
+      {
+       "result": "V + ed",
+       "when": "các trường hợp còn lại",
+       "example": "plant → planted, enjoy → enjoyed"
+      }
+     ],
+     "note": "Ngoại lệ cần nhớ: *travel → travelled*. Động từ bất quy tắc như *give → gave, take → took* phải học thuộc, không dùng bảng này."
+    },
+    "solved": {
+     "problem": "The boys (hurry) _____ home because it (begin) _____ to rain.",
+     "answer": "The boys hurried home because it began to rain.",
+     "steps": [
+      {
+       "ask": "Có quy tắc hay bất quy tắc?",
+       "do": "*hurry* có quy tắc; *begin* bất quy tắc."
+      },
+      {
+       "ask": "Đổi hurry",
+       "do": "Tận cùng phụ âm + y: bỏ y, thêm -ied, được *hurried*."
+      },
+      {
+       "ask": "Đổi begin",
+       "do": "Học thuộc: *begin → began*."
+      }
+     ]
+    }
    }
   },
   {
@@ -18742,14 +19616,6 @@
      "items": [
       "Hứa hoặc đề nghị giúp: I'll help you.",
       "Quyết định ngay lúc nói: I'll open the door."
-     ]
-    },
-    {
-     "title": "Cấu trúc",
-     "items": [
-      "Will + V nguyên thể, giống nhau cho mọi chủ ngữ",
-      "Will not viết tắt là won't",
-      "Câu hỏi đưa will lên trước chủ ngữ: Will you come?"
      ]
     },
     {
@@ -20077,6 +20943,143 @@
       "example": "Will they come?"
      }
     ]
+   },
+   "visual": {
+    "key": {
+     "equations": [
+      "sẽ + V = will + V"
+     ],
+     "note": "*will* không đổi theo chủ ngữ, V luôn là nguyên thể không to: *She will travel*, không viết She wills travel, She will travels hay She will to travel."
+    },
+    "chart": {
+     "type": "timeline",
+     "lanes": [
+      {
+       "label": "Tương lai đơn",
+       "shape": "future",
+       "note": "chưa xảy ra: *tomorrow, next year, in the future*",
+       "example": "Robots will drive our buses in the future."
+      }
+     ],
+     "caption": "Chấm nằm bên phải vạch “Bây giờ”: việc chưa xảy ra. Dùng cho dự đoán, lời hứa, quyết định vừa đưa ra lúc nói."
+    },
+    "groups": [
+     {
+      "title": "Ghép câu",
+      "rows": [
+       {
+        "sign": "+",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "will"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         }
+        ],
+        "example": "Robots will drive our buses.",
+        "note": "*they will* viết gọn là *they'll*."
+       },
+       {
+        "sign": "-",
+        "tiles": [
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "x",
+          "text": "will"
+         },
+         {
+          "kind": "n",
+          "text": "not"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         }
+        ],
+        "example": "Robots won't drive our buses.",
+        "note": "*will not* viết gọn là *won't*."
+       },
+       {
+        "sign": "?",
+        "tiles": [
+         {
+          "kind": "x",
+          "text": "Will"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "Will robots drive our buses?",
+        "note": "Trả lời ngắn: *Yes, they will. / No, they won't.*"
+       },
+       {
+        "sign": "Wh",
+        "tiles": [
+         {
+          "kind": "w",
+          "text": "Wh"
+         },
+         {
+          "kind": "x",
+          "text": "will"
+         },
+         {
+          "kind": "s",
+          "text": "S"
+         },
+         {
+          "kind": "v",
+          "text": "V"
+         },
+         {
+          "kind": "q",
+          "text": "?"
+         }
+        ],
+        "example": "How will we travel?",
+        "note": "Wh là từ để hỏi: What, Where, How..."
+       }
+      ]
+     }
+    ],
+    "solved": {
+     "problem": "Chuyển thành câu phủ định: People will use petrol cars in 2060.",
+     "answer": "People won't use petrol cars in 2060.",
+     "steps": [
+      {
+       "ask": "Tìm trợ động từ",
+       "do": "Trợ động từ là *will*."
+      },
+      {
+       "ask": "Thêm not",
+       "do": "Đặt not sau will: *will not*, viết gọn *won't*."
+      },
+      {
+       "ask": "Kiểm tra động từ",
+       "do": "*use* giữ nguyên thể."
+      }
+     ]
+    }
    }
   },
   {

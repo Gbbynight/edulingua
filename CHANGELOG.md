@@ -4,6 +4,11 @@
 - Thêm khối lớp 7: 25 chuyên đề xếp thành 4 chặng (Câu và danh từ; Các thì; Hỏi đáp và lời khuyên; So sánh và nối câu), đủ các phần như lớp 6. Mỗi chuyên đề có 33 câu luyện tập chia ba mức và bài kiểm tra 15 câu riêng; mỗi chặng có bài ôn tập 10 câu.
 - Bài kiểm tra chuyên đề có xếp loại: đạt khi đúng từ 12/15 câu và mỗi mức đúng từ 3/5 câu.
 - Đề HSG lớp 7, mục Kiến thức ngôn ngữ, có lối sang ngữ pháp lớp 7. Không có migration.
+- Sáu chuyên đề về thì của lớp 7 có công thức cần nhớ, biểu đồ thời gian, công thức ghép mảnh và bài giải mẫu như lớp 6.
+
+## [0.15.1] – 31/12/2026 – Công thức và biểu đồ cho chặng Các thì lớp 6
+- Sáu chuyên đề của chặng 3 có thêm: công thức cần nhớ, biểu đồ thời gian (hoặc thang tần suất), công thức ghép mảnh cho câu khẳng định, phủ định, câu hỏi, bảng cách thêm -s/-es, -ing, -ed theo từng trường hợp và một bài giải mẫu ba bước.
+- Phần Công thức và các mục lý thuyết trùng nội dung được thay bằng bảng, biểu đồ mới. Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.
 
 ## [0.15.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 6
 - Thêm mục "Ôn luyện ngữ pháp" ở trang Luyện, ngang hàng với Ôn luyện HSG; có lối sang từ mục Kiến thức ngôn ngữ của đề HSG lớp 6. Hiện có lớp 6; lớp 7, 8, 9 chưa có học liệu nên chưa hiện nút chọn.

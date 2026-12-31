@@ -90,3 +90,17 @@ test("đề HSG lớp 6, mục Kiến thức ngôn ngữ có lối sang ngữ ph
   await link.click();
   await expect(page).toHaveURL(/\/student\/grammar\?grade=6/);
 });
+
+test("chuyên đề về thì: mỗi chuyên đề có công thức, biểu đồ, bài giải mẫu và không tràn ngang", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  for (const path of [grade6, grade7].flatMap((b) => b.topics.filter((t) => "visual" in t).map((t) => `${b.grade}/${t.slug}`))) {
+    await page.goto(`/student/grammar/${path}`);
+    const visual = page.getByTestId("grammar-visual");
+    await expect(visual.getByRole("heading", { name: "Bài giải mẫu" })).toBeVisible();
+    expect(await visual.getByTestId("formula-row").count()).toBeGreaterThanOrEqual(4);
+    for (const width of [360, 390]) {
+      await page.setViewportSize({ width, height: 844 });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${path} ${width}px`).toBeLessThanOrEqual(1);
+    }
+  }
+});
