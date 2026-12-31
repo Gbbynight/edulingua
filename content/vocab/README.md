@@ -4,7 +4,7 @@
 
 - `# slug | số Unit | tên tiếng Anh | tên tiếng Việt`: chủ đề, theo Unit của sách Global Success.
 - `## tên nhóm`: nhóm nhỏ 6 đến 8 từ.
-- `từ | từ loại | /IPA/ | nghĩa | CEFR hoặc - | hình hoặc - | câu ví dụ có *từ* | bản dịch | cách viết khác (không bắt buộc, ngăn bằng ;)`
+- `từ | từ loại | /IPA/ | nghĩa | CEFR hoặc - | hình hoặc - | câu ví dụ có *từ* | bản dịch | đáp án khác cũng nhận (không bắt buộc, ngăn bằng ;)`: cách viết khác hoặc từ đồng nghĩa hợp cả nghĩa lẫn câu ví dụ
 
 Dòng bổ sung đặt ngay dưới từ, chỉ thêm khi từ đó thật sự có:
 

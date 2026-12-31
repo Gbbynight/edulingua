@@ -4,10 +4,9 @@ import { cookies } from "next/headers";
 import { ChevronRight, CalendarClock, Lightbulb } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
-import { VOCAB_GRADES, vocabBook, vocabProgress } from "@/server/services/vocab-topics.service";
+import { VOCAB_GRADES, vocabBook, vocabProgressAll } from "@/server/services/vocab-topics.service";
 import { localDate } from "@/lib/learning";
 import { BackLink } from "@/components/ui/BackLink";
-import { PhaseNotice } from "@/components/ui/Status";
 import { readGoal, VOCAB_GOAL_COOKIE } from "@/lib/vocab-topics";
 import { GoalPicker } from "@/components/vocab-topics/GoalPicker";
 import { WordPicture } from "@/components/vocab-topics/WordPicture";
@@ -19,12 +18,14 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
   const wanted = Number((await searchParams).grade ?? user.grade);
   const grade = VOCAB_GRADES.includes(wanted) ? wanted : VOCAB_GRADES[0];
   const book = vocabBook(grade)!;
-  const progress = await vocabProgress(getDb(), user.id, grade);
+  const all = await vocabProgressAll(getDb(), user.id);
+  const progress = all[grade] ?? {};
+  // Nhắc ôn và mục tiêu tính cả bốn khối, vì em có thể học thêm từ của khối khác
+  const groups = VOCAB_GRADES.flatMap((k) => vocabBook(k)!.topics.flatMap((t) => t.groups.map((g, i) => ({ k, t, g, n: i + 1, s: all[k]?.[`${t.slug}/${i + 1}`] }))));
   const today = localDate();
   const goal = readGoal((await cookies()).get(VOCAB_GOAL_COOKIE)?.value);
-  const newToday = book.topics.flatMap((t) => t.groups.filter((_, i) => progress[`${t.slug}/${i + 1}`]?.started === today));
-  const due = book.topics.flatMap((t) => t.groups.map((g, i) => ({ t, g, n: i + 1, s: progress[`${t.slug}/${i + 1}`] }))).filter((x) => x.s?.due && x.s.due <= today);
-  const pending = [6, 7, 8, 9].filter((g) => !VOCAB_GRADES.includes(g));
+  const newToday = groups.filter((x) => x.s?.started === today);
+  const due = groups.filter((x) => x.s?.due && x.s.due <= today);
   return (
     <div className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-6 sm:px-6">
       <div className="flex flex-col gap-2">
@@ -38,15 +39,14 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
           <Link key={g} href={`/student/vocab?grade=${g}`} aria-current={g === grade ? "page" : undefined} className={`inline-flex min-h-11 items-center rounded-2xl border-2 px-4 text-sm font-bold ${g === grade ? "border-cham bg-cham text-white" : "border-slate-300 bg-white"}`}>Lớp {g}</Link>
         ))}
       </nav>
-      {pending.length > 0 && <PhaseNotice>Từ vựng lớp {pending.join(", ")} đang được soạn.</PhaseNotice>}
       {due.length > 0 && (
         <section aria-labelledby="can-on" className="flex flex-col gap-3" data-testid="vocab-due">
           <h2 id="can-on" className="flex items-center gap-2 font-headline text-xl font-bold"><CalendarClock className="h-5 w-5 text-accent-orange" aria-hidden /> Hôm nay cần ôn</h2>
           <ul className="flex flex-col gap-2">
-            {due.map(({ t, g, n }) => (
-              <li key={`${t.slug}/${n}`}>
-                <Link href={`/student/vocab/${grade}/${t.slug}/${n}?on=1`} prefetch={false} className="flex min-h-14 items-center gap-3 rounded-2xl bg-cham px-4 py-3 text-white hover:bg-cham-2">
-                  <span className="min-w-0 flex-1"><span className="font-headline font-semibold">{g.title}</span><span className="block text-sm text-[#D3DCEC]">{t.titleVi}, {g.words.length} từ</span></span>
+            {due.map(({ k, t, g, n }) => (
+              <li key={`${k}/${t.slug}/${n}`}>
+                <Link href={`/student/vocab/${k}/${t.slug}/${n}?on=1`} prefetch={false} className="flex min-h-14 items-center gap-3 rounded-2xl bg-cham px-4 py-3 text-white hover:bg-cham-2">
+                  <span className="min-w-0 flex-1"><span className="font-headline font-semibold">{g.title}</span><span className="block text-sm text-[#D3DCEC]">Lớp {k}, {t.titleVi}, {g.words.length} từ</span></span>
                   <ChevronRight className="h-5 w-5 shrink-0" aria-hidden />
                 </Link>
               </li>
@@ -54,7 +54,7 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
           </ul>
         </section>
       )}
-      <GoalPicker goal={goal} done={newToday.length} words={newToday.reduce((n, g) => n + g.words.length, 0)} />
+      <GoalPicker goal={goal} done={newToday.length} words={newToday.reduce((n, x) => n + x.g.words.length, 0)} />
       <ul className="grid grid-cols-1 gap-3 md:grid-cols-2" aria-label={`Chủ đề lớp ${grade}`}>
         {book.topics.map((t) => {
           const learned = t.groups.filter((_, i) => progress[`${t.slug}/${i + 1}`]).length;

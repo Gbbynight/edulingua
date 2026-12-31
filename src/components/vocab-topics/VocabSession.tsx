@@ -1,15 +1,16 @@
 "use client";
 import Link from "next/link";
 import { useRef, useState } from "react";
-import { ArrowRight, Check, Volume2, X } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, Volume2, X } from "lucide-react";
 import { markedParts } from "@/lib/grammar";
 import { speakEnglish } from "@/lib/speech";
-import { buildDrill, checkDictation, DICTATION_COUNT, isPass, POS_VI, shuffle, type DrillQuestion, type VocabSchedule, type VocabWord, type WriteResult } from "@/lib/vocab-topics";
+import { buildDrill, checkDictation, DICTATION_COUNT, dictationWords, isPass, POS_VI, shuffle, type DrillQuestion, type VocabSchedule, type VocabWord, type WriteResult } from "@/lib/vocab-topics";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { WordPicture } from "./WordPicture";
 import { viDate } from "./due";
 import { WordForm } from "./WordForm";
 
+const NO_VOICE = "Thiết bị này không có giọng đọc tiếng Anh.";
 const STEPS = ["Gặp từ", "Nhớ lại", "Luyện", "Nghe chép", "Tự viết"] as const;
 type Check = { correct: number; total: number; results: WriteResult[]; schedule: VocabSchedule };
 type Props = { grade: number; slug: string; group: number; words: VocabWord[]; /** Ôn theo lịch: vào thẳng bước Nhớ lại. */ review: boolean; next: { href: string; title: string } | null };
@@ -29,7 +30,7 @@ export function VocabSession({ grade, slug, group, words, review, next }: Props)
       <ol className="grid grid-cols-5 gap-1.5" aria-label="Năm bước học">
         {STEPS.map((s, i) => (
           <li key={s}>
-            <button type="button" onClick={() => go(i)} aria-current={i === step ? "step" : undefined} className={`flex min-h-12 w-full flex-col items-center justify-center rounded-2xl border-2 px-0.5 text-xs sm:text-sm font-bold leading-tight ${i === step ? "border-cham bg-cham text-white" : "border-slate-300 bg-white"}`}>
+            <button type="button" onClick={() => go(i)} aria-current={i === step ? "step" : undefined} className={`flex min-h-12 w-full flex-col items-center justify-center rounded-2xl border-2 px-0.5 py-1.5 text-xs sm:text-sm font-bold leading-tight ${i === step ? "border-cham bg-cham text-white" : "border-slate-300 bg-white"}`}>
               <span className="tabular font-semibold">Bước {i + 1}</span>{s}
             </button>
           </li>
@@ -72,7 +73,7 @@ function Meet({ words, onDone }: { words: VocabWord[]; onDone: () => void }) {
             </div>
             <Example w={w} />
             {w.hint && <Hint text={w.hint} />}
-            {(w.family || w.patterns) && <details className="rounded-2xl bg-nen px-3"><summary className="flex min-h-11 cursor-pointer items-center text-sm font-bold text-ngoc-dam">Họ từ, mẫu câu</summary><div className="pb-3"><Extras w={w} /></div></details>}
+            {(w.family || w.patterns) && <details className="group rounded-2xl bg-nen px-3"><summary className="flex min-h-11 cursor-pointer list-none items-center justify-between text-sm font-bold text-ngoc-dam [&::-webkit-details-marker]:hidden">Họ từ, mẫu câu<ChevronDown className="h-5 w-5 group-open:rotate-180" aria-hidden /></summary><div className="pb-3"><Extras w={w} /></div></details>}
             <div className="mt-auto flex flex-wrap gap-1.5"><SpeakButton text={w.word} touch /><SpeakButton text={w.word} rate={0.7} touch /><SpeakSentence text={w.example.replaceAll("*", "")} /></div>
           </li>
         ))}
@@ -83,7 +84,8 @@ function Meet({ words, onDone }: { words: VocabWord[]; onDone: () => void }) {
 }
 
 function SpeakSentence({ text }: { text: string }) {
-  return <button type="button" className="inline-flex h-11 items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 text-xs font-bold text-ink-muted hover:border-accent-orange hover:text-accent-orange" aria-label={`Nghe câu ví dụ: ${text}`} onClick={() => speakEnglish(text)}><Volume2 className="h-3.5 w-3.5" aria-hidden /> Câu</button>;
+  const [failed, setFailed] = useState(false);
+  return <button type="button" disabled={failed} title={failed ? NO_VOICE : undefined} className="inline-flex h-11 items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 text-xs font-bold text-ink-muted hover:border-accent-orange hover:text-accent-orange disabled:opacity-50" aria-label={`Nghe câu ví dụ: ${text}`} onClick={() => speakEnglish(text, { onError: () => setFailed(true) })}><Volume2 className="h-3.5 w-3.5" aria-hidden /> Câu</button>;
 }
 
 function Hint({ text }: { text: string }) {
@@ -147,6 +149,7 @@ function Drill({ words, onDone }: { words: VocabWord[]; onDone: () => void }) {
   // Bước này chỉ mở sau thao tác bấm (không dựng ở máy chủ), nên trộn ngẫu nhiên lúc khởi tạo là an toàn
   const [queue, setQueue] = useState<DrillQuestion[]>(() => buildDrill(words, "speechSynthesis" in window));
   const [picked, setPicked] = useState<string | null>(null);
+  const [noVoice, setNoVoice] = useState(false);
   const q = queue[0];
   if (!q) return <StepDone text="Em đã làm đúng hết các câu." button="Sang bước Nghe chép" onDone={onDone} />;
   const w = q.word, right = picked === w.word;
@@ -159,7 +162,7 @@ function Drill({ words, onDone }: { words: VocabWord[]; onDone: () => void }) {
     <div className="flex flex-col gap-4" data-testid="vocab-drill" data-word={w.word}>
       <p>{ASK[q.kind]} <span className="font-semibold">Còn {queue.length} câu.</span></p>
       <div className="card flex min-h-44 flex-col items-center justify-center gap-3 p-5 text-center">
-        {q.kind === "listen" && <button type="button" className="btn-quest" onClick={() => speakEnglish(w.word)}><Volume2 className="h-6 w-6" aria-hidden /> Nghe từ</button>}
+        {q.kind === "listen" && (noVoice ? <><p>{NO_VOICE} Em chọn từ theo nghĩa nhé.</p><p className="font-headline text-xl font-bold text-ngoc-dam">{w.meaning}</p></> : <button type="button" className="btn-quest" onClick={() => speakEnglish(w.word, { onError: () => setNoVoice(true) })}><Volume2 className="h-6 w-6" aria-hidden /> Nghe từ</button>)}
         {q.kind === "picture" && <>{w.image && <WordPicture image={w.image} size={96} />}<p className="font-headline text-xl font-bold text-ngoc-dam">{w.meaning}</p></>}
         {q.kind === "gap" && <><p lang="en" className="text-lg">{markedParts(w.example).map(([x, on], i) => (on ? <span key={i} className="font-bold" aria-label="chỗ trống">{picked ? w.word : "________"}</span> : <span key={i}>{x}</span>))}</p><p className="text-ink-muted">{w.exampleVi}</p></>}
       </div>
@@ -178,22 +181,23 @@ function Drill({ words, onDone }: { words: VocabWord[]; onDone: () => void }) {
 }
 
 function Dictation({ words, onDone }: { words: VocabWord[]; onDone: () => void }) {
-  const [canListen] = useState(() => "speechSynthesis" in window);
-  const [queue, setQueue] = useState(() => shuffle(words).slice(0, DICTATION_COUNT));
+  const [canListen, setCanListen] = useState(() => "speechSynthesis" in window);
+  const [queue, setQueue] = useState(() => shuffle(dictationWords(words)).slice(0, DICTATION_COUNT));
   const [text, setText] = useState("");
   const [result, setResult] = useState<ReturnType<typeof checkDictation> | null>(null);
-  if (!canListen) return <StepDone text="Thiết bị này không có giọng đọc nên em bỏ qua bước nghe." button="Sang bước Tự viết" onDone={onDone} />;
+  if (!canListen) return <StepDone text="Thiết bị này không có giọng đọc tiếng Anh nên em bỏ qua bước nghe." button="Sang bước Tự viết" onDone={onDone} />;
   const w = queue[0];
   if (!w) return <StepDone text={`Em đã chép xong ${DICTATION_COUNT} câu.`} button="Sang bước Tự viết" onDone={onDone} />;
   const sentence = w.example.replaceAll("*", "");
+  const say = (rate?: number) => speakEnglish(sentence, { rate, onError: () => setCanListen(false) });
   const clear = () => { setText(""); setResult(null); };
   return (
     <form className="flex flex-col gap-4" data-testid="vocab-dictation" data-sentence={sentence} onSubmit={(e) => { e.preventDefault(); if (text.trim() && !result) setResult(checkDictation(sentence, text)); }}>
       <p>Nghe câu, nói theo thật to, rồi chép lại. Nghe bao nhiêu lần cũng được. <span className="font-semibold">Còn {queue.length} câu.</span></p>
       <div className="card flex flex-col gap-4 p-4 sm:p-5">
         <div className="flex flex-wrap gap-3">
-          <button type="button" className="btn-quest" onClick={() => speakEnglish(sentence)}><Volume2 className="h-5 w-5" aria-hidden /> Nghe câu</button>
-          <button type="button" className="btn-ghost min-h-12" onClick={() => speakEnglish(sentence, { rate: 0.7 })}>Nghe chậm</button>
+          <button type="button" className="btn-quest" onClick={() => say()}><Volume2 className="h-5 w-5" aria-hidden /> Nghe câu</button>
+          <button type="button" className="btn-ghost min-h-12" onClick={() => say(0.7)}>Nghe chậm</button>
         </div>
         {result ? (
           <div aria-live="polite" className="flex flex-col gap-2">

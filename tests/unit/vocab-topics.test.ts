@@ -1,14 +1,27 @@
 import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import grade6 from "../../content/vocab/grade6.json";
-import { buildDrill, checkDictation, parseTestRef, pickTest, readGoal, testRef, isRightWord, parseWriteRef, vocabSchedule, writeRef, type VocabBook } from "@/lib/vocab-topics";
+import grade7 from "../../content/vocab/grade7.json";
+import grade8 from "../../content/vocab/grade8.json";
+import grade9 from "../../content/vocab/grade9.json";
+import { DICTATION_COUNT, TEST_SIZE, buildDrill, checkDictation, dictationWords, parseTestRef, pickTest, readGoal, testRef, isRightWord, parseWriteRef, vocabSchedule, writeRef, type VocabBook } from "@/lib/vocab-topics";
 
-const book = grade6 as unknown as VocabBook;
+const books = [grade6, grade7, grade8, grade9] as unknown as VocabBook[];
+const book = books[0];
+const topics = books.flatMap((b) => b.topics);
 const at = (date: string, correct: number) => ({ date, correct, total: 8 });
 
 describe("từ vựng theo chủ đề", () => {
   it("học liệu: nhóm 6 đến 8 từ, hình có thật, câu ví dụ chứa từ", () => {
-    for (const t of book.topics) for (const g of t.groups) {
+    for (const b of books) expect(b.topics.map((t) => t.unit), `lớp ${b.grade}`).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+    for (const t of topics) {
+      // Câu trả lời được gửi theo từ, đề kiểm tra hỏi theo nghĩa: cả hai không được trùng trong một chủ đề.
+      const all = t.groups.flatMap((g) => g.words);
+      expect(all.length, t.slug).toBeGreaterThanOrEqual(TEST_SIZE);
+      expect(new Set(all.map((w) => w.word.toLowerCase())).size, t.slug).toBe(all.length);
+      expect(new Set(all.map((w) => w.meaning)).size, t.slug).toBe(all.length);
+    }
+    for (const t of topics) for (const g of t.groups) {
       expect(g.words.length).toBeGreaterThanOrEqual(6);
       expect(g.words.length).toBeLessThanOrEqual(8);
       for (const w of g.words) {
@@ -57,7 +70,10 @@ describe("từ vựng theo chủ đề", () => {
     expect(miss.words.filter((w) => !w.ok).map((w) => w.text)).toEqual(["your"]);
     expect(checkDictation(s, "Can I borrow your red rubber, please?").correct).toBe(false);
     expect(checkDictation("I can't remember her name.", "I can’t remember her name").correct).toBe(true);
-    for (const t of book.topics) for (const g of t.groups) for (const w of g.words) { const x = w.example.replaceAll("*", ""); expect(checkDictation(x, x).correct, x).toBe(true); }
+    expect(checkDictation("The concert starts at seven p.m.", "the concert starts at seven pm").correct).toBe(true);
+    expect(checkDictation("Our most hard-working student.", "our most hard student").words.filter((w) => !w.ok).map((w) => w.text)).toEqual(["hard-working"]);
+    for (const t of topics) for (const g of t.groups) expect(dictationWords(g.words).length, g.title).toBeGreaterThanOrEqual(DICTATION_COUNT);
+    for (const t of topics) for (const g of t.groups) for (const w of g.words) { const x = w.example.replaceAll("*", ""); expect(checkDictation(x, x).correct, x).toBe(true); }
   });
 
   it("đề kiểm tra: cùng seed cùng đề, 15 từ khác nhau, đủ ba kiểu; điểm và mục tiêu đọc lại được", () => {

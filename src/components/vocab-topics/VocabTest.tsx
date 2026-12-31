@@ -14,7 +14,7 @@ export function VocabTest({ grade, topic, best }: { grade: number; topic: VocabT
   if (seed === null) {
     return (
       <div className="card flex flex-col items-start gap-3 p-5">
-        <p>{count} câu: điền từ vào câu, viết từ theo nghĩa, nghe rồi viết từ. Đạt khi đúng từ 80%.</p>
+        <p>{count} câu: điền từ vào câu, viết từ theo nghĩa, nghe rồi viết từ (có kèm nghĩa). Đạt khi đúng từ 80%.</p>
         <p>Em được làm lại nhiều lần, mỗi lần một đề khác, và web giữ điểm cao nhất.</p>
         {best && <p className="font-bold text-ngoc-dam">Điểm cao nhất: {best.correct}/{best.total}</p>}
         <button type="button" className="btn-quest" onClick={start}>Bắt đầu</button>

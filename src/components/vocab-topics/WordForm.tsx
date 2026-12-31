@@ -53,13 +53,13 @@ export function WordForm<T extends Base>({ items, intro, url, body, summary, act
               <span className="flex min-w-0 flex-[1_1_14rem] items-center gap-3">
                 {kind === "meaning" && <>{w.image && <WordPicture image={w.image} size={40} />}<span className="font-semibold">{w.meaning}<span className="block text-sm font-normal text-ink-muted">{POS_VI[w.pos]}</span></span></>}
                 {kind === "gap" && <span><span lang="en" className="font-semibold">{markedParts(w.example).map(([x, on], i) => <span key={i}>{on ? "________" : x}</span>)}</span><span className="block text-sm text-ink-muted">{w.exampleVi}</span></span>}
-                {kind === "listen" && <button type="button" className="btn-ghost" aria-label={`Nghe từ câu ${n + 1}`} onClick={() => speakEnglish(w.word)}><Volume2 className="h-5 w-5" aria-hidden /> Nghe từ</button>}
+                {kind === "listen" && <button type="button" className="btn-ghost" aria-label={`Nghe từ câu ${n + 1}`} onClick={() => speakEnglish(w.word)}><Volume2 className="h-5 w-5" aria-hidden /> Nghe từ</button>}{kind === "listen" && <span className="text-sm text-ink-muted">{w.meaning}</span>}
               </span>
               <span className="flex-[1_1_12rem]">
                 {r ? (
                   <span className={`flex min-h-11 items-center gap-2 rounded-xl px-3 py-2 ${r.correct ? "bg-success-container text-on-success-container" : "bg-error-container text-on-error-container"}`}>
                     {r.correct ? <Check className="h-5 w-5 shrink-0" aria-label="Đúng" /> : <X className="h-5 w-5 shrink-0" aria-label="Chưa đúng" />}
-                    <span>{!r.correct && <>{r.given ? <s lang="en">{r.given}</s> : "Bỏ trống"} → </>}<strong lang="en">{w.word}</strong>{kind === "listen" && `: ${w.meaning}`}</span>
+                    <span>{!r.correct && <>{r.given ? <s lang="en">{r.given}</s> : "Bỏ trống"} → </>}<strong lang="en">{w.word}</strong></span>
                   </span>
                 ) : (
                   <input type="text" className="field" lang="en" aria-label={kind === "meaning" ? `Từ tiếng Anh: ${w.meaning}` : `Từ cần viết, câu ${n + 1}`} value={answers[w.word] ?? ""} maxLength={80} disabled={busy} autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="next"

@@ -5,30 +5,35 @@ import { ApiError } from "../http";
 import { recordActivity } from "./activity.service";
 import { isRightWord, parseTestRef, parseWriteRef, pickTest, testRef, vocabSchedule, writeRef, type VocabBook, type VocabSchedule, type VocabWord, type WriteAttempt, type WriteResult } from "@/lib/vocab-topics";
 import grade6 from "../../../content/vocab/grade6.json";
+import grade7 from "../../../content/vocab/grade7.json";
+import grade8 from "../../../content/vocab/grade8.json";
+import grade9 from "../../../content/vocab/grade9.json";
 
 const KIND = "vocab.write";
 const TEST_KIND = "vocab.test";
-const BOOKS = [grade6] as unknown as VocabBook[];
+const BOOKS = [grade6, grade7, grade8, grade9] as unknown as VocabBook[];
 export const VOCAB_GRADES = BOOKS.map((b) => b.grade);
 export const VOCAB_WORD_COUNT = BOOKS.flatMap((b) => b.topics.flatMap((t) => t.groups.flatMap((g) => g.words))).length;
 
 export const vocabBook = (grade: number) => BOOKS.find((b) => b.grade === grade) ?? null;
 export const vocabTopic = (grade: number, slug: string) => vocabBook(grade)?.topics.find((t) => t.slug === slug) ?? null;
 
-/** Lịch ôn từng nhóm của học sinh, khóa "slug/số nhóm". */
-export async function vocabProgress(db: DB, userId: string, grade: number): Promise<Record<string, VocabSchedule>> {
+type Progress = Record<string, VocabSchedule>;
+/** Lịch ôn từng nhóm của học sinh theo khối, khóa "slug/số nhóm". */
+export async function vocabProgressAll(db: DB, userId: string): Promise<Record<number, Progress>> {
   const rows = await db
     .select({ ref: learningActivities.resourceRef, date: learningActivities.activityDate })
     .from(learningActivities)
     .where(and(eq(learningActivities.userId, userId), eq(learningActivities.module, "UTILITIES"), eq(learningActivities.kind, KIND)))
     .orderBy(asc(learningActivities.createdAt));
-  const attempts: Record<string, WriteAttempt[]> = {};
+  const attempts: Record<number, Record<string, WriteAttempt[]>> = {};
   for (const r of rows) {
     const p = parseWriteRef(r.ref);
-    if (p?.grade === grade) (attempts[p.key] ??= []).push({ date: r.date, correct: p.correct, total: p.total });
+    if (p) ((attempts[p.grade] ??= {})[p.key] ??= []).push({ date: r.date, correct: p.correct, total: p.total });
   }
-  return Object.fromEntries(Object.entries(attempts).map(([k, a]) => [k, vocabSchedule(a)!]));
+  return Object.fromEntries(Object.entries(attempts).map(([g, byKey]) => [g, Object.fromEntries(Object.entries(byKey).map(([k, a]) => [k, vocabSchedule(a)!]))]));
 }
+export const vocabProgress = async (db: DB, userId: string, grade: number): Promise<Progress> => (await vocabProgressAll(db, userId))[grade] ?? {};
 
 type Score = { correct: number; total: number };
 /** Điểm kiểm tra cao nhất của từng chủ đề. */

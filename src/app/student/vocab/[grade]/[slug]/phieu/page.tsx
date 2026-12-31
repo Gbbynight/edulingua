@@ -8,7 +8,7 @@ import { WordPicture } from "@/components/vocab-topics/WordPicture";
 
 export const metadata: Metadata = { title: "Phiếu từ vựng" };
 
-/** Phiếu giấy: hai cột đầu để học, gập hoặc che lại rồi viết vào hai cột trống. */
+/** Phiếu giấy: hai cột đầu để học, che từng cột rồi viết vào cột trống. */
 export default async function VocabSheet({ params }: { params: Promise<{ grade: string; slug: string }> }) {
   const { grade: g, slug } = await params;
   await requireRole(["STUDENT"], `/student/vocab/${encodeURIComponent(g)}/${encodeURIComponent(slug)}/phieu`);
@@ -18,7 +18,7 @@ export default async function VocabSheet({ params }: { params: Promise<{ grade: 
     <div className="mx-auto flex max-w-4xl flex-col gap-5 px-4 py-6 sm:px-6 print:max-w-none print:gap-3 print:p-0">
       <div className="flex flex-col items-start gap-3 print:hidden">
         <BackLink href={`/student/vocab/${g}/${slug}`} label={topic.titleVi} />
-        <p>Học hai cột bên trái, gập giấy che lại rồi tự viết vào hai cột trống. Mỗi nhóm nằm trên một trang giấy A4.</p>
+        <p>Học hai cột bên trái. Che cột Từ, nhìn nghĩa rồi viết từ; sau đó che cột Nghĩa, nhìn từ rồi viết nghĩa. Mỗi nhóm nằm trên một trang giấy A4.</p>
         <PrintButton />
       </div>
       {topic.groups.map((group, i) => (
@@ -27,7 +27,7 @@ export default async function VocabSheet({ params }: { params: Promise<{ grade: 
             <h2 className="font-headline text-lg font-bold">{topic.titleVi}, nhóm {i + 1}: {group.title}</h2>
             <p className="text-sm">Lớp {g}, Unit {topic.unit}. Ngày: ....../......</p>
           </div>
-          <table className="w-full min-w-[640px] table-fixed border-collapse text-left print:min-w-0">
+          <table className="w-full min-w-[640px] table-fixed border-collapse text-left print:w-[calc(100%-2px)] print:min-w-0">
             <thead><tr className="bg-[#DDEFEC] font-headline text-sm [print-color-adjust:exact]">{["Từ", "Nghĩa", "Em viết từ", "Em viết nghĩa"].map((h) => <th key={h} scope="col" className="border border-slate-300 px-3 py-2">{h}</th>)}</tr></thead>
             <tbody>
               {group.words.map((w) => (
