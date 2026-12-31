@@ -49,7 +49,7 @@ cl = ("""Salt is cheap today, but long ago it was as valuable {1} gold in some p
 
 Why was it so important? Before there were fridges, salt was the best way to {3} meat and fish from going bad. A family with enough salt could eat well all winter.
 
-There are two ways to get it. Some salt is dug out of the ground, and some is {4} from sea water. On the coast of Nam Dinh, workers let sea water onto flat fields early in the morning. The sun dries the water, and only the white salt is {5}. It is hot and difficult work, so remember that when you pass the salt at dinner.""", [
+There are two ways to get it. Some salt is dug out of the ground, and some is {4} from sea water. On the coast of Nghe An, workers let sea water onto flat fields early in the morning. The sun dries the water, and only the white salt is {5}. It is hot and difficult work, so remember that when you pass the salt at dinner.""", [
  ("as", "as + adj + as: bằng.", "as valuable as gold."),
  ("from", "come from: bắt nguồn từ.", "comes from the Latin word."),
  ("stop|keep|prevent", "stop/keep/prevent sth from V-ing: ngăn.", "from going bad."),
@@ -60,7 +60,7 @@ There are two ways to get it. Some salt is dug out of the ground, and some is {4
 
 Vì sao muối quan trọng thế? Trước khi có tủ lạnh, muối là cách tốt nhất để {3} ngăn thịt và cá bị hỏng. Gia đình có đủ muối có thể ăn no đủ cả mùa đông.
 
-Có hai cách lấy muối. Một số muối được đào từ lòng đất, và một số được {4} làm từ nước biển. Ở bờ biển Nam Định, diêm dân cho nước biển vào ruộng phẳng từ sáng sớm. Mặt trời làm khô nước, và chỉ còn {5} lại muối trắng. Đó là công việc nóng nực và vất vả, nên hãy nhớ điều đó khi bạn chuyền lọ muối trong bữa tối.""")
+Có hai cách lấy muối. Một số muối được đào từ lòng đất, và một số được {4} làm từ nước biển. Ở bờ biển Nghệ An, diêm dân cho nước biển vào ruộng phẳng từ sáng sớm. Mặt trời làm khô nước, và chỉ còn {5} lại muối trắng. Đó là công việc nóng nực và vất vả, nên hãy nhớ điều đó khi bạn chuyền lọ muối trong bữa tối.""")
 
 reading = ("""Minh's bicycle was ten years old. It had belonged to his cousin and then to his brother. The paint was gone, the bell did not work, and one pedal was made of wood. His friends all had shiny bikes with gears, so Minh usually left his behind the school wall, where nobody could see it.
 
