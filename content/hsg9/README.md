@@ -16,6 +16,7 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 | HSG9-BD07 … HSG9-BD16 | Bộ đề 3 … 12 – đề tổng hợp 11 bài: nghe trắc nghiệm 5, nghe điền từ 6, trắc nghiệm 12, cấu tạo từ 8, sửa lỗi 5, giới từ 5, điền từ trắc nghiệm 8, đọc hiểu 5, điền một từ 8, viết lại câu 6, viết lại với từ cho sẵn 5 | 73 mỗi bộ |
 | HSG9-BD17 … HSG9-BD26 | Bộ đề 13 … 22 – đề tổng hợp 11 bài: nghe trắc nghiệm 5, nghe điền từ 6, trắc nghiệm 12, cấu tạo từ 8, sửa lỗi 5, giới từ 5, điền từ trắc nghiệm 8, đọc hiểu 5, điền một từ 8, viết lại câu 6, viết lại với từ cho sẵn 5 | 73 mỗi bộ |
 | HSG9-BD27 … HSG9-BD36 | Bộ đề 23 … 32 – đề tổng hợp 11 bài: nghe trắc nghiệm 5, nghe điền từ 6, trắc nghiệm 12, cấu tạo từ 8, sửa lỗi 5, giới từ 5, điền từ trắc nghiệm 8, đọc hiểu 5, điền một từ 8, viết lại câu 6, viết lại với từ cho sẵn 5 | 73 mỗi bộ |
+| HSG9-BD37 … HSG9-BD46 | Bộ đề 33 … 42 – đề tổng hợp 11 bài: nghe trắc nghiệm 5, nghe điền từ 6, trắc nghiệm 12, cấu tạo từ 8, sửa lỗi 5, giới từ 5, điền từ trắc nghiệm 8, đọc hiểu 5, điền một từ 8, viết lại câu 6, viết lại với từ cho sẵn 5 | 73 mỗi bộ |
 
 ## Ghi nhận khi phân tích file gốc (5 file, 50 đề × 95 câu = 4.750 câu)
 - Sau khi bỏ trùng còn 1.575 câu, nhưng phần **Nghe (750 câu)** thực chất là **một kịch bản**, chỉ đổi tên, ngày và giá; phần **Đọc hiểu (500 câu)** cũng là **một bài đọc mẫu**. Cả hai có cùng 15 (nghe) và 10 (đọc) câu hỏi ở mọi đề.
@@ -54,3 +55,8 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 - Cùng khuôn và cách soạn với Bộ đề 13–22, theo dạng bài và điểm kiến thức của một tài liệu tham khảo 10 đề khác (cả 10 đề gốc đều đủ 4 kĩ năng); câu, ngữ cảnh, phương án, 30 bài đọc và 20 bài nghe viết mới. Đã so chuỗi 5 từ liên tiếp với tài liệu gốc: chỉ trùng cụm cố định, thành ngữ và khung câu ngữ pháp.
 - Phần Nghe: không dùng bản thu gốc; giọng máy đọc như Bộ đề 13–22.
 - Rà soát độc lập (AI) cả 730 câu, đã sửa lỗi.
+
+## HSG9-BD37 … BD46 – Bộ đề 33–42 (31/12/2026)
+- Cùng khuôn và cách soạn với Bộ đề 23–32, theo dạng bài và điểm kiến thức của một tài liệu tham khảo 10 đề khác (cả 10 đề gốc đều đủ 4 kĩ năng); câu, ngữ cảnh, phương án, 30 bài đọc và 20 bài nghe viết mới. Đã so chuỗi 5 từ liên tiếp với tài liệu gốc: chỉ trùng cụm cố định, thành ngữ và khung câu ngữ pháp.
+- Phần Nghe: không dùng bản thu gốc; giọng máy đọc như Bộ đề 13–22.
+- Rà soát độc lập (AI) cả 730 câu: không sai đáp án; đã thay phương án nhiễu có thể đúng, bổ sung cách trả lời đúng còn thiếu, sửa vài câu văn và bản dịch.
