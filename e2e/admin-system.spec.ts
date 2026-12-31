@@ -28,6 +28,7 @@ test("bật bản dịch tham khảo → học sinh thấy bản nháp kèm nhã
   await expect(page.getByTestId("toggle-draft-translations")).not.toBeChecked();
   await page.getByTestId("toggle-draft-translations").check();
   await expect(page.getByTestId("toggle-draft-translations")).toBeChecked();
+  await expect(page.getByTestId("toggle-draft-translations")).toBeEnabled(); // the box flips at once and stays disabled until the server has saved
   const ctx = await browser.newContext();
   const st = await ctx.newPage();
   await login(st, ACCOUNTS.student);
@@ -36,6 +37,7 @@ test("bật bản dịch tham khảo → học sinh thấy bản nháp kèm nhã
   await expect(st.locator('[data-sentence="0"]').getByTestId("translation")).toContainText("bản dịch tham khảo");
   await page.getByTestId("toggle-draft-translations").uncheck();
   await expect(page.getByTestId("toggle-draft-translations")).not.toBeChecked();
+  await expect(page.getByTestId("toggle-draft-translations")).toBeEnabled();
   await st.reload();
   await expect(st.getByTestId("translate-sentence")).toHaveCount(0);
   await ctx.close();
