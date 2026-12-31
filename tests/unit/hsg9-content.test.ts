@@ -5,8 +5,8 @@ import { isCorrect } from "@/lib/grading";
 
 const load = (code: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/hsg9/${code}.json`, "utf8")));
 
-/** Bộ đề 3–42 (mã BD07–BD46): cùng một khuôn. Mọi Bộ đề lớp 9 có 2 bài nghe, 11 câu ở đầu đề. */
-const NINE_PART_SETS = Array.from({ length: 40 }, (_, i) => `HSG9-BD${String(i + 7).padStart(2, "0")}`);
+/** Bộ đề 3–52 (mã BD07–BD56): cùng một khuôn. Mọi Bộ đề lớp 9 có 2 bài nghe, 11 câu ở đầu đề. */
+const NINE_PART_SETS = Array.from({ length: 50 }, (_, i) => `HSG9-BD${String(i + 7).padStart(2, "0")}`);
 const LISTENING_SETS = ["HSG9-BD05", "HSG9-BD06", ...NINE_PART_SETS];
 
 /** Các bộ lớp 9 mở chế độ "Luyện từng câu": câu nào cũng phải có bản dịch và câu đọc mẫu, bài nào cũng có giải thích chung. */
@@ -100,6 +100,12 @@ describe("HSG9-BD37–BD46: câu tự luận nhận cách trả lời đúng tư
   const ok = (code: string, group: number, n: number, given: string) => isCorrect({ id: "x", points: 1, type: "TEXT", answer: { accepted: load(code).groups[group - 1].questions[n - 1].accepted } }, given);
   it.each([["HSG9-BD39", 11, 1, "denied that he had touched"], ["HSG9-BD40", 11, 5, "had a mechanic check our car"], ["HSG9-BD41", 10, 1, "played the violin in"], ["HSG9-BD42", 10, 2, "cannot have been"], ["HSG9-BD43", 10, 6, "case you might need"], ["HSG9-BD44", 10, 1, "you have"], ["HSG9-BD45", 10, 3, "could have"], ["HSG9-BD46", 10, 6, "impossible"]] as const)("%s bài %i câu %i nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(true));
   it.each([["HSG9-BD39", 10, 1, "first"], ["HSG9-BD40", 10, 5, "more slowly"], ["HSG9-BD41", 10, 2, "you can enter"], ["HSG9-BD42", 11, 2, "accustomed to eat"], ["HSG9-BD43", 11, 1, "no intention to lend"], ["HSG9-BD44", 10, 4, "the guide stopped"], ["HSG9-BD45", 10, 4, "we have heard"], ["HSG9-BD46", 10, 4, "take off"]] as const)("%s bài %i câu %i không nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(false));
+});
+
+describe("HSG9-BD47–BD56: câu tự luận nhận cách trả lời đúng tương đương", () => {
+  const ok = (code: string, group: number, n: number, given: string) => isCorrect({ id: "x", points: 1, type: "TEXT", answer: { accepted: load(code).groups[group - 1].questions[n - 1].accepted } }, given);
+  it.each([["HSG9-BD48", 11, 2, "arrive at a decision"], ["HSG9-BD49", 10, 5, "With"], ["HSG9-BD50", 11, 4, "his heart set on"], ["HSG9-BD51", 10, 6, "that I cannot lift"], ["HSG9-BD52", 10, 4, "there is an"], ["HSG9-BD53", 10, 2, "sharp drop in"], ["HSG9-BD54", 9, 8, "because"], ["HSG9-BD55", 10, 3, "the fact that her French was poor"], ["HSG9-BD56", 11, 5, "will likely see"]] as const)("%s bài %i câu %i nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(true));
+  it.each([["HSG9-BD49", 11, 2, "prevented us to"], ["HSG9-BD50", 10, 1, "I understood"], ["HSG9-BD51", 10, 3, "you to park"], ["HSG9-BD52", 10, 2, "hard it rained"], ["HSG9-BD53", 10, 5, "to help"], ["HSG9-BD54", 10, 5, "we had left"], ["HSG9-BD55", 10, 4, "to drive"], ["HSG9-BD56", 11, 4, "has no intention to sell"]] as const)("%s bài %i câu %i không nhận: %s", (c, g, n, a) => expect(ok(c, g, n, a)).toBe(false));
 });
 
 describe.each(LISTENING_SETS)("%s: phần Nghe", (code) => {

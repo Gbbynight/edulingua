@@ -13,5 +13,6 @@ CAST = {
     "Kevin": M2, "Martha": F2, "Farmer": M1, "Zara": F2,
     "Alice": F2, "Nick": M2, "Sophie": F2, "Trader": M1, "Rachel": F2,
     "Alan": M1, "Mr Hughes": M1, "Megan": F2,
+    "Interviewer": F1, "Mrs Clark": F1, "Mrs Doyle": F2, "Director": F1, "Mr Harding": M1,
 }
 def voice_of(n, i, who): return CAST[who]

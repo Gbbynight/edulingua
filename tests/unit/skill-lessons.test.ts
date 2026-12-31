@@ -32,7 +32,7 @@ describe("Luyện theo kĩ năng", () => {
     const r = [s("CHUYEN-01", "Đề luyện thi", 9, false), s("HSG6-01", "Đề số 1", 6), s("HSG9-BD06", "Bộ đề 2 – A", 9), s("HSG9-BD05", "Bộ đề 1 – A", 9), s("HSG6-BD10", "Bộ đề 10 – A", 6), s("HSG6-BD02", "Bộ đề 2 – A", 6)].sort(compareSets);
     expect(r.map((x) => x.code)).toEqual(["HSG6-BD02", "HSG6-BD10", "HSG6-01", "HSG9-BD05", "HSG9-BD06", "CHUYEN-01"]);
   });
-  it.each([["hsg6", 31], ["hsg9", 42]])("%s: Bộ đề đánh số liên tục từ 1, theo thứ tự mã", (dir, n) => {
+  it.each([["hsg6", 31], ["hsg9", 52]])("%s: Bộ đề đánh số liên tục từ 1, theo thứ tự mã", (dir, n) => {
     const titles = readdirSync(`content/${dir}`).filter((f) => /-BD\d+\.json$/.test(f)).sort().map((f) => shortSetName(JSON.parse(readFileSync(`content/${dir}/${f}`, "utf8")).title));
     expect(titles).toEqual(Array.from({ length: n }, (_, i) => `Bộ đề ${i + 1}`));
   });

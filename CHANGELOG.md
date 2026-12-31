@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 43–52 lớp 9 – 31/12/2026 (không đổi mã ứng dụng)
+- HSG9-BD47 … HSG9-BD56 → Bộ đề 43 … 52: mười đề tổng hợp, mỗi đề 73 câu trong 11 bài, đủ 4 kĩ năng, 105 phút, có đáp án, giải thích, bản dịch và câu đọc mẫu. Lời bài nghe tự viết, giọng máy đọc sẵn thành 20 file MP3; không dùng bản thu của tài liệu gốc.
+
 ## Học liệu Bộ đề 33–42 lớp 9 – 31/12/2026 (không đổi mã ứng dụng)
 - HSG9-BD37 … HSG9-BD46 → Bộ đề 33 … 42: mười đề tổng hợp, mỗi đề 73 câu trong 11 bài, đủ 4 kĩ năng, 105 phút, có đáp án, giải thích, bản dịch và câu đọc mẫu. Lời bài nghe tự viết, giọng máy đọc sẵn thành 20 file MP3; không dùng bản thu của tài liệu gốc.
 
