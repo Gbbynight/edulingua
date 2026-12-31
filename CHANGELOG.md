@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.15.1] – 31/12/2026 – Ghép câu so sánh
+- Chuyên đề So sánh hơn và So sánh nhất (lớp 6) có thêm bảng "Một câu gốc, bốn kiểu so sánh": đổi kiểu so sánh và tính từ, xem phần thay đổi trong câu Việt và câu Anh, nghe đọc mẫu.
+- Mỗi chuyên đề có thêm trò ghép từ thành câu (6 câu, mỗi câu một từ thừa), nhắc đúng lỗi khi ghép sai. Phần này chỉ để luyện, không ghi vào kết quả học tập.
+- Thêm mục lý thuyết so sánh bằng và không bằng (as ... as, not as ... as). Không có migration.
+
 ## [0.15.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 6
 - Thêm mục "Ôn luyện ngữ pháp" ở trang Luyện, ngang hàng với Ôn luyện HSG; có lối sang từ mục Kiến thức ngôn ngữ của đề HSG lớp 6. Hiện có lớp 6; lớp 7, 8, 9 chưa có học liệu nên chưa hiện nút chọn.
 - 25 chuyên đề xếp thành 5 chặng từ dễ đến khó. Mỗi chuyên đề có sơ đồ tóm tắt, lý thuyết, công thức, ví dụ song ngữ có nút nghe, từ cần đọc đúng (IPA), lỗi sai thường gặp và bài tập ba mức. Mỗi chặng có bài ôn tập 10 câu.
