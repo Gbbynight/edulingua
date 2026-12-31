@@ -9,7 +9,9 @@ import { setRefGrade } from "@/lib/skill-lessons";
 
 const load = (dir: string, file: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/${dir}/${file}`, "utf8")));
 const files = (dir: string) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).sort();
-const CODES = Array.from({ length: 37 }, (_, i) => `V10-BD${String(i + 1).padStart(2, "0")}`);
+const CODES = Array.from({ length: 38 }, (_, i) => `V10-BD${String(i + 1).padStart(2, "0")}`);
+/** Đề theo cấu trúc tuyển sinh từ năm học 2026–2027: 8 bài, 32 câu trắc nghiệm. */
+const NEW_FORMAT = new Set(["V10-BD38"]);
 
 describe("Nhánh Ôn thi vào 10 THPT", () => {
   it("tên khối", () => {
@@ -36,27 +38,32 @@ describe.each(CODES)("%s", (code) => {
   it("đúng cấu trúc đề thi: 40 câu, 60 phút, 3 kĩ năng", () => {
     expect(exam.durationMinutes).toBe(60);
     expect(questions).toHaveLength(40);
-    expect(exam.groups.map((g) => g.questions.length).sort((a, b) => a - b)).toEqual([5, 5, 5, 5, 5, 5, 10]);
+    expect(exam.groups.map((g) => g.questions.length).sort((a, b) => a - b)).toEqual(NEW_FORMAT.has(code) ? [4, 4, 4, 4, 4, 6, 6, 8] : [5, 5, 5, 5, 5, 5, 10]);
     expect(new Set(exam.groups.map((g) => g.part))).toEqual(new Set(["LANGUAGE", "READING", "WRITING"]));
   });
   it("đủ dữ liệu để luyện từng câu", () => {
     for (const g of exam.groups) {
       expect(g.summaryVi, g.title).toBeTruthy();
       if (g.passage) expect(g.passageVi?.split("\n\n").length, g.title).toBe(g.passage.split("\n\n").length);
-      if (g.passage?.includes("(1) ___")) for (const n of [1, 2, 3, 4, 5]) expect(g.passageVi, g.title).toContain(`(${n})`);
+      if (g.passage?.includes("(1) ___")) for (const n of g.questions.map((_, i) => i + 1)) expect(g.passageVi, g.title).toContain(`(${n})`);
     }
     for (const q of questions) {
       expect(q.translationVi, q.prompt).toBeTruthy();
       expect(q.translationVi, q.prompt).not.toMatch(/ {2}|\{/);
       expect(q.speakEn, q.prompt).toBeTruthy();
       expect(q.speakEn, q.prompt).not.toMatch(/_|\[|→|\*/);
+      if (q.section === "Tìm lỗi sai") { // câu đọc mẫu là câu đã sửa
+        expect(q.speakEn).not.toBe(q.prompt.split("\n")[1].replace(/\*\*/g, ""));
+        expect(q.whyCorrect).toContain(`Sửa: ${q.options![q.correctIndex!]} → `);
+        continue;
+      }
       const right = q.type === "MCQ" ? [q.options![q.correctIndex!]] : q.accepted!;
       expect(right.some((a) => q.speakEn!.toLowerCase().includes(a.replace(/\*\*|\.$/g, "").toLowerCase())), q.prompt).toBe(true);
     }
   });
   it("trắc nghiệm: đáp án rải đều, không lặp phương án, giải thích đủ ba phương án sai", () => {
     const mcq = questions.filter((q) => q.type === "MCQ");
-    expect(mcq).toHaveLength(25);
+    expect(mcq).toHaveLength(NEW_FORMAT.has(code) ? 32 : 25);
     for (const k of [0, 1, 2, 3]) expect(mcq.filter((q) => q.correctIndex === k).length).toBeGreaterThanOrEqual(5);
     for (const q of mcq) {
       expect(new Set(q.options).size, q.prompt).toBe(4);
