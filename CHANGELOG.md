@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 1–56 lớp 8 – 31/12/2026 (không đổi mã ứng dụng)
+- HSG8-BD01 … HSG8-BD56 → Bộ đề 1 … 56 lớp 8: năm mươi sáu đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Đề gốc không có phần Nghe.
+
 ## Học liệu Bộ đề 1–50 lớp 7 – 31/12/2026 (không đổi mã ứng dụng)
 - HSG7-BD01 … HSG7-BD50 → Bộ đề 1 … 50 lớp 7: năm mươi đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Đề gốc không có phần Nghe.
 

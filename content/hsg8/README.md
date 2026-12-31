@@ -1,0 +1,70 @@
+# Bộ đề Học sinh giỏi Tiếng Anh 8
+
+- 56 bộ đề, mã `HSG8-BD01` … `HSG8-BD56` = Bộ đề 1 … 56 của lớp 8.
+- Các file JSON là **bản biên soạn lại** theo cấu trúc tài liệu đề ôn luyện HSG lớp 8: giữ điểm kiến thức; đổi câu chữ, ngữ cảnh, phương án; bài đọc viết mới. File đề gốc **không** đưa lên GitHub.
+- Tài liệu gốc có 101 file, nhiều file trùng nhau; đã chọn 56 đề khác nhau (cột "Theo cấu trúc" ghi tên file gốc).
+- Đề gốc không có phần Nghe nên bộ đề cũng không có. Mỗi đề có 3 kĩ năng: Kiến thức ngôn ngữ, Đọc, Viết.
+- Chưa có xác nhận rà soát chuyên môn của giáo viên.
+
+Mỗi đề 60 câu, 75 phút, 11 bài: phát âm 5, trọng âm 5, trắc nghiệm 10, chia động từ 5, cấu tạo từ 5, tìm và sửa lỗi 5, giới từ 5, điền từ vào đoạn văn 5, đọc hiểu 5, viết lại câu 5, viết câu theo gợi ý 5.
+
+| Mã | Tên | Theo cấu trúc |
+|---|---|---|
+| HSG8-BD01 | Bộ đề 1 | File "đề 1" |
+| HSG8-BD02 | Bộ đề 2 | File "đề 2" |
+| HSG8-BD03 | Bộ đề 3 | File "đề 3" |
+| HSG8-BD04 | Bộ đề 4 | File "đề 4" |
+| HSG8-BD05 | Bộ đề 5 | File "đề 5" |
+| HSG8-BD06 | Bộ đề 6 | File "đề 6" |
+| HSG8-BD07 | Bộ đề 7 | File "đề 7" |
+| HSG8-BD08 | Bộ đề 8 | File "đề 8" |
+| HSG8-BD09 | Bộ đề 9 | File "đề 9" |
+| HSG8-BD10 | Bộ đề 10 | File "đề 10" |
+| HSG8-BD11 | Bộ đề 11 | File "đề 11" |
+| HSG8-BD12 | Bộ đề 12 | File "đề 12" |
+| HSG8-BD13 | Bộ đề 13 | File "đề 13" |
+| HSG8-BD14 | Bộ đề 14 | File "đề 14" |
+| HSG8-BD15 | Bộ đề 15 | File "đề 15" |
+| HSG8-BD16 | Bộ đề 16 | File "đề 16" |
+| HSG8-BD17 | Bộ đề 17 | File "đề 18" |
+| HSG8-BD18 | Bộ đề 18 | File "đề 19" |
+| HSG8-BD19 | Bộ đề 19 | File "đề 20" |
+| HSG8-BD20 | Bộ đề 20 | File "đề 21" |
+| HSG8-BD21 | Bộ đề 21 | File "đề 22" |
+| HSG8-BD22 | Bộ đề 22 | File "đề 23" |
+| HSG8-BD23 | Bộ đề 23 | File "đề 24" |
+| HSG8-BD24 | Bộ đề 24 | File "ĐỀ 25" |
+| HSG8-BD25 | Bộ đề 25 | File "ĐỀ 26" |
+| HSG8-BD26 | Bộ đề 26 | File "ĐỀ 27" |
+| HSG8-BD27 | Bộ đề 27 | File "ĐỀ 28" |
+| HSG8-BD28 | Bộ đề 28 | File "ĐỀ 29" |
+| HSG8-BD29 | Bộ đề 29 | File "ĐỀ 30" |
+| HSG8-BD30 | Bộ đề 30 | File "ĐỀ 31" |
+| HSG8-BD31 | Bộ đề 31 | File "ĐỀ 32" |
+| HSG8-BD32 | Bộ đề 32 | File "ĐỀ 33" |
+| HSG8-BD33 | Bộ đề 33 | File "ĐỀ 34" |
+| HSG8-BD34 | Bộ đề 34 | File "ĐỀ 35" |
+| HSG8-BD35 | Bộ đề 35 | File "ĐỀ 36" |
+| HSG8-BD36 | Bộ đề 36 | File "ĐỀ 37" |
+| HSG8-BD37 | Bộ đề 37 | File "ĐỀ 38" |
+| HSG8-BD38 | Bộ đề 38 | File "ĐỀ 39" |
+| HSG8-BD39 | Bộ đề 39 | File "đề 25" |
+| HSG8-BD40 | Bộ đề 40 | File "đề 38" |
+| HSG8-BD41 | Bộ đề 41 | File "đề 39" |
+| HSG8-BD42 | Bộ đề 42 | File "đề 40 (bản 2)" |
+| HSG8-BD43 | Bộ đề 43 | File "đề 41" |
+| HSG8-BD44 | Bộ đề 44 | File "đề 42" |
+| HSG8-BD45 | Bộ đề 45 | File "đề 42 (bản 2)" |
+| HSG8-BD46 | Bộ đề 46 | File "đề 43" |
+| HSG8-BD47 | Bộ đề 47 | File "đề 43 (bản 2)" |
+| HSG8-BD48 | Bộ đề 48 | File "đề 44" |
+| HSG8-BD49 | Bộ đề 49 | File "đề 44 (bản 2)" |
+| HSG8-BD50 | Bộ đề 50 | File "đề 45" |
+| HSG8-BD51 | Bộ đề 51 | File "đề 45 (bản 2)" |
+| HSG8-BD52 | Bộ đề 52 | File "đề 46 (bản 2)" |
+| HSG8-BD53 | Bộ đề 53 | File "đề 47" |
+| HSG8-BD54 | Bộ đề 54 | File "đề 47 (bản 2)" |
+| HSG8-BD55 | Bộ đề 55 | File "đề 48" |
+| HSG8-BD56 | Bộ đề 56 | File "đề 48 (bản 2)" |
+
+Tạo lại file: `cd content/hsg8/src && python3 bd01.py` (tương tự với các đề khác). Khuôn `kit8.py` dùng lại khuôn lớp 7; câu phát âm, trọng âm ở `sounds8.json`, tạo bằng `content/hsg7/src/make_sounds.py 8`.
