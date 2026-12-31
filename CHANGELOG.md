@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.18.0] – 01/01/2027 – Từ vựng theo chủ đề lớp 6, 7, 8, 9
+- Thêm mục "Từ vựng theo chủ đề" ở trang Luyện: 1.021 từ, chia theo lớp 6, 7, 8, 9, mỗi lớp 12 chủ đề theo 12 Unit sách Global Success, mỗi chủ đề ba nhóm 6 đến 8 từ.
+- Mỗi nhóm học qua 5 bước: Gặp từ, Nhớ lại, Luyện, Nghe chép, Tự viết. Máy chủ chấm bước Tự viết và hẹn ôn sau 1, 3, 7, 14, 30 ngày; đến hạn thì nhắc ở đầu trang.
+- Có hình cho từ vẽ được, phiên âm, câu ví dụ song ngữ, họ từ, mẫu câu, mẹo nhớ, nút nghe thường và nghe chậm; mục tiêu mỗi ngày; bài kiểm tra 15 câu cuối chủ đề (giữ điểm cao nhất); phiếu A4 để in; trang "Cách học từ vựng".
+- Kết quả lưu trong nhật ký học tập. Không có migration.
+
 ## [0.17.1] – 01/01/2027 – So sánh lớp 7
 - Chuyên đề So sánh hơn và so sánh nhất, So sánh bằng và không bằng (lớp 7) có bảng đổi kiểu so sánh và trò ghép từ thành câu như lớp 6, 12 câu mới. Chuyên đề so sánh bằng có thêm bảng so sánh số lượng (as many, as much, more, the most).
 - Thêm lý thuyết: kém hơn (less ... than), so sánh số lượng với danh từ (more, fewer, less; as many, as much ... as). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.

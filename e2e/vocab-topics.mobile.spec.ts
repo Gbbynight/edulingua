@@ -18,6 +18,9 @@ test("từ vựng theo chủ đề: học 5 bước, nộp bài, có lịch ôn,
   await page.goBack();
   await page.getByRole("button", { name: "2 nhóm mỗi ngày" }).click();
   await expect(page.getByTestId("vocab-goal")).toContainText("Hôm nay: 0/2 nhóm");
+  await expect(page.getByTestId("vocab-topic")).toHaveCount(12);
+  await page.getByRole("link", { name: "Lớp 6", exact: true }).click();
+  await expect(page.getByRole("list", { name: "Chủ đề lớp 6" })).toBeVisible();
   await shot("1-hub");
   await page.getByTestId("vocab-topic").first().click();
   await expect(page.getByTestId("vocab-group")).toHaveCount(3);
