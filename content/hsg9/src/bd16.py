@@ -130,4 +130,44 @@ kws = ([
  key("It's time you decided which club to join. (MIND) → It's time you ___ which club to join.", ["made up your mind about", "made up your mind", "made your mind up about", "made your mind up", "made up your mind on", "made up your mind as to"], "make up one's mind: quyết định; It's time + S + quá khứ đơn.", "decided → made up your mind (about).", "Đã đến lúc bạn quyết định tham gia câu lạc bộ nào."),
 ], """• Under no circumstances + đảo ngữ. • take over: tiếp quản. • cut down on: giảm bớt. • be under the impression that: tưởng rằng. • make up one's mind: quyết định.""")
 
-build(16, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe Peter kể về chuyến đi bộ xuyên đất nước. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Peter: Good evening. Two years ago I walked from one end of my country to the other. It took me ninety-four days.
+Peter: People ask if I did it to become famous. I didn't. My doctor had told me to take more exercise, and I suppose I went a bit too far!
+Peter: I planned to sleep in hotels, but after a week I had spent too much. So I bought a tent, and that was the best thing I ever did.
+Peter: I carried twelve kilos on my back at first. By the end it was only seven. You soon learn that you don't need three pairs of trousers.
+Peter: My feet were fine, to my surprise. It was my shoulders that hurt.
+Peter: What I remember best is the kindness of strangers. One evening I knocked on a farmhouse door to ask for some water.
+Peter: The family gave me dinner and a bed, and in the morning the grandfather walked with me for ten miles. He was eighty!
+Peter: There were bad days, too. In the mountains a goat ate my map. I walked in the wrong direction for a whole morning.
+Peter: When I reached the sea at last, I expected to feel proud. Instead, I felt sad, because it was over.
+Peter: So what's next? I'm not going to walk this time. I'm learning to row a boat. My doctor says that I should stop listening to him!""",
+[
+ lq("Why did Peter start walking?", "For his health|To become famous|To visit his family|To save money", "“My doctor had told me to take more exercise.”", ("“People ask if I did it to become famous. I didn't.”", "Gia đình trong bài là người lạ ở trang trại.", "Peter mua lều để đỡ tốn tiền trong chuyến đi, không phải lí do đi."), "Vì sao Peter bắt đầu đi bộ? – Vì sức khỏe."),
+ lq("Why did Peter buy a tent?", "Hotels were costing too much.|The hotels were full.|His back was hurting.|A farmer told him to.", "“I planned to sleep in hotels, but after a week I had spent too much. So I bought a tent.”", ("Bài không nói khách sạn hết phòng.", "Peter đau vai, không liên quan tới lều.", "Người nông dân cho Peter ngủ nhờ."), "Vì sao Peter mua lều? – Ở khách sạn quá tốn kém."),
+ lq("Which part of Peter's body gave him trouble?", "His shoulders|His feet|His knees|His stomach", "“It was my shoulders that hurt.”", ("“My feet were fine, to my surprise.”", "Bài không nhắc tới đầu gối.", "Bài không nhắc tới dạ dày."), "Bộ phận nào làm Peter khó chịu? – Vai."),
+ lq("What happened in the mountains?", "Peter lost his way.|Peter lost his tent.|Peter met an old man.|Peter fell and hurt himself.", "Con dê ăn mất bản đồ và “I walked in the wrong direction for a whole morning.”", ("Bài không nói Peter mất lều.", "Ông cụ tám mươi tuổi ở trang trại.", "Bài không nói Peter bị ngã."), "Chuyện gì xảy ra trên núi? – Peter bị lạc đường."),
+ lq("How did Peter feel at the end of the walk?", "Sorry that it was finished|Proud of himself|Glad to stop|Angry with his doctor", "“Instead, I felt sad, because it was over.”", ("Peter tưởng sẽ thấy tự hào nhưng không phải.", "Ông buồn vì chuyến đi kết thúc.", "Chuyện về bác sĩ chỉ là câu đùa."), "Cuối chuyến đi, Peter cảm thấy thế nào? – Tiếc vì chuyến đi đã kết thúc."),
+], """• take exercise: tập thể dục. • go too far: đi quá xa; làm quá mức. • stranger: người lạ. • row: chèo (thuyền).
+Mẹo làm bài: I expected to …, Instead, … – cảm xúc thật nằm sau Instead.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe thông báo trên đài về lễ hội của một ngôi làng. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Presenter: If you have no plans for this weekend, listen to this. The village of Elmfield is holding its apple festival.
+Presenter: The festival is over a hundred years old, but this year, for the first time, it will last for two days, Saturday and Sunday.
+Presenter: Everything takes place in the field behind the church. Last year it was on the football ground, but there wasn't enough space.
+Presenter: On Saturday morning there is a cooking competition. You can enter a pie or a cake, but it must have apples in it.
+Presenter: In the afternoon, don't miss the races. This year, the children will run with an apple on a spoon, and their parents will race in sacks.
+Presenter: On Sunday, a local farmer will show you how to plant a tree. The first fifty visitors will be given one to take home.
+Presenter: Entry is three pounds. Children under ten don't have to pay.
+Presenter: Please don't come by car, because the roads are narrow. There will be a free bus from the station every twenty minutes.
+Presenter: The money will be used to repair the roof of the village school. So come along, bring your friends, and come hungry!""",
+[
+ ln("The festival will last for ___ days this year.", "2|two", "“this year, for the first time, it will last for two days, Saturday and Sunday.”", "Năm nay lễ hội kéo dài 2 ngày."),
+ ln("Place: the field behind the ___", "church", "“Everything takes place in the field behind the church.” Sân bóng là địa điểm năm ngoái.", "Địa điểm: cánh đồng phía sau nhà thờ."),
+ ln("Children will race with an apple on a ___.", "spoon", "“the children will run with an apple on a spoon.”", "Trẻ em sẽ chạy thi với một quả táo đặt trên thìa."),
+ ln("The first fifty visitors on Sunday will get a ___.", "tree", "“a local farmer will show you how to plant a tree. The first fifty visitors will be given one to take home.” one = a tree.", "Năm mươi khách đầu tiên ngày Chủ nhật sẽ được tặng một cây con."),
+ ln("Free entry for children under ___", "10|ten", "“Children under ten don't have to pay.”", "Miễn phí vào cửa cho trẻ dưới 10 tuổi."),
+ ln("The money will help to repair the school ___.", "roof", "“The money will be used to repair the roof of the village school.”", "Số tiền sẽ giúp sửa mái trường."),
+], """• take place: diễn ra. • sack: bao tải. • entry: vé vào cửa. • narrow: hẹp.
+Mẹo làm bài: đại từ one thay cho danh từ vừa nhắc, hãy tìm danh từ đó để điền.""")
+
+build(16, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

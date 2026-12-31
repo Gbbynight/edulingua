@@ -3,12 +3,271 @@
   "title": "Bộ đề 11 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe hai bạn Ella và Jack bàn về bài thuyết trình nhóm. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• recycling: tái chế. • introduction: phần mở đầu. • excuse: cái cớ. • furious: rất tức giận.\nMẹo làm bài: đại từ you, I đổi người theo lượt nói: Jack nói you answer thì người trả lời là Ella.",
+      "transcript": "Ella: Jack, our talk about recycling is on Monday. How much have you done?\nJack: Er, I've chosen the pictures. They're really good.\nElla: Only the pictures? You said that you would write the introduction!\nJack: I know, and I'm sorry. My computer broke down on Tuesday, and I lost everything.\nElla: Why didn't you tell me? I could have lent you mine.\nJack: I didn't want you to think that it was an excuse.\nElla: Well, we've still got three days. Let's meet at the library tomorrow.\nJack: The library closes at noon on Saturdays. Come to my place. My parents will be out, so it'll be quiet.\nElla: All right. Now, I've been thinking about the beginning. A talk full of numbers is boring.\nJack: So what do you suggest?\nElla: Let's bring in a bag of rubbish, and empty it on the teacher's desk!\nJack: Ella! Mrs Dean will be furious.\nElla: Not if it's clean. I'll wash everything first. Then we'll ask the class what can be used again.\nJack: I love it. They'll never forget that.\nElla: And you can speak first, because you've got a loud voice.\nJack: OK. But you answer the questions at the end. I always get nervous.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD15-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why hasn't Jack written the introduction?",
+          "options": [
+            "He had a problem with his computer.",
+            "He forgot about it.",
+            "He was ill on Tuesday.",
+            "He didn't understand the topic."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“My computer broke down on Tuesday, and I lost everything.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Jack biết mình phải viết phần mở đầu."
+            },
+            {
+              "index": 2,
+              "why": "Thứ Ba là ngày máy tính hỏng."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói Jack không hiểu chủ đề."
+            }
+          ],
+          "translationVi": "Vì sao Jack chưa viết phần mở đầu? – Máy tính của cậu bị hỏng.",
+          "speakEn": "Why hasn't Jack written the introduction? He had a problem with his computer."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Where will they work tomorrow?",
+          "options": [
+            "At the library",
+            "At Ella's home",
+            "In the classroom",
+            "At Jack's home"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Come to my place. My parents will be out, so it'll be quiet.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Thư viện đóng cửa lúc mười hai giờ trưa thứ Bảy."
+            },
+            {
+              "index": 1,
+              "why": "Người mời tới nhà là Jack."
+            },
+            {
+              "index": 2,
+              "why": "Lớp học là nơi thuyết trình."
+            }
+          ],
+          "translationVi": "Ngày mai họ làm việc ở đâu? – Ở nhà Jack.",
+          "speakEn": "Where will they work tomorrow? At Jack's home."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How does Ella want to begin the talk?",
+          "options": [
+            "By giving a lot of numbers",
+            "By showing the class some rubbish",
+            "By showing a film",
+            "By asking the teacher a question"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Let's bring in a bag of rubbish, and empty it on the teacher's desk!”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Ella nói bài nhiều con số thì chán."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới phim."
+            },
+            {
+              "index": 3,
+              "why": "Họ sẽ hỏi cả lớp, không hỏi cô giáo."
+            }
+          ],
+          "translationVi": "Ella muốn mở đầu bài nói thế nào? – Cho cả lớp xem một túi rác.",
+          "speakEn": "How does Ella want to begin the talk? By showing the class some rubbish."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Jack worry about at first?",
+          "options": [
+            "The class may be bored.",
+            "The rubbish may be too heavy.",
+            "The teacher may be angry.",
+            "The talk may be too long."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Mrs Dean will be furious.” furious = rất tức giận.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Ella là người sợ lớp chán."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới cân nặng."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới độ dài."
+            }
+          ],
+          "translationVi": "Lúc đầu Jack lo điều gì? – Cô giáo có thể nổi giận.",
+          "speakEn": "What does Jack worry about at first? The teacher may be angry."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will Ella do during the talk?",
+          "options": [
+            "Speak first",
+            "Choose the pictures",
+            "Clean the desk",
+            "Answer the questions"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“you answer the questions at the end. I always get nervous.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Jack nói trước vì có giọng to."
+            },
+            {
+              "index": 1,
+              "why": "Jack đã chọn tranh xong."
+            },
+            {
+              "index": 2,
+              "why": "Ella rửa sạch rác trước buổi nói, không phải lau bàn."
+            }
+          ],
+          "translationVi": "Trong buổi thuyết trình, Ella sẽ làm gì? – Trả lời câu hỏi.",
+          "speakEn": "What will Ella do during the talk? Answer the questions."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người gọi điện hỏi mua lại chiếc đàn piano cũ. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• for sale: để bán. • scratch: vết xước. • lid: nắp. • bench: ghế băng. • chemist's: hiệu thuốc.\nMẹo làm bài: Not a chair, but … a bench – từ đứng sau Not là bẫy.",
+      "transcript": "Mr Shaw: Hello?\nLily: Hello. I'm calling about the piano that you're selling. Is it still for sale?\nMr Shaw: Yes, it is. You're the first person to ring.\nLily: Oh, good. How old is it?\nMr Shaw: It belonged to my aunt. She bought it sixty years ago, but it still plays beautifully.\nLily: What is it made of?\nMr Shaw: Dark wood. Walnut, I think. There's a small scratch on the lid, because our cat jumped on it.\nLily: That doesn't matter. Do all the keys work?\nMr Shaw: All except one, at the very top. You'll hardly notice it.\nLily: Does it come with a chair?\nMr Shaw: Not a chair, but there's a nice bench, and you can keep your music inside it.\nLily: Lovely. And how much do you want for it?\nMr Shaw: I was asking for three hundred pounds, but we're moving soon, so you can have it for two hundred and fifty.\nLily: That sounds fair. When can I see it?\nMr Shaw: Any evening this week. We're at number nine, Station Road, above the chemist's.\nLily: Above the chemist's? Then how will I get it down?\nMr Shaw: Ah. You'll need four strong friends!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD15-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "First owner of the piano: Mr Shaw's ___",
+          "accepted": [
+            "aunt"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“It belonged to my aunt.”",
+          "translationVi": "Chủ đầu tiên của chiếc đàn: cô (dì) của ông Shaw.",
+          "speakEn": "First owner of the piano: Mr Shaw's aunt"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Age of the piano: ___ years",
+          "accepted": [
+            "60",
+            "sixty"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“She bought it sixty years ago.”",
+          "translationVi": "Tuổi của chiếc đàn: 60 năm.",
+          "speakEn": "Age of the piano: 60 years"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The lid was scratched by a ___.",
+          "accepted": [
+            "cat"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“There's a small scratch on the lid, because our cat jumped on it.”",
+          "translationVi": "Nắp đàn bị một con mèo làm xước.",
+          "speakEn": "The lid was scratched by a cat."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The piano comes with a ___.",
+          "accepted": [
+            "bench"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Not a chair, but there's a nice bench.”",
+          "translationVi": "Đàn bán kèm một chiếc ghế băng.",
+          "speakEn": "The piano comes with a bench."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Price now: ___ pounds",
+          "accepted": [
+            "250",
+            "two hundred and fifty"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I was asking for three hundred pounds, but we're moving soon, so you can have it for two hundred and fifty.”",
+          "translationVi": "Giá hiện nay: 250 bảng.",
+          "speakEn": "Price now: 250 pounds"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The flat is above the ___.",
+          "accepted": [
+            "chemist's",
+            "chemist",
+            "chemists"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“We're at number nine, Station Road, above the chemist's.”",
+          "translationVi": "Căn hộ ở phía trên hiệu thuốc.",
+          "speakEn": "The flat is above the chemist's."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• had + S + not + V3 = if … had not + V3. • contrary to: trái với. • one → oneself. • manage to V; succeed in + V-ing. • take into consideration; resist the temptation; qualifications; bring about.\n• considerate khác considerable. • as deaf as a post; call it a day.",
       "questions": [
@@ -444,7 +703,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: boredom (-dom), impurity. • Tính từ: noticeable, incalculable, uncomfortable. • Động từ: dishearten, misbehave (mis-: sai). • Trạng từ: comparatively.",
       "questions": [
@@ -605,7 +864,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• Sau dấu phẩy không dùng that. • the longer …, the stronger …. • object to + V-ing. • too many + N đếm được. • It is important that + S + V nguyên mẫu.",
       "questions": [
@@ -679,7 +938,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• see off: tiễn; turn out: hóa ra; set up: thành lập; out of stock: hết hàng; under arrest: bị bắt giữ.",
       "questions": [
@@ -752,7 +1011,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về lịch sử giấy viết và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• strips of bamboo; be made; spread out; along trade routes; not … until; not enough + N; afford; both sides of.",
       "questions": [
@@ -1010,7 +1269,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về hát Then của người Tày, Nùng và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• stand for = represent: tượng trưng cho. • Câu hỏi why: ghép hai chi tiết (nhiều câu + phải thuộc lòng). • perhaps both are right: tác giả đứng ở giữa hai ý kiến. • Câu chẻ it is in the stilt house that … nhấn mạnh nơi chốn.",
       "questions": [
@@ -1175,7 +1434,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về phong tục Tết Trung thu. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• on + ngày; most of all; in the shape of; can be heard; while + mệnh đề; know how to V; a prize for.",
       "questions": [
@@ -1293,7 +1552,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• take up + thời gian. • Friendly as he is: mặc dù. • Not only + đảo ngữ. • In no circumstances + đảo ngữ. • Not until … + đảo ngữ ở mệnh đề chính. • be a disappointment to.",
       "questions": [
@@ -1412,7 +1671,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• It is forbidden to V. • have a good command of. • take up: bắt đầu một môn. • make no difference to. • succeed in + V-ing (giữ nguyên dạng SUCCEED → didn't succeed).",
       "questions": [

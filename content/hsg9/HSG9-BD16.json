@@ -3,12 +3,269 @@
   "title": "Bộ đề 12 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe Peter kể về chuyến đi bộ xuyên đất nước. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• take exercise: tập thể dục. • go too far: đi quá xa; làm quá mức. • stranger: người lạ. • row: chèo (thuyền).\nMẹo làm bài: I expected to …, Instead, … – cảm xúc thật nằm sau Instead.",
+      "transcript": "Peter: Good evening. Two years ago I walked from one end of my country to the other. It took me ninety-four days.\nPeter: People ask if I did it to become famous. I didn't. My doctor had told me to take more exercise, and I suppose I went a bit too far!\nPeter: I planned to sleep in hotels, but after a week I had spent too much. So I bought a tent, and that was the best thing I ever did.\nPeter: I carried twelve kilos on my back at first. By the end it was only seven. You soon learn that you don't need three pairs of trousers.\nPeter: My feet were fine, to my surprise. It was my shoulders that hurt.\nPeter: What I remember best is the kindness of strangers. One evening I knocked on a farmhouse door to ask for some water.\nPeter: The family gave me dinner and a bed, and in the morning the grandfather walked with me for ten miles. He was eighty!\nPeter: There were bad days, too. In the mountains a goat ate my map. I walked in the wrong direction for a whole morning.\nPeter: When I reached the sea at last, I expected to feel proud. Instead, I felt sad, because it was over.\nPeter: So what's next? I'm not going to walk this time. I'm learning to row a boat. My doctor says that I should stop listening to him!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD16-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did Peter start walking?",
+          "options": [
+            "For his health",
+            "To become famous",
+            "To visit his family",
+            "To save money"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“My doctor had told me to take more exercise.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "“People ask if I did it to become famous. I didn't.”"
+            },
+            {
+              "index": 2,
+              "why": "Gia đình trong bài là người lạ ở trang trại."
+            },
+            {
+              "index": 3,
+              "why": "Peter mua lều để đỡ tốn tiền trong chuyến đi, không phải lí do đi."
+            }
+          ],
+          "translationVi": "Vì sao Peter bắt đầu đi bộ? – Vì sức khỏe.",
+          "speakEn": "Why did Peter start walking? For his health."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did Peter buy a tent?",
+          "options": [
+            "The hotels were full.",
+            "Hotels were costing too much.",
+            "His back was hurting.",
+            "A farmer told him to."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I planned to sleep in hotels, but after a week I had spent too much. So I bought a tent.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nói khách sạn hết phòng."
+            },
+            {
+              "index": 2,
+              "why": "Peter đau vai, không liên quan tới lều."
+            },
+            {
+              "index": 3,
+              "why": "Người nông dân cho Peter ngủ nhờ."
+            }
+          ],
+          "translationVi": "Vì sao Peter mua lều? – Ở khách sạn quá tốn kém.",
+          "speakEn": "Why did Peter buy a tent? Hotels were costing too much."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Which part of Peter's body gave him trouble?",
+          "options": [
+            "His feet",
+            "His knees",
+            "His stomach",
+            "His shoulders"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“It was my shoulders that hurt.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“My feet were fine, to my surprise.”"
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới đầu gối."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới dạ dày."
+            }
+          ],
+          "translationVi": "Bộ phận nào làm Peter khó chịu? – Vai.",
+          "speakEn": "Which part of Peter's body gave him trouble? His shoulders."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What happened in the mountains?",
+          "options": [
+            "Peter lost his tent.",
+            "Peter met an old man.",
+            "Peter lost his way.",
+            "Peter fell and hurt himself."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Con dê ăn mất bản đồ và “I walked in the wrong direction for a whole morning.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nói Peter mất lều."
+            },
+            {
+              "index": 1,
+              "why": "Ông cụ tám mươi tuổi ở trang trại."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói Peter bị ngã."
+            }
+          ],
+          "translationVi": "Chuyện gì xảy ra trên núi? – Peter bị lạc đường.",
+          "speakEn": "What happened in the mountains? Peter lost his way."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How did Peter feel at the end of the walk?",
+          "options": [
+            "Proud of himself",
+            "Glad to stop",
+            "Angry with his doctor",
+            "Sorry that it was finished"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Instead, I felt sad, because it was over.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Peter tưởng sẽ thấy tự hào nhưng không phải."
+            },
+            {
+              "index": 1,
+              "why": "Ông buồn vì chuyến đi kết thúc."
+            },
+            {
+              "index": 2,
+              "why": "Chuyện về bác sĩ chỉ là câu đùa."
+            }
+          ],
+          "translationVi": "Cuối chuyến đi, Peter cảm thấy thế nào? – Tiếc vì chuyến đi đã kết thúc.",
+          "speakEn": "How did Peter feel at the end of the walk? Sorry that it was finished."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe thông báo trên đài về lễ hội của một ngôi làng. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• take place: diễn ra. • sack: bao tải. • entry: vé vào cửa. • narrow: hẹp.\nMẹo làm bài: đại từ one thay cho danh từ vừa nhắc, hãy tìm danh từ đó để điền.",
+      "transcript": "Presenter: If you have no plans for this weekend, listen to this. The village of Elmfield is holding its apple festival.\nPresenter: The festival is over a hundred years old, but this year, for the first time, it will last for two days, Saturday and Sunday.\nPresenter: Everything takes place in the field behind the church. Last year it was on the football ground, but there wasn't enough space.\nPresenter: On Saturday morning there is a cooking competition. You can enter a pie or a cake, but it must have apples in it.\nPresenter: In the afternoon, don't miss the races. This year, the children will run with an apple on a spoon, and their parents will race in sacks.\nPresenter: On Sunday, a local farmer will show you how to plant a tree. The first fifty visitors will be given one to take home.\nPresenter: Entry is three pounds. Children under ten don't have to pay.\nPresenter: Please don't come by car, because the roads are narrow. There will be a free bus from the station every twenty minutes.\nPresenter: The money will be used to repair the roof of the village school. So come along, bring your friends, and come hungry!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD16-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The festival will last for ___ days this year.",
+          "accepted": [
+            "2",
+            "two"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“this year, for the first time, it will last for two days, Saturday and Sunday.”",
+          "translationVi": "Năm nay lễ hội kéo dài 2 ngày.",
+          "speakEn": "The festival will last for 2 days this year."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Place: the field behind the ___",
+          "accepted": [
+            "church"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Everything takes place in the field behind the church.” Sân bóng là địa điểm năm ngoái.",
+          "translationVi": "Địa điểm: cánh đồng phía sau nhà thờ.",
+          "speakEn": "Place: the field behind the church"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Children will race with an apple on a ___.",
+          "accepted": [
+            "spoon"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“the children will run with an apple on a spoon.”",
+          "translationVi": "Trẻ em sẽ chạy thi với một quả táo đặt trên thìa.",
+          "speakEn": "Children will race with an apple on a spoon."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The first fifty visitors on Sunday will get a ___.",
+          "accepted": [
+            "tree"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“a local farmer will show you how to plant a tree. The first fifty visitors will be given one to take home.” one = a tree.",
+          "translationVi": "Năm mươi khách đầu tiên ngày Chủ nhật sẽ được tặng một cây con.",
+          "speakEn": "The first fifty visitors on Sunday will get a tree."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Free entry for children under ___",
+          "accepted": [
+            "10",
+            "ten"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Children under ten don't have to pay.”",
+          "translationVi": "Miễn phí vào cửa cho trẻ dưới 10 tuổi.",
+          "speakEn": "Free entry for children under 10"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The money will help to repair the school ___.",
+          "accepted": [
+            "roof"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The money will be used to repair the roof of the village school.”",
+          "translationVi": "Số tiền sẽ giúp sửa mái trường.",
+          "speakEn": "The money will help to repair the school roof."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• have trouble + V-ing. • request that + S + V nguyên mẫu. • wish + quá khứ hoàn thành. • Neither did I. • be worth + V-ing. • ask + O + if + S + V. • restore to; call off; put off; densely populated; to the best of my ability.",
       "questions": [
@@ -409,7 +666,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: weightlessness (-less + -ness), dismissal (-al). • Tính từ: supportive, praiseworthy. • Phủ định: inactive, inconclusive, unapproachable. • Trạng từ: dramatically.\nChú ý câu có hai lần phủ định: not at all unapproachable = dễ gần.",
       "questions": [
@@ -577,7 +834,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• Chia động từ theo danh từ chính. • two hundred feet long. • It is difficult for somebody to V. • commercially produced. • Câu hỏi gián tiếp: từ hỏi + S + V.",
       "questions": [
@@ -652,7 +909,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• similar to; surprised at/by; It is generous of you to V; out of the question; turn over.",
       "questions": [
@@ -726,7 +983,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về kĩ năng làm việc nhóm và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• appear on; the top of the list; be of little use; come naturally to; make sure that; a sign of; What matters is …; whereas: trong khi (đối lập).",
       "questions": [
@@ -984,7 +1241,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về nhà văn Tô Hoài và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• out of work = unemployed. • setting: bối cảnh truyện. • Câu hỏi suy luận: missed when they were young → lớn lên mới hiểu. • Yet it is the cricket that …: câu chẻ nhấn mạnh.",
       "questions": [
@@ -1149,7 +1406,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về một khu phố cổ. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• fall off; pull down; find out who; a woman who; change one's mind; at the weekend; quarrel about; the name of.",
       "questions": [
@@ -1274,7 +1531,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• Neither A nor B + V khẳng định. • If + hiện tại đơn, hiện tại đơn. • would rather + S + quá khứ đơn. • deny + V-ing. • the cheapest = no cheaper. • What's the matter with.",
       "questions": [
@@ -1395,7 +1652,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• Under no circumstances + đảo ngữ. • take over: tiếp quản. • cut down on: giảm bớt. • be under the impression that: tưởng rằng. • make up one's mind: quyết định.",
       "questions": [

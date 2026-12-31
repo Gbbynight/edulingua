@@ -130,4 +130,51 @@ kws = ([
  key("The film bored me. (FOUND) → I ___.", ["found the film boring", "found the film very boring", "found the film really boring", "found the movie boring", "found it boring", "found that the film was boring", "found the film was boring", "found the film to be boring", "found the film dull", "found the film so boring"], "find something + adj: thấy cái gì thế nào.", "bored me → found the film boring.", "Tôi thấy bộ phim chán."),
 ], """• pull down = demolish. • get rid of = throw away. • look up to = admire. • had forgotten how to V. • find something boring (tả vật dùng -ing).""")
 
-build(13, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe thầy Cole nói với học sinh sau buổi tập kịch. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Mr Cole: Sit down for a minute, everybody. That was much better than last week. I could hear every word, even from the back row.
+Mr Cole: But there is one problem. You are speaking too fast. The audience will be laughing at one joke while you are telling the next.
+Mr Cole: Sophie, I loved the way you cried in the second act. My own mother would believe you.
+Mr Cole: Harry, you know all your lines now. Well done. But please stop looking at your feet. The king never looks at his feet!
+Mr Cole: Now, some bad news. We can't use the new curtains. The shop sent us the wrong colour, so we'll have to paint some old sheets.
+Mr Cole: I need five people to help me with that on Thursday after school. Bring an old shirt, because it's going to be messy.
+Mr Cole: The good news is that we have sold all the tickets for Friday. There are still a few for Saturday, so tell your neighbours.
+Mr Cole: The money will not go to the school this year. It will go to the children's hospital, as Emma suggested.
+Mr Cole: Remember, no phones behind the stage. Last year a phone rang while Juliet was dying, and she started to laugh.
+Mr Cole: Go home, drink something warm, and look after your voices. I'll see you all on Thursday.""",
+[
+ lq("What does Mr Cole want the actors to do?", "Speak more slowly|Speak more loudly|Tell more jokes|Learn new lines", "“You are speaking too fast.”", ("“I could hear every word, even from the back row.”", "Bài chỉ nói khán giả sẽ cười vì những câu đùa.", "Harry đã thuộc hết lời thoại."), "Thầy Cole muốn các diễn viên làm gì? – Nói chậm hơn."),
+ lq("What does Harry need to change?", "Where he looks|How he cries|What he wears|When he comes in", "“please stop looking at your feet.”", ("Người khóc hay là Sophie.", "Bài không nhắc tới trang phục của Harry.", "Bài không nói Harry vào sân khấu sai lúc."), "Harry cần thay đổi điều gì? – Hướng nhìn của cậu."),
+ lq("What is the problem with the curtains?", "They were the wrong colour.|They were too expensive.|They were too short.|They got wet.", "“The shop sent us the wrong colour.”", ("Bài không nhắc tới giá.", "Bài không nhắc tới độ dài.", "Bài không nói rèm bị ướt."), "Rèm sân khấu gặp vấn đề gì? – Sai màu."),
+ lq("What will happen to the money from the tickets?", "It will help sick children.|It will be used to buy curtains.|It will be shared by the actors.|It will pay for a school trip.", "“It will go to the children's hospital, as Emma suggested.”", ("Họ sẽ sơn khăn trải giường cũ để làm rèm.", "Bài không nói chia tiền cho diễn viên.", "Bài không nhắc tới chuyến đi."), "Tiền bán vé sẽ dùng vào việc gì? – Giúp các em nhỏ bị bệnh."),
+ lq("Why did an actress laugh on the stage last year?", "She heard a phone.|She forgot her words.|Somebody told a joke.|Her costume was funny.", "“Last year a phone rang while Juliet was dying, and she started to laugh.”", ("Bài không nói cô quên lời.", "Lí do là tiếng chuông điện thoại.", "Bài không nhắc tới trang phục."), "Năm ngoái, vì sao một nữ diễn viên cười trên sân khấu? – Cô nghe thấy tiếng điện thoại."),
+], """• audience: khán giả. • act: hồi (của vở kịch). • curtain: rèm, màn. • sheet: khăn trải giường. • messy: bừa bộn, lấm lem.
+Mẹo làm bài: thầy nói với từng người, hãy gắn mỗi lời nhận xét với đúng tên.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người gọi điện đặt xe ra sân bay. Hoàn thành phiếu đặt xe, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Man: City Cabs. How can I help?
+Carol: Hello. I need a taxi to the airport on Friday morning, please.
+Man: Of course. What time is your flight?
+Carol: It leaves at ten.
+Man: Then you should leave home at six. The roads are very busy on Fridays.
+Carol: Six! All right, if you think so.
+Man: Where shall we pick you up?
+Carol: From my office. No, it will be closed. Come to my flat, please. It's opposite the cinema, in Mill Road.
+Man: Opposite the cinema. Good. How many passengers?
+Carol: Just my husband and me. But we have five suitcases, and one of them is enormous.
+Man: Then you'll need our large car. That's thirty-two pounds.
+Carol: Fine. Could you send a driver who can carry things? My husband has hurt his shoulder.
+Man: No problem. I'll send Victor. He's as strong as a horse. What name is it, please?
+Carol: Bennett. Carol Bennett.
+Man: Thank you, Mrs Bennett. Are you going anywhere nice?
+Carol: To Portugal. Our daughter is getting married there.""",
+[
+ ln("The taxi will come at ___ o'clock on Friday morning.", "6|six", "“Then you should leave home at six.” Mười giờ là giờ máy bay cất cánh.", "Xe sẽ đến lúc 6 giờ sáng thứ Sáu."),
+ ln("Pick them up opposite the ___.", "cinema", "“It's opposite the cinema, in Mill Road.”", "Đón khách ở đối diện rạp chiếu phim."),
+ ln("Number of suitcases: ___", "5|five", "“we have five suitcases, and one of them is enormous.”", "Số va li: 5."),
+ ln("Price of the large car: ___ pounds", "32|thirty-two|thirty two", "“Then you'll need our large car. That's thirty-two pounds.”", "Giá xe lớn: 32 bảng."),
+ ln("Carol's husband has hurt his ___.", "shoulder", "“My husband has hurt his shoulder.”", "Chồng của Carol bị đau vai."),
+ ln("They are flying to ___.", "Portugal", "“To Portugal. Our daughter is getting married there.”", "Họ bay tới Bồ Đào Nha."),
+], """• pick somebody up: đón ai. • enormous: khổng lồ. • passenger: hành khách. • as strong as a horse: khỏe như trâu.
+Mẹo làm bài: có nhiều mốc giờ (giờ bay, giờ đi), đọc kĩ câu hỏi hỏi giờ nào.""")
+
+build(13, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

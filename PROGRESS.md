@@ -10,6 +10,12 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.13.9** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Phần Nghe cho Bộ đề 1–12 lớp 9 (31/12/2026, nhánh `content/hsg9-listening-sets-1-12`)
+- **Đã làm:** 24 bài nghe, 132 câu, 24 file MP3 giọng máy; 758 câu cũ giữ nguyên từng chữ (đã so với bản trên `main`). Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** máy nhận dạng giọng nói nghe lại cả 24 file và so với lời bài; rà soát độc lập (AI) cả 132 câu.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, chọn lại 12 file JSON để thêm phần Nghe.
+- **Còn thiếu:** giáo viên chưa nghe thử và xác nhận.
+
 ## v0.13.9 – Phần Nghe cho Bộ đề 13–22 lớp 9 (31/12/2026, nhánh `content/hsg9-tap2-listening`)
 - **Đã làm:** 20 bài nghe, 110 câu; 20 file MP3 tạo bằng `content/hsg9/src/make_audio.py` (mô hình Kokoro-82M, giấy phép Apache-2.0); chức năng thêm phần Nghe vào bộ đề đã phát hành (`exam-update.service.ts`). Không có migration.
 - **Đã kiểm tra:** cho máy nhận dạng giọng nói nghe lại cả 20 file và so với lời bài, khớp 95–100%, chỗ khác là cách viết số và chính tả.
@@ -23,7 +29,7 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.13.9** • Giai đoạn hiệ
 
 ## Bộ đề 3–12 lớp 9 (30/12/2026, nhánh `content/hsg9-bd07-bd16`)
 - **Đã làm:** mười đề tổng hợp, 620 câu, soạn bằng `content/hsg9/src/`; rà soát độc lập (AI) một lượt cả 620 câu, đã sửa lỗi; nhập thử đủ 620 câu vào CSDL thử, không trùng câu đã có.
-- **Còn thiếu:** phần Nghe (bản thu gốc có bản quyền); giáo viên chưa xác nhận rà soát chuyên môn.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn.
 
 ## v0.13.8 – Bộ đề phải có từ 3 kĩ năng (30/12/2026, nhánh `fix/v0.13.8-bo-de-3-skills`)
 - **Đã làm:** xếp loại theo số kĩ năng, không theo tên; 4 đề lớp 9 đổi tên thành chuyên đề; Bộ đề 5, 6 lớp 9 đánh số lại thành 1, 2, danh sách xếp theo số. Không có migration.
@@ -35,7 +41,7 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.13.9** • Giai đoạn hiệ
 
 ## Bộ đề 5, 6 lớp 9 (30/12/2026, nhánh `feature/hsg9-sets-5-6`)
 - **Đã làm:** hai đề tổng hợp, mỗi đề 69 câu trong 10 bài, soạn bằng `content/hsg9/src/`; 3 lượt rà soát độc lập (AI). Đã phát hành trên production ngày 30/12/2026 theo yêu cầu của chủ dự án. Lớp 9 có 6 bộ đề, 250 câu.
-- **Còn thiếu:** phần Nghe (đề gốc chỉ có một kịch bản, chưa có file âm thanh); giáo viên chưa xác nhận rà soát chuyên môn. 5 file nén "Bán TẬP 1–5" trên Drive chưa mở được từ đây (vượt 10 MB).
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. 5 file nén "Bán TẬP 1–5" trên Drive chưa mở được từ đây (vượt 10 MB).
 
 ## v0.13.6 – Bộ đề 3, 4 lớp 9 (30/12/2026, nhánh `feature/hsg9-sets-3-4`)
 - **Đã làm:** HSG9-PA01 (30 câu), HSG9-VT01 (18 câu) đủ bản dịch, phiên âm, giải thích toàn bài; 3 lượt rà soát độc lập (AI). Đã phát hành trên production ngày 30/12/2026 theo yêu cầu của chủ dự án. Lớp 9 có 4 bộ đề, 112 câu.

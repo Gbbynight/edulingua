@@ -90,6 +90,10 @@ def lq(prompt, opts, why, wrong, vi):
     say = prompt.replace("___", a) if "___" in prompt else f"{prompt} {a}{'' if a[-1] in '.!?' else '.'}"
     return m("Nghe hiểu", prompt, o, k, "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.", why, w, vi, None, say, skill="Listening")
 
+def ear_keys(ks):
+    """Đặt sẵn vị trí đáp án của các câu nghe (0–3), để đáp án A–D của cả đề rải đều."""
+    _ears["bag"] = ks[::-1]
+
 def ln(prompt, acc, why, vi):
     """Câu nghe điền từ: prompt là một dòng ghi chú có ___."""
     acc = _acc(acc)
@@ -107,11 +111,16 @@ def listen(title, instructions, script, qs, summary):
 def _with_audio(n, i, g):
     """Gắn file nghe do make_audio.py tạo."""
     qs = g.pop("questions")
-    return {**g, "audioUrl": f"/audio/hsg9/HSG9-BD{n}-{i}.mp3", "questions": qs}
+    return {**g, "audioUrl": f"/audio/hsg9/HSG9-BD{n:02d}-{i}.mp3", "questions": qs}
+
+def with_listening(n, la, lb, groups):
+    """Hai bài nghe đứng đầu đề soạn theo khuôn cũ (BD05, BD06); các bài sau được đánh số lại, nội dung giữ nguyên."""
+    ls = [_with_audio(n, i, listen(f"Bài {i}. {x[0]}", x[1], x[2], x[3], x[4])) for i, x in enumerate((la, lb), 1)]
+    return ls + [{**g, "title": re.sub(r"^Bài (\d+)\.", lambda k: f"Bài {int(k[1]) + 2}.", g["title"])} for g in groups]
 
 def build(n, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la=None, lb=None):
     """Mỗi phần: (câu hỏi…, tổng kết). cl/op: (hướng dẫn, đoạn, items, tổng kết, dịch). reading: (hướng dẫn, đoạn, câu, tổng kết, dịch).
-    la, lb (mã BD17+): (tên dạng, hướng dẫn, lời bài nghe, câu hỏi, tổng kết) – hai bài nghe đứng đầu đề."""
+    la, lb: (tên dạng, hướng dẫn, lời bài nghe, câu hỏi, tổng kết) – hai bài nghe đứng đầu đề."""
     ls = [_with_audio(n, i, listen(f"Bài {i}. {x[0]}", x[1], x[2], x[3], x[4])) for i, x in enumerate((la, lb), 1) if x]
     b = lambda i: f"Bài {i + len(ls)}."
     exam9(n, ls + [

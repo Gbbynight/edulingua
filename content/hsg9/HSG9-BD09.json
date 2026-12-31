@@ -3,12 +3,270 @@
   "title": "Bộ đề 5 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe thông báo của thuyền trưởng trên một chuyến phà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• ferry: phà. • deck: boong tàu. • rail: lan can. • fetch: đi lấy, đón về.\nMẹo làm bài: chú ý từ chỉ thời gian trong câu hỏi như right now; nhà hàng nửa tiếng nữa mới mở nên không phải đáp án.",
+      "transcript": "Captain: Good morning, ladies and gentlemen. This is your captain speaking. Welcome on board the ferry to Saint Mary's Island.\nCaptain: First, I must say sorry. We are leaving forty minutes late. It isn't the weather this time. A lorry broke down in front of the ship, and nobody could drive on.\nCaptain: The crossing normally takes three hours. The wind is behind us today, so we hope to arrive only a few minutes after the usual time.\nCaptain: The restaurant is on the upper deck. It opens in half an hour. If you can't wait, there is a coffee machine next to the shop.\nCaptain: Families may like to know that there is a playroom at the back of the ship. Please do not leave small children there alone.\nCaptain: About an hour from now, look out of the windows on the right. We often see dolphins in this part of the sea. Last week we counted more than twenty.\nCaptain: If you go outside to take pictures, hold on to the rail. The deck is wet, and a passenger fell there yesterday.\nCaptain: One last thing. Somebody has left a brown dog in a blue car on the lower deck. It isn't in danger, but it is very unhappy.\nCaptain: Dogs are welcome upstairs with their owners, so please go and fetch it. Thank you, and enjoy the trip.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD09-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why is the ferry late?",
+          "options": [
+            "The weather was bad.",
+            "The captain was ill.",
+            "The engine of the ship broke down.",
+            "A vehicle was blocking the way."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“A lorry broke down in front of the ship, and nobody could drive on.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“It isn't the weather this time.”"
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói thuyền trưởng bị ốm."
+            },
+            {
+              "index": 2,
+              "why": "Xe tải bị hỏng, không phải máy tàu."
+            }
+          ],
+          "translationVi": "Vì sao phà khởi hành muộn? – Một chiếc xe chắn lối lên.",
+          "speakEn": "Why is the ferry late? A vehicle was blocking the way."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does the captain say about the arrival time?",
+          "options": [
+            "The ferry will be forty minutes late.",
+            "The ferry may be only a little late.",
+            "The ferry will arrive early.",
+            "Nobody knows when it will arrive."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“we hope to arrive only a few minutes after the usual time.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bốn mươi phút là thời gian khởi hành muộn."
+            },
+            {
+              "index": 2,
+              "why": "Phà vẫn tới sau giờ thường lệ vài phút."
+            },
+            {
+              "index": 3,
+              "why": "Thuyền trưởng có nêu dự kiến."
+            }
+          ],
+          "translationVi": "Thuyền trưởng nói gì về giờ đến? – Phà có thể chỉ muộn một chút.",
+          "speakEn": "What does the captain say about the arrival time? The ferry may be only a little late."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Where can passengers get a hot drink right now?",
+          "options": [
+            "On the upper deck",
+            "In the playroom",
+            "Next to the shop",
+            "On the lower deck"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“there is a coffee machine next to the shop.” Nhà hàng nửa tiếng nữa mới mở.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Nhà hàng ở boong trên chưa mở cửa."
+            },
+            {
+              "index": 1,
+              "why": "Phòng chơi ở đuôi tàu, dành cho trẻ em."
+            },
+            {
+              "index": 3,
+              "why": "Boong dưới là nơi để ô tô."
+            }
+          ],
+          "translationVi": "Lúc này hành khách mua đồ uống nóng ở đâu? – Cạnh cửa hàng.",
+          "speakEn": "Where can passengers get a hot drink right now? Next to the shop."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why should passengers be careful outside?",
+          "options": [
+            "The floor is slippery.",
+            "The dolphins are dangerous.",
+            "The rail is broken.",
+            "It is getting dark."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The deck is wet, and a passenger fell there yesterday.” wet nên dễ trượt (slippery).",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Cá heo chỉ là thứ để ngắm."
+            },
+            {
+              "index": 2,
+              "why": "Thuyền trưởng dặn bám vào lan can."
+            },
+            {
+              "index": 3,
+              "why": "Lúc này là buổi sáng."
+            }
+          ],
+          "translationVi": "Vì sao hành khách cần cẩn thận khi ra ngoài? – Sàn tàu trơn.",
+          "speakEn": "Why should passengers be careful outside? The floor is slippery."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does the captain ask the owner of the dog to do?",
+          "options": [
+            "Leave it in the car",
+            "Give it some food",
+            "Take it off the ship",
+            "Bring it upstairs"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Dogs are welcome upstairs with their owners, so please go and fetch it.” fetch = đi đón về.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Chú chó đang ở trong xe và rất buồn."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới việc cho ăn."
+            },
+            {
+              "index": 2,
+              "why": "Phà đang chạy, thuyền trưởng không yêu cầu như vậy."
+            }
+          ],
+          "translationVi": "Thuyền trưởng yêu cầu chủ của chú chó làm gì? – Đưa nó lên trên.",
+          "speakEn": "What does the captain ask the owner of the dog to do? Bring it upstairs."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người gọi điện đặt bánh sinh nhật. Hoàn thành phiếu đặt bánh, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• be mad about: mê. • collect: đến lấy. • order: đặt hàng.\nMẹo làm bài: phân biệt ngày tổ chức tiệc (Sunday) với ngày đến lấy bánh (Saturday).",
+      "transcript": "Baker: Good morning. Rose Lane Cakes.\nOliver: Hi. I'd like to order a birthday cake for my sister, please.\nBaker: Of course. How old is she going to be?\nOliver: Sixteen. No, sorry, that's my brother. She'll be fourteen.\nBaker: Fourteen. And what kind of cake does she like?\nOliver: Most people choose chocolate, but she prefers lemon.\nBaker: A good choice for the summer. What shape would you like? We have round ones, square ones and hearts.\nOliver: She's mad about music. Could you make one like a violin?\nBaker: That's difficult, but I'll try. It will take me three days.\nOliver: That's fine. The party is on Sunday.\nBaker: Then you can collect it on Saturday morning. What shall I write on the cake?\nOliver: Just her name, please. It's Molly.\nBaker: Molly. And what colour should the letters be?\nOliver: Purple, please. How much will it be?\nBaker: The usual price is twenty pounds, but this shape costs more. Let's say twenty-eight.\nOliver: OK. Can I pay when I come?\nBaker: Yes, but please give me your phone number now.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD09-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The cake is for a girl who will be ___.",
+          "accepted": [
+            "14",
+            "fourteen"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Sixteen. No, sorry, that's my brother. She'll be fourteen.”",
+          "translationVi": "Chiếc bánh dành cho một bạn gái sắp tròn 14 tuổi.",
+          "speakEn": "The cake is for a girl who will be 14."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Taste of the cake: ___",
+          "accepted": [
+            "lemon"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Most people choose chocolate, but she prefers lemon.”",
+          "translationVi": "Vị bánh: chanh.",
+          "speakEn": "Taste of the cake: lemon"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Shape of the cake: a ___",
+          "accepted": [
+            "violin"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Could you make one like a violin?”",
+          "translationVi": "Hình dáng bánh: cây đàn vi-ô-lông.",
+          "speakEn": "Shape of the cake: a violin"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Oliver will collect the cake on ___.",
+          "accepted": [
+            "Saturday"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The party is on Sunday.” nhưng “you can collect it on Saturday morning.”",
+          "translationVi": "Oliver sẽ lấy bánh vào thứ Bảy.",
+          "speakEn": "Oliver will collect the cake on Saturday."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Colour of the letters on the cake: ___",
+          "accepted": [
+            "purple"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Purple, please.”",
+          "translationVi": "Màu chữ trên bánh: tím.",
+          "speakEn": "Colour of the letters on the cake: purple"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Price of the cake: ___ pounds",
+          "accepted": [
+            "28",
+            "twenty-eight",
+            "twenty eight"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The usual price is twenty pounds, but this shape costs more. Let's say twenty-eight.”",
+          "translationVi": "Giá bánh: 28 bảng.",
+          "speakEn": "Price of the cake: 28 pounds"
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• Not until … + trợ động từ + S + V. • should have + V3: đáng lẽ đã phải. • twice as many … as. • Had + S + been + V3: nếu đã được/bị. • never → câu hỏi đuôi khẳng định.\n• be always + V-ing: phàn nàn. • with a view to + V-ing. • On + V-ing: ngay khi. • catch sight of; would appreciate it if; helpless; drop in.",
       "questions": [
@@ -416,7 +674,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Động từ: discourage … from, modernise. • Danh từ: beliefs, destruction. • Tính từ: plentiful. • Phủ định: indescribable, impractical, insensitive.",
       "questions": [
@@ -587,7 +845,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• Not only + đảo ngữ. • the first time + hiện tại hoàn thành. • not … any. • news + động từ số ít. • suggest + V-ing.",
       "questions": [
@@ -674,7 +932,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• die down/away: lắng dần. • be fined for: bị phạt vì. • under repair: đang sửa. • tolerant of. • experienced in.",
       "questions": [
@@ -751,7 +1009,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về cách nói trước đám đông và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• feel the same; learn a skill; find out; get used to + V-ing; say words; leave time for; lose your place; everyone else.\nĐọc cả câu trước và sau: “look at your notes” gợi ý lose your place.",
       "questions": [
@@ -1009,7 +1267,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về một vùng trồng cà phê khi khí hậu thay đổi và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• Câu hỏi NOT mentioned: đánh dấu từng ý có trong bài rồi loại. • Quan hệ nhân quả: warmer air → dry periods longer, storms heavier. • steady = regular. • Thái độ nhân vật: consider this a mistake.",
       "questions": [
@@ -1174,7 +1432,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về một thị trấn bên sông. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• grow up; so … that; full of; on foot; belong to. • Sau dấu phẩy, chỉ vật dùng which, không dùng that. • what = the thing that.",
       "questions": [
@@ -1298,7 +1556,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• Hardly … when = No sooner … than. • be said to have been + V3. • It's about time + S + quá khứ đơn. • The higher …, the colder …. • Exhausted as he was = Although he was exhausted. • No matter how hard = However hard.",
       "questions": [
@@ -1419,7 +1677,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• have something done. • prevent … from + V-ing. • didn't mean to V: không cố ý. • seem to have + V3. • too + adj + for somebody + to V (không thêm it).",
       "questions": [

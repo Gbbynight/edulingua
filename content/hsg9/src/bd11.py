@@ -126,4 +126,56 @@ kws = ([
  key("Very few people came to the talk. (HARDLY) → ___ came to the talk.", ["Hardly anyone", "Hardly anybody", "Hardly any people"], "hardly anyone = very few people: hầu như không ai.", "Very few people → Hardly anyone.", "Hầu như không ai đến nghe buổi nói chuyện."),
 ], """• hear from; since + mốc. • increase sharply = a sharp rise in. • be set up by: được thành lập bởi. • the biggest … I have ever seen. • Hardly anyone = very few people.""")
 
-build(11, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe hai anh em Leo và Ruby bàn về bữa tiệc cho bà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Ruby: Leo, Grandma's birthday is in two weeks. We need to plan the party.
+Leo: I know. She'll be seventy-five. Shall we take her to a restaurant?
+Ruby: She doesn't enjoy restaurants. She always says that the music is too loud. What about our garden?
+Leo: Good idea. But how can we keep it a secret? She comes here every day.
+Ruby: Mum will take her shopping in the morning. We'll have three hours to get everything ready.
+Leo: Who's going to cook?
+Ruby: Dad wanted to, but last time he burned the rice! Aunt Jo has promised to do it.
+Leo: Thank goodness. Now, the present. I was thinking of a scarf.
+Ruby: She has eleven scarves, Leo! I've got a better idea. Do you remember the box of old photographs in the cupboard?
+Leo: Yes. They're all mixed up, and some of them are torn.
+Ruby: Exactly. Let's repair them and put them in a book, with a story under each one.
+Leo: She'll love that. But we don't know who all the people are.
+Ruby: Great-uncle Bill does. I'll ring him tonight.
+Leo: And I'll go and buy the glue. This is going to be fun.
+Ruby: Just don't say anything at dinner. You're terrible at keeping secrets!""",
+[
+ lq("Why don't they choose a restaurant?", "Grandma finds restaurants noisy.|Restaurants are too expensive.|Grandma can't walk very far.|There are no free tables.", "“She always says that the music is too loud.”", ("Bài không nhắc tới giá.", "Bài không nói bà đi lại khó.", "Bài không nhắc tới việc hết bàn."), "Vì sao họ không chọn nhà hàng? – Bà thấy nhà hàng ồn."),
+ lq("What will Mum do on the day of the party?", "Go out with Grandma|Cook the meal|Clean the garden|Ring Great-uncle Bill", "“Mum will take her shopping in the morning.”", ("Cô Jo sẽ nấu ăn.", "Bài không nói mẹ dọn vườn.", "Ruby sẽ gọi cho ông Bill."), "Hôm tổ chức tiệc mẹ sẽ làm gì? – Đưa bà ra ngoài."),
+ lq("Who will do the cooking?", "Aunt Jo|Dad|Ruby|Leo", "“Aunt Jo has promised to do it.”", ("Bố muốn nấu nhưng lần trước làm cháy cơm.", "Ruby sẽ gọi điện và làm sách ảnh.", "Leo đi mua keo dán."), "Ai sẽ nấu ăn? – Cô Jo."),
+ lq("What present will they give Grandma?", "A book of family photographs|A new scarf|A wooden box|A storybook from a shop", "“Let's repair them and put them in a book, with a story under each one.” them = những tấm ảnh cũ.", ("Bà đã có mười một chiếc khăn.", "Chiếc hộp chỉ đựng ảnh cũ.", "Họ tự làm cuốn sách ảnh."), "Họ sẽ tặng bà món quà gì? – Một cuốn sách ảnh gia đình."),
+ lq("Why does Ruby want to speak to Great-uncle Bill?", "He can name the people in the pictures.|He has some more photographs.|He is good at repairing things.|He wants to come to the party.", "Leo nói không biết hết mọi người trong ảnh, Ruby đáp: “Great-uncle Bill does.”", ("Bài không nói ông Bill có thêm ảnh.", "Leo và Ruby tự sửa ảnh.", "Bài không nhắc tới điều này."), "Vì sao Ruby muốn nói chuyện với ông Bill? – Ông biết tên những người trong ảnh."),
+], """• keep a secret: giữ bí mật. • torn: bị rách (tear – tore – torn). • glue: keo dán. • Thank goodness!: May quá!
+Mẹo làm bài: nhiều gợi ý bị gạt đi (restaurant, scarf); hãy chờ tới khi hai người cùng đồng ý.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người gọi thợ sửa máy giặt. Hoàn thành phiếu yêu cầu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Man: Quick Fix Repairs. Good morning.
+Diana: Good morning. My washing machine has stopped working. Can you send somebody?
+Man: Certainly, madam. What exactly is the problem?
+Diana: Well, it washes the clothes, but then the water stays inside. And it makes a terrible noise, like a train.
+Man: I see. How old is the machine?
+Diana: We bought it when we moved here, so it's about seven years old.
+Man: Right. Where do you live?
+Diana: At number thirty, Garden Street. It's the house with the yellow door.
+Man: And is the machine in the kitchen?
+Diana: No, it's in the bathroom, upstairs.
+Man: Thank you. I can send someone this afternoon, between two and four.
+Diana: I'm afraid I'll be at work then. Could he come tomorrow?
+Man: Tomorrow at nine in the morning?
+Diana: That's perfect. How much will it cost?
+Man: The visit is twenty-five pounds. If he needs new parts, you pay for those as well.
+Diana: All right. Oh, please tell him to be careful. We have a parrot, and it flies around the house!""",
+[
+ ln("Problem: noise, and the ___ stays in the machine", "water", "“it washes the clothes, but then the water stays inside.”", "Sự cố: có tiếng ồn, và nước đọng lại trong máy."),
+ ln("Age of the machine: about ___ years", "7|seven", "“it's about seven years old.”", "Tuổi của máy: khoảng 7 năm."),
+ ln("Address: 30 Garden Street, the house with the yellow ___", "door", "“It's the house with the yellow door.”", "Địa chỉ: số 30 phố Garden, ngôi nhà có cửa màu vàng."),
+ ln("The machine is upstairs, in the ___.", "bathroom", "“No, it's in the bathroom, upstairs.”", "Máy đặt ở tầng trên, trong phòng tắm."),
+ ln("The repair man will come tomorrow at ___ o'clock.", "9|nine", "“Tomorrow at nine in the morning?” – “That's perfect.”", "Thợ sửa sẽ đến lúc 9 giờ ngày mai."),
+ ln("Be careful: the family has a ___.", "parrot", "“We have a parrot, and it flies around the house!”", "Lưu ý: gia đình có nuôi một con vẹt."),
+], """• parts: linh kiện. • parrot: con vẹt. • as well: cũng, nữa.
+Mẹo làm bài: khi một bên từ chối giờ hẹn đầu tiên (I'll be at work then), hãy nghe tiếp giờ hẹn mới.""")
+
+build(11, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)

@@ -3,12 +3,269 @@
   "title": "Bộ đề 10 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe cuộc phỏng vấn Nora, người từng sống một năm trên hòn đảo nhỏ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• by candlelight: dưới ánh nến. • bad-tempered: cáu kỉnh. • give away: cho đi. • calm: lặng, êm.\nMẹo làm bài: It wasn't …, and it wasn't … loại bỏ phương án sai trước khi nêu đáp án.",
+      "transcript": "Host: Nora, you spent a whole year on an island with only nine other people. Why?\nNora: I'm a nurse, and I was tired of the city. I saw that the island needed someone to look after the birds. It was my chance.\nHost: What was the house like?\nNora: It was made of stone, and it had no electricity after eight in the evening. I read a lot of books by candlelight.\nHost: Were you ever lonely?\nNora: I had expected to be, but I wasn't. We had dinner together every night. In the city, I didn't even know my neighbours.\nHost: What did you eat?\nNora: Fish, potatoes, and more fish. A boat brought flour and fruit once a month, when the sea was calm.\nHost: And if it wasn't calm?\nNora: Then we waited. Once we had no sugar and no tea for seven weeks. People became quite bad-tempered!\nHost: What was the hardest thing about the life there?\nNora: It wasn't the cold, and it wasn't the work. My sister had a baby, and I couldn't go home to see her.\nHost: Did the island change you?\nNora: Yes. I used to buy things all the time. When I came back, I looked at my clothes and gave half of them away.\nHost: Would you go back?\nNora: For a holiday, yes. But not to live. I love that place, but I also love hot baths!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD14-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What did Nora do on the island?",
+          "options": [
+            "She worked as a nurse.",
+            "She taught children.",
+            "She took care of the birds.",
+            "She built a stone house."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“the island needed someone to look after the birds. It was my chance.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Nora là y tá khi còn ở thành phố."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới việc dạy học."
+            },
+            {
+              "index": 3,
+              "why": "Ngôi nhà đá đã có sẵn."
+            }
+          ],
+          "translationVi": "Nora làm gì trên đảo? – Chăm sóc chim.",
+          "speakEn": "What did Nora do on the island? She took care of the birds."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Nora say about the people on the island?",
+          "options": [
+            "They were not friendly.",
+            "They spent time together every day.",
+            "They did not know one another.",
+            "They wanted to leave."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“We had dinner together every night.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Họ chỉ cáu kỉnh khi hết đường và trà."
+            },
+            {
+              "index": 2,
+              "why": "Người không quen hàng xóm là Nora khi ở thành phố."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói vậy."
+            }
+          ],
+          "translationVi": "Nora nói gì về người trên đảo? – Ngày nào họ cũng quây quần với nhau.",
+          "speakEn": "What does Nora say about the people on the island? They spent time together every day."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did the islanders sometimes have no tea?",
+          "options": [
+            "The boat could not come.",
+            "They sold all of it.",
+            "Tea was too expensive.",
+            "The shop was closed."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Thuyền chỉ đến “when the sea was calm”; biển động thì họ phải chờ.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Bài không nói họ bán trà."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới giá trà."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới cửa hàng."
+            }
+          ],
+          "translationVi": "Vì sao đôi khi dân đảo không có trà? – Thuyền không đến được.",
+          "speakEn": "Why did the islanders sometimes have no tea? The boat could not come."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What was most difficult for Nora?",
+          "options": [
+            "The cold weather",
+            "The hard work",
+            "Eating fish every day",
+            "Being away from her family"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“My sister had a baby, and I couldn't go home to see her.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“It wasn't the cold.”"
+            },
+            {
+              "index": 1,
+              "why": "“it wasn't the work.”"
+            },
+            {
+              "index": 2,
+              "why": "Nora kể ăn nhiều cá nhưng không nói đó là điều khó nhất."
+            }
+          ],
+          "translationVi": "Điều khó khăn nhất với Nora là gì? – Phải xa gia đình.",
+          "speakEn": "What was most difficult for Nora? Being away from her family."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "How is Nora different now?",
+          "options": [
+            "She lives alone.",
+            "She buys more clothes.",
+            "She owns fewer things.",
+            "She never takes holidays."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I looked at my clothes and gave half of them away.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nói Nora sống một mình."
+            },
+            {
+              "index": 1,
+              "why": "Trước đây Nora mới hay mua sắm."
+            },
+            {
+              "index": 3,
+              "why": "Nora muốn quay lại đảo để nghỉ."
+            }
+          ],
+          "translationVi": "Bây giờ Nora khác trước thế nào? – Cô có ít đồ đạc hơn.",
+          "speakEn": "How is Nora different now? She owns fewer things."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người đăng kí thẻ thành viên bể bơi. Hoàn thành phiếu đăng kí, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• member: thành viên. • locker: tủ có khóa. • law: luật. • except: trừ.\nMẹo làm bài: open every day except Tuesday = closed on Tuesday.",
+      "transcript": "Woman: Hello. Welcome to Sunny Side Swimming Pool.\nMartin: Hi. I'd like to become a member, please.\nWoman: Lovely. We have a card for a month, and one for a year. The year card is cheaper in the end.\nMartin: I'm only here for a few weeks, so I'll take the card for a month.\nWoman: Fine. That's twenty-four pounds. Are you a student?\nMartin: Yes, I am. I'm studying law.\nWoman: Then it's only eighteen for you. May I see your student card?\nMartin: Here it is. When is the pool quiet?\nWoman: Early in the morning. In the afternoon the schools use it.\nMartin: I see. Can I leave my things somewhere?\nWoman: Yes. There are lockers in the changing room, but you need a coin to use them.\nMartin: OK. Do I have to wear a cap?\nWoman: Yes, everybody does. If you forget yours, you can buy one from the machine.\nMartin: And are you open every day?\nWoman: Every day except Tuesday. That's when we clean the pool.\nMartin: Great. Do you have a sauna as well?\nWoman: No, but there's a nice café upstairs.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD14-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Martin will buy a card for one ___.",
+          "accepted": [
+            "month"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I'll take the card for a month.”",
+          "translationVi": "Martin sẽ mua thẻ một tháng.",
+          "speakEn": "Martin will buy a card for one month."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Martin pays ___ pounds, because he is a student.",
+          "accepted": [
+            "18",
+            "eighteen"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Then it's only eighteen for you.” Hai mươi tư là giá thường.",
+          "translationVi": "Martin trả 18 bảng vì là sinh viên.",
+          "speakEn": "Martin pays 18 pounds, because he is a student."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "In the afternoon the pool is used by ___.",
+          "accepted": [
+            "schools"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“In the afternoon the schools use it.”",
+          "translationVi": "Buổi chiều, các trường học dùng bể bơi.",
+          "speakEn": "In the afternoon the pool is used by schools."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "To use a locker, you need a ___.",
+          "accepted": [
+            "coin"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“you need a coin to use them.” them = lockers.",
+          "translationVi": "Muốn dùng tủ đựng đồ cần một đồng xu.",
+          "speakEn": "To use a locker, you need a coin."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Every swimmer must wear a ___.",
+          "accepted": [
+            "cap"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Do I have to wear a cap?” – “Yes, everybody does.”",
+          "translationVi": "Người bơi nào cũng phải đội mũ bơi.",
+          "speakEn": "Every swimmer must wear a cap."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The pool is closed on ___.",
+          "accepted": [
+            "Tuesday",
+            "Tuesdays"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Every day except Tuesday. That's when we clean the pool.”",
+          "translationVi": "Bể bơi đóng cửa vào thứ Ba.",
+          "speakEn": "The pool is closed on Tuesday."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• remember being told. • That + S + V làm chủ ngữ. • must have + V3. • the larger of which. • Now that: vì giờ đây. • recommendation that + S + V nguyên mẫu.\n• burst into flames; out of practice; at short notice; wear out (khác wear off); go in for.",
       "questions": [
@@ -423,7 +680,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: anxiety, collector (người). • Trạng từ: theoretically. • Tính từ: presidential. • Phủ định: inexplicable, uneconomical, unconvincing, unsuccessful.",
       "questions": [
@@ -588,7 +845,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• make progress. • If + had + V3, would have + V3. • not as … as. • Việc trước việc quá khứ → had + V3. • Câu hỏi gián tiếp không đảo ngữ.",
       "questions": [
@@ -671,7 +928,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• obsessed with; deficient in; over the moon; keep an eye on; plead with somebody.",
       "questions": [
@@ -745,7 +1002,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về cách chuẩn bị hành lí gọn nhẹ và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• what = the things that. • set off; go with; take up space; no point in + V-ing; save somebody money; above all; out of order.",
       "questions": [
@@ -1003,7 +1260,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc lời kể của một người chuyên thu âm thanh thiên nhiên và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• no two days are alike = every day is different. • Cấu trúc not A but B: ý chính nằm ở B. • Lời khuyên chính thường ở đoạn cuối. • Bài kể ngôi thứ nhất: chú ý cảm xúc và lý do của người kể.",
       "questions": [
@@ -1168,7 +1425,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về “thư viện đồ dùng”. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• once or twice; That is why; for + V-ing (công dụng); a/every month; pay for; look after; think of; someone who.",
       "questions": [
@@ -1290,7 +1547,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• not … until. • be thought to be + V-ing. • apologise to somebody for + V-ing. • No matter how much. • It's high time + S + quá khứ đơn. • be in the habit of + V-ing.",
       "questions": [
@@ -1419,7 +1676,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• must have + V3. • At no time + đảo ngữ. • second to none. • be in the mood for. • not breathe a word.",
       "questions": [

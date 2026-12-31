@@ -3,12 +3,271 @@
   "title": "Bộ đề 9 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe thầy Cole nói với học sinh sau buổi tập kịch. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• audience: khán giả. • act: hồi (của vở kịch). • curtain: rèm, màn. • sheet: khăn trải giường. • messy: bừa bộn, lấm lem.\nMẹo làm bài: thầy nói với từng người, hãy gắn mỗi lời nhận xét với đúng tên.",
+      "transcript": "Mr Cole: Sit down for a minute, everybody. That was much better than last week. I could hear every word, even from the back row.\nMr Cole: But there is one problem. You are speaking too fast. The audience will be laughing at one joke while you are telling the next.\nMr Cole: Sophie, I loved the way you cried in the second act. My own mother would believe you.\nMr Cole: Harry, you know all your lines now. Well done. But please stop looking at your feet. The king never looks at his feet!\nMr Cole: Now, some bad news. We can't use the new curtains. The shop sent us the wrong colour, so we'll have to paint some old sheets.\nMr Cole: I need five people to help me with that on Thursday after school. Bring an old shirt, because it's going to be messy.\nMr Cole: The good news is that we have sold all the tickets for Friday. There are still a few for Saturday, so tell your neighbours.\nMr Cole: The money will not go to the school this year. It will go to the children's hospital, as Emma suggested.\nMr Cole: Remember, no phones behind the stage. Last year a phone rang while Juliet was dying, and she started to laugh.\nMr Cole: Go home, drink something warm, and look after your voices. I'll see you all on Thursday.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD13-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Mr Cole want the actors to do?",
+          "options": [
+            "Speak more loudly",
+            "Speak more slowly",
+            "Tell more jokes",
+            "Learn new lines"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“You are speaking too fast.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“I could hear every word, even from the back row.”"
+            },
+            {
+              "index": 2,
+              "why": "Bài chỉ nói khán giả sẽ cười vì những câu đùa."
+            },
+            {
+              "index": 3,
+              "why": "Harry đã thuộc hết lời thoại."
+            }
+          ],
+          "translationVi": "Thầy Cole muốn các diễn viên làm gì? – Nói chậm hơn.",
+          "speakEn": "What does Mr Cole want the actors to do? Speak more slowly."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Harry need to change?",
+          "options": [
+            "Where he looks",
+            "How he cries",
+            "What he wears",
+            "When he comes in"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“please stop looking at your feet.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Người khóc hay là Sophie."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới trang phục của Harry."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói Harry vào sân khấu sai lúc."
+            }
+          ],
+          "translationVi": "Harry cần thay đổi điều gì? – Hướng nhìn của cậu.",
+          "speakEn": "What does Harry need to change? Where he looks."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What is the problem with the curtains?",
+          "options": [
+            "They were too expensive.",
+            "They were too short.",
+            "They got wet.",
+            "They were the wrong colour."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“The shop sent us the wrong colour.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nhắc tới giá."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nhắc tới độ dài."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói rèm bị ướt."
+            }
+          ],
+          "translationVi": "Rèm sân khấu gặp vấn đề gì? – Sai màu.",
+          "speakEn": "What is the problem with the curtains? They were the wrong colour."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will happen to the money from the tickets?",
+          "options": [
+            "It will be used to buy curtains.",
+            "It will be shared by the actors.",
+            "It will help sick children.",
+            "It will pay for a school trip."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“It will go to the children's hospital, as Emma suggested.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Họ sẽ sơn khăn trải giường cũ để làm rèm."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói chia tiền cho diễn viên."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới chuyến đi."
+            }
+          ],
+          "translationVi": "Tiền bán vé sẽ dùng vào việc gì? – Giúp các em nhỏ bị bệnh.",
+          "speakEn": "What will happen to the money from the tickets? It will help sick children."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did an actress laugh on the stage last year?",
+          "options": [
+            "She forgot her words.",
+            "Somebody told a joke.",
+            "Her costume was funny.",
+            "She heard a phone."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Last year a phone rang while Juliet was dying, and she started to laugh.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nói cô quên lời."
+            },
+            {
+              "index": 1,
+              "why": "Lí do là tiếng chuông điện thoại."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới trang phục."
+            }
+          ],
+          "translationVi": "Năm ngoái, vì sao một nữ diễn viên cười trên sân khấu? – Cô nghe thấy tiếng điện thoại.",
+          "speakEn": "Why did an actress laugh on the stage last year? She heard a phone."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người gọi điện đặt xe ra sân bay. Hoàn thành phiếu đặt xe, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• pick somebody up: đón ai. • enormous: khổng lồ. • passenger: hành khách. • as strong as a horse: khỏe như trâu.\nMẹo làm bài: có nhiều mốc giờ (giờ bay, giờ đi), đọc kĩ câu hỏi hỏi giờ nào.",
+      "transcript": "Man: City Cabs. How can I help?\nCarol: Hello. I need a taxi to the airport on Friday morning, please.\nMan: Of course. What time is your flight?\nCarol: It leaves at ten.\nMan: Then you should leave home at six. The roads are very busy on Fridays.\nCarol: Six! All right, if you think so.\nMan: Where shall we pick you up?\nCarol: From my office. No, it will be closed. Come to my flat, please. It's opposite the cinema, in Mill Road.\nMan: Opposite the cinema. Good. How many passengers?\nCarol: Just my husband and me. But we have five suitcases, and one of them is enormous.\nMan: Then you'll need our large car. That's thirty-two pounds.\nCarol: Fine. Could you send a driver who can carry things? My husband has hurt his shoulder.\nMan: No problem. I'll send Victor. He's as strong as a horse. What name is it, please?\nCarol: Bennett. Carol Bennett.\nMan: Thank you, Mrs Bennett. Are you going anywhere nice?\nCarol: To Portugal. Our daughter is getting married there.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD13-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The taxi will come at ___ o'clock on Friday morning.",
+          "accepted": [
+            "6",
+            "six"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Then you should leave home at six.” Mười giờ là giờ máy bay cất cánh.",
+          "translationVi": "Xe sẽ đến lúc 6 giờ sáng thứ Sáu.",
+          "speakEn": "The taxi will come at 6 o'clock on Friday morning."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Pick them up opposite the ___.",
+          "accepted": [
+            "cinema"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“It's opposite the cinema, in Mill Road.”",
+          "translationVi": "Đón khách ở đối diện rạp chiếu phim.",
+          "speakEn": "Pick them up opposite the cinema."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Number of suitcases: ___",
+          "accepted": [
+            "5",
+            "five"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“we have five suitcases, and one of them is enormous.”",
+          "translationVi": "Số va li: 5.",
+          "speakEn": "Number of suitcases: 5"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Price of the large car: ___ pounds",
+          "accepted": [
+            "32",
+            "thirty-two",
+            "thirty two"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Then you'll need our large car. That's thirty-two pounds.”",
+          "translationVi": "Giá xe lớn: 32 bảng.",
+          "speakEn": "Price of the large car: 32 pounds"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Carol's husband has hurt his ___.",
+          "accepted": [
+            "shoulder"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“My husband has hurt his shoulder.”",
+          "translationVi": "Chồng của Carol bị đau vai.",
+          "speakEn": "Carol's husband has hurt his shoulder."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "They are flying to ___.",
+          "accepted": [
+            "Portugal"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“To Portugal. Our daughter is getting married there.”",
+          "translationVi": "Họ bay tới Bồ Đào Nha.",
+          "speakEn": "They are flying to Portugal."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• Never + trợ động từ + S + V. • Not having + V3: vì chưa …. • when + hiện tại hoàn thành (tương lai). • have decisions to make. • drive … crazy; hesitate to V; pay a visit to.\n• incapable of + V-ing khác unable to V. • approve of; abandon; bring down; Take it easy.",
       "questions": [
@@ -423,7 +682,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: unemployment, impression, stability, demolition. • Trạng từ: economically, exceptionally. • Tính từ: dangerous, unrecognisable.",
       "questions": [
@@ -585,7 +844,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• Tên cơ quan + V số ít. • It is rare to V. • So sánh song song cùng dạng từ. • differently shaped. • the + số thứ tự.",
       "questions": [
@@ -658,7 +917,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• under the weather; optimistic about; opposition to; take after; congratulate … on.",
       "questions": [
@@ -733,7 +992,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về ô nhiễm tiếng ồn và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• from … until; get used to; make + O + V, cause/force/get + O + to V; lead to, result in; whose + N; easier than; along the road; play a part.",
       "questions": [
@@ -991,7 +1250,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về hang động đá vôi và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• stalactite: nhũ đá (từ trần xuống); stalagmite: măng đá (từ nền lên). • Câu hỏi TRUE: đối chiếu từng ý với bài. • survey (nơi chốn) = khảo sát, đo đạc. • Ẩn dụ được giải thích ngay ở câu sau.",
       "questions": [
@@ -1156,7 +1415,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về muối trong lịch sử. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• think about/of; could + V; keep … from + V-ing; would have + V3; across the desert; worth one's salt; either … or; farmers who ….",
       "questions": [
@@ -1280,7 +1539,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• If + quá khứ đơn, would (not) + V. • tell somebody not to V. • so as not to V. • How long is it since … = When did …. • attention was paid to. • Many a time = many times.",
       "questions": [
@@ -1398,7 +1657,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• pull down = demolish. • get rid of = throw away. • look up to = admire. • had forgotten how to V. • find something boring (tả vật dùng -ing).",
       "questions": [

@@ -3,12 +3,269 @@
   "title": "Bộ đề 7 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe hai anh em Leo và Ruby bàn về bữa tiệc cho bà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• keep a secret: giữ bí mật. • torn: bị rách (tear – tore – torn). • glue: keo dán. • Thank goodness!: May quá!\nMẹo làm bài: nhiều gợi ý bị gạt đi (restaurant, scarf); hãy chờ tới khi hai người cùng đồng ý.",
+      "transcript": "Ruby: Leo, Grandma's birthday is in two weeks. We need to plan the party.\nLeo: I know. She'll be seventy-five. Shall we take her to a restaurant?\nRuby: She doesn't enjoy restaurants. She always says that the music is too loud. What about our garden?\nLeo: Good idea. But how can we keep it a secret? She comes here every day.\nRuby: Mum will take her shopping in the morning. We'll have three hours to get everything ready.\nLeo: Who's going to cook?\nRuby: Dad wanted to, but last time he burned the rice! Aunt Jo has promised to do it.\nLeo: Thank goodness. Now, the present. I was thinking of a scarf.\nRuby: She has eleven scarves, Leo! I've got a better idea. Do you remember the box of old photographs in the cupboard?\nLeo: Yes. They're all mixed up, and some of them are torn.\nRuby: Exactly. Let's repair them and put them in a book, with a story under each one.\nLeo: She'll love that. But we don't know who all the people are.\nRuby: Great-uncle Bill does. I'll ring him tonight.\nLeo: And I'll go and buy the glue. This is going to be fun.\nRuby: Just don't say anything at dinner. You're terrible at keeping secrets!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD11-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why don't they choose a restaurant?",
+          "options": [
+            "Restaurants are too expensive.",
+            "Grandma can't walk very far.",
+            "There are no free tables.",
+            "Grandma finds restaurants noisy."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“She always says that the music is too loud.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nhắc tới giá."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói bà đi lại khó."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới việc hết bàn."
+            }
+          ],
+          "translationVi": "Vì sao họ không chọn nhà hàng? – Bà thấy nhà hàng ồn.",
+          "speakEn": "Why don't they choose a restaurant? Grandma finds restaurants noisy."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What will Mum do on the day of the party?",
+          "options": [
+            "Cook the meal",
+            "Go out with Grandma",
+            "Clean the garden",
+            "Ring Great-uncle Bill"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Mum will take her shopping in the morning.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Cô Jo sẽ nấu ăn."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói mẹ dọn vườn."
+            },
+            {
+              "index": 3,
+              "why": "Ruby sẽ gọi cho ông Bill."
+            }
+          ],
+          "translationVi": "Hôm tổ chức tiệc mẹ sẽ làm gì? – Đưa bà ra ngoài.",
+          "speakEn": "What will Mum do on the day of the party? Go out with Grandma."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Who will do the cooking?",
+          "options": [
+            "Aunt Jo",
+            "Dad",
+            "Ruby",
+            "Leo"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Aunt Jo has promised to do it.”",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Bố muốn nấu nhưng lần trước làm cháy cơm."
+            },
+            {
+              "index": 2,
+              "why": "Ruby sẽ gọi điện và làm sách ảnh."
+            },
+            {
+              "index": 3,
+              "why": "Leo đi mua keo dán."
+            }
+          ],
+          "translationVi": "Ai sẽ nấu ăn? – Cô Jo.",
+          "speakEn": "Who will do the cooking? Aunt Jo."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What present will they give Grandma?",
+          "options": [
+            "A new scarf",
+            "A wooden box",
+            "A book of family photographs",
+            "A storybook from a shop"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“Let's repair them and put them in a book, with a story under each one.” them = những tấm ảnh cũ.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bà đã có mười một chiếc khăn."
+            },
+            {
+              "index": 1,
+              "why": "Chiếc hộp chỉ đựng ảnh cũ."
+            },
+            {
+              "index": 3,
+              "why": "Họ tự làm cuốn sách ảnh."
+            }
+          ],
+          "translationVi": "Họ sẽ tặng bà món quà gì? – Một cuốn sách ảnh gia đình.",
+          "speakEn": "What present will they give Grandma? A book of family photographs."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why does Ruby want to speak to Great-uncle Bill?",
+          "options": [
+            "He has some more photographs.",
+            "He is good at repairing things.",
+            "He can name the people in the pictures.",
+            "He wants to come to the party."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "Leo nói không biết hết mọi người trong ảnh, Ruby đáp: “Great-uncle Bill does.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nói ông Bill có thêm ảnh."
+            },
+            {
+              "index": 1,
+              "why": "Leo và Ruby tự sửa ảnh."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nhắc tới điều này."
+            }
+          ],
+          "translationVi": "Vì sao Ruby muốn nói chuyện với ông Bill? – Ông biết tên những người trong ảnh.",
+          "speakEn": "Why does Ruby want to speak to Great-uncle Bill? He can name the people in the pictures."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe một người gọi thợ sửa máy giặt. Hoàn thành phiếu yêu cầu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• parts: linh kiện. • parrot: con vẹt. • as well: cũng, nữa.\nMẹo làm bài: khi một bên từ chối giờ hẹn đầu tiên (I'll be at work then), hãy nghe tiếp giờ hẹn mới.",
+      "transcript": "Man: Quick Fix Repairs. Good morning.\nDiana: Good morning. My washing machine has stopped working. Can you send somebody?\nMan: Certainly, madam. What exactly is the problem?\nDiana: Well, it washes the clothes, but then the water stays inside. And it makes a terrible noise, like a train.\nMan: I see. How old is the machine?\nDiana: We bought it when we moved here, so it's about seven years old.\nMan: Right. Where do you live?\nDiana: At number thirty, Garden Street. It's the house with the yellow door.\nMan: And is the machine in the kitchen?\nDiana: No, it's in the bathroom, upstairs.\nMan: Thank you. I can send someone this afternoon, between two and four.\nDiana: I'm afraid I'll be at work then. Could he come tomorrow?\nMan: Tomorrow at nine in the morning?\nDiana: That's perfect. How much will it cost?\nMan: The visit is twenty-five pounds. If he needs new parts, you pay for those as well.\nDiana: All right. Oh, please tell him to be careful. We have a parrot, and it flies around the house!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD11-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Problem: noise, and the ___ stays in the machine",
+          "accepted": [
+            "water"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“it washes the clothes, but then the water stays inside.”",
+          "translationVi": "Sự cố: có tiếng ồn, và nước đọng lại trong máy.",
+          "speakEn": "Problem: noise, and the water stays in the machine"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Age of the machine: about ___ years",
+          "accepted": [
+            "7",
+            "seven"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“it's about seven years old.”",
+          "translationVi": "Tuổi của máy: khoảng 7 năm.",
+          "speakEn": "Age of the machine: about 7 years"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Address: 30 Garden Street, the house with the yellow ___",
+          "accepted": [
+            "door"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“It's the house with the yellow door.”",
+          "translationVi": "Địa chỉ: số 30 phố Garden, ngôi nhà có cửa màu vàng.",
+          "speakEn": "Address: 30 Garden Street, the house with the yellow door"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The machine is upstairs, in the ___.",
+          "accepted": [
+            "bathroom"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“No, it's in the bathroom, upstairs.”",
+          "translationVi": "Máy đặt ở tầng trên, trong phòng tắm.",
+          "speakEn": "The machine is upstairs, in the bathroom."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The repair man will come tomorrow at ___ o'clock.",
+          "accepted": [
+            "9",
+            "nine"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Tomorrow at nine in the morning?” – “That's perfect.”",
+          "translationVi": "Thợ sửa sẽ đến lúc 9 giờ ngày mai.",
+          "speakEn": "The repair man will come tomorrow at 9 o'clock."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Be careful: the family has a ___.",
+          "accepted": [
+            "parrot"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“We have a parrot, and it flies around the house!”",
+          "translationVi": "Lưu ý: gia đình có nuôi một con vẹt.",
+          "speakEn": "Be careful: the family has a parrot."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• Having + V3, S + V: hai vế cùng chủ ngữ. • Rút gọn quan hệ bị động: chosen. • Out of the cave flew + N. • on account of = because of. • two of whom. • exchange A for B; replace A with B.\n• dismiss khác resign; turn up; forgetful khác forgettable. • as dry as a bone; round the clock; call the shots.",
       "questions": [
@@ -437,7 +694,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Danh từ: equipment (không đếm được), objection to, performance, popularity. • Tính từ: entertaining, outstanding, harmless. • Phủ định: unprepared.",
       "questions": [
@@ -594,7 +851,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• when + V3 (bị động rút gọn). • if + quá khứ đơn, would + V. • a great deal of + không đếm được. • Trạng từ -ly bổ nghĩa cho động từ. • eat – ate – eaten.",
       "questions": [
@@ -675,7 +932,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• appeal to; at random; know by sight; a ban on; put a stop to.",
       "questions": [
@@ -748,7 +1005,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về thời gian rảnh thời điện thoại thông minh và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• be + tính từ; figure: con số; be made up of; for + khoảng thời gian; suggest + V-ing; take up a hobby; stop + V-ing (thôi làm).",
       "questions": [
@@ -1006,7 +1263,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về giấc ngủ của thanh thiếu niên và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• Đoán nghĩa cụm từ qua ngữ cảnh: through no fault of their own. • Ý suy luận: arriving in another country = lệch múi giờ. • although nối lợi ích với khó khăn. • Không chọn ý nghe hợp lí nhưng bài không nói (kết quả thi).",
       "questions": [
@@ -1171,7 +1428,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về ngôn ngữ kí hiệu. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• In fact; one thay danh từ đã nhắc; of their own; just as … as; from birth; laugh at; almost everything/anything.",
       "questions": [
@@ -1297,7 +1554,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• The last time + S + quá khứ đơn + was … ago. • unless = if not. • be thought to have + V3. • But for + N, would (not) have + V3. • Much as = Although … very much. • ask somebody to V.",
       "questions": [
@@ -1408,7 +1665,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• hear from; since + mốc. • increase sharply = a sharp rise in. • be set up by: được thành lập bởi. • the biggest … I have ever seen. • Hardly anyone = very few people.",
       "questions": [

@@ -3,12 +3,267 @@
   "title": "Bộ đề 6 – Học sinh giỏi Tiếng Anh 9",
   "grade": 9,
   "difficulty": "VAN_DUNG_CAO",
-  "durationMinutes": 90,
+  "durationMinutes": 105,
   "sourceNote": "Biên soạn theo dạng đề tổng hợp ôn luyện HSG Tiếng Anh 9 (tài liệu tham khảo của nhà trường). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
   "groups": [
     {
+      "part": "LISTENING",
+      "title": "Bài 1. Nghe và chọn đáp án đúng",
+      "instructions": "Em sẽ nghe bạn Amy nói trước lớp về một tháng không dùng điện thoại thông minh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+      "summaryVi": "• save up: để dành tiền. • pond: ao. • swan: thiên nga. • headache: đau đầu.\nMẹo làm bài: I was afraid that … nói về nỗi lo, In fact … mới nói về điều đã xảy ra.",
+      "transcript": "Amy: Hi, everyone. Today I want to tell you about my month without a smartphone.\nAmy: It wasn't my idea. My phone fell into a swimming pool in June, and my parents said that I had to save up for a new one.\nAmy: My mum gave me her old phone. It could make calls and send messages, and that was all.\nAmy: The first week was awful. I kept putting my hand in my pocket, even when I was asleep, my sister says!\nAmy: The strangest thing was the bus. I had never really looked out of the window before. I discovered that we pass a pond with swans in it every day.\nAmy: I was afraid that my friends would forget about me. In fact, they started coming to my house, because it was easier than sending me messages.\nAmy: My marks didn't get better, I must say. But I began to sleep well, and I stopped having headaches.\nAmy: Now for the bad side. I got lost twice, because I couldn't use a map on the screen. And I missed a football practice when the time was changed online.\nAmy: At the end of July, I had enough money. Did I buy a new smartphone? Yes, I did.\nAmy: But I leave it in the kitchen at night, and on Sundays I don't switch it on. Try it for one day, and tell me what you see from the bus!",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD10-1.mp3",
+      "questions": [
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Why did Amy stop using her smartphone?",
+          "options": [
+            "Her teacher asked her to.",
+            "She had bad marks.",
+            "It was damaged by water.",
+            "She wanted to try something new."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“My phone fell into a swimming pool in June.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nhắc tới giáo viên."
+            },
+            {
+              "index": 1,
+              "why": "Điểm số được nhắc tới sau đó, không phải lí do."
+            },
+            {
+              "index": 3,
+              "why": "“It wasn't my idea.”"
+            }
+          ],
+          "translationVi": "Vì sao Amy ngừng dùng điện thoại thông minh? – Máy bị hỏng vì nước.",
+          "speakEn": "Why did Amy stop using her smartphone? It was damaged by water."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What did Amy discover on the bus?",
+          "options": [
+            "Something interesting along the bus route",
+            "A new way to use her phone",
+            "A friend from her class",
+            "Her sister's old phone"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“we pass a pond with swans in it every day.” – một điều thú vị trên đường đi.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Chiếc điện thoại cũ chỉ gọi và nhắn tin."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói Amy gặp bạn cùng lớp trên xe."
+            },
+            {
+              "index": 3,
+              "why": "Điện thoại cũ là của mẹ."
+            }
+          ],
+          "translationVi": "Amy phát hiện ra điều gì trên xe buýt? – Một cảnh thú vị trên đường xe buýt đi qua.",
+          "speakEn": "What did Amy discover on the bus? Something interesting along the bus route."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What happened to Amy's friendships?",
+          "options": [
+            "Her friends forgot her.",
+            "Her friends visited her more.",
+            "She quarrelled with her friends.",
+            "She made friends online."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“they started coming to my house, because it was easier than sending me messages.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đó chỉ là điều Amy lo sợ."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nhắc tới cãi nhau."
+            },
+            {
+              "index": 3,
+              "why": "Amy không dùng mạng trong tháng đó."
+            }
+          ],
+          "translationVi": "Tình bạn của Amy ra sao? – Các bạn tới nhà chơi nhiều hơn.",
+          "speakEn": "What happened to Amy's friendships? Her friends visited her more."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "Which of these got better during the month?",
+          "options": [
+            "Amy's marks",
+            "Amy's football",
+            "Amy's map reading",
+            "Amy's sleep"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“I began to sleep well, and I stopped having headaches.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "“My marks didn't get better.”"
+            },
+            {
+              "index": 1,
+              "why": "Amy lỡ một buổi tập bóng."
+            },
+            {
+              "index": 2,
+              "why": "Amy bị lạc hai lần."
+            }
+          ],
+          "translationVi": "Trong tháng đó, điều gì tốt lên? – Giấc ngủ của Amy.",
+          "speakEn": "Which of these got better during the month? Amy's sleep."
+        },
+        {
+          "section": "Nghe hiểu",
+          "skill": "Listening",
+          "type": "MCQ",
+          "prompt": "What does Amy do now?",
+          "options": [
+            "She has no smartphone.",
+            "She keeps her phone in her bedroom.",
+            "She only uses her mother's phone.",
+            "She has a day each week without her phone."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+          "whyCorrect": "“on Sundays I don't switch it on.”",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Amy đã mua điện thoại mới."
+            },
+            {
+              "index": 1,
+              "why": "Ban đêm Amy để điện thoại ở bếp."
+            },
+            {
+              "index": 2,
+              "why": "Amy chỉ dùng máy của mẹ trong tháng đó."
+            }
+          ],
+          "translationVi": "Bây giờ Amy làm gì? – Mỗi tuần có một ngày không dùng điện thoại.",
+          "speakEn": "What does Amy do now? She has a day each week without her phone."
+        }
+      ]
+    },
+    {
+      "part": "LISTENING",
+      "title": "Bài 2. Nghe và điền từ",
+      "instructions": "Em sẽ nghe cô giáo dặn học sinh về chuyến đi thăm trang trại. Hoàn thành các ghi chú, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+      "summaryVi": "• barn: nhà kho ở trang trại. • mud: bùn. • trainers: giày thể thao. • change over: đổi cho nhau.\nMẹo làm bài: We were going to … nói về kế hoạch cũ đã đổi, đáp án nằm ở câu sau.",
+      "transcript": "Miss Hall: Listen carefully, please, everybody. This is about our visit to Green Farm.\nMiss Hall: We were going to go this Tuesday, but the farmer has asked us to change the day. We are now going on Wednesday.\nMiss Hall: The bus will leave at a quarter past eight, so please be here by eight o'clock. We can't wait for anybody.\nMiss Hall: At the farm, we'll work in two groups. The first group will collect the eggs, and the second group will feed the goats.\nMiss Hall: After an hour, you'll change over, so everybody will do both.\nMiss Hall: At twelve, we'll have lunch in the barn. The farmer's wife is making soup for us, so you only need to bring some bread and fruit.\nMiss Hall: In the afternoon, you'll learn how to make butter, and you can take some home.\nMiss Hall: Now, clothes. It rained all last week, and there is mud everywhere. Please wear boots, not trainers.\nMiss Hall: You mustn't bring any food for the animals. Last year somebody gave a cow some chocolate, and it was ill for days.\nMiss Hall: Finally, I need a letter from your parents. Please give it to me by Monday.",
+      "maxPlays": 2,
+      "audioUrl": "/audio/hsg9/HSG9-BD10-2.mp3",
+      "questions": [
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "New day of the visit: ___",
+          "accepted": [
+            "Wednesday"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“We were going to go this Tuesday” nhưng “We are now going on Wednesday.”",
+          "translationVi": "Ngày đi mới: thứ Tư.",
+          "speakEn": "New day of the visit: Wednesday"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "The first group will collect the ___.",
+          "accepted": [
+            "eggs"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The first group will collect the eggs.”",
+          "translationVi": "Nhóm một sẽ nhặt trứng.",
+          "speakEn": "The first group will collect the eggs."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Lunch at the farm: ___ made by the farmer's wife",
+          "accepted": [
+            "soup"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“The farmer's wife is making soup for us.”",
+          "translationVi": "Bữa trưa ở trang trại: món súp do vợ người nông dân nấu.",
+          "speakEn": "Lunch at the farm: soup made by the farmer's wife"
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "In the afternoon, students will learn to make ___.",
+          "accepted": [
+            "butter"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“In the afternoon, you'll learn how to make butter.”",
+          "translationVi": "Buổi chiều, học sinh học làm bơ.",
+          "speakEn": "In the afternoon, students will learn to make butter."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Students should wear ___.",
+          "accepted": [
+            "boots"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“Please wear boots, not trainers.”",
+          "translationVi": "Học sinh nên đi ủng.",
+          "speakEn": "Students should wear boots."
+        },
+        {
+          "section": "Nghe điền từ",
+          "skill": "Listening",
+          "type": "TEXT",
+          "prompt": "Give Miss Hall a letter from your parents by ___.",
+          "accepted": [
+            "Monday"
+          ],
+          "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+          "whyCorrect": "“I need a letter from your parents. Please give it to me by Monday.”",
+          "translationVi": "Nộp cho cô Hall thư của phụ huynh chậm nhất vào thứ Hai.",
+          "speakEn": "Give Miss Hall a letter from your parents by Monday."
+        }
+      ]
+    },
+    {
       "part": "LANGUAGE",
-      "title": "Bài 1. Chọn đáp án đúng",
+      "title": "Bài 3. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
       "summaryVi": "• need + V-ing = need to be V3. • was being + V3. • Hardly had + S + V3 … when. • by far + so sánh nhất. • however: tuy nhiên. • economical (tiết kiệm) khác economic (kinh tế).\n• stand by; confidential khác confident; wash away; extend a building; improvement in. • Absolutely: đồng ý; I couldn't agree less: không đồng ý.",
       "questions": [
@@ -423,7 +678,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 2. Cấu tạo từ",
+      "title": "Bài 4. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
       "summaryVi": "• Tiền tố: multi- (nhiều), super- (siêu), over- (quá mức), un- (phủ định). • Danh từ: communication, speciality, inhabitants. • enjoy + V-ing: socialising.",
       "questions": [
@@ -587,7 +842,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 3. Tìm và sửa lỗi sai",
+      "title": "Bài 5. Tìm và sửa lỗi sai",
       "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
       "summaryVi": "• either of + N số nhiều + V số ít. • Written in … (bị động rút gọn). • so + adj + a/an + N + that. • give up khác give off. • enjoy + V-ing.",
       "questions": [
@@ -661,7 +916,7 @@
     },
     {
       "part": "LANGUAGE",
-      "title": "Bài 4. Giới từ",
+      "title": "Bài 6. Giới từ",
       "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
       "summaryVi": "• talent for; aware of; concentrate on; by day / by night; put out: dập tắt.",
       "questions": [
@@ -735,7 +990,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+      "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc bài về quán sửa đồ và chọn phương án đúng nhất cho mỗi chỗ trống.",
       "summaryVi": "• break a habit; run a café; take apart; the aim is to V; give something towards; keep … out of. • though đứng giữa/cuối câu, although đứng đầu mệnh đề, despite + N/V-ing.",
       "questions": [
@@ -993,7 +1248,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 6. Đọc hiểu",
+      "title": "Bài 8. Đọc hiểu",
       "instructions": "Đọc bài về rừng ngập mặn và chọn phương án đúng nhất cho mỗi câu hỏi.",
       "summaryVi": "• Từ quy chiếu: them = danh từ số nhiều vừa nhắc, thử thay vào câu để kiểm tra. • Hình ảnh: nursery = nơi nuôi con non. • Câu hỏi NOT: loại các ý có trong bài. • to protect the forests still standing = to look after the forests we already have.",
       "questions": [
@@ -1158,7 +1413,7 @@
     },
     {
       "part": "READING",
-      "title": "Bài 7. Điền một từ vào đoạn văn",
+      "title": "Bài 9. Điền một từ vào đoạn văn",
       "instructions": "Đọc đoạn văn về những viên gạch làm từ chai nhựa. Điền MỘT từ thích hợp vào mỗi chỗ trống.",
       "summaryVi": "• tired of + V-ing; fill … with; until + mệnh đề; more than + số; held together by; the answer to. • Although + mệnh đề. • It would be better not to V.",
       "questions": [
@@ -1279,7 +1534,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 8. Viết lại câu",
+      "title": "Bài 10. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• in case + hiện tại đơn. • promise (somebody) not to V. • prevent somebody from + V-ing. • be used to + V-ing. • started when … = have done since …. • If + had not + V3, would not have + V3.",
       "questions": [
@@ -1401,7 +1656,7 @@
     },
     {
       "part": "WRITING",
-      "title": "Bài 9. Viết lại câu với từ cho sẵn",
+      "title": "Bài 11. Viết lại câu với từ cho sẵn",
       "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
       "summaryVi": "• put off = postpone. • What is the depth …? = how deep …. • It takes somebody + thời gian + to V. • accuse somebody of + V-ing. • ought not to have + V3.",
       "questions": [

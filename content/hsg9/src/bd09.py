@@ -131,4 +131,51 @@ kws = ([
  key("The tea was so hot that I couldn't drink it. (TOO) → The tea was ___ drink.", "too hot for me to|too hot to|much too hot for me to|far too hot for me to|much too hot to|far too hot to", "so + adj + that + S + couldn't = too + adj + (for O) + to V.", "→ too hot for me to drink (không lặp lại it).", "Trà nóng đến mức tôi không uống được."),
 ], """• have something done. • prevent … from + V-ing. • didn't mean to V: không cố ý. • seem to have + V3. • too + adj + for somebody + to V (không thêm it).""")
 
-build(9, mcq, wfs, errors, preps, cl, reading, op, rws, kws)
+la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe thông báo của thuyền trưởng trên một chuyến phà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+"""Captain: Good morning, ladies and gentlemen. This is your captain speaking. Welcome on board the ferry to Saint Mary's Island.
+Captain: First, I must say sorry. We are leaving forty minutes late. It isn't the weather this time. A lorry broke down in front of the ship, and nobody could drive on.
+Captain: The crossing normally takes three hours. The wind is behind us today, so we hope to arrive only a few minutes after the usual time.
+Captain: The restaurant is on the upper deck. It opens in half an hour. If you can't wait, there is a coffee machine next to the shop.
+Captain: Families may like to know that there is a playroom at the back of the ship. Please do not leave small children there alone.
+Captain: About an hour from now, look out of the windows on the right. We often see dolphins in this part of the sea. Last week we counted more than twenty.
+Captain: If you go outside to take pictures, hold on to the rail. The deck is wet, and a passenger fell there yesterday.
+Captain: One last thing. Somebody has left a brown dog in a blue car on the lower deck. It isn't in danger, but it is very unhappy.
+Captain: Dogs are welcome upstairs with their owners, so please go and fetch it. Thank you, and enjoy the trip.""",
+[
+ lq("Why is the ferry late?", "A vehicle was blocking the way.|The weather was bad.|The captain was ill.|The engine of the ship broke down.", "“A lorry broke down in front of the ship, and nobody could drive on.”", ("“It isn't the weather this time.”", "Bài không nói thuyền trưởng bị ốm.", "Xe tải bị hỏng, không phải máy tàu."), "Vì sao phà khởi hành muộn? – Một chiếc xe chắn lối lên."),
+ lq("What does the captain say about the arrival time?", "The ferry may be only a little late.|The ferry will be forty minutes late.|The ferry will arrive early.|Nobody knows when it will arrive.", "“we hope to arrive only a few minutes after the usual time.”", ("Bốn mươi phút là thời gian khởi hành muộn.", "Phà vẫn tới sau giờ thường lệ vài phút.", "Thuyền trưởng có nêu dự kiến."), "Thuyền trưởng nói gì về giờ đến? – Phà có thể chỉ muộn một chút."),
+ lq("Where can passengers get a hot drink right now?", "Next to the shop|On the upper deck|In the playroom|On the lower deck", "“there is a coffee machine next to the shop.” Nhà hàng nửa tiếng nữa mới mở.", ("Nhà hàng ở boong trên chưa mở cửa.", "Phòng chơi ở đuôi tàu, dành cho trẻ em.", "Boong dưới là nơi để ô tô."), "Lúc này hành khách mua đồ uống nóng ở đâu? – Cạnh cửa hàng."),
+ lq("Why should passengers be careful outside?", "The floor is slippery.|The dolphins are dangerous.|The rail is broken.|It is getting dark.", "“The deck is wet, and a passenger fell there yesterday.” wet nên dễ trượt (slippery).", ("Cá heo chỉ là thứ để ngắm.", "Thuyền trưởng dặn bám vào lan can.", "Lúc này là buổi sáng."), "Vì sao hành khách cần cẩn thận khi ra ngoài? – Sàn tàu trơn."),
+ lq("What does the captain ask the owner of the dog to do?", "Bring it upstairs|Leave it in the car|Give it some food|Take it off the ship", "“Dogs are welcome upstairs with their owners, so please go and fetch it.” fetch = đi đón về.", ("Chú chó đang ở trong xe và rất buồn.", "Bài không nhắc tới việc cho ăn.", "Phà đang chạy, thuyền trưởng không yêu cầu như vậy."), "Thuyền trưởng yêu cầu chủ của chú chó làm gì? – Đưa nó lên trên."),
+], """• ferry: phà. • deck: boong tàu. • rail: lan can. • fetch: đi lấy, đón về.
+Mẹo làm bài: chú ý từ chỉ thời gian trong câu hỏi như right now; nhà hàng nửa tiếng nữa mới mở nên không phải đáp án.""")
+
+lb = ("Nghe và điền từ", "Em sẽ nghe một người gọi điện đặt bánh sinh nhật. Hoàn thành phiếu đặt bánh, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+"""Baker: Good morning. Rose Lane Cakes.
+Oliver: Hi. I'd like to order a birthday cake for my sister, please.
+Baker: Of course. How old is she going to be?
+Oliver: Sixteen. No, sorry, that's my brother. She'll be fourteen.
+Baker: Fourteen. And what kind of cake does she like?
+Oliver: Most people choose chocolate, but she prefers lemon.
+Baker: A good choice for the summer. What shape would you like? We have round ones, square ones and hearts.
+Oliver: She's mad about music. Could you make one like a violin?
+Baker: That's difficult, but I'll try. It will take me three days.
+Oliver: That's fine. The party is on Sunday.
+Baker: Then you can collect it on Saturday morning. What shall I write on the cake?
+Oliver: Just her name, please. It's Molly.
+Baker: Molly. And what colour should the letters be?
+Oliver: Purple, please. How much will it be?
+Baker: The usual price is twenty pounds, but this shape costs more. Let's say twenty-eight.
+Oliver: OK. Can I pay when I come?
+Baker: Yes, but please give me your phone number now.""",
+[
+ ln("The cake is for a girl who will be ___.", "14|fourteen", "“Sixteen. No, sorry, that's my brother. She'll be fourteen.”", "Chiếc bánh dành cho một bạn gái sắp tròn 14 tuổi."),
+ ln("Taste of the cake: ___", "lemon", "“Most people choose chocolate, but she prefers lemon.”", "Vị bánh: chanh."),
+ ln("Shape of the cake: a ___", "violin", "“Could you make one like a violin?”", "Hình dáng bánh: cây đàn vi-ô-lông."),
+ ln("Oliver will collect the cake on ___.", "Saturday", "“The party is on Sunday.” nhưng “you can collect it on Saturday morning.”", "Oliver sẽ lấy bánh vào thứ Bảy."),
+ ln("Colour of the letters on the cake: ___", "purple", "“Purple, please.”", "Màu chữ trên bánh: tím."),
+ ln("Price of the cake: ___ pounds", "28|twenty-eight|twenty eight", "“The usual price is twenty pounds, but this shape costs more. Let's say twenty-eight.”", "Giá bánh: 28 bảng."),
+], """• be mad about: mê. • collect: đến lấy. • order: đặt hàng.
+Mẹo làm bài: phân biệt ngày tổ chức tiệc (Sunday) với ngày đến lấy bánh (Saturday).""")
+
+build(9, mcq, wfs, errors, preps, cl, reading, op, rws, kws, la, lb)
