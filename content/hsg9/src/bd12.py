@@ -178,10 +178,10 @@ Ivan: Even better. Can I bring my son? He's eight.
 Organiser: Of course, but children must stay with an adult.""",
 [
  ln("The clean-up starts at ___ o'clock.", "7|seven", "“We used to start at nine, but the beach gets crowded in summer, so now it's seven.”", "Buổi dọn rác bắt đầu lúc 7 giờ."),
- ln("Meet at the ___.", "lighthouse", "“At the lighthouse. We'll have a big green tent.”", "Gặp nhau ở ngọn hải đăng."),
+ ln("Meet at the ___ and look for a green tent.", "lighthouse", "“At the lighthouse. We'll have a big green tent.”", "Gặp nhau ở ngọn hải đăng, tìm chiếc lều màu xanh lá cây."),
  ln("Bring your own ___.", "gloves", "“Just bring your own gloves.”", "Tự mang theo găng tay."),
  ln("Number of people this time: ___", "55|fifty-five|fifty five", "“Last time there were only thirty. This time we already have fifty-five names.”", "Số người lần này: 55."),
- ln("Last spring somebody found a wedding ___.", "ring", "“last spring somebody found a wedding ring!”", "Mùa xuân năm ngoái, có người tìm thấy một chiếc nhẫn cưới."),
+ ln("Last spring somebody found a wedding ___.", "ring", "“last spring somebody found a wedding ring!”", "Mùa xuân vừa rồi, có người tìm thấy một chiếc nhẫn cưới."),
  ln("At the end there is a free ___.", "breakfast", "“there's a free breakfast when we finish.”", "Cuối buổi có bữa sáng miễn phí."),
 ], """• clean-up: buổi dọn dẹp. • lighthouse: hải đăng. • crowded: đông đúc. • with joy: vì vui sướng.
 Mẹo làm bài: Last time …, This time … – đọc kĩ câu hỏi hỏi lần nào.""")

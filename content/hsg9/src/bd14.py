@@ -160,7 +160,7 @@ lb = ("Nghe và điền từ", "Em sẽ nghe một người đăng kí thẻ th�
 """Woman: Hello. Welcome to Sunny Side Swimming Pool.
 Martin: Hi. I'd like to become a member, please.
 Woman: Lovely. We have a card for a month, and one for a year. The year card is cheaper in the end.
-Martin: I'm only here until the winter, so I'll take the card for a month.
+Martin: I'm only here for a few weeks, so I'll take the card for a month.
 Woman: Fine. That's twenty-four pounds. Are you a student?
 Martin: Yes, I am. I'm studying law.
 Woman: Then it's only eighteen for you. May I see your student card?

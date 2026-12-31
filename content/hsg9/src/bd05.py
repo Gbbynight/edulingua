@@ -185,7 +185,7 @@ Woman: Someone will visit your home on Friday. If all is well, he's yours.""",
  ln("Around the garden there is a high ___.", "wall", "“Yes, there is, with a high wall around it.”", "Quanh vườn có một bức tường cao."),
  ln("Other pet in the family: a ___", "rabbit", "“Only a rabbit. It lives in the kitchen.”", "Vật nuôi khác trong nhà: một con thỏ."),
  ln("Paul's wife works at home as a ___.", "writer", "“She's a writer, so she works at home.”", "Vợ Paul làm việc ở nhà, là nhà văn."),
- ln("Rusty is afraid of ___.", "thunder", "“Rusty is afraid of thunder.”", "Rusty sợ sấm."),
+ ln("Rusty is afraid of ___.", "thunder|storms|thunderstorms", "“Rusty is afraid of thunder.”", "Rusty sợ sấm."),
  ln("The fee is ___ pounds.", "40|forty", "“There's a fee of forty pounds, which pays for his injections.”", "Khoản phí là 40 bảng."),
 ], """• give somebody a home: nhận nuôi. • injection: mũi tiêm. • be used to: quen với.
 Mẹo làm bài: until May, but now … – ghi thông tin của hiện tại, không ghi thông tin cũ.""")

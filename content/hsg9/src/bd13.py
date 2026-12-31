@@ -135,7 +135,7 @@ la = ("Nghe và chọn đáp án đúng", "Em sẽ nghe thầy Cole nói với h
 Mr Cole: But there is one problem. You are speaking too fast. The audience will be laughing at one joke while you are telling the next.
 Mr Cole: Sophie, I loved the way you cried in the second act. My own mother would believe you.
 Mr Cole: Harry, you know all your lines now. Well done. But please stop looking at your feet. The king never looks at his feet!
-Mr Cole: Now, some bad news. The curtains haven't come. The shop sent us the wrong colour, so we'll have to paint some old sheets.
+Mr Cole: Now, some bad news. We can't use the new curtains. The shop sent us the wrong colour, so we'll have to paint some old sheets.
 Mr Cole: I need five people to help me with that on Thursday after school. Bring an old shirt, because it's going to be messy.
 Mr Cole: The good news is that we have sold all the tickets for Friday. There are still a few for Saturday, so tell your neighbours.
 Mr Cole: The money will not go to the school this year. It will go to the children's hospital, as Emma suggested.

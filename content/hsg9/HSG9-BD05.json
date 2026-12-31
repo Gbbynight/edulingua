@@ -239,7 +239,9 @@
           "type": "TEXT",
           "prompt": "Rusty is afraid of ___.",
           "accepted": [
-            "thunder"
+            "thunder",
+            "storms",
+            "thunderstorms"
           ],
           "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
           "whyCorrect": "“Rusty is afraid of thunder.”",

@@ -176,7 +176,7 @@ Man: Yes. It's sunny, but it's windy on the water, so take a jumper.""",
  ln("The long trip takes ___ hours.", "3|three", "“The short trip takes one hour. The long one takes three, and you stop at a village.”", "Chuyến dài kéo dài 3 tiếng."),
  ln("In the village, visitors can see an old ___.", "mill", "“You can visit an old mill, where they still make flour.”", "Trong làng, du khách có thể xem một cối xay cổ."),
  ln("Tomorrow the boat leaves at ___ o'clock.", "11|eleven", "“Usually at ten, but tomorrow it leaves at eleven.”", "Ngày mai thuyền khởi hành lúc 11 giờ."),
- ln("Get on the boat by the ___.", "bridge", "“By the bridge. You'll see a red flag.”", "Lên thuyền ở cạnh cây cầu."),
+ ln("Get on the boat by the ___, where there is a red flag.", "bridge", "“By the bridge. You'll see a red flag.”", "Lên thuyền ở cạnh cây cầu, chỗ có lá cờ đỏ."),
  ln("Food sold on the boat: ice ___ only", "cream", "“Only ice cream and drinks, I'm afraid.”", "Đồ ăn bán trên thuyền: chỉ có kem."),
  ln("Rosa should take a ___, because it is windy.", "jumper", "“it's windy on the water, so take a jumper.”", "Rosa nên mang áo len vì trời có gió."),
 ], """• mill: cối xay. • flour: bột mì. • early bird: người hay dậy sớm. • jumper: áo len chui đầu.

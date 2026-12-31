@@ -133,7 +133,7 @@ Ruby: She doesn't enjoy restaurants. She always says that the music is too loud.
 Leo: Good idea. But how can we keep it a secret? She comes here every day.
 Ruby: Mum will take her shopping in the morning. We'll have three hours to get everything ready.
 Leo: Who's going to cook?
-Ruby: Dad wanted to, but the last time he burned the rice! Aunt Jo has promised to do it.
+Ruby: Dad wanted to, but last time he burned the rice! Aunt Jo has promised to do it.
 Leo: Thank goodness. Now, the present. I was thinking of a scarf.
 Ruby: She has eleven scarves, Leo! I've got a better idea. Do you remember the box of old photographs in the cupboard?
 Leo: Yes. They're all mixed up, and some of them are torn.
