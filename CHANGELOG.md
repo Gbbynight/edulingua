@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 40 Ôn thi vào 10 THPT – 31/12/2026 (không đổi mã ứng dụng)
+- V10-BD40 → Bộ đề 40: 40 câu, 60 phút, 8 bài, theo cấu trúc đề tuyển sinh tỉnh Lạng Sơn năm học 2025–2026, có đáp án, giải thích, bản dịch và câu đọc mẫu.
+
 ## Học liệu Bộ đề 39 Ôn thi vào 10 THPT – 31/12/2026 (không đổi mã ứng dụng)
 - V10-BD39 → Bộ đề 39: 40 câu, 60 phút, 7 bài, theo cấu trúc đề tuyển sinh tỉnh Lạng Sơn năm học 2024–2025, có đáp án, giải thích, bản dịch và câu đọc mẫu.
 

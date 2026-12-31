@@ -1,4 +1,4 @@
-"""Khuôn soạn Bộ đề ôn thi vào 10 THPT (mã V10-BD01 trở đi): 40 câu, 60 phút; build = 7 bài (đề đến năm học 2025–2026), build26 = 8 bài (đề từ năm học 2026–2027).
+"""Khuôn soạn Bộ đề ôn thi vào 10 THPT (mã V10-BD01 trở đi): 40 câu, 60 phút; build = 7 bài (đề đến năm học 2024–2025), build26 = 8 bài (đề từ năm học 2025–2026).
 Dùng lại khuôn lớp 9 (kit9): phương án đúng luôn viết đầu tiên, kit tự rải vị trí A–D."""
 import itertools, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "hsg9" / "src"))
@@ -84,7 +84,7 @@ def pick(words, opts, rule, why, wrong, vi):
     return {**q, "section": "Viết câu theo gợi ý", "skill": "Writing", "speakEn": opts.split("|")[0]}
 
 def build26(n, source, phon, mcq, wfs, cl, reading, errs, picks, rws):
-    """Cấu trúc đề tuyển sinh từ năm học 2026–2027: 8 bài, 40 câu."""
+    """Cấu trúc đề tuyển sinh từ năm học 2025–2026: 8 bài, 40 câu."""
     groups = [
         group("LANGUAGE", "Bài 1. Phát âm", "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.", *phon),
         group("LANGUAGE", "Bài 2. Chọn đáp án đúng", "Chọn phương án đúng nhất để hoàn thành câu.", *mcq),
