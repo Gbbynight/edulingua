@@ -1179,7 +1179,8 @@
      "type": "TEXT",
      "prompt": "My father was angry ___ me because I had told a lie.",
      "accepted": [
-      "with"
+      "with",
+      "at"
      ],
      "explanationVi": "angry with sb: giận ai.",
      "whyCorrect": "angry + with + người.",
@@ -1239,7 +1240,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): Once her dog ___ killed by falling rocks right beside her.",
      "accepted": [
-      "was"
+      "was",
+      "got"
      ],
      "explanationVi": "Bị động quá khứ đơn: was + V3.",
      "whyCorrect": "her dog was killed.",
@@ -1276,8 +1278,8 @@
      "speakEn": "Today, however, she is remembered as one of the greatest fossil hunters in history, and children in her town learn about her at school."
     }
    ],
-   "passage": "Two hundred and fifty years ago nobody in Europe knew anything about dinosaurs. Then, in 1811, a poor English girl called Mary Anning made a surprising discovery. She was only twelve, and she sold shells (1) ___ tourists to help her family. One day, after a storm, she saw strange bones in the cliff near her home.\n\nIt took workers several months to dig out the animal. It was over five metres long and looked (2) ___ a mixture of a fish and a crocodile. Mary went on searching all her life, although the work was dangerous. Once her dog (3) ___ killed by falling rocks right beside her.\n\nFamous scientists bought her fossils and wrote books about them, but they (4) ___ mentioned her name. Women were not allowed to join their society. Today, however, she is remembered as one of the greatest fossil hunters (5) ___ history, and children in her town learn about her at school.",
-   "passageVi": "Hai trăm năm mươi năm trước, không ai ở châu Âu biết gì về khủng long. Rồi năm 1811, một cô bé người Anh nghèo tên Mary Anning có phát hiện bất ngờ. Cô mới mười hai tuổi, bán vỏ sò (1) cho du khách để giúp gia đình. Một hôm, sau cơn bão, cô thấy những chiếc xương lạ trên vách đá gần nhà.\n\nCông nhân mất vài tháng để đào con vật lên. Nó dài hơn năm mét và trông (2) giống sự pha trộn giữa cá và cá sấu. Mary tiếp tục tìm kiếm cả đời dù công việc nguy hiểm. Có lần con chó của bà (3) bị đá rơi đè chết ngay bên cạnh.\n\nCác nhà khoa học nổi tiếng mua hóa thạch của bà và viết sách về chúng, nhưng họ (4) hiếm khi nhắc tên bà. Phụ nữ không được vào hội của họ. Tuy nhiên, ngày nay bà được nhớ đến như một trong những người săn hóa thạch vĩ đại nhất (5) trong lịch sử, và trẻ em ở thị trấn học về bà ở trường."
+   "passage": "Two hundred and fifty years ago nobody in Europe knew much about the animals that lived millions of years ago. Then, in 1811, a poor English girl called Mary Anning made a surprising discovery. She was only twelve, and she sold shells (1) ___ tourists to help her family. One day, after a storm, she saw strange bones in the cliff near her home.\n\nIt took workers several months to dig out the animal. It was over five metres long and looked (2) ___ a mixture of a fish and a crocodile. Mary went on searching all her life, although the work was dangerous. Once her dog (3) ___ killed by falling rocks right beside her.\n\nFamous scientists bought her fossils and wrote books about them, but they (4) ___ mentioned her name. Women were not allowed to join their society. Today, however, she is remembered as one of the greatest fossil hunters (5) ___ history, and children in her town learn about her at school.",
+   "passageVi": "Hai trăm năm mươi năm trước, không ai ở châu Âu biết nhiều về những con vật sống hàng triệu năm trước. Rồi năm 1811, một cô bé người Anh nghèo tên Mary Anning có phát hiện bất ngờ. Cô mới mười hai tuổi, bán vỏ sò (1) cho du khách để giúp gia đình. Một hôm, sau cơn bão, cô thấy những chiếc xương lạ trên vách đá gần nhà.\n\nCông nhân mất vài tháng để đào con vật lên. Nó dài hơn năm mét và trông (2) giống sự pha trộn giữa cá và cá sấu. Mary tiếp tục tìm kiếm cả đời dù công việc nguy hiểm. Có lần con chó của bà (3) bị đá rơi đè chết ngay bên cạnh.\n\nCác nhà khoa học nổi tiếng mua hóa thạch của bà và viết sách về chúng, nhưng họ (4) hiếm khi nhắc tên bà. Phụ nữ không được vào hội của họ. Tuy nhiên, ngày nay bà được nhớ đến như một trong những người săn hóa thạch vĩ đại nhất (5) trong lịch sử, và trẻ em ở thị trấn học về bà ở trường."
   },
   {
    "part": "READING",
@@ -1511,12 +1513,12 @@
      "prompt": "He couldn't answer because he didn't know the word.\n→ He didn't know ___",
      "accepted": [
       "the word, so he couldn't answer",
-      "the word, so he could not answer",
       "the word so he couldn't answer",
+      "the word, so he could not answer",
       "the word so he could not answer",
       "He didn't know the word, so he couldn't answer",
-      "He didn't know the word, so he could not answer",
       "He didn't know the word so he couldn't answer",
+      "He didn't know the word, so he could not answer",
       "He didn't know the word so he could not answer"
      ],
      "explanationVi": "because (lí do) = so (kết quả).",
@@ -1603,12 +1605,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nShall / we / meet / front / the cinema / at 7 p.m.?",
      "accepted": [
-      "Shall we meet in front of the cinema at 7 p.m."
+      "Shall we meet in front of the cinema at 7 p.m?"
      ],
      "explanationVi": "Shall we + V?; in front of.",
      "whyCorrect": "meet in front of.",
      "translationVi": "Bảy giờ tối gặp nhau trước rạp chiếu phim nhé?",
-     "speakEn": "Shall we meet in front of the cinema at 7 p.m."
+     "speakEn": "Shall we meet in front of the cinema at 7 p.m?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1617,24 +1619,14 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThere / not be / any buses / so / we / have to / walk / home.",
      "accepted": [
       "There were not any buses so we had to walk home.",
-      "There were not any buses so we have to walk home",
+      "There were not any buses, so we had to walk home.",
       "There weren't any buses so we had to walk home",
-      "There weren't any buses so we have to walk home",
-      "There are not any buses so we had to walk home",
-      "There are not any buses so we have to walk home",
-      "There aren't any buses so we had to walk home",
-      "There aren't any buses so we have to walk home",
-      "There were not any buses, so we had to walk home",
-      "There were not any buses, so we have to walk home",
       "There weren't any buses, so we had to walk home",
-      "There weren't any buses, so we have to walk home",
-      "There are not any buses, so we had to walk home",
+      "There are not any buses so we have to walk home",
       "There are not any buses, so we have to walk home",
-      "There aren't any buses, so we had to walk home",
+      "There aren't any buses so we have to walk home",
       "There aren't any buses, so we have to walk home",
-      "There're not any buses so we had to walk home",
       "There're not any buses so we have to walk home",
-      "There're not any buses, so we had to walk home",
       "There're not any buses, so we have to walk home"
      ],
      "explanationVi": "There weren't any + N số nhiều; had to.",

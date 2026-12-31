@@ -1192,7 +1192,8 @@
      "type": "TEXT",
      "prompt": "He was late ___ school three times last week.",
      "accepted": [
-      "for"
+      "for",
+      "to"
      ],
      "explanationVi": "late for: muộn.",
      "whyCorrect": "late for school.",
@@ -1594,10 +1595,18 @@
       "the most hard-working in her group",
       "the most hardworking student in her group",
       "the most hardworking in her group",
+      "the hardest-working student in her group",
+      "the hardest-working in her group",
+      "the hardest working student in her group",
+      "the hardest working in her group",
       "Mai is the most hard-working student in her group",
       "Mai is the most hard-working in her group",
       "Mai is the most hardworking student in her group",
-      "Mai is the most hardworking in her group"
+      "Mai is the most hardworking in her group",
+      "Mai is the hardest-working student in her group",
+      "Mai is the hardest-working in her group",
+      "Mai is the hardest working student in her group",
+      "Mai is the hardest working in her group"
      ],
      "explanationVi": "Hơn mọi người khác = so sánh nhất.",
      "whyCorrect": "→ the most hard-working.",
@@ -1646,12 +1655,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhich / subject / you / like / best / school?",
      "accepted": [
-      "Which subject do you like best at school."
+      "Which subject do you like best at school?"
      ],
      "explanationVi": "Which + N + do you like best?",
      "whyCorrect": "do you like best at school.",
      "translationVi": "Ở trường bạn thích môn nào nhất?",
-     "speakEn": "Which subject do you like best at school."
+     "speakEn": "Which subject do you like best at school?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1709,7 +1718,11 @@
       "Remember to turn off the lights before leaving the room.",
       "Remember to turn off the lights before you leave the room",
       "Remember to turn the lights off before leaving the room",
-      "Remember to turn the lights off before you leave the room"
+      "Remember to turn the lights off before you leave the room",
+      "Remember to turn off all the lights before leaving the room",
+      "Remember to turn off all the lights before you leave the room",
+      "Remember to turn off lights before leaving the room",
+      "Remember to turn off lights before you leave the room"
      ],
      "explanationVi": "remember to V; before + V-ing.",
      "whyCorrect": "Remember to turn off … before leaving.",

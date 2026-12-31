@@ -920,14 +920,14 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "The teacher asked us ___ (not talk) during the test.",
+     "prompt": "The guide asked us ___ (not feed) the monkeys.",
      "accepted": [
-      "not to talk"
+      "not to feed"
      ],
      "explanationVi": "ask sb not to V.",
-     "whyCorrect": "asked us → not to talk.",
-     "translationVi": "Cô giáo yêu cầu chúng tôi không nói chuyện trong giờ kiểm tra.",
-     "speakEn": "The teacher asked us not to talk during the test."
+     "whyCorrect": "asked us → not to feed.",
+     "translationVi": "Hướng dẫn viên yêu cầu chúng tôi không cho khỉ ăn.",
+     "speakEn": "The guide asked us not to feed the monkeys."
     },
     {
      "section": "Chia động từ",
@@ -1163,14 +1163,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "My cousin is allergic ___ seafood.",
+     "prompt": "My best friend is allergic ___ cats.",
      "accepted": [
       "to"
      ],
      "explanationVi": "allergic to: dị ứng.",
      "whyCorrect": "allergic + to.",
-     "translationVi": "Em họ tôi dị ứng hải sản.",
-     "speakEn": "My cousin is allergic to seafood."
+     "translationVi": "Bạn thân tôi dị ứng với mèo.",
+     "speakEn": "My best friend is allergic to cats."
     },
     {
      "section": "Giới từ",
@@ -1189,14 +1189,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Don't throw stones ___ the birds!",
+     "prompt": "Somebody threw a snowball ___ our teacher!",
      "accepted": [
       "at"
      ],
      "explanationVi": "throw at: ném vào.",
-     "whyCorrect": "throw stones at.",
-     "translationVi": "Đừng ném đá vào chim!",
-     "speakEn": "Don't throw stones at the birds!"
+     "whyCorrect": "threw a snowball at.",
+     "translationVi": "Có ai đó ném bóng tuyết vào thầy giáo!",
+     "speakEn": "Somebody threw a snowball at our teacher!"
     }
    ]
   },
@@ -1303,7 +1303,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (4): Dao's door to say ___.",
+     "prompt": "Chỗ trống (4): She baked a cake, walked across the street and knocked on the door to say ___.",
      "options": [
       "excuse",
       "forgive",
@@ -1327,8 +1327,8 @@
        "why": "Sai nghĩa."
       }
      ],
-     "translationVi": "Bà nướng một chiếc bánh, sang đường và gõ cửa nhà bà Đào để xin lỗi.",
-     "speakEn": "Dao's door to say sorry."
+     "translationVi": "Bà nướng một chiếc bánh, sang đường và gõ cửa để xin lỗi.",
+     "speakEn": "She baked a cake, walked across the street and knocked on the door to say sorry."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1362,8 +1362,8 @@
      "speakEn": "Nobody ever came to look for it."
     }
    ],
-   "passage": "It was one o'clock in the morning when Mrs. Dao's phone rang. A woman said in an angry voice, “Your dog is barking so loudly (1) ___ I can't sleep!” Then she put the phone down.\n\nThe next night, at exactly one o'clock, the woman's own phone rang. She got out of bed and answered (2) ___. It was Mrs. Dao. “Good evening,” she said politely. “I'm calling to tell you that I haven't (3) ___ a dog.”\n\nThe next morning the woman could not help laughing. She baked a cake, walked across the street and knocked on Mrs. Dao's door to say (4) ___. While they were drinking tea, they heard the barking again. It came from the empty house at the corner. A small brown dog was shut in the garden, with no food and no water.\n\nThey got it out together. Nobody ever came to look (5) ___ it. Now it sleeps one week in one house and one week in the other, and it has not barked at night since.",
-   "passageVi": "Một giờ sáng thì điện thoại nhà bà Đào reo. Một người phụ nữ nói giọng tức giận: “Chó nhà bà sủa to (1) đến mức tôi không ngủ được!” Rồi bà ta dập máy.\n\nĐêm hôm sau, đúng một giờ, điện thoại của chính người phụ nữ ấy reo. Bà ra khỏi giường và (2) nghe máy. Là bà Đào. “Chào bà,” bà Đào lịch sự nói. “Tôi gọi để báo rằng tôi (3) không có con chó nào.”\n\nSáng hôm sau người phụ nữ không nhịn được cười. Bà nướng một chiếc bánh, sang đường và gõ cửa nhà bà Đào để (4) xin lỗi. Đang uống trà thì họ lại nghe tiếng sủa. Nó phát ra từ ngôi nhà trống ở góc phố. Một con chó nâu nhỏ bị nhốt trong vườn, không thức ăn, không nước.\n\nHai người cùng đưa nó ra. Không ai đến (5) tìm nó. Giờ nó ngủ một tuần ở nhà này, một tuần ở nhà kia, và từ đó không sủa đêm nữa."
+   "passage": "It was one o'clock in the morning when Mrs. Dao's phone rang. A woman said in an angry voice, “Your dog is barking so loudly (1) ___ I can't sleep!” Then she put the phone down.\n\nThe next night, at exactly one o'clock, the woman's own phone rang. She got out of bed and answered (2) ___. It was Mrs. Dao. “Good evening,” she said politely. “I'm calling to tell you that I haven't (3) ___ a dog.”\n\nThe next morning the woman could not help laughing. She baked a cake, walked across the street and knocked on the door to say (4) ___. While they were drinking tea, they heard the barking again. It came from the empty house at the corner. A small brown dog was shut in the garden, with no food and no water.\n\nThey got it out together. Nobody ever came to look (5) ___ it. Now it sleeps one week in one house and one week in the other, and it has not barked at night since.",
+   "passageVi": "Một giờ sáng thì điện thoại nhà bà Đào reo. Một người phụ nữ nói giọng tức giận: “Chó nhà bà sủa to (1) đến mức tôi không ngủ được!” Rồi bà ta dập máy.\n\nĐêm hôm sau, đúng một giờ, điện thoại của chính người phụ nữ ấy reo. Bà ra khỏi giường và (2) nghe máy. Là bà Đào. “Chào bà,” bà Đào lịch sự nói. “Tôi gọi để báo rằng tôi (3) không có con chó nào.”\n\nSáng hôm sau người phụ nữ không nhịn được cười. Bà nướng một chiếc bánh, sang đường và gõ cửa để (4) xin lỗi. Đang uống trà thì họ lại nghe tiếng sủa. Nó phát ra từ ngôi nhà trống ở góc phố. Một con chó nâu nhỏ bị nhốt trong vườn, không thức ăn, không nước.\n\nHai người cùng đưa nó ra. Không ai đến (5) tìm nó. Giờ nó ngủ một tuần ở nhà này, một tuần ở nhà kia, và từ đó không sủa đêm nữa."
   },
   {
    "part": "READING",
@@ -1561,10 +1561,14 @@
       "most",
       "more than any other sport",
       "better than any other sport",
+      "the best",
+      "the most",
       "I like volleyball best",
       "I like volleyball most",
       "I like volleyball more than any other sport",
-      "I like volleyball better than any other sport"
+      "I like volleyball better than any other sport",
+      "I like volleyball the best",
+      "I like volleyball the most"
      ],
      "explanationVi": "favourite = like best.",
      "whyCorrect": "→ like volleyball best.",
@@ -1612,28 +1616,28 @@
      "prompt": "Quan is ill, so he can't take part in the match.\n→ Because of his ___",
      "accepted": [
       "illness, Quan can't take part in the match",
-      "being ill, Quan can't take part in the match",
       "illness Quan can't take part in the match",
+      "being ill, Quan can't take part in the match",
       "being ill Quan can't take part in the match",
       "Because of his illness, Quan can't take part in the match",
-      "Because of his being ill, Quan can't take part in the match",
       "Because of his illness Quan can't take part in the match",
+      "Because of his being ill, Quan can't take part in the match",
       "Because of his being ill Quan can't take part in the match",
       "illness, Quan can not take part in the match",
-      "illness, Quan cannot take part in the match",
-      "being ill, Quan can not take part in the match",
-      "being ill, Quan cannot take part in the match",
       "illness Quan can not take part in the match",
+      "illness, Quan cannot take part in the match",
       "illness Quan cannot take part in the match",
+      "being ill, Quan can not take part in the match",
       "being ill Quan can not take part in the match",
+      "being ill, Quan cannot take part in the match",
       "being ill Quan cannot take part in the match",
       "Because of his illness, Quan can not take part in the match",
-      "Because of his illness, Quan cannot take part in the match",
-      "Because of his being ill, Quan can not take part in the match",
-      "Because of his being ill, Quan cannot take part in the match",
       "Because of his illness Quan can not take part in the match",
+      "Because of his illness, Quan cannot take part in the match",
       "Because of his illness Quan cannot take part in the match",
+      "Because of his being ill, Quan can not take part in the match",
       "Because of his being ill Quan can not take part in the match",
+      "Because of his being ill, Quan cannot take part in the match",
       "Because of his being ill Quan cannot take part in the match"
      ],
      "explanationVi": "Because of + danh từ.",
@@ -1669,13 +1673,13 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow many / player / there / be / a football team?",
      "accepted": [
-      "How many players are there in a football team.",
+      "How many players are there in a football team?",
       "How many players are there on a football team"
      ],
      "explanationVi": "How many + N số nhiều + are there?",
      "whyCorrect": "How many players are there.",
      "translationVi": "Một đội bóng đá có bao nhiêu cầu thủ?",
-     "speakEn": "How many players are there in a football team."
+     "speakEn": "How many players are there in a football team?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1684,7 +1688,9 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nShe / already / finish / her homework, / so / she / can / go out.",
      "accepted": [
       "She has already finished her homework, so she can go out.",
-      "She has already finished her homework so she can go out"
+      "She has already finished her homework so she can go out.",
+      "She has already finished her homework so she can go out",
+      "She has already finished her homework, so she can go out"
      ],
      "explanationVi": "already → hiện tại hoàn thành.",
      "whyCorrect": "has already finished.",

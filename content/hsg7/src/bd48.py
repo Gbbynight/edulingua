@@ -34,7 +34,7 @@ errors = (
  fix("Could you tell me what time [is it], please?", "it is", "Câu hỏi gián tiếp không đảo ngữ.", "is it → it is.", "Bạn cho mình hỏi mấy giờ rồi?"),
  fix("We have been here [from] Monday.", "since", "since + mốc thời gian (hoàn thành).", "from → since.", "Chúng tôi ở đây từ thứ Hai."),
  fix("She doesn't like coffee, and I don't like it [neither].", "either", "Câu đã phủ định → either.", "neither → either.", "Cô ấy không thích cà phê, tôi cũng không."),
- fix("Can you give me [an] advice about my science project?", "some|a piece of|a bit of", "advice không đếm được.", "an advice → some advice.", "Bạn cho mình lời khuyên về dự án khoa học được không?"),
+ fix("Can you give me [an] advice about my science project?", "some|a piece of|a bit of|any", "advice không đếm được.", "an advice → some advice.", "Bạn cho mình lời khuyên về dự án khoa học được không?"),
  """• children. • could you tell me what time it is. • since Monday. • don't … either. • some advice.""")
 
 preps = (
@@ -95,16 +95,16 @@ rws = (
  rw("People say that this well is two hundred years old.", "It is", "said that this well is two hundred years old", "It is said that: người ta nói rằng.", "People say → It is said.", "Người ta nói cái giếng này hai trăm năm tuổi."),
  rw("I haven't had such a good laugh for months.", "It's months", "since I {last |}had such a good laugh", "It's + khoảng thời gian + since + quá khứ đơn.", "haven't had for → since I had.", "Mấy tháng rồi tôi mới được cười vui như vậy."),
  rw("The map was useful. It helped us to find the cave.", "The map which", "helped us {to find|find} the cave was useful", "Nối bằng which, bỏ it.", "The map which helped … was useful.", "Tấm bản đồ giúp chúng tôi tìm hang rất hữu ích."),
- rw("If you don't wear a coat, you'll catch a cold.", "Wear a coat", "or you'll catch a cold || , or you'll catch a cold || or you will catch a cold || , or you will catch a cold", "Câu mệnh lệnh + or: nếu không thì.", "→ Wear a coat or you'll ….", "Mặc áo khoác vào, không thì cảm lạnh đấy."),
+ rw("If you don't wear a coat, you'll catch a cold.", "Wear a coat or", "{you'll|you will} catch a cold || else {you'll|you will} catch a cold", "Câu mệnh lệnh + or: nếu không thì.", "→ Wear a coat or you'll ….", "Mặc áo khoác vào, không thì cảm lạnh đấy."),
  rw("They didn't tell me about the meeting.", "I", "{was not|wasn't} told about the meeting", "Bị động quá khứ đơn phủ định.", "didn't tell → wasn't told.", "Tôi không được báo về cuộc họp."),
  """• It is said that. • It's months since. • which helped. • Mệnh lệnh + or. • wasn't told.""")
 
 cues = (
  cu("My uncle / be / a taxi driver / but / he / not / like / the job.", "My uncle is a taxi driver, but he {does not|doesn't} like the job || My uncle is a taxi driver but he {does not|doesn't} like the job || My uncle was a taxi driver, but he {did not|didn't} like the job", "but + mệnh đề.", "but he doesn't like.", "Chú tôi lái taxi nhưng không thích nghề này."),
- cu("What / you / usually / do / your free time?", "What do you usually do in your free time", "in one's free time.", "do you usually do in.", "Bạn thường làm gì lúc rảnh?"),
+ cu("Where / your family / usually / go / the summer holidays?", "Where does your family usually go {in|for|during} the summer holidays || Where do your family usually go {in|for|during} the summer holidays", "Where does + S + usually + V?", "does your family usually go.", "Gia đình bạn thường đi đâu vào kì nghỉ hè?"),
  cu("The boys / be / excited / go / camping / tomorrow.", "The boys are excited {about going|to go} camping tomorrow", "excited about V-ing.", "are excited about going.", "Các cậu bé háo hức vì mai đi cắm trại."),
  cu("I / find / it / hard / remember / new words.", "I {find|found} it hard to remember new words", "find it + adj + to V.", "find it hard to remember.", "Tôi thấy khó nhớ từ mới."),
  cu("She / work / this bakery / since / she / leave / school.", "She has {worked|been working} {in|at} this bakery since she left school", "since + quá khứ đơn → hoàn thành.", "has worked … since she left.", "Cô ấy làm ở tiệm bánh này từ khi học xong."),
- """• but. • in your free time. • excited about V-ing. • find it hard to V. • has worked since.""")
+ """• but. • Where does … usually go. • excited about V-ing. • find it hard to V. • has worked since.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

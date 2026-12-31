@@ -889,7 +889,8 @@
      "type": "TEXT",
      "prompt": "Nobody likes ___ (laugh) at in public.",
      "accepted": [
-      "being laughed"
+      "being laughed",
+      "to be laughed"
      ],
      "explanationVi": "like + being V3 (bị động).",
      "whyCorrect": "bị cười nhạo → being laughed at.",
@@ -913,15 +914,15 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "This is the first time I ___ (eat) Thai food.",
+     "prompt": "This is the first time my father ___ (cook) Thai food for us.",
      "accepted": [
-      "have eaten",
-      "'ve eaten"
+      "has cooked",
+      "'s cooked"
      ],
      "explanationVi": "This is the first time + hiện tại hoàn thành.",
-     "whyCorrect": "the first time → have eaten.",
-     "translationVi": "Đây là lần đầu tôi ăn món Thái.",
-     "speakEn": "This is the first time I have eaten Thai food."
+     "whyCorrect": "the first time → has cooked.",
+     "translationVi": "Đây là lần đầu bố nấu món Thái cho chúng tôi.",
+     "speakEn": "This is the first time my father has cooked Thai food for us."
     },
     {
      "section": "Chia động từ",
@@ -1041,12 +1042,12 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The sudden ___ of the cat made the little girl cry. (APPEAR)",
+     "prompt": "The sudden ___ of her cat made the little girl cry. She looked for it everywhere. (APPEAR)",
      "accepted": [
       "disappearance"
      ],
      "explanationVi": "appear → disappear → disappearance: sự biến mất.",
-     "whyCorrect": "Bé khóc vì mèo biến mất.",
+     "whyCorrect": "Bé đi tìm khắp nơi → mèo biến mất.",
      "vocabulary": [
       {
        "term": "disappearance",
@@ -1054,8 +1055,8 @@
        "note": "/ˌdɪsəˈpɪərəns/"
       }
      ],
-     "translationVi": "Con mèo đột nhiên biến mất làm cô bé khóc.",
-     "speakEn": "The sudden disappearance of the cat made the little girl cry."
+     "translationVi": "Con mèo đột nhiên biến mất làm cô bé khóc. Bé tìm nó khắp nơi.",
+     "speakEn": "The sudden disappearance of her cat made the little girl cry. She looked for it everywhere."
     }
    ]
   },
@@ -1082,14 +1083,14 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "She sings [more beautiful] than her sister.",
+     "prompt": "Vy draws [more beautiful] than anyone else in her class.",
      "accepted": [
       "more beautifully"
      ],
-     "explanationVi": "sings + trạng từ.",
+     "explanationVi": "draws + trạng từ.",
      "whyCorrect": "beautiful → beautifully.",
-     "translationVi": "Cô ấy hát hay hơn chị gái.",
-     "speakEn": "She sings more beautifully than her sister."
+     "translationVi": "Vy vẽ đẹp hơn mọi bạn khác trong lớp.",
+     "speakEn": "Vy draws more beautifully than anyone else in her class."
     },
     {
      "section": "Sửa lỗi",
@@ -1183,7 +1184,8 @@
      "type": "TEXT",
      "prompt": "The concert was put ___ until next Saturday because of the storm.",
      "accepted": [
-      "off"
+      "off",
+      "back"
      ],
      "explanationVi": "put off: hoãn.",
      "whyCorrect": "Vì bão → hoãn.",
@@ -1228,14 +1230,14 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (2): Roman soldiers received money to buy salt, and the English word “salary” comes ___ the Latin word for salt.",
+     "prompt": "Chỗ trống (2): People often say that Roman soldiers received money to buy salt, and the English word “salary” comes ___ the Latin word for salt.",
      "accepted": [
       "from"
      ],
      "explanationVi": "come from: bắt nguồn từ.",
      "whyCorrect": "comes from the Latin word.",
-     "translationVi": "Lính La Mã nhận tiền để mua muối, và từ tiếng Anh “salary” bắt nguồn từ từ La-tinh chỉ muối.",
-     "speakEn": "Roman soldiers received money to buy salt, and the English word “salary” comes from the Latin word for salt."
+     "translationVi": "Người ta thường kể rằng lính La Mã nhận tiền để mua muối, và từ tiếng Anh “salary” bắt nguồn từ từ La-tinh chỉ muối.",
+     "speakEn": "People often say that Roman soldiers received money to buy salt, and the English word “salary” comes from the Latin word for salt."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1245,7 +1247,9 @@
      "accepted": [
       "stop",
       "keep",
-      "prevent"
+      "prevent",
+      "protect",
+      "save"
      ],
      "explanationVi": "stop/keep/prevent sth from V-ing: ngăn.",
      "whyCorrect": "from going bad.",
@@ -1285,8 +1289,8 @@
      "speakEn": "The sun dries the water, and only the white salt is left."
     }
    ],
-   "passage": "Salt is cheap today, but long ago it was as valuable (1) ___ gold in some places. Roman soldiers received money to buy salt, and the English word “salary” comes (2) ___ the Latin word for salt. In parts of Africa, people even used blocks of salt as money.\n\nWhy was it so important? Before there were fridges, salt was the best way to (3) ___ meat and fish from going bad. A family with enough salt could eat well all winter.\n\nThere are two ways to get it. Some salt is dug out of the ground, and some is (4) ___ from sea water. On the coast of Nghe An, workers let sea water onto flat fields early in the morning. The sun dries the water, and only the white salt is (5) ___. It is hot and difficult work, so remember that when you pass the salt at dinner.",
-   "passageVi": "Ngày nay muối rẻ, nhưng ngày xưa ở một số nơi nó quý (1) như vàng. Lính La Mã nhận tiền để mua muối, và từ tiếng Anh “salary” bắt nguồn (2) từ từ La-tinh chỉ muối. Ở vài vùng châu Phi, người ta còn dùng những khối muối làm tiền.\n\nVì sao muối quan trọng thế? Trước khi có tủ lạnh, muối là cách tốt nhất để (3) ngăn thịt và cá bị hỏng. Gia đình có đủ muối có thể ăn no đủ cả mùa đông.\n\nCó hai cách lấy muối. Một số muối được đào từ lòng đất, và một số được (4) làm từ nước biển. Ở bờ biển Nghệ An, diêm dân cho nước biển vào ruộng phẳng từ sáng sớm. Mặt trời làm khô nước, và chỉ còn (5) lại muối trắng. Đó là công việc nóng nực và vất vả, nên hãy nhớ điều đó khi bạn chuyền lọ muối trong bữa tối."
+   "passage": "Salt is cheap today, but long ago it was as valuable (1) ___ gold in some places. People often say that Roman soldiers received money to buy salt, and the English word “salary” comes (2) ___ the Latin word for salt. In parts of Africa, people even used blocks of salt as money.\n\nWhy was it so important? Before there were fridges, salt was the best way to (3) ___ meat and fish from going bad. A family with enough salt could eat well all winter.\n\nThere are two ways to get it. Some salt is dug out of the ground, and some is (4) ___ from sea water. On the coast of Nghe An, workers let sea water onto flat fields early in the morning. The sun dries the water, and only the white salt is (5) ___. It is hot and difficult work, so remember that when you pass the salt at dinner.",
+   "passageVi": "Ngày nay muối rẻ, nhưng ngày xưa ở một số nơi nó quý (1) như vàng. Người ta thường kể rằng lính La Mã nhận tiền để mua muối, và từ tiếng Anh “salary” bắt nguồn (2) từ từ La-tinh chỉ muối. Ở vài vùng châu Phi, người ta còn dùng những khối muối làm tiền.\n\nVì sao muối quan trọng thế? Trước khi có tủ lạnh, muối là cách tốt nhất để (3) ngăn thịt và cá bị hỏng. Gia đình có đủ muối có thể ăn no đủ cả mùa đông.\n\nCó hai cách lấy muối. Một số muối được đào từ lòng đất, và một số được (4) làm từ nước biển. Ở bờ biển Nghệ An, diêm dân cho nước biển vào ruộng phẳng từ sáng sớm. Mặt trời làm khô nước, và chỉ còn (5) lại muối trắng. Đó là công việc nóng nực và vất vả, nên hãy nhớ điều đó khi bạn chuyền lọ muối trong bữa tối."
   },
   {
    "part": "READING",
@@ -1484,9 +1488,13 @@
       "had already begun",
       "had begun",
       "When we got to the cinema, the film had already started",
+      "When we got to the cinema the film had already started",
       "When we got to the cinema, the film had started",
+      "When we got to the cinema the film had started",
       "When we got to the cinema, the film had already begun",
-      "When we got to the cinema, the film had begun"
+      "When we got to the cinema the film had already begun",
+      "When we got to the cinema, the film had begun",
+      "When we got to the cinema the film had begun"
      ],
      "explanationVi": "Quá khứ hoàn thành: việc xảy ra trước.",
      "whyCorrect": "started before → had started.",
@@ -1500,16 +1508,16 @@
      "prompt": "I don't have enough money, so I can't buy that jacket.\n→ If I had ___",
      "accepted": [
       "enough money, I could buy that jacket",
-      "enough money, I would buy that jacket",
-      "enough money, I'd buy that jacket",
       "enough money I could buy that jacket",
+      "enough money, I would buy that jacket",
       "enough money I would buy that jacket",
+      "enough money, I'd buy that jacket",
       "enough money I'd buy that jacket",
       "If I had enough money, I could buy that jacket",
-      "If I had enough money, I would buy that jacket",
-      "If I had enough money, I'd buy that jacket",
       "If I had enough money I could buy that jacket",
+      "If I had enough money, I would buy that jacket",
       "If I had enough money I would buy that jacket",
+      "If I had enough money, I'd buy that jacket",
       "If I had enough money I'd buy that jacket"
      ],
      "explanationVi": "Điều kiện loại 2: trái hiện tại.",

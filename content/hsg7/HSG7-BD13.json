@@ -817,7 +817,7 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "All of the ___ in the water-carrying race must finish in five minutes.",
+     "prompt": "All ten ___ in the water-carrying race must finish in five minutes.",
      "options": [
       "teams",
       "team",
@@ -825,8 +825,8 @@
       "teaming"
      ],
      "correctIndex": 0,
-     "explanationVi": "All of the + danh từ đếm được số nhiều.",
-     "whyCorrect": "All of the teams.",
+     "explanationVi": "số từ + danh từ đếm được số nhiều.",
+     "whyCorrect": "All ten teams.",
      "wrongOptions": [
       {
        "index": 1,
@@ -841,8 +841,8 @@
        "why": "Sai từ loại."
       }
      ],
-     "translationVi": "Tất cả các đội trong cuộc thi gánh nước phải về đích trong năm phút.",
-     "speakEn": "All of the teams in the water-carrying race must finish in five minutes."
+     "translationVi": "Cả mười đội trong cuộc thi gánh nước phải về đích trong năm phút.",
+     "speakEn": "All ten teams in the water-carrying race must finish in five minutes."
     },
     {
      "section": "Giao tiếp",
@@ -932,7 +932,8 @@
      "type": "TEXT",
      "prompt": "My sister hates ___ (wait) for buses.",
      "accepted": [
-      "waiting"
+      "waiting",
+      "to wait"
      ],
      "explanationVi": "hate + V-ing.",
      "whyCorrect": "hates → waiting.",
@@ -1368,12 +1369,12 @@
        "why": "what không đứng sau danh từ."
       }
      ],
-     "translationVi": "Hàng nghìn người đến xem, và số tiền mà quyên góp được dùng để giúp trẻ em bị bệnh.",
+     "translationVi": "Hàng nghìn người đến xem, và số tiền mà họ quyên góp được dùng để giúp trẻ em bị bệnh.",
      "speakEn": "Thousands of people come to watch, and the money that is collected goes to help sick children."
     }
    ],
    "passage": "Every spring, people in a small English village hold a very unusual race. The runners do not carry flags or balls. (1) ___, they carry heavy bags of coal on their backs! The idea started in a pub in 1963, when two men argued about (2) ___ was stronger. They decided to find out by racing from the pub to the village green.\n\nMen have to carry fifty kilos (3) ___ women carry twenty. The road goes uphill and is about one kilometre long, so runners need strong legs (4) ___ well as strong backs. The fastest man has finished in just over four minutes. Thousands of people come to watch, and the money (5) ___ is collected goes to help sick children.",
-   "passageVi": "Mỗi mùa xuân, người dân một ngôi làng nhỏ ở Anh tổ chức một cuộc đua rất lạ. Người chạy không mang cờ hay bóng. (1) Thay vào đó, họ vác những bao than nặng trên lưng! Ý tưởng bắt đầu ở một quán rượu năm 1963, khi hai người đàn ông tranh cãi xem (2) ai khỏe hơn. Họ quyết định tìm câu trả lời bằng cách chạy đua từ quán đến bãi cỏ của làng.\n\nNam phải vác năm mươi cân (3) trong khi nữ vác hai mươi cân. Đường lên dốc và dài khoảng một cây số, nên người chạy cần đôi chân khỏe (4) cũng như cái lưng khỏe. Người đàn ông nhanh nhất về đích chỉ sau hơn bốn phút một chút. Hàng nghìn người đến xem, và số tiền (5) mà quyên góp được dùng để giúp trẻ em bị bệnh."
+   "passageVi": "Mỗi mùa xuân, người dân một ngôi làng nhỏ ở Anh tổ chức một cuộc đua rất lạ. Người chạy không mang cờ hay bóng. (1) Thay vào đó, họ vác những bao than nặng trên lưng! Ý tưởng bắt đầu ở một quán rượu năm 1963, khi hai người đàn ông tranh cãi xem (2) ai khỏe hơn. Họ quyết định tìm câu trả lời bằng cách chạy đua từ quán đến bãi cỏ của làng.\n\nNam phải vác năm mươi cân (3) trong khi nữ vác hai mươi cân. Đường lên dốc và dài khoảng một cây số, nên người chạy cần đôi chân khỏe (4) cũng như cái lưng khỏe. Người đàn ông nhanh nhất về đích chỉ sau hơn bốn phút một chút. Hàng nghìn người đến xem, và số tiền (5) mà họ quyên góp được dùng để giúp trẻ em bị bệnh."
   },
   {
    "part": "READING",
@@ -1554,10 +1555,16 @@
      "accepted": [
       "as big as mine",
       "so big as mine",
+      "as big as my house",
+      "so big as my house",
       "Your house is not as big as mine",
       "Your house is not so big as mine",
+      "Your house is not as big as my house",
+      "Your house is not so big as my house",
       "Your house isn't as big as mine",
-      "Your house isn't so big as mine"
+      "Your house isn't so big as mine",
+      "Your house isn't as big as my house",
+      "Your house isn't so big as my house"
      ],
      "explanationVi": "A bigger than B = B not as big as A.",
      "whyCorrect": "→ not as big as mine.",
@@ -1575,11 +1582,15 @@
       "two hours to travel by bus to my grandparents' village",
       "two hours to get by bus to my grandparents' village",
       "two hours to go by bus to my grandparents' village",
+      "two hours to travel to my grandparents' village by bus",
+      "two hours to ride to my grandparents' village by bus",
       "It takes two hours to get to my grandparents' village by bus",
       "It takes two hours to go to my grandparents' village by bus",
       "It takes two hours to travel by bus to my grandparents' village",
       "It takes two hours to get by bus to my grandparents' village",
-      "It takes two hours to go by bus to my grandparents' village"
+      "It takes two hours to go by bus to my grandparents' village",
+      "It takes two hours to travel to my grandparents' village by bus",
+      "It takes two hours to ride to my grandparents' village by bus"
      ],
      "explanationVi": "It takes + thời gian + to V.",
      "whyCorrect": "lasts two hours → It takes two hours.",
@@ -1593,29 +1604,37 @@
      "prompt": "She had a bad cold. She didn't go to school.\n→ Because of ___",
      "accepted": [
       "her bad cold, she didn't go to school",
-      "her bad cold, she did not go to school",
-      "a bad cold, she didn't go to school",
-      "a bad cold, she did not go to school",
-      "the bad cold, she didn't go to school",
-      "the bad cold, she did not go to school",
       "her bad cold she didn't go to school",
+      "her bad cold, she did not go to school",
       "her bad cold she did not go to school",
+      "a bad cold, she didn't go to school",
       "a bad cold she didn't go to school",
+      "a bad cold, she did not go to school",
       "a bad cold she did not go to school",
+      "the bad cold, she didn't go to school",
       "the bad cold she didn't go to school",
+      "the bad cold, she did not go to school",
       "the bad cold she did not go to school",
+      "having a bad cold, she didn't go to school",
+      "having a bad cold she didn't go to school",
+      "having a bad cold, she did not go to school",
+      "having a bad cold she did not go to school",
       "Because of her bad cold, she didn't go to school",
-      "Because of her bad cold, she did not go to school",
-      "Because of a bad cold, she didn't go to school",
-      "Because of a bad cold, she did not go to school",
-      "Because of the bad cold, she didn't go to school",
-      "Because of the bad cold, she did not go to school",
       "Because of her bad cold she didn't go to school",
+      "Because of her bad cold, she did not go to school",
       "Because of her bad cold she did not go to school",
+      "Because of a bad cold, she didn't go to school",
       "Because of a bad cold she didn't go to school",
+      "Because of a bad cold, she did not go to school",
       "Because of a bad cold she did not go to school",
+      "Because of the bad cold, she didn't go to school",
       "Because of the bad cold she didn't go to school",
-      "Because of the bad cold she did not go to school"
+      "Because of the bad cold, she did not go to school",
+      "Because of the bad cold she did not go to school",
+      "Because of having a bad cold, she didn't go to school",
+      "Because of having a bad cold she didn't go to school",
+      "Because of having a bad cold, she did not go to school",
+      "Because of having a bad cold she did not go to school"
      ],
      "explanationVi": "Because of + danh từ.",
      "whyCorrect": "had a bad cold → her bad cold.",
@@ -1723,12 +1742,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow often / your grandparents / visit / you / last year?",
      "accepted": [
-      "How often did your grandparents visit you last year."
+      "How often did your grandparents visit you last year?"
      ],
      "explanationVi": "last year → did + V.",
      "whyCorrect": "How often did … visit.",
      "translationVi": "Năm ngoái ông bà đến thăm bạn bao lâu một lần?",
-     "speakEn": "How often did your grandparents visit you last year."
+     "speakEn": "How often did your grandparents visit you last year?"
     },
     {
      "section": "Viết câu theo gợi ý",

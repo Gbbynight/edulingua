@@ -22,7 +22,7 @@ verbs = (
  """• were having. • was founded. • look forward to V-ing. • Look! + tiếp diễn. • wish + quá khứ.""")
 
 wfs = (
- fw("Which team won the flower-___ contest? (ARRANGE)", "arranging", "N + V-ing: flower-arranging: cắm hoa.", "flower-arranging contest.", "Đội nào thắng cuộc thi cắm hoa?", ["flower-arranging|ˈflaʊə əˌreɪndʒɪŋ|cắm hoa"]),
+ fw("Which team won the flower-___ contest? (ARRANGE)", "arranging|arrangement", "N + V-ing: flower-arranging: cắm hoa.", "flower-arranging contest.", "Đội nào thắng cuộc thi cắm hoa?", ["flower-arranging|ˈflaʊə əˌreɪndʒɪŋ|cắm hoa"]),
  fw("He passed the driving test without any ___. (DIFFICULT)", "difficulty", "difficult → difficulty: khó khăn.", "without any + danh từ.", "Anh ấy thi đỗ lái xe mà không gặp khó khăn nào.", ["difficulty|ˈdɪfɪkəlti|khó khăn"]),
  fw("The shoes looked nice, but they were very ___. (EXPENSE)", "expensive", "expense → expensive: đắt.", "very + tính từ.", "Đôi giày trông đẹp nhưng rất đắt.", ["expensive|ɪkˈspensɪv|đắt"]),
  fw("The two friends had a serious ___ about money. (DISCUSS)", "discussion", "discuss → discussion: cuộc thảo luận.", "a serious + danh từ.", "Hai người bạn thảo luận nghiêm túc về tiền bạc.", ["discussion|dɪˈskʌʃn|cuộc thảo luận"]),
@@ -38,18 +38,18 @@ errors = (
  """• was broken by. • can V. • not much time. • When I was a child. • one of … cities.""")
 
 preps = (
- pp("The teacher divided the class ___ four groups.", "into", "divide into: chia thành.", "divided into four groups.", "Cô giáo chia lớp thành bốn nhóm."),
+ pp("Mum cut the melon ___ eight pieces.", "into", "cut into: cắt thành.", "cut into eight pieces.", "Mẹ cắt quả dưa thành tám miếng."),
  pp("Rice is grown in fields that are full of water ___ part of the year.", "for|during", "for + khoảng thời gian.", "for part of the year.", "Lúa trồng ở ruộng ngập nước một phần trong năm."),
  pp("Put your coat on, or you will shiver ___ cold.", "with|from", "shiver with cold: run vì lạnh.", "shiver + with.", "Mặc áo khoác vào, không thì con sẽ run vì lạnh."),
  pp("The bank is just ___ the corner. You can walk there.", "around|round", "around the corner: ngay gần đây.", "Cụm around the corner.", "Ngân hàng ở ngay góc phố. Bạn đi bộ đến được."),
  pp("I agree ___ you that the first song was better.", "with", "agree with sb.", "agree with you.", "Mình đồng ý với bạn là bài đầu hay hơn."),
- """• divide into • for part of the year • shiver with cold • around the corner • agree with""")
+ """• cut into • for part of the year • shiver with cold • around the corner • agree with""")
 
 cl = ("""Two hundred years ago a man called John Chapman walked across America with no shoes and a cooking pot on his head. Children laughed at him, but farmers were pleased to see him, because he {1} them apple trees.
 
 Every autumn he collected seeds from places where people made apple juice. They gave him the seeds for {2}. Then he went west, found a good piece of land near a river, put a fence round it and planted the seeds. {3} he came back a few years later, he sold the young trees for a few cents each. If a family had no money, he took old clothes instead.
 
-He never carried a gun, {4} though there were bears and wolves in the forests. He slept outdoors and learnt several Indian languages, so he had friends everywhere.
+He never carried a gun, {4} though there were bears and wolves in the forests. He slept outdoors and learnt several Native American languages, so he had friends everywhere.
 
 People gave him the name Johnny Appleseed. He walked for nearly fifty years, and it is said that some of his trees {5} still alive today.""", [
  ("brought|bought|broken|built", "bring – brought: mang đến.", "brought them apple trees.", ("buy – bought: mua.", "break: làm vỡ.", "build: xây.")),
@@ -62,7 +62,7 @@ People gave him the name Johnny Appleseed. He walked for nearly fifty years, and
 
 Mùa thu nào ông cũng nhặt hạt ở những nơi người ta làm nước táo. Họ cho ông hạt {2} không lấy tiền. Rồi ông đi về phía tây, tìm mảnh đất tốt gần sông, rào lại và gieo hạt. {3} Khi quay lại vài năm sau, ông bán cây non mỗi cây vài xu. Nếu gia đình nào không có tiền, ông nhận quần áo cũ thay vào.
 
-Ông không bao giờ mang súng, {4} mặc dù trong rừng có gấu và sói. Ông ngủ ngoài trời và học được vài thứ tiếng của người da đỏ, nên đâu đâu ông cũng có bạn.
+Ông không bao giờ mang súng, {4} mặc dù trong rừng có gấu và sói. Ông ngủ ngoài trời và học được vài thứ tiếng của người bản địa châu Mỹ, nên đâu đâu ông cũng có bạn.
 
 Người ta đặt tên ông là Johnny Hạt Táo. Ông đi gần năm mươi năm, và người ta nói vài cây của ông {5} vẫn còn sống đến nay.""")
 
@@ -100,7 +100,7 @@ cues = (
  cu("Our school / build / beside / a lake / ten years ago.", "Our school was built beside a lake ten years ago", "Bị động quá khứ đơn.", "was built beside.", "Trường tôi được xây cạnh hồ mười năm trước."),
  cu("The film / make / me / think / about / my grandparents.", "The film made me think about my grandparents || The film makes me think about my grandparents", "make sb + V.", "made me think about.", "Bộ phim làm tôi nghĩ về ông bà."),
  cu("She / fall / down / the stairs / and / break / her arm / yesterday.", "She fell down the stairs and broke her arm yesterday", "Quá khứ đơn: fell, broke.", "fell down … broke.", "Hôm qua cô ấy ngã cầu thang và gãy tay."),
- cu("Is / there / anything / I / can / do / help / you?", "Is there anything {that |}I can do to help you", "to V chỉ mục đích.", "anything I can do to help.", "Mình có thể làm gì để giúp bạn không?"),
+ cu("Is / there / anything / I / can / do / help / you?", "Is there anything {|that }I can do to help you", "to V chỉ mục đích.", "anything I can do to help.", "Mình có thể làm gì để giúp bạn không?"),
  """• would rather you + quá khứ. • was built. • make sb V. • fell … broke. • anything I can do to V.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

@@ -762,7 +762,7 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "Could you show me ___ to use this machine?",
+     "prompt": "Grandma taught me ___ to make spring rolls.",
      "options": [
       "what",
       "which",
@@ -771,7 +771,7 @@
      ],
      "correctIndex": 2,
      "explanationVi": "how to V: cách làm.",
-     "whyCorrect": "how to use.",
+     "whyCorrect": "how to make.",
      "wrongOptions": [
       {
        "index": 0,
@@ -786,8 +786,8 @@
        "why": "Không hợp nghĩa."
       }
      ],
-     "translationVi": "Bạn chỉ mình cách dùng máy này được không?",
-     "speakEn": "Could you show me how to use this machine?"
+     "translationVi": "Bà dạy tôi cách làm nem rán.",
+     "speakEn": "Grandma taught me how to make spring rolls."
     },
     {
      "section": "Ngữ pháp",
@@ -1186,7 +1186,9 @@
      "prompt": "The ball rolled ___ the table, and I had to lie down to get it.",
      "accepted": [
       "under",
-      "beneath"
+      "beneath",
+      "underneath",
+      "below"
      ],
      "explanationVi": "under: dưới.",
      "whyCorrect": "Phải nằm xuống để lấy → under.",
@@ -1201,7 +1203,8 @@
      "accepted": [
       "for",
       "about",
-      "over"
+      "over",
+      "around"
      ],
      "explanationVi": "for + khoảng thời gian.",
      "whyCorrect": "two hours → for.",
@@ -1235,7 +1238,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): A baby giraffe is already taller than most men when it is born, and it falls nearly two metres to the ground, because its mother gives birth standing ___.",
      "accepted": [
-      "up"
+      "up",
+      "upright"
      ],
      "explanationVi": "stand up: đứng.",
      "whyCorrect": "gives birth standing up.",
@@ -1262,6 +1266,7 @@
      "prompt": "Chỗ trống (3): A giraffe has to ___ its front legs wide apart to reach the water, and in that position it is easy for a lion to catch it.",
      "accepted": [
       "spread",
+      "keep",
       "put",
       "open",
       "move",
@@ -1294,6 +1299,8 @@
      "prompt": "Chỗ trống (5): They sleep for ___ two hours a day, often for only five minutes at a time.",
      "accepted": [
       "about",
+      "almost",
+      "approximately",
       "only",
       "around",
       "just",
@@ -1518,7 +1525,9 @@
      "prompt": "Jack couldn't sleep because of the noise.\n→ The noise prevented ___",
      "accepted": [
       "Jack from sleeping",
-      "The noise prevented Jack from sleeping"
+      "Jack sleeping",
+      "The noise prevented Jack from sleeping",
+      "The noise prevented Jack sleeping"
      ],
      "explanationVi": "prevent sb from V-ing.",
      "whyCorrect": "→ prevented Jack from sleeping.",
@@ -1637,12 +1646,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow much / you / pay / those shoes / yesterday?",
      "accepted": [
-      "How much did you pay for those shoes yesterday."
+      "How much did you pay for those shoes yesterday?"
      ],
      "explanationVi": "pay for; quá khứ đơn did.",
      "whyCorrect": "did you pay for.",
      "translationVi": "Hôm qua bạn mua đôi giày đó bao nhiêu tiền?",
-     "speakEn": "How much did you pay for those shoes yesterday."
+     "speakEn": "How much did you pay for those shoes yesterday?"
     }
    ]
   }

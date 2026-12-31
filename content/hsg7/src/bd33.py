@@ -4,7 +4,7 @@ mcq = (
  mc(G, "If they left earlier, they ___ stuck in the traffic every day.", "wouldn't get|won't get|don't get|didn't get", "Điều kiện loại 2: would + V.", "left → wouldn't get.", ("Đi với loại 1.", "Đi với hiện tại.", "Cần would ở mệnh đề chính."), "Nếu đi sớm hơn, họ sẽ không bị kẹt xe mỗi ngày."),
  mc(G, "You really ___ see a doctor. That cut looks very bad.", "must|might|may|can", "must: phải (lời khuyên mạnh).", "really must see.", ("might: có lẽ.", "may: có thể.", "can: có thể."), "Bạn thật sự phải đi khám. Vết cắt trông rất nặng."),
  mc(G, "___ you mind if I borrowed your dictionary for a day?", "Would|Do|Will|Can", "Would you mind if + quá khứ đơn.", "borrowed → Would.", ("Do you mind if + hiện tại.", "Không dùng Will với cấu trúc này.", "Không dùng Can với cấu trúc này."), "Mình mượn từ điển của bạn một ngày có được không?"),
- mc(G, "Alexander Fleming, ___ discovered penicillin, was born in Scotland.", "who|that|whom|whose", "Mệnh đề không xác định: who.", ", who discovered.", ("Sau dấu phẩy không dùng that.", "whom là tân ngữ.", "whose + danh từ."), "Alexander Fleming, người tìm ra penicillin, sinh ở Scotland."),
+ mc(G, "Hans Christian Andersen, ___ wrote “The Little Mermaid”, was born in Denmark.", "who|that|whom|whose", "Mệnh đề không xác định: who.", ", who wrote.", ("Sau dấu phẩy không dùng that.", "whom là tân ngữ.", "whose + danh từ."), "Hans Christian Andersen, người viết “Nàng tiên cá”, sinh ở Đan Mạch."),
  mc(G, "I love ___ stars, so I often lie on the roof at night.", "watching|watch|watched|watches", "love + V-ing.", "love watching.", ("Cần V-ing hoặc to V.", "Cần V-ing hoặc to V.", "Cần V-ing hoặc to V."), "Tôi thích ngắm sao nên ban đêm hay nằm trên mái nhà."),
  mc(V, "She has been in bed for two days with a bad ___.", "cold|hot|weather|sneeze", "a bad cold: cảm nặng.", "in bed → ốm.", ("hot: nóng.", "weather: thời tiết.", "sneeze: cái hắt hơi."), "Cô ấy nằm trên giường hai ngày vì cảm nặng."),
  mc(V, "Can you ___ me a favour and post this letter?", "do|make|give|take", "do sb a favour: giúp ai.", "do me a favour.", ("Sai cụm.", "Sai cụm.", "Sai cụm."), "Bạn giúp mình gửi lá thư này được không?"),
@@ -18,7 +18,7 @@ verbs = (
  vb("My uncle ___ (roll) up the old carpet when he found a gold ring.", "was rolling", "Quá khứ tiếp diễn + when + quá khứ đơn.", "found → was rolling.", "Chú tôi đang cuộn tấm thảm cũ thì tìm thấy chiếc nhẫn vàng."),
  vb("If you ___ (win) the prize, what will you do with the money?", "win", "Điều kiện loại 1: If + hiện tại đơn.", "will → win.", "Nếu đoạt giải, bạn sẽ làm gì với số tiền?"),
  vb("Penguins ___ (not live) at the North Pole.", "{do not|don't} live", "Sự thật → hiện tại đơn.", "Penguins số nhiều → don't live.", "Chim cánh cụt không sống ở Bắc Cực."),
- vb("Listen! The new song ___ (play) on the radio.", "is being played", "Bị động hiện tại tiếp diễn.", "Listen! → is being played.", "Nghe kìa! Bài hát mới đang được phát trên đài."),
+ vb("Listen! The new song ___ (play) on the radio.", "is being played || {is|'s} playing", "Bị động hiện tại tiếp diễn.", "Listen! → is being played.", "Nghe kìa! Bài hát mới đang được phát trên đài."),
  """• be made to V. • was rolling when. • If + hiện tại đơn. • don't live. • is being V3.""")
 
 wfs = (
@@ -50,13 +50,13 @@ cl = ("""When we hear the word “desert”, most of us think of sand and camels
 Life in a hot desert is hard, but many animals have learnt to live there. The fennec fox has enormous ears that help it {2} stay cool. Some beetles stand on their heads in the morning fog and let drops of water {3} down their backs into their mouths. A camel can go for two weeks {4} drinking, and then drink a hundred litres in ten minutes. By the way, there is no water in its hump. It is full of fat, which gives the animal {5} when food is hard to find.""", [
  ("where", "where thay cho nơi chốn.", "a place where it hardly ever rains."),
  ("to", "help sb to V.", "help it to stay cool."),
- ("run|roll|fall|slide|drip", "let + O + V.", "let drops of water run down."),
+ ("run|roll|fall|slide|drip|flow|trickle|go", "let + O + V.", "let drops of water run down."),
  ("without", "without + V-ing.", "hai tuần không uống nước."),
  ("energy|strength|power", "give energy: cung cấp năng lượng.", "Mỡ cho năng lượng khi thiếu thức ăn."),
 ], """• a place where. • help sb to V. • let sth V. • without V-ing. • energy.""",
 """Khi nghe từ “sa mạc”, hầu hết chúng ta nghĩ đến cát và lạc đà. Nhưng sa mạc chỉ đơn giản là nơi {1} mà hầu như không bao giờ mưa. Sa mạc lớn nhất trái đất không ở châu Phi. Đó là Nam Cực, nơi phủ đầy băng!
 
-Cuộc sống ở sa mạc nóng rất khắc nghiệt, nhưng nhiều loài vật đã học được cách sống ở đó. Cáo fennec có đôi tai khổng lồ giúp nó {2} để giữ mát. Một số loài bọ cánh cứng trồng đầu xuống đất trong sương sớm và để giọt nước {3} chảy dọc lưng vào miệng. Lạc đà có thể đi hai tuần {4} mà không uống nước, rồi uống một trăm lít trong mười phút. Nhân tiện, trong bướu lạc đà không có nước. Nó chứa đầy mỡ, cho con vật {5} năng lượng khi khó tìm thức ăn.""")
+Cuộc sống ở sa mạc nóng rất khắc nghiệt, nhưng nhiều loài vật đã học được cách sống ở đó. Cáo fennec có đôi tai khổng lồ giúp nó {2} giữ mát. Một số loài bọ cánh cứng chổng ngược, đầu chúc xuống đất trong sương sớm và để giọt nước {3} chảy dọc lưng vào miệng. Lạc đà có thể đi hai tuần {4} mà không uống nước, rồi uống một trăm lít trong mười phút. Nhân tiện, trong bướu lạc đà không có nước. Nó chứa đầy mỡ, cho con vật {5} năng lượng khi khó tìm thức ăn.""")
 
 reading = ("""Should students wear uniforms? We asked four people.
 
@@ -90,7 +90,7 @@ Trường chúng tôi quyết định thử ý tưởng của Yến một học 
 rws = (
  rw("Hardly had she closed the door when the baby woke up.", "No sooner", "had she closed the door than the baby woke up", "Hardly … when = No sooner … than.", "→ No sooner had she closed … than.", "Cô ấy vừa đóng cửa thì em bé thức giấc."),
  rw("I have never tasted better coffee than this.", "This is", "the best coffee {|that }I have ever tasted || the best coffee {|that }I've ever tasted", "never … better than = the best … ever.", "→ the best coffee I have ever tasted.", "Đây là cà phê ngon nhất tôi từng nếm."),
- rw("He didn't tell me the truth. He didn't tell my parents the truth, either.", "He told", "neither me nor my parents the truth", "neither … nor ….", "Hai câu phủ định → neither … nor.", "Cậu ấy không nói sự thật với cả tôi lẫn bố mẹ."),
+ rw("He didn't tell me the truth. He didn't tell my parents the truth, either.", "He told", "neither me nor my parents the truth || neither my parents nor me the truth", "neither … nor ….", "Hai câu phủ định → neither … nor.", "Cậu ấy không nói sự thật với cả tôi lẫn bố mẹ."),
  rw("They were repairing the road when I drove past.", "The road", "was being repaired when I drove past", "Bị động quá khứ tiếp diễn: was being V3.", "were repairing → was being repaired.", "Con đường đang được sửa khi tôi lái xe qua."),
  rw("“You must not touch the paintings,” the guard said to them.", "The guard told", "them not to touch the paintings || them {that |}they {must not|mustn't} touch the paintings", "must not → told sb not to V.", "→ told them not to touch.", "Bảo vệ bảo họ không được chạm vào tranh."),
  """• No sooner … than. • the best … ever. • neither … nor. • was being V3. • told sb not to V.""")
@@ -98,7 +98,7 @@ rws = (
 cues = (
  cu("There / be / no / milk / left / the fridge.", "There is no milk left in the fridge || There was no milk left in the fridge", "There is no … left: không còn.", "no milk left in the fridge.", "Trong tủ lạnh không còn sữa."),
  cu("My house / build / fifty years ago / my grandfather.", "My house was built fifty years ago by my grandfather || My house was built by my grandfather fifty years ago", "Bị động quá khứ đơn.", "was built … ago by.", "Nhà tôi được ông xây cách đây năm mươi năm."),
- cu("I / prefer / go / by train / go / by plane.", "I prefer going by train to going by plane", "prefer V-ing to V-ing.", "prefer going … to going.", "Tôi thích đi tàu hơn đi máy bay."),
+ cu("I / prefer / go / by train / go / by plane.", "I prefer going by train to going by plane || I prefer to go by train rather than {go|to go} by plane", "prefer V-ing to V-ing.", "prefer going … to going.", "Tôi thích đi tàu hơn đi máy bay."),
  cu("The girl / wear / a red hat / be / my sister.", "The girl wearing a red hat is my sister || The girl {who|that} {is wearing|wears} a red hat is my sister", "V-ing rút gọn mệnh đề quan hệ.", "The girl wearing.", "Cô gái đội mũ đỏ là chị tôi."),
  cu("Why / not / we / organise / a farewell party / our teacher?", "Why don't we organise a farewell party for our teacher", "Why don't we + V?: gợi ý.", "organise … for our teacher.", "Sao chúng ta không tổ chức tiệc chia tay cho thầy nhỉ?"),
  """• no … left. • was built by. • prefer V-ing to V-ing. • the girl wearing. • Why don't we V?""")

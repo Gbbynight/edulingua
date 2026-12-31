@@ -18,11 +18,11 @@ verbs = (
  vb("By the time we got home, our parents ___ (go) to bed.", "had gone || had already gone", "By the time + quá khứ đơn, quá khứ hoàn thành.", "got → had gone.", "Khi chúng tôi về đến nhà, bố mẹ đã đi ngủ."),
  vb("Don't forget ___ (lock) the back door before you go to bed.", "to lock", "forget to V: quên phải làm.", "Don't forget → to lock.", "Đừng quên khóa cửa sau trước khi đi ngủ."),
  vb("The bicycles ___ (make) in this factory are cheap but strong.", "made", "V3 rút gọn mệnh đề quan hệ bị động.", "which are made → made.", "Xe đạp sản xuất ở nhà máy này rẻ nhưng bền."),
- vb("What time ___ the film ___ (begin) tonight? – At eight.", "does … begin || does, begin || does begin || will … begin || will begin || will, begin", "Lịch chiếu phim → hiện tại đơn.", "does the film begin.", "Tối nay phim bắt đầu lúc mấy giờ? – Tám giờ."),
+ vb("What time ___ (the film / begin) tonight? – At eight.", "does the film begin || will the film begin", "Lịch chiếu phim → hiện tại đơn.", "does the film begin.", "Tối nay phim bắt đầu lúc mấy giờ? – Tám giờ."),
  """• has been for. • By the time …, had V3. • forget to V. • bicycles made. • Lịch chiếu → hiện tại đơn.""")
 
 wfs = (
- fw("More and more people are moving to ___ areas to find work. (URBANISE)", "urban", "urbanise → urban: thuộc đô thị.", "tính từ + areas.", "Ngày càng nhiều người chuyển đến khu đô thị tìm việc.", ["urban|ˈɜːbən|thuộc đô thị"]),
+ fw("More and more people are moving to ___ areas to find work. (URBANISE)", "urban|urbanised|urbanized", "urbanise → urban: thuộc đô thị.", "tính từ + areas.", "Ngày càng nhiều người chuyển đến khu đô thị tìm việc.", ["urban|ˈɜːbən|thuộc đô thị"]),
  fw("My grandfather was a great ___ and always won at chess. (THINK)", "thinker", "think → thinker: người suy nghĩ.", "a great + danh từ chỉ người.", "Ông tôi là người suy nghĩ giỏi và luôn thắng cờ.", ["thinker|ˈθɪŋkə(r)|người suy nghĩ, nhà tư tưởng"]),
  fw("The ___ of the two companies are very similar. (ADVERTISE)", "advertisements", "advertise → advertisement: quảng cáo; động từ are → số nhiều.", "The + danh từ số nhiều + of.", "Quảng cáo của hai công ty rất giống nhau.", ["advertisement|ədˈvɜːtɪsmənt|quảng cáo"]),
  fw("The boat trip was cancelled because of the ___ sea. (STORM)", "stormy", "storm → stormy: có bão, động dữ dội.", "the + tính từ + sea.", "Chuyến đi thuyền bị hủy vì biển động.", ["stormy|ˈstɔːmi|có bão"]),
@@ -38,7 +38,7 @@ errors = (
  """• enough money. • excited. • ought to V. • so few friends. • was injured.""")
 
 preps = (
- pp("The plane flew ___ the storm because there was no way round it.", "through|into", "through: xuyên qua.", "Không có đường vòng → bay xuyên qua.", "Máy bay bay xuyên qua cơn bão vì không có đường vòng."),
+ pp("The plane flew ___ the storm because there was no way round it.", "through|into|over|above", "through: xuyên qua.", "Không có đường vòng → bay xuyên qua.", "Máy bay bay xuyên qua cơn bão vì không có đường vòng."),
  pp("The children are playing ___ the shade of a big tree.", "in", "in the shade: trong bóng râm.", "in the shade of.", "Bọn trẻ chơi dưới bóng một cây lớn."),
  pp("Mr. Peters is married ___ a Vietnamese woman.", "to", "married to.", "married + to.", "Ông Peters kết hôn với một phụ nữ Việt Nam."),
  pp("Thousands of people came to look ___ the famous painting.", "at", "look at: nhìn, ngắm.", "look at the painting.", "Hàng nghìn người đến ngắm bức tranh nổi tiếng."),
@@ -80,11 +80,11 @@ Người Iceland yêu sách hơn hầu hết các dân tộc khác. Đêm Giáng
 Danh bạ điện thoại của họ cũng khác thường: mọi người được xếp theo tên riêng, vì hầu hết họ không có họ.""")
 
 rws = (
- rw("I would like to have a bigger room.", "I wish", "I had a bigger room || my room {were|was} bigger", "wish + quá khứ đơn.", "would like to have → I wish I had.", "Ước gì tôi có phòng rộng hơn."),
+ rw("I would like to have a bigger room.", "I wish", "I had a bigger room || my room {were|was} bigger || I could have a bigger room", "wish + quá khứ đơn.", "would like to have → I wish I had.", "Ước gì tôi có phòng rộng hơn."),
  rw("The last time we visited our uncle was in July.", "We haven't", "visited our uncle since July", "The last time … was in = haven't V3 since.", "in July → since July.", "Từ tháng Bảy chúng tôi chưa thăm chú."),
- rw("The children had to clean the yard.", "The children were", "made to clean the yard", "had to → were made to V: bị bắt làm.", "→ were made to clean.", "Bọn trẻ phải dọn sân."),
+ rw("The children had to clean the yard.", "The children were", "made to clean the yard || {forced|required|obliged} to clean the yard", "had to → were made to V: bị bắt làm.", "→ were made to clean.", "Bọn trẻ phải dọn sân."),
  rw("This is Mr. Ha. His son studies with me.", "This is Mr. Ha, whose", "son studies with me", "whose + danh từ: của người mà.", "His son → whose son.", "Đây là chú Hà, con trai chú học cùng tôi."),
- rw("“Don't forget your lunch, Bin,” Mum said.", "Mum reminded Bin", "not to forget his lunch || to take his lunch || to bring his lunch", "remind sb (not) to V.", "Don't forget → not to forget.", "Mẹ nhắc Bin đừng quên bữa trưa."),
+ rw("“Don't forget your lunch, Bin,” Mum said.", "Mum reminded Bin", "not to forget his lunch || to take his lunch || to bring his lunch || about his lunch", "remind sb (not) to V.", "Don't forget → not to forget.", "Mẹ nhắc Bin đừng quên bữa trưa."),
  """• I wish I had. • haven't V3 since. • be made to V. • whose + N. • remind sb to V.""")
 
 cues = (

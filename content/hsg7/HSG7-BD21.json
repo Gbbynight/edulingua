@@ -1102,7 +1102,9 @@
      "prompt": "Tom took his umbrella so that he [won't] get wet.",
      "accepted": [
       "wouldn't",
-      "didn't"
+      "didn't",
+      "would not",
+      "did not"
      ],
      "explanationVi": "so that + would/could khi câu ở quá khứ.",
      "whyCorrect": "took → wouldn't.",
@@ -1345,7 +1347,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (5): If you sleep well, you will learn faster, play better and ___ less often angry.",
+     "prompt": "Chỗ trống (5): If you sleep well, you will learn faster, play better and ___ angry less often.",
      "options": [
       "are",
       "being",
@@ -1354,7 +1356,7 @@
      ],
      "correctIndex": 2,
      "explanationVi": "will learn …, play … and be: cùng dạng nguyên mẫu.",
-     "whyCorrect": "will … be less often angry.",
+     "whyCorrect": "will … be angry less often.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1370,10 +1372,10 @@
       }
      ],
      "translationVi": "Nếu ngủ ngon, bạn sẽ học nhanh hơn, chơi tốt hơn và ít cáu hơn.",
-     "speakEn": "If you sleep well, you will learn faster, play better and be less often angry."
+     "speakEn": "If you sleep well, you will learn faster, play better and be angry less often."
     }
    ],
-   "passage": "Most teenagers need about nine hours of sleep a night, but many get only six or seven. Doctors in several countries have looked into the reasons. One of them is light. When we use a phone in bed, the blue light from the screen tells our brain that it is (1) ___ daytime.\n\nAnother reason is that our body clock changes when we are teenagers. We begin to feel sleepy much (2) ___ than we did as children, but school still starts early. (3) ___ a result, many students are half asleep in their first lesson.\n\nWhat can you do? Put your phone in another room an hour before bedtime. Do not drink coffee or cola (4) ___ the evening. Try to go to bed and get up at the same time every day, even at weekends. If you sleep well, you will learn faster, play better and (5) ___ less often angry.",
+   "passage": "Most teenagers need about nine hours of sleep a night, but many get only six or seven. Doctors in several countries have looked into the reasons. One of them is light. When we use a phone in bed, the blue light from the screen tells our brain that it is (1) ___ daytime.\n\nAnother reason is that our body clock changes when we are teenagers. We begin to feel sleepy much (2) ___ than we did as children, but school still starts early. (3) ___ a result, many students are half asleep in their first lesson.\n\nWhat can you do? Put your phone in another room an hour before bedtime. Do not drink coffee or cola (4) ___ the evening. Try to go to bed and get up at the same time every day, even at weekends. If you sleep well, you will learn faster, play better and (5) ___ angry less often.",
    "passageVi": "Hầu hết thiếu niên cần ngủ khoảng chín giờ mỗi đêm, nhưng nhiều bạn chỉ ngủ sáu, bảy giờ. Bác sĩ ở nhiều nước đã tìm hiểu lí do. Một trong số đó là ánh sáng. Khi ta dùng điện thoại trên giường, ánh sáng xanh từ màn hình báo cho não rằng (1) vẫn đang là ban ngày.\n\nLí do khác là đồng hồ cơ thể thay đổi khi ta ở tuổi thiếu niên. Ta bắt đầu buồn ngủ (2) muộn hơn nhiều so với hồi nhỏ, nhưng trường vẫn vào học sớm. (3) Kết quả là nhiều học sinh nửa tỉnh nửa mê trong tiết đầu.\n\nBạn có thể làm gì? Để điện thoại ở phòng khác một giờ trước khi ngủ. Đừng uống cà phê hay cô-la (4) vào buổi tối. Cố đi ngủ và thức dậy cùng một giờ mỗi ngày, cả cuối tuần. Nếu ngủ ngon, bạn sẽ học nhanh hơn, chơi tốt hơn và (5) ít cáu hơn."
   },
   {
@@ -1538,8 +1540,8 @@
      "speakEn": "What is unusual about a day on the space station? The sun rises many times."
     }
    ],
-   "passage": "Strange things happen to time when you travel around the world. The earth is divided into twenty-four time zones. If you fly west from Tokyo to Hanoi, you have to put your watch back two hours. If you fly east, you put it forward.\n\nIn the middle of the Pacific Ocean there is an imaginary line where one day changes into the next. A plane that leaves New Zealand on Monday morning can land in Hawaii on Sunday. The passengers live through the same Sunday twice! One woman from Auckland had two birthday parties in this way, one on each side of the line.\n\nLong journeys can make you feel ill for a few days. Your watch says that it is time for lunch, but your body thinks that it is the middle of the night. Doctors call this “jet lag”. They advise travellers to drink plenty of water, to walk in the sunlight and not to sleep during the day after they arrive.\n\nAstronauts have an even bigger problem. The space station goes around the earth so fast that they see the sun rise sixteen times a day. Luckily, they have a clock on the wall.",
-   "passageVi": "Thời gian có những điều kì lạ khi bạn đi vòng quanh thế giới. Trái đất được chia thành hai mươi bốn múi giờ. Nếu bay về phía tây từ Tokyo đến Hà Nội, bạn phải vặn đồng hồ lùi hai giờ. Nếu bay về phía đông, bạn vặn tới.\n\nGiữa Thái Bình Dương có một đường tưởng tượng nơi ngày này chuyển sang ngày khác. Máy bay rời New Zealand sáng thứ Hai có thể hạ cánh ở Hawaii vào Chủ nhật. Hành khách sống cùng một Chủ nhật hai lần! Một phụ nữ ở Auckland đã có hai tiệc sinh nhật theo cách này, mỗi bên đường một bữa.\n\nNhững chuyến đi dài có thể làm bạn khó chịu vài ngày. Đồng hồ báo giờ ăn trưa, nhưng cơ thể tưởng đang nửa đêm. Bác sĩ gọi đó là “jet lag”. Họ khuyên du khách uống nhiều nước, đi bộ dưới nắng và không ngủ ban ngày sau khi đến nơi.\n\nPhi hành gia còn gặp vấn đề lớn hơn. Trạm vũ trụ bay quanh trái đất nhanh đến mức họ thấy mặt trời mọc mười sáu lần một ngày. May là họ có đồng hồ trên tường."
+   "passage": "Time plays strange tricks on people who fly from one country to another. There are twenty-four time zones on our planet. If you fly west from Tokyo to Hanoi, you have to put your watch back two hours. If you fly east, you put it forward.\n\nIn the middle of the Pacific Ocean there is an imaginary line where one day changes into the next. A plane that leaves New Zealand on Monday morning can land in Hawaii on Sunday. The passengers live through the same Sunday twice! One woman from Auckland had two birthday parties in this way, one on each side of the line.\n\nLong journeys can make you feel ill for a few days. Your watch says that it is time for lunch, but your body thinks that it is the middle of the night. Doctors call this “jet lag”. They advise travellers to drink plenty of water, to walk in the sunlight and not to sleep during the day after they arrive.\n\nAstronauts have an even bigger problem. The space station goes around the earth so fast that they see the sun rise sixteen times a day. Luckily, they have a clock on the wall.",
+   "passageVi": "Thời gian trêu đùa những người bay từ nước này sang nước khác. Hành tinh của chúng ta có hai mươi bốn múi giờ. Nếu bay về phía tây từ Tokyo đến Hà Nội, bạn phải vặn đồng hồ lùi hai giờ. Nếu bay về phía đông, bạn vặn tới.\n\nGiữa Thái Bình Dương có một đường tưởng tượng nơi ngày này chuyển sang ngày khác. Máy bay rời New Zealand sáng thứ Hai có thể hạ cánh ở Hawaii vào Chủ nhật. Hành khách sống cùng một Chủ nhật hai lần! Một phụ nữ ở Auckland đã có hai tiệc sinh nhật theo cách này, mỗi bên đường một bữa.\n\nNhững chuyến đi dài có thể làm bạn khó chịu vài ngày. Đồng hồ báo giờ ăn trưa, nhưng cơ thể tưởng đang nửa đêm. Bác sĩ gọi đó là “jet lag”. Họ khuyên du khách uống nhiều nước, đi bộ dưới nắng và không ngủ ban ngày sau khi đến nơi.\n\nPhi hành gia còn gặp vấn đề lớn hơn. Trạm vũ trụ bay quanh trái đất nhanh đến mức họ thấy mặt trời mọc mười sáu lần một ngày. May là họ có đồng hồ trên tường."
   },
   {
    "part": "WRITING",
@@ -1682,12 +1684,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow much / rice / your family / eat / every month?",
      "accepted": [
-      "How much rice does your family eat every month."
+      "How much rice does your family eat every month?"
      ],
      "explanationVi": "How much + N không đếm được + does S V?",
      "whyCorrect": "does your family eat.",
      "translationVi": "Mỗi tháng nhà bạn ăn bao nhiêu gạo?",
-     "speakEn": "How much rice does your family eat every month."
+     "speakEn": "How much rice does your family eat every month?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1696,7 +1698,9 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe children / be / tired / but / they / go on / walk.",
      "accepted": [
       "The children were tired but they went on walking.",
-      "The children were tired, but they went on walking"
+      "The children were tired, but they went on walking.",
+      "The children are tired but they go on walking",
+      "The children are tired, but they go on walking"
      ],
      "explanationVi": "go on + V-ing: tiếp tục.",
      "whyCorrect": "went on walking.",

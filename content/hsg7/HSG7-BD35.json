@@ -848,11 +848,11 @@
      "section": "Giao tiếp",
      "skill": "Vocabulary",
      "type": "MCQ",
-     "prompt": "“Would you like to go to the cinema with me tonight?” – “___”",
+     "prompt": "“Do you fancy a game of chess after school?” – “___”",
      "options": [
-      "Yes, I would like.",
+      "You're welcome.",
       "I'd love to, but I have to study.",
-      "No, I don't go.",
+      "Not at all.",
       "I've seen you there."
      ],
      "correctIndex": 1,
@@ -861,19 +861,19 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Thiếu to; thường nói I'd love to."
+       "why": "Đáp lời cảm ơn."
       },
       {
        "index": 2,
-       "why": "Không lịch sự, sai thì."
+       "why": "Đáp lời cảm ơn hoặc Would you mind."
       },
       {
        "index": 3,
        "why": "Không hợp nghĩa."
       }
      ],
-     "translationVi": "“Tối nay đi xem phim với mình nhé?” – “Mình rất thích, nhưng mình phải học.”",
-     "speakEn": "“Would you like to go to the cinema with me tonight?” “I'd love to, but I have to study.”"
+     "translationVi": "“Tan học chơi ván cờ nhé?” – “Mình rất thích, nhưng mình phải học.”",
+     "speakEn": "“Do you fancy a game of chess after school?” “I'd love to, but I have to study.”"
     }
    ]
   },
@@ -1137,7 +1137,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "• the reason for • look for • at first • judge by • watch out",
+   "summaryVi": "• the reason for • look for • at first • judge by • look out",
    "questions": [
     {
      "section": "Giới từ",
@@ -1145,7 +1145,8 @@
      "type": "TEXT",
      "prompt": "Nobody knows the reason ___ his strange behaviour.",
      "accepted": [
-      "for"
+      "for",
+      "behind"
      ],
      "explanationVi": "the reason for: lí do của.",
      "whyCorrect": "the reason + for.",
@@ -1196,14 +1197,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Watch ___! There's a car coming.",
+     "prompt": "Look ___! That ladder is going to fall!",
      "accepted": [
       "out"
      ],
-     "explanationVi": "watch out: coi chừng.",
-     "whyCorrect": "Watch out!",
-     "translationVi": "Coi chừng! Có ô tô đang tới.",
-     "speakEn": "Watch out! There's a car coming."
+     "explanationVi": "look out: coi chừng.",
+     "whyCorrect": "Look out!",
+     "translationVi": "Coi chừng! Cái thang sắp đổ!",
+     "speakEn": "Look out! That ladder is going to fall!"
     }
    ]
   },
@@ -1219,7 +1220,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): They had never ___ to university, but they read every book about flying that they could find.",
      "accepted": [
-      "been"
+      "been",
+      "gone"
      ],
      "explanationVi": "have been to: đã từng đến/học.",
      "whyCorrect": "had never been to university.",
@@ -1247,7 +1249,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): But on the seventeenth of December 1903, on a cold and windy beach, their machine rose ___ the air with Orville lying on it.",
      "accepted": [
-      "into"
+      "into",
+      "in"
      ],
      "explanationVi": "rise into the air: bay lên không trung.",
      "whyCorrect": "rose into the air.",
@@ -1258,14 +1261,14 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (4): The flight lasted twelve seconds, and it was shorter ___ the wing of a modern jumbo jet.",
+     "prompt": "Chỗ trống (4): The flight lasted twelve seconds, and it was shorter ___ the distance between the wing tips of a modern jumbo jet.",
      "accepted": [
       "than"
      ],
      "explanationVi": "shorter than.",
-     "whyCorrect": "ngắn hơn cánh máy bay.",
-     "translationVi": "Chuyến bay kéo dài mười hai giây, và ngắn hơn cánh của một chiếc máy bay khổng lồ hiện đại.",
-     "speakEn": "The flight lasted twelve seconds, and it was shorter than the wing of a modern jumbo jet."
+     "whyCorrect": "ngắn hơn sải cánh máy bay.",
+     "translationVi": "Chuyến bay kéo dài mười hai giây, và ngắn hơn sải cánh của một chiếc máy bay khổng lồ hiện đại.",
+     "speakEn": "The flight lasted twelve seconds, and it was shorter than the distance between the wing tips of a modern jumbo jet."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1282,8 +1285,8 @@
      "speakEn": "Sixty-six years later, men walked on the moon, and they carried with them a small piece of cloth from the Wrights' plane."
     }
    ],
-   "passage": "Orville and Wilbur Wright were brothers who owned a bicycle shop in Ohio. They had never (1) ___ to university, but they read every book about flying that they could find. They watched birds for hours and noticed that a bird changes the shape of its wings when it turns.\n\nThey tried out their ideas with big kites, and they built a small wind tunnel to test two hundred different wings. They were often disappointed. Wilbur once said that people (2) ___ not fly for another fifty years.\n\nBut on the seventeenth of December 1903, on a cold and windy beach, their machine rose (3) ___ the air with Orville lying on it. The flight lasted twelve seconds, and it was shorter (4) ___ the wing of a modern jumbo jet. Only five people saw it. Sixty-six years (5) ___, men walked on the moon, and they carried with them a small piece of cloth from the Wrights' plane.",
-   "passageVi": "Orville và Wilbur Wright là hai anh em có một cửa hàng xe đạp ở Ohio. Họ chưa từng (1) học đại học, nhưng đọc mọi cuốn sách về bay lượn tìm được. Họ ngắm chim hàng giờ và nhận thấy chim đổi hình dạng cánh khi lượn.\n\nHọ thử ý tưởng bằng những con diều lớn, và làm một đường hầm gió nhỏ để thử hai trăm kiểu cánh. Họ thường thất vọng. Wilbur từng nói năm mươi năm nữa con người cũng (2) sẽ chưa bay được.\n\nNhưng ngày 17 tháng Mười hai năm 1903, trên bãi biển lạnh và lộng gió, cỗ máy của họ bay (3) lên không trung với Orville nằm trên đó. Chuyến bay kéo dài mười hai giây, và ngắn (4) hơn cánh của một chiếc máy bay khổng lồ hiện đại. Chỉ năm người chứng kiến. Sáu mươi sáu năm (5) sau, con người đi trên mặt trăng, mang theo một mảnh vải nhỏ từ máy bay của anh em Wright."
+   "passage": "Orville and Wilbur Wright were brothers who owned a bicycle shop in Ohio. They had never (1) ___ to university, but they read every book about flying that they could find. They watched birds for hours and noticed that a bird changes the shape of its wings when it turns.\n\nThey tried out their ideas with big kites, and they built a small wind tunnel to test two hundred different wings. They were often disappointed. Wilbur once said that people (2) ___ not fly for another fifty years.\n\nBut on the seventeenth of December 1903, on a cold and windy beach, their machine rose (3) ___ the air with Orville lying on it. The flight lasted twelve seconds, and it was shorter (4) ___ the distance between the wing tips of a modern jumbo jet. Only five people saw it. Sixty-six years (5) ___, men walked on the moon, and they carried with them a small piece of cloth from the Wrights' plane.",
+   "passageVi": "Orville và Wilbur Wright là hai anh em có một cửa hàng xe đạp ở Ohio. Họ chưa từng (1) học đại học, nhưng đọc mọi cuốn sách về bay lượn tìm được. Họ ngắm chim hàng giờ và nhận thấy chim đổi hình dạng cánh khi lượn.\n\nHọ thử ý tưởng bằng những con diều lớn, và làm một đường hầm gió nhỏ để thử hai trăm kiểu cánh. Họ thường thất vọng. Wilbur từng nói năm mươi năm nữa con người cũng (2) sẽ chưa bay được.\n\nNhưng ngày 17 tháng Mười hai năm 1903, trên bãi biển lạnh và lộng gió, cỗ máy của họ bay (3) lên không trung với Orville nằm trên đó. Chuyến bay kéo dài mười hai giây, và ngắn (4) hơn sải cánh của một chiếc máy bay khổng lồ hiện đại. Chỉ năm người chứng kiến. Sáu mươi sáu năm (5) sau, con người đi trên mặt trăng, mang theo một mảnh vải nhỏ từ máy bay của anh em Wright."
   },
   {
    "part": "READING",
@@ -1491,7 +1494,9 @@
      "prompt": "My sister spent three days making this model.\n→ It took ___",
      "accepted": [
       "my sister three days to make this model",
-      "It took my sister three days to make this model"
+      "three days for my sister to make this model",
+      "It took my sister three days to make this model",
+      "It took three days for my sister to make this model"
      ],
      "explanationVi": "spend V-ing = It takes sb to V.",
      "whyCorrect": "making → to make.",
@@ -1506,8 +1511,12 @@
      "accepted": [
       "the tallest student in the class",
       "the tallest in the class",
+      "taller than any other student in the class",
+      "taller than all the other students in the class",
       "Bach is the tallest student in the class",
-      "Bach is the tallest in the class"
+      "Bach is the tallest in the class",
+      "Bach is taller than any other student in the class",
+      "Bach is taller than all the other students in the class"
      ],
      "explanationVi": "No … as … as = so sánh nhất.",
      "whyCorrect": "→ the tallest student.",
@@ -1620,12 +1629,13 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhat / your father / do / when / you / come / home / yesterday?",
      "accepted": [
-      "What was your father doing when you came home yesterday."
+      "What was your father doing when you came home yesterday?",
+      "What did your father do when you came home yesterday"
      ],
      "explanationVi": "Quá khứ tiếp diễn + when.",
      "whyCorrect": "was your father doing.",
      "translationVi": "Hôm qua khi bạn về nhà bố đang làm gì?",
-     "speakEn": "What was your father doing when you came home yesterday."
+     "speakEn": "What was your father doing when you came home yesterday?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1647,12 +1657,14 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe new shirt / not / fit / so / he / take / it / back / the shop.",
      "accepted": [
       "The new shirt did not fit so he took it back to the shop.",
+      "The new shirt did not fit, so he took it back to the shop.",
       "The new shirt didn't fit so he took it back to the shop",
-      "The new shirt did not fit, so he took it back to the shop",
       "The new shirt didn't fit, so he took it back to the shop",
+      "The new shirt did not fit, so he took it back to the shop",
+      "The new shirt did not fit so he took it back to the shop",
       "The new shirt did not fit him, so he took it back to the shop",
-      "The new shirt didn't fit him, so he took it back to the shop",
       "The new shirt did not fit him so he took it back to the shop",
+      "The new shirt didn't fit him, so he took it back to the shop",
       "The new shirt didn't fit him so he took it back to the shop"
      ],
      "explanationVi": "take sth back to: mang trả lại.",

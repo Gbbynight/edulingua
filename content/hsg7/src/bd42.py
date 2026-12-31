@@ -92,7 +92,7 @@ Rồi một tối tháng Năm, Lâm gặp ông Khánh, một ông cụ sống �
 Mỗi tuần Lâm lên mái hai lần. Bạn ấy cho ếch ăn và thay bớt nước, còn ông Khánh kể tên các vì sao. Lâm vẫn nhớ dòng sông. Nhưng khi bạn cũ gọi điện, bạn ấy đưa điện thoại ra phía trên bồn và nói: “Nghe này!”""")
 
 rws = (
- rw("Although he was tired, he finished the race.", "In spite of", "being tired, he finished the race || his tiredness, he finished the race || the fact that he was tired, he finished the race", "In spite of + V-ing/danh từ.", "was tired → being tired.", "Dù mệt, anh ấy vẫn hoàn thành cuộc đua."),
+ rw("Although he was tired, he finished the race.", "In spite of", "being tired, he finished the race || his tiredness, he finished the race || the fact that he was tired, he finished the race || tiredness, he finished the race || feeling tired, he finished the race", "In spite of + V-ing/danh từ.", "was tired → being tired.", "Dù mệt, anh ấy vẫn hoàn thành cuộc đua."),
  rw("My brother doesn't play the drums as well as Hai.", "Hai plays the drums", "better than my brother || better than my brother does", "not as well as → better than.", "well → better.", "Hải chơi trống giỏi hơn anh tôi."),
  rw("The cake was so delicious that we ate all of it.", "It was such", "a delicious cake that we ate all of it", "so + adj → such a + adj + N.", "→ such a delicious cake.", "Chiếc bánh ngon đến mức chúng tôi ăn hết."),
  rw("“Please don't tell my parents,” Vinh said to me.", "Vinh asked me", "not to tell his parents", "ask sb not to V; my → his.", "don't tell → not to tell.", "Vinh xin tôi đừng kể với bố mẹ cậu ấy."),
@@ -102,7 +102,7 @@ rws = (
 cues = (
  cu("My house / be / opposite / the post office.", "My house is opposite the post office", "opposite + danh từ (không to).", "is opposite the post office.", "Nhà tôi đối diện bưu điện."),
  cu("Last week / we / invite / a party / by / our neighbours.", "Last week we were invited to a party by our neighbours || Last week, we were invited to a party by our neighbours", "Bị động: be invited to.", "were invited to a party.", "Tuần trước chúng tôi được hàng xóm mời dự tiệc."),
- cu("It / be / hard / find / a taxi / when / it / rain.", "It is hard to find a taxi when it {rains|is raining}", "It is + adj + to V.", "hard to find.", "Khó tìm taxi khi trời mưa."),
+ cu("It / be / hard / find / a taxi / when / it / rain.", "It is hard to find a taxi when it {rains|is raining} || It was hard to find a taxi when it {rained|was raining}", "It is + adj + to V.", "hard to find.", "Khó tìm taxi khi trời mưa."),
  cu("He / spend / most / his money / books.", "He {spends|spent} most of his money on books", "spend money on sth; most of.", "most of his money on books.", "Anh ấy tiêu phần lớn tiền vào sách."),
  cu("I / rather / stay / home / than / go / the party.", "I would rather stay {at |}home than go to the party || I'd rather stay {at |}home than go to the party", "would rather V than V.", "would rather stay than go.", "Tôi thích ở nhà hơn đi dự tiệc."),
  """• opposite + N. • be invited to. • It is hard to V. • spend money on. • would rather V than V.""")

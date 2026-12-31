@@ -1477,11 +1477,18 @@
       "that she will stay healthy",
       "she can stay healthy",
       "she will stay healthy",
+      "she stays healthy",
+      "that she stays healthy",
       "My mother jogs every morning so as to stay healthy",
       "My mother jogs every morning so that she can stay healthy",
       "My mother jogs every morning so that she will stay healthy",
       "My mother jogs every morning so she can stay healthy",
+      "My mother jogs every morning, so she can stay healthy",
       "My mother jogs every morning so she will stay healthy",
+      "My mother jogs every morning, so she will stay healthy",
+      "My mother jogs every morning so she stays healthy",
+      "My mother jogs every morning, so she stays healthy",
+      "My mother jogs every morning so that she stays healthy",
       "that she'll stay healthy",
       "she'll stay healthy",
       "My mother jogs every morning so that she'll stay healthy",
@@ -1515,8 +1522,10 @@
      "accepted": [
       "written to him for four years",
       "written him a letter for four years",
+      "written to him in four years",
       "I haven't written to him for four years",
-      "I haven't written him a letter for four years"
+      "I haven't written him a letter for four years",
+      "I haven't written to him in four years"
      ],
      "explanationVi": "It's + thời gian + since … last V2 = haven't V3 for + thời gian.",
      "whyCorrect": "wrote → written; for four years.",
@@ -1547,8 +1556,12 @@
      "accepted": [
       "are used to make lamps",
       "are used to make lamps by people",
+      "are used by people to make lamps",
+      "are used for making lamps",
       "Old glass bottles are used to make lamps",
-      "Old glass bottles are used to make lamps by people"
+      "Old glass bottles are used to make lamps by people",
+      "Old glass bottles are used by people to make lamps",
+      "Old glass bottles are used for making lamps"
      ],
      "explanationVi": "Bị động hiện tại đơn: are + V3.",
      "whyCorrect": "use → are used.",
@@ -1570,15 +1583,17 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nI / not go / school / tomorrow, / so / we / can / go / somewhere.",
      "accepted": [
       "I am not going to school tomorrow, so we can go somewhere.",
+      "I am not going to school tomorrow so we can go somewhere.",
       "I'm not going to school tomorrow, so we can go somewhere",
-      "I will not go to school tomorrow, so we can go somewhere",
-      "I won't go to school tomorrow, so we can go somewhere",
-      "I am not going to school tomorrow so we can go somewhere",
       "I'm not going to school tomorrow so we can go somewhere",
+      "I will not go to school tomorrow, so we can go somewhere",
       "I will not go to school tomorrow so we can go somewhere",
+      "I won't go to school tomorrow, so we can go somewhere",
       "I won't go to school tomorrow so we can go somewhere",
-      "I'm not going to school tomorrow, so we can go somewhere.",
+      "I am not going to school tomorrow so we can go somewhere",
       "I am not going to school tomorrow, so we can go somewhere",
+      "I'm not going to school tomorrow, so we can go somewhere.",
+      "I'm not going to school tomorrow so we can go somewhere.",
       "I'll not go to school tomorrow, so we can go somewhere",
       "I'll not go to school tomorrow so we can go somewhere"
      ],
@@ -1591,17 +1606,17 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMinh / collect / stamps / since / he / be / a child.",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nKhoa / collect / postcards / since / he / start / school.",
      "accepted": [
-      "Minh has collected stamps since he was a child.",
-      "Minh has been collecting stamps since he was a child",
-      "Minh's collected stamps since he was a child",
-      "Minh's been collecting stamps since he was a child"
+      "Khoa has collected postcards since he started school.",
+      "Khoa has been collecting postcards since he started school",
+      "Khoa's collected postcards since he started school",
+      "Khoa's been collecting postcards since he started school"
      ],
      "explanationVi": "hiện tại hoàn thành + since + quá khứ đơn.",
-     "whyCorrect": "has collected … was.",
-     "translationVi": "Minh sưu tầm tem từ khi còn nhỏ.",
-     "speakEn": "Minh has collected stamps since he was a child."
+     "whyCorrect": "has collected … started.",
+     "translationVi": "Khoa sưu tầm bưu thiếp từ khi bắt đầu đi học.",
+     "speakEn": "Khoa has collected postcards since he started school."
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1628,7 +1643,9 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe Internet / not only / useful / but also / fun.",
      "accepted": [
       "The Internet is not only useful but also fun.",
-      "The Internet isn't only useful but also fun."
+      "The Internet is not only useful, but also fun.",
+      "The Internet isn't only useful but also fun.",
+      "The Internet isn't only useful, but also fun."
      ],
      "explanationVi": "not only … but also ….",
      "whyCorrect": "is not only useful but also fun.",

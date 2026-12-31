@@ -881,7 +881,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "• enjoy being V3. • were broken. • has been repaired. • have you fallen this month. • was having at the time.",
+   "summaryVi": "• enjoy being V3. • were broken. • has just been repaired. • have you fallen this month. • was having at the time.",
    "questions": [
     {
      "section": "Chia động từ",
@@ -902,7 +902,9 @@
      "type": "TEXT",
      "prompt": "Two plates ___ (break) while the table was being moved.",
      "accepted": [
-      "were broken"
+      "were broken",
+      "broke",
+      "got broken"
      ],
      "explanationVi": "Bị động quá khứ đơn.",
      "whyCorrect": "while … was being moved → were broken.",
@@ -913,31 +915,27 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "The lift ___ (repair). We can use it again now.",
+     "prompt": "The lift ___ (just / repair). We can use it again now.",
      "accepted": [
-      "has been repaired",
       "has just been repaired"
      ],
      "explanationVi": "Bị động hiện tại hoàn thành.",
-     "whyCorrect": "now dùng được → has been repaired.",
-     "translationVi": "Thang máy đã sửa xong. Giờ dùng lại được rồi.",
-     "speakEn": "The lift has been repaired. We can use it again now."
+     "whyCorrect": "just … now → has just been repaired.",
+     "translationVi": "Thang máy vừa sửa xong. Giờ dùng lại được rồi.",
+     "speakEn": "The lift has just been repaired. We can use it again now."
     },
     {
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "How many times ___ you ___ (fall) off your bike this month?",
+     "prompt": "How many times ___ (you / fall) off your bike this month?",
      "accepted": [
-      "have … fallen",
-      "have, fallen",
-      "have you fallen",
-      "have fallen"
+      "have you fallen"
      ],
      "explanationVi": "this month → hiện tại hoàn thành.",
-     "whyCorrect": "fall – fallen.",
+     "whyCorrect": "fall – fallen; đảo have lên trước you.",
      "translationVi": "Tháng này bạn ngã xe mấy lần?",
-     "speakEn": "How many times ___ you have … fallen off your bike this month?"
+     "speakEn": "How many times have you fallen off your bike this month?"
     },
     {
      "section": "Chia động từ",
@@ -1116,7 +1114,9 @@
      "type": "TEXT",
      "prompt": "The fog was so thick that we [couldn't hardly] see the road.",
      "accepted": [
-      "could hardly"
+      "could hardly",
+      "couldn't",
+      "could not"
      ],
      "explanationVi": "hardly đã mang nghĩa phủ định.",
      "whyCorrect": "Bỏ n't.",
@@ -1176,7 +1176,8 @@
      "type": "TEXT",
      "prompt": "My cousin dressed up ___ a pirate for the party.",
      "accepted": [
-      "as"
+      "as",
+      "like"
      ],
      "explanationVi": "dress up as: hóa trang thành.",
      "whyCorrect": "dressed up as a pirate.",
@@ -1571,7 +1572,9 @@
      "prompt": "The road was so icy that we couldn't drive on it.\n→ The road was too ___",
      "accepted": [
       "icy for us to drive on",
-      "The road was too icy for us to drive on"
+      "icy to drive on",
+      "The road was too icy for us to drive on",
+      "The road was too icy to drive on"
      ],
      "explanationVi": "so … that … not = too … for sb to V.",
      "whyCorrect": "→ too icy for us to drive on (bỏ it).",
@@ -1599,12 +1602,12 @@
      "prompt": "I don't have a map, so I can't find the museum.\n→ If I had ___",
      "accepted": [
       "a map, I could find the museum",
-      "a map, I would be able to find the museum",
       "a map I could find the museum",
+      "a map, I would be able to find the museum",
       "a map I would be able to find the museum",
       "If I had a map, I could find the museum",
-      "If I had a map, I would be able to find the museum",
       "If I had a map I could find the museum",
+      "If I had a map, I would be able to find the museum",
       "If I had a map I would be able to find the museum",
       "a map, I'd be able to find the museum",
       "a map I'd be able to find the museum",
@@ -1645,7 +1648,9 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy grandmother / old / but / she / still / do / the gardening / every day.",
      "accepted": [
       "My grandmother is old, but she still does the gardening every day.",
-      "My grandmother is old but she still does the gardening every day"
+      "My grandmother is old but she still does the gardening every day.",
+      "My grandmother is old but she still does the gardening every day",
+      "My grandmother is old, but she still does the gardening every day"
      ],
      "explanationVi": "still + hiện tại đơn; do the gardening.",
      "whyCorrect": "still does the gardening.",

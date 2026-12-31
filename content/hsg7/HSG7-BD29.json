@@ -914,15 +914,15 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "Look at those black clouds. It ___ (rain).",
+     "prompt": "Look at the sky! There ___ (be) a storm.",
      "accepted": [
-      "is going to rain",
-      "'s going to rain"
+      "is going to be",
+      "'s going to be"
      ],
      "explanationVi": "be going to: dự đoán có dấu hiệu.",
-     "whyCorrect": "black clouds → is going to rain.",
-     "translationVi": "Nhìn mây đen kìa. Trời sắp mưa.",
-     "speakEn": "Look at those black clouds. It is going to rain."
+     "whyCorrect": "Look at the sky! → is going to be.",
+     "translationVi": "Nhìn trời kìa! Sắp có bão.",
+     "speakEn": "Look at the sky! There is going to be a storm."
     },
     {
      "section": "Chia động từ",
@@ -1200,7 +1200,8 @@
      "prompt": "We have to be at the station ___ 8.30 at the latest.",
      "accepted": [
       "by",
-      "before"
+      "before",
+      "at"
      ],
      "explanationVi": "by: muộn nhất là.",
      "whyCorrect": "at the latest → by.",
@@ -1252,7 +1253,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (2): This happens because the part of the brain that deals with smells is very ___ to the part that keeps our memories.",
      "options": [
-      "near",
+      "next",
       "nearly",
       "beside",
       "close"
@@ -1263,7 +1264,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "near không cần to ở đây."
+       "why": "next to: ngay cạnh, không đi với very."
       },
       {
        "index": 1,
@@ -1536,8 +1537,8 @@
      "speakEn": "What surprised Aroha at the camp? Her friend's height."
     }
    ],
-   "passage": "Hello! My name is Aroha and I am twelve. I live on a sheep farm in New Zealand. Our nearest neighbours are twenty-five kilometres away, so my brother and I do not go to an ordinary school. We learn at home with the “school of the air”.\n\nAt nine o'clock I switch on my computer and see my teacher, Mrs. Hall, and seven other pupils. They all live on farms in different parts of the country. We have maths and English in the morning. In the afternoon I work alone: I read, write or draw. When I find something difficult, I send Mrs. Hall a message, and she usually answers before dinner.\n\nI like it because I can finish early and help Dad with the lambs. In spring some of them lose their mothers, and I feed them with a bottle. The bad thing is that I sometimes feel lonely. I would like to play basketball, but you can't do that with one brother and a dog.\n\nTwice a year all the pupils meet for a week at a camp by the sea. Last time I met my friend Tia. I had talked to her every day for two years, but I had never known that she was so tall!",
-   "passageVi": "Xin chào! Mình là Aroha, mười hai tuổi. Mình sống ở một trang trại cừu tại New Zealand. Hàng xóm gần nhất cách hai mươi lăm cây số, nên anh em mình không đến trường bình thường. Chúng mình học ở nhà với “trường học trên sóng”.\n\nChín giờ mình bật máy tính và thấy cô giáo, cô Hall, cùng bảy bạn khác. Tất cả đều sống ở các trang trại khắp đất nước. Buổi sáng chúng mình học Toán và tiếng Anh. Buổi chiều mình tự học: đọc, viết hoặc vẽ. Khi gặp điều khó, mình nhắn cho cô Hall, và cô thường trả lời trước bữa tối.\n\nMình thích thế vì có thể xong sớm và giúp bố chăm cừu con. Mùa xuân vài con mất mẹ, và mình cho chúng bú bình. Điều không hay là đôi khi mình thấy cô đơn. Mình muốn chơi bóng rổ, nhưng không thể chơi với một người anh và một con chó.\n\nMỗi năm hai lần, tất cả học sinh gặp nhau một tuần ở trại bên bờ biển. Lần trước mình gặp bạn Tia. Mình nói chuyện với bạn ấy mỗi ngày suốt hai năm, nhưng chưa bao giờ biết bạn ấy cao đến thế!"
+   "passage": "Hello! My name is Aroha and I am twelve. I live on a sheep farm in New Zealand. Our nearest neighbours are twenty-five kilometres away, so my brother and I do not go to an ordinary school. We learn at home with an online school.\n\nAt nine o'clock I switch on my computer and see my teacher, Mrs. Hall, and seven other pupils. They all live on farms in different parts of the country. We have maths and English in the morning. In the afternoon I work alone: I read, write or draw. When I find something difficult, I send Mrs. Hall a message, and she usually answers before dinner.\n\nI like it because I can finish early and help Dad with the lambs. In spring some of them lose their mothers, and I feed them with a bottle. The bad thing is that I sometimes feel lonely. I would like to play basketball, but you can't do that with one brother and a dog.\n\nTwice a year all the pupils meet for a week at a camp by the sea. Last time I met my friend Tia. I had talked to her every day for two years, but I had never known that she was so tall!",
+   "passageVi": "Xin chào! Mình là Aroha, mười hai tuổi. Mình sống ở một trang trại cừu tại New Zealand. Hàng xóm gần nhất cách hai mươi lăm cây số, nên anh em mình không đến trường bình thường. Chúng mình học ở nhà với một trường trực tuyến.\n\nChín giờ mình bật máy tính và thấy cô giáo, cô Hall, cùng bảy bạn khác. Tất cả đều sống ở các trang trại khắp đất nước. Buổi sáng chúng mình học Toán và tiếng Anh. Buổi chiều mình tự học: đọc, viết hoặc vẽ. Khi gặp điều khó, mình nhắn cho cô Hall, và cô thường trả lời trước bữa tối.\n\nMình thích thế vì có thể xong sớm và giúp bố chăm cừu con. Mùa xuân vài con mất mẹ, và mình cho chúng bú bình. Điều không hay là đôi khi mình thấy cô đơn. Mình muốn chơi bóng rổ, nhưng không thể chơi với một người anh và một con chó.\n\nMỗi năm hai lần, tất cả học sinh gặp nhau một tuần ở trại bên bờ biển. Lần trước mình gặp bạn Tia. Mình nói chuyện với bạn ấy mỗi ngày suốt hai năm, nhưng chưa bao giờ biết bạn ấy cao đến thế!"
   },
   {
    "part": "WRITING",
@@ -1572,9 +1573,13 @@
       "have you learned to swim",
       "have you learnt to swim",
       "have you been learning to swim",
+      "ago did you start learning to swim",
+      "is it since you started learning to swim",
       "How long have you learned to swim",
       "How long have you learnt to swim",
-      "How long have you been learning to swim"
+      "How long have you been learning to swim",
+      "How long ago did you start learning to swim",
+      "How long is it since you started learning to swim"
      ],
      "explanationVi": "When did you start = How long have you V3.",
      "whyCorrect": "→ How long have you been learning.",
@@ -1610,7 +1615,7 @@
       "You shouldn't eat before swimming",
       "You should not eat before swimming",
       "You had better not eat before swimming",
-      "You 'd better not eat before swimming"
+      "You'd better not eat before swimming"
      ],
      "explanationVi": "not a good idea = shouldn't.",
      "whyCorrect": "→ shouldn't eat.",
@@ -1692,14 +1697,14 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nCould / you / tell / me / the way / the post office?",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nCould / you / tell / me / the way / the swimming pool?",
      "accepted": [
-      "Could you tell me the way to the post office."
+      "Could you tell me the way to the swimming pool?"
      ],
      "explanationVi": "the way to: đường đến.",
      "whyCorrect": "tell me the way to.",
-     "translationVi": "Bạn chỉ giúp mình đường đến bưu điện được không?",
-     "speakEn": "Could you tell me the way to the post office."
+     "translationVi": "Bạn chỉ giúp mình đường đến bể bơi được không?",
+     "speakEn": "Could you tell me the way to the swimming pool?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1708,20 +1713,24 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIf / it / be / sunny / tomorrow, / we / hang / the washing / outside.",
      "accepted": [
       "If it is sunny tomorrow, we will hang the washing outside.",
+      "If it is sunny tomorrow we will hang the washing outside.",
       "If it is sunny tomorrow, we'll hang the washing outside",
-      "If it is sunny tomorrow, we can hang the washing outside",
-      "If it is sunny tomorrow we will hang the washing outside",
       "If it is sunny tomorrow we'll hang the washing outside",
+      "If it is sunny tomorrow, we can hang the washing outside",
       "If it is sunny tomorrow we can hang the washing outside",
+      "If it is sunny tomorrow we will hang the washing outside",
       "If it's sunny tomorrow, we will hang the washing outside.",
+      "If it's sunny tomorrow we will hang the washing outside.",
       "If it is sunny tomorrow, we'll hang the washing outside.",
+      "If it is sunny tomorrow we'll hang the washing outside.",
       "If it's sunny tomorrow, we'll hang the washing outside",
+      "If it's sunny tomorrow we'll hang the washing outside",
       "If it is sunny tomorrow, we will hang the washing outside",
       "If it's sunny tomorrow, we can hang the washing outside",
-      "If it's sunny tomorrow we will hang the washing outside",
-      "If it's sunny tomorrow we'll hang the washing outside",
       "If it's sunny tomorrow we can hang the washing outside",
+      "If it's sunny tomorrow we will hang the washing outside",
       "If it's sunny tomorrow, we'll hang the washing outside.",
+      "If it's sunny tomorrow we'll hang the washing outside.",
       "If it's sunny tomorrow, we will hang the washing outside"
      ],
      "explanationVi": "Điều kiện loại 1.",

@@ -1547,8 +1547,10 @@
      "accepted": [
       "the best pianist in the club",
       "the best piano player in the club",
+      "the best at playing the piano in the club",
       "Thuy is the best pianist in the club",
-      "Thuy is the best piano player in the club"
+      "Thuy is the best piano player in the club",
+      "Thuy is the best at playing the piano in the club"
      ],
      "explanationVi": "No one … better than X = X is the best.",
      "whyCorrect": "plays the piano → pianist.",
@@ -1608,16 +1610,16 @@
      "prompt": "Get up now or you will miss the train.\n→ If you don't ___",
      "accepted": [
       "get up now, you will miss the train",
-      "get up now, you'll miss the train",
       "get up now you will miss the train",
+      "get up now, you'll miss the train",
       "get up now you'll miss the train",
       "If you don't get up now, you will miss the train",
-      "If you don't get up now, you'll miss the train",
       "If you don't get up now you will miss the train",
+      "If you don't get up now, you'll miss the train",
       "If you don't get up now you'll miss the train",
       "If you do not get up now, you will miss the train",
-      "If you do not get up now, you'll miss the train",
       "If you do not get up now you will miss the train",
+      "If you do not get up now, you'll miss the train",
       "If you do not get up now you'll miss the train"
      ],
      "explanationVi": "V or S will … = If you don't V, you will ….",
@@ -1690,7 +1692,8 @@
      "accepted": [
       "Peter was so tired that he went to bed early last night.",
       "Peter was tired, so he went to bed early last night",
-      "Peter was tired so he went to bed early last night"
+      "Peter was tired so he went to bed early last night",
+      "Peter was so tired he went to bed early last night"
      ],
      "explanationVi": "so + adj + that; go to bed.",
      "whyCorrect": "was so tired that he went to bed.",

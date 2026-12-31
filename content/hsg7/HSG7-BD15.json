@@ -810,32 +810,32 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "I have known Mr. Minh since he ___ next door to us.",
+     "prompt": "I have known Mr. Minh since he ___ to our street.",
      "options": [
-      "lives",
-      "has lived",
-      "lived",
-      "living"
+      "moves",
+      "has moved",
+      "moved",
+      "moving"
      ],
      "correctIndex": 2,
-     "explanationVi": "since + quá khứ đơn.",
-     "whyCorrect": "since he lived.",
+     "explanationVi": "since + quá khứ đơn (mốc thời gian).",
+     "whyCorrect": "since he moved.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sau since cần quá khứ đơn."
+       "why": "Mốc trong quá khứ → quá khứ đơn."
       },
       {
        "index": 1,
-       "why": "Sau since cần quá khứ đơn."
+       "why": "Việc chuyển đến là một mốc đã qua → quá khứ đơn."
       },
       {
        "index": 3,
        "why": "Cần động từ chia thì."
       }
      ],
-     "translationVi": "Tôi quen ông Minh từ hồi ông sống cạnh nhà chúng tôi.",
-     "speakEn": "I have known Mr. Minh since he lived next door to us."
+     "translationVi": "Tôi quen ông Minh từ khi ông chuyển đến phố chúng tôi.",
+     "speakEn": "I have known Mr. Minh since he moved to our street."
     },
     {
      "section": "Giao tiếp",
@@ -1192,7 +1192,8 @@
      "type": "TEXT",
      "prompt": "You must try to cut ___ on sweets.",
      "accepted": [
-      "down"
+      "down",
+      "back"
      ],
      "explanationVi": "cut down on: cắt giảm.",
      "whyCorrect": "cut down on sweets.",
@@ -1442,8 +1443,8 @@
      "speakEn": "When did the school accept Louis's alphabet? In 1854."
     }
    ],
-   "passage": "Louis Braille was three years old when he had an accident in his father's workshop in a French village. A sharp tool hurt one of his eyes. The other eye became ill too, and by the age of five he was completely blind.\n\nAt ten he won a place at a school for blind children in Paris. The school had a few special books with large raised letters, but they were very heavy, and reading them was slow. Worse, the children could not write at all.\n\nWhen Louis was twelve, a soldier visited the school. He showed the pupils a system of raised dots that soldiers could read at night without a light. It was clever but too difficult. Louis worked on it every evening for three years. By the time he was fifteen, he had made it much simpler: only six dots for each letter, small enough to fit under one finger.\n\nHis friends loved the new system, but some teachers were against it, and one head teacher even burnt the books. Louis died in 1852. Two years later the school finally accepted his alphabet. Today it is used all over the world, on books, medicine boxes and lift buttons.",
-   "passageVi": "Louis Braille ba tuổi khi gặp tai nạn trong xưởng của bố ở một ngôi làng Pháp. Một dụng cụ sắc làm bị thương một mắt. Mắt kia cũng bị bệnh, và đến năm tuổi cậu mù hoàn toàn.\n\nMười tuổi cậu giành được một suất học ở trường cho trẻ em mù tại Paris. Trường có vài cuốn sách đặc biệt với chữ nổi to, nhưng chúng rất nặng và đọc rất chậm. Tệ hơn, bọn trẻ không thể viết.\n\nKhi Louis mười hai tuổi, một người lính đến thăm trường. Ông cho học sinh xem hệ thống chấm nổi mà lính có thể đọc ban đêm không cần đèn. Nó thông minh nhưng quá khó. Mỗi tối Louis làm việc với nó suốt ba năm. Đến mười lăm tuổi, cậu đã làm nó đơn giản hơn nhiều: mỗi chữ chỉ có sáu chấm, nhỏ vừa một đầu ngón tay.\n\nBạn bè rất thích hệ thống mới, nhưng một số giáo viên phản đối, và một hiệu trưởng còn đốt sách. Louis mất năm 1852. Hai năm sau trường mới chấp nhận bảng chữ của ông. Ngày nay nó được dùng khắp thế giới, trên sách, hộp thuốc và nút thang máy."
+   "passage": "Louis Braille was three years old when he had an accident in his father's workshop in a French village. A sharp tool hurt one of his eyes. The other eye became ill too, and by the age of five he was completely blind.\n\nAt ten he won a place at a school for blind children in Paris. The school had a few special books with large raised letters, but they were very heavy, and reading them was slow. Worse, the children could not write at all.\n\nWhen Louis was twelve, a soldier visited the school. He showed the pupils a system of raised dots that soldiers could read at night without a light. It was clever but too difficult. Louis worked on it every evening for three years. By the time he was fifteen, he had made it much simpler: no more than six dots for each letter, small enough to fit under one finger.\n\nHis friends loved the new system, but some teachers were against it, and one head teacher even burnt the books. Louis died in 1852. Two years later the school finally accepted his alphabet. Today it is used all over the world, on books, medicine boxes and lift buttons.",
+   "passageVi": "Louis Braille ba tuổi khi gặp tai nạn trong xưởng của bố ở một ngôi làng Pháp. Một dụng cụ sắc làm bị thương một mắt. Mắt kia cũng bị bệnh, và đến năm tuổi cậu mù hoàn toàn.\n\nMười tuổi cậu giành được một suất học ở trường cho trẻ em mù tại Paris. Trường có vài cuốn sách đặc biệt với chữ nổi to, nhưng chúng rất nặng và đọc rất chậm. Tệ hơn, bọn trẻ không thể viết.\n\nKhi Louis mười hai tuổi, một người lính đến thăm trường. Ông cho học sinh xem hệ thống chấm nổi mà lính có thể đọc ban đêm không cần đèn. Nó thông minh nhưng quá khó. Mỗi tối Louis làm việc với nó suốt ba năm. Đến mười lăm tuổi, cậu đã làm nó đơn giản hơn nhiều: mỗi chữ không quá sáu chấm, nhỏ vừa một đầu ngón tay.\n\nBạn bè rất thích hệ thống mới, nhưng một số giáo viên phản đối, và một hiệu trưởng còn đốt sách. Louis mất năm 1852. Hai năm sau trường mới chấp nhận bảng chữ của ông. Ngày nay nó được dùng khắp thế giới, trên sách, hộp thuốc và nút thang máy."
   },
   {
    "part": "WRITING",
@@ -1458,33 +1459,41 @@
      "prompt": "Although the test was difficult, everyone passed it.\n→ Despite ___",
      "accepted": [
       "the difficult test, everyone passed it",
-      "the difficult test, everyone passed the test",
-      "the difficulty of the test, everyone passed it",
-      "the difficulty of the test, everyone passed the test",
-      "the difficulty, everyone passed it",
-      "the difficulty, everyone passed the test",
-      "the test being difficult, everyone passed it",
       "the difficult test everyone passed it",
+      "the difficult test, everyone passed the test",
       "the difficult test everyone passed the test",
+      "the difficulty of the test, everyone passed it",
       "the difficulty of the test everyone passed it",
+      "the difficulty of the test, everyone passed the test",
       "the difficulty of the test everyone passed the test",
+      "the difficulty, everyone passed it",
       "the difficulty everyone passed it",
+      "the difficulty, everyone passed the test",
       "the difficulty everyone passed the test",
+      "the test being difficult, everyone passed it",
       "the test being difficult everyone passed it",
+      "the fact that the test was difficult, everyone passed it",
+      "the fact that the test was difficult everyone passed it",
+      "the fact that the test was difficult, everyone passed the test",
+      "the fact that the test was difficult everyone passed the test",
       "Despite the difficult test, everyone passed it",
-      "Despite the difficult test, everyone passed the test",
-      "Despite the difficulty of the test, everyone passed it",
-      "Despite the difficulty of the test, everyone passed the test",
-      "Despite the difficulty, everyone passed it",
-      "Despite the difficulty, everyone passed the test",
-      "Despite the test being difficult, everyone passed it",
       "Despite the difficult test everyone passed it",
+      "Despite the difficult test, everyone passed the test",
       "Despite the difficult test everyone passed the test",
+      "Despite the difficulty of the test, everyone passed it",
       "Despite the difficulty of the test everyone passed it",
+      "Despite the difficulty of the test, everyone passed the test",
       "Despite the difficulty of the test everyone passed the test",
+      "Despite the difficulty, everyone passed it",
       "Despite the difficulty everyone passed it",
+      "Despite the difficulty, everyone passed the test",
       "Despite the difficulty everyone passed the test",
-      "Despite the test being difficult everyone passed it"
+      "Despite the test being difficult, everyone passed it",
+      "Despite the test being difficult everyone passed it",
+      "Despite the fact that the test was difficult, everyone passed it",
+      "Despite the fact that the test was difficult everyone passed it",
+      "Despite the fact that the test was difficult, everyone passed the test",
+      "Despite the fact that the test was difficult everyone passed the test"
      ],
      "explanationVi": "Despite + danh từ.",
      "whyCorrect": "the test was difficult → the difficult test.",
@@ -1517,10 +1526,16 @@
       "feel like a cup of tea",
       "feel like having a cup of tea",
       "feel like drinking a cup of tea",
+      "want to have a cup of tea",
+      "want to drink a cup of tea",
+      "fancy a cup of tea",
       "Do you want a cup of tea",
       "Do you feel like a cup of tea",
       "Do you feel like having a cup of tea",
-      "Do you feel like drinking a cup of tea"
+      "Do you feel like drinking a cup of tea",
+      "Do you want to have a cup of tea",
+      "Do you want to drink a cup of tea",
+      "Do you fancy a cup of tea"
      ],
      "explanationVi": "Would you like = Do you want.",
      "whyCorrect": "→ Do you want.",

@@ -17,7 +17,7 @@ verbs = (
  vb("Every student in the two classes ___ (have) a library card.", "has", "Every + động từ số ít.", "Every student → has.", "Học sinh nào của hai lớp cũng có thẻ thư viện."),
  vb("When we lived in the country, we ___ (use) to swim in the river.", "used", "used to V: đã từng.", "lived → used to.", "Hồi sống ở quê, chúng tôi từng bơi ở sông."),
  vb("I can smell something ___ (burn) in the kitchen!", "burning", "smell sth + V-ing.", "smell something → burning.", "Mình ngửi thấy có gì đang cháy trong bếp!"),
- vb("What ___ you ___ (do) when I rang you last night?", "were … doing || were, doing || were you doing", "Quá khứ tiếp diễn + when + quá khứ đơn.", "rang → were you doing.", "Tối qua lúc mình gọi bạn đang làm gì?"),
+ vb("What ___ (you / do) when I rang you last night?", "were you doing", "Quá khứ tiếp diễn + when + quá khứ đơn.", "rang → were you doing.", "Tối qua lúc mình gọi bạn đang làm gì?"),
  vb("Hoa apologised for ___ (break) my pen.", "breaking || having broken", "apologise for + V-ing.", "for → breaking.", "Hoa xin lỗi vì làm gãy bút của tôi."),
  """• Every student has. • used to V. • smell sth V-ing. • were you doing when. • apologise for V-ing.""")
 
@@ -114,7 +114,7 @@ Xin nhớ
 Chúng tôi cũng tìm mười học sinh từ 15 tuổi trở lên để giúp khách. Người giúp được vé miễn phí và một chiếc áo phông. Viết cho cô Ngân ở bảo tàng trước ngày 10 tháng Năm.""")
 
 rws = (
- rw("When did you begin to collect coins?", "How long", "have you {collected|been collecting} coins", "When did you begin … = How long have you V3.", "→ have you been collecting.", "Bạn sưu tầm tiền xu bao lâu rồi?"),
+ rw("When did you begin to collect coins?", "How long", "have you {collected|been collecting} coins || ago did you {begin|start} {to collect|collecting} coins || is it since you {began|started} {to collect|collecting} coins", "When did you begin … = How long have you V3.", "→ have you been collecting.", "Bạn sưu tầm tiền xu bao lâu rồi?"),
  rw("My father can repair clocks, and my uncle can repair clocks, too.", "Both my father", "and my uncle can repair clocks", "Both A and B + động từ số nhiều.", "Gộp hai chủ ngữ.", "Cả bố và chú tôi đều biết sửa đồng hồ."),
  rw("“You broke my model plane,” Tom said to his brother.", "Tom told his brother that he", "{had broken|broke} his model plane", "Gián tiếp: broke → had broken; my → his.", "→ had broken his model plane.", "Tom bảo em trai đã làm hỏng máy bay mô hình của cậu."),
  rw("It isn't necessary for you to wear a uniform on Saturdays.", "You don't", "{have|need} to wear a uniform on Saturdays", "not necessary = don't have to.", "→ don't have to wear.", "Thứ Bảy bạn không cần mặc đồng phục."),
@@ -126,7 +126,7 @@ cues = (
  cu("He / open / the letter / and / start / read / it / aloud.", "He opened the letter and started {to read|reading} it aloud", "start to V/V-ing.", "opened … started reading.", "Anh ấy mở thư và bắt đầu đọc to."),
  cu("Of / the three sisters, / Ngoc / be / tall.", "Of the three sisters, Ngoc is the tallest", "So sánh nhất: the tallest.", "tall → the tallest.", "Trong ba chị em, Ngọc cao nhất."),
  cu("My father / not / have / a holiday / since / last summer.", "My father {has not|hasn't} had a holiday since last summer", "since + mốc → hiện tại hoàn thành.", "hasn't had a holiday since.", "Từ hè năm ngoái bố tôi chưa có kì nghỉ nào."),
- cu("What / the weather / be / like / your country / winter?", "What is the weather like in your country in winter", "What is … like?", "What is the weather like.", "Thời tiết ở nước bạn vào mùa đông thế nào?"),
+ cu("What / the weather / be / like / your country / winter?", "What is the weather like in your country in winter || What is the weather like in your country in the winter", "What is … like?", "What is the weather like.", "Thời tiết ở nước bạn vào mùa đông thế nào?"),
  """• adj enough for sb to V. • start V-ing. • the tallest. • hasn't had since. • What is … like?""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

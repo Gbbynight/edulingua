@@ -655,7 +655,7 @@
        "note": "/ˈflɒrɪst/"
       }
      ],
-     "translationVi": "Cô ấy bán hoa và cắm hoa cho đám cưới.",
+     "translationVi": "Cô ấy làm nghề bán hoa. Cô bán hoa và cắm hoa cho đám cưới.",
      "speakEn": "She works as a florist. She sells flowers and arranges them for weddings."
     },
     {
@@ -1611,7 +1611,9 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nYesterday / I / see / a cat / play / with / a ball / wool.",
      "accepted": [
-      "Yesterday I saw a cat playing with a ball of wool."
+      "Yesterday I saw a cat playing with a ball of wool.",
+      "Yesterday, I saw a cat playing with a ball of wool",
+      "Yesterday I saw a cat playing with a ball of wool"
      ],
      "explanationVi": "see sb/sth + V-ing; a ball of wool.",
      "whyCorrect": "saw a cat playing.",
@@ -1624,12 +1626,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWould / you / mind / wait / outside / a few minutes?",
      "accepted": [
-      "Would you mind waiting outside for a few minutes."
+      "Would you mind waiting outside for a few minutes?"
      ],
      "explanationVi": "Would you mind + V-ing; for + thời gian.",
      "whyCorrect": "mind waiting … for.",
      "translationVi": "Bạn đợi bên ngoài vài phút được không?",
-     "speakEn": "Would you mind waiting outside for a few minutes."
+     "speakEn": "Would you mind waiting outside for a few minutes?"
     },
     {
      "section": "Viết câu theo gợi ý",

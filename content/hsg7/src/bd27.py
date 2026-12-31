@@ -41,22 +41,22 @@ preps = (
  pp("He shouted ___ the top of his voice, but nobody heard him.", "at", "at the top of one's voice: hết cỡ giọng.", "Cụm cố định.", "Anh ấy hét to hết cỡ nhưng không ai nghe thấy."),
  pp("The shop was broken ___ last night, and two computers were stolen.", "into", "break into: đột nhập.", "was broken into.", "Tối qua cửa hàng bị đột nhập và mất hai máy tính."),
  pp("Sorry, I took your coat ___ mistake.", "by", "by mistake: do nhầm.", "Cụm by mistake.", "Xin lỗi, tôi cầm nhầm áo khoác của bạn."),
- pp("My father was angry ___ me because I had told a lie.", "with", "angry with sb: giận ai.", "angry + with + người.", "Bố giận tôi vì tôi đã nói dối."),
+ pp("My father was angry ___ me because I had told a lie.", "with|at", "angry with sb: giận ai.", "angry + with + người.", "Bố giận tôi vì tôi đã nói dối."),
  pp("The children waved goodbye ___ their parents from the bus.", "to", "wave to sb.", "waved goodbye to.", "Bọn trẻ vẫy chào bố mẹ từ trên xe buýt."),
  """• at the top of one's voice • break into • by mistake • angry with • wave to""")
 
-cl = ("""Two hundred and fifty years ago nobody in Europe knew anything about dinosaurs. Then, in 1811, a poor English girl called Mary Anning made a surprising discovery. She was only twelve, and she sold shells {1} tourists to help her family. One day, after a storm, she saw strange bones in the cliff near her home.
+cl = ("""Two hundred and fifty years ago nobody in Europe knew much about the animals that lived millions of years ago. Then, in 1811, a poor English girl called Mary Anning made a surprising discovery. She was only twelve, and she sold shells {1} tourists to help her family. One day, after a storm, she saw strange bones in the cliff near her home.
 
 It took workers several months to dig out the animal. It was over five metres long and looked {2} a mixture of a fish and a crocodile. Mary went on searching all her life, although the work was dangerous. Once her dog {3} killed by falling rocks right beside her.
 
 Famous scientists bought her fossils and wrote books about them, but they {4} mentioned her name. Women were not allowed to join their society. Today, however, she is remembered as one of the greatest fossil hunters {5} history, and children in her town learn about her at school.""", [
  ("to", "sell sth to sb.", "sold shells to tourists."),
  ("like", "look like: trông giống.", "looked like a mixture."),
- ("was", "Bị động quá khứ đơn: was + V3.", "her dog was killed."),
+ ("was|got", "Bị động quá khứ đơn: was + V3.", "her dog was killed."),
  ("rarely|never|seldom|hardly", "Trạng từ nghĩa phủ định.", "Viết sách nhưng hiếm khi nhắc tên bà."),
  ("in", "in history: trong lịch sử.", "the greatest … in history."),
 ], """• sell to. • look like. • was killed. • rarely/never. • in history.""",
-"""Hai trăm năm mươi năm trước, không ai ở châu Âu biết gì về khủng long. Rồi năm 1811, một cô bé người Anh nghèo tên Mary Anning có phát hiện bất ngờ. Cô mới mười hai tuổi, bán vỏ sò {1} cho du khách để giúp gia đình. Một hôm, sau cơn bão, cô thấy những chiếc xương lạ trên vách đá gần nhà.
+"""Hai trăm năm mươi năm trước, không ai ở châu Âu biết nhiều về những con vật sống hàng triệu năm trước. Rồi năm 1811, một cô bé người Anh nghèo tên Mary Anning có phát hiện bất ngờ. Cô mới mười hai tuổi, bán vỏ sò {1} cho du khách để giúp gia đình. Một hôm, sau cơn bão, cô thấy những chiếc xương lạ trên vách đá gần nhà.
 
 Công nhân mất vài tháng để đào con vật lên. Nó dài hơn năm mét và trông {2} giống sự pha trộn giữa cá và cá sấu. Mary tiếp tục tìm kiếm cả đời dù công việc nguy hiểm. Có lần con chó của bà {3} bị đá rơi đè chết ngay bên cạnh.
 
@@ -96,7 +96,7 @@ cues = (
  cu("The Mekong Delta / be / famous / rice / tropical fruit.", "The Mekong Delta is famous for {its |}rice and tropical fruit", "famous for.", "famous for rice and.", "Đồng bằng sông Cửu Long nổi tiếng về gạo và trái cây nhiệt đới."),
  cu("My uncle / give up / his job / two months ago / because / he / be / ill.", "My uncle gave up his job two months ago because he was ill", "give up; ago → quá khứ đơn.", "gave up his job.", "Chú tôi bỏ việc hai tháng trước vì bị ốm."),
  cu("Shall / we / meet / front / the cinema / at 7 p.m.?", "Shall we meet in front of the cinema at 7 p.m.", "Shall we + V?; in front of.", "meet in front of.", "Bảy giờ tối gặp nhau trước rạp chiếu phim nhé?"),
- cu("There / not be / any buses / so / we / have to / walk / home.", "There {were not|weren't|are not|aren't} any buses so we {had|have} to walk home || There {were not|weren't|are not|aren't} any buses, so we {had|have} to walk home", "There weren't any + N số nhiều; had to.", "so we had to walk home.", "Không có xe buýt nên chúng tôi phải đi bộ về."),
+ cu("There / not be / any buses / so / we / have to / walk / home.", "There {were not|weren't} any buses so we had to walk home || There {are not|aren't} any buses so we have to walk home", "There weren't any + N số nhiều; had to.", "so we had to walk home.", "Không có xe buýt nên chúng tôi phải đi bộ về."),
  """• easier to V than. • famous for. • gave up. • in front of. • had to V.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

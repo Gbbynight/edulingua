@@ -78,14 +78,14 @@ Bữa trưa chúng tôi nấu canh nấm và nướng cá trên bếp lửa nh�
 rws = (
  rw("It was such a good book that I read it twice.", "The book was", "so good that I read it twice", "such a + adj + N + that = so + adj + that.", "such a good book → so good.", "Cuốn sách hay đến mức tôi đọc hai lần."),
  rw("Lang Son won the final match.", "The final match", "was won by Lang Son", "Bị động quá khứ đơn: was + V3 + by.", "won → was won.", "Đội Lạng Sơn đã thắng trận chung kết."),
- rw("Hung was too tired to finish his homework.", "Hung was so", "tired that he {could not|couldn't|did not|didn't} finish his homework", "too … to V = so … that … not.", "too tired to finish → so tired that he couldn't finish.", "Hùng mệt đến mức không làm xong bài tập."),
+ rw("Hung was too tired to finish his homework.", "Hung was so", "tired that he {could not|couldn't|did not|didn't} finish his homework || tired that he was unable to finish his homework", "too … to V = so … that … not.", "too tired to finish → so tired that he couldn't finish.", "Hùng mệt đến mức không làm xong bài tập."),
  rw("“Do you want some milk, Hoa?” asked her mother.", "Hoa's mother asked her", "{if|whether} she wanted some milk", "Tường thuật câu hỏi Yes/No: asked + O + if/whether + S + V lùi thì.", "Do you want → if she wanted.", "Mẹ hỏi Hoa có muốn uống sữa không."),
  rw("Drivers ought to wear seat belts.", "Seat belts", "ought to be worn {|by drivers}", "Bị động với ought to: ought to be + V3.", "wear → be worn.", "Người lái xe nên thắt dây an toàn."),
  """• such a … that = so … that. • was won by. • so … that he couldn't. • asked if/whether. • ought to be V3.""")
 
 cues = (
- cu("You / ought / go / market / buy / some fish.", "You ought to go to the market to buy some fish", "ought to + V; to V chỉ mục đích.", "ought to go … to buy.", "Bạn nên ra chợ mua ít cá."),
- cu("It / difficult / learn / two languages / the same time.", "{It is|It's} difficult to learn two languages at the same time", "It is + adj + to V; at the same time.", "to learn … at the same time.", "Học hai ngôn ngữ cùng lúc thật khó."),
+ cu("You / ought / go / the library / borrow / some science books.", "You ought to go to the library to borrow some science books || You ought to go to the library and borrow some science books", "ought to + V; to V chỉ mục đích.", "ought to go … to borrow.", "Bạn nên đến thư viện mượn vài cuốn sách khoa học."),
+ cu("It / impossible / watch / two films / the same time.", "{It is|It's} impossible to watch two films at the same time", "It is + adj + to V; at the same time.", "to watch … at the same time.", "Không thể xem hai bộ phim cùng lúc."),
  cu("How old / your sister / when / she / start / school?", "How old was your sister when she started school?", "Câu hỏi quá khứ với be: was.", "How old was … started.", "Chị bạn mấy tuổi khi bắt đầu đi học?"),
  cu("People / worried / the new road / for / a few months.", "People {have|'ve} been worried about the new road for a few months", "for + khoảng thời gian → have been; worried about.", "have been worried about … for.", "Người dân lo lắng về con đường mới mấy tháng nay."),
  cu("What / your mother / going / do / this weekend?", "What is your mother going to do this weekend? || What's your mother going to do this weekend?", "be going to + V: dự định.", "is … going to do.", "Cuối tuần này mẹ bạn định làm gì?"),

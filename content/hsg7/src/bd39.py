@@ -14,7 +14,7 @@ mcq = (
  """• The older, the more patient. • is spoken. • feel + adj. • savings. • so that … would. • How much sugar. • go wrong. • have known since. • would like sb to V.""")
 
 verbs = (
- vb("These wires ___ (push) the teeth slowly into the right place.", "push", "Hiện tại đơn, chủ ngữ số nhiều.", "Mô tả cách hoạt động → push.", "Những sợi dây này từ từ đẩy răng về đúng vị trí."),
+ vb("Once a dentist has fitted them, these wires always ___ (push) the teeth slowly into the right place.", "push", "Hiện tại đơn, chủ ngữ số nhiều.", "always → push.", "Khi nha sĩ đã lắp, những sợi dây này luôn từ từ đẩy răng về đúng vị trí."),
  vb("My cousin suggested ___ (go) to the night market.", "going", "suggest + V-ing.", "suggested → going.", "Em họ tôi đề nghị đi chợ đêm."),
  vb("The letter ___ (send) yesterday, so it should arrive today.", "was sent", "Bị động quá khứ đơn.", "yesterday → was sent.", "Thư được gửi hôm qua nên hôm nay sẽ đến."),
  vb("She looked tired because she ___ (not sleep) well the night before.", "had not slept || hadn't slept || had not been sleeping || hadn't been sleeping", "the night before → quá khứ hoàn thành.", "looked → hadn't slept.", "Cô ấy trông mệt vì đêm trước ngủ không ngon."),
@@ -42,7 +42,7 @@ preps = (
  pp("Everyone laughed ___ his funny hat.", "at", "laugh at.", "laughed + at.", "Mọi người cười chiếc mũ ngộ nghĩnh của anh ấy."),
  pp("My brother is thinking ___ joining the army.", "of|about", "think of/about + V-ing.", "thinking of joining.", "Anh tôi đang nghĩ đến việc nhập ngũ."),
  pp("She was wearing gold rings ___ all her fingers.", "on", "on one's finger.", "rings on fingers.", "Bà ấy đeo nhẫn vàng ở tất cả các ngón tay."),
- pp("The shop doesn't sell stamps, but you can buy them ___ the post office.", "at|from", "at + địa điểm.", "at the post office.", "Cửa hàng không bán tem, nhưng bạn có thể mua ở bưu điện."),
+ pp("The shop doesn't sell stamps, but you can buy them ___ the post office.", "at|from|in", "at + địa điểm.", "at the post office.", "Cửa hàng không bán tem, nhưng bạn có thể mua ở bưu điện."),
  """• in a minute • laugh at • think of • on her fingers • at the post office""")
 
 cl = ("""Before 1840, sending a letter in Britain was a problem. The price depended on the distance, and it was paid by the person who {1} the letter, not by the sender. Some people used secret signs on the envelope. The receiver looked at the sign, understood the message and gave the letter back without {2} a penny!
@@ -53,7 +53,7 @@ At first there were no holes between the stamps, so people had to cut them with 
  ("received|got", "Quá khứ đơn: receive a letter.", "không phải người gửi → người nhận."),
  ("paying|spending", "without + V-ing.", "trả lại thư mà không mất đồng nào."),
  ("the", "the same: như nhau.", "cost the same."),
- ("had|showed|carried|bore", "have … on it: có hình.", "The first stamp had the head of Queen Victoria."),
+ ("had|showed|carried|bore|has|shows|bears", "have … on it: có hình.", "The first stamp had the head of Queen Victoria."),
  ("was", "Bị động quá khứ đơn.", "one stamp was sold in 2014."),
 ], """• receive a letter. • without paying. • the same. • had … on it. • was sold for.""",
 """Trước năm 1840, gửi thư ở Anh là cả vấn đề. Giá tùy theo khoảng cách, và do người {1} nhận thư trả, không phải người gửi. Một số người dùng kí hiệu bí mật trên phong bì. Người nhận nhìn kí hiệu, hiểu lời nhắn rồi trả lại thư mà không {2} phải trả một xu!
@@ -95,7 +95,7 @@ rws = (
  rw("My cousin is too young to drive a car.", "My cousin isn't", "old enough to drive a car", "too young = not old enough.", "→ isn't old enough.", "Em họ tôi chưa đủ tuổi lái ô tô."),
  rw("Did they build this temple in 1890?", "Was", "this temple built in 1890", "Bị động quá khứ đơn dạng câu hỏi.", "Did … build → Was … built.", "Ngôi đền này được xây năm 1890 phải không?"),
  rw("She is a better singer than I am.", "I can't", "sing {as|so} well as {she can|her|she does}", "better singer → can't sing as well as.", "singer → sing.", "Tôi không hát hay bằng cô ấy."),
- rw("“Let me help you with that box,” the boy said to the old lady.", "The boy offered", "to help the old lady with {that|the} box", "offer to V: đề nghị giúp.", "Let me help → offered to help.", "Cậu bé đề nghị giúp bà cụ bê chiếc hộp."),
+ rw("“Let me help you with that box,” the boy said to the old lady.", "The boy offered", "to help the old lady with {that|the} box || to help the old lady with her box", "offer to V: đề nghị giúp.", "Let me help → offered to help.", "Cậu bé đề nghị giúp bà cụ bê chiếc hộp."),
  rw("It has been raining for three hours.", "It started", "{raining|to rain} three hours ago", "have been V-ing for = started … ago.", "for three hours → three hours ago.", "Trời bắt đầu mưa cách đây ba tiếng."),
  """• isn't old enough. • Was … built? • can't sing as well as. • offer to V. • started … ago.""")
 
@@ -104,7 +104,7 @@ cues = (
  cu("When / I / arrive / the station, / the train / already / leave.", "When I arrived at the station, the train had already left", "Quá khứ hoàn thành: việc xảy ra trước.", "had already left.", "Khi tôi đến ga thì tàu đã chạy."),
  cu("Smoking / not allow / this building.", "Smoking {is not|isn't} allowed in this building", "Bị động hiện tại đơn.", "is not allowed in.", "Không được hút thuốc trong tòa nhà này."),
  cu("It / be / such / heavy box / I / can't / lift / it.", "It {is|'s} such a heavy box that I {can't|cannot} lift it", "such + a + adj + N + that.", "such a heavy box that.", "Chiếc hộp nặng đến mức tôi không nhấc nổi."),
- cu("You / ever / think / become / a teacher?", "Have you ever thought {of|about} becoming a teacher", "Have you ever V3?; think of V-ing.", "thought of becoming.", "Bạn đã bao giờ nghĩ đến việc làm giáo viên chưa?"),
+ cu("You / ever / think / become / a teacher?", "Have you ever thought {of|about} becoming a teacher || Do you ever think {of|about} becoming a teacher", "Have you ever V3?; think of V-ing.", "thought of becoming.", "Bạn đã bao giờ nghĩ đến việc làm giáo viên chưa?"),
  """• advise sb to V. • had already left. • is not allowed. • such a … that. • Have you ever thought of V-ing.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

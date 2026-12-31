@@ -31,7 +31,7 @@ wfs = (
 
 errors = (
  fix("Hoa is [enough intelligent] to solve this puzzle.", "intelligent enough", "adj + enough + to V.", "enough đứng sau tính từ.", "Hoa đủ thông minh để giải câu đố này."),
- fix("Yesterday I came [over] an old photo of my school while I was cleaning.", "across", "come across: tình cờ thấy.", "over → across.", "Hôm qua khi dọn dẹp tôi tình cờ thấy bức ảnh cũ của trường."),
+ fix("Yesterday I came [over] an old photo of my school while I was cleaning.", "across|upon", "come across: tình cờ thấy.", "over → across.", "Hôm qua khi dọn dẹp tôi tình cờ thấy bức ảnh cũ của trường."),
  fix("Her uncle, [that] is a pilot, has been to thirty countries.", "who", "Mệnh đề quan hệ có dấu phẩy không dùng that.", "Her uncle, who is ….", "Chú cô ấy, một phi công, đã đến ba mươi nước."),
  fix("It's important [learn] how to swim.", "to learn", "It's + adj + to V.", "learn → to learn.", "Học bơi là việc quan trọng."),
  fix("My father has two [brother-in-laws].", "brothers-in-law", "Số nhiều: brothers-in-law.", "Thêm s vào danh từ chính.", "Bố tôi có hai người anh em rể."),
@@ -82,14 +82,14 @@ Rô-bốt có lấy mất việc của chúng ta không? Các nhà khoa học n�
 rws = (
  rw("My sister made this delicious cake.", "This delicious cake", "was made by my sister", "Bị động quá khứ đơn: was V3 + by.", "made → was made.", "Chiếc bánh ngon này do chị tôi làm."),
  rw("I find it difficult to remember new words.", "Remembering", "new words is difficult for me", "V-ing làm chủ ngữ.", "→ Remembering new words is.", "Tôi thấy khó nhớ từ mới."),
- rw("Nam left the house without saying a word.", "Nam didn't", "say {a word|anything} {when|before} he left the house", "without V-ing = didn't V when.", "→ didn't say a word when he left.", "Nam rời nhà mà không nói một lời."),
+ rw("Nam left the house without saying a word.", "Nam didn't", "say {a word|anything} {when|before} he left the house || say {a word|anything} {when leaving|before leaving} the house", "without V-ing = didn't V when.", "→ didn't say a word when he left.", "Nam rời nhà mà không nói một lời."),
  rw("Who does this umbrella belong to?", "Whose", "umbrella is this || is this umbrella", "belong to = Whose … is this?", "→ Whose umbrella is this?", "Chiếc ô này của ai?"),
  rw("The shoes are too small for Peter to wear.", "The shoes are not", "{big|large} enough for Peter to wear", "too small = not big enough.", "→ not big enough.", "Đôi giày không đủ to để Peter đi."),
  """• was made by. • V-ing làm chủ ngữ. • didn't say a word when. • Whose …? • not big enough for sb to V.""")
 
 cues = (
  cu("Look! / The boys / climb / the mango tree.", "Look! The boys are climbing the mango tree", "Look! + hiện tại tiếp diễn.", "are climbing.", "Nhìn kìa! Bọn con trai đang trèo cây xoài."),
- cu("My father / usually / read / newspapers / but / today / he / watch / TV.", "My father usually reads newspapers but today he is watching TV", "usually + hiện tại đơn; today + tiếp diễn.", "reads … is watching.", "Bố tôi thường đọc báo nhưng hôm nay bố xem ti-vi."),
+ cu("My father / usually / read / newspapers / but / today / he / watch / TV.", "My father usually reads newspapers but today he is watching TV || My father usually reads newspapers but today he's watching TV", "usually + hiện tại đơn; today + tiếp diễn.", "reads … is watching.", "Bố tôi thường đọc báo nhưng hôm nay bố xem ti-vi."),
  cu("The more / careful / you / be, / the fewer / mistakes / you / make.", "The more careful you are, the fewer mistakes you {|will |'ll }make", "The more …, the fewer ….", "The more careful you are.", "Bạn càng cẩn thận thì càng ít mắc lỗi."),
  cu("Thousands / trees / plant / the volunteers / last spring.", "Thousands of trees were planted by the volunteers last spring", "Bị động quá khứ đơn; thousands of.", "were planted by.", "Mùa xuân trước hàng nghìn cây được tình nguyện viên trồng."),
  cu("I / be / pleased / receive / your email / this morning.", "I was pleased to receive your email this morning || I am pleased to receive your email this morning", "pleased to V.", "was pleased to receive.", "Tôi vui khi nhận được thư điện tử của bạn sáng nay."),

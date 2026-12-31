@@ -940,19 +940,15 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "What time ___ the film ___ (begin) tonight? – At eight.",
+     "prompt": "What time ___ (the film / begin) tonight? – At eight.",
      "accepted": [
-      "does … begin",
-      "does, begin",
-      "does begin",
-      "will … begin",
-      "will begin",
-      "will, begin"
+      "does the film begin",
+      "will the film begin"
      ],
      "explanationVi": "Lịch chiếu phim → hiện tại đơn.",
      "whyCorrect": "does the film begin.",
      "translationVi": "Tối nay phim bắt đầu lúc mấy giờ? – Tám giờ.",
-     "speakEn": "What time ___ the film does … begin tonight? – At eight."
+     "speakEn": "What time does the film begin tonight? – At eight."
     }
    ]
   },
@@ -968,7 +964,9 @@
      "type": "TEXT",
      "prompt": "More and more people are moving to ___ areas to find work. (URBANISE)",
      "accepted": [
-      "urban"
+      "urban",
+      "urbanised",
+      "urbanized"
      ],
      "explanationVi": "urbanise → urban: thuộc đô thị.",
      "whyCorrect": "tính từ + areas.",
@@ -1150,7 +1148,9 @@
      "prompt": "The plane flew ___ the storm because there was no way round it.",
      "accepted": [
       "through",
-      "into"
+      "into",
+      "over",
+      "above"
      ],
      "explanationVi": "through: xuyên qua.",
      "whyCorrect": "Không có đường vòng → bay xuyên qua.",
@@ -1556,9 +1556,11 @@
       "I had a bigger room",
       "my room were bigger",
       "my room was bigger",
+      "I could have a bigger room",
       "I wish I had a bigger room",
       "I wish my room were bigger",
-      "I wish my room was bigger"
+      "I wish my room was bigger",
+      "I wish I could have a bigger room"
      ],
      "explanationVi": "wish + quá khứ đơn.",
      "whyCorrect": "would like to have → I wish I had.",
@@ -1586,7 +1588,13 @@
      "prompt": "The children had to clean the yard.\n→ The children were ___",
      "accepted": [
       "made to clean the yard",
-      "The children were made to clean the yard"
+      "forced to clean the yard",
+      "required to clean the yard",
+      "obliged to clean the yard",
+      "The children were made to clean the yard",
+      "The children were forced to clean the yard",
+      "The children were required to clean the yard",
+      "The children were obliged to clean the yard"
      ],
      "explanationVi": "had to → were made to V: bị bắt làm.",
      "whyCorrect": "→ were made to clean.",
@@ -1601,8 +1609,11 @@
      "accepted": [
       "son studies with me",
       "This is Mr. Ha, whose son studies with me",
+      "This is Mr. Ha whose son studies with me",
       "This is Mr Ha, whose son studies with me",
-      "This is Mr.Ha, whose son studies with me"
+      "This is Mr Ha whose son studies with me",
+      "This is Mr.Ha, whose son studies with me",
+      "This is Mr.Ha whose son studies with me"
      ],
      "explanationVi": "whose + danh từ: của người mà.",
      "whyCorrect": "His son → whose son.",
@@ -1618,9 +1629,11 @@
       "not to forget his lunch",
       "to take his lunch",
       "to bring his lunch",
+      "about his lunch",
       "Mum reminded Bin not to forget his lunch",
       "Mum reminded Bin to take his lunch",
-      "Mum reminded Bin to bring his lunch"
+      "Mum reminded Bin to bring his lunch",
+      "Mum reminded Bin about his lunch"
      ],
      "explanationVi": "remind sb (not) to V.",
      "whyCorrect": "Don't forget → not to forget.",
@@ -1700,7 +1713,7 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWho / be / the man / talk / your teacher / the school gate?",
      "accepted": [
-      "Who is the man talking to your teacher at the school gate.",
+      "Who is the man talking to your teacher at the school gate?",
       "Who is the man who is talking to your teacher at the school gate",
       "Who is the man that is talking to your teacher at the school gate",
       "Who's the man talking to your teacher at the school gate.",
@@ -1713,7 +1726,7 @@
      "explanationVi": "V-ing rút gọn mệnh đề quan hệ; talk to.",
      "whyCorrect": "the man talking to your teacher.",
      "translationVi": "Người đàn ông đang nói chuyện với cô giáo bạn ở cổng trường là ai?",
-     "speakEn": "Who is the man talking to your teacher at the school gate."
+     "speakEn": "Who is the man talking to your teacher at the school gate?"
     }
    ]
   }

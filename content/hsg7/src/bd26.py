@@ -14,7 +14,7 @@ mcq = (
  """• concerned about. • decorated with. • V-ing làm chủ ngữ. • , which + V. • currency. • on Channel …. • have just V3. • I hope not.""")
 
 verbs = (
- vb("While Mum was cutting onions, Dad ___ (make) the soup.", "was making", "while: hai việc song song.", "was cutting → was making.", "Trong khi mẹ thái hành, bố nấu súp."),
+ vb("While Mum was cutting onions, Dad ___ (make) the soup.", "was making || made", "while: hai việc song song.", "was cutting → was making.", "Trong khi mẹ thái hành, bố nấu súp."),
  vb("I haven't decided what ___ (wear) to the party.", "to wear", "what + to V.", "decided what → to wear.", "Mình chưa quyết định mặc gì đi dự tiệc."),
  vb("The windows of this house ___ (not open) for years.", "{have not|haven't} been opened", "Bị động hiện tại hoàn thành.", "for years → haven't been opened.", "Cửa sổ ngôi nhà này nhiều năm chưa được mở."),
  vb("If people used bicycles, there ___ (be) less smoke in our cities.", "would be", "Điều kiện loại 2: would + V.", "used → would be.", "Nếu mọi người dùng xe đạp, thành phố sẽ ít khói hơn."),
@@ -41,7 +41,7 @@ preps = (
  pp("The hotel is near the beach, only five minutes ___ foot.", "on", "on foot: đi bộ.", "five minutes on foot.", "Khách sạn gần bãi biển, chỉ đi bộ năm phút."),
  pp("We were shocked ___ the news of the fire.", "by|at", "shocked by/at: sốc vì.", "shocked by the news.", "Chúng tôi sốc vì tin về vụ cháy."),
  pp("The leaves turn red and yellow ___ autumn.", "in", "in + mùa.", "in autumn.", "Mùa thu lá chuyển màu đỏ và vàng."),
- pp("Would you like to go ___ a walk with me?", "for", "go for a walk: đi dạo.", "Cụm cố định.", "Bạn đi dạo với mình nhé?"),
+ pp("Would you like to go ___ a walk with me?", "for|on", "go for a walk: đi dạo.", "Cụm cố định.", "Bạn đi dạo với mình nhé?"),
  pp("The teacher divided the class ___ four groups.", "into", "divide into: chia thành.", "divided … into.", "Cô giáo chia lớp thành bốn nhóm."),
  """• on foot • shocked by • in autumn • go for a walk • divide into""")
 

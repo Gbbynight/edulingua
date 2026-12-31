@@ -1120,7 +1120,8 @@
      "accepted": [
       "some",
       "a piece of",
-      "a bit of"
+      "a bit of",
+      "any"
      ],
      "explanationVi": "advice không đếm được.",
      "whyCorrect": "an advice → some advice.",
@@ -1598,20 +1599,16 @@
      "section": "Viết lại câu",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "If you don't wear a coat, you'll catch a cold.\n→ Wear a coat ___",
+     "prompt": "If you don't wear a coat, you'll catch a cold.\n→ Wear a coat or ___",
      "accepted": [
-      "or you'll catch a cold",
-      ", or you'll catch a cold",
-      "or you will catch a cold",
-      ", or you will catch a cold",
-      " or you'll catch a cold",
-      " or you will catch a cold",
+      "you'll catch a cold",
+      "you will catch a cold",
+      "else you'll catch a cold",
+      "else you will catch a cold",
       "Wear a coat or you'll catch a cold",
-      "Wear a coat , or you'll catch a cold",
       "Wear a coat or you will catch a cold",
-      "Wear a coat , or you will catch a cold",
-      "Wear a coat  or you'll catch a cold",
-      "Wear a coat  or you will catch a cold"
+      "Wear a coat or else you'll catch a cold",
+      "Wear a coat or else you will catch a cold"
      ],
      "explanationVi": "Câu mệnh lệnh + or: nếu không thì.",
      "whyCorrect": "→ Wear a coat or you'll ….",
@@ -1640,7 +1637,7 @@
    "part": "WRITING",
    "title": "Bài 11. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
-   "summaryVi": "• but. • in your free time. • excited about V-ing. • find it hard to V. • has worked since.",
+   "summaryVi": "• but. • Where does … usually go. • excited about V-ing. • find it hard to V. • has worked since.",
    "questions": [
     {
      "section": "Viết câu theo gợi ý",
@@ -1649,15 +1646,17 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy uncle / be / a taxi driver / but / he / not / like / the job.",
      "accepted": [
       "My uncle is a taxi driver, but he does not like the job.",
+      "My uncle is a taxi driver but he does not like the job.",
       "My uncle is a taxi driver, but he doesn't like the job",
-      "My uncle is a taxi driver but he does not like the job",
       "My uncle is a taxi driver but he doesn't like the job",
+      "My uncle is a taxi driver but he does not like the job",
+      "My uncle is a taxi driver, but he does not like the job",
       "My uncle was a taxi driver, but he did not like the job",
-      "My uncle was a taxi driver, but he didn't like the job",
       "My uncle was a taxi driver but he did not like the job",
+      "My uncle was a taxi driver, but he didn't like the job",
       "My uncle was a taxi driver but he didn't like the job",
       "My uncle is a taxi driver, but he doesn't like the job.",
-      "My uncle is a taxi driver, but he does not like the job"
+      "My uncle is a taxi driver but he doesn't like the job."
      ],
      "explanationVi": "but + mệnh đề.",
      "whyCorrect": "but he doesn't like.",
@@ -1668,14 +1667,19 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhat / you / usually / do / your free time?",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhere / your family / usually / go / the summer holidays?",
      "accepted": [
-      "What do you usually do in your free time."
+      "Where does your family usually go in the summer holidays?",
+      "Where does your family usually go for the summer holidays",
+      "Where does your family usually go during the summer holidays",
+      "Where do your family usually go in the summer holidays",
+      "Where do your family usually go for the summer holidays",
+      "Where do your family usually go during the summer holidays"
      ],
-     "explanationVi": "in one's free time.",
-     "whyCorrect": "do you usually do in.",
-     "translationVi": "Bạn thường làm gì lúc rảnh?",
-     "speakEn": "What do you usually do in your free time."
+     "explanationVi": "Where does + S + usually + V?",
+     "whyCorrect": "does your family usually go.",
+     "translationVi": "Gia đình bạn thường đi đâu vào kì nghỉ hè?",
+     "speakEn": "Where does your family usually go in the summer holidays?"
     },
     {
      "section": "Viết câu theo gợi ý",

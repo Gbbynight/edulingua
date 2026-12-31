@@ -624,7 +624,7 @@
      "section": "Từ vựng",
      "skill": "Vocabulary",
      "type": "MCQ",
-     "prompt": "Please ___ sure that all the windows are closed before you leave.",
+     "prompt": "Before you post the letter, ___ sure you have written the right address.",
      "options": [
       "do",
       "make",
@@ -633,7 +633,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "make sure: bảo đảm.",
-     "whyCorrect": "make sure that.",
+     "whyCorrect": "make sure you have written.",
      "wrongOptions": [
       {
        "index": 0,
@@ -648,8 +648,8 @@
        "why": "Không có keep sure."
       }
      ],
-     "translationVi": "Trước khi về hãy bảo đảm đóng hết cửa sổ.",
-     "speakEn": "Please make sure that all the windows are closed before you leave."
+     "translationVi": "Trước khi gửi thư, hãy bảo đảm bạn viết đúng địa chỉ.",
+     "speakEn": "Before you post the letter, make sure you have written the right address."
     },
     {
      "section": "Giao tiếp",
@@ -688,7 +688,7 @@
      "type": "MCQ",
      "prompt": "An old man ___ on the bench when we walked past the lake.",
      "options": [
-      "sat down",
+      "sit",
       "sits",
       "was sitting",
       "has sat"
@@ -699,7 +699,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "sat down: ngồi xuống, không phải đang ngồi."
+       "why": "Chủ ngữ số ít, câu ở quá khứ."
       },
       {
        "index": 1,
@@ -1219,7 +1219,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): It opened twenty years ago, and some of her first customers still come ___ week.",
      "accepted": [
-      "every"
+      "every",
+      "each"
      ],
      "explanationVi": "every + danh từ số ít: mỗi.",
      "whyCorrect": "come every week: đến mỗi tuần.",
@@ -1268,7 +1269,7 @@
       "Happily"
      ],
      "explanationVi": "However,: tuy nhiên.",
-     "whyCorrect": "Cô lo lắng, tuy nhiên khách không bỏ cô.",
+     "whyCorrect": "Dì lo lắng, tuy nhiên khách không bỏ dì.",
      "translationVi": "Tuy nhiên, khách hàng không bỏ dì.",
      "speakEn": "However, her customers did not leave her."
     },
@@ -1483,13 +1484,17 @@
      "prompt": "Although it was foggy, the plane landed safely.\n→ In spite of ___",
      "accepted": [
       "the fog, the plane landed safely",
-      "the foggy weather, the plane landed safely",
       "the fog the plane landed safely",
+      "the foggy weather, the plane landed safely",
       "the foggy weather the plane landed safely",
+      "the fact that it was foggy, the plane landed safely",
+      "the fact that it was foggy the plane landed safely",
       "In spite of the fog, the plane landed safely",
-      "In spite of the foggy weather, the plane landed safely",
       "In spite of the fog the plane landed safely",
-      "In spite of the foggy weather the plane landed safely"
+      "In spite of the foggy weather, the plane landed safely",
+      "In spite of the foggy weather the plane landed safely",
+      "In spite of the fact that it was foggy, the plane landed safely",
+      "In spite of the fact that it was foggy the plane landed safely"
      ],
      "explanationVi": "Although + mệnh đề = In spite of + danh từ.",
      "whyCorrect": "it was foggy → the fog.",
@@ -1533,7 +1538,9 @@
      "prompt": "What a pity I don't have a map!\n→ I wish ___",
      "accepted": [
       "I had a map",
-      "I wish I had a map"
+      "that I had a map",
+      "I wish I had a map",
+      "I wish that I had a map"
      ],
      "explanationVi": "wish + quá khứ đơn: ước trái hiện tại.",
      "whyCorrect": "don't have → had.",
@@ -1568,7 +1575,8 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe film / so boring / we / leave / before / it / end.",
      "accepted": [
-      "The film was so boring that we left before it ended."
+      "The film was so boring that we left before it ended.",
+      "The film was so boring we left before it ended"
      ],
      "explanationVi": "so + adj + that; quá khứ đơn.",
      "whyCorrect": "was so boring that we left.",
@@ -1598,7 +1606,11 @@
       "Lan is interested in learning how to play the guitar.",
       "Lan is interested in learning to play the guitar",
       "Lan was interested in learning how to play the guitar",
-      "Lan was interested in learning to play the guitar"
+      "Lan was interested in learning to play the guitar",
+      "Lan is interested in learning how to play guitar",
+      "Lan is interested in learning to play guitar",
+      "Lan was interested in learning how to play guitar",
+      "Lan was interested in learning to play guitar"
      ],
      "explanationVi": "interested in + V-ing; learn to V; play the + nhạc cụ.",
      "whyCorrect": "interested in learning to play the guitar.",

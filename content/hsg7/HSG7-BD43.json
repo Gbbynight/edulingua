@@ -940,17 +940,14 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "What ___ you ___ (do) when I rang you last night?",
+     "prompt": "What ___ (you / do) when I rang you last night?",
      "accepted": [
-      "were … doing",
-      "were, doing",
-      "were you doing",
-      "were doing"
+      "were you doing"
      ],
      "explanationVi": "Quá khứ tiếp diễn + when + quá khứ đơn.",
      "whyCorrect": "rang → were you doing.",
      "translationVi": "Tối qua lúc mình gọi bạn đang làm gì?",
-     "speakEn": "What ___ you were … doing when I rang you last night?"
+     "speakEn": "What were you doing when I rang you last night?"
     },
     {
      "section": "Chia động từ",
@@ -1569,8 +1566,24 @@
      "accepted": [
       "have you collected coins",
       "have you been collecting coins",
+      "ago did you begin to collect coins",
+      "ago did you begin collecting coins",
+      "ago did you start to collect coins",
+      "ago did you start collecting coins",
+      "is it since you began to collect coins",
+      "is it since you began collecting coins",
+      "is it since you started to collect coins",
+      "is it since you started collecting coins",
       "How long have you collected coins",
-      "How long have you been collecting coins"
+      "How long have you been collecting coins",
+      "How long ago did you begin to collect coins",
+      "How long ago did you begin collecting coins",
+      "How long ago did you start to collect coins",
+      "How long ago did you start collecting coins",
+      "How long is it since you began to collect coins",
+      "How long is it since you began collecting coins",
+      "How long is it since you started to collect coins",
+      "How long is it since you started collecting coins"
      ],
      "explanationVi": "When did you begin … = How long have you V3.",
      "whyCorrect": "→ have you been collecting.",
@@ -1693,6 +1706,7 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nOf / the three sisters, / Ngoc / be / tall.",
      "accepted": [
       "Of the three sisters, Ngoc is the tallest.",
+      "Of the three sisters Ngoc is the tallest.",
       "Of the three sisters Ngoc is the tallest"
      ],
      "explanationVi": "So sánh nhất: the tallest.",
@@ -1720,13 +1734,15 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhat / the weather / be / like / your country / winter?",
      "accepted": [
-      "What is the weather like in your country in winter.",
-      "What's the weather like in your country in winter."
+      "What is the weather like in your country in winter?",
+      "What is the weather like in your country in the winter",
+      "What's the weather like in your country in winter.",
+      "What's the weather like in your country in the winter"
      ],
      "explanationVi": "What is … like?",
      "whyCorrect": "What is the weather like.",
      "translationVi": "Thời tiết ở nước bạn vào mùa đông thế nào?",
-     "speakEn": "What is the weather like in your country in winter."
+     "speakEn": "What is the weather like in your country in winter?"
     }
    ]
   }

@@ -1559,17 +1559,25 @@
      "prompt": "Although he was tired, he finished the race.\n→ In spite of ___",
      "accepted": [
       "being tired, he finished the race",
-      "his tiredness, he finished the race",
-      "the fact that he was tired, he finished the race",
       "being tired he finished the race",
+      "his tiredness, he finished the race",
       "his tiredness he finished the race",
+      "the fact that he was tired, he finished the race",
       "the fact that he was tired he finished the race",
+      "tiredness, he finished the race",
+      "tiredness he finished the race",
+      "feeling tired, he finished the race",
+      "feeling tired he finished the race",
       "In spite of being tired, he finished the race",
-      "In spite of his tiredness, he finished the race",
-      "In spite of the fact that he was tired, he finished the race",
       "In spite of being tired he finished the race",
+      "In spite of his tiredness, he finished the race",
       "In spite of his tiredness he finished the race",
-      "In spite of the fact that he was tired he finished the race"
+      "In spite of the fact that he was tired, he finished the race",
+      "In spite of the fact that he was tired he finished the race",
+      "In spite of tiredness, he finished the race",
+      "In spite of tiredness he finished the race",
+      "In spite of feeling tired, he finished the race",
+      "In spite of feeling tired he finished the race"
      ],
      "explanationVi": "In spite of + V-ing/danh từ.",
      "whyCorrect": "was tired → being tired.",
@@ -1662,7 +1670,8 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nLast week / we / invite / a party / by / our neighbours.",
      "accepted": [
       "Last week we were invited to a party by our neighbours.",
-      "Last week, we were invited to a party by our neighbours"
+      "Last week, we were invited to a party by our neighbours",
+      "Last week we were invited to a party by our neighbours"
      ],
      "explanationVi": "Bị động: be invited to.",
      "whyCorrect": "were invited to a party.",
@@ -1677,6 +1686,8 @@
      "accepted": [
       "It is hard to find a taxi when it rains.",
       "It is hard to find a taxi when it is raining",
+      "It was hard to find a taxi when it rained",
+      "It was hard to find a taxi when it was raining",
       "It's hard to find a taxi when it rains.",
       "It's hard to find a taxi when it's raining",
       "It is hard to find a taxi when it's raining"

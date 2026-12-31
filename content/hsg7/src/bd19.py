@@ -18,7 +18,7 @@ verbs = (
  vb("Mrs. Lam had her son ___ (take) the letters to the post office.", "take", "have sb + V: nhờ ai làm gì.", "had her son → take.", "Bà Lâm bảo con trai mang thư ra bưu điện."),
  vb("You'd better ___ (not leave) your phone on the beach.", "not leave", "had better (not) + V.", "'d better → not leave.", "Bạn đừng nên để điện thoại trên bãi biển."),
  vb("Water ___ (freeze) at zero degrees.", "freezes", "Sự thật hiển nhiên → hiện tại đơn.", "Water số ít → freezes.", "Nước đóng băng ở không độ."),
- vb("The room was dark because someone ___ (turn) off the light.", "had turned", "Việc xảy ra trước → quá khứ hoàn thành.", "was dark → had turned.", "Căn phòng tối vì ai đó đã tắt đèn."),
+ vb("The room was dark because someone ___ (turn) off the light.", "had turned || turned", "Việc xảy ra trước → quá khứ hoàn thành.", "was dark → had turned.", "Căn phòng tối vì ai đó đã tắt đèn."),
  """• last night + quá khứ đơn. • have sb V. • had better not V. • Sự thật → hiện tại đơn. • had V3.""")
 
 wfs = (
@@ -96,7 +96,7 @@ Trượt ván: thứ Bảy, 16.00–18.00. Câu lạc bộ cho mượn mũ bảo
 Để đăng kí, hãy đến văn phòng câu lạc bộ ở số 12 phố Hoa Mai trước ngày 25 tháng Sáu. Thành viên câu lạc bộ trả nửa giá cho mọi khóa. Nếu trời mưa, các khóa ngoài trời sẽ dời sang ngày hôm sau.""")
 
 rws = (
- rw("My mother is a better cook than my aunt.", "My aunt can't", "cook as well as my mother || cook {as|so} well as my mother", "better cook than → can't cook as well as.", "a better cook → cook well.", "Dì tôi không nấu ăn giỏi bằng mẹ tôi."),
+ rw("My mother is a better cook than my aunt.", "My aunt can't", "cook as well as my mother || cook {as|so} well as my mother || cook as well as my mother {does|can}", "better cook than → can't cook as well as.", "a better cook → cook well.", "Dì tôi không nấu ăn giỏi bằng mẹ tôi."),
  rw("Turn off the tap or the water will run over.", "Unless you", "turn off the tap, the water will run over || turn the tap off, the water will run over", "Unless = If … not.", "or → Unless.", "Nếu bạn không khóa vòi, nước sẽ tràn."),
  rw("We couldn't go sailing because of the strong wind.", "The wind was so", "strong that we {couldn't|could not} go sailing", "so + adj + that.", "because of the strong wind → so strong that.", "Gió mạnh đến mức chúng tôi không đi thuyền buồm được."),
  rw("“Did you enjoy the concert?” Mary asked me.", "Mary asked me", "{if|whether} I {had enjoyed|enjoyed} the concert", "Gián tiếp: if/whether; did → had V3.", "Did you enjoy → if I had enjoyed.", "Mary hỏi tôi có thích buổi hòa nhạc không."),
@@ -104,11 +104,11 @@ rws = (
  """• can't cook as well as. • Unless. • so strong that. • asked if I had. • is spoken.""")
 
 cues = (
- cu("My sister / learn / drive / a car / at the moment.", "My sister is learning {to|how to} drive a car at the moment || At the moment my sister is learning {to|how to} drive a car", "at the moment → tiếp diễn; learn to V.", "is learning to drive.", "Hiện chị tôi đang học lái ô tô."),
- cu("I / be / sorry / keep / you / wait.", "I am sorry {to keep|for keeping} you waiting || I'm sorry {to keep|for keeping} you waiting", "sorry to V/for V-ing; keep sb V-ing.", "sorry to keep you waiting.", "Xin lỗi vì để bạn phải đợi."),
+ cu("My sister / learn / drive / a car / at the moment.", "My sister is learning {to|how to} drive a car at the moment || At the moment my sister is learning {to|how to} drive a car || At the moment, my sister is learning {to|how to} drive a car", "at the moment → tiếp diễn; learn to V.", "is learning to drive.", "Hiện chị tôi đang học lái ô tô."),
+ cu("I / be / sorry / keep / you / wait.", "I am sorry {to keep|for keeping} you waiting || I'm sorry {to keep|for keeping} you waiting || {I'm|I am} sorry to have kept you waiting || {I'm|I am} sorry for having kept you waiting", "sorry to V/for V-ing; keep sb V-ing.", "sorry to keep you waiting.", "Xin lỗi vì để bạn phải đợi."),
  cu("People / believe / the number 8 / bring / good luck.", "People believe {that |}the number 8 brings good luck", "believe that; hiện tại đơn số ít.", "the number 8 brings.", "Người ta tin số 8 mang lại may mắn."),
  cu("This / be / the girl / win / the singing contest / last month.", "This is the girl {who|that} won the singing contest last month", "who + V: mệnh đề quan hệ.", "the girl who won.", "Đây là cô bé thắng cuộc thi hát tháng trước."),
- cu("It / take / Lan / an hour / clean / her bicycle / yesterday.", "It took Lan an hour to clean her bicycle yesterday || Yesterday it took Lan an hour to clean her bicycle", "It took sb time to V.", "took Lan an hour to clean.", "Hôm qua Lan mất một giờ lau xe đạp."),
+ cu("It / take / Lan / an hour / clean / her bicycle / yesterday.", "It took Lan an hour to clean her bicycle yesterday || Yesterday it took Lan an hour to clean her bicycle || Yesterday, it took Lan an hour to clean her bicycle", "It took sb time to V.", "took Lan an hour to clean.", "Hôm qua Lan mất một giờ lau xe đạp."),
  """• is learning to V. • keep sb V-ing. • believe that. • the girl who won. • It took sb time to V.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

@@ -3,9 +3,9 @@ from kit7 import *
 mcq = (
  mc(G, "Would you mind ___ me a hand with these boxes?", "giving|to give|give|gave", "Would you mind + V-ing.", "Would you mind giving.", ("Sau mind không dùng to V.", "Cần V-ing.", "Cần V-ing."), "Bạn giúp mình một tay với mấy cái hộp này được không?"),
  mc(G, "The boys were told how ___ the machine safely.", "to use|using|use|they use to", "how + to V: cách làm gì.", "told how to use.", ("Sau how không dùng V-ing.", "Thiếu to.", "Sai trật tự."), "Các cậu bé được chỉ cách dùng máy an toàn."),
- mc(V, "Please ___ sure that all the windows are closed before you leave.", "make|do|have|keep", "make sure: bảo đảm.", "make sure that.", ("Không có do sure.", "Không có have sure.", "Không có keep sure."), "Trước khi về hãy bảo đảm đóng hết cửa sổ."),
+ mc(V, "Before you post the letter, ___ sure you have written the right address.", "make|do|have|keep", "make sure: bảo đảm.", "make sure you have written.", ("Không có do sure.", "Không có have sure.", "Không có keep sure."), "Trước khi gửi thư, hãy bảo đảm bạn viết đúng địa chỉ."),
  mc(C, "“Could I have a look at your map?” – “___”", "Here you are.|Yes, you could.|You're welcome.|I'd love to.", "Here you are: của bạn đây (khi đưa đồ).", "Đưa bản đồ cho người hỏi.", ("Đáp lời xin phép dùng can, không dùng could.", "Dùng đáp lời cảm ơn.", "Dùng nhận lời mời."), "“Mình xem bản đồ của bạn một chút được không?” – “Đây bạn.”"),
- mc(G, "An old man ___ on the bench when we walked past the lake.", "was sitting|sat down|sits|has sat", "Quá khứ tiếp diễn: việc đang diễn ra khi việc khác xen vào.", "when we walked past → was sitting.", ("sat down: ngồi xuống, không phải đang ngồi.", "Câu ở quá khứ.", "Không dùng hoàn thành ở đây."), "Một cụ già đang ngồi trên ghế khi chúng tôi đi ngang hồ."),
+ mc(G, "An old man ___ on the bench when we walked past the lake.", "was sitting|sit|sits|has sat", "Quá khứ tiếp diễn: việc đang diễn ra khi việc khác xen vào.", "when we walked past → was sitting.", ("Chủ ngữ số ít, câu ở quá khứ.", "Câu ở quá khứ.", "Không dùng hoàn thành ở đây."), "Một cụ già đang ngồi trên ghế khi chúng tôi đi ngang hồ."),
  mc(G, "___ only ten minutes to cycle to the stadium from here.", "It takes|It spends|We take|There takes", "It takes + thời gian + to V.", "It takes ten minutes to cycle.", ("spend cần chủ ngữ là người.", "Chủ ngữ phải là It.", "Không có There takes."), "Từ đây đạp xe đến sân vận động chỉ mất mười phút."),
  mc(G, "Mr. Phong isn't at school today, ___ he?", "is|isn't|does|was", "Câu phủ định → đuôi khẳng định.", "isn't → is he?", ("Câu đã phủ định.", "Động từ chính là be.", "Câu ở hiện tại."), "Hôm nay thầy Phong không ở trường, đúng không?"),
  mc(V, "This old coin is very ___. A museum wants to buy it for a lot of money.", "valuable|priceless|worthless|careful", "valuable: có giá trị, đắt tiền.", "Bảo tàng trả nhiều tiền → valuable.", ("Không dùng very với priceless (vô giá).", "worthless: vô giá trị.", "careful: cẩn thận."), "Đồng xu cổ này rất có giá trị. Một bảo tàng muốn mua với nhiều tiền.", ["valuable|ˈvæljuəbl|có giá trị"]),
@@ -48,10 +48,10 @@ preps = (
 cl = ("""My aunt runs a small bookshop in a quiet street. It opened twenty years ago, and some of her first customers still come {1} week. The shop is not large, but it is full {2} surprises. Behind the tall shelves there is a little room with a sofa, a lamp and a sleepy cat. Anybody can sit there and read without {3} anything.
 
 Last year a big store opened in the next street, and my aunt was worried. {4}, her customers did not leave her. They told her that a computer could sell them a book, but it could not tell them {5} book would make them laugh.""", [
- ("every",  "every + danh từ số ít: mỗi.", "come every week: đến mỗi tuần."),
+ ("every|each",  "every + danh từ số ít: mỗi.", "come every week: đến mỗi tuần."),
  ("of", "full of: đầy.", "full + of."),
  ("buying|purchasing", "without + V-ing.", "đọc mà không cần mua gì."),
- ("However|But|Still|Nevertheless|Fortunately|Luckily|Happily", "However,: tuy nhiên.", "Cô lo lắng, tuy nhiên khách không bỏ cô."),
+ ("However|But|Still|Nevertheless|Fortunately|Luckily|Happily", "However,: tuy nhiên.", "Dì lo lắng, tuy nhiên khách không bỏ dì."),
  ("which|what", "which + danh từ: cuốn nào.", "tell them which book."),
 ], """• every week. • full of. • without + V-ing. • However,. • which book.""",
 """Dì tôi mở một hiệu sách nhỏ trên con phố yên tĩnh. Hiệu sách mở cách đây hai mươi năm, và vài khách đầu tiên vẫn đến {1} mỗi tuần. Cửa hàng không rộng nhưng đầy {2} những điều bất ngờ. Sau những giá sách cao có một căn phòng nhỏ với ghế sofa, chiếc đèn và một chú mèo ngái ngủ. Ai cũng có thể ngồi đó đọc mà không cần {3} mua gì.
@@ -81,17 +81,17 @@ Ong không chỉ làm mật. Khi di chuyển từ hoa này sang hoa khác, chún
 
 rws = (
  rw("My father can't drive a bus.", "My father doesn't know", "how to drive a bus", "can't = don't know how to V.", "can't drive → doesn't know how to drive.", "Bố tôi không biết lái xe buýt."),
- rw("Although it was foggy, the plane landed safely.", "In spite of", "the fog, the plane landed safely || the foggy weather, the plane landed safely", "Although + mệnh đề = In spite of + danh từ.", "it was foggy → the fog.", "Dù có sương mù, máy bay vẫn hạ cánh an toàn."),
+ rw("Although it was foggy, the plane landed safely.", "In spite of", "the fog, the plane landed safely || the foggy weather, the plane landed safely || the fact that it was foggy, the plane landed safely", "Although + mệnh đề = In spite of + danh từ.", "it was foggy → the fog.", "Dù có sương mù, máy bay vẫn hạ cánh an toàn."),
  rw("Hung is 1.6 metres tall. Nam is 1.6 metres tall, too.", "Hung is", "{as tall as|the same height as} Nam", "So sánh bằng: as + adj + as.", "Hai bạn cao bằng nhau.", "Hùng cao bằng Nam."),
  rw("Someone stole my bicycle last night.", "My bicycle", "was stolen last night", "Bị động quá khứ đơn: was + V3.", "stole → was stolen.", "Tối qua xe đạp của tôi bị lấy trộm."),
- rw("What a pity I don't have a map!", "I wish", "I had a map", "wish + quá khứ đơn: ước trái hiện tại.", "don't have → had.", "Ước gì tôi có bản đồ."),
+ rw("What a pity I don't have a map!", "I wish", "I had a map || that I had a map", "wish + quá khứ đơn: ước trái hiện tại.", "don't have → had.", "Ước gì tôi có bản đồ."),
  """• know how to V. • In spite of + N. • as tall as. • was stolen. • I wish + quá khứ đơn.""")
 
 cues = (
  cu("My parents / always / encourage / me / read / books.", "My parents always {encourage|encouraged} me to read books", "encourage sb to V.", "encourage me to read.", "Bố mẹ luôn khuyến khích tôi đọc sách."),
- cu("The film / so boring / we / leave / before / it / end.", "The film was so boring that we left before it ended", "so + adj + that; quá khứ đơn.", "was so boring that we left.", "Bộ phim chán đến mức chúng tôi về trước khi hết."),
+ cu("The film / so boring / we / leave / before / it / end.", "The film was so boring that we left before it ended || The film was so boring we left before it ended", "so + adj + that; quá khứ đơn.", "was so boring that we left.", "Bộ phim chán đến mức chúng tôi về trước khi hết."),
  cu("There / be / fewer cars / this street / ten years ago.", "There were fewer cars {in|on} this street ten years ago", "There were + danh từ số nhiều; ago → quá khứ.", "ten years ago → were.", "Mười năm trước con phố này ít ô tô hơn."),
- cu("Lan / be / interested / learn / play / guitar.", "Lan {is|was} interested in learning {how to|to} play the guitar", "interested in + V-ing; learn to V; play the + nhạc cụ.", "interested in learning to play the guitar.", "Lan thích học chơi đàn ghi-ta."),
+ cu("Lan / be / interested / learn / play / guitar.", "Lan {is|was} interested in learning {how to|to} play the guitar || Lan {is|was} interested in learning {how to|to} play guitar", "interested in + V-ing; learn to V; play the + nhạc cụ.", "interested in learning to play the guitar.", "Lan thích học chơi đàn ghi-ta."),
  cu("You / should / spend / less time / play / computer games.", "You should spend less time playing computer games", "spend time + V-ing.", "spend less time playing.", "Bạn nên dành ít thời gian chơi điện tử hơn."),
  """• encourage sb to V. • so … that. • There were … ago. • interested in V-ing. • spend time V-ing.""")
 

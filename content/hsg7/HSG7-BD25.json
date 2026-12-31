@@ -937,7 +937,9 @@
      "prompt": "Hurry up! They ___ (wait) for us outside.",
      "accepted": [
       "are waiting",
-      "'re waiting"
+      "'re waiting",
+      "have been waiting",
+      "'ve been waiting"
      ],
      "explanationVi": "Việc đang diễn ra → hiện tại tiếp diễn.",
      "whyCorrect": "Hurry up! → are waiting.",
@@ -1119,14 +1121,14 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "It has been a long time since we last met, [isn't] it?",
+     "prompt": "It has been a very cold winter so far, [isn't] it?",
      "accepted": [
       "hasn't"
      ],
      "explanationVi": "Câu đuôi lặp trợ động từ: has → hasn't.",
      "whyCorrect": "It has been → hasn't it.",
-     "translationVi": "Lâu lắm rồi chúng ta mới gặp nhau nhỉ?",
-     "speakEn": "It has been a long time since we last met, hasn't it?"
+     "translationVi": "Mùa đông đến giờ rất lạnh nhỉ?",
+     "speakEn": "It has been a very cold winter so far, hasn't it?"
     }
    ]
   },
@@ -1683,7 +1685,8 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy brother / play / tennis / better / me.",
      "accepted": [
       "My brother plays tennis better than me.",
-      "My brother plays tennis better than I do"
+      "My brother plays tennis better than I do",
+      "My brother plays tennis better than I"
      ],
      "explanationVi": "better than.",
      "whyCorrect": "plays … better than me.",

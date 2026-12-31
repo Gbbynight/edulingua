@@ -957,7 +957,8 @@
      "type": "TEXT",
      "prompt": "Cao Bang is one of the ___ provinces of Viet Nam. (NORTH)",
      "accepted": [
-      "northern"
+      "northern",
+      "northernmost"
      ],
      "explanationVi": "north → northern: thuộc phía bắc.",
      "whyCorrect": "the + tính từ + provinces.",
@@ -1193,7 +1194,8 @@
      "accepted": [
       "at",
       "by",
-      "near"
+      "near",
+      "outside"
      ],
      "explanationVi": "at + địa điểm.",
      "whyCorrect": "at the entrance.",
@@ -1545,13 +1547,21 @@
      "prompt": "He was ill, but he still went to work.\n→ In spite of ___",
      "accepted": [
       "his illness, he still went to work",
-      "being ill, he still went to work",
       "his illness he still went to work",
+      "being ill, he still went to work",
       "being ill he still went to work",
+      "his illness, he went to work",
+      "his illness he went to work",
+      "being ill, he went to work",
+      "being ill he went to work",
       "In spite of his illness, he still went to work",
-      "In spite of being ill, he still went to work",
       "In spite of his illness he still went to work",
-      "In spite of being ill he still went to work"
+      "In spite of being ill, he still went to work",
+      "In spite of being ill he still went to work",
+      "In spite of his illness, he went to work",
+      "In spite of his illness he went to work",
+      "In spite of being ill, he went to work",
+      "In spite of being ill he went to work"
      ],
      "explanationVi": "In spite of + danh từ/V-ing.",
      "whyCorrect": "was ill → his illness.",
@@ -1595,7 +1605,13 @@
      "prompt": "The teacher let us leave early.\n→ We were ___",
      "accepted": [
       "allowed to leave early",
-      "We were allowed to leave early"
+      "allowed to leave early by the teacher",
+      "allowed by the teacher to leave early",
+      "permitted to leave early",
+      "We were allowed to leave early",
+      "We were allowed to leave early by the teacher",
+      "We were allowed by the teacher to leave early",
+      "We were permitted to leave early"
      ],
      "explanationVi": "let sb V → be allowed to V.",
      "whyCorrect": "→ were allowed to leave.",
@@ -1610,8 +1626,12 @@
      "accepted": [
       "lend her his pen",
       "lend her a pen",
+      "lend his pen to her",
+      "lend a pen to her",
       "Hoa asked Binh to lend her his pen",
-      "Hoa asked Binh to lend her a pen"
+      "Hoa asked Binh to lend her a pen",
+      "Hoa asked Binh to lend his pen to her",
+      "Hoa asked Binh to lend a pen to her"
      ],
      "explanationVi": "Lời nhờ: asked sb to V.",
      "whyCorrect": "me → her; your → his.",
@@ -1633,7 +1653,14 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe earth / be / smaller / the sun / but / bigger / the moon.",
      "accepted": [
       "The earth is smaller than the sun but bigger than the moon.",
-      "The earth is smaller than the sun, but bigger than the moon"
+      "The earth is smaller than the sun, but bigger than the moon.",
+      "The earth is smaller than the sun, but bigger than the moon",
+      "The earth is smaller than the sun but bigger than the moon",
+      "The earth is smaller than the sun but it is bigger than the moon",
+      "The earth is smaller than the sun, but it is bigger than the moon",
+      "The earth is smaller than the sun but is bigger than the moon",
+      "The earth is smaller than the sun, but is bigger than the moon",
+      "The earth is smaller than the sun but it's bigger than the moon"
      ],
      "explanationVi": "So sánh hơn + than.",
      "whyCorrect": "smaller than … bigger than.",
@@ -1646,12 +1673,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow many times / you / be / Ho Chi Minh City?",
      "accepted": [
-      "How many times have you been to Ho Chi Minh City."
+      "How many times have you been to Ho Chi Minh City?"
      ],
      "explanationVi": "have been to: đã đến.",
      "whyCorrect": "have you been to.",
      "translationVi": "Bạn đã đến Thành phố Hồ Chí Minh mấy lần?",
-     "speakEn": "How many times have you been to Ho Chi Minh City."
+     "speakEn": "How many times have you been to Ho Chi Minh City?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1659,7 +1686,10 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nNext summer / my parents / let / me / go / camping / my friends.",
      "accepted": [
-      "Next summer my parents will let me go camping with my friends."
+      "Next summer my parents will let me go camping with my friends.",
+      "Next summer, my parents will let me go camping with my friends",
+      "Next summer my parents will let me go camping with my friends",
+      "Next summer my parents are going to let me go camping with my friends"
      ],
      "explanationVi": "let sb V; go camping.",
      "whyCorrect": "will let me go camping with.",
@@ -1687,7 +1717,13 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nShe / not go / the party / because / she / have / a high temperature.",
      "accepted": [
       "She did not go to the party because she had a high temperature.",
-      "She didn't go to the party because she had a high temperature"
+      "She didn't go to the party because she had a high temperature",
+      "She is not going to the party because she has a high temperature",
+      "She isn't going to the party because she has a high temperature",
+      "She will not go to the party because she has a high temperature",
+      "She won't go to the party because she has a high temperature",
+      "She's not going to the party because she has a high temperature",
+      "She'll not go to the party because she has a high temperature"
      ],
      "explanationVi": "Quá khứ đơn; have a high temperature: sốt cao.",
      "whyCorrect": "didn't go … because she had.",

@@ -1089,7 +1089,8 @@
      "type": "TEXT",
      "prompt": "He couldn't come because [his illness].",
      "accepted": [
-      "of his illness"
+      "of his illness",
+      "he was ill"
      ],
      "explanationVi": "because of + danh từ.",
      "whyCorrect": "Thêm of.",
@@ -1305,10 +1306,10 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (4): Soldiers on the towers sent messages with smoke during the day and fire ___ night.",
      "options": [
-      "in",
+      "with",
       "at",
       "on",
-      "by"
+      "from"
      ],
      "correctIndex": 1,
      "explanationVi": "at night.",
@@ -1316,7 +1317,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "in the night, cần the."
+       "why": "Sai giới từ."
       },
       {
        "index": 2,
@@ -1544,8 +1545,10 @@
      "accepted": [
       "of her illness",
       "she was ill",
+      "she was sick",
       "My mother stayed at home because of her illness",
-      "My mother stayed at home because she was ill"
+      "My mother stayed at home because she was ill",
+      "My mother stayed at home because she was sick"
      ],
      "explanationVi": "because of + danh từ / because + mệnh đề.",
      "whyCorrect": "illness → because of her illness.",
@@ -1687,7 +1690,13 @@
      "accepted": [
       "She was the only student to answer the last question correctly.",
       "She was the only student who answered the last question correctly",
-      "She was the only student that answered the last question correctly"
+      "She was the only student that answered the last question correctly",
+      "She is the only student who answered the last question correctly",
+      "She is the only student that answered the last question correctly",
+      "She is the only student to answer the last question correctly",
+      "She's the only student who answered the last question correctly",
+      "She's the only student that answered the last question correctly",
+      "She's the only student to answer the last question correctly"
      ],
      "explanationVi": "the only + N + to V.",
      "whyCorrect": "the only student to answer.",

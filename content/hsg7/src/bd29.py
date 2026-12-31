@@ -16,7 +16,7 @@ mcq = (
 verbs = (
  vb("Mary and John are neighbours. They ___ (know) each other for ages.", "{have|'ve} known", "for + khoảng thời gian → hiện tại hoàn thành.", "for ages → have known.", "Mary và John là hàng xóm. Họ quen nhau từ lâu."),
  vb("My mother is too tired ___ (cook) tonight, so we are eating out.", "to cook", "too + adj + to V.", "too tired → to cook.", "Tối nay mẹ quá mệt không nấu ăn được nên chúng tôi ăn ngoài."),
- vb("Look at those black clouds. It ___ (rain).", "{is|'s} going to rain", "be going to: dự đoán có dấu hiệu.", "black clouds → is going to rain.", "Nhìn mây đen kìa. Trời sắp mưa."),
+ vb("Look at the sky! There ___ (be) a storm.", "{is|'s} going to be", "be going to: dự đoán có dấu hiệu.", "Look at the sky! → is going to be.", "Nhìn trời kìa! Sắp có bão."),
  vb("The largest pumpkin in the competition ___ (grow) by my grandmother last year.", "was grown", "Bị động quá khứ đơn.", "last year → was grown.", "Quả bí ngô to nhất cuộc thi năm ngoái do bà tôi trồng."),
  vb("Mr. Tan didn't go home until he ___ (check) every door.", "had checked || checked", "until + việc hoàn tất trước.", "didn't go home until he had checked.", "Ông Tân không về cho đến khi kiểm tra hết các cửa."),
  """• have known for ages. • too … to V. • is going to rain. • was grown. • until he had checked.""")
@@ -42,7 +42,7 @@ preps = (
  pp("The bank is ___ the corner of this street.", "at|on", "at/on the corner: ở góc phố.", "at the corner.", "Ngân hàng ở góc phố này."),
  pp("I'm not very good ___ remembering dates.", "at", "good at + V-ing.", "good at remembering.", "Tôi không giỏi nhớ ngày tháng."),
  pp("This house belonged ___ a famous painter.", "to", "belong to: thuộc về.", "belonged + to.", "Ngôi nhà này từng thuộc về một họa sĩ nổi tiếng."),
- pp("We have to be at the station ___ 8.30 at the latest.", "by|before", "by: muộn nhất là.", "at the latest → by.", "Muộn nhất 8 giờ 30 chúng ta phải có mặt ở ga."),
+ pp("We have to be at the station ___ 8.30 at the latest.", "by|before|at", "by: muộn nhất là.", "at the latest → by.", "Muộn nhất 8 giờ 30 chúng ta phải có mặt ở ga."),
  """• by taxi • at the corner • good at • belong to • by + mốc: muộn nhất""")
 
 cl = ("""Everybody has a favourite smell. For some people it is fresh coffee, for others it is rain {1} dry earth. Smells can bring back memories faster than photographs do. This happens because the part of the brain that deals with smells is very {2} to the part that keeps our memories.
@@ -51,7 +51,7 @@ A dog's nose is at least ten thousand times better than {3}. That is why dogs ca
 
 If you want to improve your own nose, try this game. Close your eyes and ask a friend {5} hold different things in front of you: soap, lemon, pencil, old book. How many can you name?""", [
  ("on|in|by|at", "rain on dry earth: mưa trên đất khô.", "rơi trên mặt đất.", ("Sai giới từ.", "Sai giới từ.", "Sai giới từ.")),
- ("close|near|nearly|beside", "close to: gần.", "close to the part.", ("near không cần to ở đây.", "nearly: gần như.", "beside không đi với to.")),
+ ("close|next|nearly|beside", "close to: gần.", "close to the part.", ("next to: ngay cạnh, không đi với very.", "nearly: gần như.", "beside không đi với to.")),
  ("ours|our|us|we", "Đại từ sở hữu: ours = our noses.", "better than ours.", ("our + danh từ.", "us: tân ngữ, so sánh sai đối tượng.", "we: chủ ngữ.")),
  ("bring|brought|bringing|brings", "be allowed to + V.", "allowed to bring.", ("Cần nguyên mẫu.", "Cần nguyên mẫu.", "Cần nguyên mẫu.")),
  ("to|for|that|about", "ask sb to V.", "ask a friend to hold.", ("ask for + danh từ.", "Sai cấu trúc.", "ask about + danh từ.")),
@@ -62,7 +62,7 @@ Mũi chó tốt hơn {3} mũi chúng ta ít nhất mười nghìn lần. Vì th�
 
 Nếu muốn rèn mũi, hãy thử trò này. Nhắm mắt và nhờ một người bạn {5} cầm các thứ khác nhau trước mặt: xà phòng, chanh, bút chì, sách cũ. Bạn gọi tên được bao nhiêu?""")
 
-reading = ("""Hello! My name is Aroha and I am twelve. I live on a sheep farm in New Zealand. Our nearest neighbours are twenty-five kilometres away, so my brother and I do not go to an ordinary school. We learn at home with the “school of the air”.
+reading = ("""Hello! My name is Aroha and I am twelve. I live on a sheep farm in New Zealand. Our nearest neighbours are twenty-five kilometres away, so my brother and I do not go to an ordinary school. We learn at home with an online school.
 
 At nine o'clock I switch on my computer and see my teacher, Mrs. Hall, and seven other pupils. They all live on farms in different parts of the country. We have maths and English in the morning. In the afternoon I work alone: I read, write or draw. When I find something difficult, I send Mrs. Hall a message, and she usually answers before dinner.
 
@@ -75,7 +75,7 @@ Twice a year all the pupils meet for a week at a camp by the sea. Last time I me
  ask("What does she dislike about learning at home?", "She cannot play team sports.|She has to get up early.|She has too much homework.|She must feed the lambs.", "Tìm The bad thing ở đoạn 3.", "I would like to play basketball, but you can't.", ("Bài không nói vậy.", "Bài không nói vậy.", "Cho cừu ăn là điều bạn ấy thích."), "Điều gì Aroha không thích khi học ở nhà? – Không chơi được thể thao đồng đội."),
  ask("What surprised Aroha at the camp?", "Her friend's height|The cold sea|The number of pupils|Her teacher's voice", "Đọc câu cuối.", "I had never known that she was so tall!", ("Bài không nói vậy.", "Bài không nói vậy.", "Bài không nói vậy."), "Điều gì làm Aroha ngạc nhiên ở trại? – Chiều cao của bạn mình."),
 ], """Bài đọc kể về một bạn gái New Zealand học qua mạng ở trang trại.""",
-"""Xin chào! Mình là Aroha, mười hai tuổi. Mình sống ở một trang trại cừu tại New Zealand. Hàng xóm gần nhất cách hai mươi lăm cây số, nên anh em mình không đến trường bình thường. Chúng mình học ở nhà với “trường học trên sóng”.
+"""Xin chào! Mình là Aroha, mười hai tuổi. Mình sống ở một trang trại cừu tại New Zealand. Hàng xóm gần nhất cách hai mươi lăm cây số, nên anh em mình không đến trường bình thường. Chúng mình học ở nhà với một trường trực tuyến.
 
 Chín giờ mình bật máy tính và thấy cô giáo, cô Hall, cùng bảy bạn khác. Tất cả đều sống ở các trang trại khắp đất nước. Buổi sáng chúng mình học Toán và tiếng Anh. Buổi chiều mình tự học: đọc, viết hoặc vẽ. Khi gặp điều khó, mình nhắn cho cô Hall, và cô thường trả lời trước bữa tối.
 
@@ -85,7 +85,7 @@ Mỗi năm hai lần, tất cả học sinh gặp nhau một tuần ở trại b
 
 rws = (
  rw("Living in the city is more expensive than living in the country.", "Living in the country isn't", "{as|so} expensive as living in the city", "more … than = not as … as.", "→ isn't as expensive as.", "Sống ở quê không đắt đỏ bằng sống ở thành phố."),
- rw("When did you start learning to swim?", "How long", "have you {learned|learnt|been learning} to swim", "When did you start = How long have you V3.", "→ How long have you been learning.", "Bạn học bơi được bao lâu rồi?"),
+ rw("When did you start learning to swim?", "How long", "have you {learned|learnt|been learning} to swim || ago did you start learning to swim || is it since you started learning to swim", "When did you start = How long have you V3.", "→ How long have you been learning.", "Bạn học bơi được bao lâu rồi?"),
  rw("The boys broke two windows with their ball.", "Two windows", "were broken by the boys with their ball || were broken by the boys", "Bị động quá khứ đơn.", "broke → were broken.", "Hai cửa sổ bị bọn trẻ làm vỡ bằng quả bóng."),
  rw("It isn't a good idea to eat before swimming.", "You", "{shouldn't|should not|had better not|'d better not} eat before swimming", "not a good idea = shouldn't.", "→ shouldn't eat.", "Bạn không nên ăn trước khi bơi."),
  rw("“I'm not going to buy the car,” my father said.", "My father said that he", "{wasn't|was not} going to buy {the|that} car", "Gián tiếp: am → was.", "I'm not → he wasn't.", "Bố tôi nói sẽ không mua chiếc xe đó."),
@@ -95,7 +95,7 @@ cues = (
  cu("My sister / used / have / long hair / when / she / be / at school.", "My sister used to have long hair when she was at school", "used to V.", "used to have.", "Chị tôi từng để tóc dài khi còn đi học."),
  cu("We / live / this house / since / my brother / be / born.", "We {have|'ve} lived in this house since my brother was born || We {have|'ve} been living in this house since my brother was born", "have V3 since + quá khứ đơn; be born.", "have lived … since … was born.", "Chúng tôi sống ở ngôi nhà này từ khi em trai tôi ra đời."),
  cu("He / so / lazy / he / never / tidy / his room.", "He is so lazy that he never tidies his room", "so + adj + that.", "is so lazy that.", "Cậu ấy lười đến mức không bao giờ dọn phòng."),
- cu("Could / you / tell / me / the way / the post office?", "Could you tell me the way to the post office", "the way to: đường đến.", "tell me the way to.", "Bạn chỉ giúp mình đường đến bưu điện được không?"),
+ cu("Could / you / tell / me / the way / the swimming pool?", "Could you tell me the way to the swimming pool", "the way to: đường đến.", "tell me the way to.", "Bạn chỉ giúp mình đường đến bể bơi được không?"),
  cu("If / it / be / sunny / tomorrow, / we / hang / the washing / outside.", "If it is sunny tomorrow, we {will|'ll|can} hang the washing outside", "Điều kiện loại 1.", "If it is … will hang.", "Nếu mai nắng, chúng tôi sẽ phơi đồ ngoài trời."),
  """• used to V. • have lived since. • so … that. • the way to. • If loại 1.""")
 

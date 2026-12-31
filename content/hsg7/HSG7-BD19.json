@@ -941,7 +941,8 @@
      "type": "TEXT",
      "prompt": "The room was dark because someone ___ (turn) off the light.",
      "accepted": [
-      "had turned"
+      "had turned",
+      "turned"
      ],
      "explanationVi": "Việc xảy ra trước → quá khứ hoàn thành.",
      "whyCorrect": "was dark → had turned.",
@@ -1549,12 +1550,20 @@
      "accepted": [
       "cook as well as my mother",
       "cook so well as my mother",
+      "cook as well as my mother does",
+      "cook as well as my mother can",
       "My aunt can't cook as well as my mother",
       "My aunt can't cook so well as my mother",
+      "My aunt can't cook as well as my mother does",
+      "My aunt can't cook as well as my mother can",
       "My aunt can not cook as well as my mother",
       "My aunt cannot cook as well as my mother",
       "My aunt can not cook so well as my mother",
-      "My aunt cannot cook so well as my mother"
+      "My aunt cannot cook so well as my mother",
+      "My aunt can not cook as well as my mother does",
+      "My aunt cannot cook as well as my mother does",
+      "My aunt can not cook as well as my mother can",
+      "My aunt cannot cook as well as my mother can"
      ],
      "explanationVi": "better cook than → can't cook as well as.",
      "whyCorrect": "a better cook → cook well.",
@@ -1568,12 +1577,12 @@
      "prompt": "Turn off the tap or the water will run over.\n→ Unless you ___",
      "accepted": [
       "turn off the tap, the water will run over",
-      "turn the tap off, the water will run over",
       "turn off the tap the water will run over",
+      "turn the tap off, the water will run over",
       "turn the tap off the water will run over",
       "Unless you turn off the tap, the water will run over",
-      "Unless you turn the tap off, the water will run over",
       "Unless you turn off the tap the water will run over",
+      "Unless you turn the tap off, the water will run over",
       "Unless you turn the tap off the water will run over"
      ],
      "explanationVi": "Unless = If … not.",
@@ -1649,10 +1658,14 @@
       "My sister is learning how to drive a car at the moment",
       "At the moment my sister is learning to drive a car",
       "At the moment my sister is learning how to drive a car",
+      "At the moment, my sister is learning to drive a car",
+      "At the moment, my sister is learning how to drive a car",
       "My sister's learning to drive a car at the moment.",
       "My sister's learning how to drive a car at the moment",
       "At the moment my sister's learning to drive a car",
-      "At the moment my sister's learning how to drive a car"
+      "At the moment my sister's learning how to drive a car",
+      "At the moment, my sister's learning to drive a car",
+      "At the moment, my sister's learning how to drive a car"
      ],
      "explanationVi": "at the moment → tiếp diễn; learn to V.",
      "whyCorrect": "is learning to drive.",
@@ -1669,6 +1682,10 @@
       "I am sorry for keeping you waiting",
       "I'm sorry to keep you waiting",
       "I'm sorry for keeping you waiting",
+      "I'm sorry to have kept you waiting",
+      "I am sorry to have kept you waiting",
+      "I'm sorry for having kept you waiting",
+      "I am sorry for having kept you waiting",
       "I'm sorry to keep you waiting.",
       "I am sorry to keep you waiting"
      ],
@@ -1712,7 +1729,8 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIt / take / Lan / an hour / clean / her bicycle / yesterday.",
      "accepted": [
       "It took Lan an hour to clean her bicycle yesterday.",
-      "Yesterday it took Lan an hour to clean her bicycle"
+      "Yesterday it took Lan an hour to clean her bicycle",
+      "Yesterday, it took Lan an hour to clean her bicycle"
      ],
      "explanationVi": "It took sb time to V.",
      "whyCorrect": "took Lan an hour to clean.",

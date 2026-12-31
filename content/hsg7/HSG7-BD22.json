@@ -1136,7 +1136,8 @@
      "type": "TEXT",
      "prompt": "He was so angry that he threw a book ___ the wall.",
      "accepted": [
-      "at"
+      "at",
+      "against"
      ],
      "explanationVi": "throw at: ném vào.",
      "whyCorrect": "threw … at.",
@@ -1160,14 +1161,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Please get ___ the bus at the next stop.",
+     "prompt": "This is our stop. Let's get ___ the bus.",
      "accepted": [
       "off"
      ],
      "explanationVi": "get off: xuống xe.",
-     "whyCorrect": "Xuống ở trạm sau.",
-     "translationVi": "Hãy xuống xe ở trạm tới.",
-     "speakEn": "Please get off the bus at the next stop."
+     "whyCorrect": "Đến trạm rồi → xuống.",
+     "translationVi": "Đến trạm của chúng ta rồi. Xuống xe thôi.",
+     "speakEn": "This is our stop. Let's get off the bus."
     },
     {
      "section": "Giới từ",
@@ -1540,7 +1541,13 @@
      "prompt": "The noise outside made it impossible for me to sleep.\n→ I couldn't ___",
      "accepted": [
       "sleep because of the noise outside",
-      "I couldn't sleep because of the noise outside"
+      "sleep because it was noisy outside",
+      "sleep because of the outside noise",
+      "sleep due to the noise outside",
+      "I couldn't sleep because of the noise outside",
+      "I couldn't sleep because it was noisy outside",
+      "I couldn't sleep because of the outside noise",
+      "I couldn't sleep due to the noise outside"
      ],
      "explanationVi": "because of + danh từ.",
      "whyCorrect": "made it impossible to sleep → couldn't sleep.",
@@ -1635,13 +1642,9 @@
       "The boys were tired because they had played football all afternoon.",
       "The boys were tired because they had been playing football all afternoon",
       "The boys were tired because they played football all afternoon",
-      "The boys were tired because they have been playing football all afternoon",
-      "The boys were tired because they have played football all afternoon",
-      "The boys are tired because they had played football all afternoon",
-      "The boys are tired because they had been playing football all afternoon",
-      "The boys are tired because they played football all afternoon",
       "The boys are tired because they have been playing football all afternoon",
-      "The boys are tired because they have played football all afternoon"
+      "The boys are tired because they have played football all afternoon",
+      "The boys are tired because they played football all afternoon"
      ],
      "explanationVi": "because + lí do xảy ra trước.",
      "whyCorrect": "were tired because they had played.",

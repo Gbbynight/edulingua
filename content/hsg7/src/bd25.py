@@ -18,7 +18,7 @@ verbs = (
  vb("The telephone ___ (invent) by a Scotsman in 1876.", "was invented", "Bị động quá khứ đơn.", "in 1876 → was invented.", "Điện thoại được một người Scotland phát minh năm 1876."),
  vb("We ___ (not see) our cousins since last Tet.", "{have not|haven't} seen", "since last Tet → hiện tại hoàn thành.", "haven't seen.", "Từ Tết năm ngoái chúng tôi chưa gặp anh em họ."),
  vb("My grandfather enjoys ___ (listen) to birds in the morning.", "listening", "enjoy + V-ing.", "enjoys → listening.", "Ông tôi thích nghe chim hót buổi sáng."),
- vb("Hurry up! They ___ (wait) for us outside.", "{are|'re} waiting", "Việc đang diễn ra → hiện tại tiếp diễn.", "Hurry up! → are waiting.", "Nhanh lên! Họ đang đợi chúng ta bên ngoài."),
+ vb("Hurry up! They ___ (wait) for us outside.", "{are|'re} waiting || {have|'ve} been waiting", "Việc đang diễn ra → hiện tại tiếp diễn.", "Hurry up! → are waiting.", "Nhanh lên! Họ đang đợi chúng ta bên ngoài."),
  """• the first time + has V3. • was invented. • haven't seen since. • enjoy V-ing. • are waiting.""")
 
 wfs = (
@@ -34,7 +34,7 @@ errors = (
  fix("It is difficult to answer all of the [question] in ten minutes.", "questions", "all of the + danh từ số nhiều.", "question → questions.", "Khó trả lời hết các câu hỏi trong mười phút."),
  fix("Lots of information [are] stored in this small card.", "is", "information không đếm được → số ít.", "are → is.", "Nhiều thông tin được lưu trong chiếc thẻ nhỏ này."),
  fix("Either Nam or his sister [know] how to use the printer.", "knows", "Either A or B: động từ chia theo B.", "his sister → knows.", "Hoặc Nam hoặc chị bạn ấy biết dùng máy in."),
- fix("It has been a long time since we last met, [isn't] it?", "hasn't", "Câu đuôi lặp trợ động từ: has → hasn't.", "It has been → hasn't it.", "Lâu lắm rồi chúng ta mới gặp nhau nhỉ?"),
+ fix("It has been a very cold winter so far, [isn't] it?", "hasn't", "Câu đuôi lặp trợ động từ: has → hasn't.", "It has been → hasn't it.", "Mùa đông đến giờ rất lạnh nhỉ?"),
  """• because: vì. • all of the questions. • information is. • Either … or + chia theo B. • It has …, hasn't it?""")
 
 preps = (
@@ -94,7 +94,7 @@ rws = (
 cues = (
  cu("Last summer / my family / spend / two weeks / the seaside.", "Last summer my family spent two weeks {at|by} the seaside", "Last summer → quá khứ đơn; at the seaside.", "spent two weeks at.", "Hè năm ngoái gia đình tôi nghỉ hai tuần ở bờ biển."),
  cu("Don't / forget / lock / the door / when / you / go out.", "Don't forget to lock the door when you go out", "forget to V: quên phải làm.", "forget to lock.", "Đừng quên khóa cửa khi ra ngoài."),
- cu("My brother / play / tennis / better / me.", "My brother plays tennis better than {me|I do}", "better than.", "plays … better than me.", "Anh tôi chơi quần vợt giỏi hơn tôi."),
+ cu("My brother / play / tennis / better / me.", "My brother plays tennis better than {me|I do} || My brother plays tennis better than I", "better than.", "plays … better than me.", "Anh tôi chơi quần vợt giỏi hơn tôi."),
  cu("Many kinds / birds / see / this forest / every spring.", "Many kinds of birds {are|can be} seen in this forest every spring", "Bị động hiện tại đơn; kinds of.", "are seen in this forest.", "Mùa xuân nào người ta cũng thấy nhiều loài chim trong khu rừng này."),
  cu("You / better / see / a doctor / if / the pain / not / go away.", "You {had|'d} better see a doctor if the pain {does not|doesn't} go away", "had better + V.", "had better see.", "Bạn nên đi khám nếu không hết đau."),
  """• spent … at the seaside. • forget to V. • better than. • kinds of birds are seen. • had better V.""")

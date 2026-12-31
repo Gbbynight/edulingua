@@ -80,7 +80,7 @@ Bà Phạm còn lo lắng hơn cả con gái. Bà viết từng câu ra giấy v
 Lucy giờ là bác sĩ, và Beth vẫn là bạn thân nhất của cô. “Người ta nói cần có lời nói để kết bạn,” Lucy nói. “Tôi chỉ cần một chiếc nem.”""")
 
 rws = (
- rw("No one in the club plays the piano better than Thuy.", "Thuy is", "the best {pianist|piano player} in the club", "No one … better than X = X is the best.", "plays the piano → pianist.", "Thùy là người chơi piano giỏi nhất câu lạc bộ."),
+ rw("No one in the club plays the piano better than Thuy.", "Thuy is", "the best {pianist|piano player} in the club || the best at playing the piano in the club", "No one … better than X = X is the best.", "plays the piano → pianist.", "Thùy là người chơi piano giỏi nhất câu lạc bộ."),
  rw("It took my grandmother two weeks to knit this scarf.", "My grandmother spent", "two weeks knitting this scarf", "It takes sb time to V = sb spends time V-ing.", "to knit → knitting.", "Bà tôi mất hai tuần để đan chiếc khăn này."),
  rw("They are painting the school gate.", "The school gate", "is being painted", "Bị động hiện tại tiếp diễn: is being V3.", "are painting → is being painted.", "Cổng trường đang được sơn."),
  rw("“Can you swim, Peter?” Ann asked.", "Ann asked Peter", "{if|whether} he could swim", "Hỏi gián tiếp: if/whether; can → could.", "Can you → if he could.", "Ann hỏi Peter có biết bơi không."),
@@ -91,7 +91,7 @@ cues = (
  cu("Mr. Ba / get / his hair / cut / once a month.", "Mr. Ba {gets|has} his hair cut once a month", "get sth V3; once a month → hiện tại đơn.", "gets his hair cut.", "Ông Ba cắt tóc mỗi tháng một lần."),
  cu("English / speak / many countries / around the world.", "English is spoken in many countries around the world", "Bị động hiện tại đơn: is spoken.", "is spoken in.", "Tiếng Anh được nói ở nhiều nước trên thế giới."),
  cu("My house / not / as far / school / yours.", "My house {is not|isn't} as far from {|the }school as yours", "not as … as; far from.", "isn't as far from school as yours.", "Nhà tôi không xa trường bằng nhà bạn."),
- cu("Peter / be / tired / he / go / bed / early / last night.", "Peter was {so tired that he went|tired, so he went|tired so he went} to bed early last night", "so + adj + that; go to bed.", "was so tired that he went to bed.", "Tối qua Peter mệt đến mức đi ngủ sớm."),
+ cu("Peter / be / tired / he / go / bed / early / last night.", "Peter was {so tired that he went|tired, so he went|tired so he went} to bed early last night || Peter was so tired he went to bed early last night", "so + adj + that; go to bed.", "was so tired that he went to bed.", "Tối qua Peter mệt đến mức đi ngủ sớm."),
  cu("You / mustn't / feed / animals / the zoo.", "You {mustn't|must not} feed {the |}animals {at|in} the zoo", "mustn't + V: cấm.", "mustn't feed the animals at the zoo.", "Bạn không được cho động vật ở sở thú ăn."),
  """• get his hair cut. • is spoken in. • not as far from … as. • so tired that. • mustn't V.""")
 

@@ -16,7 +16,7 @@ mcq = (
 
 verbs = (
  vb("I'd rather you ___ (sit) next to the window.", "sat", "would rather + S + quá khứ đơn.", "I'd rather you sat.", "Tôi muốn bạn ngồi cạnh cửa sổ."),
- vb("He talks as if he ___ (know) everything about cars.", "knew", "as if + quá khứ đơn: trái với thực tế.", "as if he knew.", "Anh ta nói như thể biết mọi thứ về ô tô."),
+ vb("He talks as if he ___ (know) everything about cars. In fact, he knows nothing about them.", "knew", "as if + quá khứ đơn: trái với thực tế.", "as if he knew.", "Anh ta nói như thể biết mọi thứ về ô tô. Thật ra anh ta chẳng biết gì."),
  vb("By the time the rain stopped, we ___ (walk) five kilometres.", "had walked", "By the time + quá khứ đơn, quá khứ hoàn thành.", "stopped → had walked.", "Khi mưa tạnh, chúng tôi đã đi bộ được năm cây số."),
  vb("The children were made ___ (tidy) their rooms.", "to tidy", "Bị động của make: be made to V.", "were made → to tidy.", "Bọn trẻ bị bắt dọn phòng."),
  vb("It's six months since I last ___ (hear) from Paul.", "heard", "It's … since + quá khứ đơn.", "since I last heard.", "Đã sáu tháng tôi không nhận được tin của Paul."),
@@ -39,7 +39,7 @@ errors = (
  """• look + adj. • seriously injured. • excited. • in order to V. • look out for.""")
 
 preps = (
- pp("The bus was so full that we had to stand all the way ___ Vinh.", "to", "all the way to: suốt đường đến.", "to + nơi đến.", "Xe đông đến mức chúng tôi phải đứng suốt đường đến Vinh."),
+ pp("The bus was so full that we had to stand all the way from Hanoi ___ Vinh.", "to", "from … to …: từ … đến ….", "from Hanoi to Vinh.", "Xe đông đến mức chúng tôi phải đứng suốt từ Hà Nội đến Vinh."),
  pp("I can't tell the difference ___ these two pictures.", "between", "the difference between: sự khác nhau giữa.", "two pictures → between.", "Tôi không thấy khác nhau giữa hai bức tranh này."),
  pp("My cousin is allergic ___ seafood.", "to", "allergic to: dị ứng với.", "allergic + to.", "Em họ tôi dị ứng hải sản."),
  pp("Mr. Dung has been working here ___ last autumn.", "since", "since + mốc thời gian.", "last autumn → since.", "Ông Dũng làm ở đây từ mùa thu năm ngoái."),

@@ -9,7 +9,7 @@ mcq = (
  mc(V, "I hardly ___ my old classmate because she had grown so tall.", "recognised|realised|reminded|understood", "recognise: nhận ra (người quen).", "Cao lên nên khó nhận ra.", ("realise: nhận ra một sự việc.", "remind: nhắc nhở.", "understand: hiểu."), "Tôi suýt không nhận ra bạn học cũ vì bạn ấy cao quá."),
  mc(V, "The baby was wide ___ at midnight and wanted to play.", "awake|asleep|wake|woken", "wide awake: tỉnh như sáo.", "Muốn chơi → tỉnh ngủ.", ("asleep: đang ngủ; nói fast asleep.", "wake là động từ.", "Không nói wide woken."), "Nửa đêm em bé vẫn tỉnh như sáo và đòi chơi."),
  mc(G, "The heavy rain ___ us from going camping.", "prevented|avoided|refused|let", "prevent sb from V-ing: ngăn cản.", "from going → prevented.", ("avoid + V-ing.", "refuse + to V.", "let sb + V."), "Mưa to khiến chúng tôi không đi cắm trại được."),
- mc(G, "All of the ___ in the water-carrying race must finish in five minutes.", "teams|team|team's|teaming", "All of the + danh từ đếm được số nhiều.", "All of the teams.", ("Cần số nhiều.", "Sở hữu cách, thiếu danh từ.", "Sai từ loại."), "Tất cả các đội trong cuộc thi gánh nước phải về đích trong năm phút."),
+ mc(G, "All ten ___ in the water-carrying race must finish in five minutes.", "teams|team|team's|teaming", "số từ + danh từ đếm được số nhiều.", "All ten teams.", ("Cần số nhiều.", "Sở hữu cách, thiếu danh từ.", "Sai từ loại."), "Cả mười đội trong cuộc thi gánh nước phải về đích trong năm phút."),
  mc(C, "“Good luck with your exam!” – “___”", "Thanks a lot.|Never mind.|Not at all.|The same to me.", "Đáp lại lời chúc: Thanks a lot.", "Cảm ơn người chúc.", ("Đáp lời xin lỗi.", "Đáp lời cảm ơn.", "Phải là The same to you."), "“Chúc bạn thi tốt!” – “Cảm ơn nhiều.”"),
  """• by not V-ing. • spend time on. • the road leading to. • bikes parked. • overlook. • wide awake. • prevent from V-ing. • All of the + N số nhiều.""")
 
@@ -17,7 +17,7 @@ verbs = (
  vb("Who ___ (win) the first prize in last week's contest?", "won", "last week → quá khứ đơn; who làm chủ ngữ.", "win → won.", "Ai đoạt giải nhất trong cuộc thi tuần trước?"),
  vb("The injured man ___ (take) to hospital a few minutes ago.", "was taken", "Bị động quá khứ đơn.", "a few minutes ago → was taken.", "Người bị thương được đưa đến bệnh viện vài phút trước."),
  vb("I'm sure our team ___ (win) the match tomorrow.", "will win || 'll win || is going to win || are going to win", "I'm sure + will: dự đoán.", "tomorrow → will win.", "Tôi chắc chắn ngày mai đội ta sẽ thắng."),
- vb("My sister hates ___ (wait) for buses.", "waiting", "hate + V-ing.", "hates → waiting.", "Chị tôi ghét phải đợi xe buýt."),
+ vb("My sister hates ___ (wait) for buses.", "waiting || to wait", "hate + V-ing.", "hates → waiting.", "Chị tôi ghét phải đợi xe buýt."),
  vb("We ___ (know) each other since we were six.", "{have|'ve} known", "since + hiện tại hoàn thành.", "since we were six → have known.", "Chúng tôi quen nhau từ khi sáu tuổi."),
  """• who won. • was taken. • I'm sure … will. • hate V-ing. • have known since.""")
 
@@ -56,7 +56,7 @@ Men have to carry fifty kilos {3} women carry twenty. The road goes uphill and i
 ], """• Instead,. • who was stronger. • while (đối chiếu). • as well as. • the money that.""",
 """Mỗi mùa xuân, người dân một ngôi làng nhỏ ở Anh tổ chức một cuộc đua rất lạ. Người chạy không mang cờ hay bóng. {1} Thay vào đó, họ vác những bao than nặng trên lưng! Ý tưởng bắt đầu ở một quán rượu năm 1963, khi hai người đàn ông tranh cãi xem {2} ai khỏe hơn. Họ quyết định tìm câu trả lời bằng cách chạy đua từ quán đến bãi cỏ của làng.
 
-Nam phải vác năm mươi cân {3} trong khi nữ vác hai mươi cân. Đường lên dốc và dài khoảng một cây số, nên người chạy cần đôi chân khỏe {4} cũng như cái lưng khỏe. Người đàn ông nhanh nhất về đích chỉ sau hơn bốn phút một chút. Hàng nghìn người đến xem, và số tiền {5} mà quyên góp được dùng để giúp trẻ em bị bệnh.""")
+Nam phải vác năm mươi cân {3} trong khi nữ vác hai mươi cân. Đường lên dốc và dài khoảng một cây số, nên người chạy cần đôi chân khỏe {4} cũng như cái lưng khỏe. Người đàn ông nhanh nhất về đích chỉ sau hơn bốn phút một chút. Hàng nghìn người đến xem, và số tiền {5} mà họ quyên góp được dùng để giúp trẻ em bị bệnh.""")
 
 reading = ("""In many schools in Japan there are no cleaners. At the end of the day, music plays and the students put scarves on their heads, take their brooms and clean the classrooms, the stairs and even the toilets. They work in small teams for about fifteen minutes, and older students show the younger ones what to do.
 
@@ -80,9 +80,9 @@ Một số khách tham quan nghĩ đây là cách nhà trường tiết kiệm t
 Tất nhiên không phải em nào cũng thích. “Em thích múc canh,” Ken chín tuổi nói, “nhưng em luôn vui khi tuần đó không đến lượt em dọn nhà vệ sinh.”""")
 
 rws = (
- rw("My house is bigger than yours.", "Your house is not", "{as|so} big as mine", "A bigger than B = B not as big as A.", "→ not as big as mine.", "Nhà bạn không to bằng nhà tôi."),
- rw("The bus ride to my grandparents' village lasts two hours.", "It takes", "two hours to get to my grandparents' village by bus || two hours to go to my grandparents' village by bus || two hours to {travel|get|go} by bus to my grandparents' village", "It takes + thời gian + to V.", "lasts two hours → It takes two hours.", "Đi xe buýt về làng ông bà tôi mất hai giờ."),
- rw("She had a bad cold. She didn't go to school.", "Because of", "her bad cold, she {didn't|did not} go to school || {a|the} bad cold, she {didn't|did not} go to school", "Because of + danh từ.", "had a bad cold → her bad cold.", "Vì bị cảm nặng, cô ấy không đi học."),
+ rw("My house is bigger than yours.", "Your house is not", "{as|so} big as mine || as big as my house || so big as my house", "A bigger than B = B not as big as A.", "→ not as big as mine.", "Nhà bạn không to bằng nhà tôi."),
+ rw("The bus ride to my grandparents' village lasts two hours.", "It takes", "two hours to get to my grandparents' village by bus || two hours to go to my grandparents' village by bus || two hours to {travel|get|go} by bus to my grandparents' village || two hours to {travel|ride} to my grandparents' village by bus", "It takes + thời gian + to V.", "lasts two hours → It takes two hours.", "Đi xe buýt về làng ông bà tôi mất hai giờ."),
+ rw("She had a bad cold. She didn't go to school.", "Because of", "her bad cold, she {didn't|did not} go to school || {a|the} bad cold, she {didn't|did not} go to school || having a bad cold, she {didn't|did not} go to school", "Because of + danh từ.", "had a bad cold → her bad cold.", "Vì bị cảm nặng, cô ấy không đi học."),
  rw("You must finish the work today.", "The work", "must be finished today", "Bị động với must: must be V3.", "→ must be finished.", "Công việc phải được hoàn thành hôm nay."),
  rw("“I will call you tonight,” Nga said to me.", "Nga said that she", "would call me that night", "will → would; tonight → that night.", "you → me.", "Nga nói tối đó sẽ gọi cho tôi."),
  """• not as big as. • It takes … to V. • Because of + N. • must be V3. • said she would … that night.""")

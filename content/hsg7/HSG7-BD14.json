@@ -1077,7 +1077,8 @@
      "type": "TEXT",
      "prompt": "Tet is the time [which] families get together.",
      "accepted": [
-      "when"
+      "when",
+      "that"
      ],
      "explanationVi": "when thay cho thời gian.",
      "whyCorrect": "the time → when.",
@@ -1088,13 +1089,14 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "This cake is made [of] flour, eggs and sugar.",
+     "prompt": "This cake is made [by] flour, eggs and sugar.",
      "accepted": [
       "from",
-      "with"
+      "with",
+      "of"
      ],
-     "explanationVi": "made from/with: làm từ các nguyên liệu.",
-     "whyCorrect": "of → from.",
+     "explanationVi": "made from/with: làm từ các nguyên liệu; made by + người làm.",
+     "whyCorrect": "by → from.",
      "translationVi": "Bánh này làm từ bột, trứng và đường.",
      "speakEn": "This cake is made from flour, eggs and sugar."
     },
@@ -1590,11 +1592,25 @@
      "prompt": "Phuong hasn't been to the dentist's for a year.\n→ The last time ___",
      "accepted": [
       "Phuong went to the dentist's was a year ago",
+      "Phuong went to the dentist's was one year ago",
       "Phuong was at the dentist's was a year ago",
+      "Phuong was at the dentist's was one year ago",
       "Phuong visited the dentist's was a year ago",
+      "Phuong visited the dentist's was one year ago",
+      "Phuong went to the dentist was a year ago",
+      "Phuong went to the dentist was one year ago",
+      "Phuong visited the dentist was a year ago",
+      "Phuong visited the dentist was one year ago",
       "The last time Phuong went to the dentist's was a year ago",
+      "The last time Phuong went to the dentist's was one year ago",
       "The last time Phuong was at the dentist's was a year ago",
-      "The last time Phuong visited the dentist's was a year ago"
+      "The last time Phuong was at the dentist's was one year ago",
+      "The last time Phuong visited the dentist's was a year ago",
+      "The last time Phuong visited the dentist's was one year ago",
+      "The last time Phuong went to the dentist was a year ago",
+      "The last time Phuong went to the dentist was one year ago",
+      "The last time Phuong visited the dentist was a year ago",
+      "The last time Phuong visited the dentist was one year ago"
      ],
      "explanationVi": "haven't V3 for = The last time … was … ago.",
      "whyCorrect": "for a year → a year ago.",

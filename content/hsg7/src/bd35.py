@@ -10,7 +10,7 @@ mcq = (
  mc(G, "Neither Peter nor his parents ___ meat.", "eat|eats|is eating|has eaten", "Neither A nor B: động từ chia theo B.", "his parents → eat.", ("Chia theo his parents.", "Chia theo his parents.", "Chia theo his parents."), "Cả Peter lẫn bố mẹ đều không ăn thịt."),
  mc(G, "The coach told us that it was time for ___ to go home.", "us|we|our|ourselves", "It's time for sb to V.", "for us to go.", ("Sau for cần tân ngữ.", "our + danh từ.", "Không cần phản thân."), "Huấn luyện viên bảo đã đến giờ chúng tôi về."),
  mc(V, "The builders put strong ___ between the bricks to hold them together.", "cement|cotton|paper|sugar", "cement: xi măng.", "Gắn gạch bằng xi măng.", ("cotton: bông.", "paper: giấy.", "sugar: đường."), "Thợ xây dùng xi măng chắc giữa các viên gạch để gắn chúng lại.", ["cement|sɪˈment|xi măng"]),
- mc(C, "“Would you like to go to the cinema with me tonight?” – “___”", "I'd love to, but I have to study.|Yes, I would like.|No, I don't go.|I've seen you there.", "Từ chối lịch sự kèm lí do.", "I'd love to, but ….", ("Thiếu to; thường nói I'd love to.", "Không lịch sự, sai thì.", "Không hợp nghĩa."), "“Tối nay đi xem phim với mình nhé?” – “Mình rất thích, nhưng mình phải học.”"),
+ mc(C, "“Do you fancy a game of chess after school?” – “___”", "I'd love to, but I have to study.|You're welcome.|Not at all.|I've seen you there.", "Từ chối lịch sự kèm lí do.", "I'd love to, but ….", ("Đáp lời cảm ơn.", "Đáp lời cảm ơn hoặc Would you mind.", "Không hợp nghĩa."), "“Tan học chơi ván cờ nhé?” – “Mình rất thích, nhưng mình phải học.”"),
  """• play badminton. • so far + has V3. • carefully. • exciting. • 'd better V. • before V-ing. • Neither … nor + chia theo B. • time for us to V. • cement. • I'd love to, but.""")
 
 verbs = (
@@ -38,29 +38,29 @@ errors = (
  """• ask sb not to V. • on the second of. • Both … are. • how this works. • more carefully.""")
 
 preps = (
- pp("Nobody knows the reason ___ his strange behaviour.", "for", "the reason for: lí do của.", "the reason + for.", "Không ai biết lí do anh ấy cư xử lạ như vậy."),
+ pp("Nobody knows the reason ___ his strange behaviour.", "for|behind", "the reason for: lí do của.", "the reason + for.", "Không ai biết lí do anh ấy cư xử lạ như vậy."),
  pp("The scientist spent years looking ___ the cause of the disease.", "for|into", "look for: tìm; look into: điều tra.", "looking for the cause.", "Nhà khoa học mất nhiều năm tìm nguyên nhân căn bệnh."),
  pp("My mother said no ___ first, but then she changed her mind.", "at", "at first: lúc đầu.", "Cụm at first.", "Lúc đầu mẹ nói không, nhưng rồi đổi ý."),
  pp("You can't judge a book ___ its cover.", "by", "judge by: đánh giá qua.", "judge … by its cover.", "Đừng đánh giá cuốn sách qua cái bìa."),
- pp("Watch ___! There's a car coming.", "out", "watch out: coi chừng.", "Watch out!", "Coi chừng! Có ô tô đang tới."),
- """• the reason for • look for • at first • judge by • watch out""")
+ pp("Look ___! That ladder is going to fall!", "out", "look out: coi chừng.", "Look out!", "Coi chừng! Cái thang sắp đổ!"),
+ """• the reason for • look for • at first • judge by • look out""")
 
 cl = ("""Orville and Wilbur Wright were brothers who owned a bicycle shop in Ohio. They had never {1} to university, but they read every book about flying that they could find. They watched birds for hours and noticed that a bird changes the shape of its wings when it turns.
 
 They tried out their ideas with big kites, and they built a small wind tunnel to test two hundred different wings. They were often disappointed. Wilbur once said that people {2} not fly for another fifty years.
 
-But on the seventeenth of December 1903, on a cold and windy beach, their machine rose {3} the air with Orville lying on it. The flight lasted twelve seconds, and it was shorter {4} the wing of a modern jumbo jet. Only five people saw it. Sixty-six years {5}, men walked on the moon, and they carried with them a small piece of cloth from the Wrights' plane.""", [
- ("been", "have been to: đã từng đến/học.", "had never been to university."),
+But on the seventeenth of December 1903, on a cold and windy beach, their machine rose {3} the air with Orville lying on it. The flight lasted twelve seconds, and it was shorter {4} the distance between the wing tips of a modern jumbo jet. Only five people saw it. Sixty-six years {5}, men walked on the moon, and they carried with them a small piece of cloth from the Wrights' plane.""", [
+ ("been|gone", "have been to: đã từng đến/học.", "had never been to university."),
  ("would|could|might", "Lùi thì: will → would.", "said that people would not fly."),
- ("into", "rise into the air: bay lên không trung.", "rose into the air."),
- ("than", "shorter than.", "ngắn hơn cánh máy bay."),
+ ("into|in", "rise into the air: bay lên không trung.", "rose into the air."),
+ ("than", "shorter than.", "ngắn hơn sải cánh máy bay."),
  ("later|after", "khoảng thời gian + later.", "Sixty-six years later: 66 năm sau."),
 ], """• had been to. • said … would. • into the air. • shorter than. • years later.""",
 """Orville và Wilbur Wright là hai anh em có một cửa hàng xe đạp ở Ohio. Họ chưa từng {1} học đại học, nhưng đọc mọi cuốn sách về bay lượn tìm được. Họ ngắm chim hàng giờ và nhận thấy chim đổi hình dạng cánh khi lượn.
 
 Họ thử ý tưởng bằng những con diều lớn, và làm một đường hầm gió nhỏ để thử hai trăm kiểu cánh. Họ thường thất vọng. Wilbur từng nói năm mươi năm nữa con người cũng {2} sẽ chưa bay được.
 
-Nhưng ngày 17 tháng Mười hai năm 1903, trên bãi biển lạnh và lộng gió, cỗ máy của họ bay {3} lên không trung với Orville nằm trên đó. Chuyến bay kéo dài mười hai giây, và ngắn {4} hơn cánh của một chiếc máy bay khổng lồ hiện đại. Chỉ năm người chứng kiến. Sáu mươi sáu năm {5} sau, con người đi trên mặt trăng, mang theo một mảnh vải nhỏ từ máy bay của anh em Wright.""")
+Nhưng ngày 17 tháng Mười hai năm 1903, trên bãi biển lạnh và lộng gió, cỗ máy của họ bay {3} lên không trung với Orville nằm trên đó. Chuyến bay kéo dài mười hai giây, và ngắn {4} hơn sải cánh của một chiếc máy bay khổng lồ hiện đại. Chỉ năm người chứng kiến. Sáu mươi sáu năm {5} sau, con người đi trên mặt trăng, mang theo một mảnh vải nhỏ từ máy bay của anh em Wright.""")
 
 reading = ("""Every Friday at break time, the loudspeakers at Nguyen Hue School do not play music. They play Radio 7, a programme made by ten students from Grade 7.
 
@@ -86,15 +86,15 @@ Mục được yêu thích nhất tên là “Xin lỗi”. Học sinh bỏ gi�
 rws = (
  rw("John doesn't play chess. David doesn't play chess, either.", "Neither John", "nor David plays chess", "Neither A nor B + động từ theo B.", "David → plays.", "Cả John và David đều không chơi cờ."),
  rw("Is it possible for me to pay by card?", "Can I", "pay by card", "possible for me to = can I.", "→ Can I pay by card?", "Tôi trả bằng thẻ được không?"),
- rw("My sister spent three days making this model.", "It took", "my sister three days to make this model", "spend V-ing = It takes sb to V.", "making → to make.", "Chị tôi mất ba ngày làm mô hình này."),
- rw("No student in the class is as tall as Bach.", "Bach is", "the tallest {student |}in the class", "No … as … as = so sánh nhất.", "→ the tallest student.", "Bách là học sinh cao nhất lớp."),
+ rw("My sister spent three days making this model.", "It took", "my sister three days to make this model || three days for my sister to make this model", "spend V-ing = It takes sb to V.", "making → to make.", "Chị tôi mất ba ngày làm mô hình này."),
+ rw("No student in the class is as tall as Bach.", "Bach is", "the tallest {student |}in the class || taller than {any other student|all the other students} in the class", "No … as … as = so sánh nhất.", "→ the tallest student.", "Bách là học sinh cao nhất lớp."),
  rw("“Did anyone phone me this morning?” said Mr. Hai.", "Mr. Hai asked", "{if|whether} {anyone|anybody} had {phoned|telephoned|called} him that morning", "Gián tiếp: did → had V3; this morning → that morning.", "→ if anyone had phoned him.", "Ông Hải hỏi sáng đó có ai gọi cho ông không."),
  """• Neither … nor. • Can I V. • It took sb to V. • the tallest. • asked if anyone had V3.""")
 
 cues = (
  cu("The boys / not / want / go / home / although / it / be / dark.", "The boys {did not|didn't} want to go home although it was dark || The boys {do not|don't} want to go home although it is dark", "although + mệnh đề; want to V.", "didn't want to go home although.", "Các cậu bé không muốn về dù trời đã tối."),
  cu("Reading / be / one / my / favourite / hobbies.", "Reading is one of my favourite hobbies", "one of + sở hữu + N số nhiều.", "one of my favourite hobbies.", "Đọc sách là một trong những sở thích của tôi."),
- cu("What / your father / do / when / you / come / home / yesterday?", "What was your father doing when you came home yesterday", "Quá khứ tiếp diễn + when.", "was your father doing.", "Hôm qua khi bạn về nhà bố đang làm gì?"),
+ cu("What / your father / do / when / you / come / home / yesterday?", "What was your father doing when you came home yesterday || What did your father do when you came home yesterday", "Quá khứ tiếp diễn + when.", "was your father doing.", "Hôm qua khi bạn về nhà bố đang làm gì?"),
  cu("Please / remind / me / post / this letter / this afternoon.", "Please remind me to post this letter this afternoon", "remind sb to V.", "remind me to post.", "Chiều nay nhắc tôi gửi lá thư này nhé."),
  cu("The new shirt / not / fit / so / he / take / it / back / the shop.", "The new shirt {did not|didn't} fit so he took it back to the shop || The new shirt {did not|didn't} fit, so he took it back to the shop || The new shirt {did not|didn't} fit him, so he took it back to the shop", "take sth back to: mang trả lại.", "took it back to the shop.", "Chiếc áo mới không vừa nên anh ấy mang trả cửa hàng."),
  """• although. • one of my hobbies. • was … doing when. • remind sb to V. • take back to.""")

@@ -32,7 +32,7 @@ wfs = (
 errors = (
  fix("Hoi An is known [like] a town of lanterns.", "as", "be known as: được biết đến là.", "like → as.", "Hội An được biết đến là phố đèn lồng."),
  fix("The harder he tried, the [worst] he played.", "worse", "The + so sánh hơn, the + so sánh hơn.", "worst → worse.", "Anh ấy càng cố thì chơi càng tệ."),
- fix("He couldn't come because [his illness].", "of his illness", "because of + danh từ.", "Thêm of.", "Anh ấy không đến được vì bị ốm."),
+ fix("He couldn't come because [his illness].", "of his illness|he was ill", "because of + danh từ.", "Thêm of.", "Anh ấy không đến được vì bị ốm."),
  fix("Two new schools [was] opened in our town last year.", "were", "Chủ ngữ số nhiều → were.", "was → were.", "Năm ngoái hai trường mới được khánh thành ở thị trấn tôi."),
  fix("My aunt asked her neighbour [feed] her cat.", "to feed", "ask sb to V.", "feed → to feed.", "Dì tôi nhờ hàng xóm cho mèo ăn."),
  """• known as. • The harder, the worse. • because of + N. • Two schools were. • ask sb to V.""")
@@ -53,7 +53,7 @@ Soldiers on the towers sent messages with smoke during the day and fire {4} nigh
  ("wide|width|widely|widen", "số đo + tính từ: wide.", "a few metres wide.", ("Cần tính từ.", "Cần tính từ.", "widen là động từ.")),
  ("by|of|from|with", "Bị động + by.", "built by different kings.", ("Sai giới từ.", "Sai giới từ.", "with + dụng cụ.")),
  ("even|yet|ever|still", "even: thậm chí.", "thậm chí cả gạo nếp.", ("yet: chưa.", "ever: từng.", "still: vẫn.")),
- ("at|in|on|by", "at night.", "Cụm at night.", ("in the night, cần the.", "Sai giới từ.", "Sai giới từ.")),
+ ("at|with|on|from", "at night.", "Cụm at night.", ("Sai giới từ.", "Sai giới từ.", "Sai giới từ.")),
  ("could|can|may|must", "could: có thể (quá khứ).", "faster than any horse could run.", ("Đoạn ở quá khứ.", "Đoạn ở quá khứ.", "Sai nghĩa.")),
 ], """• metres wide. • built by. • even. • at night. • could.""",
 """Nhiều câu chuyện nói rằng có thể nhìn thấy Vạn Lý Trường Thành từ mặt trăng. Điều này không đúng. Nó rất dài nhưng chỉ {1} rộng vài mét, và ngay cả từ trạm vũ trụ cũng khó tìm thấy.
@@ -84,7 +84,7 @@ Những buổi đầu rất khó. Bà bám thành bể chặt đến đau cả n
 Tháng Tám bà Hai bơi được hai mươi lăm mét không nghỉ. Bà mất gần ba phút. Khi bà đến đầu bên kia, mọi người trong bể đều vỗ tay. “Giờ bà làm gì ạ?” một cậu bé hỏi. Bà đẩy kính lên. “Giờ,” bà nói, “bà bơi về.”""")
 
 rws = (
- rw("My mother's illness is the reason why she stayed at home.", "My mother stayed at home because", "{of her illness|she was ill}", "because of + danh từ / because + mệnh đề.", "illness → because of her illness.", "Mẹ tôi ở nhà vì bị ốm."),
+ rw("My mother's illness is the reason why she stayed at home.", "My mother stayed at home because", "{of her illness|she was ill} || she was sick", "because of + danh từ / because + mệnh đề.", "illness → because of her illness.", "Mẹ tôi ở nhà vì bị ốm."),
  rw("They grow a lot of coffee in Buon Ma Thuot.", "A lot of coffee", "is grown in Buon Ma Thuot", "Bị động hiện tại đơn.", "coffee không đếm được → is grown.", "Nhiều cà phê được trồng ở Buôn Ma Thuột."),
  rw("I started wearing glasses when I was eight.", "I have", "{worn|been wearing} glasses since I was eight", "started when = have V3 since.", "→ have worn since.", "Tôi đeo kính từ năm tám tuổi."),
  rw("“How many books did you borrow?” Jack asked me.", "Jack asked me how", "many books I {had borrowed|borrowed}", "Gián tiếp: how many + N + S + V lùi thì.", "did you borrow → I had borrowed.", "Jack hỏi tôi đã mượn bao nhiêu cuốn sách."),
@@ -96,7 +96,7 @@ cues = (
  cu("Deaf people / can / talk / each other / use / their hands.", "Deaf people can talk to each other {using|by using} their hands", "talk to each other; by + V-ing.", "talk to each other by using.", "Người khiếm thính có thể nói chuyện với nhau bằng tay."),
  cu("The river / behind / our house / be / full / fish.", "The river behind our house is full of fish", "full of: đầy.", "is full of fish.", "Con sông sau nhà chúng tôi đầy cá."),
  cu("I / wonder / if / you / could / tell / me / the time.", "I wonder if you could tell me the time", "I wonder if you could + V: nhờ lịch sự.", "if you could tell me.", "Không biết bạn có thể cho tôi biết mấy giờ không."),
- cu("She / be / the only student / answer / the last question / correctly.", "She was the only student to answer the last question correctly || She was the only student {who|that} answered the last question correctly", "the only + N + to V.", "the only student to answer.", "Cô ấy là học sinh duy nhất trả lời đúng câu cuối."),
+ cu("She / be / the only student / answer / the last question / correctly.", "She was the only student to answer the last question correctly || She was the only student {who|that} answered the last question correctly || She is the only student {who|that} answered the last question correctly || She is the only student to answer the last question correctly", "the only + N + to V.", "the only student to answer.", "Cô ấy là học sinh duy nhất trả lời đúng câu cuối."),
  """• insist on V-ing. • by V-ing. • full of. • I wonder if you could. • the only student to V.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

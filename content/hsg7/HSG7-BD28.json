@@ -1196,7 +1196,10 @@
      "type": "TEXT",
      "prompt": "___ the end of the lesson, the teacher gave us a quiz.",
      "accepted": [
-      "At"
+      "At",
+      "Towards",
+      "Toward",
+      "Near"
      ],
      "explanationVi": "at the end of: cuối.",
      "whyCorrect": "At the end of the lesson.",
@@ -1576,12 +1579,12 @@
      "prompt": "Because of the fog, we couldn't see the mountain.\n→ Because it ___",
      "accepted": [
       "was foggy, we couldn't see the mountain",
-      "was foggy, we could not see the mountain",
       "was foggy we couldn't see the mountain",
+      "was foggy, we could not see the mountain",
       "was foggy we could not see the mountain",
       "Because it was foggy, we couldn't see the mountain",
-      "Because it was foggy, we could not see the mountain",
       "Because it was foggy we couldn't see the mountain",
+      "Because it was foggy, we could not see the mountain",
       "Because it was foggy we could not see the mountain"
      ],
      "explanationVi": "Because of + N = Because + mệnh đề.",
@@ -1679,13 +1682,13 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow many / kinds / vegetables / you / grow / your garden?",
      "accepted": [
-      "How many kinds of vegetables do you grow in your garden.",
+      "How many kinds of vegetables do you grow in your garden?",
       "How many kinds of vegetables have you grown in your garden"
      ],
      "explanationVi": "How many kinds of + N?",
      "whyCorrect": "do you grow in.",
      "translationVi": "Bạn trồng bao nhiêu loại rau trong vườn?",
-     "speakEn": "How many kinds of vegetables do you grow in your garden."
+     "speakEn": "How many kinds of vegetables do you grow in your garden?"
     },
     {
      "section": "Viết câu theo gợi ý",

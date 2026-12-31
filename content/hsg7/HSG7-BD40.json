@@ -880,20 +880,15 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "I'm sorry I'm late. ___ you ___ (wait) long?",
+     "prompt": "I'm sorry I'm late. ___ (you / wait) long?",
      "accepted": [
-      "Have … been waiting",
-      "have, been waiting",
       "Have you been waiting",
-      "Have … waited",
-      "have, waited",
-      "have been waiting",
-      "have waited"
+      "Have you waited"
      ],
      "explanationVi": "Hiện tại hoàn thành tiếp diễn: việc kéo dài đến nay.",
      "whyCorrect": "waiting long → Have you been waiting.",
      "translationVi": "Xin lỗi mình đến muộn. Bạn đợi lâu chưa?",
-     "speakEn": "I'm sorry I'm late. ___ you Have … been waiting long?"
+     "speakEn": "I'm sorry I'm late. Have you been waiting long?"
     },
     {
      "section": "Chia động từ",
@@ -1138,7 +1133,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "• over the wall • at the top of • responsible for • for + khoảng thời gian • turn down",
+   "summaryVi": "• over the wall • at the top of • bad for • for + khoảng thời gian • turn down",
    "questions": [
     {
      "section": "Giới từ",
@@ -1161,7 +1156,8 @@
      "type": "TEXT",
      "prompt": "My name is ___ the top of the list.",
      "accepted": [
-      "at"
+      "at",
+      "near"
      ],
      "explanationVi": "at the top of.",
      "whyCorrect": "at the top of the list.",
@@ -1172,14 +1168,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Mr. Son is responsible ___ the school garden.",
+     "prompt": "Too much salt is bad ___ your health.",
      "accepted": [
       "for"
      ],
-     "explanationVi": "responsible for: chịu trách nhiệm.",
-     "whyCorrect": "responsible + for.",
-     "translationVi": "Thầy Sơn phụ trách khu vườn trường.",
-     "speakEn": "Mr. Son is responsible for the school garden."
+     "explanationVi": "bad for: có hại cho.",
+     "whyCorrect": "bad + for.",
+     "translationVi": "Quá nhiều muối có hại cho sức khỏe.",
+     "speakEn": "Too much salt is bad for your health."
     },
     {
      "section": "Giới từ",
@@ -1215,38 +1211,38 @@
    "part": "READING",
    "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
-   "summaryVi": "• without V-ing. • full of. • to V: mục đích. • protect from. • it is better to V.",
+   "summaryVi": "• where. • full of. • to V: mục đích. • protect from. • it is better to V.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (1): They can walk for more than a week ___ drinking.",
+     "prompt": "Chỗ trống (1): They carry people and heavy bags across hot sand, ___ there are no roads and no wells for many kilometres.",
      "options": [
-      "before",
-      "instead",
-      "unless",
-      "without"
+      "which",
+      "who",
+      "what",
+      "where"
      ],
      "correctIndex": 3,
-     "explanationVi": "without + V-ing: mà không.",
-     "whyCorrect": "walk without drinking.",
+     "explanationVi": "where: nơi mà.",
+     "whyCorrect": "sand, where there are no roads.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "before không hợp nghĩa."
+       "why": "which cần thiếu chủ ngữ/tân ngữ."
       },
       {
        "index": 1,
-       "why": "Cần instead of."
+       "why": "who chỉ người."
       },
       {
        "index": 2,
-       "why": "unless + mệnh đề."
+       "why": "what không đứng sau danh từ."
       }
      ],
-     "translationVi": "Chúng có thể đi hơn một tuần mà không uống nước.",
-     "speakEn": "They can walk for more than a week without drinking."
+     "translationVi": "Chúng chở người và những bao hàng nặng băng qua cát nóng, nơi nhiều cây số không có đường và không có giếng.",
+     "speakEn": "They carry people and heavy bags across hot sand, where there are no roads and no wells for many kilometres."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1373,8 +1369,8 @@
      "speakEn": "If they are angry, they throw the food in their stomachs at the person who has annoyed them, so it is better to be polite!"
     }
    ],
-   "passage": "Camels are often called the ships of the desert, and it is easy to understand why. They can walk for more than a week (1) ___ drinking. When they do find water, they can drink a hundred litres in about ten minutes.\n\nMany people think that the hump is full (2) ___ water. In fact, it is made of fat, which the animal uses when there is nothing to eat. As the fat is used up, the hump becomes soft and falls to one side.\n\nThe camel's body is perfect for its home. It can close its nose (3) ___ keep out the sand, and it has two rows of long eyelashes. Its wide feet do not sink into the ground. Its thick coat looks too warm, but it (4) ___ the animal from the hot sun.\n\nCamels are not always friendly. If they are angry, they throw the food in their stomachs at the person who has annoyed them, so it is (5) ___ to be polite!",
-   "passageVi": "Lạc đà thường được gọi là con tàu của sa mạc, và dễ hiểu vì sao. Chúng có thể đi hơn một tuần (1) mà không uống nước. Khi tìm được nước, chúng có thể uống một trăm lít trong khoảng mười phút.\n\nNhiều người nghĩ cái bướu (2) chứa đầy nước. Thật ra nó làm bằng mỡ, để con vật dùng khi không có gì ăn. Khi mỡ dùng hết, bướu mềm đi và đổ sang một bên.\n\nCơ thể lạc đà hoàn hảo cho nơi nó sống. Nó có thể khép mũi (3) để ngăn cát, và có hai hàng mi dài. Bàn chân rộng không lún xuống đất. Bộ lông dày trông quá ấm, nhưng nó (4) bảo vệ con vật khỏi nắng gắt.\n\nLạc đà không phải lúc nào cũng thân thiện. Nếu tức giận, chúng phun thức ăn trong dạ dày vào người làm chúng bực, nên (5) tốt hơn là hãy lịch sự!"
+   "passage": "Camels are often called the ships of the desert, and it is easy to understand why. They carry people and heavy bags across hot sand, (1) ___ there are no roads and no wells for many kilometres.\n\nMany people think that the hump is full (2) ___ water. In fact, it is made of fat, which the animal uses when there is nothing to eat. As the fat is used up, the hump becomes soft and falls to one side.\n\nThe camel's body is perfect for its home. It can close its nose (3) ___ keep out the sand, and it has two rows of long eyelashes. Its wide feet do not sink into the ground. Its thick coat looks too warm, but it (4) ___ the animal from the hot sun.\n\nCamels are not always friendly. If they are angry, they throw the food in their stomachs at the person who has annoyed them, so it is (5) ___ to be polite!",
+   "passageVi": "Lạc đà thường được gọi là con tàu của sa mạc, và dễ hiểu vì sao. Chúng chở người và những bao hàng nặng băng qua cát nóng, (1) nơi nhiều cây số không có đường và không có giếng.\n\nNhiều người nghĩ cái bướu (2) chứa đầy nước. Thật ra nó làm bằng mỡ, để con vật dùng khi không có gì ăn. Khi mỡ dùng hết, bướu mềm đi và đổ sang một bên.\n\nCơ thể lạc đà hoàn hảo cho nơi nó sống. Nó có thể khép mũi (3) để ngăn cát, và có hai hàng mi dài. Bàn chân rộng không lún xuống đất. Bộ lông dày trông quá ấm, nhưng nó (4) bảo vệ con vật khỏi nắng gắt.\n\nLạc đà không phải lúc nào cũng thân thiện. Nếu tức giận, chúng phun thức ăn trong dạ dày vào người làm chúng bực, nên (5) tốt hơn là hãy lịch sự!"
   },
   {
    "part": "READING",
@@ -1606,36 +1602,36 @@
      "prompt": "I haven't got time, so I can't help you.\n→ If I ___",
      "accepted": [
       "had time, I could help you",
-      "had time, I would help you",
-      "had time, I would be able to help you",
-      "had got time, I could help you",
-      "had got time, I would help you",
       "had time I could help you",
+      "had time, I would help you",
       "had time I would help you",
+      "had time, I would be able to help you",
       "had time I would be able to help you",
+      "had got time, I could help you",
       "had got time I could help you",
+      "had got time, I would help you",
       "had got time I would help you",
       "If I had time, I could help you",
-      "If I had time, I would help you",
-      "If I had time, I would be able to help you",
-      "If I had got time, I could help you",
-      "If I had got time, I would help you",
       "If I had time I could help you",
+      "If I had time, I would help you",
       "If I had time I would help you",
+      "If I had time, I would be able to help you",
       "If I had time I would be able to help you",
+      "If I had got time, I could help you",
       "If I had got time I could help you",
+      "If I had got time, I would help you",
       "If I had got time I would help you",
       "had time, I'd help you",
-      "had time, I'd be able to help you",
-      "had got time, I'd help you",
       "had time I'd help you",
+      "had time, I'd be able to help you",
       "had time I'd be able to help you",
+      "had got time, I'd help you",
       "had got time I'd help you",
       "If I had time, I'd help you",
-      "If I had time, I'd be able to help you",
-      "If I had got time, I'd help you",
       "If I had time I'd help you",
+      "If I had time, I'd be able to help you",
       "If I had time I'd be able to help you",
+      "If I had got time, I'd help you",
       "If I had got time I'd help you"
      ],
      "explanationVi": "Điều kiện loại 2: trái hiện tại.",
@@ -1738,12 +1734,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow long / it / take / you / finish / the test / yesterday?",
      "accepted": [
-      "How long did it take you to finish the test yesterday."
+      "How long did it take you to finish the test yesterday?"
      ],
      "explanationVi": "How long did it take sb to V?",
      "whyCorrect": "did it take you to finish.",
      "translationVi": "Hôm qua bạn làm bài kiểm tra mất bao lâu?",
-     "speakEn": "How long did it take you to finish the test yesterday."
+     "speakEn": "How long did it take you to finish the test yesterday?"
     }
    ]
   }

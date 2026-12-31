@@ -22,7 +22,7 @@ verbs = (
  """• flew. • decide to V. • had been prepared. • is working. • keep V-ing.""")
 
 wfs = (
- fw("Cao Bang is one of the ___ provinces of Viet Nam. (NORTH)", "northern", "north → northern: thuộc phía bắc.", "the + tính từ + provinces.", "Cao Bằng là một trong những tỉnh phía bắc Việt Nam.", ["northern|ˈnɔːðən|thuộc phía bắc"]),
+ fw("Cao Bang is one of the ___ provinces of Viet Nam. (NORTH)", "northern|northernmost", "north → northern: thuộc phía bắc.", "the + tính từ + provinces.", "Cao Bằng là một trong những tỉnh phía bắc Việt Nam.", ["northern|ˈnɔːðən|thuộc phía bắc"]),
  fw("I can't see any ___ between these two cups. (DIFFERENT)", "difference|differences", "different → difference.", "any + danh từ.", "Tôi không thấy khác nhau gì giữa hai chiếc cốc.", ["difference|ˈdɪfrəns|sự khác biệt"]),
  fw("The ___ of the old tower surprised everyone. (BEAUTIFUL)", "beauty", "beautiful → beauty: vẻ đẹp.", "The + danh từ + of.", "Vẻ đẹp của tòa tháp cổ làm mọi người ngạc nhiên.", ["beauty|ˈbjuːti|vẻ đẹp"]),
  fw("My little brother cried when he saw his ___ toy. (BREAK)", "broken", "break → broken: bị hỏng.", "his + tính từ + toy.", "Em trai tôi khóc khi thấy món đồ chơi bị hỏng.", ["broken|ˈbrəʊkən|bị hỏng, vỡ"]),
@@ -42,7 +42,7 @@ preps = (
  pp("My mother is allergic ___ cats, so we can't keep one.", "to", "allergic to.", "allergic + to.", "Mẹ tôi dị ứng với mèo nên nhà không nuôi được."),
  pp("They import bananas ___ the Philippines.", "from", "import from: nhập khẩu từ.", "import … from.", "Họ nhập chuối từ Philippines."),
  pp("The picture on page ten is similar ___ the one in our classroom.", "to", "similar to: giống với.", "similar + to.", "Bức tranh ở trang mười giống bức trong lớp chúng tôi."),
- pp("I'll meet you ___ the library entrance after school.", "at|by|near", "at + địa điểm.", "at the entrance.", "Tan học mình gặp bạn ở cổng thư viện."),
+ pp("I'll meet you ___ the library entrance after school.", "at|by|near|outside", "at + địa điểm.", "at the entrance.", "Tan học mình gặp bạn ở cổng thư viện."),
  """• cry for • allergic to • import from • similar to • at the entrance""")
 
 cl = ("""Coconut trees can live for a hundred years, and people in the south of Viet Nam use {1} part of them. They drink the water, cook with the milk and make sweets from the white flesh. The leaves become roofs, and the hard shells are {2} into bowls, spoons and buttons.
@@ -84,19 +84,19 @@ Chúng tôi làm việc theo nhóm cả tiết. Nhóm tôi nghĩ chiếc lược
 Không ai nhúc nhích khi chuông reo. Tối đó tôi hỏi bà mình có chiếc va-li cũ nào không. Bà cười và nói không. Rồi bà ra tủ và lấy một chiếc hộp bánh quy.""")
 
 rws = (
- rw("He was ill, but he still went to work.", "In spite of", "his illness, he still went to work || being ill, he still went to work", "In spite of + danh từ/V-ing.", "was ill → his illness.", "Dù ốm, anh ấy vẫn đi làm."),
+ rw("He was ill, but he still went to work.", "In spite of", "his illness, he still went to work || being ill, he still went to work || his illness, he went to work || being ill, he went to work", "In spite of + danh từ/V-ing.", "was ill → his illness.", "Dù ốm, anh ấy vẫn đi làm."),
  rw("The girl won the prize. Her poem was about the sea.", "The girl whose", "poem was about the sea won the prize", "whose + danh từ.", "Her poem → whose poem.", "Cô bé có bài thơ về biển đã đoạt giải."),
  rw("My brother is interested in learning Japanese.", "My brother finds", "learning Japanese interesting || it interesting to learn Japanese", "find sth + adj.", "interested in → finds … interesting.", "Anh tôi thấy học tiếng Nhật thú vị."),
- rw("The teacher let us leave early.", "We were", "allowed to leave early", "let sb V → be allowed to V.", "→ were allowed to leave.", "Chúng tôi được phép về sớm."),
- rw("“Could you lend me your pen, Binh?” Hoa said.", "Hoa asked Binh to", "lend her {his|a} pen", "Lời nhờ: asked sb to V.", "me → her; your → his.", "Hoa nhờ Bình cho mượn bút."),
+ rw("The teacher let us leave early.", "We were", "allowed to leave early || allowed to leave early by the teacher || allowed by the teacher to leave early || permitted to leave early", "let sb V → be allowed to V.", "→ were allowed to leave.", "Chúng tôi được phép về sớm."),
+ rw("“Could you lend me your pen, Binh?” Hoa said.", "Hoa asked Binh to", "lend her {his|a} pen || lend {his|a} pen to her", "Lời nhờ: asked sb to V.", "me → her; your → his.", "Hoa nhờ Bình cho mượn bút."),
  """• In spite of + N. • whose + N. • find sth + adj. • be allowed to V. • asked sb to V.""")
 
 cues = (
- cu("The earth / be / smaller / the sun / but / bigger / the moon.", "The earth is smaller than the sun but bigger than the moon || The earth is smaller than the sun, but bigger than the moon", "So sánh hơn + than.", "smaller than … bigger than.", "Trái đất nhỏ hơn mặt trời nhưng lớn hơn mặt trăng."),
+ cu("The earth / be / smaller / the sun / but / bigger / the moon.", "The earth is smaller than the sun but bigger than the moon || The earth is smaller than the sun, but bigger than the moon || The earth is smaller than the sun but it is bigger than the moon || The earth is smaller than the sun but is bigger than the moon", "So sánh hơn + than.", "smaller than … bigger than.", "Trái đất nhỏ hơn mặt trời nhưng lớn hơn mặt trăng."),
  cu("How many times / you / be / Ho Chi Minh City?", "How many times have you been to Ho Chi Minh City", "have been to: đã đến.", "have you been to.", "Bạn đã đến Thành phố Hồ Chí Minh mấy lần?"),
- cu("Next summer / my parents / let / me / go / camping / my friends.", "Next summer my parents will let me go camping with my friends", "let sb V; go camping.", "will let me go camping with.", "Hè tới bố mẹ sẽ cho tôi đi cắm trại với bạn."),
+ cu("Next summer / my parents / let / me / go / camping / my friends.", "Next summer my parents will let me go camping with my friends || Next summer, my parents will let me go camping with my friends || Next summer my parents are going to let me go camping with my friends", "let sb V; go camping.", "will let me go camping with.", "Hè tới bố mẹ sẽ cho tôi đi cắm trại với bạn."),
  cu("Playing / sports / help / us / keep / fit.", "Playing sports helps us {|to }keep fit", "V-ing làm chủ ngữ + động từ số ít; help sb (to) V.", "Playing sports helps us keep fit.", "Chơi thể thao giúp ta giữ sức khỏe."),
- cu("She / not go / the party / because / she / have / a high temperature.", "She {did not|didn't} go to the party because she had a high temperature", "Quá khứ đơn; have a high temperature: sốt cao.", "didn't go … because she had.", "Cô ấy không đi dự tiệc vì bị sốt cao."),
+ cu("She / not go / the party / because / she / have / a high temperature.", "She {did not|didn't} go to the party because she had a high temperature || She {is not|isn't} going to the party because she has a high temperature || She {will not|won't} go to the party because she has a high temperature", "Quá khứ đơn; have a high temperature: sốt cao.", "didn't go … because she had.", "Cô ấy không đi dự tiệc vì bị sốt cao."),
  """• smaller than. • How many times have you been to. • let sb V. • V-ing + động từ số ít. • have a high temperature.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

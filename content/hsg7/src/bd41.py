@@ -14,12 +14,12 @@ mcq = (
  """• be different. • Linh's. • needn't. • way. • Hardly anyone. • all their lives. • take off. • as well as. • was broken last night. • That's very kind of you.""")
 
 verbs = (
- vb("Listen! Someone ___ (knock) at the door.", "is knocking || 's knocking", "Listen! → hiện tại tiếp diễn.", "is knocking.", "Nghe kìa! Có ai đang gõ cửa."),
+ vb("Be quiet! The baby ___ (sleep) in the next room.", "is sleeping || 's sleeping", "Việc đang diễn ra → hiện tại tiếp diễn.", "Be quiet! → is sleeping.", "Yên lặng nào! Em bé đang ngủ ở phòng bên."),
  vb("We ___ (not see) our cousins since the Tet holiday.", "have not seen || haven't seen", "since → hiện tại hoàn thành.", "haven't seen.", "Chúng tôi chưa gặp anh em họ từ Tết."),
  vb("My mother spends an hour ___ (water) the garden every evening.", "watering", "spend time + V-ing.", "spends an hour → watering.", "Tối nào mẹ cũng dành một tiếng tưới vườn."),
  vb("If it ___ (not rain) tomorrow, we will have a barbecue.", "does not rain || doesn't rain", "Điều kiện loại 1: If + hiện tại đơn.", "will have → doesn't rain.", "Nếu mai không mưa, chúng tôi sẽ nướng thịt ngoài trời."),
  vb("The baby stopped ___ (cry) as soon as he saw his mother.", "crying", "stop + V-ing: ngừng.", "stopped → crying.", "Em bé nín khóc ngay khi thấy mẹ."),
- """• Listen! + tiếp diễn. • haven't seen since. • spend time V-ing. • If loại 1. • stop V-ing.""")
+ """• Be quiet! + tiếp diễn. • haven't seen since. • spend time V-ing. • If loại 1. • stop V-ing.""")
 
 wfs = (
  fw("My sister dreams of becoming a famous ___. (DESIGN)", "designer", "design → designer: nhà thiết kế.", "a famous + danh từ chỉ người.", "Chị tôi mơ trở thành nhà thiết kế nổi tiếng.", ["designer|dɪˈzaɪnə(r)|nhà thiết kế"]),
@@ -98,7 +98,7 @@ Yêu dì,
 Trang""")
 
 rws = (
- rw("Nobody in my family is as busy as my mother.", "My mother is", "the busiest {person |member |}in my family", "Nobody … as … as = so sánh nhất.", "→ the busiest.", "Mẹ tôi là người bận nhất nhà."),
+ rw("Nobody in my family is as busy as my mother.", "My mother is", "the busiest {person |member |}in my family || the busiest {member of|person of|one in} my family || busier than {anyone else|anybody else|any other person|any other member} in my family", "Nobody … as … as = so sánh nhất.", "→ the busiest.", "Mẹ tôi là người bận nhất nhà."),
  rw("They will announce the results tomorrow.", "The results", "will be announced tomorrow", "Bị động tương lai: will be V3.", "→ will be announced.", "Kết quả sẽ được công bố ngày mai."),
  rw("How about going to the beach this weekend?", "Why don't", "we go to the beach this weekend", "How about V-ing? = Why don't we V?", "going → go.", "Cuối tuần này sao chúng ta không ra biển nhỉ?"),
  rw("He is a very fast runner.", "He runs", "very fast", "fast runner → runs fast.", "fast vừa là tính từ vừa là trạng từ.", "Anh ấy chạy rất nhanh."),
@@ -108,7 +108,7 @@ rws = (
 cues = (
  cu("There / be / a lot of / people / the market / yesterday morning.", "There were a lot of people {at|in} the market yesterday morning", "There were + N số nhiều (quá khứ).", "There were a lot of people.", "Sáng qua có nhiều người ở chợ."),
  cu("My sister / be / interested / learn / Japanese.", "My sister {is|was} interested in learning Japanese", "interested in + V-ing.", "is interested in learning.", "Chị tôi thích học tiếng Nhật."),
- cu("We / not / go / camping / because / the weather / be / bad.", "We {did not|didn't} go camping because the weather was bad", "go + V-ing; because + mệnh đề.", "didn't go camping because.", "Chúng tôi không đi cắm trại vì thời tiết xấu."),
+ cu("We / not / go / camping / last weekend / because / the weather / be / bad.", "We {did not|didn't} go camping last weekend because the weather was bad", "go + V-ing; because + mệnh đề.", "didn't go camping because.", "Cuối tuần trước chúng tôi không đi cắm trại vì thời tiết xấu."),
  cu("Which / be / big, / the sun / or / the moon?", "Which is bigger, the sun or the moon", "So sánh hơn: big → bigger.", "Which is bigger.", "Mặt trời và mặt trăng cái nào to hơn?"),
  cu("She / ask / me / lend / her / my dictionary / yesterday.", "She asked me to lend her my dictionary yesterday", "ask sb to V; lend sb sth.", "asked me to lend her.", "Hôm qua cô ấy nhờ tôi cho mượn từ điển."),
  """• There were. • interested in V-ing. • go camping because. • bigger. • ask sb to V.""")

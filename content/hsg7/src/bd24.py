@@ -24,7 +24,7 @@ verbs = (
 wfs = (
  fw("The salesman gave us a ___ of the new washing machine. (DEMONSTRATE)", "demonstration", "demonstrate → demonstration: sự trình diễn.", "a + danh từ + of.", "Người bán hàng trình diễn cho chúng tôi xem máy giặt mới.", ["demonstration|ˌdemənˈstreɪʃn|sự trình diễn"]),
  fw("The shop ___ helped me to find the right size. (ASSIST)", "assistant", "assist → assistant: người phụ giúp, nhân viên.", "shop assistant: nhân viên bán hàng.", "Nhân viên cửa hàng giúp tôi tìm đúng cỡ.", ["assistant|əˈsɪstənt|người phụ giúp"]),
- fw("Don't judge people by their ___. (APPEAR)", "appearance", "appear → appearance: vẻ ngoài.", "their + danh từ.", "Đừng đánh giá người khác qua vẻ ngoài.", ["appearance|əˈpɪərəns|vẻ ngoài"]),
+ fw("The actor changed his ___ with a wig and a beard. (APPEAR)", "appearance", "appear → appearance: vẻ ngoài.", "his + danh từ.", "Diễn viên thay đổi vẻ ngoài bằng tóc giả và bộ râu.", ["appearance|əˈpɪərəns|vẻ ngoài"]),
  fw("We had an ___ journey because the bus was hot and dirty. (PLEASE)", "unpleasant", "please → pleasant → unpleasant: khó chịu.", "hot and dirty → nghĩa phủ định; an + nguyên âm.", "Chuyến đi khó chịu vì xe nóng và bẩn.", ["unpleasant|ʌnˈpleznt|khó chịu"]),
  fw("The food at this restaurant is cheap and ___. (TASTE)", "tasty", "taste → tasty: ngon.", "cheap and + tính từ.", "Đồ ăn ở nhà hàng này rẻ và ngon.", ["tasty|ˈteɪsti|ngon"]),
  """• demonstrate → demonstration. • assist → assistant. • appear → appearance. • unpleasant. • taste → tasty.""")
@@ -33,7 +33,7 @@ errors = (
  fix("She plays the piano very [good].", "well", "plays + trạng từ.", "good → well.", "Cô ấy chơi piano rất hay."),
  fix("There is [a hour] left before the train goes.", "an hour", "hour bắt đầu bằng nguyên âm (h câm) → an.", "a → an.", "Còn một giờ nữa tàu mới chạy."),
  fix("My father has given up [smoke].", "smoking", "give up + V-ing.", "smoke → smoking.", "Bố tôi đã bỏ thuốc lá."),
- fix("He can't come because he has [many] work to do.", "a lot of|lots of|much", "work không đếm được, không dùng many.", "many → a lot of.", "Anh ấy không đến được vì có nhiều việc phải làm."),
+ fix("He can't come because he has [many] work to do.", "a lot of|lots of|much|plenty of", "work không đếm được, không dùng many.", "many → a lot of.", "Anh ấy không đến được vì có nhiều việc phải làm."),
  fix("What [did] you doing at this time yesterday?", "were", "at this time yesterday → quá khứ tiếp diễn.", "did → were.", "Giờ này hôm qua bạn đang làm gì?"),
  """• play well. • an hour. • give up V-ing. • a lot of work. • were you doing.""")
 

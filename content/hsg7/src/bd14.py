@@ -31,8 +31,8 @@ wfs = (
 
 errors = (
  fix("My sister always avoids [to meet] my eyes when she has done something wrong.", "meeting", "avoid + V-ing.", "to meet → meeting.", "Em gái tôi luôn tránh nhìn vào mắt tôi khi làm sai điều gì."),
- fix("Tet is the time [which] families get together.", "when", "when thay cho thời gian.", "the time → when.", "Tết là thời gian các gia đình sum họp."),
- fix("This cake is made [of] flour, eggs and sugar.", "from|with", "made from/with: làm từ các nguyên liệu.", "of → from.", "Bánh này làm từ bột, trứng và đường."),
+ fix("Tet is the time [which] families get together.", "when|that", "when thay cho thời gian.", "the time → when.", "Tết là thời gian các gia đình sum họp."),
+ fix("This cake is made [by] flour, eggs and sugar.", "from|with|of", "made from/with: làm từ các nguyên liệu; made by + người làm.", "by → from.", "Bánh này làm từ bột, trứng và đường."),
  fix("Mr. Hai has his son [washed] the car every Sunday.", "wash", "have sb + V: nhờ/bảo ai làm gì.", "his son → wash.", "Chủ nhật nào ông Hải cũng bảo con trai rửa xe."),
  fix("Not only Nam but also his sisters [plays] the violin.", "play", "Not only A but also B: động từ chia theo B.", "his sisters → play.", "Không chỉ Nam mà các chị của bạn ấy cũng chơi vi-ô-lông."),
  """• avoid V-ing. • the time when. • made from. • have sb V. • Not only … but also + chia theo B.""")
@@ -83,7 +83,7 @@ rws = (
  rw("I would like you to help me with this exercise.", "Would you mind", "helping me with this exercise", "Would you mind + V-ing.", "→ helping me.", "Bạn giúp mình bài tập này được không?"),
  rw("My uncle cycled to work when he was young, but now he drives.", "My uncle used", "to cycle to work when he was young {|, but now he drives}", "used to V: đã từng.", "cycled … but now → used to cycle.", "Chú tôi từng đạp xe đi làm khi còn trẻ."),
  rw("The weather was so bad that they cancelled the match.", "It was such", "bad weather that they cancelled the match", "so + adj + that = such + adj + N + that.", "weather không đếm được → không a.", "Thời tiết xấu đến mức họ hủy trận đấu."),
- rw("Phuong hasn't been to the dentist's for a year.", "The last time", "Phuong {went to|was at|visited} the dentist's was a year ago", "haven't V3 for = The last time … was … ago.", "for a year → a year ago.", "Lần cuối Phương đi nha sĩ là cách đây một năm."),
+ rw("Phuong hasn't been to the dentist's for a year.", "The last time", "Phuong {went to|was at|visited} the dentist's was {a|one} year ago || Phuong {went to|visited} the dentist was {a|one} year ago", "haven't V3 for = The last time … was … ago.", "for a year → a year ago.", "Lần cuối Phương đi nha sĩ là cách đây một năm."),
  rw("Someone has taken my umbrella.", "My umbrella", "has been taken", "Bị động hiện tại hoàn thành: has been V3.", "has taken → has been taken.", "Ô của tôi bị ai lấy mất."),
  """• Would you mind V-ing. • used to V. • such + adj + N + that. • The last time … was … ago. • has been V3.""")
 

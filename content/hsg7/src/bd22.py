@@ -38,9 +38,9 @@ errors = (
  """• If + hiện tại đơn. • the worst. • good at V-ing. • milk không đếm được. • in 2019 + quá khứ đơn.""")
 
 preps = (
- pp("He was so angry that he threw a book ___ the wall.", "at", "throw at: ném vào.", "threw … at.", "Anh ấy tức đến mức ném cuốn sách vào tường."),
+ pp("He was so angry that he threw a book ___ the wall.", "at|against", "throw at: ném vào.", "threw … at.", "Anh ấy tức đến mức ném cuốn sách vào tường."),
  pp("We've been friends ___ more than five years.", "for", "for + khoảng thời gian.", "five years → for.", "Chúng tôi là bạn hơn năm năm rồi."),
- pp("Please get ___ the bus at the next stop.", "off", "get off: xuống xe.", "Xuống ở trạm sau.", "Hãy xuống xe ở trạm tới."),
+ pp("This is our stop. Let's get ___ the bus.", "off", "get off: xuống xe.", "Đến trạm rồi → xuống.", "Đến trạm của chúng ta rồi. Xuống xe thôi."),
  pp("I'm worried ___ my dog. It hasn't eaten all day.", "about", "worried about: lo lắng về.", "worried + about.", "Tôi lo cho con chó. Cả ngày nó chưa ăn gì."),
  pp("Mrs. Thu paid thirty thousand dong ___ the mangoes.", "for", "pay … for: trả tiền cho.", "paid … for.", "Bà Thu trả ba mươi nghìn đồng mua xoài."),
  """• throw at • for + khoảng thời gian • get off • worried about • pay for""")
@@ -84,7 +84,7 @@ Chúng cũng tốt bụng. Khi một con bị thương, những con khác ở l�
 Đáng buồn là mỗi năm hàng nghìn con voi bị giết để lấy ngà. Khi một con cái già chết, gia đình nó mất nhiều hơn một người mẹ. Nó mất cả thư viện của mình.""")
 
 rws = (
- rw("The noise outside made it impossible for me to sleep.", "I couldn't", "sleep because of the noise outside", "because of + danh từ.", "made it impossible to sleep → couldn't sleep.", "Tôi không ngủ được vì tiếng ồn bên ngoài."),
+ rw("The noise outside made it impossible for me to sleep.", "I couldn't", "sleep because of the noise outside || sleep because it was noisy outside || sleep because of the outside noise || sleep due to the noise outside", "because of + danh từ.", "made it impossible to sleep → couldn't sleep.", "Tôi không ngủ được vì tiếng ồn bên ngoài."),
  rw("The last time it rained here was three weeks ago.", "It hasn't", "rained here for three weeks", "The last time … ago = haven't V3 for.", "three weeks ago → for three weeks.", "Ba tuần nay ở đây không mưa."),
  rw("You must get rid of all that rubbish at once.", "All that rubbish", "must be got rid of at once", "Bị động của cụm get rid of.", "get rid of → be got rid of.", "Tất cả rác đó phải được dọn đi ngay."),
  rw("Shall we have dinner in the garden tonight?", "What about", "having dinner in the garden tonight", "What about + V-ing?", "Shall we have → What about having.", "Tối nay ăn tối ngoài vườn nhé?"),
@@ -93,7 +93,7 @@ rws = (
 
 cues = (
  cu("Our school / have / more students / than / theirs.", "Our school has more students than theirs", "more + N + than; đại từ sở hữu theirs.", "has more students than.", "Trường tôi có nhiều học sinh hơn trường họ."),
- cu("The boys / be / tired / because / they / play / football / all afternoon.", "The boys {were|are} tired because they {had played|had been playing|played|have been playing|have played} football all afternoon", "because + lí do xảy ra trước.", "were tired because they had played.", "Các cậu bé mệt vì đã đá bóng cả chiều."),
+ cu("The boys / be / tired / because / they / play / football / all afternoon.", "The boys were tired because they {had played|had been playing|played} football all afternoon || The boys are tired because they {have been playing|have played|played} football all afternoon", "because + lí do xảy ra trước.", "were tired because they had played.", "Các cậu bé mệt vì đã đá bóng cả chiều."),
  cu("It / not be / easy / learn / a foreign language / a short time.", "It {is not|isn't} easy to learn a foreign language in a short time", "It is + adj + to V; in a short time.", "isn't easy to learn.", "Học ngoại ngữ trong thời gian ngắn không dễ."),
  cu("My grandparents / be / married / fifty years.", "My grandparents have been married for fifty years", "have been married for.", "have been married for fifty years.", "Ông bà tôi đã cưới nhau được năm mươi năm."),
  cu("Remember / turn off / the gas / before / leave / the kitchen.", "Remember to turn off the gas before leaving the kitchen || Remember to turn off the gas before you leave the kitchen || Remember to turn the gas off before {leaving|you leave} the kitchen", "remember to V: nhớ phải làm; before + V-ing.", "Remember to turn off.", "Nhớ tắt ga trước khi ra khỏi bếp."),

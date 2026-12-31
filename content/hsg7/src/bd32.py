@@ -15,7 +15,7 @@ mcq = (
 
 verbs = (
  vb("My uncle isn't used to ___ (eat) breakfast so early.", "eating", "be used to + V-ing.", "used to → eating.", "Chú tôi không quen ăn sáng sớm thế."),
- vb("The project ___ (carry) out by Grade 7 students next month.", "will be carried || is going to be carried", "Bị động tương lai đơn.", "next month → will be carried out.", "Dự án sẽ do học sinh khối 7 thực hiện tháng tới."),
+ vb("The project ___ (carry) out by Grade 7 students next month.", "will be carried || is going to be carried || is being carried", "Bị động tương lai đơn.", "next month → will be carried out.", "Dự án sẽ do học sinh khối 7 thực hiện tháng tới."),
  vb("Tim saw his cousin while he ___ (cross) the street.", "was crossing", "while + quá khứ tiếp diễn.", "saw → was crossing.", "Tim thấy em họ khi đang băng qua đường."),
  vb("The guide asked us ___ (follow) him quietly.", "to follow", "ask sb to V.", "asked us → to follow.", "Hướng dẫn viên yêu cầu chúng tôi đi theo thật khẽ."),
  vb("I wish I ___ (have) more time to read.", "had", "wish + quá khứ đơn.", "wish → had.", "Ước gì tôi có nhiều thời gian đọc sách hơn."),
@@ -40,12 +40,12 @@ errors = (
 preps = (
  pp("My brother is mad ___ basketball. He plays it every day.", "about|on", "mad about: mê mẩn.", "mad + about.", "Anh tôi mê bóng rổ. Ngày nào anh cũng chơi."),
  pp("I haven't been swimming ___ the end of August.", "since", "since + mốc.", "the end of August → since.", "Từ cuối tháng Tám tôi chưa đi bơi."),
- pp("The road goes ___ a tunnel under the mountain.", "through", "through: xuyên qua.", "through a tunnel.", "Con đường đi xuyên qua đường hầm dưới núi."),
+ pp("The road goes ___ a tunnel under the mountain.", "through|into", "through: xuyên qua.", "through a tunnel.", "Con đường đi xuyên qua đường hầm dưới núi."),
  pp("She gave the money back ___ the man who had lost it.", "to", "give sth back to sb.", "back to the man.", "Cô ấy trả lại tiền cho người đánh mất."),
  pp("They were surprised ___ the size of the cave.", "at|by", "surprised at/by.", "surprised at the size.", "Họ ngạc nhiên về độ lớn của hang."),
  """• mad about • since • through • give back to • surprised at""")
 
-cl = ("""In 1666 a small fire started in a baker's shop in London. It was one o'clock on a Sunday morning, and most people were {1}. The houses in those days were made of wood and stood very close {2} each other, so the fire jumped easily from roof to roof. There were no fire engines. People carried water from the river in leather buckets.
+cl = ("""In 1666 a small fire started in a baker's shop in London. It was one o'clock on a Sunday morning, and most people were {1}. The houses in those days were made of wood and stood very close {2} each other, so the fire jumped easily from roof to roof. There were no modern fire engines. People carried water from the river in leather buckets.
 
 The fire burned for four days and {3} more than thirteen thousand houses. A man called Samuel Pepys wrote about it in his diary. He tells us that he buried his wine and his cheese in the garden {4} keep them safe!
 
@@ -56,7 +56,7 @@ Surprisingly, only a few people lost their lives. Afterwards the king ordered th
  ("to|for|so|that", "to V: để.", "to keep them safe.", ("Cần to V.", "Sai cấu trúc.", "Sai cấu trúc.")),
  ("must|may|can|might", "must: phải (mệnh lệnh).", "ordered that new houses must be built.", ("Mệnh lệnh không dùng may.", "can: có thể.", "might: có lẽ.")),
 ], """• asleep. • close to. • destroyed. • to keep. • must be built.""",
-"""Năm 1666, một đám cháy nhỏ bùng lên ở tiệm bánh tại Luân Đôn. Lúc đó là một giờ sáng Chủ nhật, và hầu hết mọi người {1} đang ngủ. Nhà thời đó làm bằng gỗ và đứng rất gần {2} nhau, nên lửa dễ dàng lan từ mái này sang mái khác. Không có xe cứu hỏa. Người ta xách nước sông bằng xô da.
+"""Năm 1666, một đám cháy nhỏ bùng lên ở tiệm bánh tại Luân Đôn. Lúc đó là một giờ sáng Chủ nhật, và hầu hết mọi người {1} đang ngủ. Nhà thời đó làm bằng gỗ và đứng rất gần {2} nhau, nên lửa dễ dàng lan từ mái này sang mái khác. Chưa có xe cứu hỏa hiện đại. Người ta xách nước sông bằng xô da.
 
 Đám cháy kéo dài bốn ngày và {3} phá hủy hơn mười ba nghìn ngôi nhà. Một người tên Samuel Pepys viết về nó trong nhật kí. Ông kể đã chôn rượu và pho mát trong vườn {4} để giữ an toàn!
 
@@ -64,7 +64,7 @@ Surprisingly, only a few people lost their lives. Afterwards the king ordered th
 
 reading = ("""Quang and his father were walking home from the football stadium when they saw an old man sitting on the pavement. A bicycle was lying next to him, and there were oranges all over the road. Blood was running down his arm.
 
-“Dad, call 115,” said Quang. He had learnt first aid at school only two weeks before. He helped the man to move back from the traffic. Then he took off his clean football shirt, folded it and pressed it hard on the cut. “Please hold your arm up, Grandpa,” he said. “Higher than your heart.”
+“Dad, call 115,” said Quang. He had learnt first aid at school only two weeks before. He asked the man to sit still. Then he took off his clean football shirt, folded it and pressed it hard on the cut. “Please hold your arm up, Grandpa,” he said. “Higher than your heart.”
 
 A motorbike driver stopped and offered to take the man to hospital at once. Quang shook his head. “He hit his head, too,” he explained. “We shouldn't move him before the doctor comes.” To keep the old man awake, he asked him about his grandchildren and the names of his chickens.
 
@@ -77,7 +77,7 @@ The ambulance came in eleven minutes. The nurse looked at the arm and then at Qu
 ], """Câu chuyện về Quang sơ cứu một ông cụ bị ngã xe.""",
 """Quang và bố đang đi bộ từ sân bóng về thì thấy một ông cụ ngồi trên vỉa hè. Chiếc xe đạp nằm bên cạnh, cam lăn khắp đường. Máu chảy xuống cánh tay ông.
 
-“Bố ơi, gọi 115 đi,” Quang nói. Bạn ấy vừa học sơ cứu ở trường hai tuần trước. Bạn ấy giúp ông lùi khỏi dòng xe. Rồi bạn ấy cởi chiếc áo bóng đá sạch, gấp lại và ấn mạnh lên vết cắt. “Ông giơ tay lên giúp cháu,” bạn ấy nói. “Cao hơn tim ạ.”
+“Bố ơi, gọi 115 đi,” Quang nói. Bạn ấy vừa học sơ cứu ở trường hai tuần trước. Bạn ấy bảo ông ngồi yên. Rồi bạn ấy cởi chiếc áo bóng đá sạch, gấp lại và ấn mạnh lên vết cắt. “Ông giơ tay lên giúp cháu,” bạn ấy nói. “Cao hơn tim ạ.”
 
 Một người đi xe máy dừng lại, đề nghị đưa ông đến bệnh viện ngay. Quang lắc đầu. “Ông còn bị đập đầu nữa,” bạn ấy giải thích. “Không nên di chuyển ông trước khi bác sĩ đến.” Để ông tỉnh táo, bạn ấy hỏi về các cháu và tên mấy con gà của ông.
 

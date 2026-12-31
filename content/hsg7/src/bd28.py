@@ -42,7 +42,7 @@ preps = (
  pp("A boat took us ___ the lake to the small temple on the other side.", "across", "across: sang phía bên kia.", "to the other side → across.", "Thuyền chở chúng tôi qua hồ đến ngôi đền nhỏ bên kia."),
  pp("The village was cut ___ from the rest of the country by the snow.", "off", "cut off: cô lập.", "was cut off by the snow.", "Ngôi làng bị tuyết cô lập với phần còn lại của đất nước."),
  pp("We learnt a lot ___ the talk about volcanoes.", "from", "learn from: học từ.", "learnt … from.", "Chúng tôi học được nhiều từ buổi nói chuyện về núi lửa."),
- pp("___ the end of the lesson, the teacher gave us a quiz.", "At", "at the end of: cuối.", "At the end of the lesson.", "Cuối tiết học, cô giáo cho chúng tôi làm câu đố."),
+ pp("___ the end of the lesson, the teacher gave us a quiz.", "At|Towards|Toward|Near", "at the end of: cuối.", "At the end of the lesson.", "Cuối tiết học, cô giáo cho chúng tôi làm câu đố."),
  """• at the bottom of • across • cut off • learn from • at the end of""")
 
 cl = ("""Do you throw away banana skins and egg shells? Stop! They can become food for your garden. The best way to do this is {1} make a compost heap. It costs nothing, and even a child can do it.

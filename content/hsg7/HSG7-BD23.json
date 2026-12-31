@@ -927,14 +927,14 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "Rice ___ (grow) in many parts of Asia.",
+     "prompt": "Rice ___ (grow) by farmers in many parts of Asia.",
      "accepted": [
       "is grown"
      ],
      "explanationVi": "Bị động hiện tại đơn.",
-     "whyCorrect": "Lúa được trồng → is grown.",
-     "translationVi": "Lúa được trồng ở nhiều nơi tại châu Á.",
-     "speakEn": "Rice is grown in many parts of Asia."
+     "whyCorrect": "by farmers → is grown.",
+     "translationVi": "Lúa được nông dân trồng ở nhiều nơi tại châu Á.",
+     "speakEn": "Rice is grown by farmers in many parts of Asia."
     },
     {
      "section": "Chia động từ",
@@ -1648,12 +1648,13 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nDo / you / know / what time / the film / start?",
      "accepted": [
-      "Do you know what time the film starts."
+      "Do you know what time the film starts?",
+      "Do you know what time the film will start"
      ],
      "explanationVi": "Câu hỏi gián tiếp không đảo ngữ.",
      "whyCorrect": "what time the film starts.",
      "translationVi": "Bạn có biết mấy giờ phim bắt đầu không?",
-     "speakEn": "Do you know what time the film starts."
+     "speakEn": "Do you know what time the film starts?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1690,7 +1691,9 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHoa / be / good / not only / maths / but also / English.",
      "accepted": [
       "Hoa is good not only at maths but also at English.",
-      "Hoa is good at not only maths but also English"
+      "Hoa is good not only at maths, but also at English.",
+      "Hoa is good at not only maths but also English",
+      "Hoa is good at not only maths, but also English"
      ],
      "explanationVi": "good at; not only … but also.",
      "whyCorrect": "not only at maths but also at English.",

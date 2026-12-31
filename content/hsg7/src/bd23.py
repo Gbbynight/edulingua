@@ -17,7 +17,7 @@ verbs = (
  vb("I ___ (meet) an old friend while I was walking home.", "met", "Quá khứ đơn xen vào quá khứ tiếp diễn.", "while I was walking → met.", "Tôi gặp bạn cũ khi đang đi bộ về nhà."),
  vb("Would you like ___ (try) some of my cake?", "to try", "would like + to V.", "like → to try.", "Bạn muốn nếm thử bánh của mình không?"),
  vb("My parents ___ (be) married since 2005.", "{have|'ve} been", "since → hiện tại hoàn thành.", "since 2005 → have been.", "Bố mẹ tôi cưới nhau từ năm 2005."),
- vb("Rice ___ (grow) in many parts of Asia.", "is grown", "Bị động hiện tại đơn.", "Lúa được trồng → is grown.", "Lúa được trồng ở nhiều nơi tại châu Á."),
+ vb("Rice ___ (grow) by farmers in many parts of Asia.", "is grown", "Bị động hiện tại đơn.", "by farmers → is grown.", "Lúa được nông dân trồng ở nhiều nơi tại châu Á."),
  vb("She couldn't help ___ (laugh) when she saw his hat.", "laughing", "can't help + V-ing: không nhịn được.", "couldn't help → laughing.", "Cô ấy không nhịn được cười khi thấy chiếc mũ của anh."),
  """• met while. • would like to V. • have been since. • is grown. • can't help V-ing.""")
 
@@ -93,7 +93,7 @@ rws = (
 
 cues = (
  cu("My little brother / be / afraid / go / to the dentist's.", "My little brother is afraid {of going|to go} to the dentist's", "afraid of V-ing/to V.", "afraid of going.", "Em trai tôi sợ đi nha sĩ."),
- cu("Do / you / know / what time / the film / start?", "Do you know what time the film starts", "Câu hỏi gián tiếp không đảo ngữ.", "what time the film starts.", "Bạn có biết mấy giờ phim bắt đầu không?"),
+ cu("Do / you / know / what time / the film / start?", "Do you know what time the film starts || Do you know what time the film will start", "Câu hỏi gián tiếp không đảo ngữ.", "what time the film starts.", "Bạn có biết mấy giờ phim bắt đầu không?"),
  cu("We / should / plant / more trees / make / our city / greener.", "We should plant more trees to make our city greener || We should plant more trees {in order|so as} to make our city greener", "to V chỉ mục đích; make sth + adj.", "to make our city greener.", "Chúng ta nên trồng thêm cây để thành phố xanh hơn."),
  cu("My father / buy / me / this bicycle / two years ago.", "My father bought me this bicycle two years ago", "buy sb sth; ago → quá khứ đơn.", "bought me.", "Bố mua cho tôi chiếc xe đạp này hai năm trước."),
  cu("Hoa / be / good / not only / maths / but also / English.", "Hoa is good not only at maths but also at English || Hoa is good at not only maths but also English", "good at; not only … but also.", "not only at maths but also at English.", "Hoa không những giỏi Toán mà còn giỏi tiếng Anh."),

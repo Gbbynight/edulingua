@@ -86,13 +86,13 @@ Trước đây tôi hơi ngại khi bạn bè hỏi bà làm nghề gì. Giờ t
 rws = (
  rw("Mai can't come to the phone because she is having a bath.", "Mai is having", "a bath, so she {can't|cannot} come to the phone", "because (lí do) = so (kết quả).", "→ so she can't come.", "Mai đang tắm nên không nghe điện thoại được."),
  rw("The boy is not tall enough to reach the shelf.", "The boy is too", "short to reach the shelf", "not + adj + enough = too + tính từ trái nghĩa.", "not tall enough → too short.", "Cậu bé quá thấp không với tới giá."),
- rw("My uncle has a son. His son is studying in Japan.", "My uncle has a son", "{who|that} is studying in Japan", "Mệnh đề quan hệ với who.", "His son → who.", "Chú tôi có con trai đang học ở Nhật."),
+ rw("My uncle has a son. His son is studying in Japan.", "My uncle has a son", "{who|that} is studying in Japan || studying in Japan", "Mệnh đề quan hệ với who.", "His son → who.", "Chú tôi có con trai đang học ở Nhật."),
  rw("Nobody has cleaned the windows this month.", "The windows", "{haven't|have not} been cleaned this month", "Bị động hiện tại hoàn thành.", "Nobody → phủ định.", "Tháng này cửa sổ chưa được lau."),
  rw("“Please wait for me at the gate,” Hoa told Nam.", "Hoa asked Nam", "to wait for her at the gate", "Please … → asked sb to V.", "me → her.", "Hoa nhờ Nam đợi mình ở cổng."),
  """• because = so. • not tall enough = too short. • who. • haven't been V3. • asked sb to V.""")
 
 cues = (
- cu("She / usually / go / work / motorbike / but / today / take / a bus.", "She usually goes to work by motorbike but today she is taking a bus || She usually goes to work by motorbike but today she takes a bus", "usually + hiện tại đơn; today + tiếp diễn.", "goes to work by.", "Cô ấy thường đi làm bằng xe máy nhưng hôm nay đi xe buýt."),
+ cu("She / usually / go / work / motorbike / but / today / take / a bus.", "She usually goes to work by motorbike but today she is taking a bus || She usually goes to work by motorbike but today she takes a bus || She usually goes to work by motorbike but today she's taking a bus || She usually goes to work by motorbike but today she is going to take a bus", "usually + hiện tại đơn; today + tiếp diễn.", "goes to work by.", "Cô ấy thường đi làm bằng xe máy nhưng hôm nay đi xe buýt."),
  cu("Let's / buy / some flowers / Mum / her birthday.", "Let's buy {some flowers for Mum|Mum some flowers} {on|for} her birthday", "Let's + V; buy sth for sb.", "buy some flowers for Mum.", "Chúng ta mua hoa tặng mẹ nhân sinh nhật nhé."),
  cu("This exercise / be / much more difficult / that one.", "This exercise is much more difficult than that one", "much + so sánh hơn + than.", "more difficult than.", "Bài tập này khó hơn bài kia nhiều."),
  cu("He / fall / asleep / while / he / watch / TV / last night.", "He fell asleep while he was watching TV last night", "quá khứ đơn + while + quá khứ tiếp diễn.", "fell asleep while he was watching.", "Tối qua anh ấy ngủ quên khi đang xem ti-vi."),

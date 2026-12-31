@@ -1007,12 +1007,12 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Don't judge people by their ___. (APPEAR)",
+     "prompt": "The actor changed his ___ with a wig and a beard. (APPEAR)",
      "accepted": [
       "appearance"
      ],
      "explanationVi": "appear → appearance: vẻ ngoài.",
-     "whyCorrect": "their + danh từ.",
+     "whyCorrect": "his + danh từ.",
      "vocabulary": [
       {
        "term": "appearance",
@@ -1020,8 +1020,8 @@
        "note": "/əˈpɪərəns/"
       }
      ],
-     "translationVi": "Đừng đánh giá người khác qua vẻ ngoài.",
-     "speakEn": "Don't judge people by their appearance."
+     "translationVi": "Diễn viên thay đổi vẻ ngoài bằng tóc giả và bộ râu.",
+     "speakEn": "The actor changed his appearance with a wig and a beard."
     },
     {
      "section": "Cấu tạo từ",
@@ -1118,7 +1118,8 @@
      "accepted": [
       "a lot of",
       "lots of",
-      "much"
+      "much",
+      "plenty of"
      ],
      "explanationVi": "work không đếm được, không dùng many.",
      "whyCorrect": "many → a lot of.",
@@ -1467,12 +1468,12 @@
      "prompt": "The weather was fine, so we ate outside.\n→ Because ___",
      "accepted": [
       "the weather was fine, we ate outside",
-      "of the fine weather, we ate outside",
       "the weather was fine we ate outside",
+      "of the fine weather, we ate outside",
       "of the fine weather we ate outside",
       "Because the weather was fine, we ate outside",
-      "Because of the fine weather, we ate outside",
       "Because the weather was fine we ate outside",
+      "Because of the fine weather, we ate outside",
       "Because of the fine weather we ate outside"
      ],
      "explanationVi": "so (kết quả) = because (lí do).",
@@ -1581,7 +1582,9 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy father / be / a farmer / but / he / want / me / be / a doctor.",
      "accepted": [
       "My father is a farmer but he wants me to be a doctor.",
-      "My father is a farmer, but he wants me to be a doctor"
+      "My father is a farmer, but he wants me to be a doctor.",
+      "My father is a farmer, but he wants me to be a doctor",
+      "My father is a farmer but he wants me to be a doctor"
      ],
      "explanationVi": "want sb to V.",
      "whyCorrect": "wants me to be.",
@@ -1594,13 +1597,14 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhich / be / longer, / the Red River / or / the Perfume River?",
      "accepted": [
-      "Which is longer, the Red River or the Perfume River.",
+      "Which is longer, the Red River or the Perfume River?",
+      "Which is longer the Red River or the Perfume River?",
       "Which is longer the Red River or the Perfume River"
      ],
      "explanationVi": "Which is + so sánh hơn, A or B?",
      "whyCorrect": "Which is longer.",
      "translationVi": "Sông nào dài hơn, sông Hồng hay sông Hương?",
-     "speakEn": "Which is longer, the Red River or the Perfume River."
+     "speakEn": "Which is longer, the Red River or the Perfume River?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1625,9 +1629,12 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nTam / fall / ill / last night / so / he / be / absent / school / today.",
      "accepted": [
       "Tam fell ill last night so he is absent from school today.",
+      "Tam fell ill last night, so he is absent from school today.",
       "Tam fell ill last night, so he is absent from school today",
+      "Tam fell ill last night so he is absent from school today",
       "Tam fell ill last night so he's absent from school today.",
-      "Tam fell ill last night, so he's absent from school today"
+      "Tam fell ill last night, so he's absent from school today",
+      "Tam fell ill last night so he's absent from school today"
      ],
      "explanationVi": "fall ill; absent from.",
      "whyCorrect": "is absent from school.",

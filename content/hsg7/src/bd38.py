@@ -38,7 +38,7 @@ errors = (
  """• whose. • too many cars. • too … to V. • exchange for. • cousins have gone.""")
 
 preps = (
- pp("We drove ___ the coast for two hours and saw many fishing villages.", "along", "along: dọc theo.", "along the coast.", "Chúng tôi lái xe dọc bờ biển hai giờ và thấy nhiều làng chài."),
+ pp("We drove ___ the coast for two hours and saw many fishing villages.", "along|down|up", "along: dọc theo.", "along the coast.", "Chúng tôi lái xe dọc bờ biển hai giờ và thấy nhiều làng chài."),
  pp("The lift is ___ of order, so we have to use the stairs.", "out", "out of order: hỏng.", "Cụm out of order.", "Thang máy hỏng nên phải đi cầu thang."),
  pp("My mother is always busy ___ the housework.", "with", "busy with sth.", "busy + with.", "Mẹ tôi luôn bận việc nhà."),
  pp("I got this book ___ a very low price.", "at|for", "at a price: với giá.", "at a low price.", "Tôi mua cuốn sách này với giá rất rẻ."),
@@ -64,39 +64,39 @@ Hạt ca cao quý đến mức được dùng {2} làm tiền. Một con thỏ g
 
 reading = ("""If you live in a town, you probably cross a bridge without thinking about it. For people in poor country areas, however, a bridge can mean the difference between life and death. Nobody understands this better than a Swiss man called Toni Rüttimann.
 
-He was nineteen when he saw a film about an earthquake in Ecuador. On the day he finished school he flew there with his savings, nine thousand dollars. He met people who could not reach a doctor because their bridge had been destroyed. He knew nothing about building, but a Dutch engineer helped him, and together with the villagers they put up a new one.
+He was nineteen when he saw pictures of an earthquake in Ecuador on television. As soon as he finished school, he flew there with his savings and some money from his neighbours. He met people who could not reach a doctor because their bridge had been destroyed. He knew nothing about building, but a Dutch engineer helped him, and together with the villagers they put up a new one.
 
-After that he never stopped. He asks big companies for old steel cables from ski lifts and oil fields, and the villagers give their time, sand and stones. Nobody is paid. More than seven hundred bridges have been finished in this way in Latin America and Southeast Asia, Viet Nam included.
+After that he never stopped. He asks big companies for old steel cables from ski lifts and oil fields, and the villagers give their time, sand and stones. Nobody is paid. More than eight hundred bridges have been finished in this way in Latin America and Southeast Asia, Viet Nam included.
 
-In 2002 an illness left him unable to walk for months. From his hospital bed he taught his team to work without him by computer. He has no house and no car, and everything he owns fits into two bags. “I have two million friends who cross my bridges,” he says.""", [
- ask("Why did Toni go to Ecuador?", "He wanted to help after an earthquake.|He had a job there.|He was going to study building.|He wanted to make a film.", "Đọc đoạn 2.", "saw a film about an earthquake in Ecuador.", ("Bài không nói vậy.", "He knew nothing about building.", "Anh xem phim, không làm phim."), "Vì sao Toni đến Ecuador? – Anh muốn giúp sau trận động đất."),
+In 2002 an illness left him unable to walk for months. From his hospital bed he taught his team to work without him by computer. He has no home, and everything he owns fits into two bags. But more than two million people can now cross a river safely because of him.""", [
+ ask("Why did Toni go to Ecuador?", "He wanted to help after an earthquake.|He had a job there.|He was going to study building.|He wanted to make a film.", "Đọc đoạn 2.", "saw pictures of an earthquake in Ecuador.", ("Bài không nói vậy.", "He knew nothing about building.", "Bài không nói vậy."), "Vì sao Toni đến Ecuador? – Anh muốn giúp sau trận động đất."),
  ask("What was the problem for the people he met?", "They could not get to a doctor.|They had no food.|They had no school.|Their doctor was ill.", "Tìm could not reach a doctor.", "because their bridge had been destroyed.", ("Bài không nói vậy.", "Bài không nói vậy.", "Bài không nói vậy."), "Những người anh gặp có khó khăn gì? – Không đến được chỗ bác sĩ."),
  ask("What do the villagers give?", "Work and materials|Money|Steel cables|Computers", "Tìm the villagers give.", "their time, sand and stones.", ("Nobody is paid; không nói góp tiền.", "Cáp thép do công ty cho.", "Bài không nói vậy."), "Dân làng đóng góp gì? – Công sức và vật liệu."),
- ask("What did Toni do when he was ill?", "He went on with his work in another way.|He gave up building bridges.|He walked in the mountains.|He bought a house.", "Tìm From his hospital bed.", "taught his team to work without him by computer.", ("Anh không bao giờ dừng.", "Anh không đi lại được.", "He has no house."), "Khi ốm Toni làm gì? – Tiếp tục công việc theo cách khác."),
- ask("What does his last sentence show?", "He feels rich because of the people he helps.|He is tired of travelling.|He wants to be famous.|He would like to have a car.", "Suy luận từ câu cuối.", "two million friends who cross my bridges.", ("Bài không nói vậy.", "Bài không nói vậy.", "Bài không nói vậy."), "Câu cuối cho thấy gì? – Anh thấy giàu có nhờ những người mình giúp."),
+ ask("What did Toni do when he was ill?", "He went on with his work in another way.|He gave up building bridges.|He walked in the mountains.|He bought a house.", "Tìm From his hospital bed.", "taught his team to work without him by computer.", ("Anh không bao giờ dừng.", "Anh không đi lại được.", "He has no home."), "Khi ốm Toni làm gì? – Tiếp tục công việc theo cách khác."),
+ ask("What do we learn about Toni from the last paragraph?", "He owns very little but has helped many people.|He would like to be rich.|He has stopped building bridges.|He lives in Switzerland now.", "Đọc hai câu cuối.", "everything he owns fits into two bags; two million people.", ("Bài không nói vậy.", "Khi ốm anh vẫn làm việc.", "He has no home."), "Đoạn cuối cho biết gì về Toni? – Anh có rất ít của cải nhưng đã giúp nhiều người."),
 ], """Bài đọc kể về Toni Rüttimann, người xây cầu cho dân nghèo.""",
 """Nếu sống ở thành phố, bạn có lẽ đi qua cầu mà chẳng nghĩ ngợi gì. Nhưng với người dân vùng quê nghèo, một cây cầu có thể là ranh giới giữa sống và chết. Không ai hiểu điều này rõ hơn một người Thụy Sĩ tên Toni Rüttimann.
 
-Anh mười chín tuổi khi xem bộ phim về trận động đất ở Ecuador. Ngay ngày học xong phổ thông, anh bay đến đó với số tiền tiết kiệm chín nghìn đô la. Anh gặp những người không đến được chỗ bác sĩ vì cầu đã bị phá hủy. Anh không biết gì về xây dựng, nhưng một kĩ sư Hà Lan giúp anh, và cùng với dân làng họ dựng cây cầu mới.
+Anh mười chín tuổi khi thấy hình ảnh trận động đất ở Ecuador trên ti-vi. Vừa học xong phổ thông, anh bay đến đó với tiền tiết kiệm và ít tiền hàng xóm góp cho. Anh gặp những người không đến được chỗ bác sĩ vì cầu đã bị phá hủy. Anh không biết gì về xây dựng, nhưng một kĩ sư Hà Lan giúp anh, và cùng với dân làng họ dựng cây cầu mới.
 
-Từ đó anh không bao giờ dừng. Anh xin các công ty lớn những sợi cáp thép cũ từ cáp treo trượt tuyết và mỏ dầu, còn dân làng góp công, cát và đá. Không ai được trả tiền. Hơn bảy trăm cây cầu đã hoàn thành theo cách này ở Mỹ La-tinh và Đông Nam Á, trong đó có Việt Nam.
+Từ đó anh không bao giờ dừng. Anh xin các công ty lớn những sợi cáp thép cũ từ cáp treo trượt tuyết và mỏ dầu, còn dân làng góp công, cát và đá. Không ai được trả tiền. Hơn tám trăm cây cầu đã hoàn thành theo cách này ở Mỹ La-tinh và Đông Nam Á, trong đó có Việt Nam.
 
-Năm 2002 một căn bệnh khiến anh không đi lại được nhiều tháng. Từ giường bệnh, anh dạy nhóm của mình qua máy tính cách làm việc khi không có anh. Anh không có nhà, không có xe, và mọi thứ anh có vừa trong hai chiếc túi. “Tôi có hai triệu người bạn đi qua những cây cầu của tôi,” anh nói.""")
+Năm 2002 một căn bệnh khiến anh không đi lại được nhiều tháng. Từ giường bệnh, anh dạy nhóm của mình qua máy tính cách làm việc khi không có anh. Anh không có nhà, và mọi thứ anh có vừa trong hai chiếc túi. Nhưng giờ hơn hai triệu người có thể qua sông an toàn nhờ anh.""")
 
 rws = (
  rw("This computer is not as cheap as that one.", "That computer is", "cheaper than this {one|computer}", "not as … as → so sánh hơn.", "→ cheaper than.", "Chiếc máy tính kia rẻ hơn chiếc này."),
  rw("The gardener cuts the grass once a week.", "The grass", "is cut {by the gardener once a week|once a week by the gardener|once a week}", "Bị động hiện tại đơn; cut – cut.", "cuts → is cut.", "Cỏ được người làm vườn cắt mỗi tuần một lần."),
- rw("My aunt began to teach at this school ten years ago.", "My aunt has", "{taught|been teaching} at this school for ten years", "began … ago = has V3 for.", "ten years ago → for ten years.", "Dì tôi dạy ở trường này mười năm rồi."),
+ rw("My aunt began to teach at this school ten years ago.", "My aunt has", "{taught|been teaching} at this school for ten years || been a teacher at this school for ten years", "began … ago = has V3 for.", "ten years ago → for ten years.", "Dì tôi dạy ở trường này mười năm rồi."),
  rw("“Will you be at home tomorrow, Ly?” Ben asked.", "Ben asked Ly", "{if|whether} she would be at home {the next day|the following day}", "Gián tiếp: will → would; tomorrow → the next day.", "→ if she would be.", "Ben hỏi Ly ngày mai có ở nhà không."),
  rw("Mr. Dat works in the bank. He lives next door to us.", "Mr. Dat, who", "lives next door to us, works in the bank || works in the bank, lives next door to us", "Mệnh đề quan hệ không xác định với who.", "He → who, đặt trong dấu phẩy.", "Ông Đạt, người sống cạnh nhà chúng tôi, làm ở ngân hàng."),
  """• cheaper than. • is cut. • has taught for. • asked if she would … the next day. • , who ….""")
 
 cues = (
- cu("It / be / the first time / Mai / travel / by plane.", "It is the first time Mai has {travelled|traveled} by plane || It was the first time Mai had {travelled|traveled} by plane", "It is the first time + hiện tại hoàn thành.", "has travelled by plane.", "Đây là lần đầu Mai đi máy bay."),
+ cu("It / be / the first time / Mai / travel / by plane.", "It is the first time Mai has {travelled|traveled} by plane || It was the first time Mai had {travelled|traveled} by plane || It is the first time that Mai has {travelled|traveled} by plane || It was the first time that Mai had {travelled|traveled} by plane", "It is the first time + hiện tại hoàn thành.", "has travelled by plane.", "Đây là lần đầu Mai đi máy bay."),
  cu("The room / be / not / large enough / hold / fifty people.", "The room {is not|isn't|was not|wasn't} large enough to hold fifty people", "adj + enough + to V.", "large enough to hold.", "Căn phòng không đủ rộng để chứa năm mươi người."),
  cu("Although / he / be / rich, / he / live / a simple life.", "Although he is rich, he lives a simple life || Although he was rich, he lived a simple life", "Although + mệnh đề.", "he lives a simple life.", "Dù giàu, ông ấy sống giản dị."),
  cu("Where / you / go / if / you / have / a free ticket?", "Where would you go if you had a free ticket || Where will you go if you have a free ticket", "Điều kiện loại 2: would + V, If + quá khứ.", "would you go if you had.", "Bạn sẽ đi đâu nếu có vé miễn phí?"),
- cu("My sister / take care / the baby / while / our mother / be / work.", "My sister {takes|took} care of the baby while our mother {is|was} at work", "take care of; at work.", "takes care of … at work.", "Chị tôi chăm em bé khi mẹ đi làm."),
+ cu("My sister / take care / the baby / while / our mother / be / work.", "My sister takes care of the baby while our mother is at work || My sister took care of the baby while our mother was at work || My sister {is taking|will take} care of the baby while our mother is at work", "take care of; at work.", "takes care of … at work.", "Chị tôi chăm em bé khi mẹ đi làm."),
  """• the first time + has V3. • large enough to V. • Although. • would you go if. • take care of.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

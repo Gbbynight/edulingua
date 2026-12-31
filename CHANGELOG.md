@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## Học liệu Bộ đề 1–50 lớp 7 – 31/12/2026 (không đổi mã ứng dụng)
+- HSG7-BD01 … HSG7-BD50 → Bộ đề 1 … 50 lớp 7: năm mươi đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Đề gốc không có phần Nghe.
+
 ## Học liệu Bộ đề 40 Ôn thi vào 10 THPT – 31/12/2026 (không đổi mã ứng dụng)
 - V10-BD40 → Bộ đề 40: 40 câu, 60 phút, 8 bài, theo cấu trúc đề tuyển sinh tỉnh Lạng Sơn năm học 2025–2026, có đáp án, giải thích, bản dịch và câu đọc mẫu.
 

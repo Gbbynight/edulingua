@@ -41,7 +41,7 @@ preps = (
  pp("Please write your name ___ capital letters.", "in", "in capital letters: bằng chữ in hoa.", "Cụm in capital letters.", "Hãy viết tên bằng chữ in hoa."),
  pp("My brother goes to work ___ foot.", "on", "on foot: đi bộ.", "Cụm on foot.", "Anh tôi đi bộ đi làm."),
  pp("The shop is ___ the bank and the school.", "between", "between A and B: giữa hai.", "between … and ….", "Cửa hàng ở giữa ngân hàng và trường học."),
- pp("He was late ___ school three times last week.", "for", "late for: muộn.", "late for school.", "Tuần trước cậu ấy đi học muộn ba lần."),
+ pp("He was late ___ school three times last week.", "for|to", "late for: muộn.", "late for school.", "Tuần trước cậu ấy đi học muộn ba lần."),
  pp("We went for a walk ___ breakfast, and then we came back to eat.", "before", "before: trước.", "Sau đó mới về ăn → before.", "Chúng tôi đi dạo trước bữa sáng rồi về ăn."),
  """• in capital letters • on foot • between … and • late for • before""")
 
@@ -94,7 +94,7 @@ Sáu tuần sau ông cụ lại có mặt ở bến, một tay cầm gậy, tay 
 rws = (
  rw("The students are cleaning the classroom.", "The classroom", "is being cleaned || is being cleaned by the students", "Bị động hiện tại tiếp diễn.", "are cleaning → is being cleaned.", "Lớp học đang được học sinh dọn dẹp."),
  rw("It's a pity I can't speak Japanese.", "I wish I", "could speak Japanese", "wish + could V: ước trái hiện tại.", "can't → could.", "Ước gì tôi nói được tiếng Nhật."),
- rw("Mai is more hard-working than any other student in her group.", "Mai is", "the most {hard-working|hardworking} {student |}in her group", "Hơn mọi người khác = so sánh nhất.", "→ the most hard-working.", "Mai chăm nhất nhóm."),
+ rw("Mai is more hard-working than any other student in her group.", "Mai is", "the most {hard-working|hardworking} {student |}in her group || the {hardest-working|hardest working} {student |}in her group", "Hơn mọi người khác = so sánh nhất.", "→ the most hard-working.", "Mai chăm nhất nhóm."),
  rw("We didn't go sailing because the wind was too strong.", "The wind was too strong", "for us to go sailing", "too + adj + for sb + to V.", "→ too strong for us to go.", "Gió quá mạnh nên chúng tôi không đi thuyền buồm được."),
  rw("“Bring me some water, please,” the sick man said to the nurse.", "The sick man asked the nurse", "to bring him some water", "ask sb to V; me → him.", "Bring me → to bring him.", "Người bệnh nhờ y tá mang nước."),
  """• is being cleaned. • I wish I could. • the most hard-working. • too … for sb to V. • ask sb to V.""")
@@ -104,7 +104,7 @@ cues = (
  cu("My family / live / the countryside / before / we / move / the city.", "My family {lived|had lived} in the countryside before we moved to the city", "before + quá khứ đơn; in the countryside.", "lived … before we moved to.", "Gia đình tôi sống ở quê trước khi chuyển lên thành phố."),
  cu("He / be / such / kind man / everyone / like / him.", "He is such a kind man that everyone likes him || He was such a kind man that everyone liked him", "such a + adj + N + that.", "such a kind man that.", "Ông ấy tốt bụng đến mức ai cũng quý."),
  cu("Learning / English / be / not / as / difficult / I / think.", "Learning English {is not|isn't} as difficult as I thought || Learning English {is not|isn't} as difficult as I think", "not as + adj + as.", "isn't as difficult as.", "Học tiếng Anh không khó như tôi nghĩ."),
- cu("Remember / turn off / lights / before / leave / the room.", "Remember to turn off the lights before {leaving|you leave} the room || Remember to turn the lights off before {leaving|you leave} the room", "remember to V; before + V-ing.", "Remember to turn off … before leaving.", "Nhớ tắt đèn trước khi rời phòng."),
+ cu("Remember / turn off / lights / before / leave / the room.", "Remember to turn off the lights before {leaving|you leave} the room || Remember to turn the lights off before {leaving|you leave} the room || Remember to turn off {all the |}lights before {leaving|you leave} the room", "remember to V; before + V-ing.", "Remember to turn off … before leaving.", "Nhớ tắt đèn trước khi rời phòng."),
  """• Which … like best. • lived before we moved. • such a … that. • not as … as. • remember to V.""")
 
 build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues)

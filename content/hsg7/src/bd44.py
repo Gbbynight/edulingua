@@ -17,7 +17,7 @@ verbs = (
  vb("The Red River ___ (flow) into the East Sea.", "flows", "Sự thật → hiện tại đơn.", "The river → flows.", "Sông Hồng chảy ra Biển Đông."),
  vb("I ___ (read) this book three times, and I still enjoy it.", "have read || 've read", "three times → hiện tại hoàn thành.", "have read.", "Tôi đã đọc cuốn này ba lần và vẫn thích."),
  vb("Tuan fell off the ladder while he ___ (pick) apples.", "was picking", "while + quá khứ tiếp diễn.", "fell → was picking.", "Tuấn ngã thang trong lúc hái táo."),
- vb("The teacher asked us ___ (not talk) during the test.", "not to talk", "ask sb not to V.", "asked us → not to talk.", "Cô giáo yêu cầu chúng tôi không nói chuyện trong giờ kiểm tra."),
+ vb("The guide asked us ___ (not feed) the monkeys.", "not to feed", "ask sb not to V.", "asked us → not to feed.", "Hướng dẫn viên yêu cầu chúng tôi không cho khỉ ăn."),
  vb("Unless you ___ (hurry), you will miss the bus.", "hurry", "Unless + hiện tại đơn khẳng định.", "Unless đã mang nghĩa phủ định.", "Nếu không nhanh lên, bạn sẽ lỡ xe buýt."),
  """• flows. • have read three times. • was picking while. • ask sb not to V. • Unless + khẳng định.""")
 
@@ -40,16 +40,16 @@ errors = (
 preps = (
  pp("She keeps a photo of her family ___ her desk.", "on", "on: trên bề mặt.", "on her desk.", "Cô ấy để ảnh gia đình trên bàn làm việc."),
  pp("The first train leaves ___ dawn.", "at|before", "at dawn: lúc bình minh.", "Cụm at dawn.", "Chuyến tàu đầu chạy lúc bình minh."),
- pp("My cousin is allergic ___ seafood.", "to", "allergic to: dị ứng.", "allergic + to.", "Em họ tôi dị ứng hải sản."),
+ pp("My best friend is allergic ___ cats.", "to", "allergic to: dị ứng.", "allergic + to.", "Bạn thân tôi dị ứng với mèo."),
  pp("There was a long queue ___ front of the ice cream shop.", "in", "in front of: phía trước.", "Cụm in front of.", "Trước tiệm kem có hàng dài."),
- pp("Don't throw stones ___ the birds!", "at", "throw at: ném vào.", "throw stones at.", "Đừng ném đá vào chim!"),
+ pp("Somebody threw a snowball ___ our teacher!", "at", "throw at: ném vào.", "threw a snowball at.", "Có ai đó ném bóng tuyết vào thầy giáo!"),
  """• on the desk • at dawn • allergic to • in front of • throw at""")
 
 cl = ("""It was one o'clock in the morning when Mrs. Dao's phone rang. A woman said in an angry voice, “Your dog is barking so loudly {1} I can't sleep!” Then she put the phone down.
 
 The next night, at exactly one o'clock, the woman's own phone rang. She got out of bed and answered {2}. It was Mrs. Dao. “Good evening,” she said politely. “I'm calling to tell you that I haven't {3} a dog.”
 
-The next morning the woman could not help laughing. She baked a cake, walked across the street and knocked on Mrs. Dao's door to say {4}. While they were drinking tea, they heard the barking again. It came from the empty house at the corner. A small brown dog was shut in the garden, with no food and no water.
+The next morning the woman could not help laughing. She baked a cake, walked across the street and knocked on the door to say {4}. While they were drinking tea, they heard the barking again. It came from the empty house at the corner. A small brown dog was shut in the garden, with no food and no water.
 
 They got it out together. Nobody ever came to look {5} it. Now it sleeps one week in one house and one week in the other, and it has not barked at night since.""", [
  ("that|which|because|as", "so + adv + that: đến mức.", "so loudly that.", ("which không đi với so.", "Sai cấu trúc.", "Sai cấu trúc.")),
@@ -62,7 +62,7 @@ They got it out together. Nobody ever came to look {5} it. Now it sleeps one wee
 
 Đêm hôm sau, đúng một giờ, điện thoại của chính người phụ nữ ấy reo. Bà ra khỏi giường và {2} nghe máy. Là bà Đào. “Chào bà,” bà Đào lịch sự nói. “Tôi gọi để báo rằng tôi {3} không có con chó nào.”
 
-Sáng hôm sau người phụ nữ không nhịn được cười. Bà nướng một chiếc bánh, sang đường và gõ cửa nhà bà Đào để {4} xin lỗi. Đang uống trà thì họ lại nghe tiếng sủa. Nó phát ra từ ngôi nhà trống ở góc phố. Một con chó nâu nhỏ bị nhốt trong vườn, không thức ăn, không nước.
+Sáng hôm sau người phụ nữ không nhịn được cười. Bà nướng một chiếc bánh, sang đường và gõ cửa để {4} xin lỗi. Đang uống trà thì họ lại nghe tiếng sủa. Nó phát ra từ ngôi nhà trống ở góc phố. Một con chó nâu nhỏ bị nhốt trong vườn, không thức ăn, không nước.
 
 Hai người cùng đưa nó ra. Không ai đến {5} tìm nó. Giờ nó ngủ một tuần ở nhà này, một tuần ở nhà kia, và từ đó không sủa đêm nữa.""")
 
@@ -89,7 +89,7 @@ Loài mối khác xây tổ tròn có ống khói dài. Khí nóng bay lên và 
 
 rws = (
  rw("This box is too heavy for me to carry.", "This box isn't", "light enough for me to carry", "too heavy = not light enough.", "→ isn't light enough.", "Chiếc hộp này không đủ nhẹ để tôi bê."),
- rw("My favourite sport is volleyball.", "I like volleyball", "{best|most|more than any other sport|better than any other sport}", "favourite = like best.", "→ like volleyball best.", "Tôi thích bóng chuyền nhất."),
+ rw("My favourite sport is volleyball.", "I like volleyball", "{best|most|more than any other sport|better than any other sport} || {the best|the most}", "favourite = like best.", "→ like volleyball best.", "Tôi thích bóng chuyền nhất."),
  rw("You mustn't use a phone in the exam room.", "You are not", "{allowed|permitted} to use a phone in the exam room", "mustn't = be not allowed to V.", "→ are not allowed to use.", "Bạn không được dùng điện thoại trong phòng thi."),
  rw("They sell fresh fish in this market.", "Fresh fish", "is sold in this market", "Bị động hiện tại đơn; fish không đếm được.", "sell → is sold.", "Cá tươi được bán ở chợ này."),
  rw("Quan is ill, so he can't take part in the match.", "Because of his", "{illness|being ill}, Quan can't take part in the match", "Because of + danh từ.", "ill → illness.", "Vì ốm, Quân không tham gia trận đấu được."),

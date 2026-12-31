@@ -32,7 +32,7 @@ wfs = (
 errors = (
  fix("My uncle asked me if I [can] drive a tractor.", "could", "Gián tiếp: can → could.", "asked → could.", "Chú hỏi tôi có biết lái máy cày không."),
  fix("Ann isn't at home. She has [been] to the market and will be back soon.", "gone", "have gone to: đã đi, chưa về.", "will be back → gone.", "Ann không có nhà. Bạn ấy đi chợ và sắp về."),
- fix("Tom took his umbrella so that he [won't] get wet.", "wouldn't|didn't", "so that + would/could khi câu ở quá khứ.", "took → wouldn't.", "Tom mang ô để khỏi bị ướt."),
+ fix("Tom took his umbrella so that he [won't] get wet.", "wouldn't|didn't|would not|did not", "so that + would/could khi câu ở quá khứ.", "took → wouldn't.", "Tom mang ô để khỏi bị ướt."),
  fix("We are both [exciting] about the school trip.", "excited", "Người cảm thấy → -ed.", "exciting → excited.", "Cả hai chúng tôi đều háo hức về chuyến đi của trường."),
  fix("The girl's hair is much [long] than it was last year.", "longer", "much + so sánh hơn.", "than → longer.", "Tóc cô bé dài hơn năm ngoái nhiều."),
  """• asked if I could. • has gone to. • so that … wouldn't. • excited about. • much longer.""")
@@ -49,12 +49,12 @@ cl = ("""Most teenagers need about nine hours of sleep a night, but many get onl
 
 Another reason is that our body clock changes when we are teenagers. We begin to feel sleepy much {2} than we did as children, but school still starts early. {3} a result, many students are half asleep in their first lesson.
 
-What can you do? Put your phone in another room an hour before bedtime. Do not drink coffee or cola {4} the evening. Try to go to bed and get up at the same time every day, even at weekends. If you sleep well, you will learn faster, play better and {5} less often angry.""", [
+What can you do? Put your phone in another room an hour before bedtime. Do not drink coffee or cola {4} the evening. Try to go to bed and get up at the same time every day, even at weekends. If you sleep well, you will learn faster, play better and {5} angry less often.""", [
  ("still|yet|too|ever", "still: vẫn.", "não tưởng vẫn là ban ngày.", ("yet dùng cuối câu phủ định.", "too: cũng, quá.", "ever: từng.")),
  ("later|late|latest|lately", "much + so sánh hơn + than.", "sleepy later than.", ("Có than nên cần so sánh hơn.", "latest là so sánh nhất.", "lately: gần đây.")),
  ("As|In|For|With", "As a result: kết quả là.", "Cụm cố định.", ("Sai cụm.", "Sai cụm.", "Sai cụm.")),
  ("in|on|at|to", "in the evening.", "in + buổi.", ("on + ngày.", "at night mới dùng at.", "Sai giới từ.")),
- ("be|are|being|been", "will learn …, play … and be: cùng dạng nguyên mẫu.", "will … be less often angry.", ("Sau will cần nguyên mẫu.", "Sau will cần nguyên mẫu.", "Sau will cần nguyên mẫu.")),
+ ("be|are|being|been", "will learn …, play … and be: cùng dạng nguyên mẫu.", "will … be angry less often.", ("Sau will cần nguyên mẫu.", "Sau will cần nguyên mẫu.", "Sau will cần nguyên mẫu.")),
 ], """• still. • much later than. • As a result. • in the evening. • will … and be.""",
 """Hầu hết thiếu niên cần ngủ khoảng chín giờ mỗi đêm, nhưng nhiều bạn chỉ ngủ sáu, bảy giờ. Bác sĩ ở nhiều nước đã tìm hiểu lí do. Một trong số đó là ánh sáng. Khi ta dùng điện thoại trên giường, ánh sáng xanh từ màn hình báo cho não rằng {1} vẫn đang là ban ngày.
 
@@ -62,7 +62,7 @@ Lí do khác là đồng hồ cơ thể thay đổi khi ta ở tuổi thiếu ni
 
 Bạn có thể làm gì? Để điện thoại ở phòng khác một giờ trước khi ngủ. Đừng uống cà phê hay cô-la {4} vào buổi tối. Cố đi ngủ và thức dậy cùng một giờ mỗi ngày, cả cuối tuần. Nếu ngủ ngon, bạn sẽ học nhanh hơn, chơi tốt hơn và {5} ít cáu hơn.""")
 
-reading = ("""Strange things happen to time when you travel around the world. The earth is divided into twenty-four time zones. If you fly west from Tokyo to Hanoi, you have to put your watch back two hours. If you fly east, you put it forward.
+reading = ("""Time plays strange tricks on people who fly from one country to another. There are twenty-four time zones on our planet. If you fly west from Tokyo to Hanoi, you have to put your watch back two hours. If you fly east, you put it forward.
 
 In the middle of the Pacific Ocean there is an imaginary line where one day changes into the next. A plane that leaves New Zealand on Monday morning can land in Hawaii on Sunday. The passengers live through the same Sunday twice! One woman from Auckland had two birthday parties in this way, one on each side of the line.
 
@@ -75,7 +75,7 @@ Astronauts have an even bigger problem. The space station goes around the earth 
  ask("Which advice do doctors give travellers?", "Go for a walk in the sun|Sleep all day|Eat a big lunch|Drink coffee on the plane", "Tìm They advise.", "to walk in the sunlight.", ("not to sleep during the day.", "Bài không nói vậy.", "Bác sĩ khuyên uống nước."), "Bác sĩ khuyên du khách điều gì? – Đi bộ dưới nắng."),
  ask("What is unusual about a day on the space station?", "The sun rises many times.|It is always dark.|It is longer than on earth.|There are no clocks.", "Tìm sixteen times ở đoạn 4.", "they see the sun rise sixteen times a day.", ("Họ thấy mặt trời mọc.", "Bài không nói vậy.", "Có đồng hồ trên tường."), "Một ngày trên trạm vũ trụ có gì lạ? – Mặt trời mọc nhiều lần."),
 ], """Bài đọc nói về múi giờ, đường đổi ngày và mệt mỏi sau chuyến bay.""",
-"""Thời gian có những điều kì lạ khi bạn đi vòng quanh thế giới. Trái đất được chia thành hai mươi bốn múi giờ. Nếu bay về phía tây từ Tokyo đến Hà Nội, bạn phải vặn đồng hồ lùi hai giờ. Nếu bay về phía đông, bạn vặn tới.
+"""Thời gian trêu đùa những người bay từ nước này sang nước khác. Hành tinh của chúng ta có hai mươi bốn múi giờ. Nếu bay về phía tây từ Tokyo đến Hà Nội, bạn phải vặn đồng hồ lùi hai giờ. Nếu bay về phía đông, bạn vặn tới.
 
 Giữa Thái Bình Dương có một đường tưởng tượng nơi ngày này chuyển sang ngày khác. Máy bay rời New Zealand sáng thứ Hai có thể hạ cánh ở Hawaii vào Chủ nhật. Hành khách sống cùng một Chủ nhật hai lần! Một phụ nữ ở Auckland đã có hai tiệc sinh nhật theo cách này, mỗi bên đường một bữa.
 
@@ -95,7 +95,7 @@ cues = (
  cu("We / love / go / swim / when / the weather / be / hot.", "We love going swimming when the weather is hot || We love to go swimming when the weather is hot", "love + V-ing; go swimming.", "love going swimming.", "Chúng tôi thích đi bơi khi trời nóng."),
  cu("My uncle / live / farm / until / he / be / eighteen.", "My uncle lived on a farm until he was eighteen", "live on a farm; until + quá khứ đơn.", "lived on a farm until.", "Chú tôi sống ở trang trại đến năm mười tám tuổi."),
  cu("How much / rice / your family / eat / every month?", "How much rice does your family eat every month", "How much + N không đếm được + does S V?", "does your family eat.", "Mỗi tháng nhà bạn ăn bao nhiêu gạo?"),
- cu("The children / be / tired / but / they / go on / walk.", "The children were tired but they went on walking || The children were tired, but they went on walking", "go on + V-ing: tiếp tục.", "went on walking.", "Bọn trẻ mệt nhưng vẫn tiếp tục đi bộ."),
+ cu("The children / be / tired / but / they / go on / walk.", "The children were tired but they went on walking || The children are tired but they go on walking", "go on + V-ing: tiếp tục.", "went on walking.", "Bọn trẻ mệt nhưng vẫn tiếp tục đi bộ."),
  cu("Neither / Tom / nor / his sisters / can / speak / Chinese.", "Neither Tom nor his sisters can speak Chinese", "Neither … nor …: không … cũng không.", "Neither Tom nor his sisters.", "Cả Tom lẫn các chị đều không nói được tiếng Trung."),
  """• love V-ing. • live on a farm. • How much rice. • go on V-ing. • Neither … nor.""")
 

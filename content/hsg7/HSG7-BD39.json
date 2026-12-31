@@ -887,14 +887,14 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "These wires ___ (push) the teeth slowly into the right place.",
+     "prompt": "Once a dentist has fitted them, these wires always ___ (push) the teeth slowly into the right place.",
      "accepted": [
       "push"
      ],
      "explanationVi": "Hiện tại đơn, chủ ngữ số nhiều.",
-     "whyCorrect": "Mô tả cách hoạt động → push.",
-     "translationVi": "Những sợi dây này từ từ đẩy răng về đúng vị trí.",
-     "speakEn": "These wires push the teeth slowly into the right place."
+     "whyCorrect": "always → push.",
+     "translationVi": "Khi nha sĩ đã lắp, những sợi dây này luôn từ từ đẩy răng về đúng vị trí.",
+     "speakEn": "Once a dentist has fitted them, these wires always push the teeth slowly into the right place."
     },
     {
      "section": "Chia động từ",
@@ -1202,7 +1202,8 @@
      "prompt": "The shop doesn't sell stamps, but you can buy them ___ the post office.",
      "accepted": [
       "at",
-      "from"
+      "from",
+      "in"
      ],
      "explanationVi": "at + địa điểm.",
      "whyCorrect": "at the post office.",
@@ -1267,7 +1268,10 @@
       "had",
       "showed",
       "carried",
-      "bore"
+      "bore",
+      "has",
+      "shows",
+      "bears"
      ],
      "explanationVi": "have … on it: có hình.",
      "whyCorrect": "The first stamp had the head of Queen Victoria.",
@@ -1535,8 +1539,10 @@
      "accepted": [
       "to help the old lady with that box",
       "to help the old lady with the box",
+      "to help the old lady with her box",
       "The boy offered to help the old lady with that box",
-      "The boy offered to help the old lady with the box"
+      "The boy offered to help the old lady with the box",
+      "The boy offered to help the old lady with her box"
      ],
      "explanationVi": "offer to V: đề nghị giúp.",
      "whyCorrect": "Let me help → offered to help.",
@@ -1589,6 +1595,7 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhen / I / arrive / the station, / the train / already / leave.",
      "accepted": [
       "When I arrived at the station, the train had already left.",
+      "When I arrived at the station the train had already left.",
       "When I arrived at the station the train had already left"
      ],
      "explanationVi": "Quá khứ hoàn thành: việc xảy ra trước.",
@@ -1642,13 +1649,15 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nYou / ever / think / become / a teacher?",
      "accepted": [
-      "Have you ever thought of becoming a teacher.",
-      "Have you ever thought about becoming a teacher"
+      "Have you ever thought of becoming a teacher?",
+      "Have you ever thought about becoming a teacher",
+      "Do you ever think of becoming a teacher",
+      "Do you ever think about becoming a teacher"
      ],
      "explanationVi": "Have you ever V3?; think of V-ing.",
      "whyCorrect": "thought of becoming.",
      "translationVi": "Bạn đã bao giờ nghĩ đến việc làm giáo viên chưa?",
-     "speakEn": "Have you ever thought of becoming a teacher."
+     "speakEn": "Have you ever thought of becoming a teacher?"
     }
    ]
   }

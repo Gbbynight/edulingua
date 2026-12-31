@@ -1589,10 +1589,12 @@
       "tired that he couldn't finish his homework",
       "tired that he did not finish his homework",
       "tired that he didn't finish his homework",
+      "tired that he was unable to finish his homework",
       "Hung was so tired that he could not finish his homework",
       "Hung was so tired that he couldn't finish his homework",
       "Hung was so tired that he did not finish his homework",
-      "Hung was so tired that he didn't finish his homework"
+      "Hung was so tired that he didn't finish his homework",
+      "Hung was so tired that he was unable to finish his homework"
      ],
      "explanationVi": "too … to V = so … that … not.",
      "whyCorrect": "too tired to finish → so tired that he couldn't finish.",
@@ -1643,30 +1645,31 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nYou / ought / go / market / buy / some fish.",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nYou / ought / go / the library / borrow / some science books.",
      "accepted": [
-      "You ought to go to the market to buy some fish."
+      "You ought to go to the library to borrow some science books.",
+      "You ought to go to the library and borrow some science books"
      ],
      "explanationVi": "ought to + V; to V chỉ mục đích.",
-     "whyCorrect": "ought to go … to buy.",
-     "translationVi": "Bạn nên ra chợ mua ít cá.",
-     "speakEn": "You ought to go to the market to buy some fish."
+     "whyCorrect": "ought to go … to borrow.",
+     "translationVi": "Bạn nên đến thư viện mượn vài cuốn sách khoa học.",
+     "speakEn": "You ought to go to the library to borrow some science books."
     },
     {
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIt / difficult / learn / two languages / the same time.",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIt / impossible / watch / two films / the same time.",
      "accepted": [
-      "It is difficult to learn two languages at the same time.",
-      "It's difficult to learn two languages at the same time",
-      "It's difficult to learn two languages at the same time.",
-      "It is difficult to learn two languages at the same time"
+      "It is impossible to watch two films at the same time.",
+      "It's impossible to watch two films at the same time",
+      "It's impossible to watch two films at the same time.",
+      "It is impossible to watch two films at the same time"
      ],
      "explanationVi": "It is + adj + to V; at the same time.",
-     "whyCorrect": "to learn … at the same time.",
-     "translationVi": "Học hai ngôn ngữ cùng lúc thật khó.",
-     "speakEn": "It is difficult to learn two languages at the same time."
+     "whyCorrect": "to watch … at the same time.",
+     "translationVi": "Không thể xem hai bộ phim cùng lúc.",
+     "speakEn": "It is impossible to watch two films at the same time."
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1674,12 +1677,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow old / your sister / when / she / start / school?",
      "accepted": [
-      "How old was your sister when she started school?"
+      "How old was your sister when she started school??"
      ],
      "explanationVi": "Câu hỏi quá khứ với be: was.",
      "whyCorrect": "How old was … started.",
      "translationVi": "Chị bạn mấy tuổi khi bắt đầu đi học?",
-     "speakEn": "How old was your sister when she started school?"
+     "speakEn": "How old was your sister when she started school??"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1701,13 +1704,13 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhat / your mother / going / do / this weekend?",
      "accepted": [
-      "What is your mother going to do this weekend?",
+      "What is your mother going to do this weekend??",
       "What's your mother going to do this weekend?"
      ],
      "explanationVi": "be going to + V: dự định.",
      "whyCorrect": "is … going to do.",
      "translationVi": "Cuối tuần này mẹ bạn định làm gì?",
-     "speakEn": "What is your mother going to do this weekend?"
+     "speakEn": "What is your mother going to do this weekend??"
     }
    ]
   }

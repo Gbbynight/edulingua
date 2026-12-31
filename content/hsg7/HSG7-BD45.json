@@ -919,17 +919,14 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "How often ___ your grandmother ___ (visit) you?",
+     "prompt": "How often ___ (your grandmother / visit) you?",
      "accepted": [
-      "does … visit",
-      "does, visit",
-      "does your grandmother visit",
-      "does visit"
+      "does your grandmother visit"
      ],
      "explanationVi": "How often → hiện tại đơn.",
      "whyCorrect": "your grandmother → does … visit.",
      "translationVi": "Bà bạn đến thăm bạn bao lâu một lần?",
-     "speakEn": "How often ___ your grandmother does … visit you?"
+     "speakEn": "How often does your grandmother visit you?"
     },
     {
      "section": "Chia động từ",
@@ -996,7 +993,7 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The teacher was pleased with our ___ to the question. (SOLVE)",
+     "prompt": "The teacher was pleased with our ___ to the problem. (SOLVE)",
      "accepted": [
       "solution"
      ],
@@ -1010,7 +1007,7 @@
       }
      ],
      "translationVi": "Cô giáo hài lòng với lời giải của chúng tôi.",
-     "speakEn": "The teacher was pleased with our solution to the question."
+     "speakEn": "The teacher was pleased with our solution to the problem."
     },
     {
      "section": "Cấu tạo từ",
@@ -1213,7 +1210,11 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): An old story says that a goatherd in Ethiopia noticed that his goats danced all night after ___ the red berries of a certain bush.",
      "accepted": [
-      "eating"
+      "eating",
+      "having",
+      "tasting",
+      "trying",
+      "chewing"
      ],
      "explanationVi": "after + V-ing.",
      "whyCorrect": "after eating the red berries.",
@@ -1252,7 +1253,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (4): Coffee first ___ to Viet Nam in 1857.",
      "accepted": [
-      "came"
+      "came",
+      "travelled",
+      "traveled",
+      "got"
      ],
      "explanationVi": "come – came: quá khứ đơn (1857).",
      "whyCorrect": "Coffee first came to Viet Nam.",
@@ -1480,7 +1484,9 @@
       "had already started",
       "had started",
       "When we arrived at the cinema, the film had already started",
-      "When we arrived at the cinema, the film had started"
+      "When we arrived at the cinema the film had already started",
+      "When we arrived at the cinema, the film had started",
+      "When we arrived at the cinema the film had started"
      ],
      "explanationVi": "Quá khứ hoàn thành.",
      "whyCorrect": "started trước → had started.",
@@ -1494,7 +1500,9 @@
      "prompt": "Please open the window for me.\n→ Would you mind ___",
      "accepted": [
       "opening the window for me",
-      "Would you mind opening the window for me"
+      "opening the window",
+      "Would you mind opening the window for me",
+      "Would you mind opening the window"
      ],
      "explanationVi": "Would you mind + V-ing.",
      "whyCorrect": "open → opening.",
@@ -1586,19 +1594,19 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIt / be / kind / you / help / us.",
      "accepted": [
-      "It is very kind of you to help us.",
-      "It is kind of you to help us",
-      "It was very kind of you to help us",
+      "It is kind of you to help us.",
+      "It is very kind of you to help us",
       "It was kind of you to help us",
-      "It's very kind of you to help us",
+      "It was very kind of you to help us",
       "It's kind of you to help us",
-      "It's very kind of you to help us.",
-      "It is very kind of you to help us"
+      "It's very kind of you to help us",
+      "It's kind of you to help us.",
+      "It is kind of you to help us"
      ],
      "explanationVi": "It is kind of sb to V.",
      "whyCorrect": "kind of you to help.",
      "translationVi": "Bạn thật tốt bụng khi giúp chúng tôi.",
-     "speakEn": "It is very kind of you to help us."
+     "speakEn": "It is kind of you to help us."
     },
     {
      "section": "Viết câu theo gợi ý",

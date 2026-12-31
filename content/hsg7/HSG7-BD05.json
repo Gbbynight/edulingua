@@ -941,15 +941,15 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "Be quiet! The baby ___ (sleep).",
+     "prompt": "Be quiet! Grandpa ___ (take) a nap.",
      "accepted": [
-      "is sleeping",
-      "'s sleeping"
+      "is taking",
+      "'s taking"
      ],
      "explanationVi": "Be quiet! → việc đang xảy ra.",
      "whyCorrect": "is + V-ing.",
-     "translationVi": "Giữ yên lặng! Em bé đang ngủ.",
-     "speakEn": "Be quiet! The baby is sleeping."
+     "translationVi": "Giữ yên lặng! Ông đang chợp mắt.",
+     "speakEn": "Be quiet! Grandpa is taking a nap."
     },
     {
      "section": "Chia động từ",
@@ -996,12 +996,12 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "What is the correct ___ of this word? (PRONOUNCE)",
+     "prompt": "The teacher helped me with the ___ of difficult words. (PRONOUNCE)",
      "accepted": [
       "pronunciation"
      ],
      "explanationVi": "pronounce → pronunciation (bỏ chữ o thứ hai).",
-     "whyCorrect": "the correct + danh từ + of.",
+     "whyCorrect": "the + danh từ + of.",
      "vocabulary": [
       {
        "term": "pronunciation",
@@ -1009,8 +1009,8 @@
        "note": "/prəˌnʌnsiˈeɪʃn/"
       }
      ],
-     "translationVi": "Cách phát âm đúng của từ này là gì?",
-     "speakEn": "What is the correct pronunciation of this word?"
+     "translationVi": "Cô giáo giúp tôi phát âm những từ khó.",
+     "speakEn": "The teacher helped me with the pronunciation of difficult words."
     },
     {
      "section": "Cấu tạo từ",
@@ -1100,7 +1100,10 @@
      "prompt": "Going by bus is [many] cheaper than going by taxi.",
      "accepted": [
       "much",
-      "far"
+      "far",
+      "a lot",
+      "a bit",
+      "a little"
      ],
      "explanationVi": "much/far + so sánh hơn để nhấn mạnh.",
      "whyCorrect": "many không đứng trước tính từ so sánh.",
@@ -1591,14 +1594,14 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nTam / used / type / faster / she / do / now.",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nTam / used / swim / faster / he / do / now.",
      "accepted": [
-      "Tam used to type faster than she does now."
+      "Tam used to swim faster than he does now."
      ],
      "explanationVi": "used to + V; so sánh hơn của trạng từ.",
-     "whyCorrect": "used to type faster than she does.",
-     "translationVi": "Trước đây Tâm đánh máy nhanh hơn bây giờ.",
-     "speakEn": "Tam used to type faster than she does now."
+     "whyCorrect": "used to swim faster than he does.",
+     "translationVi": "Trước đây Tâm bơi nhanh hơn bây giờ.",
+     "speakEn": "Tam used to swim faster than he does now."
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1606,12 +1609,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhen / you / last / ride / a bicycle?",
      "accepted": [
-      "When did you last ride a bicycle?"
+      "When did you last ride a bicycle??"
      ],
      "explanationVi": "Hỏi lần cuối trong quá khứ: When did … last V?",
      "whyCorrect": "did you last ride.",
      "translationVi": "Lần cuối bạn đi xe đạp là khi nào?",
-     "speakEn": "When did you last ride a bicycle?"
+     "speakEn": "When did you last ride a bicycle??"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1633,12 +1636,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWould / you / like / come / my house / tea / this afternoon?",
      "accepted": [
-      "Would you like to come to my house for tea this afternoon?"
+      "Would you like to come to my house for tea this afternoon??"
      ],
      "explanationVi": "Would you like + to V; for tea.",
      "whyCorrect": "to come to … for tea.",
      "translationVi": "Chiều nay bạn đến nhà mình uống trà nhé?",
-     "speakEn": "Would you like to come to my house for tea this afternoon?"
+     "speakEn": "Would you like to come to my house for tea this afternoon??"
     }
    ]
   }

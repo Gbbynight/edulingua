@@ -691,7 +691,7 @@
       "when",
       "while",
       "during",
-      "until"
+      "unless"
      ],
      "correctIndex": 0,
      "explanationVi": "Quá khứ tiếp diễn + when + quá khứ đơn.",
@@ -707,7 +707,7 @@
       },
       {
        "index": 3,
-       "why": "until: cho đến khi, không hợp nghĩa xen vào."
+       "why": "unless: trừ khi."
       }
      ],
      "translationVi": "Hoa đang lau bảng thì cô giáo bước vào.",
@@ -897,15 +897,16 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "Look at that boy! He ___ (fall) off his bike!",
+     "prompt": "Look at that boy on the wall! He ___ (fall) in a moment!",
      "accepted": [
       "is going to fall",
+      "will fall",
       "'s going to fall"
      ],
      "explanationVi": "be going to: dự đoán có dấu hiệu trước mắt.",
      "whyCorrect": "Look at …! thấy sắp ngã → is going to fall.",
-     "translationVi": "Nhìn cậu bé kia! Cậu ấy sắp ngã xe rồi!",
-     "speakEn": "Look at that boy! He is going to fall off his bike!"
+     "translationVi": "Nhìn cậu bé trên tường kìa! Cậu ấy sắp ngã rồi!",
+     "speakEn": "Look at that boy on the wall! He is going to fall in a moment!"
     },
     {
      "section": "Chia động từ",
@@ -1019,11 +1020,11 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "This company sells milk and other dairy ___. (PRODUCE)",
+     "prompt": "This company sells milk and many other dairy ___. (PRODUCE)",
      "accepted": [
       "products"
      ],
-     "explanationVi": "produce → product (danh từ): sản phẩm; số nhiều sau other.",
+     "explanationVi": "produce → product (danh từ): sản phẩm; số nhiều sau many other.",
      "whyCorrect": "other dairy + danh từ số nhiều.",
      "vocabulary": [
       {
@@ -1033,7 +1034,7 @@
       }
      ],
      "translationVi": "Công ty này bán sữa và các sản phẩm từ sữa khác.",
-     "speakEn": "This company sells milk and other dairy products."
+     "speakEn": "This company sells milk and many other dairy products."
     },
     {
      "section": "Cấu tạo từ",
@@ -1156,8 +1157,7 @@
      "type": "TEXT",
      "prompt": "This necklace is made ___ silver.",
      "accepted": [
-      "of",
-      "from"
+      "of"
      ],
      "explanationVi": "made of: làm bằng (còn thấy chất liệu).",
      "whyCorrect": "Bạc vẫn nhìn thấy → of.",
@@ -1511,11 +1511,11 @@
       "They were invented in Germany.",
       "They need electricity.",
       "They were first used in schools.",
-      "At first only rich people had them."
+      "At first very few people could own them."
      ],
      "correctIndex": 3,
      "explanationVi": "So sánh hai câu chuyện trong bài.",
-     "whyCorrect": "Ban đầu chỉ vua chúa, nhà giàu có sách; chỉ công ty lớn có máy tính.",
+     "whyCorrect": "Ban đầu chỉ nhà giàu có sách; chỉ công ty lớn có máy tính.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1530,8 +1530,8 @@
        "why": "Bài không nói vậy."
       }
      ],
-     "translationVi": "Sách và máy tính có điểm gì chung? – Lúc đầu chỉ người giàu có.",
-     "speakEn": "What do books and computers have in common? At first only rich people had them."
+     "translationVi": "Sách và máy tính có điểm gì chung? – Lúc đầu rất ít người có được.",
+     "speakEn": "What do books and computers have in common? At first very few people could own them."
     }
    ],
    "passage": "Six hundred years ago, books in Europe were copied by hand. A single book could take a year to finish, so only kings, churches and very rich families owned any. Most people never learnt to read, because there was nothing for them to read.\n\nIn the 1440s a German called Johannes Gutenberg changed this. He made small metal letters that could be moved around, covered with ink and used again and again. His machine could print hundreds of pages in one day. Books quickly became cheaper, more people learnt to read, and new ideas travelled from town to town.\n\nSomething similar has happened with computers. In the 1950s one computer filled a whole room, and only big companies could buy one. Today a phone that fits in your pocket can do far more. Farmers use it to check the weather, and students use it to look up words. Both books and phones show us the same thing: when something useful becomes cheap and small, it soon belongs to everybody.",
@@ -1652,7 +1652,11 @@
      "accepted": [
       "My uncle writes articles for a local newspaper.",
       "My uncle wrote articles for a local newspaper",
-      "My uncle writes articles in a local newspaper"
+      "My uncle writes articles in a local newspaper",
+      "My uncle is writing articles for a local newspaper",
+      "My uncle has written articles for a local newspaper",
+      "My uncle has been writing articles for a local newspaper",
+      "My uncle's writing articles for a local newspaper"
      ],
      "explanationVi": "write for a newspaper: viết cho báo.",
      "whyCorrect": "writes articles for.",
@@ -1709,7 +1713,11 @@
       "Lan did not go out until she finished her homework",
       "Lan did not go out until she had finished her homework",
       "Lan didn't go out until she finished her homework",
-      "Lan didn't go out until she had finished her homework"
+      "Lan didn't go out until she had finished her homework",
+      "Lan does not go out until she finishes her homework",
+      "Lan does not go out until she has finished her homework",
+      "Lan doesn't go out until she finishes her homework",
+      "Lan doesn't go out until she has finished her homework"
      ],
      "explanationVi": "until + hiện tại đơn khi nói về tương lai.",
      "whyCorrect": "won't go out until she finishes.",

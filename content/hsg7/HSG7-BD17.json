@@ -1085,7 +1085,8 @@
      "type": "TEXT",
      "prompt": "Yesterday I came [over] an old photo of my school while I was cleaning.",
      "accepted": [
-      "across"
+      "across",
+      "upon"
      ],
      "explanationVi": "come across: tình cờ thấy.",
      "whyCorrect": "over → across.",
@@ -1581,10 +1582,18 @@
       "say a word before he left the house",
       "say anything when he left the house",
       "say anything before he left the house",
+      "say a word when leaving the house",
+      "say a word before leaving the house",
+      "say anything when leaving the house",
+      "say anything before leaving the house",
       "Nam didn't say a word when he left the house",
       "Nam didn't say a word before he left the house",
       "Nam didn't say anything when he left the house",
-      "Nam didn't say anything before he left the house"
+      "Nam didn't say anything before he left the house",
+      "Nam didn't say a word when leaving the house",
+      "Nam didn't say a word before leaving the house",
+      "Nam didn't say anything when leaving the house",
+      "Nam didn't say anything before leaving the house"
      ],
      "explanationVi": "without V-ing = didn't V when.",
      "whyCorrect": "→ didn't say a word when he left.",
@@ -1653,7 +1662,13 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy father / usually / read / newspapers / but / today / he / watch / TV.",
      "accepted": [
       "My father usually reads newspapers but today he is watching TV.",
-      "My father usually reads newspapers but today he's watching TV."
+      "My father usually reads newspapers, but today he is watching TV.",
+      "My father usually reads newspapers but today he's watching TV",
+      "My father usually reads newspapers, but today he's watching TV",
+      "My father usually reads newspapers but today he's watching TV.",
+      "My father usually reads newspapers, but today he's watching TV.",
+      "My father usually reads newspapers but today he is watching TV",
+      "My father usually reads newspapers, but today he is watching TV"
      ],
      "explanationVi": "usually + hiện tại đơn; today + tiếp diễn.",
      "whyCorrect": "reads … is watching.",
@@ -1667,11 +1682,12 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe more / careful / you / be, / the fewer / mistakes / you / make.",
      "accepted": [
       "The more careful you are, the fewer mistakes you make.",
+      "The more careful you are the fewer mistakes you make.",
       "The more careful you are, the fewer mistakes you will make",
-      "The more careful you are, the fewer mistakes you'll make",
-      "The more careful you are the fewer mistakes you make",
       "The more careful you are the fewer mistakes you will make",
+      "The more careful you are, the fewer mistakes you'll make",
       "The more careful you are the fewer mistakes you'll make",
+      "The more careful you are the fewer mistakes you make",
       "The more careful you're the fewer mistakes you make",
       "The more careful you're the fewer mistakes you will make",
       "The more careful you're the fewer mistakes you'll make"

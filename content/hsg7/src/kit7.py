@@ -62,6 +62,16 @@ def vb(prompt, acc, rule, why, vi):
     q = m_t("Chia động từ", prompt, acc, rule, why, vi, None, say, skill="Grammar")
     return q
 
+def _tidy(acc):
+    """Bỏ dạng rút gọn sai chỗ (than it's now, careful you're); sửa khoảng trắng; dấu phẩy trong câu có hay không đều nhận."""
+    out = []
+    for a in acc:
+        a = a.replace(" 'd ", "'d ").replace(" ,", ",")
+        if re.search(r"(than|careful|how|where|what|as \w+ as) \w+'(s|re|m)(,|\.|\?|$| now)", a): continue
+        for v in (a, a.replace(",", ""), re.sub(r"(?<!,) but (?=\w+ )", ", but ", a), re.sub(r"(?<!,) so (?=(we|he|she|they|I|it|you|there|\w+ (has|had|can|must)) )", ", so ", a)):
+            if v not in out: out.append(v)
+    return out
+
 BR = "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó."
 
 def build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues, minutes=75):
@@ -84,6 +94,12 @@ def build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues, minutes=75):
         group("WRITING", "Bài 11. Viết câu theo gợi ý", "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.", *part(cues)),
     ]
     assert [len(g["questions"]) for g in groups] == [5, 5, 10] + [5] * 8, [len(g["questions"]) for g in groups]
+    for q in groups[10]["questions"]:  # câu hỏi kết thúc bằng dấu hỏi
+        if q["prompt"].rstrip().endswith("?"):
+            q["speakEn"] = q["speakEn"].rstrip(".") + "?"
+            q["accepted"][0] = q["accepted"][0].rstrip(".") + "?"
+    for q in groups[9]["questions"] + groups[10]["questions"]:
+        q["accepted"] = _tidy(q["accepted"])
     for q in (q for g in groups for q in g["questions"]):
         if q.get("accepted"): q["accepted"] = [a for a in q["accepted"] if not re.search(r",? \w+ ?not (I|you|he|she|it|we|they)\?$", a)]
         if not q.get("vocabulary"): q.pop("vocabulary", None)

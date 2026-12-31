@@ -911,7 +911,9 @@
      "accepted": [
       "will be carried",
       "is going to be carried",
-      "'s going to be carried"
+      "is being carried",
+      "'s going to be carried",
+      "'s being carried"
      ],
      "explanationVi": "Bị động tương lai đơn.",
      "whyCorrect": "next month → will be carried out.",
@@ -1179,7 +1181,8 @@
      "type": "TEXT",
      "prompt": "The road goes ___ a tunnel under the mountain.",
      "accepted": [
-      "through"
+      "through",
+      "into"
      ],
      "explanationVi": "through: xuyên qua.",
      "whyCorrect": "through a tunnel.",
@@ -1377,8 +1380,8 @@
      "speakEn": "Afterwards the king ordered that new houses must be built of brick and that the streets must be wider."
     }
    ],
-   "passage": "In 1666 a small fire started in a baker's shop in London. It was one o'clock on a Sunday morning, and most people were (1) ___. The houses in those days were made of wood and stood very close (2) ___ each other, so the fire jumped easily from roof to roof. There were no fire engines. People carried water from the river in leather buckets.\n\nThe fire burned for four days and (3) ___ more than thirteen thousand houses. A man called Samuel Pepys wrote about it in his diary. He tells us that he buried his wine and his cheese in the garden (4) ___ keep them safe!\n\nSurprisingly, only a few people lost their lives. Afterwards the king ordered that new houses (5) ___ be built of brick and that the streets must be wider.",
-   "passageVi": "Năm 1666, một đám cháy nhỏ bùng lên ở tiệm bánh tại Luân Đôn. Lúc đó là một giờ sáng Chủ nhật, và hầu hết mọi người (1) đang ngủ. Nhà thời đó làm bằng gỗ và đứng rất gần (2) nhau, nên lửa dễ dàng lan từ mái này sang mái khác. Không có xe cứu hỏa. Người ta xách nước sông bằng xô da.\n\nĐám cháy kéo dài bốn ngày và (3) phá hủy hơn mười ba nghìn ngôi nhà. Một người tên Samuel Pepys viết về nó trong nhật kí. Ông kể đã chôn rượu và pho mát trong vườn (4) để giữ an toàn!\n\nĐáng ngạc nhiên là chỉ ít người thiệt mạng. Sau đó nhà vua ra lệnh nhà mới (5) phải xây bằng gạch và đường phố phải rộng hơn."
+   "passage": "In 1666 a small fire started in a baker's shop in London. It was one o'clock on a Sunday morning, and most people were (1) ___. The houses in those days were made of wood and stood very close (2) ___ each other, so the fire jumped easily from roof to roof. There were no modern fire engines. People carried water from the river in leather buckets.\n\nThe fire burned for four days and (3) ___ more than thirteen thousand houses. A man called Samuel Pepys wrote about it in his diary. He tells us that he buried his wine and his cheese in the garden (4) ___ keep them safe!\n\nSurprisingly, only a few people lost their lives. Afterwards the king ordered that new houses (5) ___ be built of brick and that the streets must be wider.",
+   "passageVi": "Năm 1666, một đám cháy nhỏ bùng lên ở tiệm bánh tại Luân Đôn. Lúc đó là một giờ sáng Chủ nhật, và hầu hết mọi người (1) đang ngủ. Nhà thời đó làm bằng gỗ và đứng rất gần (2) nhau, nên lửa dễ dàng lan từ mái này sang mái khác. Chưa có xe cứu hỏa hiện đại. Người ta xách nước sông bằng xô da.\n\nĐám cháy kéo dài bốn ngày và (3) phá hủy hơn mười ba nghìn ngôi nhà. Một người tên Samuel Pepys viết về nó trong nhật kí. Ông kể đã chôn rượu và pho mát trong vườn (4) để giữ an toàn!\n\nĐáng ngạc nhiên là chỉ ít người thiệt mạng. Sau đó nhà vua ra lệnh nhà mới (5) phải xây bằng gạch và đường phố phải rộng hơn."
   },
   {
    "part": "READING",
@@ -1542,8 +1545,8 @@
      "speakEn": "Who most probably left the bag? The old man or his family."
     }
    ],
-   "passage": "Quang and his father were walking home from the football stadium when they saw an old man sitting on the pavement. A bicycle was lying next to him, and there were oranges all over the road. Blood was running down his arm.\n\n“Dad, call 115,” said Quang. He had learnt first aid at school only two weeks before. He helped the man to move back from the traffic. Then he took off his clean football shirt, folded it and pressed it hard on the cut. “Please hold your arm up, Grandpa,” he said. “Higher than your heart.”\n\nA motorbike driver stopped and offered to take the man to hospital at once. Quang shook his head. “He hit his head, too,” he explained. “We shouldn't move him before the doctor comes.” To keep the old man awake, he asked him about his grandchildren and the names of his chickens.\n\nThe ambulance came in eleven minutes. The nurse looked at the arm and then at Quang, who was shaking a little because of the cold wind. “You did everything right,” she said. A week later somebody left a big bag at Quang's door. There were twenty oranges in it and a new football shirt.",
-   "passageVi": "Quang và bố đang đi bộ từ sân bóng về thì thấy một ông cụ ngồi trên vỉa hè. Chiếc xe đạp nằm bên cạnh, cam lăn khắp đường. Máu chảy xuống cánh tay ông.\n\n“Bố ơi, gọi 115 đi,” Quang nói. Bạn ấy vừa học sơ cứu ở trường hai tuần trước. Bạn ấy giúp ông lùi khỏi dòng xe. Rồi bạn ấy cởi chiếc áo bóng đá sạch, gấp lại và ấn mạnh lên vết cắt. “Ông giơ tay lên giúp cháu,” bạn ấy nói. “Cao hơn tim ạ.”\n\nMột người đi xe máy dừng lại, đề nghị đưa ông đến bệnh viện ngay. Quang lắc đầu. “Ông còn bị đập đầu nữa,” bạn ấy giải thích. “Không nên di chuyển ông trước khi bác sĩ đến.” Để ông tỉnh táo, bạn ấy hỏi về các cháu và tên mấy con gà của ông.\n\nMười một phút sau xe cứu thương đến. Cô y tá nhìn cánh tay rồi nhìn Quang, lúc đó đang hơi run vì gió lạnh. “Cháu làm đúng hết rồi,” cô nói. Một tuần sau có ai đó để lại chiếc túi lớn trước cửa nhà Quang. Trong đó có hai mươi quả cam và một chiếc áo bóng đá mới."
+   "passage": "Quang and his father were walking home from the football stadium when they saw an old man sitting on the pavement. A bicycle was lying next to him, and there were oranges all over the road. Blood was running down his arm.\n\n“Dad, call 115,” said Quang. He had learnt first aid at school only two weeks before. He asked the man to sit still. Then he took off his clean football shirt, folded it and pressed it hard on the cut. “Please hold your arm up, Grandpa,” he said. “Higher than your heart.”\n\nA motorbike driver stopped and offered to take the man to hospital at once. Quang shook his head. “He hit his head, too,” he explained. “We shouldn't move him before the doctor comes.” To keep the old man awake, he asked him about his grandchildren and the names of his chickens.\n\nThe ambulance came in eleven minutes. The nurse looked at the arm and then at Quang, who was shaking a little because of the cold wind. “You did everything right,” she said. A week later somebody left a big bag at Quang's door. There were twenty oranges in it and a new football shirt.",
+   "passageVi": "Quang và bố đang đi bộ từ sân bóng về thì thấy một ông cụ ngồi trên vỉa hè. Chiếc xe đạp nằm bên cạnh, cam lăn khắp đường. Máu chảy xuống cánh tay ông.\n\n“Bố ơi, gọi 115 đi,” Quang nói. Bạn ấy vừa học sơ cứu ở trường hai tuần trước. Bạn ấy bảo ông ngồi yên. Rồi bạn ấy cởi chiếc áo bóng đá sạch, gấp lại và ấn mạnh lên vết cắt. “Ông giơ tay lên giúp cháu,” bạn ấy nói. “Cao hơn tim ạ.”\n\nMột người đi xe máy dừng lại, đề nghị đưa ông đến bệnh viện ngay. Quang lắc đầu. “Ông còn bị đập đầu nữa,” bạn ấy giải thích. “Không nên di chuyển ông trước khi bác sĩ đến.” Để ông tỉnh táo, bạn ấy hỏi về các cháu và tên mấy con gà của ông.\n\nMười một phút sau xe cứu thương đến. Cô y tá nhìn cánh tay rồi nhìn Quang, lúc đó đang hơi run vì gió lạnh. “Cháu làm đúng hết rồi,” cô nói. Một tuần sau có ai đó để lại chiếc túi lớn trước cửa nhà Quang. Trong đó có hai mươi quả cam và một chiếc áo bóng đá mới."
   },
   {
    "part": "WRITING",
@@ -1667,12 +1670,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nCould / you / show / me / how / use / this machine?",
      "accepted": [
-      "Could you show me how to use this machine."
+      "Could you show me how to use this machine?"
      ],
      "explanationVi": "show sb how to V.",
      "whyCorrect": "show me how to use.",
      "translationVi": "Bạn chỉ mình cách dùng máy này được không?",
-     "speakEn": "Could you show me how to use this machine."
+     "speakEn": "Could you show me how to use this machine?"
     },
     {
      "section": "Viết câu theo gợi ý",

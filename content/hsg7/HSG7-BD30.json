@@ -908,7 +908,8 @@
      "type": "TEXT",
      "prompt": "The dinner ___ (cook) by the time our guests came.",
      "accepted": [
-      "had been cooked"
+      "had been cooked",
+      "was cooked"
      ],
      "explanationVi": "Bị động quá khứ hoàn thành: had been V3.",
      "whyCorrect": "by the time … came → had been cooked.",
@@ -1204,28 +1205,29 @@
    "part": "READING",
    "title": "Bài 8. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "• an hour after. • want to sell. • When. • was punished. • wears a shirt.",
+   "summaryVi": "• hours after. • want to sell. • When. • was punished. • wears a shirt.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (1): The riders sat on heavy machines made of wood and iron, and one of them finished an hour ___ the winner.",
+     "prompt": "Chỗ trống (1): The riders sat on heavy machines, and many of them finished hours ___ the winner.",
      "accepted": [
-      "after"
+      "after",
+      "behind"
      ],
-     "explanationVi": "an hour after: sau một giờ.",
-     "whyCorrect": "về sau người thắng một giờ.",
-     "translationVi": "Các tay đua ngồi trên những cỗ máy nặng bằng gỗ và sắt, và một người về đích sau người thắng một giờ.",
-     "speakEn": "The riders sat on heavy machines made of wood and iron, and one of them finished an hour after the winner."
+     "explanationVi": "hours after/behind: sau nhiều giờ.",
+     "whyCorrect": "về đích sau người thắng nhiều giờ.",
+     "translationVi": "Các tay đua ngồi trên những cỗ máy nặng nề, và nhiều người về đích sau người thắng hàng giờ.",
+     "speakEn": "The riders sat on heavy machines, and many of them finished hours after the winner."
     },
     {
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (2): It began in 1903, when a newspaper wanted ___ more copies.",
+     "prompt": "Chỗ trống (2): It began in 1903, when a newspaper wanted to ___ more copies.",
      "accepted": [
-      "to sell"
+      "sell"
      ],
      "explanationVi": "want + to V.",
      "whyCorrect": "báo muốn bán nhiều bản hơn.",
@@ -1241,7 +1243,9 @@
       "When",
       "After",
       "As",
-      "Once"
+      "Once",
+      "Because",
+      "Since"
      ],
      "explanationVi": "When: khi.",
      "whyCorrect": "Khi xe hỏng, ông phải vác.",
@@ -1266,18 +1270,18 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (5): But one thing has not changed: the leader still ___ a yellow shirt, because the newspaper that started the race was printed on yellow paper.",
+     "prompt": "Chỗ trống (5): But one old custom has not changed since 1919: the leader still ___ a yellow shirt, because the newspaper that started the race was printed on yellow paper.",
      "accepted": [
       "wears"
      ],
      "explanationVi": "Hiện tại đơn, chủ ngữ số ít.",
      "whyCorrect": "the leader still wears a yellow shirt.",
-     "translationVi": "Nhưng có một điều không đổi: người dẫn đầu vẫn mặc áo vàng, vì tờ báo mở ra cuộc đua được in trên giấy vàng.",
-     "speakEn": "But one thing has not changed: the leader still wears a yellow shirt, because the newspaper that started the race was printed on yellow paper."
+     "translationVi": "Nhưng có một tục lệ không đổi từ năm 1919: người dẫn đầu vẫn mặc áo vàng, vì tờ báo mở ra cuộc đua được in trên giấy vàng.",
+     "speakEn": "But one old custom has not changed since 1919: the leader still wears a yellow shirt, because the newspaper that started the race was printed on yellow paper."
     }
    ],
-   "passage": "The first bicycle race in history took place in Paris in 1868. The riders sat on heavy machines made of wood and iron, and one of them finished an hour (1) ___ the winner.\n\nThe most famous race today is the Tour de France. It began in 1903, when a newspaper wanted (2) ___ more copies. Sixty riders started, but only twenty-one of them reached the end. In those days nobody was allowed to help the riders. (3) ___ his bicycle broke in 1913, a man called Christophe had to carry it fourteen kilometres to a village and repair it himself. A boy helped him with the fire, and for this Christophe (4) ___ punished!\n\nNow each team has doctors, cooks and cars full of spare wheels. The race lasts three weeks, and the riders climb some of the highest mountains in Europe. But one thing has not changed: the leader still (5) ___ a yellow shirt, because the newspaper that started the race was printed on yellow paper.",
-   "passageVi": "Cuộc đua xe đạp đầu tiên trong lịch sử diễn ra ở Paris năm 1868. Các tay đua ngồi trên những cỗ máy nặng bằng gỗ và sắt, và một người về đích (1) sau người thắng một giờ.\n\nCuộc đua nổi tiếng nhất ngày nay là Tour de France. Nó bắt đầu năm 1903, khi một tờ báo muốn (2) bán nhiều bản hơn. Sáu mươi tay đua xuất phát nhưng chỉ hai mươi mốt người về đích. Thời đó không ai được phép giúp tay đua. (3) Khi xe hỏng năm 1913, một người tên Christophe phải vác xe mười bốn cây số đến một ngôi làng và tự sửa. Một cậu bé giúp ông nhóm lửa, và vì thế Christophe (4) đã bị phạt!\n\nGiờ mỗi đội có bác sĩ, đầu bếp và những chiếc ô tô đầy bánh xe dự phòng. Cuộc đua kéo dài ba tuần, và các tay đua leo những ngọn núi thuộc loại cao nhất châu Âu. Nhưng có một điều không đổi: người dẫn đầu vẫn (5) mặc áo vàng, vì tờ báo mở ra cuộc đua được in trên giấy vàng."
+   "passage": "The first long bicycle race in history went from Paris to Rouen in 1869. The riders sat on heavy machines, and many of them finished hours (1) ___ the winner.\n\nThe most famous race today is the Tour de France. It began in 1903, when a newspaper wanted to (2) ___ more copies. Sixty riders started, but only twenty-one of them reached the end. In those days nobody was allowed to help the riders. (3) ___ his bicycle broke in 1913, a man called Christophe had to carry it fourteen kilometres to a village and repair it himself. A boy helped him with the fire, and for this Christophe (4) ___ punished!\n\nNow each team has doctors, cooks and cars full of spare wheels. The race lasts three weeks, and the riders climb some of the highest mountains in Europe. But one old custom has not changed since 1919: the leader still (5) ___ a yellow shirt, because the newspaper that started the race was printed on yellow paper.",
+   "passageVi": "Cuộc đua xe đạp đường dài đầu tiên trong lịch sử đi từ Paris đến Rouen năm 1869. Các tay đua ngồi trên những cỗ máy nặng nề, và nhiều người về đích (1) sau người thắng hàng giờ.\n\nCuộc đua nổi tiếng nhất ngày nay là Tour de France. Nó bắt đầu năm 1903, khi một tờ báo muốn (2) bán nhiều bản hơn. Sáu mươi tay đua xuất phát nhưng chỉ hai mươi mốt người về đích. Thời đó không ai được phép giúp tay đua. (3) Khi xe hỏng năm 1913, một người tên Christophe phải vác xe mười bốn cây số đến một ngôi làng và tự sửa. Một cậu bé giúp ông nhóm lửa, và vì thế Christophe (4) đã bị phạt!\n\nGiờ mỗi đội có bác sĩ, đầu bếp và những chiếc ô tô đầy bánh xe dự phòng. Cuộc đua kéo dài ba tuần, và các tay đua leo những ngọn núi thuộc loại cao nhất châu Âu. Nhưng có một tục lệ không đổi từ năm 1919: người dẫn đầu vẫn (5) mặc áo vàng, vì tờ báo mở ra cuộc đua được in trên giấy vàng."
   },
   {
    "part": "READING",

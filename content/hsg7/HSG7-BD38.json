@@ -1137,7 +1137,9 @@
      "type": "TEXT",
      "prompt": "We drove ___ the coast for two hours and saw many fishing villages.",
      "accepted": [
-      "along"
+      "along",
+      "down",
+      "up"
      ],
      "explanationVi": "along: dọc theo.",
      "whyCorrect": "along the coast.",
@@ -1383,7 +1385,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "Đọc đoạn 2.",
-     "whyCorrect": "saw a film about an earthquake in Ecuador.",
+     "whyCorrect": "saw pictures of an earthquake in Ecuador.",
      "wrongOptions": [
       {
        "index": 1,
@@ -1395,7 +1397,7 @@
       },
       {
        "index": 3,
-       "why": "Anh xem phim, không làm phim."
+       "why": "Bài không nói vậy."
       }
      ],
      "translationVi": "Vì sao Toni đến Ecuador? – Anh muốn giúp sau trận động đất.",
@@ -1488,7 +1490,7 @@
       },
       {
        "index": 3,
-       "why": "He has no house."
+       "why": "He has no home."
       }
      ],
      "translationVi": "Khi ốm Toni làm gì? – Tiếp tục công việc theo cách khác.",
@@ -1498,16 +1500,16 @@
      "section": "Đọc hiểu",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "What does his last sentence show?",
+     "prompt": "What do we learn about Toni from the last paragraph?",
      "options": [
-      "He is tired of travelling.",
-      "He wants to be famous.",
-      "He feels rich because of the people he helps.",
-      "He would like to have a car."
+      "He would like to be rich.",
+      "He has stopped building bridges.",
+      "He owns very little but has helped many people.",
+      "He lives in Switzerland now."
      ],
      "correctIndex": 2,
-     "explanationVi": "Suy luận từ câu cuối.",
-     "whyCorrect": "two million friends who cross my bridges.",
+     "explanationVi": "Đọc hai câu cuối.",
+     "whyCorrect": "everything he owns fits into two bags; two million people.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1515,19 +1517,19 @@
       },
       {
        "index": 1,
-       "why": "Bài không nói vậy."
+       "why": "Khi ốm anh vẫn làm việc."
       },
       {
        "index": 3,
-       "why": "Bài không nói vậy."
+       "why": "He has no home."
       }
      ],
-     "translationVi": "Câu cuối cho thấy gì? – Anh thấy giàu có nhờ những người mình giúp.",
-     "speakEn": "What does his last sentence show? He feels rich because of the people he helps."
+     "translationVi": "Đoạn cuối cho biết gì về Toni? – Anh có rất ít của cải nhưng đã giúp nhiều người.",
+     "speakEn": "What do we learn about Toni from the last paragraph? He owns very little but has helped many people."
     }
    ],
-   "passage": "If you live in a town, you probably cross a bridge without thinking about it. For people in poor country areas, however, a bridge can mean the difference between life and death. Nobody understands this better than a Swiss man called Toni Rüttimann.\n\nHe was nineteen when he saw a film about an earthquake in Ecuador. On the day he finished school he flew there with his savings, nine thousand dollars. He met people who could not reach a doctor because their bridge had been destroyed. He knew nothing about building, but a Dutch engineer helped him, and together with the villagers they put up a new one.\n\nAfter that he never stopped. He asks big companies for old steel cables from ski lifts and oil fields, and the villagers give their time, sand and stones. Nobody is paid. More than seven hundred bridges have been finished in this way in Latin America and Southeast Asia, Viet Nam included.\n\nIn 2002 an illness left him unable to walk for months. From his hospital bed he taught his team to work without him by computer. He has no house and no car, and everything he owns fits into two bags. “I have two million friends who cross my bridges,” he says.",
-   "passageVi": "Nếu sống ở thành phố, bạn có lẽ đi qua cầu mà chẳng nghĩ ngợi gì. Nhưng với người dân vùng quê nghèo, một cây cầu có thể là ranh giới giữa sống và chết. Không ai hiểu điều này rõ hơn một người Thụy Sĩ tên Toni Rüttimann.\n\nAnh mười chín tuổi khi xem bộ phim về trận động đất ở Ecuador. Ngay ngày học xong phổ thông, anh bay đến đó với số tiền tiết kiệm chín nghìn đô la. Anh gặp những người không đến được chỗ bác sĩ vì cầu đã bị phá hủy. Anh không biết gì về xây dựng, nhưng một kĩ sư Hà Lan giúp anh, và cùng với dân làng họ dựng cây cầu mới.\n\nTừ đó anh không bao giờ dừng. Anh xin các công ty lớn những sợi cáp thép cũ từ cáp treo trượt tuyết và mỏ dầu, còn dân làng góp công, cát và đá. Không ai được trả tiền. Hơn bảy trăm cây cầu đã hoàn thành theo cách này ở Mỹ La-tinh và Đông Nam Á, trong đó có Việt Nam.\n\nNăm 2002 một căn bệnh khiến anh không đi lại được nhiều tháng. Từ giường bệnh, anh dạy nhóm của mình qua máy tính cách làm việc khi không có anh. Anh không có nhà, không có xe, và mọi thứ anh có vừa trong hai chiếc túi. “Tôi có hai triệu người bạn đi qua những cây cầu của tôi,” anh nói."
+   "passage": "If you live in a town, you probably cross a bridge without thinking about it. For people in poor country areas, however, a bridge can mean the difference between life and death. Nobody understands this better than a Swiss man called Toni Rüttimann.\n\nHe was nineteen when he saw pictures of an earthquake in Ecuador on television. As soon as he finished school, he flew there with his savings and some money from his neighbours. He met people who could not reach a doctor because their bridge had been destroyed. He knew nothing about building, but a Dutch engineer helped him, and together with the villagers they put up a new one.\n\nAfter that he never stopped. He asks big companies for old steel cables from ski lifts and oil fields, and the villagers give their time, sand and stones. Nobody is paid. More than eight hundred bridges have been finished in this way in Latin America and Southeast Asia, Viet Nam included.\n\nIn 2002 an illness left him unable to walk for months. From his hospital bed he taught his team to work without him by computer. He has no home, and everything he owns fits into two bags. But more than two million people can now cross a river safely because of him.",
+   "passageVi": "Nếu sống ở thành phố, bạn có lẽ đi qua cầu mà chẳng nghĩ ngợi gì. Nhưng với người dân vùng quê nghèo, một cây cầu có thể là ranh giới giữa sống và chết. Không ai hiểu điều này rõ hơn một người Thụy Sĩ tên Toni Rüttimann.\n\nAnh mười chín tuổi khi thấy hình ảnh trận động đất ở Ecuador trên ti-vi. Vừa học xong phổ thông, anh bay đến đó với tiền tiết kiệm và ít tiền hàng xóm góp cho. Anh gặp những người không đến được chỗ bác sĩ vì cầu đã bị phá hủy. Anh không biết gì về xây dựng, nhưng một kĩ sư Hà Lan giúp anh, và cùng với dân làng họ dựng cây cầu mới.\n\nTừ đó anh không bao giờ dừng. Anh xin các công ty lớn những sợi cáp thép cũ từ cáp treo trượt tuyết và mỏ dầu, còn dân làng góp công, cát và đá. Không ai được trả tiền. Hơn tám trăm cây cầu đã hoàn thành theo cách này ở Mỹ La-tinh và Đông Nam Á, trong đó có Việt Nam.\n\nNăm 2002 một căn bệnh khiến anh không đi lại được nhiều tháng. Từ giường bệnh, anh dạy nhóm của mình qua máy tính cách làm việc khi không có anh. Anh không có nhà, và mọi thứ anh có vừa trong hai chiếc túi. Nhưng giờ hơn hai triệu người có thể qua sông an toàn nhờ anh."
   },
   {
    "part": "WRITING",
@@ -1577,8 +1579,10 @@
      "accepted": [
       "taught at this school for ten years",
       "been teaching at this school for ten years",
+      "been a teacher at this school for ten years",
       "My aunt has taught at this school for ten years",
-      "My aunt has been teaching at this school for ten years"
+      "My aunt has been teaching at this school for ten years",
+      "My aunt has been a teacher at this school for ten years"
      ],
      "explanationVi": "began … ago = has V3 for.",
      "whyCorrect": "ten years ago → for ten years.",
@@ -1620,19 +1624,25 @@
      "prompt": "Mr. Dat works in the bank. He lives next door to us.\n→ Mr. Dat, who ___",
      "accepted": [
       "lives next door to us, works in the bank",
-      "works in the bank, lives next door to us",
       "lives next door to us works in the bank",
+      "works in the bank, lives next door to us",
       "works in the bank lives next door to us",
       "Mr. Dat, who lives next door to us, works in the bank",
+      "Mr. Dat who lives next door to us works in the bank",
       "Mr. Dat, who works in the bank, lives next door to us",
+      "Mr. Dat who works in the bank lives next door to us",
       "Mr. Dat, who lives next door to us works in the bank",
       "Mr. Dat, who works in the bank lives next door to us",
       "Mr Dat, who lives next door to us, works in the bank",
+      "Mr Dat who lives next door to us works in the bank",
       "Mr Dat, who works in the bank, lives next door to us",
+      "Mr Dat who works in the bank lives next door to us",
       "Mr Dat, who lives next door to us works in the bank",
       "Mr Dat, who works in the bank lives next door to us",
       "Mr.Dat, who lives next door to us, works in the bank",
+      "Mr.Dat who lives next door to us works in the bank",
       "Mr.Dat, who works in the bank, lives next door to us",
+      "Mr.Dat who works in the bank lives next door to us",
       "Mr.Dat, who lives next door to us works in the bank",
       "Mr.Dat, who works in the bank lives next door to us"
      ],
@@ -1659,8 +1669,14 @@
       "It is the first time Mai has traveled by plane",
       "It was the first time Mai had travelled by plane",
       "It was the first time Mai had traveled by plane",
+      "It is the first time that Mai has travelled by plane",
+      "It is the first time that Mai has traveled by plane",
+      "It was the first time that Mai had travelled by plane",
+      "It was the first time that Mai had traveled by plane",
       "It's the first time Mai has travelled by plane.",
-      "It's the first time Mai has traveled by plane"
+      "It's the first time Mai has traveled by plane",
+      "It's the first time that Mai has travelled by plane",
+      "It's the first time that Mai has traveled by plane"
      ],
      "explanationVi": "It is the first time + hiện tại hoàn thành.",
      "whyCorrect": "has travelled by plane.",
@@ -1692,10 +1708,12 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nAlthough / he / be / rich, / he / live / a simple life.",
      "accepted": [
       "Although he is rich, he lives a simple life.",
+      "Although he is rich he lives a simple life.",
       "Although he was rich, he lived a simple life",
-      "Although he is rich he lives a simple life",
       "Although he was rich he lived a simple life",
+      "Although he is rich he lives a simple life",
       "Although he's rich, he lives a simple life.",
+      "Although he's rich he lives a simple life.",
       "Although he's rich he lives a simple life"
      ],
      "explanationVi": "Although + mệnh đề.",
@@ -1709,13 +1727,13 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhere / you / go / if / you / have / a free ticket?",
      "accepted": [
-      "Where would you go if you had a free ticket.",
+      "Where would you go if you had a free ticket?",
       "Where will you go if you have a free ticket"
      ],
      "explanationVi": "Điều kiện loại 2: would + V, If + quá khứ.",
      "whyCorrect": "would you go if you had.",
      "translationVi": "Bạn sẽ đi đâu nếu có vé miễn phí?",
-     "speakEn": "Where would you go if you had a free ticket."
+     "speakEn": "Where would you go if you had a free ticket?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1724,9 +1742,10 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy sister / take care / the baby / while / our mother / be / work.",
      "accepted": [
       "My sister takes care of the baby while our mother is at work.",
-      "My sister takes care of the baby while our mother was at work",
-      "My sister took care of the baby while our mother is at work",
-      "My sister took care of the baby while our mother was at work"
+      "My sister took care of the baby while our mother was at work",
+      "My sister is taking care of the baby while our mother is at work",
+      "My sister will take care of the baby while our mother is at work",
+      "My sister's taking care of the baby while our mother is at work"
      ],
      "explanationVi": "take care of; at work.",
      "whyCorrect": "takes care of … at work.",

@@ -893,14 +893,14 @@
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "He talks as if he ___ (know) everything about cars.",
+     "prompt": "He talks as if he ___ (know) everything about cars. In fact, he knows nothing about them.",
      "accepted": [
       "knew"
      ],
      "explanationVi": "as if + quá khứ đơn: trái với thực tế.",
      "whyCorrect": "as if he knew.",
-     "translationVi": "Anh ta nói như thể biết mọi thứ về ô tô.",
-     "speakEn": "He talks as if he knew everything about cars."
+     "translationVi": "Anh ta nói như thể biết mọi thứ về ô tô. Thật ra anh ta chẳng biết gì.",
+     "speakEn": "He talks as if he knew everything about cars. In fact, he knows nothing about them."
     },
     {
      "section": "Chia động từ",
@@ -1134,14 +1134,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The bus was so full that we had to stand all the way ___ Vinh.",
+     "prompt": "The bus was so full that we had to stand all the way from Hanoi ___ Vinh.",
      "accepted": [
       "to"
      ],
-     "explanationVi": "all the way to: suốt đường đến.",
-     "whyCorrect": "to + nơi đến.",
-     "translationVi": "Xe đông đến mức chúng tôi phải đứng suốt đường đến Vinh.",
-     "speakEn": "The bus was so full that we had to stand all the way to Vinh."
+     "explanationVi": "from … to …: từ … đến ….",
+     "whyCorrect": "from Hanoi to Vinh.",
+     "translationVi": "Xe đông đến mức chúng tôi phải đứng suốt từ Hà Nội đến Vinh.",
+     "speakEn": "The bus was so full that we had to stand all the way from Hanoi to Vinh."
     },
     {
      "section": "Giới từ",
@@ -1668,18 +1668,20 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIf / I / be / you, / I / apologise / her.",
      "accepted": [
       "If I were you, I would apologise to her.",
+      "If I were you I would apologise to her.",
       "If I were you, I'd apologise to her",
-      "If I were you, I should apologise to her",
-      "If I was you, I would apologise to her",
-      "If I was you, I'd apologise to her",
-      "If I was you, I should apologise to her",
-      "If I were you I would apologise to her",
       "If I were you I'd apologise to her",
+      "If I were you, I should apologise to her",
       "If I were you I should apologise to her",
+      "If I was you, I would apologise to her",
       "If I was you I would apologise to her",
+      "If I was you, I'd apologise to her",
       "If I was you I'd apologise to her",
+      "If I was you, I should apologise to her",
       "If I was you I should apologise to her",
+      "If I were you I would apologise to her",
       "If I were you, I'd apologise to her.",
+      "If I were you I'd apologise to her.",
       "If I were you, I would apologise to her"
      ],
      "explanationVi": "If I were you, I would V; apologise to sb.",
@@ -1693,7 +1695,8 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nNam / not only / sing / well / but also / play / the guitar.",
      "accepted": [
-      "Nam not only sings well but also plays the guitar."
+      "Nam not only sings well but also plays the guitar.",
+      "Nam not only sings well, but also plays the guitar."
      ],
      "explanationVi": "not only … but also …: động từ cùng dạng.",
      "whyCorrect": "sings … plays.",
@@ -1706,12 +1709,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhat / you / do / at 8 p.m. / yesterday?",
      "accepted": [
-      "What were you doing at 8 p.m. yesterday."
+      "What were you doing at 8 p.m. yesterday?"
      ],
      "explanationVi": "Giờ xác định trong quá khứ → quá khứ tiếp diễn.",
      "whyCorrect": "were you doing.",
      "translationVi": "Tám giờ tối qua bạn đang làm gì?",
-     "speakEn": "What were you doing at 8 p.m. yesterday."
+     "speakEn": "What were you doing at 8 p.m. yesterday?"
     },
     {
      "section": "Viết câu theo gợi ý",

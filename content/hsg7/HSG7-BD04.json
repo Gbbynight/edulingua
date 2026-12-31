@@ -969,12 +969,12 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Marie Curie was a famous ___ who won two Nobel Prizes. (SCIENCE)",
+     "prompt": "Louis Pasteur was a French ___ who made milk safe to drink. (SCIENCE)",
      "accepted": [
       "scientist"
      ],
      "explanationVi": "science → scientist (người): nhà khoa học.",
-     "whyCorrect": "a famous + danh từ chỉ người.",
+     "whyCorrect": "a French + danh từ chỉ người.",
      "vocabulary": [
       {
        "term": "scientist",
@@ -982,8 +982,8 @@
        "note": "/ˈsaɪəntɪst/"
       }
      ],
-     "translationVi": "Marie Curie là nhà khoa học nổi tiếng từng đoạt hai giải Nobel.",
-     "speakEn": "Marie Curie was a famous scientist who won two Nobel Prizes."
+     "translationVi": "Louis Pasteur là nhà khoa học Pháp đã làm cho sữa uống được an toàn.",
+     "speakEn": "Louis Pasteur was a French scientist who made milk safe to drink."
     },
     {
      "section": "Cấu tạo từ",
@@ -1683,10 +1683,10 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMy sister / dance / more beautifully / I / do.",
      "accepted": [
       "My sister dances more beautifully than I do.",
-      "My sister dances more beautifully than I did",
-      "My sister danced more beautifully than I do",
-      "My sister danced more beautifully than I did",
-      "My sister can dance more beautifully than I do"
+      "My sister dances more beautifully than I can",
+      "My sister can dance more beautifully than I do",
+      "My sister can dance more beautifully than I can",
+      "My sister dances more beautifully than me"
      ],
      "explanationVi": "So sánh hơn của trạng từ: more + adv + than.",
      "whyCorrect": "dances more beautifully than.",

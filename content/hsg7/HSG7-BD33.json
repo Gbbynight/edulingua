@@ -655,7 +655,7 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "Alexander Fleming, ___ discovered penicillin, was born in Scotland.",
+     "prompt": "Hans Christian Andersen, ___ wrote “The Little Mermaid”, was born in Denmark.",
      "options": [
       "who",
       "that",
@@ -664,7 +664,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "Mệnh đề không xác định: who.",
-     "whyCorrect": ", who discovered.",
+     "whyCorrect": ", who wrote.",
      "wrongOptions": [
       {
        "index": 1,
@@ -679,8 +679,8 @@
        "why": "whose + danh từ."
       }
      ],
-     "translationVi": "Alexander Fleming, người tìm ra penicillin, sinh ở Scotland.",
-     "speakEn": "Alexander Fleming, who discovered penicillin, was born in Scotland."
+     "translationVi": "Hans Christian Andersen, người viết “Nàng tiên cá”, sinh ở Đan Mạch.",
+     "speakEn": "Hans Christian Andersen, who wrote “The Little Mermaid”, was born in Denmark."
     },
     {
      "section": "Ngữ pháp",
@@ -936,6 +936,8 @@
      "prompt": "Listen! The new song ___ (play) on the radio.",
      "accepted": [
       "is being played",
+      "is playing",
+      "'s playing",
       "'s being played"
      ],
      "explanationVi": "Bị động hiện tại tiếp diễn.",
@@ -1229,7 +1231,7 @@
      ],
      "explanationVi": "help sb to V.",
      "whyCorrect": "help it to stay cool.",
-     "translationVi": "Cáo fennec có đôi tai khổng lồ giúp nó để giữ mát.",
+     "translationVi": "Cáo fennec có đôi tai khổng lồ giúp nó giữ mát.",
      "speakEn": "The fennec fox has enormous ears that help it to stay cool."
     },
     {
@@ -1242,11 +1244,14 @@
       "roll",
       "fall",
       "slide",
-      "drip"
+      "drip",
+      "flow",
+      "trickle",
+      "go"
      ],
      "explanationVi": "let + O + V.",
      "whyCorrect": "let drops of water run down.",
-     "translationVi": "Một số loài bọ cánh cứng trồng đầu xuống đất trong sương sớm và để giọt nước chảy dọc lưng vào miệng.",
+     "translationVi": "Một số loài bọ cánh cứng chổng ngược, đầu chúc xuống đất trong sương sớm và để giọt nước chảy dọc lưng vào miệng.",
      "speakEn": "Some beetles stand on their heads in the morning fog and let drops of water run down their backs into their mouths."
     },
     {
@@ -1279,7 +1284,7 @@
     }
    ],
    "passage": "When we hear the word “desert”, most of us think of sand and camels. But a desert is simply a place (1) ___ it hardly ever rains. The largest one on earth is not in Africa. It is Antarctica, which is covered with ice!\n\nLife in a hot desert is hard, but many animals have learnt to live there. The fennec fox has enormous ears that help it (2) ___ stay cool. Some beetles stand on their heads in the morning fog and let drops of water (3) ___ down their backs into their mouths. A camel can go for two weeks (4) ___ drinking, and then drink a hundred litres in ten minutes. By the way, there is no water in its hump. It is full of fat, which gives the animal (5) ___ when food is hard to find.",
-   "passageVi": "Khi nghe từ “sa mạc”, hầu hết chúng ta nghĩ đến cát và lạc đà. Nhưng sa mạc chỉ đơn giản là nơi (1) mà hầu như không bao giờ mưa. Sa mạc lớn nhất trái đất không ở châu Phi. Đó là Nam Cực, nơi phủ đầy băng!\n\nCuộc sống ở sa mạc nóng rất khắc nghiệt, nhưng nhiều loài vật đã học được cách sống ở đó. Cáo fennec có đôi tai khổng lồ giúp nó (2) để giữ mát. Một số loài bọ cánh cứng trồng đầu xuống đất trong sương sớm và để giọt nước (3) chảy dọc lưng vào miệng. Lạc đà có thể đi hai tuần (4) mà không uống nước, rồi uống một trăm lít trong mười phút. Nhân tiện, trong bướu lạc đà không có nước. Nó chứa đầy mỡ, cho con vật (5) năng lượng khi khó tìm thức ăn."
+   "passageVi": "Khi nghe từ “sa mạc”, hầu hết chúng ta nghĩ đến cát và lạc đà. Nhưng sa mạc chỉ đơn giản là nơi (1) mà hầu như không bao giờ mưa. Sa mạc lớn nhất trái đất không ở châu Phi. Đó là Nam Cực, nơi phủ đầy băng!\n\nCuộc sống ở sa mạc nóng rất khắc nghiệt, nhưng nhiều loài vật đã học được cách sống ở đó. Cáo fennec có đôi tai khổng lồ giúp nó (2) giữ mát. Một số loài bọ cánh cứng chổng ngược, đầu chúc xuống đất trong sương sớm và để giọt nước (3) chảy dọc lưng vào miệng. Lạc đà có thể đi hai tuần (4) mà không uống nước, rồi uống một trăm lít trong mười phút. Nhân tiện, trong bướu lạc đà không có nước. Nó chứa đầy mỡ, cho con vật (5) năng lượng khi khó tìm thức ăn."
   },
   {
    "part": "READING",
@@ -1493,7 +1498,9 @@
      "prompt": "He didn't tell me the truth. He didn't tell my parents the truth, either.\n→ He told ___",
      "accepted": [
       "neither me nor my parents the truth",
-      "He told neither me nor my parents the truth"
+      "neither my parents nor me the truth",
+      "He told neither me nor my parents the truth",
+      "He told neither my parents nor me the truth"
      ],
      "explanationVi": "neither … nor ….",
      "whyCorrect": "Hai câu phủ định → neither … nor.",
@@ -1579,7 +1586,9 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nI / prefer / go / by train / go / by plane.",
      "accepted": [
-      "I prefer going by train to going by plane."
+      "I prefer going by train to going by plane.",
+      "I prefer to go by train rather than go by plane",
+      "I prefer to go by train rather than to go by plane"
      ],
      "explanationVi": "prefer V-ing to V-ing.",
      "whyCorrect": "prefer going … to going.",
@@ -1611,12 +1620,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhy / not / we / organise / a farewell party / our teacher?",
      "accepted": [
-      "Why don't we organise a farewell party for our teacher."
+      "Why don't we organise a farewell party for our teacher?"
      ],
      "explanationVi": "Why don't we + V?: gợi ý.",
      "whyCorrect": "organise … for our teacher.",
      "translationVi": "Sao chúng ta không tổ chức tiệc chia tay cho thầy nhỉ?",
-     "speakEn": "Why don't we organise a farewell party for our teacher."
+     "speakEn": "Why don't we organise a farewell party for our teacher?"
     }
    ]
   }

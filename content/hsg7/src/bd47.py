@@ -7,7 +7,7 @@ mcq = (
  mc(V, "Students can get a ten per cent ___ on tickets if they show their cards.", "discount|account|amount|money", "discount: giảm giá.", "ten per cent discount.", ("account: tài khoản.", "amount: số lượng.", "money: tiền."), "Học sinh được giảm mười phần trăm giá vé nếu xuất trình thẻ.", ["discount|ˈdɪskaʊnt|giảm giá"]),
  mc(G, "Nobody phoned while I was out, ___?", "did they|didn't they|did he|was it", "Nobody → đuôi khẳng định với they.", "phoned → did they.", ("Nobody đã phủ định.", "Nobody thay bằng they.", "Sai trợ động từ."), "Lúc tôi ra ngoài không ai gọi, đúng không?"),
  mc(G, "The twins look so alike that I can't tell one from ___.", "the other|another|others|other", "one … the other: trong hai.", "Có hai người → the other.", ("another: một cái khác.", "others số nhiều.", "Thiếu the."), "Cặp sinh đôi giống nhau đến mức tôi không phân biệt được."),
- mc(G, "Could you show me ___ to use this machine?", "how|what|which|who", "how to V: cách làm.", "how to use.", ("Không hợp nghĩa.", "which cần danh từ.", "Không hợp nghĩa."), "Bạn chỉ mình cách dùng máy này được không?"),
+ mc(G, "Grandma taught me ___ to make spring rolls.", "how|what|which|who", "how to V: cách làm.", "how to make.", ("Không hợp nghĩa.", "which cần danh từ.", "Không hợp nghĩa."), "Bà dạy tôi cách làm nem rán."),
  mc(G, "The baby is sleeping, so please speak ___.", "more quietly|more quiet|quiet|quietest", "speak + trạng từ.", "more quietly: khẽ hơn.", ("Cần trạng từ.", "Cần trạng từ.", "Cần trạng từ."), "Em bé đang ngủ, xin nói khẽ hơn."),
  mc(V, "The bus ran ___ of petrol in the middle of the forest.", "out|off|away|over", "run out of: hết.", "ran out of petrol.", ("run off: chạy mất.", "run away: chạy trốn.", "run over: cán."), "Xe buýt hết xăng giữa rừng."),
  mc(C, "“What does your brother look like?” – “___”", "He's tall and thin.|He likes football.|He's fine, thank you.|He looks at the sky.", "look like? hỏi ngoại hình.", "tall and thin.", ("Trả lời What … like (thích).", "Trả lời How is he.", "Không hợp nghĩa."), "“Anh trai bạn trông thế nào?” – “Anh ấy cao và gầy.”"),
@@ -40,8 +40,8 @@ errors = (
 preps = (
  pp("I met an old friend ___ my way home from school.", "on", "on one's way home.", "on my way home.", "Trên đường đi học về tôi gặp bạn cũ."),
  pp("This song reminds me ___ my childhood.", "of", "remind sb of.", "reminds me of.", "Bài hát này làm tôi nhớ tuổi thơ."),
- pp("The ball rolled ___ the table, and I had to lie down to get it.", "under|beneath", "under: dưới.", "Phải nằm xuống để lấy → under.", "Quả bóng lăn xuống gầm bàn, tôi phải nằm xuống lấy."),
- pp("The meeting lasted ___ two hours.", "for|about|over", "for + khoảng thời gian.", "two hours → for.", "Cuộc họp kéo dài hai tiếng."),
+ pp("The ball rolled ___ the table, and I had to lie down to get it.", "under|beneath|underneath|below", "under: dưới.", "Phải nằm xuống để lấy → under.", "Quả bóng lăn xuống gầm bàn, tôi phải nằm xuống lấy."),
+ pp("The meeting lasted ___ two hours.", "for|about|over|around", "for + khoảng thời gian.", "two hours → for.", "Cuộc họp kéo dài hai tiếng."),
  pp("We are all ___ favour of a longer break.", "in", "in favour of: ủng hộ.", "Cụm in favour of.", "Tất cả chúng tôi ủng hộ giờ nghỉ dài hơn."),
  """• on my way home • remind of • under • for two hours • in favour of""")
 
@@ -52,11 +52,11 @@ You may think that such a long neck must have many bones. In fact, it has only s
 A long neck is useful for eating leaves from high trees, but drinking is a problem. A giraffe has to {3} its front legs wide apart to reach the water, and in that position it is easy for a lion to catch it. Luckily, it gets most of its water from leaves, so it needs to drink only once {4} two or three days.
 
 Giraffes hardly ever lie down. They sleep for {5} two hours a day, often for only five minutes at a time.""", [
- ("up", "stand up: đứng.", "gives birth standing up."),
+ ("up|upright", "stand up: đứng.", "gives birth standing up."),
  ("same", "the same … as.", "the same number as yours."),
- ("spread|put|open|move|place|stand", "spread … apart: dạng ra.", "spread its front legs wide apart."),
+ ("spread|keep|put|open|move|place|stand", "spread … apart: dạng ra.", "spread its front legs wide apart."),
  ("every|in", "once every two or three days.", "cứ hai, ba ngày một lần."),
- ("about|only|around|just|roughly|nearly|under", "about + số lượng.", "about two hours a day."),
+ ("about|almost|approximately|only|around|just|roughly|nearly|under", "about + số lượng.", "about two hours a day."),
 ], """• stand up. • the same … as. • spread … apart. • once every. • about two hours.""",
 """Hươu cao cổ là loài vật cao nhất trên cạn. Hươu con mới sinh đã cao hơn hầu hết đàn ông, và nó rơi từ độ cao gần hai mét xuống đất, vì mẹ nó {1} đứng khi sinh. Chưa đầy một tiếng sau nó đi được.
 
@@ -108,7 +108,7 @@ Nguyễn Thu Hà, 13 tuổi""")
 rws = (
  rw("My father started driving a lorry when he was twenty.", "My father has", "{driven|been driving} a lorry since he was twenty", "started when = has V3 since.", "→ has driven since.", "Bố tôi lái xe tải từ năm hai mươi tuổi."),
  rw("Is there a park in your town?", "Does your town", "have a park", "There is = have.", "→ Does your town have.", "Thị trấn của bạn có công viên không?"),
- rw("Jack couldn't sleep because of the noise.", "The noise prevented", "Jack from sleeping", "prevent sb from V-ing.", "→ prevented Jack from sleeping.", "Tiếng ồn làm Jack không ngủ được."),
+ rw("Jack couldn't sleep because of the noise.", "The noise prevented", "Jack from sleeping || Jack sleeping", "prevent sb from V-ing.", "→ prevented Jack from sleeping.", "Tiếng ồn làm Jack không ngủ được."),
  rw("“I will ring you tomorrow,” she said to Peter.", "She told Peter that she", "would {ring|phone|call} him {the next day|the following day}", "Gián tiếp: will → would; you → him; tomorrow → the next day.", "→ would ring him the next day.", "Cô ấy bảo Peter hôm sau sẽ gọi cho cậu."),
  rw("Whose is this umbrella?", "Who does", "this umbrella belong to", "Whose is …? = Who does … belong to?", "→ belong to.", "Chiếc ô này của ai?"),
  """• has driven since. • Does … have. • prevent sb from V-ing. • would ring … the next day. • belong to.""")

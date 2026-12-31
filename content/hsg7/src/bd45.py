@@ -17,14 +17,14 @@ verbs = (
  vb("The sun ___ (shine) when we woke up this morning.", "was shining", "Quá khứ tiếp diễn: cảnh nền.", "woke → was shining.", "Sáng nay khi chúng tôi thức dậy, trời đang nắng."),
  vb("This castle ___ (build) of wood nine hundred years ago.", "was built", "Bị động quá khứ đơn.", "ago → was built.", "Lâu đài này được xây bằng gỗ cách đây chín trăm năm."),
  vb("I'd love ___ (visit) the Amazon one day.", "to visit", "would love + to V.", "'d love → to visit.", "Tôi rất muốn một ngày nào đó đến thăm vùng Amazon."),
- vb("How often ___ your grandmother ___ (visit) you?", "does … visit || does, visit || does your grandmother visit", "How often → hiện tại đơn.", "your grandmother → does … visit.", "Bà bạn đến thăm bạn bao lâu một lần?"),
+ vb("How often ___ (your grandmother / visit) you?", "does your grandmother visit", "How often → hiện tại đơn.", "your grandmother → does … visit.", "Bà bạn đến thăm bạn bao lâu một lần?"),
  vb("If people ___ (stop) cutting down trees, there would be fewer floods.", "stopped", "Điều kiện loại 2: If + quá khứ đơn.", "would be → stopped.", "Nếu con người ngừng chặt cây, sẽ ít lũ lụt hơn."),
  """• was shining. • was built. • would love to V. • How often does. • If loại 2.""")
 
 wfs = (
  fw("The house was so ___ that I could hear my own heart. (QUIETLY)", "quiet", "quietly → quiet: yên tĩnh.", "so + tính từ + that.", "Ngôi nhà yên tĩnh đến mức tôi nghe được nhịp tim mình.", ["quiet|ˈkwaɪət|yên tĩnh"]),
  fw("My mother is a skilful ___. Her cakes are famous in our street. (BAKE)", "baker", "bake → baker: thợ làm bánh.", "a skilful + danh từ chỉ người.", "Mẹ tôi là thợ làm bánh khéo tay. Bánh của mẹ nổi tiếng cả phố.", ["baker|ˈbeɪkə(r)|thợ làm bánh"]),
- fw("The teacher was pleased with our ___ to the question. (SOLVE)", "solution", "solve → solution: lời giải.", "our + danh từ + to.", "Cô giáo hài lòng với lời giải của chúng tôi.", ["solution|səˈluːʃn|lời giải"]),
+ fw("The teacher was pleased with our ___ to the problem. (SOLVE)", "solution", "solve → solution: lời giải.", "our + danh từ + to.", "Cô giáo hài lòng với lời giải của chúng tôi.", ["solution|səˈluːʃn|lời giải"]),
  fw("Smoking is ___ to your health. (HARM)", "harmful", "harm → harmful: có hại.", "is + tính từ + to.", "Hút thuốc có hại cho sức khỏe.", ["harmful|ˈhɑːmfl|có hại"]),
  fw("The old man walked ___ down the stairs. (SLOW)", "slowly", "slow → slowly.", "walked + trạng từ.", "Ông cụ chậm rãi đi xuống cầu thang.", ["slowly|ˈsləʊli|chậm rãi"]),
  """• quiet. • baker. • solve → solution. • harmful. • slowly.""")
@@ -52,10 +52,10 @@ He took the berries to some monks. They made a drink from them, and it helped th
 From Africa coffee travelled to Arabia and then to Europe. In the seventeenth century there were more {3} three hundred coffee houses in London. People went there to read newspapers and talk. For a penny you could sit all day and listen to clever men, so the coffee houses were called “penny universities”.
 
 Coffee first {4} to Viet Nam in 1857. Today our country is the second largest producer in the world. In Hanoi you can even drink it {5} egg, a recipe that a barman invented in 1946, when milk was hard to find.""", [
- ("eating", "after + V-ing.", "after eating the red berries."),
+ ("eating|having|tasting|trying|chewing", "after + V-ing.", "after eating the red berries."),
  ("to", "help sb (to) V; chỗ trống là to.", "helped them to stay awake."),
  ("than", "more than: hơn.", "more than three hundred."),
- ("came", "come – came: quá khứ đơn (1857).", "Coffee first came to Viet Nam."),
+ ("came|travelled|traveled|got", "come – came: quá khứ đơn (1857).", "Coffee first came to Viet Nam."),
  ("with", "with egg: với trứng.", "drink it with egg."),
 ], """• after V-ing. • help sb to V. • more than. • came in 1857. • with egg.""",
 """Ai cũng biết mùi cà phê, nhưng ít người biết nó được phát hiện thế nào. Chuyện xưa kể rằng một người chăn dê ở Ethiopia nhận thấy đàn dê nhảy nhót suốt đêm sau khi {1} ăn quả đỏ của một loại cây bụi. Anh ăn thử và cũng không ngủ được.
@@ -94,7 +94,7 @@ Bọn tớ về cuối, cả hai đứa. Nhưng lần này vạch đích vẫn c
 rws = (
  rw("I have never tasted such good noodles.", "These are the", "best noodles {that |}I have ever {tasted|eaten|had}", "never … such = the best … ever.", "→ the best noodles I have ever tasted.", "Đây là món mì ngon nhất tôi từng ăn."),
  rw("The film started before we arrived at the cinema.", "When we arrived at the cinema, the film", "{had already started|had started}", "Quá khứ hoàn thành.", "started trước → had started.", "Khi chúng tôi đến rạp thì phim đã bắt đầu."),
- rw("Please open the window for me.", "Would you mind", "opening the window for me", "Would you mind + V-ing.", "open → opening.", "Bạn mở cửa sổ giúp mình được không?"),
+ rw("Please open the window for me.", "Would you mind", "opening the window for me || opening the window", "Would you mind + V-ing.", "open → opening.", "Bạn mở cửa sổ giúp mình được không?"),
  rw("Huong is a careful writer.", "Huong writes", "carefully", "careful writer → writes carefully.", "careful → carefully.", "Hương viết cẩn thận."),
  rw("“Where did you buy this lamp?” she asked me.", "She asked me where", "I had bought {that|the|this} lamp || I bought {that|the|this} lamp", "Gián tiếp: where + S + V lùi thì.", "did you buy → I had bought.", "Cô ấy hỏi tôi mua chiếc đèn ở đâu."),
  """• the best … ever. • had started. • Would you mind V-ing. • write carefully. • asked where I had bought.""")
@@ -102,7 +102,7 @@ rws = (
 cues = (
  cu("There / not / be / any / milk / left / the fridge.", "There {is not|isn't|was not|wasn't} any milk left in the fridge", "There isn't + không đếm được + left.", "isn't any milk left.", "Trong tủ lạnh không còn sữa."),
  cu("My parents / let / me / go / camping / last weekend.", "My parents let me go camping last weekend", "let sb V; quá khứ của let là let.", "let me go camping.", "Cuối tuần trước bố mẹ cho tôi đi cắm trại."),
- cu("It / be / kind / you / help / us.", "It {is|was|'s} {very |}kind of you to help us", "It is kind of sb to V.", "kind of you to help.", "Bạn thật tốt bụng khi giúp chúng tôi."),
+ cu("It / be / kind / you / help / us.", "It {is|was|'s} {|very }kind of you to help us", "It is kind of sb to V.", "kind of you to help.", "Bạn thật tốt bụng khi giúp chúng tôi."),
  cu("I / be / used / live / a noisy street.", "I {am|'m} used to living {on|in} a noisy street", "be used to + V-ing.", "am used to living.", "Tôi quen sống ở con phố ồn ào."),
  cu("The thief / arrest / the police / two hours / later.", "The thief was arrested by the police two hours later", "Bị động quá khứ đơn.", "was arrested by.", "Hai tiếng sau tên trộm bị cảnh sát bắt."),
  """• isn't any … left. • let sb V. • It is kind of you to V. • be used to V-ing. • was arrested by.""")

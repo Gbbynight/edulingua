@@ -16,7 +16,7 @@ mcq = (
 verbs = (
  vb("Nam ___ (not eat) anything since he got up this morning.", "{has not|hasn't|'s not} eaten", "since + mốc → hiện tại hoàn thành.", "since he got up → hasn't eaten.", "Từ lúc ngủ dậy sáng nay Nam chưa ăn gì."),
  vb("Mum always makes us ___ (wash) our hands before meals.", "wash", "make sb + V: bắt ai làm gì.", "makes us → wash.", "Mẹ luôn bắt chúng tôi rửa tay trước bữa ăn."),
- vb("The children ___ (play) hide-and-seek while their parents were cooking.", "were playing", "while: hai việc cùng diễn ra trong quá khứ.", "were cooking → were playing.", "Bọn trẻ chơi trốn tìm trong khi bố mẹ nấu ăn."),
+ vb("The children ___ (play) hide-and-seek while their parents were cooking.", "were playing || played", "while: hai việc cùng diễn ra trong quá khứ.", "were cooking → were playing.", "Bọn trẻ chơi trốn tìm trong khi bố mẹ nấu ăn."),
  vb("I'll lend you this comic as soon as I ___ (finish) it.", "finish || {have|'ve} finished", "as soon as + hiện tại khi nói về tương lai.", "I'll lend → finish.", "Mình sẽ cho bạn mượn cuốn truyện tranh ngay khi đọc xong."),
  vb("She suggested ___ (take) a taxi because it was raining hard.", "taking", "suggest + V-ing.", "suggested → taking.", "Cô ấy đề nghị đi taxi vì trời mưa to."),
  """• hasn't eaten since. • make sb V. • while + were V-ing. • as soon as + hiện tại. • suggest V-ing.""")
@@ -38,7 +38,7 @@ errors = (
  """• adj + enough. • such a + adj + N. • warm → warmer. • child → children. • asked where + S + V.""")
 
 preps = (
- pp("The plane flew ___ the clouds, so we couldn't see the ground.", "above|over", "above: phía trên.", "Bay trên mây nên không thấy mặt đất.", "Máy bay bay trên mây nên chúng tôi không thấy mặt đất."),
+ pp("The plane flew high ___ the clouds, so the sky around us was bright blue.", "above|over", "above: phía trên.", "Bay trên mây nên trời xanh.", "Máy bay bay cao phía trên mây nên bầu trời quanh chúng tôi xanh biếc."),
  pp("I usually go to school ___ foot.", "on", "on foot: đi bộ.", "Cụm cố định.", "Tôi thường đi bộ đến trường."),
  pp("He apologised ___ being late.", "for", "apologise for: xin lỗi vì.", "apologised + for + V-ing.", "Anh ấy xin lỗi vì đến muộn."),
  pp("My cat is asleep ___ the kitchen table, next to the bread!", "on", "on: trên bề mặt.", "Cạnh ổ bánh mì trên bàn → on.", "Con mèo của tôi đang ngủ trên bàn bếp, cạnh ổ bánh mì!"),
@@ -90,11 +90,11 @@ Viết thư sớm nhé,
 Ngân""")
 
 rws = (
- rw("It's a long time since we last met.", "We haven't", "met for a long time || seen each other for a long time", "It's … since + quá khứ = haven't V3 for.", "last met → haven't met for.", "Đã lâu chúng ta không gặp nhau."),
+ rw("It's a long time since we last met.", "We haven't", "met for a long time || seen each other for a long time || met each other for a long time || seen one another for a long time", "It's … since + quá khứ = haven't V3 for.", "last met → haven't met for.", "Đã lâu chúng ta không gặp nhau."),
  rw("“Don't touch the wet paint,” the man told us.", "The man told us", "not to touch the wet paint", "Mệnh lệnh phủ định gián tiếp: told sb not to V.", "Don't touch → not to touch.", "Người đàn ông bảo chúng tôi đừng chạm vào sơn ướt."),
  rw("The coffee was so hot that I couldn't drink it.", "The coffee was too", "hot {for me |}to drink", "too + adj + for sb + to V.", "so … that couldn't = too … to.", "Cà phê nóng quá tôi không uống được."),
  rw("How much does this schoolbag cost?", "What", "is the price of this schoolbag", "How much … cost? = What is the price of …?", "cost → the price of.", "Chiếc cặp này giá bao nhiêu?"),
- rw("Hai runs faster than any other boy in his class.", "Hai is", "the fastest {runner|boy} in his class", "So sánh hơn với mọi người = so sánh nhất.", "runs faster → the fastest runner.", "Hải là người chạy nhanh nhất lớp."),
+ rw("Hai runs faster than any other boy in his class.", "Hai is", "the fastest {runner|boy} in his class || the fastest in his class || a faster runner than any other boy in his class || the fastest of all the boys in his class || the fastest boy runner in his class", "So sánh hơn với mọi người = so sánh nhất.", "runs faster → the fastest runner.", "Hải là người chạy nhanh nhất lớp."),
  """• haven't met for. • told us not to. • too … to V. • What is the price of. • the fastest runner.""")
 
 cues = (

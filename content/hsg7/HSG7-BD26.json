@@ -889,7 +889,8 @@
      "type": "TEXT",
      "prompt": "While Mum was cutting onions, Dad ___ (make) the soup.",
      "accepted": [
-      "was making"
+      "was making",
+      "made"
      ],
      "explanationVi": "while: hai việc song song.",
      "whyCorrect": "was cutting → was making.",
@@ -1187,7 +1188,8 @@
      "type": "TEXT",
      "prompt": "Would you like to go ___ a walk with me?",
      "accepted": [
-      "for"
+      "for",
+      "on"
      ],
      "explanationVi": "go for a walk: đi dạo.",
      "whyCorrect": "Cụm cố định.",
@@ -1706,12 +1708,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhat / you / usually / do / your free time?",
      "accepted": [
-      "What do you usually do in your free time."
+      "What do you usually do in your free time?"
      ],
      "explanationVi": "in your free time; do + S + V?",
      "whyCorrect": "do you usually do.",
      "translationVi": "Bạn thường làm gì lúc rảnh?",
-     "speakEn": "What do you usually do in your free time."
+     "speakEn": "What do you usually do in your free time?"
     }
    ]
   }

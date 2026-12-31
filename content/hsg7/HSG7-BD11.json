@@ -1091,14 +1091,14 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "What [a lovely flowers] you have in your garden!",
+     "prompt": "What [a lovely flowers] these are!",
      "accepted": [
       "lovely flowers"
      ],
      "explanationVi": "What + adj + danh từ số nhiều (không a).",
      "whyCorrect": "flowers số nhiều → bỏ a.",
-     "translationVi": "Vườn nhà bạn có những bông hoa thật đẹp!",
-     "speakEn": "What lovely flowers you have in your garden!"
+     "translationVi": "Những bông hoa này đẹp quá!",
+     "speakEn": "What lovely flowers these are!"
     },
     {
      "section": "Sửa lỗi",
@@ -1337,7 +1337,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (5): ___ story do you like better?",
      "options": [
-      "Whose",
+      "Who",
       "How",
       "Which",
       "Whom"
@@ -1348,7 +1348,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Whose: của ai."
+       "why": "Who không đứng trước danh từ."
       },
       {
        "index": 1,
@@ -1561,10 +1561,12 @@
       "learnt French for two years",
       "been learning French for two years",
       "studied French for two years",
+      "been studying French for two years",
       "We have learned French for two years",
       "We have learnt French for two years",
       "We have been learning French for two years",
-      "We have studied French for two years"
+      "We have studied French for two years",
+      "We have been studying French for two years"
      ],
      "explanationVi": "started … ago = have V3 for.",
      "whyCorrect": "two years ago → for two years.",
@@ -1578,7 +1580,11 @@
      "prompt": "The teacher made the class write the poem again.\n→ The class was ___",
      "accepted": [
       "made to write the poem again",
-      "The class was made to write the poem again"
+      "made to write the poem again by the teacher",
+      "made by the teacher to write the poem again",
+      "The class was made to write the poem again",
+      "The class was made to write the poem again by the teacher",
+      "The class was made by the teacher to write the poem again"
      ],
      "explanationVi": "Bị động của make: be made to V.",
      "whyCorrect": "made the class write → was made to write.",
@@ -1640,8 +1646,7 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThis river / used / be / much cleaner / than / it / now.",
      "accepted": [
-      "This river used to be much cleaner than it is now.",
-      "This river used to be much cleaner than it's now."
+      "This river used to be much cleaner than it is now."
      ],
      "explanationVi": "used to V; much + so sánh hơn.",
      "whyCorrect": "used to be much cleaner.",

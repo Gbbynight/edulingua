@@ -963,7 +963,8 @@
      "type": "TEXT",
      "prompt": "Which team won the flower-___ contest? (ARRANGE)",
      "accepted": [
-      "arranging"
+      "arranging",
+      "arrangement"
      ],
      "explanationVi": "N + V-ing: flower-arranging: cắm hoa.",
      "whyCorrect": "flower-arranging contest.",
@@ -1136,20 +1137,20 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "• divide into • for part of the year • shiver with cold • around the corner • agree with",
+   "summaryVi": "• cut into • for part of the year • shiver with cold • around the corner • agree with",
    "questions": [
     {
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The teacher divided the class ___ four groups.",
+     "prompt": "Mum cut the melon ___ eight pieces.",
      "accepted": [
       "into"
      ],
-     "explanationVi": "divide into: chia thành.",
-     "whyCorrect": "divided into four groups.",
-     "translationVi": "Cô giáo chia lớp thành bốn nhóm.",
-     "speakEn": "The teacher divided the class into four groups."
+     "explanationVi": "cut into: cắt thành.",
+     "whyCorrect": "cut into eight pieces.",
+     "translationVi": "Mẹ cắt quả dưa thành tám miếng.",
+     "speakEn": "Mum cut the melon into eight pieces."
     },
     {
      "section": "Giới từ",
@@ -1370,8 +1371,8 @@
      "speakEn": "He walked for nearly fifty years, and it is said that some of his trees are still alive today."
     }
    ],
-   "passage": "Two hundred years ago a man called John Chapman walked across America with no shoes and a cooking pot on his head. Children laughed at him, but farmers were pleased to see him, because he (1) ___ them apple trees.\n\nEvery autumn he collected seeds from places where people made apple juice. They gave him the seeds for (2) ___. Then he went west, found a good piece of land near a river, put a fence round it and planted the seeds. (3) ___ he came back a few years later, he sold the young trees for a few cents each. If a family had no money, he took old clothes instead.\n\nHe never carried a gun, (4) ___ though there were bears and wolves in the forests. He slept outdoors and learnt several Indian languages, so he had friends everywhere.\n\nPeople gave him the name Johnny Appleseed. He walked for nearly fifty years, and it is said that some of his trees (5) ___ still alive today.",
-   "passageVi": "Hai trăm năm trước, một người tên John Chapman đi bộ khắp nước Mỹ, chân không giày và đầu đội cái nồi. Trẻ con cười ông, nhưng nông dân vui khi gặp, vì ông (1) mang cây táo đến cho họ.\n\nMùa thu nào ông cũng nhặt hạt ở những nơi người ta làm nước táo. Họ cho ông hạt (2) không lấy tiền. Rồi ông đi về phía tây, tìm mảnh đất tốt gần sông, rào lại và gieo hạt. (3) Khi quay lại vài năm sau, ông bán cây non mỗi cây vài xu. Nếu gia đình nào không có tiền, ông nhận quần áo cũ thay vào.\n\nÔng không bao giờ mang súng, (4) mặc dù trong rừng có gấu và sói. Ông ngủ ngoài trời và học được vài thứ tiếng của người da đỏ, nên đâu đâu ông cũng có bạn.\n\nNgười ta đặt tên ông là Johnny Hạt Táo. Ông đi gần năm mươi năm, và người ta nói vài cây của ông (5) vẫn còn sống đến nay."
+   "passage": "Two hundred years ago a man called John Chapman walked across America with no shoes and a cooking pot on his head. Children laughed at him, but farmers were pleased to see him, because he (1) ___ them apple trees.\n\nEvery autumn he collected seeds from places where people made apple juice. They gave him the seeds for (2) ___. Then he went west, found a good piece of land near a river, put a fence round it and planted the seeds. (3) ___ he came back a few years later, he sold the young trees for a few cents each. If a family had no money, he took old clothes instead.\n\nHe never carried a gun, (4) ___ though there were bears and wolves in the forests. He slept outdoors and learnt several Native American languages, so he had friends everywhere.\n\nPeople gave him the name Johnny Appleseed. He walked for nearly fifty years, and it is said that some of his trees (5) ___ still alive today.",
+   "passageVi": "Hai trăm năm trước, một người tên John Chapman đi bộ khắp nước Mỹ, chân không giày và đầu đội cái nồi. Trẻ con cười ông, nhưng nông dân vui khi gặp, vì ông (1) mang cây táo đến cho họ.\n\nMùa thu nào ông cũng nhặt hạt ở những nơi người ta làm nước táo. Họ cho ông hạt (2) không lấy tiền. Rồi ông đi về phía tây, tìm mảnh đất tốt gần sông, rào lại và gieo hạt. (3) Khi quay lại vài năm sau, ông bán cây non mỗi cây vài xu. Nếu gia đình nào không có tiền, ông nhận quần áo cũ thay vào.\n\nÔng không bao giờ mang súng, (4) mặc dù trong rừng có gấu và sói. Ông ngủ ngoài trời và học được vài thứ tiếng của người bản địa châu Mỹ, nên đâu đâu ông cũng có bạn.\n\nNgười ta đặt tên ông là Johnny Hạt Táo. Ông đi gần năm mươi năm, và người ta nói vài cây của ông (5) vẫn còn sống đến nay."
   },
   {
    "part": "READING",
@@ -1689,13 +1690,13 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIs / there / anything / I / can / do / help / you?",
      "accepted": [
-      "Is there anything that I can do to help you.",
-      "Is there anything I can do to help you"
+      "Is there anything I can do to help you?",
+      "Is there anything that I can do to help you"
      ],
      "explanationVi": "to V chỉ mục đích.",
      "whyCorrect": "anything I can do to help.",
      "translationVi": "Mình có thể làm gì để giúp bạn không?",
-     "speakEn": "Is there anything that I can do to help you."
+     "speakEn": "Is there anything I can do to help you?"
     }
    ]
   }

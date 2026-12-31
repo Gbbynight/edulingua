@@ -17,13 +17,13 @@ verbs = (
  vb("I've decided ___ (stop) eating sweets before bed.", "to stop", "decide + to V.", "decided → to stop.", "Tôi đã quyết định thôi ăn kẹo trước khi ngủ."),
  vb("This is the third time you ___ (lose) your key this month.", "{have|'ve} lost", "This is the first/second/third time + hiện tại hoàn thành.", "This is the third time → have lost.", "Đây là lần thứ ba trong tháng bạn làm mất chìa khóa."),
  vb("The school gate ___ (lock) at 6 p.m. every day.", "is locked", "Bị động hiện tại đơn.", "Cổng được khóa hằng ngày → is locked.", "Cổng trường được khóa lúc sáu giờ chiều mỗi ngày."),
- vb("Be quiet! The baby ___ (sleep).", "is sleeping", "Be quiet! → việc đang xảy ra.", "is + V-ing.", "Giữ yên lặng! Em bé đang ngủ."),
+ vb("Be quiet! Grandpa ___ (take) a nap.", "is taking", "Be quiet! → việc đang xảy ra.", "is + V-ing.", "Giữ yên lặng! Ông đang chợp mắt."),
  vb("I'm tired of ___ (listen) to the same song all day.", "listening", "be tired of + V-ing.", "of → listening.", "Tôi chán nghe đi nghe lại một bài hát cả ngày."),
  """• decide to V. • This is the third time + have V3. • is locked. • Be quiet! + is V-ing. • tired of V-ing.""")
 
 wfs = (
  fw("There are many kinds of ___ in a big city. (ENTERTAIN)", "entertainment", "entertain → entertainment (danh từ).", "kinds of + danh từ.", "Ở thành phố lớn có nhiều hình thức giải trí.", ["entertainment|ˌentəˈteɪnmənt|sự giải trí"]),
- fw("What is the correct ___ of this word? (PRONOUNCE)", "pronunciation", "pronounce → pronunciation (bỏ chữ o thứ hai).", "the correct + danh từ + of.", "Cách phát âm đúng của từ này là gì?", ["pronunciation|prəˌnʌnsiˈeɪʃn|cách phát âm"]),
+ fw("The teacher helped me with the ___ of difficult words. (PRONOUNCE)", "pronunciation", "pronounce → pronunciation (bỏ chữ o thứ hai).", "the + danh từ + of.", "Cô giáo giúp tôi phát âm những từ khó.", ["pronunciation|prəˌnʌnsiˈeɪʃn|cách phát âm"]),
  fw("Miss Hoa runs her small business very ___. (SUCCESS)", "successfully", "success → successful → successfully (trạng từ).", "runs + trạng từ.", "Cô Hoa điều hành việc kinh doanh nhỏ rất thành công.", ["successfully|səkˈsesfəli|một cách thành công"]),
  fw("My aunt works as a ___ at the local orphanage on Sundays. (VOLUNTARY)", "volunteer", "voluntary (tính từ) → volunteer (danh từ): tình nguyện viên.", "as a + danh từ chỉ người.", "Chủ nhật cô tôi làm tình nguyện viên ở trại trẻ mồ côi địa phương.", ["volunteer|ˌvɒlənˈtɪə|tình nguyện viên"]),
  fw("Sit in this chair. It's more ___ than that one. (COMFORT)", "comfortable", "comfort → comfortable (tính từ): thoải mái.", "more + tính từ + than.", "Ngồi ghế này đi. Nó thoải mái hơn ghế kia.", ["comfortable|ˈkʌmftəbl|thoải mái"]),
@@ -31,7 +31,7 @@ wfs = (
 
 errors = (
  fix("He has been waiting there [for] half past six.", "since", "since + mốc thời gian.", "half past six là mốc → since.", "Anh ấy đợi ở đó từ sáu rưỡi."),
- fix("Going by bus is [many] cheaper than going by taxi.", "much|far", "much/far + so sánh hơn để nhấn mạnh.", "many không đứng trước tính từ so sánh.", "Đi xe buýt rẻ hơn nhiều so với đi taxi."),
+ fix("Going by bus is [many] cheaper than going by taxi.", "much|far|a lot|a bit|a little", "much/far + so sánh hơn để nhấn mạnh.", "many không đứng trước tính từ so sánh.", "Đi xe buýt rẻ hơn nhiều so với đi taxi."),
  fix("The sofa is [among] the bookcase and the window.", "between", "between A and B.", "Hai vật → between.", "Ghế sô-pha ở giữa tủ sách và cửa sổ."),
  fix("They do their best [keeping] their village clean.", "to keep", "do one's best + to V.", "best → to keep.", "Họ cố hết sức giữ làng mình sạch."),
  fix("Neither my father nor my mother [like] horror films.", "likes", "Neither … nor: chia theo chủ ngữ sau.", "my mother (số ít) → likes.", "Cả bố lẫn mẹ tôi đều không thích phim kinh dị."),
@@ -97,7 +97,7 @@ rws = (
 
 cues = (
  cu("Nam / so / strong / he / can / carry / two heavy bags.", "Nam is so strong that he can carry two heavy bags || Nam is so strong he can carry two heavy bags", "so + adj + that.", "is so strong that.", "Nam khỏe đến mức mang được hai túi nặng."),
- cu("Tam / used / type / faster / she / do / now.", "Tam used to type faster than she does now", "used to + V; so sánh hơn của trạng từ.", "used to type faster than she does.", "Trước đây Tâm đánh máy nhanh hơn bây giờ."),
+ cu("Tam / used / swim / faster / he / do / now.", "Tam used to swim faster than he does now", "used to + V; so sánh hơn của trạng từ.", "used to swim faster than he does.", "Trước đây Tâm bơi nhanh hơn bây giờ."),
  cu("When / you / last / ride / a bicycle?", "When did you last ride a bicycle?", "Hỏi lần cuối trong quá khứ: When did … last V?", "did you last ride.", "Lần cuối bạn đi xe đạp là khi nào?"),
  cu("My grandmother / be / a nurse / before / she / retire.", "My grandmother was a nurse before she retired || My grandmother had been a nurse before she retired", "Hai việc trong quá khứ với before.", "was … before she retired.", "Bà tôi là y tá trước khi về hưu."),
  cu("Would / you / like / come / my house / tea / this afternoon?", "Would you like to come to my house for tea this afternoon?", "Would you like + to V; for tea.", "to come to … for tea.", "Chiều nay bạn đến nhà mình uống trà nhé?"),

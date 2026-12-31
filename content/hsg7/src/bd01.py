@@ -34,7 +34,7 @@ errors = (
  fix("We were [astonish] to see snow in the middle of April.", "astonished", "be + tính từ -ed chỉ cảm xúc.", "were astonished: rất ngạc nhiên.", "Chúng tôi ngạc nhiên khi thấy tuyết vào giữa tháng Tư."),
  fix("My brother runs [more fast] than anyone in his team.", "faster", "fast → faster: tính/trạng từ ngắn thêm -er.", "Không dùng more với fast.", "Anh tôi chạy nhanh hơn mọi người trong đội."),
  fix("This charity helps families who are in [needs].", "need", "in need: gặp khó khăn, thiếu thốn.", "need trong cụm này không có -s.", "Tổ chức từ thiện này giúp các gia đình gặp khó khăn."),
- fix("The [journey guide] showed us around the old citadel.", "tour guide|guide", "tour guide: hướng dẫn viên du lịch.", "journey không ghép với guide.", "Hướng dẫn viên đưa chúng tôi đi tham quan thành cổ."),
+ fix("The [journey guide] showed us around the old citadel.", "tour guide|guide|tourist guide", "tour guide: hướng dẫn viên du lịch.", "journey không ghép với guide.", "Hướng dẫn viên đưa chúng tôi đi tham quan thành cổ."),
  """• besides khác beside. • be astonished. • fast → faster. • in need. • tour guide.""")
 
 preps = (
@@ -42,7 +42,7 @@ preps = (
  pp("Our plane took ___ an hour late because of the fog.", "off", "take off: cất cánh.", "Máy bay cất cánh → took off.", "Máy bay của chúng tôi cất cánh muộn một tiếng vì sương mù."),
  pp("A doctor ___ profession, Mr. Long also writes children's books.", "by", "by profession: về nghề nghiệp.", "Cụm cố định by profession.", "Làm nghề bác sĩ, chú Long còn viết sách thiếu nhi."),
  pp("Don't throw stones ___ the birds.", "at", "throw sth at: ném vào (để làm trúng).", "throw … at the birds.", "Đừng ném đá vào chim."),
- pp("Rice is different ___ wheat in many ways.", "from", "different from: khác với.", "different + from.", "Lúa gạo khác lúa mì ở nhiều điểm."),
+ pp("Rice is different ___ wheat in many ways.", "from|to", "different from: khác với.", "different + from.", "Lúa gạo khác lúa mì ở nhiều điểm."),
  """• take pride in • take off • by profession • throw at • different from""")
 
 cl = ("""If you visit a beach on a windy day, you may see people riding the waves on long, flat boards. This sport is called surfing, and it is older than most people think. Hundreds of years {1}, fishermen in Hawaii found that they could get back to land quickly by riding on a big wave. At first they used only their bodies, but later they stood on heavy boards {2} from wood.
@@ -52,7 +52,7 @@ Surfing looks easy, but it is not. You have to learn {3} to stand up at the righ
  ("made|make|making|makes", "Phân từ hai rút gọn: boards (which were) made from wood.", "Ván được làm từ gỗ → made.", ("Cần dạng bị động.", "Ván không tự làm.", "Câu đã có động từ chính stood.")),
  ("how|what|who|which", "learn how to V: học cách làm gì.", "learn how to stand up.", ("what to + V cần thiếu tân ngữ.", "who chỉ người.", "which cần sự lựa chọn.")),
  ("alone|lonely|only|single", "go out alone: đi một mình.", "alone bổ nghĩa cho động từ go out.", ("lonely: cô đơn, là tính từ.", "only: chỉ.", "single: đơn lẻ, đứng trước danh từ.")),
- ("get|do|have|be able", "get better: tiến bộ hơn.", "get + so sánh hơn: trở nên.", ("do better cần nghĩa làm tốt hơn trong một việc cụ thể, không hợp với soon ở đây.", "have better thiếu danh từ.", "be able phải có to + V.")),
+ ("get|make|have|be able", "get better: tiến bộ hơn.", "get + so sánh hơn: trở nên.", ("make cần tân ngữ, không dùng theo nghĩa này.", "have better thiếu danh từ.", "be able phải có to + V.")),
 ], """• years ago. • made from. • learn how to. • alone khác lonely. • get better.""",
 """Nếu ra biển vào một ngày nhiều gió, bạn có thể thấy người ta cưỡi sóng trên những tấm ván dài và phẳng. Môn thể thao này gọi là lướt sóng, và nó lâu đời hơn nhiều người nghĩ. {1} Cách đây hàng trăm năm, ngư dân ở Hawaii nhận ra họ có thể về bờ nhanh bằng cách cưỡi một con sóng lớn. Lúc đầu họ chỉ dùng thân mình, nhưng về sau họ đứng trên những tấm ván nặng {2} làm từ gỗ.
 
@@ -79,7 +79,7 @@ rws = (
  rw("The baby started crying the moment his mother left the room.", "No sooner", "had {his|the baby's} mother left the room than the baby {started|began} {crying|to cry}", "No sooner had + S + V3 + than + quá khứ đơn: vừa mới … thì ….", "Đảo ngữ: had his mother left … than the baby started crying.", "Mẹ vừa ra khỏi phòng thì em bé bắt đầu khóc."),
  rw("I'm sorry that I didn't bring my camera.", "I wish", "{|that }I {had|'d} brought my camera", "wish + quá khứ hoàn thành: tiếc việc đã qua.", "didn't bring → had brought.", "Giá mà tôi đã mang theo máy ảnh."),
  rw("Mr. Nam is determined to keep working after he is sixty.", "Mr. Nam has no intention", "of {stopping|giving up|quitting} {work|working} after he is sixty", "have no intention of + V-ing: không có ý định.", "keep working → of stopping working.", "Chú Nam không có ý định nghỉ làm sau tuổi sáu mươi."),
- rw("Everyone was surprised at how well Mai sang.", "It surprised everyone that", "Mai {sang|could sing} so well || Mai was {so|such a} good {at singing|singer}", "It surprised + O + that + mệnh đề.", "how well Mai sang → Mai sang so well.", "Việc Mai hát hay như vậy làm mọi người ngạc nhiên."),
+ rw("Everyone was surprised at how well Mai sang.", "It surprised everyone that", "Mai {sang|could sing} so well || Mai was so good at singing || Mai was such a good singer", "It surprised + O + that + mệnh đề.", "how well Mai sang → Mai sang so well.", "Việc Mai hát hay như vậy làm mọi người ngạc nhiên."),
  rw("She didn't know that he was a teacher, so she asked him that question.", "If she had known", "{|that }he was a teacher, she {would not|wouldn't} have asked him that question", "Điều kiện loại 3: If + had V3, would have V3.", "didn't know → had known; asked → wouldn't have asked.", "Nếu biết ông ấy là giáo viên, cô ấy đã không hỏi câu đó."),
  """• No sooner had S V3 than. • wish + had V3. • have no intention of V-ing. • It surprised everyone that. • Điều kiện loại 3.""")
 

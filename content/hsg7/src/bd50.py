@@ -15,11 +15,11 @@ mcq = (
 
 verbs = (
  vb("Our cat enjoys ___ (stroke) behind the ears.", "being stroked", "enjoy + being V3 (bị động).", "được vuốt → being stroked.", "Mèo nhà tôi thích được vuốt sau tai."),
- vb("Two plates ___ (break) while the table was being moved.", "were broken", "Bị động quá khứ đơn.", "while … was being moved → were broken.", "Hai cái đĩa bị vỡ khi chuyển bàn."),
- vb("The lift ___ (repair). We can use it again now.", "has been repaired || has just been repaired", "Bị động hiện tại hoàn thành.", "now dùng được → has been repaired.", "Thang máy đã sửa xong. Giờ dùng lại được rồi."),
- vb("How many times ___ you ___ (fall) off your bike this month?", "have … fallen || have, fallen || have you fallen", "this month → hiện tại hoàn thành.", "fall – fallen.", "Tháng này bạn ngã xe mấy lần?"),
+ vb("Two plates ___ (break) while the table was being moved.", "were broken || broke || got broken", "Bị động quá khứ đơn.", "while … was being moved → were broken.", "Hai cái đĩa bị vỡ khi chuyển bàn."),
+ vb("The lift ___ (just / repair). We can use it again now.", "has just been repaired", "Bị động hiện tại hoàn thành.", "just … now → has just been repaired.", "Thang máy vừa sửa xong. Giờ dùng lại được rồi."),
+ vb("How many times ___ (you / fall) off your bike this month?", "have you fallen", "this month → hiện tại hoàn thành.", "fall – fallen; đảo have lên trước you.", "Tháng này bạn ngã xe mấy lần?"),
  vb("I rang Huy at nine, but he ___ (have) a shower at the time.", "was having || was taking", "at the time → quá khứ tiếp diễn.", "rang → was having.", "Mình gọi Huy lúc chín giờ nhưng lúc đó cậu ấy đang tắm."),
- """• enjoy being V3. • were broken. • has been repaired. • have you fallen this month. • was having at the time.""")
+ """• enjoy being V3. • were broken. • has just been repaired. • have you fallen this month. • was having at the time.""")
 
 wfs = (
  fw("The Prime Minister gave a short ___ at the ceremony. (SPEAK)", "speech", "speak → speech: bài phát biểu.", "a short + danh từ.", "Thủ tướng phát biểu ngắn tại buổi lễ.", ["speech|spiːtʃ|bài phát biểu"]),
@@ -33,14 +33,14 @@ errors = (
  fix("We went on a [two-days] trip to the mountains.", "two-day", "Số đếm + N số ít làm tính từ.", "two-days → two-day.", "Chúng tôi đi chơi núi hai ngày."),
  fix("[Despite] the shop was closed, the lights were still on.", "Although|Though|Even though", "Although + mệnh đề; despite + danh từ.", "the shop was closed là mệnh đề → Although.", "Dù cửa hàng đã đóng cửa, đèn vẫn sáng."),
  fix("The more I listen to this song, the [most] I like it.", "more", "The more …, the more ….", "most → more.", "Càng nghe bài này tôi càng thích."),
- fix("The fog was so thick that we [couldn't hardly] see the road.", "could hardly", "hardly đã mang nghĩa phủ định.", "Bỏ n't.", "Sương dày đến mức chúng tôi hầu như không thấy đường."),
+ fix("The fog was so thick that we [couldn't hardly] see the road.", "could hardly|couldn't|could not", "hardly đã mang nghĩa phủ định.", "Bỏ n't.", "Sương dày đến mức chúng tôi hầu như không thấy đường."),
  fix("They apologised [of] making so much noise.", "for", "apologise for + V-ing.", "of → for.", "Họ xin lỗi vì làm ồn quá."),
  """• a two-day trip. • Although + mệnh đề. • The more, the more. • could hardly. • apologise for.""")
 
 preps = (
  pp("Halloween is ___ the thirty-first of October.", "on", "on + ngày.", "on the thirty-first.", "Halloween là ngày ba mươi mốt tháng Mười."),
  pp("The children went from house to house, asking ___ sweets.", "for", "ask for: xin.", "asking for sweets.", "Bọn trẻ đi từ nhà này sang nhà khác xin kẹo."),
- pp("My cousin dressed up ___ a pirate for the party.", "as", "dress up as: hóa trang thành.", "dressed up as a pirate.", "Em họ tôi hóa trang thành cướp biển đi dự tiệc."),
+ pp("My cousin dressed up ___ a pirate for the party.", "as|like", "dress up as: hóa trang thành.", "dressed up as a pirate.", "Em họ tôi hóa trang thành cướp biển đi dự tiệc."),
  pp("There is a small light ___ the pumpkin.", "inside|in", "inside: bên trong.", "inside the pumpkin.", "Bên trong quả bí có ngọn đèn nhỏ."),
  pp("They were frightened ___ the strange noise.", "by|of|at", "frightened by/of.", "frightened by the noise.", "Họ sợ hãi vì tiếng động lạ."),
  """• on + ngày • ask for • dress up as • inside • frightened by""")
@@ -93,7 +93,7 @@ Hai mươi sáu người đến. Mất một tiếng mới tìm được hộp, 
 
 rws = (
  rw("It's two years since I last ate octopus.", "I haven't", "eaten octopus for two years", "It's … since … last = haven't V3 for.", "→ haven't eaten for two years.", "Hai năm rồi tôi chưa ăn bạch tuộc."),
- rw("The road was so icy that we couldn't drive on it.", "The road was too", "icy for us to drive on", "so … that … not = too … for sb to V.", "→ too icy for us to drive on (bỏ it).", "Đường quá trơn vì băng nên chúng tôi không lái xe được."),
+ rw("The road was so icy that we couldn't drive on it.", "The road was too", "icy for us to drive on || icy to drive on", "so … that … not = too … for sb to V.", "→ too icy for us to drive on (bỏ it).", "Đường quá trơn vì băng nên chúng tôi không lái xe được."),
  rw("You must finish this work before Friday.", "This work", "must be finished before Friday", "Bị động với must: must be V3.", "→ must be finished.", "Việc này phải xong trước thứ Sáu."),
  rw("I don't have a map, so I can't find the museum.", "If I had", "a map, I {could|would be able to} find the museum", "Điều kiện loại 2.", "→ If I had a map, I could find.", "Nếu có bản đồ, tôi có thể tìm ra bảo tàng."),
  rw("“Why are you crying, Mi?” her father asked.", "Mi's father asked her why", "she was crying", "Gián tiếp: why + S + V lùi thì.", "are you → she was.", "Bố hỏi Mi vì sao khóc."),

@@ -14,7 +14,7 @@ mcq = (
  """• asked if. • not any. • crowded. • prefer V-ing to V-ing. • be going to: có dấu hiệu. • Neither of + số ít. • give birth to. • such nice weather. • the first to V.""")
 
 verbs = (
- vb("I'm sorry I'm late. ___ you ___ (wait) long?", "Have … been waiting || have, been waiting || Have you been waiting || Have … waited || have, waited", "Hiện tại hoàn thành tiếp diễn: việc kéo dài đến nay.", "waiting long → Have you been waiting.", "Xin lỗi mình đến muộn. Bạn đợi lâu chưa?"),
+ vb("I'm sorry I'm late. ___ (you / wait) long?", "Have you been waiting || Have you waited", "Hiện tại hoàn thành tiếp diễn: việc kéo dài đến nay.", "waiting long → Have you been waiting.", "Xin lỗi mình đến muộn. Bạn đợi lâu chưa?"),
  vb("Water ___ (freeze) at zero degrees Celsius.", "freezes", "Sự thật → hiện tại đơn.", "Water → freezes.", "Nước đóng băng ở không độ C."),
  vb("The thief ran away when he ___ (hear) the dog.", "heard", "Quá khứ đơn: hear – heard.", "ran away → heard.", "Tên trộm bỏ chạy khi nghe tiếng chó."),
  vb("My parents don't let me ___ (stay) up late on school nights.", "stay", "let sb + V.", "let me → stay.", "Bố mẹ không cho tôi thức khuya vào những tối hôm sau đi học."),
@@ -39,26 +39,26 @@ errors = (
 
 preps = (
  pp("The cat jumped ___ the wall and ran into our garden.", "over|off|from", "over: qua.", "jumped over the wall.", "Con mèo nhảy qua tường rồi chạy vào vườn nhà tôi."),
- pp("My name is ___ the top of the list.", "at", "at the top of.", "at the top of the list.", "Tên tôi ở đầu danh sách."),
- pp("Mr. Son is responsible ___ the school garden.", "for", "responsible for: chịu trách nhiệm.", "responsible + for.", "Thầy Sơn phụ trách khu vườn trường."),
+ pp("My name is ___ the top of the list.", "at|near", "at the top of.", "at the top of the list.", "Tên tôi ở đầu danh sách."),
+ pp("Too much salt is bad ___ your health.", "for", "bad for: có hại cho.", "bad + for.", "Quá nhiều muối có hại cho sức khỏe."),
  pp("The baby has been asleep ___ two hours.", "for|over", "for + khoảng thời gian.", "two hours → for.", "Em bé ngủ được hai tiếng rồi."),
  pp("Could you turn the music ___, please? I can't hear you on the phone.", "down|off", "turn down: vặn nhỏ.", "Không nghe được → turn down.", "Bạn vặn nhỏ nhạc được không? Mình không nghe thấy bạn qua điện thoại."),
- """• over the wall • at the top of • responsible for • for + khoảng thời gian • turn down""")
+ """• over the wall • at the top of • bad for • for + khoảng thời gian • turn down""")
 
-cl = ("""Camels are often called the ships of the desert, and it is easy to understand why. They can walk for more than a week {1} drinking. When they do find water, they can drink a hundred litres in about ten minutes.
+cl = ("""Camels are often called the ships of the desert, and it is easy to understand why. They carry people and heavy bags across hot sand, {1} there are no roads and no wells for many kilometres.
 
 Many people think that the hump is full {2} water. In fact, it is made of fat, which the animal uses when there is nothing to eat. As the fat is used up, the hump becomes soft and falls to one side.
 
 The camel's body is perfect for its home. It can close its nose {3} keep out the sand, and it has two rows of long eyelashes. Its wide feet do not sink into the ground. Its thick coat looks too warm, but it {4} the animal from the hot sun.
 
 Camels are not always friendly. If they are angry, they throw the food in their stomachs at the person who has annoyed them, so it is {5} to be polite!""", [
- ("without|before|instead|unless", "without + V-ing: mà không.", "walk without drinking.", ("before không hợp nghĩa.", "Cần instead of.", "unless + mệnh đề.")),
+ ("where|which|who|what", "where: nơi mà.", "sand, where there are no roads.", ("which cần thiếu chủ ngữ/tân ngữ.", "who chỉ người.", "what không đứng sau danh từ.")),
  ("of|with|by|in", "full of: đầy.", "full of water.", ("filled with.", "Sai giới từ.", "Sai giới từ.")),
  ("to|for|by|that", "to V chỉ mục đích.", "to keep out the sand.", ("for + V-ing/N.", "by + V-ing.", "that cần mệnh đề.")),
  ("protects|protest|prevents|provides", "protect sb from sth: bảo vệ khỏi.", "protects the animal from the hot sun.", ("protest: phản đối.", "prevent sb from + V-ing.", "provide: cung cấp.")),
  ("better|well|worse|rather", "it is better to V.", "it is better to be polite.", ("well là trạng từ.", "worse: tệ hơn, trái nghĩa.", "rather không hợp ở đây.")),
-], """• without V-ing. • full of. • to V: mục đích. • protect from. • it is better to V.""",
-"""Lạc đà thường được gọi là con tàu của sa mạc, và dễ hiểu vì sao. Chúng có thể đi hơn một tuần {1} mà không uống nước. Khi tìm được nước, chúng có thể uống một trăm lít trong khoảng mười phút.
+], """• where. • full of. • to V: mục đích. • protect from. • it is better to V.""",
+"""Lạc đà thường được gọi là con tàu của sa mạc, và dễ hiểu vì sao. Chúng chở người và những bao hàng nặng băng qua cát nóng, {1} nơi nhiều cây số không có đường và không có giếng.
 
 Nhiều người nghĩ cái bướu {2} chứa đầy nước. Thật ra nó làm bằng mỡ, để con vật dùng khi không có gì ăn. Khi mỡ dùng hết, bướu mềm đi và đổ sang một bên.
 

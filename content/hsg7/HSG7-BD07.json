@@ -693,7 +693,7 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "Do you know ___ the museum is open on Mondays?",
+     "prompt": "I wonder ___ the museum is open on Mondays.",
      "options": [
       "that",
       "what",
@@ -706,7 +706,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "that không dùng trong câu hỏi."
+       "why": "that không đi sau wonder."
       },
       {
        "index": 1,
@@ -717,8 +717,8 @@
        "why": "which cần sự lựa chọn."
       }
      ],
-     "translationVi": "Bạn có biết bảo tàng có mở cửa thứ Hai không?",
-     "speakEn": "Do you know whether the museum is open on Mondays?"
+     "translationVi": "Không biết bảo tàng có mở cửa thứ Hai không.",
+     "speakEn": "I wonder whether the museum is open on Mondays."
     },
     {
      "section": "Ngữ pháp",
@@ -1555,24 +1555,32 @@
       "older than anybody else in the village",
       "older than everyone else in the village",
       "older than everybody else in the village",
+      "the oldest in the village",
+      "the oldest villager",
       "Mrs. Sau is the oldest person in the village",
       "Mrs. Sau is the oldest woman in the village",
       "Mrs. Sau is older than anyone else in the village",
       "Mrs. Sau is older than anybody else in the village",
       "Mrs. Sau is older than everyone else in the village",
       "Mrs. Sau is older than everybody else in the village",
+      "Mrs. Sau is the oldest in the village",
+      "Mrs. Sau is the oldest villager",
       "Mrs Sau is the oldest person in the village",
       "Mrs Sau is the oldest woman in the village",
       "Mrs Sau is older than anyone else in the village",
       "Mrs Sau is older than anybody else in the village",
       "Mrs Sau is older than everyone else in the village",
       "Mrs Sau is older than everybody else in the village",
+      "Mrs Sau is the oldest in the village",
+      "Mrs Sau is the oldest villager",
       "Mrs.Sau is the oldest person in the village",
       "Mrs.Sau is the oldest woman in the village",
       "Mrs.Sau is older than anyone else in the village",
       "Mrs.Sau is older than anybody else in the village",
       "Mrs.Sau is older than everyone else in the village",
-      "Mrs.Sau is older than everybody else in the village"
+      "Mrs.Sau is older than everybody else in the village",
+      "Mrs.Sau is the oldest in the village",
+      "Mrs.Sau is the oldest villager"
      ],
      "explanationVi": "Nobody is older than X = X is the oldest.",
      "whyCorrect": "→ is the oldest person.",
@@ -1676,12 +1684,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow long / it / take / you / walk / school / every day?",
      "accepted": [
-      "How long does it take you to walk to school every day."
+      "How long does it take you to walk to school every day?"
      ],
      "explanationVi": "How long does it take sb to V?",
      "whyCorrect": "does it take you to walk.",
      "translationVi": "Mỗi ngày bạn đi bộ đến trường mất bao lâu?",
-     "speakEn": "How long does it take you to walk to school every day."
+     "speakEn": "How long does it take you to walk to school every day?"
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1707,17 +1715,21 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIf / it / not rain / tomorrow, / we / go / camping.",
      "accepted": [
       "If it does not rain tomorrow, we will go camping.",
+      "If it does not rain tomorrow we will go camping.",
       "If it does not rain tomorrow, we'll go camping",
-      "If it doesn't rain tomorrow, we will go camping",
-      "If it doesn't rain tomorrow, we'll go camping",
-      "If it does not rain tomorrow we will go camping",
       "If it does not rain tomorrow we'll go camping",
+      "If it doesn't rain tomorrow, we will go camping",
       "If it doesn't rain tomorrow we will go camping",
+      "If it doesn't rain tomorrow, we'll go camping",
       "If it doesn't rain tomorrow we'll go camping",
+      "If it does not rain tomorrow we will go camping",
       "If it doesn't rain tomorrow, we will go camping.",
+      "If it doesn't rain tomorrow we will go camping.",
       "If it does not rain tomorrow, we'll go camping.",
+      "If it does not rain tomorrow we'll go camping.",
       "If it does not rain tomorrow, we will go camping",
-      "If it doesn't rain tomorrow, we'll go camping."
+      "If it doesn't rain tomorrow, we'll go camping.",
+      "If it doesn't rain tomorrow we'll go camping."
      ],
      "explanationVi": "Điều kiện loại 1: If + hiện tại đơn, will + V.",
      "whyCorrect": "doesn't rain … will go.",

@@ -9,7 +9,7 @@ mcq = (
  mc(V, "Pho is my ___ dish. I could eat it every day.", "favourite|favourable|likely|preferring", "favourite: yêu thích nhất.", "my favourite dish.", ("favourable: thuận lợi.", "likely: có khả năng.", "Không dùng làm tính từ như vậy."), "Phở là món yêu thích của tôi. Tôi có thể ăn hằng ngày."),
  mc(G, "Did you put ___ salt in the soup? It tastes strange.", "much|many|a few|few", "much + danh từ không đếm được.", "salt không đếm được → much.", ("many + danh từ đếm được.", "a few + danh từ đếm được.", "few + danh từ đếm được."), "Bạn có cho nhiều muối vào canh không? Nó có vị lạ."),
  mc(V, "He broke the window on ___. He wanted everyone to look at him.", "purpose|accident|reason|mistake", "on purpose: cố ý.", "Muốn mọi người chú ý → cố ý.", ("by accident: vô tình.", "Không nói on reason.", "by mistake: do nhầm."), "Cậu ấy cố ý làm vỡ cửa sổ. Cậu muốn mọi người nhìn mình."),
- mc(G, "I have known Mr. Minh since he ___ next door to us.", "lived|lives|has lived|living", "since + quá khứ đơn.", "since he lived.", ("Sau since cần quá khứ đơn.", "Sau since cần quá khứ đơn.", "Cần động từ chia thì."), "Tôi quen ông Minh từ hồi ông sống cạnh nhà chúng tôi."),
+ mc(G, "I have known Mr. Minh since he ___ to our street.", "moved|moves|has moved|moving", "since + quá khứ đơn (mốc thời gian).", "since he moved.", ("Mốc trong quá khứ → quá khứ đơn.", "Việc chuyển đến là một mốc đã qua → quá khứ đơn.", "Cần động từ chia thì."), "Tôi quen ông Minh từ khi ông chuyển đến phố chúng tôi."),
  mc(C, "“See you at the bus stop at seven.” – “___”", "OK. Don't be late!|Yes, I saw it.|No, it isn't.|The bus is blue.", "Đáp lại lời hẹn gặp.", "Đồng ý và nhắc đúng giờ.", ("Sai thì, sai nghĩa.", "Không phải câu hỏi be.", "Không liên quan."), "“Bảy giờ gặp ở trạm xe buýt nhé.” – “Được. Đừng đến muộn đấy!”"),
  """• shorter and shorter. • is spoken. • smell + adj. • tell me if + S + V. • take a break. • favourite. • much salt. • on purpose. • since + quá khứ đơn.""")
 
@@ -42,7 +42,7 @@ preps = (
  pp("We arrived ___ the station just in time.", "at", "arrive at + địa điểm nhỏ.", "the station → at.", "Chúng tôi đến ga vừa kịp giờ."),
  pp("This bus goes ___ my house, so I can wave to Mum.", "past|by", "go past: đi ngang qua.", "Xe chạy ngang nhà.", "Xe buýt này đi ngang nhà tôi nên tôi có thể vẫy mẹ."),
  pp("The old man lives ___ himself in a small cottage.", "by", "by oneself: một mình.", "by himself.", "Ông cụ sống một mình trong ngôi nhà nhỏ."),
- pp("You must try to cut ___ on sweets.", "down", "cut down on: cắt giảm.", "cut down on sweets.", "Bạn phải cố ăn ít đồ ngọt lại."),
+ pp("You must try to cut ___ on sweets.", "down|back", "cut down on: cắt giảm.", "cut down on sweets.", "Bạn phải cố ăn ít đồ ngọt lại."),
  """• in + quần áo • arrive at • go past • by oneself • cut down on""")
 
 cl = ("""Beatrix Potter was born in London in 1866. She did not go to school; a teacher came to her house instead. She had few friends, but she had two rabbits, some mice and even a hedgehog, and she loved {1} pictures of them.
@@ -66,7 +66,7 @@ reading = ("""Louis Braille was three years old when he had an accident in his f
 
 At ten he won a place at a school for blind children in Paris. The school had a few special books with large raised letters, but they were very heavy, and reading them was slow. Worse, the children could not write at all.
 
-When Louis was twelve, a soldier visited the school. He showed the pupils a system of raised dots that soldiers could read at night without a light. It was clever but too difficult. Louis worked on it every evening for three years. By the time he was fifteen, he had made it much simpler: only six dots for each letter, small enough to fit under one finger.
+When Louis was twelve, a soldier visited the school. He showed the pupils a system of raised dots that soldiers could read at night without a light. It was clever but too difficult. Louis worked on it every evening for three years. By the time he was fifteen, he had made it much simpler: no more than six dots for each letter, small enough to fit under one finger.
 
 His friends loved the new system, but some teachers were against it, and one head teacher even burnt the books. Louis died in 1852. Two years later the school finally accepted his alphabet. Today it is used all over the world, on books, medicine boxes and lift buttons.""", [
  ask("How did Louis lose his sight?", "He was hurt by a tool.|He was born blind.|He was a soldier.|He read in the dark.", "Tìm tool ở đoạn 1.", "Đoạn 1: A sharp tool hurt one of his eyes.", ("Lúc ba tuổi mới gặp tai nạn.", "Người lính là khách đến trường.", "Bài không nói vậy."), "Louis mất thị lực thế nào? – Bị thương vì dụng cụ."),
@@ -79,14 +79,14 @@ His friends loved the new system, but some teachers were against it, and one hea
 
 Mười tuổi cậu giành được một suất học ở trường cho trẻ em mù tại Paris. Trường có vài cuốn sách đặc biệt với chữ nổi to, nhưng chúng rất nặng và đọc rất chậm. Tệ hơn, bọn trẻ không thể viết.
 
-Khi Louis mười hai tuổi, một người lính đến thăm trường. Ông cho học sinh xem hệ thống chấm nổi mà lính có thể đọc ban đêm không cần đèn. Nó thông minh nhưng quá khó. Mỗi tối Louis làm việc với nó suốt ba năm. Đến mười lăm tuổi, cậu đã làm nó đơn giản hơn nhiều: mỗi chữ chỉ có sáu chấm, nhỏ vừa một đầu ngón tay.
+Khi Louis mười hai tuổi, một người lính đến thăm trường. Ông cho học sinh xem hệ thống chấm nổi mà lính có thể đọc ban đêm không cần đèn. Nó thông minh nhưng quá khó. Mỗi tối Louis làm việc với nó suốt ba năm. Đến mười lăm tuổi, cậu đã làm nó đơn giản hơn nhiều: mỗi chữ không quá sáu chấm, nhỏ vừa một đầu ngón tay.
 
 Bạn bè rất thích hệ thống mới, nhưng một số giáo viên phản đối, và một hiệu trưởng còn đốt sách. Louis mất năm 1852. Hai năm sau trường mới chấp nhận bảng chữ của ông. Ngày nay nó được dùng khắp thế giới, trên sách, hộp thuốc và nút thang máy.""")
 
 rws = (
- rw("Although the test was difficult, everyone passed it.", "Despite", "the {difficult test|difficulty of the test|difficulty}, everyone passed {it|the test} || the test being difficult, everyone passed it", "Despite + danh từ.", "the test was difficult → the difficult test.", "Dù bài kiểm tra khó, mọi người đều đạt."),
+ rw("Although the test was difficult, everyone passed it.", "Despite", "the {difficult test|difficulty of the test|difficulty}, everyone passed {it|the test} || the test being difficult, everyone passed it || the fact that the test was difficult, everyone passed {it|the test}", "Despite + danh từ.", "the test was difficult → the difficult test.", "Dù bài kiểm tra khó, mọi người đều đạt."),
  rw("This is my first visit to a museum.", "I have", "never {been to|visited} a museum before", "first visit = have never been to … before.", "→ have never been to a museum before.", "Đây là lần đầu tôi đến bảo tàng."),
- rw("Would you like a cup of tea?", "Do you", "want a cup of tea || feel like {|having |drinking }a cup of tea", "Would you like = Do you want.", "→ Do you want.", "Bạn có muốn một tách trà không?"),
+ rw("Would you like a cup of tea?", "Do you", "want a cup of tea || feel like {|having |drinking }a cup of tea || want to {have|drink} a cup of tea || fancy a cup of tea", "Would you like = Do you want.", "→ Do you want.", "Bạn có muốn một tách trà không?"),
  rw("The workers will repair the bridge next week.", "The bridge", "will be repaired {by the workers next week|next week by the workers|next week}", "Bị động tương lai đơn.", "will repair → will be repaired.", "Cây cầu sẽ được công nhân sửa tuần tới."),
  rw("“Where do you come from?” the girl asked Tom.", "The girl asked Tom", "where he {came|comes} from", "Hỏi gián tiếp: từ để hỏi + S + V lùi thì.", "do you come → he came.", "Cô gái hỏi Tom từ đâu đến."),
  """• Despite + N. • have never been to … before. • Do you want. • will be repaired. • asked where he came from.""")

@@ -874,21 +874,21 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "• Listen! + tiếp diễn. • haven't seen since. • spend time V-ing. • If loại 1. • stop V-ing.",
+   "summaryVi": "• Be quiet! + tiếp diễn. • haven't seen since. • spend time V-ing. • If loại 1. • stop V-ing.",
    "questions": [
     {
      "section": "Chia động từ",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "Listen! Someone ___ (knock) at the door.",
+     "prompt": "Be quiet! The baby ___ (sleep) in the next room.",
      "accepted": [
-      "is knocking",
-      "'s knocking"
+      "is sleeping",
+      "'s sleeping"
      ],
-     "explanationVi": "Listen! → hiện tại tiếp diễn.",
-     "whyCorrect": "is knocking.",
-     "translationVi": "Nghe kìa! Có ai đang gõ cửa.",
-     "speakEn": "Listen! Someone is knocking at the door."
+     "explanationVi": "Việc đang diễn ra → hiện tại tiếp diễn.",
+     "whyCorrect": "Be quiet! → is sleeping.",
+     "translationVi": "Yên lặng nào! Em bé đang ngủ ở phòng bên.",
+     "speakEn": "Be quiet! The baby is sleeping in the next room."
     },
     {
      "section": "Chia động từ",
@@ -1458,9 +1458,23 @@
       "the busiest person in my family",
       "the busiest member in my family",
       "the busiest in my family",
+      "the busiest member of my family",
+      "the busiest person of my family",
+      "the busiest one in my family",
+      "busier than anyone else in my family",
+      "busier than anybody else in my family",
+      "busier than any other person in my family",
+      "busier than any other member in my family",
       "My mother is the busiest person in my family",
       "My mother is the busiest member in my family",
-      "My mother is the busiest in my family"
+      "My mother is the busiest in my family",
+      "My mother is the busiest member of my family",
+      "My mother is the busiest person of my family",
+      "My mother is the busiest one in my family",
+      "My mother is busier than anyone else in my family",
+      "My mother is busier than anybody else in my family",
+      "My mother is busier than any other person in my family",
+      "My mother is busier than any other member in my family"
      ],
      "explanationVi": "Nobody … as … as = so sánh nhất.",
      "whyCorrect": "→ the busiest.",
@@ -1563,15 +1577,15 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWe / not / go / camping / because / the weather / be / bad.",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWe / not / go / camping / last weekend / because / the weather / be / bad.",
      "accepted": [
-      "We did not go camping because the weather was bad.",
-      "We didn't go camping because the weather was bad"
+      "We did not go camping last weekend because the weather was bad.",
+      "We didn't go camping last weekend because the weather was bad"
      ],
      "explanationVi": "go + V-ing; because + mệnh đề.",
      "whyCorrect": "didn't go camping because.",
-     "translationVi": "Chúng tôi không đi cắm trại vì thời tiết xấu.",
-     "speakEn": "We did not go camping because the weather was bad."
+     "translationVi": "Cuối tuần trước chúng tôi không đi cắm trại vì thời tiết xấu.",
+     "speakEn": "We did not go camping last weekend because the weather was bad."
     },
     {
      "section": "Viết câu theo gợi ý",
@@ -1579,13 +1593,14 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhich / be / big, / the sun / or / the moon?",
      "accepted": [
-      "Which is bigger, the sun or the moon.",
+      "Which is bigger, the sun or the moon?",
+      "Which is bigger the sun or the moon?",
       "Which is bigger the sun or the moon"
      ],
      "explanationVi": "So sánh hơn: big → bigger.",
      "whyCorrect": "Which is bigger.",
      "translationVi": "Mặt trời và mặt trăng cái nào to hơn?",
-     "speakEn": "Which is bigger, the sun or the moon."
+     "speakEn": "Which is bigger, the sun or the moon?"
     },
     {
      "section": "Viết câu theo gợi ý",

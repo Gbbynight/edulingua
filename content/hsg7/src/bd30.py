@@ -16,7 +16,7 @@ mcq = (
 verbs = (
  vb("Laura ___ (drive) to work when she heard the news on the radio.", "was driving", "Quá khứ tiếp diễn + when + quá khứ đơn.", "heard → was driving.", "Laura đang lái xe đi làm thì nghe tin trên đài."),
  vb("He pretended ___ (not see) me.", "not to see", "pretend (not) to V: giả vờ.", "pretended → not to see.", "Anh ta giả vờ không nhìn thấy tôi."),
- vb("The dinner ___ (cook) by the time our guests came.", "had been cooked", "Bị động quá khứ hoàn thành: had been V3.", "by the time … came → had been cooked.", "Bữa tối đã được nấu xong trước khi khách đến."),
+ vb("The dinner ___ (cook) by the time our guests came.", "had been cooked || was cooked", "Bị động quá khứ hoàn thành: had been V3.", "by the time … came → had been cooked.", "Bữa tối đã được nấu xong trước khi khách đến."),
  vb("I'm sure I ___ (meet) that man before.", "{have|'ve} met", "before → hiện tại hoàn thành.", "before → have met.", "Tôi chắc chắn đã gặp người đàn ông đó rồi."),
  vb("It's no use ___ (cry) over a broken toy.", "crying", "It's no use + V-ing: vô ích.", "no use → crying.", "Khóc vì món đồ chơi hỏng cũng vô ích."),
  """• was driving when. • pretend not to V. • had been V3. • have met before. • It's no use V-ing.""")
@@ -45,22 +45,22 @@ preps = (
  pp("Hoa is standing ___ the front of the queue.", "at", "at the front of: ở đầu.", "at the front of the queue.", "Hoa đang đứng đầu hàng."),
  """• due to • in his twenties • ready for • the key to • at the front of""")
 
-cl = ("""The first bicycle race in history took place in Paris in 1868. The riders sat on heavy machines made of wood and iron, and one of them finished an hour {1} the winner.
+cl = ("""The first long bicycle race in history went from Paris to Rouen in 1869. The riders sat on heavy machines, and many of them finished hours {1} the winner.
 
-The most famous race today is the Tour de France. It began in 1903, when a newspaper wanted {2} more copies. Sixty riders started, but only twenty-one of them reached the end. In those days nobody was allowed to help the riders. {3} his bicycle broke in 1913, a man called Christophe had to carry it fourteen kilometres to a village and repair it himself. A boy helped him with the fire, and for this Christophe {4} punished!
+The most famous race today is the Tour de France. It began in 1903, when a newspaper wanted to {2} more copies. Sixty riders started, but only twenty-one of them reached the end. In those days nobody was allowed to help the riders. {3} his bicycle broke in 1913, a man called Christophe had to carry it fourteen kilometres to a village and repair it himself. A boy helped him with the fire, and for this Christophe {4} punished!
 
-Now each team has doctors, cooks and cars full of spare wheels. The race lasts three weeks, and the riders climb some of the highest mountains in Europe. But one thing has not changed: the leader still {5} a yellow shirt, because the newspaper that started the race was printed on yellow paper.""", [
- ("after", "an hour after: sau một giờ.", "về sau người thắng một giờ."),
- ("to sell", "want + to V.", "báo muốn bán nhiều bản hơn."),
- ("When|After|As|Once", "When: khi.", "Khi xe hỏng, ông phải vác."),
+Now each team has doctors, cooks and cars full of spare wheels. The race lasts three weeks, and the riders climb some of the highest mountains in Europe. But one old custom has not changed since 1919: the leader still {5} a yellow shirt, because the newspaper that started the race was printed on yellow paper.""", [
+ ("after|behind", "hours after/behind: sau nhiều giờ.", "về đích sau người thắng nhiều giờ."),
+ ("sell", "want + to V.", "báo muốn bán nhiều bản hơn."),
+ ("When|After|As|Once|Because|Since", "When: khi.", "Khi xe hỏng, ông phải vác."),
  ("was|got", "Bị động quá khứ đơn: was + V3.", "Christophe was punished."),
  ("wears", "Hiện tại đơn, chủ ngữ số ít.", "the leader still wears a yellow shirt."),
-], """• an hour after. • want to sell. • When. • was punished. • wears a shirt.""",
-"""Cuộc đua xe đạp đầu tiên trong lịch sử diễn ra ở Paris năm 1868. Các tay đua ngồi trên những cỗ máy nặng bằng gỗ và sắt, và một người về đích {1} sau người thắng một giờ.
+], """• hours after. • want to sell. • When. • was punished. • wears a shirt.""",
+"""Cuộc đua xe đạp đường dài đầu tiên trong lịch sử đi từ Paris đến Rouen năm 1869. Các tay đua ngồi trên những cỗ máy nặng nề, và nhiều người về đích {1} sau người thắng hàng giờ.
 
 Cuộc đua nổi tiếng nhất ngày nay là Tour de France. Nó bắt đầu năm 1903, khi một tờ báo muốn {2} bán nhiều bản hơn. Sáu mươi tay đua xuất phát nhưng chỉ hai mươi mốt người về đích. Thời đó không ai được phép giúp tay đua. {3} Khi xe hỏng năm 1913, một người tên Christophe phải vác xe mười bốn cây số đến một ngôi làng và tự sửa. Một cậu bé giúp ông nhóm lửa, và vì thế Christophe {4} đã bị phạt!
 
-Giờ mỗi đội có bác sĩ, đầu bếp và những chiếc ô tô đầy bánh xe dự phòng. Cuộc đua kéo dài ba tuần, và các tay đua leo những ngọn núi thuộc loại cao nhất châu Âu. Nhưng có một điều không đổi: người dẫn đầu vẫn {5} mặc áo vàng, vì tờ báo mở ra cuộc đua được in trên giấy vàng.""")
+Giờ mỗi đội có bác sĩ, đầu bếp và những chiếc ô tô đầy bánh xe dự phòng. Cuộc đua kéo dài ba tuần, và các tay đua leo những ngọn núi thuộc loại cao nhất châu Âu. Nhưng có một tục lệ không đổi từ năm 1919: người dẫn đầu vẫn {5} mặc áo vàng, vì tờ báo mở ra cuộc đua được in trên giấy vàng.""")
 
 reading = ("""Once there was a king who loved stories. He promised a bag of gold to anyone who could tell him a story that never ended. Many people came. Some talked for a week, some for a month, but in the end every story stopped, and the storytellers went home with nothing.
 

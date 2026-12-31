@@ -14,9 +14,9 @@ mcq = (
  """• the use of. • prefer A to B. • If … were, would. • was being V3. • get rid of. • Hardly … when. • one … the other. • so that + mệnh đề. • Not at all.""")
 
 verbs = (
- vb("Nobody likes ___ (laugh) at in public.", "being laughed", "like + being V3 (bị động).", "bị cười nhạo → being laughed at.", "Không ai thích bị cười nhạo trước đám đông."),
+ vb("Nobody likes ___ (laugh) at in public.", "being laughed || to be laughed", "like + being V3 (bị động).", "bị cười nhạo → being laughed at.", "Không ai thích bị cười nhạo trước đám đông."),
  vb("By the time the doctor arrived, the pain ___ (stop).", "had stopped", "By the time + quá khứ đơn, quá khứ hoàn thành.", "arrived → had stopped.", "Khi bác sĩ đến thì cơn đau đã hết."),
- vb("This is the first time I ___ (eat) Thai food.", "{have|'ve} eaten", "This is the first time + hiện tại hoàn thành.", "the first time → have eaten.", "Đây là lần đầu tôi ăn món Thái."),
+ vb("This is the first time my father ___ (cook) Thai food for us.", "{has|'s} cooked", "This is the first time + hiện tại hoàn thành.", "the first time → has cooked.", "Đây là lần đầu bố nấu món Thái cho chúng tôi."),
  vb("My uncle is thinking of ___ (move) to the countryside.", "moving", "think of + V-ing.", "of → moving.", "Chú tôi đang nghĩ đến việc chuyển về nông thôn."),
  vb("The students ___ (tell) to wait outside ten minutes ago.", "were told", "Bị động quá khứ đơn: were + V3.", "ten minutes ago; học sinh được bảo → were told.", "Mười phút trước học sinh được bảo đợi bên ngoài."),
  """• being laughed at. • By the time …, had V3. • the first time + have V3. • think of V-ing. • were told to V.""")
@@ -26,12 +26,12 @@ wfs = (
  fw("Air ___ is a serious problem in many big cities. (POLLUTE)", "pollution", "pollute → pollution: sự ô nhiễm.", "Air + danh từ.", "Ô nhiễm không khí là vấn đề nghiêm trọng ở nhiều thành phố lớn.", ["pollution|pəˈluːʃn|sự ô nhiễm"]),
  fw("My uncle showed us his ___ of old coins. (COLLECT)", "collection", "collect → collection: bộ sưu tập.", "his + danh từ + of.", "Chú tôi cho chúng tôi xem bộ sưu tập tiền xu cổ.", ["collection|kəˈlekʃn|bộ sưu tập"]),
  fw("Using old light bulbs is ___; they waste a lot of electricity. (ECONOMY)", "uneconomical", "economy → economical → uneconomical: không tiết kiệm.", "waste electricity → nghĩa phủ định.", "Dùng bóng đèn cũ không tiết kiệm; chúng tốn nhiều điện.", ["uneconomical|ˌʌniːkəˈnɒmɪkl|không tiết kiệm"]),
- fw("The sudden ___ of the cat made the little girl cry. (APPEAR)", "disappearance", "appear → disappear → disappearance: sự biến mất.", "Bé khóc vì mèo biến mất.", "Con mèo đột nhiên biến mất làm cô bé khóc.", ["disappearance|ˌdɪsəˈpɪərəns|sự biến mất"]),
+ fw("The sudden ___ of her cat made the little girl cry. She looked for it everywhere. (APPEAR)", "disappearance", "appear → disappear → disappearance: sự biến mất.", "Bé đi tìm khắp nơi → mèo biến mất.", "Con mèo đột nhiên biến mất làm cô bé khóc. Bé tìm nó khắp nơi.", ["disappearance|ˌdɪsəˈpɪərəns|sự biến mất"]),
  """• -tion: imagination, pollution, collection. • uneconomical: tốn kém. • disappear → disappearance.""")
 
 errors = (
  fix("My brother prefers reading [than] watching television.", "to", "prefer A to B.", "than → to.", "Anh tôi thích đọc sách hơn xem ti-vi."),
- fix("She sings [more beautiful] than her sister.", "more beautifully", "sings + trạng từ.", "beautiful → beautifully.", "Cô ấy hát hay hơn chị gái."),
+ fix("Vy draws [more beautiful] than anyone else in her class.", "more beautifully", "draws + trạng từ.", "beautiful → beautifully.", "Vy vẽ đẹp hơn mọi bạn khác trong lớp."),
  fix("There is too [many] traffic in this street at five o'clock.", "much", "traffic không đếm được → much.", "too many + danh từ đếm được.", "Lúc năm giờ phố này quá đông xe."),
  fix("I wish I [can] fly like a bird.", "could", "wish + could: ước ở hiện tại.", "can → could.", "Ước gì tôi có thể bay như chim."),
  fix("Each of the students [have] a locker.", "has", "Each of + danh từ số nhiều + động từ số ít.", "Each → has.", "Mỗi học sinh có một tủ đồ."),
@@ -41,22 +41,22 @@ preps = (
  pp("I agree ___ you. We should leave early.", "with", "agree with sb: đồng ý với ai.", "agree + with + người.", "Tôi đồng ý với bạn. Chúng ta nên đi sớm."),
  pp("The house is full ___ old books.", "of", "full of: đầy.", "full + of.", "Ngôi nhà đầy sách cũ."),
  pp("You can keep warm ___ wearing two pairs of socks.", "by", "by + V-ing: bằng cách.", "by wearing.", "Bạn có thể giữ ấm bằng cách đi hai đôi tất."),
- pp("The concert was put ___ until next Saturday because of the storm.", "off", "put off: hoãn.", "Vì bão → hoãn.", "Buổi hòa nhạc bị hoãn đến thứ Bảy tới vì bão."),
+ pp("The concert was put ___ until next Saturday because of the storm.", "off|back", "put off: hoãn.", "Vì bão → hoãn.", "Buổi hòa nhạc bị hoãn đến thứ Bảy tới vì bão."),
  pp("We walked ___ the forest and came out on the other side.", "through", "through: xuyên qua.", "Ra ở phía bên kia → through.", "Chúng tôi đi xuyên rừng và ra ở phía bên kia."),
  """• agree with • full of • by V-ing • put off • through""")
 
-cl = ("""Salt is cheap today, but long ago it was as valuable {1} gold in some places. Roman soldiers received money to buy salt, and the English word “salary” comes {2} the Latin word for salt. In parts of Africa, people even used blocks of salt as money.
+cl = ("""Salt is cheap today, but long ago it was as valuable {1} gold in some places. People often say that Roman soldiers received money to buy salt, and the English word “salary” comes {2} the Latin word for salt. In parts of Africa, people even used blocks of salt as money.
 
 Why was it so important? Before there were fridges, salt was the best way to {3} meat and fish from going bad. A family with enough salt could eat well all winter.
 
 There are two ways to get it. Some salt is dug out of the ground, and some is {4} from sea water. On the coast of Nghe An, workers let sea water onto flat fields early in the morning. The sun dries the water, and only the white salt is {5}. It is hot and difficult work, so remember that when you pass the salt at dinner.""", [
  ("as", "as + adj + as: bằng.", "as valuable as gold."),
  ("from", "come from: bắt nguồn từ.", "comes from the Latin word."),
- ("stop|keep|prevent", "stop/keep/prevent sth from V-ing: ngăn.", "from going bad."),
+ ("stop|keep|prevent|protect|save", "stop/keep/prevent sth from V-ing: ngăn.", "from going bad."),
  ("made|taken|produced|obtained|got|collected|extracted", "Bị động: is + V3.", "muối được làm từ nước biển."),
  ("left", "be left: còn lại.", "nước khô, chỉ còn muối trắng."),
 ], """• as valuable as. • come from. • stop … from V-ing. • is made from. • is left: còn lại.""",
-"""Ngày nay muối rẻ, nhưng ngày xưa ở một số nơi nó quý {1} như vàng. Lính La Mã nhận tiền để mua muối, và từ tiếng Anh “salary” bắt nguồn {2} từ từ La-tinh chỉ muối. Ở vài vùng châu Phi, người ta còn dùng những khối muối làm tiền.
+"""Ngày nay muối rẻ, nhưng ngày xưa ở một số nơi nó quý {1} như vàng. Người ta thường kể rằng lính La Mã nhận tiền để mua muối, và từ tiếng Anh “salary” bắt nguồn {2} từ từ La-tinh chỉ muối. Ở vài vùng châu Phi, người ta còn dùng những khối muối làm tiền.
 
 Vì sao muối quan trọng thế? Trước khi có tủ lạnh, muối là cách tốt nhất để {3} ngăn thịt và cá bị hỏng. Gia đình có đủ muối có thể ăn no đủ cả mùa đông.
 

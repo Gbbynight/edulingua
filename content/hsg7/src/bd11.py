@@ -32,7 +32,7 @@ wfs = (
 errors = (
  fix("Lan can sing as [good] as her mother.", "well", "sing + trạng từ: as well as.", "good → well.", "Lan có thể hát hay như mẹ."),
  fix("Although he was ill, [but he] went to school.", "he", "Không dùng although cùng but.", "Bỏ but.", "Dù bị ốm, bạn ấy vẫn đi học."),
- fix("What [a lovely flowers] you have in your garden!", "lovely flowers", "What + adj + danh từ số nhiều (không a).", "flowers số nhiều → bỏ a.", "Vườn nhà bạn có những bông hoa thật đẹp!"),
+ fix("What [a lovely flowers] these are!", "lovely flowers", "What + adj + danh từ số nhiều (không a).", "flowers số nhiều → bỏ a.", "Những bông hoa này đẹp quá!"),
  fix("I am used to [get] up at five in the morning.", "getting", "be used to + V-ing.", "am used to → getting.", "Tôi quen dậy lúc năm giờ sáng."),
  fix("Last night I [have watched] a film about elephants.", "watched", "Last night → quá khứ đơn.", "have watched → watched.", "Tối qua tôi xem một bộ phim về voi."),
  """• as well as. • Although không đi với but. • What + adj + N số nhiều. • be used to V-ing. • Last night + quá khứ đơn.""")
@@ -52,7 +52,7 @@ According to an old story, a giant called Finn built a road of stones {3} the se
  ("made|make|making|makes", "had + V3.", "as if somebody had made them.", ("Sau had cần V3.", "Sau had cần V3.", "Sau had cần V3.")),
  ("across|along|above|between", "across: ngang qua.", "đường đá băng qua biển.", ("along: dọc theo.", "above: phía trên.", "between: giữa hai.")),
  ("broke|broken|breaks|was breaking", "Quá khứ đơn.", "When it became cold, it broke.", ("Cần quá khứ đơn, không phải V3.", "Đoạn ở quá khứ.", "Việc hoàn thành, không tiếp diễn.")),
- ("Which|Whose|How|Whom", "Which: chọn giữa hai chuyện.", "Which story do you like better?", ("Whose: của ai.", "How không đứng trước danh từ.", "Whom: ai.")),
+ ("Which|Who|How|Whom", "Which: chọn giữa hai chuyện.", "Which story do you like better?", ("Who không đứng trước danh từ.", "How không đứng trước danh từ.", "Whom: ai.")),
 ], """• most of them. • had made. • across the sea. • broke into. • Which story.""",
 """Mỗi năm hơn một triệu người đến thăm Con đường của người khổng lồ ở Bắc Ireland. Đó là nơi bên bờ biển có khoảng bốn mươi nghìn cột đá, và hầu hết {1} chúng có sáu cạnh. Chúng khớp với nhau đến mức trông như thể có ai đó đã {2} làm ra bằng tay.
 
@@ -77,8 +77,8 @@ Hầu hết khách chỉ ở phòng băng một đêm rồi chuyển sang phòng
 
 rws = (
  rw("Do you own this bicycle?", "Does", "this bicycle belong to you", "own = belong to: thuộc về.", "you own X = X belongs to you.", "Chiếc xe đạp này có phải của bạn không?"),
- rw("We started to learn French two years ago.", "We have", "{learned|learnt|been learning|studied} French for two years", "started … ago = have V3 for.", "two years ago → for two years.", "Chúng tôi học tiếng Pháp được hai năm rồi."),
- rw("The teacher made the class write the poem again.", "The class was", "made to write the poem again", "Bị động của make: be made to V.", "made the class write → was made to write.", "Cả lớp bị yêu cầu viết lại bài thơ."),
+ rw("We started to learn French two years ago.", "We have", "{learned|learnt|been learning|studied} French for two years || been studying French for two years", "started … ago = have V3 for.", "two years ago → for two years.", "Chúng tôi học tiếng Pháp được hai năm rồi."),
+ rw("The teacher made the class write the poem again.", "The class was", "made to write the poem again || made to write the poem again by the teacher || made by the teacher to write the poem again", "Bị động của make: be made to V.", "made the class write → was made to write.", "Cả lớp bị yêu cầu viết lại bài thơ."),
  rw("Ha is a very careful driver.", "Ha drives", "very carefully", "adj + N chỉ người = V + adv.", "careful driver → drives carefully.", "Hà lái xe rất cẩn thận."),
  rw("“You should drink more water, Nam,” said the nurse.", "The nurse advised", "Nam to drink more water", "should → advise sb to V.", "→ advised Nam to drink.", "Cô y tá khuyên Nam uống nhiều nước hơn."),
  """• belong to. • have V3 for. • be made to V. • drives carefully. • advise sb to V.""")

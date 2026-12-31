@@ -22,7 +22,7 @@ verbs = (
  """• were V-ing lúc … last night. • told sb not to V. • Not only … but also B: chia theo B. • It takes … to V.""")
 
 wfs = (
- fw("Marie Curie was a famous ___ who won two Nobel Prizes. (SCIENCE)", "scientist", "science → scientist (người): nhà khoa học.", "a famous + danh từ chỉ người.", "Marie Curie là nhà khoa học nổi tiếng từng đoạt hai giải Nobel.", ["scientist|ˈsaɪəntɪst|nhà khoa học"]),
+ fw("Louis Pasteur was a French ___ who made milk safe to drink. (SCIENCE)", "scientist", "science → scientist (người): nhà khoa học.", "a French + danh từ chỉ người.", "Louis Pasteur là nhà khoa học Pháp đã làm cho sữa uống được an toàn.", ["scientist|ˈsaɪəntɪst|nhà khoa học"]),
  fw("More than thirty ___ took part in the singing competition. (CONTEST)", "contestants", "contest → contestant: thí sinh; số nhiều.", "More than thirty + danh từ số nhiều.", "Hơn ba mươi thí sinh tham gia cuộc thi hát.", ["contestant|kənˈtestənt|thí sinh"]),
  fw("The story was so ___ that I stopped reading after ten pages. (INTEREST)", "uninteresting", "interest → interesting → uninteresting: nhàm chán.", "Bỏ đọc sau mười trang → nghĩa phủ định.", "Câu chuyện chán đến mức tôi ngừng đọc sau mười trang."),
  fw("Because of his ___, he hasn't cleaned his room for weeks. (LAZY)", "laziness", "lazy → laziness (danh từ): tính lười.", "Because of his + danh từ.", "Vì lười, cậu ấy đã mấy tuần không dọn phòng.", ["laziness|ˈleɪzinəs|sự lười biếng"]),
@@ -86,7 +86,7 @@ rws = (
 cues = (
  cu("The teacher / ask / us / not / talk / during / the test.", "The teacher {asked|asks} us not to talk during the test", "ask sb not to V.", "asked us not to talk.", "Thầy giáo yêu cầu chúng tôi không nói chuyện khi làm bài."),
  cu("Most / my classmates / interested / learn / English songs.", "Most of my classmates are interested in learning English songs", "Most of my + danh từ số nhiều; interested in V-ing.", "Most of … are interested in learning.", "Hầu hết bạn cùng lớp tôi thích học bài hát tiếng Anh."),
- cu("My sister / dance / more beautifully / I / do.", "My sister {dances|danced} more beautifully than I {do|did} || My sister can dance more beautifully than I do", "So sánh hơn của trạng từ: more + adv + than.", "dances more beautifully than.", "Chị tôi múa đẹp hơn tôi."),
+ cu("My sister / dance / more beautifully / I / do.", "My sister {dances|can dance} more beautifully than I {do|can} || My sister dances more beautifully than me", "So sánh hơn của trạng từ: more + adv + than.", "dances more beautifully than.", "Chị tôi múa đẹp hơn tôi."),
  cu("We / plan / fly / Da Nang / next summer.", "We {are planning|'re planning|plan} to fly to Da Nang next summer", "plan to V; fly to.", "plan to fly to.", "Chúng tôi dự định bay đến Đà Nẵng mùa hè tới."),
  cu("It / take / me / fifteen minutes / walk / school / every day.", "It takes me fifteen minutes to walk to school every day", "It takes sb + thời gian + to V.", "takes me … to walk to.", "Mỗi ngày tôi mất mười lăm phút đi bộ đến trường."),
  """• ask sb not to V. • Most of my …. • more beautifully than. • plan to V. • It takes me … to V.""")

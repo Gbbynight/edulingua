@@ -910,7 +910,8 @@
      "type": "TEXT",
      "prompt": "The children ___ (play) hide-and-seek while their parents were cooking.",
      "accepted": [
-      "were playing"
+      "were playing",
+      "played"
      ],
      "explanationVi": "while: hai việc cùng diễn ra trong quá khứ.",
      "whyCorrect": "were cooking → were playing.",
@@ -1139,15 +1140,15 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The plane flew ___ the clouds, so we couldn't see the ground.",
+     "prompt": "The plane flew high ___ the clouds, so the sky around us was bright blue.",
      "accepted": [
       "above",
       "over"
      ],
      "explanationVi": "above: phía trên.",
-     "whyCorrect": "Bay trên mây nên không thấy mặt đất.",
-     "translationVi": "Máy bay bay trên mây nên chúng tôi không thấy mặt đất.",
-     "speakEn": "The plane flew above the clouds, so we couldn't see the ground."
+     "whyCorrect": "Bay trên mây nên trời xanh.",
+     "translationVi": "Máy bay bay cao phía trên mây nên bầu trời quanh chúng tôi xanh biếc.",
+     "speakEn": "The plane flew high above the clouds, so the sky around us was bright blue."
     },
     {
      "section": "Giới từ",
@@ -1547,8 +1548,12 @@
      "accepted": [
       "met for a long time",
       "seen each other for a long time",
+      "met each other for a long time",
+      "seen one another for a long time",
       "We haven't met for a long time",
-      "We haven't seen each other for a long time"
+      "We haven't seen each other for a long time",
+      "We haven't met each other for a long time",
+      "We haven't seen one another for a long time"
      ],
      "explanationVi": "It's … since + quá khứ = haven't V3 for.",
      "whyCorrect": "last met → haven't met for.",
@@ -1608,8 +1613,16 @@
      "accepted": [
       "the fastest runner in his class",
       "the fastest boy in his class",
+      "the fastest in his class",
+      "a faster runner than any other boy in his class",
+      "the fastest of all the boys in his class",
+      "the fastest boy runner in his class",
       "Hai is the fastest runner in his class",
-      "Hai is the fastest boy in his class"
+      "Hai is the fastest boy in his class",
+      "Hai is the fastest in his class",
+      "Hai is a faster runner than any other boy in his class",
+      "Hai is the fastest of all the boys in his class",
+      "Hai is the fastest boy runner in his class"
      ],
      "explanationVi": "So sánh hơn với mọi người = so sánh nhất.",
      "whyCorrect": "runs faster → the fastest runner.",
@@ -1672,13 +1685,14 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe more / you practise, / the better / you / speak.",
      "accepted": [
       "The more you practise, the better you speak.",
+      "The more you practise the better you speak.",
       "The more you practise, the better you will speak",
-      "The more you practise, the better you'll speak",
-      "The more you practise, the better you can speak",
-      "The more you practise the better you speak",
       "The more you practise the better you will speak",
+      "The more you practise, the better you'll speak",
       "The more you practise the better you'll speak",
-      "The more you practise the better you can speak"
+      "The more you practise, the better you can speak",
+      "The more you practise the better you can speak",
+      "The more you practise the better you speak"
      ],
      "explanationVi": "The + so sánh hơn, the + so sánh hơn: càng … càng.",
      "whyCorrect": "The more …, the better ….",
@@ -1691,12 +1705,12 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWould / you / like / come / my birthday party / this Sunday?",
      "accepted": [
-      "Would you like to come to my birthday party this Sunday."
+      "Would you like to come to my birthday party this Sunday?"
      ],
      "explanationVi": "Would you like + to V?",
      "whyCorrect": "like to come to.",
      "translationVi": "Chủ nhật này bạn đến dự tiệc sinh nhật mình nhé?",
-     "speakEn": "Would you like to come to my birthday party this Sunday."
+     "speakEn": "Would you like to come to my birthday party this Sunday?"
     }
    ]
   }

@@ -1151,7 +1151,8 @@
      "prompt": "The [journey guide] showed us around the old citadel.",
      "accepted": [
       "tour guide",
-      "guide"
+      "guide",
+      "tourist guide"
      ],
      "explanationVi": "tour guide: hướng dẫn viên du lịch.",
      "whyCorrect": "journey không ghép với guide.",
@@ -1224,7 +1225,8 @@
      "type": "TEXT",
      "prompt": "Rice is different ___ wheat in many ways.",
      "accepted": [
-      "from"
+      "from",
+      "to"
      ],
      "explanationVi": "different from: khác với.",
      "whyCorrect": "different + from.",
@@ -1370,7 +1372,7 @@
      "prompt": "Chỗ trống (5): If you practise every day, you will soon ___ better.",
      "options": [
       "get",
-      "do",
+      "make",
       "have",
       "be able"
      ],
@@ -1380,7 +1382,7 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "do better cần nghĩa làm tốt hơn trong một việc cụ thể, không hợp với soon ở đây."
+       "why": "make cần tân ngữ, không dùng theo nghĩa này."
       },
       {
        "index": 2,
@@ -1686,14 +1688,10 @@
       "Mai sang so well",
       "Mai could sing so well",
       "Mai was so good at singing",
-      "Mai was so good singer",
-      "Mai was such a good at singing",
       "Mai was such a good singer",
       "It surprised everyone that Mai sang so well",
       "It surprised everyone that Mai could sing so well",
       "It surprised everyone that Mai was so good at singing",
-      "It surprised everyone that Mai was so good singer",
-      "It surprised everyone that Mai was such a good at singing",
       "It surprised everyone that Mai was such a good singer"
      ],
      "explanationVi": "It surprised + O + that + mệnh đề.",
@@ -1708,28 +1706,28 @@
      "prompt": "She didn't know that he was a teacher, so she asked him that question.\n→ If she had known ___",
      "accepted": [
       "he was a teacher, she would not have asked him that question",
-      "he was a teacher, she wouldn't have asked him that question",
-      "that he was a teacher, she would not have asked him that question",
-      "that he was a teacher, she wouldn't have asked him that question",
       "he was a teacher she would not have asked him that question",
+      "he was a teacher, she wouldn't have asked him that question",
       "he was a teacher she wouldn't have asked him that question",
+      "that he was a teacher, she would not have asked him that question",
       "that he was a teacher she would not have asked him that question",
+      "that he was a teacher, she wouldn't have asked him that question",
       "that he was a teacher she wouldn't have asked him that question",
       "If she had known he was a teacher, she would not have asked him that question",
-      "If she had known he was a teacher, she wouldn't have asked him that question",
-      "If she had known that he was a teacher, she would not have asked him that question",
-      "If she had known that he was a teacher, she wouldn't have asked him that question",
       "If she had known he was a teacher she would not have asked him that question",
+      "If she had known he was a teacher, she wouldn't have asked him that question",
       "If she had known he was a teacher she wouldn't have asked him that question",
+      "If she had known that he was a teacher, she would not have asked him that question",
       "If she had known that he was a teacher she would not have asked him that question",
+      "If she had known that he was a teacher, she wouldn't have asked him that question",
       "If she had known that he was a teacher she wouldn't have asked him that question",
       "he was a teacher, she'd not have asked him that question",
-      "that he was a teacher, she'd not have asked him that question",
       "he was a teacher she'd not have asked him that question",
+      "that he was a teacher, she'd not have asked him that question",
       "that he was a teacher she'd not have asked him that question",
       "If she had known he was a teacher, she'd not have asked him that question",
-      "If she had known that he was a teacher, she'd not have asked him that question",
       "If she had known he was a teacher she'd not have asked him that question",
+      "If she had known that he was a teacher, she'd not have asked him that question",
       "If she had known that he was a teacher she'd not have asked him that question"
      ],
      "explanationVi": "Điều kiện loại 3: If + had V3, would have V3.",
