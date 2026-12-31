@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.13.10] – 31/12/2026 – Phát bài nghe khi trình chiếu
+- Trang trình chiếu đề (giáo viên, quản trị): bài nghe có nút Phát/Tạm dừng, Lùi 10 giây, Nghe từ đầu, không giới hạn lượt. Chuyển câu trong cùng bài nghe thì vẫn phát tiếp. Bài chưa có file nghe thì báo rõ.
+- Không có migration.
+
 ## Học liệu Bộ đề 23–32 lớp 9 – 31/12/2026 (không đổi mã ứng dụng)
 - HSG9-BD27 … HSG9-BD36 → Bộ đề 23 … 32: mười đề tổng hợp, mỗi đề 73 câu trong 11 bài, đủ 4 kĩ năng, 105 phút, có đáp án, giải thích, bản dịch và câu đọc mẫu. Lời bài nghe tự viết, giọng máy đọc sẵn thành 20 file MP3; không dùng bản thu của tài liệu gốc.
 

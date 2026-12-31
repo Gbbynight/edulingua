@@ -85,6 +85,54 @@ test("thêm phần Nghe vào bộ đề đã phát hành, nghe được bằng f
   expect(await student.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   await student.screenshot({ path: test.info().outputPath("nghe-390.png") });
 
+  // Giáo viên trình chiếu: phát, tạm dừng, nghe từ đầu; chuyển câu trong cùng bài thì vẫn phát, sang bài khác thì dừng
+  const teacher = await (await browser.newContext({ viewport: { width: 390, height: 844 } })).newPage();
+  await login(teacher, ACCOUNTS.teacher);
+  await teacher.goto(`/teacher/hsg/present/${code}`);
+  const box = teacher.getByTestId("present-audio");
+  const toggle = teacher.getByTestId("present-audio-toggle");
+  const now = () => box.locator("audio").evaluate((a: HTMLAudioElement) => a.currentTime);
+  await expect(toggle).toHaveText("Phát bài nghe");
+  expect(await teacher.content()).not.toContain(full.groups[0].transcript.split("\n")[0].slice(0, 40)); // lời thoại không có sẵn trong trang
+  await toggle.click();
+  await expect(toggle).toHaveText("Tạm dừng");
+  await expect.poll(now).toBeGreaterThan(1);
+  await teacher.keyboard.press("ArrowRight");
+  await expect(teacher.getByTestId("present-counter")).toContainText("Câu 2/");
+  await expect(toggle).toHaveText("Tạm dừng");
+  expect(await now()).toBeGreaterThan(1);
+  await toggle.click();
+  await expect(toggle).toHaveText("Nghe tiếp");
+  await box.locator("audio").evaluate((a: HTMLAudioElement) => { a.currentTime = 30; });
+  await teacher.getByTestId("present-audio-back").click();
+  await expect(teacher.getByTestId("present-audio-time")).toContainText("0:20 /");
+  await teacher.getByTestId("present-audio-restart").click();
+  await expect(toggle).toHaveText("Tạm dừng");
+  expect(await now()).toBeLessThan(10);
+  expect(await teacher.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+  await teacher.screenshot({ path: test.info().outputPath("trinh-chieu-390.png") });
+  for (let i = 0; i < 4; i++) await teacher.keyboard.press("ArrowRight"); // câu 6: bài nghe thứ hai
+  await expect(teacher.getByTestId("present-counter")).toContainText("Câu 6/");
+  await expect(toggle).toHaveText("Phát bài nghe");
+  await teacher.setViewportSize({ width: 1280, height: 800 });
+  await teacher.screenshot({ path: test.info().outputPath("trinh-chieu-1280.png") });
+  // Mạng hỏng: báo lỗi rồi phát lại được
+  await teacher.route("**/audio/hsg9/*.mp3", (r) => r.abort());
+  await teacher.reload();
+  await toggle.click();
+  await expect(box.getByRole("alert")).toBeVisible();
+  await teacher.unroute("**/audio/hsg9/*.mp3");
+  await toggle.click();
+  await expect(toggle).toHaveText("Tạm dừng");
+  await expect(box.getByRole("alert")).toHaveCount(0);
+  // Hỏng khi đang phát: vẫn báo lỗi
+  await box.locator("audio").evaluate((a: HTMLAudioElement) => { a.currentTime = 30; });
+  await expect(teacher.getByTestId("present-audio-time")).toContainText("0:3");
+  await teacher.route("**/audio/hsg9/*.mp3\\?hong", (r) => r.abort());
+  await box.locator("audio").evaluate((a: HTMLAudioElement) => { a.src = `${a.src}?hong`; });
+  await expect(box.getByRole("alert")).toBeVisible();
+  await expect(toggle).not.toHaveText("Tạm dừng");
+
   // Dọn: lưu trữ bộ đề kiểm thử để không ảnh hưởng các kiểm thử đếm số đề (CSDL E2E dùng chung)
   await row.getByTestId("exam-set-DRAFT").click();
   await row.getByTestId("exam-set-DRAFT-confirm").click();

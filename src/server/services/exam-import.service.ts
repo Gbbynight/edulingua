@@ -192,7 +192,7 @@ export async function getPresentation(db: DB, code: string) {
   ]);
   return {
     set: { code: set.code, title: set.title, grade: set.grade, status: set.status, sourceNote: set.sourceNote },
-    groups: groups.map((g) => ({ id: g.id, part: g.part, title: g.title, instructions: g.instructions, passage: g.passage })),
+    groups: groups.map((g) => ({ id: g.id, part: g.part, title: g.title, instructions: g.instructions, passage: g.passage, audioUrl: g.audioUrl, hasTranscript: Boolean(g.transcript) })),
     questions,
   };
 }
