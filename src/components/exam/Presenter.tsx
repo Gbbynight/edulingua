@@ -3,11 +3,12 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Eye, EyeOff, Maximize, Minimize, Lightbulb } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
+import { PresenterAudio } from "@/components/exam/PresenterAudio";
 import { ExplanationDetailView } from "@/components/exam/ExplanationDetail";
 import { answerLabel, correctLabel, sourceNoteFor } from "@/lib/exam-labels";
 import type { ExplanationDetail, QuestionAnswer } from "@/server/db/schema";
 
-type Group = { id: string; part: string; title: string; instructions: string; passage: string | null };
+type Group = { id: string; part: string; title: string; instructions: string; passage: string | null; audioUrl: string | null; hasTranscript: boolean };
 type Question = { id: string; position: number; groupId: string | null; section: string; type: "MCQ" | "TEXT" | "ESSAY"; prompt: string; options: string[] | null; points: number };
 type Reveal = { answer: QuestionAnswer; explanationVi: string; detail: ExplanationDetail | null; rubric: string | null; transcript: string | null };
 
@@ -98,6 +99,9 @@ export function Presenter({ code, title, sourceNote, status, groups, questions }
           <p className={`font-headline font-semibold ${full ? "text-2xl" : "text-lg"}`}>{g.title}</p>
           <p className={`text-ink-muted ${full ? "text-lg" : "text-sm"}`}>{g.instructions}</p>
           {g.passage && <p className={`mt-2 whitespace-pre-line leading-relaxed ${full ? "text-xl" : "text-base"}`}>{g.passage}</p>}
+          {/* key theo bài: chuyển câu trong cùng bài nghe thì vẫn phát tiếp, sang bài khác thì dừng */}
+          {g.audioUrl && <PresenterAudio key={g.id} src={g.audioUrl} large={full} />}
+          {g.part === "LISTENING" && !g.audioUrl && <p className="mt-2 text-sm font-semibold" data-testid="present-no-audio">Bài này chưa có file nghe.{g.hasTranscript && " Thầy/cô bấm “Hiện giải thích” để xem lời thoại."}</p>}
         </section>
       )}
 
