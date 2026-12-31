@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.15.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 6
+- Thêm mục "Ôn luyện ngữ pháp" ở trang Luyện, ngang hàng với Ôn luyện HSG; có lối sang từ mục Kiến thức ngôn ngữ của đề HSG lớp 6. Hiện có lớp 6; lớp 7, 8, 9 chưa có học liệu nên chưa hiện nút chọn.
+- 25 chuyên đề xếp thành 5 chặng từ dễ đến khó. Mỗi chuyên đề có sơ đồ tóm tắt, lý thuyết, công thức, ví dụ song ngữ có nút nghe, từ cần đọc đúng (IPA), lỗi sai thường gặp và bài tập ba mức. Mỗi chặng có bài ôn tập 10 câu.
+- Máy chủ chấm bài; đáp án và giải thích chỉ hiện sau khi nộp. Kết quả lưu trong nhật ký học tập. Không có migration.
+
 ## Học liệu Bộ đề 1–56 lớp 8 – 31/12/2026 (không đổi mã ứng dụng)
 - HSG8-BD01 … HSG8-BD56 → Bộ đề 1 … 56 lớp 8: năm mươi sáu đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Đề gốc không có phần Nghe.
 

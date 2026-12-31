@@ -1,0 +1,69 @@
+/** Ôn luyện ngữ pháp (v0.15.0): kiểu dữ liệu và hàm thuần. Nội dung ở content/grammar, chỉ đọc ở máy chủ vì có đáp án. */
+export const GRAMMAR_LEVELS = { recognition: "Nhận biết", understanding: "Thông hiểu", application: "Vận dụng" } as const;
+export type GrammarLevel = keyof typeof GRAMMAR_LEVELS;
+/** Bài làm được chấm riêng từng phần: ba mức của chuyên đề, hoặc bài ôn tập cuối chặng. */
+export type GrammarPart = GrammarLevel | "review";
+export const PART_LABEL: Record<GrammarPart, string> = { ...GRAMMAR_LEVELS, review: "Ôn tập" };
+export const GRAMMAR_LEVEL_ORDER = Object.keys(GRAMMAR_LEVELS) as GrammarLevel[];
+
+type Base = { id: string; level: GrammarPart; prompt: string; explain: string; /** Câu ôn tập: chuyên đề cần xem lại. */ topic?: string };
+/** Trắc nghiệm: `why` ghi lý do sai của từng lựa chọn không đúng. */
+export type ChoiceQuestion = Base & { options: { id: string; text: string }[]; answer: string; why: Record<string, string> };
+/** Tự điền: `accept[0]` là đáp án hiển thị, các phần tử sau là cách viết khác cũng được chấp nhận. */
+export type TypedQuestion = Base & { accept: string[] };
+export type GrammarQuestion = ChoiceQuestion | TypedQuestion;
+
+export type GrammarTopic = {
+  id: string; slug: string; titleVi: string; titleEn: string; core: boolean; units: number[]; goal: string;
+  /** Sơ đồ tóm tắt: một câu hỏi và các nhánh "khi nào → dùng gì → ví dụ". */
+  map: { title: string; branches: { when: string; use: string; example: string }[] };
+  theory: { title: string; items: string[] }[];
+  formulas: { pattern: string; use: string; example: string }[];
+  /** `en` đánh dấu phần cần chú ý bằng *...*; `say` là câu đọc khi khác câu viết (số, ngày tháng). */
+  examples: { en: string; vi: string; say?: string }[];
+  words: { word: string; ipa: string }[];
+  errors: { wrong: string; right: string; why: string }[];
+  questions: GrammarQuestion[];
+};
+export type GrammarBook = { grade: number; stages: { title: string; note: string; topics: string[]; review: { slug: string; questions: GrammarQuestion[] } }[]; topics: GrammarTopic[] };
+
+/** Câu hỏi gửi cho học sinh trước khi nộp: không kèm đáp án, giải thích. */
+export type PublicQuestion = { id: string; level: GrammarPart; prompt: string; options?: { id: string; text: string }[] };
+export type QuestionResult = { id: string; correct: boolean; answer: string; explain: string; why?: Record<string, string>; review?: { slug: string; title: string } };
+
+export const isChoice = (q: GrammarQuestion): q is ChoiceQuestion => "options" in q;
+export const toPublic = (q: GrammarQuestion): PublicQuestion => ({ id: q.id, level: q.level, prompt: q.prompt, ...(isChoice(q) ? { options: q.options } : {}) });
+
+/** So câu tự điền: bỏ qua hoa thường, khoảng trắng thừa, dấu kết câu và kiểu dấu nháy cong. */
+export function normalizeAnswer(s: string): string {
+  return s.normalize("NFC").toLowerCase().replace(/[’‘`´]/g, "'").replace(/\s+/g, " ").replace(/\s+([.,?!])/g, "$1").trim().replace(/[.?!]+$/, "").trim();
+}
+
+export function gradeQuestion(q: GrammarQuestion, given: string | undefined): QuestionResult {
+  if (isChoice(q)) return { id: q.id, correct: given === q.answer, answer: q.answer, explain: q.explain, why: q.why };
+  const g = normalizeAnswer(given ?? "");
+  return { id: q.id, correct: g !== "" && q.accept.some((a) => normalizeAnswer(a) === g), answer: q.accept[0], explain: q.explain };
+}
+
+/** "Lan *walks* to school" → [["Lan ", false], ["walks", true], [" to school", false]] */
+export function markedParts(s: string): [string, boolean][] {
+  return s.split("*").map((x, i): [string, boolean] => [x, i % 2 === 1]).filter(([x]) => x !== "");
+}
+
+/** Kết quả tốt nhất từng mức, lưu ở learning_activities.resource_ref dạng "slug:level:đúng/tổng". */
+export type LevelBest = Partial<Record<GrammarPart, { correct: number; total: number }>>;
+export const scoreRef = (slug: string, level: GrammarPart, correct: number, total: number) => `${slug}:${level}:${correct}/${total}`;
+export function bestScores(refs: (string | null)[]): Record<string, LevelBest> {
+  const out: Record<string, LevelBest> = {};
+  for (const r of refs) {
+    const m = r?.match(/^([a-z0-9-]+):(recognition|understanding|application|review):(\d+)\/(\d+)$/);
+    if (!m) continue;
+    const level = m[2] as GrammarPart, correct = Number(m[3]), total = Number(m[4]);
+    const best = (out[m[1]] ??= {});
+    if (total > 0 && (!best[level] || correct / total > best[level].correct / best[level].total)) best[level] = { correct, total };
+  }
+  return out;
+}
+
+/** Lựa chọn, câu sai viết toàn tiếng Anh thì đánh dấu lang="en" cho trình đọc màn hình; có chữ tiếng Việt thì để theo trang. */
+export const textLang = (s: string) => (/[À-ỹđ]/i.test(s) ? undefined : "en");

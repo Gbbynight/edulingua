@@ -1,0 +1,26 @@
+# Học liệu Ôn luyện ngữ pháp
+
+- `grade6.json`: bản ứng dụng đọc. **Không sửa tay**; sửa trong `src/` rồi chạy `python3 -I content/grammar/src/build.py`.
+- `src/grade6-source.json`: tài liệu gốc (25 chuyên đề, 225 câu trắc nghiệm).
+- `src/grade6-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
+- `src/grade6-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
+
+## Định dạng file .txt
+Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. Mỗi dòng: mã, dấu cách, nội dung. Phần ngăn bằng ` :: `, ý ngăn bằng ` | `.
+
+| Mã | Ý nghĩa |
+|---|---|
+| `M` | Sơ đồ: tiêu đề :: khi nào => dùng gì => ví dụ \| … |
+| `T` / `On` | Thêm mục lý thuyết / thay mục lý thuyết gốc thứ n |
+| `Dn` | Thay lý do của lỗi sai gốc thứ n |
+| `F` | Công thức :: cách dùng :: ví dụ |
+| `V` | Ví dụ tiếng Anh (`*phần cần chú ý*`) :: bản dịch :: câu máy đọc (nếu khác) |
+| `K` | Từ và IPA, ngăn bằng ` ; ` |
+| `E` | Câu sai -> câu đúng :: lý do |
+| `Wn` | Lý do sai của từng lựa chọn, câu gốc n |
+| `Xn.prompt`, `Xn.explanation`, `Xn.A` | Sửa đề, giải thích, lựa chọn của câu gốc n |
+| `R` / `U` / `A` | Câu tự điền nhận biết / thông hiểu / vận dụng: đề :: đáp án \|\| đáp án khác :: giải thích |
+| `CR` / `CU` / `CA` | Câu trắc nghiệm thêm (khối gộp): đề :: `*đúng \| sai ~ lý do` :: giải thích |
+| `C` / `Y` | Trong khối `on-tap-n`: trắc nghiệm / tự điền, phần đầu là slug chuyên đề để xem lại |
+
+`build.py` dừng và báo dòng lỗi khi thiếu phần, trùng lựa chọn, thiếu lý do sai hoặc lệch ví dụ gốc.
