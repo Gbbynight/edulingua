@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.17.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 8, lớp 9
+- Thêm khối lớp 8 và lớp 9, mỗi khối 25 chuyên đề xếp thành 5 chặng, đủ các phần như lớp 7: 33 câu luyện tập chia ba mức, bài kiểm tra 15 câu có xếp loại cho mỗi chuyên đề, bài ôn tập 10 câu cho mỗi chặng.
+- Mười một chuyên đề về thì (lớp 8: 5, lớp 9: 6) có công thức cần nhớ, biểu đồ, công thức ghép mảnh và bài giải mẫu như lớp 6. Biểu đồ có thêm các kiểu: đang dở dang trong quá khứ, việc xen vào, kéo dài đến nay, trải nghiệm, kết quả bây giờ.
+- Đề HSG lớp 8, lớp 9, mục Kiến thức ngôn ngữ, có lối sang ngữ pháp cùng khối lớp. Câu tự điền không còn bị chấm sai vì khoảng trắng trước dấu phẩy. Không có migration.
+- Trang trình chiếu đề: luôn hiện tổng thời lượng bài nghe khi phát (trước đây đôi khi thiếu nếu trình duyệt tải file quá nhanh).
+
 ## [0.16.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 7
 - Thêm khối lớp 7: 25 chuyên đề xếp thành 4 chặng (Câu và danh từ; Các thì; Hỏi đáp và lời khuyên; So sánh và nối câu), đủ các phần như lớp 6. Mỗi chuyên đề có 33 câu luyện tập chia ba mức và bài kiểm tra 15 câu riêng; mỗi chặng có bài ôn tập 10 câu.
 - Bài kiểm tra chuyên đề có xếp loại: đạt khi đúng từ 12/15 câu và mỗi mức đúng từ 3/5 câu.

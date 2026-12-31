@@ -59,7 +59,11 @@ export function PresenterAudio({ src, large }: { src: string; large: boolean }) 
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
         onEnded={() => { setPlaying(false); jump(0); }}
-        onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+        onTimeUpdate={(e) => {
+          setTime(e.currentTarget.currentTime);
+          // Trình duyệt có thể đọc xong độ dài trước khi trang gắn sự kiện, nên lấy lại khi phát
+          if (Number.isFinite(e.currentTarget.duration)) setLength(e.currentTarget.duration);
+        }}
         onLoadedMetadata={(e) => setLength(e.currentTarget.duration)}
         onError={() => { setPlaying(false); if (started.current) setFailed(true); }}
       />

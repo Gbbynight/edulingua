@@ -1,7 +1,7 @@
 /** Ôn luyện ngữ pháp (v0.15.0): kiểu dữ liệu và hàm thuần. Nội dung ở content/grammar, chỉ đọc ở máy chủ vì có đáp án. */
 export const GRAMMAR_LEVELS = { recognition: "Nhận biết", understanding: "Thông hiểu", application: "Vận dụng" } as const;
 export type GrammarLevel = keyof typeof GRAMMAR_LEVELS;
-/** Bài làm được chấm riêng từng phần: ba mức của chuyên đề, bài kiểm tra chuyên đề (lớp 7), hoặc bài ôn tập cuối chặng. */
+/** Bài làm được chấm riêng từng phần: ba mức của chuyên đề, bài kiểm tra chuyên đề (lớp 7, 8, 9), hoặc bài ôn tập cuối chặng. */
 export type GrammarPart = GrammarLevel | "test" | "review";
 export const PART_LABEL: Record<GrammarPart, string> = { ...GRAMMAR_LEVELS, test: "Kiểm tra", review: "Ôn tập" };
 export const GRAMMAR_LEVEL_ORDER = Object.keys(GRAMMAR_LEVELS) as GrammarLevel[];
@@ -15,8 +15,8 @@ export type GrammarQuestion = ChoiceQuestion | TypedQuestion;
 
 /** Mảnh ghép công thức: s chủ ngữ, x be/trợ động từ, n not, v động từ, a trạng từ, w từ để hỏi, o phần còn lại, q dấu hỏi. */
 export type TileKind = "s" | "x" | "n" | "v" | "a" | "w" | "o" | "q";
-/** repeat: lặp lại; span: đang dở dang quanh lúc nói; past: đã xong; future: chưa xảy ra. */
-export type TimeLane = { label: string; shape: "repeat" | "span" | "past" | "future"; note: string; example: string };
+/** repeat: lặp lại; span: đang dở dang quanh lúc nói; past: đã xong; future: chưa xảy ra; pastspan: đang dở dang lúc đó; interrupt: việc ngắn xen vào việc dài; untilnow: kéo dài đến nay; sometime: trước đây, không rõ lúc nào; result: đã xong, còn kết quả bây giờ. */
+export type TimeLane = { label: string; shape: "repeat" | "span" | "past" | "future" | "pastspan" | "interrupt" | "untilnow" | "sometime" | "result"; note: string; example: string };
 /** Công thức, biểu đồ, bài giải mẫu: chỉ có ở các chuyên đề về thì. Trong ghi chú, phần tiếng Anh đánh dấu bằng *...*. */
 export type GrammarVisual = {
   key: { equations: string[]; note: string };
@@ -50,7 +50,7 @@ export const toPublic = (q: GrammarQuestion): PublicQuestion => ({ id: q.id, lev
 
 /** So câu tự điền: bỏ qua hoa thường, khoảng trắng thừa, dấu kết câu và kiểu dấu nháy cong. */
 export function normalizeAnswer(s: string): string {
-  return s.normalize("NFC").toLowerCase().replace(/[’‘`´]/g, "'").replace(/\s+/g, " ").replace(/\s+([.,?!])/g, "$1").trim().replace(/[.?!]+$/, "").trim();
+  return s.normalize("NFC").toLowerCase().replace(/[’‘`´]/g, "'").replace(/\s+/g, " ").replace(/\s+([.,?!])/g, "$1").replace(/,\s*/g, ", ").trim().replace(/[.,?!]+$/, "").trim();
 }
 
 export function gradeQuestion(q: GrammarQuestion, given: string | undefined): QuestionResult {

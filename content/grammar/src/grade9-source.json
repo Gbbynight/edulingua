@@ -1,0 +1,2091 @@
+{
+ "schema_version": "1.1.0",
+ "dataset_id": "edulingua-grammar-grade-9-vi",
+ "dataset_version": "1.0.0",
+ "language": "en-VN",
+ "grade": 9,
+ "title_vi": "Ngữ pháp Tiếng Anh lớp 9 – 25 chuyên đề",
+ "title_en": "Grade 9 English Grammar – 25 Topics",
+ "curriculum_reference": "Chương trình GDPT 2018 môn Tiếng Anh (Thông tư 32/2018/TT-BGDĐT); tham chiếu 12 Unit Global Success lớp 9 theo danh mục trong PDF người dùng cung cấp; bổ sung phần củng cố.",
+ "notes_vi": "Học liệu tự biên soạn; 25 chuyên đề là cách phân nhóm phục vụ EduLingua, không phải danh mục chính thức. 1.500 câu luyện tập và 375 câu kiểm tra riêng được tạo từ 125 nhóm mẫu ngữ pháp, mỗi nhóm có 5 tình huống và 3 dạng nhiệm vụ. Các mức dùng trắc nghiệm có hướng dẫn; vận dụng chưa phải tự luận. Mỗi nhóm dành tình huống thứ năm cho kiểm tra, không lấy nguyên văn câu luyện tập. Các quy tắc có ngoại lệ, cần xét ngữ cảnh.",
+ "pedagogy": {
+  "scope_labels_vi": {
+   "core": "Trọng tâm hoặc tách nhỏ từ trọng tâm",
+   "support": "Củng cố nền tảng"
+  },
+  "level_order": [
+   "recognition",
+   "understanding",
+   "application"
+  ],
+  "levels": [
+   {
+    "key": "recognition",
+    "label_vi": "Nhận biết",
+    "order": 1
+   },
+   {
+    "key": "understanding",
+    "label_vi": "Thông hiểu",
+    "order": 2
+   },
+   {
+    "key": "application",
+    "label_vi": "Vận dụng",
+    "order": 3
+   }
+  ],
+  "exercise_format": "single_choice; 4 lựa chọn; 1 đáp án đúng theo ý định và ngữ cảnh đã nêu.",
+  "level_definitions_vi": {
+   "recognition": "Điền cấu trúc còn thiếu trong câu có ngữ cảnh.",
+   "understanding": "Nhận diện, sửa lỗi hoặc lựa chọn chưa diễn đạt đúng ngữ cảnh.",
+   "application": "Chọn câu hoàn chỉnh phù hợp tình huống và ý định giao tiếp; vận dụng có hướng dẫn."
+  },
+  "scoring": "1 điểm/câu. 60 câu luyện tập (20–20–20); 15 câu đánh giá riêng (5–5–5); làm chủ: ≥12/15 và mỗi mức ≥3/5.",
+  "assessment_policy": "Không đưa câu/đáp án mastery vào luồng luyện tập trước khi nộp. Lần làm lại là luyện lại trên cùng đề, không phải đề mới độc lập. Ngưỡng đánh giá là đề xuất sư phạm, không phải quy định chính thức.",
+  "design_limitations": "Câu hỏi cùng nhóm mẫu có cấu trúc song song để luyện quy tắc; kiểm tra dùng tình huống giữ riêng, không phải đề chuẩn hóa độc lập về đo lường. Cần giáo viên duyệt riêng từng câu trước khi phát hành."
+ },
+ "statistics": {
+  "topics": 25,
+  "theory_blocks": 75,
+  "formulas": 83,
+  "bilingual_examples": 75,
+  "common_errors": 75,
+  "recognition_signals": 50,
+  "exercise_families": 125,
+  "exercises": 1500,
+  "exercises_by_level": {
+   "recognition": 500,
+   "understanding": 500,
+   "application": 500
+  },
+  "mastery_questions": 375,
+  "mastery_questions_by_level": {
+   "recognition": 125,
+   "understanding": 125,
+   "application": 125
+  },
+  "total_questions": 1875,
+  "answer_positions": {
+   "A": 375,
+   "B": 375,
+   "C": 375,
+   "D": 375
+  },
+  "mastery_answer_positions": {
+   "A": 94,
+   "B": 94,
+   "C": 94,
+   "D": 93
+  }
+ },
+ "topics": [
+  {
+   "id": "g9-grammar-01",
+   "slug": "question-words-to-infinitive",
+   "grade": 9,
+   "order": 1,
+   "semester": 1,
+   "title_vi": "Từ để hỏi + động từ nguyên thể có to",
+   "title_en": "Question Words + To-infinitive",
+   "scope": "core",
+   "unit_refs": [
+    1
+   ],
+   "learning_objectives_vi": [
+    "Dùng what, where, when, who, how và which trước to + V để diễn đạt thông tin cần biết, quyết định hoặc hướng dẫn."
+   ],
+   "recognition_signals_vi": [
+    "Sau know, ask, tell, show, decide, learn, wonder; thường nói về cách làm, nơi đến, thời điểm hoặc lựa chọn.",
+    "Không dùng why + to V như mẫu thông thường; nếu chủ ngữ thực hiện khác nhau hoặc cần nêu rõ thì, dùng mệnh đề đầy đủ."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Cấu trúc và ý nghĩa",
+     "content_vi": "Cụm từ hỏi + to-infinitive hoạt động như thông tin gián tiếp. Không đảo trợ động từ trong cụm này."
+    },
+    {
+     "heading_vi": "Chọn từ hỏi",
+     "content_vi": "What hỏi việc/vật; where hỏi nơi; when hỏi thời điểm; how hỏi cách làm; who hỏi người; which hỏi lựa chọn."
+    },
+    {
+     "heading_vi": "Rút gọn",
+     "content_vi": "I don't know what I should do → I don't know what to do khi người thực hiện phù hợp và nghĩa không đổi."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + V + wh-word + to + V",
+     "meaning_vi": "Nêu thông tin chưa biết hoặc quyết định."
+    },
+    {
+     "pattern": "S + V + O + wh-word + to + V",
+     "meaning_vi": "Chỉ dẫn cho người khác."
+    },
+    {
+     "pattern": "which + N + to + V",
+     "meaning_vi": "Chọn một vật trong các lựa chọn."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "Lan knows how to repair a bicycle.",
+     "vi": "Lan biết cách sửa xe đạp."
+    },
+    {
+     "en": "We haven't decided where to meet.",
+     "vi": "Chúng tôi chưa quyết định gặp nhau ở đâu."
+    },
+    {
+     "en": "She told me when to submit the project.",
+     "vi": "Cô ấy bảo tôi khi nào nộp dự án."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "I don't know where go.",
+     "correct": "I don't know where to go.",
+     "explanation_vi": "Thiếu to trước động từ."
+    },
+    {
+     "incorrect": "He showed me how to using it.",
+     "correct": "He showed me how to use it.",
+     "explanation_vi": "Sau to dùng nguyên thể."
+    },
+    {
+     "incorrect": "We can't decide what do.",
+     "correct": "We can't decide what to do.",
+     "explanation_vi": "Cụm wh + to V phải có to."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-02",
+   "slug": "phrasal-verbs-community",
+   "grade": 9,
+   "order": 2,
+   "semester": 1,
+   "title_vi": "Cụm động từ: cộng đồng và truyền thống",
+   "title_en": "Phrasal Verbs: Local Community",
+   "scope": "core",
+   "unit_refs": [
+    1
+   ],
+   "learning_objectives_vi": [
+    "Hiểu nghĩa và sử dụng cụm động từ liên quan cộng đồng, nghề thủ công, dịch vụ; nhận diện vị trí tân ngữ."
+   ],
+   "recognition_signals_vi": [
+    "Xét nghĩa toàn cụm dựa vào ngữ cảnh, không dịch từng từ; học theo collocation.",
+    "Với một số cụm tách được như turn off, đại từ tân ngữ đặt giữa động từ và tiểu từ."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Khái niệm",
+     "content_vi": "Phrasal verb gồm động từ và tiểu từ, có nghĩa cố định hoặc mở rộng."
+    },
+    {
+     "heading_vi": "Một số cụm thông dụng",
+     "content_vi": "Pass down (truyền lại), set up (thành lập), take care of (chăm sóc), find out (tìm hiểu), look after (trông nom)."
+    },
+    {
+     "heading_vi": "Tân ngữ",
+     "content_vi": "Cụm tách được: turn the light off/turn off the light, turn it off. Look after là cụm không tách: look after him."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "V + particle (+ O)",
+     "meaning_vi": "pass down a skill."
+    },
+    {
+     "pattern": "V + O pronoun + particle",
+     "meaning_vi": "turn it off."
+    },
+    {
+     "pattern": "V + particle + O",
+     "meaning_vi": "look after the children."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "Grandparents pass down folk songs to children.",
+     "vi": "Ông bà truyền lại các bài dân ca cho trẻ em."
+    },
+    {
+     "en": "The pupils set up a reading corner.",
+     "vi": "Học sinh lập một góc đọc sách."
+    },
+    {
+     "en": "We look after the community garden.",
+     "vi": "Chúng tôi chăm sóc vườn cộng đồng."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "She looks her brother after.",
+     "correct": "She looks after her brother.",
+     "explanation_vi": "Look after không tách."
+    },
+    {
+     "incorrect": "Turn off it, please.",
+     "correct": "Turn it off, please.",
+     "explanation_vi": "Với turn off, đại từ đặt giữa."
+    },
+    {
+     "incorrect": "They set up it last year.",
+     "correct": "They set it up last year.",
+     "explanation_vi": "Với set up, đại từ it phải đứng giữa động từ và tiểu từ."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-03",
+   "slug": "double-comparatives",
+   "grade": 9,
+   "order": 3,
+   "semester": 1,
+   "title_vi": "So sánh kép",
+   "title_en": "Double Comparatives",
+   "scope": "core",
+   "unit_refs": [
+    2
+   ],
+   "learning_objectives_vi": [
+    "Diễn đạt hai thay đổi liên hệ với nhau bằng the + comparative và sự thay đổi tăng dần."
+   ],
+   "recognition_signals_vi": [
+    "Cấu trúc càng... càng...: the + comparative ... , the + comparative ...",
+    "More and more, -er and -er diễn tả ngày càng; không dùng than trong mẫu tương quan."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Tương quan",
+     "content_vi": "Mỗi vế bắt đầu bằng the và dạng so sánh hơn. Dùng so sánh tính từ/trạng từ phù hợp."
+    },
+    {
+     "heading_vi": "Sự thay đổi tăng dần",
+     "content_vi": "Dùng adjective-er and adjective-er hoặc more and more + adjective/adverb."
+    },
+    {
+     "heading_vi": "Bất quy tắc",
+     "content_vi": "Good/well → better, bad/badly → worse, far → farther/further; không thêm more vào dạng đã so sánh."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "The + comparative + S + V, the + comparative + S + V",
+     "meaning_vi": "Càng... càng..."
+    },
+    {
+     "pattern": "S + be/become + Adj-er and Adj-er",
+     "meaning_vi": "Ngày càng... (tính từ ngắn)."
+    },
+    {
+     "pattern": "S + be/become + more and more + Adj",
+     "meaning_vi": "Ngày càng... (tính từ dài)."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "The sooner we leave, the earlier we arrive.",
+     "vi": "Càng đi sớm, chúng ta càng đến sớm."
+    },
+    {
+     "en": "The more carefully you read, the better you understand.",
+     "vi": "Bạn đọc càng cẩn thận thì càng hiểu rõ."
+    },
+    {
+     "en": "The streets are becoming busier and busier.",
+     "vi": "Đường phố ngày càng đông."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "The more taller he is, the better he plays.",
+     "correct": "The taller he is, the better he plays.",
+     "explanation_vi": "Không dùng more + taller."
+    },
+    {
+     "incorrect": "The sooner we leave, sooner we arrive.",
+     "correct": "The sooner we leave, the sooner we arrive.",
+     "explanation_vi": "Cả hai vế cần the."
+    },
+    {
+     "incorrect": "The city is more and more crowded than.",
+     "correct": "The city is more and more crowded.",
+     "explanation_vi": "Không có đối tượng so sánh riêng sau mẫu tăng dần."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-04",
+   "slug": "phrasal-verbs-city",
+   "grade": 9,
+   "order": 4,
+   "semester": 1,
+   "title_vi": "Cụm động từ: đời sống đô thị",
+   "title_en": "Phrasal Verbs: City Life",
+   "scope": "core",
+   "unit_refs": [
+    2
+   ],
+   "learning_objectives_vi": [
+    "Dùng đúng cụm động từ thường gặp khi đi lại, giải trí và thích nghi ở thành phố."
+   ],
+   "recognition_signals_vi": [
+    "Ngữ cảnh về giao thông, bạn bè, thói quen và địa điểm; cụm động từ có thể không tách được.",
+    "Học cụm theo nghĩa và tân ngữ thường đi kèm."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Di chuyển",
+     "content_vi": "Get around = đi lại quanh nơi; get on/off = lên/xuống phương tiện công cộng; pick up = đón."
+    },
+    {
+     "heading_vi": "Giao tiếp",
+     "content_vi": "Hang out with = đi chơi cùng; get along with = hòa thuận; come across = tình cờ bắt gặp."
+    },
+    {
+     "heading_vi": "Thích nghi",
+     "content_vi": "Deal with = giải quyết/đương đầu; cut down on = giảm bớt; turn down = từ chối hoặc vặn nhỏ."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "get around + place",
+     "meaning_vi": "Đi lại trong một khu vực."
+    },
+    {
+     "pattern": "hang out with + person",
+     "meaning_vi": "Đi chơi cùng ai."
+    },
+    {
+     "pattern": "deal with + problem",
+     "meaning_vi": "Giải quyết vấn đề."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "We get around town by electric bus.",
+     "vi": "Chúng tôi đi lại trong thị trấn bằng xe buýt điện."
+    },
+    {
+     "en": "She hangs out with her friends after class.",
+     "vi": "Cô ấy đi chơi với bạn sau giờ học."
+    },
+    {
+     "en": "People must deal with traffic problems.",
+     "vi": "Mọi người phải giải quyết vấn đề giao thông."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "We hang our friends out with.",
+     "correct": "We hang out with our friends.",
+     "explanation_vi": "Hang out with là cụm không tách."
+    },
+    {
+     "incorrect": "He got off the bus to board it.",
+     "correct": "He got on the bus to board it.",
+     "explanation_vi": "Get on nghĩa lên xe; get off là xuống xe."
+    },
+    {
+     "incorrect": "They cut on down noise.",
+     "correct": "They cut down on noise.",
+     "explanation_vi": "Giữ đúng thứ tự cut down on."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-05",
+   "slug": "first-conditional",
+   "grade": 9,
+   "order": 5,
+   "semester": 1,
+   "title_vi": "Câu điều kiện loại 1",
+   "title_en": "First Conditional",
+   "scope": "core",
+   "unit_refs": [
+    3
+   ],
+   "learning_objectives_vi": [
+    "Diễn đạt điều kiện thực tế có thể xảy ra và kết quả trong tương lai."
+   ],
+   "recognition_signals_vi": [
+    "If, unless; ngữ cảnh dự đoán hoặc khả năng thực tế; không xác định loại câu chỉ bằng từ if.",
+    "Thường dùng hiện tại đơn trong mệnh đề if; không dùng will thông thường sau if điều kiện."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Cấu trúc",
+     "content_vi": "If + hiện tại đơn, will + V. Có thể đảo thứ tự hai mệnh đề."
+    },
+    {
+     "heading_vi": "Phủ định",
+     "content_vi": "If + S + don't/doesn't + V; will not/won't + V."
+    },
+    {
+     "heading_vi": "Unless",
+     "content_vi": "Unless tương đương if ... not trong nhiều trường hợp, tránh dùng phủ định kép không cần thiết."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "If + S + V(s/es), S + will + V",
+     "meaning_vi": "Điều kiện thật, hệ quả tương lai."
+    },
+    {
+     "pattern": "S + will + V + if + S + V(s/es)",
+     "meaning_vi": "Đảo thứ tự, thường không cần dấu phẩy."
+    },
+    {
+     "pattern": "Unless + S + V(s/es), S + will + V",
+     "meaning_vi": "Nếu không/trừ khi."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "If you practise daily, you will improve.",
+     "vi": "Nếu bạn luyện tập hằng ngày, bạn sẽ tiến bộ."
+    },
+    {
+     "en": "We will miss the bus if we leave late.",
+     "vi": "Chúng tôi sẽ lỡ xe buýt nếu đi muộn."
+    },
+    {
+     "en": "Unless it rains, we will join the walk.",
+     "vi": "Nếu trời không mưa, chúng tôi sẽ đi bộ cùng nhóm."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "If she will study, she will pass.",
+     "correct": "If she studies, she will pass.",
+     "explanation_vi": "Mệnh đề if dùng hiện tại đơn."
+    },
+    {
+     "incorrect": "If he studies, he will improves.",
+     "correct": "If he studies, he will improve.",
+     "explanation_vi": "Sau will dùng nguyên thể."
+    },
+    {
+     "incorrect": "Unless you don't hurry, you'll be late.",
+     "correct": "Unless you hurry, you'll be late.",
+     "explanation_vi": "Unless đã có nghĩa nếu không trong câu này."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-06",
+   "slug": "modal-first-conditional",
+   "grade": 9,
+   "order": 6,
+   "semester": 1,
+   "title_vi": "Động từ tình thái trong câu điều kiện loại 1",
+   "title_en": "Modal Verbs in First Conditionals",
+   "scope": "core",
+   "unit_refs": [
+    3
+   ],
+   "learning_objectives_vi": [
+    "Đưa lời khuyên, khả năng, quyền cho phép hoặc quy định theo điều kiện thực tế."
+   ],
+   "recognition_signals_vi": [
+    "If + hiện tại đơn, can/could/may/might/should/must + V tùy ý nghĩa; can, might, should, must thường gặp.",
+    "Xác định sắc thái từ ngữ cảnh: lời khuyên, bắt buộc, cấm, khả năng, cho phép."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Lời khuyên",
+     "content_vi": "Should + V diễn đạt lời khuyên và shouldn't khuyên không làm."
+    },
+    {
+     "heading_vi": "Bắt buộc và khả năng",
+     "content_vi": "Must + V diễn đạt yêu cầu; mustn't là cấm. Can thể hiện khả năng/cho phép; might chỉ khả năng chưa chắc chắn."
+    },
+    {
+     "heading_vi": "Cấu trúc",
+     "content_vi": "Mệnh đề điều kiện dùng hiện tại đơn; modal không thêm -s, không dùng to theo sau trong cấu trúc này."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "If + S + V(s/es), S + should + V",
+     "meaning_vi": "Khuyên khi điều kiện xảy ra."
+    },
+    {
+     "pattern": "If + S + V(s/es), S + must/mustn't + V",
+     "meaning_vi": "Quy định hoặc điều cấm."
+    },
+    {
+     "pattern": "If + S + V(s/es), S + can/might + V",
+     "meaning_vi": "Khả năng/cho phép hoặc dự đoán."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "If you feel tired, you should take a break.",
+     "vi": "Nếu thấy mệt, bạn nên nghỉ ngơi."
+    },
+    {
+     "en": "If the bell rings, pupils must follow the teacher's instructions.",
+     "vi": "Nếu chuông reo, học sinh phải làm theo chỉ dẫn của giáo viên."
+    },
+    {
+     "en": "If we finish early, we might visit the museum.",
+     "vi": "Nếu hoàn thành sớm, chúng tôi có thể ghé bảo tàng."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "You should to rest.",
+     "correct": "You should rest.",
+     "explanation_vi": "Sau should dùng nguyên thể không to."
+    },
+    {
+     "incorrect": "If he will need help, he can ask.",
+     "correct": "If he needs help, he can ask.",
+     "explanation_vi": "Vế if dùng hiện tại đơn."
+    },
+    {
+     "incorrect": "He mustn't does that.",
+     "correct": "He mustn't do that.",
+     "explanation_vi": "Sau mustn't dùng nguyên thể."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-07",
+   "slug": "past-simple-review",
+   "grade": 9,
+   "order": 7,
+   "semester": 1,
+   "title_vi": "Ôn tập thì quá khứ đơn",
+   "title_en": "Past Simple Review",
+   "scope": "support",
+   "unit_refs": [
+    4
+   ],
+   "learning_objectives_vi": [
+    "Kể lại sự kiện đã kết thúc, sử dụng V2/-ed, did và was/were chính xác."
+   ],
+   "recognition_signals_vi": [
+    "Yesterday, last..., ago, in + năm đã qua; thời gian đã kết thúc.",
+    "Câu chuyện kể các hành động nối tiếp; trạng thái quá khứ xác định."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Khẳng định",
+     "content_vi": "Động từ thường chia V2/-ed: visit→visited, go→went, see→saw. Be dùng was/were."
+    },
+    {
+     "heading_vi": "Phủ định và hỏi",
+     "content_vi": "Didn't + V; Did + S + V? Với be đảo was/were hoặc thêm not."
+    },
+    {
+     "heading_vi": "Chính tả",
+     "content_vi": "Động từ phụ âm+y đổi thành -ied; chữ e thêm -d; một số từ gấp đôi phụ âm cuối."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + V2/-ed",
+     "meaning_vi": "Khẳng định."
+    },
+    {
+     "pattern": "S + did not + V",
+     "meaning_vi": "Phủ định."
+    },
+    {
+     "pattern": "Did + S + V?",
+     "meaning_vi": "Câu hỏi."
+    },
+    {
+     "pattern": "S + was/were + ...",
+     "meaning_vi": "Trạng thái quá khứ."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "We visited the village last spring.",
+     "vi": "Chúng tôi đã thăm làng mùa xuân năm ngoái."
+    },
+    {
+     "en": "Mai didn't attend the meeting yesterday.",
+     "vi": "Mai không dự cuộc họp hôm qua."
+    },
+    {
+     "en": "Were they at the festival last night?",
+     "vi": "Họ có ở lễ hội tối qua không?"
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "He goed home.",
+     "correct": "He went home.",
+     "explanation_vi": "Go là bất quy tắc."
+    },
+    {
+     "incorrect": "Did she saw the film?",
+     "correct": "Did she see the film?",
+     "explanation_vi": "Sau did dùng nguyên thể."
+    },
+    {
+     "incorrect": "They was at school.",
+     "correct": "They were at school.",
+     "explanation_vi": "They đi với were."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-08",
+   "slug": "past-continuous",
+   "grade": 9,
+   "order": 8,
+   "semester": 1,
+   "title_vi": "Thì quá khứ tiếp diễn",
+   "title_en": "Past Continuous",
+   "scope": "core",
+   "unit_refs": [
+    4
+   ],
+   "learning_objectives_vi": [
+    "Mô tả hành động đang diễn ra tại mốc quá khứ, hai hành động đồng thời và bối cảnh."
+   ],
+   "recognition_signals_vi": [
+    "At ... yesterday/last night; at that moment; while; when có thể kết hợp quá khứ đơn.",
+    "Xét việc đang diễn ra tại mốc thời gian, không chỉ dựa vào dấu hiệu."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Cách dùng",
+     "content_vi": "Diễn tả một việc đang diễn ra ở mốc quá khứ; tạo bối cảnh cho sự kiện khác."
+    },
+    {
+     "heading_vi": "Cấu trúc",
+     "content_vi": "I/he/she/it + was; you/we/they + were; theo sau V-ing."
+    },
+    {
+     "heading_vi": "Câu phủ định/hỏi",
+     "content_vi": "Wasn't/weren't + V-ing; đảo was/were trước chủ ngữ."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + was/were + V-ing",
+     "meaning_vi": "Khẳng định."
+    },
+    {
+     "pattern": "S + was/were not + V-ing",
+     "meaning_vi": "Phủ định."
+    },
+    {
+     "pattern": "Was/Were + S + V-ing?",
+     "meaning_vi": "Nghi vấn."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "At seven last night, I was reading a history book.",
+     "vi": "Lúc bảy giờ tối qua tôi đang đọc một cuốn sách lịch sử."
+    },
+    {
+     "en": "They were painting while we were making models.",
+     "vi": "Họ đang vẽ trong khi chúng tôi đang làm mô hình."
+    },
+    {
+     "en": "Was she studying at that time?",
+     "vi": "Lúc ấy cô ấy đang học phải không?"
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "He were writing.",
+     "correct": "He was writing.",
+     "explanation_vi": "He dùng was."
+    },
+    {
+     "incorrect": "We were study.",
+     "correct": "We were studying.",
+     "explanation_vi": "Sau were cần V-ing."
+    },
+    {
+     "incorrect": "Did you were reading?",
+     "correct": "Were you reading?",
+     "explanation_vi": "Đảo were trực tiếp."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-09",
+   "slug": "past-simple-vs-continuous",
+   "grade": 9,
+   "order": 9,
+   "semester": 1,
+   "title_vi": "Phân biệt quá khứ đơn và quá khứ tiếp diễn",
+   "title_en": "Past Simple vs. Past Continuous",
+   "scope": "core",
+   "unit_refs": [
+    4
+   ],
+   "learning_objectives_vi": [
+    "Kể chuyện có hành động nền đang diễn ra và sự kiện xen vào; sử dụng when và while đúng ngữ cảnh."
+   ],
+   "recognition_signals_vi": [
+    "When chỉ thời điểm/sự kiện; while thường nhấn mạnh khoảng thời gian đang diễn ra; không phải quy tắc tuyệt đối khi chọn thì.",
+    "At ... yesterday và ngữ cảnh đang làm → tiếp diễn; hành động hoàn tất/xen vào → quá khứ đơn."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Hành động nền",
+     "content_vi": "Dùng quá khứ tiếp diễn cho việc đang diễn ra, quá khứ đơn cho sự kiện ngắn xảy ra trong lúc đó."
+    },
+    {
+     "heading_vi": "Hai việc đồng thời",
+     "content_vi": "Có thể dùng hai mệnh đề quá khứ tiếp diễn với while để mô tả hai việc đang xảy ra song song."
+    },
+    {
+     "heading_vi": "Kể sự kiện hoàn tất",
+     "content_vi": "Dùng quá khứ đơn cho các việc nối tiếp đã kết thúc; xét sự kiện theo nghĩa."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + was/were + V-ing + when + S + V2/-ed",
+     "meaning_vi": "Đang làm thì việc khác xảy ra."
+    },
+    {
+     "pattern": "While + S + was/were + V-ing, S + V2/-ed",
+     "meaning_vi": "Bối cảnh và sự kiện."
+    },
+    {
+     "pattern": "While + S + was/were + V-ing, S + was/were + V-ing",
+     "meaning_vi": "Hai việc đồng thời."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "I was writing when the lights went out.",
+     "vi": "Tôi đang viết thì đèn tắt."
+    },
+    {
+     "en": "While they were talking, the bus arrived.",
+     "vi": "Trong khi họ đang trò chuyện, xe buýt đến."
+    },
+    {
+     "en": "The guide explained the rule and opened the gate.",
+     "vi": "Hướng dẫn viên giải thích quy định rồi mở cổng."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "I was read when he called.",
+     "correct": "I was reading when he called.",
+     "explanation_vi": "Dùng was + V-ing cho hành động nền."
+    },
+    {
+     "incorrect": "While we was walking, it rained.",
+     "correct": "While we were walking, it rained.",
+     "explanation_vi": "We dùng were."
+    },
+    {
+     "incorrect": "He saw me while I was walked.",
+     "correct": "He saw me while I was walking.",
+     "explanation_vi": "Mệnh đề tiếp diễn cần V-ing."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-10",
+   "slug": "wish-past-simple",
+   "grade": 9,
+   "order": 10,
+   "semester": 1,
+   "title_vi": "Câu ước với quá khứ đơn",
+   "title_en": "Wish + Past Simple",
+   "scope": "core",
+   "unit_refs": [
+    4
+   ],
+   "learning_objectives_vi": [
+    "Nói về mong ước trái với thực tế hiện tại và khả năng chưa có."
+   ],
+   "recognition_signals_vi": [
+    "I wish…, If only… trong ngữ cảnh tiếc nuối hiện tại; thường có but hoặc dữ kiện thực tế đối lập.",
+    "Động từ sau wish mang dạng quá khứ nhưng ý nghĩa là hiện tại; với be, were là dạng giả định trang trọng/thường được dạy."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Thực tế trái ngược",
+     "content_vi": "Wish + S + V2/ed để diễn đạt mong muốn khác hiện thực. Với be, were dùng cho mọi ngôi trong mẫu giả định; was cũng gặp trong giao tiếp."
+    },
+    {
+     "heading_vi": "Phủ định",
+     "content_vi": "Wish + S + didn't + V khi mong điều đang có không tồn tại."
+    },
+    {
+     "heading_vi": "Khả năng",
+     "content_vi": "Wish + S + could + V khi mong có khả năng hiện không có."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + wish(es) + S + V2/-ed",
+     "meaning_vi": "Mong hiện tại khác thực tế."
+    },
+    {
+     "pattern": "S + wish(es) + S + were + ...",
+     "meaning_vi": "Mẫu be giả định."
+    },
+    {
+     "pattern": "S + wish(es) + S + didn't + V",
+     "meaning_vi": "Mong điều hiện tại không xảy ra."
+    },
+    {
+     "pattern": "S + wish(es) + S + could + V",
+     "meaning_vi": "Mong có khả năng."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "I wish I lived nearer my school.",
+     "vi": "Tôi ước mình sống gần trường hơn."
+    },
+    {
+     "en": "She wishes she were more confident.",
+     "vi": "Cô ấy ước mình tự tin hơn."
+    },
+    {
+     "en": "We wish we could visit the museum more often.",
+     "vi": "Chúng tôi ước có thể thăm bảo tàng thường xuyên hơn."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "I wish I live near school.",
+     "correct": "I wish I lived near school.",
+     "explanation_vi": "Quá khứ giả định biểu đạt mong ước hiện tại."
+    },
+    {
+     "incorrect": "He wishes he can draw.",
+     "correct": "He wishes he could draw.",
+     "explanation_vi": "Dùng could cho khả năng không có hiện tại."
+    },
+    {
+     "incorrect": "I wish I didn't had homework.",
+     "correct": "I wish I didn't have homework.",
+     "explanation_vi": "Didn't + V nguyên thể."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-11",
+   "slug": "present-perfect",
+   "grade": 9,
+   "order": 11,
+   "semester": 1,
+   "title_vi": "Thì hiện tại hoàn thành",
+   "title_en": "Present Perfect",
+   "scope": "core",
+   "unit_refs": [
+    5
+   ],
+   "learning_objectives_vi": [
+    "Nói về trải nghiệm, sự việc có kết quả hiện tại hoặc khoảng thời gian chưa kết thúc."
+   ],
+   "recognition_signals_vi": [
+    "Ever, never, just, already, yet, so far, recently; for/since khi việc còn liên hệ hiện tại; xét ngữ cảnh.",
+    "Không dùng hiện tại hoàn thành với mốc quá khứ đã kết thúc như yesterday hoặc last year nếu chỉ sự kiện đã hoàn tất."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Cấu trúc",
+     "content_vi": "I/you/we/they + have, he/she/it + has; theo sau V3/-ed."
+    },
+    {
+     "heading_vi": "Trải nghiệm và liên hệ hiện tại",
+     "content_vi": "Không cần nêu thời điểm quá khứ xác định; trải nghiệm đến nay, kết quả còn hiện tại, trạng thái kéo dài đến hiện tại."
+    },
+    {
+     "heading_vi": "Phủ định và hỏi",
+     "content_vi": "Haven't/hasn't + V3; Have/Has + S + V3?"
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + have/has + V3/-ed",
+     "meaning_vi": "Khẳng định."
+    },
+    {
+     "pattern": "S + haven't/hasn't + V3/-ed",
+     "meaning_vi": "Phủ định."
+    },
+    {
+     "pattern": "Have/Has + S + V3/-ed?",
+     "meaning_vi": "Nghi vấn."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "We have visited many museums so far.",
+     "vi": "Cho đến nay chúng tôi đã thăm nhiều bảo tàng."
+    },
+    {
+     "en": "She has just finished the report.",
+     "vi": "Cô ấy vừa hoàn thành báo cáo."
+    },
+    {
+     "en": "Have you ever travelled by train?",
+     "vi": "Bạn đã từng đi tàu hỏa chưa?"
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "She have finished.",
+     "correct": "She has finished.",
+     "explanation_vi": "She dùng has."
+    },
+    {
+     "incorrect": "I have saw that film.",
+     "correct": "I have seen that film.",
+     "explanation_vi": "See → saw → seen."
+    },
+    {
+     "incorrect": "He hasn't finish the task yet.",
+     "correct": "He hasn't finished the task yet.",
+     "explanation_vi": "Sau has cần V3/-ed."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-12",
+   "slug": "present-perfect-vs-past-simple",
+   "grade": 9,
+   "order": 12,
+   "semester": 1,
+   "title_vi": "Phân biệt hiện tại hoàn thành và quá khứ đơn",
+   "title_en": "Present Perfect vs. Past Simple",
+   "scope": "core",
+   "unit_refs": [
+    5
+   ],
+   "learning_objectives_vi": [
+    "Phân biệt sự việc ở thời gian đã kết thúc và trải nghiệm hoặc kết quả có liên hệ hiện tại."
+   ],
+   "recognition_signals_vi": [
+    "Yesterday, last..., ago, in + năm quá khứ → thường quá khứ đơn.",
+    "So far, up to now, ever, never, yet, thời gian chưa kết thúc → thường hiện tại hoàn thành."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Quá khứ đơn",
+     "content_vi": "Hành động đã hoàn tất tại thời điểm quá khứ xác định, kể chuyện sự kiện."
+    },
+    {
+     "heading_vi": "Hiện tại hoàn thành",
+     "content_vi": "Trải nghiệm không xác định thời điểm, kết quả hiện tại hoặc khoảng thời gian tiếp tục đến nay."
+    },
+    {
+     "heading_vi": "Câu hỏi thời điểm",
+     "content_vi": "When did ...? dùng hỏi lúc cụ thể xảy ra. Have you ever ...? hỏi trải nghiệm đến hiện tại."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + V2/-ed + past time expression",
+     "meaning_vi": "Mốc đã qua."
+    },
+    {
+     "pattern": "S + have/has + V3 + so far",
+     "meaning_vi": "Khoảng thời gian còn tiếp diễn."
+    },
+    {
+     "pattern": "When + did + S + V?",
+     "meaning_vi": "Hỏi thời điểm đã xảy ra."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "I visited Hue in 2024.",
+     "vi": "Tôi đã thăm Huế vào năm 2024."
+    },
+    {
+     "en": "I have visited Hue twice.",
+     "vi": "Tôi đã thăm Huế hai lần tính đến nay."
+    },
+    {
+     "en": "She hasn't finished the report yet.",
+     "vi": "Cô ấy vẫn chưa hoàn thành báo cáo."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "I have met him yesterday.",
+     "correct": "I met him yesterday.",
+     "explanation_vi": "Yesterday là mốc kết thúc."
+    },
+    {
+     "incorrect": "He has went there before.",
+     "correct": "He has gone there before.",
+     "explanation_vi": "Go có V3 là gone."
+    },
+    {
+     "incorrect": "When have you visited yesterday?",
+     "correct": "When did you visit yesterday?",
+     "explanation_vi": "Hỏi thời điểm quá khứ cụ thể cần did."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-13",
+   "slug": "perfect-time-markers",
+   "grade": 9,
+   "order": 13,
+   "semester": 1,
+   "title_vi": "Dấu hiệu thời gian của hiện tại hoàn thành",
+   "title_en": "Present Perfect: For, Since, Ever, Yet",
+   "scope": "core",
+   "unit_refs": [
+    5
+   ],
+   "learning_objectives_vi": [
+    "Dùng chính xác since, for, ever, never, just, already và yet trong ngữ cảnh."
+   ],
+   "recognition_signals_vi": [
+    "Since + mốc bắt đầu, for + khoảng thời gian; có thể kết hợp với trạng thái kéo dài đến hiện tại.",
+    "Yet thường trong hỏi/phủ định; already/just thường giữa have/has và V3; ever thường trong câu hỏi trải nghiệm."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Since và for",
+     "content_vi": "Since đi với thời điểm/mệnh đề chỉ bắt đầu; for đi với độ dài khoảng thời gian."
+    },
+    {
+     "heading_vi": "Trải nghiệm",
+     "content_vi": "Ever = đã từng (hay trong câu hỏi); never = chưa từng/không bao giờ, không thêm phủ định kép."
+    },
+    {
+     "heading_vi": "Kết quả hiện tại",
+     "content_vi": "Just = vừa mới; already = đã rồi; yet = chưa/đã... chưa (thường ở cuối câu hỏi/phủ định)."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + have/has + V3 + since + starting point",
+     "meaning_vi": "Từ một mốc."
+    },
+    {
+     "pattern": "S + have/has + V3 + for + duration",
+     "meaning_vi": "Trong khoảng thời gian."
+    },
+    {
+     "pattern": "Have/Has + S + ever + V3?",
+     "meaning_vi": "Hỏi trải nghiệm."
+    },
+    {
+     "pattern": "S + haven't/hasn't + V3 + yet",
+     "meaning_vi": "Chưa hoàn thành."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "We have lived here since 2020.",
+     "vi": "Chúng tôi sống ở đây từ năm 2020."
+    },
+    {
+     "en": "He has known her for three years.",
+     "vi": "Anh ấy biết cô ấy được ba năm."
+    },
+    {
+     "en": "Have you finished yet?",
+     "vi": "Bạn đã hoàn thành chưa?"
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "She has lived here since five years.",
+     "correct": "She has lived here for five years.",
+     "explanation_vi": "Five years chỉ khoảng thời gian."
+    },
+    {
+     "incorrect": "We have stayed here for Monday.",
+     "correct": "We have stayed here since Monday.",
+     "explanation_vi": "Monday là mốc bắt đầu."
+    },
+    {
+     "incorrect": "I haven't never visited it.",
+     "correct": "I have never visited it.",
+     "explanation_vi": "Never tự mang nghĩa phủ định."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-14",
+   "slug": "verb-to-infinitive",
+   "grade": 9,
+   "order": 14,
+   "semester": 1,
+   "title_vi": "Động từ theo sau bởi to + V",
+   "title_en": "Verb + To-infinitive",
+   "scope": "core",
+   "unit_refs": [
+    6
+   ],
+   "learning_objectives_vi": [
+    "Dùng đúng to-infinitive sau động từ diễn tả dự định, mong muốn, quyết định, nỗ lực."
+   ],
+   "recognition_signals_vi": [
+    "Decide, hope, want, plan, agree, promise, refuse, manage, learn thường theo sau to + V.",
+    "Một số động từ có cấu trúc V + O + to V; không nhầm với modal + V."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Nhóm động từ",
+     "content_vi": "Decide/plan/hope/want/promise/refuse + to V trong một số cấu trúc phổ biến."
+    },
+    {
+     "heading_vi": "To-infinitive",
+     "content_vi": "To + động từ nguyên thể, không thêm -s/-ed/-ing ngay sau to trong mẫu này."
+    },
+    {
+     "heading_vi": "Có tân ngữ",
+     "content_vi": "Want/ask/tell/advise + O + to V khi người thực hiện hành động là tân ngữ."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + decide/hope/plan + to + V",
+     "meaning_vi": "Dự định hoặc kỳ vọng."
+    },
+    {
+     "pattern": "S + want + O + to + V",
+     "meaning_vi": "Muốn ai làm gì."
+    },
+    {
+     "pattern": "S + promise/refuse + to + V",
+     "meaning_vi": "Hứa/từ chối làm."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "They decided to preserve the old house.",
+     "vi": "Họ quyết định bảo tồn ngôi nhà cũ."
+    },
+    {
+     "en": "I hope to learn a traditional craft.",
+     "vi": "Tôi hy vọng học một nghề thủ công truyền thống."
+    },
+    {
+     "en": "The teacher asked us to prepare a short talk.",
+     "vi": "Giáo viên yêu cầu chúng tôi chuẩn bị bài nói ngắn."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "She decided going home.",
+     "correct": "She decided to go home.",
+     "explanation_vi": "Decide + to V."
+    },
+    {
+     "incorrect": "He hopes to visits the museum.",
+     "correct": "He hopes to visit the museum.",
+     "explanation_vi": "Sau to dùng nguyên thể."
+    },
+    {
+     "incorrect": "She wants me help her.",
+     "correct": "She wants me to help her.",
+     "explanation_vi": "Want + O + to V."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-15",
+   "slug": "verb-gerund",
+   "grade": 9,
+   "order": 15,
+   "semester": 1,
+   "title_vi": "Động từ theo sau bởi V-ing",
+   "title_en": "Verb + Gerund",
+   "scope": "core",
+   "unit_refs": [
+    6
+   ],
+   "learning_objectives_vi": [
+    "Sử dụng gerund sau động từ và giới từ phù hợp, tránh nhầm với to-infinitive."
+   ],
+   "recognition_signals_vi": [
+    "Enjoy, avoid, finish, mind, suggest, practise, keep, consider + V-ing.",
+    "Sau giới từ thường dùng danh từ hoặc V-ing; chú ý look forward to + V-ing (to là giới từ)."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Danh động từ",
+     "content_vi": "V-ing đóng vai trò bổ ngữ/đối tượng của hành động; dùng sau các động từ đã học."
+    },
+    {
+     "heading_vi": "Nhóm thông dụng",
+     "content_vi": "Enjoy, avoid, finish, mind, practise, suggest, consider thường + V-ing; keep + V-ing chỉ tiếp tục."
+    },
+    {
+     "heading_vi": "Chính tả",
+     "content_vi": "Make→making; run→running; lie→lying. Sau giới từ có thể dùng V-ing."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + enjoy/avoid/finish + V-ing",
+     "meaning_vi": "Sở thích, tránh, hoàn thành."
+    },
+    {
+     "pattern": "S + practise/keep + V-ing",
+     "meaning_vi": "Luyện tập hoặc tiếp tục."
+    },
+    {
+     "pattern": "preposition + V-ing",
+     "meaning_vi": "Sau giới từ."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "Many people enjoy making traditional food.",
+     "vi": "Nhiều người thích làm món ăn truyền thống."
+    },
+    {
+     "en": "We finished collecting the survey forms.",
+     "vi": "Chúng tôi đã thu xong phiếu khảo sát."
+    },
+    {
+     "en": "She is interested in learning about local history.",
+     "vi": "Cô ấy quan tâm đến việc tìm hiểu lịch sử địa phương."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "I enjoy to read.",
+     "correct": "I enjoy reading.",
+     "explanation_vi": "Enjoy + V-ing."
+    },
+    {
+     "incorrect": "He avoided to use plastic bags.",
+     "correct": "He avoided using plastic bags.",
+     "explanation_vi": "Avoid + V-ing."
+    },
+    {
+     "incorrect": "They are good at to draw.",
+     "correct": "They are good at drawing.",
+     "explanation_vi": "Sau giới từ at dùng V-ing."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-16",
+   "slug": "gerund-vs-infinitive",
+   "grade": 9,
+   "order": 16,
+   "semester": 1,
+   "title_vi": "Phân biệt V-ing và to V; cấu trúc mục đích",
+   "title_en": "Gerund vs. To-infinitive",
+   "scope": "support",
+   "unit_refs": [
+    6
+   ],
+   "learning_objectives_vi": [
+    "Nhận biết các động từ cần V-ing hoặc to V, đặc biệt trường hợp nghĩa thay đổi."
+   ],
+   "recognition_signals_vi": [
+    "Stop doing = ngừng việc đang làm; stop to do = dừng việc khác để làm; remember doing khác remember to do.",
+    "To + V cũng có thể nêu mục đích; xét động từ đứng trước và nghĩa của câu."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Hai dạng theo động từ",
+     "content_vi": "Enjoy/avoid/finish thường + V-ing; decide/hope/want/plan thường + to V."
+    },
+    {
+     "heading_vi": "Stop",
+     "content_vi": "Stop + V-ing = ngừng hành động; stop + to V = dừng một việc khác để làm việc nêu sau."
+    },
+    {
+     "heading_vi": "Remember",
+     "content_vi": "Remember + V-ing = nhớ đã làm; remember + to V = nhớ cần làm. Một số động từ như like có thể đi với cả hai dạng."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "stop + V-ing",
+     "meaning_vi": "Ngừng việc đó."
+    },
+    {
+     "pattern": "stop + to V",
+     "meaning_vi": "Dừng lại để làm việc khác."
+    },
+    {
+     "pattern": "remember + V-ing / to V",
+     "meaning_vi": "Nhớ việc đã làm / nhớ cần làm."
+    },
+    {
+     "pattern": "S + V + to-infinitive",
+     "meaning_vi": "Mục đích trong ngữ cảnh phù hợp."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "She stopped using her old phone.",
+     "vi": "Cô ấy ngừng dùng điện thoại cũ."
+    },
+    {
+     "en": "We stopped to take a photo.",
+     "vi": "Chúng tôi dừng lại để chụp ảnh."
+    },
+    {
+     "en": "Remember to lock the door.",
+     "vi": "Hãy nhớ khóa cửa."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "He stopped to smoke. (ý bỏ việc hút thuốc)",
+     "correct": "He stopped smoking.",
+     "explanation_vi": "Stop V-ing là ngừng hành động; stop to V là dừng lại để thực hiện nó."
+    },
+    {
+     "incorrect": "Remember turning off the light before you leave. (nhắc việc cần làm)",
+     "correct": "Remember to turn off the light before you leave.",
+     "explanation_vi": "Việc cần làm dùng remember to V."
+    },
+    {
+     "incorrect": "She went to the library borrowing a book. (mục đích)",
+     "correct": "She went to the library to borrow a book.",
+     "explanation_vi": "To V chỉ mục đích."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-17",
+   "slug": "reported-yes-no",
+   "grade": 9,
+   "order": 17,
+   "semester": 2,
+   "title_vi": "Câu tường thuật câu hỏi Yes/No",
+   "title_en": "Reported Yes/No Questions",
+   "scope": "core",
+   "unit_refs": [
+    7
+   ],
+   "learning_objectives_vi": [
+    "Chuyển câu hỏi Yes/No sang câu tường thuật bằng asked + if/whether, đúng trật tự mệnh đề và lùi thì khi phù hợp."
+   ],
+   "recognition_signals_vi": [
+    "Direct questions bắt đầu bằng do/does/did, be, modal; chuyển sang asked + if/whether + S + V.",
+    "Với động từ tường thuật ở quá khứ, dùng lùi thì thông thường khi thời điểm/ngữ cảnh đã thay đổi; sự thật vẫn đúng có thể không lùi."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Trật tự",
+     "content_vi": "Không đảo trợ động từ như câu hỏi trực tiếp; bỏ do/does/did nếu chỉ là trợ động từ nghi vấn."
+    },
+    {
+     "heading_vi": "Lùi thì",
+     "content_vi": "Hiện tại đơn → quá khứ đơn; hiện tại tiếp diễn → quá khứ tiếp diễn; quá khứ đơn/hiện tại hoàn thành thường → quá khứ hoàn thành trong mẫu lùi thì."
+    },
+    {
+     "heading_vi": "Thay đổi từ",
+     "content_vi": "Đổi đại từ và từ chỉ thời gian/nơi chốn khi góc nhìn thay đổi. Will → would; can → could trong ngữ cảnh lùi thì."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + asked (+ O) + if/whether + S + V",
+     "meaning_vi": "Câu hỏi gián tiếp Yes/No."
+    },
+    {
+     "pattern": "“Are you ...?” → asked if S was/were ...",
+     "meaning_vi": "Lùi be."
+    },
+    {
+     "pattern": "“Do you ...?” → asked if S + V2",
+     "meaning_vi": "Lùi động từ thường."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "The guide asked whether we were ready.",
+     "vi": "Hướng dẫn viên hỏi chúng tôi đã sẵn sàng chưa."
+    },
+    {
+     "en": "He asked me if I had visited the cave.",
+     "vi": "Anh ấy hỏi tôi liệu tôi đã thăm hang động chưa."
+    },
+    {
+     "en": "Mai asked if the bus would arrive soon.",
+     "vi": "Mai hỏi xe buýt liệu sẽ đến sớm không."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "He asked if was I ready.",
+     "correct": "He asked if I was ready.",
+     "explanation_vi": "Trật tự câu trần thuật."
+    },
+    {
+     "incorrect": "She asked me do I know him.",
+     "correct": "She asked me if I knew him.",
+     "explanation_vi": "Câu hỏi Yes/No cần if/whether; bỏ do, lùi thì khi phù hợp."
+    },
+    {
+     "incorrect": "He asked that I could swim.",
+     "correct": "He asked if I could swim.",
+     "explanation_vi": "Yes/No question dùng if/whether."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-18",
+   "slug": "reported-statements",
+   "grade": 9,
+   "order": 18,
+   "semester": 2,
+   "title_vi": "Câu tường thuật câu kể",
+   "title_en": "Reported Statements",
+   "scope": "support",
+   "unit_refs": [
+    7
+   ],
+   "learning_objectives_vi": [
+    "Tường thuật lời nói, lựa chọn say/tell, thay đổi đại từ, thời gian và lùi thì phù hợp."
+   ],
+   "recognition_signals_vi": [
+    "Say/said (to someone), tell/told + O; that thường có thể lược bỏ trong câu kể.",
+    "Khi động từ tường thuật ở quá khứ và ngữ cảnh thay đổi, thường lùi thì; không bắt buộc với mọi sự thật còn đúng."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Say và tell",
+     "content_vi": "Said + (that) + mệnh đề; told + người nghe + (that) + mệnh đề."
+    },
+    {
+     "heading_vi": "Lùi thì",
+     "content_vi": "Present → past; present continuous → past continuous; will → would; present perfect → past perfect theo ngữ cảnh."
+    },
+    {
+     "heading_vi": "Từ chỉ thời gian",
+     "content_vi": "Today → that day, tomorrow → the following day, yesterday → the previous day, here → there khi điểm nhìn thay đổi."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + said (that) + clause",
+     "meaning_vi": "Tường thuật câu kể."
+    },
+    {
+     "pattern": "S + told + O + (that) + clause",
+     "meaning_vi": "Nói với ai."
+    },
+    {
+     "pattern": "is/am → was; are → were; will → would",
+     "meaning_vi": "Lùi thì thường gặp."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "He said that he was busy.",
+     "vi": "Anh ấy nói rằng khi đó anh bận."
+    },
+    {
+     "en": "Lan told us that she would join the trip.",
+     "vi": "Lan nói với chúng tôi rằng cô sẽ tham gia chuyến đi."
+    },
+    {
+     "en": "She said that she had finished the task.",
+     "vi": "Cô ấy nói rằng đã hoàn thành nhiệm vụ."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "She told that she was tired.",
+     "correct": "She said that she was tired.",
+     "explanation_vi": "Tell cần người nghe trong cấu trúc này."
+    },
+    {
+     "incorrect": "He said me the truth.",
+     "correct": "He told me the truth.",
+     "explanation_vi": "Say không đi trực tiếp với tân ngữ người; dùng tell."
+    },
+    {
+     "incorrect": "She said that will she come.",
+     "correct": "She said that she would come.",
+     "explanation_vi": "Trật tự trần thuật; lùi will → would khi phù hợp."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-19",
+   "slug": "reported-wh-questions",
+   "grade": 9,
+   "order": 19,
+   "semester": 2,
+   "title_vi": "Câu tường thuật câu hỏi có từ để hỏi",
+   "title_en": "Reported Wh-questions",
+   "scope": "support",
+   "unit_refs": [
+    7
+   ],
+   "learning_objectives_vi": [
+    "Tường thuật what, where, when, why, how, who; giữ từ hỏi và trật tự trần thuật."
+   ],
+   "recognition_signals_vi": [
+    "Asked/wanted to know + wh-word + S + V; không dùng if/whether với câu hỏi đã có từ hỏi.",
+    "Bỏ do/does/did nếu là trợ động từ hỏi; lùi thì và đổi đại từ theo ngữ cảnh."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Giữ từ hỏi",
+     "content_vi": "What, where, when, why, how vẫn giữ trong câu tường thuật."
+    },
+    {
+     "heading_vi": "Trật tự",
+     "content_vi": "Sau từ hỏi dùng S + V (không đảo như câu hỏi trực tiếp), trừ trường hợp từ hỏi làm chủ ngữ."
+    },
+    {
+     "heading_vi": "Lùi thì",
+     "content_vi": "Theo quy tắc tường thuật và thời gian: do you live → where I lived; are you going → where I was going."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + asked (+ O) + wh-word + S + V",
+     "meaning_vi": "Hỏi gián tiếp."
+    },
+    {
+     "pattern": "“Where do you live?” → asked where S lived",
+     "meaning_vi": "Bỏ do, lùi thì."
+    },
+    {
+     "pattern": "“What are you doing?” → asked what S was/were doing",
+     "meaning_vi": "Trật tự trần thuật."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "The teacher asked where I lived.",
+     "vi": "Giáo viên hỏi tôi sống ở đâu."
+    },
+    {
+     "en": "She asked when the meeting would start.",
+     "vi": "Cô ấy hỏi khi nào cuộc họp bắt đầu."
+    },
+    {
+     "en": "He asked why we were late.",
+     "vi": "Anh ấy hỏi vì sao chúng tôi đến muộn."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "She asked where did I live.",
+     "correct": "She asked where I lived.",
+     "explanation_vi": "Không đảo did trong mệnh đề gián tiếp."
+    },
+    {
+     "incorrect": "He asked if where I was going.",
+     "correct": "He asked where I was going.",
+     "explanation_vi": "Đã có where, không thêm if."
+    },
+    {
+     "incorrect": "They asked why was she absent.",
+     "correct": "They asked why she was absent.",
+     "explanation_vi": "S + V sau why."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-20",
+   "slug": "relative-pronouns",
+   "grade": 9,
+   "order": 20,
+   "semester": 2,
+   "title_vi": "Đại từ quan hệ",
+   "title_en": "Relative Pronouns",
+   "scope": "core",
+   "unit_refs": [
+    8
+   ],
+   "learning_objectives_vi": [
+    "Chọn who, whom, which, that, whose và nhận biết chức năng chủ ngữ, tân ngữ, sở hữu."
+   ],
+   "recognition_signals_vi": [
+    "Mệnh đề đứng sau danh từ chỉ người/vật, bổ sung thông tin.",
+    "Who/that cho người; which/that cho vật trong mệnh đề xác định; whose chỉ sở hữu; whom tân ngữ trang trọng."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Chỉ người",
+     "content_vi": "Who làm chủ ngữ hoặc tân ngữ; whom dùng tân ngữ trang trọng, đặc biệt sau giới từ; that có thể thay who trong mệnh đề xác định."
+    },
+    {
+     "heading_vi": "Chỉ vật",
+     "content_vi": "Which hoặc that trong mệnh đề xác định; which dùng trong mệnh đề không xác định, không dùng that."
+    },
+    {
+     "heading_vi": "Sở hữu và lược bỏ",
+     "content_vi": "Whose + N thể hiện sở hữu; có thể lược bỏ đại từ làm tân ngữ ở mệnh đề xác định, không lược bỏ chủ ngữ."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "person + who/that + V",
+     "meaning_vi": "Đại từ quan hệ làm chủ ngữ."
+    },
+    {
+     "pattern": "thing + which/that + V",
+     "meaning_vi": "Chỉ vật."
+    },
+    {
+     "pattern": "person/thing + whose + N + V",
+     "meaning_vi": "Quan hệ sở hữu."
+    },
+    {
+     "pattern": "person + preposition + whom + S + V",
+     "meaning_vi": "Tân ngữ trang trọng."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "The girl who won the contest is my friend.",
+     "vi": "Bạn nữ giành giải cuộc thi là bạn tôi."
+    },
+    {
+     "en": "This is the camera which takes clear pictures.",
+     "vi": "Đây là chiếc máy ảnh chụp hình rõ nét."
+    },
+    {
+     "en": "I met a student whose project won a prize.",
+     "vi": "Tôi gặp một học sinh có dự án giành giải."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "The man which helps us is kind.",
+     "correct": "The man who helps us is kind.",
+     "explanation_vi": "Who/that thay cho người; which thay vật."
+    },
+    {
+     "incorrect": "The boy who's bike is red is Nam.",
+     "correct": "The boy whose bike is red is Nam.",
+     "explanation_vi": "Whose chỉ sở hữu; who's = who is/has."
+    },
+    {
+     "incorrect": "The library, that is nearby, is open.",
+     "correct": "The library, which is nearby, is open.",
+     "explanation_vi": "Mệnh đề có dấu phẩy không dùng that."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-21",
+   "slug": "defining-relative-clauses",
+   "grade": 9,
+   "order": 21,
+   "semester": 2,
+   "title_vi": "Mệnh đề quan hệ xác định",
+   "title_en": "Defining Relative Clauses",
+   "scope": "core",
+   "unit_refs": [
+    9
+   ],
+   "learning_objectives_vi": [
+    "Dùng mệnh đề xác định để nhận diện người/vật, không dùng dấu phẩy, có thể lược bỏ đại từ làm tân ngữ."
+   ],
+   "recognition_signals_vi": [
+    "Thông tin thiết yếu để biết người/vật nào; không ngăn cách bằng dấu phẩy.",
+    "Who/that cho người, which/that cho vật; có thể lược bỏ nếu là tân ngữ và vẫn rõ nghĩa."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Chức năng",
+     "content_vi": "Mệnh đề xác định thu hẹp danh từ: The student who won ... xác định học sinh nào."
+    },
+    {
+     "heading_vi": "Đại từ chủ ngữ",
+     "content_vi": "Nếu who/which/that làm chủ ngữ mệnh đề, không lược bỏ; tránh thêm he/it thừa."
+    },
+    {
+     "heading_vi": "Đại từ tân ngữ",
+     "content_vi": "Khi đại từ làm tân ngữ có thể lược bỏ: the book (that) I read. Whose không lược."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "N + who/that + V",
+     "meaning_vi": "Người và mệnh đề xác định."
+    },
+    {
+     "pattern": "N + which/that + V",
+     "meaning_vi": "Vật và mệnh đề xác định."
+    },
+    {
+     "pattern": "N + (whom/who/which/that) + S + V",
+     "meaning_vi": "Đại từ làm tân ngữ, có thể lược."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "Students who practise regularly make progress.",
+     "vi": "Những học sinh luyện tập đều đặn tiến bộ."
+    },
+    {
+     "en": "The book that I borrowed is interesting.",
+     "vi": "Cuốn sách tôi mượn rất thú vị."
+    },
+    {
+     "en": "A device which saves energy is useful.",
+     "vi": "Thiết bị tiết kiệm năng lượng rất hữu ích."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "The girl who she sings is my friend.",
+     "correct": "The girl who sings is my friend.",
+     "explanation_vi": "Who đã làm chủ ngữ, không thêm she."
+    },
+    {
+     "incorrect": "The book I bought it is useful.",
+     "correct": "The book I bought is useful.",
+     "explanation_vi": "Tân ngữ đã được thay bằng đại từ ẩn; bỏ it."
+    },
+    {
+     "incorrect": "The students, who arrive early, can help. (chỉ nhóm đến sớm)",
+     "correct": "The students who arrive early can help.",
+     "explanation_vi": "Nếu xác định nhóm nào, không dùng dấu phẩy."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-22",
+   "slug": "non-defining-relative-clauses",
+   "grade": 9,
+   "order": 22,
+   "semester": 2,
+   "title_vi": "Mệnh đề quan hệ không xác định",
+   "title_en": "Non-defining Relative Clauses",
+   "scope": "core",
+   "unit_refs": [
+    10
+   ],
+   "learning_objectives_vi": [
+    "Thêm thông tin về người/vật đã xác định, dùng dấu phẩy và đúng đại từ quan hệ."
+   ],
+   "recognition_signals_vi": [
+    "Danh từ đã xác định (tên riêng, vật cụ thể); thông tin thêm có thể bỏ mà câu chính vẫn rõ.",
+    "Dấu phẩy bao quanh mệnh đề xen giữa; không dùng that, không lược bỏ đại từ."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Công dụng",
+     "content_vi": "Mệnh đề không xác định bổ sung thông tin chứ không giới hạn đối tượng."
+    },
+    {
+     "heading_vi": "Đại từ phù hợp",
+     "content_vi": "Who chỉ người, which chỉ vật, whose chỉ sở hữu; whom dùng tân ngữ trang trọng."
+    },
+    {
+     "heading_vi": "Dấu câu",
+     "content_vi": "Dùng dấu phẩy trước và sau mệnh đề xen giữa. Không dùng that hoặc bỏ đại từ quan hệ."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "Proper name, who + V, + main clause",
+     "meaning_vi": "Thông tin thêm về người."
+    },
+    {
+     "pattern": "N, which + V, + main clause",
+     "meaning_vi": "Thông tin thêm về vật."
+    },
+    {
+     "pattern": "N, whose + N + V, + main clause",
+     "meaning_vi": "Sở hữu."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "My aunt, who teaches English, lives nearby.",
+     "vi": "Dì tôi, người dạy tiếng Anh, sống gần đây."
+    },
+    {
+     "en": "This camera, which is very light, is useful for trips.",
+     "vi": "Chiếc máy ảnh này, vốn rất nhẹ, hữu ích cho các chuyến đi."
+    },
+    {
+     "en": "Nam, whose sister is a guide, likes travelling.",
+     "vi": "Nam, người có chị làm hướng dẫn viên, thích du lịch."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "The Moon, that reflects sunlight, is visible.",
+     "correct": "The Moon, which reflects sunlight, is visible.",
+     "explanation_vi": "Mệnh đề sau dấu phẩy không dùng that."
+    },
+    {
+     "incorrect": "Lan, she won the prize, is happy.",
+     "correct": "Lan, who won the prize, is happy.",
+     "explanation_vi": "Dùng who thay she trong mệnh đề phụ."
+    },
+    {
+     "incorrect": "My uncle, lives nearby, is a teacher.",
+     "correct": "My uncle, who lives nearby, is a teacher.",
+     "explanation_vi": "Không lược đại từ quan hệ ở mệnh đề không xác định."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-23",
+   "slug": "suggest-advise-recommend",
+   "grade": 9,
+   "order": 23,
+   "semester": 2,
+   "title_vi": "Cấu trúc đề nghị và khuyên nhủ",
+   "title_en": "Suggest, Advise, Recommend",
+   "scope": "core",
+   "unit_refs": [
+    11
+   ],
+   "learning_objectives_vi": [
+    "Đưa lời đề nghị, lời khuyên bằng suggest, advise, recommend và dùng đúng bổ ngữ."
+   ],
+   "recognition_signals_vi": [
+    "Suggest/recommend + V-ing hoặc that + S + (should) + V; advise + O + to V.",
+    "Why don't we..., Let's..., How about + V-ing là các cách đề nghị thường gặp."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Suggest",
+     "content_vi": "Suggest + V-ing hoặc suggest (that) + S + (should) + V. Không dùng suggest someone to do trong mẫu chuẩn này."
+    },
+    {
+     "heading_vi": "Advise và recommend",
+     "content_vi": "Advise + O + to V; advise/recommend + V-ing khi lời khuyên mang tính chung; recommend that + S + (should) + V."
+    },
+    {
+     "heading_vi": "Đề nghị khác",
+     "content_vi": "Let's + V; How about + V-ing; Why don't we + V? Chọn cấu trúc phù hợp tình huống."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + suggest + V-ing",
+     "meaning_vi": "Đề nghị làm việc gì."
+    },
+    {
+     "pattern": "S + suggest/recommend (that) + S + (should) + V",
+     "meaning_vi": "Đề nghị rằng ai nên làm."
+    },
+    {
+     "pattern": "S + advise + O + to V",
+     "meaning_vi": "Khuyên ai làm gì."
+    },
+    {
+     "pattern": "How about + V-ing? / Let's + V",
+     "meaning_vi": "Lời rủ."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "I suggest turning off unused devices.",
+     "vi": "Tôi đề nghị tắt các thiết bị không sử dụng."
+    },
+    {
+     "en": "The teacher advised us to check our answers.",
+     "vi": "Giáo viên khuyên chúng tôi kiểm tra lại đáp án."
+    },
+    {
+     "en": "She recommends that we save our work regularly.",
+     "vi": "Cô ấy khuyên chúng tôi nên lưu bài thường xuyên."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "I suggest to buy a new battery.",
+     "correct": "I suggest buying a new battery.",
+     "explanation_vi": "Suggest + V-ing, không dùng suggest to V."
+    },
+    {
+     "incorrect": "He advised me study daily.",
+     "correct": "He advised me to study daily.",
+     "explanation_vi": "Advise + O + to V."
+    },
+    {
+     "incorrect": "She recommends that we saving files.",
+     "correct": "She recommends that we save files.",
+     "explanation_vi": "Mệnh đề that dùng (should) + V nguyên thể."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-24",
+   "slug": "cause-result-clauses",
+   "grade": 9,
+   "order": 24,
+   "semester": 2,
+   "title_vi": "Mệnh đề chỉ nguyên nhân và kết quả",
+   "title_en": "Clauses of Cause and Result",
+   "scope": "core",
+   "unit_refs": [
+    12
+   ],
+   "learning_objectives_vi": [
+    "Dùng because, since/as, because of, so, so...that, such...that để nêu nguyên nhân và hệ quả."
+   ],
+   "recognition_signals_vi": [
+    "Because + mệnh đề; because of + danh từ/cụm danh từ/V-ing. So chỉ kết quả.",
+    "So + Adj/Adv + that; such + (a/an) + Adj + N + that; tránh dùng because và so cùng nối một cặp nguyên nhân–kết quả theo mẫu cơ bản."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Nguyên nhân",
+     "content_vi": "Because/since/as + S + V. Because of + N/cụm danh từ (hoặc gerund)."
+    },
+    {
+     "heading_vi": "Kết quả",
+     "content_vi": "S + V, so + S + V liên kết hai mệnh đề; so...that nhấn mạnh mức độ dẫn tới hệ quả."
+    },
+    {
+     "heading_vi": "Such...that",
+     "content_vi": "Such + (a/an) + Adj + N + that...; danh từ số nhiều/không đếm được không dùng a/an."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "because + S + V",
+     "meaning_vi": "Nêu lý do."
+    },
+    {
+     "pattern": "because of + N/N phrase",
+     "meaning_vi": "Nêu lý do dạng cụm danh từ."
+    },
+    {
+     "pattern": "S + V, so + S + V",
+     "meaning_vi": "Kết quả."
+    },
+    {
+     "pattern": "so + Adj/Adv + that + clause",
+     "meaning_vi": "Mức độ dẫn tới kết quả."
+    },
+    {
+     "pattern": "such + (a/an) + Adj + N + that + clause",
+     "meaning_vi": "Mức độ với danh từ."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "We left early because the road was crowded.",
+     "vi": "Chúng tôi đi sớm vì đường đông."
+    },
+    {
+     "en": "The visit was cancelled because of the storm.",
+     "vi": "Chuyến thăm bị hủy vì bão."
+    },
+    {
+     "en": "The room was so quiet that we could concentrate.",
+     "vi": "Căn phòng yên tĩnh đến mức chúng tôi có thể tập trung."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "Because of it rained, we stayed home.",
+     "correct": "Because it rained, we stayed home.",
+     "explanation_vi": "Because + mệnh đề có chủ ngữ và động từ."
+    },
+    {
+     "incorrect": "Because I was ill, so I stayed home.",
+     "correct": "Because I was ill, I stayed home.",
+     "explanation_vi": "Không thêm so vào cùng mẫu nối này."
+    },
+    {
+     "incorrect": "It was so a useful book that I read it twice.",
+     "correct": "It was such a useful book that I read it twice.",
+     "explanation_vi": "Such + a + Adj + N."
+    }
+   ]
+  },
+  {
+   "id": "g9-grammar-25",
+   "slug": "concession-clauses",
+   "grade": 9,
+   "order": 25,
+   "semester": 2,
+   "title_vi": "Mệnh đề chỉ nhượng bộ",
+   "title_en": "Clauses of Concession",
+   "scope": "core",
+   "unit_refs": [
+    12
+   ],
+   "learning_objectives_vi": [
+    "Nêu sự tương phản, nhượng bộ qua although, though, even though, despite, in spite of và however."
+   ],
+   "recognition_signals_vi": [
+    "Although/though/even though + S + V; despite/in spite of + N/V-ing.",
+    "However là trạng từ liên kết câu; thường dùng dấu chấm hoặc chấm phẩy trước, dấu phẩy sau."
+   ],
+   "theory": [
+    {
+     "heading_vi": "Mệnh đề nhượng bộ",
+     "content_vi": "Although, though, even though nêu sự thật trái kỳ vọng; mệnh đề chính vẫn xảy ra. Không thêm but trong mẫu although cơ bản."
+    },
+    {
+     "heading_vi": "Cụm giới từ",
+     "content_vi": "Despite hoặc in spite of theo sau danh từ/cụm danh từ/V-ing; không dùng despite of."
+    },
+    {
+     "heading_vi": "However",
+     "content_vi": "Nối hai câu ý tương phản, không kết hợp như liên từ phụ thuộc. Giữ dấu câu và nghĩa."
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "Although/Even though + S + V, S + V",
+     "meaning_vi": "Mặc dù... nhưng..."
+    },
+    {
+     "pattern": "S + V + despite/in spite of + N/V-ing",
+     "meaning_vi": "Dù có điều gì."
+    },
+    {
+     "pattern": "S + V. However, S + V.",
+     "meaning_vi": "Tuy vậy."
+    }
+   ],
+   "bilingual_examples": [
+    {
+     "en": "Although the task was difficult, we finished it.",
+     "vi": "Mặc dù nhiệm vụ khó, chúng tôi hoàn thành."
+    },
+    {
+     "en": "Despite the rain, the visitors continued the tour.",
+     "vi": "Dù trời mưa, du khách tiếp tục chuyến tham quan."
+    },
+    {
+     "en": "I was nervous. However, I gave the talk.",
+     "vi": "Tôi lo lắng. Tuy vậy, tôi vẫn trình bày."
+    }
+   ],
+   "common_errors": [
+    {
+     "incorrect": "Although it rained, but we went out.",
+     "correct": "Although it rained, we went out.",
+     "explanation_vi": "Không dùng but cùng although để nối hai mệnh đề này."
+    },
+    {
+     "incorrect": "Despite of the rain, we went out.",
+     "correct": "Despite the rain, we went out.",
+     "explanation_vi": "Despite không có of."
+    },
+    {
+     "incorrect": "In spite of it rained, we continued.",
+     "correct": "In spite of the rain, we continued.",
+     "explanation_vi": "In spite of + N/V-ing, không đi trực tiếp với mệnh đề hữu hạn."
+    }
+   ]
+  }
+ ]
+}

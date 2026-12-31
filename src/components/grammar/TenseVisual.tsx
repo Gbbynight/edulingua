@@ -12,7 +12,7 @@ const TILE: Record<TileKind, string> = {
   o: "border-2 border-dashed border-outline bg-white text-ink",
   q: "text-ink",
 };
-const LEGEND: [TileKind, string][] = [["s", "Chủ ngữ (S)"], ["x", "be / trợ động từ"], ["n", "not"], ["v", "Động từ (V)"], ["a", "Tần suất"], ["w", "Từ để hỏi"], ["o", "Phần còn lại"]];
+const LEGEND: [TileKind, string][] = [["s", "Chủ ngữ (S)"], ["x", "be / trợ động từ"], ["n", "not"], ["v", "Động từ (V)"], ["a", "Trạng từ"], ["w", "Từ để hỏi"], ["o", "Phần còn lại"]];
 const SIGN: Record<string, string> = { "+": "Khẳng định", "-": "Phủ định", "?": "Câu hỏi", Wh: "Câu hỏi có từ để hỏi" };
 const h3 = "font-headline font-semibold";
 
@@ -33,6 +33,11 @@ function Lane({ lane, y }: { lane: TimeLane; y: number }) {
       <line x1="10" x2="350" y1={y} y2={y} stroke="var(--color-outline-variant)" strokeWidth="2" />
       {lane.shape === "repeat" && [30, 75, 120, 160, 200, 240, 285, 330].map((x) => <circle key={x} cx={x} cy={y} r="8" fill={ngoc} />)}
       {lane.shape === "span" && <rect x="125" y={y - 9} width="110" height="18" rx="9" fill={ngoc} />}
+      {(lane.shape === "pastspan" || lane.shape === "interrupt") && <rect x="35" y={y - 9} width="105" height="18" rx="9" fill={ngoc} />}
+      {lane.shape === "interrupt" && <circle cx="100" cy={y} r="12" fill="var(--color-lua)" stroke="var(--color-cham)" strokeWidth="3" />}
+      {lane.shape === "untilnow" && <rect x="50" y={y - 9} width="130" height="18" rx="9" fill={ngoc} />}
+      {lane.shape === "sometime" && [45, 90, 135].map((x) => <circle key={x} cx={x} cy={y} r="8" fill="white" stroke={ngoc} strokeWidth="4" />)}
+      {lane.shape === "result" && <><path d={`M85 ${y}H172M164 ${y - 7}l9 7l-9 7`} fill="none" stroke={ngoc} strokeWidth="4" /><circle cx="85" cy={y} r="10" fill={ngoc} /></>}
       {lane.shape === "past" && <circle cx="85" cy={y} r="10" fill={ngoc} />}
       {lane.shape === "future" && <circle cx="275" cy={y} r="10" fill={ngoc} />}
     </g>
@@ -116,7 +121,7 @@ export function TenseVisual({ visual: v }: { visual: GrammarVisual }) {
                     {r.tiles.map((t, i) => (
                       <span key={i} className="inline-flex items-center gap-1.5">
                         {i > 0 && t.kind !== "q" && <span className="text-ink-muted">+</span>}
-                        <span className={`rounded-xl ${t.kind === "q" ? "text-xl" : "px-3 py-1.5"} ${TILE[t.kind]}`} lang={"xna".includes(t.kind) ? "en" : undefined}>{t.text}</span>
+                        <span className={`rounded-xl ${t.kind === "q" ? "text-xl" : "px-3 py-1.5"} ${TILE[t.kind]}`} lang={"xna".includes(t.kind) || ("ow".includes(t.kind) && /^[A-Za-z ]+$/.test(t.text)) ? "en" : undefined}>{t.text}</span>
                       </span>
                     ))}
                   </p>
@@ -126,7 +131,7 @@ export function TenseVisual({ visual: v }: { visual: GrammarVisual }) {
             </ul>
           </div>
         ))}
-        <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V: động từ nguyên thể.{forms.includes("V(s/es)") && " V(s/es): V hoặc V-s/es tùy chủ ngữ."}{forms.includes("V-ing") && " V-ing: động từ thêm -ing."}{forms.includes("V2") && " V-ed / V2: động từ ở quá khứ đơn."}</p>
+        <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V: động từ nguyên thể.{forms.includes("V(s/es)") && " V(s/es): V hoặc V-s/es tùy chủ ngữ."}{forms.includes("V-ing") && " V-ing: động từ thêm -ing."}{forms.includes("V2") && " V-ed / V2: động từ ở quá khứ đơn."}{forms.includes("V3") && " V3: quá khứ phân từ, tức cột 3 trong bảng động từ (động từ có quy tắc thêm -ed)."}</p>
       </div>
 
       {v.cases && (

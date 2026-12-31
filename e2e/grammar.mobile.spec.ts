@@ -1,6 +1,8 @@
 import { test, expect } from "@playwright/test";
 import grade6 from "../content/grammar/grade6.json";
 import grade7 from "../content/grammar/grade7.json";
+import grade8 from "../content/grammar/grade8.json";
+import grade9 from "../content/grammar/grade9.json";
 import { ACCOUNTS, login } from "./helpers";
 
 const topic = grade6.topics.find((t) => t.slug === "present-simple")!;
@@ -15,6 +17,10 @@ test("ngữ pháp: từ Luyện vào chuyên đề, nghe ví dụ, nộp bài, x
   await login(page, ACCOUNTS.student);
   await page.goto("/student/practice");
   await page.getByRole("link", { name: /Ôn luyện ngữ pháp/ }).click();
+  // Mở đúng khối của học sinh (lớp 8), rồi chuyển sang lớp 6
+  await expect(page.getByTestId("grammar-finished")).toContainText("Lớp 8");
+  await page.getByRole("link", { name: "Lớp 6", exact: true }).click();
+  await expect(page.getByTestId("grammar-finished")).toContainText("Lớp 6");
   await expect(page.getByTestId("grammar-topic")).toHaveCount(grade6.topics.length);
   await page.getByTestId("grammar-topic").filter({ hasText: "Thì hiện tại đơn" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(topic.titleVi);
@@ -93,7 +99,7 @@ test("đề HSG lớp 6, mục Kiến thức ngôn ngữ có lối sang ngữ ph
 
 test("chuyên đề về thì: mỗi chuyên đề có công thức, biểu đồ, bài giải mẫu và không tràn ngang", async ({ page }) => {
   await login(page, ACCOUNTS.student);
-  for (const path of [grade6, grade7].flatMap((b) => b.topics.filter((t) => "visual" in t).map((t) => `${b.grade}/${t.slug}`))) {
+  for (const path of [grade6, grade7, grade8, grade9].flatMap((b) => b.topics.filter((t) => "visual" in t).map((t) => `${b.grade}/${t.slug}`))) {
     await page.goto(`/student/grammar/${path}`);
     const visual = page.getByTestId("grammar-visual");
     await expect(visual.getByRole("heading", { name: "Bài giải mẫu" })).toBeVisible();

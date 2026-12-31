@@ -6,9 +6,11 @@ import { recordActivity } from "./activity.service";
 import { bestScores, gradeQuestion, scoreRef, testVerdict, type GrammarBook, type GrammarPart, type GrammarQuestion, type LevelBest, type QuestionResult, type TestVerdict } from "@/lib/grammar";
 import grade6 from "../../../content/grammar/grade6.json";
 import grade7 from "../../../content/grammar/grade7.json";
+import grade8 from "../../../content/grammar/grade8.json";
+import grade9 from "../../../content/grammar/grade9.json";
 
 const KIND = "grammar.check";
-const BOOKS = [grade6, grade7] as unknown as GrammarBook[];
+const BOOKS = [grade6, grade7, grade8, grade9] as unknown as GrammarBook[];
 export const GRAMMAR_GRADES = BOOKS.map((b) => b.grade);
 export const GRAMMAR_TOPIC_COUNT = BOOKS.reduce((n, b) => n + b.topics.length, 0);
 

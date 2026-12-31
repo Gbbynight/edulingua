@@ -1,0 +1,626 @@
+{
+ "7": {
+  "key": {
+   "equations": [
+    "lived = did + live",
+    "sang = did + sing"
+   ],
+   "note": "Dùng để đổi sang phủ định và câu hỏi: tách *did* ra thì động từ trở về nguyên thể. *Did she sing? She didn't sing.* Câu khẳng định bình thường vẫn viết *She sang*. Không dùng cho động từ to be."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Quá khứ đơn",
+     "shape": "past",
+     "note": "đã xong: *yesterday, last year, ten years ago*",
+     "example": "My great-grandfather sailed to France in 1935."
+    }
+   ],
+   "caption": "Chấm nằm hẳn bên trái vạch “Bây giờ”: việc đã kết thúc trong quá khứ."
+  },
+  "groups": [
+   {
+    "title": "Động từ thường",
+    "rows": [
+     [
+      "+",
+      "s:S | v:V-ed / V2",
+      "People lit oil lamps at night.",
+      "Dùng giống nhau cho mọi chủ ngữ."
+     ],
+     [
+      "-",
+      "s:S | x:did | n:not | v:V",
+      "People didn't light oil lamps at night.",
+      "*did not* viết gọn là *didn't*."
+     ],
+     [
+      "?",
+      "x:Did | s:S | v:V | q:?",
+      "Did people light oil lamps at night?",
+      "Trả lời ngắn: *Yes, they did. / No, they didn't.*"
+     ],
+     [
+      "Wh",
+      "w:Wh | x:did | s:S | v:V | q:?",
+      "What did people light at night?",
+      "Wh là từ để hỏi: What, Where, Why..."
+     ]
+    ]
+   },
+   {
+    "title": "Động từ to be",
+    "rows": [
+     [
+      "+",
+      "s:S | x:was/were | o:tính từ / danh từ",
+      "The roads were muddy.",
+      "I, he, she, it, số ít: was. You, we, they, số nhiều: were."
+     ],
+     [
+      "-",
+      "s:S | x:was/were | n:not | o:tính từ / danh từ",
+      "The roads weren't muddy.",
+      ""
+     ],
+     [
+      "?",
+      "x:Was/Were | s:S | o:tính từ / danh từ | q:?",
+      "Were the roads muddy?",
+      ""
+     ]
+    ]
+   }
+  ],
+  "cases": {
+   "title": "Cách thêm -ed",
+   "left": "V-ed",
+   "rows": [
+    [
+     "V + d",
+     "nếu tận cùng e",
+     "move → moved"
+    ],
+    [
+     "bỏ y + ied",
+     "nếu tận cùng phụ âm + y",
+     "carry → carried"
+    ],
+    [
+     "gấp đôi phụ âm cuối + ed",
+     "nếu động từ có một âm tiết và tận cùng là đúng một nguyên âm + một phụ âm (trừ w, x, y)",
+     "drop → dropped"
+    ],
+    [
+     "V + ed",
+     "các trường hợp còn lại",
+     "plant → planted, enjoy → enjoyed"
+    ]
+   ],
+   "note": "Một số ngoại lệ thường gặp: *travel → travelled, prefer → preferred*. Động từ bất quy tắc như *give → gave, take → took* phải học thuộc, không dùng bảng này."
+  },
+  "solved": {
+   "problem": "Why _____ the old theatre _____ (close) in 2010?",
+   "steps": [
+    [
+     "Việc xảy ra khi nào?",
+     "*In 2010* là mốc đã qua nên dùng quá khứ đơn."
+    ],
+    [
+     "Câu loại gì?",
+     "Câu hỏi với động từ thường: Why + did + S + V?"
+    ],
+    [
+     "Thay vào công thức",
+     "*Why + did + the old theatre + close.* Đã có *did* nên *close* không thêm -d."
+    ]
+   ],
+   "answer": "Why did the old theatre close in 2010?"
+  },
+  "replaces": [
+   "Khẳng định",
+   "Phủ định và hỏi",
+   "Thêm -ed"
+  ]
+ },
+ "8": {
+  "key": {
+   "equations": [
+    "đang + V (trong quá khứ) = was/were + V-ing"
+   ],
+   "note": "Hai mảnh luôn đi cùng nhau, thiếu một mảnh là sai: *He was fishing*, không viết He fishing hay He was fish. Không dùng did với V-ing."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Quá khứ tiếp diễn",
+     "shape": "pastspan",
+     "note": "đang diễn ra tại một lúc trong quá khứ: *at ten last night, at that time*",
+     "example": "At ten last night, the villagers were watching the moon."
+    }
+   ],
+   "caption": "Thanh màu nằm hẳn bên trái vạch “Bây giờ”: lúc đó việc đang dở dang, đến nay đã xong."
+  },
+  "groups": [
+   {
+    "title": "Ghép câu",
+    "rows": [
+     [
+      "+",
+      "s:S | x:was/were | v:V-ing",
+      "The villagers were watching the moon.",
+      ""
+     ],
+     [
+      "-",
+      "s:S | x:was/were | n:not | v:V-ing",
+      "The villagers weren't watching the moon.",
+      "Viết gọn: *wasn't, weren't*."
+     ],
+     [
+      "?",
+      "x:Was/Were | s:S | v:V-ing | q:?",
+      "Were the villagers watching the moon?",
+      "Trả lời ngắn: *Yes, they were. / No, they weren't.*"
+     ],
+     [
+      "Wh",
+      "w:Wh | x:was/were | s:S | v:V-ing | q:?",
+      "What were the villagers watching?",
+      "Wh là từ để hỏi: What, Where, Why..."
+     ]
+    ]
+   },
+   {
+    "title": "Chọn be theo chủ ngữ",
+    "rows": [
+     [
+      "1",
+      "s:I, he, she, it, số ít | x:was | v:V-ing",
+      "The guide was telling a legend.",
+      ""
+     ],
+     [
+      "2",
+      "s:You, we, they, số nhiều | x:were | v:V-ing",
+      "The guides were telling a legend.",
+      ""
+     ]
+    ]
+   }
+  ],
+  "cases": {
+   "title": "Cách thêm -ing",
+   "left": "V-ing",
+   "rows": [
+    [
+     "đổi ie thành y + ing",
+     "nếu tận cùng ie",
+     "lie → lying"
+    ],
+    [
+     "bỏ e + ing",
+     "nếu tận cùng e câm",
+     "take → taking, use → using"
+    ],
+    [
+     "gấp đôi phụ âm cuối + ing",
+     "nếu động từ có một âm tiết và tận cùng là đúng một nguyên âm + một phụ âm (trừ w, x, y)",
+     "sit → sitting, put → putting"
+    ],
+    [
+     "V + ing",
+     "các trường hợp còn lại",
+     "read → reading, fix → fixing"
+    ]
+   ],
+   "note": "Một số ngoại lệ thường gặp: *begin → beginning, prefer → preferring, travel → travelling*."
+  },
+  "solved": {
+   "problem": "At noon yesterday, the craftsmen (not / work); they (take) a break.",
+   "steps": [
+    [
+     "Việc xảy ra khi nào?",
+     "*At noon yesterday* là một lúc trong quá khứ, việc đang diễn ra: was/were + V-ing."
+    ],
+    [
+     "Chọn be",
+     "*The craftsmen* và *they* là số nhiều nên dùng *were*; vế 1 phủ định: *weren't*."
+    ],
+    [
+     "Thêm -ing",
+     "*work → working*; *take* bỏ e: *taking*."
+    ]
+   ],
+   "answer": "At noon yesterday, the craftsmen weren't working; they were taking a break."
+  },
+  "replaces": [
+   "Khẳng định",
+   "Phủ định và hỏi"
+  ]
+ },
+ "9": {
+  "key": {
+   "equations": [
+    "việc dài làm nền → was/were + V-ing",
+    "việc ngắn xen vào → V-ed / V2"
+   ],
+   "note": "Hỏi “Lúc đó việc nào đang dở dang?” Việc đó dùng quá khứ tiếp diễn. Việc xảy ra nhanh, cắt ngang hoặc nối tiếp nhau thì dùng quá khứ đơn."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Quá khứ đơn",
+     "shape": "past",
+     "note": "việc đã xong",
+     "example": "The kite got stuck in a tree."
+    },
+    {
+     "label": "Quá khứ tiếp diễn",
+     "shape": "pastspan",
+     "note": "việc đang diễn ra lúc đó",
+     "example": "The boys were flying a kite at that time."
+    },
+    {
+     "label": "Kết hợp",
+     "shape": "interrupt",
+     "note": "việc dài đang diễn ra thì việc ngắn xen vào",
+     "example": "The boys were flying a kite when the wind stopped."
+    }
+   ],
+   "caption": "Chấm là việc đã xong hoặc việc xen vào; thanh là việc đang diễn ra trong quá khứ."
+  },
+  "groups": [
+   {
+    "title": "Việc dài và việc ngắn",
+    "rows": [
+     [
+      "1",
+      "s:S | x:was/were | v:V-ing | o:when | s:S | v:V-ed / V2",
+      "The boys were flying a kite when the wind stopped.",
+      "Việc ngắn đứng sau when."
+     ],
+     [
+      "2",
+      "o:While | s:S | x:was/were | v:V-ing | o:, | s:S | v:V-ed / V2",
+      "While we were rowing, the boat hit a log.",
+      "Việc dài đứng sau while."
+     ]
+    ]
+   },
+   {
+    "title": "Hai việc cùng kiểu",
+    "rows": [
+     [
+      "1",
+      "o:While | s:S | x:was/were | v:V-ing | o:, | s:S | x:was/were | v:V-ing",
+      "While Nam was digging, Lan was pulling up weeds.",
+      "Hai việc cùng diễn ra."
+     ],
+     [
+      "2",
+      "s:S | v:V-ed / V2 | o:and then | v:V-ed / V2",
+      "Nam washed his hands and then sat down.",
+      "Hai việc nối tiếp nhau."
+     ]
+    ]
+   }
+  ],
+  "solved": {
+   "problem": "The tourists (climb) _____ the hill when one of them (slip) _____ on a rock.",
+   "steps": [
+    [
+     "Việc nào đang dở dang?",
+     "Đang leo đồi là việc dài làm nền."
+    ],
+    [
+     "Việc nào xen vào?",
+     "Trượt chân là việc xảy ra nhanh."
+    ],
+    [
+     "Chia động từ",
+     "Việc dài: *were climbing*. Việc ngắn: *slipped*."
+    ]
+   ],
+   "answer": "The tourists were climbing the hill when one of them slipped on a rock."
+  },
+  "replaces": [
+   "Các việc nối tiếp"
+  ]
+ },
+ "11": {
+  "key": {
+   "equations": [
+    "đã + V (còn liên quan đến hiện tại) = have/has + V3"
+   ],
+   "note": "Hai mảnh luôn đi cùng nhau: *She has gone*, không viết She gone. Sau *have, has* là V3, không phải V2: *has gone*, không viết has went."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Trải nghiệm",
+     "shape": "sometime",
+     "note": "một hoặc nhiều lần trước đây, không nói rõ lúc nào",
+     "example": "Linh has climbed that mountain before."
+    },
+    {
+     "label": "Kéo dài đến nay",
+     "shape": "untilnow",
+     "note": "bắt đầu trong quá khứ, bây giờ vẫn còn",
+     "example": "Linh has owned this guitar since 2021."
+    },
+    {
+     "label": "Kết quả bây giờ",
+     "shape": "result",
+     "note": "việc vừa xong hoặc đã xong, kết quả còn thấy",
+     "example": "Linh has cut her hair, so she looks different."
+    }
+   ],
+   "caption": "Cả ba kiểu đều kể việc trước vạch “Bây giờ” và còn liên quan đến hiện tại."
+  },
+  "groups": [
+   {
+    "title": "Ghép câu",
+    "rows": [
+     [
+      "+",
+      "s:S | x:have/has | v:V3",
+      "The neighbours have repaired the wall.",
+      "V3 của động từ có quy tắc giống V-ed: *repair → repaired*. Động từ bất quy tắc phải học thuộc: *take → taken, give → given*."
+     ],
+     [
+      "-",
+      "s:S | x:have/has | n:not | v:V3",
+      "The neighbours haven't repaired the wall.",
+      "Viết gọn: *haven't, hasn't*."
+     ],
+     [
+      "?",
+      "x:Have/Has | s:S | v:V3 | q:?",
+      "Have the neighbours repaired the wall?",
+      "Trả lời ngắn: *Yes, they have. / No, they haven't.*"
+     ],
+     [
+      "Wh",
+      "w:Wh | x:have/has | s:S | v:V3 | q:?",
+      "What have the neighbours repaired?",
+      "Wh là từ để hỏi: What, Where, Why..."
+     ]
+    ]
+   },
+   {
+    "title": "Chọn have hay has",
+    "rows": [
+     [
+      "1",
+      "s:I, you, we, they, số nhiều | x:have | v:V3",
+      "The neighbours have repaired the wall.",
+      ""
+     ],
+     [
+      "2",
+      "s:He, she, it, số ít | x:has | v:V3",
+      "The neighbour has repaired the wall.",
+      ""
+     ]
+    ]
+   }
+  ],
+  "solved": {
+   "problem": "Our team (not / lose) _____ a match since May.",
+   "steps": [
+    [
+     "Việc này có liên quan đến hiện tại không?",
+     "*since May* nghĩa là từ tháng Năm đến nay, nên dùng have/has + V3."
+    ],
+    [
+     "Chọn have hay has",
+     "*Our team* ở đây là số ít nên dùng *has*; phủ định là *hasn't*."
+    ],
+    [
+     "Tìm V3",
+     "*lose → lost → lost*."
+    ]
+   ],
+   "answer": "Our team hasn't lost a match since May."
+  },
+  "replaces": [
+   "Cấu trúc",
+   "Phủ định và hỏi"
+  ]
+ },
+ "12": {
+  "key": {
+   "equations": [
+    "thời gian đã kết thúc → V-ed / V2",
+    "tính đến bây giờ → have/has + V3"
+   ],
+   "note": "Hỏi “Khoảng thời gian đó đã kết thúc chưa?” *last week* đã kết thúc nên dùng quá khứ đơn; *this week, so far* chưa kết thúc nên thường dùng hiện tại hoàn thành."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Quá khứ đơn",
+     "shape": "past",
+     "note": "biết rõ lúc nào, đã kết thúc",
+     "example": "Dad caught a big fish last Sunday."
+    },
+    {
+     "label": "Hiện tại hoàn thành",
+     "shape": "sometime",
+     "note": "trước đây, không nói rõ lúc nào",
+     "example": "Dad has caught many big fish in his life."
+    }
+   ],
+   "caption": "Quá khứ đơn đứng tách khỏi hiện tại; hiện tại hoàn thành luôn tính đến vạch “Bây giờ”."
+  },
+  "groups": [
+   {
+    "title": "Quá khứ đơn",
+    "rows": [
+     [
+      "+",
+      "s:S | v:V-ed / V2 | o:mốc đã qua",
+      "Dad caught a big fish last Sunday.",
+      ""
+     ],
+     [
+      "-",
+      "s:S | x:did | n:not | v:V | o:mốc đã qua",
+      "Dad didn't catch a big fish last Sunday.",
+      ""
+     ],
+     [
+      "Wh",
+      "w:When | x:did | s:S | v:V | q:?",
+      "When did Dad catch that fish?",
+      "When hỏi mốc đã qua nên không dùng have, has."
+     ]
+    ]
+   },
+   {
+    "title": "Hiện tại hoàn thành",
+    "rows": [
+     [
+      "+",
+      "s:S | x:have/has | v:V3",
+      "Dad has caught three fish so far today.",
+      ""
+     ],
+     [
+      "-",
+      "s:S | x:have/has | n:not | v:V3 | a:yet",
+      "Dad hasn't caught any fish yet.",
+      ""
+     ],
+     [
+      "?",
+      "x:Have/Has | s:S | a:ever | v:V3 | q:?",
+      "Has Dad ever caught a shark?",
+      ""
+     ]
+    ]
+   }
+  ],
+  "solved": {
+   "problem": "I (send) _____ her an email last night, but she (not / reply) _____ yet.",
+   "steps": [
+    [
+     "Vế 1 có mốc nào?",
+     "*last night* đã kết thúc nên dùng quá khứ đơn: *sent*."
+    ],
+    [
+     "Vế 2 có dấu hiệu nào?",
+     "*yet* nghĩa là tính đến bây giờ, nên dùng have/has + V3."
+    ],
+    [
+     "Chia động từ vế 2",
+     "*She* đi với *has*, phủ định *hasn't*: *hasn't replied*."
+    ]
+   ],
+   "answer": "I sent her an email last night, but she hasn't replied yet."
+  },
+  "replaces": []
+ },
+ "13": {
+  "key": {
+   "equations": [
+    "since + mốc bắt đầu",
+    "for + độ dài thời gian"
+   ],
+   "note": "Hỏi “Sau chỗ trống là một mốc hay một độ dài?” *2020, Monday, last week* là mốc: dùng *since*. *two days, a long time* là độ dài: dùng *for*."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "since",
+     "shape": "untilnow",
+     "note": "mốc bắt đầu: *since 2015, since Monday*",
+     "example": "The clock has been on this wall since 2015."
+    },
+    {
+     "label": "for",
+     "shape": "untilnow",
+     "note": "độ dài: *for two years, for a long time*",
+     "example": "The clock has been on this wall for a very long time."
+    }
+   ],
+   "caption": "Cùng một việc kéo dài đến nay: since cho biết đầu thanh ở đâu, for cho biết thanh dài bao nhiêu."
+  },
+  "groups": [
+   {
+    "title": "Từ đứng giữa have/has và V3",
+    "rows": [
+     [
+      "1",
+      "s:S | x:have/has | a:just | v:V3",
+      "The water has just boiled.",
+      "vừa mới"
+     ],
+     [
+      "2",
+      "s:S | x:have/has | a:already | v:V3",
+      "The water has already boiled.",
+      "đã ... rồi"
+     ],
+     [
+      "3",
+      "s:S | x:have/has | a:never | v:V3",
+      "This clock has never stopped.",
+      "chưa bao giờ; không dùng thêm not"
+     ],
+     [
+      "?",
+      "x:Have/Has | s:S | a:ever | v:V3 | q:?",
+      "Has this clock ever stopped?",
+      "đã bao giờ ... chưa"
+     ]
+    ]
+   },
+   {
+    "title": "Từ đứng cuối câu",
+    "rows": [
+     [
+      "-",
+      "s:S | x:have/has | n:not | v:V3 | a:yet",
+      "The water hasn't boiled yet.",
+      "chưa"
+     ],
+     [
+      "?",
+      "x:Have/Has | s:S | v:V3 | a:yet | q:?",
+      "Has the water boiled yet?",
+      "đã ... chưa"
+     ]
+    ]
+   }
+  ],
+  "solved": {
+   "problem": "My uncle has kept bees _____ he retired.",
+   "steps": [
+    [
+     "Câu dùng thì gì?",
+     "*has kept* là hiện tại hoàn thành: việc kéo dài đến nay."
+    ],
+    [
+     "Sau chỗ trống là mốc hay độ dài?",
+     "*he retired* (lúc chú nghỉ hưu) là một mốc bắt đầu."
+    ],
+    [
+     "Chọn từ",
+     "Mốc bắt đầu đi với *since*."
+    ]
+   ],
+   "answer": "My uncle has kept bees since he retired."
+  },
+  "replaces": [
+   "Just, already, yet"
+  ]
+ }
+}
