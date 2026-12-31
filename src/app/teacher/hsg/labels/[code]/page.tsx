@@ -8,6 +8,7 @@ import { KnowledgeLabelEditor } from "@/components/review/KnowledgeLabelEditor";
 import { BackLink } from "@/components/ui/BackLink";
 import { PromptText } from "@/components/ui/MarkedText";
 import { tagLabel } from "@/lib/knowledge-tags";
+import { gradeLabel } from "@/lib/exam-grade";
 
 export const metadata: Metadata = { title: "Nhãn kiến thức câu hỏi" };
 const SOURCE_VI = { TEACHER: "giáo viên gắn", METADATA: "suy ra từ tên mục/kỹ năng", NONE: "chưa có căn cứ" } as const;
@@ -29,7 +30,7 @@ export default async function LabelsPage({ params }: { params: Promise<{ code: s
       <BackLink href="/teacher/hsg" label="Đề Ôn luyện HSG" />
       <div>
         <h1 className="font-headline text-2xl font-bold">Nhãn kiến thức – {set.code}</h1>
-        <p className="text-sm text-ink-muted">{set.title} · Lớp {set.grade}. Nhãn dùng để phân loại lỗi sai, gợi ý câu tương tự và thống kê. Chỉ thay đổi nhãn, không sửa nội dung câu hỏi. Bỏ trống = dùng nhãn suy ra từ tên mục, kỹ năng của đề.</p>
+        <p className="text-sm text-ink-muted">{set.title} · {gradeLabel(set.grade)}. Nhãn dùng để phân loại lỗi sai, gợi ý câu tương tự và thống kê. Chỉ thay đổi nhãn, không sửa nội dung câu hỏi. Bỏ trống = dùng nhãn suy ra từ tên mục, kỹ năng của đề.</p>
       </div>
       <ol className="flex flex-col gap-3" data-testid="label-list">
         {questions.map((q) => (

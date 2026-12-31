@@ -10,6 +10,7 @@ import { ContentStatus } from "@/components/ui/Status";
 import { DIFFICULTY, isTrial, sourceNoteFor } from "@/lib/exam-labels";
 import { EXAM_PARTS } from "@/lib/curriculum";
 import { setRef } from "@/lib/skill-lessons";
+import { examHubHref, gradeLabel } from "@/lib/exam-grade";
 
 export const metadata = { title: "Thông tin đề" };
 
@@ -29,11 +30,11 @@ export default async function ExamIntro({ params }: { params: Promise<{ code: st
   const sourceNote = sourceNoteFor(set.sourceNote, set.status);
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-5 px-4 py-6 sm:px-6">
-      <Link href="/student/hsg" className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline">
+      <Link href={examHubHref(set.grade)} className="flex min-h-11 items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline">
         <ArrowLeft className="h-4 w-4" aria-hidden /> Ngân hàng đề
       </Link>
       <div className="card flex flex-col gap-4 p-6">
-        <span className="font-mono text-xs font-bold text-aurora-blue">{setRef(set)} • Lớp {set.grade}</span>
+        <span className="font-mono text-xs font-bold text-aurora-blue">{setRef(set)} • {gradeLabel(set.grade)}</span>
         <h1 className="font-headline text-2xl font-extrabold">{set.title}</h1>
         {sourceNote && <p className="text-sm text-ink-muted" data-testid="source-note">{sourceNote}</p>}
         <div className="flex flex-wrap gap-2">

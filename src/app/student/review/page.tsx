@@ -10,6 +10,7 @@ import { PausedNotice } from "@/components/review/PausedNotice";
 import { filtersFromParams } from "@/lib/review-validation";
 import { KNOWLEDGE_GROUPS, MASTERY_VI, type MasteryLevel } from "@/lib/knowledge-tags";
 import { MASTERED_STAGE, STAGE_LABEL_VI } from "@/lib/smart-review";
+import { gradeLabel } from "@/lib/exam-grade";
 
 export const metadata: Metadata = { title: "Smart Review – Ôn tập thông minh" };
 
@@ -177,7 +178,7 @@ export default async function ReviewHub({ searchParams }: { searchParams: Promis
             {/* Bộ lọc: biểu mẫu GET, không cần JavaScript */}
             <form method="get" action="/student/review" className="flex flex-wrap items-end gap-3 rounded-3xl bg-white p-4 shadow-sm" data-testid="review-filters">
               <input type="hidden" name="tab" value={tab} />
-              <Select name="grade" label="Khối lớp" value={filters.grade} options={list.facets.grades.map((g) => [String(g), `Lớp ${g}`])} />
+              <Select name="grade" label="Khối lớp" value={filters.grade} options={list.facets.grades.map((g) => [String(g), gradeLabel(g)])} />
               <Select name="group" label="Dạng bài" value={filters.group} options={list.facets.groups.map((g) => [g, KNOWLEDGE_GROUPS[g]])} />
               <Select name="topic" label="Chủ điểm" value={filters.topic} options={list.facets.topics} />
               <Select name="set" label="Bộ đề" value={filters.set} options={list.facets.sets} />
@@ -198,7 +199,7 @@ export default async function ReviewHub({ searchParams }: { searchParams: Promis
                       <span className="chip bg-rose-50 text-rose-800">Sai {i.wrongCount + i.lapseCount} lần</span>
                       {i.resolved && <span className="chip bg-emerald-50 text-emerald-800">Đã làm đúng lại trong bài thi</span>}
                     </div>
-                    <p className="font-mono text-xs font-bold text-ink-muted" data-testid="review-item-ref">{i.setName} · Câu {i.position} · Lớp {i.grade} · {i.section}</p>
+                    <p className="font-mono text-xs font-bold text-ink-muted" data-testid="review-item-ref">{i.setName} · Câu {i.position} · {gradeLabel(i.grade)} · {i.section}</p>
                     <p className="de-thi line-clamp-3 whitespace-pre-line text-base font-semibold"><PromptText text={i.prompt} /></p>
                     {i.options && (
                       <p className="de-thi flex flex-wrap gap-x-4 gap-y-1 break-words text-base" data-testid="review-item-options">

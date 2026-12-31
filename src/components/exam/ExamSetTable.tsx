@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Presentation, Tags } from "lucide-react";
 import { sourceNoteFor } from "@/lib/exam-labels";
+import { ENTRANCE_GRADE } from "@/lib/exam-grade";
 
 export type StaffExamRow = { code: string; title: string; grade: number; status: string; sourceNote: string | null; questions: number; attempts: number };
 
@@ -19,7 +20,7 @@ export function ExamSetTable({ rows, presentBase, labelsBase, actions }: { rows:
             <tr key={r.code} className="border-t border-ke" data-testid="exam-row">
               <td className="p-3 font-bold">{r.code}</td>
               <td className="p-3">{r.title}{sourceNoteFor(r.sourceNote, r.status) && <span className="block text-xs text-ink-muted">{sourceNoteFor(r.sourceNote, r.status)}</span>}</td>
-              <td className="p-3">{r.grade}</td>
+              <td className="p-3">{r.grade === ENTRANCE_GRADE ? "Vào 10" : r.grade}</td>
               <td className="p-3">{r.questions}</td>
               <td className="p-3" data-testid="exam-status">{STATUS_VI[r.status] ?? r.status}</td>
               <td className="p-3">

@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **31/12/2026** • Phiên bản: **0.13.10** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **31/12/2026** • Phiên bản: **0.14.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,12 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.13.10** • Giai đoạn hi�
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.14.0 – Nhánh Ôn thi vào 10 THPT (31/12/2026, nhánh `feature/v0.14.0-vao-10`)
+- **Đã làm:** nhánh đề mới (`grade = 10`), 8 bộ đề V10-BD01 … BD08 (320 câu) soạn bằng `content/vao10/src/`. Không có migration.
+- **Đã kiểm tra:** 1.475 kiểm thử đơn vị và tích hợp, 150 kiểm thử trình duyệt đạt; so câu chữ với đề gốc và với đề lớp 6, 9; xem màn hình 390px và 1280px; rà soát độc lập (AI) cả 320 câu và phần mã, đã sửa 2 câu có hai đáp án, bản dịch đoạn văn thiếu số chỗ trống, các cách viết đúng còn thiếu và đường dẫn bài được giao.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 8 file JSON trong `content/vao10` rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Đề gốc không có phần Nghe nên nhánh này chưa có bài nghe.
 
 ## Bộ đề 43–52 lớp 9 (31/12/2026, nhánh `content/hsg9-bd47-bd56`)
 - **Đã làm:** mười đề tổng hợp, 730 câu (110 câu nghe), 20 file MP3 giọng máy, soạn bằng `content/hsg9/src/`. Không đổi mã ứng dụng, không có migration.

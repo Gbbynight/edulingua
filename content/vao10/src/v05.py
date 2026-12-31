@@ -1,0 +1,81 @@
+from kit10 import *
+
+phon = ([
+ p("s**ou**p|suːp|uː|súp", "l**ou**d|laʊd|aʊ|to, ồn", "m**ou**se|maʊs|aʊ|con chuột", "sh**ou**t|ʃaʊt|aʊ|hét"),
+ p("rel**y**|rɪˈlaɪ|aɪ|dựa vào", "part**y**|ˈpɑːti|i|bữa tiệc", "stor**y**|ˈstɔːri|i|câu chuyện", "bus**y**|ˈbɪzi|i|bận rộn"),
+ p("br**ea**k|breɪk|eɪ|làm vỡ, giờ nghỉ", "p**ea**ce|piːs|iː|hòa bình", "t**ea**m|tiːm|iː|đội", "ch**ea**p|tʃiːp|iː|rẻ"),
+ p("ma**ch**ine|məˈʃiːn|ʃ|máy móc", "**ch**icken|ˈtʃɪkɪn|tʃ|gà", "**ch**oose|tʃuːz|tʃ|chọn", "ri**ch**|rɪtʃ|tʃ|giàu"),
+ p("game**s**|ɡeɪmz|z|trò chơi", "lamp**s**|læmps|s|đèn", "hat**s**|hæts|s|mũ", "clock**s**|klɒks|s|đồng hồ"),
+], """• ou thường đọc /aʊ/; trong soup, group đọc /uː/.
+• y cuối từ đọc /aɪ/ khi âm tiết đó mang trọng âm (rely, supply), đọc /i/ khi không mang trọng âm (party, story).
+• ea trong break, great, steak đọc /eɪ/. • ch trong machine đọc /ʃ/.
+• Đuôi -s đọc /z/ sau âm hữu thanh như /m/ trong game.""")
+
+mcq = ([
+ mc(G, "If Nam lived near the school, he ___ there every day.", "would walk|will walk|walks|walked", "Câu điều kiện loại 2: If + quá khứ đơn, would + V.", "Mệnh đề if có lived → would walk.", ("will dùng cho điều kiện loại 1.", "Thiếu would.", "Mệnh đề chính cần would + V."), "Nếu Nam sống gần trường, bạn ấy sẽ đi bộ đến đó mỗi ngày."),
+ mc(V, "My parents are proud ___ my sister's results.", "of|on|at|with", "proud of: tự hào về.", "Cụm cố định → of.", ("Không nói proud on.", "Không nói proud at.", "Không nói proud with."), "Bố mẹ tôi tự hào về kết quả của chị tôi.", ["proud of|praʊd əv|tự hào về"]),
+ mc(G, "Our village holds a traditional festival ___ takes place every spring.", "which|who|whose|where", "which thay cho vật, làm chủ ngữ của mệnh đề quan hệ.", "a festival là vật, làm chủ ngữ của takes place → which.", ("who thay cho người.", "whose phải có danh từ theo sau.", "where không làm chủ ngữ."), "Làng tôi tổ chức một lễ hội truyền thống diễn ra vào mỗi mùa xuân."),
+ mc(G, "This exercise is ___ difficult than the one we did yesterday.", "more|most|as|much", "So sánh hơn với tính từ dài: more + tính từ + than.", "Có than → more.", ("most dùng cho so sánh nhất.", "as đi với as.", "Phải là much more difficult."), "Bài tập này khó hơn bài chúng ta làm hôm qua."),
+ mc(G, "You should avoid ___ too late at night.", "eating|to eat|eat|eaten", "avoid + V-ing: tránh làm gì.", "Sau avoid → eating.", ("avoid không đi với to V.", "Thiếu -ing.", "Quá khứ phân từ, sai cấu trúc."), "Bạn nên tránh ăn quá khuya."),
+ mc(G, "She missed the bus ___ she woke up late.", "because|although|so|but", "because + mệnh đề chỉ lí do.", "Dậy muộn là lí do lỡ xe buýt → because.", ("although nêu ý trái ngược.", "so nêu kết quả.", "but nêu ý trái ngược."), "Bạn ấy lỡ xe buýt vì dậy muộn."),
+ mc(G, "Your sister speaks Chinese very well, ___?", "doesn't she|does she|isn't she|didn't she", "Hiện tại đơn, vế trước khẳng định → don't/doesn't + chủ ngữ.", "speaks → doesn't she.", ("Vế trước khẳng định nên đuôi phủ định.", "isn't dùng với động từ be.", "didn't dùng cho quá khứ."), "Chị bạn nói tiếng Trung rất giỏi, phải không?"),
+ mc(C, "Quan: “Why don't we play badminton this afternoon?” – Huy: “___”", "Good idea. Let's do it.|Yes, I am.|You're welcome.|Congratulations!", "Why don't we …? là lời rủ; đồng ý: Good idea.", "Quân rủ chơi cầu lông → Huy đồng ý.", ("Trả lời Are you …?", "Đáp lại lời cảm ơn.", "Dùng để chúc mừng."), "Quân: “Chiều nay mình chơi cầu lông nhé?” – Huy: “Ý hay đấy. Chơi thôi.”"),
+ mc(V, "Many students are ___ about the coming exam because they haven't studied enough.", "worried|worry|bored|proud", "worried about: lo lắng về; -ed tả cảm xúc của người.", "Chưa học đủ → lo lắng: worried.", ("Sau are không dùng động từ nguyên mẫu.", "bored đi với with, không hợp nghĩa.", "proud đi với of, không hợp nghĩa."), "Nhiều học sinh lo lắng về kì thi sắp tới vì chưa học đủ.", ["worried|ˈwʌrid|lo lắng"]),
+ mc(V, "Our neighbours are very ___. They always come when we need them.", "helpful|helpless|lazy|rude", "helpful: hay giúp đỡ; helpless: bất lực.", "Luôn đến khi cần → helpful.", ("helpless: bất lực, không tự lo được.", "lazy: lười.", "rude: thô lỗ."), "Hàng xóm của chúng tôi rất hay giúp đỡ. Họ luôn đến khi chúng tôi cần.", ["helpful|ˈhelpfl|hay giúp đỡ"]),
+], """• điều kiện loại 2. • proud of. • which làm chủ ngữ. • more + tính từ + than. • avoid + V-ing. • because. • speaks → doesn't she. • Good idea. • worried about. • helpful ≠ helpless.""")
+
+wfs = ([
+ fw("The light bulb is one of the most useful ___ in history. (INVENT)", "inventions", "invent → invention (danh từ): phát minh.", "one of the + so sánh nhất + danh từ số nhiều → inventions.", "Bóng đèn là một trong những phát minh hữu ích nhất trong lịch sử.", ["invention|ɪnˈvenʃn|phát minh"]),
+ fw("___ all over the world are looking for new sources of energy. (SCIENCE)", "Scientists", "science → scientist (danh từ): nhà khoa học.", "Chủ ngữ chỉ người, động từ are → Scientists.", "Các nhà khoa học trên khắp thế giới đang tìm nguồn năng lượng mới.", ["scientist|ˈsaɪəntɪst|nhà khoa học"]),
+ fw("We are going to ___ the classroom with flowers and balloons. (DECORATION)", "decorate", "decoration (danh từ) → decorate (động từ): trang trí.", "be going to + động từ nguyên mẫu → decorate.", "Chúng tôi sẽ trang trí lớp học bằng hoa và bóng bay.", ["decorate|ˈdekəreɪt|trang trí"]),
+ fw("Eating a lot of fast food is ___. It can make you overweight. (HEALTH)", "unhealthy", "health → healthy → unhealthy (tính từ): không tốt cho sức khỏe.", "Có thể gây thừa cân → nghĩa phủ định: unhealthy.", "Ăn nhiều đồ ăn nhanh là không lành mạnh. Nó có thể khiến bạn thừa cân.", ["unhealthy|ʌnˈhelθi|không lành mạnh"]),
+ fw("This medicine works very ___. My headache has already gone. (EFFECT)", "effectively", "effect → effective (tính từ) → effectively (trạng từ): hiệu quả.", "Bổ nghĩa cho động từ works → trạng từ.", "Thuốc này có tác dụng rất hiệu quả. Tôi đã hết đau đầu.", ["effectively|ɪˈfektɪvli|một cách hiệu quả"]),
+], """• one of the + danh từ số nhiều. • danh từ chỉ người -ist. • be going to + V. • tiền tố un-. • động từ + trạng từ.""")
+
+cl = ("""Lang Son is a mountainous province in the north-east of Vietnam. Most of its land {1} covered with hills and forests. Its markets are among the {2} popular places in the area for visitors who enjoy shopping.
+
+Several ethnic groups live in Lang Son. Together, the Nung and the Tay account {3} most of the population. The Nung are the largest group, {4} by the Tay. Both groups have a kind of music {5} is called then. Singers often play a traditional instrument with a long neck when they sing. If you visit the province in spring, you can listen to then at village festivals.""", [
+ ("is|are|be|were", "most of + danh từ không đếm được → động từ số ít.", "its land không đếm được, nói về hiện tại → is.", ("land không đếm được nên không dùng are.", "be phải được chia.", "were là quá khứ, số nhiều.")),
+ ("most|best|much|so", "So sánh nhất với tính từ dài: the most + tính từ.", "among the … popular places in the area → most.", ("best đã là so sánh nhất, không đứng trước popular.", "much không đứng ngay trước popular như vậy.", "Không nói the so popular.")),
+ ("for|of|to|with", "account for: chiếm (bao nhiêu phần).", "Cụm cố định → for.", ("Không nói account of với nghĩa này.", "Không nói account to với nghĩa này.", "Không nói account with với nghĩa này.")),
+ ("followed|following|follow|was followed", "Quá khứ phân từ rút gọn mệnh đề bị động: followed by: tiếp theo là.", "Có by → followed.", ("following mang nghĩa chủ động, không đi với by.", "Không có hai động từ chia trong một mệnh đề.", "Thiếu từ nối giữa hai mệnh đề.")),
+ ("which|who|whose|where", "which thay cho vật, làm chủ ngữ.", "music là vật, làm chủ ngữ của is called → which.", ("who thay cho người.", "whose phải có danh từ theo sau.", "where không làm chủ ngữ.")),
+], """• most of + danh từ không đếm được + is. • the most + tính từ. • account for. • followed by. • which làm chủ ngữ.""",
+"""Lạng Sơn là một tỉnh miền núi ở đông bắc Việt Nam. Phần lớn đất đai của tỉnh {1} được bao phủ bởi đồi và rừng. Các khu chợ ở đây nằm trong số những nơi {2} được ưa chuộng nhất vùng đối với du khách thích mua sắm.
+
+Nhiều dân tộc cùng sinh sống ở Lạng Sơn. Người Nùng và người Tày cộng lại {3} chiếm phần lớn dân số. Người Nùng là nhóm đông nhất, {4} tiếp theo là người Tày. Cả hai dân tộc có một loại hình âm nhạc {5} được gọi là then. Người hát thường chơi một nhạc cụ truyền thống cần dài khi hát. Nếu đến thăm tỉnh vào mùa xuân, bạn có thể nghe hát then ở các lễ hội làng.""")
+
+reading = ("""Electric bicycles, or e-bikes, are becoming popular with students and older people. An e-bike has a small motor and a battery which help the rider. You can go up a hill without getting tired, and you do not need to buy petrol. E-bikes are quiet, and they do not produce smoke, so they are better for city air than motorbikes. They are also quite easy to look after.
+
+However, e-bikes have some disadvantages. They are heavier than normal bicycles, so it is hard to carry them up the stairs. The battery takes several hours to charge, and most riders can only travel about forty or fifty kilometres before it runs out. The main disadvantage is the price. A good e-bike costs much more than a normal bicycle, and a new battery is expensive, too.
+
+Safety is also important. E-bikes make little noise, so people on the street may not hear them. Riders should always wear a helmet and slow down near schools and markets.""", [
+ ask("What is the passage mainly about?", "Good and bad points of e-bikes.|The history of e-bikes.|How to repair an e-bike.|The cheapest e-bikes in the city.", "Hỏi ý chính: xem mỗi đoạn nói về điều gì.", "Đoạn 1 nói ưu điểm, đoạn 2 nói nhược điểm, đoạn 3 nói về an toàn.", ("Bài không kể lịch sử.", "Bài không hướng dẫn sửa xe.", "Bài không giới thiệu xe rẻ."), "Bài đọc chủ yếu nói về điều gì? – Ưu và nhược điểm của xe đạp điện."),
+ ask("Which of the following is NOT mentioned as an advantage of e-bikes?", "They are cheap.|They are quiet.|They do not produce smoke.|They are easy to look after.", "Câu hỏi NOT: tìm ba ý có trong bài, ý còn lại là đáp án.", "Đoạn 2 nói giá là nhược điểm lớn nhất → không phải ưu điểm.", ("Đoạn 1: E-bikes are quiet.", "Đoạn 1: they do not produce smoke.", "Đoạn 1: quite easy to look after."), "Điều nào KHÔNG được nêu là ưu điểm của xe đạp điện? – Xe rẻ."),
+ ask("The word “it” in “before it runs out” refers to ___.", "the battery|the bicycle|the rider|the price", "Đọc lại cả câu, tìm danh từ số ít có thể “hết”.", "The battery takes several hours to charge … before it runs out → it = the battery.", ("run out ở đây là hết pin, không phải xe.", "Người lái không “hết” được.", "Giá được nhắc ở câu sau."), "Từ “it” trong “before it runs out” chỉ bình điện."),
+ ask("The word “main” in the second paragraph is closest in meaning to ___.", "most important|smallest|strangest|last", "main: chính, quan trọng nhất.", "The main disadvantage: nhược điểm lớn nhất → most important.", ("Trái nghĩa.", "strange: kì lạ.", "last: cuối cùng."), "Từ “main” ở đoạn hai gần nghĩa nhất với: quan trọng nhất."),
+ ask("Why should riders be careful near schools and markets?", "People there may not hear the e-bike.|E-bikes are not allowed there.|The road is always wet there.|There is nowhere to charge the battery.", "Đọc đoạn 3 về an toàn.", "Đoạn 3: E-bikes make little noise, so people on the street may not hear them.", ("Bài không nói xe bị cấm.", "Bài không nhắc đến đường ướt.", "Bài không nói về chỗ sạc."), "Vì sao người lái phải cẩn thận gần trường học và chợ? – Mọi người có thể không nghe thấy tiếng xe."),
+], """Bài đọc nêu ưu điểm, nhược điểm và cách đi xe đạp điện an toàn. Câu hỏi có NOT: gạch bỏ các ý có trong bài. However đầu đoạn 2 báo hiệu chuyển sang ý trái ngược.""",
+"""Xe đạp điện (e-bike) đang được học sinh và người lớn tuổi ưa chuộng. Xe đạp điện có một động cơ nhỏ và một bình điện hỗ trợ người lái. Bạn có thể lên dốc mà không mệt, và không cần mua xăng. Xe đạp điện chạy êm và không thải khói, vì vậy chúng tốt cho không khí thành phố hơn xe máy. Chúng cũng khá dễ bảo quản.
+
+Tuy nhiên, xe đạp điện có một số nhược điểm. Chúng nặng hơn xe đạp thường nên khó mang lên cầu thang. Bình điện mất vài giờ để sạc, và hầu hết người lái chỉ đi được khoảng bốn mươi hoặc năm mươi ki-lô-mét trước khi hết điện. Nhược điểm chính là giá cả. Một chiếc xe đạp điện tốt đắt hơn nhiều so với xe đạp thường, và bình điện mới cũng đắt.
+
+An toàn cũng quan trọng. Xe đạp điện gây ít tiếng động nên người đi đường có thể không nghe thấy. Người lái nên luôn đội mũ bảo hiểm và đi chậm lại gần trường học và chợ.""")
+
+rws = ([
+ rw("They have just opened a new library in our town.", "A new library", "has just been opened {|by them }in our town || has just been opened in our town by them", "Bị động hiện tại hoàn thành: has/have (just) been + quá khứ phân từ.", "have just opened → has just been opened.", "Một thư viện mới vừa được mở ở thị trấn chúng tôi."),
+ rw("The weather is cold today, so we can't go camping.", "If the weather", "{weren't|were not|wasn't|was not} {|so }cold today, we {could|would|would be able to} go camping", "Câu điều kiện loại 2: nói điều trái với hiện tại.", "is cold → weren't cold; can't → could.", "Nếu hôm nay trời không lạnh, chúng tôi đã có thể đi cắm trại."),
+ rw("“Why don't you take an umbrella, Lan?” said her mother.", "Lan's mother suggested", "{|that }{Lan|she} {should take|take|took} an umbrella || {her|Lan|Lan's} taking an umbrella", "Why don't you + V? → suggested (that) sb (should) V.", "Lời khuyên dành cho Lan → suggested that Lan should take.", "Mẹ Lan gợi ý Lan mang theo ô."),
+ rw("It takes my sister thirty minutes to walk to school every day.", "My sister spends", "{thirty|30} minutes walking to school every day || {thirty|30} minutes every day walking to school || {thirty|30} minutes a day walking to school", "It takes sb + thời gian + to V = S + spend + thời gian + V-ing.", "takes … to walk → spends … walking.", "Mỗi ngày chị tôi mất ba mươi phút đi bộ đến trường."),
+ rw("Although she is very rich, she isn't happy.", "In spite of", "being very rich, she {isn't|is not} happy || {her great wealth|her wealth|the fact that she is very rich|her being very rich}, she {isn't|is not} happy", "In spite of + danh từ/V-ing = Although + mệnh đề.", "she is very rich → being very rich.", "Mặc dù rất giàu, bà ấy không hạnh phúc."),
+], """• bị động has just been + V3. • điều kiện loại 2. • suggest that sb should V. • It takes … to V = spend … V-ing. • In spite of + V-ing.""")
+
+cues = ([
+ cu("My brother / work / this factory / ten years.", "My brother {has worked|has been working|worked} {in|at} this factory for {ten|10} years", "for + khoảng thời gian → hiện tại hoàn thành.", "work → has worked; for ten years.", "Anh trai tôi đã làm việc ở nhà máy này mười năm."),
+ cu("I / be interested / learn / Korean.", "I am {|very }interested in learning Korean || I was {|very }interested in learning Korean", "be interested in + V-ing.", "learn → in learning.", "Tôi thích học tiếng Hàn."),
+ cu("It / not easy / climb / that mountain / one day.", "It {is not|isn't|was not|wasn't} easy to climb that mountain in {|just |only }one day || It's not easy to climb that mountain in one day", "It is (not) + tính từ + to V; in one day: trong một ngày.", "Thêm is, to và in.", "Không dễ gì leo ngọn núi đó trong một ngày."),
+ cu("When / we / arrive / the station / the train / leave.", "When we {arrived at|got to} the station, the train {had left|had already left|left|was leaving}", "Việc xảy ra trước một việc quá khứ khác → quá khứ hoàn thành (had + V3).", "Tàu chạy trước khi chúng tôi đến → had left.", "Khi chúng tôi đến nhà ga, tàu đã chạy rồi."),
+ cu("It / be / such / beautiful day / we / decide / have / picnic.", "It was such a beautiful day {that |}we decided to have a picnic", "such + a/an + tính từ + danh từ + that + mệnh đề; decide to V.", "such a beautiful day that we decided to have.", "Hôm đó trời đẹp đến nỗi chúng tôi quyết định đi dã ngoại."),
+], """• hiện tại hoàn thành + for. • interested in V-ing. • It is not easy to V. • had left trước arrived. • such a … that; decide to V.""")
+
+build(5, "năm học 2017–2018 (Lạng Sơn, đề thứ hai)", phon, mcq, wfs, cl, reading, rws, cues)

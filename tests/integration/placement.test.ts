@@ -1,4 +1,5 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
 import { sql } from "drizzle-orm";
 import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
@@ -95,4 +96,12 @@ describe("Kiểm tra đầu vào", () => {
     expect((await svc.latestProfile(db, S()))?.id).toBe(attemptId);
     expect(await svc.listPlacements(db, S())).toHaveLength(2);
   });
+});
+
+it("khi thiếu đề mặc định, đề dự phòng không lấy từ nhánh Ôn thi vào 10 THPT", async () => {
+  const { importExam } = await import("@/server/services/exam-import.service");
+  await importExam(db, JSON.parse(readFileSync("content/vao10/V10-BD01.json", "utf8")), ids["admin"]);
+  await db.execute(sql`update exam_sets set code = code || 'X' where code in ('HSG6-01', 'HSG8-01')`);
+  // Khối 10 gần V10-BD01 nhất, nhưng vẫn phải lấy đề HSG lớp 8
+  expect((await svc.buildPlacementTest(db, 10, "seed")).code).toBe("HSG8-01X");
 });

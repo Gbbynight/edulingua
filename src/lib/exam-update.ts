@@ -2,6 +2,7 @@ import { isDeepStrictEqual } from "node:util";
 import type { ExplanationDetail, QuestionAnswer } from "@/server/db/schema";
 import type { ImportExam } from "./exam-import";
 import { normalizeText } from "./grading";
+import { gradeSuffix } from "@/lib/exam-grade";
 
 /** Phần của bộ đề đang có trong CSDL cần để so với file. Câu hỏi và bài xếp theo thứ tự trong đề. */
 export type CurrentExam = {
@@ -42,7 +43,7 @@ export function planExamUpdate(cur: CurrentExam, file: ImportExam): ExamUpdatePl
   const errors: string[] = [];
   const plan: ExamUpdatePlan = { errors, set: null, groups: [], questions: [], added, durationMinutes: file.durationMinutes !== exam.durationMinutes ? file.durationMinutes : null };
   const next = exam.groups.flatMap((g, gi) => g.questions.map((q, i) => ({ q, gi, first: i === 0 })));
-  if (exam.grade !== cur.grade) errors.push(`Khác khối lớp: đang có lớp ${cur.grade}, file là lớp ${exam.grade}.`);
+  if (exam.grade !== cur.grade) errors.push(`Khác khối lớp: đang có ${gradeSuffix(cur.grade)}, file là ${gradeSuffix(exam.grade)}.`);
   if (exam.groups.length !== cur.groups.length) errors.push(`Khác số bài: đang có ${cur.groups.length}, file có ${exam.groups.length}.`);
   if (next.length !== cur.questions.length) errors.push(`Khác số câu: đang có ${cur.questions.length}, file có ${next.length}.`);
   if (errors.length > 0) return plan;

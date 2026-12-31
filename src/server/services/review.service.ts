@@ -1,3 +1,4 @@
+import { gradeLabel } from "@/lib/exam-grade";
 import { cache } from "react";
 import { and, asc, eq, inArray, ne, sql, type SQL, type SQLWrapper } from "drizzle-orm";
 import type { DB } from "../db/client";
@@ -239,7 +240,7 @@ export async function listReviewItems(db: DB, userId: string, opts: { tab: Revie
   // Lựa chọn cho bộ lọc: chỉ những giá trị có trong kho của học sinh
   const facets = {
     grades: [...new Set(rows.map((r) => r.grade))].sort((a, b) => a - b),
-    sets: [...new Map(rows.map((r) => [r.setCode, `${setRef({ code: r.setCode, title: r.setTitle })} · Lớp ${r.grade}`])).entries()].sort((a, b) => a[0].localeCompare(b[0], "en", { numeric: true })),
+    sets: [...new Map(rows.map((r) => [r.setCode, `${setRef({ code: r.setCode, title: r.setTitle })} · ${gradeLabel(r.grade)}`])).entries()].sort((a, b) => a[0].localeCompare(b[0], "en", { numeric: true })),
     groups: [...new Set(withTag.map((x) => x.tag.group))],
     topics: [...new Map(withTag.filter((x) => isSpecificTopic(x.tag.topic)).map((x) => [x.tag.topic, tagLabel(x.tag)])).entries()],
   };

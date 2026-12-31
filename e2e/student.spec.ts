@@ -73,6 +73,12 @@ test("nội dung các phân hệ lấy từ CSDL", async ({ page }) => {
   await expect(page).toHaveURL(/type=BO_DE/);
   await expect(page.getByTestId("type-section-BO_DE").locator("li")).toHaveCount(2);
   await expect(page.getByTestId("type-section-VIET")).toHaveCount(0);
+  // Nhánh Ôn thi vào 10 THPT ngang hàng với các khối, vào được từ trang Luyện
+  await page.goto("/student/practice");
+  await page.getByRole("link", { name: /Ôn thi vào 10 THPT/ }).click();
+  await expect(page).toHaveURL(/hsg\?grade=10$/);
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Ôn thi vào 10 THPT");
+  await expect(page.getByRole("navigation", { name: "Lọc theo khối" }).getByRole("link", { name: "Ôn thi vào 10 THPT" })).toBeVisible();
 });
 
 test("tra từ điển, lưu sổ tay → trang chủ và sổ tay cập nhật thật", async ({ page }) => {

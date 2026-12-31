@@ -1,0 +1,1333 @@
+{
+  "code": "V10-BD01",
+  "title": "Bộ đề 1 – Ôn thi vào 10 THPT môn Tiếng Anh",
+  "grade": 10,
+  "difficulty": "THONG_HIEU",
+  "durationMinutes": 60,
+  "sourceNote": "Biên soạn theo cấu trúc đề thi tuyển sinh lớp 10 THPT năm học 2015–2016 (Lạng Sơn). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+  "groups": [
+    {
+      "part": "LANGUAGE",
+      "title": "Bài 1. Chọn đáp án đúng",
+      "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
+      "summaryVi": "• who thay cho người làm chủ ngữ. • last + thời gian → quá khứ đơn. • Be quiet! → hiện tại tiếp diễn. • wish + quá khứ đơn. • câu hỏi đuôi are → aren't.\n• However, + câu trái ý. • turn on / off / down. • win a prize. • câu hỏi gián tiếp không đảo ngữ. • Well done! khi khen.",
+      "questions": [
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "The woman ___ lives next door to us is a doctor.",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đại từ quan hệ who thay cho người, làm chủ ngữ của mệnh đề quan hệ.",
+          "whyCorrect": "the woman là người, làm chủ ngữ của lives → who.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "which thay cho vật."
+            },
+            {
+              "index": 2,
+              "why": "whose chỉ sở hữu, sau nó phải có danh từ."
+            },
+            {
+              "index": 3,
+              "why": "where chỉ nơi chốn."
+            }
+          ],
+          "translationVi": "Người phụ nữ sống cạnh nhà chúng tôi là bác sĩ.",
+          "speakEn": "The woman who lives next door to us is a doctor."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "Last Sunday, my father ___ us to the night market.",
+          "options": [
+            "takes",
+            "has taken",
+            "is taking",
+            "took"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Thì quá khứ đơn diễn tả việc đã xảy ra tại một thời điểm xác định trong quá khứ.",
+          "whyCorrect": "Last Sunday là thời điểm quá khứ → took.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Hiện tại đơn, không đi với last Sunday."
+            },
+            {
+              "index": 1,
+              "why": "Hiện tại hoàn thành không đi với thời điểm quá khứ cụ thể."
+            },
+            {
+              "index": 2,
+              "why": "Hiện tại tiếp diễn, không đi với last Sunday."
+            }
+          ],
+          "translationVi": "Chủ nhật tuần trước, bố đưa chúng tôi đi chợ đêm.",
+          "speakEn": "Last Sunday, my father took us to the night market."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "Be quiet! The baby ___ in the next room.",
+          "options": [
+            "sleeps",
+            "is sleeping",
+            "slept",
+            "was sleeping"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Hiện tại tiếp diễn diễn tả việc đang diễn ra lúc nói, hay đi với Be quiet!, Look!, Listen!",
+          "whyCorrect": "Be quiet! cho biết em bé đang ngủ ngay lúc này → is sleeping.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Hiện tại đơn chỉ thói quen."
+            },
+            {
+              "index": 2,
+              "why": "Quá khứ đơn, việc đã xong."
+            },
+            {
+              "index": 3,
+              "why": "Quá khứ tiếp diễn, không phải lúc nói."
+            }
+          ],
+          "translationVi": "Trật tự nào! Em bé đang ngủ ở phòng bên.",
+          "speakEn": "Be quiet! The baby is sleeping in the next room."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "Minh lives in a small flat. He wishes he ___ a bigger one.",
+          "options": [
+            "had",
+            "has",
+            "will have",
+            "is having"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "wish + mệnh đề ở quá khứ đơn: ước điều trái với hiện tại.",
+          "whyCorrect": "Hiện tại Minh không có căn hộ to hơn → had.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Sau wish không dùng hiện tại đơn."
+            },
+            {
+              "index": 2,
+              "why": "Sau wish không dùng will."
+            },
+            {
+              "index": 3,
+              "why": "Sau wish không dùng hiện tại tiếp diễn."
+            }
+          ],
+          "translationVi": "Minh sống trong một căn hộ nhỏ. Bạn ấy ước mình có một căn to hơn.",
+          "speakEn": "Minh lives in a small flat. He wishes he had a bigger one."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "Your cousins are staying with you this week, ___?",
+          "options": [
+            "don't they",
+            "aren't they",
+            "weren't they",
+            "haven't they"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Câu hỏi đuôi: vế trước khẳng định thì đuôi phủ định, dùng cùng trợ động từ.",
+          "whyCorrect": "Vế trước có are staying → aren't they.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "don't dùng cho hiện tại đơn."
+            },
+            {
+              "index": 2,
+              "why": "weren't dùng cho quá khứ."
+            },
+            {
+              "index": 3,
+              "why": "haven't dùng cho hiện tại hoàn thành."
+            }
+          ],
+          "translationVi": "Tuần này các anh chị em họ của bạn đang ở cùng bạn, phải không?",
+          "speakEn": "Your cousins are staying with you this week, aren't they?"
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "The test was very long. ___, everyone finished it on time.",
+          "options": [
+            "Therefore",
+            "Because",
+            "However",
+            "Although"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "However (tuy nhiên) đứng đầu câu, sau có dấu phẩy, nối hai ý trái ngược.",
+          "whyCorrect": "Bài dài nhưng ai cũng làm xong đúng giờ: hai ý trái ngược → However.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Therefore: vì vậy, chỉ kết quả."
+            },
+            {
+              "index": 1,
+              "why": "Because phải nối hai mệnh đề trong một câu."
+            },
+            {
+              "index": 3,
+              "why": "Although không đứng một mình trước dấu phẩy."
+            }
+          ],
+          "translationVi": "Bài kiểm tra rất dài. Tuy nhiên, mọi người đều làm xong đúng giờ.",
+          "speakEn": "The test was very long. However, everyone finished it on time."
+        },
+        {
+          "section": "Từ vựng",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "It's getting dark in here. Please turn ___ the light.",
+          "options": [
+            "off",
+            "down",
+            "into",
+            "on"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "turn on: bật; turn off: tắt; turn down: vặn nhỏ; turn into: biến thành.",
+          "whyCorrect": "Trời tối nên cần bật đèn → turn on.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "turn off: tắt, ngược ý."
+            },
+            {
+              "index": 1,
+              "why": "turn down: vặn nhỏ, làm tối hơn."
+            },
+            {
+              "index": 2,
+              "why": "turn into: biến thành."
+            }
+          ],
+          "vocabulary": [
+            {
+              "term": "turn on",
+              "meaningVi": "bật",
+              "note": "/tɜːn ɒn/"
+            }
+          ],
+          "translationVi": "Trong này đang tối dần. Bạn bật đèn lên nhé.",
+          "speakEn": "It's getting dark in here. Please turn on the light."
+        },
+        {
+          "section": "Từ vựng",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "Our school team ___ the first prize in the singing contest last month.",
+          "options": [
+            "won",
+            "became",
+            "succeeded",
+            "beat"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "win a prize: đoạt giải.",
+          "whyCorrect": "Cụm win the first prize → won.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "became: trở thành."
+            },
+            {
+              "index": 2,
+              "why": "succeed đi với in, không có tân ngữ trực tiếp."
+            },
+            {
+              "index": 3,
+              "why": "beat + người hoặc đội: đánh bại."
+            }
+          ],
+          "vocabulary": [
+            {
+              "term": "win a prize",
+              "meaningVi": "đoạt giải",
+              "note": "/wɪn ə praɪz/"
+            }
+          ],
+          "translationVi": "Tháng trước, đội trường tôi đoạt giải nhất cuộc thi hát.",
+          "speakEn": "Our school team won the first prize in the singing contest last month."
+        },
+        {
+          "section": "Ngữ pháp",
+          "skill": "Grammar",
+          "type": "MCQ",
+          "prompt": "Tourist: “Excuse me. Could you tell me where ___?” – Lan: “Yes, it's over there.”",
+          "options": [
+            "is the bus station",
+            "the bus station is",
+            "the bus station be",
+            "does the bus station"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Trong câu hỏi gián tiếp, trật tự từ như câu kể: từ để hỏi + chủ ngữ + động từ.",
+          "whyCorrect": "Sau Could you tell me where là chủ ngữ + động từ → the bus station is.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Đảo ngữ chỉ dùng trong câu hỏi trực tiếp."
+            },
+            {
+              "index": 2,
+              "why": "be phải chia thành is."
+            },
+            {
+              "index": 3,
+              "why": "Thừa trợ động từ does."
+            }
+          ],
+          "translationVi": "Du khách: “Xin lỗi, bạn cho tôi hỏi bến xe buýt ở đâu?” – Lan: “Vâng, ở đằng kia ạ.”",
+          "speakEn": "Tourist: “Excuse me. Could you tell me where the bus station is?” Lan: “Yes, it's over there.”"
+        },
+        {
+          "section": "Giao tiếp",
+          "skill": "Vocabulary",
+          "type": "MCQ",
+          "prompt": "Nam: “Mum! I've passed my English exam!” – Mum: “___”",
+          "options": [
+            "Never mind.",
+            "You're welcome.",
+            "No, thanks.",
+            "Well done!"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Khi ai đó báo tin vui, ta khen: Well done!, Congratulations!, Good job!",
+          "whyCorrect": "Nam vừa thi đỗ → mẹ khen Well done!",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Never mind: đừng bận tâm, dùng khi an ủi."
+            },
+            {
+              "index": 1,
+              "why": "You're welcome: đáp lại lời cảm ơn."
+            },
+            {
+              "index": 2,
+              "why": "No, thanks: từ chối lời mời."
+            }
+          ],
+          "translationVi": "Nam: “Mẹ ơi! Con thi đỗ môn Tiếng Anh rồi!” – Mẹ: “Giỏi lắm con!”",
+          "speakEn": "Nam: “Mum! I've passed my English exam!” Mum: “Well done!”"
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Bài 2. Phát âm",
+      "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+      "summaryVi": "• Đuôi -s đọc /s/ sau các âm /p, t, k, f, θ/; đọc /z/ sau nguyên âm và phụ âm hữu thanh.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau các âm vô thanh như /k, p, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• Chữ i thường đọc /aɪ/ khi theo sau là phụ âm + e (kite, wife); chữ y cuối từ nhiều âm tiết thường đọc /i/.",
+      "questions": [
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "k**i**te",
+            "w**i**fe",
+            "b**i**cycle",
+            "m**i**lk"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "So sánh cách đọc phần gạch chân: kite /kaɪt/; wife /waɪf/; bicycle /ˈbaɪsɪkl/; milk /mɪlk/.",
+          "whyCorrect": "Trong milk /mɪlk/, phần “i” đọc là /ɪ/; ba từ còn lại đọc là /aɪ/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "kite /kaɪt/ – phần gạch chân đọc /aɪ/, giống hai từ khác."
+            },
+            {
+              "index": 1,
+              "why": "wife /waɪf/ – phần gạch chân đọc /aɪ/, giống hai từ khác."
+            },
+            {
+              "index": 2,
+              "why": "bicycle /ˈbaɪsɪkl/ – phần gạch chân đọc /aɪ/, giống hai từ khác."
+            }
+          ],
+          "vocabulary": [
+            {
+              "term": "kite",
+              "meaningVi": "cái diều",
+              "note": "/kaɪt/"
+            },
+            {
+              "term": "wife",
+              "meaningVi": "vợ",
+              "note": "/waɪf/"
+            },
+            {
+              "term": "bicycle",
+              "meaningVi": "xe đạp",
+              "note": "/ˈbaɪsɪkl/"
+            },
+            {
+              "term": "milk",
+              "meaningVi": "sữa",
+              "note": "/mɪlk/"
+            }
+          ],
+          "translationVi": "kite: cái diều; wife: vợ; bicycle: xe đạp; milk: sữa.",
+          "speakEn": "kite, wife, bicycle, milk."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "happ**y**",
+            "sunn**y**",
+            "sk**y**",
+            "funn**y**"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "So sánh cách đọc phần gạch chân: happy /ˈhæpi/; sunny /ˈsʌni/; sky /skaɪ/; funny /ˈfʌni/.",
+          "whyCorrect": "Trong sky /skaɪ/, phần “y” đọc là /aɪ/; ba từ còn lại đọc là /i/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "happy /ˈhæpi/ – phần gạch chân đọc /i/, giống hai từ khác."
+            },
+            {
+              "index": 1,
+              "why": "sunny /ˈsʌni/ – phần gạch chân đọc /i/, giống hai từ khác."
+            },
+            {
+              "index": 3,
+              "why": "funny /ˈfʌni/ – phần gạch chân đọc /i/, giống hai từ khác."
+            }
+          ],
+          "vocabulary": [
+            {
+              "term": "happy",
+              "meaningVi": "vui vẻ",
+              "note": "/ˈhæpi/"
+            },
+            {
+              "term": "sunny",
+              "meaningVi": "có nắng",
+              "note": "/ˈsʌni/"
+            },
+            {
+              "term": "sky",
+              "meaningVi": "bầu trời",
+              "note": "/skaɪ/"
+            },
+            {
+              "term": "funny",
+              "meaningVi": "buồn cười",
+              "note": "/ˈfʌni/"
+            }
+          ],
+          "translationVi": "happy: vui vẻ; sunny: có nắng; sky: bầu trời; funny: buồn cười.",
+          "speakEn": "happy, sunny, sky, funny."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "book**s**",
+            "play**s**",
+            "stop**s**",
+            "cut**s**"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "So sánh cách đọc phần gạch chân: books /bʊks/; plays /pleɪz/; stops /stɒps/; cuts /kʌts/.",
+          "whyCorrect": "Trong plays /pleɪz/, phần “s” đọc là /z/; ba từ còn lại đọc là /s/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "books /bʊks/ – phần gạch chân đọc /s/, giống hai từ khác."
+            },
+            {
+              "index": 2,
+              "why": "stops /stɒps/ – phần gạch chân đọc /s/, giống hai từ khác."
+            },
+            {
+              "index": 3,
+              "why": "cuts /kʌts/ – phần gạch chân đọc /s/, giống hai từ khác."
+            }
+          ],
+          "vocabulary": [
+            {
+              "term": "books",
+              "meaningVi": "những quyển sách",
+              "note": "/bʊks/"
+            },
+            {
+              "term": "plays",
+              "meaningVi": "chơi",
+              "note": "/pleɪz/"
+            },
+            {
+              "term": "stops",
+              "meaningVi": "dừng lại",
+              "note": "/stɒps/"
+            },
+            {
+              "term": "cuts",
+              "meaningVi": "cắt",
+              "note": "/kʌts/"
+            }
+          ],
+          "translationVi": "books: những quyển sách; plays: chơi; stops: dừng lại; cuts: cắt.",
+          "speakEn": "books, plays, stops, cuts."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "**th**ose",
+            "**th**ick",
+            "**th**in",
+            "**th**row"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "So sánh cách đọc phần gạch chân: those /ðəʊz/; thick /θɪk/; thin /θɪn/; throw /θrəʊ/.",
+          "whyCorrect": "Trong those /ðəʊz/, phần “th” đọc là /ð/; ba từ còn lại đọc là /θ/.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "thick /θɪk/ – phần gạch chân đọc /θ/, giống hai từ khác."
+            },
+            {
+              "index": 2,
+              "why": "thin /θɪn/ – phần gạch chân đọc /θ/, giống hai từ khác."
+            },
+            {
+              "index": 3,
+              "why": "throw /θrəʊ/ – phần gạch chân đọc /θ/, giống hai từ khác."
+            }
+          ],
+          "vocabulary": [
+            {
+              "term": "those",
+              "meaningVi": "những cái kia",
+              "note": "/ðəʊz/"
+            },
+            {
+              "term": "thick",
+              "meaningVi": "dày",
+              "note": "/θɪk/"
+            },
+            {
+              "term": "thin",
+              "meaningVi": "mỏng, gầy",
+              "note": "/θɪn/"
+            },
+            {
+              "term": "throw",
+              "meaningVi": "ném",
+              "note": "/θrəʊ/"
+            }
+          ],
+          "translationVi": "those: những cái kia; thick: dày; thin: mỏng, gầy; throw: ném.",
+          "speakEn": "those, thick, thin, throw."
+        },
+        {
+          "section": "Phát âm",
+          "skill": "Pronunciation",
+          "type": "MCQ",
+          "prompt": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
+          "options": [
+            "wash**ed**",
+            "look**ed**",
+            "need**ed**",
+            "help**ed**"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "So sánh cách đọc phần gạch chân: washed /wɒʃt/; looked /lʊkt/; needed /ˈniːdɪd/; helped /helpt/.",
+          "whyCorrect": "Trong needed /ˈniːdɪd/, phần “ed” đọc là /ɪd/; ba từ còn lại đọc là /t/.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "washed /wɒʃt/ – phần gạch chân đọc /t/, giống hai từ khác."
+            },
+            {
+              "index": 1,
+              "why": "looked /lʊkt/ – phần gạch chân đọc /t/, giống hai từ khác."
+            },
+            {
+              "index": 3,
+              "why": "helped /helpt/ – phần gạch chân đọc /t/, giống hai từ khác."
+            }
+          ],
+          "vocabulary": [
+            {
+              "term": "washed",
+              "meaningVi": "rửa, giặt",
+              "note": "/wɒʃt/"
+            },
+            {
+              "term": "looked",
+              "meaningVi": "nhìn",
+              "note": "/lʊkt/"
+            },
+            {
+              "term": "needed",
+              "meaningVi": "cần",
+              "note": "/ˈniːdɪd/"
+            },
+            {
+              "term": "helped",
+              "meaningVi": "giúp đỡ",
+              "note": "/helpt/"
+            }
+          ],
+          "translationVi": "washed: rửa, giặt; looked: nhìn; needed: cần; helped: giúp đỡ.",
+          "speakEn": "washed, looked, needed, helped."
+        }
+      ]
+    },
+    {
+      "part": "LANGUAGE",
+      "title": "Bài 3. Cấu tạo từ",
+      "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
+      "summaryVi": "• Trạng từ bổ nghĩa cho động từ: tính từ + -ly. • Giới từ + V-ing. • Tính từ -ed tả cảm xúc của người. • need to + động từ nguyên mẫu. • The + danh từ + of.",
+      "questions": [
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "Please drive ___ because the road is wet. (CARE)",
+          "accepted": [
+            "carefully"
+          ],
+          "explanationVi": "care → careful (tính từ) → carefully (trạng từ).",
+          "whyCorrect": "Bổ nghĩa cho động từ drive → trạng từ carefully.",
+          "vocabulary": [
+            {
+              "term": "carefully",
+              "meaningVi": "cẩn thận",
+              "note": "/ˈkeəfəli/"
+            }
+          ],
+          "translationVi": "Hãy lái xe cẩn thận vì đường ướt.",
+          "speakEn": "Please drive carefully because the road is wet."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "My sister is thinking of ___ to Da Nang by train. (TRAVEL)",
+          "accepted": [
+            "travelling",
+            "traveling"
+          ],
+          "explanationVi": "Sau giới từ (of) động từ thêm -ing.",
+          "whyCorrect": "think of + V-ing → travelling (Anh-Mỹ viết traveling).",
+          "vocabulary": [
+            {
+              "term": "travel",
+              "meaningVi": "đi lại, du lịch",
+              "note": "/ˈtrævl/"
+            }
+          ],
+          "translationVi": "Chị tôi đang nghĩ đến việc đi Đà Nẵng bằng tàu hỏa.",
+          "speakEn": "My sister is thinking of travelling to Da Nang by train."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "Dad was ___ that nobody had remembered his birthday. (DISAPPOINT)",
+          "accepted": [
+            "disappointed"
+          ],
+          "explanationVi": "Tính từ đuôi -ed tả cảm xúc của người.",
+          "whyCorrect": "Bố cảm thấy thất vọng → disappointed.",
+          "vocabulary": [
+            {
+              "term": "disappointed",
+              "meaningVi": "thất vọng",
+              "note": "/ˌdɪsəˈpɔɪntɪd/"
+            }
+          ],
+          "translationVi": "Bố thất vọng vì không ai nhớ sinh nhật của bố.",
+          "speakEn": "Dad was disappointed that nobody had remembered his birthday."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "Our province needs to ___ more tourist services. (DEVELOPMENT)",
+          "accepted": [
+            "develop"
+          ],
+          "explanationVi": "development (danh từ) → develop (động từ).",
+          "whyCorrect": "need to + động từ nguyên mẫu → develop.",
+          "vocabulary": [
+            {
+              "term": "develop",
+              "meaningVi": "phát triển",
+              "note": "/dɪˈveləp/"
+            }
+          ],
+          "translationVi": "Tỉnh ta cần phát triển thêm các dịch vụ du lịch.",
+          "speakEn": "Our province needs to develop more tourist services."
+        },
+        {
+          "section": "Cấu tạo từ",
+          "skill": "Vocabulary",
+          "type": "TEXT",
+          "prompt": "The ___ of our town is about twenty thousand. (POPULATE)",
+          "accepted": [
+            "population"
+          ],
+          "explanationVi": "populate (động từ) → population (danh từ): dân số.",
+          "whyCorrect": "Sau The và trước of cần danh từ → population.",
+          "vocabulary": [
+            {
+              "term": "population",
+              "meaningVi": "dân số",
+              "note": "/ˌpɒpjuˈleɪʃn/"
+            }
+          ],
+          "translationVi": "Dân số thị trấn chúng tôi khoảng hai mươi nghìn người.",
+          "speakEn": "The population of our town is about twenty thousand."
+        }
+      ]
+    },
+    {
+      "part": "READING",
+      "title": "Bài 4. Đọc và chọn từ điền vào chỗ trống",
+      "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
+      "summaryVi": "• bị động was + V3. • be born in. • more + tính từ + than. • these days. • các động từ song song cùng dạng.",
+      "questions": [
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (1): It ___ created by one man, a doctor called Zamenhof.",
+          "options": [
+            "were",
+            "has",
+            "be",
+            "was"
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Câu bị động quá khứ đơn: was/were + quá khứ phân từ.",
+          "whyCorrect": "It là số ít, việc trong quá khứ → was created.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "were đi với chủ ngữ số nhiều."
+            },
+            {
+              "index": 1,
+              "why": "has created là chủ động, thiếu been."
+            },
+            {
+              "index": 2,
+              "why": "be phải được chia."
+            }
+          ],
+          "translationVi": "Nó do một người tạo ra, một bác sĩ tên là Zamenhof.",
+          "speakEn": "It was created by one man, a doctor called Zamenhof."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (2): He was born ___ a town where people spoke several languages and often did not understand each other.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "of"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "be born in + thành phố, thị trấn, đất nước.",
+          "whyCorrect": "a town là nơi chốn có phạm vi rộng → in.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "on dùng cho bề mặt hoặc ngày."
+            },
+            {
+              "index": 2,
+              "why": "Không nói born at a town."
+            },
+            {
+              "index": 3,
+              "why": "of không chỉ nơi sinh."
+            }
+          ],
+          "translationVi": "Ông sinh ra ở một thị trấn nơi người dân nói nhiều thứ tiếng và thường không hiểu nhau.",
+          "speakEn": "He was born in a town where people spoke several languages and often did not understand each other."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (3): He believed that a common language would make people ___ friendly towards one another than before.",
+          "options": [
+            "most",
+            "much",
+            "more",
+            "so"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "So sánh hơn với tính từ dài: more + tính từ + than.",
+          "whyCorrect": "Có than before và friendly → more friendly.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "most dùng cho so sánh nhất."
+            },
+            {
+              "index": 1,
+              "why": "much không đứng ngay trước friendly như vậy."
+            },
+            {
+              "index": 3,
+              "why": "so không đi với than."
+            }
+          ],
+          "translationVi": "Ông tin rằng một ngôn ngữ chung sẽ khiến mọi người thân thiện với nhau hơn trước.",
+          "speakEn": "He believed that a common language would make people more friendly towards one another than before."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (4): ___ days, people in many countries still learn Esperanto.",
+          "options": [
+            "This",
+            "These",
+            "That",
+            "Its"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "these days: ngày nay.",
+          "whyCorrect": "days là danh từ số nhiều → These.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "This đi với danh từ số ít."
+            },
+            {
+              "index": 2,
+              "why": "That đi với danh từ số ít."
+            },
+            {
+              "index": 3,
+              "why": "Its days không hợp nghĩa."
+            }
+          ],
+          "translationVi": "Ngày nay, người dân ở nhiều nước vẫn học Quốc tế ngữ.",
+          "speakEn": "These days, people in many countries still learn Esperanto."
+        },
+        {
+          "section": "Điền từ vào đoạn văn",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Chỗ trống (5): They write letters, ___ songs and meet at international events.",
+          "options": [
+            "sings",
+            "sing",
+            "singing",
+            "sang"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Các động từ nối bằng dấu phẩy và and phải cùng dạng.",
+          "whyCorrect": "They write …, sing … and meet … → sing.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "sings đi với chủ ngữ ngôi thứ ba số ít."
+            },
+            {
+              "index": 2,
+              "why": "singing không cùng dạng với write, meet."
+            },
+            {
+              "index": 3,
+              "why": "sang là quá khứ, đoạn này nói về hiện tại."
+            }
+          ],
+          "translationVi": "Họ viết thư, hát và gặp nhau ở các sự kiện quốc tế.",
+          "speakEn": "They write letters, sing songs and meet at international events."
+        }
+      ],
+      "passage": "Most languages grow slowly over hundreds of years, but Esperanto is different. It (1) ___ created by one man, a doctor called Zamenhof. He was born (2) ___ a town where people spoke several languages and often did not understand each other. He believed that a common language would make people (3) ___ friendly towards one another than before. He published his first book about it in 1887.\n\n(4) ___ days, people in many countries still learn Esperanto. They write letters, (5) ___ songs and meet at international events.",
+      "passageVi": "Hầu hết các ngôn ngữ phát triển chậm rãi qua hàng trăm năm, nhưng Quốc tế ngữ (Esperanto) thì khác. Nó (1) do một người tạo ra, một bác sĩ tên là Zamenhof. Ông sinh ra ở (2) một thị trấn nơi người dân nói nhiều thứ tiếng và thường không hiểu nhau. Ông tin rằng một ngôn ngữ chung sẽ khiến mọi người (3) thân thiện với nhau hơn trước. Ông xuất bản cuốn sách đầu tiên về ngôn ngữ này năm 1887.\n\n(4) Ngày nay, người dân ở nhiều nước vẫn học Quốc tế ngữ. Họ viết thư, (5) hát và gặp nhau ở các sự kiện quốc tế."
+    },
+    {
+      "part": "READING",
+      "title": "Bài 5. Đọc hiểu",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "summaryVi": "Bài đọc giới thiệu Diwali, lễ hội ánh sáng của Ấn Độ: thời gian, việc chuẩn bị, ý nghĩa của những ngọn đèn. Khi làm bài, tìm từ khóa của câu hỏi trong bài rồi đọc kĩ câu chứa từ khóa đó; chú ý cách nói tương đương: stay up late = go to bed late.",
+      "questions": [
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "How long does Diwali usually last?",
+          "options": [
+            "One day.",
+            "Two weeks.",
+            "Five days.",
+            "A month."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Tìm con số chỉ thời gian trong đoạn 1.",
+          "whyCorrect": "Đoạn 1: It usually lasts five days.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Không có trong bài."
+            },
+            {
+              "index": 1,
+              "why": "Không có trong bài."
+            },
+            {
+              "index": 3,
+              "why": "October, November là tháng diễn ra, không phải độ dài."
+            }
+          ],
+          "translationVi": "Lễ Diwali thường kéo dài bao lâu? – Năm ngày.",
+          "speakEn": "How long does Diwali usually last? Five days."
+        },
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "What do families do before Diwali?",
+          "options": [
+            "They light lamps.",
+            "They watch fireworks.",
+            "They sell their old clothes.",
+            "They clean their homes."
+          ],
+          "correctIndex": 3,
+          "explanationVi": "Tìm cụm Before Diwali ở đoạn 2.",
+          "whyCorrect": "Đoạn 2: Before Diwali, families clean their homes and buy new clothes.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Việc này làm vào buổi tối dịp lễ."
+            },
+            {
+              "index": 1,
+              "why": "Việc này làm vào buổi tối dịp lễ."
+            },
+            {
+              "index": 2,
+              "why": "Bài nói mua quần áo mới, không nói bán đồ cũ."
+            }
+          ],
+          "translationVi": "Các gia đình làm gì trước lễ Diwali? – Họ dọn dẹp nhà cửa.",
+          "speakEn": "What do families do before Diwali? They clean their homes."
+        },
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "What can people use to make rangoli?",
+          "options": [
+            "Coloured powder.",
+            "Small lamps.",
+            "New clothes.",
+            "Sweets."
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Tìm từ rangoli và đọc câu chứa nó.",
+          "whyCorrect": "Đoạn 2: people make them with coloured powder, rice or flowers.",
+          "wrongOptions": [
+            {
+              "index": 1,
+              "why": "Đèn đặt ở cửa, không dùng làm rangoli."
+            },
+            {
+              "index": 2,
+              "why": "Quần áo mới để mặc."
+            },
+            {
+              "index": 3,
+              "why": "Kẹo bánh để tặng và ăn."
+            }
+          ],
+          "translationVi": "Người ta có thể dùng gì để làm rangoli? – Bột màu.",
+          "speakEn": "What can people use to make rangoli? Coloured powder."
+        },
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "What do the lamps show?",
+          "options": [
+            "The family is very rich.",
+            "Light is stronger than darkness.",
+            "Dinner is ready.",
+            "The festival is over."
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Tìm câu nói về ý nghĩa của những ngọn đèn ở đoạn 3.",
+          "whyCorrect": "Đoạn 3: The lamps show that light is stronger than darkness.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nói về sự giàu có."
+            },
+            {
+              "index": 2,
+              "why": "Bài không nói vậy."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói vậy."
+            }
+          ],
+          "translationVi": "Những ngọn đèn thể hiện điều gì? – Ánh sáng mạnh hơn bóng tối.",
+          "speakEn": "What do the lamps show? Light is stronger than darkness."
+        },
+        {
+          "section": "Đọc hiểu",
+          "skill": "Reading",
+          "type": "MCQ",
+          "prompt": "Why do children love Diwali?",
+          "options": [
+            "They don't have to go to school.",
+            "They get money from their parents.",
+            "They can go to bed late.",
+            "They can make lamps to sell."
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Tìm because ở câu cuối; stay up late = go to bed late.",
+          "whyCorrect": "Câu cuối: they can stay up late and eat a lot of sweets.",
+          "wrongOptions": [
+            {
+              "index": 0,
+              "why": "Bài không nhắc đến việc nghỉ học."
+            },
+            {
+              "index": 1,
+              "why": "Bài không nói trẻ được cho tiền."
+            },
+            {
+              "index": 3,
+              "why": "Bài không nói trẻ làm đèn để bán."
+            }
+          ],
+          "translationVi": "Vì sao trẻ em thích lễ Diwali? – Các em được đi ngủ muộn.",
+          "speakEn": "Why do children love Diwali? They can go to bed late."
+        }
+      ],
+      "passage": "Diwali is one of the most important festivals in India. People often call it the “Festival of Lights”. It usually lasts five days and takes place in October or November, so the date changes every year.\n\nBefore Diwali, families clean their homes and buy new clothes. Many people make beautiful pictures on the floor near their front door. These pictures are called rangoli, and people make them with coloured powder, rice or flowers.\n\nIn the evening, people light small lamps and put them at their doors and windows. The lamps show that light is stronger than darkness. Families eat together, give each other sweets and watch fireworks. Children love Diwali because they can stay up late and eat a lot of sweets.",
+      "passageVi": "Diwali là một trong những lễ hội quan trọng nhất ở Ấn Độ. Người ta thường gọi đó là “Lễ hội ánh sáng”. Lễ hội thường kéo dài năm ngày và diễn ra vào tháng Mười hoặc tháng Mười một, vì vậy ngày lễ thay đổi mỗi năm.\n\nTrước lễ Diwali, các gia đình dọn dẹp nhà cửa và mua quần áo mới. Nhiều người làm những bức tranh đẹp trên sàn gần cửa trước. Những bức tranh này gọi là rangoli, và người ta làm chúng bằng bột màu, gạo hoặc hoa.\n\nBuổi tối, mọi người thắp những ngọn đèn nhỏ và đặt ở cửa ra vào và cửa sổ. Những ngọn đèn thể hiện rằng ánh sáng mạnh hơn bóng tối. Các gia đình ăn cùng nhau, tặng nhau kẹo bánh và xem pháo hoa. Trẻ em thích Diwali vì các em được thức khuya và ăn nhiều kẹo."
+    },
+    {
+      "part": "WRITING",
+      "title": "Bài 6. Viết lại câu",
+      "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
+      "summaryVi": "• not cool enough = too hot. • tường thuật will → would. • Although + mệnh đề. • bị động has been + V3. • better than ↔ not as well as.",
+      "questions": [
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "The soup isn't cool enough for the baby to eat now.\n→ The soup is too ___",
+          "accepted": [
+            "hot for the baby to eat",
+            "hot for the baby to eat now",
+            "The soup is too hot for the baby to eat",
+            "The soup is too hot for the baby to eat now"
+          ],
+          "explanationVi": "not + tính từ + enough (for sb) to V = too + tính từ trái nghĩa (for sb) to V.",
+          "whyCorrect": "not cool enough = too hot.",
+          "translationVi": "Món súp vẫn còn quá nóng nên em bé chưa ăn được.",
+          "speakEn": "The soup is too hot for the baby to eat."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "“There will be a football match this evening,” my brother said.\n→ My brother told me that ___",
+          "accepted": [
+            "there would be a football match that evening",
+            "there would be a football match this evening",
+            "there was going to be a football match that evening",
+            "there was going to be a football match this evening",
+            "My brother told me that there would be a football match that evening",
+            "My brother told me that there would be a football match this evening",
+            "My brother told me that there was going to be a football match that evening",
+            "My brother told me that there was going to be a football match this evening"
+          ],
+          "explanationVi": "Câu tường thuật: will → would; this evening → that evening.",
+          "whyCorrect": "There will be → there would be.",
+          "translationVi": "Anh trai tôi bảo tối hôm đó sẽ có một trận bóng đá.",
+          "speakEn": "My brother told me that there would be a football match that evening."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "It was very cold. We went swimming in the river.\n→ Although ___",
+          "accepted": [
+            "it was very cold, we went swimming in the river",
+            "it was very cold, we still went swimming in the river",
+            "it was very cold, we went swimming in the river anyway",
+            "it was very cold we went swimming in the river",
+            "it was very cold we still went swimming in the river",
+            "it was very cold we went swimming in the river anyway",
+            "Although it was very cold, we went swimming in the river",
+            "Although it was very cold, we still went swimming in the river",
+            "Although it was very cold, we went swimming in the river anyway",
+            "Although it was very cold we went swimming in the river",
+            "Although it was very cold we still went swimming in the river",
+            "Although it was very cold we went swimming in the river anyway"
+          ],
+          "explanationVi": "Although + mệnh đề, mệnh đề: mặc dù … nhưng ….",
+          "whyCorrect": "Hai câu trái ý nhau nên nối bằng Although; không dùng thêm but.",
+          "translationVi": "Mặc dù trời rất lạnh, chúng tôi vẫn đi bơi ở sông.",
+          "speakEn": "Although it was very cold, we went swimming in the river."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Lan has used this camera to take photos of her class.\n→ This camera ___",
+          "accepted": [
+            "has been used to take photos of her class",
+            "has been used by Lan to take photos of her class",
+            "has been used to take photos of her class by Lan",
+            "This camera has been used to take photos of her class",
+            "This camera has been used by Lan to take photos of her class",
+            "This camera has been used to take photos of her class by Lan"
+          ],
+          "explanationVi": "Bị động hiện tại hoàn thành: has/have been + quá khứ phân từ.",
+          "whyCorrect": "has used → has been used.",
+          "translationVi": "Chiếc máy ảnh này đã được dùng để chụp ảnh lớp của Lan.",
+          "speakEn": "This camera has been used to take photos of her class."
+        },
+        {
+          "section": "Viết lại câu",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "My sister cooks better than I do.\n→ I can't ___",
+          "accepted": [
+            "cook as well as my sister",
+            "cook as well as my sister does",
+            "cook as well as my sister can",
+            "cook so well as my sister",
+            "cook so well as my sister does",
+            "cook so well as my sister can",
+            "cook as well as she does",
+            "cook as well as she can",
+            "cook as well as her",
+            "cook so well as she does",
+            "cook so well as she can",
+            "cook so well as her",
+            "I can't cook as well as my sister",
+            "I can't cook as well as my sister does",
+            "I can't cook as well as my sister can",
+            "I can't cook so well as my sister",
+            "I can't cook so well as my sister does",
+            "I can't cook so well as my sister can",
+            "I can't cook as well as she does",
+            "I can't cook as well as she can",
+            "I can't cook as well as her",
+            "I can't cook so well as she does",
+            "I can't cook so well as she can",
+            "I can't cook so well as her",
+            "I can not cook as well as my sister",
+            "I cannot cook as well as my sister",
+            "I can not cook as well as my sister does",
+            "I cannot cook as well as my sister does",
+            "I can not cook as well as my sister can",
+            "I cannot cook as well as my sister can",
+            "I can not cook so well as my sister",
+            "I cannot cook so well as my sister",
+            "I can not cook so well as my sister does",
+            "I cannot cook so well as my sister does",
+            "I can not cook so well as my sister can",
+            "I cannot cook so well as my sister can",
+            "I can not cook as well as she does",
+            "I cannot cook as well as she does",
+            "I can not cook as well as she can",
+            "I cannot cook as well as she can",
+            "I can not cook as well as her",
+            "I cannot cook as well as her",
+            "I can not cook so well as she does",
+            "I cannot cook so well as she does",
+            "I can not cook so well as she can",
+            "I cannot cook so well as she can",
+            "I can not cook so well as her",
+            "I cannot cook so well as her"
+          ],
+          "explanationVi": "A + V + better than B = B + can't + V + as well as A.",
+          "whyCorrect": "better than → not as well as.",
+          "translationVi": "Tôi không nấu ăn giỏi bằng chị tôi.",
+          "speakEn": "I can't cook as well as my sister."
+        }
+      ]
+    },
+    {
+      "part": "WRITING",
+      "title": "Bài 7. Viết câu theo gợi ý",
+      "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
+      "summaryVi": "• want to V. • quá khứ phân từ rút gọn mệnh đề quan hệ. • make + O + tính từ. • will + V với next year. • consist of.",
+      "questions": [
+        {
+          "section": "Viết câu theo gợi ý",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nPeople / want / drink / clean / safe / water.",
+          "accepted": [
+            "People want to drink clean safe water.",
+            "People want to drink clean and safe water",
+            "People want to drink clean, safe water"
+          ],
+          "explanationVi": "want + to V; hai tính từ cùng bổ nghĩa cho water.",
+          "whyCorrect": "want → to drink.",
+          "translationVi": "Mọi người muốn uống nước sạch và an toàn.",
+          "speakEn": "People want to drink clean safe water."
+        },
+        {
+          "section": "Viết câu theo gợi ý",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nMid-Autumn Festival / happy event / celebrate / many Asian countries.",
+          "accepted": [
+            "The Mid-Autumn Festival is a happy event celebrated in many Asian countries.",
+            "The Mid-Autumn Festival is a happy event celebrated by many Asian countries",
+            "The Mid-Autumn Festival is a happy event which is celebrated in many Asian countries",
+            "The Mid-Autumn Festival is a happy event which is celebrated by many Asian countries",
+            "The Mid-Autumn Festival is a happy event that is celebrated in many Asian countries",
+            "The Mid-Autumn Festival is a happy event that is celebrated by many Asian countries",
+            "The Mid-Autumn Festival is a happy event, which is celebrated in many Asian countries",
+            "The Mid-Autumn Festival is a happy event, which is celebrated by many Asian countries",
+            "Mid-Autumn Festival is a happy event celebrated in many Asian countries",
+            "Mid-Autumn Festival is a happy event celebrated by many Asian countries",
+            "Mid-Autumn Festival is a happy event which is celebrated in many Asian countries",
+            "Mid-Autumn Festival is a happy event which is celebrated by many Asian countries",
+            "Mid-Autumn Festival is a happy event that is celebrated in many Asian countries",
+            "Mid-Autumn Festival is a happy event that is celebrated by many Asian countries",
+            "Mid-Autumn Festival is a happy event, which is celebrated in many Asian countries",
+            "Mid-Autumn Festival is a happy event, which is celebrated by many Asian countries",
+            "The Mid-Autumn Festival is a happy event and it is celebrated in many Asian countries",
+            "The Mid-Autumn Festival is a happy event and it is celebrated by many Asian countries",
+            "The Mid-Autumn Festival is a happy event and is celebrated in many Asian countries",
+            "The Mid-Autumn Festival is a happy event and is celebrated by many Asian countries",
+            "Mid-Autumn Festival is a happy event and it is celebrated in many Asian countries",
+            "Mid-Autumn Festival is a happy event and it is celebrated by many Asian countries",
+            "Mid-Autumn Festival is a happy event and is celebrated in many Asian countries",
+            "Mid-Autumn Festival is a happy event and is celebrated by many Asian countries",
+            "The Mid-Autumn Festival is a happy event that's celebrated in many Asian countries",
+            "The Mid-Autumn Festival is a happy event that's celebrated by many Asian countries",
+            "Mid-Autumn Festival is a happy event that's celebrated in many Asian countries",
+            "Mid-Autumn Festival is a happy event that's celebrated by many Asian countries",
+            "The Mid-Autumn Festival is a happy event and it's celebrated in many Asian countries",
+            "The Mid-Autumn Festival is a happy event and it's celebrated by many Asian countries",
+            "Mid-Autumn Festival is a happy event and it's celebrated in many Asian countries",
+            "Mid-Autumn Festival is a happy event and it's celebrated by many Asian countries"
+          ],
+          "explanationVi": "Rút gọn mệnh đề quan hệ bị động: dùng quá khứ phân từ (celebrated).",
+          "whyCorrect": "Lễ hội được tổ chức → celebrated in …",
+          "translationVi": "Tết Trung thu là một dịp vui được tổ chức ở nhiều nước châu Á.",
+          "speakEn": "The Mid-Autumn Festival is a happy event celebrated in many Asian countries."
+        },
+        {
+          "section": "Viết câu theo gợi ý",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe storm / destroy / 50 houses / make / many people / homeless.",
+          "accepted": [
+            "The storm destroyed 50 houses and made many people homeless.",
+            "The storm destroyed fifty houses and made many people homeless",
+            "The storm has destroyed 50 houses and made many people homeless",
+            "The storm has destroyed fifty houses and made many people homeless",
+            "The storm destroyed 50 houses, making many people homeless",
+            "The storm destroyed fifty houses, making many people homeless",
+            "The storm has destroyed 50 houses, making many people homeless",
+            "The storm has destroyed fifty houses, making many people homeless",
+            "The storm destroyed 50 houses making many people homeless",
+            "The storm destroyed fifty houses making many people homeless",
+            "The storm has destroyed 50 houses making many people homeless",
+            "The storm has destroyed fifty houses making many people homeless"
+          ],
+          "explanationVi": "make + tân ngữ + tính từ: khiến ai như thế nào.",
+          "whyCorrect": "Hai việc trong quá khứ nối bằng and → destroyed … and made.",
+          "translationVi": "Cơn bão đã phá hủy 50 ngôi nhà và khiến nhiều người mất nhà cửa.",
+          "speakEn": "The storm destroyed 50 houses and made many people homeless."
+        },
+        {
+          "section": "Viết câu theo gợi ý",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThey / build / new bridge / this village / next year.",
+          "accepted": [
+            "They will build a new bridge in this village next year.",
+            "They will build a new bridge for this village next year",
+            "They are going to build a new bridge in this village next year",
+            "They are going to build a new bridge for this village next year",
+            "They are building a new bridge in this village next year",
+            "They are building a new bridge for this village next year",
+            "They will be building a new bridge in this village next year",
+            "They will be building a new bridge for this village next year",
+            "They'll build a new bridge in this village next year.",
+            "They'll build a new bridge for this village next year",
+            "They're going to build a new bridge in this village next year",
+            "They're going to build a new bridge for this village next year",
+            "They're building a new bridge in this village next year",
+            "They're building a new bridge for this village next year",
+            "They'll be building a new bridge in this village next year",
+            "They'll be building a new bridge for this village next year"
+          ],
+          "explanationVi": "next year → thì tương lai: will + V hoặc be going to + V.",
+          "whyCorrect": "next year → will build; thêm mạo từ a, giới từ in.",
+          "translationVi": "Năm sau họ sẽ xây một cây cầu mới ở ngôi làng này.",
+          "speakEn": "They will build a new bridge in this village next year."
+        },
+        {
+          "section": "Viết câu theo gợi ý",
+          "skill": "Writing",
+          "type": "TEXT",
+          "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHer school uniform / consist / white shirt / blue trousers.",
+          "accepted": [
+            "Her school uniform consists of a white shirt and blue trousers.",
+            "Her school uniform consists of a white shirt and a pair of blue trousers"
+          ],
+          "explanationVi": "consist of: gồm có.",
+          "whyCorrect": "Chủ ngữ số ít → consists of; trousers luôn ở số nhiều.",
+          "translationVi": "Đồng phục của bạn ấy gồm một áo sơ mi trắng và quần xanh.",
+          "speakEn": "Her school uniform consists of a white shirt and blue trousers."
+        }
+      ]
+    }
+  ]
+}

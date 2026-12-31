@@ -1,3 +1,4 @@
+import { ENTRANCE_GRADE } from "@/lib/exam-grade";
 import type { DB } from "../db/client";
 import { computeStreak, localDate } from "@/lib/learning";
 import { activityDays, moduleActivityCounts, resourceActivityCounts, todayKinds } from "./activity.service";
@@ -36,7 +37,8 @@ export async function getStudentDashboard(db: DB, userId: string) {
       speakingTopics: topics.map((t) => ({ slug: t.slug, titleEn: t.titleEn, titleVi: t.titleVi, status: t.status, imageKey: t.imageKey, activityCount: topicCounts[t.slug] ?? 0 })),
       stories: Object.values(storyList).reduce((n, c) => n + c, 0),
       storiesPublished: storyList.PUBLISHED ?? 0,
-      examSets: exams.length,
+      examSets: exams.filter((e) => e.grade !== ENTRANCE_GRADE).length,
+      entranceSetsOpen: exams.filter((e) => e.grade === ENTRANCE_GRADE && e.takeable).length,
       examSetsOpen: exams.filter((e) => e.takeable).length,
       examsTaken: exams.reduce((n, e) => n + e.attemptCount, 0),
       dictionaryEntries: dict.total,

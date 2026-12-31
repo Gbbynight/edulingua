@@ -4,6 +4,7 @@
  * - Chấm ở máy chủ; kỹ năng bị bỏ qua (máy không phát được bài nghe) không tính điểm.
  * - Giáo viên chỉ xem hồ sơ học sinh trong lớp mình.
  */
+import { ENTRANCE_GRADE } from "@/lib/exam-grade";
 import { and, asc, desc, eq, inArray, isNotNull, sql } from "drizzle-orm";
 import { z } from "zod";
 import type { DB } from "../db/client";
@@ -37,7 +38,7 @@ export async function buildPlacementTest(db: DB, grade: number | null, seed: str
     const rows = await db
       .select({ s: examSets })
       .from(examSets)
-      .where(sql`exists (select 1 from ${examQuestions} q where q.exam_set_id = ${examSets.id})`)
+      .where(sql`${examSets.grade} <> ${ENTRANCE_GRADE} and exists (select 1 from ${examQuestions} q where q.exam_set_id = ${examSets.id})`)
       .orderBy(sql`abs(${examSets.grade} - ${grade ?? 7})`)
       .limit(1);
     set = rows[0]?.s;
