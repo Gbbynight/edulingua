@@ -4,7 +4,7 @@ import { ChevronRight, CircleCheck, ClipboardCheck } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { GRAMMAR_GRADES, grammarBook, grammarProgress } from "@/server/services/grammar.service";
-import { GRAMMAR_LEVELS, GRAMMAR_LEVEL_ORDER } from "@/lib/grammar";
+import { GRAMMAR_LEVEL_ORDER, PART_LABEL } from "@/lib/grammar";
 import { BackLink } from "@/components/ui/BackLink";
 import { PhaseNotice } from "@/components/ui/Status";
 
@@ -51,7 +51,7 @@ export default async function GrammarHub({ searchParams }: { searchParams: Promi
                     <span className="flex min-w-0 flex-1 flex-col">
                       <span className="font-headline font-semibold">{t.titleVi}</span>
                       <span lang="en" className="text-sm text-ink-muted">{t.titleEn}</span>
-                      {done.length > 0 && <span className="mt-1 text-sm font-semibold text-ngoc-dam">{done.map((l) => `${GRAMMAR_LEVELS[l]} ${best![l]!.correct}/${best![l]!.total}`).join(" · ")}</span>}
+                      {(done.length > 0 || best?.test) && <span className="mt-1 text-sm font-semibold text-ngoc-dam">{[...done, ...(best?.test ? (["test"] as const) : [])].map((l) => `${PART_LABEL[l]} ${best![l]!.correct}/${best![l]!.total}`).join(" · ")}</span>}
                     </span>
                     {done.length === 3 ? <CircleCheck className="h-5 w-5 shrink-0 text-ngoc-dam" aria-label="Đã làm đủ ba mức" /> : <ChevronRight className="h-5 w-5 shrink-0 text-thocam" aria-hidden />}
                   </Link>

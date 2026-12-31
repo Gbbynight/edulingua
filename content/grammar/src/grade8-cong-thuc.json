@@ -1,0 +1,504 @@
+{
+ "17": {
+  "key": {
+   "equations": [
+    "trạng từ + động từ thường",
+    "be / can / will + trạng từ"
+   ],
+   "note": "Tìm động từ trong câu trước. Là động từ thường thì trạng từ đứng trước: *She often shops online*. Là be, can, will thì trạng từ đứng sau: *She is often busy*."
+  },
+  "chart": {
+   "type": "scale",
+   "levels": [
+    [
+     "always",
+     "luôn luôn",
+     5
+    ],
+    [
+     "usually",
+     "thường lệ",
+     4
+    ],
+    [
+     "often",
+     "thường xuyên",
+     3
+    ],
+    [
+     "sometimes",
+     "thỉnh thoảng",
+     2
+    ],
+    [
+     "rarely, seldom",
+     "hiếm khi",
+     1
+    ],
+    [
+     "never",
+     "không bao giờ",
+     0
+    ]
+   ],
+   "caption": "Số ô chỉ để so sánh mức độ, không phải số lần hay phần trăm chính xác."
+  },
+  "groups": [
+   {
+    "title": "Có động từ thường",
+    "rows": [
+     [
+      "+",
+      "s:S | a:usually | v:V(s/es)",
+      "Grandma usually buys fresh fish.",
+      "Trạng từ đứng trước động từ thường."
+     ],
+     [
+      "-",
+      "s:S | x:do/does | n:not | a:usually | v:V",
+      "Grandma doesn't usually buy fresh fish.",
+      "Riêng *never* đã có nghĩa phủ định, không dùng cùng *not*."
+     ],
+     [
+      "Wh",
+      "w:How often | x:do/does | s:S | v:V | q:?",
+      "How often does Grandma buy fish?",
+      "Hỏi bao lâu một lần."
+     ]
+    ]
+   },
+   {
+    "title": "Có be hoặc can, will",
+    "rows": [
+     [
+      "1",
+      "s:S | x:am/is/are | a:always | o:phần còn lại",
+      "The shop assistants are always polite.",
+      ""
+     ],
+     [
+      "2",
+      "s:S | x:can/will | a:always | v:V",
+      "You can always return the shoes.",
+      "Sau can, will là động từ nguyên thể."
+     ]
+    ]
+   }
+  ],
+  "solved": {
+   "problem": "Đặt rarely vào đúng chỗ: The shopping centre is empty.",
+   "steps": [
+    [
+     "Câu có động từ nào?",
+     "Động từ là *is*, tức là be."
+    ],
+    [
+     "Trạng từ đứng ở đâu?",
+     "Sau be."
+    ],
+    [
+     "Ghép lại",
+     "*The shopping centre + is + rarely + empty.*"
+    ]
+   ],
+   "answer": "The shopping centre is rarely empty."
+  },
+  "replaces": [
+   "Vị trí"
+  ]
+ },
+ "18": {
+  "key": {
+   "equations": [
+    "lịch cố định → V(s/es)",
+    "dự đoán, lời hứa → will + V"
+   ],
+   "note": "Hỏi “Giờ này có ghi sẵn trong lịch không?” Có thì dùng hiện tại đơn, dù việc ở tương lai: *The bus leaves at six tomorrow.*"
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Hiện tại đơn",
+     "shape": "future",
+     "note": "giờ ghi sẵn trong lịch, chương trình",
+     "example": "The ferry leaves at ten tomorrow."
+    },
+    {
+     "label": "will + V",
+     "shape": "future",
+     "note": "dự đoán, lời hứa, quyết định ngay lúc nói",
+     "example": "I think the ferry will be late."
+    }
+   ],
+   "caption": "Cả hai chấm đều ở bên phải vạch “Bây giờ”. Khác nhau ở chỗ việc đó có sẵn trong lịch hay không."
+  },
+  "groups": [
+   {
+    "title": "Hiện tại đơn nói về lịch",
+    "rows": [
+     [
+      "+",
+      "s:S | v:V(s/es) | o:giờ, ngày",
+      "The ferry leaves at ten tomorrow.",
+      "Số ít dùng V-s/es; số nhiều dùng V: *The ferries leave at ten.*"
+     ],
+     [
+      "-",
+      "s:S | x:do/does | n:not | v:V | o:giờ, ngày",
+      "The ferry doesn't leave at ten tomorrow.",
+      ""
+     ],
+     [
+      "?",
+      "x:Do/Does | s:S | v:V | o:giờ, ngày | q:?",
+      "Does the ferry leave at ten tomorrow?",
+      "Trả lời ngắn: *Yes, it does. / No, it doesn't.*"
+     ],
+     [
+      "Wh",
+      "w:What time | x:do/does | s:S | v:V | q:?",
+      "What time does the ferry leave?",
+      ""
+     ]
+    ]
+   }
+  ],
+  "solved": {
+   "problem": "The first bus (depart) _____ at 5.30 tomorrow morning.",
+   "steps": [
+    [
+     "Việc này có trong lịch không?",
+     "Giờ xe chạy là lịch cố định nên dùng hiện tại đơn."
+    ],
+    [
+     "Chủ ngữ là số ít hay số nhiều?",
+     "*The first bus* = *it*, số ít."
+    ],
+    [
+     "Thay vào công thức",
+     "*depart + s = departs.*"
+    ]
+   ],
+   "answer": "The first bus departs at 5.30 tomorrow morning."
+  },
+  "replaces": [
+   "Chia động từ",
+   "Phủ định và câu hỏi"
+  ]
+ },
+ "12": {
+  "key": {
+   "equations": [
+    "will + V",
+    "won't + V"
+   ],
+   "note": "*will* giống nhau với mọi chủ ngữ. V luôn là nguyên thể: không thêm to, -s hay -ing. *She will win*, không viết She wills win hay She will wins."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Tương lai đơn",
+     "shape": "future",
+     "note": "dự đoán, lời hứa, quyết định ngay lúc nói",
+     "example": "Farmers will use robots one day."
+    }
+   ],
+   "caption": "Chấm nằm bên phải vạch “Bây giờ”: việc chưa xảy ra."
+  },
+  "groups": [
+   {
+    "title": "Ghép câu",
+    "rows": [
+     [
+      "+",
+      "s:S | x:will | v:V",
+      "Farmers will use robots one day.",
+      "*they will* viết gọn là *they'll*."
+     ],
+     [
+      "-",
+      "s:S | x:will | n:not | v:V",
+      "Farmers won't use robots.",
+      "*will not* viết gọn là *won't*."
+     ],
+     [
+      "?",
+      "x:Will | s:S | v:V | q:?",
+      "Will farmers use robots?",
+      "Trả lời ngắn: *Yes, they will. / No, they won't.*"
+     ],
+     [
+      "Wh",
+      "w:Wh | x:will | s:S | v:V | q:?",
+      "What will farmers use?",
+      "Wh là từ để hỏi: What, Where, Why..."
+     ]
+    ]
+   }
+  ],
+  "solved": {
+   "problem": "Đặt câu hỏi: Your grandparents will move to the city. → _____?",
+   "steps": [
+    [
+     "Tìm trợ động từ",
+     "Trợ động từ là *will*."
+    ],
+    [
+     "Đảo will",
+     "Đưa *Will* lên trước chủ ngữ *your grandparents*."
+    ],
+    [
+     "Kiểm tra động từ",
+     "*move* giữ nguyên thể."
+    ]
+   ],
+   "answer": "Will your grandparents move to the city?"
+  },
+  "replaces": [
+   "Phủ định/nghi vấn"
+  ]
+ },
+ "19": {
+  "key": {
+   "equations": [
+    "đang + V (trong quá khứ) = was/were + V-ing"
+   ],
+   "note": "Giống hiện tại tiếp diễn, chỉ đổi *am, is* thành *was*, *are* thành *were*: *He is reading → He was reading.* Không dùng did với V-ing."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Quá khứ tiếp diễn",
+     "shape": "pastspan",
+     "note": "đang diễn ra tại một lúc trong quá khứ: *at 9 last night, at that time*",
+     "example": "At nine last night, the wind was blowing hard."
+    }
+   ],
+   "caption": "Thanh màu nằm hẳn bên trái vạch “Bây giờ”: lúc đó việc đang dở dang, đến nay đã xong."
+  },
+  "groups": [
+   {
+    "title": "Ghép câu",
+    "rows": [
+     [
+      "+",
+      "s:S | x:was/were | v:V-ing",
+      "The wind was blowing hard.",
+      ""
+     ],
+     [
+      "-",
+      "s:S | x:was/were | n:not | v:V-ing",
+      "The wind wasn't blowing hard.",
+      "Viết gọn: *wasn't, weren't*."
+     ],
+     [
+      "?",
+      "x:Was/Were | s:S | v:V-ing | q:?",
+      "Was the wind blowing hard?",
+      "Trả lời ngắn: *Yes, it was. / No, it wasn't.*"
+     ],
+     [
+      "Wh",
+      "w:Wh | x:was/were | s:S | v:V-ing | q:?",
+      "Why were people running?",
+      "Wh là từ để hỏi: What, Where, Why..."
+     ]
+    ]
+   },
+   {
+    "title": "Chọn be theo chủ ngữ",
+    "rows": [
+     [
+      "1",
+      "s:I, he, she, it, số ít | x:was | v:V-ing",
+      "I was having breakfast.",
+      ""
+     ],
+     [
+      "2",
+      "s:You, we, they, số nhiều | x:were | v:V-ing",
+      "We were having breakfast.",
+      ""
+     ]
+    ]
+   }
+  ],
+  "cases": {
+   "title": "Cách thêm -ing",
+   "left": "V-ing",
+   "rows": [
+    [
+     "đổi ie thành y + ing",
+     "nếu tận cùng ie",
+     "lie → lying"
+    ],
+    [
+     "bỏ e + ing",
+     "nếu tận cùng e câm",
+     "take → taking, use → using"
+    ],
+    [
+     "gấp đôi phụ âm cuối + ing",
+     "nếu động từ có một âm tiết và tận cùng là đúng một nguyên âm + một phụ âm (trừ w, x, y)",
+     "sit → sitting, put → putting"
+    ],
+    [
+     "V + ing",
+     "các trường hợp còn lại",
+     "read → reading, fix → fixing"
+    ]
+   ],
+   "note": "Ngoại lệ cần nhớ: *begin → beginning, travel → travelling*."
+  },
+  "solved": {
+   "problem": "At 5 p.m. yesterday, the children (fly) _____ kites on the hill.",
+   "steps": [
+    [
+     "Việc xảy ra khi nào?",
+     "*At 5 p.m. yesterday* là một lúc trong quá khứ, việc đang diễn ra."
+    ],
+    [
+     "Chọn be",
+     "*The children* là số nhiều nên dùng *were*."
+    ],
+    [
+     "Thêm -ing",
+     "*fly* chỉ thêm -ing: *flying*."
+    ]
+   ],
+   "answer": "At 5 p.m. yesterday, the children were flying kites on the hill."
+  },
+  "replaces": [
+   "Khẳng định",
+   "Phủ định/nghi vấn",
+   "Chính tả"
+  ]
+ },
+ "20": {
+  "key": {
+   "equations": [
+    "việc dài làm nền → was/were + V-ing",
+    "việc ngắn xen vào → V-ed / V2"
+   ],
+   "note": "Hỏi “Lúc đó việc nào đang dở dang?” Việc đó dùng quá khứ tiếp diễn. Việc xảy ra nhanh, cắt ngang thì dùng quá khứ đơn."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Quá khứ đơn",
+     "shape": "past",
+     "note": "việc đã xong",
+     "example": "The volcano erupted in May."
+    },
+    {
+     "label": "Quá khứ tiếp diễn",
+     "shape": "pastspan",
+     "note": "việc đang diễn ra lúc đó",
+     "example": "The villagers were sleeping at that time."
+    },
+    {
+     "label": "Kết hợp",
+     "shape": "interrupt",
+     "note": "việc dài đang diễn ra thì việc ngắn xen vào",
+     "example": "The villagers were sleeping when the volcano erupted."
+    }
+   ],
+   "caption": "Chấm là việc đã xong hoặc việc xen vào; thanh là việc đang diễn ra trong quá khứ."
+  },
+  "groups": [
+   {
+    "title": "Quá khứ đơn",
+    "rows": [
+     [
+      "+",
+      "s:S | v:V-ed / V2",
+      "The volcano erupted in May.",
+      ""
+     ],
+     [
+      "-",
+      "s:S | x:did | n:not | v:V",
+      "The volcano didn't erupt in June.",
+      ""
+     ],
+     [
+      "?",
+      "x:Did | s:S | v:V | q:?",
+      "Did the volcano erupt in May?",
+      ""
+     ]
+    ]
+   },
+   {
+    "title": "Quá khứ tiếp diễn",
+    "rows": [
+     [
+      "+",
+      "s:S | x:was/were | v:V-ing",
+      "The villagers were sleeping.",
+      ""
+     ],
+     [
+      "-",
+      "s:S | x:was/were | n:not | v:V-ing",
+      "The villagers weren't sleeping.",
+      ""
+     ],
+     [
+      "?",
+      "x:Was/Were | s:S | v:V-ing | q:?",
+      "Were the villagers sleeping?",
+      ""
+     ]
+    ]
+   },
+   {
+    "title": "Kết hợp hai việc",
+    "rows": [
+     [
+      "1",
+      "s:S | x:was/were | v:V-ing | o:when | s:S | v:V-ed / V2",
+      "The villagers were sleeping when the volcano erupted.",
+      "Việc ngắn đứng sau when."
+     ],
+     [
+      "2",
+      "o:While | s:S | x:was/were | v:V-ing | o:, | s:S | v:V-ed / V2",
+      "While we were having lunch, the ground shook.",
+      "Việc dài đứng sau while."
+     ],
+     [
+      "3",
+      "o:While | s:S | x:was/were | v:V-ing | o:, | s:S | x:was/were | v:V-ing",
+      "While I was packing, Mum was calling a taxi.",
+      "Hai việc cùng diễn ra."
+     ]
+    ]
+   }
+  ],
+  "solved": {
+   "problem": "We (drive) _____ home when a tree (fall) _____ across the road.",
+   "steps": [
+    [
+     "Việc nào đang dở dang?",
+     "Đang lái xe về nhà là việc dài làm nền."
+    ],
+    [
+     "Việc nào xen vào?",
+     "Cây đổ là việc xảy ra nhanh."
+    ],
+    [
+     "Chia động từ",
+     "Việc dài: *were driving*. Việc ngắn: *fell*."
+    ]
+   ],
+   "answer": "We were driving home when a tree fell across the road."
+  },
+  "replaces": []
+ }
+}

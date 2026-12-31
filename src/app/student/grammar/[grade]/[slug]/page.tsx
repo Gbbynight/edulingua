@@ -90,7 +90,7 @@ export default async function GrammarTopicPage({ params }: Params) {
               </div>
             ))}
           </dl>
-          <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V: động từ nguyên thể. V-ing: động từ thêm -ing. V2/V-ed: động từ ở quá khứ đơn. O: tân ngữ.</p>
+          <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V (V1): động từ nguyên thể. V-ing: động từ thêm -ing. V2/V-ed: động từ ở quá khứ đơn. O: tân ngữ.</p>
         </div>}
         {PUZZLES[slug] && <SentencePuzzle key={slug} puzzles={PUZZLES[slug]} />}
       </section>
@@ -140,7 +140,7 @@ export default async function GrammarTopicPage({ params }: Params) {
 
       <section aria-labelledby="bai-tap" className="flex flex-col gap-4">
         <h2 id="bai-tap" className={h2}>Bài tập, đáp án và giải thích</h2>
-        <GrammarQuiz key={`${grade}/${slug}`} grade={grade} slug={slug} questions={t.questions.map(toPublic)} parts={GRAMMAR_LEVEL_ORDER} best={best} />
+        <GrammarQuiz key={`${grade}/${slug}`} grade={grade} slug={slug} questions={t.questions.map(toPublic)} parts={t.questions.some((q) => q.level === "test") ? [...GRAMMAR_LEVEL_ORDER, "test"] : GRAMMAR_LEVEL_ORDER} best={best} />
       </section>
 
       <p className="text-sm text-ink-muted">Học liệu tự biên soạn, chưa có xác nhận rà soát của giáo viên bộ môn.</p>

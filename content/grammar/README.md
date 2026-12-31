@@ -1,11 +1,14 @@
 # Học liệu Ôn luyện ngữ pháp
 
-- `grade6.json`: bản ứng dụng đọc. **Không sửa tay**; sửa trong `src/` rồi chạy `python3 -I content/grammar/src/build.py`.
+- `grade6.json` đến `grade9.json`: bản ứng dụng đọc. **Không sửa tay**; sửa trong `src/` rồi chạy `python3 -I content/grammar/src/build.py 6` (hoặc `7`, `8`, `9`).
 - `src/grade6-source.json`: tài liệu gốc (25 chuyên đề, 225 câu trắc nghiệm).
-- `src/grade6-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
-- `src/grade6-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
+- `src/grade7-source.json`: tài liệu gốc (25 chuyên đề, mỗi chuyên đề 60 câu luyện tập và 15 câu kiểm tra). `src/grade7-chon.json`: 30 câu luyện tập được chọn cho mỗi chuyên đề, 2 câu cho mỗi kĩ năng ở mỗi mức.
+- `src/grade8-source.json`, `src/grade8-chon.json`: lớp 8, cùng dạng với lớp 7. `src/grade8-ra-soat.txt`: các chỗ sửa thêm sau khi rà soát, nối vào khối cùng số.
+- `src/grade9-source.json`: tài liệu gốc lớp 9 đã bỏ phần câu hỏi (câu gốc chỉ thay tên người, danh từ). Câu hỏi viết mới nằm ở `src/grade9-cau-*.txt`.
+- `src/gradeN-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
+- `src/gradeN-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
 
-- `src/grade6-cong-thuc.json`: công thức ghép, biểu đồ, bài giải mẫu của sáu chuyên đề ở chặng Các thì (khóa là số chuyên đề gốc). Mảnh ghép: `s` chủ ngữ, `x` be/trợ động từ, `n` not, `v` động từ, `a` trạng từ, `w` từ để hỏi, `o` phần còn lại, `q` dấu hỏi. Trong ghi chú và lời giải, phần tiếng Anh đặt trong `*...*`.
+- `src/gradeN-cong-thuc.json`: công thức ghép, biểu đồ, bài giải mẫu của các chuyên đề về thì (khóa là số chuyên đề gốc). Mảnh ghép: `s` chủ ngữ, `x` be/trợ động từ, `n` not, `v` động từ, `a` trạng từ, `w` từ để hỏi, `o` phần còn lại, `q` dấu hỏi. Trong ghi chú và lời giải, phần tiếng Anh đặt trong `*...*`.
 
 ## Định dạng file .txt
 Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. Mỗi dòng: mã, dấu cách, nội dung. Phần ngăn bằng ` :: `, ý ngăn bằng ` | `.
@@ -24,6 +27,25 @@ Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. M�
 | `R` / `U` / `A` | Câu tự điền nhận biết / thông hiểu / vận dụng: đề :: đáp án \|\| đáp án khác :: giải thích |
 | `CR` / `CU` / `CA` | Câu trắc nghiệm thêm (khối gộp): đề :: `*đúng \| sai ~ lý do` :: giải thích |
 | `C` / `Y` | Trong khối `on-tap-n`: trắc nghiệm / tự điền, phần đầu là slug chuyên đề để xem lại |
+
+Lớp 7, 8, 9 (tài liệu dạng ngân hàng câu, giải thích theo kĩ năng thay cho `Wn`, `Xn`):
+
+| Mã | Ý nghĩa |
+|---|---|
+| `S` | Dấu hiệu nhận biết |
+| `Zn` | Thay lỗi sai gốc thứ n: câu sai -> câu đúng :: lý do |
+| `F` một phần | Giữ công thức gốc, chỉ thêm ví dụ |
+| `L` | Kĩ năng :: giải thích dùng cho mọi câu của kĩ năng |
+| `H` / `Y` | Kĩ năng :: gợi ý trong ngoặc sau đề / lời dẫn thay cho "Câu này sai" |
+| `B` | Phần cần chú ý trong từng ví dụ gốc, ngăn bằng ` \| `; nhiều phần trong một câu ngăn bằng ` ; ` |
+| `N` | Số ví dụ :: bản dịch thay thế |
+| `P qNN.prompt` | Thay câu trong đề |
+| `G` | Kĩ năng (hoặc `@`) :: cũ => mới :: các câu cần sửa (`*` là tất cả). `^cũ` chỉ khớp cả lựa chọn; `~cũ` là biểu thức chính quy; `@opt` chỉ sửa lựa chọn không đúng |
+
+Câu hỏi lớp 9 (`grade9-cau-*.txt`): mỗi chuyên đề 5 kĩ năng `@ tên :: giải thích`, mỗi kĩ năng 9 dòng `q` theo thứ tự: 2 nhận biết, 2 thông hiểu, 2 vận dụng, 3 kiểm tra (mỗi mức một câu).
+- `q câu có {đúng|sai|sai|sai}`; thêm `tiếng Việt => ` ở đầu cho câu vận dụng, hoặc `“lời nói” >> ` cho câu tường thuật.
+- Viết gọn: `{=since}` dùng bộ lựa chọn trong `SETS`; `{to:visit,visiting}`, `{ing:…}`, `{has:…}` … dùng mẫu trong `MACROS` của `build.py`.
+- Vị trí đáp án rải đều trong từng phần, thứ tự ngẫu nhiên nhưng cố định theo mã chuyên đề.
 
 `build.py` dừng và báo dòng lỗi khi thiếu phần, trùng lựa chọn, thiếu lý do sai hoặc lệch ví dụ gốc.
 

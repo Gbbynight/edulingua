@@ -1,5 +1,8 @@
 import { test, expect } from "@playwright/test";
 import grade6 from "../content/grammar/grade6.json";
+import grade7 from "../content/grammar/grade7.json";
+import grade8 from "../content/grammar/grade8.json";
+import grade9 from "../content/grammar/grade9.json";
 import { ACCOUNTS, login } from "./helpers";
 
 const topic = grade6.topics.find((t) => t.slug === "present-simple")!;
@@ -14,6 +17,10 @@ test("ngữ pháp: từ Luyện vào chuyên đề, nghe ví dụ, nộp bài, x
   await login(page, ACCOUNTS.student);
   await page.goto("/student/practice");
   await page.getByRole("link", { name: /Ôn luyện ngữ pháp/ }).click();
+  // Mở đúng khối của học sinh (lớp 8), rồi chuyển sang lớp 6
+  await expect(page.getByTestId("grammar-finished")).toContainText("Lớp 8");
+  await page.getByRole("link", { name: "Lớp 6", exact: true }).click();
+  await expect(page.getByTestId("grammar-finished")).toContainText("Lớp 6");
   await expect(page.getByTestId("grammar-topic")).toHaveCount(grade6.topics.length);
   await page.getByTestId("grammar-topic").filter({ hasText: "Thì hiện tại đơn" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(topic.titleVi);
@@ -65,6 +72,22 @@ test("ôn tập cuối chặng: câu sai có đường dẫn xem lại chuyên �
   await expect(page.getByTestId("grammar-map")).toContainText("Đại từ đứng ở đâu?");
 });
 
+test("lớp 7: đổi khối, làm bài kiểm tra, xem xếp loại", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/grammar?grade=6");
+  await page.getByRole("link", { name: "Lớp 7", exact: true }).click();
+  await expect(page.getByTestId("grammar-stage")).toHaveCount(4);
+  await page.getByTestId("grammar-topic").and(page.locator('a[href="/student/grammar/7/although-though"]')).click();
+  const quiz = page.getByTestId("grammar-quiz");
+  await quiz.getByRole("button", { name: "Kiểm tra" }).click();
+  const tests = grade7.topics.find((t) => t.slug === "although-though")!.questions.filter((q) => q.level === "test") as { answer?: string }[];
+  for (const [i, q] of tests.entries()) await quiz.getByTestId("grammar-question").nth(i).locator(`input[value="${q.answer}"]`).check();
+  await quiz.getByRole("button", { name: "Nộp bài" }).click();
+  await expect(quiz.getByTestId("grammar-score")).toContainText("Kiểm tra: em đúng 15/15 câu");
+  await expect(quiz.getByTestId("grammar-verdict")).toContainText("Đạt");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+});
+
 test("đề HSG lớp 6, mục Kiến thức ngôn ngữ có lối sang ngữ pháp", async ({ page }) => {
   await login(page, ACCOUNTS.student);
   await page.goto("/student/hsg?grade=6&type=KIEN_THUC");
@@ -74,16 +97,16 @@ test("đề HSG lớp 6, mục Kiến thức ngôn ngữ có lối sang ngữ ph
   await expect(page).toHaveURL(/\/student\/grammar\?grade=6/);
 });
 
-test("chặng Các thì: mỗi chuyên đề có công thức, biểu đồ, bài giải mẫu và không tràn ngang", async ({ page }) => {
+test("chuyên đề về thì: mỗi chuyên đề có công thức, biểu đồ, bài giải mẫu và không tràn ngang", async ({ page }) => {
   await login(page, ACCOUNTS.student);
-  for (const slug of grade6.stages[2].topics) {
-    await page.goto(`/student/grammar/6/${slug}`);
+  for (const path of [grade6, grade7, grade8, grade9].flatMap((b) => b.topics.filter((t) => "visual" in t).map((t) => `${b.grade}/${t.slug}`))) {
+    await page.goto(`/student/grammar/${path}`);
     const visual = page.getByTestId("grammar-visual");
     await expect(visual.getByRole("heading", { name: "Bài giải mẫu" })).toBeVisible();
     expect(await visual.getByTestId("formula-row").count()).toBeGreaterThanOrEqual(4);
     for (const width of [360, 390]) {
       await page.setViewportSize({ width, height: 844 });
-      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${slug} ${width}px`).toBeLessThanOrEqual(1);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${path} ${width}px`).toBeLessThanOrEqual(1);
     }
   }
 });

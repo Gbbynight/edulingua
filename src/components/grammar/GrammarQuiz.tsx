@@ -3,13 +3,13 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
-import { PART_LABEL, type GrammarPart, textLang, type LevelBest, type PublicQuestion, type QuestionResult } from "@/lib/grammar";
+import { PART_LABEL, type GrammarPart, textLang, type TestVerdict, VERDICT_TEXT, type LevelBest, type PublicQuestion, type QuestionResult } from "@/lib/grammar";
 
-type Check = { correct: number; total: number; results: QuestionResult[] };
+type Check = { correct: number; total: number; results: QuestionResult[]; verdict?: TestVerdict };
 type LevelState = { answers: Record<string, string>; check: Check | null };
 const EMPTY: LevelState = { answers: {}, check: null };
 
-/** Bài tập ba mức của chuyên đề (parts = ba mức) hoặc bài ôn tập cuối chặng (parts = ["review"]). Máy chủ chấm; đáp án và giải thích chỉ về máy sau khi nộp. */
+/** Bài tập của chuyên đề (parts = ba mức, có thể thêm bài kiểm tra) hoặc bài ôn tập cuối chặng (parts = ["review"]). Máy chủ chấm; đáp án và giải thích chỉ về máy sau khi nộp. */
 export function GrammarQuiz({ grade, slug, questions, parts, best: saved }: { parts: GrammarPart[]; grade: number; slug: string; questions: PublicQuestion[]; best: LevelBest }) {
   const [level, setLevel] = useState<GrammarPart>(parts[0]);
   const [state, setState] = useState<Partial<Record<GrammarPart, LevelState>>>({});
@@ -51,7 +51,7 @@ export function GrammarQuiz({ grade, slug, questions, parts, best: saved }: { pa
 
   return (
     <div className="flex flex-col gap-4" data-testid="grammar-quiz">
-      {parts.length > 1 && <div className="flex flex-wrap gap-2" role="group" aria-label="Chọn mức bài tập">
+      {parts.length > 1 && <div className="flex flex-wrap gap-2" role="group" aria-label="Chọn phần bài tập">
         {parts.map((l) => (
           <button key={l} type="button" disabled={busy} aria-pressed={l === level} onClick={() => { setLevel(l); setError(null); setConfirming(false); }} className={`min-h-11 rounded-2xl border-2 px-4 py-1.5 text-left text-sm font-bold ${l === level ? "border-cham bg-cham text-white" : "border-slate-300 bg-white"}`}>
             {PART_LABEL[l]}{best[l] && <span className="font-semibold"> · tốt nhất {best[l]!.correct}/{best[l]!.total}</span>}
@@ -59,7 +59,14 @@ export function GrammarQuiz({ grade, slug, questions, parts, best: saved }: { pa
         ))}
       </div>}
       <div ref={top} tabIndex={-1} className="outline-none" aria-live="polite">
-        {check ? <p className="font-headline text-lg font-bold" data-testid="grammar-score">{PART_LABEL[level]}: em đúng {check.correct}/{check.total} câu</p> : <p className="text-sm text-ink-muted">Làm xong, bấm Nộp bài để xem đáp án và giải thích.</p>}
+        {check ? (
+          <>
+            <p className="font-headline text-lg font-bold" data-testid="grammar-score">{PART_LABEL[level]}: em đúng {check.correct}/{check.total} câu</p>
+            {check.verdict && <p className="font-semibold" data-testid="grammar-verdict">{VERDICT_TEXT[check.verdict]}</p>}
+          </>
+        ) : (
+          <p className="text-sm text-ink-muted">{level === "test" && `Bài kiểm tra ${list.length} câu, khoảng 18 phút, em nên làm sau khi xong ba mức. Đạt khi đúng từ 12 câu và mỗi mức đúng từ 3 câu. `}Làm xong, bấm Nộp bài để xem đáp án và giải thích.</p>
+        )}
       </div>
       <form onSubmit={submit} className="flex flex-col gap-4">
         {list.map((q, n) => {
@@ -99,7 +106,7 @@ export function GrammarQuiz({ grade, slug, questions, parts, best: saved }: { pa
           {check ? (
             <>
               <button key="again" type="button" className="btn-ghost" onClick={() => { put(level, EMPTY); toTop(); }}>Làm lại</button>
-              {nextLevel && <button key="next" type="button" className="btn-quest" onClick={() => { setLevel(nextLevel); toTop(); }}>Sang mức {PART_LABEL[nextLevel]}</button>}
+              {nextLevel && <button key="next" type="button" className="btn-quest" onClick={() => { setLevel(nextLevel); toTop(); }}>{nextLevel === "test" ? "Làm bài kiểm tra" : `Sang mức ${PART_LABEL[nextLevel]}`}</button>}
             </>
           ) : (
             <>

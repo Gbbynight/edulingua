@@ -37,10 +37,26 @@ describe("ôn luyện ngữ pháp", () => {
     await expect(svc.checkGrammar(db, me, 6, "on-tap-1", "recognition", { a: "b" })).rejects.toMatchObject({ status: 404 });
   });
 
+  it("lớp 7: bài kiểm tra có xếp loại, không lẫn với chuyên đề cùng tên ở lớp 6", async () => {
+    const before = await svc.grammarProgress(db, me, 6);
+    const answers = Object.fromEntries(svc.grammarTopic(7, "present-simple")!.topic.questions.map((q) => [q.id, "answer" in q ? q.answer : q.accept[0]]));
+    expect(await svc.checkGrammar(db, me, 7, "present-simple", "test", answers)).toMatchObject({ correct: 15, total: 15, verdict: "mastered" });
+    expect(await svc.grammarProgress(db, me, 7)).toEqual({ "present-simple": { test: { correct: 15, total: 15 } } });
+    expect(await svc.grammarProgress(db, me, 6)).toEqual(before);
+    // Lớp 6 không có bài kiểm tra chuyên đề
+    await expect(svc.checkGrammar(db, me, 6, "present-simple", "test", { a: "b" })).rejects.toMatchObject({ status: 404 });
+  });
+
+  it.each([[8, "reported-statements"], [9, "perfect-time-markers"]])("lớp %i: chấm và lưu bài kiểm tra", async (grade, slug) => {
+    const answers = Object.fromEntries(svc.grammarTopic(grade, slug)!.topic.questions.map((q) => [q.id, "answer" in q ? q.answer : q.accept[0]]));
+    expect(await svc.checkGrammar(db, me, grade, slug, "test", answers)).toMatchObject({ correct: 15, total: 15, verdict: "mastered" });
+    expect(await svc.grammarProgress(db, me, grade)).toEqual({ [slug]: { test: { correct: 15, total: 15 } } });
+  });
+
   it("chưa làm câu nào thì không ghi; chuyên đề không có báo 404", async () => {
     await expect(svc.checkGrammar(db, other, 6, "present-simple", "recognition", { "g6-grammar-01-q04": "D" })).rejects.toMatchObject({ status: 422 });
     await expect(svc.checkGrammar(db, other, 6, "khong-co", "recognition", { a: "b" })).rejects.toMatchObject({ status: 404 });
-    await expect(svc.checkGrammar(db, other, 7, "present-simple", "recognition", { a: "b" })).rejects.toMatchObject({ status: 404 });
+    await expect(svc.checkGrammar(db, other, 5, "present-simple", "recognition", { a: "b" })).rejects.toMatchObject({ status: 404 });
     expect(await svc.grammarProgress(db, other, 6)).toEqual({});
   });
 });

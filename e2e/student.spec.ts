@@ -54,7 +54,8 @@ test("nội dung các phân hệ lấy từ CSDL", async ({ page }) => {
   await expect(filter.getByRole("link")).toHaveCount(5);
   await expect(filter.locator('[aria-current="true"]')).toContainText("Bộ đề");
   await expect(page.getByTestId("type-section-BO_DE")).toBeVisible();
-  expect(await total()).toBe(10);
+  // Danh sách truyền dần về trình duyệt nên chờ số ổn định rồi mới so
+  await expect.poll(total).toBe(10);
   let shown = 0;
   for (const type of ["PHAT_AM", "KIEN_THUC", "DOC", "VIET", "BO_DE"]) {
     await page.goto(`/student/hsg?grade=all&type=${type}`);
@@ -65,7 +66,7 @@ test("nội dung các phân hệ lấy từ CSDL", async ({ page }) => {
   await page.goto("/student/hsg?grade=all");
   await page.getByRole("link", { name: "Lớp 9" }).click();
   await expect(page).toHaveURL(/grade=9$/);
-  expect(await total()).toBe(3);
+  await expect.poll(total).toBe(3);
   // Chia theo dạng bài (không chia theo mức độ)
   await expect(page.getByTestId("type-filter")).not.toContainText("Vận dụng");
   await page.getByTestId("type-filter").getByRole("link", { name: /^Bộ đề/ }).click();

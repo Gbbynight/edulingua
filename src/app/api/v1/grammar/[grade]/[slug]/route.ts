@@ -4,7 +4,7 @@ import { api, readJson } from "@/server/http";
 import { checkGrammar } from "@/server/services/grammar.service";
 
 const schema = z.object({
-  level: z.enum(["recognition", "understanding", "application", "review"]),
+  level: z.enum(["recognition", "understanding", "application", "test", "review"]),
   answers: z.record(z.string().max(60), z.string().max(300)),
 });
 
