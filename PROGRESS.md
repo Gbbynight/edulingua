@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **01/01/2027** • Phiên bản: **0.18.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **01/01/2027** • Phiên bản: **0.19.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,11 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.18.0** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.19.0 – Từ vựng theo chủ đề lớp 6, 7, 8, 9 (01/01/2027, nhánh `claude/vocab-topics`)
+- **Đã làm:** 48 chủ đề theo Unit sách Global Success, 144 nhóm, 1.021 từ (lớp 6: 263, lớp 7: 251, lớp 8: 256, lớp 9: 251); buổi học 5 bước, lịch ôn cách ngày, mục tiêu ngày, kiểm tra cuối chủ đề, phiếu in, trang hướng dẫn. Nghĩa, câu ví dụ, mẹo nhớ tự viết. Hình phần lớn từ Fluent Emoji Flat (MIT). Không có migration.
+- **Đã kiểm tra:** 2.373 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E của mục từ vựng ở 390 px đạt, xem ảnh chụp và bản in A4; toàn bộ E2E chạy ở CI của yêu cầu gộp. Danh sách từ đối chiếu từ ít nhất hai trang tổng hợp cho mỗi khối. Phiên âm và mức CEFR của khoảng 520 từ đơn khớp danh sách Oxford 3000/5000; từ còn lại so với từ điển phiên âm mở. Rà soát độc lập (AI) toàn bộ nội dung và mã: đã sửa khoảng 25 chỗ nội dung (câu ví dụ thiếu tự nhiên, một chi tiết sai về múa rối nước, từ gần nghĩa trong cùng chủ đề), thêm đáp án đồng nghĩa cho khoảng 130 từ, và 8 lỗi mã (chép chính tả từ có gạch nối, nhắc ôn chỉ tính một khối, máy không có giọng đọc, phiếu in).
+- **Còn thiếu:** chưa đối chiếu với sách giấy; giáo viên chưa rà soát chuyên môn. Âm thanh là giọng máy của thiết bị.
 
 ## v0.18.0 – Tọa độ thì lớp 9 (01/01/2027, nhánh `claude/tense-coordinates-grade-9`)
 - **Đã làm:** chuyên đề tổng hợp các thì, tự soạn (`grade9-them.json`, `grade9-26.txt`, `grade9-cau-26.txt`), bảng bấm được `TenseGrid` ghép dạng động từ tự động. Không có migration.

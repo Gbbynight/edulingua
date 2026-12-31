@@ -38,7 +38,7 @@ export function DesktopNav({ lang }: { lang: LangMode }) {
 export function BottomNav() {
   const pathname = usePathname();
   return (
-    <nav aria-label="Điều hướng di động" className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 items-center border-t border-ke bg-surface px-1 pb-[max(env(safe-area-inset-bottom),6px)] pt-1.5 lg:hidden">
+    <nav aria-label="Điều hướng di động" className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 items-center border-t border-ke bg-surface px-1 pb-[max(env(safe-area-inset-bottom),6px)] pt-1.5 lg:hidden print:hidden">
       {STUDENT_NAV.map((item) => {
         const active = isActive(pathname, item);
         return (
