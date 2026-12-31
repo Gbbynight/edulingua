@@ -136,3 +136,27 @@ test("so sánh: đổi kiểu so sánh, ghép câu sai rồi đúng", async ({ p
   await page.goto("/student/grammar/6/present-simple");
   await expect(page.getByTestId("sentence-puzzle")).toHaveCount(0);
 });
+
+test("so sánh lớp 7: bảng số lượng, ghép câu và không tràn ngang", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/grammar/7/comparatives-superlatives");
+  await expect(page.getByTestId("comparison-sentence")).toHaveText("This song is more popular than that one.");
+  await page.goto("/student/grammar/7/as-as");
+  const quantity = page.getByTestId("comparison-builder").filter({ hasText: "So sánh số lượng" });
+  await quantity.getByRole("button", { name: "money" }).click();
+  await expect(quantity.getByTestId("comparison-sentence")).toHaveText("I have as much money as Lan.");
+  await quantity.getByRole("button", { name: "Không nhiều bằng" }).click();
+  await expect(quantity).toContainText("I have less money than Lan.");
+  const puzzle = page.getByTestId("sentence-puzzle");
+  const tiles = puzzle.getByTestId("puzzle-tiles");
+  for (const w of ["Painting", "is", "as", "interesting"]) await tiles.getByRole("button", { name: w, exact: true }).first().click();
+  await tiles.getByRole("button", { name: "as", exact: true }).last().click();
+  await tiles.getByRole("button", { name: "photography.", exact: true }).click();
+  await puzzle.getByRole("button", { name: "Kiểm tra" }).click();
+  await expect(puzzle.getByTestId("puzzle-result")).toContainText("Painting is as interesting as photography.");
+  for (const slug of ["comparatives-superlatives", "as-as"]) for (const width of [360, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto(`/student/grammar/7/${slug}`);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${slug} ${width}px`).toBeLessThanOrEqual(1);
+  }
+});
