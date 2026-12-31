@@ -37,6 +37,22 @@ def parse_choice(qid, level, prompt, opts, explain, w):
     need(q["answer"] and len({x["text"] for x in q["options"]}) == 4, w, "đáp án/lựa chọn lỗi")
     return q
 
+# Công thức, biểu đồ, bài giải mẫu của các chuyên đề về thì (không bắt buộc với chuyên đề khác).
+vf = HERE / f"grade{G}-cong-thuc.json"
+visuals = json.loads(vf.read_text("utf-8")) if vf.exists() else {}
+need(set(visuals) <= {str(n) for n in src}, vf.name, "có số chuyên đề không tồn tại")
+def visual(n):
+    v, w = visuals[str(n)], f"cong-thuc {n}"
+    def row(r):
+        need(len(r) == 4, w, "hàng công thức cần 4 phần")
+        tiles = [dict(zip(("kind", "text"), x.split(":", 1))) for x in split(r[1], "|")]
+        need(all(x["kind"] in set("sxvnawoq") and x["text"] for x in tiles), w, r[1])
+        return dict(sign=r[0], tiles=tiles, example=r[2], note=r[3])
+    out = dict(key=v["key"], chart=v["chart"], groups=[dict(title=g["title"], rows=[row(r) for r in g["rows"]]) for g in v["groups"]])
+    if "cases" in v: out["cases"] = dict(title=v["cases"]["title"], left=v["cases"]["left"], rows=[dict(zip(("result", "when", "example"), r)) for r in v["cases"]["rows"]], **({"note": v["cases"]["note"]} if "note" in v["cases"] else {}))
+    out["solved"] = dict(problem=v["solved"]["problem"], answer=v["solved"]["answer"], steps=[dict(zip(("ask", "do"), x)) for x in v["solved"]["steps"]])
+    return out, v.get("replaces", []) + ([v["cases"]["title"]] if "cases" in v else [])
+
 def combine(key, c):
     t = {k: c[k] for k in ("id", "slug", "titleVi", "titleEn", "core", "units", "goal")} | dict(theory=[], formulas=[], examples=[], words=[], errors=[], questions=[])
     for n, take in c["from"].items():
@@ -106,6 +122,11 @@ def build(n):
         ids = {o["id"] for o in q["options"]}
         need(set(q["why"]) == ids - {q["answer"]}, q["id"], "thiếu/thừa lý do sai"); need(len({o["text"] for o in q["options"]}) == 4, q["id"], "trùng lựa chọn")
     for l in LEVEL.values(): t["questions"] += [q for q in qs.values() if q["level"] == l] + [q for q in typed if q["level"] == l]
+    if str(n) in visuals:
+        t["visual"], gone = visual(n)
+        # Mục lý thuyết đã chuyển thành bảng, biểu đồ thì bỏ để không nói hai lần.
+        need(set(gone) <= {x["title"] for x in t["theory"]}, w, f"không thấy mục lý thuyết {gone}")
+        t["theory"] = [x for x in t["theory"] if x["title"] not in gone]
     return t
 
 # Thứ tự học và chia chặng: chỉ cần sửa file này để đổi thứ tự, gộp hay tách chuyên đề.
