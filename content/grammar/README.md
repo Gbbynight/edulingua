@@ -26,3 +26,9 @@ Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. M�
 | `C` / `Y` | Trong khối `on-tap-n`: trắc nghiệm / tự điền, phần đầu là slug chuyên đề để xem lại |
 
 `build.py` dừng và báo dòng lỗi khi thiếu phần, trùng lựa chọn, thiếu lý do sai hoặc lệch ví dụ gốc.
+
+## Ghi chú cho lớp 7, 8, 9: so sánh
+Chuyên đề so sánh dùng lại cách làm ở lớp 6 (`src/lib/comparison.ts`, `ComparisonBuilder`, `SentencePuzzle`): đi từ câu gốc, chỉ thêm phần so sánh vào tính từ hoặc trạng từ. Khi khối lớp có nội dung liên quan, bổ sung:
+- So sánh của trạng từ: *Long eats as quickly as Manh; more quickly than; less quickly than; the most quickly*. Trạng từ đuôi -ly dùng more, most (không viết *quicklier*); *fast, hard, early* thêm -er, -est; *well → better → best*.
+- So sánh số lượng với danh từ: *as much money as, as many books as; more, fewer, less ... than*. Much, little, less đi với danh từ không đếm được; many, few, fewer đi với danh từ đếm được số nhiều.
+- *not as ... as* cùng nghĩa với *less ... than*.

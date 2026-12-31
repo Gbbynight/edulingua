@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **31/12/2026** • Phiên bản: **0.15.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **31/12/2026** • Phiên bản: **0.15.2** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,11 @@ Cập nhật: **31/12/2026** • Phiên bản: **0.15.1** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.15.2 – Ghép câu so sánh (31/12/2026, nhánh `claude/comparison-builder`)
+- **Đã làm:** hai chuyên đề So sánh hơn và So sánh nhất lớp 6 có thêm bảng đổi kiểu so sánh, trò ghép từ thành câu (12 câu) và mục lý thuyết so sánh bằng, không bằng. Trò ghép từ không ghi kết quả học tập. Không có migration.
+- **Đã kiểm tra:** 2.085 kiểm thử đơn vị và tích hợp đạt sau khi ghép với v0.15.1; E2E chạy theo từng phần trên máy phát triển, desktop và 390 px, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6 ở mục Kiến thức ngôn ngữ). Rà soát độc lập (AI): sửa một câu ghép đúng bị chấm sai, ba lời nhắc chưa chuẩn, tiêu điểm bàn phím.
+- **Còn thiếu:** giáo viên chưa rà soát chuyên môn. Chưa có so sánh của trạng từ và so sánh số lượng (more books than).
 
 ## v0.15.1 – Công thức và biểu đồ chặng Các thì lớp 6 (31/12/2026, nhánh `claude/grammar-tense-formulas`)
 - **Đã làm:** công thức ghép mảnh, biểu đồ, bài giải mẫu cho sáu chuyên đề 12–17 (`content/grammar/src/grade6-cong-thuc.json`, `TenseVisual.tsx`). Không đổi bài tập, không có migration.

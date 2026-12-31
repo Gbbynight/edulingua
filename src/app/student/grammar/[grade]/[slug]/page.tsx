@@ -6,10 +6,13 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { grammarBook, grammarProgress, grammarReview, grammarTopic } from "@/server/services/grammar.service";
 import { textLang, GRAMMAR_LEVEL_ORDER, markedParts, toPublic } from "@/lib/grammar";
+import { PUZZLES } from "@/lib/comparison";
 import { BackLink } from "@/components/ui/BackLink";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
 import { SummaryMap } from "@/components/grammar/SummaryMap";
+import { ComparisonBuilder } from "@/components/grammar/ComparisonBuilder";
+import { SentencePuzzle } from "@/components/grammar/SentencePuzzle";
 import { TenseVisual } from "@/components/grammar/TenseVisual";
 import { SubjectSwitcher } from "@/components/grammar/SubjectSwitcher";
 
@@ -68,6 +71,7 @@ export default async function GrammarTopicPage({ params }: Params) {
         <h2 id="ly-thuyet" className={h2}>Lý thuyết, công thức và cách dùng</h2>
         {t.visual && <TenseVisual visual={t.visual} />}
         {slug === "present-simple" && <SubjectSwitcher />}
+        {PUZZLES[slug] && <ComparisonBuilder start={slug === "superlatives" ? "top" : "higher"} />}
         <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-2">
           {t.theory.map((x) => (
             <div key={x.title} className="card h-full p-4 sm:p-5">
@@ -88,6 +92,7 @@ export default async function GrammarTopicPage({ params }: Params) {
           </dl>
           <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V: động từ nguyên thể. V-ing: động từ thêm -ing. V2/V-ed: động từ ở quá khứ đơn. O: tân ngữ.</p>
         </div>}
+        {PUZZLES[slug] && <SentencePuzzle key={slug} puzzles={PUZZLES[slug]} />}
       </section>
 
       <section aria-labelledby="vi-du" className="flex flex-col gap-4">
