@@ -13,6 +13,7 @@ import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
 import { SummaryMap } from "@/components/grammar/SummaryMap";
 import { ComparisonBuilder } from "@/components/grammar/ComparisonBuilder";
 import { SentencePuzzle } from "@/components/grammar/SentencePuzzle";
+import { TenseVisual } from "@/components/grammar/TenseVisual";
 import { SubjectSwitcher } from "@/components/grammar/SubjectSwitcher";
 
 type Params = { params: Promise<{ grade: string; slug: string }> };
@@ -68,6 +69,7 @@ export default async function GrammarTopicPage({ params }: Params) {
 
       <section aria-labelledby="ly-thuyet" className="flex flex-col gap-4">
         <h2 id="ly-thuyet" className={h2}>Lý thuyết, công thức và cách dùng</h2>
+        {t.visual && <TenseVisual visual={t.visual} />}
         {slug === "present-simple" && <SubjectSwitcher />}
         {PUZZLES[slug] && <ComparisonBuilder start={slug === "superlatives" ? "top" : "higher"} />}
         <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-2">
@@ -78,7 +80,7 @@ export default async function GrammarTopicPage({ params }: Params) {
             </div>
           ))}
         </div>
-        <div className="card p-4 sm:p-5">
+        {!t.visual && <div className="card p-4 sm:p-5">
           <h3 className="font-headline font-semibold">Công thức</h3>
           <dl className="mt-1 divide-y divide-ke">
             {t.formulas.map((f) => (
@@ -89,7 +91,7 @@ export default async function GrammarTopicPage({ params }: Params) {
             ))}
           </dl>
           <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V: động từ nguyên thể. V-ing: động từ thêm -ing. V2/V-ed: động từ ở quá khứ đơn. O: tân ngữ.</p>
-        </div>
+        </div>}
         {PUZZLES[slug] && <SentencePuzzle key={slug} puzzles={PUZZLES[slug]} />}
       </section>
 

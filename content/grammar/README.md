@@ -5,6 +5,8 @@
 - `src/grade6-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
 - `src/grade6-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
 
+- `src/grade6-cong-thuc.json`: công thức ghép, biểu đồ, bài giải mẫu của sáu chuyên đề ở chặng Các thì (khóa là số chuyên đề gốc). Mảnh ghép: `s` chủ ngữ, `x` be/trợ động từ, `n` not, `v` động từ, `a` trạng từ, `w` từ để hỏi, `o` phần còn lại, `q` dấu hỏi. Trong ghi chú và lời giải, phần tiếng Anh đặt trong `*...*`.
+
 ## Định dạng file .txt
 Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. Mỗi dòng: mã, dấu cách, nội dung. Phần ngăn bằng ` :: `, ý ngăn bằng ` | `.
 
@@ -24,3 +26,9 @@ Mỗi khối mở đầu bằng `# <số chuyên đề gốc hoặc khóa>`. M�
 | `C` / `Y` | Trong khối `on-tap-n`: trắc nghiệm / tự điền, phần đầu là slug chuyên đề để xem lại |
 
 `build.py` dừng và báo dòng lỗi khi thiếu phần, trùng lựa chọn, thiếu lý do sai hoặc lệch ví dụ gốc.
+
+## Ghi chú cho lớp 7, 8, 9: so sánh
+Chuyên đề so sánh dùng lại cách làm ở lớp 6 (`src/lib/comparison.ts`, `ComparisonBuilder`, `SentencePuzzle`): đi từ câu gốc, chỉ thêm phần so sánh vào tính từ hoặc trạng từ. Khi khối lớp có nội dung liên quan, bổ sung:
+- So sánh của trạng từ: *Long eats as quickly as Manh; more quickly than; less quickly than; the most quickly*. Trạng từ đuôi -ly dùng more, most (không viết *quicklier*); *fast, hard, early* thêm -er, -est; *well → better → best*.
+- So sánh số lượng với danh từ: *as much money as, as many books as; more, fewer, less ... than*. Much, little, less đi với danh từ không đếm được; many, few, fewer đi với danh từ đếm được số nhiều.
+- *not as ... as* cùng nghĩa với *less ... than*.

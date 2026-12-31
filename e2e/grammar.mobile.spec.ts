@@ -74,6 +74,20 @@ test("đề HSG lớp 6, mục Kiến thức ngôn ngữ có lối sang ngữ ph
   await expect(page).toHaveURL(/\/student\/grammar\?grade=6/);
 });
 
+test("chặng Các thì: mỗi chuyên đề có công thức, biểu đồ, bài giải mẫu và không tràn ngang", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  for (const slug of grade6.stages[2].topics) {
+    await page.goto(`/student/grammar/6/${slug}`);
+    const visual = page.getByTestId("grammar-visual");
+    await expect(visual.getByRole("heading", { name: "Bài giải mẫu" })).toBeVisible();
+    expect(await visual.getByTestId("formula-row").count()).toBeGreaterThanOrEqual(4);
+    for (const width of [360, 390]) {
+      await page.setViewportSize({ width, height: 844 });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${slug} ${width}px`).toBeLessThanOrEqual(1);
+    }
+  }
+});
+
 test("so sánh: đổi kiểu so sánh, ghép câu sai rồi đúng", async ({ page }) => {
   await login(page, ACCOUNTS.student);
   await page.goto("/student/grammar/6/comparatives");

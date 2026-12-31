@@ -1,9 +1,13 @@
 # CHANGELOG
 
-## [0.15.1] – 31/12/2026 – Ghép câu so sánh
+## [0.15.2] – 31/12/2026 – Ghép câu so sánh
 - Chuyên đề So sánh hơn và So sánh nhất (lớp 6) có thêm bảng "Một câu gốc, bốn kiểu so sánh": đổi kiểu so sánh và tính từ, xem phần thay đổi trong câu Việt và câu Anh, nghe đọc mẫu.
 - Mỗi chuyên đề có thêm trò ghép từ thành câu (6 câu, mỗi câu một từ thừa), nhắc đúng lỗi khi ghép sai. Phần này chỉ để luyện, không ghi vào kết quả học tập.
 - Thêm mục lý thuyết so sánh bằng và không bằng (as ... as, not as ... as). Không có migration.
+
+## [0.15.1] – 31/12/2026 – Công thức và biểu đồ cho chặng Các thì lớp 6
+- Sáu chuyên đề của chặng 3 có thêm: công thức cần nhớ, biểu đồ thời gian (hoặc thang tần suất), công thức ghép mảnh cho câu khẳng định, phủ định, câu hỏi, bảng cách thêm -s/-es, -ing, -ed theo từng trường hợp và một bài giải mẫu ba bước.
+- Phần Công thức và các mục lý thuyết trùng nội dung được thay bằng bảng, biểu đồ mới. Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.
 
 ## [0.15.0] – 31/12/2026 – Ôn luyện ngữ pháp lớp 6
 - Thêm mục "Ôn luyện ngữ pháp" ở trang Luyện, ngang hàng với Ôn luyện HSG; có lối sang từ mục Kiến thức ngôn ngữ của đề HSG lớp 6. Hiện có lớp 6; lớp 7, 8, 9 chưa có học liệu nên chưa hiện nút chọn.
