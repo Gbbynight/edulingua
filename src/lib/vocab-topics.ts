@@ -1,7 +1,7 @@
 import { addDays } from "./learning";
 import { normalizeAnswer } from "./grammar";
 
-/** Từ vựng theo chủ đề (v0.18.0): kiểu dữ liệu và hàm thuần. Nội dung ở content/vocab. */
+/** Từ vựng theo chủ đề (v0.19.0): kiểu dữ liệu và hàm thuần. Nội dung ở content/vocab. */
 export type VocabWord = {
   word: string; pos: "n" | "v" | "adj" | "adv" | "prep" | "phr"; ipa: string; meaning: string;
   /** Câu ví dụ có đúng một *từ* được đánh dấu, ở dạng gốc. */
