@@ -98,6 +98,9 @@ def build(mcq, verbs, wfs, errors, preps, cl, reading, rws, cues, minutes=75):
         if q["prompt"].rstrip().endswith("?"):
             q["speakEn"] = q["speakEn"].rstrip(".") + "?"
             q["accepted"][0] = q["accepted"][0].rstrip(".") + "?"
+    for q in groups[9]["questions"]:  # câu viết lại là câu hỏi
+        if re.match(r"((How|What|Why|Who|Where|When|Which|Whose)( long| much| many| often| far| old| high| tall| about| time| \w+)?( ago)? )?(Would|Can|Could|Do|Does|Did|Is|Are|Was|Were|Will|Shall|Have|Has|do|does|did|is|are|was|were|will|would|can|could|have|has|don't)\b", q["speakEn"]) and "→" in q["prompt"]:
+            q["speakEn"] = q["speakEn"].rstrip(".") + "?"
     for q in groups[9]["questions"] + groups[10]["questions"]:
         q["accepted"] = _tidy(q["accepted"])
     for q in (q for g in groups for q in g["questions"]):
