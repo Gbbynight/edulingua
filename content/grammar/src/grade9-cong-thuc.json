@@ -622,5 +622,183 @@
   "replaces": [
    "Just, already, yet"
   ]
+ },
+ "26": {
+  "key": {
+   "equations": [
+    "thì = mốc + góc nhìn",
+    "mốc → have + V3 → be + V-ing → be + V3"
+   ],
+   "note": "Dòng dưới là thứ tự ghép mảnh; không cần mảnh nào thì bỏ, thứ tự giữ nguyên. Từ đầu tiên chia theo mốc và chủ ngữ, mỗi mảnh quyết định dạng của từ đứng ngay sau: *has been written*."
+  },
+  "chart": {
+   "type": "timeline",
+   "lanes": [
+    {
+     "label": "Nhìn trọn",
+     "shape": "repeat",
+     "note": "chỉ nêu việc đó: thói quen, sự thật",
+     "example": "Mai writes in her diary every night."
+    },
+    {
+     "label": "Nhìn giữa",
+     "shape": "span",
+     "note": "đang dở dang tại mốc",
+     "example": "Mai is writing in her diary now."
+    },
+    {
+     "label": "Nhìn lại",
+     "shape": "result",
+     "note": "xảy ra hoặc bắt đầu trước mốc, còn liên quan đến mốc",
+     "example": "Mai has written three pages."
+    },
+    {
+     "label": "Nhìn lại quá trình",
+     "shape": "untilnow",
+     "note": "kéo dài liên tục đến mốc",
+     "example": "Mai has been writing for an hour."
+    }
+   ],
+   "caption": "Bốn góc nhìn từ mốc hiện tại. Dời vạch mốc sang quá khứ hoặc tương lai thì ba hình dưới giữ nguyên dạng; hàng 1 thường chỉ còn một chấm vì nói về một việc."
+  },
+  "groups": [
+   {
+    "title": "Bốn góc nhìn (mốc hiện tại)",
+    "rows": [
+     [
+      "1",
+      "s:S | v:V(s/es)",
+      "The library closes at five.",
+      "Nhìn trọn."
+     ],
+     [
+      "2",
+      "s:S | x:am/is/are | v:V-ing",
+      "The librarian is locking the door.",
+      "Nhìn giữa."
+     ],
+     [
+      "3",
+      "s:S | x:have/has | v:V3",
+      "The library has already closed.",
+      "Nhìn lại."
+     ],
+     [
+      "4",
+      "s:S | x:have/has | x:been | v:V-ing",
+      "They have been reading since noon.",
+      "Nhìn lại quá trình."
+     ]
+    ]
+   },
+   {
+    "title": "Đổi mốc: chỉ đổi phần đầu",
+    "rows": [
+     [
+      "1",
+      "s:S | x:was/were | v:V-ing",
+      "Minh was cooking at six yesterday.",
+      "Mốc quá khứ."
+     ],
+     [
+      "2",
+      "s:S | x:will be | v:V-ing",
+      "Minh will be cooking at six tomorrow.",
+      "Mốc tương lai: *will* + nguyên thể *be*."
+     ],
+     [
+      "3",
+      "s:S | x:had | v:V3",
+      "The bus had left before we got there.",
+      "Mốc quá khứ, nhìn lại việc xảy ra trước đó."
+     ]
+    ]
+   },
+   {
+    "title": "Bị động: thêm be + V3 vào cuối",
+    "rows": [
+     [
+      "1",
+      "s:S | x:am/is/are | v:V3",
+      "The room is cleaned every day.",
+      "Nhìn trọn."
+     ],
+     [
+      "2",
+      "s:S | x:am/is/are | x:being | v:V3",
+      "The room is being cleaned now.",
+      "Nhìn giữa."
+     ],
+     [
+      "3",
+      "s:S | x:have/has | x:been | v:V3",
+      "The room has been cleaned.",
+      "Nhìn lại."
+     ]
+    ]
+   },
+   {
+    "title": "Phủ định và câu hỏi",
+    "rows": [
+     [
+      "-",
+      "s:S | o:từ đầu tiên | n:not | o:phần còn lại",
+      "The room hasn't been cleaned.",
+      "Hiện tại đơn và quá khứ đơn chủ động chưa có be hay trợ động từ thì mượn *do, does, did*."
+     ],
+     [
+      "?",
+      "o:Từ đầu tiên | s:S | o:phần còn lại | q:?",
+      "Has the room been cleaned?",
+      ""
+     ]
+    ]
+   }
+  ],
+  "cases": {
+   "title": "Chọn góc nhìn",
+   "left": "Góc nhìn",
+   "rows": [
+    [
+     "Nhìn lại quá trình: have been + V-ing",
+     "nếu nói việc kéo dài bao lâu đến mốc và muốn nhấn mạnh quá trình liên tục",
+     "He has been running for an hour."
+    ],
+    [
+     "Nhìn lại: have + V3",
+     "nếu tính từ trước đến mốc: trải nghiệm, kết quả, khoảng thời gian chưa khép lại",
+     "We have been to Hue twice."
+    ],
+    [
+     "Nhìn giữa: be + V-ing",
+     "nếu việc đang dở dang tại mốc, không nói đã kéo dài bao lâu",
+     "She was sleeping at ten."
+    ],
+    [
+     "Nhìn trọn: dạng đơn",
+     "các trường hợp còn lại",
+     "They play chess on Sundays."
+    ]
+   ],
+   "note": "Với *know, like, want* và các động từ chỉ trạng thái, bỏ qua hai dạng có V-ing: *I have known her for years.*"
+  },
+  "solved": {
+   "problem": "Lan (live) _____ in Hanoi since 2019, but last summer she (spend) _____ two months in Hue.",
+   "steps": [
+    [
+     "Mốc ở đâu?",
+     "Vế 1 có *since 2019*, tính đến nay: mốc hiện tại. Vế 2 có *last summer*: mốc quá khứ."
+    ],
+    [
+     "Góc nhìn nào?",
+     "Vế 1 tính từ trước đến mốc: nhìn lại. Vế 2 đã khép lại, chỉ nêu việc đó: nhìn trọn."
+    ],
+    [
+     "Ghép mảnh",
+     "Vế 1: *has + lived*. Vế 2: *spend* đổi thành V2 là *spent*."
+    ]
+   ],
+   "answer": "Lan has lived in Hanoi since 2019, but last summer she spent two months in Hue."
+  }
  }
 }
