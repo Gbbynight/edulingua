@@ -1,0 +1,51 @@
+import { describe, expect, it } from "vitest";
+import { existsSync } from "node:fs";
+import grade6 from "../../content/vocab/grade6.json";
+import { buildDrill, isRightWord, parseWriteRef, vocabSchedule, writeRef, type VocabBook } from "@/lib/vocab-topics";
+
+const book = grade6 as unknown as VocabBook;
+const at = (date: string, correct: number) => ({ date, correct, total: 8 });
+
+describe("từ vựng theo chủ đề", () => {
+  it("học liệu: nhóm 6 đến 8 từ, hình có thật, câu ví dụ chứa từ", () => {
+    for (const t of book.topics) for (const g of t.groups) {
+      expect(g.words.length).toBeGreaterThanOrEqual(6);
+      expect(g.words.length).toBeLessThanOrEqual(8);
+      for (const w of g.words) {
+        if (w.image) expect(existsSync(`public/vocab/${w.image}.svg`), w.image).toBe(true);
+        expect(isRightWord(w, w.example.split("*")[1]), w.word).toBe(true);
+      }
+    }
+  });
+
+  it("chấm từ: bỏ qua hoa thường, khoảng trắng, gạch nối; nhận cách viết khác", () => {
+    const w = { word: "school bag", accept: ["schoolbag"] };
+    for (const ok of [" School  Bag ", "school-bag", "schoolbag"]) expect(isRightWord(w, ok)).toBe(true);
+    for (const no of ["", undefined, "school", "scool bag"]) expect(isRightWord(w, no)).toBe(false);
+  });
+
+  it("lịch ôn 1, 3, 7, 14, 30 ngày; sai thì về mốc đầu; làm lại trước hạn không đẩy lịch", () => {
+    expect(vocabSchedule([])).toBeNull();
+    const run = [at("2026-12-31", 6)];
+    expect(vocabSchedule(run)).toMatchObject({ due: "2027-01-01", reviews: 0 });
+    run.push(at("2026-12-31", 8));
+    expect(vocabSchedule(run)).toEqual({ due: "2027-01-01", reviews: 0, best: { correct: 8, total: 8 } });
+    run.push(at("2027-01-01", 7));
+    expect(vocabSchedule(run)).toMatchObject({ due: "2027-01-04", reviews: 1 });
+    expect(vocabSchedule([...run, at("2027-01-04", 6)])).toMatchObject({ due: "2027-01-05", reviews: 0 });
+    for (const [d, due] of [["2027-01-04", "2027-01-11"], ["2027-01-11", "2027-01-25"], ["2027-01-25", "2027-02-24"], ["2027-02-24", null]] as const) {
+      run.push(at(d, 8));
+      expect(vocabSchedule(run)!.due).toBe(due);
+    }
+  });
+
+  it("mã kết quả đọc lại được; câu luyện có đáp án và không trùng lựa chọn", () => {
+    expect(parseWriteRef(writeRef(6, "my-new-school", 2, 7, 8))).toEqual({ grade: 6, key: "my-new-school/2", correct: 7, total: 8 });
+    expect(parseWriteRef("g6-present-simple:recognition:3/4")).toBeNull();
+    const words = book.topics[0].groups[0].words;
+    const drill = buildDrill(words, true);
+    expect(new Set(drill.map((q) => q.word.word)).size).toBe(words.length);
+    for (const q of drill) { expect(q.options).toContain(q.word.word); expect(new Set(q.options).size).toBe(4); }
+    expect(buildDrill(words, false).some((q) => q.kind === "listen")).toBe(false);
+  });
+});

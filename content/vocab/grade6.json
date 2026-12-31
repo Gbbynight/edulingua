@@ -1,0 +1,263 @@
+{
+ "grade": 6,
+ "topics": [
+  {
+   "slug": "my-new-school",
+   "unit": 1,
+   "titleEn": "My New School",
+   "titleVi": "Trường học mới của em",
+   "groups": [
+    {
+     "title": "Đồ dùng học tập và môn học",
+     "words": [
+      {
+       "word": "calculator",
+       "pos": "n",
+       "ipa": "/ˈkælkjuleɪtə(r)/",
+       "meaning": "máy tính bỏ túi",
+       "example": "You can use a *calculator* in this maths lesson.",
+       "exampleVi": "Trong tiết toán này, các em được dùng máy tính bỏ túi.",
+       "image": "calculator"
+      },
+      {
+       "word": "compass",
+       "pos": "n",
+       "ipa": "/ˈkʌmpəs/",
+       "meaning": "com-pa",
+       "example": "I draw a circle with my *compass*.",
+       "exampleVi": "Tớ vẽ hình tròn bằng com-pa.",
+       "image": "compass",
+       "accept": [
+        "compasses"
+       ]
+      },
+      {
+       "word": "pencil case",
+       "pos": "n",
+       "ipa": "/ˈpensl keɪs/",
+       "meaning": "hộp bút",
+       "example": "There are three pens in my *pencil case*.",
+       "exampleVi": "Có ba cái bút trong hộp bút của tớ.",
+       "image": "pencil-case"
+      },
+      {
+       "word": "rubber",
+       "pos": "n",
+       "ipa": "/ˈrʌbə(r)/",
+       "meaning": "cục tẩy",
+       "example": "Can I borrow your *rubber*, please?",
+       "exampleVi": "Cho tớ mượn cục tẩy của bạn được không?",
+       "image": "rubber",
+       "accept": [
+        "eraser"
+       ]
+      },
+      {
+       "word": "school bag",
+       "pos": "n",
+       "ipa": "/ˈskuːl bæɡ/",
+       "meaning": "cặp sách",
+       "example": "My *school bag* is very heavy today.",
+       "exampleVi": "Hôm nay cặp sách của tớ rất nặng.",
+       "image": "school-bag",
+       "accept": [
+        "schoolbag"
+       ]
+      },
+      {
+       "word": "textbook",
+       "pos": "n",
+       "ipa": "/ˈtekstbʊk/",
+       "meaning": "sách giáo khoa",
+       "example": "Open your *textbook* at page ten, please.",
+       "exampleVi": "Các em mở sách giáo khoa trang mười.",
+       "image": "textbook"
+      },
+      {
+       "word": "uniform",
+       "pos": "n",
+       "ipa": "/ˈjuːnɪfɔːm/",
+       "meaning": "đồng phục",
+       "example": "We wear our *uniform* on Mondays.",
+       "exampleVi": "Chúng tớ mặc đồng phục vào thứ Hai.",
+       "cefr": "A2",
+       "image": "uniform"
+      },
+      {
+       "word": "art",
+       "pos": "n",
+       "ipa": "/ɑːt/",
+       "meaning": "môn mĩ thuật",
+       "example": "We have *art* on Friday morning.",
+       "exampleVi": "Chúng tớ học mĩ thuật vào sáng thứ Sáu.",
+       "cefr": "A1",
+       "image": "art"
+      }
+     ]
+    },
+    {
+     "title": "Trường lớp và bạn bè",
+     "words": [
+      {
+       "word": "library",
+       "pos": "n",
+       "ipa": "/ˈlaɪbrəri/",
+       "meaning": "thư viện",
+       "example": "I often read books in the *library*.",
+       "exampleVi": "Tớ thường đọc sách ở thư viện.",
+       "cefr": "A1",
+       "image": "library"
+      },
+      {
+       "word": "playground",
+       "pos": "n",
+       "ipa": "/ˈpleɪɡraʊnd/",
+       "meaning": "sân chơi",
+       "example": "The children are running around the *playground*.",
+       "exampleVi": "Bọn trẻ đang chạy quanh sân chơi.",
+       "image": "playground"
+      },
+      {
+       "word": "swimming pool",
+       "pos": "n",
+       "ipa": "/ˈswɪmɪŋ puːl/",
+       "meaning": "bể bơi",
+       "example": "Our school has a big *swimming pool*.",
+       "exampleVi": "Trường tớ có một bể bơi lớn.",
+       "image": "swimming-pool"
+      },
+      {
+       "word": "computer room",
+       "pos": "n",
+       "ipa": "/kəmˈpjuːtə ruːm/",
+       "meaning": "phòng máy tính",
+       "example": "There are thirty computers in the *computer room*.",
+       "exampleVi": "Có ba mươi chiếc máy tính trong phòng máy tính.",
+       "image": "computer-room"
+      },
+      {
+       "word": "school garden",
+       "pos": "n",
+       "ipa": "/ˌskuːl ˈɡɑːdn/",
+       "meaning": "vườn trường",
+       "example": "We grow vegetables in the *school garden*.",
+       "exampleVi": "Chúng tớ trồng rau trong vườn trường.",
+       "image": "school-garden"
+      },
+      {
+       "word": "boarding school",
+       "pos": "n",
+       "ipa": "/ˈbɔːdɪŋ skuːl/",
+       "meaning": "trường nội trú",
+       "example": "Nam lives and studies at a *boarding school*.",
+       "exampleVi": "Nam ăn ở và học tại một trường nội trú.",
+       "image": "school"
+      },
+      {
+       "word": "classmate",
+       "pos": "n",
+       "ipa": "/ˈklɑːsmeɪt/",
+       "meaning": "bạn cùng lớp",
+       "example": "Mai is my new *classmate*.",
+       "exampleVi": "Mai là bạn cùng lớp mới của tớ.",
+       "image": "classmate"
+      },
+      {
+       "word": "international",
+       "pos": "adj",
+       "ipa": "/ˌɪntəˈnæʃnəl/",
+       "meaning": "quốc tế",
+       "example": "Students from ten countries study at this *international* school.",
+       "exampleVi": "Học sinh từ mười nước học ở ngôi trường quốc tế này.",
+       "cefr": "A2",
+       "image": "international"
+      }
+     ]
+    },
+    {
+     "title": "Hoạt động ở trường",
+     "words": [
+      {
+       "word": "activity",
+       "pos": "n",
+       "ipa": "/ækˈtɪvəti/",
+       "meaning": "hoạt động",
+       "example": "Singing is a fun *activity* for the whole class.",
+       "exampleVi": "Ca hát là một hoạt động vui cho cả lớp.",
+       "cefr": "A1"
+      },
+      {
+       "word": "interview",
+       "pos": "n",
+       "ipa": "/ˈɪntəvjuː/",
+       "meaning": "cuộc phỏng vấn",
+       "example": "I have an *interview* with the school newspaper.",
+       "exampleVi": "Tớ có một cuộc phỏng vấn với báo trường.",
+       "cefr": "A1",
+       "image": "interview"
+      },
+      {
+       "word": "knock",
+       "pos": "v",
+       "ipa": "/nɒk/",
+       "meaning": "gõ (cửa)",
+       "example": "Please *knock* on the door before you come in.",
+       "exampleVi": "Hãy gõ cửa trước khi vào.",
+       "cefr": "A2",
+       "image": "knock"
+      },
+      {
+       "word": "remember",
+       "pos": "v",
+       "ipa": "/rɪˈmembə(r)/",
+       "meaning": "nhớ, ghi nhớ",
+       "example": "I can't *remember* her name.",
+       "exampleVi": "Tớ không nhớ được tên bạn ấy.",
+       "cefr": "A1"
+      },
+      {
+       "word": "share",
+       "pos": "v",
+       "ipa": "/ʃeə(r)/",
+       "meaning": "chia sẻ, dùng chung",
+       "example": "Let's *share* this book.",
+       "exampleVi": "Chúng mình dùng chung quyển sách này nhé.",
+       "cefr": "A1"
+      },
+      {
+       "word": "help",
+       "pos": "v",
+       "ipa": "/help/",
+       "meaning": "giúp đỡ",
+       "example": "My friends always *help* me with my homework.",
+       "exampleVi": "Các bạn luôn giúp tớ làm bài tập về nhà.",
+       "cefr": "A1"
+      },
+      {
+       "word": "favourite",
+       "pos": "adj",
+       "ipa": "/ˈfeɪvərɪt/",
+       "meaning": "được yêu thích nhất",
+       "example": "English is my *favourite* subject.",
+       "exampleVi": "Tiếng Anh là môn học tớ thích nhất.",
+       "cefr": "A1",
+       "image": "favourite",
+       "accept": [
+        "favorite"
+       ]
+      },
+      {
+       "word": "smart",
+       "pos": "adj",
+       "ipa": "/smɑːt/",
+       "meaning": "gọn gàng, lịch sự (trang phục)",
+       "example": "You look *smart* in your new uniform.",
+       "exampleVi": "Bạn mặc đồng phục mới trông thật gọn gàng.",
+       "image": "smart"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
