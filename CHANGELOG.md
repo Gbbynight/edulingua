@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## [0.27.0] – 01/01/2027 – 60 bộ đề mới ôn thi vào 10 (Bộ đề 41 đến 100)
+- Thêm Bộ đề 41 đến 100 ở nhánh Ôn thi vào 10 THPT, soạn mới theo ma trận và bảng đặc tả 2026–2027 của tỉnh Lạng Sơn: mỗi đề 40 câu, 60 phút, 32 câu trắc nghiệm và 8 câu tự viết, có giải thích từng câu. 40 đề sát mức đề chính thức, 20 đề nhỉnh hơn một chút (mức Vận dụng).
+
 ## [0.26.0] – 01/01/2027 – Mục Kĩ năng nghe
 - Trang Ôn luyện HSG có thêm nút **Kĩ năng nghe**, đặt song song với Phát âm, Kiến thức ngôn ngữ, Đọc, Viết. Mục này gom 200 bài nghe của 100 Bộ đề lớp 9 theo hai dạng (nghe chọn đáp án, nghe điền từ), bấm vào là luyện 6 bước.
 - Bộ đề giữ nguyên: không sao chép, không sửa câu hỏi, file nghe, số lần nghe, giờ làm hay cách chấm. Đang thi dở đề nào thì bài nghe của đề đó khóa.
