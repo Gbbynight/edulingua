@@ -3,7 +3,7 @@ import { normalizeAnswer } from "./grammar";
 
 /** Từ vựng theo chủ đề (v0.19.0): kiểu dữ liệu và hàm thuần. Nội dung ở content/vocab. */
 export type VocabWord = {
-  word: string; pos: "n" | "v" | "adj" | "adv" | "prep" | "phr"; ipa: string; meaning: string;
+  word: string; pos: "n" | "v" | "adj" | "adv" | "prep" | "pron" | "conj" | "phr"; ipa: string; meaning: string;
   /** Câu ví dụ có đúng một *từ* được đánh dấu, ở dạng gốc. */
   example: string; exampleVi: string;
   cefr?: "A1" | "A2" | "B1" | "B2";
@@ -20,7 +20,7 @@ export type VocabGroup = { title: string; words: VocabWord[] };
 export type VocabTopic = { slug: string; unit: number; titleEn: string; titleVi: string; groups: VocabGroup[] };
 export type VocabBook = { grade: number; topics: VocabTopic[] };
 
-export const POS_VI: Record<VocabWord["pos"], string> = { n: "danh từ", v: "động từ", adj: "tính từ", adv: "trạng từ", prep: "giới từ", phr: "cụm từ" };
+export const POS_VI: Record<VocabWord["pos"], string> = { n: "danh từ", v: "động từ", adj: "tính từ", adv: "trạng từ", prep: "giới từ", pron: "đại từ", conj: "liên từ", phr: "cụm từ" };
 
 const norm = (s: string) => normalizeAnswer(s).replace(/-/g, " ");
 export const isRightWord = (w: Pick<VocabWord, "word" | "accept">, given: string | undefined) => {

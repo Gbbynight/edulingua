@@ -10,7 +10,7 @@ import { WordPicture } from "./WordPicture";
 import { viDate } from "./due";
 import { WordForm } from "./WordForm";
 
-const NO_VOICE = "Thiết bị này không có giọng đọc tiếng Anh.";
+export const NO_VOICE = "Thiết bị này không có giọng đọc tiếng Anh.";
 const STEPS = ["Gặp từ", "Nhớ lại", "Luyện", "Nghe chép", "Tự viết"] as const;
 type Check = { correct: number; total: number; results: WriteResult[]; schedule: VocabSchedule };
 type Props = { grade: number; slug: string; group: number; words: VocabWord[]; /** Ôn theo lịch: vào thẳng bước Nhớ lại. */ review: boolean; next: { href: string; title: string } | null };
@@ -47,7 +47,7 @@ export function VocabSession({ grade, slug, group, words, review, next }: Props)
   );
 }
 
-function Example({ w }: { w: VocabWord }) {
+export function Example({ w }: { w: VocabWord }) {
   return (
     <div>
       <p lang="en">{markedParts(w.example).map(([x, on], i) => (on ? <strong key={i} className="text-accent-orange">{x}</strong> : <span key={i}>{x}</span>))}</p>
@@ -249,7 +249,7 @@ function Write({ grade, slug, group, words, next, onAgain }: Omit<Props, "review
   );
 }
 
-function StepDone({ text, button, onDone }: { text: string; button: string; onDone: () => void }) {
+export function StepDone({ text, button, onDone }: { text: string; button: string; onDone: () => void }) {
   return (
     <div className="card flex flex-col items-center gap-4 p-6 text-center">
       <p className="font-headline text-xl font-bold">{text}</p>

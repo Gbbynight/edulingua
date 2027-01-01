@@ -1,9 +1,10 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
-import { ChevronRight, CalendarClock, Lightbulb } from "lucide-react";
+import { ChevronRight, CalendarClock, Lightbulb, Network } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
+import { dueMaps, mapProgress, VOCAB_MAP_WORD_COUNT, VOCAB_MAPS } from "@/server/services/vocab-maps.service";
 import { VOCAB_GRADES, vocabBook, vocabProgressAll } from "@/server/services/vocab-topics.service";
 import { localDate } from "@/lib/learning";
 import { BackLink } from "@/components/ui/BackLink";
@@ -23,6 +24,7 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
   // Nhắc ôn và mục tiêu tính cả bốn khối, vì em có thể học thêm từ của khối khác
   const groups = VOCAB_GRADES.flatMap((k) => vocabBook(k)!.topics.flatMap((t) => t.groups.map((g, i) => ({ k, t, g, n: i + 1, s: all[k]?.[`${t.slug}/${i + 1}`] }))));
   const today = localDate();
+  const mapsDue = dueMaps(await mapProgress(getDb(), user.id), today).length;
   const goal = readGoal((await cookies()).get(VOCAB_GOAL_COOKIE)?.value);
   const newToday = groups.filter((x) => x.s?.started === today);
   const due = groups.filter((x) => x.s?.due && x.s.due <= today);
@@ -34,6 +36,11 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
         <p className="text-ink-muted">Mỗi chủ đề chia thành nhóm 6 đến 8 từ. Mỗi ngày em học một nhóm mới, rồi ôn lại nhóm cũ khi đến hạn.</p>
         <Link href="/student/vocab/cach-hoc" className="btn-ghost self-start"><Lightbulb className="h-4 w-4 text-accent-orange" aria-hidden /> Cách học từ vựng</Link>
       </div>
+      <Link href="/student/vocab/so-do" className="flex min-h-16 items-center gap-3 rounded-3xl border-2 border-ngoc bg-white p-4 hover:bg-[#FBFCF9]" data-testid="vocab-maps-link">
+        <Network className="h-8 w-8 shrink-0 text-ngoc-dam" aria-hidden />
+        <span className="min-w-0 flex-1"><span className="font-headline text-lg font-semibold">Học bằng mind map</span><span className="block text-sm text-ink-muted">{VOCAB_MAPS.length} sơ đồ họ từ, {VOCAB_MAP_WORD_COUNT} từ</span>{mapsDue > 0 && <span className="block text-sm font-bold text-accent-orange">Hôm nay cần ôn {mapsDue} sơ đồ</span>}</span>
+        <ChevronRight className="h-5 w-5 shrink-0" aria-hidden />
+      </Link>
       <nav aria-label="Chọn khối" className="flex flex-wrap gap-2">
         {VOCAB_GRADES.map((g) => (
           <Link key={g} href={`/student/vocab?grade=${g}`} aria-current={g === grade ? "page" : undefined} className={`inline-flex min-h-11 items-center rounded-2xl border-2 px-4 text-sm font-bold ${g === grade ? "border-cham bg-cham text-white" : "border-slate-300 bg-white"}`}>Lớp {g}</Link>
