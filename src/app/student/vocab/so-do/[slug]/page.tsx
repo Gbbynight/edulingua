@@ -10,7 +10,7 @@ type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ on?: s
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const map = vocabMap((await params).slug);
-  return { title: map ? `Mind map: ${map.hub.word}` : "Mind map từ vựng" };
+  return { title: map ? `Mind map: ${map.hub.word}` : "Từ vựng bằng mind map" };
 }
 
 export default async function VocabMapPage({ params, searchParams }: Props) {
@@ -24,7 +24,7 @@ export default async function VocabMapPage({ params, searchParams }: Props) {
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-4 px-4 py-6 sm:px-6">
       <header className="flex flex-col gap-1">
-        <BackLink href={mapListHref(map.kind)} label="Mind map từ vựng" />
+        <BackLink href={mapListHref(map.kind)} label="Từ vựng bằng mind map" />
         <h1 className="font-headline text-2xl font-extrabold">{MAP_KINDS[map.kind].title}: <span lang="en">{map.hub.word}</span>{map.sound && <> <span className="ipa text-xl font-normal">{map.sound}</span></>}</h1>
       </header>
       <MapSession key={`${slug}/${review}`} map={map} review={review} next={after ? { href: `/student/vocab/so-do/${after.slug}`, title: after.hub.word } : null} />

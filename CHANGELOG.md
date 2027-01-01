@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.24.4] – 01/01/2027 – Mind map từ vựng ra trang Luyện
+- Trang Luyện có thêm mục "Từ vựng bằng mind map", nằm ngay dưới "Từ vựng theo chủ đề". Khi có sơ đồ đến hạn ôn, mục này báo số sơ đồ cần ôn hôm nay.
+- Trang Từ vựng theo chủ đề bỏ khung lớn, chỉ còn một liên kết nhỏ ở cuối trang. Kết quả và lịch ôn của học sinh giữ nguyên.
+
 ## [0.24.3] – 01/01/2027 – Bộ đề 57–100 lớp 8
 - HSG8-BD57 … HSG8-BD100 → Bộ đề 57 … 100 lớp 8: bốn mươi tư đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
 - Không đổi mã ứng dụng. Không có migration, không cần `db:update-content`. Các đề chỉ hiện với học sinh sau khi quản trị viên nhập và phát hành.
