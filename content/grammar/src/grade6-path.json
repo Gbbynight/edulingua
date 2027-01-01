@@ -1,12 +1,17 @@
 {
   "stages": [
-    { "title": "Nền tảng", "note": "Từ loại và những viên gạch đầu tiên của câu", "review": "on-tap-1", "topics": [11, 6, 7, 8, 10, 9] },
+    { "title": "Nền tảng", "note": "Từ loại và những viên gạch đầu tiên của câu", "review": "on-tap-1", "topics": ["mo-dau", 11, 6, 7, 8, 10, 9] },
     { "title": "Miêu tả người và vật", "note": "Nói về của ai, như thế nào, ở đâu, khi nào", "review": "on-tap-2", "topics": ["12+13", 14, 15, 19, 20] },
     { "title": "Các thì", "note": "Nói về hiện tại, quá khứ và tương lai", "review": "on-tap-3", "topics": [1, 18, 2, 5, 3, 4] },
     { "title": "Đặt câu", "note": "Hỏi, trả lời, yêu cầu và khuyên nhủ", "review": "on-tap-4", "topics": [23, 22, 24, 21] },
     { "title": "So sánh và nối câu", "note": "So sánh sự vật và viết câu dài hơn", "review": "on-tap-5", "topics": [16, 17, "25a", "25b"] }
   ],
   "combined": {
+    "mo-dau": {
+      "id": "g6-grammar-00", "slug": "building-sentences", "titleVi": "Cách đặt câu đúng", "titleEn": "How to Build a Correct Sentence", "core": true, "units": [1],
+      "goal": "Đặt câu đúng trật tự và biết sau mỗi động từ cần gì: tân ngữ, tính từ, giới từ, to V hay V-ing.",
+      "from": {}
+    },
     "12+13": {
       "id": "g6-grammar-12-13", "slug": "possessives", "titleVi": "Tính từ sở hữu và đại từ sở hữu", "titleEn": "Possessive Adjectives and Pronouns", "core": true, "units": [9],
       "goal": "Dùng đúng my và mine, your và yours, her và hers... để nói vật thuộc về ai.",

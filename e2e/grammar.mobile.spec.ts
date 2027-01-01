@@ -195,3 +195,26 @@ test("tọa độ thì lớp 9: chọn ô, đổi bị động, ô hiếm gặp 
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${width}px`).toBeLessThanOrEqual(1);
   }
 });
+
+test("cách đặt câu đúng: đứng đầu lớp 6, bảng so câu, ghép câu và không tràn ngang", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/grammar?grade=6");
+  await page.getByTestId("grammar-topic").first().click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cách đặt câu đúng");
+  await expect(page.getByTestId("sentence-frames")).toContainText("listen to + cái gì");
+  const puzzle = page.getByTestId("sentence-puzzle");
+  const pick = async (words: string[]) => { for (const w of words) await puzzle.getByTestId("puzzle-tiles").getByRole("button", { name: w, exact: true }).click(); };
+  await pick(["I", "listen", "at", "music", "in the evening."]);
+  await puzzle.getByRole("button", { name: "Kiểm tra" }).click();
+  await expect(puzzle.getByTestId("puzzle-result")).toContainText("Listen đi với to");
+  await puzzle.getByTestId("puzzle-line").getByRole("button", { name: "Bỏ at" }).click();
+  await puzzle.getByTestId("puzzle-line").getByRole("button", { name: "Bỏ music" }).click();
+  await puzzle.getByTestId("puzzle-line").getByRole("button", { name: "Bỏ in the evening." }).click();
+  await pick(["to", "music", "in the evening."]);
+  await puzzle.getByRole("button", { name: "Kiểm tra" }).click();
+  await expect(puzzle.getByTestId("puzzle-result")).toContainText("I listen to music in the evening.");
+  for (const width of [360, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${width}px`).toBeLessThanOrEqual(1);
+  }
+});

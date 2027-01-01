@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **01/01/2027** • Phiên bản: **0.20.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **01/01/2027** • Phiên bản: **0.21.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -10,9 +10,13 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.20.1** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## v0.20.1 – So sánh trạng từ lớp 8 (01/01/2027, nhánh `claude/comparison-grade-8`)
+## v0.21.1 – So sánh trạng từ lớp 8 (01/01/2027, nhánh `claude/comparison-grade-8`)
 - **Đã làm:** hai chuyên đề so sánh trạng từ lớp 8 có bảng đổi kiểu so sánh (10 trạng từ), trò ghép từ thành câu (12 câu); chuyên đề trạng từ ngắn thêm lý thuyết bằng, không bằng và nhất. Trò ghép từ không ghi kết quả học tập. Không đổi bài tập, không có migration.
-- **Đã kiểm tra:** 2.398 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): sửa một câu đúng bị chấm sai, một câu trùng ví dụ công thức, hai chỗ lời giải thích dễ hiểu nhầm.
+- **Đã kiểm tra:** 2.406 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): sửa một câu đúng bị chấm sai, một câu trùng ví dụ công thức, hai chỗ lời giải thích dễ hiểu nhầm.
+
+## v0.21.0 – Cách đặt câu đúng, lớp 6 (01/01/2027, nhánh `claude/grammar-sentence-building`)
+- **Đã làm:** bài mở đầu tự soạn ở đầu Ngữ pháp lớp 6 (`grade6-mo-dau.txt`): 9 mục lý thuyết, 10 ví dụ, 7 lỗi sai, 18 câu bài tập; bảng so câu Việt Anh (`SentenceFrames`), trò ghép từ thành câu (6 câu, không ghi kết quả học tập). Không có migration.
+- **Đã kiểm tra:** 2.393 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6); xem ảnh chụp ở 390 px và 1200 px. Rà soát độc lập (AI): không có đáp án sai; đã sửa 12 chỗ, gồm một câu điền giới từ có hai đáp án, vài quy tắc nói quá tuyệt đối, một câu dịch lệch, nhãn cho trình đọc màn hình.
 - **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
 
 ## v0.20.0 – Luyện nghe 6 bước (01/01/2027, nhánh `claude/listening-6-steps`)

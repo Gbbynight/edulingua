@@ -109,7 +109,7 @@ export const BUILDERS: Record<string, { set: keyof typeof SETS; start: Relation 
   "comparative-adverbs-long-irregular": [{ set: "longAdverbs", start: "higher" }],
 };
 
-export type Puzzle = { vi: string; /** Các mảnh theo thứ tự hiện trên màn hình, gồm một mảnh bẫy. */ tiles: string[]; answer: string[]; trap: string; why: string };
+export type Puzzle = { vi: string; /** Các mảnh theo thứ tự hiện trên màn hình, gồm một mảnh bẫy. */ tiles: string[]; answer: string[]; trap: string; why: string; /** Lời nhắc khi sai thứ tự, nếu khác câu so sánh. */ order?: string };
 export const PUZZLES: Record<string, Puzzle[]> = {
   comparatives: [
     { vi: "Voi to hơn ngựa.", tiles: ["than", "are", "more", "horses.", "Elephants", "bigger"], answer: ["Elephants", "are", "bigger", "than", "horses."], trap: "more", why: "Bigger đã có đuôi -er nghĩa là hơn, không thêm more." },
@@ -166,5 +166,5 @@ export function checkPuzzle(p: Puzzle, picked: string[]): { ok: boolean; message
   if (picked.join("|") === p.answer.join("|")) return { ok: true, message: "Đúng rồi!" };
   if (picked.includes(p.trap)) return { ok: false, message: p.why };
   if (picked.length < p.answer.length) return { ok: false, message: "Câu còn thiếu từ." };
-  return { ok: false, message: "Đủ từ rồi nhưng sai thứ tự. Em ghép lần lượt: chủ ngữ, động từ, phần so sánh, phần còn lại." };
+  return { ok: false, message: `Đủ từ rồi nhưng sai thứ tự. Em ghép lần lượt: ${p.order ?? "chủ ngữ, động từ, phần so sánh, phần còn lại"}.` };
 }
