@@ -98,11 +98,13 @@ def build26(n, source, phon, mcq, wfs, cl, reading, errs, picks, rws):
     assert [len(g["questions"]) for g in groups] == [4, 8, 4, 6, 6, 4, 4, 4]
     _save(n, source, groups)
 
+LEVEL = "THONG_HIEU"  # kit10_txt đặt VAN_DUNG cho đề nhỉnh hơn đề chính thức
+
 def _save(n, source, groups):
     for q in (q for g in groups for q in g["questions"]):
         if q.get("accepted"): q["accepted"] = [a for a in q["accepted"] if not re.search(r",? \w+ ?not (I|you|he|she|it|we|they)\?$", a)]
         if not q.get("vocabulary"): q.pop("vocabulary", None)
-    d = {"code": f"V10-BD{n:02d}", "title": f"Bộ đề {n} – Ôn thi vào 10 THPT môn Tiếng Anh", "grade": 10, "difficulty": "THONG_HIEU", "durationMinutes": 60,
+    d = {"code": f"V10-BD{n:02d}", "title": f"Bộ đề {n} – Ôn thi vào 10 THPT môn Tiếng Anh", "grade": 10, "difficulty": LEVEL, "durationMinutes": 60,
          "sourceNote": f"Biên soạn theo cấu trúc đề thi tuyển sinh lớp 10 THPT {source}. Câu chữ, ngữ cảnh và bài đọc được viết mới.", "groups": groups}
     f = pathlib.Path(__file__).resolve().parent.parent / f"{d['code']}.json"
     f.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
