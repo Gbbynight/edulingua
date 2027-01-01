@@ -26,6 +26,7 @@ describe("học phát âm: nội dung", () => {
     expect(l.sentences.length).toBeGreaterThanOrEqual(3);
     expect(l.questions.length).toBeGreaterThanOrEqual(7);
     expect(l.remember.length).toBeGreaterThan(0);
+    expect(new Set(l.pairs.map(([a, b]) => `${a.word}/${b.word}`)).size, "cặp từ bị lặp").toBe(l.pairs.length);
     for (const [a, b] of l.pairs) expect(a.ipa, `${a.word}/${b.word}`).not.toBe(b.ipa); // nghe được khác nhau thì mới hỏi được
     for (const q of l.questions) {
       expect(new Set(q.options.map((o) => o.word)).size, q.id).toBe(4);
