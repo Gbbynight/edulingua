@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## [0.31.1] – 02/01/2027 – Nhập hàng loạt phần Nghe lớp 7
+- **100 file Bộ đề lớp 7** nhập được phần Nghe bằng cách chọn nhiều file một lượt, như lớp 6 và lớp 8. Trước đó trang bỏ qua vì ghi chú nguồn trong file khác với đề đang có.
+
 ## [0.31.0] – 02/01/2027 – Phần Nghe cho 100 Bộ đề HSG lớp 7
 - **Bộ đề lớp 7 có phần Nghe:** mỗi đề thêm 2 bài ở đầu đề, gồm một hội thoại (5 câu chọn đáp án) và một bài điền từ (5 chỗ trống). Mỗi đề nay có 70 câu, 85 phút, đủ 4 kĩ năng.
 - **Mục Kĩ năng nghe lớp 7:** 200 bài nghe của các Bộ đề cũng luyện được theo 6 bước: nghe kèm lời, chạm từ xem nghĩa, chép từng câu, đổi tốc độ.
