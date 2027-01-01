@@ -1,8 +1,14 @@
 # CHANGELOG
 
-## [0.19.1] – 01/01/2027 – So sánh trạng từ lớp 8
+## [0.20.1] – 01/01/2027 – So sánh trạng từ lớp 8
 - Hai chuyên đề So sánh hơn của trạng từ ngắn, So sánh trạng từ dài và bất quy tắc (lớp 8) có bảng đổi kiểu so sánh và trò ghép từ thành câu, 12 câu mới.
 - Chuyên đề trạng từ ngắn có thêm lý thuyết bằng, không bằng và nhất (as high as, the highest). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.
+
+## [0.20.0] – 01/01/2027 – Luyện nghe 6 bước
+- Thêm mục "Luyện nghe 6 bước" ở trang Luyện, dùng lại 104 bài nghe của 52 Bộ đề lớp 9 (không thêm bài nghe mới). Có lối sang từ trang đề HSG lớp 9 và từ trang kết quả bài thi.
+- Sáu bước: nghe thử rồi trả lời (tối đa hai lần nghe); nghe kèm lời, chạm vào từ để tra nghĩa, nghe riêng từng câu; nghe lại không có lời, đánh dấu câu chưa nghe ra; chép chính tả năm câu rồi nói theo; đổi tốc độ 0,75x đến 1,5x; nghe lại sau 2, 4, 7 ngày, đến hạn thì nhắc.
+- Lời bài nghe và đáp án chỉ gửi sau khi nộp bước 1. Đang thi dở đề nào thì bài nghe của đề đó tạm khóa. Kết quả không tính vào điểm thi hay Kho câu sai. Bản ghi giọng ở bước nói theo chỉ nằm trên máy học sinh.
+- Mốc thời gian 2.016 câu ở `content/listening`. Kết quả lưu trong nhật ký học tập. Không có migration.
 
 ## [0.19.0] – 01/01/2027 – Từ vựng theo chủ đề lớp 6, 7, 8, 9
 - Thêm mục "Từ vựng theo chủ đề" ở trang Luyện: 1.021 từ, chia theo lớp 6, 7, 8, 9, mỗi lớp 12 chủ đề theo 12 Unit sách Global Success, mỗi chủ đề ba nhóm 6 đến 8 từ.

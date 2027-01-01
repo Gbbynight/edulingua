@@ -1,3 +1,4 @@
+import { clipKey } from "@/lib/listening";
 import { classifyExamSet, PHONETIC_SECTION_PATTERN, type PartCounts } from "@/lib/exam-category";
 import { cache } from "react";
 import { and, asc, desc, eq, lt, sql } from "drizzle-orm";
@@ -183,7 +184,7 @@ export async function getAttemptView(db: DB, userId: string, attemptId: string) 
       maxPlays: g.maxPlays,
       playsUsed: attempt.listenCounts?.[g.id] ?? 0,
       // Lời thoại bài nghe chỉ hiển thị sau khi nộp
-      ...(submitted ? { transcript: g.transcript } : {}),
+      ...(submitted ? { transcript: g.transcript, listeningId: clipKey(g.audioUrl) } : {}),
     })),
     attempt: {
       id: attempt.id,
