@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## [0.24.0] – 01/01/2027 – Học từ vựng bằng mind map, phần cùng vần; Học từ vựng bằng mind map, phần chủ đề
+### Học từ vựng bằng mind map, phần cùng vần
+- **Học bằng mind map** có thêm 58 sơ đồ cùng vần, 342 từ Oxford 3000, xếp theo âm chứ không theo mặt chữ (ví dụ "cake" cùng vần với "break"). Phần cùng vần được tô màu, ghi nhớ chỉ ra cách viết dễ nhầm.
+- Trang mind map chia ba mục Họ từ, Chủ đề, Cùng vần; cách học và lịch ôn như nhau.
+
+### Học từ vựng bằng mind map, phần chủ đề
+- **Học bằng mind map** có thêm 66 sơ đồ theo chủ đề, chia 11 nhóm như Thiên nhiên, Con người, Học tập, Xã hội. Mỗi sơ đồ có 7 từ hay đi cùng nhau và một câu tiếng Anh ngắn nối các từ để dễ nhớ; từ gần nghĩa không xếp chung một sơ đồ.
+- Trang mind map chia hai mục Họ từ và Chủ đề; danh sách cần ôn trong ngày gộp cả hai. Nhiều từ nhận thêm đáp án đồng nghĩa.
+
 ## [0.23.0] – 01/01/2027 – Học từ vựng bằng mind map, phần họ từ
 - Mục Từ vựng có thêm **Học bằng mind map**: 113 sơ đồ họ từ, 585 từ, trong đó 343 từ thuộc danh sách Oxford 3000. Mỗi sơ đồ có từ gốc ở giữa và 3 đến 8 từ cùng họ xung quanh, kèm phiên âm, nghĩa, câu ví dụ và ghi nhớ.
 - Học theo các bước: xem sơ đồ và nghe đọc, điền lại khi từ bị che, đặt từ vào câu (máy chủ chấm), rồi web nhắc ôn sau 1, 3, 7, 14, 30 ngày.
