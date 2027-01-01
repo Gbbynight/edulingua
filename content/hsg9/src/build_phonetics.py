@@ -17,6 +17,18 @@ STRESS = "Chọn từ có trọng âm chính rơi vào vị trí khác với cá
 plain = lambda w: w.replace("**", "")
 
 
+def notes(texts):
+    """Khuôn nhập đề giới hạn 300 ký tự mỗi ý: quy tắc dài thì tách ở dấu chấm phẩy hoặc hết câu."""
+    out = []
+    for t in texts:
+        while len(t) > 290:
+            at = max(t.rfind("; ", 0, 290), t.rfind(". ", 0, 290))
+            out.append(t[:at + 1])
+            t = t[at + 2:]
+        out.append(t)
+    return out
+
+
 def common(q, rows):
     words = [plain(r[0]) for r in rows]
     return {
@@ -37,7 +49,7 @@ def phon(q):
         "explanationVi": "So sánh phần gạch chân: " + "; ".join(f"{plain(r[0])} /{r[1]}/ {say(r)}" for r in rows) + ".",
         "whyCorrect": f"Trong {plain(rows[k][0])} /{rows[k][1]}/, phần “{part(rows[k])}” {say(rows[k])}; ba từ còn lại {say(other)}.",
         "wrongOptions": [{"index": i, "why": f"{plain(r[0])} /{r[1]}/ – phần gạch chân {say(r)}, giống hai từ khác."} for i, r in enumerate(rows) if i != k],
-        "grammar": [TIP[q["g"]]], **common(q, rows),
+        "grammar": notes([TIP[q["g"]]]), **common(q, rows),
     }
 
 
@@ -50,7 +62,7 @@ def stress(q):
         "explanationVi": "Dấu ˈ trong phiên âm đứng ngay trước âm tiết mang trọng âm chính: " + "; ".join(f"{r[0]} /{r[1]}/" for r in rows) + ".",
         "whyCorrect": f"{rows[k][0]} có trọng âm ở {pos(rows[k])}; ba từ còn lại có trọng âm ở {pos(rows[(k + 1) % 4])}. Lý do: {rows[k][5]}.",
         "wrongOptions": [{"index": i, "why": f"{r[0]} /{r[1]}/ – trọng âm ở {pos(r)}, giống hai từ khác. Lý do: {r[5]}."} for i, r in enumerate(rows) if i != k],
-        "grammar": [RULE[c] for c in dict.fromkeys(r[4] for r in rows)], **common(q, rows),
+        "grammar": notes(RULE[c] for c in dict.fromkeys(r[4] for r in rows)), **common(q, rows),
     }
 
 

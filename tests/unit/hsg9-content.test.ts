@@ -62,6 +62,7 @@ describe("HSG9-PA01: phát âm, trọng âm", () => {
 describe("HSG9-PA02–PA21: 200 bài Ngữ âm", () => {
   type Source = { lessons: { t: "P" | "S"; k: number; w: string[] }[][] }[];
   const source = JSON.parse(readFileSync("content/hsg9/src/phonetics.json", "utf8")) as Source;
+  const tips = readFileSync("content/hsg9/src/phonetics_tips.py", "utf8");
   /** Âm tiết mang dấu ˈ, đếm theo phiên âm. */
   const stressOf = (ipa: string) => (ipa.slice(0, ipa.indexOf("ˈ")).match(/[iuɑɔɜ]ː|[aeɔ]ɪ|[aə]ʊ|[ɪeʊ]ə|[ɪeæɒʌʊəiu]/g)?.length ?? 0) + 1;
   it.each(PHONETIC_SETS.map((c, i) => [c, i] as const))("%s: 10 bài, mỗi bài 5 câu, mỗi câu đúng một từ khác", (code, i) => {
@@ -77,6 +78,12 @@ describe("HSG9-PA02–PA21: 200 bài Ngữ âm", () => {
         expect(x.options, "chạy lại build_phonetics.py").toEqual(rows.map((r) => r[0]));
         expect(x.correctIndex).toBe(s.k);
         expect(x.vocabulary?.map((v) => v.note)).toEqual(rows.map((r) => `/${r[1]}/`));
+        expect(x.vocabulary?.map((v) => v.meaningVi)).toEqual(rows.map((r) => r[3]));
+        for (const rule of x.grammar ?? []) expect(tips, "chạy lại build_phonetics.py").toContain(rule);
+        if (s.t === "S") {
+          expect(x.whyCorrect).toContain(rows[s.k][5]);
+          for (const r of rows) expect(r[1], r[0]).toContain("ˈ");
+        }
         const rest = rows.filter((_, j) => j !== s.k).map((r) => r[2]);
         expect(new Set(rest).size, x.speakEn).toBe(1);
         expect(rows[s.k][2], x.speakEn).not.toBe(rest[0]);
