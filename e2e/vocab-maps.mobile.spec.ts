@@ -9,9 +9,16 @@ test("mind map từ vựng: xem sơ đồ, điền lại, đặt vào câu, có 
   const shot = (name: string) => (process.env.VOCAB_SHOTS ? page.screenshot({ path: `${process.env.VOCAB_SHOTS}/${name}.png` }) : null);
   const noOverflow = async () => expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
   await login(page, ACCOUNTS.student);
+  // Vào được từ trang Luyện và từ liên kết nhỏ cuối trang Từ vựng theo chủ đề
   await page.goto("/student/vocab");
+  await expect(page.getByTestId("vocab-maps-link")).toHaveAttribute("href", "/student/vocab/so-do");
+  await noOverflow();
   await shot("m0-vocab");
-  await page.getByTestId("vocab-maps-link").click();
+  await page.goto("/student/practice");
+  await noOverflow();
+  await shot("m0-practice");
+  await page.getByRole("link", { name: /Từ vựng bằng mind map/ }).click();
+  await expect(page.getByTestId("back-link")).toHaveAttribute("href", "/student/practice");
   await expect(page.getByTestId("map-link")).toHaveCount(family.length);
   await noOverflow();
   await shot("m1-hub");
