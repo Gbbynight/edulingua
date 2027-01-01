@@ -30,11 +30,25 @@ test("luyện nghe trên máy tính: mạng lỗi thì báo, không mất lượ
   page.on("request", (r) => { if (r.method() === "POST") uploads.push(r.url()); });
   await page.getByRole("button", { name: /Bước 4/ }).click();
   const d = page.getByTestId("listening-dictation");
+  // Micro có ngay từ đầu bước, chưa cần chép xong; bản ghi còn nguyên sau khi kiểm tra câu chép
+  const voice = page.getByTestId("my-voice");
+  await d.getByRole("button", { name: "Ghi giọng em" }).click();
+  await expect(page.getByTestId("mic-live")).toContainText("1/20 giây");
+  await shot("d2-mic");
+  await d.getByRole("button", { name: "Dừng ghi" }).click();
+  await expect(voice).toBeVisible();
   await d.getByRole("textbox").fill((await d.getAttribute("data-sentence"))!);
   await d.getByRole("button", { name: "Kiểm tra" }).click();
-  await page.getByRole("button", { name: "Ghi giọng em" }).click();
-  await page.getByRole("button", { name: "Dừng ghi" }).click();
-  await expect(page.getByTestId("my-voice")).toBeVisible();
+  await expect(voice).toBeVisible();
+  // Đang ghi mà bấm nghe câu thì tự dừng ghi, không thu lẫn tiếng mẫu
+  await d.getByRole("button", { name: "Ghi lại" }).click();
+  await expect(page.getByTestId("mic-live")).toBeVisible();
+  await d.getByRole("button", { name: "Nghe câu" }).click();
+  await expect(page.getByTestId("mic-live")).toHaveCount(0);
+  await expect(voice).toBeVisible();
+  // Sang câu khác thì bỏ bản ghi cũ
+  await d.getByRole("button", { name: "Tiếp" }).click();
+  await expect(voice).toHaveCount(0);
   expect(uploads).toEqual([]);
 
   // Bài điền từ

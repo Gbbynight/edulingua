@@ -1,7 +1,7 @@
 "use client";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { ArrowRight, Check, Download, Eye, Headphones, Lock, Mic, Square, Volume2, X } from "lucide-react";
 import { checkClip, DICTATION_CLIPS, LISTEN_SPEEDS, lookupWord, nameKind, namesIn, pickDictation, type ListeningClip, type NameKind } from "@/lib/listening";
 import { RecorderError, startRecording, type RecorderHandle } from "@/lib/recorder";
@@ -181,7 +181,7 @@ function Dictation({ clips, player, hard, onDone }: { clips: ListeningClip[]; pl
   const say = (rate: number) => player.play(`d${rate}`, { start: c.start, end: c.end, rate });
   return (
     <form className="flex flex-col gap-4" data-testid="listening-dictation" data-sentence={c.text} onSubmit={(e) => { e.preventDefault(); if (text.trim() && !result) { setResult(checkClip(c.text, text)); requestAnimationFrame(() => shown.current?.focus({ preventScroll: true })); } }}>
-      <p>Bước quan trọng nhất: nghe thật kĩ rồi chép lại, nghe bao nhiêu lần cũng được. Số thì viết bằng chữ. Chép xong thì nói theo. <span className="font-semibold">Câu {at + 1}/{queue.length}.</span></p>
+      <p>Bước quan trọng nhất: nghe thật kĩ rồi chép lại, nghe bao nhiêu lần cũng được. Số thì viết bằng chữ. Em nói lại câu đó vào micro lúc nào cũng được. <span className="font-semibold">Câu {at + 1}/{queue.length}.</span></p>
       {at === 0 && queue.length < DICTATION_CLIPS && <p className="text-sm text-ink-muted">Bài này ngắn nên chỉ có {queue.length} câu để chép.</p>}
       <div className="card flex flex-col gap-4 p-4 sm:p-5">
         <div className="flex flex-wrap gap-3">
@@ -196,33 +196,42 @@ function Dictation({ clips, player, hard, onDone }: { clips: ListeningClip[]; pl
             {!result.correct && <p>Em viết: <span lang="en">{text}</span></p>}
           </div>
         ) : (
-          <textarea ref={input} rows={2} className="field" lang="en" aria-label="Câu em nghe được" value={text} maxLength={400} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); e.currentTarget.form?.requestSubmit(); } }} autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
-        )}
-      </div>
-      {result && <SayAlong key={i} player={player} onListen={() => player.play("say", { start: c.start, end: c.end })} />}
-      <div className="flex flex-wrap gap-3">
-        {result ? (
           <>
-            {!result.correct && <button key="again" type="button" className="btn-ghost min-h-12" onClick={clear}>Chép lại</button>}
-            <button key="next" type="button" className="btn-quest" onClick={() => { clear(); setAt(at + 1); }}>Tiếp</button>
+            <textarea ref={input} rows={2} className="field" lang="en" aria-label="Câu em nghe được" value={text} maxLength={400} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); e.currentTarget.form?.requestSubmit(); } }} autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
+            <button type="submit" className="btn-quest self-start" disabled={!text.trim()}>Kiểm tra</button>
           </>
-        ) : (
-          <button key="check" type="submit" className="btn-quest" disabled={!text.trim()}>Kiểm tra</button>
         )}
       </div>
+      <SayAlong key={i} player={player} onListen={() => player.play("say", { start: c.start, end: c.end })} />
+      {result && (
+        <div className="flex flex-wrap gap-3">
+          {!result.correct && <button type="button" className="btn-ghost min-h-12" onClick={clear}>Chép lại</button>}
+          <button type="button" className="btn-quest" onClick={() => { clear(); setAt(at + 1); }}>Tiếp</button>
+        </div>
+      )}
     </form>
   );
 }
+
+const MAX_RECORD_MS = 20_000;
 
 /** Nói theo rồi tự nghe lại giọng mình. Bản ghi chỉ nằm trên máy, không gửi lên web và không chấm điểm. */
 function SayAlong({ player, onListen }: { player: ClipPlayer; onListen: () => void }) {
   const handle = useRef<RecorderHandle | null>(null);
   const alive = useRef(true);
+  const voice = useRef<HTMLAudioElement>(null);
   const [state, setState] = useState<"idle" | "starting" | "recording">("idle");
+  const [live, setLive] = useState({ seconds: 0, level: 0 });
   const [url, setUrl] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   useEffect(() => { alive.current = true; return () => { alive.current = false; handle.current?.cancel(); }; }, []);
   useEffect(() => () => { if (url) URL.revokeObjectURL(url); }, [url]);
+  useEffect(() => {
+    if (state !== "recording") return;
+    const from = performance.now();
+    const t = setInterval(() => setLive({ seconds: Math.floor((performance.now() - from) / 1000), level: Math.min(1, (handle.current?.level() ?? 0) * 2.5) }), 150);
+    return () => clearInterval(t);
+  }, [state]);
 
   async function finish() {
     const h = handle.current;
@@ -236,13 +245,18 @@ function SayAlong({ player, onListen }: { player: ClipPlayer; onListen: () => vo
     }
     if (alive.current) setState("idle");
   }
+  // Không để hai tiếng chồng nhau: bấm nghe câu thì dừng giọng của em, đang ghi thì dừng ghi
+  const onPlaying = useEffectEvent(() => { voice.current?.pause(); void finish(); });
+  useEffect(() => { if (player.playing) onPlaying(); }, [player.playing]);
   async function record() {
     player.stop();
+    voice.current?.pause();
     setError(null);
     setUrl(null);
+    setLive({ seconds: 0, level: 0 });
     setState("starting");
     try {
-      const h = await startRecording(20_000, () => void finish());
+      const h = await startRecording(MAX_RECORD_MS, () => void finish());
       if (!alive.current) return h.cancel();
       handle.current = h;
       setState("recording");
@@ -254,12 +268,23 @@ function SayAlong({ player, onListen }: { player: ClipPlayer; onListen: () => vo
   }
   return (
     <section aria-label="Nói theo" className="card flex flex-col gap-3 p-4 sm:p-5" data-testid="say-along">
-      <p><strong>Nói theo:</strong> nghe câu, nói to giống giọng đọc, chú ý từ nhấn và chỗ nối. Muốn so sánh thì ghi âm rồi nghe lại; bản ghi chỉ ở trên máy em.</p>
-      <div className="flex flex-wrap gap-3">
-        <PlayButton player={player} id="say" onClick={onListen}>Nghe mẫu</PlayButton>
-        {state === "recording" ? <button type="button" className="btn-ghost border-error text-error" onClick={() => void finish()}><Square className="h-4 w-4" aria-hidden /> Dừng ghi</button> : <button type="button" className="btn-ghost" disabled={state === "starting"} onClick={() => void record()}><Mic className="h-5 w-5" aria-hidden /> Ghi giọng em</button>}
+      <p><strong>Nói theo:</strong> nghe câu, rồi bấm micro và nói to giống giọng đọc, chú ý từ nhấn và chỗ nối. Ghi xong, em nghe lại để so với mẫu. Bản ghi chỉ ở trên máy em.</p>
+      <div className="flex flex-wrap items-center gap-3">
+        {state === "recording" ? (
+          <button type="button" className="inline-flex min-h-12 items-center gap-2 rounded-2xl border-2 border-error bg-error-container px-5 font-bold text-on-error-container" onClick={() => void finish()}><Square className="h-4 w-4" aria-hidden /> Dừng ghi</button>
+        ) : (
+          <button type="button" className="inline-flex min-h-12 items-center gap-2 rounded-2xl bg-cham px-5 font-bold text-white disabled:opacity-60" disabled={state === "starting"} onClick={() => void record()}><Mic className="h-5 w-5" aria-hidden /> {state === "starting" ? "Đang bật micro" : url ? "Ghi lại" : "Ghi giọng em"}</button>
+        )}
+        <button type="button" className="btn-ghost min-h-12" disabled={state !== "idle"} onClick={() => (player.playing === "say" ? player.stop() : onListen())}>{player.playing === "say" ? <Square className="h-4 w-4" aria-hidden /> : <Volume2 className="h-5 w-5" aria-hidden />} {player.playing === "say" ? "Dừng" : "Nghe mẫu"}</button>
       </div>
-      {url && <audio controls src={url} className="h-11 w-full max-w-sm" aria-label="Giọng của em" data-testid="my-voice" />}
+      {state === "recording" && (
+        <div className="flex max-w-sm items-center gap-3" data-testid="mic-live">
+          <span className="font-semibold tabular">{live.seconds}/{MAX_RECORD_MS / 1000} giây</span>
+          <span className="h-2.5 flex-1 overflow-hidden rounded-full bg-slate-200" aria-hidden><span className="block h-full rounded-full bg-error" style={{ width: `${Math.round(live.level * 100)}%` }} /></span>
+        </div>
+      )}
+      <p role="status" className="sr-only">{state === "recording" ? "Đang ghi âm" : url ? "Đã ghi xong" : ""}</p>
+      {url && <div className="flex flex-col gap-1"><span className="text-sm font-semibold">Giọng của em</span><audio ref={voice} controls src={url} onPlay={() => player.stop()} className="h-11 w-full max-w-sm" aria-label="Giọng của em" data-testid="my-voice" /></div>}
       {error && <p role="alert" className="text-sm font-semibold text-error">{error}</p>}
     </section>
   );
