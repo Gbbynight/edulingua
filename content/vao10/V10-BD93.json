@@ -230,7 +230,7 @@
       "part": "LANGUAGE",
       "title": "Bài 2. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-      "summaryVi": "• Have + vật + V3: nhờ, thuê ai làm gì.\n• Sau giới từ of dùng whom thay cho người.\n• Needn't have V3: đáng lẽ không cần làm.\n• It's no use + V-ing.\n• Sensitive to: nhạy cảm với.\n• Courage: lòng dũng cảm.\n• Close down: đóng cửa hẳn.\n• Nêu ý kiến về bức tranh.",
+      "summaryVi": "• Have + vật + V3: nhờ, thuê ai làm gì.\n• Sau giới từ of dùng whom thay cho người.\n• Needn't have V3: đáng lẽ không cần làm (nhưng đã làm).\n• It's no use + V-ing.\n• Sensitive to: nhạy cảm với.\n• Courage: lòng dũng cảm.\n• Close down: đóng cửa hẳn.\n• Nêu ý kiến về bức tranh.",
       "questions": [
         {
           "section": "Ngữ pháp",
@@ -302,11 +302,11 @@
           "options": [
             "mustn't",
             "needn't",
-            "can't",
-            "couldn't"
+            "should",
+            "didn't"
           ],
           "correctIndex": 1,
-          "explanationVi": "Needn't have V3: đáng lẽ không cần làm.",
+          "explanationVi": "Needn't have V3: đáng lẽ không cần làm (nhưng đã làm).",
           "whyCorrect": "Câu hoàn chỉnh: You needn't have cooked so much food. Only three people came.",
           "wrongOptions": [
             {
@@ -315,11 +315,11 @@
             },
             {
               "index": 2,
-              "why": "Can't have V3: chắc chắn đã không, sai nghĩa."
+              "why": "Should have V3: đáng lẽ nên nấu nhiều, trái nghĩa."
             },
             {
               "index": 3,
-              "why": "Couldn't have V3: đã không thể, sai nghĩa."
+              "why": "Didn't không đi với have cooked."
             }
           ],
           "translationVi": "Đáng lẽ bạn không cần nấu nhiều thế. Chỉ có ba người đến.",
