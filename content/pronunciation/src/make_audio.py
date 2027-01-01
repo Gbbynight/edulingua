@@ -15,6 +15,11 @@ LEAD = ["ðə wˈɜːd ɪz: ", "nˈaʊ lˈɪsən: ", "ɹˈɛdi? "]
 VARIANTS = [("", ".", .85), (LEAD[0], ".", .9), ("", "", .85), (LEAD[1], ".", .85), ("", ".", 1), (LEAD[0], "!", .8), ("", "!", .9), (LEAD[2], ".", .9), ("", "", 1), (LEAD[1], "!", .95), ("", ".", .78), (LEAD[0], ".", 1), ("", ",", .92), (LEAD[2], "!", .8), ("", "?", .9), (LEAD[1], ".", .75)]
 CHECK = pathlib.Path(__file__).with_name("audio-check.json")
 
+NUMBERS = {"ten": "10", "three": "3", "nine": "9", "six": "6", "two": "2", "five": "5", "seven": "7", "four": "4", "eight": "8", "thirty": "30", "forty": "40", "fifty": "50", "sixty": "60", "seventy": "70", "eighty": "80", "ninety": "90", "thirteen": "13", "fourteen": "14", "fifteen": "15", "sixteen": "16", "seventeen": "17", "eighteen": "18", "nineteen": "19"}
+def plain(t):
+    t = re.sub("[^a-z0-9 ]", "", t.lower())
+    return "".join(NUMBERS.get(w, w) for w in t.split())
+
 def items():
     """Tên file → (chữ, phiên âm). Câu nói theo không có phiên âm."""
     out = {}
@@ -82,12 +87,12 @@ def work(args):
         return re.sub(r"[^a-z0-9']", "", "".join(y.text for y in g).lower())
     style, sr, found = tts.get_voice_style("bf_isabella"), 24000, {}
     for name, text, ipa in todo:
-        same = lambda h: h == text.lower() or bool(brit.get(h, set()) & brit.get(text.lower(), set())) or h == {"ten": "10", "three": "3", "nine": "9", "six": "6", "two": "2", "five": "5", "seven": "7", "four": "4", "eight": "8", "thirty": "30", "forty": "40", "fifty": "50", "sixty": "60", "seventy": "70", "eighty": "80", "ninety": "90", "thirteen": "13", "fourteen": "14", "fifteen": "15", "sixteen": "16", "seventeen": "17", "eighteen": "18", "nineteen": "19"}.get(text.lower())
+        same = lambda h: h == text.lower() or bool(brit.get(h, set()) & brit.get(text.lower(), set())) or h == NUMBERS.get(text.lower())
         best = None
-        for lead, end, speed in VARIANTS if ipa else [("", "", .9)]:
+        for lead, end, speed in VARIANTS if ipa else [("", "", x) for x in (.9, .85, .95, .8, 1, .88, .92, .83)]:
             a = tidy(say(tts, style, lead, kokoro_ipa(ipa) if ipa else sentence_ipa(text, tts, known), end, speed), sr, bool(ipa))
             heard = hear(a, "Vocabulary words: apple. book. cat. house." if ipa else None)
-            score = int(same(heard)) + int(same(heard) and same(hear(a, None))) if ipa else 2 * (re.sub("[^a-z0-9]", "", heard) == re.sub("[^a-z0-9]", "", text.lower()))
+            score = int(same(heard)) + int(same(heard) and same(hear(a, None))) if ipa else 2 * (heard.replace("'", "") in (plain(text), re.sub("[^a-z0-9]", "", text.lower())))
             if best is None or score > best[0]: best = (score, a, heard)
             if score == 2: break
         found[name] = best[0]

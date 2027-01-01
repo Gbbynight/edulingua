@@ -501,14 +501,6 @@
       "kind": "sound",
       "options": [
        {
-        "word": "these",
-        "ipa": "ðiːz",
-        "mark": [
-         2,
-         3
-        ]
-       },
-       {
         "word": "pen",
         "ipa": "pen",
         "mark": [
@@ -525,6 +517,14 @@
         ]
        },
        {
+        "word": "these",
+        "ipa": "ðiːz",
+        "mark": [
+         2,
+         3
+        ]
+       },
+       {
         "word": "seven",
         "ipa": "ˈsevn",
         "mark": [
@@ -533,7 +533,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“these”: phần gạch chân đọc /iː/. Ba từ còn lại đọc /e/."
      },
      {
@@ -549,16 +549,16 @@
         ]
        },
        {
-        "word": "dream",
-        "ipa": "driːm",
+        "word": "bread",
+        "ipa": "bred",
         "mark": [
          2,
          4
         ]
        },
        {
-        "word": "bread",
-        "ipa": "bred",
+        "word": "dream",
+        "ipa": "driːm",
         "mark": [
          2,
          4
@@ -573,7 +573,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“dream”: phần gạch chân đọc /iː/. Ba từ còn lại đọc /e/."
      },
      {
@@ -589,16 +589,16 @@
         ]
        },
        {
-        "word": "map",
-        "ipa": "mæp",
+        "word": "many",
+        "ipa": "ˈmeni",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "many",
-        "ipa": "ˈmeni",
+        "word": "map",
+        "ipa": "mæp",
         "mark": [
          1,
          2
@@ -613,7 +613,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“many”: phần gạch chân đọc /e/. Ba từ còn lại đọc /æ/."
      },
      {
@@ -709,14 +709,6 @@
         ]
        },
        {
-        "word": "water",
-        "ipa": "ˈwɔːtə(r)",
-        "mark": [
-         1,
-         2
-        ]
-       },
-       {
         "word": "rabbit",
         "ipa": "ˈræbɪt",
         "mark": [
@@ -731,9 +723,17 @@
          0,
          1
         ]
+       },
+       {
+        "word": "water",
+        "ipa": "ˈwɔːtə(r)",
+        "mark": [
+         1,
+         2
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“water”: phần gạch chân đọc /ɔː/. Ba từ còn lại đọc /æ/."
      },
      {
@@ -773,15 +773,15 @@
         "ipa": "ˈænɪml"
        },
        {
-        "word": "elephant",
-        "ipa": "ˈelɪfənt"
-       },
-       {
         "word": "banana",
         "ipa": "bəˈnɑːnə"
+       },
+       {
+        "word": "elephant",
+        "ipa": "ˈelɪfənt"
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“banana”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1. Hai chữ a không được nhấn trong “banana” đọc /ə/, không đọc /æ/."
      }
     ],
@@ -1241,14 +1241,6 @@
       "kind": "sound",
       "options": [
        {
-        "word": "bread",
-        "ipa": "bred",
-        "mark": [
-         2,
-         4
-        ]
-       },
-       {
         "word": "seat",
         "ipa": "siːt",
         "mark": [
@@ -1271,9 +1263,17 @@
          2,
          4
         ]
+       },
+       {
+        "word": "bread",
+        "ipa": "bred",
+        "mark": [
+         2,
+         4
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“bread”: phần gạch chân đọc /e/. Ba từ còn lại đọc /iː/."
      },
      {
@@ -1283,14 +1283,6 @@
        {
         "word": "sit",
         "ipa": "sɪt",
-        "mark": [
-         1,
-         2
-        ]
-       },
-       {
-        "word": "time",
-        "ipa": "taɪm",
         "mark": [
          1,
          2
@@ -1311,9 +1303,17 @@
          1,
          2
         ]
+       },
+       {
+        "word": "time",
+        "ipa": "taɪm",
+        "mark": [
+         1,
+         2
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“time”: phần gạch chân đọc /aɪ/. Ba từ còn lại đọc /ɪ/."
      },
      {
@@ -1361,6 +1361,14 @@
       "kind": "sound",
       "options": [
        {
+        "word": "friend",
+        "ipa": "frend",
+        "mark": [
+         2,
+         4
+        ]
+       },
+       {
         "word": "piece",
         "ipa": "piːs",
         "mark": [
@@ -1383,31 +1391,15 @@
          3,
          5
         ]
-       },
-       {
-        "word": "friend",
-        "ipa": "frend",
-        "mark": [
-         2,
-         4
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“friend”: phần gạch chân đọc /e/. Ba từ còn lại đọc /iː/."
      },
      {
       "id": "c5",
       "kind": "sound",
       "options": [
-       {
-        "word": "break",
-        "ipa": "breɪk",
-        "mark": [
-         2,
-         4
-        ]
-       },
        {
         "word": "eat",
         "ipa": "iːt",
@@ -1425,6 +1417,14 @@
         ]
        },
        {
+        "word": "break",
+        "ipa": "breɪk",
+        "mark": [
+         2,
+         4
+        ]
+       },
+       {
         "word": "teach",
         "ipa": "tiːtʃ",
         "mark": [
@@ -1433,7 +1433,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“break”: phần gạch chân đọc /eɪ/. Ba từ còn lại đọc /iː/."
      },
      {
@@ -1489,15 +1489,15 @@
         "ipa": "ˈsɪti"
        },
        {
-        "word": "police",
-        "ipa": "pəˈliːs"
-       },
-       {
         "word": "English",
         "ipa": "ˈɪŋɡlɪʃ"
+       },
+       {
+        "word": "police",
+        "ipa": "pəˈliːs"
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“police”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
@@ -1513,15 +1513,15 @@
         "ipa": "rɪˈpiːt"
        },
        {
-        "word": "agree",
-        "ipa": "əˈɡriː"
-       },
-       {
         "word": "window",
         "ipa": "ˈwɪndəʊ"
+       },
+       {
+        "word": "agree",
+        "ipa": "əˈɡriː"
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“window”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      }
     ],
@@ -2021,14 +2021,6 @@
         ]
        },
        {
-        "word": "blood",
-        "ipa": "blʌd",
-        "mark": [
-         2,
-         4
-        ]
-       },
-       {
         "word": "school",
         "ipa": "skuːl",
         "mark": [
@@ -2043,9 +2035,17 @@
          2,
          4
         ]
+       },
+       {
+        "word": "blood",
+        "ipa": "blʌd",
+        "mark": [
+         2,
+         4
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“blood”: phần gạch chân đọc /ʌ/. Ba từ còn lại đọc /uː/."
      },
      {
@@ -2101,6 +2101,14 @@
         ]
        },
        {
+        "word": "house",
+        "ipa": "haʊs",
+        "mark": [
+         1,
+         3
+        ]
+       },
+       {
         "word": "soup",
         "ipa": "suːp",
         "mark": [
@@ -2115,17 +2123,9 @@
          1,
          3
         ]
-       },
-       {
-        "word": "house",
-        "ipa": "haʊs",
-        "mark": [
-         1,
-         3
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“house”: phần gạch chân đọc /aʊ/. Ba từ còn lại đọc /uː/."
      },
      {
@@ -2133,19 +2133,19 @@
       "kind": "sound",
       "options": [
        {
-        "word": "build",
-        "ipa": "bɪld",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
         "word": "fruit",
         "ipa": "fruːt",
         "mark": [
          2,
          4
+        ]
+       },
+       {
+        "word": "build",
+        "ipa": "bɪld",
+        "mark": [
+         1,
+         3
         ]
        },
        {
@@ -2165,7 +2165,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“build”: phần gạch chân đọc /ɪ/. Ba từ còn lại đọc /uː/."
      },
      {
@@ -2175,14 +2175,6 @@
        {
         "word": "could",
         "ipa": "kʊd",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
-        "word": "mouth",
-        "ipa": "maʊθ",
         "mark": [
          1,
          3
@@ -2203,9 +2195,17 @@
          2,
          4
         ]
+       },
+       {
+        "word": "mouth",
+        "ipa": "maʊθ",
+        "mark": [
+         1,
+         3
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“mouth”: phần gạch chân đọc /aʊ/. Ba từ còn lại đọc /ʊ/."
      },
      {
@@ -2221,21 +2221,25 @@
         "ipa": "kəˈnuː"
        },
        {
-        "word": "cooker",
-        "ipa": "ˈkʊkə(r)"
-       },
-       {
         "word": "shampoo",
         "ipa": "ʃæmˈpuː"
+       },
+       {
+        "word": "cooker",
+        "ipa": "ˈkʊkə(r)"
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“cooker”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
       "id": "c8",
       "kind": "stress",
       "options": [
+       {
+        "word": "bamboo",
+        "ipa": "ˌbæmˈbuː"
+       },
        {
         "word": "woman",
         "ipa": "ˈwʊmən"
@@ -2247,13 +2251,9 @@
        {
         "word": "cookie",
         "ipa": "ˈkʊki"
-       },
-       {
-        "word": "bamboo",
-        "ipa": "ˌbæmˈbuː"
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“bamboo”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -2797,16 +2797,16 @@
         ]
        },
        {
-        "word": "home",
-        "ipa": "həʊm",
+        "word": "son",
+        "ipa": "sʌn",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "son",
-        "ipa": "sʌn",
+        "word": "home",
+        "ipa": "həʊm",
         "mark": [
          1,
          2
@@ -2821,7 +2821,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“home”: phần gạch chân đọc /əʊ/. Ba từ còn lại đọc /ʌ/."
      },
      {
@@ -2909,19 +2909,19 @@
       "kind": "sound",
       "options": [
        {
-        "word": "cat",
-        "ipa": "kæt",
-        "mark": [
-         1,
-         2
-        ]
-       },
-       {
         "word": "class",
         "ipa": "klɑːs",
         "mark": [
          2,
          3
+        ]
+       },
+       {
+        "word": "cat",
+        "ipa": "kæt",
+        "mark": [
+         1,
+         2
         ]
        },
        {
@@ -2941,7 +2941,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“cat”: phần gạch chân đọc /æ/. Ba từ còn lại đọc /ɑː/."
      },
      {
@@ -2997,21 +2997,25 @@
         "ipa": "ˈkʌntri"
        },
        {
-        "word": "guitar",
-        "ipa": "ɡɪˈtɑː(r)"
-       },
-       {
         "word": "uncle",
         "ipa": "ˈʌŋkl"
+       },
+       {
+        "word": "guitar",
+        "ipa": "ɡɪˈtɑː(r)"
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“guitar”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
       "id": "c8",
       "kind": "stress",
       "options": [
+       {
+        "word": "depart",
+        "ipa": "dɪˈpɑːt"
+       },
        {
         "word": "garden",
         "ipa": "ˈɡɑːdn"
@@ -3023,13 +3027,9 @@
        {
         "word": "market",
         "ipa": "ˈmɑːkɪt"
-       },
-       {
-        "word": "depart",
-        "ipa": "dɪˈpɑːt"
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“depart”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -3500,16 +3500,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "post",
-        "ipa": "pəʊst",
+        "word": "hot",
+        "ipa": "hɒt",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "hot",
-        "ipa": "hɒt",
+        "word": "post",
+        "ipa": "pəʊst",
         "mark": [
          1,
          2
@@ -3532,7 +3532,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“post”: phần gạch chân đọc /əʊ/. Ba từ còn lại đọc /ɒ/."
      },
      {
@@ -3540,16 +3540,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "want",
-        "ipa": "wɒnt",
+        "word": "hat",
+        "ipa": "hæt",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "hat",
-        "ipa": "hæt",
+        "word": "want",
+        "ipa": "wɒnt",
         "mark": [
          1,
          2
@@ -3572,13 +3572,21 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“hat”: phần gạch chân đọc /æ/. Ba từ còn lại đọc /ɒ/."
      },
      {
       "id": "c3",
       "kind": "sound",
       "options": [
+       {
+        "word": "work",
+        "ipa": "wɜːk",
+        "mark": [
+         1,
+         3
+        ]
+       },
        {
         "word": "short",
         "ipa": "ʃɔːt",
@@ -3596,14 +3604,6 @@
         ]
        },
        {
-        "word": "work",
-        "ipa": "wɜːk",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
         "word": "morning",
         "ipa": "ˈmɔːnɪŋ",
         "mark": [
@@ -3612,7 +3612,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“work”: phần gạch chân đọc /ɜː/. Ba từ còn lại đọc /ɔː/."
      },
      {
@@ -3625,6 +3625,14 @@
         "mark": [
          1,
          2
+        ]
+       },
+       {
+        "word": "shall",
+        "ipa": "ʃæl",
+        "mark": [
+         2,
+         3
         ]
        },
        {
@@ -3642,17 +3650,9 @@
          1,
          2
         ]
-       },
-       {
-        "word": "shall",
-        "ipa": "ʃæl",
-        "mark": [
-         2,
-         3
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“shall”: phần gạch chân đọc /æ/. Ba từ còn lại đọc /ɔː/."
      },
      {
@@ -3660,19 +3660,19 @@
       "kind": "sound",
       "options": [
        {
-        "word": "laugh",
-        "ipa": "lɑːf",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
         "word": "autumn",
         "ipa": "ˈɔːtəm",
         "mark": [
          0,
          2
+        ]
+       },
+       {
+        "word": "laugh",
+        "ipa": "lɑːf",
+        "mark": [
+         1,
+         3
         ]
        },
        {
@@ -3692,7 +3692,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“laugh”: phần gạch chân đọc /ɑː/. Ba từ còn lại đọc /ɔː/."
      },
      {
@@ -3700,16 +3700,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "walk",
-        "ipa": "wɔːk",
+        "word": "half",
+        "ipa": "hɑːf",
         "mark": [
          1,
          3
         ]
        },
        {
-        "word": "half",
-        "ipa": "hɑːf",
+        "word": "walk",
+        "ipa": "wɔːk",
         "mark": [
          1,
          3
@@ -3732,13 +3732,17 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“half”: phần gạch chân đọc /ɑː/. Ba từ còn lại đọc /ɔː/."
      },
      {
       "id": "c7",
       "kind": "stress",
       "options": [
+       {
+        "word": "report",
+        "ipa": "rɪˈpɔːt"
+       },
        {
         "word": "morning",
         "ipa": "ˈmɔːnɪŋ"
@@ -3748,15 +3752,11 @@
         "ipa": "ˈdɒktə(r)"
        },
        {
-        "word": "report",
-        "ipa": "rɪˈpɔːt"
-       },
-       {
         "word": "August",
         "ipa": "ˈɔːɡəst"
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“report”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
@@ -3768,19 +3768,19 @@
         "ipa": "bɪˈfɔː(r)"
        },
        {
+        "word": "orange",
+        "ipa": "ˈɒrɪndʒ"
+       },
+       {
         "word": "along",
         "ipa": "əˈlɒŋ"
        },
        {
         "word": "forget",
         "ipa": "fəˈɡet"
-       },
-       {
-        "word": "orange",
-        "ipa": "ˈɒrɪndʒ"
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“orange”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      }
     ],
@@ -4226,14 +4226,6 @@
       "kind": "sound",
       "options": [
        {
-        "word": "fire",
-        "ipa": "faɪə(r)",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
         "word": "bird",
         "ipa": "bɜːd",
         "mark": [
@@ -4250,6 +4242,14 @@
         ]
        },
        {
+        "word": "fire",
+        "ipa": "faɪə(r)",
+        "mark": [
+         1,
+         3
+        ]
+       },
+       {
         "word": "shirt",
         "ipa": "ʃɜːt",
         "mark": [
@@ -4258,7 +4258,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“fire”: phần gạch chân đọc /aɪə/. Ba từ còn lại đọc /ɜː/."
      },
      {
@@ -4306,6 +4306,14 @@
       "kind": "sound",
       "options": [
        {
+        "word": "heart",
+        "ipa": "hɑːt",
+        "mark": [
+         1,
+         4
+        ]
+       },
+       {
         "word": "learn",
         "ipa": "lɜːn",
         "mark": [
@@ -4322,14 +4330,6 @@
         ]
        },
        {
-        "word": "heart",
-        "ipa": "hɑːt",
-        "mark": [
-         1,
-         4
-        ]
-       },
-       {
         "word": "heard",
         "ipa": "hɜːd",
         "mark": [
@@ -4338,7 +4338,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“heart”: phần gạch chân đọc /ɑː/. Ba từ còn lại đọc /ɜː/."
      },
      {
@@ -4362,23 +4362,23 @@
         ]
        },
        {
-        "word": "verb",
-        "ipa": "vɜːb",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
         "word": "there",
         "ipa": "ðeə(r)",
         "mark": [
          2,
          4
         ]
+       },
+       {
+        "word": "verb",
+        "ipa": "vɜːb",
+        "mark": [
+         1,
+         3
+        ]
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“there”: phần gạch chân đọc /eə/. Ba từ còn lại đọc /ɜː/."
      },
      {
@@ -4386,16 +4386,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "apple",
-        "ipa": "ˈæpl",
+        "word": "about",
+        "ipa": "əˈbaʊt",
         "mark": [
          0,
          1
         ]
        },
        {
-        "word": "about",
-        "ipa": "əˈbaʊt",
+        "word": "apple",
+        "ipa": "ˈæpl",
         "mark": [
          0,
          1
@@ -4418,7 +4418,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“apple”: phần gạch chân đọc /æ/. Ba từ còn lại đọc /ə/."
      },
      {
@@ -4434,19 +4434,19 @@
         ]
        },
        {
-        "word": "person",
-        "ipa": "ˈpɜːsn",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
         "word": "sister",
         "ipa": "ˈsɪstə(r)",
         "mark": [
          4,
          6
+        ]
+       },
+       {
+        "word": "person",
+        "ipa": "ˈpɜːsn",
+        "mark": [
+         1,
+         3
         ]
        },
        {
@@ -4458,7 +4458,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“person”: phần gạch chân đọc /ɜː/. Ba từ còn lại đọc /ə/."
      },
      {
@@ -4966,16 +4966,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "have",
-        "ipa": "hæv",
+        "word": "name",
+        "ipa": "neɪm",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "name",
-        "ipa": "neɪm",
+        "word": "have",
+        "ipa": "hæv",
         "mark": [
          1,
          2
@@ -4998,7 +4998,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“have”: phần gạch chân đọc /æ/. Ba từ còn lại đọc /eɪ/."
      },
      {
@@ -5014,16 +5014,16 @@
         ]
        },
        {
-        "word": "said",
-        "ipa": "sed",
+        "word": "wait",
+        "ipa": "weɪt",
         "mark": [
          1,
          3
         ]
        },
        {
-        "word": "wait",
-        "ipa": "weɪt",
+        "word": "said",
+        "ipa": "sed",
         "mark": [
          1,
          3
@@ -5038,7 +5038,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“said”: phần gạch chân đọc /e/. Ba từ còn lại đọc /eɪ/."
      },
      {
@@ -5054,16 +5054,16 @@
         ]
        },
        {
-        "word": "five",
-        "ipa": "faɪv",
+        "word": "give",
+        "ipa": "ɡɪv",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "give",
-        "ipa": "ɡɪv",
+        "word": "five",
+        "ipa": "faɪv",
         "mark": [
          1,
          2
@@ -5078,7 +5078,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“give”: phần gạch chân đọc /ɪ/. Ba từ còn lại đọc /aɪ/."
      },
      {
@@ -5091,6 +5091,14 @@
         "mark": [
          1,
          2
+        ]
+       },
+       {
+        "word": "city",
+        "ipa": "ˈsɪti",
+        "mark": [
+         3,
+         4
         ]
        },
        {
@@ -5108,31 +5116,15 @@
          2,
          3
         ]
-       },
-       {
-        "word": "city",
-        "ipa": "ˈsɪti",
-        "mark": [
-         3,
-         4
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“city”: phần gạch chân đọc /i/. Ba từ còn lại đọc /aɪ/."
      },
      {
       "id": "c5",
       "kind": "sound",
       "options": [
-       {
-        "word": "bread",
-        "ipa": "bred",
-        "mark": [
-         2,
-         4
-        ]
-       },
        {
         "word": "great",
         "ipa": "ɡreɪt",
@@ -5156,9 +5148,17 @@
          2,
          4
         ]
+       },
+       {
+        "word": "bread",
+        "ipa": "bred",
+        "mark": [
+         2,
+         4
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“bread”: phần gạch chân đọc /e/. Ba từ còn lại đọc /eɪ/."
      },
      {
@@ -5174,16 +5174,16 @@
         ]
        },
        {
-        "word": "height",
-        "ipa": "haɪt",
+        "word": "weight",
+        "ipa": "weɪt",
         "mark": [
          1,
          3
         ]
        },
        {
-        "word": "weight",
-        "ipa": "weɪt",
+        "word": "height",
+        "ipa": "haɪt",
         "mark": [
          1,
          3
@@ -5198,7 +5198,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“height”: phần gạch chân đọc /aɪ/. Ba từ còn lại đọc /eɪ/."
      },
      {
@@ -5238,15 +5238,15 @@
         "ipa": "ˈbeɪbi"
        },
        {
-        "word": "noisy",
-        "ipa": "ˈnɔɪzi"
-       },
-       {
         "word": "invite",
         "ipa": "ɪnˈvaɪt"
+       },
+       {
+        "word": "noisy",
+        "ipa": "ˈnɔɪzi"
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“invite”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -5656,19 +5656,19 @@
       "kind": "sound",
       "options": [
        {
-        "word": "now",
-        "ipa": "naʊ",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
         "word": "snow",
         "ipa": "snəʊ",
         "mark": [
          2,
          4
+        ]
+       },
+       {
+        "word": "now",
+        "ipa": "naʊ",
+        "mark": [
+         1,
+         3
         ]
        },
        {
@@ -5688,7 +5688,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“now”: phần gạch chân đọc /aʊ/. Ba từ còn lại đọc /əʊ/."
      },
      {
@@ -5696,16 +5696,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "house",
-        "ipa": "haʊs",
+        "word": "soup",
+        "ipa": "suːp",
         "mark": [
          1,
          3
         ]
        },
        {
-        "word": "soup",
-        "ipa": "suːp",
+        "word": "house",
+        "ipa": "haʊs",
         "mark": [
          1,
          3
@@ -5728,13 +5728,21 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“soup”: phần gạch chân đọc /uː/. Ba từ còn lại đọc /aʊ/."
      },
      {
       "id": "c3",
       "kind": "sound",
       "options": [
+       {
+        "word": "some",
+        "ipa": "sʌm",
+        "mark": [
+         1,
+         2
+        ]
+       },
        {
         "word": "home",
         "ipa": "həʊm",
@@ -5752,14 +5760,6 @@
         ]
        },
        {
-        "word": "some",
-        "ipa": "sʌm",
-        "mark": [
-         1,
-         2
-        ]
-       },
-       {
         "word": "nose",
         "ipa": "nəʊz",
         "mark": [
@@ -5768,7 +5768,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“some”: phần gạch chân đọc /ʌ/. Ba từ còn lại đọc /əʊ/."
      },
      {
@@ -5816,14 +5816,6 @@
       "kind": "sound",
       "options": [
        {
-        "word": "bowl",
-        "ipa": "bəʊl",
-        "mark": [
-         1,
-         3
-        ]
-       },
-       {
         "word": "town",
         "ipa": "taʊn",
         "mark": [
@@ -5846,9 +5838,17 @@
          2,
          4
         ]
+       },
+       {
+        "word": "bowl",
+        "ipa": "bəʊl",
+        "mark": [
+         1,
+         3
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“bowl”: phần gạch chân đọc /əʊ/. Ba từ còn lại đọc /aʊ/."
      },
      {
@@ -5864,16 +5864,16 @@
         ]
        },
        {
-        "word": "cost",
-        "ipa": "kɒst",
+        "word": "most",
+        "ipa": "məʊst",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "most",
-        "ipa": "məʊst",
+        "word": "cost",
+        "ipa": "kɒst",
         "mark": [
          1,
          2
@@ -5888,13 +5888,17 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“cost”: phần gạch chân đọc /ɒ/. Ba từ còn lại đọc /əʊ/."
      },
      {
       "id": "c7",
       "kind": "stress",
       "options": [
+       {
+        "word": "open",
+        "ipa": "ˈəʊpən"
+       },
        {
         "word": "around",
         "ipa": "əˈraʊnd"
@@ -5904,15 +5908,11 @@
         "ipa": "əˈbaʊt"
        },
        {
-        "word": "open",
-        "ipa": "ˈəʊpən"
-       },
-       {
         "word": "allow",
         "ipa": "əˈlaʊ"
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“open”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -6394,19 +6394,19 @@
       "kind": "sound",
       "options": [
        {
-        "word": "wear",
-        "ipa": "weə(r)",
-        "mark": [
-         1,
-         4
-        ]
-       },
-       {
         "word": "ear",
         "ipa": "ɪə(r)",
         "mark": [
          0,
          3
+        ]
+       },
+       {
+        "word": "wear",
+        "ipa": "weə(r)",
+        "mark": [
+         1,
+         4
         ]
        },
        {
@@ -6426,7 +6426,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“ear”: phần gạch chân đọc /ɪə/. Ba từ còn lại đọc /eə/."
      },
      {
@@ -6450,23 +6450,23 @@
         ]
        },
        {
-        "word": "are",
-        "ipa": "ɑː(r)",
-        "mark": [
-         0,
-         3
-        ]
-       },
-       {
         "word": "square",
         "ipa": "skweə(r)",
         "mark": [
          3,
          6
         ]
+       },
+       {
+        "word": "are",
+        "ipa": "ɑː(r)",
+        "mark": [
+         0,
+         3
+        ]
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“are”: phần gạch chân đọc /ɑː/. Ba từ còn lại đọc /eə/."
      },
      {
@@ -6479,6 +6479,14 @@
         "mark": [
          2,
          5
+        ]
+       },
+       {
+        "word": "heart",
+        "ipa": "hɑːt",
+        "mark": [
+         1,
+         4
         ]
        },
        {
@@ -6496,17 +6504,9 @@
          1,
          4
         ]
-       },
-       {
-        "word": "heart",
-        "ipa": "hɑːt",
-        "mark": [
-         1,
-         4
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“heart”: phần gạch chân đọc /ɑː/. Ba từ còn lại đọc /ɪə/."
      },
      {
@@ -6514,19 +6514,19 @@
       "kind": "sound",
       "options": [
        {
-        "word": "early",
-        "ipa": "ˈɜːli",
-        "mark": [
-         0,
-         3
-        ]
-       },
-       {
         "word": "fear",
         "ipa": "fɪə(r)",
         "mark": [
          1,
          4
+        ]
+       },
+       {
+        "word": "early",
+        "ipa": "ˈɜːli",
+        "mark": [
+         0,
+         3
         ]
        },
        {
@@ -6546,7 +6546,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“early”: phần gạch chân đọc /ɜː/. Ba từ còn lại đọc /ɪə/."
      },
      {
@@ -6582,19 +6582,19 @@
         "ipa": "ˈeəpɔːt"
        },
        {
-        "word": "careful",
-        "ipa": "ˈkeəfl"
-       },
-       {
         "word": "compare",
         "ipa": "kəmˈpeə(r)"
+       },
+       {
+        "word": "careful",
+        "ipa": "ˈkeəfl"
        },
        {
         "word": "tourist",
         "ipa": "ˈtʊərɪst"
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“compare”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -7051,14 +7051,6 @@
       "kind": "sound",
       "options": [
        {
-        "word": "paper",
-        "ipa": "ˈpeɪpə(r)",
-        "mark": [
-         0,
-         1
-        ]
-       },
-       {
         "word": "receipt",
         "ipa": "rɪˈsiːt",
         "mark": [
@@ -7081,9 +7073,17 @@
          0,
          1
         ]
+       },
+       {
+        "word": "paper",
+        "ipa": "ˈpeɪpə(r)",
+        "mark": [
+         0,
+         1
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“paper”: phần gạch chân đọc /p/. Ba từ còn lại không đọc (âm câm)."
      },
      {
@@ -7096,14 +7096,6 @@
         "mark": [
          3,
          4
-        ]
-       },
-       {
-        "word": "robot",
-        "ipa": "ˈrəʊbɒt",
-        "mark": [
-         2,
-         3
         ]
        },
        {
@@ -7121,9 +7113,17 @@
          4,
          5
         ]
+       },
+       {
+        "word": "robot",
+        "ipa": "ˈrəʊbɒt",
+        "mark": [
+         2,
+         3
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“robot”: phần gạch chân đọc /b/. Ba từ còn lại không đọc (âm câm)."
      },
      {
@@ -7171,6 +7171,14 @@
       "kind": "sound",
       "options": [
        {
+        "word": "bite",
+        "ipa": "baɪt",
+        "mark": [
+         1,
+         2
+        ]
+       },
+       {
         "word": "big",
         "ipa": "bɪɡ",
         "mark": [
@@ -7193,31 +7201,15 @@
          1,
          2
         ]
-       },
-       {
-        "word": "bite",
-        "ipa": "baɪt",
-        "mark": [
-         1,
-         2
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“bite”: phần gạch chân đọc /aɪ/. Ba từ còn lại đọc /ɪ/."
      },
      {
       "id": "c6",
       "kind": "sound",
       "options": [
-       {
-        "word": "page",
-        "ipa": "peɪdʒ",
-        "mark": [
-         1,
-         2
-        ]
-       },
        {
         "word": "pack",
         "ipa": "pæk",
@@ -7235,6 +7227,14 @@
         ]
        },
        {
+        "word": "page",
+        "ipa": "peɪdʒ",
+        "mark": [
+         1,
+         2
+        ]
+       },
+       {
         "word": "map",
         "ipa": "mæp",
         "mark": [
@@ -7243,7 +7243,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“page”: phần gạch chân đọc /eɪ/. Ba từ còn lại đọc /æ/."
      },
      {
@@ -7255,19 +7255,19 @@
         "ipa": "bɪˈhaɪnd"
        },
        {
-        "word": "baby",
-        "ipa": "ˈbeɪbi"
-       },
-       {
         "word": "become",
         "ipa": "bɪˈkʌm"
+       },
+       {
+        "word": "baby",
+        "ipa": "ˈbeɪbi"
        },
        {
         "word": "begin",
         "ipa": "bɪˈɡɪn"
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“baby”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -7279,19 +7279,19 @@
         "ipa": "ˈpensl"
        },
        {
-        "word": "picture",
-        "ipa": "ˈpɪktʃə(r)"
-       },
-       {
         "word": "prepare",
         "ipa": "prɪˈpeə(r)"
+       },
+       {
+        "word": "picture",
+        "ipa": "ˈpɪktʃə(r)"
        },
        {
         "word": "paper",
         "ipa": "ˈpeɪpə(r)"
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“prepare”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -7731,6 +7731,14 @@
       "kind": "sound",
       "options": [
        {
+        "word": "sister",
+        "ipa": "ˈsɪstə(r)",
+        "mark": [
+         3,
+         4
+        ]
+       },
+       {
         "word": "listen",
         "ipa": "ˈlɪsn",
         "mark": [
@@ -7753,31 +7761,15 @@
          4,
          5
         ]
-       },
-       {
-        "word": "sister",
-        "ipa": "ˈsɪstə(r)",
-        "mark": [
-         3,
-         4
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“sister”: phần gạch chân đọc /t/. Ba từ còn lại không đọc (âm câm)."
      },
      {
       "id": "c2",
       "kind": "sound",
       "options": [
-       {
-        "word": "Sunday",
-        "ipa": "ˈsʌndeɪ",
-        "mark": [
-         3,
-         4
-        ]
-       },
        {
         "word": "Wednesday",
         "ipa": "ˈwenzdeɪ",
@@ -7795,6 +7787,14 @@
         ]
        },
        {
+        "word": "Sunday",
+        "ipa": "ˈsʌndeɪ",
+        "mark": [
+         3,
+         4
+        ]
+       },
+       {
         "word": "handkerchief",
         "ipa": "ˈhæŋkətʃɪf",
         "mark": [
@@ -7803,7 +7803,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“Sunday”: phần gạch chân đọc /d/. Ba từ còn lại không đọc (âm câm)."
      },
      {
@@ -7811,16 +7811,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "nature",
-        "ipa": "ˈneɪtʃə(r)",
+        "word": "water",
+        "ipa": "ˈwɔːtə(r)",
         "mark": [
          2,
          3
         ]
        },
        {
-        "word": "water",
-        "ipa": "ˈwɔːtə(r)",
+        "word": "nature",
+        "ipa": "ˈneɪtʃə(r)",
         "mark": [
          2,
          3
@@ -7843,13 +7843,21 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“water”: phần gạch chân đọc /t/. Ba từ còn lại đọc /tʃ/."
      },
      {
       "id": "c4",
       "kind": "sound",
       "options": [
+       {
+        "word": "question",
+        "ipa": "ˈkwestʃən",
+        "mark": [
+         4,
+         6
+        ]
+       },
        {
         "word": "station",
         "ipa": "ˈsteɪʃn",
@@ -7867,14 +7875,6 @@
         ]
        },
        {
-        "word": "question",
-        "ipa": "ˈkwestʃən",
-        "mark": [
-         4,
-         6
-        ]
-       },
-       {
         "word": "action",
         "ipa": "ˈækʃn",
         "mark": [
@@ -7883,7 +7883,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“question”: phần gạch chân đọc /tʃ/. Ba từ còn lại đọc /ʃ/."
      },
      {
@@ -7893,6 +7893,14 @@
        {
         "word": "tea",
         "ipa": "tiː",
+        "mark": [
+         1,
+         3
+        ]
+       },
+       {
+        "word": "dead",
+        "ipa": "ded",
         "mark": [
          1,
          3
@@ -7913,17 +7921,9 @@
          1,
          3
         ]
-       },
-       {
-        "word": "dead",
-        "ipa": "ded",
-        "mark": [
-         1,
-         3
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“dead”: phần gạch chân đọc /e/. Ba từ còn lại đọc /iː/."
      },
      {
@@ -7931,16 +7931,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "tip",
-        "ipa": "tɪp",
+        "word": "time",
+        "ipa": "taɪm",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "time",
-        "ipa": "taɪm",
+        "word": "tip",
+        "ipa": "tɪp",
         "mark": [
          1,
          2
@@ -7963,7 +7963,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“tip”: phần gạch chân đọc /ɪ/. Ba từ còn lại đọc /aɪ/."
      },
      {
@@ -7975,19 +7975,19 @@
         "ipa": "təˈdeɪ"
        },
        {
-        "word": "dinner",
-        "ipa": "ˈdɪnə(r)"
-       },
-       {
         "word": "tonight",
         "ipa": "təˈnaɪt"
+       },
+       {
+        "word": "dinner",
+        "ipa": "ˈdɪnə(r)"
        },
        {
         "word": "decide",
         "ipa": "dɪˈsaɪd"
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“dinner”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -8486,23 +8486,23 @@
         ]
        },
        {
-        "word": "stomach",
-        "ipa": "ˈstʌmək",
-        "mark": [
-         5,
-         7
-        ]
-       },
-       {
         "word": "chair",
         "ipa": "tʃeə(r)",
         "mark": [
          0,
          2
         ]
+       },
+       {
+        "word": "stomach",
+        "ipa": "ˈstʌmək",
+        "mark": [
+         5,
+         7
+        ]
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“chair”: phần gạch chân đọc /tʃ/. Ba từ còn lại đọc /k/."
      },
      {
@@ -8710,12 +8710,12 @@
       "kind": "stress",
       "options": [
        {
-        "word": "coffee",
-        "ipa": "ˈkɒfi"
-       },
-       {
         "word": "degree",
         "ipa": "dɪˈɡriː"
+       },
+       {
+        "word": "coffee",
+        "ipa": "ˈkɒfi"
        },
        {
         "word": "college",
@@ -8726,13 +8726,17 @@
         "ipa": "ˈmɑːkɪt"
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“degree”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
       "id": "c8",
       "kind": "stress",
       "options": [
+       {
+        "word": "chemistry",
+        "ipa": "ˈkemɪstri"
+       },
        {
         "word": "example",
         "ipa": "ɪɡˈzɑːmpl"
@@ -8742,15 +8746,11 @@
         "ipa": "ɪkˈspensɪv"
        },
        {
-        "word": "chemistry",
-        "ipa": "ˈkemɪstri"
-       },
-       {
         "word": "computer",
         "ipa": "kəmˈpjuːtə(r)"
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“chemistry”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      }
     ],
@@ -9225,16 +9225,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "shepherd",
-        "ipa": "ˈʃepəd",
+        "word": "elephant",
+        "ipa": "ˈelɪfənt",
         "mark": [
          3,
          5
         ]
        },
        {
-        "word": "elephant",
-        "ipa": "ˈelɪfənt",
+        "word": "shepherd",
+        "ipa": "ˈʃepəd",
         "mark": [
          3,
          5
@@ -9257,7 +9257,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“shepherd”: phần gạch chân đọc /p/. Ba từ còn lại đọc /f/."
      },
      {
@@ -9270,14 +9270,6 @@
         "mark": [
          3,
          4
-        ]
-       },
-       {
-        "word": "of",
-        "ipa": "ɒv",
-        "mark": [
-         1,
-         2
         ]
        },
        {
@@ -9295,15 +9287,31 @@
          3,
          4
         ]
+       },
+       {
+        "word": "of",
+        "ipa": "ɒv",
+        "mark": [
+         1,
+         2
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“of”: phần gạch chân đọc /v/. Ba từ còn lại đọc /f/."
      },
      {
       "id": "c4",
       "kind": "sound",
       "options": [
+       {
+        "word": "give",
+        "ipa": "ɡɪv",
+        "mark": [
+         1,
+         2
+        ]
+       },
        {
         "word": "five",
         "ipa": "faɪv",
@@ -9321,14 +9329,6 @@
         ]
        },
        {
-        "word": "give",
-        "ipa": "ɡɪv",
-        "mark": [
-         1,
-         2
-        ]
-       },
-       {
         "word": "hive",
         "ipa": "haɪv",
         "mark": [
@@ -9337,7 +9337,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“give”: phần gạch chân đọc /ɪ/. Ba từ còn lại đọc /aɪ/."
      },
      {
@@ -9361,23 +9361,23 @@
         ]
        },
        {
-        "word": "above",
-        "ipa": "əˈbʌv",
-        "mark": [
-         2,
-         3
-        ]
-       },
-       {
         "word": "move",
         "ipa": "muːv",
         "mark": [
          1,
          2
         ]
+       },
+       {
+        "word": "above",
+        "ipa": "əˈbʌv",
+        "mark": [
+         2,
+         3
+        ]
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“move”: phần gạch chân đọc /uː/. Ba từ còn lại đọc /ʌ/."
      },
      {
@@ -9429,19 +9429,19 @@
         "ipa": "prɪˈfɜː(r)"
        },
        {
-        "word": "finish",
-        "ipa": "ˈfɪnɪʃ"
-       },
-       {
         "word": "perform",
         "ipa": "pəˈfɔːm"
        },
        {
         "word": "forget",
         "ipa": "fəˈɡet"
+       },
+       {
+        "word": "finish",
+        "ipa": "ˈfɪnɪʃ"
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“finish”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -9457,15 +9457,15 @@
         "ipa": "ˈvɪlɪdʒ"
        },
        {
-        "word": "arrive",
-        "ipa": "əˈraɪv"
-       },
-       {
         "word": "value",
         "ipa": "ˈvæljuː"
+       },
+       {
+        "word": "arrive",
+        "ipa": "əˈraɪv"
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“arrive”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -9888,6 +9888,14 @@
       "kind": "sound",
       "options": [
        {
+        "word": "this",
+        "ipa": "ðɪs",
+        "mark": [
+         0,
+         2
+        ]
+       },
+       {
         "word": "think",
         "ipa": "θɪŋk",
         "mark": [
@@ -9910,17 +9918,9 @@
          0,
          2
         ]
-       },
-       {
-        "word": "this",
-        "ipa": "ðɪs",
-        "mark": [
-         0,
-         2
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“this”: phần gạch chân đọc /ð/. Ba từ còn lại đọc /θ/."
      },
      {
@@ -9928,19 +9928,19 @@
       "kind": "sound",
       "options": [
        {
-        "word": "birthday",
-        "ipa": "ˈbɜːθdeɪ",
-        "mark": [
-         3,
-         5
-        ]
-       },
-       {
         "word": "mother",
         "ipa": "ˈmʌðə(r)",
         "mark": [
          2,
          4
+        ]
+       },
+       {
+        "word": "birthday",
+        "ipa": "ˈbɜːθdeɪ",
+        "mark": [
+         3,
+         5
         ]
        },
        {
@@ -9960,7 +9960,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“birthday”: phần gạch chân đọc /θ/. Ba từ còn lại đọc /ð/."
      },
      {
@@ -10088,16 +10088,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "those",
-        "ipa": "ðəʊz",
+        "word": "Thursday",
+        "ipa": "ˈθɜːzdeɪ",
         "mark": [
          0,
          2
         ]
        },
        {
-        "word": "Thursday",
-        "ipa": "ˈθɜːzdeɪ",
+        "word": "those",
+        "ipa": "ðəʊz",
         "mark": [
          0,
          2
@@ -10120,7 +10120,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“those”: phần gạch chân đọc /ð/. Ba từ còn lại đọc /θ/."
      },
      {
@@ -10132,19 +10132,19 @@
         "ipa": "ˈθɜːzdeɪ"
        },
        {
-        "word": "thirteen",
-        "ipa": "ˌθɜːˈtiːn"
-       },
-       {
         "word": "thirty",
         "ipa": "ˈθɜːti"
        },
        {
         "word": "thousand",
         "ipa": "ˈθaʊznd"
+       },
+       {
+        "word": "thirteen",
+        "ipa": "ˌθɜːˈtiːn"
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“thirteen”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
@@ -10156,19 +10156,19 @@
         "ipa": "əˈnʌðə(r)"
        },
        {
-        "word": "together",
-        "ipa": "təˈɡeðə(r)"
-       },
-       {
         "word": "grandfather",
         "ipa": "ˈɡrænfɑːðə(r)"
+       },
+       {
+        "word": "together",
+        "ipa": "təˈɡeðə(r)"
        },
        {
         "word": "tomorrow",
         "ipa": "təˈmɒrəʊ"
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“grandfather”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      }
     ],
@@ -10613,6 +10613,14 @@
         ]
        },
        {
+        "word": "cat",
+        "ipa": "kæt",
+        "mark": [
+         0,
+         1
+        ]
+       },
+       {
         "word": "centre",
         "ipa": "ˈsentə(r)",
         "mark": [
@@ -10627,17 +10635,9 @@
          0,
          1
         ]
-       },
-       {
-        "word": "cat",
-        "ipa": "kæt",
-        "mark": [
-         0,
-         1
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“cat”: phần gạch chân đọc /k/. Ba từ còn lại đọc /s/."
      },
      {
@@ -10645,16 +10645,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "basic",
-        "ipa": "ˈbeɪsɪk",
+        "word": "music",
+        "ipa": "ˈmjuːzɪk",
         "mark": [
          2,
          3
         ]
        },
        {
-        "word": "music",
-        "ipa": "ˈmjuːzɪk",
+        "word": "basic",
+        "ipa": "ˈbeɪsɪk",
         "mark": [
          2,
          3
@@ -10677,7 +10677,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“basic”: phần gạch chân đọc /s/. Ba từ còn lại đọc /z/."
      },
      {
@@ -10687,14 +10687,6 @@
        {
         "word": "sun",
         "ipa": "sʌn",
-        "mark": [
-         0,
-         1
-        ]
-       },
-       {
-        "word": "sugar",
-        "ipa": "ˈʃʊɡə(r)",
         "mark": [
          0,
          1
@@ -10715,9 +10707,17 @@
          0,
          1
         ]
+       },
+       {
+        "word": "sugar",
+        "ipa": "ˈʃʊɡə(r)",
+        "mark": [
+         0,
+         1
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“sugar”: phần gạch chân đọc /ʃ/. Ba từ còn lại đọc /s/."
      },
      {
@@ -10773,6 +10773,14 @@
         ]
        },
        {
+        "word": "scarf",
+        "ipa": "skɑːf",
+        "mark": [
+         0,
+         2
+        ]
+       },
+       {
         "word": "scene",
         "ipa": "siːn",
         "mark": [
@@ -10787,31 +10795,15 @@
          2,
          4
         ]
-       },
-       {
-        "word": "scarf",
-        "ipa": "skɑːf",
-        "mark": [
-         0,
-         2
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“scarf”: phần gạch chân đọc /sk/. Ba từ còn lại đọc /s/."
      },
      {
       "id": "c6",
       "kind": "sound",
       "options": [
-       {
-        "word": "visit",
-        "ipa": "ˈvɪzɪt",
-        "mark": [
-         2,
-         3
-        ]
-       },
        {
         "word": "island",
         "ipa": "ˈaɪlənd",
@@ -10835,9 +10827,17 @@
          1,
          2
         ]
+       },
+       {
+        "word": "visit",
+        "ipa": "ˈvɪzɪt",
+        "mark": [
+         2,
+         3
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“visit”: phần gạch chân đọc /z/. Ba từ còn lại không đọc (âm câm)."
      },
      {
@@ -10869,6 +10869,10 @@
       "kind": "stress",
       "options": [
        {
+        "word": "success",
+        "ipa": "səkˈses"
+       },
+       {
         "word": "sister",
         "ipa": "ˈsɪstə(r)"
        },
@@ -10877,15 +10881,11 @@
         "ipa": "ˈlesn"
        },
        {
-        "word": "success",
-        "ipa": "səkˈses"
-       },
-       {
         "word": "music",
         "ipa": "ˈmjuːzɪk"
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“success”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -11282,6 +11282,14 @@
         ]
        },
        {
+        "word": "cheese",
+        "ipa": "tʃiːz",
+        "mark": [
+         0,
+         2
+        ]
+       },
+       {
         "word": "chef",
         "ipa": "ʃef",
         "mark": [
@@ -11296,31 +11304,15 @@
          4,
          6
         ]
-       },
-       {
-        "word": "cheese",
-        "ipa": "tʃiːz",
-        "mark": [
-         0,
-         2
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“cheese”: phần gạch chân đọc /tʃ/. Ba từ còn lại đọc /ʃ/."
      },
      {
       "id": "c2",
       "kind": "sound",
       "options": [
-       {
-        "word": "sure",
-        "ipa": "ʃʊə(r)",
-        "mark": [
-         0,
-         1
-        ]
-       },
        {
         "word": "measure",
         "ipa": "ˈmeʒə(r)",
@@ -11344,9 +11336,17 @@
          4,
          5
         ]
+       },
+       {
+        "word": "sure",
+        "ipa": "ʃʊə(r)",
+        "mark": [
+         0,
+         1
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“sure”: phần gạch chân đọc /ʃ/. Ba từ còn lại đọc /ʒ/."
      },
      {
@@ -11402,19 +11402,19 @@
         ]
        },
        {
-        "word": "social",
-        "ipa": "ˈsəʊʃl",
-        "mark": [
-         2,
-         4
-        ]
-       },
-       {
         "word": "pencil",
         "ipa": "ˈpensl",
         "mark": [
          3,
          5
+        ]
+       },
+       {
+        "word": "social",
+        "ipa": "ˈsəʊʃl",
+        "mark": [
+         2,
+         4
         ]
        },
        {
@@ -11426,7 +11426,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“pencil”: phần gạch chân đọc /s/. Ba từ còn lại đọc /ʃ/."
      },
      {
@@ -11474,19 +11474,19 @@
       "kind": "sound",
       "options": [
        {
-        "word": "sunny",
-        "ipa": "ˈsʌni",
-        "mark": [
-         0,
-         1
-        ]
-       },
-       {
         "word": "usual",
         "ipa": "ˈjuːʒuəl",
         "mark": [
          1,
          2
+        ]
+       },
+       {
+        "word": "sunny",
+        "ipa": "ˈsʌni",
+        "mark": [
+         0,
+         1
         ]
        },
        {
@@ -11506,7 +11506,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“sunny”: phần gạch chân đọc /s/. Ba từ còn lại đọc /ʒ/."
      },
      {
@@ -11518,19 +11518,19 @@
         "ipa": "məˈʃiːn"
        },
        {
-        "word": "station",
-        "ipa": "ˈsteɪʃn"
-       },
-       {
         "word": "police",
         "ipa": "pəˈliːs"
        },
        {
         "word": "begin",
         "ipa": "bɪˈɡɪn"
+       },
+       {
+        "word": "station",
+        "ipa": "ˈsteɪʃn"
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“station”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -11542,19 +11542,19 @@
         "ipa": "dɪˈsɪʒn"
        },
        {
-        "word": "vacation",
-        "ipa": "vəˈkeɪʃn"
-       },
-       {
         "word": "animal",
         "ipa": "ˈænɪml"
+       },
+       {
+        "word": "vacation",
+        "ipa": "vəˈkeɪʃn"
        },
        {
         "word": "attention",
         "ipa": "əˈtenʃn"
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“animal”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      }
     ],
@@ -12004,37 +12004,29 @@
         ]
        },
        {
-        "word": "lunch",
-        "ipa": "lʌntʃ",
-        "mark": [
-         3,
-         5
-        ]
-       },
-       {
         "word": "chef",
         "ipa": "ʃef",
         "mark": [
          0,
          2
         ]
+       },
+       {
+        "word": "lunch",
+        "ipa": "lʌntʃ",
+        "mark": [
+         3,
+         5
+        ]
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“chef”: phần gạch chân đọc /ʃ/. Ba từ còn lại đọc /tʃ/."
      },
      {
       "id": "c2",
       "kind": "sound",
       "options": [
-       {
-        "word": "tourist",
-        "ipa": "ˈtʊərɪst",
-        "mark": [
-         0,
-         1
-        ]
-       },
        {
         "word": "picture",
         "ipa": "ˈpɪktʃə(r)",
@@ -12058,9 +12050,17 @@
          2,
          3
         ]
+       },
+       {
+        "word": "tourist",
+        "ipa": "ˈtʊərɪst",
+        "mark": [
+         0,
+         1
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“tourist”: phần gạch chân đọc /t/. Ba từ còn lại đọc /tʃ/."
      },
      {
@@ -12076,16 +12076,16 @@
         ]
        },
        {
-        "word": "get",
-        "ipa": "ɡet",
+        "word": "giant",
+        "ipa": "ˈdʒaɪənt",
         "mark": [
          0,
          1
         ]
        },
        {
-        "word": "giant",
-        "ipa": "ˈdʒaɪənt",
+        "word": "get",
+        "ipa": "ɡet",
         "mark": [
          0,
          1
@@ -12100,13 +12100,21 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“get”: phần gạch chân đọc /ɡ/. Ba từ còn lại đọc /dʒ/."
      },
      {
       "id": "c4",
       "kind": "sound",
       "options": [
+       {
+        "word": "finger",
+        "ipa": "ˈfɪŋɡə(r)",
+        "mark": [
+         3,
+         4
+        ]
+       },
        {
         "word": "orange",
         "ipa": "ˈɒrɪndʒ",
@@ -12124,14 +12132,6 @@
         ]
        },
        {
-        "word": "finger",
-        "ipa": "ˈfɪŋɡə(r)",
-        "mark": [
-         3,
-         4
-        ]
-       },
-       {
         "word": "large",
         "ipa": "lɑːdʒ",
         "mark": [
@@ -12140,13 +12140,21 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“finger”: phần gạch chân đọc /ɡ/. Ba từ còn lại đọc /dʒ/."
      },
      {
       "id": "c5",
       "kind": "sound",
       "options": [
+       {
+        "word": "stomach",
+        "ipa": "ˈstʌmək",
+        "mark": [
+         5,
+         7
+        ]
+       },
        {
         "word": "teach",
         "ipa": "tiːtʃ",
@@ -12170,31 +12178,15 @@
          3,
          5
         ]
-       },
-       {
-        "word": "stomach",
-        "ipa": "ˈstʌmək",
-        "mark": [
-         5,
-         7
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“stomach”: phần gạch chân đọc /k/. Ba từ còn lại đọc /tʃ/."
      },
      {
       "id": "c6",
       "kind": "sound",
       "options": [
-       {
-        "word": "angry",
-        "ipa": "ˈæŋɡri",
-        "mark": [
-         0,
-         1
-        ]
-       },
        {
         "word": "change",
         "ipa": "tʃeɪndʒ",
@@ -12212,6 +12204,14 @@
         ]
        },
        {
+        "word": "angry",
+        "ipa": "ˈæŋɡri",
+        "mark": [
+         0,
+         1
+        ]
+       },
+       {
         "word": "danger",
         "ipa": "ˈdeɪndʒə(r)",
         "mark": [
@@ -12220,7 +12220,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“angry”: phần gạch chân đọc /æ/. Ba từ còn lại đọc /eɪ/."
      },
      {
@@ -12228,12 +12228,12 @@
       "kind": "stress",
       "options": [
        {
-        "word": "engine",
-        "ipa": "ˈendʒɪn"
-       },
-       {
         "word": "enjoy",
         "ipa": "ɪnˈdʒɔɪ"
+       },
+       {
+        "word": "engine",
+        "ipa": "ˈendʒɪn"
        },
        {
         "word": "message",
@@ -12244,7 +12244,7 @@
         "ipa": "ˈvɪlɪdʒ"
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“enjoy”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
@@ -12260,15 +12260,15 @@
         "ipa": "ˈtʃɪkɪn"
        },
        {
-        "word": "achieve",
-        "ipa": "əˈtʃiːv"
-       },
-       {
         "word": "children",
         "ipa": "ˈtʃɪldrən"
+       },
+       {
+        "word": "achieve",
+        "ipa": "əˈtʃiːv"
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“achieve”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -12714,6 +12714,14 @@
         ]
        },
        {
+        "word": "hand",
+        "ipa": "hænd",
+        "mark": [
+         2,
+         3
+        ]
+       },
+       {
         "word": "bank",
         "ipa": "bæŋk",
         "mark": [
@@ -12728,31 +12736,15 @@
          2,
          3
         ]
-       },
-       {
-        "word": "hand",
-        "ipa": "hænd",
-        "mark": [
-         2,
-         3
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“hand”: phần gạch chân đọc /n/. Ba từ còn lại đọc /ŋ/."
      },
      {
       "id": "c2",
       "kind": "sound",
       "options": [
-       {
-        "word": "singer",
-        "ipa": "ˈsɪŋə(r)",
-        "mark": [
-         2,
-         4
-        ]
-       },
        {
         "word": "finger",
         "ipa": "ˈfɪŋɡə(r)",
@@ -12770,6 +12762,14 @@
         ]
        },
        {
+        "word": "singer",
+        "ipa": "ˈsɪŋə(r)",
+        "mark": [
+         2,
+         4
+        ]
+       },
+       {
         "word": "angry",
         "ipa": "ˈæŋɡri",
         "mark": [
@@ -12778,7 +12778,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“singer”: phần gạch chân đọc /ŋ/. Ba từ còn lại đọc /ŋɡ/."
      },
      {
@@ -12788,14 +12788,6 @@
        {
         "word": "autumn",
         "ipa": "ˈɔːtəm",
-        "mark": [
-         5,
-         6
-        ]
-       },
-       {
-        "word": "sudden",
-        "ipa": "ˈsʌdn",
         "mark": [
          5,
          6
@@ -12816,15 +12808,31 @@
          3,
          4
         ]
+       },
+       {
+        "word": "sudden",
+        "ipa": "ˈsʌdn",
+        "mark": [
+         5,
+         6
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“sudden”: phần gạch chân đọc /n/. Ba từ còn lại không đọc (âm câm)."
      },
      {
       "id": "c4",
       "kind": "sound",
       "options": [
+       {
+        "word": "change",
+        "ipa": "tʃeɪndʒ",
+        "mark": [
+         3,
+         5
+        ]
+       },
        {
         "word": "sing",
         "ipa": "sɪŋ",
@@ -12842,14 +12850,6 @@
         ]
        },
        {
-        "word": "change",
-        "ipa": "tʃeɪndʒ",
-        "mark": [
-         3,
-         5
-        ]
-       },
-       {
         "word": "strong",
         "ipa": "strɒŋ",
         "mark": [
@@ -12858,7 +12858,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“change”: phần gạch chân đọc /ndʒ/. Ba từ còn lại đọc /ŋ/."
      },
      {
@@ -12882,23 +12882,23 @@
         ]
        },
        {
-        "word": "camp",
-        "ipa": "kæmp",
-        "mark": [
-         1,
-         2
-        ]
-       },
-       {
         "word": "name",
         "ipa": "neɪm",
         "mark": [
          1,
          2
         ]
+       },
+       {
+        "word": "camp",
+        "ipa": "kæmp",
+        "mark": [
+         1,
+         2
+        ]
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“name”: phần gạch chân đọc /eɪ/. Ba từ còn lại đọc /æ/."
      },
      {
@@ -12906,16 +12906,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "not",
-        "ipa": "nɒt",
+        "word": "nose",
+        "ipa": "nəʊz",
         "mark": [
          1,
          2
         ]
        },
        {
-        "word": "nose",
-        "ipa": "nəʊz",
+        "word": "not",
+        "ipa": "nɒt",
         "mark": [
          1,
          2
@@ -12938,7 +12938,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 1,
       "explain": "“not”: phần gạch chân đọc /ɒ/. Ba từ còn lại đọc /əʊ/."
      },
      {
@@ -12946,12 +12946,12 @@
       "kind": "stress",
       "options": [
        {
-        "word": "morning",
-        "ipa": "ˈmɔːnɪŋ"
-       },
-       {
         "word": "among",
         "ipa": "əˈmʌŋ"
+       },
+       {
+        "word": "morning",
+        "ipa": "ˈmɔːnɪŋ"
        },
        {
         "word": "number",
@@ -12962,7 +12962,7 @@
         "ipa": "ˈmʌŋki"
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“among”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
@@ -12978,15 +12978,15 @@
         "ipa": "ˈmʌni"
        },
        {
-        "word": "mistake",
-        "ipa": "mɪˈsteɪk"
-       },
-       {
         "word": "manner",
         "ipa": "ˈmænə(r)"
+       },
+       {
+        "word": "mistake",
+        "ipa": "mɪˈsteɪk"
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“mistake”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -13412,6 +13412,14 @@
         ]
        },
        {
+        "word": "help",
+        "ipa": "help",
+        "mark": [
+         2,
+         3
+        ]
+       },
+       {
         "word": "talk",
         "ipa": "tɔːk",
         "mark": [
@@ -13426,31 +13434,15 @@
          2,
          3
         ]
-       },
-       {
-        "word": "help",
-        "ipa": "help",
-        "mark": [
-         2,
-         3
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“help”: phần gạch chân đọc /l/. Ba từ còn lại không đọc (âm câm)."
      },
      {
       "id": "c2",
       "kind": "sound",
       "options": [
-       {
-        "word": "watch",
-        "ipa": "wɒtʃ",
-        "mark": [
-         0,
-         1
-        ]
-       },
        {
         "word": "write",
         "ipa": "raɪt",
@@ -13474,9 +13466,17 @@
          0,
          1
         ]
+       },
+       {
+        "word": "watch",
+        "ipa": "wɒtʃ",
+        "mark": [
+         0,
+         1
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“watch”: phần gạch chân đọc /w/. Ba từ còn lại không đọc (âm câm)."
      },
      {
@@ -13492,19 +13492,19 @@
         ]
        },
        {
-        "word": "cold",
-        "ipa": "kəʊld",
-        "mark": [
-         2,
-         3
-        ]
-       },
-       {
         "word": "should",
         "ipa": "ʃʊd",
         "mark": [
          4,
          5
+        ]
+       },
+       {
+        "word": "cold",
+        "ipa": "kəʊld",
+        "mark": [
+         2,
+         3
         ]
        },
        {
@@ -13516,7 +13516,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“cold”: phần gạch chân đọc /l/. Ba từ còn lại không đọc (âm câm)."
      },
      {
@@ -13532,19 +13532,19 @@
         ]
        },
        {
-        "word": "farm",
-        "ipa": "fɑːm",
-        "mark": [
-         2,
-         3
-        ]
-       },
-       {
         "word": "sorry",
         "ipa": "ˈsɒri",
         "mark": [
          2,
          4
+        ]
+       },
+       {
+        "word": "farm",
+        "ipa": "fɑːm",
+        "mark": [
+         2,
+         3
         ]
        },
        {
@@ -13556,7 +13556,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“sorry”: phần gạch chân đọc /r/. Ba từ còn lại không đọc (âm câm). Theo Anh – Anh, chữ r sau nguyên âm và trước phụ âm không đọc."
      },
      {
@@ -13580,23 +13580,23 @@
         ]
        },
        {
-        "word": "night",
-        "ipa": "naɪt",
-        "mark": [
-         1,
-         2
-        ]
-       },
-       {
         "word": "ring",
         "ipa": "rɪŋ",
         "mark": [
          1,
          2
         ]
+       },
+       {
+        "word": "night",
+        "ipa": "naɪt",
+        "mark": [
+         1,
+         2
+        ]
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“ring”: phần gạch chân đọc /ɪ/. Ba từ còn lại đọc /aɪ/."
      },
      {
@@ -13648,19 +13648,19 @@
         "ipa": "əˈraɪv"
        },
        {
-        "word": "river",
-        "ipa": "ˈrɪvə(r)"
-       },
-       {
         "word": "relax",
         "ipa": "rɪˈlæks"
        },
        {
         "word": "polite",
         "ipa": "pəˈlaɪt"
+       },
+       {
+        "word": "river",
+        "ipa": "ˈrɪvə(r)"
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“river”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -14146,37 +14146,29 @@
         ]
        },
        {
-        "word": "honour",
-        "ipa": "ˈɒnə(r)",
-        "mark": [
-         0,
-         1
-        ]
-       },
-       {
         "word": "hot",
         "ipa": "hɒt",
         "mark": [
          0,
          1
         ]
+       },
+       {
+        "word": "honour",
+        "ipa": "ˈɒnə(r)",
+        "mark": [
+         0,
+         1
+        ]
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“hot”: phần gạch chân đọc /h/. Ba từ còn lại không đọc (âm câm)."
      },
      {
       "id": "c2",
       "kind": "sound",
       "options": [
-       {
-        "word": "what",
-        "ipa": "wɒt",
-        "mark": [
-         0,
-         2
-        ]
-       },
        {
         "word": "who",
         "ipa": "huː",
@@ -14194,6 +14186,14 @@
         ]
        },
        {
+        "word": "what",
+        "ipa": "wɒt",
+        "mark": [
+         0,
+         2
+        ]
+       },
+       {
         "word": "whose",
         "ipa": "huːz",
         "mark": [
@@ -14202,7 +14202,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“what”: phần gạch chân đọc /w/. Ba từ còn lại đọc /h/."
      },
      {
@@ -14250,6 +14250,14 @@
       "kind": "sound",
       "options": [
        {
+        "word": "happy",
+        "ipa": "ˈhæpi",
+        "mark": [
+         4,
+         5
+        ]
+       },
+       {
         "word": "yes",
         "ipa": "jes",
         "mark": [
@@ -14266,14 +14274,6 @@
         ]
        },
        {
-        "word": "happy",
-        "ipa": "ˈhæpi",
-        "mark": [
-         4,
-         5
-        ]
-       },
-       {
         "word": "young",
         "ipa": "jʌŋ",
         "mark": [
@@ -14282,7 +14282,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“happy”: phần gạch chân đọc /i/. Ba từ còn lại đọc /j/."
      },
      {
@@ -14330,14 +14330,6 @@
       "kind": "sound",
       "options": [
        {
-        "word": "human",
-        "ipa": "ˈhjuːmən",
-        "mark": [
-         1,
-         2
-        ]
-       },
-       {
         "word": "hug",
         "ipa": "hʌɡ",
         "mark": [
@@ -14354,6 +14346,14 @@
         ]
        },
        {
+        "word": "human",
+        "ipa": "ˈhjuːmən",
+        "mark": [
+         1,
+         2
+        ]
+       },
+       {
         "word": "hunt",
         "ipa": "hʌnt",
         "mark": [
@@ -14362,7 +14362,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“human”: phần gạch chân đọc /juː/. Ba từ còn lại đọc /ʌ/."
      },
      {
@@ -14370,12 +14370,12 @@
       "kind": "stress",
       "options": [
        {
-        "word": "behind",
-        "ipa": "bɪˈhaɪnd"
-       },
-       {
         "word": "hungry",
         "ipa": "ˈhʌŋɡri"
+       },
+       {
+        "word": "behind",
+        "ipa": "bɪˈhaɪnd"
        },
        {
         "word": "himself",
@@ -14386,7 +14386,7 @@
         "ipa": "həˈləʊ"
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“hungry”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -14398,19 +14398,19 @@
         "ipa": "ˈwɪndəʊ"
        },
        {
-        "word": "weather",
-        "ipa": "ˈweðə(r)"
-       },
-       {
         "word": "without",
         "ipa": "wɪˈðaʊt"
+       },
+       {
+        "word": "weather",
+        "ipa": "ˈweðə(r)"
        },
        {
         "word": "water",
         "ipa": "ˈwɔːtə(r)"
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“without”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      }
     ],
@@ -14861,14 +14861,6 @@
       "kind": "sound",
       "options": [
        {
-        "word": "headache",
-        "ipa": "ˈhedeɪk",
-        "mark": [
-         5,
-         7
-        ]
-       },
-       {
         "word": "much",
         "ipa": "mʌtʃ",
         "mark": [
@@ -14891,9 +14883,17 @@
          3,
          5
         ]
+       },
+       {
+        "word": "headache",
+        "ipa": "ˈhedeɪk",
+        "mark": [
+         5,
+         7
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“headache”: phần gạch chân đọc /k/. Ba từ còn lại đọc /tʃ/."
      },
      {
@@ -14909,19 +14909,19 @@
         ]
        },
        {
-        "word": "high",
-        "ipa": "haɪ",
-        "mark": [
-         2,
-         4
-        ]
-       },
-       {
         "word": "cough",
         "ipa": "kɒf",
         "mark": [
          3,
          5
+        ]
+       },
+       {
+        "word": "high",
+        "ipa": "haɪ",
+        "mark": [
+         2,
+         4
         ]
        },
        {
@@ -14933,7 +14933,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“high”: phần gạch chân không đọc (âm câm). Ba từ còn lại đọc /f/."
      },
      {
@@ -14957,23 +14957,23 @@
         ]
        },
        {
-        "word": "thumb",
-        "ipa": "θʌm",
-        "mark": [
-         4,
-         5
-        ]
-       },
-       {
         "word": "web",
         "ipa": "web",
         "mark": [
          2,
          3
         ]
+       },
+       {
+        "word": "thumb",
+        "ipa": "θʌm",
+        "mark": [
+         4,
+         5
+        ]
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“thumb”: phần gạch chân không đọc (âm câm). Ba từ còn lại đọc /b/."
      },
      {
@@ -14997,33 +14997,29 @@
         ]
        },
        {
-        "word": "has",
-        "ipa": "hæz",
-        "mark": [
-         2,
-         3
-        ]
-       },
-       {
         "word": "this",
         "ipa": "ðɪs",
         "mark": [
          3,
          4
         ]
+       },
+       {
+        "word": "has",
+        "ipa": "hæz",
+        "mark": [
+         2,
+         3
+        ]
        }
       ],
-      "answer": 3,
+      "answer": 2,
       "explain": "“this”: phần gạch chân đọc /s/. Ba từ còn lại đọc /z/."
      },
      {
       "id": "c6",
       "kind": "stress",
       "options": [
-       {
-        "word": "correct",
-        "ipa": "kəˈrekt"
-       },
        {
         "word": "breakfast",
         "ipa": "ˈbrekfəst"
@@ -15035,9 +15031,13 @@
        {
         "word": "student",
         "ipa": "ˈstjuːdnt"
+       },
+       {
+        "word": "correct",
+        "ipa": "kəˈrekt"
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“correct”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
@@ -15049,19 +15049,19 @@
         "ipa": "əkˈsept"
        },
        {
-        "word": "insect",
-        "ipa": "ˈɪnsekt"
-       },
-       {
         "word": "collect",
         "ipa": "kəˈlekt"
+       },
+       {
+        "word": "insect",
+        "ipa": "ˈɪnsekt"
        },
        {
         "word": "protect",
         "ipa": "prəˈtekt"
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“insect”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      }
     ],
@@ -15537,6 +15537,14 @@
       "kind": "sound",
       "options": [
        {
+        "word": "lives",
+        "ipa": "lɪvz",
+        "mark": [
+         3,
+         5
+        ]
+       },
+       {
         "word": "watches",
         "ipa": "ˈwɒtʃɪz",
         "mark": [
@@ -15559,31 +15567,15 @@
          4,
          6
         ]
-       },
-       {
-        "word": "lives",
-        "ipa": "lɪvz",
-        "mark": [
-         3,
-         5
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“lives”: phần gạch chân đọc /z/. Ba từ còn lại đọc /ɪz/."
      },
      {
       "id": "c3",
       "kind": "sound",
       "options": [
-       {
-        "word": "cups",
-        "ipa": "kʌps",
-        "mark": [
-         3,
-         4
-        ]
-       },
        {
         "word": "pens",
         "ipa": "penz",
@@ -15601,6 +15593,14 @@
         ]
        },
        {
+        "word": "cups",
+        "ipa": "kʌps",
+        "mark": [
+         3,
+         4
+        ]
+       },
+       {
         "word": "cars",
         "ipa": "kɑːz",
         "mark": [
@@ -15609,7 +15609,7 @@
         ]
        }
       ],
-      "answer": 0,
+      "answer": 2,
       "explain": "“cups”: phần gạch chân đọc /s/. Ba từ còn lại đọc /z/."
      },
      {
@@ -15622,14 +15622,6 @@
         "mark": [
          5,
          6
-        ]
-       },
-       {
-        "word": "beds",
-        "ipa": "bedz",
-        "mark": [
-         3,
-         4
         ]
        },
        {
@@ -15647,15 +15639,31 @@
          4,
          5
         ]
+       },
+       {
+        "word": "beds",
+        "ipa": "bedz",
+        "mark": [
+         3,
+         4
+        ]
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“beds”: phần gạch chân đọc /z/. Ba từ còn lại đọc /s/."
      },
      {
       "id": "c5",
       "kind": "sound",
       "options": [
+       {
+        "word": "runs",
+        "ipa": "rʌnz",
+        "mark": [
+         3,
+         4
+        ]
+       },
        {
         "word": "wants",
         "ipa": "wɒnts",
@@ -15673,14 +15681,6 @@
         ]
        },
        {
-        "word": "runs",
-        "ipa": "rʌnz",
-        "mark": [
-         3,
-         4
-        ]
-       },
-       {
         "word": "helps",
         "ipa": "helps",
         "mark": [
@@ -15689,7 +15689,7 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“runs”: phần gạch chân đọc /z/. Ba từ còn lại đọc /s/."
      },
      {
@@ -15737,14 +15737,6 @@
       "kind": "sound",
       "options": [
        {
-        "word": "roads",
-        "ipa": "rəʊdz",
-        "mark": [
-         4,
-         5
-        ]
-       },
-       {
         "word": "roofs",
         "ipa": "ruːfs",
         "mark": [
@@ -15767,9 +15759,17 @@
          4,
          5
         ]
+       },
+       {
+        "word": "roads",
+        "ipa": "rəʊdz",
+        "mark": [
+         4,
+         5
+        ]
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“roads”: phần gạch chân đọc /z/. Ba từ còn lại đọc /s/."
      }
     ],
@@ -16193,16 +16193,16 @@
       "kind": "sound",
       "options": [
        {
-        "word": "wanted",
-        "ipa": "ˈwɒntɪd",
+        "word": "played",
+        "ipa": "pleɪd",
         "mark": [
          4,
          6
         ]
        },
        {
-        "word": "played",
-        "ipa": "pleɪd",
+        "word": "wanted",
+        "ipa": "ˈwɒntɪd",
         "mark": [
          4,
          6
@@ -16225,7 +16225,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“played”: phần gạch chân đọc /d/. Ba từ còn lại đọc /ɪd/."
      },
      {
@@ -16241,19 +16241,19 @@
         ]
        },
        {
-        "word": "watched",
-        "ipa": "wɒtʃt",
-        "mark": [
-         5,
-         7
-        ]
-       },
-       {
         "word": "called",
         "ipa": "kɔːld",
         "mark": [
          4,
          6
+        ]
+       },
+       {
+        "word": "watched",
+        "ipa": "wɒtʃt",
+        "mark": [
+         5,
+         7
         ]
        },
        {
@@ -16265,13 +16265,21 @@
         ]
        }
       ],
-      "answer": 2,
+      "answer": 1,
       "explain": "“called”: phần gạch chân đọc /d/. Ba từ còn lại đọc /t/."
      },
      {
       "id": "c3",
       "kind": "sound",
       "options": [
+       {
+        "word": "cleaned",
+        "ipa": "kliːnd",
+        "mark": [
+         5,
+         7
+        ]
+       },
        {
         "word": "helped",
         "ipa": "helpt",
@@ -16295,17 +16303,9 @@
          5,
          7
         ]
-       },
-       {
-        "word": "cleaned",
-        "ipa": "kliːnd",
-        "mark": [
-         5,
-         7
-        ]
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“cleaned”: phần gạch chân đọc /d/. Ba từ còn lại đọc /t/."
      },
      {
@@ -16361,19 +16361,19 @@
         ]
        },
        {
-        "word": "danced",
-        "ipa": "dɑːnst",
-        "mark": [
-         4,
-         6
-        ]
-       },
-       {
         "word": "decided",
         "ipa": "dɪˈsaɪdɪd",
         "mark": [
          5,
          7
+        ]
+       },
+       {
+        "word": "danced",
+        "ipa": "dɑːnst",
+        "mark": [
+         4,
+         6
         ]
        },
        {
@@ -16385,7 +16385,7 @@
         ]
        }
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "“danced”: phần gạch chân đọc /t/. Ba từ còn lại đọc /ɪd/."
      },
      {
@@ -16409,23 +16409,23 @@
         ]
        },
        {
-        "word": "loved",
-        "ipa": "lʌvd",
-        "mark": [
-         3,
-         5
-        ]
-       },
-       {
         "word": "asked",
         "ipa": "ɑːskt",
         "mark": [
          3,
          5
         ]
+       },
+       {
+        "word": "loved",
+        "ipa": "lʌvd",
+        "mark": [
+         3,
+         5
+        ]
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“loved”: phần gạch chân đọc /d/. Ba từ còn lại đọc /t/."
      },
      {
@@ -16945,12 +16945,12 @@
       "kind": "stress",
       "options": [
        {
-        "word": "begin",
-        "ipa": "bɪˈɡɪn"
-       },
-       {
         "word": "visit",
         "ipa": "ˈvɪzɪt"
+       },
+       {
+        "word": "begin",
+        "ipa": "bɪˈɡɪn"
        },
        {
         "word": "relax",
@@ -16961,7 +16961,7 @@
         "ipa": "ɪnˈdʒɔɪ"
        }
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "“visit”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -16977,21 +16977,25 @@
         "ipa": "ˈlɪsn"
        },
        {
-        "word": "decide",
-        "ipa": "dɪˈsaɪd"
-       },
-       {
         "word": "answer",
         "ipa": "ˈɑːnsə(r)"
+       },
+       {
+        "word": "decide",
+        "ipa": "dɪˈsaɪd"
        }
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "“decide”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
       "id": "c4",
       "kind": "stress",
       "options": [
+       {
+        "word": "museum",
+        "ipa": "mjuˈziːəm"
+       },
        {
         "word": "hospital",
         "ipa": "ˈhɒspɪtl"
@@ -17003,13 +17007,9 @@
        {
         "word": "cinema",
         "ipa": "ˈsɪnəmə"
-       },
-       {
-        "word": "museum",
-        "ipa": "mjuˈziːəm"
        }
       ],
-      "answer": 3,
+      "answer": 0,
       "explain": "“museum”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
@@ -17045,25 +17045,29 @@
         "ipa": "ˌendʒɪˈnɪə(r)"
        },
        {
-        "word": "dangerous",
-        "ipa": "ˈdeɪndʒərəs"
-       },
-       {
         "word": "volunteer",
         "ipa": "ˌvɒlənˈtɪə(r)"
        },
        {
         "word": "Japanese",
         "ipa": "ˌdʒæpəˈniːz"
+       },
+       {
+        "word": "dangerous",
+        "ipa": "ˈdeɪndʒərəs"
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“dangerous”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 3."
      },
      {
       "id": "c7",
       "kind": "stress",
       "options": [
+       {
+        "word": "beautiful",
+        "ipa": "ˈbjuːtɪfl"
+       },
        {
         "word": "activity",
         "ipa": "ækˈtɪvəti"
@@ -17073,15 +17077,11 @@
         "ipa": "kəˈmjuːnəti"
        },
        {
-        "word": "beautiful",
-        "ipa": "ˈbjuːtɪfl"
-       },
-       {
         "word": "geography",
         "ipa": "dʒiˈɒɡrəfi"
        }
       ],
-      "answer": 2,
+      "answer": 0,
       "explain": "“beautiful”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -17093,29 +17093,25 @@
         "ipa": "ˈhæpinəs"
        },
        {
+        "word": "important",
+        "ipa": "ɪmˈpɔːtnt"
+       },
+       {
         "word": "carefully",
         "ipa": "ˈkeəfəli"
        },
        {
         "word": "wonderful",
         "ipa": "ˈwʌndəfl"
-       },
-       {
-        "word": "important",
-        "ipa": "ɪmˈpɔːtnt"
        }
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "“important”: nhấn âm tiết thứ 2. Ba từ còn lại nhấn âm tiết thứ 1."
      },
      {
       "id": "c9",
       "kind": "stress",
       "options": [
-       {
-        "word": "difficult",
-        "ipa": "ˈdɪfɪkəlt"
-       },
        {
         "word": "musician",
         "ipa": "mjuˈzɪʃn"
@@ -17127,9 +17123,13 @@
        {
         "word": "fantastic",
         "ipa": "fænˈtæstɪk"
+       },
+       {
+        "word": "difficult",
+        "ipa": "ˈdɪfɪkəlt"
        }
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "“difficult”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 2."
      },
      {
@@ -17141,19 +17141,19 @@
         "ipa": "ˌʌndəˈstænd"
        },
        {
-        "word": "interesting",
-        "ipa": "ˈɪntrəstɪŋ"
-       },
-       {
         "word": "afternoon",
         "ipa": "ˌɑːftəˈnuːn"
        },
        {
         "word": "Vietnamese",
         "ipa": "ˌvjetnəˈmiːz"
+       },
+       {
+        "word": "interesting",
+        "ipa": "ˈɪntrəstɪŋ"
        }
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "“interesting”: nhấn âm tiết thứ 1. Ba từ còn lại nhấn âm tiết thứ 3."
      }
     ],

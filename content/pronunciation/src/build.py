@@ -1,7 +1,7 @@
 """Dựng content/pronunciation/lessons.json từ các file .txt cùng thư mục và kiểm tra nội dung.
 Chạy: python3 build.py [britfone.csv]. Có file Britfone (giấy phép MIT, github.com/JoseLlarena/Britfone) thì đối chiếu thêm từng phiên âm Anh – Anh.
 Đáp án không ghi tay: suy ra từ phần trong ngoặc vuông của phiên âm (phát âm) hoặc vị trí dấu ˈ (trọng âm)."""
-import csv, json, pathlib, re, sys
+import zlib, csv, json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).parent
 PHONE = re.compile(r"tʃ|dʒ|eɪ|aɪ|ɔɪ|aʊ|əʊ|ɪə|eə|ʊə|.ː|.")
@@ -41,8 +41,9 @@ def question(kind, body, where, n):
     say = (lambda k: f"đọc /{k}/" if k else "không đọc (âm câm)") if kind == "sound" else (lambda k: f"nhấn âm tiết thứ {k}")
     part = "phần gạch chân " if kind == "sound" else ""
     explain = f"“{o[i]['word']}”: {part}{say(keys[i])}. Ba từ còn lại {say(rest)}." + (f" {note.strip()}" if note else "")
-    o.insert(n % 4, o.pop(i))  # rải đáp án đều A, B, C, D
-    return {"kind": kind, "options": [{k: x[k] for k in ("word", "ipa", "mark") if k in x and (k != "mark" or kind == "sound")} for x in o], "answer": n % 4, "explain": explain}
+    at = zlib.crc32("".join(sorted(x["word"] for x in o)).encode()) % 4  # vị trí đáp án không theo quy luật nhưng dựng lại vẫn giữ nguyên
+    o.insert(at, o.pop(i))
+    return {"kind": kind, "options": [{k: x[k] for k in ("word", "ipa", "mark") if k in x and (k != "mark" or kind == "sound")} for x in o], "answer": at, "explain": explain}
 
 def side(t, other, symbols):
     """Từ trong cặp minh họa âm thứ mấy của bài; None nếu không thuộc âm nào."""

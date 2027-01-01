@@ -11,12 +11,14 @@ import { BackLink } from "@/components/ui/BackLink";
 import { WordPracticeButton } from "@/components/pronunciation/WordPracticeButton";
 import { ClipButton } from "@/components/pronunciation/lesson/ClipButton";
 import { EarTest } from "@/components/pronunciation/lesson/EarTest";
+import { IpaText } from "@/components/pronunciation/lesson/IpaText";
 import { LessonQuiz } from "@/components/pronunciation/lesson/LessonQuiz";
 import { MouthDiagram } from "@/components/pronunciation/lesson/MouthDiagram";
 import { SOUND_TEXT, SOUND_TOP, showSymbol } from "@/components/pronunciation/lesson/sound-style";
 
 type Params = { params: Promise<{ slug: string }> };
 const SPEAK_WORDS = 6;
+const SECTIONS = [["cap-tu", "Nghe cặp từ"], ["thu-tai", "Thử tai"], ["noi-theo", "Nói theo"], ["bai-tap", "Bài tập"]] as const;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const found = pronunciationLesson((await params).slug);
@@ -42,7 +44,7 @@ export default async function PronunciationLessonPage({ params }: Params) {
   const best = progress[slug];
   // Chỉ từ có trong từ điển mới ghi âm, chấm được
   const speak = practice.filter((w) => entries.has(w.word.toLowerCase())).slice(0, SPEAK_WORDS);
-  const heads = l.pairHeads ?? l.sounds.slice(0, 2).map((s) => showSymbol(s.symbol));
+  const heads = l.pairHeads ?? (l.sounds.length === 2 ? l.sounds.map((s) => showSymbol(s.symbol)) : null); // bài ba âm: mỗi cặp một kiểu, màu chữ cho biết âm
   const h2 = "font-headline text-xl font-bold";
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-8 px-4 py-6 sm:px-6">
@@ -50,8 +52,11 @@ export default async function PronunciationLessonPage({ params }: Params) {
         <BackLink href="/student/practice/sounds" label="Học phát âm" />
         <p className="text-sm font-semibold text-ink-muted">Bài {position}/{PRONUNCIATION_LESSON_COUNT}</p>
         <h1 className="font-headline text-2xl font-extrabold sm:text-3xl">{l.title} <span className="ipa text-xl font-bold text-ink-muted">{l.sounds.map((s) => showSymbol(s.symbol)).join(" – ")}</span></h1>
-        <p>{l.intro}</p>
+        <p><IpaText>{l.intro}</IpaText></p>
         {best && <p className="font-bold text-ngoc-dam" data-testid="lesson-best">Bài tập, kết quả tốt nhất: {best.correct}/{best.total}</p>}
+        <nav aria-label="Các phần của bài" className="flex flex-wrap gap-2">
+          {SECTIONS.map(([id, label]) => <a key={id} href={`#${id}`} className="inline-flex min-h-11 items-center rounded-xl border border-slate-300 bg-white px-3 text-sm font-bold hover:border-ngoc-dam">{label}</a>)}
+        </nav>
       </header>
 
       <section aria-labelledby="khau-hinh" className="flex flex-col gap-3">
@@ -64,7 +69,7 @@ export default async function PronunciationLessonPage({ params }: Params) {
                 <ClipButton src={wordAudio(s.word)} text={s.word}><span lang="en" className="font-bold">{s.word}</span></ClipButton>
               </div>
               <MouthDiagram symbol={s.symbol} />
-              <p className="text-sm">{s.how}</p>
+              <p className="text-sm"><IpaText>{s.how}</IpaText></p>
             </li>
           ))}
         </ul>
@@ -74,7 +79,7 @@ export default async function PronunciationLessonPage({ params }: Params) {
       <section aria-labelledby="meo" className="flex flex-col gap-3">
         <h2 id="meo" className={h2}>Mẹo đọc cho người Việt</h2>
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {l.tips.map((t) => <li key={t.title} className="card p-4"><p className="font-bold">{t.title}</p><p className="mt-1">{t.text}</p></li>)}
+          {l.tips.map((t) => <li key={t.title} className="card p-4"><p className="font-bold"><IpaText>{t.title}</IpaText></p><p className="mt-1"><IpaText>{t.text}</IpaText></p></li>)}
         </ul>
       </section>
 
@@ -84,13 +89,13 @@ export default async function PronunciationLessonPage({ params }: Params) {
           <p className="text-sm text-ink-muted">Nghe bên trái rồi bên phải và đọc theo. Nút có hình con ốc là nghe chậm.</p>
         </div>
         <div className="card p-3 sm:p-4">
-          <div className="grid grid-cols-2 gap-3 border-b border-ke pb-2 text-sm font-bold">{heads.map((h) => <p key={h} className={h.includes("/") ? "ipa" : ""}>{h}</p>)}</div>
+          {heads && <div className="grid grid-cols-2 gap-3 border-b border-ke pb-2 text-sm font-bold">{heads.map((h) => <p key={h}><IpaText>{h}</IpaText></p>)}</div>}
           <ul className="divide-y divide-ke">
             {l.pairs.map((p) => (
               <li key={`${p[0].word}-${p[1].word}`} className="grid grid-cols-2 gap-3 py-3">
                 {p.map((w) => (
                   <div key={w.word} className="flex min-w-0 flex-col gap-1">
-                    <p className="break-words"><span lang="en" className={`text-lg font-bold ${tone(w.side)}`}>{w.word}</span> <span className="ipa text-sm text-ink-muted">/{w.ipa}/</span></p>
+                    <p className="break-words"><span lang="en" className={`text-lg font-bold ${tone(w.side)}`}>{w.word}</span> <span className="ipa whitespace-nowrap text-sm text-ink-muted">/{w.ipa}/</span></p>
                     {w.vi && <p className="text-sm">{w.vi}</p>}
                     <div className="mt-auto flex gap-2"><ClipButton src={wordAudio(w.word)} text={w.word} /><ClipButton src={wordAudio(w.word)} text={w.word} slow /></div>
                   </div>
@@ -117,7 +122,7 @@ export default async function PronunciationLessonPage({ params }: Params) {
         <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
           {l.spelling.map((g) => (
             <li key={g.title} className="card flex flex-col gap-2 p-4">
-              <p><b>{g.title}</b>{g.side != null && <span className={`ipa ml-2 font-bold ${SOUND_TEXT[g.side]}`}>{showSymbol(l.sounds[g.side].symbol)}</span>} <span className="block text-sm text-ink-muted">{g.note}</span></p>
+              <p><b><IpaText>{g.title}</IpaText></b>{g.side != null && <span className={`ipa ml-2 font-bold ${SOUND_TEXT[g.side]}`}>{showSymbol(l.sounds[g.side].symbol)}</span>} <span className="block text-sm text-ink-muted"><IpaText>{g.note}</IpaText></span></p>
               <ul className="flex flex-wrap gap-2">
                 {g.words.map((w) => <li key={w.word}><ClipButton src={wordAudio(w.word)} text={w.word}><span className="text-left"><Marked w={w} /> <span className="ipa text-xs text-ink-muted">/{w.ipa}/</span></span></ClipButton></li>)}
               </ul>
@@ -145,7 +150,7 @@ export default async function PronunciationLessonPage({ params }: Params) {
         {speak.length > 0 && (
           <div className="card flex flex-col gap-3 p-4">
             <p><b>Ghi âm giọng của em</b><span className="block text-sm text-ink-muted">Bấm Chạm để Nói, đọc từ rồi nghe lại và so với mẫu.</span></p>
-            <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            <ul className="grid grid-cols-1 gap-x-8 gap-y-2 sm:grid-cols-2">
               {speak.map((w) => (
                 <li key={w.word} className="flex items-center justify-between gap-3"><span className="min-w-0"><b lang="en">{w.word}</b> <span className="ipa text-sm text-ink-muted">/{w.ipa}/</span></span><WordPracticeButton entry={{ ...entries.get(w.word.toLowerCase())!, ipaUk: `/${w.ipa}/` }} touch defaultAccent="en-GB" /></li>
               ))}
@@ -161,7 +166,7 @@ export default async function PronunciationLessonPage({ params }: Params) {
 
       <section aria-labelledby="ghi-nho" className="card flex flex-col gap-2 p-4">
         <h2 id="ghi-nho" className={h2}>Ghi nhớ</h2>
-        <ul className="list-disc space-y-1 pl-5">{l.remember.map((r) => <li key={r}>{r}</li>)}</ul>
+        <ul className="list-disc space-y-1 pl-5">{l.remember.map((r) => <li key={r}><IpaText>{r}</IpaText></li>)}</ul>
       </section>
 
       <footer className="flex flex-col gap-4">

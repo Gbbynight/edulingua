@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { markedParts, wordAudio, type LessonQuestionResult, type LessonScore, type PublicLessonQuestion } from "@/lib/pronunciation-lessons";
 import { ClipButton } from "./ClipButton";
+import { IpaText } from "./IpaText";
 
 type Check = LessonScore & { results: LessonQuestionResult[] };
 const PROMPT = { sound: "Chọn từ có phần gạch chân phát âm khác ba từ còn lại.", stress: "Chọn từ có trọng âm khác ba từ còn lại." };
@@ -66,7 +67,7 @@ export function LessonQuiz({ slug, questions }: { slug: string; questions: Publi
                 );
               })}
             </div>
-            {r && <p className="mt-3 rounded-2xl bg-info-container px-3 py-2.5 text-on-info-container" data-testid="lesson-explain"><strong>Giải thích:</strong> {r.given === null && "Em chưa trả lời. "}{r.explain}</p>}
+            {r && <p className="mt-3 rounded-2xl bg-info-container px-3 py-2.5 text-on-info-container" data-testid="lesson-explain"><strong>Giải thích:</strong> {r.given === null && "Em chưa trả lời. "}<IpaText>{r.explain}</IpaText></p>}
           </fieldset>
         );
       })}
