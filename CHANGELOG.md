@@ -1,7 +1,9 @@
 # CHANGELOG
 
-## Học liệu Bộ đề 32–100 lớp 6 – 01/01/2027 (không đổi mã ứng dụng)
-- HSG6-BD32 … HSG6-BD100 → Bộ đề 32 … 100 lớp 6: sáu mươi chín đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
+## [0.21.0] – 01/01/2027 – Cách đặt câu đúng (lớp 6)
+- Thêm bài mở đầu "Cách đặt câu đúng" ở đầu mục Ngữ pháp lớp 6 (khối 6 có 26 chuyên đề): khung câu chủ ngữ + động từ + tân ngữ, động từ cần hay không cần tân ngữ, chỗ khác tiếng Việt (listen to music, I am hungry, It rains), động từ đi với to V hay V-ing.
+- Có bảng so câu tiếng Việt với câu tiếng Anh theo từng mảnh, trò ghép từ thành câu (6 câu, mỗi câu một từ thừa, không tính điểm) và 18 câu bài tập ba mức có giải thích từng lựa chọn.
+- Bài ôn tập chặng 1 lớp 6 thay một câu đại từ bằng một câu của bài mới. Kết quả đã lưu giữ nguyên. Không có migration.
 
 ## [0.20.0] – 01/01/2027 – Luyện nghe 6 bước
 - Thêm mục "Luyện nghe 6 bước" ở trang Luyện, dùng lại 104 bài nghe của 52 Bộ đề lớp 9 (không thêm bài nghe mới). Có lối sang từ trang đề HSG lớp 9 và từ trang kết quả bài thi.
@@ -18,6 +20,9 @@
 ## [0.18.0] – 01/01/2027 – Tọa độ thì (lớp 9)
 - Thêm chuyên đề "Tọa độ thì: tổng hợp các thì" cuối chặng Các thì lớp 9 (khối 9 có 26 chuyên đề): chọn thì bằng hai câu hỏi, mốc ở đâu và nhìn việc đó thế nào. Có bảng bấm được đủ 12 thì, chủ động và bị động, kèm hình, công thức, ví dụ có nút nghe; 33 câu luyện tập và bài kiểm tra 15 câu.
 - Bài ôn tập chặng 1 lớp 9 thay một câu since/for bằng một câu của chuyên đề mới. Kết quả đã lưu giữ nguyên. Không có migration.
+
+## Học liệu Bộ đề 32–100 lớp 6 – 01/01/2027 (không đổi mã ứng dụng)
+- HSG6-BD32 … HSG6-BD100 → Bộ đề 32 … 100 lớp 6: sáu mươi chín đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
 
 ## [0.17.1] – 01/01/2027 – So sánh lớp 7
 - Chuyên đề So sánh hơn và so sánh nhất, So sánh bằng và không bằng (lớp 7) có bảng đổi kiểu so sánh và trò ghép từ thành câu như lớp 6, 12 câu mới. Chuyên đề so sánh bằng có thêm bảng so sánh số lượng (as many, as much, more, the most).

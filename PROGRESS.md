@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **01/01/2027** • Phiên bản: **0.20.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **01/01/2027** • Phiên bản: **0.21.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -10,11 +10,10 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.20.0** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
-## Bộ đề 32–100 lớp 6 (01/01/2027, nhánh `content/hsg6-sets-32-100`)
-- **Đã làm:** HSG6-BD32 … HSG6-BD100 (69 đề, mỗi đề 60 câu, 11 bài, 75 phút, 3 kĩ năng), đưa tổng số Bộ đề lớp 6 lên 100. Tài liệu tham khảo (94 file) phần lớn ở mức lớp 8–9 nên chỉ lấy dạng bài, câu hỏi và bài đọc viết mới ở mức HSG lớp 6, mỗi đề một chủ đề. Không đổi mã ứng dụng, không có migration.
-- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, vị trí đáp án rải đều, không trùng câu với mọi đề đang có); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 4.140 câu, hai lượt, đã sửa 437 chỗ ở lượt 1 và 95 chỗ nhỏ ở lượt 2 (lượt 2 không thấy đáp án trắc nghiệm nào sai): chủ yếu bổ sung cách trả lời đúng còn thiếu, thay lựa chọn nhiễu cũng đúng, sửa chi tiết chưa chính xác trong bài đọc về người thật.
-- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 69 file `HSG6-BD32.json` … `HSG6-BD100.json` trong `content/hsg6` rồi phát hành.
-- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
+## v0.21.0 – Cách đặt câu đúng, lớp 6 (01/01/2027, nhánh `claude/grammar-sentence-building`)
+- **Đã làm:** bài mở đầu tự soạn ở đầu Ngữ pháp lớp 6 (`grade6-mo-dau.txt`): 9 mục lý thuyết, 10 ví dụ, 7 lỗi sai, 18 câu bài tập; bảng so câu Việt Anh (`SentenceFrames`), trò ghép từ thành câu (6 câu, không ghi kết quả học tập). Không có migration.
+- **Đã kiểm tra:** 2.393 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6); xem ảnh chụp ở 390 px và 1200 px. Rà soát độc lập (AI): không có đáp án sai; đã sửa 12 chỗ, gồm một câu điền giới từ có hai đáp án, vài quy tắc nói quá tuyệt đối, một câu dịch lệch, nhãn cho trình đọc màn hình.
+- **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
 
 ## v0.20.0 – Luyện nghe 6 bước (01/01/2027, nhánh `claude/listening-6-steps`)
 - **Đã làm:** trang `/student/listening` dùng lại 104 bài nghe của 52 Bộ đề lớp 9; buổi luyện 6 bước (nghe thử, nghe kèm lời và tra từ, nghe lại từng câu, chép chính tả và nói theo, đổi tốc độ, nghe lại sau 2, 4, 7 ngày), trang cách luyện nghe. Không có migration, không thêm bài nghe mới.
@@ -30,6 +29,12 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.20.0** • Giai đoạn hiệ
 - **Đã làm:** chuyên đề tổng hợp các thì, tự soạn (`grade9-them.json`, `grade9-26.txt`, `grade9-cau-26.txt`), bảng bấm được `TenseGrid` ghép dạng động từ tự động. Không có migration.
 - **Đã kiểm tra:** 2.364 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): 45 đáp án trắc nghiệm đúng; đã sửa thứ tự bảng chọn góc nhìn, một phương án nhiễu vốn đúng ngữ pháp, các chỗ định nghĩa chưa khớp nhau, nhãn cho trình đọc màn hình.
 - **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
+
+## Bộ đề 32–100 lớp 6 (01/01/2027, nhánh `content/hsg6-sets-32-100`)
+- **Đã làm:** HSG6-BD32 … HSG6-BD100 (69 đề, mỗi đề 60 câu, 11 bài, 75 phút, 3 kĩ năng), đưa tổng số Bộ đề lớp 6 lên 100. Tài liệu tham khảo (94 file) phần lớn ở mức lớp 8–9 nên chỉ lấy dạng bài, câu hỏi và bài đọc viết mới ở mức HSG lớp 6, mỗi đề một chủ đề. Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, vị trí đáp án rải đều, không trùng câu với mọi đề đang có); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 4.140 câu, hai lượt, đã sửa 437 chỗ ở lượt 1 và 95 chỗ nhỏ ở lượt 2 (lượt 2 không thấy đáp án trắc nghiệm nào sai): chủ yếu bổ sung cách trả lời đúng còn thiếu, thay lựa chọn nhiễu cũng đúng, sửa chi tiết chưa chính xác trong bài đọc về người thật.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 69 file `HSG6-BD32.json` … `HSG6-BD100.json` trong `content/hsg6` rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
 
 ## v0.17.1 – So sánh lớp 7 (01/01/2027, nhánh `claude/comparison-grade-7`)
 - **Đã làm:** hai chuyên đề so sánh lớp 7 có bảng đổi kiểu so sánh (thêm bảng số lượng: as many, as much, more, the most), trò ghép từ thành câu (12 câu) và ba mục lý thuyết: less ... than, so sánh số lượng hơn, kém, bằng nhau. Trò ghép từ không ghi kết quả học tập. Không đổi bài tập, không có migration.
