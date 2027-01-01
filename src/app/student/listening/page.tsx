@@ -19,8 +19,8 @@ export default async function ListeningHub({ searchParams }: { searchParams: Pro
   const due = all.filter((l) => !l.locked && l.schedule?.due && l.schedule.due <= today);
   const params = await searchParams;
   const grades = [...new Set(all.map((l) => l.grade))].sort((a, b) => a - b);
-  // Chưa chọn lớp thì mở lớp em đang luyện; chưa luyện bài nào thì mở lớp cao nhất có bài nghe
-  const grade = grades.find((g) => g === Number(params.lop)) ?? all.find((l) => l.schedule)?.grade ?? grades.at(-1);
+  // Chưa chọn lớp thì mở lớp của em; lớp đó không có bài nghe thì mở lớp cao nhất có bài nghe
+  const grade = grades.find((g) => g === Number(params.lop)) ?? grades.find((g) => g === user.grade) ?? grades.at(-1);
   const shown = all.filter((l) => l.grade === grade);
   const sets = [...new Set(shown.map((l) => l.setId))].map((id) => shown.filter((l) => l.setId === id));
   const pages = Array.from({ length: Math.ceil(sets.length / PER_PAGE) }, (_, i) => sets.slice(i * PER_PAGE, (i + 1) * PER_PAGE));

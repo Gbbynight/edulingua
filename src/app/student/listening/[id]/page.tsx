@@ -28,7 +28,7 @@ export default async function ListeningLessonPage({ params, searchParams }: { pa
     if (e instanceof ApiError && e.code === "EXAM_IN_PROGRESS") redirect(fromHsg ? hsgHref : hubHref); // trang danh sách ghi rõ bài đang khóa
     throw e;
   }
-  const next = all.slice(all.findIndex((l) => l.id === id) + 1).find((l) => !l.locked);
+  const next = all.slice(all.findIndex((l) => l.id === id) + 1).find((l) => !l.locked && l.grade === view.grade);
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-5 px-4 py-6 sm:px-6">
       <header className="flex flex-col gap-1">
