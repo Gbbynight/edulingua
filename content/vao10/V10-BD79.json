@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -391,7 +391,7 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "Please be ___. The film is about to start.",
+          "prompt": "Please be ___. The students next door are taking an exam.",
           "options": [
             "quiet",
             "quick",
@@ -400,7 +400,7 @@
           ],
           "correctIndex": 0,
           "explanationVi": "Quiet: im lặng, trật tự.",
-          "whyCorrect": "Câu hoàn chỉnh: Please be quiet. The film is about to start.",
+          "whyCorrect": "Câu hoàn chỉnh: Please be quiet. The students next door are taking an exam.",
           "wrongOptions": [
             {
               "index": 1,
@@ -415,8 +415,8 @@
               "why": "Lazy: lười."
             }
           ],
-          "translationVi": "Xin giữ trật tự. Phim sắp bắt đầu.",
-          "speakEn": "Please be quiet. The film is about to start."
+          "translationVi": "Xin giữ yên lặng. Học sinh phòng bên đang làm bài thi.",
+          "speakEn": "Please be quiet. The students next door are taking an exam."
         },
         {
           "section": "Từ vựng",
@@ -546,7 +546,7 @@
       "part": "READING",
       "title": "Bài 4. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
-      "summaryVi": "• And nối hai hành động.\n• Say: nói lên.\n• Enjoy + being V3 (bị động).\n• Talk to sb.\n• Patient: kiên nhẫn.\n• Get on well with: hòa hợp với.",
+      "summaryVi": "• And nối hai ý bổ sung cho nhau.\n• Say: nói lên.\n• Enjoy + being V3 (bị động).\n• Talk to sb.\n• Patient: kiên nhẫn.\n• Get on well with: hòa hợp với.",
       "questions": [
         {
           "section": "Điền từ vào đoạn văn",
@@ -554,18 +554,18 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (1): You walk into a room full of strangers, ___ everyone seems to have friends already.",
           "options": [
-            "but",
+            "unless",
             "and",
             "or",
             "so that"
           ],
           "correctIndex": 1,
-          "explanationVi": "And nối hai hành động.",
+          "explanationVi": "And nối hai ý bổ sung cho nhau.",
           "whyCorrect": "Đáp án “and” hợp nghĩa và đúng ngữ pháp ở chỗ trống này.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "But nêu ý trái ngược."
+              "why": "Unless: trừ khi."
             },
             {
               "index": 2,
@@ -880,7 +880,7 @@
             "ask about"
           ],
           "correctIndex": 2,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “my little brother has begun to copy me”.",
           "wrongOptions": [
             {
@@ -932,7 +932,7 @@
         }
       ],
       "passage": "Rice is more than food in Viet Nam. We eat it at almost every meal, and we make noodles, cakes and even paper from it. When Vietnamese people invite someone to have a meal, they say “an com”, which means “eat rice”.\n\nGrowing rice is hard work. First, farmers put the seeds in water for a day or two. Then the young plants grow together in a small field until they are about fifteen centimetres tall. After that, they are moved to a larger field full of water. In many places, people still do this by hand, standing in mud for hours. Three or four months later, the fields turn yellow, and it is time for the harvest.\n\nMy uncle and aunt have a farm in Thai Binh. Last May, I went there to help them. I was so slow that my aunt finished three rows before I had finished one. My back hurt, and I had mud in my hair, but I was happy to sit on the grass at noon and eat with the other workers.\n\nBefore that week, I often left rice in my bowl. My aunt never said anything. She only looked at it quietly. Now I know that every grain needs water, sun and somebody's tired hands. My bowl is always empty when I finish, and my little brother has begun to copy me.",
-      "passageVi": "Ở Việt Nam, gạo không chỉ là thức ăn. Chúng ta ăn cơm trong hầu hết mọi bữa, và làm bún, bánh, thậm chí cả giấy từ gạo. Khi người Việt mời ai đó dùng bữa, họ nói “ăn cơm”, nghĩa là “ăn cơm gạo”.\n\nTrồng lúa rất vất vả. Đầu tiên, nông dân ngâm hạt giống trong nước một, hai ngày. Rồi cây mạ mọc cùng nhau trên một mảnh ruộng nhỏ cho đến khi cao khoảng mười lăm xăng-ti-mét. Sau đó, mạ được chuyển sang thửa ruộng lớn hơn đầy nước. Ở nhiều nơi, người ta vẫn làm việc này bằng tay, đứng trong bùn hàng giờ. Ba hoặc bốn tháng sau, cánh đồng chuyển sang màu vàng, và đến mùa gặt.\n\nChú thím tôi có ruộng ở Thái Bình. Tháng Năm năm ngoái, tôi về đó giúp. Tôi chậm đến nỗi thím xong ba hàng mà tôi chưa xong một hàng. Lưng tôi đau, tóc dính bùn, nhưng tôi vui khi được ngồi trên cỏ lúc giữa trưa và ăn cùng những người làm khác.\n\nTrước tuần đó, tôi thường để thừa cơm trong bát. Thím không bao giờ nói gì. Thím chỉ lặng lẽ nhìn. Giờ tôi biết mỗi hạt gạo cần nước, nắng và đôi tay mệt mỏi của ai đó. Bát của tôi luôn sạch khi ăn xong, và em trai tôi đã bắt đầu bắt chước."
+      "passageVi": "Ở Việt Nam, gạo không chỉ là thức ăn. Chúng ta ăn cơm trong hầu hết mọi bữa, và làm bún, bánh, thậm chí cả giấy từ gạo. Khi người Việt mời ai đó dùng bữa, họ nói “ăn cơm”, tức là lấy cơm để gọi cả bữa ăn.\n\nTrồng lúa rất vất vả. Đầu tiên, nông dân ngâm hạt giống trong nước một, hai ngày. Rồi cây mạ mọc cùng nhau trên một mảnh ruộng nhỏ cho đến khi cao khoảng mười lăm xăng-ti-mét. Sau đó, mạ được chuyển sang thửa ruộng lớn hơn đầy nước. Ở nhiều nơi, người ta vẫn làm việc này bằng tay, đứng trong bùn hàng giờ. Ba hoặc bốn tháng sau, cánh đồng chuyển sang màu vàng, và đến mùa gặt.\n\nChú thím tôi có ruộng ở Thái Bình. Tháng Năm năm ngoái, tôi về đó giúp. Tôi chậm đến nỗi thím xong ba hàng mà tôi chưa xong một hàng. Lưng tôi đau, tóc dính bùn, nhưng tôi vui khi được ngồi trên cỏ lúc giữa trưa và ăn cùng những người làm khác.\n\nTrước tuần đó, tôi thường để thừa cơm trong bát. Thím không bao giờ nói gì. Thím chỉ lặng lẽ nhìn. Giờ tôi biết mỗi hạt gạo cần nước, nắng và đôi tay mệt mỏi của ai đó. Bát của tôi luôn sạch khi ăn xong, và em trai tôi đã bắt đầu bắt chước."
     },
     {
       "part": "LANGUAGE",
@@ -1214,10 +1214,18 @@
             "is larger than mine",
             "is bigger than my room",
             "is larger than my room",
+            "is not as small as mine",
+            "isn't as small as mine",
+            "is not as small as my room",
+            "isn't as small as my room",
             "My brother's room is bigger than mine",
             "My brother's room is larger than mine",
             "My brother's room is bigger than my room",
-            "My brother's room is larger than my room"
+            "My brother's room is larger than my room",
+            "My brother's room is not as small as mine",
+            "My brother's room isn't as small as mine",
+            "My brother's room is not as small as my room",
+            "My brother's room isn't as small as my room"
           ],
           "explanationVi": "A smaller than B = B bigger than A.",
           "whyCorrect": "Câu hoàn chỉnh: My brother's room is bigger than mine.",

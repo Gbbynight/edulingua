@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ thường đọc /i/ (happy), nhưng đọc /aɪ/ trong từ một âm tiết (sky) và trong apply, rely, deny, supply; giữa từ thường đọc /ɪ/ (mystery).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -880,7 +880,7 @@
             "met"
           ],
           "correctIndex": 2,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “who treated him like a son”.",
           "wrongOptions": [
             {
@@ -1169,16 +1169,16 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nWhen / we / arrive / the theatre / the play / start / already.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nWhen / the police / arrive / the thief / run away / already.",
           "options": [
-            "When we arrived at the theatre, the play has already started.",
-            "When we arrived to the theatre, the play had already started.",
-            "When we arrived at the theatre, the play had already start.",
-            "When we arrived at the theatre, the play had already started."
+            "When the police arrived, the thief has already run away.",
+            "When the police arrived, the thief had already ran away.",
+            "When the police arrive, the thief had already run away.",
+            "When the police arrived, the thief had already run away."
           ],
           "correctIndex": 3,
           "explanationVi": "Quá khứ hoàn thành cho việc xảy ra trước.",
-          "whyCorrect": "Câu đúng: When we arrived at the theatre, the play had already started.",
+          "whyCorrect": "Câu đúng: When the police arrived, the thief had already run away.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1186,15 +1186,15 @@
             },
             {
               "index": 1,
-              "why": "Arrive đi với at."
+              "why": "V3 của run là run."
             },
             {
               "index": 2,
-              "why": "Cần V3 là started."
+              "why": "Mốc quá khứ cần arrived."
             }
           ],
-          "translationVi": "Khi chúng tôi đến nhà hát, vở kịch đã bắt đầu rồi.",
-          "speakEn": "When we arrived at the theatre, the play had already started."
+          "translationVi": "Khi cảnh sát đến, tên trộm đã chạy mất.",
+          "speakEn": "When the police arrived, the thief had already run away."
         }
       ]
     },
@@ -1264,11 +1264,15 @@
           "prompt": "“What did you do last night?” my father asked me.\n→ My father asked me what ___",
           "accepted": [
             "I had done the night before",
+            "I'd done the night before",
             "I had done the previous night",
+            "I'd done the previous night",
             "I did the night before",
             "I did the previous night",
             "My father asked me what I had done the night before",
+            "My father asked me what I'd done the night before",
             "My father asked me what I had done the previous night",
+            "My father asked me what I'd done the previous night",
             "My father asked me what I did the night before",
             "My father asked me what I did the previous night"
           ],

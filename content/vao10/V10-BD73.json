@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• c đọc /s/ trước e, i, y; các chỗ khác thường đọc /k/; đọc /ʃ/ trong ocean, special.\n• u thường đọc /ʌ/ (cup), /juː/ (music), /uː/ (June, rule) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -880,7 +880,7 @@
             "angry with everyone"
           ],
           "correctIndex": 1,
-          "explanationVi": "Đọc lướt cả bài, chú ý ý chung của các đoạn.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Thầy Khải thấy dấu hiệu trời sắp mưa to nên lo lắng.",
           "wrongOptions": [
             {
@@ -1242,8 +1242,14 @@
           "accepted": [
             "were given a lot of homework",
             "were given a lot of homework by the teacher",
+            "were given a lot of homework by our teacher",
+            "got a lot of homework from the teacher",
+            "received a lot of homework from the teacher",
             "We were given a lot of homework",
-            "We were given a lot of homework by the teacher"
+            "We were given a lot of homework by the teacher",
+            "We were given a lot of homework by our teacher",
+            "We got a lot of homework from the teacher",
+            "We received a lot of homework from the teacher"
           ],
           "explanationVi": "Bị động với hai tân ngữ: were given.",
           "whyCorrect": "Câu hoàn chỉnh: We were given a lot of homework.",
@@ -1257,7 +1263,11 @@
           "prompt": "“Where have you been, Tom?” his mother asked.\n→ Tom's mother asked him where ___",
           "accepted": [
             "he had been",
-            "Tom's mother asked him where he had been"
+            "he'd been",
+            "Tom had been",
+            "Tom's mother asked him where he had been",
+            "Tom's mother asked him where he'd been",
+            "Tom's mother asked him where Tom had been"
           ],
           "explanationVi": "Câu hỏi gián tiếp: have been → had been.",
           "whyCorrect": "Câu hoàn chỉnh: Tom's mother asked him where he had been.",

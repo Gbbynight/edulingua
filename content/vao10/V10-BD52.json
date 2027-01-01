@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
+      "summaryVi": "• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• c đọc /s/ trước e, i, y; các chỗ khác thường đọc /k/; đọc /ʃ/ trong ocean, special.\n• u thường đọc /ʌ/ (cup), /juː/ (music), /uː/ (June, rule) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -533,7 +533,8 @@
           "type": "TEXT",
           "prompt": "The ___ of plastic bags is bad for the environment. (USEFUL)",
           "accepted": [
-            "use"
+            "use",
+            "overuse"
           ],
           "explanationVi": "Useful → use: việc sử dụng (danh từ sau the, trước of).",
           "whyCorrect": "Câu hoàn chỉnh: The use of plastic bags is bad for the environment.",
@@ -849,7 +850,7 @@
             "new and modern"
           ],
           "correctIndex": 2,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Wear suitable clothes when you visit a pagoda or a church”.",
           "wrongOptions": [
             {
@@ -938,7 +939,7 @@
       "part": "LANGUAGE",
       "title": "Bài 6. Tìm phần gạch chân sai",
       "instructions": "Mỗi câu có bốn phần gạch chân, một phần bị sai. Chọn phần sai.",
-      "summaryVi": "• Yesterday: dùng quá khứ đơn.\n• Be late for: muộn.\n• Told somebody not to V.\n• So sánh hơn của good và well là better.",
+      "summaryVi": "• Yesterday: dùng quá khứ đơn.\n• On + thứ trong tuần.\n• Told somebody not to V.\n• So sánh hơn của good và well là better.",
       "questions": [
         {
           "section": "Tìm lỗi sai",
@@ -975,16 +976,16 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nHe **is** **always** late **to** school **on** Mondays.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nHe **is** **always** late **for** school **in** Mondays.",
           "options": [
             "is",
             "always",
-            "to",
-            "on"
+            "for",
+            "in"
           ],
-          "correctIndex": 2,
-          "explanationVi": "Be late for: muộn.",
-          "whyCorrect": "Câu đúng: He is always late for school on Mondays. Sửa: to → for.",
+          "correctIndex": 3,
+          "explanationVi": "On + thứ trong tuần.",
+          "whyCorrect": "Câu đúng: He is always late for school on Mondays. Sửa: in → on.",
           "wrongOptions": [
             {
               "index": 0,
@@ -995,8 +996,8 @@
               "why": "“always” dùng đúng trong câu này, không cần sửa."
             },
             {
-              "index": 3,
-              "why": "“on” dùng đúng trong câu này, không cần sửa."
+              "index": 2,
+              "why": "“for” dùng đúng trong câu này, không cần sửa."
             }
           ],
           "translationVi": "Thứ Hai nào bạn ấy cũng đi học muộn.",
@@ -1218,6 +1219,10 @@
             "difficulties in remembering new words",
             "a hard time remembering new words",
             "a difficult time remembering new words",
+            "problems remembering new words",
+            "problems in remembering new words",
+            "a problem remembering new words",
+            "a problem in remembering new words",
             "I have difficulty remembering new words",
             "I have difficulty in remembering new words",
             "I have trouble remembering new words",
@@ -1225,7 +1230,11 @@
             "I have difficulties remembering new words",
             "I have difficulties in remembering new words",
             "I have a hard time remembering new words",
-            "I have a difficult time remembering new words"
+            "I have a difficult time remembering new words",
+            "I have problems remembering new words",
+            "I have problems in remembering new words",
+            "I have a problem remembering new words",
+            "I have a problem in remembering new words"
           ],
           "explanationVi": "Find it difficult to V = have difficulty (in) V-ing.",
           "whyCorrect": "Câu hoàn chỉnh: I have difficulty remembering new words.",

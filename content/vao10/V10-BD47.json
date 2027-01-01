@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -648,7 +648,7 @@
           "prompt": "Chỗ trống (4): We can all do something to ___ this problem.",
           "options": [
             "increase",
-            "improve",
+            "enjoy",
             "reduce",
             "collect"
           ],
@@ -662,7 +662,7 @@
             },
             {
               "index": 1,
-              "why": "Improve: cải thiện, sai nghĩa."
+              "why": "Enjoy: thích thú, sai nghĩa."
             },
             {
               "index": 3,
@@ -849,7 +849,7 @@
             "leave empty"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “people bought these pictures to decorate their homes at Tet”.",
           "wrongOptions": [
             {
@@ -938,7 +938,7 @@
       "part": "LANGUAGE",
       "title": "Bài 6. Tìm phần gạch chân sai",
       "instructions": "Mỗi câu có bốn phần gạch chân, một phần bị sai. Chọn phần sai.",
-      "summaryVi": "• Thay cho vật (a factory) dùng which hoặc that.\n• Should + V nguyên thể không to.\n• For + khoảng thời gian; since + mốc thời gian.\n• So sánh nhất: the + tính từ + -est.",
+      "summaryVi": "• Thay cho vật (a factory) dùng which hoặc that.\n• Should + V nguyên thể không to.\n• For + khoảng thời gian; since + mốc thời gian.\n• Cold là tính từ ngắn: the coldest, không dùng most.",
       "questions": [
         {
           "section": "Tìm lỗi sai",
@@ -1037,32 +1037,32 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nHe is **the** **tall** student **in** **our** class.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nIt **was** **the** **most cold** day of **last** winter.",
           "options": [
+            "was",
             "the",
-            "tall",
-            "in",
-            "our"
+            "most cold",
+            "last"
           ],
-          "correctIndex": 1,
-          "explanationVi": "So sánh nhất: the + tính từ + -est.",
-          "whyCorrect": "Câu đúng: He is the tallest student in our class. Sửa: tall → tallest.",
+          "correctIndex": 2,
+          "explanationVi": "Cold là tính từ ngắn: the coldest, không dùng most.",
+          "whyCorrect": "Câu đúng: It was the coldest day of last winter. Sửa: most cold → coldest.",
           "wrongOptions": [
             {
               "index": 0,
+              "why": "“was” dùng đúng trong câu này, không cần sửa."
+            },
+            {
+              "index": 1,
               "why": "“the” dùng đúng trong câu này, không cần sửa."
             },
             {
-              "index": 2,
-              "why": "“in” dùng đúng trong câu này, không cần sửa."
-            },
-            {
               "index": 3,
-              "why": "“our” dùng đúng trong câu này, không cần sửa."
+              "why": "“last” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Cậu ấy là học sinh cao nhất lớp tôi.",
-          "speakEn": "He is the tallest student in our class."
+          "translationVi": "Đó là ngày lạnh nhất của mùa đông năm ngoái.",
+          "speakEn": "It was the coldest day of last winter."
         }
       ]
     },
@@ -1260,8 +1260,14 @@
           "accepted": [
             "was stolen last night",
             "was stolen by someone last night",
+            "was stolen last night by someone",
+            "was stolen by somebody last night",
+            "was stolen last night by somebody",
             "My bike was stolen last night",
-            "My bike was stolen by someone last night"
+            "My bike was stolen by someone last night",
+            "My bike was stolen last night by someone",
+            "My bike was stolen by somebody last night",
+            "My bike was stolen last night by somebody"
           ],
           "explanationVi": "Bị động quá khứ đơn: was/were + V3.",
           "whyCorrect": "Câu hoàn chỉnh: My bike was stolen last night.",

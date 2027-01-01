@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
+      "summaryVi": "• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ thường đọc /i/ (happy), nhưng đọc /aɪ/ trong từ một âm tiết (sky) và trong apply, rely, deny, supply; giữa từ thường đọc /ɪ/ (mystery).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
       "questions": [
         {
           "section": "Phát âm",
@@ -486,20 +486,20 @@
       "part": "LANGUAGE",
       "title": "Bài 3. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-      "summaryVi": "• Use → useless: vô dụng (không ai muốn dùng nên mang nghĩa phủ định).\n• High → height: chiều cao (danh từ sau the).\n• Angry → angrily: giận dữ (trạng từ bổ nghĩa cho looked at).\n• Visit → visitors: khách tham quan (danh từ số nhiều sau a lot of).",
+      "summaryVi": "• Use → useless: vô dụng (bản đồ không còn đúng nên mang nghĩa phủ định).\n• High → height: chiều cao (danh từ sau the).\n• Angry → angrily: giận dữ (trạng từ bổ nghĩa cho looked at).\n• Visit → visitors: khách tham quan (danh từ số nhiều sau a lot of).",
       "questions": [
         {
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "This machine is ___. Nobody in the office wants it. (USE)",
+          "prompt": "This old map is ___. All the roads have changed since it was printed. (USE)",
           "accepted": [
             "useless"
           ],
-          "explanationVi": "Use → useless: vô dụng (không ai muốn dùng nên mang nghĩa phủ định).",
-          "whyCorrect": "Câu hoàn chỉnh: This machine is useless. Nobody in the office wants it.",
-          "translationVi": "Chiếc máy này vô dụng. Không ai trong văn phòng cần nó.",
-          "speakEn": "This machine is useless. Nobody in the office wants it."
+          "explanationVi": "Use → useless: vô dụng (bản đồ không còn đúng nên mang nghĩa phủ định).",
+          "whyCorrect": "Câu hoàn chỉnh: This old map is useless. All the roads have changed since it was printed.",
+          "translationVi": "Tấm bản đồ cũ này vô dụng. Mọi con đường đã thay đổi từ khi nó được in.",
+          "speakEn": "This old map is useless. All the roads have changed since it was printed."
         },
         {
           "section": "Cấu tạo từ",
@@ -880,7 +880,7 @@
             "not modern"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “I used to think that she was old-fashioned”.",
           "wrongOptions": [
             {
@@ -1211,13 +1211,16 @@
           "prompt": "How much does this shirt cost?\n→ What is ___",
           "accepted": [
             "the price of this shirt",
+            "the cost of this shirt",
             "What is the price of this shirt",
-            "What's the price of this shirt"
+            "What is the cost of this shirt",
+            "What's the price of this shirt",
+            "What's the cost of this shirt"
           ],
           "explanationVi": "How much … cost? = What is the price of …?",
-          "whyCorrect": "Câu hoàn chỉnh: What is the price of this shirt.",
+          "whyCorrect": "Câu hoàn chỉnh: What is the price of this shirt?",
           "translationVi": "Giá chiếc áo này là bao nhiêu?",
-          "speakEn": "What is the price of this shirt."
+          "speakEn": "What is the price of this shirt?"
         },
         {
           "section": "Viết lại câu",

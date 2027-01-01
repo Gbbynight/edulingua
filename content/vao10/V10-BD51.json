@@ -291,7 +291,7 @@
               "why": "Vế chính dùng have, không dùng do."
             }
           ],
-          "translationVi": "Bạn không nhìn thấy máy tính của mình, phải không?",
+          "translationVi": "Bạn không nhìn thấy máy tính cầm tay của mình, phải không?",
           "speakEn": "You haven't seen my calculator, have you?"
         },
         {
@@ -391,7 +391,7 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "We need to book our tickets in ___ because the train is always full at Tet.",
+          "prompt": "We need to book our tickets two months in ___ because the train is always full at Tet.",
           "options": [
             "advance",
             "front",
@@ -400,23 +400,23 @@
           ],
           "correctIndex": 0,
           "explanationVi": "In advance: trước (một khoảng thời gian).",
-          "whyCorrect": "Câu hoàn chỉnh: We need to book our tickets in advance because the train is always full at Tet.",
+          "whyCorrect": "Câu hoàn chỉnh: We need to book our tickets two months in advance because the train is always full at Tet.",
           "wrongOptions": [
             {
               "index": 1,
-              "why": "In front cần of và chỉ vị trí."
+              "why": "In front chỉ vị trí."
             },
             {
               "index": 2,
-              "why": "In time: kịp lúc, sai nghĩa."
+              "why": "Two months in time không có nghĩa đặt trước."
             },
             {
               "index": 3,
-              "why": "Nói in the future, sai nghĩa."
+              "why": "Không nói two months in future."
             }
           ],
-          "translationVi": "Chúng ta cần đặt vé trước vì tàu Tết lúc nào cũng kín chỗ.",
-          "speakEn": "We need to book our tickets in advance because the train is always full at Tet."
+          "translationVi": "Chúng ta cần đặt vé trước hai tháng vì tàu Tết lúc nào cũng kín chỗ.",
+          "speakEn": "We need to book our tickets two months in advance because the train is always full at Tet."
         },
         {
           "section": "Từ vựng",
@@ -849,7 +849,7 @@
             "in bed"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Last Tet, she was on duty on New Year's Eve”.",
           "wrongOptions": [
             {
@@ -1211,7 +1211,15 @@
           "prompt": "“You should take a break,” the doctor said to my mother.\n→ The doctor advised ___",
           "accepted": [
             "my mother to take a break",
-            "The doctor advised my mother to take a break"
+            "that she should take a break",
+            "my mother that she should take a break",
+            "that my mother should take a break",
+            "that my mother take a break",
+            "The doctor advised my mother to take a break",
+            "The doctor advised that she should take a break",
+            "The doctor advised my mother that she should take a break",
+            "The doctor advised that my mother should take a break",
+            "The doctor advised that my mother take a break"
           ],
           "explanationVi": "“You should …” → advised sb to V.",
           "whyCorrect": "Câu hoàn chỉnh: The doctor advised my mother to take a break.",

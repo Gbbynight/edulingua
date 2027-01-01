@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
+      "summaryVi": "• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, /ʃ/ trong sure, sugar và /ʒ/ trong television, usually.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); đọc /ɒ/ trong knowledge.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
       "questions": [
         {
           "section": "Phát âm",
@@ -520,12 +520,12 @@
           "type": "TEXT",
           "prompt": "___, nobody was hurt in the fire last night. (FORTUNE)",
           "accepted": [
-            "fortunately"
+            "Fortunately"
           ],
           "explanationVi": "Fortune → fortunate → fortunately: may mắn thay (trạng từ đứng đầu câu).",
-          "whyCorrect": "Câu hoàn chỉnh: fortunately, nobody was hurt in the fire last night.",
+          "whyCorrect": "Câu hoàn chỉnh: Fortunately, nobody was hurt in the fire last night.",
           "translationVi": "May mắn thay, không ai bị thương trong vụ cháy tối qua.",
-          "speakEn": "fortunately, nobody was hurt in the fire last night."
+          "speakEn": "Fortunately, nobody was hurt in the fire last night."
         },
         {
           "section": "Cấu tạo từ",
@@ -631,7 +631,7 @@
             },
             {
               "index": 1,
-              "why": "In hand: tay trong tay, sai nghĩa."
+              "why": "In hand: đang được giải quyết, sai nghĩa."
             },
             {
               "index": 2,
@@ -712,7 +712,7 @@
             "by mistake",
             "most of all",
             "first of all",
-            "at once"
+            "in advance"
           ],
           "correctIndex": 1,
           "explanationVi": "Most of all: trên hết.",
@@ -728,7 +728,7 @@
             },
             {
               "index": 3,
-              "why": "At once: ngay lập tức."
+              "why": "In advance: từ trước, sai nghĩa."
             }
           ],
           "translationVi": "Giờ đây khách có thể tự làm một chiếc cốc, mang về nhà và trên hết là hiểu được một chiếc bát đơn giản cần bao nhiêu kiên nhẫn.",
@@ -880,7 +880,7 @@
             "angry with the engineer"
           ],
           "correctIndex": 0,
-          "explanationVi": "Đọc lướt cả bài, chú ý ý chung của các đoạn.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Câu sau nêu lí do bà do dự: tấm pin đắt, hàng xóm đùa.",
           "wrongOptions": [
             {

@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ thường đọc /i/ (happy), nhưng đọc /aɪ/ trong từ một âm tiết (sky) và trong apply, rely, deny, supply; giữa từ thường đọc /ɪ/ (mystery).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -20,11 +20,11 @@
           "options": [
             "f**i**ll",
             "w**i**ndy",
-            "pol**i**tics",
+            "pol**i**tical",
             "pr**i**ze"
           ],
           "correctIndex": 3,
-          "explanationVi": "So sánh cách đọc phần gạch chân: fill /fɪl/; windy /ˈwɪndi/; politics /ˈpɒlətɪks/; prize /praɪz/.",
+          "explanationVi": "So sánh cách đọc phần gạch chân: fill /fɪl/; windy /ˈwɪndi/; political /pəˈlɪtɪkl/; prize /praɪz/.",
           "whyCorrect": "Trong prize /praɪz/, phần “i” đọc là /aɪ/; ba từ còn lại đọc là /ɪ/.",
           "wrongOptions": [
             {
@@ -37,7 +37,7 @@
             },
             {
               "index": 2,
-              "why": "politics /ˈpɒlətɪks/ – phần gạch chân đọc /ɪ/, giống hai từ khác."
+              "why": "political /pəˈlɪtɪkl/ – phần gạch chân đọc /ɪ/, giống hai từ khác."
             }
           ],
           "vocabulary": [
@@ -52,9 +52,9 @@
               "note": "/ˈwɪndi/"
             },
             {
-              "term": "politics",
-              "meaningVi": "chính trị",
-              "note": "/ˈpɒlətɪks/"
+              "term": "political",
+              "meaningVi": "thuộc về chính trị",
+              "note": "/pəˈlɪtɪkl/"
             },
             {
               "term": "prize",
@@ -62,8 +62,8 @@
               "note": "/praɪz/"
             }
           ],
-          "translationVi": "fill: lấp đầy; windy: có gió; politics: chính trị; prize: giải thưởng.",
-          "speakEn": "fill, windy, politics, prize."
+          "translationVi": "fill: lấp đầy; windy: có gió; political: thuộc về chính trị; prize: giải thưởng.",
+          "speakEn": "fill, windy, political, prize."
         },
         {
           "section": "Phát âm",
@@ -422,7 +422,7 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "Her grandparents ___ her in a fishing village after her parents had moved abroad.",
+          "prompt": "Her grandparents ___ the little girl in a fishing village after her parents had moved abroad.",
           "options": [
             "brought up",
             "looked up",
@@ -431,7 +431,7 @@
           ],
           "correctIndex": 0,
           "explanationVi": "Bring up: nuôi dưỡng.",
-          "whyCorrect": "Câu hoàn chỉnh: Her grandparents brought up her in a fishing village after her parents had moved abroad.",
+          "whyCorrect": "Câu hoàn chỉnh: Her grandparents brought up the little girl in a fishing village after her parents had moved abroad.",
           "wrongOptions": [
             {
               "index": 1,
@@ -446,8 +446,8 @@
               "why": "Turn into: biến thành."
             }
           ],
-          "translationVi": "Ông bà nuôi cô ấy lớn ở một làng chài sau khi bố mẹ cô ra nước ngoài.",
-          "speakEn": "Her grandparents brought up her in a fishing village after her parents had moved abroad."
+          "translationVi": "Ông bà nuôi cô bé lớn ở một làng chài sau khi bố mẹ cô bé ra nước ngoài.",
+          "speakEn": "Her grandparents brought up the little girl in a fishing village after her parents had moved abroad."
         },
         {
           "section": "Giao tiếp",
@@ -678,7 +678,7 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (5): A big task, such as a long essay, looks less frightening when it ___ into small parts.",
           "options": [
-            "divides",
+            "is dividing",
             "is divided",
             "divided",
             "has divided"
@@ -742,7 +742,7 @@
       "part": "READING",
       "title": "Bài 5. Đọc hiểu",
       "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
-      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Cả bài kể việc ông Tâm từ chỗ từ chối đến dùng cảm biến trên ruộng.\n• Chi tiết trong bài: “they measure its temperature and how wet it is”.\n• Chi tiết trong bài: “He believed that his hands and eyes were better than any machine”.\n• Chi tiết trong bài: “the field with the sensors had used a third less water and far less fertiliser”.\n• Chi tiết trong bài: “Nhung did not argue”.\n• Chi tiết trong bài: “The phone tells me about the water,“ he explains, ”but it can't smell the rice”.",
+      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Cả bài kể việc ông Tâm từ chỗ từ chối đến dùng cảm biến trên ruộng.\n• Chi tiết trong bài: “they measure its temperature and how wet it is”.\n• Chi tiết trong bài: “He believed that his hands and eyes were better than any machine”.\n• Chi tiết trong bài: “the field with the sensors had used a third less water and far less fertiliser”.\n• Chi tiết trong bài: “Nhung did not argue”.\n• Chi tiết trong bài: “The phone tells me about the water,‘ he explains, ’but it can't smell the rice”.",
       "questions": [
         {
           "section": "Đọc hiểu",
@@ -880,7 +880,7 @@
             "ask for money"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Nhung did not argue”.",
           "wrongOptions": [
             {
@@ -912,19 +912,19 @@
           ],
           "correctIndex": 2,
           "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-          "whyCorrect": "Chi tiết trong bài: “The phone tells me about the water,“ he explains, ”but it can't smell the rice”.",
+          "whyCorrect": "Chi tiết trong bài: “The phone tells me about the water,‘ he explains, ’but it can't smell the rice”.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“Phones should not be used on farms” không đúng với bài. Chi tiết trong bài: “The phone tells me about the water,“ he explains, ”but it can't smell the rice”."
+              "why": "“Phones should not be used on farms” không đúng với bài. Chi tiết trong bài: “The phone tells me about the water,‘ he explains, ’but it can't smell the rice”."
             },
             {
               "index": 1,
-              "why": "“Rice smells better in the morning” không đúng với bài. Chi tiết trong bài: “The phone tells me about the water,“ he explains, ”but it can't smell the rice”."
+              "why": "“Rice smells better in the morning” không đúng với bài. Chi tiết trong bài: “The phone tells me about the water,‘ he explains, ’but it can't smell the rice”."
             },
             {
               "index": 3,
-              "why": "“Farmers do not need to go to school” không đúng với bài. Chi tiết trong bài: “The phone tells me about the water,“ he explains, ”but it can't smell the rice”."
+              "why": "“Farmers do not need to go to school” không đúng với bài. Chi tiết trong bài: “The phone tells me about the water,‘ he explains, ’but it can't smell the rice”."
             }
           ],
           "translationVi": "Bài học mà Nhung nói đến có lẽ là gì? – Công nghệ có ích nhưng không thay được kinh nghiệm.",
@@ -1202,7 +1202,7 @@
       "part": "WRITING",
       "title": "Bài 8. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
-      "summaryVi": "• As soon as + mệnh đề: ngay khi.\n• Twice as big as ↔ half as big as.\n• Câu hỏi có who làm chủ ngữ giữ nguyên trật tự, lùi thì.\n• Because of + danh từ.",
+      "summaryVi": "• As soon as + mệnh đề: ngay khi.\n• Twice as big as ↔ half as big as.\n• Câu hỏi có who làm chủ ngữ giữ nguyên trật tự, lùi thì.\n• Because + mệnh đề = because of + cụm danh từ.",
       "questions": [
         {
           "section": "Viết lại câu",
@@ -1274,18 +1274,20 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "Because the road was icy, the accident happened.\n→ The accident happened because ___",
+          "prompt": "Because the road was icy, the accident happened.\n→ The accident happened because of ___",
           "accepted": [
-            "of the icy road",
-            "of the ice on the road",
-            "of the road being icy",
+            "the icy road",
+            "ice on the road",
+            "the ice on the road",
+            "the road being icy",
             "The accident happened because of the icy road",
+            "The accident happened because of ice on the road",
             "The accident happened because of the ice on the road",
             "The accident happened because of the road being icy"
           ],
-          "explanationVi": "Because of + danh từ.",
+          "explanationVi": "Because + mệnh đề = because of + cụm danh từ.",
           "whyCorrect": "Câu hoàn chỉnh: The accident happened because of the icy road.",
-          "translationVi": "Tai nạn xảy ra vì đường đóng băng.",
+          "translationVi": "Vì đường đóng băng, tai nạn đã xảy ra.",
           "speakEn": "The accident happened because of the icy road."
         }
       ]

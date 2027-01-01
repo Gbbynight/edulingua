@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break; /eə/ trong pear, wear.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ thường đọc /i/ (happy), nhưng đọc /aɪ/ trong từ một âm tiết (sky) và trong apply, rely, deny, supply; giữa từ thường đọc /ɪ/ (mystery).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -880,7 +880,7 @@
             "did not include"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “the film left out her favourite person”.",
           "wrongOptions": [
             {
@@ -1006,12 +1006,12 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\n**Although** the shop **was** closed, we **couldn't** **buy** any bread.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**Although** the **shop** was closed, we couldn't **buy** any **bread**.",
           "options": [
             "Although",
-            "was",
-            "couldn't",
-            "buy"
+            "shop",
+            "buy",
+            "bread"
           ],
           "correctIndex": 0,
           "explanationVi": "Chỉ nguyên nhân dùng because.",
@@ -1019,15 +1019,15 @@
           "wrongOptions": [
             {
               "index": 1,
-              "why": "“was” dùng đúng trong câu này, không cần sửa."
+              "why": "“shop” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 2,
-              "why": "“couldn't” dùng đúng trong câu này, không cần sửa."
+              "why": "“buy” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“buy” dùng đúng trong câu này, không cần sửa."
+              "why": "“bread” dùng đúng trong câu này, không cần sửa."
             }
           ],
           "translationVi": "Vì cửa hàng đóng cửa, chúng tôi không mua được bánh mì.",

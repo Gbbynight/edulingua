@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, /ʃ/ trong sure, sugar và /ʒ/ trong television, usually.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); đọc /ɒ/ trong knowledge.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -616,7 +616,7 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (3): Students who eat a good breakfast usually ___ more attention in class and get better marks.",
           "options": [
-            "give",
+            "take",
             "make",
             "do",
             "pay"
@@ -627,7 +627,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Không nói give attention in class."
+              "why": "Không nói take attention in class."
             },
             {
               "index": 1,
@@ -648,7 +648,7 @@
           "prompt": "Chỗ trống (4): Those who skip it often feel tired ___ sleepy before lunchtime.",
           "options": [
             "but",
-            "or",
+            "so",
             "and",
             "so that"
           ],
@@ -662,7 +662,7 @@
             },
             {
               "index": 1,
-              "why": "Or nêu lựa chọn."
+              "why": "So nối hai mệnh đề, không nối hai tính từ."
             },
             {
               "index": 3,
@@ -849,7 +849,7 @@
             "children"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “we sit outside and look at the stars”.",
           "wrongOptions": [
             {
@@ -1229,29 +1229,53 @@
           "prompt": "“I will call you tomorrow,” Minh said to me.\n→ Minh told me that ___",
           "accepted": [
             "he would call me the next day",
+            "he'd call me the next day",
             "he would call me the following day",
+            "he'd call me the following day",
             "he would call me the day after",
+            "he'd call me the day after",
             "he would call me tomorrow",
+            "he'd call me tomorrow",
             "he would phone me the next day",
+            "he'd phone me the next day",
             "he would phone me the following day",
+            "he'd phone me the following day",
             "he would phone me the day after",
+            "he'd phone me the day after",
             "he would phone me tomorrow",
+            "he'd phone me tomorrow",
             "he would ring me the next day",
+            "he'd ring me the next day",
             "he would ring me the following day",
+            "he'd ring me the following day",
             "he would ring me the day after",
+            "he'd ring me the day after",
             "he would ring me tomorrow",
+            "he'd ring me tomorrow",
             "Minh told me that he would call me the next day",
+            "Minh told me that he'd call me the next day",
             "Minh told me that he would call me the following day",
+            "Minh told me that he'd call me the following day",
             "Minh told me that he would call me the day after",
+            "Minh told me that he'd call me the day after",
             "Minh told me that he would call me tomorrow",
+            "Minh told me that he'd call me tomorrow",
             "Minh told me that he would phone me the next day",
+            "Minh told me that he'd phone me the next day",
             "Minh told me that he would phone me the following day",
+            "Minh told me that he'd phone me the following day",
             "Minh told me that he would phone me the day after",
+            "Minh told me that he'd phone me the day after",
             "Minh told me that he would phone me tomorrow",
+            "Minh told me that he'd phone me tomorrow",
             "Minh told me that he would ring me the next day",
+            "Minh told me that he'd ring me the next day",
             "Minh told me that he would ring me the following day",
+            "Minh told me that he'd ring me the following day",
             "Minh told me that he would ring me the day after",
-            "Minh told me that he would ring me tomorrow"
+            "Minh told me that he'd ring me the day after",
+            "Minh told me that he would ring me tomorrow",
+            "Minh told me that he'd ring me tomorrow"
           ],
           "explanationVi": "Câu tường thuật: will → would, tomorrow → the next day.",
           "whyCorrect": "Câu hoàn chỉnh: Minh told me that he would call me the next day.",
@@ -1266,10 +1290,24 @@
           "accepted": [
             "salty that I can't eat it",
             "salty that I cannot eat it",
+            "salty that I am not able to eat it",
+            "salty I can't eat it",
+            "salty I cannot eat it",
+            "salty I am not able to eat it",
             "The soup is so salty that I can't eat it",
             "The soup is so salty that I cannot eat it",
+            "The soup is so salty that I am not able to eat it",
+            "The soup is so salty I can't eat it",
+            "The soup is so salty I cannot eat it",
+            "The soup is so salty I am not able to eat it",
             "salty that I can not eat it",
-            "The soup is so salty that I can not eat it"
+            "salty that I'm not able to eat it",
+            "salty I can not eat it",
+            "salty I'm not able to eat it",
+            "The soup is so salty that I can not eat it",
+            "The soup is so salty that I'm not able to eat it",
+            "The soup is so salty I can not eat it",
+            "The soup is so salty I'm not able to eat it"
           ],
           "explanationVi": "Too + tính từ + to V = so + tính từ + that + can't.",
           "whyCorrect": "Câu hoàn chỉnh: The soup is so salty that I can't eat it.",

@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ thường đọc /i/ (happy), nhưng đọc /aɪ/ trong từ một âm tiết (sky) và trong apply, rely, deny, supply; giữa từ thường đọc /ɪ/ (mystery).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -681,7 +681,7 @@
             "shy",
             "tall",
             "rich",
-            "busy"
+            "noisy"
           ],
           "correctIndex": 0,
           "explanationVi": "Shy: nhút nhát.",
@@ -697,7 +697,7 @@
             },
             {
               "index": 3,
-              "why": "Busy: bận, sai nghĩa."
+              "why": "Noisy: ồn ào, trái với hardly talked."
             }
           ],
           "translationVi": "Hồi mới đến trường này tôi rất nhút nhát và hầu như không nói chuyện với ai.",
@@ -849,7 +849,7 @@
             "give a part to others"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “they often share vegetables and fruit”.",
           "wrongOptions": [
             {
@@ -938,7 +938,7 @@
       "part": "LANGUAGE",
       "title": "Bài 6. Tìm phần gạch chân sai",
       "instructions": "Mỗi câu có bốn phần gạch chân, một phần bị sai. Chọn phần sai.",
-      "summaryVi": "• Câu hỏi có did: động từ chính ở dạng nguyên thể.\n• So sánh hơn: more + tính từ + than.\n• Tính từ + enough + to V.\n• Have to + V nguyên thể.",
+      "summaryVi": "• Câu hỏi có did: động từ chính ở dạng nguyên thể.\n• So sánh hơn: (much) more + tính từ + than.\n• Tính từ + enough + to V.\n• Have to + V nguyên thể.",
       "questions": [
         {
           "section": "Tìm lỗi sai",
@@ -975,7 +975,7 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nThis sofa **is** **more** **comfortable** **as** the wooden chair.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nThis sofa **is** much **more** **comfortable** **as** the wooden chair.",
           "options": [
             "is",
             "more",
@@ -983,8 +983,8 @@
             "as"
           ],
           "correctIndex": 3,
-          "explanationVi": "So sánh hơn: more + tính từ + than.",
-          "whyCorrect": "Câu đúng: This sofa is more comfortable than the wooden chair. Sửa: as → than.",
+          "explanationVi": "So sánh hơn: (much) more + tính từ + than.",
+          "whyCorrect": "Câu đúng: This sofa is much more comfortable than the wooden chair. Sửa: as → than.",
           "wrongOptions": [
             {
               "index": 0,
@@ -999,8 +999,8 @@
               "why": "“comfortable” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Chiếc ghế sofa này thoải mái hơn ghế gỗ.",
-          "speakEn": "This sofa is more comfortable than the wooden chair."
+          "translationVi": "Chiếc ghế sofa này thoải mái hơn ghế gỗ nhiều.",
+          "speakEn": "This sofa is much more comfortable than the wooden chair."
         },
         {
           "section": "Tìm lỗi sai",
@@ -1212,8 +1212,20 @@
           "accepted": [
             "younger than my father",
             "younger than my father is",
+            "not as old as my father",
+            "not as old as my father is",
+            "not so old as my father",
+            "not so old as my father is",
             "My mother is younger than my father",
-            "My mother is younger than my father is"
+            "My mother is younger than my father is",
+            "My mother is not as old as my father",
+            "My mother is not as old as my father is",
+            "My mother is not so old as my father",
+            "My mother is not so old as my father is",
+            "My mother isn't as old as my father",
+            "My mother isn't as old as my father is",
+            "My mother isn't so old as my father",
+            "My mother isn't so old as my father is"
           ],
           "explanationVi": "So sánh hơn với tính từ trái nghĩa: older ↔ younger.",
           "whyCorrect": "Câu hoàn chỉnh: My mother is younger than my father.",
@@ -1243,17 +1255,17 @@
           "prompt": "If you don't water the plants, they will die.\n→ Unless ___",
           "accepted": [
             "you water the plants, they will die",
+            "you water the plants, they'll die",
             "you water them, the plants will die",
             "you water the plants they will die",
+            "you water the plants they'll die",
             "you water them the plants will die",
             "Unless you water the plants, they will die",
+            "Unless you water the plants, they'll die",
             "Unless you water them, the plants will die",
             "Unless you water the plants they will die",
-            "Unless you water them the plants will die",
-            "you water the plants, they'll die",
-            "you water the plants they'll die",
-            "Unless you water the plants, they'll die",
-            "Unless you water the plants they'll die"
+            "Unless you water the plants they'll die",
+            "Unless you water them the plants will die"
           ],
           "explanationVi": "Unless = If … not.",
           "whyCorrect": "Câu hoàn chỉnh: Unless you water the plants, they will die.",

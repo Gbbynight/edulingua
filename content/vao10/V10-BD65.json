@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
       "questions": [
         {
           "section": "Phát âm",
@@ -880,7 +880,7 @@
             "immediately"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “The watch called Thao's father at once”.",
           "wrongOptions": [
             {
@@ -938,7 +938,7 @@
       "part": "LANGUAGE",
       "title": "Bài 6. Tìm phần gạch chân sai",
       "instructions": "Mỗi câu có bốn phần gạch chân, một phần bị sai. Chọn phần sai.",
-      "summaryVi": "• So sánh nhất + in our family.\n• How long + hiện tại hoàn thành: has … stood.\n• So nêu kết quả: nên.\n• Chủ ngữ số nhiều these flowers: smell.",
+      "summaryVi": "• So sánh nhất + in our family.\n• How long + hiện tại hoàn thành: has … stood (this tree là số ít).\n• So nêu kết quả: nên.\n• Chủ ngữ số nhiều these flowers: smell.",
       "questions": [
         {
           "section": "Tìm lỗi sai",
@@ -975,16 +975,16 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nHow **long** **does** this tree **stood** **in** the yard?",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nHow **long** **have** this tree **stood** **in** the yard?",
           "options": [
             "long",
-            "does",
+            "have",
             "stood",
             "in"
           ],
           "correctIndex": 1,
-          "explanationVi": "How long + hiện tại hoàn thành: has … stood.",
-          "whyCorrect": "Câu đúng: How long has this tree stood in the yard? Sửa: does → has.",
+          "explanationVi": "How long + hiện tại hoàn thành: has … stood (this tree là số ít).",
+          "whyCorrect": "Câu đúng: How long has this tree stood in the yard? Sửa: have → has.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1212,10 +1212,13 @@
           "accepted": [
             "far from the post office",
             "a long way from the post office",
+            "far away from the post office",
             "My house isn't far from the post office",
             "My house isn't a long way from the post office",
+            "My house isn't far away from the post office",
             "My house is not far from the post office",
-            "My house is not a long way from the post office"
+            "My house is not a long way from the post office",
+            "My house is not far away from the post office"
           ],
           "explanationVi": "Near = not far from.",
           "whyCorrect": "Câu hoàn chỉnh: My house isn't far from the post office.",

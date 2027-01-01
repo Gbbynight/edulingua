@@ -494,12 +494,13 @@
           "type": "TEXT",
           "prompt": "Good ___ is important if you want to have many friends. (BEHAVE)",
           "accepted": [
-            "behaviour/behavior"
+            "behaviour",
+            "behavior"
           ],
           "explanationVi": "Behave → behaviour: cách cư xử (danh từ sau good).",
-          "whyCorrect": "Câu hoàn chỉnh: Good behaviour/behavior is important if you want to have many friends.",
+          "whyCorrect": "Câu hoàn chỉnh: Good behaviour is important if you want to have many friends.",
           "translationVi": "Cư xử tốt rất quan trọng nếu bạn muốn có nhiều bạn.",
-          "speakEn": "Good behaviour/behavior is important if you want to have many friends."
+          "speakEn": "Good behaviour is important if you want to have many friends."
         },
         {
           "section": "Cấu tạo từ",
@@ -679,7 +680,7 @@
           "prompt": "Chỗ trống (5): I want to sleep more and ___ less time looking at my phone.",
           "options": [
             "cost",
-            "waste",
+            "last",
             "spend",
             "pay"
           ],
@@ -693,7 +694,7 @@
             },
             {
               "index": 1,
-              "why": "Waste: lãng phí, trái ý."
+              "why": "Last: kéo dài, không đi với tân ngữ time ở đây."
             },
             {
               "index": 3,
@@ -880,7 +881,7 @@
             "covered"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Her picture showed round houses joined by bridges”.",
           "wrongOptions": [
             {
@@ -944,24 +945,24 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nHow **often** **are** you **go** **swimming**? – Twice a week.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**How** **often** **are** you go **swimming**? – Twice a week.",
           "options": [
+            "How",
             "often",
             "are",
-            "go",
             "swimming"
           ],
-          "correctIndex": 1,
+          "correctIndex": 2,
           "explanationVi": "Go là động từ thường nên dùng trợ động từ do.",
           "whyCorrect": "Câu đúng: How often do you go swimming? – Twice a week. Sửa: are → do.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“often” dùng đúng trong câu này, không cần sửa."
+              "why": "“How” dùng đúng trong câu này, không cần sửa."
             },
             {
-              "index": 2,
-              "why": "“go” dùng đúng trong câu này, không cần sửa."
+              "index": 1,
+              "why": "“often” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
@@ -1266,9 +1267,9 @@
             "Are stamps sold at that shop by them"
           ],
           "explanationVi": "Câu hỏi bị động hiện tại đơn: Are + S + V3.",
-          "whyCorrect": "Câu hoàn chỉnh: Are stamps sold at that shop.",
+          "whyCorrect": "Câu hoàn chỉnh: Are stamps sold at that shop?",
           "translationVi": "Cửa hàng đó có bán tem không?",
-          "speakEn": "Are stamps sold at that shop."
+          "speakEn": "Are stamps sold at that shop?"
         }
       ]
     }

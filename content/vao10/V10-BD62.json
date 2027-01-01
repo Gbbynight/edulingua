@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
+      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break; /eə/ trong pear, wear.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -518,14 +518,14 @@
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "They have been ___ married for twenty years. (HAPPY)",
+          "prompt": "They love each other very much and have been ___ married for twenty years. (HAPPY)",
           "accepted": [
             "happily"
           ],
           "explanationVi": "Happy → happily: một cách hạnh phúc (trạng từ bổ nghĩa cho married).",
-          "whyCorrect": "Câu hoàn chỉnh: They have been happily married for twenty years.",
-          "translationVi": "Họ sống hạnh phúc bên nhau đã hai mươi năm.",
-          "speakEn": "They have been happily married for twenty years."
+          "whyCorrect": "Câu hoàn chỉnh: They love each other very much and have been happily married for twenty years.",
+          "translationVi": "Họ rất yêu nhau và đã sống hạnh phúc bên nhau hai mươi năm.",
+          "speakEn": "They love each other very much and have been happily married for twenty years."
         },
         {
           "section": "Cấu tạo từ",
@@ -880,7 +880,7 @@
             "in a sad way"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Many old people could not read, so they asked him to read their letters aloud”.",
           "wrongOptions": [
             {
@@ -1212,13 +1212,17 @@
           "accepted": [
             "about having lunch at that café",
             "about we have lunch at that café",
+            "about having lunch at that cafe",
+            "about we have lunch at that cafe",
             "How about having lunch at that café",
-            "How about we have lunch at that café"
+            "How about we have lunch at that café",
+            "How about having lunch at that cafe",
+            "How about we have lunch at that cafe"
           ],
           "explanationVi": "How about + V-ing?: gợi ý.",
-          "whyCorrect": "Câu hoàn chỉnh: How about having lunch at that café.",
+          "whyCorrect": "Câu hoàn chỉnh: How about having lunch at that café?",
           "translationVi": "Mình ăn trưa ở quán đó nhé?",
-          "speakEn": "How about having lunch at that café."
+          "speakEn": "How about having lunch at that café?"
         },
         {
           "section": "Viết lại câu",
@@ -1227,16 +1231,16 @@
           "prompt": "Nobody has cleaned this room for weeks.\n→ This room ___",
           "accepted": [
             "has not been cleaned for weeks",
-            "has not been cleaned for weeks by anybody",
-            "has not been cleaned for weeks by anyone",
             "hasn't been cleaned for weeks",
+            "has not been cleaned for weeks by anybody",
             "hasn't been cleaned for weeks by anybody",
+            "has not been cleaned for weeks by anyone",
             "hasn't been cleaned for weeks by anyone",
             "This room has not been cleaned for weeks",
-            "This room has not been cleaned for weeks by anybody",
-            "This room has not been cleaned for weeks by anyone",
             "This room hasn't been cleaned for weeks",
+            "This room has not been cleaned for weeks by anybody",
             "This room hasn't been cleaned for weeks by anybody",
+            "This room has not been cleaned for weeks by anyone",
             "This room hasn't been cleaned for weeks by anyone"
           ],
           "explanationVi": "Bị động hiện tại hoàn thành: has not been V3.",
@@ -1252,8 +1256,12 @@
           "accepted": [
             "noisy that we couldn't talk",
             "noisy that we could not talk",
+            "noisy we couldn't talk",
+            "noisy we could not talk",
             "The street was so noisy that we couldn't talk",
-            "The street was so noisy that we could not talk"
+            "The street was so noisy that we could not talk",
+            "The street was so noisy we couldn't talk",
+            "The street was so noisy we could not talk"
           ],
           "explanationVi": "So + tính từ + that.",
           "whyCorrect": "Câu hoàn chỉnh: The street was so noisy that we couldn't talk.",
@@ -1268,23 +1276,23 @@
           "accepted": [
             "had a map, I could show you the way",
             "had a map, I would show you the way",
+            "had a map, I'd show you the way",
             "had a map, I would be able to show you the way",
+            "had a map, I'd be able to show you the way",
             "had a map I could show you the way",
             "had a map I would show you the way",
+            "had a map I'd show you the way",
             "had a map I would be able to show you the way",
+            "had a map I'd be able to show you the way",
             "If I had a map, I could show you the way",
             "If I had a map, I would show you the way",
+            "If I had a map, I'd show you the way",
             "If I had a map, I would be able to show you the way",
+            "If I had a map, I'd be able to show you the way",
             "If I had a map I could show you the way",
             "If I had a map I would show you the way",
-            "If I had a map I would be able to show you the way",
-            "had a map, I'd show you the way",
-            "had a map, I'd be able to show you the way",
-            "had a map I'd show you the way",
-            "had a map I'd be able to show you the way",
-            "If I had a map, I'd show you the way",
-            "If I had a map, I'd be able to show you the way",
             "If I had a map I'd show you the way",
+            "If I had a map I would be able to show you the way",
             "If I had a map I'd be able to show you the way"
           ],
           "explanationVi": "Câu điều kiện loại 2: If + quá khứ đơn, could/would + V.",

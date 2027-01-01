@@ -26,7 +26,9 @@ def MC(line, kind):
 def W(line):
     p, a, rule, vi = cut(line, 4)
     assert re.search(r"\([A-Z]+\)$", p) and "___" in p, p
-    return fw(p, a, stop(rule), f"Câu hoàn chỉnh: {re.sub(r' *[(][A-Z]+[)]$', '', p).replace('___', a)}", vi)
+    acc = [x.strip() for x in a.split("//")]
+    if p.startswith("___"): acc = [cap(x) for x in acc]
+    return fw(p, "|".join(acc), stop(rule), f"Câu hoàn chỉnh: {re.sub(r' *[(][A-Z]+[)]$', '', p).replace('___', acc[0])}", vi)
 
 def gaps(raw):
     items, lv = [], []
@@ -46,8 +48,10 @@ def Q(line, text):
     lv, p = int(p[0]), p[1:].strip()
     flat = lambda s: re.sub(r"[“”\"]", "", s)
     if ev[0] != "~": assert all(x.strip().rstrip(".") in flat(text) for x in flat(ev).split("…") if x.strip()), ("dẫn chứng", ev)
+    ev = ev.replace("“", "‘").replace("”", "’")
     hint = stop(ev[1:]) if ev[0] == "~" else f"Chi tiết trong bài: “{ev.strip('.')}”."
     rule = "Đọc lướt cả bài, chú ý ý chung của các đoạn." if ev[0] == "~" else "Tìm câu chứa thông tin trong bài rồi so với từng phương án."
+    if re.match(r"The (word|phrase)", p): rule = "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa."
     return ask(p, "|".join((a, b, c, d)), rule, hint, [f"“{x.rstrip('.')}” không đúng với bài. {hint}" for x in (b, c, d)], vi), lv, hint
 
 def E(line):
@@ -62,12 +66,32 @@ def Kx(line):
     p, a, b, c, d, rule, why, vi = cut(line, 8)
     return pick(p, "|".join((a, b, c, d)), stop(rule), f"Câu đúng: {a}", three(why), vi)
 
+PRON = "I|you|he|she|it|we|they|who"
+NOT = [("can not", "can't"), ("cannot", "can't"), ("will not", "won't")] + [(f"{v} not", f"{v}n't") for v in "do does did is are was were has have had could would should must".split()]
+def short(a):
+    """Thêm cách viết rút gọn hoặc đầy đủ của một đáp án: he would → he'd, did not ↔ didn't…"""
+    out = [a]
+    def add(f):
+        for x in list(out):
+            y = f(x)
+            if y != x and y not in out: out.append(y)
+    for full, cut_ in NOT:
+        add(lambda x: re.sub(rf"\b{full}\b", cut_, x)); add(lambda x: re.sub(rf"(?<!\w){re.escape(cut_)}\b", "cannot" if full == "can not" else full, x))
+    add(lambda x: re.sub(rf"\b({PRON}) would\b(?! not)", r"\1'd", x, flags=re.I))
+    add(lambda x: re.sub(rf"\b({PRON}) had (?=(?:\w+ed|\w+en|been|lost|left|had|made|told|gone|done|told|bought|got|met)\b)", r"\1'd ", x, flags=re.I))
+    add(lambda x: re.sub(rf"\b({PRON}) will\b(?! not)", r"\1'll", x, flags=re.I))
+    add(lambda x: re.sub(r"\b(I|you|we|they) have (?=(?:ever |never )?(?:\w+ed|\w+en|been|read|had|met|made|done|seen|visited)\b)", r"\1've ", x, flags=re.I))
+    return out
+
 def X(line):
     p, a, rule, vi = cut(line, 4)
     orig, start = [x.strip() for x in p.split("→")]; assert start.endswith("___"), p
     start = start[:-3].strip()
-    acc = ex(a); acc = list(dict.fromkeys(acc + [v for x in acc for v in _commas(x)]))
-    full = f"{start} {stop(acc[0])}"
+    acc = [y for x in ex(a) for y in short(x)]
+    if start.endswith(" so"): acc += [x.replace(" that ", " ", 1) for x in acc if " that " in x]
+    acc = list(dict.fromkeys(acc + [v for x in acc for v in _commas(x)]))
+    asks = re.match(r"(How|What|When|Whose|Do|Are|Is|Did|Would|Shall)\b", start)
+    full = f"{start} {acc[0].rstrip('.')}?" if asks else f"{start} {stop(acc[0])}"
     return m_t("Viết lại câu", f"{orig}\n→ {start} ___", acc + [f"{start} {x}" for x in acc], stop(rule), f"Câu hoàn chỉnh: {full}", vi, None, full, skill="Writing")
 
 def sec_of(n): return {k: v.strip() for k, v in re.findall(r"^#(\w+)\n(.*?)(?=^#|\Z)", (HERE / "sets" / f"{n}.txt").read_text(encoding="utf-8"), re.S | re.M)}

@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -849,7 +849,7 @@
             "very modern"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “They are quite expensive, and some families cannot afford them”.",
           "wrongOptions": [
             {
@@ -1240,8 +1240,20 @@
           "accepted": [
             "I could swim",
             "that I could swim",
+            "I knew how to swim",
+            "that I knew how to swim",
+            "I was able to swim",
+            "I were able to swim",
+            "that I was able to swim",
+            "that I were able to swim",
             "I wish I could swim",
-            "I wish that I could swim"
+            "I wish that I could swim",
+            "I wish I knew how to swim",
+            "I wish that I knew how to swim",
+            "I wish I was able to swim",
+            "I wish I were able to swim",
+            "I wish that I was able to swim",
+            "I wish that I were able to swim"
           ],
           "explanationVi": "Wish + could + V: ước điều trái với hiện tại.",
           "whyCorrect": "Câu hoàn chỉnh: I wish I could swim.",
@@ -1256,8 +1268,10 @@
           "accepted": [
             "is spoken in many countries",
             "is spoken in many countries by people",
+            "is spoken by people in many countries",
             "English is spoken in many countries",
-            "English is spoken in many countries by people"
+            "English is spoken in many countries by people",
+            "English is spoken by people in many countries"
           ],
           "explanationVi": "Bị động hiện tại đơn: am/is/are + V3.",
           "whyCorrect": "Câu hoàn chỉnh: English is spoken in many countries.",

@@ -332,9 +332,9 @@
           "prompt": "He talked about the films and the actors ___ he liked best.",
           "options": [
             "that",
-            "who",
-            "which",
-            "whom"
+            "what",
+            "whose",
+            "where"
           ],
           "correctIndex": 0,
           "explanationVi": "That thay cho cả vật lẫn người.",
@@ -342,15 +342,15 @@
           "wrongOptions": [
             {
               "index": 1,
-              "why": "Who chỉ thay cho người."
+              "why": "What không đứng sau danh từ để làm đại từ quan hệ."
             },
             {
               "index": 2,
-              "why": "Which chỉ thay cho vật."
+              "why": "Whose cần danh từ theo sau."
             },
             {
               "index": 3,
-              "why": "Whom chỉ thay cho người."
+              "why": "Where thay cho nơi chốn."
             }
           ],
           "translationVi": "Anh ấy nói về những bộ phim và diễn viên mình thích nhất.",
@@ -880,7 +880,7 @@
             "surprised"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Many people would have been discouraged, but he later said that being almost deaf helped him”.",
           "wrongOptions": [
             {
@@ -1076,7 +1076,7 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nWere / I / you / I / talk / the doctor / about / that pain.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nIf / I / be / you / I / talk / the doctor / about / that pain.",
           "options": [
             "If I were you, I will talk to the doctor about that pain.",
             "If I were you, I would talk to the doctor about that pain.",
@@ -1268,45 +1268,45 @@
           "prompt": "I missed the bus because I overslept.\n→ If I ___",
           "accepted": [
             "had not overslept, I wouldn't have missed the bus",
-            "had not overslept, I would not have missed the bus",
             "hadn't overslept, I wouldn't have missed the bus",
+            "had not overslept, I would not have missed the bus",
             "hadn't overslept, I would not have missed the bus",
             "had not overslept, I would have caught the bus",
             "hadn't overslept, I would have caught the bus",
+            "had not overslept, I'd have caught the bus",
+            "hadn't overslept, I'd have caught the bus",
             "had not overslept I wouldn't have missed the bus",
-            "had not overslept I would not have missed the bus",
             "hadn't overslept I wouldn't have missed the bus",
+            "had not overslept I would not have missed the bus",
             "hadn't overslept I would not have missed the bus",
             "had not overslept I would have caught the bus",
             "hadn't overslept I would have caught the bus",
+            "had not overslept I'd have caught the bus",
+            "hadn't overslept I'd have caught the bus",
             "If I had not overslept, I wouldn't have missed the bus",
-            "If I had not overslept, I would not have missed the bus",
             "If I hadn't overslept, I wouldn't have missed the bus",
+            "If I had not overslept, I would not have missed the bus",
             "If I hadn't overslept, I would not have missed the bus",
             "If I had not overslept, I would have caught the bus",
             "If I hadn't overslept, I would have caught the bus",
+            "If I had not overslept, I'd have caught the bus",
+            "If I hadn't overslept, I'd have caught the bus",
             "If I had not overslept I wouldn't have missed the bus",
-            "If I had not overslept I would not have missed the bus",
             "If I hadn't overslept I wouldn't have missed the bus",
+            "If I had not overslept I would not have missed the bus",
             "If I hadn't overslept I would not have missed the bus",
             "If I had not overslept I would have caught the bus",
             "If I hadn't overslept I would have caught the bus",
+            "If I had not overslept I'd have caught the bus",
+            "If I hadn't overslept I'd have caught the bus",
             "had not overslept, I'd not have missed the bus",
             "hadn't overslept, I'd not have missed the bus",
-            "had not overslept, I'd have caught the bus",
-            "hadn't overslept, I'd have caught the bus",
             "had not overslept I'd not have missed the bus",
             "hadn't overslept I'd not have missed the bus",
-            "had not overslept I'd have caught the bus",
-            "hadn't overslept I'd have caught the bus",
             "If I had not overslept, I'd not have missed the bus",
             "If I hadn't overslept, I'd not have missed the bus",
-            "If I had not overslept, I'd have caught the bus",
-            "If I hadn't overslept, I'd have caught the bus",
             "If I had not overslept I'd not have missed the bus",
-            "If I hadn't overslept I'd not have missed the bus",
-            "If I had not overslept I'd have caught the bus",
-            "If I hadn't overslept I'd have caught the bus"
+            "If I hadn't overslept I'd not have missed the bus"
           ],
           "explanationVi": "Câu điều kiện loại 3: If + had V3, would have V3.",
           "whyCorrect": "Câu hoàn chỉnh: If I had not overslept, I wouldn't have missed the bus.",

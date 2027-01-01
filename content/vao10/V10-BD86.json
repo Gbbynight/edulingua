@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break; /eə/ trong pear, wear.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -520,7 +520,8 @@
           "type": "TEXT",
           "prompt": "Thank you for your useful ___. (SUGGEST)",
           "accepted": [
-            "suggestion"
+            "suggestion",
+            "suggestions"
           ],
           "explanationVi": "Suggest → suggestion: lời gợi ý (danh từ sau your useful).",
           "whyCorrect": "Câu hoàn chỉnh: Thank you for your useful suggestion.",
@@ -709,7 +710,7 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (6): Her back does not hurt any more, and I sleep like a ___.",
           "options": [
-            "king",
+            "tree",
             "clock",
             "bell",
             "log"
@@ -720,7 +721,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "King không đi với sleep like trong thành ngữ này."
+              "why": "Tree: cái cây, không dùng trong thành ngữ này."
             },
             {
               "index": 1,
@@ -742,7 +743,7 @@
       "part": "READING",
       "title": "Bài 5. Đọc hiểu",
       "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
-      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Cả bài kể chuyến đi Úc hai tuần của gia đình người viết.\n• Chi tiết trong bài: “In Australia, Christmas comes in the middle of summer”.\n• Chi tiết trong bài: “a koala sleeps for about twenty hours a day”.\n• Chi tiết trong bài: “Australia is a very dry country and it sometimes does not rain for months”.\n• Chi tiết trong bài: “We left Ha Noi in thick coats, and nine hours later we were in the hot sun”.\n• Chi tiết trong bài: “Then I added “four minutes””.",
+      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Cả bài kể chuyến đi Úc hai tuần của gia đình người viết.\n• Chi tiết trong bài: “In Australia, Christmas comes in the middle of summer”.\n• Chi tiết trong bài: “a koala sleeps for about twenty hours a day”.\n• Chi tiết trong bài: “Australia is a very dry country and it sometimes does not rain for months”.\n• Chi tiết trong bài: “We left Ha Noi in thick coats, and nine hours later we were in the hot sun”.\n• Chi tiết trong bài: “Then I added ‘four minutes’”.",
       "questions": [
         {
           "section": "Đọc hiểu",
@@ -880,7 +881,7 @@
             "most unusual"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “We left Ha Noi in thick coats, and nine hours later we were in the hot sun”.",
           "wrongOptions": [
             {
@@ -912,19 +913,19 @@
           ],
           "correctIndex": 1,
           "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-          "whyCorrect": "Chi tiết trong bài: “Then I added “four minutes””.",
+          "whyCorrect": "Chi tiết trong bài: “Then I added ‘four minutes’”.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“The writer is always late for school” không đúng với bài. Chi tiết trong bài: “Then I added “four minutes””."
+              "why": "“The writer is always late for school” không đúng với bài. Chi tiết trong bài: “Then I added ‘four minutes’”."
             },
             {
               "index": 2,
-              "why": "“Trang gave it to them as a present” không đúng với bài. Chi tiết trong bài: “Then I added “four minutes””."
+              "why": "“Trang gave it to them as a present” không đúng với bài. Chi tiết trong bài: “Then I added ‘four minutes’”."
             },
             {
               "index": 3,
-              "why": "“The family likes long showers” không đúng với bài. Chi tiết trong bài: “Then I added “four minutes””."
+              "why": "“The family likes long showers” không đúng với bài. Chi tiết trong bài: “Then I added ‘four minutes’”."
             }
           ],
           "translationVi": "Vì sao giờ phòng tắm nhà người viết có đồng hồ? – Gia đình muốn dùng ít nước hơn.",
@@ -1037,9 +1038,9 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nIf the weather **is** **good** tomorrow, we **would go** **fishing**.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nIf the **weather** is **good** tomorrow, we **would go** **fishing**.",
           "options": [
-            "is",
+            "weather",
             "good",
             "would go",
             "fishing"
@@ -1050,7 +1051,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“is” dùng đúng trong câu này, không cần sửa."
+              "why": "“weather” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 1,
@@ -1212,8 +1213,12 @@
           "accepted": [
             "selling my bike",
             "having sold my bike",
+            "I sold my bike",
+            "that I sold my bike",
             "I regret selling my bike",
-            "I regret having sold my bike"
+            "I regret having sold my bike",
+            "I regret I sold my bike",
+            "I regret that I sold my bike"
           ],
           "explanationVi": "Regret + V-ing.",
           "whyCorrect": "Câu hoàn chỉnh: I regret selling my bike.",

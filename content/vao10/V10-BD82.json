@@ -735,8 +735,8 @@
           "speakEn": "Small actions can make a difference if everyone joins in."
         }
       ],
-      "passage": "Last summer, our electricity bill was so high that my father called a family meeting. “We are (1) ___ electricity,” he said. “Let's see what we can do.”\n\nMy sister and I walked around the house with a notebook. We found lights (2) ___ empty rooms, a television that nobody was watching and a fridge door that did not close properly. We were surprised by (3) ___ electricity we used without thinking.\n\nSo we made some simple rules. Turn off the lights when you leave a room. Do not (4) ___ the TV running when nobody is there. Use the fan instead of the air conditioner on cooler days. We also replaced our old light bulbs with LED ones, (5) ___ use much less power and last longer.\n\nAfter two months, our bill went down by a third. My father used the money to take us out for ice cream. Saving electricity is also good for the environment, because most power stations still burn coal. Small actions can (6) ___ if everyone joins in.",
-      "passageVi": "Hè năm ngoái, hóa đơn tiền điện nhà tôi cao đến nỗi bố gọi họp gia đình. “Chúng ta đang (1) lãng phí điện,” bố nói. “Xem có thể làm gì nào.”\n\nChị tôi và tôi cầm sổ đi quanh nhà. Chúng tôi thấy đèn sáng (2) trong những phòng trống, chiếc ti vi không ai xem và cánh cửa tủ lạnh đóng không khít. Chúng tôi ngạc nhiên vì mình đã dùng (3) bao nhiêu điện mà không để ý.\n\nVì vậy chúng tôi đặt ra vài quy tắc đơn giản. Tắt đèn khi ra khỏi phòng. Đừng (4) để ti vi chạy khi không có ai ở đó. Dùng quạt thay cho điều hòa vào những ngày mát hơn. Chúng tôi cũng thay bóng đèn cũ bằng bóng LED, (5) loại dùng ít điện hơn nhiều và bền hơn.\n\nSau hai tháng, hóa đơn giảm một phần ba. Bố dùng số tiền đó đưa chúng tôi đi ăn kem. Tiết kiệm điện còn tốt cho môi trường, vì phần lớn nhà máy điện vẫn đốt than. Những hành động nhỏ có thể (6) tạo ra thay đổi nếu mọi người cùng tham gia."
+      "passage": "Last summer, our electricity bill was so high that my father called a family meeting. “We are (1) ___ electricity,” he said. “Let's see what we can do.”\n\nMy sister and I walked around the house with a notebook. We found lights (2) ___ empty rooms, a television that nobody was watching and a fridge door that did not close properly. We were surprised by (3) ___ electricity we used without thinking.\n\nSo we made some simple rules. Turn off the lights when you leave a room. Do not (4) ___ the TV running when nobody is there. Use the fan instead of the air conditioner on cooler days. We also replaced our old light bulbs with LED ones, (5) ___ use much less power and last longer.\n\nAfter two months, our bill went down by a third. My father used the money to take us out for ice cream. Saving electricity is also good for the environment, because many power stations still burn coal. Small actions can (6) ___ if everyone joins in.",
+      "passageVi": "Hè năm ngoái, hóa đơn tiền điện nhà tôi cao đến nỗi bố gọi họp gia đình. “Chúng ta đang (1) lãng phí điện,” bố nói. “Xem có thể làm gì nào.”\n\nChị tôi và tôi cầm sổ đi quanh nhà. Chúng tôi thấy đèn sáng (2) trong những phòng trống, chiếc ti vi không ai xem và cánh cửa tủ lạnh đóng không khít. Chúng tôi ngạc nhiên vì mình đã dùng (3) bao nhiêu điện mà không để ý.\n\nVì vậy chúng tôi đặt ra vài quy tắc đơn giản. Tắt đèn khi ra khỏi phòng. Đừng (4) để ti vi chạy khi không có ai ở đó. Dùng quạt thay cho điều hòa vào những ngày mát hơn. Chúng tôi cũng thay bóng đèn cũ bằng bóng LED, (5) loại dùng ít điện hơn nhiều và bền hơn.\n\nSau hai tháng, hóa đơn giảm một phần ba. Bố dùng số tiền đó đưa chúng tôi đi ăn kem. Tiết kiệm điện còn tốt cho môi trường, vì nhiều nhà máy điện vẫn đốt than. Những hành động nhỏ có thể (6) tạo ra thay đổi nếu mọi người cùng tham gia."
     },
     {
       "part": "READING",
@@ -880,7 +880,7 @@
             "very bad"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “We were terrible at it! The stick went backwards”.",
           "wrongOptions": [
             {
@@ -1214,10 +1214,18 @@
             "expensive that we did not buy it",
             "expensive that we couldn't buy it",
             "expensive that we could not buy it",
+            "expensive we didn't buy it",
+            "expensive we did not buy it",
+            "expensive we couldn't buy it",
+            "expensive we could not buy it",
             "The house was so expensive that we didn't buy it",
             "The house was so expensive that we did not buy it",
             "The house was so expensive that we couldn't buy it",
-            "The house was so expensive that we could not buy it"
+            "The house was so expensive that we could not buy it",
+            "The house was so expensive we didn't buy it",
+            "The house was so expensive we did not buy it",
+            "The house was so expensive we couldn't buy it",
+            "The house was so expensive we could not buy it"
           ],
           "explanationVi": "So + tính từ + that.",
           "whyCorrect": "Câu hoàn chỉnh: The house was so expensive that we didn't buy it.",
@@ -1233,14 +1241,17 @@
             "owns this dog",
             "this dog belongs to",
             "the owner of this dog is",
+            "is the owner of this dog",
             "Do you know who owns this dog",
             "Do you know who this dog belongs to",
-            "Do you know who the owner of this dog is"
+            "Do you know who the owner of this dog is",
+            "Do you know who is the owner of this dog",
+            "Do you know who's the owner of this dog"
           ],
           "explanationVi": "Câu hỏi gián tiếp với who.",
-          "whyCorrect": "Câu hoàn chỉnh: Do you know who owns this dog.",
+          "whyCorrect": "Câu hoàn chỉnh: Do you know who owns this dog?",
           "translationVi": "Bạn có biết ai là chủ con chó này không?",
-          "speakEn": "Do you know who owns this dog."
+          "speakEn": "Do you know who owns this dog?"
         },
         {
           "section": "Viết lại câu",

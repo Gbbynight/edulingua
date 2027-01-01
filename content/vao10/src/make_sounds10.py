@@ -1,4 +1,5 @@
-"""Chọn câu phát âm cho Bộ đề 43–100 từ các từ đã có phiên âm trong kho đề, không lặp lại câu cũ → sounds10.json."""
+"""Chọn câu phát âm cho Bộ đề 43–100 từ các từ đã có phiên âm trong kho đề, không lặp lại câu cũ → sounds10.json.
+Đã chạy một lần để tạo sounds10.json; sau đó phần quy tắc và một từ (political) được sửa tay trong sounds10.json, nên đừng chạy lại đè lên."""
 import collections, glob, json, pathlib, random, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -20,7 +21,7 @@ for f in sorted(glob.glob(str(ROOT / "hsg*" / "*.json")) + glob.glob(str(ROOT / 
 
 sys.path.insert(0, str(ROOT / "hsg6" / "src"))
 from kit6 import TIPS  # noqa: E402
-SKIP = set("color theater center circle drugstore chic moustache brochure champagne parachute myths seldom thorough method wolf goose sock boot boots honest use wicked evil bathe either neither gather worthy chaos orchid chorus eyebrow elbow owl naked ragged woman lyrics".split())
+SKIP = set("politics color theater center circle drugstore chic moustache brochure champagne parachute myths seldom thorough method wolf goose sock boot boots honest use wicked evil bathe either neither gather worthy chaos orchid chorus eyebrow elbow owl naked ragged woman lyrics".split())
 rng, used = random.Random(1010), collections.Counter()
 kind = lambda g, o: "s cuối" if g == "s" and o.endswith("**s**") else g
 banks = collections.defaultdict(lambda: collections.defaultdict(list))

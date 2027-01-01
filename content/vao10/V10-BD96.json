@@ -880,7 +880,7 @@
             "follow"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “They also shelter young fish and crabs”.",
           "wrongOptions": [
             {
@@ -944,14 +944,14 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\n**If** she **hadn't** missed the bus, she **wouldn't be** late for school **yesterday**.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**If** she **hadn't** **missed** the bus, she **wouldn't be** late for school yesterday.",
           "options": [
             "If",
             "hadn't",
-            "wouldn't be",
-            "yesterday"
+            "missed",
+            "wouldn't be"
           ],
-          "correctIndex": 2,
+          "correctIndex": 3,
           "explanationVi": "Câu điều kiện loại 3: would have V3.",
           "whyCorrect": "Câu đúng: If she hadn't missed the bus, she wouldn't have been late for school yesterday. Sửa: wouldn't be → wouldn't have been.",
           "wrongOptions": [
@@ -964,8 +964,8 @@
               "why": "“hadn't” dùng đúng trong câu này, không cần sửa."
             },
             {
-              "index": 3,
-              "why": "“yesterday” dùng đúng trong câu này, không cần sửa."
+              "index": 2,
+              "why": "“missed” dùng đúng trong câu này, không cần sửa."
             }
           ],
           "translationVi": "Nếu không lỡ xe buýt, hôm qua cô ấy đã không đi học muộn.",
@@ -1232,12 +1232,16 @@
             "to me for having been rude to me",
             "for being rude to me",
             "for having been rude to me",
+            "to me for his rudeness",
+            "for his rudeness to me",
             "The boy apologised to me for being rude",
             "The boy apologised to me for being rude to me",
             "The boy apologised to me for having been rude",
             "The boy apologised to me for having been rude to me",
             "The boy apologised for being rude to me",
-            "The boy apologised for having been rude to me"
+            "The boy apologised for having been rude to me",
+            "The boy apologised to me for his rudeness",
+            "The boy apologised for his rudeness to me"
           ],
           "explanationVi": "Apologise (to sb) for V-ing.",
           "whyCorrect": "Câu hoàn chỉnh: The boy apologised to me for being rude.",
@@ -1251,13 +1255,21 @@
           "prompt": "I haven't read a more exciting story than this.\n→ This is the ___",
           "accepted": [
             "most exciting story I have ever read",
+            "most exciting story I've ever read",
             "most exciting story I have read",
+            "most exciting story I've read",
             "most exciting story that I have ever read",
+            "most exciting story that I've ever read",
             "most exciting story that I have read",
+            "most exciting story that I've read",
             "This is the most exciting story I have ever read",
+            "This is the most exciting story I've ever read",
             "This is the most exciting story I have read",
+            "This is the most exciting story I've read",
             "This is the most exciting story that I have ever read",
-            "This is the most exciting story that I have read"
+            "This is the most exciting story that I've ever read",
+            "This is the most exciting story that I have read",
+            "This is the most exciting story that I've read"
           ],
           "explanationVi": "Never … more … than = so sánh nhất.",
           "whyCorrect": "Câu hoàn chỉnh: This is the most exciting story I have ever read.",

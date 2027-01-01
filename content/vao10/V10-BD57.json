@@ -486,20 +486,20 @@
       "part": "LANGUAGE",
       "title": "Bài 3. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-      "summaryVi": "• Build → rebuild → rebuilding: việc xây dựng lại (danh từ sau the).\n• Polite → impolite: bất lịch sự (bị phạt nên mang nghĩa phủ định).\n• Appear → appearance: sự xuất hiện (danh từ sau tính từ sudden).\n• Wide → widen: mở rộng (động từ sau need to).",
+      "summaryVi": "• Build → building: việc xây dựng (danh từ sau the).\n• Polite → impolite: bất lịch sự (bị phạt nên mang nghĩa phủ định).\n• Appear → appearance: sự xuất hiện (danh từ sau tính từ sudden).\n• Wide → widen: mở rộng (động từ sau need to).",
       "questions": [
         {
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "The ___ of the old school took nearly a year. (BUILD)",
+          "prompt": "The ___ of the new school took nearly a year. (BUILD)",
           "accepted": [
-            "rebuilding"
+            "building"
           ],
-          "explanationVi": "Build → rebuild → rebuilding: việc xây dựng lại (danh từ sau the).",
-          "whyCorrect": "Câu hoàn chỉnh: The rebuilding of the old school took nearly a year.",
-          "translationVi": "Việc xây lại ngôi trường cũ mất gần một năm.",
-          "speakEn": "The rebuilding of the old school took nearly a year."
+          "explanationVi": "Build → building: việc xây dựng (danh từ sau the).",
+          "whyCorrect": "Câu hoàn chỉnh: The building of the new school took nearly a year.",
+          "translationVi": "Việc xây ngôi trường mới mất gần một năm.",
+          "speakEn": "The building of the new school took nearly a year."
         },
         {
           "section": "Cấu tạo từ",
@@ -518,14 +518,14 @@
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "We were all surprised by her sudden ___. (APPEAR)",
+          "prompt": "We thought she was abroad, so we were all surprised by her sudden ___ at the party. (APPEAR)",
           "accepted": [
             "appearance"
           ],
           "explanationVi": "Appear → appearance: sự xuất hiện (danh từ sau tính từ sudden).",
-          "whyCorrect": "Câu hoàn chỉnh: We were all surprised by her sudden appearance.",
-          "translationVi": "Tất cả chúng tôi đều ngạc nhiên vì cô ấy đột ngột xuất hiện.",
-          "speakEn": "We were all surprised by her sudden appearance."
+          "whyCorrect": "Câu hoàn chỉnh: We thought she was abroad, so we were all surprised by her sudden appearance at the party.",
+          "translationVi": "Chúng tôi tưởng cô ấy đang ở nước ngoài nên ai cũng ngạc nhiên khi cô ấy đột ngột xuất hiện ở bữa tiệc.",
+          "speakEn": "We thought she was abroad, so we were all surprised by her sudden appearance at the party."
         },
         {
           "section": "Cấu tạo từ",
@@ -676,7 +676,7 @@
           "section": "Điền từ vào đoạn văn",
           "skill": "Reading",
           "type": "MCQ",
-          "prompt": "Chỗ trống (5): Nowadays, about three million tourists visit it ___ year.",
+          "prompt": "Chỗ trống (5): Nowadays, about four million tourists visit it ___ year.",
           "options": [
             "every",
             "all",
@@ -700,8 +700,8 @@
               "why": "Both đi với hai sự vật."
             }
           ],
-          "translationVi": "Ngày nay, khoảng ba triệu du khách đến đây mỗi năm.",
-          "speakEn": "Nowadays, about three million tourists visit it every year."
+          "translationVi": "Ngày nay, khoảng bốn triệu du khách đến đây mỗi năm.",
+          "speakEn": "Nowadays, about four million tourists visit it every year."
         },
         {
           "section": "Điền từ vào đoạn văn",
@@ -735,14 +735,14 @@
           "speakEn": "Scientists still keep an eye on the volcano day and night, for it may wake up again."
         }
       ],
-      "passage": "On a quiet afternoon in the year 79, the people of Pompeii, a busy Roman town, were shopping, cooking and working as usual. Suddenly, Mount Vesuvius, the volcano near the town, exploded. A huge cloud of ash (1) ___ into the sky, and the day became as dark as night.\n\nMany people ran to the sea, (2) ___ others hid in their houses and waited. Hot ash and small stones fell for hours. By the next day, the whole town (3) ___ under several metres of ash.\n\nFor more than 1,500 years, Pompeii was almost completely forgotten. In the eighteenth century, workers began to dig there and found streets, shops and even loaves of bread. Because the ash had covered everything so quickly, the town was (4) ___. Nowadays, about three million tourists visit it (5) ___ year. Scientists still (6) ___ the volcano day and night, for it may wake up again.",
-      "passageVi": "Vào một buổi chiều yên tĩnh năm 79, người dân Pompeii, một thị trấn La Mã nhộn nhịp, đang mua sắm, nấu nướng và làm việc như thường lệ. Bỗng nhiên Vesuvius, ngọn núi lửa gần thị trấn, phun trào. Một đám mây tro khổng lồ (1) bốc lên trời, và ban ngày trở nên tối như đêm.\n\nNhiều người chạy ra biển, (2) trong khi những người khác trốn trong nhà và chờ đợi. Tro nóng và đá nhỏ rơi suốt nhiều giờ. Đến ngày hôm sau, cả thị trấn (3) đã bị chôn vùi dưới mấy mét tro.\n\nHơn 1.500 năm, Pompeii gần như bị lãng quên hoàn toàn. Vào thế kỉ mười tám, người ta bắt đầu đào bới ở đó và tìm thấy đường phố, cửa hiệu và cả những ổ bánh mì. Vì tro đã phủ kín mọi thứ quá nhanh nên thị trấn (4) vẫn còn khá nguyên vẹn. Ngày nay, khoảng ba triệu du khách đến đây (5) mỗi năm. Các nhà khoa học vẫn (6) theo dõi ngọn núi lửa ngày đêm, vì nó có thể thức giấc lần nữa."
+      "passage": "On a quiet afternoon in the year 79, the people of Pompeii, a busy Roman town, were shopping, cooking and working as usual. Suddenly, Mount Vesuvius, the volcano near the town, exploded. A huge cloud of ash (1) ___ into the sky, and the day became as dark as night.\n\nMany people ran to the sea, (2) ___ others hid in their houses and waited. Hot ash and small stones fell for hours. By the next day, the whole town (3) ___ under several metres of ash.\n\nFor more than 1,500 years, Pompeii was almost completely forgotten. In the eighteenth century, workers began to dig there and found streets, shops and even loaves of bread. Because the ash had covered everything so quickly, the town was (4) ___. Nowadays, about four million tourists visit it (5) ___ year. Scientists still (6) ___ the volcano day and night, for it may wake up again.",
+      "passageVi": "Vào một buổi chiều yên tĩnh năm 79, người dân Pompeii, một thị trấn La Mã nhộn nhịp, đang mua sắm, nấu nướng và làm việc như thường lệ. Bỗng nhiên Vesuvius, ngọn núi lửa gần thị trấn, phun trào. Một đám mây tro khổng lồ (1) bốc lên trời, và ban ngày trở nên tối như đêm.\n\nNhiều người chạy ra biển, (2) trong khi những người khác trốn trong nhà và chờ đợi. Tro nóng và đá nhỏ rơi suốt nhiều giờ. Đến ngày hôm sau, cả thị trấn (3) đã bị chôn vùi dưới mấy mét tro.\n\nHơn 1.500 năm, Pompeii gần như bị lãng quên hoàn toàn. Vào thế kỉ mười tám, người ta bắt đầu đào bới ở đó và tìm thấy đường phố, cửa hiệu và cả những ổ bánh mì. Vì tro đã phủ kín mọi thứ quá nhanh nên thị trấn (4) vẫn còn khá nguyên vẹn. Ngày nay, khoảng bốn triệu du khách đến đây (5) mỗi năm. Các nhà khoa học vẫn (6) theo dõi ngọn núi lửa ngày đêm, vì nó có thể thức giấc lần nữa."
     },
     {
       "part": "READING",
       "title": "Bài 5. Đọc hiểu",
       "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
-      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Lúc đầu học sinh nghĩ bảo tàng chán, sau chuyến đi thì thay đổi suy nghĩ.\n• Chi tiết trong bài: “each group was given a card with a riddle on it”.\n• Chi tiết trong bài: “a blanket made from the bark of a tree”.\n• Chi tiết trong bài: “his own father had walked hundreds of kilometres in sandals like those”.\n• Chi tiết trong bài: ““It'll be boring,” my friend Khoi whispered”.\n• Chi tiết trong bài: “I think I'll ask him about it tonight”.",
+      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Lúc đầu học sinh nghĩ bảo tàng chán, sau chuyến đi thì thay đổi suy nghĩ.\n• Chi tiết trong bài: “each group was given a card with a riddle on it”.\n• Chi tiết trong bài: “a blanket made from the bark of a tree”.\n• Chi tiết trong bài: “his own father had walked hundreds of kilometres in sandals like those”.\n• Chi tiết trong bài: “‘It'll be boring,’ my friend Khoi whispered”.\n• Chi tiết trong bài: “I think I'll ask him about it tonight”.",
       "questions": [
         {
           "section": "Đọc hiểu",
@@ -880,20 +880,20 @@
             "said very quietly"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-          "whyCorrect": "Chi tiết trong bài: ““It'll be boring,” my friend Khoi whispered”.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
+          "whyCorrect": "Chi tiết trong bài: “‘It'll be boring,’ my friend Khoi whispered”.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“shouted angrily” không đúng với bài. Chi tiết trong bài: ““It'll be boring,” my friend Khoi whispered”."
+              "why": "“shouted angrily” không đúng với bài. Chi tiết trong bài: “‘It'll be boring,’ my friend Khoi whispered”."
             },
             {
               "index": 1,
-              "why": "“asked politely” không đúng với bài. Chi tiết trong bài: ““It'll be boring,” my friend Khoi whispered”."
+              "why": "“asked politely” không đúng với bài. Chi tiết trong bài: “‘It'll be boring,’ my friend Khoi whispered”."
             },
             {
               "index": 2,
-              "why": "“wrote quickly” không đúng với bài. Chi tiết trong bài: ““It'll be boring,” my friend Khoi whispered”."
+              "why": "“wrote quickly” không đúng với bài. Chi tiết trong bài: “‘It'll be boring,’ my friend Khoi whispered”."
             }
           ],
           "translationVi": "whispered: nói thầm, nói rất khẽ.",
@@ -975,9 +975,9 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nIf it **doesn't** rain **soon**, all the vegetables in the garden **would die** **of** thirst.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**If** it doesn't rain **soon**, all the vegetables in the garden **would die** **of** thirst.",
           "options": [
-            "doesn't",
+            "If",
             "soon",
             "would die",
             "of"
@@ -988,7 +988,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“doesn't” dùng đúng trong câu này, không cần sửa."
+              "why": "“If” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 1,

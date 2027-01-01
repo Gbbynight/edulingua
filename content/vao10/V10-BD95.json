@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, /ʃ/ trong sure, sugar và /ʒ/ trong television, usually.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); đọc /ɒ/ trong knowledge.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
       "questions": [
         {
           "section": "Phát âm",
@@ -353,7 +353,7 @@
               "why": "Không dùng hiện tại hoàn thành."
             }
           ],
-          "translationVi": "Nếu biết câu trả lời, cô ấy đã nói với chúng tôi.",
+          "translationVi": "Nếu biết câu trả lời, cô ấy sẽ nói cho chúng tôi.",
           "speakEn": "If she knew the answer, she would tell us."
         },
         {
@@ -880,7 +880,7 @@
             "visits"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Later he opened his own café, and his family still runs it today”.",
           "wrongOptions": [
             {
@@ -975,14 +975,14 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nHe **is** **able** **swim** **across** the river.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nHe **is** able **swim** **across** the **river**.",
           "options": [
             "is",
-            "able",
             "swim",
-            "across"
+            "across",
+            "river"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "explanationVi": "Be able to + V.",
           "whyCorrect": "Câu đúng: He is able to swim across the river. Sửa: swim → to swim.",
           "wrongOptions": [
@@ -991,12 +991,12 @@
               "why": "“is” dùng đúng trong câu này, không cần sửa."
             },
             {
-              "index": 1,
-              "why": "“able” dùng đúng trong câu này, không cần sửa."
+              "index": 2,
+              "why": "“across” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“across” dùng đúng trong câu này, không cần sửa."
+              "why": "“river” dùng đúng trong câu này, không cần sửa."
             }
           ],
           "translationVi": "Anh ấy có thể bơi qua sông.",
@@ -1211,17 +1211,32 @@
           "prompt": "My sister and I don't have the same colour hair.\n→ The colour of my hair is different ___",
           "accepted": [
             "from my sister's",
-            "from my sister's hair",
-            "from hers",
             "from that of my sister",
+            "from that of my sister's",
+            "from that of my sister's hair",
+            "from the colour of my sister's hair",
+            "from the color of my sister's hair",
+            "to my sister's",
+            "to that of my sister's hair",
+            "to the colour of my sister's hair",
             "The colour of my hair is different from my sister's",
-            "The colour of my hair is different from my sister's hair",
-            "The colour of my hair is different from hers",
             "The colour of my hair is different from that of my sister",
+            "The colour of my hair is different from that of my sister's",
+            "The colour of my hair is different from that of my sister's hair",
+            "The colour of my hair is different from the colour of my sister's hair",
+            "The colour of my hair is different from the color of my sister's hair",
+            "The colour of my hair is different to my sister's",
+            "The colour of my hair is different to that of my sister's hair",
+            "The colour of my hair is different to the colour of my sister's hair",
+            "to the color of my sister's hair",
             "The color of my hair is different from my sister's",
-            "The color of my hair is different from my sister's hair",
-            "The color of my hair is different from hers",
-            "The color of my hair is different from that of my sister"
+            "The color of my hair is different from that of my sister",
+            "The color of my hair is different from that of my sister's",
+            "The color of my hair is different from that of my sister's hair",
+            "The color of my hair is different from the color of my sister's hair",
+            "The color of my hair is different to my sister's",
+            "The color of my hair is different to that of my sister's hair",
+            "The color of my hair is different to the color of my sister's hair"
           ],
           "explanationVi": "Different from: khác với.",
           "whyCorrect": "Câu hoàn chỉnh: The colour of my hair is different from my sister's.",

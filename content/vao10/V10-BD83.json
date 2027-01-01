@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -586,7 +586,7 @@
           "prompt": "Chỗ trống (2): There are two teams, usually with eight or ten players ___ each.",
           "options": [
             "in",
-            "on",
+            "at",
             "of",
             "by"
           ],
@@ -596,7 +596,7 @@
           "wrongOptions": [
             {
               "index": 1,
-              "why": "Không nói on each team trong bài theo tiếng Anh Anh."
+              "why": "Không nói at each team."
             },
             {
               "index": 2,
@@ -742,7 +742,7 @@
       "part": "READING",
       "title": "Bài 5. Đọc hiểu",
       "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
-      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Cả bài kể về cô Nhung, giáo viên tiếng Anh ở vùng núi.\n• Chi tiết trong bài: “Ms Nhung has been teaching English in a small school in Ha Giang for twelve years”.\n• Chi tiết trong bài: “Their homes are too far away to walk every day”.\n• Chi tiết trong bài: “Every Friday afternoon, they have an “English market””.\n• Chi tiết trong bài: “She has no modern equipment, so she makes her own”.\n• Chi tiết trong bài: “a card which said, “You opened the door.””.",
+      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Cả bài kể về cô Nhung, giáo viên tiếng Anh ở vùng núi.\n• Chi tiết trong bài: “Ms Nhung has been teaching English in a small school in Ha Giang for twelve years”.\n• Chi tiết trong bài: “Their homes are too far away to walk every day”.\n• Chi tiết trong bài: “Every Friday afternoon, they have an ‘English market’”.\n• Chi tiết trong bài: “She has no modern equipment, so she makes her own”.\n• Chi tiết trong bài: “a card which said, ‘You opened the door.’”.",
       "questions": [
         {
           "section": "Đọc hiểu",
@@ -850,19 +850,19 @@
           ],
           "correctIndex": 1,
           "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-          "whyCorrect": "Chi tiết trong bài: “Every Friday afternoon, they have an “English market””.",
+          "whyCorrect": "Chi tiết trong bài: “Every Friday afternoon, they have an ‘English market’”.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“The children go to the harvest” không đúng với bài. Chi tiết trong bài: “Every Friday afternoon, they have an “English market””."
+              "why": "“The children go to the harvest” không đúng với bài. Chi tiết trong bài: “Every Friday afternoon, they have an ‘English market’”."
             },
             {
               "index": 2,
-              "why": "“Ms Nhung visits families” không đúng với bài. Chi tiết trong bài: “Every Friday afternoon, they have an “English market””."
+              "why": "“Ms Nhung visits families” không đúng với bài. Chi tiết trong bài: “Every Friday afternoon, they have an ‘English market’”."
             },
             {
               "index": 3,
-              "why": "“Tourists come to the school” không đúng với bài. Chi tiết trong bài: “Every Friday afternoon, they have an “English market””."
+              "why": "“Tourists come to the school” không đúng với bài. Chi tiết trong bài: “Every Friday afternoon, they have an ‘English market’”."
             }
           ],
           "translationVi": "Chiều thứ Sáu hằng tuần có gì? – Có “chợ tiếng Anh”.",
@@ -880,7 +880,7 @@
             "small"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “She has no modern equipment, so she makes her own”.",
           "wrongOptions": [
             {
@@ -912,19 +912,19 @@
           ],
           "correctIndex": 0,
           "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-          "whyCorrect": "Chi tiết trong bài: “a card which said, “You opened the door.””.",
+          "whyCorrect": "Chi tiết trong bài: “a card which said, ‘You opened the door.’”.",
           "wrongOptions": [
             {
               "index": 1,
-              "why": "“It tells people where the door is” không đúng với bài. Chi tiết trong bài: “a card which said, “You opened the door.””."
+              "why": "“It tells people where the door is” không đúng với bài. Chi tiết trong bài: “a card which said, ‘You opened the door.’”."
             },
             {
               "index": 2,
-              "why": "“It was very expensive” không đúng với bài. Chi tiết trong bài: “a card which said, “You opened the door.””."
+              "why": "“It was very expensive” không đúng với bài. Chi tiết trong bài: “a card which said, ‘You opened the door.’”."
             },
             {
               "index": 3,
-              "why": "“It has the name of the school on it” không đúng với bài. Chi tiết trong bài: “a card which said, “You opened the door.””."
+              "why": "“It has the name of the school on it” không đúng với bài. Chi tiết trong bài: “a card which said, ‘You opened the door.’”."
             }
           ],
           "translationVi": "Vì sao cô Nhung chỉ tay vào tấm thiệp? – Nó cho thấy công việc của cô đã thay đổi cuộc đời người khác.",
@@ -1263,6 +1263,12 @@
             "eaten a better pizza than this",
             "eaten a better pizza than this one",
             "eaten such a good pizza before",
+            "eaten such a good pizza as this",
+            "eaten such a good pizza as this one",
+            "eaten better pizza than this",
+            "eaten a pizza as good as this one",
+            "eaten a pizza better than this",
+            "eaten a pizza better than this one",
             "I have never eaten a better pizza",
             "I have never eaten such a good pizza",
             "I have never eaten such good pizza",
@@ -1270,7 +1276,13 @@
             "I have never eaten a pizza as good as this",
             "I have never eaten a better pizza than this",
             "I have never eaten a better pizza than this one",
-            "I have never eaten such a good pizza before"
+            "I have never eaten such a good pizza before",
+            "I have never eaten such a good pizza as this",
+            "I have never eaten such a good pizza as this one",
+            "I have never eaten better pizza than this",
+            "I have never eaten a pizza as good as this one",
+            "I have never eaten a pizza better than this",
+            "I have never eaten a pizza better than this one"
           ],
           "explanationVi": "So sánh nhất + ever = never + so sánh hơn.",
           "whyCorrect": "Câu hoàn chỉnh: I have never eaten a better pizza.",

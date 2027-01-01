@@ -518,14 +518,14 @@
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "Thank you for your ___ to my birthday party. (INVITE)",
+          "prompt": "Thank you for your ___ to your birthday party. (INVITE)",
           "accepted": [
             "invitation"
           ],
           "explanationVi": "Invite → invitation: lời mời (danh từ sau your).",
-          "whyCorrect": "Câu hoàn chỉnh: Thank you for your invitation to my birthday party.",
+          "whyCorrect": "Câu hoàn chỉnh: Thank you for your invitation to your birthday party.",
           "translationVi": "Cảm ơn lời mời đến dự sinh nhật của bạn.",
-          "speakEn": "Thank you for your invitation to my birthday party."
+          "speakEn": "Thank you for your invitation to your birthday party."
         },
         {
           "section": "Cấu tạo từ",
@@ -647,7 +647,7 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (4): Some students think that they can go through a red light ___ the street is empty.",
           "options": [
-            "where",
+            "who",
             "which",
             "what",
             "when"
@@ -658,7 +658,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Where: nơi, sai nghĩa."
+              "why": "Who thay cho người."
             },
             {
               "index": 1,
@@ -880,7 +880,7 @@
             "bright"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “the clothes must be clean, polite and suitable for school”.",
           "wrongOptions": [
             {
@@ -1214,14 +1214,26 @@
             "cook as well as Hoa does",
             "cook so well as Hoa",
             "cook so well as Hoa does",
+            "cook as well as her",
+            "cook as well as she does",
+            "cook so well as her",
+            "cook so well as she does",
             "Hoa's sister doesn't cook as well as Hoa",
             "Hoa's sister doesn't cook as well as Hoa does",
             "Hoa's sister doesn't cook so well as Hoa",
             "Hoa's sister doesn't cook so well as Hoa does",
+            "Hoa's sister doesn't cook as well as her",
+            "Hoa's sister doesn't cook as well as she does",
+            "Hoa's sister doesn't cook so well as her",
+            "Hoa's sister doesn't cook so well as she does",
             "Hoa's sister does not cook as well as Hoa",
             "Hoa's sister does not cook as well as Hoa does",
             "Hoa's sister does not cook so well as Hoa",
-            "Hoa's sister does not cook so well as Hoa does"
+            "Hoa's sister does not cook so well as Hoa does",
+            "Hoa's sister does not cook as well as her",
+            "Hoa's sister does not cook as well as she does",
+            "Hoa's sister does not cook so well as her",
+            "Hoa's sister does not cook so well as she does"
           ],
           "explanationVi": "Not as + trạng từ + as.",
           "whyCorrect": "Câu hoàn chỉnh: Hoa's sister doesn't cook as well as Hoa.",
@@ -1235,21 +1247,29 @@
           "prompt": "“I have lost my passport,” said the tourist.\n→ The tourist said ___",
           "accepted": [
             "he had lost his passport",
-            "he had lost her passport",
-            "she had lost his passport",
-            "she had lost her passport",
+            "he'd lost his passport",
             "that he had lost his passport",
-            "that he had lost her passport",
-            "that she had lost his passport",
+            "that he'd lost his passport",
+            "she had lost her passport",
+            "she'd lost her passport",
             "that she had lost her passport",
+            "that she'd lost her passport",
+            "they had lost their passport",
+            "they'd lost their passport",
+            "that they had lost their passport",
+            "that they'd lost their passport",
             "The tourist said he had lost his passport",
-            "The tourist said he had lost her passport",
-            "The tourist said she had lost his passport",
-            "The tourist said she had lost her passport",
+            "The tourist said he'd lost his passport",
             "The tourist said that he had lost his passport",
-            "The tourist said that he had lost her passport",
-            "The tourist said that she had lost his passport",
-            "The tourist said that she had lost her passport"
+            "The tourist said that he'd lost his passport",
+            "The tourist said she had lost her passport",
+            "The tourist said she'd lost her passport",
+            "The tourist said that she had lost her passport",
+            "The tourist said that she'd lost her passport",
+            "The tourist said they had lost their passport",
+            "The tourist said they'd lost their passport",
+            "The tourist said that they had lost their passport",
+            "The tourist said that they'd lost their passport"
           ],
           "explanationVi": "Câu tường thuật: have lost → had lost.",
           "whyCorrect": "Câu hoàn chỉnh: The tourist said he had lost his passport.",
@@ -1282,18 +1302,18 @@
           "accepted": [
             "does not rain, we will have a picnic",
             "doesn't rain, we will have a picnic",
-            "does not rain we will have a picnic",
-            "doesn't rain we will have a picnic",
-            "If it does not rain, we will have a picnic",
-            "If it doesn't rain, we will have a picnic",
-            "If it does not rain we will have a picnic",
-            "If it doesn't rain we will have a picnic",
             "does not rain, we'll have a picnic",
             "doesn't rain, we'll have a picnic",
+            "does not rain we will have a picnic",
+            "doesn't rain we will have a picnic",
             "does not rain we'll have a picnic",
             "doesn't rain we'll have a picnic",
+            "If it does not rain, we will have a picnic",
+            "If it doesn't rain, we will have a picnic",
             "If it does not rain, we'll have a picnic",
             "If it doesn't rain, we'll have a picnic",
+            "If it does not rain we will have a picnic",
+            "If it doesn't rain we will have a picnic",
             "If it does not rain we'll have a picnic",
             "If it doesn't rain we'll have a picnic"
           ],

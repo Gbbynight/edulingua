@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break; /eə/ trong pear, wear.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -302,7 +302,7 @@
           "options": [
             "when",
             "while",
-            "until",
+            "unless",
             "because of"
           ],
           "correctIndex": 0,
@@ -315,7 +315,7 @@
             },
             {
               "index": 2,
-              "why": "Until: cho đến khi, sai nghĩa."
+              "why": "Unless: trừ khi, sai nghĩa."
             },
             {
               "index": 3,
@@ -331,9 +331,9 @@
           "type": "MCQ",
           "prompt": "Tom said that he ___ his keys at home.",
           "options": [
-            "leaves",
+            "leaving",
             "had left",
-            "has left",
+            "have left",
             "leave"
           ],
           "correctIndex": 1,
@@ -342,11 +342,11 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Chưa lùi thì."
+              "why": "Thiếu động từ chia theo chủ ngữ."
             },
             {
               "index": 2,
-              "why": "Chưa lùi thì."
+              "why": "He không đi với have, và cần lùi thì."
             },
             {
               "index": 3,
@@ -849,7 +849,7 @@
             "followed"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “they saved a family during a flood”.",
           "wrongOptions": [
             {
@@ -938,7 +938,7 @@
       "part": "LANGUAGE",
       "title": "Bài 6. Tìm phần gạch chân sai",
       "instructions": "Mỗi câu có bốn phần gạch chân, một phần bị sai. Chọn phần sai.",
-      "summaryVi": "• Chủ ngữ số nhiều dùng were.\n• Sugar không đếm được nên dùng how much.\n• Bổ nghĩa cho động từ speaks dùng trạng từ well.\n• Thay cho người (the boy) dùng who hoặc that.",
+      "summaryVi": "• Chủ ngữ số nhiều dùng were.\n• Milk không đếm được nên dùng how much.\n• Bổ nghĩa cho động từ speaks dùng trạng từ well.\n• Thay cho người (the boy) dùng who hoặc that.",
       "questions": [
         {
           "section": "Tìm lỗi sai",
@@ -975,20 +975,20 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nHow **many** **sugar** do you **put** **in** your tea?",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nHow **many** **milk** do you **put** **in** your coffee?",
           "options": [
             "many",
-            "sugar",
+            "milk",
             "put",
             "in"
           ],
           "correctIndex": 0,
-          "explanationVi": "Sugar không đếm được nên dùng how much.",
-          "whyCorrect": "Câu đúng: How much sugar do you put in your tea? Sửa: many → much.",
+          "explanationVi": "Milk không đếm được nên dùng how much.",
+          "whyCorrect": "Câu đúng: How much milk do you put in your coffee? Sửa: many → much.",
           "wrongOptions": [
             {
               "index": 1,
-              "why": "“sugar” dùng đúng trong câu này, không cần sửa."
+              "why": "“milk” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 2,
@@ -999,8 +999,8 @@
               "why": "“in” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Bạn cho bao nhiêu đường vào trà?",
-          "speakEn": "How much sugar do you put in your tea?"
+          "translationVi": "Bạn cho bao nhiêu sữa vào cà phê?",
+          "speakEn": "How much milk do you put in your coffee?"
         },
         {
           "section": "Tìm lỗi sai",
@@ -1246,66 +1246,66 @@
             "had enough money, I could buy the guitar",
             "had enough money, I could buy that guitar",
             "had enough money, I would buy this guitar",
+            "had enough money, I'd buy this guitar",
             "had enough money, I would buy the guitar",
+            "had enough money, I'd buy the guitar",
             "had enough money, I would buy that guitar",
+            "had enough money, I'd buy that guitar",
             "had enough money, I would be able to buy this guitar",
+            "had enough money, I'd be able to buy this guitar",
             "had enough money, I would be able to buy the guitar",
+            "had enough money, I'd be able to buy the guitar",
             "had enough money, I would be able to buy that guitar",
+            "had enough money, I'd be able to buy that guitar",
             "had enough money I could buy this guitar",
             "had enough money I could buy the guitar",
             "had enough money I could buy that guitar",
             "had enough money I would buy this guitar",
+            "had enough money I'd buy this guitar",
             "had enough money I would buy the guitar",
+            "had enough money I'd buy the guitar",
             "had enough money I would buy that guitar",
+            "had enough money I'd buy that guitar",
             "had enough money I would be able to buy this guitar",
+            "had enough money I'd be able to buy this guitar",
             "had enough money I would be able to buy the guitar",
+            "had enough money I'd be able to buy the guitar",
             "had enough money I would be able to buy that guitar",
+            "had enough money I'd be able to buy that guitar",
             "If I had enough money, I could buy this guitar",
             "If I had enough money, I could buy the guitar",
             "If I had enough money, I could buy that guitar",
             "If I had enough money, I would buy this guitar",
+            "If I had enough money, I'd buy this guitar",
             "If I had enough money, I would buy the guitar",
+            "If I had enough money, I'd buy the guitar",
             "If I had enough money, I would buy that guitar",
+            "If I had enough money, I'd buy that guitar",
             "If I had enough money, I would be able to buy this guitar",
+            "If I had enough money, I'd be able to buy this guitar",
             "If I had enough money, I would be able to buy the guitar",
+            "If I had enough money, I'd be able to buy the guitar",
             "If I had enough money, I would be able to buy that guitar",
+            "If I had enough money, I'd be able to buy that guitar",
             "If I had enough money I could buy this guitar",
             "If I had enough money I could buy the guitar",
             "If I had enough money I could buy that guitar",
             "If I had enough money I would buy this guitar",
-            "If I had enough money I would buy the guitar",
-            "If I had enough money I would buy that guitar",
-            "If I had enough money I would be able to buy this guitar",
-            "If I had enough money I would be able to buy the guitar",
-            "If I had enough money I would be able to buy that guitar",
-            "had enough money, I'd buy this guitar",
-            "had enough money, I'd buy the guitar",
-            "had enough money, I'd buy that guitar",
-            "had enough money, I'd be able to buy this guitar",
-            "had enough money, I'd be able to buy the guitar",
-            "had enough money, I'd be able to buy that guitar",
-            "had enough money I'd buy this guitar",
-            "had enough money I'd buy the guitar",
-            "had enough money I'd buy that guitar",
-            "had enough money I'd be able to buy this guitar",
-            "had enough money I'd be able to buy the guitar",
-            "had enough money I'd be able to buy that guitar",
-            "If I had enough money, I'd buy this guitar",
-            "If I had enough money, I'd buy the guitar",
-            "If I had enough money, I'd buy that guitar",
-            "If I had enough money, I'd be able to buy this guitar",
-            "If I had enough money, I'd be able to buy the guitar",
-            "If I had enough money, I'd be able to buy that guitar",
             "If I had enough money I'd buy this guitar",
+            "If I had enough money I would buy the guitar",
             "If I had enough money I'd buy the guitar",
+            "If I had enough money I would buy that guitar",
             "If I had enough money I'd buy that guitar",
+            "If I had enough money I would be able to buy this guitar",
             "If I had enough money I'd be able to buy this guitar",
+            "If I had enough money I would be able to buy the guitar",
             "If I had enough money I'd be able to buy the guitar",
+            "If I had enough money I would be able to buy that guitar",
             "If I had enough money I'd be able to buy that guitar"
           ],
           "explanationVi": "Câu điều kiện loại 2: If + quá khứ đơn, could/would + V.",
           "whyCorrect": "Câu hoàn chỉnh: If I had enough money, I could buy this guitar.",
-          "translationVi": "Nếu có đủ tiền thì tôi đã mua được cây đàn ghi-ta này.",
+          "translationVi": "Nếu có đủ tiền thì tôi có thể mua cây đàn ghi-ta này.",
           "speakEn": "If I had enough money, I could buy this guitar."
         },
         {
@@ -1316,8 +1316,10 @@
           "accepted": [
             "are fed every morning",
             "are fed every morning by them",
+            "are fed by them every morning",
             "The birds are fed every morning",
-            "The birds are fed every morning by them"
+            "The birds are fed every morning by them",
+            "The birds are fed by them every morning"
           ],
           "explanationVi": "Bị động hiện tại đơn: are + V3.",
           "whyCorrect": "Câu hoàn chỉnh: The birds are fed every morning.",

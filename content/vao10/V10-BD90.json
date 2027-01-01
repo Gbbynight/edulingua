@@ -236,7 +236,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "She would have passed the test if she ___ more careful.",
+          "prompt": "She would have passed last week's test if she ___ more careful on that day.",
           "options": [
             "was",
             "had been",
@@ -245,7 +245,7 @@
           ],
           "correctIndex": 1,
           "explanationVi": "Câu điều kiện loại 3: If + had V3.",
-          "whyCorrect": "Câu hoàn chỉnh: She would have passed the test if she had been more careful.",
+          "whyCorrect": "Câu hoàn chỉnh: She would have passed last week's test if she had been more careful on that day.",
           "wrongOptions": [
             {
               "index": 0,
@@ -260,8 +260,8 @@
               "why": "Hiện tại hoàn thành không dùng trong mệnh đề if này."
             }
           ],
-          "translationVi": "Cô ấy đã đỗ bài thi nếu cẩn thận hơn.",
-          "speakEn": "She would have passed the test if she had been more careful."
+          "translationVi": "Cô ấy đã đỗ bài kiểm tra tuần trước nếu hôm đó cẩn thận hơn.",
+          "speakEn": "She would have passed last week's test if she had been more careful on that day."
         },
         {
           "section": "Ngữ pháp",
@@ -332,7 +332,7 @@
           "prompt": "___ the time we got there, all the best seats had been taken.",
           "options": [
             "In",
-            "At",
+            "On",
             "For",
             "By"
           ],
@@ -346,7 +346,7 @@
             },
             {
               "index": 1,
-              "why": "Không nói at the time với quá khứ hoàn thành ở nghĩa trước khi."
+              "why": "Không nói on the time we got there."
             },
             {
               "index": 2,
@@ -742,7 +742,7 @@
       "part": "READING",
       "title": "Bài 5. Đọc hiểu",
       "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
-      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Bài kể về Bách, chàng trai khiếm thị thổi sáo.\n• Chi tiết trong bài: “At ten to seven, all the lights in the hall went out”.\n• Chi tiết trong bài: “Bach learnt the flute from his grandfather”.\n• Chi tiết trong bài: “He practised on the roof so as not to disturb the neighbours”.\n• Chi tiết trong bài: “As there were few books in braille for the instrument, he learnt hundreds of tunes by ear”.\n• Chi tiết trong bài: “Your eyes are noisy,“ he tells them. ”Let your ears have a turn”.",
+      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Bài kể về Bách, chàng trai khiếm thị thổi sáo.\n• Chi tiết trong bài: “At ten to seven, all the lights in the hall went out”.\n• Chi tiết trong bài: “Bach learnt the flute from his grandfather”.\n• Chi tiết trong bài: “He practised on the roof so as not to disturb the neighbours”.\n• Chi tiết trong bài: “As there were few books in braille for the instrument, he learnt hundreds of tunes by ear”.\n• Chi tiết trong bài: “Your eyes are noisy,‘ he tells them. ’Let your ears have a turn”.",
       "questions": [
         {
           "section": "Đọc hiểu",
@@ -880,7 +880,7 @@
             "with a friend"
           ],
           "correctIndex": 2,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “As there were few books in braille for the instrument, he learnt hundreds of tunes by ear”.",
           "wrongOptions": [
             {
@@ -912,19 +912,19 @@
           ],
           "correctIndex": 1,
           "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-          "whyCorrect": "Chi tiết trong bài: “Your eyes are noisy,“ he tells them. ”Let your ears have a turn”.",
+          "whyCorrect": "Chi tiết trong bài: “Your eyes are noisy,‘ he tells them. ’Let your ears have a turn”.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“He wants to protect their eyes” không đúng với bài. Chi tiết trong bài: “Your eyes are noisy,“ he tells them. ”Let your ears have a turn”."
+              "why": "“He wants to protect their eyes” không đúng với bài. Chi tiết trong bài: “Your eyes are noisy,‘ he tells them. ’Let your ears have a turn”."
             },
             {
               "index": 2,
-              "why": "“He does not want them to see him” không đúng với bài. Chi tiết trong bài: “Your eyes are noisy,“ he tells them. ”Let your ears have a turn”."
+              "why": "“He does not want them to see him” không đúng với bài. Chi tiết trong bài: “Your eyes are noisy,‘ he tells them. ’Let your ears have a turn”."
             },
             {
               "index": 3,
-              "why": "“He wants to make them laugh” không đúng với bài. Chi tiết trong bài: “Your eyes are noisy,“ he tells them. ”Let your ears have a turn”."
+              "why": "“He wants to make them laugh” không đúng với bài. Chi tiết trong bài: “Your eyes are noisy,‘ he tells them. ’Let your ears have a turn”."
             }
           ],
           "translationVi": "Vì sao Bách bảo học viên đeo băng bịt mắt? – Cậu muốn các em lắng nghe kĩ hơn.",
@@ -932,7 +932,7 @@
         }
       ],
       "passage": "The concert was supposed to begin at seven. At ten to seven, all the lights in the hall went out. There were groans from the audience, and a teacher ran off to look for candles. Then, from somewhere on the stage, came the sound of a bamboo flute.\n\nTran Duy Bach did not know that the lights had gone out. He had been blind since he was four. He had simply noticed that people were getting restless, so he began to play. One by one, the voices stopped. For twenty minutes three hundred people sat in complete darkness and listened. When the electricity came back, many of them had closed their eyes.\n\nBach learnt the flute from his grandfather, who believed that music was “a road you don't need to see”. As there were few books in braille for the instrument, he learnt hundreds of tunes by ear. He practised on the roof so as not to disturb the neighbours, until they asked him to come down and play in the yard.\n\nHe is now eighteen and studies at a music school in Ha Noi, two hundred kilometres from home. He cooks for himself, takes the bus alone and teaches the flute to six younger students, four of whom can see perfectly well. Before each lesson, he asks them to put on a blindfold. “Your eyes are noisy,” he tells them. “Let your ears have a turn.”",
-      "passageVi": "Buổi hòa nhạc lẽ ra bắt đầu lúc bảy giờ. Bảy giờ kém mười, toàn bộ đèn trong hội trường vụt tắt. Khán giả kêu ca, và một giáo viên chạy đi tìm nến. Rồi từ đâu đó trên sân khấu vang lên tiếng sáo trúc.\n\nTrần Duy Bách không biết rằng đèn đã tắt. Cậu bị mù từ năm bốn tuổi. Cậu chỉ nhận thấy mọi người đang sốt ruột, nên bắt đầu thổi. Từng giọng nói một lặng dần. Suốt hai mươi phút, ba trăm người ngồi trong bóng tối hoàn toàn và lắng nghe. Khi có điện lại, nhiều người trong số họ đang nhắm mắt.\n\nBách học thổi sáo từ ông nội, người tin rằng âm nhạc là “con đường không cần nhìn thấy”. Vì có ít sách chữ nổi cho nhạc cụ này, cậu học hàng trăm giai điệu bằng tai. Cậu tập trên mái nhà để không làm phiền hàng xóm, cho đến khi họ mời cậu xuống chơi dưới sân.\n\nGiờ cậu mười tám tuổi và học ở một trường nhạc tại Hà Nội, cách nhà hai trăm ki-lô-mét. Cậu tự nấu ăn, tự đi xe buýt và dạy sáo cho sáu học viên nhỏ tuổi hơn, bốn em trong số đó mắt hoàn toàn bình thường. Trước mỗi buổi học, cậu yêu cầu các em đeo băng bịt mắt. “Mắt các em ồn ào lắm,” cậu bảo. “Hãy để tai được đến lượt.”"
+      "passageVi": "Buổi hòa nhạc lẽ ra bắt đầu lúc bảy giờ. Bảy giờ kém mười, toàn bộ đèn trong hội trường vụt tắt. Khán giả kêu ca, và một giáo viên chạy đi tìm nến. Rồi từ đâu đó trên sân khấu vang lên tiếng sáo trúc.\n\nTrần Duy Bách không biết rằng đèn đã tắt. Cậu bị mù từ năm bốn tuổi. Cậu chỉ nhận thấy mọi người đang sốt ruột, nên bắt đầu thổi. Từng giọng nói một lặng dần. Suốt hai mươi phút, ba trăm người ngồi trong bóng tối hoàn toàn và lắng nghe. Khi có điện lại, nhiều người trong số họ đang nhắm mắt.\n\nBách học thổi sáo từ ông nội, người tin rằng âm nhạc là “con đường không cần nhìn thấy”. Vì có ít sách chữ nổi cho nhạc cụ này, cậu học hàng trăm giai điệu bằng tai. Cậu tập trên mái nhà để không làm phiền hàng xóm, cho đến khi họ mời cậu xuống thổi sáo dưới sân.\n\nGiờ cậu mười tám tuổi và học ở một trường nhạc tại Hà Nội, cách nhà hai trăm ki-lô-mét. Cậu tự nấu ăn, tự đi xe buýt và dạy sáo cho sáu học viên nhỏ tuổi hơn, bốn em trong số đó mắt hoàn toàn bình thường. Trước mỗi buổi học, cậu yêu cầu các em đeo băng bịt mắt. “Mắt các em ồn ào lắm,” cậu bảo. “Hãy để tai được đến lượt.”"
     },
     {
       "part": "LANGUAGE",
@@ -975,9 +975,9 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nMy brother **is** **used to** **live** in a big city, **so** he likes it here.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nMy **brother** is **used to** **live** in a big city, **so** he likes it here.",
           "options": [
-            "is",
+            "brother",
             "used to",
             "live",
             "so"
@@ -988,7 +988,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“is” dùng đúng trong câu này, không cần sửa."
+              "why": "“brother” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 1,
@@ -1227,9 +1227,11 @@
             "to make her mother a cup of tea",
             "to make her a cup of tea",
             "to make a cup of tea for her mother",
+            "to make a cup of tea for her",
             "Lan offered to make her mother a cup of tea",
             "Lan offered to make her a cup of tea",
-            "Lan offered to make a cup of tea for her mother"
+            "Lan offered to make a cup of tea for her mother",
+            "Lan offered to make a cup of tea for her"
           ],
           "explanationVi": "Offer + to V.",
           "whyCorrect": "Câu hoàn chỉnh: Lan offered to make her mother a cup of tea.",

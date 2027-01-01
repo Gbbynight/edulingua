@@ -230,7 +230,7 @@
       "part": "LANGUAGE",
       "title": "Bài 2. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-      "summaryVi": "• Thói quen trong quá khứ với when I was young: quá khứ đơn.\n• So that + mệnh đề: để mà.\n• Anything dùng trong câu hỏi, chỉ vật.\n• Bị động tương lai: will be V3.\n• Have sth for breakfast: ăn gì cho bữa sáng.\n• Alarm clock: đồng hồ báo thức.\n• Run into: tình cờ gặp.\n• Từ chối lịch sự và đề nghị lúc khác.",
+      "summaryVi": "• Thói quen trong quá khứ với when I was young: quá khứ đơn.\n• So that + mệnh đề: để mà.\n• Anything dùng trong câu hỏi, chỉ vật.\n• Bị động tương lai: will be V3.\n• For breakfast: cho bữa sáng.\n• Alarm clock: đồng hồ báo thức.\n• Run into: tình cờ gặp.\n• Từ chối lịch sự và đề nghị lúc khác.",
       "questions": [
         {
           "section": "Ngữ pháp",
@@ -298,7 +298,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Is there ___ interesting on TV tonight?",
+          "prompt": "Is there ___ to drink in the fridge?",
           "options": [
             "anything",
             "anyone",
@@ -307,7 +307,7 @@
           ],
           "correctIndex": 0,
           "explanationVi": "Anything dùng trong câu hỏi, chỉ vật.",
-          "whyCorrect": "Câu hoàn chỉnh: Is there anything interesting on TV tonight?",
+          "whyCorrect": "Câu hoàn chỉnh: Is there anything to drink in the fridge?",
           "wrongOptions": [
             {
               "index": 1,
@@ -322,8 +322,8 @@
               "why": "Somebody chỉ người."
             }
           ],
-          "translationVi": "Tối nay trên ti vi có gì hay không?",
-          "speakEn": "Is there anything interesting on TV tonight?"
+          "translationVi": "Trong tủ lạnh có gì uống không?",
+          "speakEn": "Is there anything to drink in the fridge?"
         },
         {
           "section": "Ngữ pháp",
@@ -360,20 +360,20 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "What did you have ___ breakfast this morning?",
+          "prompt": "What would you like ___ breakfast: bread or noodles?",
           "options": [
-            "at",
+            "to",
             "for",
             "on",
-            "with"
+            "of"
           ],
           "correctIndex": 1,
-          "explanationVi": "Have sth for breakfast: ăn gì cho bữa sáng.",
-          "whyCorrect": "Câu hoàn chỉnh: What did you have for breakfast this morning?",
+          "explanationVi": "For breakfast: cho bữa sáng.",
+          "whyCorrect": "Câu hoàn chỉnh: What would you like for breakfast: bread or noodles?",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Không nói have at breakfast ở nghĩa món ăn."
+              "why": "Không nói to breakfast ở nghĩa này."
             },
             {
               "index": 2,
@@ -381,11 +381,11 @@
             },
             {
               "index": 3,
-              "why": "Không nói with breakfast ở nghĩa món ăn chính."
+              "why": "Không nói of breakfast."
             }
           ],
-          "translationVi": "Sáng nay bạn ăn gì cho bữa sáng?",
-          "speakEn": "What did you have for breakfast this morning?"
+          "translationVi": "Bạn muốn ăn gì cho bữa sáng: bánh mì hay mì sợi?",
+          "speakEn": "What would you like for breakfast: bread or noodles?"
         },
         {
           "section": "Từ vựng",
@@ -583,7 +583,7 @@
           "section": "Điền từ vào đoạn văn",
           "skill": "Reading",
           "type": "MCQ",
-          "prompt": "Chỗ trống (2): To play well, ___ can take a lifetime.",
+          "prompt": "Chỗ trống (2): To play well, ___, can take a lifetime.",
           "options": [
             "however",
             "therefore",
@@ -608,7 +608,7 @@
             }
           ],
           "translationVi": "Tuy nhiên, để chơi giỏi thì có thể mất cả đời.",
-          "speakEn": "To play well, however can take a lifetime."
+          "speakEn": "To play well, however, can take a lifetime."
         },
         {
           "section": "Điền từ vào đoạn văn",
@@ -679,7 +679,7 @@
           "prompt": "Chỗ trống (5): When I face a hard maths problem, I do not ___.",
           "options": [
             "smile",
-            "wait",
+            "sleep",
             "win",
             "panic"
           ],
@@ -693,7 +693,7 @@
             },
             {
               "index": 1,
-              "why": "Wait: chờ đợi."
+              "why": "Sleep: ngủ."
             },
             {
               "index": 2,
@@ -735,7 +735,7 @@
           "speakEn": "“I have been looking forward to this day for two years!” he said."
         }
       ],
-      "passage": "Chess is more than a thousand years old, but it is still one of the most popular games in the world. You only need a board, thirty-two pieces and a friend. The rules are not difficult, and most children can learn (1) ___ in an afternoon. To play well, (2) ___ can take a lifetime.\n\nMy uncle taught me to play when I was seven. He never let me (3) ___. I lost every game for two years, and sometimes I cried. But after each game he showed me my mistakes and asked, “What could you do next time?” Slowly, I learnt to think (4) ___ I moved. I also learnt to stay calm when things went wrong.\n\nThese lessons help me at school, too. When I face a hard maths problem, I do not (5) ___. I look at it from different sides, just like a chessboard.\n\nOn my ninth birthday, I finally beat my uncle. I expected him to be sad, but he jumped up and shouted so loudly that the neighbours came in. “I have been (6) ___ this day for two years!” he said.",
+      "passage": "Chess is more than a thousand years old, but it is still one of the most popular games in the world. You only need a board, thirty-two pieces and a friend. The rules are not difficult, and most children can learn (1) ___ in an afternoon. To play well, (2) ___, can take a lifetime.\n\nMy uncle taught me to play when I was seven. He never let me (3) ___. I lost every game for two years, and sometimes I cried. But after each game he showed me my mistakes and asked, “What could you do next time?” Slowly, I learnt to think (4) ___ I moved. I also learnt to stay calm when things went wrong.\n\nThese lessons help me at school, too. When I face a hard maths problem, I do not (5) ___. I look at it from different sides, just like a chessboard.\n\nOn my ninth birthday, I finally beat my uncle. I expected him to be sad, but he jumped up and shouted so loudly that the neighbours came in. “I have been (6) ___ this day for two years!” he said.",
       "passageVi": "Cờ vua đã hơn một nghìn năm tuổi, nhưng vẫn là một trong những trò chơi phổ biến nhất thế giới. Bạn chỉ cần một bàn cờ, ba mươi hai quân cờ và một người bạn. Luật chơi không khó, và hầu hết trẻ em có thể học (1) chúng trong một buổi chiều. (2) Tuy nhiên, để chơi giỏi thì có thể mất cả đời.\n\nChú dạy tôi chơi cờ khi tôi bảy tuổi. Chú không bao giờ nhường cho tôi (3) thắng. Suốt hai năm tôi thua mọi ván, và đôi khi tôi khóc. Nhưng sau mỗi ván, chú chỉ cho tôi những lỗi sai và hỏi: “Lần sau cháu có thể làm gì?” Dần dần, tôi học được cách suy nghĩ (4) trước khi đi quân. Tôi còn học được cách giữ bình tĩnh khi mọi chuyện không suôn sẻ.\n\nNhững bài học này cũng giúp tôi ở trường. Khi gặp bài toán khó, tôi không (5) hoảng hốt. Tôi nhìn nó từ nhiều phía, giống như nhìn một bàn cờ.\n\nSinh nhật chín tuổi, cuối cùng tôi thắng chú. Tôi tưởng chú sẽ buồn, nhưng chú nhảy lên và hét to đến nỗi hàng xóm chạy sang. “Chú đã (6) mong chờ ngày này hai năm rồi!” chú nói."
     },
     {
@@ -880,7 +880,7 @@
             "very small"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “The sun and the waves break it into tiny pieces”.",
           "wrongOptions": [
             {
@@ -975,12 +975,12 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nThey **have** **been** friends **since** **a long time**.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nThey **have** **been** friends **since** a **long** time.",
           "options": [
             "have",
             "been",
             "since",
-            "a long time"
+            "long"
           ],
           "correctIndex": 2,
           "explanationVi": "For a long time: trong thời gian dài.",
@@ -996,7 +996,7 @@
             },
             {
               "index": 3,
-              "why": "“a long time” dùng đúng trong câu này, không cần sửa."
+              "why": "“long” dùng đúng trong câu này, không cần sửa."
             }
           ],
           "translationVi": "Họ là bạn bè đã lâu.",

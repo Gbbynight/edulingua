@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
+      "summaryVi": "• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• c đọc /s/ trước e, i, y; các chỗ khác thường đọc /k/; đọc /ʃ/ trong ocean, special.\n• u thường đọc /ʌ/ (cup), /juː/ (music), /uː/ (June, rule) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -291,7 +291,7 @@
               "why": "As soon as possible: càng sớm càng tốt, không nối mệnh đề."
             }
           ],
-          "translationVi": "Mình sẽ cho bạn vay tiền miễn là bạn trả trước thứ Sáu.",
+          "translationVi": "Mình sẽ cho bạn vay tiền miễn là bạn trả chậm nhất vào thứ Sáu.",
           "speakEn": "I'll lend you the money as long as you pay me back by Friday."
         },
         {
@@ -546,7 +546,7 @@
       "part": "READING",
       "title": "Bài 4. Đọc và chọn từ điền vào chỗ trống",
       "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
-      "summaryVi": "• Know by heart: thuộc lòng.\n• Make up: chiếm, tạo nên.\n• Which thay cho vật, sau dấu phẩy.\n• Nevertheless: tuy nhiên.\n• Have + hardly ever + V3.\n• Take sth for granted: coi là hiển nhiên.",
+      "summaryVi": "• Know by heart: thuộc lòng.\n• Make up: tạo thành, chiếm (một phần của tổng thể).\n• Which thay cho vật, sau dấu phẩy.\n• Nevertheless: tuy nhiên.\n• Have + hardly ever + V3.\n• Take sth for granted: coi là hiển nhiên.",
       "questions": [
         {
           "section": "Điền từ vào đoạn văn",
@@ -591,12 +591,12 @@
             "turn up"
           ],
           "correctIndex": 1,
-          "explanationVi": "Make up: chiếm, tạo nên.",
+          "explanationVi": "Make up: tạo thành, chiếm (một phần của tổng thể).",
           "whyCorrect": "Đáp án “make up” hợp nghĩa và đúng ngữ pháp ở chỗ trống này.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Take up: bắt đầu một sở thích."
+              "why": "Take up: chiếm (chỗ, thời gian), không dùng để nói thành phần của rác."
             },
             {
               "index": 2,
@@ -880,7 +880,7 @@
             "bad mark"
           ],
           "correctIndex": 2,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “make the room cooler for less than two million dong”.",
           "wrongOptions": [
             {
@@ -1241,7 +1241,13 @@
           "prompt": "The film wasn't as good as I had hoped.\n→ I had hoped the film ___",
           "accepted": [
             "would be better",
-            "I had hoped the film would be better"
+            "would be better than it was",
+            "would be better than that",
+            "would have been better",
+            "I had hoped the film would be better",
+            "I had hoped the film would be better than it was",
+            "I had hoped the film would be better than that",
+            "I had hoped the film would have been better"
           ],
           "explanationVi": "As good as … hoped = would be better.",
           "whyCorrect": "Câu hoàn chỉnh: I had hoped the film would be better.",

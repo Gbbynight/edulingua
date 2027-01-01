@@ -533,7 +533,8 @@
           "type": "TEXT",
           "prompt": "My parents are proud of my ___ in English this year. (IMPROVE)",
           "accepted": [
-            "improvement"
+            "improvement",
+            "improvements"
           ],
           "explanationVi": "Improve → improvement: sự tiến bộ (danh từ sau my).",
           "whyCorrect": "Câu hoàn chỉnh: My parents are proud of my improvement in English this year.",
@@ -880,7 +881,7 @@
             "politely"
           ],
           "correctIndex": 2,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “hardly talked to his parents”.",
           "wrongOptions": [
             {
@@ -1037,7 +1038,7 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nRice **is** **growing** in **many** countries **in** Asia.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nRice **is** **growing** by farmers in **many** countries **in** Asia.",
           "options": [
             "is",
             "growing",
@@ -1046,7 +1047,7 @@
           ],
           "correctIndex": 1,
           "explanationVi": "Bị động hiện tại đơn: is + V3.",
-          "whyCorrect": "Câu đúng: Rice is grown in many countries in Asia. Sửa: growing → grown.",
+          "whyCorrect": "Câu đúng: Rice is grown by farmers in many countries in Asia. Sửa: growing → grown.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1061,8 +1062,8 @@
               "why": "“in” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Lúa được trồng ở nhiều nước châu Á.",
-          "speakEn": "Rice is grown in many countries in Asia."
+          "translationVi": "Lúa được nông dân trồng ở nhiều nước châu Á.",
+          "speakEn": "Rice is grown by farmers in many countries in Asia."
         }
       ]
     },
@@ -1211,9 +1212,17 @@
           "prompt": "It rained heavily, so the match was cancelled.\n→ Because of ___",
           "accepted": [
             "the heavy rain, the match was cancelled",
+            "heavy rain, the match was cancelled",
+            "the rain, the match was cancelled",
             "the heavy rain the match was cancelled",
+            "heavy rain the match was cancelled",
+            "the rain the match was cancelled",
             "Because of the heavy rain, the match was cancelled",
-            "Because of the heavy rain the match was cancelled"
+            "Because of heavy rain, the match was cancelled",
+            "Because of the rain, the match was cancelled",
+            "Because of the heavy rain the match was cancelled",
+            "Because of heavy rain the match was cancelled",
+            "Because of the rain the match was cancelled"
           ],
           "explanationVi": "Because of + danh từ.",
           "whyCorrect": "Câu hoàn chỉnh: Because of the heavy rain, the match was cancelled.",
@@ -1244,10 +1253,20 @@
             "the best singer in the class",
             "the best singer of my class",
             "the best singer of the class",
+            "a better singer than anyone else in my class",
+            "a better singer than anybody else in my class",
+            "better at singing than anyone else in my class",
+            "better at singing than anybody else in my class",
+            "the best at singing in my class",
             "Thu is the best singer in my class",
             "Thu is the best singer in the class",
             "Thu is the best singer of my class",
-            "Thu is the best singer of the class"
+            "Thu is the best singer of the class",
+            "Thu is a better singer than anyone else in my class",
+            "Thu is a better singer than anybody else in my class",
+            "Thu is better at singing than anyone else in my class",
+            "Thu is better at singing than anybody else in my class",
+            "Thu is the best at singing in my class"
           ],
           "explanationVi": "So sánh nhất: the best singer.",
           "whyCorrect": "Câu hoàn chỉnh: Thu is the best singer in my class.",

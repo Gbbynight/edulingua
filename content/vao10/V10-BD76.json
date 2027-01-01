@@ -880,7 +880,7 @@
             "bored"
           ],
           "correctIndex": 2,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “I gave a customer the wrong change, and I was so embarrassed”.",
           "wrongOptions": [
             {
@@ -938,7 +938,7 @@
       "part": "LANGUAGE",
       "title": "Bài 6. Tìm phần gạch chân sai",
       "instructions": "Mỗi câu có bốn phần gạch chân, một phần bị sai. Chọn phần sai.",
-      "summaryVi": "• Chủ ngữ số ít: plays.\n• Did … use to + V nguyên thể.\n• Có than nên dùng so sánh hơn easier.\n• Quá khứ đơn + in + năm.",
+      "summaryVi": "• Chủ ngữ số ít: plays.\n• Did … use to + V nguyên thể.\n• Có than nên dùng so sánh hơn easier.\n• In + năm.",
       "questions": [
         {
           "section": "Tìm lỗi sai",
@@ -1037,16 +1037,16 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nI **bought** this **bike** **since** 2022, and it **is** still good.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nI **bought** this **bike** **on** 2022, and it **is** still good.",
           "options": [
             "bought",
             "bike",
-            "since",
+            "on",
             "is"
           ],
           "correctIndex": 2,
-          "explanationVi": "Quá khứ đơn + in + năm.",
-          "whyCorrect": "Câu đúng: I bought this bike in 2022, and it is still good. Sửa: since → in.",
+          "explanationVi": "In + năm.",
+          "whyCorrect": "Câu đúng: I bought this bike in 2022, and it is still good. Sửa: on → in.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1229,16 +1229,22 @@
           "prompt": "The test was easier than I expected.\n→ The test was not ___",
           "accepted": [
             "as difficult as I had expected",
+            "as difficult as I'd expected",
             "as difficult as I expected",
             "so difficult as I had expected",
+            "so difficult as I'd expected",
             "so difficult as I expected",
             "as hard as I had expected",
+            "as hard as I'd expected",
             "as hard as I expected",
             "The test was not as difficult as I had expected",
+            "The test was not as difficult as I'd expected",
             "The test was not as difficult as I expected",
             "The test was not so difficult as I had expected",
+            "The test was not so difficult as I'd expected",
             "The test was not so difficult as I expected",
             "The test was not as hard as I had expected",
+            "The test was not as hard as I'd expected",
             "The test was not as hard as I expected"
           ],
           "explanationVi": "Easier than = not as difficult as.",
@@ -1277,7 +1283,9 @@
           "prompt": "“Don't forget to water the plants,” my mother said to me.\n→ My mother reminded me ___",
           "accepted": [
             "to water the plants",
-            "My mother reminded me to water the plants"
+            "not to forget to water the plants",
+            "My mother reminded me to water the plants",
+            "My mother reminded me not to forget to water the plants"
           ],
           "explanationVi": "Remind sb to V.",
           "whyCorrect": "Câu hoàn chỉnh: My mother reminded me to water the plants.",

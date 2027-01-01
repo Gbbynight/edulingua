@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
       "questions": [
         {
           "section": "Phát âm",
@@ -709,7 +709,7 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (6): At first, your lunch box may not look perfect, but you will ___ better with practice.",
           "options": [
-            "do",
+            "have",
             "make",
             "take",
             "get"
@@ -720,7 +720,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Cụm đúng ở đây là get better with practice."
+              "why": "Không nói have better."
             },
             {
               "index": 1,
@@ -742,7 +742,7 @@
       "part": "READING",
       "title": "Bài 5. Đọc hiểu",
       "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
-      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Cả bài nói về phở: cách nấu, khác biệt vùng miền, người bán phở.\n• Chi tiết trong bài: “The most important part of pho is the soup”.\n• Chi tiết trong bài: “In the south, the soup is a bit sweeter”.\n• Chi tiết trong bài: “Some of her customers first came with their parents”.\n• Chi tiết trong bài: “She gets up at two o'clock every morning to prepare the soup”.\n• Chi tiết trong bài: “I could make more,“ she says, ”but then it would not be so good”.",
+      "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Cả bài nói về phở: cách nấu, khác biệt vùng miền, người bán phở.\n• Chi tiết trong bài: “The most important part of pho is the soup”.\n• Chi tiết trong bài: “In the south, the soup is a bit sweeter”.\n• Chi tiết trong bài: “Some of her customers first came with their parents”.\n• Chi tiết trong bài: “She gets up at two o'clock every morning to prepare the soup”.\n• Chi tiết trong bài: “I could make more,‘ she says, ’but then it would not be so good”.",
       "questions": [
         {
           "section": "Đọc hiểu",
@@ -849,7 +849,7 @@
             "people who buy things"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Some of her customers first came with their parents”.",
           "wrongOptions": [
             {
@@ -912,19 +912,19 @@
           ],
           "correctIndex": 2,
           "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-          "whyCorrect": "Chi tiết trong bài: “I could make more,“ she says, ”but then it would not be so good”.",
+          "whyCorrect": "Chi tiết trong bài: “I could make more,‘ she says, ’but then it would not be so good”.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“She does not have enough customers” không đúng với bài. Chi tiết trong bài: “I could make more,“ she says, ”but then it would not be so good”."
+              "why": "“She does not have enough customers” không đúng với bài. Chi tiết trong bài: “I could make more,‘ she says, ’but then it would not be so good”."
             },
             {
               "index": 1,
-              "why": "“She is too old to work” không đúng với bài. Chi tiết trong bài: “I could make more,“ she says, ”but then it would not be so good”."
+              "why": "“She is too old to work” không đúng với bài. Chi tiết trong bài: “I could make more,‘ she says, ’but then it would not be so good”."
             },
             {
               "index": 3,
-              "why": "“She does not have a big pot” không đúng với bài. Chi tiết trong bài: “I could make more,“ she says, ”but then it would not be so good”."
+              "why": "“She does not have a big pot” không đúng với bài. Chi tiết trong bài: “I could make more,‘ she says, ’but then it would not be so good”."
             }
           ],
           "translationVi": "Vì sao bà Hồng không nấu thêm nước dùng? – Bà muốn giữ cho phở ngon.",
@@ -1212,8 +1212,10 @@
           "accepted": [
             "taught at this school since 2015",
             "been teaching at this school since 2015",
+            "been a teacher at this school since 2015",
             "She has taught at this school since 2015",
-            "She has been teaching at this school since 2015"
+            "She has been teaching at this school since 2015",
+            "She has been a teacher at this school since 2015"
           ],
           "explanationVi": "Started V-ing in … = has V3/been V-ing since ….",
           "whyCorrect": "Câu hoàn chỉnh: She has taught at this school since 2015.",
@@ -1264,21 +1266,37 @@
           "prompt": "Hurry up or you will miss the bus.\n→ If you ___",
           "accepted": [
             "don't hurry up, you will miss the bus",
-            "don't hurry, you will miss the bus",
             "do not hurry up, you will miss the bus",
+            "don't hurry up, you'll miss the bus",
+            "do not hurry up, you'll miss the bus",
+            "don't hurry, you will miss the bus",
             "do not hurry, you will miss the bus",
+            "don't hurry, you'll miss the bus",
+            "do not hurry, you'll miss the bus",
             "don't hurry up you will miss the bus",
-            "don't hurry you will miss the bus",
             "do not hurry up you will miss the bus",
+            "don't hurry up you'll miss the bus",
+            "do not hurry up you'll miss the bus",
+            "don't hurry you will miss the bus",
             "do not hurry you will miss the bus",
+            "don't hurry you'll miss the bus",
+            "do not hurry you'll miss the bus",
             "If you don't hurry up, you will miss the bus",
-            "If you don't hurry, you will miss the bus",
             "If you do not hurry up, you will miss the bus",
+            "If you don't hurry up, you'll miss the bus",
+            "If you do not hurry up, you'll miss the bus",
+            "If you don't hurry, you will miss the bus",
             "If you do not hurry, you will miss the bus",
+            "If you don't hurry, you'll miss the bus",
+            "If you do not hurry, you'll miss the bus",
             "If you don't hurry up you will miss the bus",
-            "If you don't hurry you will miss the bus",
             "If you do not hurry up you will miss the bus",
-            "If you do not hurry you will miss the bus"
+            "If you don't hurry up you'll miss the bus",
+            "If you do not hurry up you'll miss the bus",
+            "If you don't hurry you will miss the bus",
+            "If you do not hurry you will miss the bus",
+            "If you don't hurry you'll miss the bus",
+            "If you do not hurry you'll miss the bus"
           ],
           "explanationVi": "Câu mệnh lệnh + or = If … not, will + V.",
           "whyCorrect": "Câu hoàn chỉnh: If you don't hurry up, you will miss the bus.",

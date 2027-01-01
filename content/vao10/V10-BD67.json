@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, /ʃ/ trong sure, sugar và /ʒ/ trong television, usually.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); đọc /ɒ/ trong knowledge.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -647,7 +647,7 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (4): In some hospitals, doctors play gentle music ___ patients sleep.",
           "options": [
-            "helping",
+            "helps",
             "helped",
             "to help",
             "help"
@@ -658,7 +658,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Không chỉ mục đích."
+              "why": "Sai dạng động từ."
             },
             {
               "index": 1,
@@ -931,8 +931,8 @@
           "speakEn": "What does the writer learn from the trip? Hard work can bring wonderful results."
         }
       ],
-      "passage": "Last December, my parents took my brother and me to Sa Pa for three days. We left Ha Noi early in the morning, and the bus ride took about six hours. As we went up the mountain, the air became colder and colder, and soon the road disappeared in white clouds.\n\nOn the first day, we walked around the town and visited the old stone church. In the evening we ate grilled corn and eggs at a small market. The seller, a Mong woman, spoke Vietnamese and English very well. She told us that she had learnt English just by talking to tourists.\n\nThe second day was the best. We took the cable car to the top of Fansipan, the highest mountain in Viet Nam. It is 3,143 metres high. At the top the wind was so strong that my brother's hat flew away, and my fingers hurt with cold. But when the clouds opened for a few minutes, we could see mountains all around us. Nobody said a word.\n\nOn the last morning, we walked down to Cat Cat village, where people still make cloth by hand. I bought a small blue bag for my grandmother. On the way back up, my legs were so tired that I had to stop many times.\n\nThe trip was short, but I learnt that the best views often come after the hardest climbs.",
-      "passageVi": "Tháng Mười hai năm ngoái, bố mẹ đưa anh trai và tôi đi Sa Pa ba ngày. Chúng tôi rời Hà Nội từ sáng sớm, và xe buýt chạy khoảng sáu tiếng. Khi lên núi, không khí ngày càng lạnh, và chẳng mấy chốc con đường biến mất trong mây trắng.\n\nNgày đầu, chúng tôi đi dạo quanh thị trấn và thăm nhà thờ đá cổ. Buổi tối chúng tôi ăn ngô nướng và trứng nướng ở một khu chợ nhỏ. Người bán hàng, một phụ nữ Mông, nói tiếng Việt và tiếng Anh rất giỏi. Cô kể rằng cô học được tiếng Anh chỉ nhờ nói chuyện với du khách.\n\nNgày thứ hai là tuyệt nhất. Chúng tôi đi cáp treo lên đỉnh Fansipan, ngọn núi cao nhất Việt Nam. Núi cao 3.143 mét. Trên đỉnh, gió mạnh đến nỗi mũ của anh tôi bay mất, và ngón tay tôi buốt vì lạnh. Nhưng khi mây tan trong vài phút, chúng tôi thấy núi non bao quanh. Không ai nói một lời.\n\nSáng cuối cùng, chúng tôi đi bộ xuống bản Cát Cát, nơi người dân vẫn dệt vải thủ công. Tôi mua cho bà một chiếc túi nhỏ màu xanh. Trên đường trở lên, chân tôi mỏi đến nỗi phải dừng lại nhiều lần.\n\nChuyến đi ngắn, nhưng tôi học được rằng cảnh đẹp nhất thường đến sau những đoạn leo khó nhất."
+      "passage": "Last December, my parents took my brother and me to Sa Pa for three days. We left Ha Noi early in the morning, and the bus ride took about six hours. As we went up the mountain, the air became colder and colder, and soon the road disappeared in white clouds.\n\nOn the first day, we walked around the town and visited the old stone church. In the evening we ate grilled corn and eggs at a small market. The seller, a Mong woman, spoke Vietnamese and English very well. She told us that she had learnt English just by talking to tourists.\n\nThe second day was the best. We took the cable car to the top of Fansipan, the highest mountain in Viet Nam. It is about 3,147 metres high. At the top the wind was so strong that my brother's hat flew away, and my fingers hurt with cold. But when the clouds opened for a few minutes, we could see mountains all around us. Nobody said a word.\n\nOn the last morning, we walked down to Cat Cat village, where people still make cloth by hand. I bought a small blue bag for my grandmother. On the way back up, my legs were so tired that I had to stop many times.\n\nThe trip was short, but I learnt that the best views often come after the hardest climbs.",
+      "passageVi": "Tháng Mười hai năm ngoái, bố mẹ đưa anh trai và tôi đi Sa Pa ba ngày. Chúng tôi rời Hà Nội từ sáng sớm, và xe buýt chạy khoảng sáu tiếng. Khi lên núi, không khí ngày càng lạnh, và chẳng mấy chốc con đường biến mất trong mây trắng.\n\nNgày đầu, chúng tôi đi dạo quanh thị trấn và thăm nhà thờ đá cổ. Buổi tối chúng tôi ăn ngô nướng và trứng nướng ở một khu chợ nhỏ. Người bán hàng, một phụ nữ Mông, nói tiếng Việt và tiếng Anh rất giỏi. Cô kể rằng cô học được tiếng Anh chỉ nhờ nói chuyện với du khách.\n\nNgày thứ hai là tuyệt nhất. Chúng tôi đi cáp treo lên đỉnh Fansipan, ngọn núi cao nhất Việt Nam. Núi cao khoảng 3.147 mét. Trên đỉnh, gió mạnh đến nỗi mũ của anh tôi bay mất, và ngón tay tôi buốt vì lạnh. Nhưng khi mây tan trong vài phút, chúng tôi thấy núi non bao quanh. Không ai nói một lời.\n\nSáng cuối cùng, chúng tôi đi bộ xuống bản Cát Cát, nơi người dân vẫn dệt vải thủ công. Tôi mua cho bà một chiếc túi nhỏ màu xanh. Trên đường trở lên, chân tôi mỏi đến nỗi phải dừng lại nhiều lần.\n\nChuyến đi ngắn, nhưng tôi học được rằng cảnh đẹp nhất thường đến sau những đoạn leo khó nhất."
     },
     {
       "part": "LANGUAGE",
@@ -1037,9 +1037,9 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nThere **isn't** **some** **sugar** **left** in the bowl.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**There** isn't **some** **sugar** **left** in the bowl.",
           "options": [
-            "isn't",
+            "There",
             "some",
             "sugar",
             "left"
@@ -1050,7 +1050,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“isn't” dùng đúng trong câu này, không cần sửa."
+              "why": "“There” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 2,
@@ -1061,7 +1061,7 @@
               "why": "“left” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Trong lọ không còn chút đường nào.",
+          "translationVi": "Trong bát không còn chút đường nào.",
           "speakEn": "There isn't any sugar left in the bowl."
         }
       ]
@@ -1229,8 +1229,10 @@
           "prompt": "“Did you enjoy the concert?” Mai asked Tom.\n→ Mai asked Tom if ___",
           "accepted": [
             "he had enjoyed the concert",
+            "he'd enjoyed the concert",
             "he enjoyed the concert",
             "Mai asked Tom if he had enjoyed the concert",
+            "Mai asked Tom if he'd enjoyed the concert",
             "Mai asked Tom if he enjoyed the concert"
           ],
           "explanationVi": "Câu hỏi Yes/No gián tiếp: if + S + lùi thì.",
@@ -1269,13 +1271,53 @@
           "prompt": "They didn't invite me, so I didn't come.\n→ Because I ___",
           "accepted": [
             "was not invited, I didn't come",
+            "was not invited, I did not come",
             "wasn't invited, I didn't come",
+            "wasn't invited, I did not come",
+            "was not invited by them, I didn't come",
+            "was not invited by them, I did not come",
+            "wasn't invited by them, I didn't come",
+            "wasn't invited by them, I did not come",
+            "had not been invited, I didn't come",
+            "had not been invited, I did not come",
+            "hadn't been invited, I didn't come",
+            "hadn't been invited, I did not come",
             "was not invited I didn't come",
+            "was not invited I did not come",
             "wasn't invited I didn't come",
+            "wasn't invited I did not come",
+            "was not invited by them I didn't come",
+            "was not invited by them I did not come",
+            "wasn't invited by them I didn't come",
+            "wasn't invited by them I did not come",
+            "had not been invited I didn't come",
+            "had not been invited I did not come",
+            "hadn't been invited I didn't come",
+            "hadn't been invited I did not come",
             "Because I was not invited, I didn't come",
+            "Because I was not invited, I did not come",
             "Because I wasn't invited, I didn't come",
+            "Because I wasn't invited, I did not come",
+            "Because I was not invited by them, I didn't come",
+            "Because I was not invited by them, I did not come",
+            "Because I wasn't invited by them, I didn't come",
+            "Because I wasn't invited by them, I did not come",
+            "Because I had not been invited, I didn't come",
+            "Because I had not been invited, I did not come",
+            "Because I hadn't been invited, I didn't come",
+            "Because I hadn't been invited, I did not come",
             "Because I was not invited I didn't come",
-            "Because I wasn't invited I didn't come"
+            "Because I was not invited I did not come",
+            "Because I wasn't invited I didn't come",
+            "Because I wasn't invited I did not come",
+            "Because I was not invited by them I didn't come",
+            "Because I was not invited by them I did not come",
+            "Because I wasn't invited by them I didn't come",
+            "Because I wasn't invited by them I did not come",
+            "Because I had not been invited I didn't come",
+            "Because I had not been invited I did not come",
+            "Because I hadn't been invited I didn't come",
+            "Because I hadn't been invited I did not come"
           ],
           "explanationVi": "Bị động quá khứ đơn: wasn't invited.",
           "whyCorrect": "Câu hoàn chỉnh: Because I was not invited, I didn't come.",

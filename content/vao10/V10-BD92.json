@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
+      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break; /eə/ trong pear, wear.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -422,7 +422,7 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "Hurry up! We have to ___ the train now. It's leaving.",
+          "prompt": "Hurry up! We have to ___ the train now, or it will leave without us.",
           "options": [
             "get off",
             "get on",
@@ -431,7 +431,7 @@
           ],
           "correctIndex": 1,
           "explanationVi": "Get on: lên (tàu, xe).",
-          "whyCorrect": "Câu hoàn chỉnh: Hurry up! We have to get on the train now. It's leaving.",
+          "whyCorrect": "Câu hoàn chỉnh: Hurry up! We have to get on the train now, or it will leave without us.",
           "wrongOptions": [
             {
               "index": 0,
@@ -446,8 +446,8 @@
               "why": "Get back: trở về."
             }
           ],
-          "translationVi": "Nhanh lên! Chúng ta phải lên tàu ngay. Tàu sắp chạy rồi.",
-          "speakEn": "Hurry up! We have to get on the train now. It's leaving."
+          "translationVi": "Nhanh lên! Chúng ta phải lên tàu ngay, không thì tàu chạy mất.",
+          "speakEn": "Hurry up! We have to get on the train now, or it will leave without us."
         },
         {
           "section": "Giao tiếp",
@@ -880,7 +880,7 @@
             "ready to help"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “rescuers use them to look for people who are trapped”.",
           "wrongOptions": [
             {
@@ -944,14 +944,14 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nYou **don't** **have** **wear** a uniform **on** Sundays.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nYou **don't** have **wear** a **uniform** **on** Sundays.",
           "options": [
             "don't",
-            "have",
             "wear",
+            "uniform",
             "on"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "explanationVi": "Don't have to V: không cần.",
           "whyCorrect": "Câu đúng: You don't have to wear a uniform on Sundays. Sửa: wear → to wear.",
           "wrongOptions": [
@@ -960,8 +960,8 @@
               "why": "“don't” dùng đúng trong câu này, không cần sửa."
             },
             {
-              "index": 1,
-              "why": "“have” dùng đúng trong câu này, không cần sửa."
+              "index": 2,
+              "why": "“uniform” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
@@ -1241,8 +1241,11 @@
           "prompt": "Listening to music is relaxing.\n→ It is ___",
           "accepted": [
             "relaxing to listen to music",
+            "relaxing listening to music",
             "It is relaxing to listen to music",
-            "It's relaxing to listen to music"
+            "It is relaxing listening to music",
+            "It's relaxing to listen to music",
+            "It's relaxing listening to music"
           ],
           "explanationVi": "V-ing + is + adj = It is + adj + to V.",
           "whyCorrect": "Câu hoàn chỉnh: It is relaxing to listen to music.",

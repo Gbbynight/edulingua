@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• c đọc /s/ trước e, i, y; các chỗ khác thường đọc /k/; đọc /ʃ/ trong ocean, special.\n• u thường đọc /ʌ/ (cup), /juː/ (music), /uː/ (June, rule) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -585,7 +585,7 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (2): Seven or eight words a day ___ enough.",
           "options": [
-            "is",
+            "be",
             "has",
             "was",
             "are"
@@ -596,7 +596,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Is đi với số ít."
+              "why": "Be chưa chia, không làm động từ chính ở đây."
             },
             {
               "index": 1,
@@ -880,7 +880,7 @@
             "take back"
           ],
           "correctIndex": 3,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “later return some of them to nature”.",
           "wrongOptions": [
             {
@@ -1212,8 +1212,14 @@
           "accepted": [
             "was broken yesterday",
             "was broken by somebody yesterday",
+            "was broken by someone yesterday",
+            "was broken yesterday by somebody",
+            "was broken yesterday by someone",
             "The kitchen window was broken yesterday",
-            "The kitchen window was broken by somebody yesterday"
+            "The kitchen window was broken by somebody yesterday",
+            "The kitchen window was broken by someone yesterday",
+            "The kitchen window was broken yesterday by somebody",
+            "The kitchen window was broken yesterday by someone"
           ],
           "explanationVi": "Bị động quá khứ đơn: was + V3.",
           "whyCorrect": "Câu hoàn chỉnh: The kitchen window was broken yesterday.",
@@ -1245,28 +1251,28 @@
           "prompt": "“I will help you tomorrow,” Nga said to me.\n→ Nga told me ___",
           "accepted": [
             "she would help me the next day",
-            "she would help me the following day",
-            "she would help me the day after",
-            "that she would help me the next day",
-            "that she would help me the following day",
-            "that she would help me the day after",
-            "Nga told me she would help me the next day",
-            "Nga told me she would help me the following day",
-            "Nga told me she would help me the day after",
-            "Nga told me that she would help me the next day",
-            "Nga told me that she would help me the following day",
-            "Nga told me that she would help me the day after",
             "she'd help me the next day",
+            "she would help me the following day",
             "she'd help me the following day",
+            "she would help me the day after",
             "she'd help me the day after",
+            "that she would help me the next day",
             "that she'd help me the next day",
+            "that she would help me the following day",
             "that she'd help me the following day",
+            "that she would help me the day after",
             "that she'd help me the day after",
+            "Nga told me she would help me the next day",
             "Nga told me she'd help me the next day",
+            "Nga told me she would help me the following day",
             "Nga told me she'd help me the following day",
+            "Nga told me she would help me the day after",
             "Nga told me she'd help me the day after",
+            "Nga told me that she would help me the next day",
             "Nga told me that she'd help me the next day",
+            "Nga told me that she would help me the following day",
             "Nga told me that she'd help me the following day",
+            "Nga told me that she would help me the day after",
             "Nga told me that she'd help me the day after"
           ],
           "explanationVi": "Câu tường thuật: will → would, tomorrow → the next day.",
@@ -1283,15 +1289,19 @@
             "the cold, the boys went swimming",
             "the cold weather, the boys went swimming",
             "it being cold, the boys went swimming",
+            "the fact that it was cold, the boys went swimming",
             "the cold the boys went swimming",
             "the cold weather the boys went swimming",
             "it being cold the boys went swimming",
+            "the fact that it was cold the boys went swimming",
             "In spite of the cold, the boys went swimming",
             "In spite of the cold weather, the boys went swimming",
             "In spite of it being cold, the boys went swimming",
+            "In spite of the fact that it was cold, the boys went swimming",
             "In spite of the cold the boys went swimming",
             "In spite of the cold weather the boys went swimming",
-            "In spite of it being cold the boys went swimming"
+            "In spite of it being cold the boys went swimming",
+            "In spite of the fact that it was cold the boys went swimming"
           ],
           "explanationVi": "In spite of + danh từ/V-ing.",
           "whyCorrect": "Câu hoàn chỉnh: In spite of the cold, the boys went swimming.",

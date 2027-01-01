@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
+      "summaryVi": "• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• c đọc /s/ trước e, i, y; các chỗ khác thường đọc /k/; đọc /ʃ/ trong ocean, special.\n• u thường đọc /ʌ/ (cup), /juː/ (music), /uː/ (June, rule) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
       "questions": [
         {
           "section": "Phát âm",
@@ -849,7 +849,7 @@
             "feel happy"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “Some people find it hard to concentrate when children are playing”.",
           "wrongOptions": [
             {
@@ -1251,21 +1251,25 @@
             "the rain, they cancelled the picnic",
             "the heavy rain, the picnic was cancelled",
             "heavy rain, the picnic was cancelled",
+            "the rain, the picnic was cancelled",
             "the heavy rain they cancelled the picnic",
             "heavy rain they cancelled the picnic",
             "the rain they cancelled the picnic",
             "the heavy rain the picnic was cancelled",
             "heavy rain the picnic was cancelled",
+            "the rain the picnic was cancelled",
             "Because of the heavy rain, they cancelled the picnic",
             "Because of heavy rain, they cancelled the picnic",
             "Because of the rain, they cancelled the picnic",
             "Because of the heavy rain, the picnic was cancelled",
             "Because of heavy rain, the picnic was cancelled",
+            "Because of the rain, the picnic was cancelled",
             "Because of the heavy rain they cancelled the picnic",
             "Because of heavy rain they cancelled the picnic",
             "Because of the rain they cancelled the picnic",
             "Because of the heavy rain the picnic was cancelled",
-            "Because of heavy rain the picnic was cancelled"
+            "Because of heavy rain the picnic was cancelled",
+            "Because of the rain the picnic was cancelled"
           ],
           "explanationVi": "Because + mệnh đề = because of + cụm danh từ.",
           "whyCorrect": "Câu hoàn chỉnh: Because of the heavy rain, they cancelled the picnic.",

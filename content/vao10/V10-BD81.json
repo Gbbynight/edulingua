@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, /ʃ/ trong sure, sugar và /ʒ/ trong television, usually.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); đọc /ɒ/ trong knowledge.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -557,7 +557,7 @@
             "it",
             "one",
             "that",
-            "them"
+            "this"
           ],
           "correctIndex": 1,
           "explanationVi": "One = an elephant (không xác định).",
@@ -573,7 +573,7 @@
             },
             {
               "index": 3,
-              "why": "Them là số nhiều."
+              "why": "This chỉ một con vật cụ thể, không dùng ở đây."
             }
           ],
           "translationVi": "Ngày trước, voi chở gỗ và làm việc ngoài đồng, và gia đình nào sở hữu một con thì được coi là giàu có.",
@@ -880,7 +880,7 @@
             "protects"
           ],
           "correctIndex": 2,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “It makes the heart beat faster, raises blood pressure and disturbs sleep”.",
           "wrongOptions": [
             {
@@ -1210,15 +1210,23 @@
           "type": "TEXT",
           "prompt": "They had to cancel the match because it rained heavily.\n→ The heavy rain made ___",
           "accepted": [
-            "it impossible for them to play the match",
             "them cancel the match",
+            "them have to cancel the match",
+            "it impossible for them to play the match",
+            "it impossible to play the match",
+            "it necessary for them to cancel the match",
+            "it necessary to cancel the match",
+            "The heavy rain made them cancel the match",
+            "The heavy rain made them have to cancel the match",
             "The heavy rain made it impossible for them to play the match",
-            "The heavy rain made them cancel the match"
+            "The heavy rain made it impossible to play the match",
+            "The heavy rain made it necessary for them to cancel the match",
+            "The heavy rain made it necessary to cancel the match"
           ],
           "explanationVi": "Make sb V: khiến ai phải làm gì.",
-          "whyCorrect": "Câu hoàn chỉnh: The heavy rain made it impossible for them to play the match.",
+          "whyCorrect": "Câu hoàn chỉnh: The heavy rain made them cancel the match.",
           "translationVi": "Mưa to khiến họ phải hủy trận đấu.",
-          "speakEn": "The heavy rain made it impossible for them to play the match."
+          "speakEn": "The heavy rain made them cancel the match."
         },
         {
           "section": "Viết lại câu",
@@ -1246,12 +1254,20 @@
             "met a girl more intelligent than Mai",
             "met anyone more intelligent than Mai",
             "met anyone as intelligent as Mai",
+            "met anybody more intelligent than Mai",
+            "met anybody as intelligent as Mai",
+            "met a girl who is more intelligent than Mai",
             "I have never met a more intelligent girl than Mai",
             "I have never met such an intelligent girl as Mai",
             "I have never met a girl as intelligent as Mai",
             "I have never met a girl more intelligent than Mai",
             "I have never met anyone more intelligent than Mai",
-            "I have never met anyone as intelligent as Mai"
+            "I have never met anyone as intelligent as Mai",
+            "I have never met anybody more intelligent than Mai",
+            "I have never met anybody as intelligent as Mai",
+            "I have never met a girl who is more intelligent than Mai",
+            "met a girl who's more intelligent than Mai",
+            "I have never met a girl who's more intelligent than Mai"
           ],
           "explanationVi": "Never … a more + adj + N + than = so sánh nhất.",
           "whyCorrect": "Câu hoàn chỉnh: I have never met a more intelligent girl than Mai.",

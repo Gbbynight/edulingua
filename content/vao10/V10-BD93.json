@@ -880,7 +880,7 @@
             "taught"
           ],
           "correctIndex": 0,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “has begged him to join. The old man always refuses”.",
           "wrongOptions": [
             {
@@ -1211,7 +1211,9 @@
           "prompt": "The exam was so hard that few students passed.\n→ It was such ___",
           "accepted": [
             "a hard exam that few students passed",
-            "It was such a hard exam that few students passed"
+            "a hard exam that few students passed it",
+            "It was such a hard exam that few students passed",
+            "It was such a hard exam that few students passed it"
           ],
           "explanationVi": "Such + a + tính từ + danh từ + that.",
           "whyCorrect": "Câu hoàn chỉnh: It was such a hard exam that few students passed.",

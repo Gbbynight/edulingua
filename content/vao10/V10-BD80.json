@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
+      "summaryVi": "• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break; /eə/ trong pear, wear.\n• c đọc /s/ trước e, i, y; các chỗ khác thường đọc /k/; đọc /ʃ/ trong ocean, special.\n• u thường đọc /ʌ/ (cup), /juː/ (music), /uː/ (June, rule) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
       "questions": [
         {
           "section": "Phát âm",
@@ -507,7 +507,8 @@
           "type": "TEXT",
           "prompt": "Mr Tam is a ___. He catches fish at night and sells them in the morning. (FISH)",
           "accepted": [
-            "fisherman"
+            "fisherman",
+            "fisher"
           ],
           "explanationVi": "Fish → fisherman: ngư dân (danh từ chỉ người).",
           "whyCorrect": "Câu hoàn chỉnh: Mr Tam is a fisherman. He catches fish at night and sells them in the morning.",
@@ -880,7 +881,7 @@
             "very dark"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “They worked in burning summers and freezing winters”.",
           "wrongOptions": [
             {
@@ -1211,16 +1212,16 @@
           "prompt": "Nobody told me about the meeting.\n→ I ___",
           "accepted": [
             "was not told about the meeting",
-            "was not told about the meeting by anybody",
-            "was not told about the meeting by anyone",
             "wasn't told about the meeting",
+            "was not told about the meeting by anybody",
             "wasn't told about the meeting by anybody",
+            "was not told about the meeting by anyone",
             "wasn't told about the meeting by anyone",
             "I was not told about the meeting",
-            "I was not told about the meeting by anybody",
-            "I was not told about the meeting by anyone",
             "I wasn't told about the meeting",
+            "I was not told about the meeting by anybody",
             "I wasn't told about the meeting by anybody",
+            "I was not told about the meeting by anyone",
             "I wasn't told about the meeting by anyone"
           ],
           "explanationVi": "Bị động quá khứ đơn: wasn't told.",

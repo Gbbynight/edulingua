@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, /ʃ/ trong sure, sugar và /ʒ/ trong television, usually.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); đọc /ɒ/ trong knowledge.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -533,7 +533,9 @@
           "type": "TEXT",
           "prompt": "My brother is very ___ with computers. He can repair anything. (SKILL)",
           "accepted": [
-            "skilful"
+            "skilful",
+            "skillful",
+            "skilled"
           ],
           "explanationVi": "Skill → skilful: khéo léo, thành thạo (tính từ sau is very).",
           "whyCorrect": "Câu hoàn chỉnh: My brother is very skilful with computers. He can repair anything.",
@@ -1037,20 +1039,20 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\n**When** I got home, **my** parents **had** **went** to bed.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**By the time** I got home, **my** parents **had** **went** to bed.",
           "options": [
-            "When",
+            "By the time",
             "my",
             "had",
             "went"
           ],
           "correctIndex": 3,
           "explanationVi": "Had + V3 (gone).",
-          "whyCorrect": "Câu đúng: When I got home, my parents had gone to bed. Sửa: went → gone.",
+          "whyCorrect": "Câu đúng: By the time I got home, my parents had gone to bed. Sửa: went → gone.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“When” dùng đúng trong câu này, không cần sửa."
+              "why": "“By the time” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 1,
@@ -1062,7 +1064,7 @@
             }
           ],
           "translationVi": "Khi tôi về đến nhà, bố mẹ đã đi ngủ.",
-          "speakEn": "When I got home, my parents had gone to bed."
+          "speakEn": "By the time I got home, my parents had gone to bed."
         }
       ]
     },
@@ -1193,7 +1195,7 @@
               "why": "Sai dạng bị động."
             }
           ],
-          "translationVi": "Những cuốn sách này phải được trả cho thư viện trước thứ Sáu.",
+          "translationVi": "Những cuốn sách này phải được trả cho thư viện chậm nhất vào thứ Sáu.",
           "speakEn": "These books must be returned to the library by Friday."
         }
       ]

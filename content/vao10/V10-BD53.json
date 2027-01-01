@@ -10,7 +10,7 @@
       "part": "LANGUAGE",
       "title": "Bài 1. Phát âm",
       "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
+      "summaryVi": "• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch), /ɪ/ trong đuôi -age (village).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, /ʃ/ trong sure, sugar và /ʒ/ trong television, usually.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); đọc /ɒ/ trong knowledge.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
       "questions": [
         {
           "section": "Phát âm",
@@ -494,7 +494,8 @@
           "type": "TEXT",
           "prompt": "The ___ asked us many questions about our trip. (REPORT)",
           "accepted": [
-            "reporter"
+            "reporter",
+            "reporters"
           ],
           "explanationVi": "Report → reporter: phóng viên (danh từ chỉ người).",
           "whyCorrect": "Câu hoàn chỉnh: The reporter asked us many questions about our trip.",
@@ -849,7 +850,7 @@
             "with difficulty"
           ],
           "correctIndex": 1,
-          "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
+          "explanationVi": "Đọc câu chứa từ và các câu xung quanh để đoán nghĩa.",
           "whyCorrect": "Chi tiết trong bài: “we hardly ever watch anything together”.",
           "wrongOptions": [
             {
@@ -1235,9 +1236,13 @@
           "prompt": "He didn't wear a raincoat, so he got wet.\n→ Because ___",
           "accepted": [
             "he didn't wear a raincoat, he got wet",
+            "he did not wear a raincoat, he got wet",
             "he didn't wear a raincoat he got wet",
+            "he did not wear a raincoat he got wet",
             "Because he didn't wear a raincoat, he got wet",
-            "Because he didn't wear a raincoat he got wet"
+            "Because he did not wear a raincoat, he got wet",
+            "Because he didn't wear a raincoat he got wet",
+            "Because he did not wear a raincoat he got wet"
           ],
           "explanationVi": "…, so … = Because …, ….",
           "whyCorrect": "Câu hoàn chỉnh: Because he didn't wear a raincoat, he got wet.",
