@@ -28,9 +28,15 @@ export async function startRecording(maxMs = 60_000, onAutoStop?: () => void): P
     if (name === "NotFoundError") throw new RecorderError("NO_DEVICE", "Không tìm thấy micro trên thiết bị.");
     throw new RecorderError("FAILED", "Không bật được micro. Em thử lại nhé.");
   }
-  const ctx = new AudioContext();
-  const source = ctx.createMediaStreamSource(stream);
-  const proc = ctx.createScriptProcessor(4096, 1, 1);
+  let ctx: AudioContext, source: MediaStreamAudioSourceNode, proc: ScriptProcessorNode;
+  try {
+    ctx = new AudioContext();
+    source = ctx.createMediaStreamSource(stream);
+    proc = ctx.createScriptProcessor(4096, 1, 1);
+  } catch {
+    stream.getTracks().forEach((t) => t.stop()); // không để đèn micro sáng mãi
+    throw new RecorderError("FAILED", "Không bật được micro. Em thử lại nhé.");
+  }
   const chunks: Float32Array[] = [];
   let peak = 0;
   proc.onaudioprocess = (ev) => {

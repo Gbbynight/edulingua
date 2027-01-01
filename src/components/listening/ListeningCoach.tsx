@@ -239,7 +239,9 @@ function SayAlong({ player, onListen }: { player: ClipPlayer; onListen: () => vo
     if (!h) return;
     try {
       const r = await h.stop();
-      if (alive.current) setUrl(r.url); else URL.revokeObjectURL(r.url);
+      const empty = r.wav.length <= 44; // chỉ có phần đầu file, dừng quá nhanh nên chưa thu được gì
+      if (alive.current && !empty) setUrl(r.url); else URL.revokeObjectURL(r.url);
+      if (alive.current && empty) setError("Em dừng nhanh quá nên chưa ghi được tiếng. Em thử lại nhé.");
     } catch {
       if (alive.current) setError("Không ghi được tiếng. Em thử lại nhé.");
     }
@@ -258,6 +260,7 @@ function SayAlong({ player, onListen }: { player: ClipPlayer; onListen: () => vo
     try {
       const h = await startRecording(MAX_RECORD_MS, () => void finish());
       if (!alive.current) return h.cancel();
+      player.stop(); // trong lúc chờ mở micro, em có thể đã bấm nghe câu
       handle.current = h;
       setState("recording");
     } catch (e) {
