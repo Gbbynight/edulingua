@@ -247,15 +247,16 @@
    }
   },
   {
-   "title": "Động từ và cụm động từ",
-   "note": "Dùng to V, V-ing và các cụm động từ hay gặp",
+   "title": "Động từ, cụm động từ và giới từ",
+   "note": "Dùng to V, V-ing, các cụm động từ và cụm giới từ hay gặp",
    "topics": [
     "verb-to-infinitive",
     "verb-gerund",
     "gerund-vs-infinitive",
     "question-words-to-infinitive",
     "phrasal-verbs-community",
-    "phrasal-verbs-city"
+    "phrasal-verbs-city",
+    "preposition-phrases"
    ],
    "review": {
     "slug": "on-tap-2",
@@ -448,12 +449,33 @@
      {
       "id": "g9-on-tap-2-9",
       "level": "review",
-      "prompt": "Điền một từ: Let's search the Internet and find _____ who invented the bicycle.",
-      "accept": [
-       "out"
+      "prompt": "The children in this photo _____ my cousins. They are good _____ singing.",
+      "options": [
+       {
+        "id": "A",
+        "text": "is / at"
+       },
+       {
+        "id": "B",
+        "text": "are / in"
+       },
+       {
+        "id": "C",
+        "text": "are / at"
+       },
+       {
+        "id": "D",
+        "text": "is / on"
+       }
       ],
-      "explain": "Find out nghĩa là tìm hiểu cho biết.",
-      "topic": "phrasal-verbs-community"
+      "answer": "C",
+      "explain": "Động từ chia theo danh từ chính đứng trước giới từ; good at + V-ing.",
+      "why": {
+       "A": "Danh từ chính là children, số nhiều, nên dùng are.",
+       "B": "Cụm cố định là good at.",
+       "D": "Children là số nhiều; cụm cố định là good at."
+      },
+      "topic": "preposition-phrases"
      },
      {
       "id": "g9-on-tap-2-10",
@@ -20287,6 +20309,1375 @@
       "when": "Giảm bớt",
       "use": "cut down on",
       "example": "Cut down on sugar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g9-grammar-27",
+   "slug": "preposition-phrases",
+   "titleVi": "Giới từ: vai trò trong câu và cụm cố định",
+   "titleEn": "Preposition Phrases and Fixed Prepositions",
+   "core": false,
+   "units": [],
+   "goal": "Tìm đúng danh từ chính trong câu dài. Dùng đúng giới từ theo sau tính từ, động từ và biết khi nào không cần giới từ.",
+   "theory": [
+    {
+     "title": "Cụm giới từ làm được hai việc",
+     "items": [
+      "Đứng sau danh từ để nói rõ danh từ nào, giống tính từ: the books on the table.",
+      "Đi với động từ để cho biết ở đâu, khi nào, giống trạng từ: I sit on the chair. We left at noon.",
+      "Danh từ làm chủ ngữ thì không có giới từ đứng trước: Monday is a busy day, không nói On Monday is a busy day."
+     ]
+    },
+    {
+     "title": "Đọc câu dài: tìm danh từ chính",
+     "items": [
+      "Danh từ chính đứng ngay trước cụm giới từ: my old books on the shelf có danh từ chính là books.",
+      "Động từ chia theo danh từ chính: My old books on the shelf are dusty.",
+      "Khi dịch, nói danh từ chính trước, rồi các từ đứng trước nó từ phải sang trái, cuối cùng là cụm giới từ: sách cũ của tôi trên giá."
+     ]
+    },
+    {
+     "title": "Tính từ + giới từ",
+     "items": [
+      "good at, bad at: giỏi, kém",
+      "interested in: quan tâm đến; worried about: lo lắng về",
+      "famous for: nổi tiếng vì; full of: đầy",
+      "afraid of: sợ; proud of: tự hào về",
+      "different from: khác với; similar to: giống với"
+     ]
+    },
+    {
+     "title": "Động từ + giới từ",
+     "items": [
+      "listen to: nghe; wait for: đợi; look for: tìm; look after: chăm sóc",
+      "depend on: phụ thuộc vào; belong to: thuộc về",
+      "pay for: trả tiền cho; apologise for: xin lỗi về",
+      "arrive at + nơi nhỏ: arrive at the station; arrive in + thành phố, đất nước: arrive in Hue"
+     ]
+    },
+    {
+     "title": "Khi không cần giới từ",
+     "items": [
+      "Trước next, last, this, every: last summer, every day",
+      "Trước home khi nói đi về, đến nhà: go home, get home",
+      "Sau discuss, enter, marry, reach: discuss the plan, enter the room"
+     ]
+    },
+    {
+     "title": "By và until",
+     "items": [
+      "By: chậm nhất, việc xong trước hoặc đúng mốc: Call me by six.",
+      "Until: việc kéo dài đến mốc: I worked until six."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "danh từ chính + (giới từ + danh từ) + động từ",
+     "use": "Động từ chia theo danh từ chính.",
+     "example": "The keys on the desk are Nam's."
+    },
+    {
+     "pattern": "động từ + (giới từ + danh từ)",
+     "use": "Cho biết ở đâu, khi nào.",
+     "example": "She studies in the library."
+    },
+    {
+     "pattern": "be + tính từ + giới từ + danh từ hoặc V-ing",
+     "use": "Học cả cụm tính từ và giới từ.",
+     "example": "He is keen on cooking."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The flowers *in the garden* are beautiful.",
+     "vi": "Những bông hoa trong vườn rất đẹp."
+    },
+    {
+     "en": "The man *with the umbrella* is my uncle.",
+     "vi": "Người đàn ông cầm ô là bác tôi."
+    },
+    {
+     "en": "We had lunch *under a big tree*.",
+     "vi": "Chúng tôi ăn trưa dưới một cái cây to."
+    },
+    {
+     "en": "Da Lat is *famous for* its flowers.",
+     "vi": "Đà Lạt nổi tiếng vì hoa."
+    },
+    {
+     "en": "I am not *interested in* football.",
+     "vi": "Tôi không quan tâm đến bóng đá."
+    },
+    {
+     "en": "She is *waiting for* her brother.",
+     "vi": "Cô ấy đang đợi em trai."
+    },
+    {
+     "en": "This umbrella *belongs to* my teacher.",
+     "vi": "Cái ô này là của cô giáo tôi."
+    },
+    {
+     "en": "We *entered the room* quietly.",
+     "vi": "Chúng tôi lặng lẽ vào phòng."
+    }
+   ],
+   "words": [
+    {
+     "word": "depend",
+     "ipa": "/dɪˈpend/"
+    },
+    {
+     "word": "belong",
+     "ipa": "/bɪˈlɒŋ/"
+    },
+    {
+     "word": "interested",
+     "ipa": "/ˈɪntrəstɪd/"
+    },
+    {
+     "word": "similar",
+     "ipa": "/ˈsɪmələ(r)/"
+    },
+    {
+     "word": "worried",
+     "ipa": "/ˈwʌrid/"
+    },
+    {
+     "word": "apologise",
+     "ipa": "/əˈpɒlədʒaɪz/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "The boys in this team is tall.",
+     "right": "The boys in this team are tall.",
+     "why": "Danh từ chính là boys, số nhiều, không chia theo team."
+    },
+    {
+     "wrong": "On Sunday is my favourite day.",
+     "right": "Sunday is my favourite day.",
+     "why": "Sunday làm chủ ngữ nên không có giới từ đứng trước."
+    },
+    {
+     "wrong": "We discussed about the film.",
+     "right": "We discussed the film.",
+     "why": "Discuss đã có nghĩa là bàn về, không thêm about."
+    },
+    {
+     "wrong": "I am good in maths.",
+     "right": "I am good at maths.",
+     "why": "Cụm cố định là good at."
+    },
+    {
+     "wrong": "She is listening music.",
+     "right": "She is listening to music.",
+     "why": "Listen cần to trước điều được nghe."
+    },
+    {
+     "wrong": "They arrived to the airport.",
+     "right": "They arrived at the airport.",
+     "why": "Arrive đi với at hoặc in, không đi với to."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g9-grammar-27-q01",
+     "level": "recognition",
+     "prompt": "The shoes under the bed _____ mine.",
+     "options": [
+      {
+       "id": "A",
+       "text": "was"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "has"
+      },
+      {
+       "id": "D",
+       "text": "is"
+      }
+     ],
+     "answer": "B",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ."
+    },
+    {
+     "id": "g9-grammar-27-q02",
+     "level": "recognition",
+     "prompt": "My grandparents live _____ a farm near the river.",
+     "options": [
+      {
+       "id": "A",
+       "text": "on"
+      },
+      {
+       "id": "B",
+       "text": "of"
+      },
+      {
+       "id": "C",
+       "text": "to"
+      },
+      {
+       "id": "D",
+       "text": "into"
+      }
+     ],
+     "answer": "A",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of."
+    },
+    {
+     "id": "g9-grammar-27-q03",
+     "level": "recognition",
+     "prompt": "Lan is very good _____ chess.",
+     "options": [
+      {
+       "id": "A",
+       "text": "at"
+      },
+      {
+       "id": "B",
+       "text": "of"
+      },
+      {
+       "id": "C",
+       "text": "to"
+      },
+      {
+       "id": "D",
+       "text": "on"
+      }
+     ],
+     "answer": "A",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about."
+    },
+    {
+     "id": "g9-grammar-27-q04",
+     "level": "recognition",
+     "prompt": "We were waiting _____ the last bus.",
+     "options": [
+      {
+       "id": "A",
+       "text": "for"
+      },
+      {
+       "id": "B",
+       "text": "of"
+      },
+      {
+       "id": "C",
+       "text": "from"
+      },
+      {
+       "id": "D",
+       "text": "to"
+      }
+     ],
+     "answer": "A",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước."
+    },
+    {
+     "id": "g9-grammar-27-q05",
+     "level": "recognition",
+     "prompt": "We are going camping _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "in next weekend"
+      },
+      {
+       "id": "B",
+       "text": "on next weekend"
+      },
+      {
+       "id": "C",
+       "text": "at next weekend"
+      },
+      {
+       "id": "D",
+       "text": "next weekend"
+      }
+     ],
+     "answer": "D",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó."
+    },
+    {
+     "id": "g9-grammar-27-q06",
+     "level": "recognition",
+     "prompt": "The girl with two cats _____ next door.",
+     "options": [
+      {
+       "id": "A",
+       "text": "live"
+      },
+      {
+       "id": "B",
+       "text": "lives"
+      },
+      {
+       "id": "C",
+       "text": "are living"
+      },
+      {
+       "id": "D",
+       "text": "have lived"
+      }
+     ],
+     "answer": "B",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ."
+    },
+    {
+     "id": "g9-grammar-27-q07",
+     "level": "recognition",
+     "prompt": "The concert starts _____ half past seven.",
+     "options": [
+      {
+       "id": "A",
+       "text": "on"
+      },
+      {
+       "id": "B",
+       "text": "to"
+      },
+      {
+       "id": "C",
+       "text": "in"
+      },
+      {
+       "id": "D",
+       "text": "at"
+      }
+     ],
+     "answer": "D",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of."
+    },
+    {
+     "id": "g9-grammar-27-q08",
+     "level": "recognition",
+     "prompt": "Hoi An is famous _____ its old houses.",
+     "options": [
+      {
+       "id": "A",
+       "text": "at"
+      },
+      {
+       "id": "B",
+       "text": "for"
+      },
+      {
+       "id": "C",
+       "text": "of"
+      },
+      {
+       "id": "D",
+       "text": "to"
+      }
+     ],
+     "answer": "B",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about."
+    },
+    {
+     "id": "g9-grammar-27-q09",
+     "level": "recognition",
+     "prompt": "This bike belongs _____ my cousin.",
+     "options": [
+      {
+       "id": "A",
+       "text": "of"
+      },
+      {
+       "id": "B",
+       "text": "for"
+      },
+      {
+       "id": "C",
+       "text": "to"
+      },
+      {
+       "id": "D",
+       "text": "with"
+      }
+     ],
+     "answer": "C",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước."
+    },
+    {
+     "id": "g9-grammar-27-q10",
+     "level": "recognition",
+     "prompt": "I got _____ very late yesterday.",
+     "options": [
+      {
+       "id": "A",
+       "text": "at home"
+      },
+      {
+       "id": "B",
+       "text": "in home"
+      },
+      {
+       "id": "C",
+       "text": "home"
+      },
+      {
+       "id": "D",
+       "text": "to home"
+      }
+     ],
+     "answer": "C",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó."
+    },
+    {
+     "id": "g9-grammar-27-t1",
+     "level": "recognition",
+     "prompt": "Điền một giới từ: My cousins live _____ the countryside.",
+     "accept": [
+      "in"
+     ],
+     "explain": "In the countryside: ở trong một vùng."
+    },
+    {
+     "id": "g9-grammar-27-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The windows of the old house is needing painting.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The windows of the old house has needed painting."
+      },
+      {
+       "id": "B",
+       "text": "The windows of the old house need painting."
+      },
+      {
+       "id": "C",
+       "text": "The windows of the old house needs painting."
+      },
+      {
+       "id": "D",
+       "text": "The windows of the old house is needing painting."
+      }
+     ],
+     "answer": "B",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ."
+    },
+    {
+     "id": "g9-grammar-27-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We met to the evening of 20 November.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We met on the evening of 20 November."
+      },
+      {
+       "id": "B",
+       "text": "We met in the evening of 20 November."
+      },
+      {
+       "id": "C",
+       "text": "We met at the evening of 20 November."
+      },
+      {
+       "id": "D",
+       "text": "We met to the evening of 20 November."
+      }
+     ],
+     "answer": "A",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of."
+    },
+    {
+     "id": "g9-grammar-27-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My brother is afraid with spiders.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My brother is afraid from spiders."
+      },
+      {
+       "id": "B",
+       "text": "My brother is afraid to spiders."
+      },
+      {
+       "id": "C",
+       "text": "My brother is afraid with spiders."
+      },
+      {
+       "id": "D",
+       "text": "My brother is afraid of spiders."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about."
+    },
+    {
+     "id": "g9-grammar-27-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Our plans depend of the weather.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Our plans depend from the weather."
+      },
+      {
+       "id": "B",
+       "text": "Our plans depend on the weather."
+      },
+      {
+       "id": "C",
+       "text": "Our plans depend in the weather."
+      },
+      {
+       "id": "D",
+       "text": "Our plans depend of the weather."
+      }
+     ],
+     "answer": "B",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước."
+    },
+    {
+     "id": "g9-grammar-27-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We discussed to the problem for an hour.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We discussed about the problem for an hour."
+      },
+      {
+       "id": "B",
+       "text": "We discussed the problem for an hour."
+      },
+      {
+       "id": "C",
+       "text": "We discussed on the problem for an hour."
+      },
+      {
+       "id": "D",
+       "text": "We discussed to the problem for an hour."
+      }
+     ],
+     "answer": "B",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó."
+    },
+    {
+     "id": "g9-grammar-27-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The boy in the red shoes are my cousin.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The boy in the red shoes are my cousin."
+      },
+      {
+       "id": "B",
+       "text": "The boy in the red shoes be my cousin."
+      },
+      {
+       "id": "C",
+       "text": "The boy in the red shoes is my cousin."
+      },
+      {
+       "id": "D",
+       "text": "The boy in the red shoes have been my cousin."
+      }
+     ],
+     "answer": "C",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ."
+    },
+    {
+     "id": "g9-grammar-27-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “There is a small bridge for the end of the road.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is a small bridge at the end of the road."
+      },
+      {
+       "id": "B",
+       "text": "There is a small bridge for the end of the road."
+      },
+      {
+       "id": "C",
+       "text": "There is a small bridge on the end of the road."
+      },
+      {
+       "id": "D",
+       "text": "There is a small bridge into the end of the road."
+      }
+     ],
+     "answer": "A",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of."
+    },
+    {
+     "id": "g9-grammar-27-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Her school is different of mine.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Her school is different of mine."
+      },
+      {
+       "id": "B",
+       "text": "Her school is different with mine."
+      },
+      {
+       "id": "C",
+       "text": "Her school is different at mine."
+      },
+      {
+       "id": "D",
+       "text": "Her school is different from mine."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about."
+    },
+    {
+     "id": "g9-grammar-27-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “They arrived on Hue late last night.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They arrived on Hue late last night."
+      },
+      {
+       "id": "B",
+       "text": "They arrived for Hue late last night."
+      },
+      {
+       "id": "C",
+       "text": "They arrived in Hue late last night."
+      },
+      {
+       "id": "D",
+       "text": "They arrived to Hue late last night."
+      }
+     ],
+     "answer": "C",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước."
+    },
+    {
+     "id": "g9-grammar-27-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The thieves entered at the house through a window.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The thieves entered at the house through a window."
+      },
+      {
+       "id": "B",
+       "text": "The thieves entered in the house through a window."
+      },
+      {
+       "id": "C",
+       "text": "The thieves entered the house through a window."
+      },
+      {
+       "id": "D",
+       "text": "The thieves entered to the house through a window."
+      }
+     ],
+     "answer": "C",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó."
+    },
+    {
+     "id": "g9-grammar-27-t2",
+     "level": "understanding",
+     "prompt": "Điền một giới từ: I've lost my glasses. Can you help me look _____ them?",
+     "accept": [
+      "for"
+     ],
+     "explain": "Look for nghĩa là tìm."
+    },
+    {
+     "id": "g9-grammar-27-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Những bức tranh trên tường rất đẹp.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The pictures on the wall is very beautiful."
+      },
+      {
+       "id": "B",
+       "text": "The pictures on the wall are very beautiful."
+      },
+      {
+       "id": "C",
+       "text": "The pictures on the wall was very beautiful."
+      },
+      {
+       "id": "D",
+       "text": "The pictures on the wall be very beautiful."
+      }
+     ],
+     "answer": "B",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ."
+    },
+    {
+     "id": "g9-grammar-27-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Có nhiều chim trên trời.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "There are many birds at the sky."
+      },
+      {
+       "id": "B",
+       "text": "There are many birds onto the sky."
+      },
+      {
+       "id": "C",
+       "text": "There are many birds in the sky."
+      },
+      {
+       "id": "D",
+       "text": "There are many birds on the sky."
+      }
+     ],
+     "answer": "C",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of."
+    },
+    {
+     "id": "g9-grammar-27-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bố mẹ rất tự hào về tôi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My parents are very proud of me."
+      },
+      {
+       "id": "B",
+       "text": "My parents are very proud to me."
+      },
+      {
+       "id": "C",
+       "text": "My parents are very proud with me."
+      },
+      {
+       "id": "D",
+       "text": "My parents are very proud at me."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about."
+    },
+    {
+     "id": "g9-grammar-27-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi đang tìm chìa khoá của mình.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I am looking after my keys."
+      },
+      {
+       "id": "B",
+       "text": "I am looking at my keys."
+      },
+      {
+       "id": "C",
+       "text": "I am looking to my keys."
+      },
+      {
+       "id": "D",
+       "text": "I am looking for my keys."
+      }
+     ],
+     "answer": "D",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước."
+    },
+    {
+     "id": "g9-grammar-27-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hãy nộp bài chậm nhất vào thứ Sáu.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Please hand in your work in Friday."
+      },
+      {
+       "id": "B",
+       "text": "Please hand in your work by Friday."
+      },
+      {
+       "id": "C",
+       "text": "Please hand in your work to Friday."
+      },
+      {
+       "id": "D",
+       "text": "Please hand in your work until Friday."
+      }
+     ],
+     "answer": "B",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó."
+    },
+    {
+     "id": "g9-grammar-27-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cô bé ở giữa hai chị gái tôi là bạn thân nhất của tôi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The girl between my two sisters be my best friend."
+      },
+      {
+       "id": "B",
+       "text": "The girl between my two sisters are my best friend."
+      },
+      {
+       "id": "C",
+       "text": "The girl between my two sisters is my best friend."
+      },
+      {
+       "id": "D",
+       "text": "The girl between my two sisters were my best friend."
+      }
+     ],
+     "answer": "C",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ."
+    },
+    {
+     "id": "g9-grammar-27-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bố tôi sinh vào mùa thu năm 1985.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father was born on the autumn of 1985."
+      },
+      {
+       "id": "B",
+       "text": "My father was born at the autumn of 1985."
+      },
+      {
+       "id": "C",
+       "text": "My father was born to the autumn of 1985."
+      },
+      {
+       "id": "D",
+       "text": "My father was born in the autumn of 1985."
+      }
+     ],
+     "answer": "D",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of."
+    },
+    {
+     "id": "g9-grammar-27-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi quan tâm đến lịch sử.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I am interested in history."
+      },
+      {
+       "id": "B",
+       "text": "I am interested at history."
+      },
+      {
+       "id": "C",
+       "text": "I am interested to history."
+      },
+      {
+       "id": "D",
+       "text": "I am interested on history."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about."
+    },
+    {
+     "id": "g9-grammar-27-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ai đã trả tiền bữa tối vậy?”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Who paid of the dinner?"
+      },
+      {
+       "id": "B",
+       "text": "Who paid for the dinner?"
+      },
+      {
+       "id": "C",
+       "text": "Who paid about the dinner?"
+      },
+      {
+       "id": "D",
+       "text": "Who paid to the dinner?"
+      }
+     ],
+     "answer": "B",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước."
+    },
+    {
+     "id": "g9-grammar-27-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi tập bơi mỗi sáng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I practise swimming every morning."
+      },
+      {
+       "id": "B",
+       "text": "I practise swimming on every morning."
+      },
+      {
+       "id": "C",
+       "text": "I practise swimming in every morning."
+      },
+      {
+       "id": "D",
+       "text": "I practise swimming at every morning."
+      }
+     ],
+     "answer": "A",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó."
+    },
+    {
+     "id": "g9-grammar-27-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: Ben draws very well. → Ben is very good _____.",
+     "accept": [
+      "at drawing"
+     ],
+     "explain": "Good at + V-ing: giỏi làm việc gì."
+    },
+    {
+     "id": "g9-grammar-27-m01",
+     "level": "test",
+     "prompt": "The letters in this box _____ written by my grandfather.",
+     "options": [
+      {
+       "id": "A",
+       "text": "is"
+      },
+      {
+       "id": "B",
+       "text": "has been"
+      },
+      {
+       "id": "C",
+       "text": "were"
+      },
+      {
+       "id": "D",
+       "text": "was"
+      }
+     ],
+     "answer": "C",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-27-m02",
+     "level": "test",
+     "prompt": "You can find a lot of information _____ the internet.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to"
+      },
+      {
+       "id": "B",
+       "text": "on"
+      },
+      {
+       "id": "C",
+       "text": "at"
+      },
+      {
+       "id": "D",
+       "text": "into"
+      }
+     ],
+     "answer": "B",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-27-m03",
+     "level": "test",
+     "prompt": "The basket was full _____ ripe mangoes.",
+     "options": [
+      {
+       "id": "A",
+       "text": "of"
+      },
+      {
+       "id": "B",
+       "text": "by"
+      },
+      {
+       "id": "C",
+       "text": "from"
+      },
+      {
+       "id": "D",
+       "text": "for"
+      }
+     ],
+     "answer": "A",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-27-m04",
+     "level": "test",
+     "prompt": "Please listen _____ the instructions carefully.",
+     "options": [
+      {
+       "id": "A",
+       "text": "of"
+      },
+      {
+       "id": "B",
+       "text": "to"
+      },
+      {
+       "id": "C",
+       "text": "with"
+      },
+      {
+       "id": "D",
+       "text": "at"
+      }
+     ],
+     "answer": "B",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-27-m05",
+     "level": "test",
+     "prompt": "She married _____ in 2020.",
+     "options": [
+      {
+       "id": "A",
+       "text": "at a doctor"
+      },
+      {
+       "id": "B",
+       "text": "with a doctor"
+      },
+      {
+       "id": "C",
+       "text": "by a doctor"
+      },
+      {
+       "id": "D",
+       "text": "a doctor"
+      }
+     ],
+     "answer": "D",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-27-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “The food at these restaurants are delicious.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The food at these restaurants have been delicious."
+      },
+      {
+       "id": "B",
+       "text": "The food at these restaurants are delicious."
+      },
+      {
+       "id": "C",
+       "text": "The food at these restaurants be delicious."
+      },
+      {
+       "id": "D",
+       "text": "The food at these restaurants is delicious."
+      }
+     ],
+     "answer": "D",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-27-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “Our flat is to the fifth floor.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Our flat is on the fifth floor."
+      },
+      {
+       "id": "B",
+       "text": "Our flat is at the fifth floor."
+      },
+      {
+       "id": "C",
+       "text": "Our flat is to the fifth floor."
+      },
+      {
+       "id": "D",
+       "text": "Our flat is in the fifth floor."
+      }
+     ],
+     "answer": "A",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-27-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “This song is similar with the one we heard yesterday.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This song is similar to the one we heard yesterday."
+      },
+      {
+       "id": "B",
+       "text": "This song is similar at the one we heard yesterday."
+      },
+      {
+       "id": "C",
+       "text": "This song is similar with the one we heard yesterday."
+      },
+      {
+       "id": "D",
+       "text": "This song is similar of the one we heard yesterday."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-27-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “Mai apologised to being late.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Mai apologised of being late."
+      },
+      {
+       "id": "B",
+       "text": "Mai apologised to being late."
+      },
+      {
+       "id": "C",
+       "text": "Mai apologised for being late."
+      },
+      {
+       "id": "D",
+       "text": "Mai apologised at being late."
+      }
+     ],
+     "answer": "C",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-27-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “They moved to Lang Son at last year.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They moved to Lang Son on last year."
+      },
+      {
+       "id": "B",
+       "text": "They moved to Lang Son at last year."
+      },
+      {
+       "id": "C",
+       "text": "They moved to Lang Son in last year."
+      },
+      {
+       "id": "D",
+       "text": "They moved to Lang Son last year."
+      }
+     ],
+     "answer": "D",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-27-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Học sinh ở trường này học rất chăm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The students at this school has studied very hard."
+      },
+      {
+       "id": "B",
+       "text": "The students at this school studies very hard."
+      },
+      {
+       "id": "C",
+       "text": "The students at this school study very hard."
+      },
+      {
+       "id": "D",
+       "text": "The students at this school is studying very hard."
+      }
+     ],
+     "answer": "C",
+     "explain": "Cụm giới từ đứng sau danh từ chỉ nói rõ danh từ nào. Động từ chia theo danh từ chính đứng trước giới từ, không theo danh từ đứng ngay cạnh động từ.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-27-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi sẽ gặp nhau ở lối vào công viên.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We will meet at the entrance to the park."
+      },
+      {
+       "id": "B",
+       "text": "We will meet on the entrance to the park."
+      },
+      {
+       "id": "C",
+       "text": "We will meet into the entrance to the park."
+      },
+      {
+       "id": "D",
+       "text": "We will meet of the entrance to the park."
+      }
+     ],
+     "answer": "A",
+     "explain": "At: một điểm, một thời điểm. On: một bề mặt, một ngày hoặc một buổi của ngày cụ thể. In: bên trong, hoặc một khoảng dài như tháng, mùa, năm. Một số cụm cần nhớ: on a farm, on the internet, at the end of.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-27-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Mẹ tôi lo cho sức khoẻ của bà.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My mother is worried to Grandma's health."
+      },
+      {
+       "id": "B",
+       "text": "My mother is worried about Grandma's health."
+      },
+      {
+       "id": "C",
+       "text": "My mother is worried at Grandma's health."
+      },
+      {
+       "id": "D",
+       "text": "My mother is worried of Grandma's health."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mỗi tính từ đi với một giới từ cố định, cần học cả cụm: good at, interested in, famous for, full of, afraid of, proud of, different from, similar to, worried about.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-27-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi đến sân bay lúc sáu giờ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We arrived for the airport at six o'clock."
+      },
+      {
+       "id": "B",
+       "text": "We arrived to the airport at six o'clock."
+      },
+      {
+       "id": "C",
+       "text": "We arrived at the airport at six o'clock."
+      },
+      {
+       "id": "D",
+       "text": "We arrived on the airport at six o'clock."
+      }
+     ],
+     "answer": "C",
+     "explain": "Học cả cụm động từ và giới từ: wait for, belong to, depend on, listen to, look for (tìm), look after (chăm sóc), pay for, apologise for. Arrive at + nơi nhỏ, arrive in + thành phố, đất nước.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-27-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi sẽ đợi ở đây đến năm giờ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I will wait here by five o'clock."
+      },
+      {
+       "id": "B",
+       "text": "I will wait here since five o'clock."
+      },
+      {
+       "id": "C",
+       "text": "I will wait here in five o'clock."
+      },
+      {
+       "id": "D",
+       "text": "I will wait here until five o'clock."
+      }
+     ],
+     "answer": "D",
+     "explain": "Không dùng giới từ trước next, last, this, every; trước home khi nói về đến nhà; sau discuss, enter, marry. Khi có hạn chót: by là chậm nhất, until là kéo dài đến mốc đó.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Gặp cụm giới từ, em hỏi gì?",
+    "branches": [
+     {
+      "when": "Đứng ngay sau danh từ?",
+      "use": "nói rõ danh từ nào",
+      "example": "the books on the table"
+     },
+     {
+      "when": "Đi với động từ?",
+      "use": "cho biết ở đâu, khi nào",
+      "example": "I sit on the chair."
+     },
+     {
+      "when": "Theo sau tính từ?",
+      "use": "học cả cụm",
+      "example": "good at, famous for"
+     },
+     {
+      "when": "Theo sau động từ?",
+      "use": "học cả cụm",
+      "example": "depend on, listen to"
+     },
+     {
+      "when": "Có next, last, every hoặc discuss, enter?",
+      "use": "không dùng giới từ",
+      "example": "We discussed the plan."
      }
     ]
    }

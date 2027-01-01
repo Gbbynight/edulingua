@@ -6,6 +6,8 @@
 - `src/grade8-source.json`, `src/grade8-chon.json`: lớp 8, cùng dạng với lớp 7. `src/grade8-ra-soat.txt`: các chỗ sửa thêm sau khi rà soát, nối vào khối cùng số.
 - `src/grade9-source.json`: tài liệu gốc lớp 9 đã bỏ phần câu hỏi (câu gốc chỉ thay tên người, danh từ). Câu hỏi viết mới nằm ở `src/grade9-cau-*.txt`.
 - `src/grade9-them.json`: chuyên đề tự soạn, không có trong tài liệu gốc (số 26: Tọa độ thì). Nội dung ở `src/grade9-26.txt`, `src/grade9-cau-26.txt`; bảng bấm được ở `src/lib/tense-grid.ts`.
+- `src/grade9-27.txt`, `src/grade9-cau-27.txt`: chuyên đề tự soạn số 27 (Giới từ: vai trò trong câu và cụm cố định), khai báo ở `src/grade9-them.json`.
+- Phần bấm được của các bài giới từ lớp 6–9 (hình tháp at/on/in, tranh đối chiếu, trục thời gian, ghép câu, luyện trộn): `src/lib/prepositions.ts`, khóa theo `lớp/slug`.
 - `src/gradeN-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
 - `src/grade6-mo-dau.txt`: chuyên đề tự soạn đầu lớp 6 (Cách đặt câu đúng), khai báo ở `combined` với `from` rỗng; bảng so câu và trò ghép từ ở `src/lib/sentence-building.ts`.
 - `src/gradeN-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
