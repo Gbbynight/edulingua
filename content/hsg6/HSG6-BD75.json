@@ -3,12 +3,273 @@
  "title": "Bộ đề 75 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Alex nói chuyện về việc học tiếng Anh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• word: từ.\n• mirror: cái gương.\n• breakfast: bữa sáng.\n• mistake: lỗi.",
+   "transcript": "Alex: Anna, your English is so good! How do you learn?\nAnna: I learn five new words every day.\nAlex: Only five? That's easy!\nAnna: Yes, but I do it every day, at breakfast.\nAlex: How do you remember them?\nAnna: I draw a small picture next to each word.\nAlex: Nice! I'm afraid of speaking. I make too many mistakes.\nAnna: Everybody does! I talk to my mirror at home.\nAlex: Your mirror? Does it answer?\nAnna: Ha ha! No, but it's very patient.\nAlex: OK, I'll talk to my turtle. He's patient, too!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD75-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many words does Anna learn a day?",
+     "options": [
+      "Ten",
+      "Five",
+      "Two",
+      "Fifteen"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I learn five new words every day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói năm từ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói năm từ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói năm từ."
+      }
+     ],
+     "translationVi": "Mỗi ngày Anna học mấy từ? – Năm.",
+     "speakEn": "How many words does Anna learn a day? Five."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When does Anna learn new words?",
+     "options": [
+      "At breakfast",
+      "At school",
+      "Before bed",
+      "On the bus"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I do it every day, at breakfast”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Anna học từ mới lúc nào? – Lúc ăn sáng.",
+     "speakEn": "When does Anna learn new words? At breakfast."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Anna remember the words?",
+     "options": [
+      "She sings them.",
+      "She writes stories.",
+      "She asks her teacher.",
+      "She draws pictures."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I draw a small picture next to each word”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Anna nhớ từ bằng cách nào? – Vẽ hình.",
+     "speakEn": "How does Anna remember the words? She draws pictures."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Alex afraid of?",
+     "options": [
+      "Reading",
+      "Writing",
+      "Speaking",
+      "Tests"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm afraid of speaking”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Alex sợ điều gì? – Nói.",
+     "speakEn": "What is Alex afraid of? Speaking."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Anna talk to at home?",
+     "options": [
+      "A cat",
+      "A mirror",
+      "A robot",
+      "A doll"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I talk to my mirror at home”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ở nhà Anna nói chuyện với gì? – Cái gương.",
+     "speakEn": "What does Anna talk to at home? A mirror."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who will Alex practise with?",
+     "options": [
+      "His sister",
+      "Anna",
+      "His teacher",
+      "His pet"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll talk to my turtle”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Alex không hẹn luyện nói với Anna."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Alex sẽ luyện nói với ai? – Con vật nuôi của mình.",
+     "speakEn": "Who will Alex practise with? His pet."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Tim đăng kí lớp học tiếng Anh vào mùa hè. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• course: khóa học.\n• test: bài kiểm tra.\n• afternoon: buổi chiều.\n• football: bóng đá.",
+   "transcript": "Tim: Hello. I'd like to join a summer English course.\nMrs Cook: Good. When are you free, Tim?\nTim: In the morning. I play football in the afternoon.\nMrs Cook: We have a class from nine to eleven. There are twelve students.\nTim: That's good. When does it start?\nMrs Cook: On the first of July. But there's a short test before that.\nTim: Oh no, a test! What do I need to bring?\nMrs Cook: Only a pencil and a big smile!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD75-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tim is free in the ___.",
+     "accepted": [
+      "morning"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In the morning. I play football”",
+     "translationVi": "Tim rảnh vào buổi sáng.",
+     "speakEn": "Tim is free in the morning."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of students in Tim's English class: ___",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are twelve students”",
+     "translationVi": "Số học sinh trong lớp tiếng Anh của Tim: mười hai.",
+     "speakEn": "Number of students in Tim's English class: twelve"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tim's course starts on the first of ___.",
+     "accepted": [
+      "July"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On the first of July”",
+     "translationVi": "Khóa học của Tim bắt đầu ngày mùng một tháng Bảy.",
+     "speakEn": "Tim's course starts on the first of July."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "For the English test Tim needs to bring a ___ and a big smile.",
+     "accepted": [
+      "pencil"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Only a pencil”",
+     "translationVi": "Đi kiểm tra tiếng Anh Tim cần mang bút chì và một nụ cười thật tươi.",
+     "speakEn": "For the English test Tim needs to bring a pencil and a big smile."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• wing: cánh.\n• nest: tổ chim.\n• this morning (đã qua), số nhiều → were.\n• in the dark: trong bóng tối.\n• because: vì.\n• cage: cái lồng.\n• can + V nguyên mẫu.\n• What is it?: nó là con gì.\n• The ostrich số ít → it.\n• quiet: im lặng.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Can you hear them? → đang diễn ra.\n• every spring → hiện tại đơn.\n• yesterday → drew.\n• try + to V: cố gắng.\n• next year → tương lai.",
    "questions": [
@@ -946,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• watch → watcher: người ngắm chim.\n• colour → colourful.\n• move + trạng từ: slowly.\n• Chỉ còn hai mươi con → uncommon: hiếm.\n• The + danh từ: singing (tiếng hót).",
    "questions": [
@@ -1035,7 +1296,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• five eggs số nhiều → are.\n• Có than → higher.\n• its + danh từ: của nó.\n• mustn't + V nguyên mẫu.\n• goose → geese.",
    "questions": [
@@ -1193,7 +1454,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in a line: thành hàng.\n• through the window: qua cửa sổ.\n• famous for.\n• throw sth to sb: ném cho.\n• out of: ra khỏi.",
    "questions": [
@@ -1267,7 +1528,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• And: và (so: nên cũng đúng).\n• Leave it there: để nó ở đó.\n• On a branch: trên cành.\n• From the window: từ cửa sổ.\n• Its wings: cánh của nó.",
    "questions": [
@@ -1352,7 +1613,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• When they needed to send a message quickly, they often used pigeons.\n• which means \"dear friend\" in French.\n• their own army was shooting at them by mistake.\n• flew forty kilometres in less than half an hour.\n• They even made it a small wooden leg.",
    "questions": [
@@ -1517,7 +1778,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• better than → not as good as.\n• have a beautiful voice = sing beautifully.\n• It's not right to V = shouldn't V.\n• 3 – 1 = 2.\n• for the first time = had never V3 before.",
    "questions": [
@@ -1623,7 +1884,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• What color + is + S?.\n• Sự thật → hiện tại đơn; and.\n• live + longer than.\n• last month → saw.\n• want to V; a photo of.",
    "questions": [

@@ -3,12 +3,272 @@
  "title": "Bộ đề 59 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Paul nói chuyện về người hàng xóm mới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• curly: xoăn.\n• van: xe tải nhỏ.\n• skateboard: ván trượt.\n• homework: bài tập về nhà.",
+   "transcript": "Emma: Paul, look! Someone is moving into the house next door.\nPaul: Who is it? An old couple?\nEmma: No, a family with a girl. She's about our age.\nPaul: What does she look like?\nEmma: She's tall, with curly red hair. She's carrying a big skateboard.\nPaul: Cool! I want to learn that. Let's go and say hello.\nEmma: Wait! We should take them something. Mum made a pie.\nPaul: Good idea. What's her name?\nEmma: I don't know yet. The name on the van is Parker.\nPaul: Parker? That's my new maths teacher's name!\nEmma: Paul, that tall man with the lamp... is he your teacher?\nPaul: Oh no! And I didn't do my homework!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD59-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is moving in next door?",
+     "options": [
+      "An old couple",
+      "A family",
+      "Two students",
+      "A nurse"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a family with a girl”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Paul đoán là cặp vợ chồng già nhưng không đúng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai đang chuyển đến nhà bên? – Một gia đình.",
+     "speakEn": "Who is moving in next door? A family."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the new girl look like?",
+     "options": [
+      "She has short black hair.",
+      "She is small.",
+      "She wears glasses.",
+      "She has curly hair."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She's tall, with curly red hair”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tóc bạn ấy đỏ và xoăn."
+      },
+      {
+       "index": 1,
+       "why": "Bạn ấy cao."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bạn gái mới trông thế nào? – Tóc xoăn.",
+     "speakEn": "What does the new girl look like? She has curly hair."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the new girl carrying?",
+     "options": [
+      "A skateboard",
+      "A lamp",
+      "A box",
+      "A cat"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She's carrying a big skateboard”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đèn là thứ người đàn ông cầm."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bạn gái mới đang mang gì? – Ván trượt.",
+     "speakEn": "What is the new girl carrying? A skateboard."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Emma take to the new neighbours?",
+     "options": [
+      "Some flowers",
+      "Some juice",
+      "A pie",
+      "A book"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We should take them something. Mum made a pie”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Emma sẽ mang gì sang cho hàng xóm mới? – Một chiếc bánh nướng.",
+     "speakEn": "What will Emma take to the new neighbours? A pie."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Emma know the name Parker?",
+     "options": [
+      "The girl tells her.",
+      "Her mum tells her.",
+      "She reads it on the van.",
+      "She sees it on the door."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The name on the van is Parker”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Emma biết tên Parker? – Đọc trên xe tải.",
+     "speakEn": "How does Emma know the name Parker? She reads it on the van."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Mr Parker's job?",
+     "options": [
+      "A driver",
+      "A doctor",
+      "A builder",
+      "A teacher"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That's my new maths teacher's name”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Thầy Parker làm nghề gì? – Giáo viên.",
+     "speakEn": "What is Mr Parker's job? A teacher."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô Ross nhờ Dan dắt chó đi dạo. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• half an hour: nửa tiếng.\n• foot: bàn chân.\n• cheese: phô mai.\n• friendly: thân thiện.",
+   "transcript": "Mrs Ross: Dan, can you walk my dog this week? I hurt my foot.\nDan: Of course! What's his name?\nMrs Ross: Biscuit. He's very friendly.\nDan: How long should I walk him?\nMrs Ross: Half an hour, after school. He loves the park.\nDan: Is he afraid of anything?\nMrs Ross: Yes, cats! Give him this cheese if he's good.\nDan: Cheese? OK!\nMrs Ross: And I'll pay you two pounds a day.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD59-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Ross hurt her ___.",
+     "accepted": [
+      "foot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I hurt my foot”",
+     "translationVi": "Cô Ross bị đau chân.",
+     "speakEn": "Mrs Ross hurt her foot."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Dan should walk Biscuit for ___ an hour.",
+     "accepted": [
+      "half"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Half an hour, after school”",
+     "translationVi": "Dan nên dắt Biscuit đi dạo nửa tiếng.",
+     "speakEn": "Dan should walk Biscuit for half an hour."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Biscuit is afraid of ___.",
+     "accepted": [
+      "cats"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, cats”",
+     "translationVi": "Biscuit sợ mèo.",
+     "speakEn": "Biscuit is afraid of cats."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "If Biscuit is good, Dan can give him some ___.",
+     "accepted": [
+      "cheese"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Give him this cheese if he's good”",
+     "translationVi": "Nếu Biscuit ngoan, Dan có thể cho nó ăn phô mai.",
+     "speakEn": "If Biscuit is good, Dan can give him some cheese."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• tent: lều.\n• blanket: chăn.\n• on + thứ trong tuần.\n• make a fire: nhóm lửa.\n• at night: ban đêm.\n• hate + V-ing.\n• torch: đèn pin.\n• be going to → are you going to.\n• Từ chối lời rủ: No, let's not.\n• little + không đếm được: rất ít.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn; gấp đôi t.\n• last night → quá khứ đơn.\n• ought to + V nguyên mẫu.\n• every summer → hiện tại đơn.\n• if + hiện tại đơn.",
    "questions": [
@@ -947,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• peace → peaceful: yên bình.\n• some + danh từ: wood (gỗ, củi).\n• fish → fisherman: người câu cá.\n• taste → tasty: ngon.\n• heat (danh từ) → hot (tính từ).",
    "questions": [
@@ -1049,7 +1309,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• They + V nguyên mẫu.\n• How about + V-ing.\n• for + khoảng thời gian.\n• Last weekend → didn't.\n• usually → hiện tại đơn.",
    "questions": [
@@ -1312,7 +1572,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• through the forest: xuyên qua rừng.\n• listen to: nghe.\n• put on: mặc vào.\n• away from: cách.\n• with sb: cùng với ai.",
    "questions": [
@@ -1386,7 +1646,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• When: thì, khi.\n• Bears số nhiều → are.\n• Quá khứ tiếp diễn: was + V-ing.\n• Count to three: đếm đến ba.\n• Our biscuits: bánh của chúng tôi.",
    "questions": [
@@ -1468,7 +1728,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Before Rick died, he gave Max the tent.\n• He stopped three years later.\n• the place that had looked after Rick.\n• he even camped at London Zoo next to the lions.\n• In April 2023 Max, now thirteen, finally went back to his own bed.",
    "questions": [
@@ -1633,7 +1893,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• want to = would like to.\n• not much = only a little.\n• It takes sb … to V = sb spend … V-ing.\n• too young = not old enough.\n• because ↔ so.",
    "questions": [
@@ -1725,7 +1985,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• be going to + V.\n• What + do + you + usually + V?.\n• last night → quá khứ; so.\n• better at + V-ing.\n• Please don't + V.",
    "questions": [

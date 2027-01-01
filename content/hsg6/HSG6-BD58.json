@@ -3,12 +3,274 @@
  "title": "Bộ đề 58 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sally và Tim nói chuyện về chiếc xe buýt bị lỡ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• cinema: rạp chiếu phim.\n• wallet: ví.\n• half an hour: nửa tiếng.\n• kitchen: nhà bếp.",
+   "transcript": "Sally: Hurry, Tim! The bus is leaving!\nTim: Wait! Stop! Oh no, it's gone.\nSally: When is the next one?\nTim: In forty minutes. The film starts in half an hour!\nSally: Can we walk to the cinema?\nTim: It's too far, and it's going to rain. Let's take a taxi.\nSally: How much money do you have?\nTim: I have... Oh, I left my wallet on the kitchen table.\nSally: And I only have the cinema tickets.\nTim: Look, there's my teacher, Mrs Wood! She's stopping her car.\nSally: Hooray! And she's going to see the same film!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD58-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Sally and Tim?",
+     "options": [
+      "They missed the film.",
+      "They lost the tickets.",
+      "They missed the bus.",
+      "They took the wrong bus."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The bus is leaving … Oh no, it's gone”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Phim chưa bắt đầu."
+      },
+      {
+       "index": 1,
+       "why": "Sally vẫn còn vé."
+      },
+      {
+       "index": 3,
+       "why": "Các bạn không lên xe buýt nào."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với Sally và Tim? – Lỡ xe buýt.",
+     "speakEn": "What happened to Sally and Tim? They missed the bus."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When is the next bus?",
+     "options": [
+      "In forty minutes",
+      "In thirty minutes",
+      "In fourteen minutes",
+      "In ten minutes"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“In forty minutes. The film starts”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Nửa tiếng là lúc phim bắt đầu."
+      },
+      {
+       "index": 2,
+       "why": "Bốn mươi, không phải mười bốn."
+      },
+      {
+       "index": 3,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Chuyến xe tiếp theo khi nào đến? – Bốn mươi phút nữa.",
+     "speakEn": "When is the next bus? In forty minutes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why don't they walk?",
+     "options": [
+      "It's too dark.",
+      "It's a long way.",
+      "They are tired.",
+      "They don't know the way."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's too far”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao hai bạn không đi bộ? – Đường xa.",
+     "speakEn": "Why don't they walk? It's a long way."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is Tim's wallet?",
+     "options": [
+      "On the bus",
+      "In his bag",
+      "In the taxi",
+      "At home"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I left my wallet on the kitchen table”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ví của Tim ở đâu? – Ở nhà.",
+     "speakEn": "Where is Tim's wallet? At home."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sally have with her?",
+     "options": [
+      "Some money",
+      "An umbrella",
+      "A phone",
+      "The tickets"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I only have the cinema tickets”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sally chỉ có vé."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sally mang theo gì? – Vé xem phim.",
+     "speakEn": "What does Sally have with her? The tickets."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How will they get to the cinema?",
+     "options": [
+      "By taxi",
+      "In a teacher's car",
+      "By bus",
+      "On foot"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my teacher, Mrs Wood! She's stopping her car”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có tiền đi taxi."
+      },
+      {
+       "index": 2,
+       "why": "Xe buýt còn lâu mới đến."
+      },
+      {
+       "index": 3,
+       "why": "Đường quá xa."
+      }
+     ],
+     "translationVi": "Hai bạn sẽ đến rạp bằng cách nào? – Xe của cô giáo.",
+     "speakEn": "How will they get to the cinema? In a teacher's car."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Anna hỏi chú hướng dẫn viên về chuyến đi xe đạp quanh hồ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• bike tour: chuyến đi xe đạp.\n• stop: dừng lại.\n• bridge: cây cầu.\n• lemonade: nước chanh.",
+   "transcript": "Guide: Hello, Anna. Are you here for the bike tour?\nAnna: Yes! Where are we going?\nGuide: Around the lake. It's twelve kilometres.\nAnna: Do we stop on the way?\nGuide: Yes, at the old bridge. You can take photos there.\nAnna: When do we finish?\nGuide: At eleven. Then there's lemonade for everyone.\nAnna: Do I need anything?\nGuide: Just a helmet. Here, this yellow one is your size.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD58-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna's bike tour is ___ kilometres long.",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's twelve kilometres”",
+     "translationVi": "Chuyến đi xe đạp của Anna dài mười hai ki-lô-mét.",
+     "speakEn": "Anna's bike tour is twelve kilometres long."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna can take photos at the old ___.",
+     "accepted": [
+      "bridge"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“at the old bridge”",
+     "translationVi": "Anna có thể chụp ảnh ở cây cầu cũ.",
+     "speakEn": "Anna can take photos at the old bridge."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna's bike tour finishes at ___ o'clock.",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At eleven. Then”",
+     "translationVi": "Chuyến đi xe đạp của Anna kết thúc lúc mười một giờ.",
+     "speakEn": "Anna's bike tour finishes at eleven o'clock."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of Anna's helmet: ___",
+     "accepted": [
+      "yellow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“this yellow one is your size”",
+     "translationVi": "Màu mũ bảo hiểm của Anna: vàng.",
+     "speakEn": "Colour of Anna's helmet: yellow"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Động vật bốn chân.\n• Nghề nghiệp.\n• Cảnh thiên nhiên.\n• Tháng trong năm.\n• Ngày trong tuần.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• sun cream: kem chống nắng.\n• by the sea: bên bờ biển.\n• sandcastle: lâu đài cát.\n• last summer → did + S + V.\n• too + adj + to V.\n• for + khoảng thời gian.\n• have + V3: packed.\n• What a + adj + danh từ số ít đếm được!.\n• shell: vỏ ốc, vỏ sò.\n• goggles: kính bơi.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• yesterday → did not + V.\n• lie → lying (đổi ie thành y).\n• How about + V-ing?.\n• usually → hiện tại đơn.\n• when + hiện tại đơn, will + V.",
    "questions": [
@@ -948,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• was + tính từ: fantastic.\n• a + tính từ + N: beautiful.\n• swimming costume: đồ bơi.\n• swim → swimmer (gấp đôi m): người bơi.\n• pass + trạng từ: quickly.",
    "questions": [
@@ -1043,7 +1305,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• children số nhiều → were.\n• be going: sẽ đi.\n• adj + enough.\n• good → the best.\n• Trả lời With my cousins → Who … with?.",
    "questions": [
@@ -1238,7 +1500,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• When did + S + V?.\n• Where did + S + V?.\n• How was …?: hỏi cảm nhận.\n• What did + S + buy?.\n• How many + N số nhiều.",
    "questions": [
@@ -1319,7 +1581,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Đang diễn ra: is + V-ing.\n• Out: ở bên ngoài.\n• To + V nguyên mẫu.\n• Still alive: vẫn còn sống.\n• I + V nguyên mẫu: want.",
    "questions": [
@@ -1484,7 +1746,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• there were bubbles on the top.\n• her geography teacher … had taught the class about tsunamis.\n• At first her mother did not believe her.\n• left the beach and ran up to the hotel.\n• Without Mr. Kearney's lesson, she said, her family would probably not be alive.",
    "questions": [
@@ -1649,7 +1911,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• It took … four hours = in four hours.\n• enjoy = have a great ….\n• Remember to = Don't forget to.\n• How/so + adj → What a + adj + N!.\n• intend to = be going to.",
    "questions": [
@@ -1799,7 +2061,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• What did + S + do?.\n• was + tính từ.\n• swim → swam.\n• Let's + V.\n• There were not + số nhiều.",
    "questions": [

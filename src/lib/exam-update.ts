@@ -25,8 +25,11 @@ export type ExamUpdatePlan = {
   added: number[];
   /** Thời gian làm bài mới – chỉ đổi được khi thêm phần Nghe. */
   durationMinutes: number | null;
+  /** File chỉ thêm phần Nghe: lời giải, tên đề, hướng dẫn của các bài cũ y nguyên, tên bài chỉ khác số thứ tự ("Bài 3."). */
+  listeningOnly: boolean;
 };
 
+const withoutNumber = (title: string) => title.replace(/^Bài \d+\.\s*/, "");
 const plain = <T,>(v: T): T => JSON.parse(JSON.stringify(v ?? null));
 const same = (a: unknown, b: unknown) => isDeepStrictEqual(plain(a), plain(b));
 const letter = (i?: number) => (i === undefined ? "?" : String.fromCharCode(65 + i));
@@ -41,7 +44,8 @@ export function planExamUpdate(cur: CurrentExam, file: ImportExam): ExamUpdatePl
   const added = cur.groups.some((g) => g.part === "LISTENING") ? [] : file.groups.flatMap((g, i) => (g.part === "LISTENING" ? [i] : []));
   const exam = added.length ? { ...file, durationMinutes: cur.durationMinutes, groups: file.groups.filter((_, i) => !added.includes(i)) } : file;
   const errors: string[] = [];
-  const plan: ExamUpdatePlan = { errors, set: null, groups: [], questions: [], added, durationMinutes: file.durationMinutes !== exam.durationMinutes ? file.durationMinutes : null };
+  const plan: ExamUpdatePlan = { errors, set: null, groups: [], questions: [], added, durationMinutes: file.durationMinutes !== exam.durationMinutes ? file.durationMinutes : null, listeningOnly: false };
+  let sameGroups = true;
   const next = exam.groups.flatMap((g, gi) => g.questions.map((q, i) => ({ q, gi, first: i === 0 })));
   if (exam.grade !== cur.grade) errors.push(`Khác khối lớp: đang có ${gradeSuffix(cur.grade)}, file là ${gradeSuffix(exam.grade)}.`);
   if (exam.groups.length !== cur.groups.length) errors.push(`Khác số bài: đang có ${cur.groups.length}, file có ${exam.groups.length}.`);
@@ -58,6 +62,7 @@ export function planExamUpdate(cur: CurrentExam, file: ImportExam): ExamUpdatePl
     if ((g.maxPlays ?? 2) !== c.maxPlays) errors.push(`Bài ${i + 1}: số lượt nghe bị đổi.`);
     if (c.audioUrl && !g.audioUrl) errors.push(`Bài ${i + 1}: file thiếu file nghe mà bộ đề đang có.`);
     const audioUrl = g.audioUrl ?? null;
+    if (withoutNumber(g.title) !== withoutNumber(c.title) || g.instructions !== c.instructions || audioUrl !== c.audioUrl) sameGroups = false;
     if (g.title !== c.title || g.instructions !== c.instructions || audioUrl !== c.audioUrl) plan.groups.push({ id: c.id, title: g.title, instructions: g.instructions, audioUrl });
   });
 
@@ -101,7 +106,8 @@ export function planExamUpdate(cur: CurrentExam, file: ImportExam): ExamUpdatePl
     if (q.explanationVi !== c.explanationVi || !same(answer, c.answer) || !same(explanationDetail, old)) plan.questions.push({ id: c.id, answer, explanationVi: q.explanationVi, explanationDetail });
   });
   if (exam.title !== cur.title || exam.sourceNote !== cur.sourceNote) plan.set = { title: exam.title, sourceNote: exam.sourceNote };
-  return errors.length > 0 ? { errors, set: null, groups: [], questions: [], added: [], durationMinutes: null } : plan;
+  plan.listeningOnly = added.length > 0 && sameGroups && plan.set === null && plan.questions.length === 0;
+  return errors.length > 0 ? { errors, set: null, groups: [], questions: [], added: [], durationMinutes: null, listeningOnly: false } : plan;
 }
 
 export const hasChanges = (p: ExamUpdatePlan) => p.set !== null || p.groups.length > 0 || p.questions.length > 0 || p.added.length > 0;

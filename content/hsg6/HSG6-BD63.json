@@ -3,12 +3,273 @@
  "title": "Bộ đề 63 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nina và Jack nói chuyện về trường học ngày xưa và ngày nay. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• ink: mực.\n• strict: nghiêm khắc.\n• homework: bài tập về nhà.\n• children: trẻ em.",
+   "transcript": "Jack: Nina, did you read this page about schools a hundred years ago?\nNina: Yes! There were sixty children in one class.\nJack: Sixty! We have only twenty-five.\nNina: And they wrote with pens and ink. No computers!\nJack: My fingers would be blue all day.\nNina: The teachers were very strict, too. Nobody could laugh.\nJack: Oh dear. What about the holidays?\nNina: They were short. Children had to help on the farms.\nJack: I'm happy I go to school now.\nNina: Me too. But they didn't have any homework!\nJack: Really? Then I want to go back in time!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD63-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many children were in one class a long time ago?",
+     "options": [
+      "Sixteen",
+      "Twenty-five",
+      "Sixty",
+      "One hundred"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There were sixty children in one class”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sáu mươi, không phải mười sáu."
+      },
+      {
+       "index": 1,
+       "why": "Hai mươi lăm là lớp của Jack."
+      },
+      {
+       "index": 3,
+       "why": "Một trăm là số năm trước đây."
+      }
+     ],
+     "translationVi": "Ngày xưa một lớp có bao nhiêu học sinh? – Sáu mươi.",
+     "speakEn": "How many children were in one class a long time ago? Sixty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the children write with?",
+     "options": [
+      "Pencils",
+      "Chalk",
+      "Computers",
+      "Pen and ink"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they wrote with pens and ink”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Ngày xưa không có máy tính."
+      }
+     ],
+     "translationVi": "Học sinh ngày xưa viết bằng gì? – Bút và mực.",
+     "speakEn": "What did the children write with? Pen and ink."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What were the teachers like?",
+     "options": [
+      "Strict",
+      "Funny",
+      "Young",
+      "Kind"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The teachers were very strict”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không ai được cười trong lớp."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Giáo viên ngày xưa thế nào? – Nghiêm khắc.",
+     "speakEn": "What were the teachers like? Strict."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did children do in the holidays?",
+     "options": [
+      "Read books",
+      "Worked on farms",
+      "Went to the sea",
+      "Played sport"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Children had to help on the farms”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vào kì nghỉ trẻ em ngày xưa làm gì? – Làm việc ở nông trại.",
+     "speakEn": "What did children do in the holidays? Worked on farms."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What didn't the children have a long time ago?",
+     "options": [
+      "Teachers",
+      "Holidays",
+      "Pens",
+      "Homework"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they didn't have any homework”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ngày xưa có giáo viên."
+      },
+      {
+       "index": 1,
+       "why": "Ngày xưa có kì nghỉ ngắn."
+      },
+      {
+       "index": 2,
+       "why": "Ngày xưa có bút."
+      }
+     ],
+     "translationVi": "Học sinh ngày xưa không có gì? – Bài tập về nhà.",
+     "speakEn": "What didn't the children have a long time ago? Homework."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Jack want to go back in time?",
+     "options": [
+      "He doesn't like homework.",
+      "He likes farms.",
+      "He wants long holidays.",
+      "He likes strict teachers."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they didn't have any homework … Then I want to go back”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Kì nghỉ ngày xưa ngắn."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Jack muốn quay về quá khứ? – Bạn ấy không thích bài tập về nhà.",
+     "speakEn": "Why does Jack want to go back in time? He doesn't like homework."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nick hỏi cô Dean về chuyến đi của lớp. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• trip: chuyến đi.\n• castle: lâu đài.\n• packed lunch: bữa trưa mang theo.\n• coach: xe khách.",
+   "transcript": "Nick: Miss Dean, where are we going on our class trip?\nMiss Dean: To an old castle near the sea.\nNick: Great! When?\nMiss Dean: On the third of May. The coach leaves at eight.\nNick: How much does it cost?\nMiss Dean: Twelve pounds. Please pay before Friday.\nNick: Do we need to bring food?\nMiss Dean: Yes, a packed lunch. And wear warm clothes. It's windy there!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD63-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nick's class is going to an old ___.",
+     "accepted": [
+      "castle"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“To an old castle”",
+     "translationVi": "Lớp của Nick sẽ đến một lâu đài cổ.",
+     "speakEn": "Nick's class is going to an old castle."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nick's class trip is on the third of ___.",
+     "accepted": [
+      "May"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On the third of May”",
+     "translationVi": "Chuyến đi của lớp Nick vào ngày mùng ba tháng Năm.",
+     "speakEn": "Nick's class trip is on the third of May."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of Nick's class trip: £___",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Twelve pounds. Please pay”",
+     "translationVi": "Giá chuyến đi của lớp Nick: mười hai bảng.",
+     "speakEn": "Price of Nick's class trip: £twelve"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nick should wear ___ clothes.",
+     "accepted": [
+      "warm"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“And wear warm clothes”",
+     "translationVi": "Nick nên mặc quần áo ấm.",
+     "speakEn": "Nick should wear warm clothes."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• stilt house: nhà sàn.\n• walk a long way: đi bộ quãng đường dài.\n• narrow: hẹp.\n• weave: dệt.\n• famous for: nổi tiếng về.\n• sometimes, số ít → falls.\n• get to: đến; quá khứ got.\n• on + thứ.\n• a lot of + danh từ: snow.\n• How + tính từ: high.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Look! → tiếp diễn.\n• last year → made.\n• Trải nghiệm tới nay → have never seen.\n• It was + adj + to V (hoặc V-ing).\n• Thói quen, nghề → hiện tại đơn.",
    "questions": [
@@ -947,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• mountain → mountainous: nhiều núi.\n• a warm welcome: sự đón tiếp nồng hậu.\n• different + số nhiều: customs (phong tục).\n• was + tính từ: difficult.\n• build → building: việc xây dựng.",
    "questions": [
@@ -1041,7 +1302,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• be surrounded by: được bao quanh.\n• many + số nhiều: women.\n• lights số nhiều → weren't.\n• Có than → cooler.\n• They → don't.",
    "questions": [
@@ -1226,7 +1487,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• up the hill: lên đồi.\n• made of: làm bằng.\n• arrive at/in a village.\n• depend on: phụ thuộc vào.\n• behind the mountains: sau núi.",
    "questions": [
@@ -1304,7 +1565,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• On the mountain: trên núi.\n• And: và, còn.\n• In the world.\n• A bowl of: một bát.\n• A + danh từ số ít.",
    "questions": [
@@ -1389,7 +1650,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• For eighty-three days nobody saw the sun.\n• Giacomo started to draw a plan for a giant mirror.\n• a helicopter carried a huge steel mirror.\n• a computer turns it to follow the sun.\n• Some old people took off their coats.",
    "questions": [
@@ -1554,7 +1815,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Không … hơn = the highest.\n• but = although (không dùng cả hai).\n• too … to = so … that … can't.\n• not near = far from.\n• good at + V-ing.",
    "questions": [
@@ -1660,7 +1921,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• S số ít + has.\n• How + do + S + get to school?.\n• make sth for sb; last month → made.\n• for ten years → have lived.\n• noisy → noisier.",
    "questions": [

@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.29.0] – 01/01/2027 – Phần Nghe cho 100 Bộ đề lớp 6
+- Mỗi Bộ đề HSG lớp 6 (1–100) có thêm **2 bài nghe ngắn, 10 câu** ở đầu đề: nghe và chọn đáp án (6 câu), nghe và điền một từ hoặc một số (4 câu). Hội thoại hai người rất ngắn, đọc chậm, nghe hai lần; thời gian làm bài thêm 15 phút. Lời bài nghe viết mới, giọng máy đọc. Câu hỏi cũ giữ nguyên, chỉ đánh lại số thứ tự bài.
+- Mục **Kĩ năng nghe** có thêm lớp 6: 200 bài nghe luyện theo 6 bước, chạm vào từ để xem nghĩa.
+- Quản trị › Đề HSG: chọn nhiều file của các đề đã có thì **thêm phần Nghe cho tất cả trong một lượt** (trước đây phải làm từng đề). Chỉ làm khi mọi câu cũ trong file khớp hẳn với đề đang có; đề khác nội dung thì bỏ qua và báo rõ.
+- Không có migration, không cần `db:update-content`. Sau khi lên bản mới, quản trị viên chọn 100 file `content/hsg6/HSG6-BD*.json` để thêm phần Nghe vào các đề đang phát hành.
+
 ## [0.28.1] – 01/01/2027 – Sửa phiên âm "politics" ở hai bộ đề
 - Bộ đề 16 ôn thi vào 10: thay từ "politics" bằng "finish" ở câu phát âm số 2, vì chữ i gạch chân trong "politics" đọc /ə/ chứ không phải /ɪ/. Đáp án đúng vẫn là "science".
 - Đề lớp 8 mã HSG8-BD87: sửa lời giải câu phát âm có từ "politics". Đáp án không đổi.

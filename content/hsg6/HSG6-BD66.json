@@ -3,12 +3,273 @@
  "title": "Bộ đề 66 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sue và Luke nói chuyện về bức ảnh chụp lớp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• photographer: thợ chụp ảnh.\n• front row: hàng đầu.\n• blink: chớp mắt.\n• surprised: ngạc nhiên.",
+   "transcript": "Luke: Sue, have you seen our class photo? It's on the wall now.\nSue: Yes! I'm in the front row, next to Nina.\nLuke: I'm at the back because I'm tall. But look at my eyes!\nSue: Ha ha! They're closed!\nLuke: I know. I always blink. My mum will be so sad.\nSue: And why is Miss Hill laughing?\nLuke: Because a pigeon sat on the photographer's head!\nSue: I remember! He was very surprised.\nLuke: How much is one photo?\nSue: Four pounds. I want two, one for my grandma.\nLuke: I think I'll draw my eyes with a pen!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD66-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the class photo?",
+     "options": [
+      "On the desk",
+      "On the wall",
+      "In a book",
+      "In Sue's bag"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's on the wall now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ảnh lớp ở đâu? – Trên tường.",
+     "speakEn": "Where is the class photo? On the wall."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Luke at the back?",
+     "options": [
+      "He is tall.",
+      "He was late.",
+      "He is shy.",
+      "He likes it there."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm at the back because I'm tall”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Luke đứng ở hàng sau? – Bạn ấy cao.",
+     "speakEn": "Why is Luke at the back? He is tall."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with Luke in the photo?",
+     "options": [
+      "His hair is wet.",
+      "His shirt is dirty.",
+      "His eyes are closed.",
+      "His mouth is open."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“look at my eyes … They're closed”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trong ảnh Luke bị sao? – Nhắm mắt.",
+     "speakEn": "What is wrong with Luke in the photo? His eyes are closed."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why was Miss Hill laughing?",
+     "options": [
+      "Luke told a joke.",
+      "Sue fell down.",
+      "The camera broke.",
+      "A bird did something funny."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a pigeon sat on the photographer's head”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao cô Hill cười? – Một con chim làm trò buồn cười.",
+     "speakEn": "Why was Miss Hill laughing? A bird did something funny."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many photos does Sue want?",
+     "options": [
+      "One",
+      "Three",
+      "Four",
+      "Two"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I want two, one for my grandma”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Một tấm là phần cho bà."
+      },
+      {
+       "index": 1,
+       "why": "Không có số này."
+      },
+      {
+       "index": 2,
+       "why": "Bốn là giá tiền."
+      }
+     ],
+     "translationVi": "Sue muốn mấy tấm ảnh? – Hai.",
+     "speakEn": "How many photos does Sue want? Two."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Luke want to do with his photo?",
+     "options": [
+      "Sell it",
+      "Draw on it",
+      "Hide it",
+      "Give it to Sue"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll draw my eyes with a pen”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Luke muốn làm gì với tấm ảnh của mình? – Vẽ thêm lên đó.",
+     "speakEn": "What does Luke want to do with his photo? Draw on it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Emma chụp ảnh thẻ ở cửa hàng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• stool: ghế đẩu.\n• glasses: cái kính.\n• photo: bức ảnh.\n• light: đèn.",
+   "transcript": "Emma: Hello. I need some photos for my bus pass.\nMan: Sure. Sit on this stool, please.\nEmma: Can I wear my glasses?\nMan: No, take them off. And look at the blue light.\nEmma: OK. Like this?\nMan: Perfect! How many photos do you need?\nEmma: Two, I think.\nMan: We sell them in sixes. They're five pounds, and ready in ten minutes.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD66-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma needs photos for her bus ___.",
+     "accepted": [
+      "pass"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“photos for my bus pass”",
+     "translationVi": "Emma cần ảnh cho thẻ xe buýt.",
+     "speakEn": "Emma needs photos for her bus pass."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma has to take off her ___.",
+     "accepted": [
+      "glasses"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can I wear my glasses? … No, take them off”",
+     "translationVi": "Emma phải bỏ kính ra.",
+     "speakEn": "Emma has to take off her glasses."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma must look at the ___ light.",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“look at the blue light”",
+     "translationVi": "Emma phải nhìn vào đèn màu xanh dương.",
+     "speakEn": "Emma must look at the blue light."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma's photos are ready in ___ minutes.",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“ready in ten minutes”",
+     "translationVi": "Ảnh của Emma xong sau mười phút.",
+     "speakEn": "Emma's photos are ready in ten minutes."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Nghề nghiệp.\n• Bộ phận cơ thể.\n• Côn trùng.\n• Phương tiện giao thông.\n• Đồ dùng học tập.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Rằm tháng Tám: ngày thứ mười lăm.\n• lantern: đèn lồng.\n• mooncake: bánh trung thu.\n• last night → quá khứ đơn.\n• Có than → so sánh hơn.\n• in + tháng.\n• S số ít → brings.\n• costume: trang phục hóa trang.\n• like … best: thích nhất.\n• so that + mệnh đề: để.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn.\n• Last year → went.\n• every spring, số ít → takes.\n• can't wait + to V.\n• tomorrow → tương lai.",
    "questions": [
@@ -950,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• celebrate → celebration.\n• colour → colourful: đầy màu sắc.\n• moon → moonlit: có ánh trăng sáng.\n• but nối hai tính từ: happy.\n• interest → interesting: hay.",
    "questions": [
@@ -1054,7 +1315,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Thói quen → hiện tại đơn, không có are.\n• Màu sắc đứng trước danh từ star lantern.\n• did + S + V nguyên mẫu.\n• thousands of: hàng nghìn.\n• too + adj + to V.",
    "questions": [
@@ -1198,7 +1459,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• Why: hỏi lí do.\n• How many + N + did + S + V?.\n• What time: hỏi giờ.\n• Who + V quá khứ.\n• What + are + S + doing?.",
    "questions": [
@@ -1277,7 +1538,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• All + số nhiều.\n• In a long line: thành hàng dài.\n• On fire: đang cháy.\n• Be hurt: bị thương.\n• Stop + V-ing: ngừng.",
    "questions": [
@@ -1442,7 +1703,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• On the last Wednesday of August.\n• For one hour everybody throws tomatoes.\n• You have to press the tomatoes in your hand.\n• to protect their eyes.\n• the juice of the tomatoes works like soap.",
    "questions": [
@@ -1607,7 +1868,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• favourite = like … best.\n• Không ai … hơn = the best.\n• excited (người) ↔ exciting (sự việc).\n• What about V-ing = Shall we V?.\n• come to = attract / have visitors.",
    "questions": [
@@ -1725,7 +1986,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• Hiện tại đơn, hai động từ nối bằng and.\n• When + do + S + V?.\n• cut … into: cắt thành.\n• Is there a + N?.\n• was + V-ing khi việc khác xảy ra.",
    "questions": [

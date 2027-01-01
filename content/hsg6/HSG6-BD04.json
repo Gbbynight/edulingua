@@ -3,12 +3,273 @@
  "title": "Bộ đề 4 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 4) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nam và Lily nói chuyện về khu phố nơi Nam sống. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• noisy: ồn ào.\n• bakery: tiệm bánh.\n• market: chợ.\n• corner: góc phố.",
+   "transcript": "Lily: Do you like your neighbourhood, Nam?\nNam: Most of the time, yes. But it's very noisy in the morning.\nLily: Why? Is there a big road?\nNam: No, there's a market behind my house. People start talking at five o'clock!\nLily: Oh no! So what's good about it?\nNam: The bakery on the corner. I buy hot bread there before school.\nLily: Mmm, lucky you! Is there a park, too?\nNam: There is, but it's far away. We play football in the street.\nLily: Isn't that dangerous?\nNam: It's a very small street. Only bicycles can go there. Come and play with us tomorrow!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD04-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Nam's neighbourhood noisy?",
+     "options": [
+      "There's a big road.",
+      "There's a school.",
+      "There's a factory.",
+      "There's a market."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there's a market behind my house”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nam nói không có đường lớn."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao khu phố của Nam ồn ào? – Có một cái chợ.",
+     "speakEn": "Why is Nam's neighbourhood noisy? There's a market."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What time does the noise start?",
+     "options": [
+      "At four",
+      "At five",
+      "At six",
+      "At seven"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“People start talking at five o'clock”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói năm giờ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói năm giờ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói năm giờ."
+      }
+     ],
+     "translationVi": "Tiếng ồn bắt đầu lúc mấy giờ? – Năm giờ.",
+     "speakEn": "What time does the noise start? At five."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nam buy before school?",
+     "options": [
+      "Bread",
+      "Fruit",
+      "Milk",
+      "Flowers"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I buy hot bread there before school”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Nam mua gì trước khi đến trường? – Bánh mì.",
+     "speakEn": "What does Nam buy before school? Bread."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nam say about the park?",
+     "options": [
+      "It's not clean.",
+      "It's too small.",
+      "It's not near.",
+      "It's too noisy."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's far away”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Nam nói con đường nhỏ, không phải công viên."
+      },
+      {
+       "index": 3,
+       "why": "Ồn ào là nói về buổi sáng ở khu phố."
+      }
+     ],
+     "translationVi": "Nam nói gì về công viên? – Nó không ở gần.",
+     "speakEn": "What does Nam say about the park? It's not near."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is it safe to play in Nam's street?",
+     "options": [
+      "There are two guards.",
+      "It's behind a park.",
+      "There are no cars.",
+      "It's next to a school."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Only bicycles can go there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Công viên ở xa."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao chơi ở con đường nhà Nam an toàn? – Vì không có ô tô.",
+     "speakEn": "Why is it safe to play in Nam's street? There are no cars."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nam want Lily to do tomorrow?",
+     "options": [
+      "Play football",
+      "Go to the market",
+      "Buy some bread",
+      "Ride a bicycle"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Come and play with us tomorrow”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Chợ chỉ là nơi gây ồn."
+      },
+      {
+       "index": 2,
+       "why": "Nam tự mua bánh mì."
+      },
+      {
+       "index": 3,
+       "why": "Xe đạp chỉ là thứ đi được trên phố."
+      }
+     ],
+     "translationVi": "Nam muốn Lily làm gì ngày mai? – Chơi bóng đá.",
+     "speakEn": "What does Nam want Lily to do tomorrow? Play football."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một chú hỏi đường và được Sue chỉ giúp. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• excuse me: xin lỗi (để hỏi).\n• turn left: rẽ trái.\n• bridge: cây cầu.\n• opposite: đối diện.",
+   "transcript": "Man: Excuse me. Where's the post office, please?\nSue: Go straight on and cross the bridge. Then turn left.\nMan: Turn left after the bridge. Is it far?\nSue: No, it's about ten minutes on foot.\nMan: Good. I don't have a car today.\nSue: The post office is opposite the cinema. But it closes at five.\nMan: Then I must hurry. Thank you!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD04-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man wants to go to the post ___.",
+     "accepted": [
+      "office"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Where's the post office”",
+     "translationVi": "Chú ấy muốn đến bưu điện.",
+     "speakEn": "The man wants to go to the post office."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Cross the ___, then turn left.",
+     "accepted": [
+      "bridge"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“cross the bridge. Then turn left”",
+     "translationVi": "Đi qua cầu rồi rẽ trái.",
+     "speakEn": "Cross the bridge, then turn left."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Time on foot to the post office: ___ minutes",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“about ten minutes on foot”",
+     "translationVi": "Thời gian đi bộ đến bưu điện: mười phút.",
+     "speakEn": "Time on foot to the post office: ten minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The post office is opposite the ___.",
+     "accepted": [
+      "cinema"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“opposite the cinema”",
+     "translationVi": "Bưu điện ở đối diện rạp chiếu phim.",
+     "speakEn": "The post office is opposite the cinema."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Chọn đáp án đúng",
+   "title": "Bài 3. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
    "summaryVi": "Bài này ôn nhiều điểm ngữ pháp quan trọng của lớp 6. Các cặp dễ nhầm:\n• Do you like…? (hỏi sở thích) khác Would you like…? (mời). • Why don't we + V; What about, How about + V-ing; Would you like + to V.\n• parent's (của một người) khác parents' (của cả bố và mẹ). • How much is…? – It is…; How much are…? – They are…\n• stay with + người; stay in/at + nơi. • late for; look at; on foot; on the wall.\n• Đơn vị: a packet of flour, a bar of chocolate, a loaf of bread.",
    "questions": [
@@ -1181,7 +1442,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Cấu tạo từ",
+   "title": "Bài 4. Cấu tạo từ",
    "instructions": "Dùng dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "Nhìn từ đứng trước chỗ trống:\n• is, very → tính từ: foggy, comfortable. • a, an + … → danh từ: a teacher, an artist. • Động từ thường + … → trạng từ: drives carefully; riêng go + V-ing: goes swimming.\n• than → so sánh hơn: faster than. • the … in → so sánh nhất: the cheapest. • Số từ + … → danh từ số nhiều: three women.\nSố thứ tự cần thuộc: first, second, third, fifth, eighth, ninth, twelfth.",
    "questions": [
@@ -1400,7 +1661,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chia động từ",
+   "title": "Bài 5. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "So sánh hai thì hiện tại trong bài:\n• Hiện tại đơn: every morning, every week, often, usually; sở thích (like). • Hiện tại tiếp diễn: now, at the moment, Look! Một câu có thể có cả hai thì: usually walks, but now … is going.\nCâu hỏi: Does she … drink…? (động từ thường) khác Are the girls … skipping…? (đang diễn ra).\nQuy tắc viết: come → coming (bỏ e); skip → skipping (gấp đôi phụ âm cuối).",
    "questions": [
@@ -1632,7 +1893,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Tìm phần gạch chân sai",
+   "title": "Bài 6. Tìm phần gạch chân sai",
    "instructions": "Chọn phần gạch chân (A, B, C hoặc D) có lỗi sai.",
    "summaryVi": "Cách làm: đọc cả câu, rồi thử lần lượt bốn phần gạch chân với các câu hỏi sau:\n1. Động từ có hợp với chủ ngữ không (There is a new library; What time does she get up)? 2. Sau does động từ đã ở nguyên mẫu chưa (Does … go)?\n3. Danh từ số ít hay số nhiều (friends, eggs)? 4. Lượng từ và giới từ (too many cars, by bus)? 5. So sánh nhất đã có the chưa?",
    "questions": [
@@ -2020,7 +2281,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 5. Đọc hiểu",
+   "title": "Bài 7. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn câu trả lời đúng.",
    "summaryVi": "Cách làm bài đọc hiểu: đọc câu hỏi trước, gạch chân từ khóa (how, how long, afternoon, why, next month), rồi tìm câu chứa từ khóa trong bài.\nChú ý cách diễn đạt khác nhau: walks to school = on foot; isn't far from = near; helps her mother in the garden = works in the garden with her mother.\nCâu hỏi NOT true: ba câu còn lại đều có trong bài, chọn câu trái với bài.",
    "questions": [
@@ -2216,7 +2477,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Viết lại câu",
+   "title": "Bài 8. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp viết lại câu trong bài:\n• has ↔ There are … in. • How much is…? ↔ What is the price of…? • Let's + V ↔ How about + V-ing? • taller than ↔ shorter than / not as tall as.\n• go on foot ↔ walk. • behind ↔ in front of. • like best ↔ favorite. • a good cook ↔ cooks well (trạng từ của good là well).",
    "questions": [

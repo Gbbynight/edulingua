@@ -3,12 +3,274 @@
  "title": "Bộ đề 80 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nina và Ben nói chuyện về một chiếc kính thiên văn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• telescope: kính thiên văn.\n• planet: hành tinh.\n• bright: sáng.\n• aeroplane: máy bay.",
+   "transcript": "Nina: Ben, is this a real telescope?\nBen: Yes, my parents gave it to me for Christmas.\nNina: Can we look at the moon tonight?\nBen: Sure. Come after dinner, at about eight.\nNina: Is it difficult to use?\nBen: No. Just don't touch this small wheel.\nNina: OK. Wow! Is that bright light a planet?\nBen: Let me see. No, Nina. It's moving, and it has a red light.\nNina: Is it a spaceship?\nBen: Ha ha! It's an aeroplane. But look there, that's Mars!\nNina: It's so small and orange. It looks like a sweet.\nBen: Now you're making me hungry!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD80-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who gave Ben the telescope?",
+     "options": [
+      "His teacher",
+      "Nina",
+      "His parents",
+      "His grandpa"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my parents gave it to me for Christmas”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Nina chỉ đến xem cùng."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai tặng Ben kính thiên văn? – Bố mẹ.",
+     "speakEn": "Who gave Ben the telescope? His parents."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What time will Nina come?",
+     "options": [
+      "About seven",
+      "About nine",
+      "About six",
+      "About eight"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Come after dinner, at about eight”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói khoảng tám giờ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói khoảng tám giờ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói khoảng tám giờ."
+      }
+     ],
+     "translationVi": "Nina sẽ đến lúc mấy giờ? – Khoảng tám giờ.",
+     "speakEn": "What time will Nina come? About eight."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What mustn't Nina do?",
+     "options": [
+      "Open the window",
+      "Touch the wheel",
+      "Look at the moon",
+      "Turn on the light"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“don't touch this small wheel”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Hai bạn sẽ cùng ngắm trăng."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Nina không được làm gì? – Chạm vào bánh xe nhỏ.",
+     "speakEn": "What mustn't Nina do? Touch the wheel."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the bright light really?",
+     "options": [
+      "A plane",
+      "A star",
+      "A spaceship",
+      "A planet"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's an aeroplane”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Nina đoán là tàu vũ trụ nhưng sai."
+      },
+      {
+       "index": 3,
+       "why": "Nina đoán là hành tinh nhưng sai."
+      }
+     ],
+     "translationVi": "Ánh sáng đó thật ra là gì? – Một chiếc máy bay.",
+     "speakEn": "What is the bright light really? A plane."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What colour is the planet they see?",
+     "options": [
+      "White",
+      "Orange",
+      "Blue",
+      "Green"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's so small and orange”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hành tinh các bạn thấy có màu gì? – Cam.",
+     "speakEn": "What colour is the planet they see? Orange."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the planet look like to Nina?",
+     "options": [
+      "A ball",
+      "An eye",
+      "A lamp",
+      "A sweet"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It looks like a sweet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Nina thấy hành tinh giống gì? – Một viên kẹo.",
+     "speakEn": "What does the planet look like to Nina? A sweet."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Max trò chuyện với phi hành gia, cô Star. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• space: vũ trụ.\n• float: trôi lơ lửng.\n• shower: tắm vòi sen.\n• exercise: tập thể dục.",
+   "transcript": "Max: Miss Star, how do you sleep in space?\nMiss Star: In a bag on the wall! Everything floats there.\nMax: That's funny! How many hours do you sleep?\nMiss Star: Eight, like at home.\nMax: Do you do any exercise?\nMiss Star: Yes, two hours every day. It keeps us strong.\nMax: What do you miss the most?\nMiss Star: The rain. And a hot shower!\nMax: I hate showers. I should live in space!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD80-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Miss Star sleeps in a bag on the ___.",
+     "accepted": [
+      "wall"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In a bag on the wall”",
+     "translationVi": "Cô Star ngủ trong cái túi trên tường.",
+     "speakEn": "Miss Star sleeps in a bag on the wall."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Miss Star sleeps for ___ hours.",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Eight, like at home”",
+     "translationVi": "Cô Star ngủ tám tiếng.",
+     "speakEn": "Miss Star sleeps for eight hours."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Miss Star does ___ for two hours every day.",
+     "accepted": [
+      "exercise",
+      "exercises"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Do you do any exercise? … Yes, two hours every day”",
+     "translationVi": "Cô Star tập thể dục hai tiếng mỗi ngày.",
+     "speakEn": "Miss Star does exercise for two hours every day."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In space Miss Star misses the ___ and a hot shower.",
+     "accepted": [
+      "rain"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The rain. And a hot shower”",
+     "translationVi": "Ở vũ trụ cô Star nhớ mưa và vòi sen nóng.",
+     "speakEn": "In space Miss Star misses the rain and a hot shower."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Mùa trong năm.\n• Tính từ chỉ thời tiết.\n• Phương tiện giao thông.\n• Đồ uống.\n• Tính từ tả ngoại hình.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Không có nước ta không sống được.\n• turn into: biến thành.\n• be broken: bị hỏng.\n• water không đếm được → How much.\n• safe + to V.\n• water không đếm được, ít hơn → less.\n• leave + O + V-ing: để cho đang chạy.\n• get … from: lấy từ.\n• salty: mặn.\n• Quyết định ngay lúc nói → will.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• water không đếm được → is.\n• Đang diễn ra → is filling.\n• Last summer → did not + V.\n• had better + V nguyên mẫu.\n• can + V nguyên mẫu.",
    "questions": [
@@ -947,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• drinking water: nước uống (drinkable: uống được).\n• value → valuable: quý giá.\n• short → shortage: sự thiếu hụt.\n• waste → wastefully: lãng phí.\n• plumbing → plumber: thợ sửa ống nước.",
    "questions": [
@@ -1035,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• water không đếm được: a lot of water.\n• Có than → wider.\n• Rain không đếm được → falls.\n• They → don't.\n• to V chỉ mục đích.",
    "questions": [
@@ -1314,7 +1576,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How much + không đếm được.\n• Where … from?.\n• At what temperature: hỏi nhiệt độ.\n• What … with?: hỏi dụng cụ.\n• Who + V quá khứ.",
    "questions": [
@@ -1408,7 +1670,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Or: hoặc.\n• The same: vẫn như cũ.\n• The air: không khí.\n• Or + danh từ số ít → falls.\n• Back to: trở lại.",
    "questions": [
@@ -1573,7 +1835,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• his teacher told a sad story.\n• he cleaned windows, picked up branches and washed floors.\n• A well cost two thousand.\n• built next to a school in Uganda.\n• I'll just do more work.",
    "questions": [
@@ -1738,7 +2000,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động: mustn't be + V3.\n• not clean enough = too dirty.\n• have got any = Is there any.\n• more ↔ less + không đếm được.\n• Mệnh lệnh + or = If you don't.",
    "questions": [
@@ -1836,7 +2098,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• need + N + to V.\n• How + do + S + V?.\n• There was no + N.\n• use sth to V.\n• Never + V.",
    "questions": [

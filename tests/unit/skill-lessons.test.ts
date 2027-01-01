@@ -50,7 +50,7 @@ describe("Luyện theo kĩ năng", () => {
     for (const f of readdirSync("content/hsg6").filter((x) => x.endsWith(".json")))
       for (const x of JSON.parse(readFileSync(`content/hsg6/${f}`, "utf8")).groups) {
         const phonetic = x.questions.filter((q: { section: string }) => new RegExp(PHONETIC_SECTION_PATTERN).test(q.section.toLowerCase())).length;
-        const expected = /Phát âm|Trọng âm/.test(x.title) ? "PHAT_AM" : /lỗi sai|gạch chân sai/.test(x.title) ? "KIEN_THUC" : { LANGUAGE: "KIEN_THUC", READING: "DOC", WRITING: "VIET" }[x.part as string];
+        const expected = /Phát âm|Trọng âm/.test(x.title) ? "PHAT_AM" : /lỗi sai|gạch chân sai/.test(x.title) ? "KIEN_THUC" : { LISTENING: null, LANGUAGE: "KIEN_THUC", READING: "DOC", WRITING: "VIET" }[x.part as string];
         expect(classifyLesson(g(x.part, x.title, x.questions.length, phonetic)), `${f} ${x.title}`).toBe(expected);
         expect(lessonKind(x.title)).not.toMatch(/^Bài \d/);
       }

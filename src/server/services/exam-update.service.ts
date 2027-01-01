@@ -31,7 +31,7 @@ export async function previewExamUpdate(db: DB, exam: ImportExam) {
   const [set] = await db.select().from(examSets).where(eq(examSets.code, exam.code)).limit(1);
   if (!set) return null;
   const plan = await planFor(db, set, exam);
-  return { errors: plan.errors.slice(0, 20), changed: hasChanges(plan), questions: plan.questions.length, added: countAdded(exam, plan.added) };
+  return { errors: plan.errors.slice(0, 20), changed: hasChanges(plan), questions: plan.questions.length, added: countAdded(exam, plan.added), listeningOnly: plan.listeningOnly, addedMinutes: plan.durationMinutes ? plan.durationMinutes - set.durationMinutes : 0 };
 }
 
 /**
@@ -70,7 +70,7 @@ async function addListening(tx: DB, set: typeof examSets.$inferSelect, exam: Imp
  * Cập nhật lời giải của bộ đề đang có, kể cả bộ đã phát hành và đã có học sinh làm; thêm phần Nghe nếu bộ đề chưa có.
  * Không xóa câu nào: kết quả, Kho câu sai, lịch sử ôn tập và nhãn kiến thức giữ nguyên. Điểm các lượt đã nộp không tính lại.
  */
-export async function updateExamExplanations(db: DB, raw: unknown, actorId: string, ip?: string | null) {
+export async function updateExamExplanations(db: DB, raw: unknown, actorId: string, ip?: string | null, opts: { /** Nhập hàng loạt: chỉ được thêm phần Nghe, mọi thứ khác phải y nguyên tại thời điểm ghi. */ listeningOnly?: boolean } = {}) {
   const parsed = importExamSchema.safeParse(raw);
   if (!parsed.success) throw new ApiError(422, "INVALID_IMPORT", describeIssues(parsed.error).join("\n"));
   const exam = parsed.data;
@@ -82,6 +82,7 @@ export async function updateExamExplanations(db: DB, raw: unknown, actorId: stri
     const plan = await planFor(tx, set, exam);
     if (plan.errors.length > 0) throw new ApiError(409, "NOT_UPDATABLE", `Không cập nhật được ${exam.code}: ${plan.errors.slice(0, 5).join(" ")}`);
     if (!hasChanges(plan)) throw new ApiError(409, "NO_CHANGES", `File giống hệt bộ đề ${exam.code} đang có.`);
+    if (opts.listeningOnly && !plan.listeningOnly) throw new ApiError(409, "NOT_LISTENING_ONLY", `Bộ đề ${exam.code} vừa được sửa: file không còn chỉ thêm phần Nghe. Hãy chọn riêng file này để xem trước.`);
     for (const { id, ...values } of plan.groups) await tx.update(examQuestionGroups).set(values).where(eq(examQuestionGroups.id, id));
     for (const { id, ...values } of plan.questions) await tx.update(examQuestions).set(values).where(eq(examQuestions.id, id));
     if (plan.added.length > 0) await addListening(tx, set, exam, plan.added);

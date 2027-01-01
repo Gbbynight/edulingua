@@ -3,12 +3,273 @@
  "title": "Bộ đề 96 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sara và Tim nói chuyện về việc học bơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• afternoon: buổi chiều.\n• goggles: kính bơi.\n• laugh: cười.\n• swim: bơi.",
+   "transcript": "Tim: Sara, can you swim?\nSara: Yes, I learned when I was six. And you?\nTim: Not yet. My first lesson is this afternoon.\nSara: Are you nervous?\nTim: A little. I don't like putting my face in the water.\nSara: I was the same! My teacher told me to sing under the water.\nTim: Did it help?\nSara: Yes, because I laughed so much.\nTim: Ha ha! What should I take with me?\nSara: A towel and some goggles. You can use mine.\nTim: Thanks! What if I drink the water?\nSara: Don't worry, everyone does. Just don't drink all of it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD96-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Sara learn to swim?",
+     "options": [
+      "When she was four",
+      "Last summer",
+      "This year",
+      "When she was six"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I learned when I was six”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sara học bơi khi nào? – Lúc sáu tuổi.",
+     "speakEn": "When did Sara learn to swim? When she was six."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When is Tim's first lesson?",
+     "options": [
+      "This afternoon",
+      "Tomorrow",
+      "This evening",
+      "On Saturday"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My first lesson is this afternoon”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Buổi học đầu của Tim khi nào? – Chiều nay.",
+     "speakEn": "When is Tim's first lesson? This afternoon."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What doesn't Tim like?",
+     "options": [
+      "Cold water",
+      "Getting his face wet",
+      "Loud music",
+      "Wearing goggles"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I don't like putting my face in the water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Tim không thích điều gì? – Bị ướt mặt.",
+     "speakEn": "What doesn't Tim like? Getting his face wet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Sara do under the water?",
+     "options": [
+      "She counted.",
+      "She closed her eyes.",
+      "She sang.",
+      "She played a game."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My teacher told me to sing under the water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sara đã làm gì dưới nước? – Hát.",
+     "speakEn": "What did Sara do under the water? She sang."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can Tim borrow from Sara?",
+     "options": [
+      "Her cap",
+      "Her goggles",
+      "Her swimsuit",
+      "Her shoes"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“some goggles. You can use mine”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Tim có thể mượn gì của Sara? – Kính bơi.",
+     "speakEn": "What can Tim borrow from Sara? Her goggles."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sara say about drinking the water?",
+     "options": [
+      "It is dangerous.",
+      "It tastes good.",
+      "It happens to everyone.",
+      "It never happens."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Don't worry, everyone does”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Sara nói gì về việc uống phải nước? – Ai cũng bị vậy.",
+     "speakEn": "What does Sara say about drinking the water? It happens to everyone."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mia gọi điện cho huấn luyện viên vì bị ốm. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• match: trận đấu.\n• cough: ho.\n• rest: nghỉ ngơi.\n• message: tin nhắn.",
+   "transcript": "Mia: Hello, Coach. It's Mia. I can't play in the match tomorrow.\nCoach: Oh dear. What's the matter?\nMia: I have a bad cough.\nCoach: I'm sorry to hear that. Stay at home and rest.\nMia: Who will play for me?\nCoach: Jenny. She's very fast.\nMia: Good! What time does the match start?\nCoach: At quarter to three. I'll send you a message after it.\nMia: Thanks. Tell the team to score five goals for me!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD96-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia has a bad ___.",
+     "accepted": [
+      "cough"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I have a bad cough”",
+     "translationVi": "Mia bị ho nặng.",
+     "speakEn": "Mia has a bad cough."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "___ will play in the match for Mia.",
+     "accepted": [
+      "Jenny"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Who will play for me? … Jenny”",
+     "translationVi": "Jenny sẽ chơi thay Mia trong trận đấu.",
+     "speakEn": "Jenny will play in the match for Mia."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia's team is playing at quarter to ___.",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At quarter to three”",
+     "translationVi": "Đội của Mia thi đấu lúc ba giờ kém mười lăm.",
+     "speakEn": "Mia's team is playing at quarter to three."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The coach will send Mia a ___ after the match.",
+     "accepted": [
+      "message"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'll send you a message”",
+     "translationVi": "Huấn luyện viên sẽ gửi tin nhắn cho Mia sau trận đấu.",
+     "speakEn": "The coach will send Mia a message after the match."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Nghề nghiệp.\n• Rau củ.\n• Ngày trong tuần.\n• Nơi chốn trong thành phố.\n• Phòng trong nhà.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• 7 + 8 = 15.\n• a dozen: một tá = 12.\n• 40 : 2 = 20.\n• excellent at: rất giỏi.\n• triangle: hình tam giác.\n• 10 − 4 = 6: minus.\n• twice as many + đếm được + as.\n• answer: đáp án.\n• three times: ba lần.\n• Giữa thứ hai và thứ năm có thứ ba, thứ tư: hai người.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Đang diễn ra → tiếp diễn.\n• Phép cộng đi với động từ số ít hoặc số nhiều.\n• asked → quá khứ: wrote.\n• how + to V.\n• if + hiện tại đơn, will + V.",
    "questions": [
@@ -950,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• nine → ninth (bỏ e).\n• solve + trạng từ: easily.\n• maths → mathematician: nhà toán học.\n• explain → explanation (bỏ i).\n• weigh → weight: cân nặng.",
    "questions": [
@@ -1058,7 +1319,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Số ghép: thirty-five, không có and.\n• two + số nhiều.\n• Chỉ dùng một dạng so sánh hơn.\n• How much is … + phép tính?.\n• Số thứ tự: second.",
    "questions": [
@@ -1203,7 +1464,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• divide into: chia thành.\n• add … to: cộng vào.\n• nine out of ten: chín trên mười.\n• think of: nghĩ ra.\n• at the bottom of: cuối trang.",
    "questions": [
@@ -1276,7 +1537,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• How many: bao nhiêu.\n• Không nói gì: nothing.\n• Did + S + V nguyên mẫu: do it.\n• The + danh từ xác định.\n• Each of us: mỗi người chúng tôi.",
    "questions": [
@@ -1441,7 +1702,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• his teacher wanted some quiet time.\n• He thought it would take them an hour.\n• If you add the first number and the last number, you get 101.\n• The teacher bought him a better maths book.\n• the trick still works. Try it with the numbers from one to ten: 5 × 11 = 55.",
    "questions": [
@@ -1606,7 +1867,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• A plus B is C = add A and B, get C.\n• easier ↔ more difficult.\n• 10 = 2 × 5 → twice as many … as.\n• There are … in S = S has.\n• No other … as … as = the most ….",
    "questions": [
@@ -1702,7 +1963,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• How many + N + does + S + have?.\n• must + V nguyên mẫu.\n• teach sb to V.\n• So sánh hơn + than.\n• need + N + to V.",
    "questions": [

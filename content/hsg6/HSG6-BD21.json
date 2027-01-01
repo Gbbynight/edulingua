@@ -3,12 +3,273 @@
  "title": "Bộ đề 21 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 21) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và David nói chuyện về con vật nuôi mới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• parrot: con vẹt.\n• cage: cái lồng.\n• seed: hạt.\n• neighbour: hàng xóm.",
+   "transcript": "David: What's that noise, Ruby?\nRuby: It's my new pet, Kiwi. He's a parrot!\nDavid: Cool! Was he a birthday present?\nRuby: No, he's from my neighbour. She moved to a flat and couldn't keep him.\nDavid: Can he talk?\nRuby: Yes, but he only knows three words. He says hello, thank you and pizza!\nDavid: Pizza? That's funny! What does he eat?\nRuby: Seeds and fruit. He loves grapes.\nDavid: Does he stay in his cage all day?\nRuby: No, he flies around my room in the evening. Yesterday he sat on my dad's head!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD21-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What kind of animal is Kiwi?",
+     "options": [
+      "A cat",
+      "A bird",
+      "A dog",
+      "A fish"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's a parrot”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Vẹt là chim, không phải mèo."
+      },
+      {
+       "index": 2,
+       "why": "Vẹt là chim, không phải chó."
+      },
+      {
+       "index": 3,
+       "why": "Vẹt là chim, không phải cá."
+      }
+     ],
+     "translationVi": "Kiwi là con gì? – Một con chim.",
+     "speakEn": "What kind of animal is Kiwi? A bird."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who gave Kiwi to Ruby?",
+     "options": [
+      "Her dad",
+      "Her aunt",
+      "Her neighbour",
+      "Her teacher"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he's from my neighbour”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố chỉ bị vẹt đậu lên đầu."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai cho Ruby con Kiwi? – Hàng xóm.",
+     "speakEn": "Who gave Kiwi to Ruby? Her neighbour."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many words can Kiwi say, according to Ruby?",
+     "options": [
+      "Three",
+      "Two",
+      "Four",
+      "Ten"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he only knows three words”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ruby nói ba từ."
+      },
+      {
+       "index": 2,
+       "why": "Ruby nói ba từ."
+      },
+      {
+       "index": 3,
+       "why": "Ruby nói ba từ."
+      }
+     ],
+     "translationVi": "Theo Ruby, Kiwi biết nói mấy từ? – Ba.",
+     "speakEn": "How many words can Kiwi say, according to Ruby? Three."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What food does Kiwi love?",
+     "options": [
+      "Pizza",
+      "Apples",
+      "Rice",
+      "Grapes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He loves grapes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Pizza là từ nó biết nói."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Kiwi rất thích ăn gì? – Nho.",
+     "speakEn": "What food does Kiwi love? Grapes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When does Kiwi fly around the room?",
+     "options": [
+      "In the morning",
+      "At lunchtime",
+      "All day",
+      "In the evening"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he flies around my room in the evening”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Ruby nói không ở trong lồng cả ngày, nhưng chỉ bay buổi tối."
+      }
+     ],
+     "translationVi": "Khi nào Kiwi bay quanh phòng? – Buổi tối.",
+     "speakEn": "When does Kiwi fly around the room? In the evening."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Kiwi sit yesterday?",
+     "options": [
+      "On the bed",
+      "On the lamp",
+      "On Dad's head",
+      "On Ruby's arm"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he sat on my dad's head”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hôm qua Kiwi đậu ở đâu? – Trên đầu bố.",
+     "speakEn": "Where did Kiwi sit yesterday? On Dad's head."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Sam mua cá cảnh ở cửa hàng thú cưng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• tank: bể cá.\n• twice: hai lần.\n• change: thay.\n• goldfish: cá vàng.",
+   "transcript": "Sam: Hello. I'd like some goldfish, please.\nWoman: How many do you want?\nSam: Five, please. Are they easy to look after?\nWoman: Yes. Feed them twice a day, but only a little.\nSam: And what about the water?\nWoman: Change it every week. And don't put the tank in the sun.\nSam: OK. Do they like music?\nWoman: Ha ha! I don't know. Tell me next time!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD21-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of goldfish Sam buys: ___",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Five, please”",
+     "translationVi": "Số cá vàng Sam mua: năm.",
+     "speakEn": "Number of goldfish Sam buys: five"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Feed the goldfish ___ a day.",
+     "accepted": [
+      "twice"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Feed them twice a day”",
+     "translationVi": "Cho cá vàng ăn mỗi ngày hai lần.",
+     "speakEn": "Feed the goldfish twice a day."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Change the water in the tank every ___.",
+     "accepted": [
+      "week"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Change it every week”",
+     "translationVi": "Thay nước bể cá mỗi tuần.",
+     "speakEn": "Change the water in the tank every week."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't put the fish tank in the ___.",
+     "accepted": [
+      "sun"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“don't put the tank in the sun”",
+     "translationVi": "Đừng để bể cá dưới nắng.",
+     "speakEn": "Don't put the fish tank in the sun."
+    }
+   ]
+  },
+  {
    "part": "READING",
-   "title": "Bài 1. Điền một từ vào đoạn văn",
+   "title": "Bài 3. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Các từ cần điền:\n• Danh từ số nhiều: seasons, leaves, photos. • Tính từ: hot, short, warm. • Từ nối: because.\n• go skiing; keep warm; take photos of; to see (chỉ mục đích).",
    "questions": [
@@ -169,7 +430,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chia động từ",
+   "title": "Bài 4. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "Dấu hiệu: now, Look!, at the moment → hiện tại tiếp diễn; usually, a day, on Sundays → hiện tại đơn; next month → be going to.\nDạng cố định: can + V nguyên mẫu; anything + to V. Câu hỏi có Does thì động từ chính không thêm -s.",
    "questions": [
@@ -342,7 +603,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Cấu tạo từ",
+   "title": "Bài 5. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "• Chỉ người: teacher, singer, farmers. • Số nhiều đặc biệt: children, feet, bookshelves.\n• Danh từ: neighborhood, beauty. • Trạng từ: carefully. • So sánh nhất: the shortest.",
    "questions": [
@@ -509,7 +770,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Tìm và sửa lỗi sai",
+   "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi trong bài:\n• Thiếu to: going to visit, like to play. • Thừa to: should drink, comes home.\n• It takes … to walk; enjoy + V-ing. • fewer + danh từ đếm được. • thousands of. • plays very well. • some oranges.",
    "questions": [
@@ -1072,7 +1333,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 5. Viết lại câu",
+   "title": "Bài 7. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nto the left of ↔ to the right of; behind ↔ in front of; has ↔ There are; want ↔ would like; price ↔ How much; cycle ↔ go by bike; like best ↔ favorite; has a son, Duy ↔ is Duy's father.\nViết lại với That is: phải thêm a trước tính từ (a high mountain).",
    "questions": [
@@ -1249,7 +1510,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Viết câu theo gợi ý",
+   "title": "Bài 8. Viết câu theo gợi ý",
    "instructions": "Dùng từ gợi ý viết tám câu về Vy, một diễn viên múa. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Tám câu ghép lại thành đoạn văn tả người: nghề nghiệp, ngoại hình, thói quen, việc đang làm và tình cảm.\nTừ hay thiếu: a famous dancer, an oval face, for three hours, good for her, At the moment, want to be, in the future.\nlike là động từ (The children like her lessons) hoặc giới từ “giống như” (a dancer like her).",
    "questions": [
@@ -1407,7 +1668,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Dùng từ gợi ý viết thành câu hỏi hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "• Hiện tại đơn: How do your cousins usually …, What time does the museum …, How often does your brother …\n• Tiếp diễn: Who is your sister talking to at the moment? • Tương lai: Where are you going to go next summer?\n• What is the weather like? hỏi thời tiết; How much is …? hỏi giá; Is there any milk …? hỏi có hay không.",
    "questions": [

@@ -1,16 +1,19 @@
 /**
  * Tra một từ học sinh chạm vào (bài nghe, truyện): từ điển của hệ thống trước, rồi tới bảng nghĩa bổ sung
- * `content/listening/glossary.json`. Từ bổ sung không có trong CSDL nên không lưu sổ tay được.
+ * `content/listening/glossary.json`, `glossary-6.json`. Từ bổ sung không có trong CSDL nên không lưu sổ tay được.
  * `content/listening/senses.json` ghi lại đủ nghĩa cho từ mà từ điển chỉ có nghĩa ít gặp ("book" → đặt chỗ).
  */
 import glossaryJson from "../../content/listening/glossary.json";
+import glossary6 from "../../content/listening/glossary-6.json";
 import sensesJson from "../../content/listening/senses.json";
+import senses6 from "../../content/listening/senses-6.json";
 import { lookupWord, type NameKind } from "./listening";
 import { lookupCandidates } from "./story-text";
 import { alsoNote, irregularForm, numberMeaning } from "./word-forms";
 
-const GLOSSARY = glossaryJson as unknown as Record<string, [pos: string, ipa: string, meaning: string]>;
-const SENSES = sensesJson as unknown as Record<string, [pos: string, meaning: string, ipa?: string]>;
+// Từ thêm cho bài nghe của từng khối để ở tệp riêng (glossary-<khối>.json, senses-<khối>.json), để các khối làm song song không đụng nhau
+const GLOSSARY = { ...glossaryJson, ...glossary6 } as unknown as Record<string, [pos: string, ipa: string, meaning: string]>;
+const SENSES = { ...sensesJson, ...senses6 } as unknown as Record<string, [pos: string, meaning: string, ipa?: string]>;
 export type WordExtra = { word: string; pos?: string; ipa?: string; meaning: string };
 export type WordSense = { pos: string; meaning: string; ipa?: string };
 export type WordResult<E> = { entry?: E; /** Nghĩa hiện thay cho nghĩa trong từ điển. */ sense?: WordSense; extra?: WordExtra; note?: string };

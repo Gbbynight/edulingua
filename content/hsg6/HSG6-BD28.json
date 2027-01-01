@@ -3,12 +3,273 @@
  "title": "Bộ đề 28 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 28) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ben và Zoe nói chuyện về thời tiết và kế hoạch cho buổi chiều. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• storm: cơn bão.\n• kite: con diều.\n• indoors: trong nhà.\n• puzzle: trò xếp hình.",
+   "transcript": "Ben: Zoe, shall we fly our kites this afternoon?\nZoe: I don't think so. Look at those black clouds.\nBen: Oh dear. Is a storm coming?\nZoe: Yes, it was on the radio. It will rain until tomorrow.\nBen: So what can we do indoors?\nZoe: I have a new puzzle. It has five hundred pieces!\nBen: That's hard! What's the picture?\nZoe: A castle in the snow.\nBen: OK, let's do it. Do you have anything to eat?\nZoe: Mum made some banana bread. It's still hot.\nBen: Great! I love storms now!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD28-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ben want to do at first?",
+     "options": [
+      "Do a puzzle",
+      "Listen to the radio",
+      "Play in the rain",
+      "Fly kites"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“shall we fly our kites”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Xếp hình là ý của Zoe."
+      },
+      {
+       "index": 1,
+       "why": "Đài là nơi báo tin bão."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lúc đầu Ben muốn làm gì? – Thả diều.",
+     "speakEn": "What does Ben want to do at first? Fly kites."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Zoe know about the storm?",
+     "options": [
+      "From the TV",
+      "From her mum",
+      "From the radio",
+      "From a newspaper"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it was on the radio”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Mẹ chỉ làm bánh."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Zoe biết tin bão từ đâu? – Từ đài phát thanh.",
+     "speakEn": "How does Zoe know about the storm? From the radio."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will the rain stop?",
+     "options": [
+      "Tomorrow",
+      "Tonight",
+      "This afternoon",
+      "On Monday"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It will rain until tomorrow”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Chiều nay bão sắp đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào mưa tạnh? – Ngày mai.",
+     "speakEn": "When will the rain stop? Tomorrow."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many pieces does the puzzle have?",
+     "options": [
+      "Fifty",
+      "Five hundred",
+      "One hundred",
+      "Five thousand"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It has five hundred pieces”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Năm trăm, không phải năm mươi."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      },
+      {
+       "index": 3,
+       "why": "Năm trăm, không phải năm nghìn."
+      }
+     ],
+     "translationVi": "Bộ xếp hình có bao nhiêu miếng? – Năm trăm.",
+     "speakEn": "How many pieces does the puzzle have? Five hundred."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is in the picture?",
+     "options": [
+      "A ship",
+      "A garden",
+      "A kite",
+      "A castle"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A castle in the snow”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Diều là thứ Ben muốn thả."
+      }
+     ],
+     "translationVi": "Trong tranh có gì? – Một lâu đài.",
+     "speakEn": "What is in the picture? A castle."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Zoe's mum make?",
+     "options": [
+      "Hot soup",
+      "Banana bread",
+      "Apple cake",
+      "Orange juice"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mum made some banana bread”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mẹ của Zoe làm món gì? – Bánh mì chuối.",
+     "speakEn": "What did Zoe's mum make? Banana bread."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Luke gọi cho bác nông dân để hỏi về chuyến thăm nông trại. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• farm: nông trại.\n• sheep: con cừu.\n• boots: ủng.\n• muddy: lầy lội.",
+   "transcript": "Farmer: Hello, Green Farm.\nLuke: Hello. My class wants to visit your farm. Is Tuesday OK?\nFarmer: Yes, Tuesday is fine. How many students?\nLuke: Twenty-six, and two teachers.\nFarmer: What would you like to do?\nLuke: We want to feed the sheep and ride the horses.\nFarmer: No problem. It's very muddy now, so wear boots.\nLuke: Can we buy some eggs there?\nFarmer: Of course. They're one pound for six.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD28-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the class visit to Green Farm: ___",
+     "accepted": [
+      "Tuesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, Tuesday is fine”",
+     "translationVi": "Ngày lớp đến nông trại Green: thứ Ba.",
+     "speakEn": "Day of the class visit to Green Farm: Tuesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of teachers on the farm visit: ___",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“and two teachers”",
+     "translationVi": "Số thầy cô đi thăm nông trại: hai.",
+     "speakEn": "Number of teachers on the farm visit: two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Luke's class wants to feed the ___.",
+     "accepted": [
+      "sheep"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“feed the sheep”",
+     "translationVi": "Lớp của Luke muốn cho cừu ăn.",
+     "speakEn": "Luke's class wants to feed the sheep."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students should wear ___ at the farm.",
+     "accepted": [
+      "boots"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“so wear boots”",
+     "translationVi": "Học sinh nên đi ủng ở nông trại.",
+     "speakEn": "Students should wear boots at the farm."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Chọn đáp án đúng",
+   "title": "Bài 3. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• Which + danh từ; go hiking; do aerobics. • Gợi ý Why don't we …? → Good idea! • Người bán hỏi Can I help you? → Yes, please.\n• few (rất ít, đếm được) khác little (rất ít, không đếm được). • never ↔ always.",
    "questions": [
@@ -354,7 +615,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Phát âm",
+   "title": "Bài 4. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a trong tomato (Anh–Anh) đọc /ɑː/, trong potato đọc /eɪ/. • Đuôi -s đọc /s/ sau /k/, /t/; đọc /z/ sau nguyên âm (farmers).\n• c trước i, e thường đọc /s/ (circus); trước a, l đọc /k/. • th giữa hai nguyên âm thường đọc /ð/ (feather); cuối từ fourth đọc /θ/.\n• g trước i, e có khi đọc /dʒ/ (engine), có khi đọc /ɡ/ (tiger).",
    "questions": [
@@ -627,7 +888,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 3. Viết lại câu",
+   "title": "Bài 5. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nLan's eyes are big ↔ Lan has big eyes; ride a motorbike ↔ go by motorbike; Are there … in ↔ Does … have; Nobody … younger than ↔ the youngest; Let's ↔ Shall we; in front of ↔ behind; like best ↔ favorite; high ↔ height.",
    "questions": [
@@ -836,7 +1097,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Cấu tạo từ",
+   "title": "Bài 6. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "• Tính từ: beautiful, safe, helpful, cloudy. • Chỉ người: businessmen (số nhiều), driver. • Số nhiều: neighbors. • Quốc tịch: Italian.",
    "questions": [
@@ -967,7 +1228,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Giới từ",
+   "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• in danger, in the fridge. • between A and B. • from … to …; come from. • on + ngày cụ thể; at + số nhà.",
    "questions": [
@@ -1075,7 +1336,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Chia động từ",
+   "title": "Bài 8. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• now, Look!, at the moment → hiện tại tiếp diễn. • Sự thật và thói quen → hiện tại đơn: Cows eat grass. • Next Sunday → be going to.\n• can + V nguyên mẫu; would like + to V.",
    "questions": [
@@ -1224,7 +1485,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 7. Điền một từ vào lá thư",
+   "title": "Bài 9. Điền một từ vào lá thư",
    "instructions": "Đọc lá thư Phong gửi khách sạn và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Từ cần điền trong thư đặt phòng:\n• are going to; Do you have; How much do they cost? • Giới từ: by bus, at about five, for four nights, with a view, far from.\n• Câu kết thư: I look forward to hearing from you (sau to dùng V-ing).",
    "questions": [
@@ -1379,7 +1640,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 8. So sánh của tính từ",
+   "title": "Bài 10. So sánh của tính từ",
    "instructions": "Cho dạng so sánh đúng của tính từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• Có than → so sánh hơn: warmer, noisier, more interesting, worse. • Có the và phạm vi → so sánh nhất: biggest, hottest, best.\n• Gấp đôi phụ âm cuối: big → biggest, hot → hottest. • Bất quy tắc: good → better → best; bad → worse → worst.",
    "questions": [
@@ -1479,7 +1740,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Viết câu theo gợi ý",
+   "title": "Bài 11. Viết câu theo gợi ý",
    "instructions": "Dùng từ gợi ý viết sáu câu về thời tiết ở quê em. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Sáu câu ghép lại thành đoạn văn về bốn mùa: thời tiết và việc em làm trong mỗi mùa.\nTừ hay thiếu: in the summer, with my friends, in the afternoon, the coldest, of the year, at Tet.\nDùng so (kết quả), because (lý do), and để nối ý.",
    "questions": [
