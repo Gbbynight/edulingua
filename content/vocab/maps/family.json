@@ -501,8 +501,8 @@
     "pos": "pron",
     "ipa": "/ˈenibɒdi/",
     "meaning": "có ai; bất cứ ai",
-    "example": "Is *anybody* at home?",
-    "exampleVi": "Có ai ở nhà không?",
+    "example": "There isn't *anybody* at home.",
+    "exampleVi": "Không có ai ở nhà cả.",
     "cefr": "A2",
     "accept": [
      "anyone"
@@ -548,7 +548,7 @@
  {
   "slug": "ever",
   "kind": "family",
-  "tip": "Thêm **ever** sau từ để hỏi sẽ có nghĩa \"bất cứ\": **whatever** bất cứ cái gì, **whenever** bất cứ khi nào.",
+  "tip": "Thêm **ever** sau từ để hỏi sẽ có nghĩa \"bất cứ\": **whatever** bất cứ cái gì, **whenever** bất cứ khi nào. Riêng **however** thường nghĩa là \"tuy nhiên\".",
   "words": [
    {
     "word": "never",
@@ -636,8 +636,8 @@
     "pos": "n",
     "ipa": "/ˈklɑːsruːm/",
     "meaning": "phòng học",
-    "example": "Our *classroom* is on the second floor.",
-    "exampleVi": "Phòng học của chúng tớ ở tầng hai.",
+    "example": "Our *classroom* is next to the library.",
+    "exampleVi": "Phòng học của chúng tớ ở cạnh thư viện.",
     "cefr": "A1",
     "image": "school"
    },
@@ -849,7 +849,7 @@
     "pos": "n",
     "ipa": "/ˈbækɡraʊnd/",
     "meaning": "nền, phông nền; xuất thân",
-    "example": "There is a mountain in the *background*.",
+    "example": "There is a mountain in the *background* of the photo.",
     "exampleVi": "Có một ngọn núi ở phía nền bức ảnh.",
     "cefr": "A2",
     "image": "framed-picture"
@@ -1034,8 +1034,8 @@
     "pos": "n",
     "ipa": "/ˈwiːkdeɪ/",
     "meaning": "ngày trong tuần (thứ Hai đến thứ Sáu)",
-    "example": "The museum is quiet on a *weekday*.",
-    "exampleVi": "Bảo tàng vắng vẻ vào ngày trong tuần."
+    "example": "Monday is a *weekday*, so the museum is quiet.",
+    "exampleVi": "Thứ Hai là ngày trong tuần nên bảo tàng vắng vẻ."
    },
    {
     "word": "midday",
@@ -1095,8 +1095,7 @@
     "ipa": "/ˈɡræntʃaɪld/",
     "meaning": "cháu (của ông bà)",
     "example": "She is waiting for her first *grandchild*.",
-    "exampleVi": "Bà ấy đang mong đứa cháu đầu tiên.",
-    "image": "older-person"
+    "exampleVi": "Bà ấy đang mong đứa cháu đầu tiên."
    }
   ],
   "hub": {
@@ -1107,7 +1106,7 @@
    "example": "The *child* is afraid of dogs.",
    "exampleVi": "Đứa trẻ sợ chó.",
    "cefr": "A1",
-   "image": "hatching-chick"
+   "image": "student"
   }
  },
  {
@@ -1149,8 +1148,7 @@
     "ipa": "/ˈseɪlzpɜːsn/",
     "meaning": "nhân viên bán hàng",
     "example": "The *salesperson* showed me three phones.",
-    "exampleVi": "Nhân viên bán hàng cho tớ xem ba chiếc điện thoại.",
-    "image": "convenience-store"
+    "exampleVi": "Nhân viên bán hàng cho tớ xem ba chiếc điện thoại."
    }
   ],
   "hub": {
@@ -1785,7 +1783,7 @@
    {
     "word": "unrealistic",
     "pos": "adj",
-    "ipa": "/ˌʌnrɪəˈlɪstɪk/",
+    "ipa": "/ˌʌnriːəˈlɪstɪk/",
     "meaning": "thiếu thực tế",
     "example": "It is *unrealistic* to learn English in a week.",
     "exampleVi": "Học xong tiếng Anh trong một tuần là thiếu thực tế."
@@ -2141,7 +2139,7 @@
     "word": "speaker",
     "pos": "n",
     "ipa": "/ˈspiːkə(r)/",
-    "meaning": "người nói; cái loa",
+    "meaning": "diễn giả, người nói; cái loa",
     "example": "The *speaker* talked for an hour.",
     "exampleVi": "Diễn giả nói trong một tiếng.",
     "cefr": "A2",
@@ -2207,7 +2205,7 @@
     "ipa": "/ˈriːdɪŋ/",
     "meaning": "việc đọc sách",
     "example": "*Reading* is my favourite hobby.",
-    "exampleVi": "Đọc sách là sở thích của tớ.",
+    "exampleVi": "Đọc sách là sở thích tớ thích nhất.",
     "cefr": "A1",
     "image": "books"
    },
@@ -2249,7 +2247,7 @@
     "pos": "n",
     "ipa": "/ˈraɪtə(r)/",
     "meaning": "nhà văn, người viết",
-    "example": "To Hoai is a famous children's *writer*.",
+    "example": "To Hoai was a famous children's *writer*.",
     "exampleVi": "Tô Hoài là nhà văn nổi tiếng viết cho thiếu nhi.",
     "cefr": "A1"
    },
@@ -2351,7 +2349,7 @@
    "example": "We will *paint* the door blue.",
    "exampleVi": "Chúng tớ sẽ sơn cửa màu xanh.",
    "cefr": "A1",
-   "image": "paintbrush"
+   "image": "artist-palette"
   }
  },
  {
@@ -2449,7 +2447,7 @@
     "meaning": "nhà ở trong trang trại",
     "example": "They live in an old *farmhouse*.",
     "exampleVi": "Họ sống trong một ngôi nhà cổ ở trang trại.",
-    "image": "hut"
+    "image": "house-with-garden"
    }
   ],
   "hub": {
@@ -2544,7 +2542,7 @@
     "ipa": "/rɪˈmuːv/",
     "meaning": "bỏ đi, lấy ra",
     "example": "Please *remove* your shoes at the door.",
-    "exampleVi": "Xin hãy bỏ giày ở cửa.",
+    "exampleVi": "Xin hãy cởi giày ở cửa.",
     "cefr": "A2",
     "image": "wastebasket"
    },
@@ -2605,8 +2603,8 @@
     "pos": "adj",
     "ipa": "/prɪˈpærətri/",
     "meaning": "để chuẩn bị, dự bị",
-    "example": "The engineers are doing *preparatory* work for the new bridge.",
-    "exampleVi": "Các kỹ sư đang làm công việc chuẩn bị cho cây cầu mới."
+    "example": "She goes to a *preparatory* school.",
+    "exampleVi": "Bạn ấy học trường dự bị."
    }
   ],
   "hub": {
@@ -2728,7 +2726,7 @@
  {
   "slug": "cook",
   "kind": "family",
-  "tip": "**Cook** là người nấu ăn. **Cooker** là cái bếp, không phải đầu bếp!",
+  "tip": "**Cook** vừa là động từ \"nấu ăn\", vừa là danh từ \"người nấu ăn\". **Cooker** là cái bếp, không phải đầu bếp.",
   "words": [
    {
     "word": "cooker",
@@ -3336,7 +3334,7 @@
     "ipa": "/ɪnˌvaɪrənˈmentəli/",
     "meaning": "về mặt môi trường",
     "example": "Buses are more *environmentally* friendly than cars.",
-    "exampleVi": "Xét về mặt môi trường, xe buýt thân thiện hơn ô tô."
+    "exampleVi": "Xe buýt thân thiện với môi trường hơn ô tô."
    },
    {
     "word": "environmentalist",
@@ -3397,7 +3395,7 @@
     "ipa": "/ˌʌnprəˈtektɪd/",
     "meaning": "không được bảo vệ",
     "example": "Don't leave your skin *unprotected* in the sun.",
-    "exampleVi": "Đừng để da không được bảo vệ dưới nắng."
+    "exampleVi": "Đừng để da trần dưới nắng mà không che chắn."
    }
   ],
   "hub": {
@@ -3468,7 +3466,7 @@
  {
   "slug": "employ",
   "kind": "family",
-  "tip": "**Employer** là người thuê, **employee** là người được thuê. Trọng âm của **employee** rơi vào âm cuối.",
+  "tip": "Đuôi **-er** chỉ người làm việc đó, **-ee** chỉ người nhận: **employer** là người thuê, **employee** là người được thuê.",
   "words": [
    {
     "word": "employer",
@@ -3483,7 +3481,7 @@
    {
     "word": "employee",
     "pos": "n",
-    "ipa": "/ɪmˌplɔɪˈiː/",
+    "ipa": "/ɪmˈplɔɪiː/",
     "meaning": "nhân viên, người làm thuê",
     "example": "He was the best *employee* of the year.",
     "exampleVi": "Anh ấy là nhân viên xuất sắc nhất năm.",
@@ -3751,7 +3749,7 @@
  {
   "slug": "polite",
   "kind": "family",
-  "tip": "Từ trái nghĩa dùng **im-** vì đứng trước chữ **p**: **impolite**, **impossible**, **impatient**.",
+  "tip": "Tiền tố **in-** đổi thành **im-** khi đứng trước **p**: **impolite**, **impossible**. Nhưng nhiều từ vẫn dùng **un-**: **unpleasant**.",
   "words": [
    {
     "word": "politely",
@@ -4102,12 +4100,12 @@
     "image": "electric-plug"
    },
    {
-    "word": "interconnected",
-    "pos": "adj",
-    "ipa": "/ˌɪntəkəˈnektɪd/",
-    "meaning": "liên kết chặt chẽ với nhau",
-    "example": "All living things on Earth are *interconnected*.",
-    "exampleVi": "Mọi sinh vật trên Trái Đất đều liên kết với nhau."
+    "word": "reconnect",
+    "pos": "v",
+    "ipa": "/ˌriːkəˈnekt/",
+    "meaning": "kết nối lại",
+    "example": "I can't *reconnect* to the Wi-Fi.",
+    "exampleVi": "Tớ không kết nối lại được với Wi-Fi."
    }
   ],
   "hub": {
@@ -4280,7 +4278,7 @@
     "ipa": "/ˈsensəbl/",
     "meaning": "biết điều, hợp lý",
     "example": "Wear *sensible* shoes for the long walk.",
-    "exampleVi": "Hãy đi giày hợp lý để đi bộ đường dài.",
+    "exampleVi": "Hãy đi giày phù hợp, dễ đi khi đi bộ đường dài.",
     "cefr": "B1"
    },
    {
@@ -4391,7 +4389,7 @@
     "ipa": "/ˈfɔːməli/",
     "meaning": "một cách trang trọng, chính thức",
     "example": "The new school was *formally* opened last week.",
-    "exampleVi": "Ngôi trường mới chính thức khai trương tuần trước."
+    "exampleVi": "Ngôi trường mới được chính thức khánh thành tuần trước."
    },
    {
     "word": "formality",
@@ -4713,8 +4711,8 @@
     "pos": "adv",
     "ipa": "/ˈpeɪnfəli/",
     "meaning": "một cách đau đớn",
-    "example": "He fell *painfully* on the ice.",
-    "exampleVi": "Anh ấy ngã đau trên băng."
+    "example": "My foot is *painfully* swollen.",
+    "exampleVi": "Chân tớ sưng đau."
    },
    {
     "word": "painless",
@@ -4826,7 +4824,7 @@
     "pos": "adj",
     "ipa": "/ˈedʒukeɪtɪd/",
     "meaning": "có học thức",
-    "example": "She is a well *educated* woman.",
+    "example": "She is an *educated* woman.",
     "exampleVi": "Bà ấy là một phụ nữ có học thức.",
     "cefr": "B1"
    },
@@ -5073,8 +5071,7 @@
     "meaning": "thuộc về quốc gia",
     "example": "Ao dai is our *national* dress.",
     "exampleVi": "Áo dài là quốc phục của chúng ta.",
-    "cefr": "A2",
-    "image": "national-park"
+    "cefr": "A2"
    },
    {
     "word": "nationality",
@@ -5186,8 +5183,8 @@
     "pos": "adj",
     "ipa": "/ɪnˈvæljuəbl/",
     "meaning": "vô giá, cực kỳ quý báu",
-    "example": "Your help has been *invaluable*.",
-    "exampleVi": "Sự giúp đỡ của bạn cực kỳ quý báu."
+    "example": "I could not have won without you. Your help was *invaluable*.",
+    "exampleVi": "Không có cậu thì tớ không thắng được. Sự giúp đỡ của cậu là vô giá."
    },
    {
     "word": "evaluate",
@@ -5237,8 +5234,8 @@
     "pos": "v",
     "ipa": "/ˈliːɡəlaɪz/",
     "meaning": "hợp pháp hóa",
-    "example": "Some countries want to *legalise* the use of this drug.",
-    "exampleVi": "Một số nước muốn hợp pháp hóa việc dùng loại thuốc này.",
+    "example": "The city plans to *legalise* street food stalls in this area.",
+    "exampleVi": "Thành phố dự định hợp pháp hóa các quầy đồ ăn đường phố ở khu này.",
     "accept": [
      "legalize"
     ]
@@ -5248,8 +5245,8 @@
     "pos": "adj",
     "ipa": "/ɪˈliːɡl/",
     "meaning": "bất hợp pháp",
-    "example": "It is *illegal* to hunt elephants.",
-    "exampleVi": "Săn voi là bất hợp pháp.",
+    "example": "It is *illegal* to hunt elephants in Viet Nam.",
+    "exampleVi": "Ở Việt Nam, săn voi là bất hợp pháp.",
     "cefr": "B1",
     "image": "police-car-light"
    },
@@ -5352,14 +5349,6 @@
     "meaning": "quá tự tin, chủ quan",
     "example": "They lost because they were *overconfident*.",
     "exampleVi": "Họ thua vì quá chủ quan."
-   },
-   {
-    "word": "self-confidence",
-    "pos": "n",
-    "ipa": "/ˌself ˈkɒnfɪdəns/",
-    "meaning": "lòng tự tin vào bản thân",
-    "example": "Winning the prize gave him *self-confidence*.",
-    "exampleVi": "Giành giải thưởng giúp cậu ấy tin vào bản thân."
    }
   ],
   "hub": {
@@ -5533,8 +5522,7 @@
     "ipa": "/pəˈluːtənt/",
     "meaning": "chất gây ô nhiễm",
     "example": "Smoke from cars is a dangerous *pollutant*.",
-    "exampleVi": "Khói xe là một chất gây ô nhiễm nguy hiểm.",
-    "image": "microbe"
+    "exampleVi": "Khói xe là một chất gây ô nhiễm nguy hiểm."
    }
   ],
   "hub": {
@@ -5760,7 +5748,7 @@
  {
   "slug": "comfort",
   "kind": "family",
-  "tip": "Đọc **comfortable** chỉ cần ba âm: /ˈkʌmftəbl/.",
+  "tip": "Đọc **comfortable** chỉ cần ba âm tiết: /ˈkʌmftəbl/.",
   "words": [
    {
     "word": "comfortable",
@@ -5875,14 +5863,6 @@
     "image": "skull-and-crossbones"
    },
    {
-    "word": "harmfully",
-    "pos": "adv",
-    "ipa": "/ˈhɑːmfəli/",
-    "meaning": "một cách có hại",
-    "example": "Too much noise can affect children *harmfully*.",
-    "exampleVi": "Quá nhiều tiếng ồn có thể ảnh hưởng có hại đến trẻ em."
-   },
-   {
     "word": "harmless",
     "pos": "adj",
     "ipa": "/ˈhɑːmləs/",
@@ -5964,7 +5944,7 @@
  {
   "slug": "critic",
   "kind": "family",
-  "tip": "**Criticise** cũng viết được là **criticize**. Chữ **c** ở đây đọc là /s/.",
+  "tip": "**Criticise** cũng viết được là **criticize**. Chữ **c** thứ hai đọc là /k/ trong **critic**, **critical** nhưng là /s/ trong **criticise**, **criticism**.",
   "words": [
    {
     "word": "critical",
@@ -5981,7 +5961,7 @@
     "ipa": "/ˈkrɪtɪkli/",
     "meaning": "một cách phê phán, có suy xét",
     "example": "Students should learn to think *critically*.",
-    "exampleVi": "Học sinh nên học cách suy nghĩ có suy xét."
+    "exampleVi": "Học sinh nên học cách tư duy phản biện."
    },
    {
     "word": "criticise",
@@ -6009,8 +5989,8 @@
    "pos": "n",
    "ipa": "/ˈkrɪtɪk/",
    "meaning": "nhà phê bình",
-   "example": "The film *critic* gave it two stars.",
-   "exampleVi": "Nhà phê bình phim cho nó hai sao.",
+   "example": "The *critic* gave the film two stars.",
+   "exampleVi": "Nhà phê bình cho bộ phim hai sao.",
    "cefr": "B2"
   }
  },
@@ -6133,8 +6113,8 @@
     "pos": "n",
     "ipa": "/vəˈraɪəti/",
     "meaning": "sự đa dạng, nhiều loại",
-    "example": "The market sells a *variety* of fruit.",
-    "exampleVi": "Chợ bán nhiều loại trái cây.",
+    "example": "The market sells a *variety* of vegetables.",
+    "exampleVi": "Chợ bán nhiều loại rau.",
     "cefr": "A2",
     "image": "bento-box"
    },

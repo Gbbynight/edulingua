@@ -8,7 +8,7 @@ import { isPass, isRightWord, POS_VI, shuffle, type VocabSchedule, type VocabWor
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { viDate } from "@/components/vocab-topics/due";
 import { RichText } from "@/components/vocab-topics/RichText";
-import { Example, StepDone } from "@/components/vocab-topics/VocabSession";
+import { Example, NO_VOICE, StepDone } from "@/components/vocab-topics/VocabSession";
 import { WordForm } from "@/components/vocab-topics/WordForm";
 import { MindMap } from "./MindMap";
 
@@ -21,7 +21,10 @@ export function MapSession({ map, review, next }: Props) {
   const [step, setStep] = useState(review ? 1 : 0);
   const [round, setRound] = useState(0);
   const top = useRef<HTMLDivElement>(null);
+  // Trộn thứ tự câu để em không điền theo vị trí trên sơ đồ; chỉ trộn sau khi em bấm nên không lệch với bản dựng ở máy chủ
+  const [gaps, setGaps] = useState(() => map.words.map((word) => ({ word, kind: "gap" as const })));
   const go = (i: number) => {
+    setGaps((g) => shuffle(g));
     setStep(i);
     setRound((r) => r + 1);
     requestAnimationFrame(() => { top.current?.focus({ preventScroll: true }); window.scrollTo({ top: 0 }); });
@@ -43,8 +46,8 @@ export function MapSession({ map, review, next }: Props) {
         {step === 2 && (
           <WordForm<Check>
             key={round}
-            items={map.words.map((word) => ({ word, kind: "gap" as const }))}
-            intro={`Viết từ cùng họ với “${map.hub.word}” vào chỗ trống. Xong cả bài, em bấm Nộp bài.`}
+            items={gaps}
+            intro={`Viết từ cùng họ với “${map.hub.word}” vào chỗ trống, không dùng lại chính từ “${map.hub.word}”. Xong cả bài, em bấm Nộp bài.`}
             url={`/api/v1/vocab-maps/${map.slug}`}
             body={{}}
             summary={(c) => (
@@ -71,12 +74,13 @@ const PANEL = "card sticky bottom-24 z-10 flex flex-col gap-2 border-2 border-ch
 
 function Look({ map, onDone }: { map: VocabMap; onDone: () => void }) {
   const [w, setW] = useState<VocabWord>(map.hub);
-  const pick = (x: VocabWord) => { setW(x); speakEnglish(x.word); };
+  const [noVoice, setNoVoice] = useState(false);
+  const pick = (x: VocabWord) => { setW(x); speakEnglish(x.word, { onError: () => setNoVoice(true) }); };
   return (
     <div className="flex flex-col gap-4">
-      <p>Em bấm từng từ để nghe, đọc to theo và xem câu ví dụ.</p>
+      <p>{noVoice ? `${NO_VOICE} Em xem phiên âm và câu ví dụ nhé.` : "Em bấm từng từ để nghe, đọc to theo và xem câu ví dụ."}</p>
       <MindMap map={map} selected={w.word} onSelect={pick} />
-      <div className={PANEL} data-testid="map-detail">
+      <div className={PANEL} data-testid="map-detail" aria-live="polite">
         <div className="flex items-start gap-3">
           <div className="min-w-0 flex-1">
             <p><strong lang="en" className="font-headline text-xl">{w.word}</strong> <span className="ipa text-sm text-ink-muted">{w.ipa}</span></p>
@@ -102,19 +106,23 @@ function Fill({ map, onDone }: { map: VocabMap; onDone: () => void }) {
   const [shown, setShown] = useState<ReadonlySet<string>>(new Set());
   const [wrong, setWrong] = useState<string | null>(null);
   const input = useRef<HTMLInputElement>(null);
+  const done = useRef<HTMLDivElement>(null);
   const started = useRef(false);
+  const [right, setRight] = useState<string | null>(null);
   useEffect(() => { if (started.current) input.current?.focus({ preventScroll: true }); }, [w]);
   const open = (x: VocabWord) => { started.current = true; setW(x); setText(""); setHelp(0); setWrong(null); };
   const pick = (x: VocabWord) => { if (x === map.hub || filled.has(x.word)) speakEnglish(x.word); else open(x); };
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!text.trim()) return;
-    if (!isRightWord(w, text)) { setWrong(text.trim()); return; }
+    if (!isRightWord(w, text)) { setWrong(text.trim()); setRight(null); return; }
     speakEnglish(w.word);
     const now = new Set(filled).add(w.word);
     setFilled(now);
+    setRight(w.word);
     const left = shuffle(map.words.filter((x) => !now.has(x.word)));
     if (left[0]) open(left[0]);
+    else requestAnimationFrame(() => done.current?.focus());
   };
   const all = filled.size === map.words.length;
   return (
@@ -122,12 +130,13 @@ function Fill({ map, onDone }: { map: VocabMap; onDone: () => void }) {
       <p>Nhìn nghĩa, nhớ lại rồi gõ từ tiếng Anh. <span className="font-semibold">Đã điền {filled.size}/{map.words.length} từ.</span></p>
       <MindMap map={map} selected={all ? null : w.word} onSelect={pick} filled={filled} />
       {all ? (
-        <StepDone text={shown.size ? `Em đã điền đủ ${map.words.length} từ, trong đó ${shown.size} từ phải xem đáp án.` : `Em tự điền đủ cả ${map.words.length} từ.`} button="Sang bước Đặt vào câu" onDone={onDone} />
+        <div ref={done} tabIndex={-1} className="outline-none"><StepDone text={shown.size ? `Em đã điền đủ ${map.words.length} từ, trong đó ${shown.size} từ phải xem đáp án.` : `Em tự điền đủ cả ${map.words.length} từ.`} button="Sang bước Đặt vào câu" onDone={onDone} /></div>
       ) : (
         <form className={PANEL} onSubmit={submit} data-testid="map-fill" data-word={w.word}>
           <label htmlFor="map-answer"><strong className="text-ngoc-dam">{w.meaning}</strong> <span className="text-sm text-ink-muted">({POS_VI[w.pos]})</span></label>
           <input ref={input} id="map-answer" type="text" className="field" lang="en" value={text} maxLength={60} onChange={(e) => { setText(e.target.value); setWrong(null); }} autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
           <p className="min-h-6 text-sm" role="status">
+            {right && !wrong && !help && <>Đúng rồi: <strong lang="en">{right}</strong>. Tiếp từ này nhé.</>}
             {wrong ? <><s lang="en">{wrong}</s> chưa đúng, em thử lại. </> : null}
             {help === 1 && <>Bắt đầu bằng <strong lang="en">{w.word.slice(0, 2)}</strong>, có {w.word.replace(/[^a-z]/gi, "").length} chữ cái.</>}
             {help === 2 && <>Đáp án: <strong lang="en">{w.word}</strong>. Em gõ lại từ này nhé.</>}

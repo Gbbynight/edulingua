@@ -25,13 +25,21 @@ export function MindMap({ map, selected, onSelect, filled }: Props) {
   );
 }
 
+/** Cỡ chữ theo phần dài nhất của từ, để từ dài không bị ngắt giữa chừng trên điện thoại 360px. */
+function wordSize(word: string) {
+  const longest = Math.max(...word.split(/[ -]/).map((p) => p.length));
+  if (longest <= 8) return "text-[15px] sm:text-lg";
+  if (longest <= 10) return "text-[13px] sm:text-base";
+  return longest <= 12 ? "text-[11.5px] sm:text-base" : "text-[9.5px] sm:text-sm";
+}
+
 function Node({ w, hub, isHub, on, done, hidden, onSelect }: { w: VocabWord; hub: string; isHub?: boolean; on: boolean; done?: boolean; hidden?: boolean; onSelect: (w: VocabWord) => void }) {
   const [before, mid, after] = sharedPart(hub, w.word);
   const look = isHub ? "border-ngoc-dam bg-ngoc-dam text-white" : on ? "border-ngoc-dam bg-white" : done ? "border-success bg-success-container" : "border-ke bg-nen hover:border-ngoc";
   return (
-    <button type="button" aria-pressed={on} onClick={() => onSelect(w)} data-testid="map-node" data-word={w.word} className={`relative flex h-full min-h-28 w-full flex-col items-center justify-center gap-0.5 rounded-2xl border-2 px-1 py-2 text-center leading-snug ${look} ${isHub && on ? "ring-4 ring-lua" : ""}`}>
+    <button type="button" aria-pressed={on} onClick={() => onSelect(w)} data-testid="map-node" data-word={w.word} className={`relative flex h-full min-h-28 w-full flex-col items-center justify-center gap-0.5 rounded-2xl border-2 px-0.5 py-2 text-center leading-snug ${look} ${isHub && on ? "ring-4 ring-lua" : ""}`}>
       {w.image && <WordPicture image={w.image} size={40} />}
-      {hidden ? <span className="my-1 block h-5 w-14 border-b-[3px] border-dashed border-ngoc-dam" role="img" aria-label="Từ đang che" /> : <span lang="en" className={`max-w-full font-headline font-bold [overflow-wrap:anywhere] ${w.word.length > 11 ? "text-xs sm:text-base" : "text-[15px] sm:text-lg"}`}>{isHub ? w.word : <>{before}<span className="text-ngoc-dam">{mid}</span>{after}</>}</span>}
+      {hidden ? <span className="my-1 block h-5 w-14 border-b-[3px] border-dashed border-ngoc-dam" role="img" aria-label="Từ đang che" /> : <span lang="en" className={`font-headline font-bold ${wordSize(w.word)}`} data-testid="map-word">{isHub ? w.word : <>{before}<span className="text-ngoc-dam">{mid}</span>{after}</>}</span>}
       <span className={`text-[13px] ${isHub ? "" : "text-ink-muted"}`}>{w.meaning}</span>
       {done && <Check className="absolute right-1 top-1 h-4 w-4 text-success" aria-label="Đã điền" />}
     </button>

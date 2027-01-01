@@ -12,9 +12,9 @@ import { dueText } from "@/components/vocab-topics/due";
 export const metadata: Metadata = { title: "Mind map từ vựng" };
 
 const PARTS = [
-  { title: "Dễ", has: (c?: string) => c === "A1" },
-  { title: "Vừa", has: (c?: string) => c === "A2" },
-  { title: "Khó hơn", has: (c?: string) => c !== "A1" && c !== "A2" },
+  { key: "de", title: "Dễ", has: (c?: string) => c === "A1" },
+  { key: "vua", title: "Vừa", has: (c?: string) => c === "A2" },
+  { key: "kho", title: "Khó hơn", has: (c?: string) => c !== "A1" && c !== "A2" },
 ] as const;
 
 export default async function VocabMapsPage() {
@@ -49,8 +49,8 @@ export default async function VocabMapsPage() {
       {PARTS.map((p) => {
         const maps = VOCAB_MAPS.filter((m) => p.has(m.hub.cefr));
         return (
-          <section key={p.title} aria-labelledby={`phan-${p.title}`} className="flex flex-col gap-3">
-            <h2 id={`phan-${p.title}`} className="font-headline text-xl font-bold">{p.title} <span className="text-base font-semibold text-ink-muted">({maps.length} sơ đồ)</span></h2>
+          <section key={p.key} aria-labelledby={`phan-${p.key}`} className="flex flex-col gap-3">
+            <h2 id={`phan-${p.key}`} className="font-headline text-xl font-bold">{p.title} <span className="text-base font-semibold text-ink-muted">({maps.length} sơ đồ)</span></h2>
             <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
               {maps.map((m) => {
                 const s = progress[m.slug];

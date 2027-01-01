@@ -61,8 +61,25 @@ test("mind map từ vựng: xem sơ đồ, điền lại, đặt vào câu, có 
   for (const slug of ["environment", "communicate", "photograph", "disappoint"]) {
     await page.goto(`/student/vocab/so-do/${slug}`);
     await expect(page.getByTestId("map-node").first()).toBeVisible();
-    expect(await page.getByTestId("map-node").evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 1).length), slug).toBe(0);
+    // Mỗi từ nằm gọn trên một dòng, không tràn khỏi ô, kể cả điện thoại hẹp 360px
+    for (const width of [390, 360]) {
+      await page.setViewportSize({ width, height: 844 });
+      expect(await page.getByTestId("map-word").evaluateAll((els) => els.filter((e) => e.getBoundingClientRect().width > e.parentElement!.clientWidth || e.getBoundingClientRect().height > parseFloat(getComputedStyle(e).fontSize) * 2).map((e) => e.textContent)), `${slug} ${width}`).toEqual([]);
+    }
+    await page.setViewportSize({ width: 390, height: 844 });
     await noOverflow();
     await shot(`m7-${slug}`);
   }
+});
+
+test("mind map từ vựng: chưa đăng nhập, sai vai trò và sai nguồn đều bị chặn", async ({ page, request, baseURL }) => {
+  const url = "/api/v1/vocab-maps/act", data = { answers: { actor: "actor" } }, headers = { origin: baseURL! };
+  expect((await request.post(url, { data, headers })).status()).toBe(401);
+  await login(page, ACCOUNTS.admin);
+  expect((await page.request.post(url, { data, headers })).status()).toBe(403);
+  await page.goto("/student/vocab/so-do/act");
+  await expect(page.getByTestId("map-session")).toHaveCount(0);
+  await page.context().clearCookies();
+  await login(page, ACCOUNTS.student);
+  expect((await page.request.post(url, { data, headers: { origin: "https://evil.example" } })).status()).toBe(403);
 });
