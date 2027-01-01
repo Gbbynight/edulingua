@@ -47,7 +47,7 @@ test("nội dung các phân hệ lấy từ CSDL", async ({ page }) => {
   await expect(page.getByTestId("story-card")).toHaveCount(1);
 
   await page.goto("/student/hsg?grade=all");
-  // Không có mục "Mọi dạng bài": 5 nút, mở sẵn Bộ đề; tổng số đề của 5 nút vẫn đủ
+  // Không có mục "Mọi dạng bài": 5 nút (chưa có bài nghe thì ẩn Kĩ năng nghe), mở sẵn Bộ đề; tổng số đề của 5 nút vẫn đủ
   const filter = page.getByTestId("type-filter");
   const total = async () => (await filter.getByRole("link").allInnerTexts()).reduce((n, t) => n + Number(t.match(/\((\d+)\)/)?.[1]), 0);
   await expect(filter).not.toContainText("Mọi dạng bài");

@@ -88,6 +88,7 @@ describe("defaultCategory", () => {
   it("giá trị lạ trên địa chỉ trang không được coi là dạng bài", () => {
     for (const v of ["toString", "constructor", "all", "", undefined, ["BO_DE"]]) expect(isExamCategory(v)).toBe(false);
     expect(isExamCategory("BO_DE")).toBe(true);
+    expect(isExamCategory("NGHE")).toBe(true);
   });
   it("chưa có đề nào làm được thì ưu tiên Bộ đề đang soạn, rồi dạng có đề", () => {
     expect(defaultCategory([s("VIET", false), s("BO_DE", false)])).toBe("BO_DE");
