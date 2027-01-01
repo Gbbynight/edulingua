@@ -1,9 +1,11 @@
 "use client";
-import { useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Upload, CheckCircle2, AlertTriangle } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { ConfirmAction } from "@/components/ui/ConfirmAction";
+import { MAX_BULK_FILES } from "@/lib/exam-bulk";
+import { BulkExamImport } from "./BulkExamImport";
 
 type Dup = { position: number; prompt: string; reason: "IN_FILE" | "IN_DATABASE"; otherRef: string };
 type Preview = { ok: true; code: string; title: string; codeExists: boolean; replaceable: boolean; update: { errors: string[]; changed: boolean; questions: number; added: number } | null; total: number; kept: number; duplicates: Dup[] } | { ok: false; errors: string[] };
@@ -16,6 +18,8 @@ export function AdminExamImport() {
   const [preview, setPreview] = useState<Preview | null>(null);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
+  const [bulk, setBulk] = useState<{ id: number; files: File[] } | null>(null);
+  const onBulkBusy = useCallback((b: boolean) => setBusy(b), []);
   const latest = useRef(0); // chọn file khác khi file trước chưa kiểm tra xong → bỏ kết quả cũ
 
   const onFile = async (f: File | undefined) => {
@@ -37,6 +41,15 @@ export function AdminExamImport() {
         try { setPreview(await (await fetch("/api/v1/admin/exams/import", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })).json()); } catch { setMsg({ ok: false, text: e.message }); }
       } else setMsg({ ok: false, text: e instanceof ClientApiError ? e.message : "Không kiểm tra được file." });
     } finally { setBusy(false); }
+  };
+
+  /** Một file → xem trước chi tiết như cũ; nhiều file → danh sách kiểm tra và nhập hàng loạt. */
+  const onPick = (files: File[]) => {
+    if (files.length <= 1) { setBulk(null); void onFile(files[0]); return; }
+    latest.current++;
+    setPreview(null); setMsg(null); setRaw(null); setFileName(""); setBulk(null);
+    if (files.length > MAX_BULK_FILES) { setMsg({ ok: false, text: `Mỗi lần chọn tối đa ${MAX_BULK_FILES} file.` }); return; }
+    setBulk({ id: latest.current, files });
   };
 
   const commit = async (replace = false) => {
@@ -66,12 +79,13 @@ export function AdminExamImport() {
   return (
     <section className="flex flex-col gap-3 rounded-2xl bg-surface p-5 shadow-[0_1px_3px_rgb(27_42_74/0.12)]" data-testid="exam-import">
       <h2 className="font-headline text-lg font-semibold">Nhập bộ đề từ file JSON</h2>
-      <p className="text-sm text-ink-muted">Theo khuôn trong <code>docs/HSG-IMPORT-FORMAT.md</code>. Hệ thống kiểm tra đủ đáp án, giải thích, lý do sai của từng phương án và bỏ câu trùng (trong file và với đề đã có). Đề mới luôn ở trạng thái Bản nháp. Chọn lại file của bộ đề đã có để cập nhật lời giải, bản dịch, cách trả lời đúng mà không mất kết quả của học sinh.</p>
+      <p className="text-sm text-ink-muted">Theo khuôn trong <code>docs/HSG-IMPORT-FORMAT.md</code>. Hệ thống kiểm tra đủ đáp án, giải thích, lý do sai của từng phương án và bỏ câu trùng (trong file và với đề đã có). Đề mới luôn ở trạng thái Bản nháp. Chọn lại file của bộ đề đã có để cập nhật lời giải, bản dịch, cách trả lời đúng mà không mất kết quả của học sinh. Có thể chọn nhiều file cùng lúc để nhập nhiều đề mới một lượt.</p>
       <label className="btn-ghost min-h-11 w-fit cursor-pointer">
         <Upload className="h-4 w-4" aria-hidden /> Chọn file .json
-        <input type="file" accept="application/json,.json" className="sr-only" disabled={busy} onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; void onFile(f); }} data-testid="exam-import-file" />
+        <input type="file" accept="application/json,.json" multiple className="sr-only" disabled={busy} onChange={(e) => { const f = [...(e.target.files ?? [])]; e.target.value = ""; if (f.length > 0) onPick(f); }} data-testid="exam-import-file" />
       </label>
       {fileName && <p className="text-sm">File: <strong>{fileName}</strong>{busy ? " – đang kiểm tra…" : ""}</p>}
+      {bulk && <BulkExamImport key={bulk.id} files={bulk.files} onBusy={onBulkBusy} />}
       {preview && !preview.ok && (
         <div role="alert" className="rounded-xl bg-[#FDF0E6] p-3 text-sm text-[#6B2C08]" data-testid="import-errors">
           <p className="flex items-center gap-1 font-bold"><AlertTriangle className="h-4 w-4" aria-hidden /> File chưa đúng khuôn – chưa nhập gì:</p>

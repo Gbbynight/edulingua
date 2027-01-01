@@ -52,5 +52,5 @@ Mỗi file JSON chứa **1 bộ đề**. Ví dụ đầy đủ: [`docs/samples/h
 - Các trường này lưu trong cột JSON `explanation_detail`, không cần thay đổi CSDL.
 
 ## Cách nhập
-- **Trên website:** Quản trị › Đề HSG › Chọn file .json. Màn hình xem trước báo lỗi khuôn và các câu trùng, rồi mới cho nhập.
+- **Trên website:** Quản trị › Đề HSG › Chọn file .json. Màn hình xem trước báo lỗi khuôn và các câu trùng, rồi mới cho nhập. Chọn nhiều file cùng lúc thì hệ thống kiểm tra từng file rồi nhập mọi đề mới một lượt; đề đã có được bỏ qua. Phát hành nhiều đề bằng khung **Phát hành nhiều đề** trên cùng trang.
 - **Trên máy phát triển:** `npm run exam:import -- de.json` để xem trước; thêm `--commit` để nhập vào CSDL đang cấu hình.
