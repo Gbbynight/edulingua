@@ -4,13 +4,16 @@
  * `content/listening/senses.json` ghi lại đủ nghĩa cho từ mà từ điển chỉ có nghĩa ít gặp ("book" → đặt chỗ).
  */
 import glossaryJson from "../../content/listening/glossary.json";
+import glossary7 from "../../content/listening/glossary-7.json";
 import sensesJson from "../../content/listening/senses.json";
+import senses7 from "../../content/listening/senses-7.json";
 import { lookupWord, type NameKind } from "./listening";
 import { lookupCandidates } from "./story-text";
 import { alsoNote, irregularForm, numberMeaning } from "./word-forms";
 
-const GLOSSARY = glossaryJson as unknown as Record<string, [pos: string, ipa: string, meaning: string]>;
-const SENSES = sensesJson as unknown as Record<string, [pos: string, meaning: string, ipa?: string]>;
+// Từ thêm cho bài nghe của từng khối để ở tệp riêng (glossary-<khối>.json, senses-<khối>.json), để các khối làm song song không đụng nhau
+const GLOSSARY = { ...glossaryJson, ...glossary7 } as unknown as Record<string, [pos: string, ipa: string, meaning: string]>;
+const SENSES = { ...sensesJson, ...senses7 } as unknown as Record<string, [pos: string, meaning: string, ipa?: string]>;
 export type WordExtra = { word: string; pos?: string; ipa?: string; meaning: string };
 export type WordSense = { pos: string; meaning: string; ipa?: string };
 export type WordResult<E> = { entry?: E; /** Nghĩa hiện thay cho nghĩa trong từ điển. */ sense?: WordSense; extra?: WordExtra; note?: string };

@@ -32,7 +32,7 @@ export default async function PracticeHub() {
           { href: "/student/grammar", title: "Ôn luyện ngữ pháp", note: `${GRAMMAR_TOPIC_COUNT} chuyên đề lớp ${GRAMMAR_GRADES.join(", ")} · lý thuyết, ví dụ, bài tập`, Icon: BookOpenCheck, tint: "bg-[#DDEFEC] text-[#0A524B]" },
           { href: "/student/vocab", title: "Từ vựng theo chủ đề", note: `${VOCAB_WORD_COUNT} từ lớp ${VOCAB_GRADES.join(", ")} · học bằng hình, tự viết, nhắc ôn`, Icon: Shapes, tint: "bg-[#FBE4D2] text-[#7A3409]" },
           { href: "/student/vocab/so-do", title: "Từ vựng bằng mind map", note: mapsDue > 0 ? `Hôm nay cần ôn ${mapsDue} sơ đồ` : `${VOCAB_MAPS.length} sơ đồ, ${VOCAB_MAP_WORD_COUNT} từ · theo họ từ, chủ đề, vần`, Icon: Network, tint: "bg-[#F1E3F4] text-[#6A2C77]" },
-          { href: "/student/listening", title: "Luyện nghe 6 bước", note: "Bài nghe lớp 9 · nghe kèm lời, chép từng câu, đổi tốc độ", Icon: Headphones, tint: "bg-[#DCE8F8] text-[#1D4480]" },
+          { href: "/student/listening", title: "Luyện nghe 6 bước", note: "Bài nghe của Bộ đề · nghe kèm lời, chép từng câu, đổi tốc độ", Icon: Headphones, tint: "bg-[#DCE8F8] text-[#1D4480]" },
           { href: "/student/speaking", title: "Luyện nói theo chủ đề", note: `${d.catalog.speakingTopics.length} chủ đề · quy trình 5 bước`, Icon: Mic, tint: "bg-[#DDEFEC] text-[#0A524B]" },
           { href: "/student/practice/sounds", title: "Học phát âm", note: `${PRONUNCIATION_LESSON_COUNT} bài có hình miệng, mẹo đọc, bài tập · bảng ${SOUND_COUNT} âm IPA`, Icon: AudioLines, tint: "bg-[#FBE4D2] text-[#7A3409]" },
           { href: "/student/placement", title: "Kiểm tra đầu vào", note: "Biết em mạnh, yếu ở kỹ năng nào", Icon: ClipboardCheck, tint: "bg-[#ECEEF2] text-cham" },
