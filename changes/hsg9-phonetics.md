@@ -8,5 +8,5 @@ title: 200 bài Ngữ âm lớp 9
 
 ## PROGRESS
 - **Đã làm:** 20 file chuyên đề, dựng từ `content/hsg9/src/phonetics.json`.
-- **Đã kiểm tra:** đối chiếu phiên âm với nhiều từ điển, kiểm thử tự động từng câu (đúng một từ khác, dấu trọng âm khớp âm tiết), không trùng câu với các đề đã có. Hai lượt rà soát độc lập đọc đủ 1.000 câu: không có đáp án sai; đã sửa 5 phiên âm, hơn 30 nghĩa từ, lý do của một số từ và 26 quy tắc viết chưa chặt; thay 1 câu dễ tranh cãi và các từ nhấn khác nhau giữa Anh và Mỹ.
+- **Đã kiểm tra:** đối chiếu phiên âm với nhiều từ điển, kiểm thử tự động từng câu (đúng một từ khác, dấu trọng âm khớp âm tiết), không trùng câu với các đề đã có. Ba lượt rà soát độc lập đọc đủ 1.000 câu: không có đáp án sai; đã sửa 6 phiên âm, hơn 30 nghĩa từ, lý do của một số từ và 26 quy tắc viết chưa chặt; thay 1 câu dễ tranh cãi và các từ nhấn khác nhau giữa Anh và Mỹ.
 - **Còn thiếu:** giáo viên chưa rà soát; chưa nhập và phát hành trên trang.
