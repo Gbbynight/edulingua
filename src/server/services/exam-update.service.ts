@@ -18,7 +18,8 @@ async function loadCurrent(db: Pick<DB, "select">, set: typeof examSets.$inferSe
 async function planFor(db: DB, set: typeof examSets.$inferSelect, exam: ImportExam) {
   const plan = planExamUpdate(await loadCurrent(db, set), exam);
   if (plan.errors.length > 0 || plan.added.length === 0) return plan;
-  const { duplicates } = findDuplicates({ ...exam, groups: plan.added.map((i) => exam.groups[i]) }, await existingHashes(db));
+  const addedOnly = { ...exam, groups: plan.added.map((i) => exam.groups[i]) };
+  const { duplicates } = findDuplicates(addedOnly, await existingHashes(db, addedOnly));
   plan.errors.push(...duplicates.map((d) => `Bài nghe thêm mới có câu trùng ${d.otherRef}: “${d.prompt}”.`));
   return plan;
 }
