@@ -19,45 +19,14 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "What are the men putting on the roof?",
-     "options": [
-      "New lights",
-      "A water tank",
-      "A school sign",
-      "Solar panels"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“They're putting up solar panels”",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "Không nhắc đến đèn mới."
-      },
-      {
-       "index": 1,
-       "why": "Không nhắc đến bể nước."
-      },
-      {
-       "index": 2,
-       "why": "Không nhắc đến biển tên trường."
-      }
-     ],
-     "translationVi": "Những người đàn ông đang lắp gì trên mái? – Các tấm pin mặt trời.",
-     "speakEn": "What are the men putting on the roof? Solar panels."
-    },
-    {
-     "section": "Nghe hiểu",
-     "skill": "Listening",
-     "type": "MCQ",
      "prompt": "What happens to the panels on cloudy days?",
      "options": [
       "They stop working.",
       "They are covered.",
-      "They make less electricity.",
-      "They are cleaned."
+      "They are cleaned.",
+      "They make less electricity."
      ],
-     "correctIndex": 2,
+     "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“The panels still work, but they make less electricity”",
      "wrongOptions": [
@@ -70,12 +39,43 @@
        "why": "Không nói chúng bị che lại."
       },
       {
-       "index": 3,
+       "index": 2,
        "why": "Không nhắc đến lau chùi."
       }
      ],
      "translationVi": "Ngày nhiều mây các tấm pin thế nào? – Chúng tạo ra ít điện hơn.",
      "speakEn": "What happens to the panels on cloudy days? They make less electricity."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does the school get extra electricity?",
+     "options": [
+      "From a farm",
+      "From a local company",
+      "From the city",
+      "From Peter's flat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then we use some from the city, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Pin ở nông trại chỉ dùng để đun nước."
+      },
+      {
+       "index": 1,
+       "why": "Công ti tặng các tấm pin."
+      },
+      {
+       "index": 3,
+       "why": "Nhà Peter không có pin mặt trời."
+      }
+     ],
+     "translationVi": "Trường lấy thêm điện từ đâu? – Từ thành phố.",
+     "speakEn": "Where does the school get extra electricity? From the city."
     },
     {
      "section": "Nghe hiểu",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Alex đăng kí làm thẻ thư viện. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• library card: thẻ thư viện.\n• address: địa chỉ.\n• borrow: mượn.\n• fine: tiền phạt.\n• century: thế kỉ.",
+   "summaryVi": "• library card: thẻ thư viện.\n• address: địa chỉ.\n• borrow: mượn.\n• fine: tiền phạt.\n• pence: đồng xu (100 pence = 1 bảng Anh).",
    "transcript": "Librarian: Hello. Can I help you?\nAlex: Yes, please. I've just moved here, and I'd like a library card.\nLibrarian: Welcome! What's your full name?\nAlex: Alex Hunt. H, U, N, T.\nLibrarian: And your address?\nAlex: Nineteen Garden Street.\nLibrarian: That's very near. How old are you, Alex?\nAlex: I'm twelve. I'll be thirteen next month.\nLibrarian: Fine. You can borrow five books at a time, and you can keep them for three weeks.\nAlex: Can I borrow films, too?\nLibrarian: Yes, but only two films, and only for a weekend.\nAlex: What happens if I'm late?\nLibrarian: You pay ten pence a day for each book. Now, I need a photo for the card.\nAlex: Here you are. Where are the adventure stories?\nLibrarian: They're upstairs, next to the computers. Happy reading!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg7/HSG7-BD11-2.mp3",

@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Ella và Leo nói chuyện về vở kịch của trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• play: vở kịch.\n• part: vai diễn.\n• costume: trang phục.\n• stage: sân khấu.\n• forget: quên.",
+   "summaryVi": "• play: vở kịch.\n• part: vai diễn.\n• costume: trang phục.\n• stage: sân khấu.\n• lunchtime: giờ ăn trưa.",
    "transcript": "Ella: Leo! Did you get a part in the school play?\nLeo: Yes, I did. I'm going to be a tree.\nElla: A tree? But you wanted to be the king!\nLeo: Mark is the king. He has a louder voice than me. I'm happy, really. A tree doesn't have to remember any words.\nElla: That's true. I have four pages to learn. I'm the old queen.\nLeo: Are you nervous?\nElla: A little. I'm not afraid of the people. I'm afraid of falling over, because my dress is too long.\nLeo: Ask Mrs Park to make it shorter. She's helping with all the costumes.\nElla: Good idea. What about your costume?\nLeo: My mum made it from old green curtains. It looks great, but it's really hot inside.\nElla: When do we practise next?\nLeo: On Thursday at lunchtime, not after school. The hall is being used for the chess final.\nElla: OK. Let's eat our sandwiches on the stage.\nLeo: Can trees eat sandwiches?\nElla: This one can!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg7/HSG7-BD05-1.mp3",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe lời nhắn ghi âm của một rạp chiếu phim. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• recorded message: lời nhắn ghi âm.\n• ticket: vé.\n• comedy: phim hài.\n• on foot: đi bộ.\n• popcorn: bỏng ngô.",
+   "summaryVi": "• ticket: vé.\n• comedy: phim hài.\n• popcorn: bỏng ngô.\n• whale: cá voi.",
    "transcript": "Woman: Thank you for calling the Star Cinema. Here is some information about this week.\nWoman: On screen one we have The Funny Farm. It's a comedy for all the family. It starts at two and at five every day.\nWoman: On screen two you can see Night Train. This film is for people over sixteen only.\nWoman: On Friday evening there is a special film about whales. After the film, you can meet the director and ask questions.\nWoman: Tickets are seven pounds for adults and five for children. On Tuesdays all our tickets are half price.\nWoman: Please don't bring hot food into the cinema. You can buy popcorn and cold drinks here.\nWoman: We are in Bridge Road, behind the big supermarket. The car park is free after six o'clock. Goodbye, and enjoy your film!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg7/HSG7-BD05-2.mp3",
@@ -185,14 +185,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "The Funny Farm is a ___ for all the family",
+     "prompt": "The Funny Farm is this type of film: ___",
      "accepted": [
       "comedy"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“It's a comedy for all the family”",
-     "translationVi": "The Funny Farm là một phim hài cho cả gia đình.",
-     "speakEn": "The Funny Farm is a comedy for all the family"
+     "translationVi": "The Funny Farm thuộc thể loại phim: phim hài.",
+     "speakEn": "The Funny Farm is this type of film: comedy"
     },
     {
      "section": "Nghe điền từ",

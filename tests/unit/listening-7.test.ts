@@ -2,6 +2,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import timings from "../../content/listening/timings-7.json";
 import glossary from "../../content/listening/glossary-7.json";
+import shared from "../../content/listening/glossary.json";
 import senses from "../../content/listening/senses-7.json";
 import { importExamSchema } from "@/lib/exam-import";
 import { buildClips, checkClip, clipKey, listeningTopic, lookupWord, nameKind, pickDictation, type ClipRow } from "@/lib/listening";
@@ -34,7 +35,7 @@ describe.each(exams.map((e) => [e.code, e] as const))("phần Nghe %s", (code, e
       for (const q of g.questions) for (const part of q.whyCorrect!.replace(/[“”]/g, "").split("…")) expect(said, q.prompt).toContain(part.trim().toLowerCase().replace(/[.,]$/, ""));
       if (g === b) for (const q of g.questions) {
         expect(said, q.prompt).toMatch(new RegExp(`\\b${q.accepted![0]}\\b`, "i"));
-        expect(q.accepted!.every((x) => !x.includes(" ")), q.prompt).toBe(true);
+        expect(q.accepted!.every((x) => !x.includes(" ") || q.accepted!.includes(x.replace(/ /g, "-"))), q.prompt).toBe(true);
         expect(q.prompt.split("___"), q.prompt).toHaveLength(2);
       }
     }
@@ -83,6 +84,7 @@ describe("bài nghe lớp 7 ở mục Luyện nghe 6 bước", () => {
       expect(HEADWORDS.has(w.toLowerCase()) && lookupCandidates(w).includes(w.toLowerCase()), w).toBe(false);
       expect(pos && meaning, w).toBeTruthy();
       expect(ipa, w).toMatch(/^\/[^/]+\/$/);
+      expect(w in shared, w).toBe(false); // không đè nghĩa của từ dùng cho lớp 9
     }
     for (const w of Object.keys(senses)) expect((await look(w)).sense, w).toBeTruthy();
   });

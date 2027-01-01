@@ -43,7 +43,9 @@ def build(n, s):
     new = [
         k9.group(1, "LISTENING", "Nghe và chọn đáp án đúng", f"{ia} Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.", [k9.LAQ(x, ta) for x in s["AQ"]], wa, transcript=ta, maxPlays=2, audioUrl=url(1)),
         k9.group(2, "LISTENING", "Nghe và điền từ", f"{ib} Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.", [k9.LBQ(x, tb) for x in s["BQ"]], wb, transcript=tb, maxPlays=2, audioUrl=url(2))]
-    for q in new[1]["questions"]: assert all(" " not in x for x in q["accepted"]) and q["prompt"].count("___") == 1, q["prompt"]
+    for q in new[1]["questions"]:
+        assert all(" " not in x for x in q["accepted"]) and q["prompt"].count("___") == 1, q["prompt"]
+        q["accepted"] += [x.replace("-", " ") for x in q["accepted"] if "-" in x]  # "thirty five" viết thiếu gạch nối vẫn đúng
     path = HERE.parent / f"HSG7-BD{n}.json"
     d = json.loads(path.read_text(encoding="utf-8"))
     old = [g for g in d["groups"] if g["part"] != "LISTENING"]

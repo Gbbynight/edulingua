@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Alice và Luke nói chuyện về buổi cưỡi ngựa đầu tiên của Luke. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• horse: con ngựa.\n• saddle: yên ngựa.\n• stubborn: bướng bỉnh.\n• gallop: phi nước đại.\n• carrot: cà rốt.",
+   "summaryVi": "• horse: con ngựa.\n• carrot: cà rốt.\n• helmet: mũ bảo hiểm.",
    "transcript": "Alice: Why are you walking like that, Luke?\nLuke: I went horse riding yesterday for the first time. I can't sit down!\nAlice: Ha! Was the horse too fast?\nLuke: Fast? He didn't move at all! His name was Lightning, and he was the slowest horse on the farm.\nAlice: So why does everything hurt?\nLuke: Because I was trying to make him walk. I used my legs, I asked him nicely, I even pushed him!\nAlice: And nothing worked?\nLuke: No. He just ate the grass. The teacher said, he's testing you. You have to be calm and wait.\nAlice: And then?\nLuke: Then my friend opened a bag of carrots on the other side of the field.\nAlice: Oh no!\nLuke: He ran like the wind! I held on to his neck and shouted. I lost my helmet and one shoe.\nAlice: Did you fall off?\nLuke: No, and everybody clapped. The teacher said it was the best first lesson she'd ever seen.\nAlice: So will you go back?\nLuke: Yes, next Saturday. But I'm going to keep the carrots in my own pocket!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg7/HSG7-BD91-1.mp3",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe một bạn hỏi mua máy ảnh cũ trong cửa hàng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• camera: máy ảnh.\n• film: cuộn phim.\n• strap: dây đeo.\n• repair: sửa.\n• popular: được ưa chuộng.",
+   "summaryVi": "• camera: máy ảnh.\n• film: cuộn phim.\n• strap: dây đeo.\n• repair: sửa.\n• noon: buổi trưa, 12 giờ trưa.",
    "transcript": "Sam: Excuse me. How much is that old camera in the window?\nWoman: The silver one? It's fifty-five pounds.\nSam: Does it still work?\nWoman: Perfectly. My husband repaired it last week. It's forty years old.\nSam: Wow, it's older than my dad! Is it a digital camera?\nWoman: No, it uses film. You can take twenty-four pictures, and then you have to take the film to a shop.\nSam: So I can't see the photos at once?\nWoman: No, and that's the fun of it. You have to wait, like we did when I was young!\nSam: I like that. Can I have a strap with it?\nWoman: Yes, there's a leather one in the box. I'll also give you two rolls of film for free.\nSam: Thank you! Can you keep it for me until tomorrow? I have to ask my mum.\nWoman: Of course, but come before noon. We close early on Saturdays.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg7/HSG7-BD91-2.mp3",
@@ -188,7 +188,8 @@
      "prompt": "Price of the silver camera: ___ pounds",
      "accepted": [
       "fifty-five",
-      "55"
+      "55",
+      "fifty five"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“It's fifty-five pounds”",
