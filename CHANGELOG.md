@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.21.2] – 01/01/2027 – Sửa câu chữ mục từ vựng
+- Trang "Cách học từ vựng": viết lại câu "tiếng Anh phải có to" dễ đọc nhầm là thiếu chữ, in đậm từ tiếng Anh nằm giữa câu tiếng Việt, giải thích chữ viết tắt sth và sb.
+- Tám mẹo nhớ ở lớp 6, 8, 9 đặt từ tiếng Anh trong ngoặc kép. Không đổi từ, nghĩa hay đáp án. Không có migration.
+
 ## [0.21.1] – 01/01/2027 – So sánh trạng từ lớp 8
 - Hai chuyên đề So sánh hơn của trạng từ ngắn, So sánh trạng từ dài và bất quy tắc (lớp 8) có bảng đổi kiểu so sánh và trò ghép từ thành câu, 12 câu mới.
 - Chuyên đề trạng từ ngắn có thêm lý thuyết bằng, không bằng và nhất (as high as, the highest). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.
