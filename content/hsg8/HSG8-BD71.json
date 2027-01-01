@@ -3,12 +3,273 @@
  "title": "Bộ đề 71 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Adam nói chuyện về người bạn mới chuyển đến từ thành phố. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• shy: nhút nhát.\n• climb: trèo.\n• mango: xoài.\n• mud: bùn.\n• reach: với tới.",
+   "transcript": "Adam: Who's that boy in the white shoes, Zoe?\nZoe: That's Peter. His family moved here from the city two weeks ago.\nAdam: He's always alone. Is he unfriendly?\nZoe: I don't think so. He's just shy. Yesterday I asked him to come to the river with us.\nAdam: And did he come?\nZoe: Yes, in those shoes! He had never walked in mud before. After ten minutes he was brown up to his knees.\nAdam: Was he upset?\nZoe: He laughed for the first time. Then he told us that he could climb. We didn't believe him.\nAdam: And could he?\nZoe: Like a monkey! He used to go to a climbing club. He got all the mangoes from the top of the tree, and we could never reach those.\nAdam: So now he's your hero.\nZoe: He's everybody's hero. My little brother follows him everywhere.\nAdam: Let's ask him to join our team, then.\nZoe: Good idea. But somebody has to give him some old shoes.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD71-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long has Peter lived in the village?",
+     "options": [
+      "Two months",
+      "Two weeks",
+      "Ten days",
+      "One year"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“two weeks ago”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Peter sống ở làng bao lâu rồi? – Hai tuần.",
+     "speakEn": "How long has Peter lived in the village? Two weeks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Peter often alone?",
+     "options": [
+      "He is shy.",
+      "He is unfriendly.",
+      "He is too busy.",
+      "He is ill."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's just shy”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Adam đoán vậy nhưng Zoe không nghĩ thế."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Peter hay ở một mình? – Cậu nhút nhát.",
+     "speakEn": "Why is Peter often alone? He is shy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Peter feel about getting dirty?",
+     "options": [
+      "He was angry.",
+      "He wanted to go home.",
+      "He was afraid of his mother.",
+      "He thought it was funny."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He laughed for the first time”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Adam tưởng cậu bực nhưng không phải."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Peter thấy sao khi bị lấm bẩn? – Cậu thấy buồn cười.",
+     "speakEn": "How did Peter feel about getting dirty? He thought it was funny."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can Peter do very well?",
+     "options": [
+      "Swim",
+      "Play football",
+      "Climb",
+      "Ride a horse"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Like a monkey”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Peter làm gì rất giỏi? – Leo trèo.",
+     "speakEn": "What can Peter do very well? Climb."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Adam want to do?",
+     "options": [
+      "Invite Peter to the team",
+      "Buy some mangoes",
+      "Learn to climb",
+      "Move to the city"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's ask him to join our team”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Xoài là thứ Peter đã hái."
+      },
+      {
+       "index": 2,
+       "why": "Người leo trèo giỏi là Peter."
+      },
+      {
+       "index": 3,
+       "why": "Peter mới là người chuyển từ thành phố đến."
+      }
+     ],
+     "translationVi": "Adam muốn làm gì? – Mời Peter vào đội.",
+     "speakEn": "What does Adam want to do? Invite Peter to the team."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ruby gọi điện đặt tranh vẽ chân dung cho bà. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• frame: khung.\n• smile: cười.\n• pencil: bút chì.\n• studio: xưởng vẽ.\n• oil colours: màu sơn dầu.",
+   "transcript": "Man: Studio Martin, hello.\nRuby: Hello. I saw your pictures in the café, and I really like them. Can you draw my grandmother?\nMan: Thank you! Yes, of course. Can she come to my studio?\nRuby: She lives far away. But I've got a good photo of her.\nMan: A photo is fine. I can make a picture with pencil or with oil colours.\nRuby: How much are they?\nMan: A pencil picture is twenty-four pounds. Oil colours cost three times as much.\nRuby: Pencil, please! How long do you need?\nMan: About a week. When is it for?\nRuby: For the fifteenth of November. That's her birthday.\nMan: No problem. Would you like a frame, too? I have some wooden ones for six pounds.\nRuby: Yes, please. There's just one thing. She never smiles in photos, because she has lost a tooth.\nMan: So shall I draw her with a closed mouth?\nRuby: No, please give her a big smile. And all her teeth!\nMan: I'll give her one more, just to be safe.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD71-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ruby saw the artist's pictures in a ___",
+     "accepted": [
+      "café",
+      "cafe"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I saw your pictures in the café”",
+     "translationVi": "Ruby thấy tranh của họa sĩ ở một quán cà phê.",
+     "speakEn": "Ruby saw the artist's pictures in a café"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The artist will use a ___ of her grandmother",
+     "accepted": [
+      "photo",
+      "picture",
+      "photograph"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A photo is fine”",
+     "translationVi": "Họa sĩ sẽ dùng một bức ảnh của bà.",
+     "speakEn": "The artist will use a photo of her grandmother"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of a pencil picture: £___",
+     "accepted": [
+      "twenty-four",
+      "24",
+      "twenty four"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A pencil picture is twenty-four pounds”",
+     "translationVi": "Giá tranh bút chì: hai mươi tư bảng.",
+     "speakEn": "Price of a pencil picture: £twenty-four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Her grandmother's birthday is the fifteenth of ___",
+     "accepted": [
+      "November"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“For the fifteenth of November”",
+     "translationVi": "Sinh nhật bà là ngày mười lăm tháng Mười một.",
+     "speakEn": "Her grandmother's birthday is the fifteenth of November"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the wooden frame: £___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“some wooden ones for six pounds”",
+     "translationVi": "Giá khung gỗ: sáu bảng.",
+     "speakEn": "Price of the wooden frame: £six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ruby's grandmother has lost a ___",
+     "accepted": [
+      "tooth"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“because she has lost a tooth”",
+     "translationVi": "Bà của Ruby bị mất một chiếc răng.",
+     "speakEn": "Ruby's grandmother has lost a tooth"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• ever since: suốt từ đó.\n• which thay cho cả mệnh đề trước.\n• so much + danh từ không đếm được + that.\n• Đồng tình với câu phủ định: Neither have I.\n• put off ở bị động: bị hoãn.\n• everybody … their.\n• instead of + người: thay cho.\n• lie (nằm) → lying.\n• take hold of: nắm lấy.\n• I was wondering if you could: nhờ lịch sự.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• can't help V-ing: không nhịn được.\n• so far this year → hiện tại hoàn thành.\n• Điều kiện loại 2.\n• Việc kéo dài trước → had been V-ing.",
    "questions": [
@@ -948,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• elect → election: cuộc bầu cử.\n• tourist attraction: điểm thu hút khách.\n• society → sociable: hòa đồng.\n• neighbourhood → neighbour: hàng xóm.\n• care → careless: bất cẩn.",
    "questions": [
@@ -1037,7 +1298,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• milk không đếm được → too much.\n• Hiện tại hoàn thành + since.\n• say that; tell cần tân ngữ người.\n• as + nghề nghiệp: làm nghề.\n• a lot of + danh từ số nhiều → were.",
    "questions": [
@@ -1276,7 +1537,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• name after (Anh-Mỹ còn dùng name for).\n• vote for: bầu cho.\n• popular with.\n• at the age of.\n• behind: đằng sau.",
    "questions": [
@@ -1352,7 +1613,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Whose it is.\n• A different name.\n• Under the question: dưới câu hỏi.\n• There were + số nhiều.\n• From now on: từ nay trở đi.",
    "questions": [
@@ -1432,7 +1693,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• found a box of kittens in the car park.\n• It is a good story, but probably not true.\n• asked, \"Is the mayor here?\".\n• Money for the doctor arrived from people who had never seen him.\n• he had never broken a promise.",
    "questions": [
@@ -1597,7 +1858,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• promise to V.\n• Bị động hiện tại đơn.\n• too fat = not thin enough.\n• became … ago = has been … for.\n• prefer A to B.",
    "questions": [
@@ -1695,7 +1956,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• hiện tại hoàn thành tiếp diễn; yet.\n• Why don't we + V?.\n• the only person who.\n• So sánh hơn của tính từ và trạng từ.",
    "questions": [

@@ -3,12 +3,271 @@
  "title": "Bộ đề 95 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mia và Ben nói chuyện về một bức thư tay gửi cho thầy giáo cũ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• prize: giải thưởng.\n• shy: nhút nhát.\n• envelope: phong bì.\n• notebook: sổ tay.\n• proud: tự hào.",
+   "transcript": "Ben: Who writes letters today, Mia? You could just send a message.\nMia: This one is for Mr Nam. He taught me in class three, and he doesn't use a computer.\nBen: Why are you writing to him now?\nMia: Because I've just won a prize for a story. And he was the first person who said that I could write.\nBen: Really?\nMia: Yes. I was very shy. I never spoke in class. One day he found a story in my maths book, and he didn't get angry. He read it out to everybody.\nBen: That was nice of him.\nMia: He also gave me a notebook and told me to fill it. I've filled fourteen since then.\nBen: So what have you written in the letter?\nMia: Three pages. And I'm going to put the prize story in the envelope.\nBen: He'll be very proud.\nMia: I hope so. And he'll probably send it back.\nBen: Why would he do that?\nMia: With all my mistakes in red.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD95-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Mia writing a letter and not a message?",
+     "options": [
+      "She has lost her phone.",
+      "She has beautiful handwriting.",
+      "Her teacher doesn't use a computer.",
+      "Ben asked her to."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he doesn't use a computer”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ben lại khuyên nhắn tin."
+      }
+     ],
+     "translationVi": "Vì sao Mia viết thư chứ không nhắn tin? – Thầy không dùng máy tính.",
+     "speakEn": "Why is Mia writing a letter and not a message? Her teacher doesn't use a computer."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What good news does Mia have?",
+     "options": [
+      "She has become a teacher.",
+      "She has got a new notebook.",
+      "She has passed a maths test.",
+      "Her story has won a prize."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've just won a prize for a story”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Cuốn sổ là thầy tặng ngày xưa."
+      },
+      {
+       "index": 2,
+       "why": "Vở toán chỉ là nơi thầy thấy truyện của cô."
+      }
+     ],
+     "translationVi": "Mia có tin vui gì? – Truyện của cô đoạt giải.",
+     "speakEn": "What good news does Mia have? Her story has won a prize."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Mia like in class three?",
+     "options": [
+      "Lazy",
+      "Quiet",
+      "Funny",
+      "Angry"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was very shy”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cô kể thầy không hề giận."
+      }
+     ],
+     "translationVi": "Hồi lớp ba Mia là người thế nào? – Ít nói.",
+     "speakEn": "What was Mia like in class three? Quiet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mr Nam do with the first story?",
+     "options": [
+      "He read it to the class.",
+      "He threw it away.",
+      "He sent it to a newspaper.",
+      "He gave it to her parents."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He read it out to everybody”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Thầy Nam làm gì với câu chuyện đầu tiên? – Đọc cho cả lớp nghe.",
+     "speakEn": "What did Mr Nam do with the first story? He read it to the class."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mia think Mr Nam will do?",
+     "options": [
+      "Visit her school",
+      "Write a book",
+      "Correct her story",
+      "Forget to answer"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“With all my mistakes in red”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Mia nghĩ thầy Nam sẽ làm gì? – Sửa lỗi cho truyện của cô.",
+     "speakEn": "What does Mia think Mr Nam will do? Correct her story."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Chloe gọi điện đặt bánh cho bữa tiệc ở trường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• surprise: điều bất ngờ.\n• strawberry: dâu tây.\n• candle: nến.\n• nut: hạt.\n• headmaster: hiệu trưởng.",
+   "transcript": "Clerk: Sweet Corner, good morning.\nChloe: Good morning. Our school is fifty years old next week, and we need a very big cake.\nClerk: Congratulations! For how many people?\nChloe: About a hundred and twenty.\nClerk: That's really big. What kind would you like? Chocolate or strawberry?\nChloe: We voted for strawberry. But no nuts, please. Two students can't eat them.\nClerk: No problem. Would you like any words on it?\nChloe: Yes, please. Happy Birthday, Hill School. And could you make it look like an open book?\nClerk: I love that idea! It'll cost ninety-five pounds.\nChloe: That's fine. Can you bring it to us?\nClerk: Yes, if you're not too far away.\nChloe: We're in Garden Street, near the police station.\nClerk: Good. On which day, please?\nChloe: On Thursday at ten o'clock. Please use the back door. It's a surprise for the headmaster.\nClerk: And the candles? Do you need fifty?\nChloe: Better not. Last time the fire brigade came.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD95-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The school is ___ years old",
+     "accepted": [
+      "fifty",
+      "50"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our school is fifty years old next week”",
+     "translationVi": "Trường tròn năm mươi tuổi.",
+     "speakEn": "The school is fifty years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The school wants a ___ cake",
+     "accepted": [
+      "strawberry"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We voted for strawberry”",
+     "translationVi": "Trường muốn bánh dâu tây.",
+     "speakEn": "The school wants a strawberry cake"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There should be no ___ in the cake",
+     "accepted": [
+      "nuts",
+      "nut"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“But no nuts, please”",
+     "translationVi": "Trong bánh không được có hạt.",
+     "speakEn": "There should be no nuts in the cake"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The cake should look like an open ___",
+     "accepted": [
+      "book"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“make it look like an open book”",
+     "translationVi": "Bánh nên trông giống một cuốn sách mở.",
+     "speakEn": "The cake should look like an open book"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the cake: £___",
+     "accepted": [
+      "ninety-five",
+      "95",
+      "ninety five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It'll cost ninety-five pounds”",
+     "translationVi": "Giá bánh: chín mươi lăm bảng.",
+     "speakEn": "Price of the cake: £ninety-five"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The school is near the ___ station",
+     "accepted": [
+      "police"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“near the police station”",
+     "translationVi": "Trường ở gần đồn công an.",
+     "speakEn": "The school is near the police station"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• his own: của chính mình.\n• The more …, the less ….\n• still đứng trước won't: vẫn không.\n• if/whether: liệu có.\n• with + N + V3: với mắt nhắm.\n• which thay cho cả ý trước.\n• work sth out: tự tìm ra.\n• so + adj + that.\n• Khen ngợi.\n• teach + môn học.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• so far → hiện tại hoàn thành, bị động.\n• not … until, quá khứ.\n• spend time V-ing.\n• Điều kiện loại 2.\n• Bị động tương lai.",
    "questions": [
@@ -961,7 +1220,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• patient → patience: sự kiên nhẫn.\n• difference → different: khác nhau.\n• win → winner: người thắng.\n• Bổ nghĩa cho explained → simply.\n• near → nearly: gần như.",
    "questions": [
@@ -1041,7 +1300,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• six colours → are.\n• too + adj + to V.\n• want sb to V.\n• so + trợ động từ cùng loại: can.\n• how to V.",
    "questions": [
@@ -1196,7 +1455,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• made of.\n• with one hand: bằng một tay.\n• think about/of.\n• take to pieces: tháo rời.\n• congratulations on V-ing.",
    "questions": [
@@ -1274,7 +1533,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• The number: con số đã xác định.\n• Every day: mỗi ngày.\n• Vì.\n• The year when.\n• With a click.",
    "questions": [
@@ -1356,7 +1615,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• a young teacher of architecture.\n• To see the movements better.\n• the colours only became more mixed.\n• it was too difficult, they thought.\n• he likes the cube best when it is not finished.",
    "questions": [
@@ -1521,7 +1780,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• It took sb … to V = spend … V-ing.\n• too hard for sb = sb is not … enough.\n• Câu hỏi gián tiếp không đảo ngữ.\n• Bị động hiện tại hoàn thành.\n• Điều kiện loại 3.",
    "questions": [
@@ -1635,7 +1894,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• so sánh nhất + hiện tại hoàn thành.\n• so as not to V.\n• ask sb for help / ask sb to V.\n• since + quá khứ đơn; hiện tại hoàn thành.\n• How many times + did + S + V?.",
    "questions": [

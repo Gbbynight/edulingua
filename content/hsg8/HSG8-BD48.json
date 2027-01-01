@@ -3,12 +3,270 @@
  "title": "Bộ đề 48 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nora và Tom nói chuyện về trò chơi dân gian. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• traditional game: trò chơi dân gian.\n• tug of war: kéo co.\n• rope: dây thừng.\n• goat: con dê.\n• noise: tiếng kêu.",
+   "transcript": "Tom: Nora, why are you carrying a rope and a scarf to school?\nNora: They're for our games afternoon. We're teaching some visitors from France our traditional games.\nTom: Which ones are you going to play?\nNora: We'll start with tug of war. Everybody understands that without any words.\nTom: And the scarf?\nNora: It's for the goat game. One player covers his eyes and tries to catch another player, the goat.\nTom: I loved that when I was little! I caught my own grandmother once.\nNora: Was she playing?\nTom: No, she was just bringing us some cakes.\nNora: Poor Grandma! Would you like to help us? We need somebody who speaks French.\nTom: I only know three words. Hello, thank you and cheese.\nNora: That's enough for the goat game.\nTom: How do you say goat in French?\nNora: I have no idea. But you can make the noise. You're very good at that.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD48-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is Nora going to play with?",
+     "options": [
+      "Her grandmother",
+      "People from France",
+      "Little children",
+      "Her French teacher"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“some visitors from France”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bà là chuyện của Tom."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Nora chỉ nói cần một người biết tiếng Pháp."
+      }
+     ],
+     "translationVi": "Nora sẽ chơi với ai? – Những người khách Pháp.",
+     "speakEn": "Who is Nora going to play with? People from France."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why will they start with tug of war?",
+     "options": [
+      "It is easy to understand.",
+      "It is the newest game.",
+      "It is very quiet.",
+      "It doesn't take long."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Everybody understands that without any words”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao họ bắt đầu bằng trò kéo co? – Trò này dễ hiểu.",
+     "speakEn": "Why will they start with tug of war? It is easy to understand."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the scarf for?",
+     "options": [
+      "To keep warm",
+      "To tie people's legs",
+      "To give to a visitor",
+      "To cover someone's eyes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“One player covers his eyes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Khăn dùng cho trò chơi, không phải quà."
+      }
+     ],
+     "translationVi": "Chiếc khăn dùng làm gì? – Để bịt mắt.",
+     "speakEn": "What is the scarf for? To cover someone's eyes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Tom's grandmother?",
+     "options": [
+      "She won a game.",
+      "She fell down.",
+      "Tom caught her by mistake.",
+      "She forgot the cakes."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I caught my own grandmother once”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bà không chơi."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bà đang mang bánh ra."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với bà của Tom? – Tom bắt nhầm bà.",
+     "speakEn": "What happened to Tom's grandmother? Tom caught her by mistake."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much French does Tom know?",
+     "options": [
+      "A lot",
+      "Nothing at all",
+      "Very little",
+      "More than Nora's teacher"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I only know three words”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Cậu vẫn biết ba từ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tom biết bao nhiêu tiếng Pháp? – Rất ít.",
+     "speakEn": "How much French does Tom know? Very little."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Jake gọi điện đến cửa hàng nhạc cụ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• guitar: đàn ghi-ta.\n• string: dây đàn.\n• second-hand: cũ, đã qua sử dụng.\n• mark: vết xước.\n• ear plugs: nút bịt tai.",
+   "transcript": "Woman: Music Corner, good afternoon.\nJake: Good afternoon. I'm looking for a guitar. It's my first one.\nWoman: Good for you! New ones start at ninety pounds.\nJake: Oh, that's too much. Have you got a second-hand one?\nWoman: Yes, we've got a nice one for fifty-five pounds. It's about six years old.\nJake: Is there anything wrong with it?\nWoman: It needs one new string, but we'll put that on for you. And there's a small mark on the back.\nJake: I don't mind that. What colour is it?\nWoman: It's dark brown.\nJake: Great. Does it have a bag?\nWoman: Yes, a black one. And you get a book with twenty easy songs.\nJake: Can I come and try it on Saturday?\nWoman: Of course. We're here from ten to four.\nJake: I'll come at eleven with my sister.\nWoman: Does she play, too?\nJake: No, but she wants to hear it first. Her room is next to mine.\nWoman: I understand. We also sell ear plugs.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD48-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the second-hand guitar: £___",
+     "accepted": [
+      "fifty-five",
+      "55",
+      "fifty five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a nice one for fifty-five pounds”",
+     "translationVi": "Giá đàn ghi-ta cũ: năm mươi lăm bảng.",
+     "speakEn": "Price of the second-hand guitar: £fifty-five"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The guitar is about ___ years old",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's about six years old”",
+     "translationVi": "Cây đàn đã dùng khoảng sáu năm.",
+     "speakEn": "The guitar is about six years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It needs a new ___",
+     "accepted": [
+      "string"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It needs one new string”",
+     "translationVi": "Đàn cần thay một dây mới.",
+     "speakEn": "It needs a new string"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the guitar: dark ___",
+     "accepted": [
+      "brown"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's dark brown”",
+     "translationVi": "Màu đàn: nâu sẫm.",
+     "speakEn": "Colour of the guitar: dark brown"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jake also gets a book with twenty easy ___",
+     "accepted": [
+      "songs"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a book with twenty easy songs”",
+     "translationVi": "Jake còn được tặng một quyển sách có hai mươi bài hát dễ.",
+     "speakEn": "Jake also gets a book with twenty easy songs"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jake will come on ___ at eleven",
+     "accepted": [
+      "Saturday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“try it on Saturday”",
+     "translationVi": "Jake sẽ đến lúc mười một giờ thứ Bảy.",
+     "speakEn": "Jake will come on Saturday at eleven"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• as if + had V3. • acquaintance. • important that … be. • criticism. • in trouble. • Neither have I. • V3 rút gọn. • mistakes. • so. • That's a pity.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• will be travelling. • have completed. • should have V3. • had won by the time. • is being performed.",
    "questions": [
@@ -951,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• friendship. • underweight. • residential. • unpolluted. • enjoyable.",
    "questions": [
@@ -1060,7 +1318,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• not … yet. • not as … as. • asked if. • give up V-ing. • many foreigners.",
    "questions": [
@@ -1139,7 +1397,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• ill with. • against. • for the rest of. • on foot. • put off.",
    "questions": [
@@ -1213,7 +1471,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• in a hurry. • email address. • would. • write to. • see.",
    "questions": [
@@ -1378,7 +1636,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Khách sạn băng: quy trình, mẹo, ý nghĩa.",
    "questions": [
@@ -1543,7 +1801,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• interested in V-ing. • would … the next day. • belong to. • too … for sb to V. • thought to have V3.",
    "questions": [
@@ -1635,7 +1893,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• help sb V. • be supposed to. • learn to V. • Câu điều kiện. • spend time V-ing.",
    "questions": [

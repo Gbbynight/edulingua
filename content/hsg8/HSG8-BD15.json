@@ -3,12 +3,269 @@
  "title": "Bộ đề 15 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nora và Ben nói chuyện về một cuốn nhật kí cũ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• diary: nhật kí.\n• great-aunt: bà (chị, em của ông bà).\n• secret: bí mật.\n• postman: người đưa thư.\n• goat: con dê.",
+   "transcript": "Ben: What are you reading, Nora? It looks a hundred years old.\nNora: It's my great-aunt's diary. We found it under the bed when we were cleaning her house.\nBen: Should you really read it? It's private.\nNora: I asked her first. She's eighty-six now. She laughed and said that all her secrets were too old to hurt anybody.\nBen: So what did she write about?\nNora: Mostly about food! It was a hard time, and she was always hungry. Once she walked fifteen kilometres to buy a bag of sugar.\nBen: For herself?\nNora: No, for her mother's birthday. And there's a funny page about a boy who sent her a letter every day.\nBen: Ah! Did she marry him?\nNora: No. She married the postman!\nBen: That's the best story I've heard this week.\nNora: I'm going to type all of it and make a small book for the family.\nBen: Will you put the boy's letters in, too?\nNora: I'd like to, but she gave them to a goat.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD15-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Nora find the diary?",
+     "options": [
+      "In a cupboard",
+      "Under a bed",
+      "In the garden",
+      "In a library"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We found it under the bed”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Nora tìm thấy cuốn nhật kí ở đâu? – Dưới gầm giường.",
+     "speakEn": "Where did Nora find the diary? Under a bed."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did the great-aunt feel about Nora reading the diary?",
+     "options": [
+      "She didn't mind.",
+      "She was angry.",
+      "She was sad.",
+      "She was surprised."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“all her secrets were too old to hurt anybody”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bà cười chứ không giận."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bà thấy thế nào khi Nora đọc nhật kí? – Bà không ngại.",
+     "speakEn": "How did the great-aunt feel about Nora reading the diary? She didn't mind."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did she once walk fifteen kilometres?",
+     "options": [
+      "To send a letter",
+      "To see a boy",
+      "To get sugar for her mother",
+      "To find a job"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“to buy a bag of sugar”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thư là do cậu bé gửi tới."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao có lần bà đi bộ mười lăm cây số? – Để mua đường cho mẹ.",
+     "speakEn": "Why did she once walk fifteen kilometres? To get sugar for her mother."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who did the great-aunt marry?",
+     "options": [
+      "The boy who wrote letters",
+      "A farmer",
+      "A teacher",
+      "The postman"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She married the postman”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bà không cưới cậu bé viết thư."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bà đã cưới ai? – Người đưa thư.",
+     "speakEn": "Who did the great-aunt marry? The postman."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Nora going to make?",
+     "options": [
+      "A film about her great-aunt",
+      "A book for her family",
+      "A birthday cake",
+      "A box for the letters"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“make a small book for the family”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Những bức thư không còn nữa."
+      }
+     ],
+     "translationVi": "Nora định làm gì? – Một cuốn sách cho gia đình.",
+     "speakEn": "What is Nora going to make? A book for her family."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mia hỏi mua quà ở một cửa hàng lưu niệm. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• scarf: khăn quàng.\n• wooden: bằng gỗ.\n• drum: trống.\n• postcard: bưu thiếp.\n• wrap: gói.",
+   "transcript": "Clerk: Hello. Are you looking for anything special?\nMia: Yes, I need some presents. We're flying home to Canada tomorrow.\nClerk: How nice. Who are they for?\nMia: First, for my grandmother. She likes things that she can use.\nClerk: How about this silk scarf? It was made by hand. It's fourteen dollars.\nMia: It's lovely, but she has dozens of scarves. What about that wooden bowl?\nClerk: Good choice. It's nine dollars, and it's very light.\nMia: I'll take it. And I need something for my little brother. He's seven.\nClerk: Boys usually love these small drums.\nMia: My parents don't! It's a long flight. Perhaps something quiet.\nClerk: Then take this kite. It's a butterfly, and it folds up like an umbrella.\nMia: Perfect. Could you wrap the two presents in different colours?\nClerk: Sure. Red paper for your grandmother and green for your brother?\nMia: Yes, please. Oh, and three postcards of the lake.\nClerk: That's twenty dollars altogether. And this key ring is a present from me.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD15-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia is flying home to ___ tomorrow",
+     "accepted": [
+      "Canada"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“flying home to Canada tomorrow”",
+     "translationVi": "Ngày mai Mia bay về Ca-na-đa.",
+     "speakEn": "Mia is flying home to Canada tomorrow"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Present for her grandmother: a wooden ___",
+     "accepted": [
+      "bowl"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“What about that wooden bowl”",
+     "translationVi": "Quà cho bà: một cái bát gỗ.",
+     "speakEn": "Present for her grandmother: a wooden bowl"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Her brother is ___ years old",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He's seven”",
+     "translationVi": "Em trai cô bảy tuổi.",
+     "speakEn": "Her brother is seven years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Present for her brother: a ___",
+     "accepted": [
+      "kite"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then take this kite”",
+     "translationVi": "Quà cho em trai: một con diều.",
+     "speakEn": "Present for her brother: a kite"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Her brother's present is in ___ paper",
+     "accepted": [
+      "green"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“green for your brother”",
+     "translationVi": "Quà của em trai gói giấy xanh lá.",
+     "speakEn": "Her brother's present is in green paper"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of postcards: ___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“three postcards of the lake”",
+     "translationVi": "Số bưu thiếp: ba.",
+     "speakEn": "Number of postcards: three"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• -tion đọc /ʃn/; sau s đọc /tʃən/ (question).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• ask sb not to V. • so far. • -ing ≠ -ed. • had better V. • Neither of them + V số ít. • go well with. • should be kept.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• before V-ing. • begin V-ing/to V. • Điều kiện loại 1. • was added. • will be V-ing.",
    "questions": [
@@ -949,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• illness. • explanation. • swimming pool. • healthy. • production.",
    "questions": [
@@ -1057,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• put effort into. • asked if she was. • carefully. • on + ngày. • should be allowed.",
    "questions": [
@@ -1130,7 +1387,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• lead to. • filled with. • get rid of. • complain about. • in a minute.",
    "questions": [
@@ -1204,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• into. • some of them. • the same. • for ten minutes. • looking after.",
    "questions": [
@@ -1279,7 +1536,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Thành phố lạnh nhất thế giới: đọc số liệu và lí do.",
    "questions": [
@@ -1444,7 +1701,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• not strong enough. • shorter than. • has driven for. • was explained. • must not.",
    "questions": [
@@ -1544,7 +1801,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• afraid of. • was fined. • Both … and. • should not. • since we last met.",
    "questions": [

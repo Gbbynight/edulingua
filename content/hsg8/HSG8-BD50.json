@@ -3,12 +3,270 @@
  "title": "Bộ đề 50 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Luke nói chuyện về thói quen uống đủ nước và ngủ đủ giấc. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• headache: đau đầu.\n• medicine: thuốc.\n• energy drink: nước tăng lực.\n• rule: quy định.\n• no wonder: thảo nào.",
+   "transcript": "Luke: I feel awful, Ruby. I've had a headache since Monday.\nRuby: Have you seen a doctor?\nLuke: Yes, this morning. She didn't give me any medicine. She just asked me a lot of questions.\nRuby: What did she ask?\nLuke: How much water I drink. I told her that I never drink water. I have three energy drinks a day.\nRuby: Three? No wonder you can't sleep!\nLuke: That's what she said. I have to stop them and go to bed before ten.\nRuby: And did she say anything about your phone?\nLuke: How did you know? I have to leave it in the kitchen at night.\nRuby: My father made the same rule for me. The first week was hard, but now I sleep like a baby.\nLuke: I bought a big bottle for water, too. It has lines on it, so I can see how much I've drunk.\nRuby: It's full, Luke.\nLuke: I know. I've only had it for an hour. Don't look at me like my doctor!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD50-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Luke's problem?",
+     "options": [
+      "His stomach hurts.",
+      "His head hurts.",
+      "He has lost his phone.",
+      "He is always hungry."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've had a headache since Monday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Điện thoại chỉ phải để ngoài bếp."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Luke bị làm sao? – Cậu đau đầu.",
+     "speakEn": "What is Luke's problem? His head hurts."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the doctor give him?",
+     "options": [
+      "Some medicine",
+      "A water bottle",
+      "A book",
+      "Some advice"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have to stop them and go to bed before ten”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Luke nói cô ấy không cho thuốc."
+      },
+      {
+       "index": 1,
+       "why": "Chai nước là Luke tự mua."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bác sĩ cho cậu gì? – Lời khuyên.",
+     "speakEn": "What did the doctor give him? Some advice."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Luke drink too much of?",
+     "options": [
+      "Energy drinks",
+      "Water",
+      "Coffee",
+      "Milk"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have three energy drinks a day”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cậu không bao giờ uống nước."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Luke uống quá nhiều thứ gì? – Nước tăng lực.",
+     "speakEn": "What does Luke drink too much of? Energy drinks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where must Luke leave his phone at night?",
+     "options": [
+      "In his bag",
+      "Under his bed",
+      "In the kitchen",
+      "At school"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have to leave it in the kitchen at night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ban đêm Luke phải để điện thoại ở đâu? – Trong bếp.",
+     "speakEn": "Where must Luke leave his phone at night? In the kitchen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ruby see about the bottle?",
+     "options": [
+      "It is too small.",
+      "It is broken.",
+      "Luke has drunk everything.",
+      "Luke hasn't drunk any water."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's full, Luke”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Luke nói chai to."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Chai vẫn còn đầy."
+      }
+     ],
+     "translationVi": "Ruby nhận ra điều gì về cái chai? – Luke chưa uống chút nước nào.",
+     "speakEn": "What does Ruby see about the bottle? Luke hasn't drunk any water."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Anna đặt đồ ăn ở một quán ăn nhanh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• take away: mang đi.\n• mushroom: nấm.\n• onion: hành tây.\n• straw: ống hút.\n• careful: cẩn thận.",
+   "transcript": "Man: Hi there. What can I get you?\nAnna: Hi. I'd like two cheese sandwiches and a mushroom soup, please.\nMan: Large or small soup?\nAnna: Small, please. And could you leave the onions out of the sandwiches? My brother hates them.\nMan: No problem. Anything to drink?\nAnna: Yes, one apple juice and one water.\nMan: With ice?\nAnna: Only in the juice. And no plastic straws, please.\nMan: Good for you. We only have paper ones now. Is that for here or to take away?\nAnna: We'll eat here. Is there a table outside?\nMan: Yes, number eight is free. It's under the big tree.\nAnna: Lovely. How much is it?\nMan: That's eleven pounds forty.\nAnna: Here you are. How long will it take?\nMan: About ten minutes. Oh, please be careful with the birds. They're very quick.\nAnna: The birds? What do they do?\nMan: They don't like onions, either. So they're going to love your sandwiches.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD50-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Soup: a small ___ soup",
+     "accepted": [
+      "mushroom"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a mushroom soup, please”",
+     "translationVi": "Súp: một phần súp nấm nhỏ.",
+     "speakEn": "Soup: a small mushroom soup"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "No ___ in the sandwiches",
+     "accepted": [
+      "onions",
+      "onion"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“leave the onions out of the sandwiches”",
+     "translationVi": "Bánh mì không cho hành tây.",
+     "speakEn": "No onions in the sandwiches"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Drinks: one water and one apple ___",
+     "accepted": [
+      "juice"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“one apple juice and one water”",
+     "translationVi": "Đồ uống: một nước lọc và một nước táo.",
+     "speakEn": "Drinks: one water and one apple juice"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna's table is number ___",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“number eight is free”",
+     "translationVi": "Bàn của Anna số tám.",
+     "speakEn": "Anna's table is number eight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The table is under a big ___",
+     "accepted": [
+      "tree"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's under the big tree”",
+     "translationVi": "Cái bàn ở dưới một cái cây to.",
+     "speakEn": "The table is under a big tree"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The food will be ready in about ___ minutes",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About ten minutes”",
+     "translationVi": "Đồ ăn sẽ có sau khoảng mười phút.",
+     "speakEn": "The food will be ready in about ten minutes"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• would prefer. • a decline in. • I'd rather you didn't. • pursue an interest. • under construction. • Hardly had … when. • neither … nor. • together with. • do sb good.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• has been done. • was founded. • as soon as + hiện tại. • suggest that … be. • stop V-ing.",
    "questions": [
@@ -947,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• anxiety. • responsibility. • wounded. • traditional. • strange.",
    "questions": [
@@ -1055,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• population is. • allowed to V. • not until … that. • much better. • work hard.",
    "questions": [
@@ -1128,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• dedicated to. • put down. • impressed by. • succeed in. • divide into.",
    "questions": [
@@ -1203,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• an idea. • because. • on the deck. • in a storm. • did + V nhấn mạnh.",
    "questions": [
@@ -1368,7 +1626,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Chuyến xe buýt ngày thi: diễn biến, thời gian, ý nghĩa.",
    "questions": [
@@ -1533,7 +1791,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• have been built. • It was not until … that. • neither … nor. • wasn't told. • suggest V-ing.",
    "questions": [
@@ -1633,7 +1891,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• take responsibility for. • a population of. • Not only does she. • to V mục đích. • so … that.",
    "questions": [

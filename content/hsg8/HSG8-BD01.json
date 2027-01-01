@@ -3,12 +3,270 @@
  "title": "Bộ đề 1 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Adam và Chloe nói chuyện về kì nghỉ cuối tuần ở nông trại. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• feed: cho ăn.\n• noise: tiếng ồn.\n• sky: bầu trời.\n• street light: đèn đường.\n• ready: sẵn sàng, (lúa) chín.",
+   "transcript": "Adam: Hi, Chloe. You look tired. Did you have a bad weekend?\nChloe: No, a wonderful one! I stayed at my uncle's farm. But I had to get up at five every morning.\nAdam: At five? Why so early?\nChloe: To feed the ducks. They make more noise than our whole class.\nAdam: Did you go there by bus?\nChloe: We usually do. But this time my dad drove us, because we were taking my old bike to my cousin.\nAdam: What did you like best?\nChloe: Well, the river was nice, and my aunt's cakes were delicious. But the best thing was the sky at night. I've never seen so many stars.\nAdam: We can't see them here, can we? There are too many street lights.\nChloe: That's right.\nAdam: When are you going back?\nChloe: In June, when the rice is ready. Why don't you come with us?\nAdam: Great! But do I have to feed the ducks?\nChloe: No, don't worry. You can make breakfast for everybody while I'm doing that.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD01-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Chloe get up early at the farm?",
+     "options": [
+      "To catch the bus",
+      "To feed the ducks",
+      "To help her aunt make cakes",
+      "To look at the stars"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“To feed the ducks”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chloe không đi xe buýt lần này."
+      },
+      {
+       "index": 2,
+       "why": "Cô chỉ khen bánh của bác ngon."
+      },
+      {
+       "index": 3,
+       "why": "Cô ngắm sao vào ban đêm."
+      }
+     ],
+     "translationVi": "Vì sao Chloe dậy sớm khi ở nông trại? – Để cho vịt ăn.",
+     "speakEn": "Why did Chloe get up early at the farm? To feed the ducks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Chloe travel to the farm this time?",
+     "options": [
+      "By car",
+      "By bus",
+      "By bike",
+      "By train"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“this time my dad drove us”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Gia đình cô thường đi xe buýt, nhưng lần này thì không."
+      },
+      {
+       "index": 2,
+       "why": "Chiếc xe đạp là để tặng em họ."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lần này Chloe đến nông trại bằng gì? – Bằng ô tô.",
+     "speakEn": "How did Chloe travel to the farm this time? By car."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Chloe enjoy most?",
+     "options": [
+      "The river",
+      "Her aunt's cakes",
+      "The ducks",
+      "The night sky"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the best thing was the sky at night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô chỉ nói dòng sông đẹp."
+      },
+      {
+       "index": 1,
+       "why": "Cô khen bánh ngon nhưng không thích nhất."
+      },
+      {
+       "index": 2,
+       "why": "Cô thấy vịt ồn ào."
+      }
+     ],
+     "translationVi": "Chloe thích điều gì nhất? – Bầu trời đêm.",
+     "speakEn": "What did Chloe enjoy most? The night sky."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Adam and Chloe see many stars at home?",
+     "options": [
+      "There are too many clouds.",
+      "The buildings are too tall.",
+      "There are too many street lights.",
+      "They go to bed too early."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There are too many street lights”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao ở nhà Adam và Chloe không thấy nhiều sao? – Có quá nhiều đèn đường.",
+     "speakEn": "Why can't Adam and Chloe see many stars at home? There are too many street lights."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Chloe want Adam to do at the farm?",
+     "options": [
+      "Feed the ducks",
+      "Make breakfast",
+      "Mend her old bike",
+      "Teach her cousin"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You can make breakfast for everybody”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chloe sẽ tự cho vịt ăn."
+      },
+      {
+       "index": 2,
+       "why": "Xe đạp đã tặng em họ."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chloe muốn Adam làm gì ở nông trại? – Nấu bữa sáng.",
+     "speakEn": "What does Chloe want Adam to do at the farm? Make breakfast."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Jake gọi điện đến trung tâm thủ công để đăng kí một lớp học. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• craft: nghề thủ công.\n• pottery: nghề làm gốm.\n• clay: đất sét.\n• dry: khô, làm khô.\n• collect: đến lấy.",
+   "transcript": "Mrs Lane: Green Hill Craft Centre, good morning.\nJake: Good morning. I'd like to join one of your classes, please.\nMrs Lane: We have painting on Mondays and pottery on Saturdays.\nJake: I play football on Mondays, so I'll take the pottery class. What time is it?\nMrs Lane: It starts at half past nine and finishes at eleven.\nJake: How much does it cost?\nMrs Lane: It's twenty pounds for adults, but students only pay twelve.\nJake: I'm a student. Should I bring anything?\nMrs Lane: We have all the clay and the tools. Just bring an old shirt, because you will get dirty.\nJake: Where is the classroom?\nMrs Lane: It's on the second floor, next to the library.\nJake: Can I take my bowl home on the same day?\nMrs Lane: I'm afraid not. It has to dry first. You can collect it after two weeks.\nJake: Oh dear. It's a present for my mum, and her birthday is next Sunday!\nMrs Lane: Then you'd better buy her some flowers, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD01-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Class: ___",
+     "accepted": [
+      "pottery"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“so I'll take the pottery class”",
+     "translationVi": "Lớp học: làm gốm.",
+     "speakEn": "Class: pottery"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Finishing time: ___ a.m.",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“finishes at eleven”",
+     "translationVi": "Giờ kết thúc: mười một giờ sáng.",
+     "speakEn": "Finishing time: eleven a.m."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price for students: £___",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“students only pay twelve”",
+     "translationVi": "Giá cho học sinh: mười hai bảng.",
+     "speakEn": "Price for students: £twelve"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Things to bring: an old ___",
+     "accepted": [
+      "shirt"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Just bring an old shirt”",
+     "translationVi": "Đồ cần mang: một chiếc áo sơ mi cũ.",
+     "speakEn": "Things to bring: an old shirt"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Classroom: on the second floor, next to the ___",
+     "accepted": [
+      "library"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on the second floor, next to the library”",
+     "translationVi": "Phòng học: tầng ba (người Anh gọi là second floor), cạnh thư viện.",
+     "speakEn": "Classroom: on the second floor, next to the library"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Collect the bowl after ___ weeks",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can collect it after two weeks”",
+     "translationVi": "Lấy cái bát sau hai tuần.",
+     "speakEn": "Collect the bowl after two weeks"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• or thường đọc /ɔː/ (sport); đọc /ɜː/ sau w (work, world).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• apart from. • for free. • take pride in. • prefer to V rather than V. • such + adj + N không đếm được. • of my own. • either … or: động từ theo chủ ngữ gần nhất.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• No sooner had S V3 than. • be said to V. • regret V-ing. • Điều kiện loại 2. • By the time + quá khứ đơn, quá khứ hoàn thành.",
    "questions": [
@@ -950,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• thief → thieves. • painful. • owner. • inaccurate. • loyalty.",
    "questions": [
@@ -1058,7 +1316,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• astonished. • by profession. • in need. • faster. • besides.",
    "questions": [
@@ -1132,7 +1390,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• point out. • in surprise. • intention of V-ing. • prefer A to B. • a trip to.",
    "questions": [
@@ -1209,7 +1467,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• cut from. • which sau dấu phẩy. • used. • cooler than. • at all.",
    "questions": [
@@ -1287,7 +1545,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện thư viện trên xe máy: đọc kĩ nguyên nhân – kết quả ở từng đoạn.",
    "questions": [
@@ -1452,7 +1710,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• No sooner … than. • no intention of V-ing. • such a … that. • suggest V-ing. • be believed to V.",
    "questions": [
@@ -1558,7 +1816,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• proud of. • would rather V than V. • the most … ever. • look for. • not only … but also.",
    "questions": [

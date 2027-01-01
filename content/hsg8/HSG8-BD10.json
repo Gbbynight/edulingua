@@ -3,12 +3,270 @@
  "title": "Bộ đề 10 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Holly và Harry nói chuyện về con rô-bốt của trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• robot: rô-bốt.\n• rubbish: rác.\n• bin: thùng rác.\n• corridor: hành lang.\n• lock: khóa.",
+   "transcript": "Harry: Holly, is it true that your school has a robot?\nHolly: Yes! Some students from the university built it. It's called Bob, and it picks up rubbish in the corridors.\nHarry: Is it as big as a person?\nHolly: No, it's only as tall as a chair. It has one arm and two big green eyes.\nHarry: Can it speak?\nHolly: It can say three things. Good morning, thank you, and please use the bin.\nHarry: So the school must be very clean now.\nHolly: Yes. Everybody wants to hear Bob say thank you, so the students pick up rubbish themselves and give it to him.\nHarry: That's funny! Does it ever make mistakes?\nHolly: Of course. On Monday it took our teacher's hat and put it in the bin. He had left it on the floor.\nHarry: Was he angry?\nHolly: No, he laughed. But on Tuesday it tried to pick up his lunch. Now he eats in the teachers' room and locks the door.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD10-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who made the robot?",
+     "options": [
+      "Holly's class",
+      "A teacher",
+      "A company",
+      "University students"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Some students from the university built it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Thầy giáo chỉ bị lấy nhầm mũ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai làm ra con rô-bốt? – Sinh viên đại học.",
+     "speakEn": "Who made the robot? University students."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How tall is the robot?",
+     "options": [
+      "As tall as a chair",
+      "As tall as a person",
+      "As tall as a door",
+      "As tall as a bin"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's only as tall as a chair”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Harry hỏi vậy nhưng không phải."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Rô-bốt cao bao nhiêu? – Bằng cái ghế.",
+     "speakEn": "How tall is the robot? As tall as a chair."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the school cleaner now?",
+     "options": [
+      "Bob works all night.",
+      "There are more bins.",
+      "Students collect the rubbish for Bob.",
+      "Students are afraid of Bob."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the students pick up rubbish themselves”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Học sinh thích nghe Bob nói cảm ơn."
+      }
+     ],
+     "translationVi": "Vì sao trường sạch hơn? – Học sinh tự nhặt rác đưa cho Bob.",
+     "speakEn": "Why is the school cleaner now? Students collect the rubbish for Bob."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Bob do on Monday?",
+     "options": [
+      "It ate a teacher's lunch.",
+      "It threw a hat away.",
+      "It broke a chair.",
+      "It stopped working."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it took our teacher's hat and put it in the bin”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chuyện bữa trưa là thứ Ba."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Hôm thứ Hai Bob làm gì? – Nó vứt một cái mũ đi.",
+     "speakEn": "What did Bob do on Monday? It threw a hat away."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does the teacher lock the door at lunch time?",
+     "options": [
+      "To keep his food safe",
+      "To work quietly",
+      "To repair the robot",
+      "To hide his hat"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it tried to pick up his lunch”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cái mũ là chuyện hôm thứ Hai."
+      }
+     ],
+     "translationVi": "Vì sao thầy khóa cửa giờ ăn trưa? – Để giữ an toàn cho đồ ăn.",
+     "speakEn": "Why does the teacher lock the door at lunch time? To keep his food safe."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe bác kiểm lâm dặn một nhóm học sinh đi bộ trong rừng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• path: đường mòn.\n• waterfall: thác nước.\n• snake: rắn.\n• feed: cho ăn.\n• whistle: cái còi.",
+   "transcript": "Ranger: Good morning, and welcome to Silver Forest. My name is Will, and I've worked here for eleven years.\nRanger: Our walk today is six kilometres long.\nRanger: Please stay on the path all the time. There are snakes in the long grass, and they don't like visitors.\nRanger: After an hour we'll reach the waterfall. You can take photos there, but you can't swim. The water is very cold, and the stones are dangerous.\nRanger: We'll have lunch at the old bridge. You'll probably see some monkeys there. They look friendly, but please don't feed them.\nRanger: Last week a monkey took a girl's sandwich and then came back for her orange juice.\nRanger: Everybody will get a whistle from me. If you get lost, stay where you are and blow it three times.\nRanger: And please take all your rubbish home. In this forest we leave nothing behind and we take nothing away. Only photos.\nRanger: Are you ready? Then let's go.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD10-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ranger has worked in Silver Forest for ___ years",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I've worked here for eleven years”",
+     "translationVi": "Bác kiểm lâm đã làm việc ở Rừng Bạc mười một năm.",
+     "speakEn": "The ranger has worked in Silver Forest for eleven years"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Length of the forest walk: ___ kilometres",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“six kilometres long”",
+     "translationVi": "Quãng đường đi bộ trong rừng: sáu ki-lô-mét.",
+     "speakEn": "Length of the forest walk: six kilometres"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There are ___ in the long grass",
+     "accepted": [
+      "snakes"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are snakes in the long grass”",
+     "translationVi": "Trong cỏ cao có rắn.",
+     "speakEn": "There are snakes in the long grass"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At the waterfall visitors can't ___",
+     "accepted": [
+      "swim"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“but you can't swim”",
+     "translationVi": "Ở thác nước, khách không được bơi.",
+     "speakEn": "At the waterfall visitors can't swim"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They will have lunch at the old ___",
+     "accepted": [
+      "bridge"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We'll have lunch at the old bridge”",
+     "translationVi": "Họ sẽ ăn trưa ở cây cầu cũ.",
+     "speakEn": "They will have lunch at the old bridge"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "If you get lost, blow the whistle ___ times",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“blow it three times”",
+     "translationVi": "Nếu bị lạc, hãy thổi còi ba lần.",
+     "speakEn": "If you get lost, blow the whistle three times"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• sensitive ≠ sensible. • shortage of. • known as. • two thirds. • Ý kiến – cỡ – màu – chất liệu. • allow sb to V. • catch sight of. • under guarantee.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• V-ing rút gọn. • had been V3 before. • have sth V3. • would rather S + quá khứ. • has worked since.",
    "questions": [
@@ -951,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• humour. • mice. • length. • vegetarian. • regularly.",
    "questions": [
@@ -1060,7 +1318,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• Mathematics is. • nobody … do they. • information. • be used to V-ing. • few mistakes.",
    "questions": [
@@ -1133,7 +1391,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• come up with. • without V-ing. • take after. • in her own car. • difference between.",
    "questions": [
@@ -1207,7 +1465,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• another. • interested in. • so that. • regret V-ing. • without being V3.",
    "questions": [
@@ -1372,7 +1630,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Trường học trên thuyền: vấn đề – giải pháp – kết quả.",
    "questions": [
@@ -1537,7 +1795,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• advise sb to V. • a five-hour journey. • don't have to. • was repaired by. • Although.",
    "questions": [
@@ -1767,7 +2025,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• one of the longest. • remember to V. • hate being asked. • Up to now. • How far is it from … to.",
    "questions": [

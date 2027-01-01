@@ -2,16 +2,17 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import timings9 from "../../content/listening/timings.json";
 import timings6 from "../../content/listening/timings-6.json";
+import timings8 from "../../content/listening/timings-8.json";
 import { buildClips, checkClip, clipKey, LISTEN_REVIEW_DAYS, listeningTopic, listenRef, lookupWord, namesIn, parseListenRef, pickDictation, spellNumbers, type ClipRow } from "@/lib/listening";
 import { vocabSchedule } from "@/lib/vocab-topics";
 
-const T = { ...timings9, ...timings6 } as unknown as Record<string, ClipRow[]>;
+const T = { ...timings9, ...timings6, ...timings8 } as unknown as Record<string, ClipRow[]>;
 type Group = { part: string; transcript?: string; audioUrl?: string; instructions: string };
-const groups = ["hsg9", "hsg6"].flatMap((dir) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).map((f) => `content/${dir}/${f}`)).flatMap((f) => (JSON.parse(readFileSync(f, "utf8")).groups as Group[]).filter((g) => g.part === "LISTENING"));
+const groups = ["hsg9", "hsg8", "hsg6"].flatMap((dir) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).map((f) => `content/${dir}/${f}`)).flatMap((f) => (JSON.parse(readFileSync(f, "utf8")).groups as Group[]).filter((g) => g.part === "LISTENING"));
 const clipsOf = (g: Group) => buildClips(g.transcript!, T[clipKey(g.audioUrl!)!]);
 
 describe("mốc câu của bài nghe", () => {
-  it("đủ mọi bài nghe lớp 6 và 9, lời khớp từng chữ với đề, mốc tăng dần và nằm trong file", () => {
+  it("đủ mọi bài nghe lớp 6, 8 và 9, lời khớp từng chữ với đề, mốc tăng dần và nằm trong file", () => {
     expect(groups.length).toBe(Object.keys(T).length);
     for (const g of groups) {
       const clips = clipsOf(g);

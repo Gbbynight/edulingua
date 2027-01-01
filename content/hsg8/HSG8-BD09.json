@@ -3,12 +3,270 @@
  "title": "Bộ đề 9 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Noah nói chuyện về việc học tiếng Anh qua bài hát. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• private teacher: gia sư.\n• pronunciation: phát âm.\n• complain: phàn nàn.\n• neighbour: hàng xóm.\n• shower: vòi sen.",
+   "transcript": "Noah: Anna, your English has got so much better! Have you got a private teacher?\nAnna: No, I've got my grandfather's old radio. I learn from songs.\nNoah: From songs? But singers sing so fast.\nAnna: That's why I start with slow ones. First I listen without the words. Then I write down what I think I hear.\nNoah: And then you check it?\nAnna: Right. Last week I thought that a man was singing about his chicken. He was singing about his kitchen!\nNoah: Do you sing, too?\nAnna: Of course. It helps with my pronunciation. But my brother hates it. He says I sound like our dog.\nNoah: How much time do you spend on it?\nAnna: Fifteen minutes a day. My teacher says that's better than two hours on Sunday.\nNoah: I'd like to try, too.\nAnna: Don't sing it in the shower. Our neighbour complained to my parents.\nNoah: About your singing?\nAnna: No, about my English. She teaches it, and she heard all my mistakes through the wall!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD09-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Anna learn English?",
+     "options": [
+      "With a private teacher",
+      "By watching films",
+      "By listening to songs",
+      "By reading stories"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I learn from songs”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô không có gia sư."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Anna học tiếng Anh bằng cách nào? – Nghe bài hát.",
+     "speakEn": "How does Anna learn English? By listening to songs."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Anna do first?",
+     "options": [
+      "She reads the words.",
+      "She listens without reading the words.",
+      "She sings with the radio.",
+      "She writes the words down."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“First I listen without the words”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô nghe khi chưa có lời."
+      },
+      {
+       "index": 2,
+       "why": "Hát là bước sau."
+      },
+      {
+       "index": 3,
+       "why": "Viết ra là bước thứ hai."
+      }
+     ],
+     "translationVi": "Anna làm gì đầu tiên? – Nghe khi chưa đọc lời.",
+     "speakEn": "What does Anna do first? She listens without reading the words."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the man really singing about?",
+     "options": [
+      "His kitchen",
+      "His chicken",
+      "His dog",
+      "His brother"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He was singing about his kitchen”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đó là điều Anna nghe nhầm."
+      },
+      {
+       "index": 2,
+       "why": "Anh trai ví giọng cô như chó kêu."
+      },
+      {
+       "index": 3,
+       "why": "Anh trai là người chê giọng hát của Anna."
+      }
+     ],
+     "translationVi": "Thực ra người đàn ông hát về cái gì? – Căn bếp của ông.",
+     "speakEn": "What was the man really singing about? His kitchen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long does Anna practise every day?",
+     "options": [
+      "Thirty minutes",
+      "One hour",
+      "Two hours",
+      "Fifteen minutes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Fifteen minutes a day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Cô giáo nói hai tiếng vào Chủ nhật thì kém hơn."
+      }
+     ],
+     "translationVi": "Mỗi ngày Anna luyện bao lâu? – Mười lăm phút.",
+     "speakEn": "How long does Anna practise every day? Fifteen minutes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the neighbour complain?",
+     "options": [
+      "She couldn't sleep.",
+      "The radio was too loud.",
+      "The dog was noisy.",
+      "She heard Anna's mistakes."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she heard all my mistakes through the wall”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Con chó chỉ là lời đùa của anh trai."
+      }
+     ],
+     "translationVi": "Vì sao cô hàng xóm phàn nàn? – Cô nghe thấy lỗi của Anna.",
+     "speakEn": "Why did the neighbour complain? She heard Anna's mistakes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Megan gọi điện để hỏi về việc thuê sân cầu lông. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• badminton court: sân cầu lông.\n• racket: vợt.\n• rent: thuê.\n• member: hội viên.\n• sole: đế giày.",
+   "transcript": "Man: Victory Sports Centre, hello.\nMegan: Hello. I'd like to rent a badminton court, please.\nMan: Certainly. For which day?\nMegan: Next Wednesday, if possible. We have no school next week.\nMan: We're full on Wednesday, I'm afraid. But there's a free court on Thursday afternoon.\nMegan: Thursday is fine, too. From two to four?\nMan: Yes, that's possible. It costs nine pounds an hour, or six pounds if you're a member.\nMegan: We aren't members. Can we rent rackets, too?\nMan: Yes, they're one pound each. How many do you need?\nMegan: Three, please. I have my own.\nMan: So there are four of you. Good. Please wear shoes with white soles. Black ones leave marks on the floor.\nMegan: Okay. Is there anywhere to eat?\nMan: There's a small shop, but it only sells fruit and water. We want our customers to stay healthy.\nMegan: What a pity! My team plays much better with chocolate.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD09-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan can have the badminton court on ___ afternoon",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there's a free court on Thursday afternoon”",
+     "translationVi": "Megan thuê được sân cầu lông vào chiều thứ Năm.",
+     "speakEn": "Megan can have the badminton court on Thursday afternoon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They will play from two to ___ p.m.",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“From two to four”",
+     "translationVi": "Họ sẽ chơi từ hai đến bốn giờ chiều.",
+     "speakEn": "They will play from two to four p.m."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan has to pay £___ an hour for the court",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It costs nine pounds an hour”",
+     "translationVi": "Megan phải trả chín bảng một giờ thuê sân.",
+     "speakEn": "Megan has to pay £nine an hour for the court"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of rackets she needs to rent: ___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Three, please. I have my own”",
+     "translationVi": "Số vợt cần thuê: ba.",
+     "speakEn": "Number of rackets she needs to rent: three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the soles of their shoes: ___",
+     "accepted": [
+      "white"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“wear shoes with white soles”",
+     "translationVi": "Màu đế giày: trắng.",
+     "speakEn": "Colour of the soles of their shoes: white"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The shop sells water and ___",
+     "accepted": [
+      "fruit"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it only sells fruit and water”",
+     "translationVi": "Quầy bán nước và trái cây.",
+     "speakEn": "The shop sells water and fruit"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• Life không dùng the. • Điều kiện loại 2. • , who. • be got rid of. • put out. • needn't ≠ mustn't. • neither … nor.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• be made to V. • Hardly … when. • imagine V-ing. • hate being V3. • quá khứ tiếp diễn + when.",
    "questions": [
@@ -946,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• imagination. • economical. • collection. • deforestation. • pollution.",
    "questions": [
@@ -1054,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• wish + quá khứ. • Câu hỏi gián tiếp. • although + mệnh đề. • kind enough. • as if he knew.",
    "questions": [
@@ -1135,7 +1393,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• prefer A to B. • name after. • come back from. • apologize for. • at the corner.",
    "questions": [
@@ -1209,7 +1467,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• call out. • by V-ing. • would open. • their own voice. • However,.",
    "questions": [
@@ -1289,7 +1547,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Sơ cứu tai nạn: đọc kĩ hành động và lí do của Diệu.",
    "questions": [
@@ -1454,7 +1712,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• in spite of. • How long have you. • regret not V-ing. • Unless. • would rather … than.",
    "questions": [
@@ -1574,7 +1832,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• unless. • suggest V-ing. • whose. • the first time + hoàn thành. • were made homeless by.",
    "questions": [

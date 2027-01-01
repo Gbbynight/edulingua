@@ -3,12 +3,270 @@
  "title": "Bộ đề 31 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Jake nói chuyện về buổi trông em. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• bake: nướng bánh.\n• twins: cặp song sinh.\n• hide-and-seek: trốn tìm.\n• whistle: cái còi.\n• flour: bột mì.",
+   "transcript": "Jake: You look like a ghost, Grace! Why is your face white?\nGrace: It's flour. I was looking after the twins next door this afternoon.\nJake: How old are they?\nGrace: They're four, and they never stop. First they wanted to bake a cake, so we did.\nJake: And how was it?\nGrace: We never finished it. They threw the flour at each other. Then they wanted to play hide-and-seek.\nJake: That's a quiet game.\nGrace: Too quiet! I found Billy quickly, but I couldn't find Bobby anywhere. I looked for him for half an hour.\nJake: Were you worried?\nGrace: Terribly! I was going to call their mother. Then I heard somebody laughing in the washing basket.\nJake: Clever boy! Did their mother pay you?\nGrace: Yes, fifteen pounds. And when she saw the kitchen, she gave me five more.\nJake: Will you do it again?\nGrace: On Friday. But this time we're going to the park, and I'm taking a whistle.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD31-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Grace's face white?",
+     "options": [
+      "There is flour on it.",
+      "She is ill.",
+      "She is scared.",
+      "She has painted it."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's flour”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Jake ví cô như con ma."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao mặt Grace trắng? – Dính bột mì.",
+     "speakEn": "Why is Grace's face white? There is flour on it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to the cake?",
+     "options": [
+      "It burned.",
+      "They didn't finish it.",
+      "The boys ate it.",
+      "The mother threw it away."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We never finished it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với cái bánh? – Họ không làm xong.",
+     "speakEn": "What happened to the cake? They didn't finish it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was Bobby hiding?",
+     "options": [
+      "In the kitchen cupboard",
+      "Under a bed",
+      "In a basket",
+      "In the garden"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“somebody laughing in the washing basket”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bếp là nơi bị bừa bột mì."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bobby trốn ở đâu? – Trong giỏ đồ giặt.",
+     "speakEn": "Where was Bobby hiding? In a basket."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much money did Grace get in all?",
+     "options": [
+      "£15",
+      "£10",
+      "£5",
+      "£20"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she gave me five more”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mười lăm bảng là tiền lúc đầu."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Năm bảng là tiền thêm."
+      }
+     ],
+     "translationVi": "Grace nhận tất cả bao nhiêu tiền? – Hai mươi bảng.",
+     "speakEn": "How much money did Grace get in all? £20."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where will Grace take the twins on Friday?",
+     "options": [
+      "To the swimming pool",
+      "To the park",
+      "To her house",
+      "To the zoo"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“this time we're going to the park”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Thứ Sáu Grace sẽ đưa hai bé đi đâu? – Ra công viên.",
+     "speakEn": "Where will Grace take the twins on Friday? To the park."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một chị phát thanh viên đọc thông báo ở nhà ga. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• coach: toa tàu.\n• platform: sân ga.\n• luggage: hành lí.\n• journey: chuyến đi.\n• track: đường ray.",
+   "transcript": "Woman: Good evening. This is an announcement for all passengers.\nWoman: The train to Brighton is late tonight. It will now leave at twenty to nine from platform seven, and not from platform two.\nWoman: We're very sorry. There's a cow on the track, and it doesn't want to move. A farmer is talking to it now.\nWoman: If you have a ticket for this train, you can get a free cup of tea at the station café. Just show your ticket.\nWoman: The train to Oxford is on time. Please remember that it has only three coaches today, so some of you may have to stand.\nWoman: Somebody has left a violin in the waiting room. It's in a black case. Please come to the ticket office and get it.\nWoman: The office closes at ten tonight.\nWoman: Please keep your luggage with you, and don't run on the platform.\nWoman: And here's some good news. The cow has gone home. Thank you for waiting, and have a pleasant journey.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD31-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The train to Brighton leaves from platform ___",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“from platform seven”",
+     "translationVi": "Tàu đi Brighton rời từ sân ga số bảy.",
+     "speakEn": "The train to Brighton leaves from platform seven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The train is late because of a ___",
+     "accepted": [
+      "cow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a cow on the track”",
+     "translationVi": "Tàu trễ vì một con bò.",
+     "speakEn": "The train is late because of a cow"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Show your ticket and get a free cup of ___",
+     "accepted": [
+      "tea"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a free cup of tea”",
+     "translationVi": "Đưa vé ra để nhận một cốc trà miễn phí.",
+     "speakEn": "Show your ticket and get a free cup of tea"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The train to Oxford has only ___ coaches",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it has only three coaches today”",
+     "translationVi": "Tàu đi Oxford chỉ có ba toa.",
+     "speakEn": "The train to Oxford has only three coaches"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Found in the waiting room: a ___",
+     "accepted": [
+      "violin"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Somebody has left a violin”",
+     "translationVi": "Đồ tìm thấy ở phòng chờ: một cây vĩ cầm.",
+     "speakEn": "Found in the waiting room: a violin"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ticket office closes at ___ p.m.",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The office closes at ten tonight”",
+     "translationVi": "Phòng vé đóng cửa lúc mười giờ tối.",
+     "speakEn": "The ticket office closes at ten p.m."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• compulsory. • well known for. • whether … or not. • much better. • look as if. • mild. • used to V. • throughout. • twice a day.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• was painted ago. • have taken already. • be allowed to V. • is joining. • Điều kiện loại 2.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• attractive. • representative. • complain. • atmosphere. • unfortunately.",
    "questions": [
@@ -1056,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• a little sugar. • if. • in the newspaper. • know the area well. • in perfect condition.",
    "questions": [
@@ -1130,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in love with. • pay for. • apart from. • in the future. • at sea.",
    "questions": [
@@ -1203,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• a room with a view. • not … either. • who. • interesting. • I would be grateful if.",
    "questions": [
@@ -1368,7 +1626,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Apollo 11: sự cố, nguyên nhân, nghĩa bóng.",
    "questions": [
@@ -1533,7 +1791,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• better than. • will be built. • If only + V2. • Despite V-ing. • spend time V-ing.",
    "questions": [
@@ -1625,7 +1883,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• I would be grateful if. • too … to V. • should be V3. • the first … to V. • Whatever happens.",
    "questions": [
