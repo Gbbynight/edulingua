@@ -48,4 +48,4 @@ Máy dùng chung: nhớ **đăng xuất** sau khi học.
 ## 5. Kỹ thuật
 - Manifest: `src/app/manifest.ts`. Biểu tượng: `public/icons/` (tạo bằng `npx tsx scripts/make-icons.ts`).
 - Gói học liệu: API `GET /api/v1/stories/<slug>/pack` (chỉ nội dung). Phía trình duyệt: `src/lib/offline-packs.ts` (IndexedDB `edulingua-packs` + Cache `edulingua-packs-audio`).
-- Khi sửa `public/sw.js`, tăng `VERSION` để máy học sinh nhận bản mới.
+- Khi sửa `public/sw.js`, máy học sinh chỉ nhận đúng bản mới nếu `VERSION` tăng cùng lúc. `npm run release` làm việc này ở nhánh phát hành; không tự sửa `VERSION` trong PR (xem `changes/README.md`).

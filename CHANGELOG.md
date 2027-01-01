@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## [0.21.3] – 01/01/2027 – Quy trình làm nhiều PR cùng lúc
+- Mỗi PR ghi thay đổi vào một tệp riêng trong `changes/`; mỗi đợt gom các PR vào một nhánh phát hành, `npm run release` đổi số phiên bản một lần. Không đổi giao diện, không có migration.
+
 ## [0.21.2] – 01/01/2027 – Sửa câu chữ mục từ vựng
 - Trang "Cách học từ vựng": viết lại câu "tiếng Anh phải có to" dễ đọc nhầm là thiếu chữ, in đậm từ tiếng Anh nằm giữa câu tiếng Việt, giải thích chữ viết tắt sth và sb.
 - Tám mẹo nhớ ở lớp 6, 8, 9 đặt từ tiếng Anh trong ngoặc kép. Không đổi từ, nghĩa hay đáp án. Không có migration.

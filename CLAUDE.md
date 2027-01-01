@@ -39,5 +39,15 @@ Tài liệu này dành cho mọi lập trình viên/AI tham gia dự án. Đọc
 3. Viết test (unit/integration/E2E) cho hành vi mới, đặc biệt phân quyền.
 4. Chạy: `npm run lint && npm run typecheck && npm test && npm run build && npm run test:e2e`.
 5. **Rà soát độc lập trước khi mở PR:** giao cho một agent riêng (chưa thấy quá trình làm) đọc diff để tìm lỗi logic, lỗ hổng bảo mật/phân quyền, sai nội dung học liệu (đáp án, giải thích, tiếng Anh) và lỗi giao diện (tràn chữ, tương phản, điện thoại 390px). Sửa hết lỗi xác nhận được; ghi tóm tắt kết quả rà soát vào mô tả PR. Không cài công cụ/skill bên ngoài cho bước này.
-6. Cập nhật `PROGRESS.md` (kết quả kiểm thử, cái đã chạy thật, cái còn thiếu) và `CHANGELOG.md`.
+6. Thêm một tệp vào `changes/` ghi nội dung cho `CHANGELOG.md` và `PROGRESS.md` (kết quả kiểm thử, cái đã chạy thật, cái còn thiếu). Tên tệp, định dạng: `changes/README.md`. **Không sửa trực tiếp** hai tệp đó, cũng không đổi số phiên bản.
 7. Báo cáo trung thực: đã xong / chưa xong / hạn chế kỹ thuật.
+
+## 6. Làm nhiều phiên cùng lúc
+Người dùng thường chạy 2–3 phiên AI song song. Để không xung đột:
+- **Mặc định mọi phiên là phiên nội dung:** làm đúng mảng được giao, hoàn tất PR (kể cả rà soát ở mục 5) rồi dừng và báo người dùng. Không tự gộp.
+- **Báo chỗ trước khi làm:** lấy `main` mới nhất, xem các PR đang mở, rồi mở ngay một PR nháp (draft) ghi rõ sẽ sửa bài, trang nào và có đổi CSDL không. Trùng với PR đang mở thì báo người dùng trước khi làm. Xong việc thì xem lại lần nữa rồi chuyển PR sang sẵn sàng.
+- **Mỗi PR một phiên phụ trách.** Không đẩy lên nhánh của phiên khác. Nhánh của mình có commit lạ trên GitHub thì dừng lại, báo người dùng; không ghi đè.
+- **Không sửa trong PR nội dung:** số phiên bản ở `package.json`, `package-lock.json`, `public/sw.js`; `CHANGELOG.md`; `PROGRESS.md`. Chỉ `npm run release` sửa các chỗ này.
+- **Không cần cập nhật nhánh mỗi khi `main` đổi.** Phiên gộp sẽ ghép và kiểm tra chung.
+- **Giảm chỗ dễ đụng:** chức năng mới đặt ở tệp mới; kiểm thử E2E mới đặt ở tệp `e2e/*.spec.ts` riêng thay vì nối vào cuối tệp cũ. Tệp do `build.py` sinh ra mà xung đột thì ghép phần nguồn rồi chạy lại `build.py`, không ghép tay.
+- **Khi người dùng yêu cầu gộp hoặc đưa lên trang,** phiên nhận yêu cầu làm phiên gộp cho đúng các PR được nêu, dù chỉ một PR, và làm đủ các bước phát hành trong `changes/README.md`. Còn PR khác cũng sẵn sàng thì hỏi có đưa vào cùng đợt không.
