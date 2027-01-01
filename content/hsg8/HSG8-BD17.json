@@ -3,12 +3,272 @@
  "title": "Bộ đề 17 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Harry nói chuyện về lễ cưới ở vùng cao. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• wedding: đám cưới.\n• guest: khách mời.\n• silver: bạc.\n• sticky rice: xôi.\n• custom: phong tục.",
+   "transcript": "Harry: How was your cousin's wedding, Ruby?\nRuby: Wonderful, but I'm still tired. It went on for two days!\nHarry: Two days? Our weddings are usually over in three hours.\nRuby: My cousin married a man from a mountain village. They have different customs there.\nHarry: Like what?\nRuby: Well, the bride wore a black dress. I thought that was strange, but it was covered with silver, and it was the most beautiful dress I've ever seen.\nHarry: Was the food good?\nRuby: Excellent. We had sticky rice in five colours. They make the colours from plants.\nHarry: And what present did you give?\nRuby: My parents gave them money, as we do here. But most of the guests brought rice or chickens. My cousin now has thirty-two chickens!\nHarry: Where does she keep them?\nRuby: That's the problem. They live in a flat in the city. So yesterday my uncle drove all the chickens to my grandparents' farm.\nHarry: That must have been a noisy trip.\nRuby: It was. And when he came home, there was an egg on his seat.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD17-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long was the wedding?",
+     "options": [
+      "Two days",
+      "Three hours",
+      "One day",
+      "Five days"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It went on for two days”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đó là đám cưới ở chỗ Harry."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Năm là số màu của xôi."
+      }
+     ],
+     "translationVi": "Đám cưới kéo dài bao lâu? – Hai ngày.",
+     "speakEn": "How long was the wedding? Two days."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ruby think of the dress in the end?",
+     "options": [
+      "It was too heavy.",
+      "It was too simple.",
+      "It was beautiful.",
+      "It was old."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the most beautiful dress I've ever seen”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Váy phủ đầy bạc."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Cuối cùng Ruby nghĩ gì về chiếc váy? – Nó rất đẹp.",
+     "speakEn": "What did Ruby think of the dress in the end? It was beautiful."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was special about the rice?",
+     "options": [
+      "It was very spicy.",
+      "It was cooked with chicken.",
+      "It was black.",
+      "It had different colours."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“sticky rice in five colours”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Màu đen là màu váy."
+      }
+     ],
+     "translationVi": "Món xôi có gì đặc biệt? – Nó có nhiều màu.",
+     "speakEn": "What was special about the rice? It had different colours."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ruby's parents give?",
+     "options": [
+      "Rice",
+      "Money",
+      "Chickens",
+      "Silver"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My parents gave them money”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Gạo là quà của khách khác."
+      },
+      {
+       "index": 2,
+       "why": "Gà là quà của khách khác."
+      },
+      {
+       "index": 3,
+       "why": "Bạc ở trên váy cô dâu."
+      }
+     ],
+     "translationVi": "Bố mẹ Ruby tặng gì? – Tiền.",
+     "speakEn": "What did Ruby's parents give? Money."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the uncle take the chickens away?",
+     "options": [
+      "They were ill.",
+      "He wanted to sell them.",
+      "The neighbours complained.",
+      "The couple had no place for them."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They live in a flat in the city”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao người chú chở gà đi? – Hai vợ chồng không có chỗ nuôi.",
+     "speakEn": "Why did the uncle take the chickens away? The couple had no place for them."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Leo gọi điện xin việc phát báo. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• deliver: phát, giao.\n• newspaper: báo.\n• earn: kiếm tiền.\n• holiday job: việc làm trong kì nghỉ.\n• bark: sủa.",
+   "transcript": "Mrs Park: Morning News, Mrs Park speaking.\nLeo: Good morning. My name's Leo Grant. I saw your advertisement for a paper boy.\nMrs Park: Oh, good. How old are you, Leo?\nLeo: I'm fourteen. Is that old enough?\nMrs Park: Yes, you have to be at least thirteen. Can you get up early?\nLeo: No problem. What time do I have to start?\nMrs Park: At six. You'll need to finish before school.\nLeo: How many houses are there?\nMrs Park: About forty. It's all in one area, near the station.\nLeo: And how much can I earn?\nMrs Park: We pay twenty-five pounds a week. And on Sundays you don't work.\nLeo: That sounds great. Do I need a bike?\nMrs Park: It helps, but you can walk, too. We'll give you a bag and a raincoat.\nLeo: When can I start?\nMrs Park: Come to my office tomorrow afternoon. Oh, and one more question. Do you like dogs?\nLeo: I love them. Why?\nMrs Park: That's good. The last boy didn't, and there are eleven on that street.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD17-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leo is ___ years old",
+     "accepted": [
+      "fourteen",
+      "14"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm fourteen”",
+     "translationVi": "Leo mười bốn tuổi.",
+     "speakEn": "Leo is fourteen years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leo has to start work at ___ a.m.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At six. You'll need to finish before school”",
+     "translationVi": "Leo phải bắt đầu làm lúc sáu giờ sáng.",
+     "speakEn": "Leo has to start work at six a.m."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of houses for the newspapers: about ___",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About forty”",
+     "translationVi": "Số nhà phải phát báo: khoảng bốn mươi.",
+     "speakEn": "Number of houses for the newspapers: about forty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The houses are near the ___",
+     "accepted": [
+      "station"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“near the station”",
+     "translationVi": "Các ngôi nhà ở gần nhà ga.",
+     "speakEn": "The houses are near the station"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Pay for the paper boy: £___ a week",
+     "accepted": [
+      "twenty-five",
+      "25",
+      "twenty five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We pay twenty-five pounds a week”",
+     "translationVi": "Tiền công: hai mươi lăm bảng một tuần.",
+     "speakEn": "Pay for the paper boy: £twenty-five a week"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They will give Leo a bag and a ___",
+     "accepted": [
+      "raincoat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a bag and a raincoat”",
+     "translationVi": "Họ sẽ phát cho Leo một cái túi và một áo mưa.",
+     "speakEn": "They will give Leo a bag and a raincoat"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• themselves. • better khi so sánh hai thứ. • V3 rút gọn. • the less furniture. • whose. • get used to V-ing. • Neither does. • not any longer. • be about to V.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• Hardly had S V3. • the longest … ever read. • be known to V. • mind V-ing. • ever since + hoàn thành.",
    "questions": [
@@ -947,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• association. • memory. • strength. • impatient. • condition.",
    "questions": [
@@ -1056,7 +1316,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• five-storey. • the last person to V. • prevent from. • would rather S had V3. • tastes.",
    "questions": [
@@ -1133,7 +1393,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• prefer A to B. • allergic to. • except on. • divide into. • put up with.",
    "questions": [
@@ -1208,7 +1468,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• each year. • carry. • crazy. • so much poison. • each other.",
    "questions": [
@@ -1373,7 +1633,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Thư kể chuyện sửa nhà: giọng hài hước, chú ý suy luận.",
    "questions": [
@@ -1538,7 +1798,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• the most … ever. • such a … that. • Despite + N. • no longer. • asked if she had V3.",
    "questions": [
@@ -1640,7 +1900,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• thank you for. • in bad condition. • decide to V. • be able to. • V-ing rút gọn.",
    "questions": [

@@ -3,12 +3,269 @@
  "title": "Bộ đề 13 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Sam nói chuyện về chiếc đèn lồng Trung thu. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• lantern: đèn lồng.\n• bamboo: tre.\n• burn: cháy.\n• paper: giấy.\n• glue: keo dán.",
+   "transcript": "Sam: What a strange lantern, Kate! Is it a fish or a boat?\nKate: It's a dragon, thank you very much! I made it myself for the Moon Festival.\nSam: Sorry! It's very colourful. How did you make it?\nKate: My grandfather cut the bamboo for me, and I did the rest. The paper comes from old birthday presents.\nSam: How long did it take you?\nKate: The first one took a whole week. Then my brother sat on it. I made this one in two evenings.\nSam: I usually buy a plastic one at the market. It has lights and music.\nKate: I know those. They're cheap, but they break after a day, and the music makes my grandmother crazy.\nSam: That's true. Mine stopped singing last year before we got to the end of the street.\nKate: Why don't you make one with me? We still have some bamboo.\nSam: I'd love to, but I'm terrible with my hands. My last model plane looked like a shoe.\nKate: Don't worry. Make a shoe lantern, then! Nobody else will have one.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD13-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Kate's lantern?",
+     "options": [
+      "A fish",
+      "A boat",
+      "A plane",
+      "A dragon"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's a dragon”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sam đoán là cá nhưng sai."
+      },
+      {
+       "index": 1,
+       "why": "Sam đoán là thuyền nhưng sai."
+      },
+      {
+       "index": 2,
+       "why": "Máy bay là mô hình của Sam."
+      }
+     ],
+     "translationVi": "Đèn lồng của Kate hình gì? – Một con rồng.",
+     "speakEn": "What is Kate's lantern? A dragon."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Kate use for the paper?",
+     "options": [
+      "Newspapers",
+      "Pages from a school book",
+      "Old wrapping paper",
+      "New paper from the market"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The paper comes from old birthday presents”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ở chợ Sam mua đèn nhựa."
+      }
+     ],
+     "translationVi": "Kate dùng giấy gì? – Giấy gói quà cũ.",
+     "speakEn": "What did Kate use for the paper? Old wrapping paper."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Kate's first lantern?",
+     "options": [
+      "Her brother sat on it.",
+      "It burned.",
+      "She sold it.",
+      "Her grandfather took it."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then my brother sat on it”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ông chỉ cắt tre giúp cô."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với chiếc đèn đầu tiên? – Em trai ngồi lên nó.",
+     "speakEn": "What happened to Kate's first lantern? Her brother sat on it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Kate say about plastic lanterns?",
+     "options": [
+      "They are too expensive.",
+      "They don't last long.",
+      "They are too big.",
+      "They are beautiful."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they break after a day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô nói chúng rẻ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Kate nói gì về đèn lồng nhựa? – Chúng không bền.",
+     "speakEn": "What does Kate say about plastic lanterns? They don't last long."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Sam want to make a lantern at first?",
+     "options": [
+      "He has no time.",
+      "He has no bamboo.",
+      "He has already bought one.",
+      "He isn't good at making things."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm terrible with my hands”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Kate còn tre cho cậu."
+      },
+      {
+       "index": 2,
+       "why": "Cậu thường mua nhưng không nói là đã mua."
+      }
+     ],
+     "translationVi": "Vì sao lúc đầu Sam không muốn làm đèn? – Cậu không khéo tay.",
+     "speakEn": "Why doesn't Sam want to make a lantern at first? He isn't good at making things."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Noah gọi điện đến phòng khám nha khoa. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• dentist: nha sĩ.\n• toothache: đau răng.\n• appointment: lịch hẹn.\n• sweet: kẹo.\n• hurt: đau.",
+   "transcript": "Receptionist: Smile Dental Clinic, good morning.\nNoah: Good morning. My name's Noah Price. I've got a toothache, and I'd like to see the dentist.\nReceptionist: Oh dear. When did it start?\nNoah: On Sunday night. I ate some nuts, and then it began to hurt.\nReceptionist: Is it a top tooth or a bottom one?\nNoah: A bottom one, on the left.\nReceptionist: I see. Doctor Chen is busy today, but she can see you tomorrow at a quarter to four. Is that all right?\nNoah: I finish school at half past three, so yes.\nReceptionist: How old are you, Noah?\nNoah: I'm thirteen.\nReceptionist: Then you have to come with a parent, please.\nNoah: My mum will come with me. What can I do tonight? It really hurts.\nReceptionist: Don't eat anything hot or sweet, and put some ice on your face.\nNoah: Ice cream is cold. Can I eat that?\nReceptionist: Nice try, Noah. Have some soup when it has cooled down.\nNoah: All right. Is Doctor Chen friendly?\nReceptionist: Very. She's my sister. She only shouts at me.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD13-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Noah's toothache started on ___ night",
+     "accepted": [
+      "Sunday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On Sunday night”",
+     "translationVi": "Noah bắt đầu đau răng vào tối Chủ nhật.",
+     "speakEn": "Noah's toothache started on Sunday night"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It started after he ate some ___",
+     "accepted": [
+      "nuts"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I ate some nuts”",
+     "translationVi": "Cậu bắt đầu đau sau khi ăn hạt.",
+     "speakEn": "It started after he ate some nuts"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bad tooth is on the ___",
+     "accepted": [
+      "left"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A bottom one, on the left”",
+     "translationVi": "Chiếc răng đau ở bên trái.",
+     "speakEn": "The bad tooth is on the left"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "He will see the dentist at a quarter to ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“tomorrow at a quarter to four”",
+     "translationVi": "Cậu sẽ gặp nha sĩ lúc bốn giờ kém mười lăm.",
+     "speakEn": "He will see the dentist at a quarter to four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Noah is ___ years old",
+     "accepted": [
+      "thirteen",
+      "13"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm thirteen”",
+     "translationVi": "Noah mười ba tuổi.",
+     "speakEn": "Noah is thirteen years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tonight he should put some ___ on his face",
+     "accepted": [
+      "ice"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“put some ice on your face”",
+     "translationVi": "Tối nay cậu nên chườm đá lên mặt.",
+     "speakEn": "Tonight he should put some ice on his face"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• mind V-ing. • effect on. • hospitable. • ethnic minority. • more happily. • wish + quá khứ. • composer. • Điều kiện loại 1, 3.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• enjoy V-ing. • Have you ever V3. • used to V. • was built. • be into V-ing.",
    "questions": [
@@ -945,7 +1202,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• peaceful. • helpful. • minority. • colourful. • activity.",
    "questions": [
@@ -1054,7 +1311,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• quieter. • not as … as. • hate V-ing. • the most. • which chỉ vật.",
    "questions": [
@@ -1130,7 +1387,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• look up at. • fond of. • on hot days. • look at. • busy with.",
    "questions": [
@@ -1205,7 +1462,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• take part in. • once a month. • something to see. • tell sb about. • begin with.",
    "questions": [
@@ -1286,7 +1543,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Chuyển về quê: cảm xúc thay đổi theo thời gian; chú ý câu đùa ở cuối.",
    "questions": [
@@ -1451,7 +1708,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• bigger than. • fond of. • cheaper than. • wish + quá khứ. • has been grown.",
    "questions": [
@@ -1578,7 +1835,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• adore V-ing. • much fresher than that in. • in your free time. • V-ing helps. • by hand.",
    "questions": [

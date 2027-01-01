@@ -3,12 +3,269 @@
  "title": "Bộ đề 14 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Luke nói chuyện về việc đi học bằng xe đạp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• traffic jam: tắc đường.\n• exercise: tập thể dục.\n• lock: khóa.\n• uphill: lên dốc.\n• stolen: bị lấy trộm.",
+   "transcript": "Luke: Good morning, Emma. You're early today. Did your mum drive faster than usual?\nEmma: No, I came by bike. I've been doing it since the beginning of the month.\nLuke: But you live six kilometres away!\nEmma: I know. By car it takes forty minutes, because there's always a traffic jam at the bridge. By bike I need only twenty-five.\nLuke: Really? Is the road safe?\nEmma: I don't use the main road. There's a small one along the river. It's longer, but there are no cars.\nLuke: And what does your mum think?\nEmma: She worried at first, so she followed me in the car for three days. Then she got bored, because she was always behind me.\nLuke: I'd like to try it, too, but I live on top of a hill.\nEmma: Then you can fly to school in the morning!\nLuke: Yes, and push my bike for an hour in the afternoon. No, thanks.\nEmma: Come on! Think of the exercise. And you can have dinner at my house on the way.\nLuke: Now you're talking. What time is dinner?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD14-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Emma start cycling to school?",
+     "options": [
+      "Yesterday",
+      "Three days ago",
+      "At the beginning of this month",
+      "Last year"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“since the beginning of the month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Ba ngày là thời gian mẹ đi theo."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Emma bắt đầu đạp xe đi học khi nào? – Đầu tháng này.",
+     "speakEn": "When did Emma start cycling to school? At the beginning of this month."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the car slow?",
+     "options": [
+      "There is too much traffic.",
+      "Emma's mother drives carefully.",
+      "The road is very long.",
+      "The car is old."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there's always a traffic jam at the bridge”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Đường ven sông mới là đường dài hơn."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao đi ô tô chậm? – Đường quá đông xe.",
+     "speakEn": "Why is the car slow? There is too much traffic."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Emma like the river road?",
+     "options": [
+      "It is shorter.",
+      "It is beautiful.",
+      "It goes past Luke's house.",
+      "There are no cars."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's longer, but there are no cars”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đường đó dài hơn."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Luke sống trên đồi."
+      }
+     ],
+     "translationVi": "Vì sao Emma thích đường ven sông? – Không có ô tô.",
+     "speakEn": "Why does Emma like the river road? There are no cars."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Emma's mother follow her?",
+     "options": [
+      "She was bored.",
+      "She was worried.",
+      "She wanted to exercise.",
+      "She worked near the school."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She worried at first”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Về sau mẹ mới thấy chán."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao mẹ Emma đi theo cô? – Mẹ lo lắng.",
+     "speakEn": "Why did Emma's mother follow her? She was worried."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Luke's problem?",
+     "options": [
+      "The way home is uphill.",
+      "He can't ride a bike.",
+      "He lives too near the school.",
+      "His bike is broken."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“push my bike for an hour in the afternoon”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Khó khăn của Luke là gì? – Đường về nhà phải leo dốc.",
+     "speakEn": "What is Luke's problem? The way home is uphill."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một huấn luyện viên dặn các bạn trước ngày hội thể thao. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• sports day: ngày hội thể thao.\n• running race: thi chạy.\n• rope: dây thừng.\n• medal: huy chương.\n• stretch: khởi động, giãn cơ.",
+   "transcript": "Coach: Right, everybody, sit down and listen. Our sports day is next Friday, and I want you all to be ready.\nCoach: We'll start at half past eight, so please have a good breakfast at home. No crisps, please. Eat some eggs or some rice.\nCoach: The running races come first. Each class can send four runners.\nCoach: After that there's the long jump. Last year somebody lost a tooth there, so please keep your mouth closed.\nCoach: Parents can come, too. They'll sit under the trees, and we'll sell them cold lemonade.\nCoach: At eleven o'clock we'll pull the rope. This year the teachers will have a team as well, and we've been practising secretly.\nCoach: Every winner will get a medal, and the best class will get a day at the water park.\nCoach: Wear your white T-shirts, not the blue ones. The blue ones are for the other school.\nCoach: If it rains, we'll do everything one week later. Any questions? No? Then why are you still sitting? Run!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD14-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sports day is next ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our sports day is next Friday”",
+     "translationVi": "Ngày hội thể thao là thứ Sáu tuần sau.",
+     "speakEn": "Sports day is next Friday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sports day starts at half past ___",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We'll start at half past eight”",
+     "translationVi": "Ngày hội bắt đầu lúc tám giờ rưỡi.",
+     "speakEn": "Sports day starts at half past eight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each class can send ___ runners",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Each class can send four runners”",
+     "translationVi": "Mỗi lớp cử được bốn người chạy.",
+     "speakEn": "Each class can send four runners"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Drink for the parents: cold ___",
+     "accepted": [
+      "lemonade"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll sell them cold lemonade”",
+     "translationVi": "Đồ uống cho phụ huynh: nước chanh lạnh.",
+     "speakEn": "Drink for the parents: cold lemonade"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At eleven they will pull the ___",
+     "accepted": [
+      "rope"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At eleven o'clock we'll pull the rope”",
+     "translationVi": "Lúc mười một giờ họ sẽ kéo co.",
+     "speakEn": "At eleven they will pull the rope"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the T-shirts to wear: ___",
+     "accepted": [
+      "white"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Wear your white T-shirts”",
+     "translationVi": "Màu áo phải mặc: trắng.",
+     "speakEn": "Colour of the T-shirts to wear: white"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• ar thường đọc /ɑː/ (star); đọc /ɔː/ sau w, qu (award, quarter).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• everyone … aren't they. • V3 rút gọn. • compost. • in the end. • keep in touch with. • re- = again. • keep sb V-ing. • so … that.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• by V-ing. • was being V3. • detest V-ing. • haven't written for. • happy to V.",
    "questions": [
@@ -946,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• recycle. • construction. • easily. • manager. • nervous.",
    "questions": [
@@ -1054,7 +1311,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• must V. • congratulations on. • too … to. • busy V-ing. • for the night.",
    "questions": [
@@ -1127,7 +1384,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• thank you for. • turn out. • get on with. • put sb up. • fill in.",
    "questions": [
@@ -1202,7 +1459,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• them. • collected. • more than. • writing. • whose idea.",
    "questions": [
@@ -1367,7 +1624,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Mẹo ghi nhớ bằng hình ảnh: hiểu nguyên lí và ví dụ.",
    "questions": [
@@ -1532,7 +1789,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• was being V3. • have been married for. • have no difficulty V-ing. • not tall enough. • suggest V-ing.",
    "questions": [
@@ -1629,7 +1886,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• have just V3. • The reason … is to V. • so that. • should be reused. • the only … who.",
    "questions": [

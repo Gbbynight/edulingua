@@ -3,12 +3,269 @@
  "title": "Bộ đề 18 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Chloe và Dad nói chuyện về tiền tiêu vặt. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pocket money: tiền tiêu vặt.\n• save: tiết kiệm.\n• concert: buổi hòa nhạc.\n• wash: rửa.\n• fair: công bằng.",
+   "transcript": "Chloe: Dad, can I have my pocket money early this week?\nDad: Again? It's only Tuesday, Chloe. What happened to last week's money?\nChloe: I spent it on a present for Mum. But please don't tell her.\nDad: That's sweet of you. And what do you need the money for now?\nChloe: There's a concert on Saturday, and all my friends are going. The ticket is twelve pounds.\nDad: You get five pounds a week. So you want more than two weeks' money.\nChloe: I could wash the car.\nDad: You washed it last month, and now one of the windows doesn't close.\nChloe: Sorry about that. I could paint the garden fence, then.\nDad: Now that's an idea. Your mother has been asking me to do it since spring.\nChloe: So is it a deal? The fence for the ticket?\nDad: It's a deal. But you have to finish it before Saturday.\nChloe: Thanks, Dad! And how will I get home after the concert?\nDad: I'll pick you up. That's another five pounds, please.\nChloe: Very funny, Dad.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD18-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Chloe buy last week?",
+     "options": [
+      "A present",
+      "A ticket",
+      "Some paint",
+      "Some food"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I spent it on a present for Mum”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Vé thì cô chưa mua."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tuần trước Chloe mua gì? – Một món quà.",
+     "speakEn": "What did Chloe buy last week? A present."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much pocket money does Chloe get every week?",
+     "options": [
+      "Ten pounds",
+      "Twelve pounds",
+      "Five pounds",
+      "Two pounds"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You get five pounds a week”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Mười hai bảng là giá vé."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Mỗi tuần Chloe được bao nhiêu tiền tiêu vặt? – Năm bảng.",
+     "speakEn": "How much pocket money does Chloe get every week? Five pounds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What went wrong when Chloe washed the car?",
+     "options": [
+      "The seats got wet.",
+      "A window broke.",
+      "She lost the key.",
+      "She used all the water."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“now one of the windows doesn't close”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra khi Chloe rửa xe? – Một cửa kính bị hỏng.",
+     "speakEn": "What went wrong when Chloe washed the car? A window broke."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Chloe do for her father?",
+     "options": [
+      "Wash the car",
+      "Clean the windows",
+      "Cook dinner",
+      "Paint the fence"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The fence for the ticket”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố không muốn cô rửa xe nữa."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chloe sẽ làm gì cho bố? – Sơn hàng rào.",
+     "speakEn": "What will Chloe do for her father? Paint the fence."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How will Chloe get home from the concert?",
+     "options": [
+      "By car with her father",
+      "By bus with her friends",
+      "On foot",
+      "By taxi"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll pick you up”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chloe về nhà sau buổi hòa nhạc thế nào? – Bố đón bằng ô tô.",
+     "speakEn": "How will Chloe get home from the concert? By car with her father."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một cô nhân viên đài khí tượng nói về cách chuẩn bị cho bão. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• flood: lũ lụt.\n• torch: đèn pin.\n• battery: pin.\n• neighbour: hàng xóm.\n• emergency: tình huống khẩn cấp.",
+   "transcript": "Woman: Good evening. A storm is coming, and here is some advice for everyone who lives near the coast.\nWoman: The storm will arrive tomorrow night, at about eleven. So you have one day to get ready.\nWoman: First, bring in everything from your garden. Strong wind can carry a chair or even a table.\nWoman: Keep enough food and water for three days. Remember to buy food that you can eat cold, because there may be no electricity.\nWoman: Put a torch next to your bed, and check the batteries. Please don't use candles. Last year two houses burned down because of them.\nWoman: Charge your phone, and only use it for important calls. The emergency number is easy to remember. It's one one five.\nWoman: If the water comes into your house, go upstairs and wait for help. Don't try to drive.\nWoman: And please think of your neighbours. If an old person lives alone in your street, knock on the door today.\nWoman: Stay inside, stay together and stay safe.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD18-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The storm will arrive tomorrow night at about ___",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“tomorrow night, at about eleven”",
+     "translationVi": "Bão sẽ đến tối mai, khoảng mười một giờ.",
+     "speakEn": "The storm will arrive tomorrow night at about eleven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Keep enough food and water for ___ days",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“food and water for three days”",
+     "translationVi": "Trữ đủ thức ăn và nước cho ba ngày.",
+     "speakEn": "Keep enough food and water for three days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Put a ___ next to your bed",
+     "accepted": [
+      "torch"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Put a torch next to your bed”",
+     "translationVi": "Đặt một chiếc đèn pin cạnh giường.",
+     "speakEn": "Put a torch next to your bed"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Because of fire, don't use ___",
+     "accepted": [
+      "candles"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please don't use candles”",
+     "translationVi": "Để tránh cháy, đừng dùng nến.",
+     "speakEn": "Because of fire, don't use candles"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "If water comes into the house, go ___",
+     "accepted": [
+      "upstairs"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“go upstairs and wait for help”",
+     "translationVi": "Nếu nước vào nhà, hãy lên tầng trên.",
+     "speakEn": "If water comes into the house, go upstairs"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In your street, help an old person who lives ___",
+     "accepted": [
+      "alone"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“If an old person lives alone”",
+     "translationVi": "Hãy giúp người già sống một mình trên phố.",
+     "speakEn": "In your street, help an old person who lives alone"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• or thường đọc /ɔː/ (sport); đọc /ɜː/ sau w (work, world).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• package holiday. • much better. • What's she like? • But for. • whereas. • evaporate. • reward. • provided that. • must have V3.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• if + have V3. • intention of V-ing. • By + quá khứ hoàn thành. • need V-ing. • Listen! + tiếp diễn.",
    "questions": [
@@ -948,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• able to. • thousands of. • building. • lives. • imitation.",
    "questions": [
@@ -1056,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• nothing in common. • by whom. • such a long time. • succeed in V-ing. • that thay danh từ số ít.",
    "questions": [
@@ -1129,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• get on with. • wait for. • famous for. • at the end of. • exchange for.",
    "questions": [
@@ -1203,7 +1460,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• still. • when. • nothing works. • a problem for. • since 1992.",
    "questions": [
@@ -1292,7 +1549,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Vì sao ngựa vằn có sọc: giả thuyết – thí nghiệm – ứng dụng.",
    "questions": [
@@ -1457,7 +1714,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• the first time. • When did … get married. • It is … since. • succeed in. • not old enough.",
    "questions": [
@@ -1559,7 +1816,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• a lot in common. • no point in. • more difficult than I expected. • would rather … than. • is thrown into.",
    "questions": [

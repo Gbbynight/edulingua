@@ -3,12 +3,270 @@
  "title": "Bộ đề 16 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Tom nói chuyện về việc nuôi cá cảnh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• goldfish: cá vàng.\n• tank: bể cá.\n• feed: cho ăn.\n• clean: dọn sạch.\n• lazy: lười.",
+   "transcript": "Tom: Grace, can you look after my fish next week? We're going to the mountains.\nGrace: Sure, Tom. Is it difficult?\nTom: Not at all. There are only two goldfish, Salt and Pepper. Give them a little food every morning. That's all.\nGrace: What about cleaning the tank?\nTom: I'll do that before I leave, so you don't have to.\nGrace: Good. I had a fish once, but it died after a week. I gave it some of my breakfast.\nTom: What did you have for breakfast?\nGrace: Toast and butter.\nTom: Oh no. Please don't do that again! I'll write everything down for you.\nGrace: Don't worry, I was only five then. Should I talk to them?\nTom: My sister does. She reads them stories. She thinks that Pepper is sad.\nGrace: And is he?\nTom: I think he's just lazy. He sleeps behind a stone all day. So if you can't see him, don't panic.\nGrace: All right. And what will you bring me from the mountains?\nTom: Some honey. But don't give it to the fish!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD16-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Tom need help?",
+     "options": [
+      "He is going away.",
+      "He is ill.",
+      "His fish are sick.",
+      "His sister is afraid of fish."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We're going to the mountains”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Em gái còn đọc truyện cho cá nghe."
+      }
+     ],
+     "translationVi": "Vì sao Tom cần giúp? – Cậu sắp đi xa.",
+     "speakEn": "Why does Tom need help? He is going away."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Grace have to do?",
+     "options": [
+      "Clean the tank",
+      "Feed the fish",
+      "Buy some food",
+      "Read stories"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Give them a little food every morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tom sẽ tự dọn bể trước khi đi."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Đó là việc em gái Tom thích làm."
+      }
+     ],
+     "translationVi": "Grace phải làm gì? – Cho cá ăn.",
+     "speakEn": "What does Grace have to do? Feed the fish."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Grace do when she was five?",
+     "options": [
+      "She forgot to feed her fish.",
+      "She dropped the tank.",
+      "She sold her fish.",
+      "She gave her fish the wrong food."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I gave it some of my breakfast”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô có cho ăn, nhưng cho bánh mì bơ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Hồi năm tuổi Grace đã làm gì? – Cô cho cá ăn sai thức ăn.",
+     "speakEn": "What did Grace do when she was five? She gave her fish the wrong food."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Tom say about Pepper?",
+     "options": [
+      "He is very sad.",
+      "He is ill.",
+      "He sleeps a lot.",
+      "He eats too much."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He sleeps behind a stone all day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Em gái Tom nghĩ vậy, còn Tom thì không."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tom nói gì về Pepper? – Nó ngủ nhiều.",
+     "speakEn": "What does Tom say about Pepper? He sleeps a lot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Tom bring Grace?",
+     "options": [
+      "Honey",
+      "Butter",
+      "A goldfish",
+      "A stone"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Some honey”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bơ là bữa sáng của Grace hồi nhỏ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Hòn đá ở trong bể cá."
+      }
+     ],
+     "translationVi": "Tom sẽ mang gì về cho Grace? – Mật ong.",
+     "speakEn": "What will Tom bring Grace? Honey."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô thủ thư giới thiệu thư viện cho học sinh mới. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• librarian: thủ thư.\n• shelf: giá sách.\n• borrow: mượn.\n• return: trả lại.\n• quiet: yên lặng.",
+   "transcript": "Librarian: Hello, everybody, and welcome to the school library. I'm Mrs Young, and this is my favourite place in the world.\nLibrarian: We have more than nine thousand books here. The novels are on your right, and the science books are next to the window.\nLibrarian: You can borrow three books at a time, and you can keep them for two weeks.\nLibrarian: If you bring a book back late, you don't have to pay. But you have to help me for one hour after school.\nLibrarian: There are six computers at the back. They're for homework, not for games. I can see all the screens from my desk.\nLibrarian: You may drink water here, but please don't eat. Last month I found a slice of cheese in a dictionary.\nLibrarian: Every Wednesday we have a reading club. This month we're reading a story about a lighthouse.\nLibrarian: And please be quiet. Not because of me, but because of Oscar. He's the cat on the top shelf, and he has been asleep since nine o'clock.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD16-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The science books are next to the ___",
+     "accepted": [
+      "window"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the science books are next to the window”",
+     "translationVi": "Sách khoa học ở cạnh cửa sổ.",
+     "speakEn": "The science books are next to the window"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students can borrow ___ books at a time",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can borrow three books at a time”",
+     "translationVi": "Mỗi lần học sinh được mượn ba cuốn.",
+     "speakEn": "Students can borrow three books at a time"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students can keep the books for ___ weeks",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“keep them for two weeks”",
+     "translationVi": "Học sinh được giữ sách hai tuần.",
+     "speakEn": "Students can keep the books for two weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of computers in the library: ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are six computers at the back”",
+     "translationVi": "Số máy tính trong thư viện: sáu.",
+     "speakEn": "Number of computers in the library: six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the reading club: ___",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Every Wednesday we have a reading club”",
+     "translationVi": "Ngày sinh hoạt câu lạc bộ đọc sách: thứ Tư.",
+     "speakEn": "Day of the reading club: Wednesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the dictionary she found some ___",
+     "accepted": [
+      "cheese"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I found a slice of cheese in a dictionary”",
+     "translationVi": "Trong quyển từ điển cô tìm thấy pho mát.",
+     "speakEn": "In the dictionary she found some cheese"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• need V-ing. • mustn't. • It's high time S + quá khứ. • seven-year-old. • should have V3. • advice on how to. • Mệnh lệnh, will you?",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• as soon as. • object to being V3. • A as well as B theo A. • since. • when + quá khứ đơn.",
    "questions": [
@@ -946,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• succeed. • ability. • generosity. • popularity. • independence.",
    "questions": [
@@ -1054,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• the best of all. • earlier than. • at the seaside. • enjoy V-ing. • not any.",
    "questions": [
@@ -1129,7 +1387,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• run out of. • out of work. • put aside. • believe in. • made of.",
    "questions": [
@@ -1205,7 +1463,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• dream of. • but. • not … anything. • be left with. • if.",
    "questions": [
@@ -1288,7 +1546,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Chân dung nhà toán học Katherine Johnson: sự kiện theo năm.",
    "questions": [
@@ -1453,7 +1711,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• The sooner …, the better. • would rather S + quá khứ. • run out of. • so … that. • will be held.",
    "questions": [
@@ -1550,7 +1808,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• nobody knows who. • are being destroyed. • look forward to V-ing. • Although. • promise to V.",
    "questions": [

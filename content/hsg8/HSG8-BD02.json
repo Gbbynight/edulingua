@@ -3,12 +3,269 @@
  "title": "Bộ đề 2 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mia và Leo nói chuyện về một ngày không dùng điện thoại. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• without: không có.\n• argue: cãi nhau.\n• board game: trò chơi cờ bàn.\n• battery: pin.\n• miss: nhớ, bỏ lỡ.",
+   "transcript": "Leo: Mia, I sent you three messages yesterday. Why didn't you answer?\nMia: Sorry, Leo. My family had a day without phones. It was my grandmother's idea.\nLeo: A whole day? I couldn't even do an hour. Was it boring?\nMia: The morning was terrible. My brother and I argued about everything. But after lunch Dad found an old board game, and we played until dinner.\nLeo: Who won?\nMia: Grandma did. She won every game! Then she told us how she met Grandpa at a bus stop in the rain.\nLeo: That's a nice story. So will you do it again?\nMia: Yes, on the first Sunday of every month. Mum wants to do it every week, but Dad says that's too much.\nLeo: So what did you miss most? The music?\nMia: No, the camera. We made a beautiful cake and I couldn't take a picture of it.\nLeo: And what did I miss? You haven't asked about my messages.\nMia: Oh! What did they say?\nLeo: They said, please bring back my umbrella. I got very wet this morning.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD02-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Whose idea was the day without phones?",
+     "options": [
+      "Mia's mother's",
+      "Mia's grandmother's",
+      "Mia's father's",
+      "Mia's brother's"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was my grandmother's idea”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mẹ chỉ muốn làm việc này mỗi tuần."
+      },
+      {
+       "index": 2,
+       "why": "Bố là người tìm ra trò chơi."
+      },
+      {
+       "index": 3,
+       "why": "Em trai chỉ cãi nhau với Mia."
+      }
+     ],
+     "translationVi": "Ngày không điện thoại là ý của ai? – Của bà Mia.",
+     "speakEn": "Whose idea was the day without phones? Mia's grandmother's."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened in the morning?",
+     "options": [
+      "The family played a game.",
+      "The family made a cake.",
+      "Mia and her brother argued.",
+      "Grandma told a story."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My brother and I argued about everything”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cả nhà chơi sau bữa trưa."
+      },
+      {
+       "index": 1,
+       "why": "Không nói là làm bánh vào buổi sáng."
+      },
+      {
+       "index": 3,
+       "why": "Bà kể chuyện sau khi chơi xong."
+      }
+     ],
+     "translationVi": "Buổi sáng có chuyện gì? – Mia và em trai cãi nhau.",
+     "speakEn": "What happened in the morning? Mia and her brother argued."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How often will the family do it?",
+     "options": [
+      "Once a month",
+      "Every week",
+      "Every day",
+      "Once a year"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“on the first Sunday of every month”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mẹ muốn vậy nhưng bố thấy quá nhiều."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Gia đình sẽ làm việc này bao lâu một lần? – Mỗi tháng một lần.",
+     "speakEn": "How often will the family do it? Once a month."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mia miss most about her phone?",
+     "options": [
+      "The music",
+      "The games",
+      "The messages",
+      "The camera"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, the camera”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Leo đoán là âm nhạc nhưng không phải."
+      },
+      {
+       "index": 1,
+       "why": "Mia không nói nhớ trò chơi."
+      },
+      {
+       "index": 2,
+       "why": "Mia còn quên hỏi về tin nhắn."
+      }
+     ],
+     "translationVi": "Mia nhớ điều gì nhất ở chiếc điện thoại? – Máy ảnh.",
+     "speakEn": "What did Mia miss most about her phone? The camera."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Leo write to Mia?",
+     "options": [
+      "He wanted to play a game.",
+      "He needed help with his homework.",
+      "He wanted his umbrella back.",
+      "He wanted to invite her to dinner."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“please bring back my umbrella”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trò chơi là của nhà Mia."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Leo nhắn cho Mia? – Cậu muốn lấy lại chiếc ô.",
+     "speakEn": "Why did Leo write to Mia? He wanted his umbrella back."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mrs Reed thông báo về chuyến tham quan của lớp. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• coach: xe khách.\n• museum: bảo tàng.\n• packed lunch: bữa trưa mang theo.\n• waterproof: không thấm nước.\n• return: trở về.",
+   "transcript": "Mrs Reed: Good morning, everyone. Please listen carefully, because I'm only going to say this once.\nMrs Reed: Our trip is on Thursday, not Wednesday. The museum is closed on Wednesdays.\nMrs Reed: The coach will leave at eight, so please be at the school gate ten minutes before that.\nMrs Reed: In the morning we'll visit the fishing museum. You'll see some very old boats, and you can try to make a net.\nMrs Reed: There is a café, but it's small and expensive. So bring your own lunch and something to drink.\nMrs Reed: After lunch we'll walk along the beach. The weather may be wet, so you'll need a good jacket. Umbrellas are no use there. It's too windy.\nMrs Reed: Each of you will get a sheet with fifteen questions. Work in pairs, please, and not in groups of six like last year.\nMrs Reed: We'll be back at school by five. Please tell your parents.\nMrs Reed: Oh, and one more thing. Last year somebody took a crab home in a lunch box. Please don't do that again. It was my lunch box.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD02-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the class trip: ___",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our trip is on Thursday”",
+     "translationVi": "Ngày đi tham quan: thứ Năm.",
+     "speakEn": "Day of the class trip: Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The coach leaves at ___ a.m.",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The coach will leave at eight”",
+     "translationVi": "Xe khởi hành lúc tám giờ sáng.",
+     "speakEn": "The coach leaves at eight a.m."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the morning: visit the ___ museum",
+     "accepted": [
+      "fishing"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll visit the fishing museum”",
+     "translationVi": "Buổi sáng: thăm bảo tàng đánh cá.",
+     "speakEn": "In the morning: visit the fishing museum"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Clothes to bring for the beach: a good ___",
+     "accepted": [
+      "jacket"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you'll need a good jacket”",
+     "translationVi": "Đồ mặc cần mang ra biển: một chiếc áo khoác tốt.",
+     "speakEn": "Clothes to bring for the beach: a good jacket"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of questions on the sheet: ___",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a sheet with fifteen questions”",
+     "translationVi": "Số câu hỏi trên phiếu: mười lăm.",
+     "speakEn": "Number of questions on the sheet: fifteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students should work in ___",
+     "accepted": [
+      "pairs"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Work in pairs, please”",
+     "translationVi": "Học sinh làm việc theo cặp.",
+     "speakEn": "Students should work in pairs"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• have V3 since. • Do you mind if I + V. • delighted. • regret V-ing. • on the morning of. • while. • Khoảng cách, số tiền + động từ số ít.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• Tương lai bị động. • tired of V-ing. • This is the second time + hoàn thành. • be going to. • While + quá khứ tiếp diễn.",
    "questions": [
@@ -956,7 +1213,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• scientist. • contestant. • absence. • laziness. • uninteresting.",
    "questions": [
@@ -1064,7 +1321,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• Câu hỏi gián tiếp. • no point in V-ing. • so … that. • better. • were written.",
    "questions": [
@@ -1137,7 +1394,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• suitable for. • harmful to. • write for. • help sb with. • introduce to.",
    "questions": [
@@ -1212,7 +1469,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• burn coal. • stage. • difficulty V-ing. • prove that. • instead of.",
    "questions": [
@@ -1377,7 +1634,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc về lịch sử nghề in: chú ý ai được lợi, ai lo lắng.",
    "questions": [
@@ -1542,7 +1799,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• be said to be. • Câu hỏi gián tiếp. • wasn't introduced. • too … for sb to V. • no point in V-ing.",
    "questions": [
@@ -1636,7 +1893,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• used to V. • is held. • It took sb … to V. • bad for. • If I were you.",
    "questions": [

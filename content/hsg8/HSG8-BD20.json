@@ -3,12 +3,270 @@
  "title": "Bộ đề 20 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Oscar nói chuyện về chuyến thăm đài thiên văn và các vì sao. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• planet: hành tinh.\n• astronaut: phi hành gia.\n• gravity: trọng lực.\n• float: lơ lửng.\n• space: vũ trụ.",
+   "transcript": "Oscar: Lily, guess who came to our school today! A real astronaut!\nLily: No way! What was he like?\nOscar: It was a woman. Her name is Doctor Silva, and she spent six months in space.\nLily: What did she talk about?\nOscar: Everything! She said that the hardest thing wasn't flying. It was sleeping. The sun comes up sixteen times a day there.\nLily: I didn't know that. And what do they eat?\nOscar: Food from tubes and bags. Bread isn't allowed, because small pieces float around and get into the machines.\nLily: Did you ask her a question?\nOscar: Yes. I asked what she had missed most. I thought she would say her family.\nLily: And she didn't?\nOscar: She said, my family and the smell of rain.\nLily: That's beautiful. Do you want to be an astronaut now?\nOscar: I did, until she told us about the toilet. I think I'll be a cook and invent some better food for them.\nLily: Start with bread that doesn't break!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD20-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who visited Oscar's school?",
+     "options": [
+      "A man who builds machines",
+      "A famous cook",
+      "A woman who had been in space",
+      "A family doctor"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she spent six months in space”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Oscar mới là người muốn làm đầu bếp."
+      },
+      {
+       "index": 3,
+       "why": "Tiến sĩ Silva là phi hành gia."
+      }
+     ],
+     "translationVi": "Ai đến thăm trường Oscar? – Một phụ nữ từng ở trong vũ trụ.",
+     "speakEn": "Who visited Oscar's school? A woman who had been in space."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the most difficult thing for her?",
+     "options": [
+      "Flying",
+      "Sleeping",
+      "Eating",
+      "Working"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was sleeping”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô nói bay không phải điều khó nhất."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Điều khó nhất với cô ấy là gì? – Ngủ.",
+     "speakEn": "What was the most difficult thing for her? Sleeping."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't astronauts eat bread?",
+     "options": [
+      "It is dangerous for the machines.",
+      "It is too heavy.",
+      "It gets old quickly.",
+      "It tastes bad in space."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“small pieces float around and get into the machines”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao phi hành gia không được ăn bánh mì? – Nó nguy hiểm cho máy móc.",
+     "speakEn": "Why can't astronauts eat bread? It is dangerous for the machines."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Oscar ask her?",
+     "options": [
+      "How she slept",
+      "What she ate",
+      "How she washed",
+      "What she had missed"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I asked what she had missed most”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Chuyện đồ ăn do cô tự kể."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Oscar hỏi cô ấy điều gì? – Cô đã nhớ điều gì.",
+     "speakEn": "What did Oscar ask her? What she had missed."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Oscar want to be now?",
+     "options": [
+      "A cook",
+      "An astronaut",
+      "A doctor",
+      "A pilot"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I think I'll be a cook”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cậu đổi ý khi nghe chuyện nhà vệ sinh."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Giờ Oscar muốn làm nghề gì? – Đầu bếp.",
+     "speakEn": "What does Oscar want to be now? A cook."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Sam hỏi đường ở quầy thông tin du lịch. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• tourist: khách du lịch.\n• castle: lâu đài.\n• map: bản đồ.\n• ferry: phà.\n• close: đóng cửa.",
+   "transcript": "Woman: Good morning. Welcome to the tourist office.\nSam: Hi. We're only here for one day. What should we see?\nWoman: You should start with the castle. It's on the hill, and you can see the whole town from there.\nSam: Is it far?\nWoman: Fifteen minutes on foot, or you can take bus number three.\nSam: We'll walk. Do we have to pay?\nWoman: Adults pay six pounds, and students pay half. It closes at four today, so go there first.\nSam: And where can we have lunch?\nWoman: Try the fish market. There's a small restaurant behind it called The Blue Door. The fish soup is famous.\nSam: Great. My brother wants to see some dolphins.\nWoman: Then take the ferry in the afternoon. It leaves from the harbour at two o'clock and comes back at five.\nSam: Can we really see dolphins?\nWoman: On most days, yes. If you don't see any, you can come again tomorrow for nothing.\nSam: But we're leaving tonight!\nWoman: I know. That's what everybody says. Here's a map for you. It's free.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD20-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Start with the castle on the ___",
+     "accepted": [
+      "hill"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's on the hill”",
+     "translationVi": "Bắt đầu với lâu đài trên đồi.",
+     "speakEn": "Start with the castle on the hill"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The castle is ___ minutes away on foot",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Fifteen minutes on foot”",
+     "translationVi": "Đi bộ đến lâu đài mất mười lăm phút.",
+     "speakEn": "The castle is fifteen minutes away on foot"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The castle closes at ___ today",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It closes at four today”",
+     "translationVi": "Hôm nay lâu đài đóng cửa lúc bốn giờ.",
+     "speakEn": "The castle closes at four today"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Food to try at The Blue Door: fish ___",
+     "accepted": [
+      "soup"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The fish soup is famous”",
+     "translationVi": "Món nên thử ở quán Cửa Xanh: súp cá.",
+     "speakEn": "Food to try at The Blue Door: fish soup"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "To see dolphins, take the ___",
+     "accepted": [
+      "ferry"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then take the ferry in the afternoon”",
+     "translationVi": "Muốn xem cá heo thì đi phà.",
+     "speakEn": "To see dolphins, take the ferry"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The boat trip starts at ___ p.m.",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“at two o'clock”",
+     "translationVi": "Chuyến đi bắt đầu lúc hai giờ chiều.",
+     "speakEn": "The boat trip starts at two p.m."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• does thay động từ. • had better not. • everybody was. • Let's, shall we? • harm to. • days off. • responsible to sb for sth. • a few seats.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• stolen jewels. • remember V-ing. • said that if + quá khứ. • will be told. • swim – swam – swum.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• explanation. • concentrate. • advertised. • confidently. • necessary.",
    "questions": [
@@ -1056,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• were … ago. • Would you mind if I + quá khứ. • avoid V-ing. • in order not to. • each other.",
    "questions": [
@@ -1130,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• by + tác giả. • in advance. • at the age of. • different from. • be held up.",
    "questions": [
@@ -1205,7 +1463,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• for a long time. • beat faster. • under a blanket. • go out. • who.",
    "questions": [
@@ -1292,7 +1550,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Chú lừa biết hát: mạch truyện và chi tiết ẩn ý cuối bài.",
    "questions": [
@@ -1457,7 +1715,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• Is … taught? • as well as. • ask sb not to. • make it hard to. • have never been to.",
    "questions": [
@@ -1571,7 +1829,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• was written by. • V3 rút gọn. • V-ing rút gọn. • find it hard; because of. • have sth checked.",
    "questions": [

@@ -3,12 +3,270 @@
  "title": "Bộ đề 12 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Dan nói chuyện về ngày đầu ở trường mới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• uniform: đồng phục.\n• canteen: căng tin.\n• upstairs: trên lầu.\n• mistake: lỗi, nhầm lẫn.\n• laugh: cười.",
+   "transcript": "Dan: So, Zoe, how was your first day at the new school?\nZoe: Embarrassing! I got up early, put on my new uniform and arrived twenty minutes before the bell.\nDan: That sounds perfect.\nZoe: Wait. I found my classroom, sat down and smiled at everybody. Then the teacher came in and started to speak French.\nDan: French? But you don't learn French.\nZoe: Exactly. I thought that she was just having fun with us. So I said good morning in English, and the whole class laughed.\nDan: Oh dear. You were in the wrong room!\nZoe: I was on the wrong floor. My class was upstairs, and I sat there for half an hour!\nDan: Did anybody help you?\nZoe: Yes, a girl called Ines. She took me to the right room. And at lunch she kept a seat for me in the canteen.\nDan: So you've already made a friend.\nZoe: I think so. And I've made up my mind about something. I'm going to join the French club.\nDan: Why? Because of Ines?\nZoe: Partly. But also because the teacher said I had a beautiful accent. I had only said one word!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD12-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Zoe get to school?",
+     "options": [
+      "After the bell rang",
+      "Before the bell rang",
+      "In the middle of a lesson",
+      "At lunch time"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“arrived twenty minutes before the bell”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô đến sớm hai mươi phút."
+      },
+      {
+       "index": 2,
+       "why": "Cô ngồi trong lớp từ đầu."
+      },
+      {
+       "index": 3,
+       "why": "Giờ ăn trưa Ines giữ chỗ cho cô."
+      }
+     ],
+     "translationVi": "Zoe đến trường khi nào? – Trước khi chuông reo.",
+     "speakEn": "When did Zoe get to school? Before the bell rang."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Zoe's mistake?",
+     "options": [
+      "She went to the wrong floor.",
+      "She wore the wrong uniform.",
+      "She took the wrong bus.",
+      "She brought the wrong books."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was on the wrong floor”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô mặc đồng phục mới."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Zoe nhầm điều gì? – Cô vào nhầm tầng.",
+     "speakEn": "What was Zoe's mistake? She went to the wrong floor."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the class laugh?",
+     "options": [
+      "Zoe fell down.",
+      "Zoe spoke bad French.",
+      "Zoe was late.",
+      "Zoe spoke English."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I said good morning in English”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Lúc đó cô nói tiếng Anh."
+      },
+      {
+       "index": 2,
+       "why": "Cô không đến muộn."
+      }
+     ],
+     "translationVi": "Vì sao cả lớp cười? – Zoe nói tiếng Anh.",
+     "speakEn": "Why did the class laugh? Zoe spoke English."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ines do for Zoe?",
+     "options": [
+      "She gave Zoe her lunch.",
+      "She taught Zoe some French.",
+      "She took Zoe to the right classroom.",
+      "She talked to the teacher."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She took me to the right room”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ines chỉ giữ chỗ ở căng tin."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ines đã làm gì cho Zoe? – Dẫn Zoe đến đúng lớp.",
+     "speakEn": "What did Ines do for Zoe? She took Zoe to the right classroom."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Zoe going to do?",
+     "options": [
+      "Change schools",
+      "Write to the teacher",
+      "Have lunch at home",
+      "Join a club"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm going to join the French club”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Zoe định làm gì? – Tham gia một câu lạc bộ.",
+     "speakEn": "What is Zoe going to do? Join a club."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bản tin dự báo thời tiết cho ngày cuối tuần. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• forecast: dự báo.\n• degree: độ.\n• fog: sương mù.\n• cloudy: nhiều mây.\n• thunderstorm: giông.",
+   "transcript": "Man: Good evening. Here is the weather for the weekend.\nMan: Tonight will be dry but cold. In the mountains there will be fog, so please drive carefully.\nMan: On Saturday morning the sky will be cloudy everywhere. In the afternoon the sun will come out, and it will reach twenty-four degrees.\nMan: So Saturday afternoon is a good time for a walk or a football match.\nMan: Sunday will be very different. Strong winds will come from the east, and there will be thunderstorms after lunch.\nMan: If you live near the river, please don't leave your bikes and boats outside.\nMan: Farmers will be happy, because it hasn't rained for five weeks.\nMan: The rain will stop on Monday evening, and next week will be warm and sunny.\nMan: And finally, a word to Mrs Cooper, who wrote to me yesterday. No, I can't change the weather for your garden party on Sunday.\nMan: But I can tell you what I do. I always have my parties in the kitchen.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD12-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tonight in the mountains there will be ___",
+     "accepted": [
+      "fog"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In the mountains there will be fog”",
+     "translationVi": "Tối nay ở vùng núi sẽ có sương mù.",
+     "speakEn": "Tonight in the mountains there will be fog"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Highest temperature on Saturday: ___ degrees",
+     "accepted": [
+      "twenty-four",
+      "24",
+      "twenty four"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it will reach twenty-four degrees”",
+     "translationVi": "Nhiệt độ cao nhất thứ Bảy: hai mươi tư độ.",
+     "speakEn": "Highest temperature on Saturday: twenty-four degrees"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On Sunday strong winds will come from the ___",
+     "accepted": [
+      "east"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Strong winds will come from the east”",
+     "translationVi": "Chủ nhật gió mạnh sẽ thổi từ phía đông.",
+     "speakEn": "On Sunday strong winds will come from the east"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It hasn't rained for ___ weeks",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it hasn't rained for five weeks”",
+     "translationVi": "Đã năm tuần trời không mưa.",
+     "speakEn": "It hasn't rained for five weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The rain will stop on ___ evening",
+     "accepted": [
+      "Monday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The rain will stop on Monday evening”",
+     "translationVi": "Mưa sẽ tạnh vào tối thứ Hai.",
+     "speakEn": "The rain will stop on Monday evening"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man has his parties in the ___",
+     "accepted": [
+      "kitchen"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I always have my parties in the kitchen”",
+     "translationVi": "Người dẫn tổ chức tiệc trong bếp.",
+     "speakEn": "The man has his parties in the kitchen"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• V-ing rút gọn. • bleed. • accommodation. • bring out. • N-V-ing + N. • So do I. • come over. • alike. • It's no use V-ing.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• so far + hoàn thành. • Điều kiện loại 3. • be forced to V. • was discovered. • accustomed to V-ing.",
    "questions": [
@@ -947,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• disappointed. • development. • dangerous. • happily. • similarity.",
    "questions": [
@@ -1055,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• look out for. • by herself. • ever since. • the same as. • would rather V.",
    "questions": [
@@ -1128,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• come from. • scheduled for. • rob sb of. • friendly to. • interested in.",
    "questions": [
@@ -1204,7 +1462,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• pull apart. • which. • available. • ask for. • earn.",
    "questions": [
@@ -1369,7 +1627,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Thành phố xe đạp: nguyên nhân, biện pháp, lợi ích và liên hệ Việt Nam.",
    "questions": [
@@ -1534,7 +1792,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• be forced to V. • the best … ever. • asked if. • Điều kiện loại 3. • hotter than.",
    "questions": [
@@ -1636,7 +1894,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• cheap to buy. • would like sb to V. • better at. • be turned into. • arrive at.",
    "questions": [

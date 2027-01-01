@@ -3,12 +3,269 @@
  "title": "Bộ đề 23 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Ben nói chuyện về việc quên lời khi thuyết trình. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• presentation: bài thuyết trình.\n• volcano: núi lửa.\n• note: ghi chú.\n• slide: trang chiếu.\n• clap: vỗ tay.",
+   "transcript": "Ben: How did your presentation go, Anna?\nAnna: Everything went wrong, and I got the best mark in the class!\nBen: How is that possible?\nAnna: Well, I was going to talk about volcanoes. I had twenty beautiful pictures, but the computer didn't start.\nBen: So you used your notes?\nAnna: I had left them on the bus. I only had my lunch box and an orange.\nBen: Oh no! What did you do?\nAnna: I held up the orange and said, this is the Earth. Then I made a hole in it and pushed from both sides.\nBen: And the juice came out like a volcano!\nAnna: Exactly. It went all over the teacher's desk, and over his glasses, too.\nBen: Was he cross?\nAnna: No. He cleaned his glasses and said that nobody would ever forget that lesson.\nBen: And I spent a whole week on my slides. They got six out of ten.\nAnna: Shall I lend you an orange next time?\nBen: My talk is about elephants, Anna.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD23-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Anna's presentation about?",
+     "options": [
+      "Volcanoes",
+      "Oranges",
+      "The sun",
+      "Elephants"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was going to talk about volcanoes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Quả cam chỉ là vật minh họa."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Voi là đề tài của Ben."
+      }
+     ],
+     "translationVi": "Bài thuyết trình của Anna nói về gì? – Núi lửa.",
+     "speakEn": "What was Anna's presentation about? Volcanoes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where were Anna's notes?",
+     "options": [
+      "At home",
+      "In her lunch box",
+      "On the bus",
+      "On the computer"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I had left them on the bus”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Hộp cơm chỉ có đồ ăn."
+      },
+      {
+       "index": 3,
+       "why": "Trong máy tính là tranh ảnh."
+      }
+     ],
+     "translationVi": "Ghi chú của Anna ở đâu? – Trên xe buýt.",
+     "speakEn": "Where were Anna's notes? On the bus."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Anna use the orange for?",
+     "options": [
+      "To make some juice",
+      "To show how a volcano works",
+      "To give to her teacher",
+      "To have a snack"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the juice came out like a volcano”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nước cam phun ra để minh họa, không phải để uống."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Anna dùng quả cam làm gì? – Để minh họa núi lửa.",
+     "speakEn": "What did Anna use the orange for? To show how a volcano works."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did the teacher react?",
+     "options": [
+      "He shouted at Anna.",
+      "He stopped the presentation.",
+      "He left the room.",
+      "He liked the lesson."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“nobody would ever forget that lesson”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thầy không giận."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Thầy giáo phản ứng thế nào? – Thầy thích bài học.",
+     "speakEn": "How did the teacher react? He liked the lesson."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do we learn about Ben?",
+     "options": [
+      "He got the best mark.",
+      "He forgot his slides.",
+      "He worked hard but got a lower mark.",
+      "He didn't give a talk."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They got six out of ten”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Anna mới là người điểm cao nhất."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ta biết gì về Ben? – Cậu làm chăm nhưng điểm thấp hơn.",
+     "speakEn": "What do we learn about Ben? He worked hard but got a lower mark."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bác đầu bếp hướng dẫn làm nem cuốn trên đài. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• spring roll: nem cuốn.\n• prawn: tôm.\n• rice paper: bánh tráng.\n• herb: rau thơm.\n• dip: chấm, nước chấm.",
+   "transcript": "Woman: Hello, and welcome to Easy Kitchen. Today I'm going to show you how to make fresh spring rolls.\nWoman: They're healthy, they're cheap, and you don't need to fry anything. Even my husband can make them.\nWoman: For four people you need twelve sheets of rice paper, some noodles, some salad and two hundred grams of prawns.\nWoman: If you don't like prawns, you can use chicken or eggs.\nWoman: First, cook the prawns for three minutes and let them cool. Then cut the salad into long thin pieces.\nWoman: Now put a sheet of rice paper in warm water. Only for two seconds! If you leave it longer, it will break.\nWoman: Put everything in the middle, but don't be greedy. Then roll it up like a small blanket around a baby.\nWoman: For the sauce, mix fish sauce with sugar, lime and a little garlic.\nWoman: My grandmother always said that the first roll is ugly, the second one is better and the third one is already in your stomach.\nWoman: Next week I'll teach you to make banana cake. See you then!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD23-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sheets of rice paper for four people: ___",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“twelve sheets of rice paper”",
+     "translationVi": "Số bánh tráng cho bốn người: mười hai.",
+     "speakEn": "Sheets of rice paper for four people: twelve"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Instead of prawns you can use eggs or ___",
+     "accepted": [
+      "chicken"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can use chicken or eggs”",
+     "translationVi": "Có thể thay tôm bằng trứng hoặc thịt gà.",
+     "speakEn": "Instead of prawns you can use eggs or chicken"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Cook the prawns for ___ minutes",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“cook the prawns for three minutes”",
+     "translationVi": "Luộc tôm ba phút.",
+     "speakEn": "Cook the prawns for three minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Put the rice paper in ___ water",
+     "accepted": [
+      "warm"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“put a sheet of rice paper in warm water”",
+     "translationVi": "Nhúng bánh tráng vào nước ấm.",
+     "speakEn": "Put the rice paper in warm water"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sauce: fish sauce, sugar, garlic and ___",
+     "accepted": [
+      "lime"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“sugar, lime and a little garlic”",
+     "translationVi": "Nước chấm: nước mắm, đường, tỏi và chanh.",
+     "speakEn": "Sauce: fish sauce, sugar, garlic and lime"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Next week's recipe: ___ cake",
+     "accepted": [
+      "banana"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“make banana cake”",
+     "translationVi": "Món tuần sau: bánh chuối.",
+     "speakEn": "Next week's recipe: banana cake"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• although. • discount. • go off. • So were. • No problem. • go to bed. • How long ago did. • mind your V-ing. • must be paid.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• Have you done. • be used to V-ing. • was watching. • to V mục đích. • It's impossible to V.",
    "questions": [
@@ -945,7 +1202,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• natural. • arrival. • encouragement. • relatives. • education.",
    "questions": [
@@ -1054,7 +1311,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• excited about. • Câu hỏi gián tiếp. • eight-o'clock train. • V-ing rút gọn. • is collected.",
    "questions": [
@@ -1130,7 +1387,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on + ngày. • back to. • ask sb for. • cut by. • in the shape of.",
    "questions": [
@@ -1204,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• terrible. • ask for. • put on the list. • would. • delicious.",
    "questions": [
@@ -1369,7 +1626,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Tết Trung thu: truyền thuyết, nguồn gốc, phong tục.",
    "questions": [
@@ -1534,7 +1791,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• have sth V3. • too … for sb to. • has not … for. • Would you mind if I. • succeed in.",
    "questions": [
@@ -1620,7 +1877,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• where I live. • look forward to V-ing. • would rather V than V. • Why don't you. • teach sb to V.",
    "questions": [

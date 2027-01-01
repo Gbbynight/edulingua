@@ -1,10 +1,10 @@
 """Tạo file nghe MP3 cho phần Nghe lớp 8, bằng giọng đọc Kokoro-82M (Apache-2.0), cùng cách với hsg9/src/make_audio.py nhưng đọc chậm hơn một chút.
 Cách chạy: python3 make_audio.py <kokoro-v1.0.onnx> <voices-v1.0.bin> 01 02 … (cần kokoro-onnx, soundfile, ffmpeg). Chạy sau listening8.py.
-Kết quả: public/audio/hsg8/<mã đề>-<số bài>.mp3. Giọng từng nhân vật lấy từ #CAST trong listening/NN.txt."""
+Kết quả: public/audio/hsg8/<mã đề>-<số bài>.mp3. Giọng từng nhân vật: cast_of trong listening8.py."""
 import json, pathlib, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
-from listening8 import read
+from listening8 import cast_of
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 SPEED, GAP, SAME = 0.85, 0.7, 0.4
@@ -14,11 +14,10 @@ def main(model, voices, nums):
     tts = Kokoro(model, voices)
     out = ROOT / "public/audio/hsg8"; out.mkdir(parents=True, exist_ok=True)
     for n in nums:
-        cast = read(n)[1]
         d = json.loads((ROOT / f"content/hsg8/HSG8-BD{n}.json").read_text(encoding="utf-8"))
         for i, g in enumerate(d["groups"], 1):
             if g["part"] != "LISTENING": continue
-            parts, last, sr = [], None, 24000
+            cast, parts, last, sr = cast_of(n, i, g["transcript"]), [], None, 24000
             for line in g["transcript"].split("\n"):
                 who, said = line.split(": ", 1)
                 wav, sr = tts.create(said, voice=cast[who], speed=SPEED, lang="en-gb")
