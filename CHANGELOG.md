@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## [0.24.2] – 01/01/2027 – Thẻ nghĩa không còn che sơ đồ mind map
+- Trên máy tính và máy tính bảng, thẻ nghĩa nằm cạnh sơ đồ nên không che từ nào, kể cả màn hình thấp. Trên điện thoại, trang tự cuộn để ô em vừa chọn không nằm dưới thẻ.
+
 ## [0.24.1] – 01/01/2027 – Luyện nghe tra được nghĩa mọi từ
 - Luyện nghe 6 bước, bước "Nghe kèm lời": chạm vào từ nào trong 104 bài nghe cũng ra nghĩa. Trước đây khoảng một phần năm số từ báo "chưa có trong từ điển".
 - Chạm vào dạng biến đổi ("made", "came", "children", "bigger") thì hiện từ gốc kèm ghi chú, ví dụ: "made" là quá khứ và phân từ hai (V3) của "make". Từ vừa có nghĩa riêng vừa là quá khứ ("left", "lost") có thêm ghi chú.
