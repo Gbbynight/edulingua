@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.21.0] – 01/01/2027 – Cách đặt câu đúng (lớp 6)
+- Thêm bài mở đầu "Cách đặt câu đúng" ở đầu mục Ngữ pháp lớp 6 (khối 6 có 26 chuyên đề): khung câu chủ ngữ + động từ + tân ngữ, động từ cần hay không cần tân ngữ, chỗ khác tiếng Việt (listen to music, I am hungry, It rains), động từ đi với to V hay V-ing.
+- Có bảng so câu tiếng Việt với câu tiếng Anh theo từng mảnh, trò ghép từ thành câu (6 câu, mỗi câu một từ thừa, không tính điểm) và 18 câu bài tập ba mức có giải thích từng lựa chọn.
+- Bài ôn tập chặng 1 lớp 6 thay một câu đại từ bằng một câu của bài mới. Kết quả đã lưu giữ nguyên. Không có migration.
+
 ## [0.20.0] – 01/01/2027 – Luyện nghe 6 bước
 - Thêm mục "Luyện nghe 6 bước" ở trang Luyện, dùng lại 104 bài nghe của 52 Bộ đề lớp 9 (không thêm bài nghe mới). Có lối sang từ trang đề HSG lớp 9 và từ trang kết quả bài thi.
 - Sáu bước: nghe thử rồi trả lời (tối đa hai lần nghe); nghe kèm lời, chạm vào từ để tra nghĩa, nghe riêng từng câu; nghe lại không có lời, đánh dấu câu chưa nghe ra; chép chính tả năm câu rồi nói theo; đổi tốc độ 0,75x đến 1,5x; nghe lại sau 2, 4, 7 ngày, đến hạn thì nhắc.

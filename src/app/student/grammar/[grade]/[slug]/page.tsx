@@ -13,6 +13,8 @@ import { GrammarQuiz } from "@/components/grammar/GrammarQuiz";
 import { SummaryMap } from "@/components/grammar/SummaryMap";
 import { ComparisonBuilder } from "@/components/grammar/ComparisonBuilder";
 import { SentencePuzzle } from "@/components/grammar/SentencePuzzle";
+import { SentenceFrames } from "@/components/grammar/SentenceFrames";
+import { SENTENCE_PUZZLES } from "@/lib/sentence-building";
 import { TenseGrid } from "@/components/grammar/TenseGrid";
 import { TenseVisual } from "@/components/grammar/TenseVisual";
 import { SubjectSwitcher } from "@/components/grammar/SubjectSwitcher";
@@ -70,6 +72,7 @@ export default async function GrammarTopicPage({ params }: Params) {
 
       <section aria-labelledby="ly-thuyet" className="flex flex-col gap-4">
         <h2 id="ly-thuyet" className={h2}>Lý thuyết, công thức và cách dùng</h2>
+        {slug === "building-sentences" && <SentenceFrames />}
         {slug === "tense-coordinates" && <TenseGrid />}
         {t.visual && <TenseVisual visual={t.visual} />}
         {slug === "present-simple" && <SubjectSwitcher />}
@@ -95,6 +98,7 @@ export default async function GrammarTopicPage({ params }: Params) {
           <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V (V1): động từ nguyên thể. V-ing: động từ thêm -ing. V2/V-ed: động từ ở quá khứ đơn. O: tân ngữ.</p>
         </div>}
         {PUZZLES[slug] && <SentencePuzzle key={slug} puzzles={PUZZLES[slug]} />}
+        {slug === "building-sentences" && <SentencePuzzle puzzles={SENTENCE_PUZZLES} title="Ghép từ thành câu" />}
       </section>
 
       <section aria-labelledby="vi-du" className="flex flex-col gap-4">
