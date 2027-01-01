@@ -41,7 +41,8 @@ export function useClipPlayer(url: string) {
       onStop?.(done, at);
     };
     a.onended = () => finish(true);
-    a.onpause = () => { if (!a.ended) finish(false); };
+    // Sự kiện pause của lượt phát trước có thể tới muộn, lúc đó máy đã phát tiếp (a.paused là false) thì bỏ qua
+    a.onpause = () => { if (a.paused && !a.ended) finish(false); };
     a.onerror = () => {
       if (me !== run.current) return;
       setFailed(true);
@@ -50,10 +51,13 @@ export function useClipPlayer(url: string) {
     a.defaultPlaybackRate = rate;
     a.playbackRate = rate;
     a.currentTime = start;
+    // Một số trình duyệt bỏ qua chỗ tua đặt trước khi tải xong phần đầu file
+    a.onloadedmetadata = () => { if (me === run.current && Math.abs(a.currentTime - start) > 0.3) a.currentTime = start; };
     setFailed(false);
     setPlaying(id);
     const tick = () => {
       if (me !== run.current) return;
+      if (a.readyState < 1) { timer.current = setTimeout(tick, 60); return; }
       onTime?.(a.currentTime);
       if (end !== undefined && a.currentTime >= end) return finish(true);
       const left = end === undefined ? Infinity : ((end - a.currentTime) / rate) * 1000;

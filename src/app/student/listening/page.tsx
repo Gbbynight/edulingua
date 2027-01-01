@@ -26,7 +26,7 @@ export default async function ListeningHub({ searchParams }: { searchParams: Pro
       <div className="flex flex-col gap-2">
         <BackLink href="/student/practice" label="Luyện" />
         <h1 className="font-headline text-2xl font-extrabold sm:text-3xl">Luyện nghe 6 bước</h1>
-        <p className="text-ink-muted">Mỗi bài nghe dài khoảng một đến hai phút, luyện kĩ qua 6 bước. Một bài luyện kĩ có ích hơn nhiều bài nghe lướt.</p>
+        <p className="text-ink-muted">Mỗi bài nghe dài khoảng một phút đến một phút rưỡi, luyện kĩ qua 6 bước. Một bài luyện kĩ có ích hơn nhiều bài nghe lướt.</p>
         <p className="text-sm text-ink-muted">Bài nghe lấy từ các Bộ đề học sinh giỏi, do máy đọc. Đề nào em định thi thử thì nên thi trước rồi hãy luyện.</p>
         <Link href="/student/listening/cach-hoc" className="btn-ghost self-start"><Lightbulb className="h-4 w-4 text-accent-orange" aria-hidden /> Cách luyện nghe</Link>
       </div>

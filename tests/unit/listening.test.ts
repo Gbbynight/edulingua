@@ -49,8 +49,10 @@ describe("mốc câu của bài nghe", () => {
 describe("hàm của luyện nghe", () => {
   it("nhận số viết bằng chữ số", () => {
     expect(spellNumbers("8 people at 30, 21 and 0")).toBe("eight people at thirty, twenty-one and zero");
-    expect(spellNumbers("1998, 10:30, 2.5, 300")).toBe("1998, 10:30, 2.5, 300");
+    expect(spellNumbers("1998, 10:30, 2.5, 300, 140, 20th, 2nd, 21st, 3pm")).toBe("1998, ten thirty, 2.5, three hundred, one hundred and forty, twentieth, second, twenty-first, 3pm");
     expect(checkClip("They start work at three in the morning.", "they start work at 3 in the morning").correct).toBe(true);
+    const cafe = checkClip("The café is open.", "the cafe is open");
+    expect([cafe.correct, cafe.words[1].text]).toEqual([true, "café"]);
     expect(checkClip("They start work at three in the morning.", "they start work at the morning").words.filter((w) => !w.ok).map((w) => w.text)).toEqual(["three", "in"]);
   });
   it("gợi ý tên riêng, không gợi ý từ thường đứng đầu câu hay tên ngày", () => {
@@ -59,6 +61,9 @@ describe("hàm của luyện nghe", () => {
     expect(namesIn(clips, 0)).toEqual(["Clara", "Woods"]);
     expect(namesIn(clips, 2)).toEqual([]);
     expect(namesIn(clips, 1)).not.toContain("Saturday");
+    const school = [clip("Hillside Evening School."), clip("I study at Evening School on Mondays. Is Clara there? So did I. The end.")];
+    expect(namesIn(school, 0)).toEqual(["Hillside", "Evening", "School"]);
+    expect(namesIn(school, 1)).toEqual(["Evening", "School", "Clara"]);
   });
   it("từ rút gọn thì tra từ chính", () => {
     expect(["haven't", "I've", "can't", "won't", "Let's", "o'clock", "bakery"].map(lookupWord)).toEqual(["have", "I", "can", "will", "let", "o'clock", "bakery"]);

@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Cách luyện nghe" };
 
 const STEPS = [
   ["Nghe thử", "Nghe tối đa hai lần rồi trả lời câu hỏi như khi thi. Sai nhiều cũng không sao."],
-  ["Nghe kèm lời", "Xem đáp án, vừa nghe vừa nhìn lời. Chạm vào từ mới để tra nghĩa."],
+  ["Nghe kèm lời", "Xem lại đáp án, vừa nghe vừa nhìn lời. Chạm vào từ mới để tra nghĩa."],
   ["Nghe lại", "Cất lời đi và nghe lại từng câu, tự đánh dấu câu nào đã nghe ra."],
   ["Chép, nói theo", "Bước quan trọng nhất. Nghe từng câu, chép lại, xem chỗ sai, rồi nói theo giọng đọc."],
   ["Đổi tốc độ", "Nghe cả bài từ 0,75x lên 1x. Khi 1x đã nghe rõ thì thử 1,25x và 1,5x."],

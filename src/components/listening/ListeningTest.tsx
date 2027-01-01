@@ -1,29 +1,60 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
-import { Check, Headphones, X } from "lucide-react";
+import { Check, ChevronDown, Headphones, X } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 import { answerLabel, correctLabel } from "@/lib/exam-labels";
 import { LISTEN_PLAYS } from "@/lib/listening";
 import { PromptText } from "@/components/ui/MarkedText";
-import type { ListeningCheck, ListeningView } from "@/server/services/listening.service";
+import type { ListeningCheck, ListeningResult, ListeningView } from "@/server/services/listening.service";
 import type { ClipPlayer } from "./useClipPlayer";
 
-type Props = { view: ListeningView; player: ClipPlayer; onChecked: (c: ListeningCheck) => void; summary: (c: ListeningCheck) => React.ReactNode; actions: (c: ListeningCheck) => React.ReactNode };
+type Props = { view: ListeningView; player: ClipPlayer; onChecked: (s: Submitted) => void; summary: (c: ListeningCheck) => React.ReactNode; actions: (c: ListeningCheck) => React.ReactNode };
+
+type Given = Record<string, string | number>;
+/** Lần nộp gần nhất trong buổi học, để xem lại đáp án ở bước 2. */
+export type Submitted = { check: ListeningCheck; given: Given };
+const empty = (v: string | number | undefined) => v === undefined || (typeof v === "string" && !v.trim());
+
+function Graded({ q, r, given }: { q: ListeningView["questions"][number]; r: ListeningResult; given: string | number | undefined }) {
+  return (
+    <div className="flex flex-col gap-2">
+      <p className={`flex items-start gap-2 rounded-xl px-3 py-2 ${r.correct ? "bg-success-container text-on-success-container" : "bg-error-container text-on-error-container"}`}>
+        {r.correct ? <Check className="mt-0.5 h-5 w-5 shrink-0" aria-label="Đúng" /> : <X className="mt-0.5 h-5 w-5 shrink-0" aria-label="Chưa đúng" />}
+        <span>{!r.correct && <>{empty(given) ? "Bỏ trống" : <s lang="en">{answerLabel(q.options, given)}</s>} → </>}<strong lang="en">{correctLabel(q.options, r.answer)}</strong></span>
+      </p>
+      {r.why && <p className="text-sm">{r.why}</p>}
+      {r.translationVi && <p className="text-sm text-ink-muted">{r.translationVi}</p>}
+    </div>
+  );
+}
+
+export function AnswerReview({ view, last }: { view: ListeningView; last: Submitted }) {
+  return (
+    <details className="group card px-4" data-testid="answer-review">
+      <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between font-bold text-ngoc-dam [&::-webkit-details-marker]:hidden">Xem lại đáp án ({last.check.correct}/{last.check.total})<ChevronDown className="h-5 w-5 group-open:rotate-180" aria-hidden /></summary>
+      <ol className="flex flex-col gap-4 pb-4">
+        {view.questions.map((q, n) => {
+          const r = last.check.results.find((x) => x.questionId === q.id);
+          return r && <li key={q.id} className="flex flex-col gap-2"><p className="whitespace-pre-line font-semibold"><span className="text-aurora-blue">Câu {n + 1}.</span> <span lang="en"><PromptText text={q.prompt} /></span></p><Graded q={q} r={r} given={last.given[q.id]} /></li>;
+        })}
+      </ol>
+    </details>
+  );
+}
 
 /** Nghe tối đa hai lần rồi trả lời như thi thật; dùng ở bước 1 và lần nghe lại. Máy chủ chấm. */
 export function ListeningTest({ view, player, onChecked, summary, actions }: Props) {
-  const [answers, setAnswers] = useState<Record<string, string | number>>({});
+  const [answers, setAnswers] = useState<Given>({});
   const [plays, setPlays] = useState(0);
   const [resumeAt, setResumeAt] = useState(0);
   const [check, setCheck] = useState<ListeningCheck | null>(null);
-  const [given, setGiven] = useState<Record<string, string | number>>({});
+  const [given, setGiven] = useState<Given>({});
   const [busy, setBusy] = useState(false);
   const [confirming, setConfirming] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const score = useRef<HTMLDivElement>(null);
   const router = useRouter();
-  const empty = (v: string | number | undefined) => v === undefined || (typeof v === "string" && !v.trim());
   const left = view.questions.filter((q) => empty(answers[q.id])).length;
   const playing = player.playing === "test";
 
@@ -50,7 +81,7 @@ export function ListeningTest({ view, player, onChecked, summary, actions }: Pro
       player.stop();
       setGiven(sent);
       setCheck(r);
-      onChecked(r);
+      onChecked({ check: r, given: sent });
       requestAnimationFrame(() => { score.current?.focus({ preventScroll: true }); window.scrollTo({ top: 0 }); });
       router.refresh();
     } catch (err) {
@@ -88,14 +119,7 @@ export function ListeningTest({ view, player, onChecked, summary, actions }: Pro
             <li key={q.id} className="card flex flex-col gap-3 p-4" data-testid="listening-question" data-correct={r ? String(r.correct) : undefined}>
               <p id={`q-${q.id}`} className="whitespace-pre-line font-semibold"><span className="text-aurora-blue">Câu {n + 1}.</span> <span lang="en"><PromptText text={q.prompt} /></span></p>
               {r ? (
-                <div className="flex flex-col gap-2">
-                  <p className={`flex items-start gap-2 rounded-xl px-3 py-2 ${r.correct ? "bg-success-container text-on-success-container" : "bg-error-container text-on-error-container"}`}>
-                    {r.correct ? <Check className="mt-0.5 h-5 w-5 shrink-0" aria-label="Đúng" /> : <X className="mt-0.5 h-5 w-5 shrink-0" aria-label="Chưa đúng" />}
-                    <span>{!r.correct && <>{empty(given[q.id]) ? "Bỏ trống" : <s lang="en">{answerLabel(q.options, given[q.id])}</s>} → </>}<strong lang="en">{correctLabel(q.options, r.answer)}</strong></span>
-                  </p>
-                  {r.why && <p className="text-sm">{r.why}</p>}
-                  {r.translationVi && <p className="text-sm text-ink-muted">{r.translationVi}</p>}
-                </div>
+                <Graded q={q} r={r} given={given[q.id]} />
               ) : q.options ? (
                 <div role="radiogroup" aria-labelledby={`q-${q.id}`} className="grid grid-cols-1 gap-2 sm:grid-cols-2" lang="en">
                   {q.options.map((o, i) => (

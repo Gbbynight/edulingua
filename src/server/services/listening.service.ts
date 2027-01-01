@@ -20,7 +20,6 @@ import timings from "../../../content/listening/timings.json";
 const TIMINGS = timings as unknown as Record<string, ClipRow[]>;
 const KIND = "listening.test";
 export const LISTENING_GRADES = [...new Set(Object.keys(TIMINGS).map((k) => Number(/^HSG(\d+)-/.exec(k)?.[1])))].filter(Boolean);
-export const hasListeningPractice = (id: string | null | undefined) => Boolean(id && Object.hasOwn(TIMINGS, id));
 
 async function loadAll(db: DB, userId: string, only?: string) {
   const sets = (await listExamSetsForStudent(db, userId)).filter((s) => s.takeable).sort(compareSets);

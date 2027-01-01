@@ -5,7 +5,7 @@ import { CheckCircle2, XCircle, RotateCcw, Bookmark, Clock, Hourglass, PenLine, 
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getAttemptView } from "@/server/services/exam.service";
-import { hasListeningPractice } from "@/server/services/listening.service";
+import { listListening } from "@/server/services/listening.service";
 import { ApiError } from "@/server/http";
 import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
 import { answerLabel, correctLabel, isTrial, sourceNoteFor } from "@/lib/exam-labels";
@@ -30,6 +30,8 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
   }
   if (view.attempt.status !== "SUBMITTED") redirect(`/exam/${attemptId}`);
   const { attempt, set, questions, groups } = view;
+  // Chỉ dẫn sang bài nghe thật sự mở được (đề còn phát hành, lời khớp file mốc)
+  const practicable = new Set(groups.some((g) => g.listeningId) ? (await listListening(getDb(), user.id)).filter((l) => !l.locked).map((l) => l.id) : []);
   const sourceNote = sourceNoteFor(set.sourceNote, set.status);
   const results = new Map((attempt.results ?? []).map((r) => [r.questionId, r]));
   const manual = attempt.manualScores ?? {};
@@ -112,7 +114,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
                     <p className="mt-2 whitespace-pre-line leading-relaxed" data-testid="transcript">{g.transcript}</p>
                   </details>
                 )}
-                {hasListeningPractice(g.listeningId) && <Link href={`/student/listening/${g.listeningId}`} prefetch={false} className="btn-ghost self-start" data-testid="listening-link"><Headphones className="h-4 w-4" aria-hidden /> Luyện nghe 6 bước với bài này</Link>}
+                {practicable.has(g.listeningId ?? "") && <Link href={`/student/listening/${g.listeningId}`} prefetch={false} className="btn-ghost self-start" data-testid="listening-link"><Headphones className="h-4 w-4" aria-hidden /> Luyện nghe 6 bước với bài này</Link>}
                 {g.passage && (
                   <details className="rounded-2xl border border-slate-200 bg-slate-50 p-3 text-sm">
                     <summary className="cursor-pointer font-bold text-aurora-teal">Xem lại bài đọc</summary>

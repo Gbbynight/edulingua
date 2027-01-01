@@ -47,6 +47,8 @@ test("luyện nghe 6 bước: nghe thử, kèm lời, nghe lại, chép, đổi 
   }
   await page.getByRole("button", { name: "Nộp bài" }).click();
   await expect(page.getByRole("alert").filter({ hasText: "còn 1 câu" })).toBeVisible();
+  await step("Nghe thử").click(); // chạm nhầm bước đang học: câu đã chọn vẫn còn
+  await expect(page.getByTestId("listening-question").nth(1).getByRole("radio").nth(QUESTIONS[1].correctIndex)).toBeChecked();
   await page.getByRole("button", { name: "Nộp luôn" }).click();
   await expect(page.getByTestId("listening-score")).toContainText("Em đúng 3/5 câu");
   await expect(page.getByTestId("listening-question").first()).toHaveAttribute("data-correct", "false");
@@ -57,6 +59,9 @@ test("luyện nghe 6 bước: nghe thử, kèm lời, nghe lại, chép, đổi 
   await page.getByRole("button", { name: "Sang bước Nghe kèm lời" }).click();
   const lines = page.getByTestId("listening-line");
   await expect(lines).toHaveCount(CLIPS.length);
+  await page.getByText("Xem lại đáp án (3/5)").click();
+  await expect(page.getByTestId("answer-review")).toContainText("He doesn't have to share a room");
+  await page.getByText("Xem lại đáp án (3/5)").click();
   await page.getByRole("button", { name: "Nghe câu 3", exact: true }).click();
   await expect(lines.nth(2)).toHaveAttribute("data-on", "true");
   await expect(lines.nth(2)).not.toHaveAttribute("data-on", "true", { timeout: 15_000 });
@@ -65,6 +70,13 @@ test("luyện nghe 6 bước: nghe thử, kèm lời, nghe lại, chép, đổi 
   expect(Math.abs(a.t - CLIPS[2][3])).toBeLessThan(0.15);
   await page.getByRole("button", { name: "Nghe cả bài" }).click();
   await expect(lines.nth(0)).toHaveAttribute("data-on", "true");
+  // Đang phát cả bài mà bấm nghe câu khác thì chuyển ngay sang câu đó
+  await expect.poll(async () => (await audio(page))!.t).toBeGreaterThan(0.8);
+  await page.getByRole("button", { name: "Nghe câu 7", exact: true }).click();
+  await page.waitForTimeout(400);
+  await expect(lines.nth(6)).toHaveAttribute("data-on", "true");
+  expect((await audio(page))!.paused).toBe(false);
+  await page.getByRole("button", { name: "Nghe cả bài" }).click();
   await shot("5-text");
   await page.getByRole("button", { name: "Dừng" }).click();
   await lines.nth(0).getByRole("button").nth(3).click();

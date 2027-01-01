@@ -7,8 +7,8 @@ import { checkClip, DICTATION_CLIPS, LISTEN_SPEEDS, lookupWord, namesIn, pickDic
 import { RecorderError, startRecording, type RecorderHandle } from "@/lib/recorder";
 import { isPass } from "@/lib/vocab-topics";
 import { viDate } from "@/components/vocab-topics/due";
-import type { ListeningCheck, ListeningView } from "@/server/services/listening.service";
-import { ListeningTest } from "./ListeningTest";
+import type { ListeningView } from "@/server/services/listening.service";
+import { AnswerReview, ListeningTest, type Submitted } from "./ListeningTest";
 import { SoundNotes } from "./SoundNotes";
 import { useClipPlayer, type ClipPlayer } from "./useClipPlayer";
 
@@ -27,15 +27,18 @@ export function ListeningCoach({ view, today, review, next }: Props) {
   // Chốt lúc vào bước, để nộp xong vẫn còn bảng kết quả dù lịch đã dời sang ngày khác
   const [dueNow, setDueNow] = useState(() => isDue(view.schedule));
   const [hard, setHard] = useState<ReadonlySet<number>>(new Set());
+  const [easy, setEasy] = useState<ReadonlySet<number>>(new Set());
+  const [last, setLast] = useState<Submitted | null>(null);
   const top = useRef<HTMLDivElement>(null);
-  const go = (i: number) => {
+  const go = (i: number, again = false) => {
+    if (i === step && !again) return; // chạm nhầm bước đang học thì giữ nguyên phần đang làm
     player.stop();
     setStep(i);
     setDueNow(isDue(schedule));
     setRound((r) => r + 1);
     requestAnimationFrame(() => { top.current?.focus({ preventScroll: true }); window.scrollTo({ top: 0 }); });
   };
-  const checked = (c: ListeningCheck) => { setClips(c.clips); setSchedule(c.schedule); };
+  const checked = (s: Submitted) => { setLast(s); setClips(s.check.clips); setSchedule(s.check.schedule); };
   const nextLine = schedule?.due ? <p>Hẹn em nghe lại bài này vào ngày {viDate(schedule.due)}.</p> : schedule ? <p>Em đã nghe lại đủ các lần của bài này.</p> : null;
   return (
     <div className="flex flex-col gap-5" data-testid="listening-coach">
@@ -48,16 +51,16 @@ export function ListeningCoach({ view, today, review, next }: Props) {
           </li>
         ))}
       </ol>
-      {!clips && <p className="text-sm text-ink-muted">Em nộp bài ở bước 1 thì các bước sau mới mở, vì từ bước 2 có lời bài nghe và đáp án.</p>}
+      {!clips && <p className="text-sm text-ink-muted">Em nộp bài ở bước 1 thì các bước sau mới mở, vì từ bước 2 có lời bài nghe.</p>}
       {player.failed && <p role="alert" className="font-semibold text-error">Không phát được bài nghe. Em kiểm tra mạng rồi bấm nghe lại.</p>}
       <div ref={top} tabIndex={-1} className="outline-none">
         {step === 0 && (
           <ListeningTest key={round} view={view} player={player} onChecked={checked}
             summary={(c) => <p>{c.correct === c.total ? "Em nghe tốt lắm. Các bước sau giúp em nghe rõ từng từ." : "Sai cũng không sao, đây mới là nghe thử. Các bước sau giúp em nghe ra chỗ còn sót."}</p>}
-            actions={() => <button type="button" className="btn-quest" onClick={() => go(1)}>Sang bước Nghe kèm lời <ArrowRight className="h-5 w-5" aria-hidden /></button>} />
+            actions={() => <><button type="button" className="btn-quest" onClick={() => go(1)}>Sang bước Nghe kèm lời <ArrowRight className="h-5 w-5" aria-hidden /></button><button type="button" className="btn-ghost min-h-12" onClick={() => go(0, true)}>Làm lại</button></>} />
         )}
-        {step === 1 && clips && <WithText clips={clips} player={player} onDone={() => go(2)} />}
-        {step === 2 && clips && <WithoutText key={round} clips={clips} player={player} hard={hard} setHard={setHard} onDone={() => go(3)} />}
+        {step === 1 && clips && <WithText clips={clips} player={player} answers={last && <AnswerReview view={view} last={last} />} onDone={() => go(2)} />}
+        {step === 2 && clips && <WithoutText key={round} clips={clips} player={player} hard={hard} easy={easy} setMarks={(e, h) => { setEasy(e); setHard(h); }} onDone={() => go(3)} />}
         {step === 3 && clips && <Dictation key={round} clips={clips} player={player} hard={hard} onDone={() => go(4)} />}
         {step === 4 && clips && <Speeds player={player} onDone={() => go(5)} />}
         {step === 5 && clips && (
@@ -69,7 +72,7 @@ export function ListeningCoach({ view, today, review, next }: Props) {
                 actions={(c) => <>{!isPass(c) && <button type="button" className="btn-quest" onClick={() => go(1)}>Xem lại lời bài nghe</button>}<Link href="/student/listening" className={isPass(c) ? "btn-quest" : "btn-ghost"}>Về danh sách bài nghe</Link></>} />
             </div>
           ) : (
-            <Later view={view} player={player} line={nextLine} next={next} />
+            <Later due={Boolean(schedule?.due)} view={view} player={player} line={nextLine} next={next} />
           )
         )}
       </div>
@@ -90,7 +93,7 @@ function PlayButton({ player, id, label, children, onClick, quest = false }: { p
 const clipAt = (clips: ListeningClip[], t: number) => clips.findLastIndex((c) => c.start <= t + 0.05);
 
 /* ---------- Bước 2 ---------- */
-function WithText({ clips, player, onDone }: { clips: ListeningClip[]; player: ClipPlayer; onDone: () => void }) {
+function WithText({ clips, player, answers, onDone }: { clips: ListeningClip[]; player: ClipPlayer; answers: React.ReactNode; onDone: () => void }) {
   const [now, setNow] = useState(-1);
   const [popup, setPopup] = useState<{ word: string; rect: DOMRect } | null>(null);
   const turns = clips.flatMap((c, i) => (i === 0 || clips[i - 1].line !== c.line ? [{ line: c.line, speaker: c.speaker, from: i }] : []));
@@ -98,6 +101,7 @@ function WithText({ clips, player, onDone }: { clips: ListeningClip[]; player: C
     <div className="flex flex-col gap-4">
       <p>Vừa nghe vừa nhìn lời. Chạm vào từ để tra nghĩa, bấm loa đầu câu để nghe riêng câu đó. Nghe từ dễ trước, từ khó sau.</p>
       <div className="flex flex-wrap gap-3"><PlayButton quest player={player} id="all" onClick={() => player.play("all", { onTime: (t) => setNow(clipAt(clips, t)), onStop: () => setNow(-1) })}>Nghe cả bài</PlayButton></div>
+      {answers}
       <SoundNotes />
       <div className="card flex flex-col gap-4 p-4 sm:p-5" data-testid="listening-text">
         {turns.map((t, n) => (
@@ -110,7 +114,7 @@ function WithText({ clips, player, onDone }: { clips: ListeningClip[]; player: C
                   <button type="button" className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-ngoc-dam hover:bg-nen" aria-label={`Nghe câu ${i + 1}`} onClick={() => player.play(`c${i}`, { start: c.start, end: c.end })}><Volume2 className="h-5 w-5" aria-hidden /></button>
                   <p lang="en" className="py-2 text-lg leading-relaxed">
                     {c.text.split(" ").map((w, j) => {
-                      const word = w.replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, "");
+                      const word = w.replace(/^\P{L}+|\P{L}+$/gu, "");
                       return <span key={j}>{word ? <button type="button" className="rounded px-0.5 hover:bg-amber-100" onClick={(e) => { player.stop(); setPopup({ word: lookupWord(word), rect: e.currentTarget.getBoundingClientRect() }); }}>{w}</button> : w} </span>;
                     })}
                   </p>
@@ -127,14 +131,13 @@ function WithText({ clips, player, onDone }: { clips: ListeningClip[]; player: C
 }
 
 /* ---------- Bước 3 ---------- */
-function WithoutText({ clips, player, hard, setHard, onDone }: { clips: ListeningClip[]; player: ClipPlayer; hard: ReadonlySet<number>; setHard: (s: ReadonlySet<number>) => void; onDone: () => void }) {
+function WithoutText({ clips, player, hard, easy, setMarks, onDone }: { clips: ListeningClip[]; player: ClipPlayer; hard: ReadonlySet<number>; easy: ReadonlySet<number>; setMarks: (easy: ReadonlySet<number>, hard: ReadonlySet<number>) => void; onDone: () => void }) {
   const [open, setOpen] = useState<ReadonlySet<number>>(new Set());
-  const [easy, setEasy] = useState<ReadonlySet<number>>(new Set());
   const put = (s: ReadonlySet<number>, i: number, on: boolean) => { const n = new Set(s); if (on) n.add(i); else n.delete(i); return n; };
-  const mark = (i: number, ok: boolean) => { setEasy(put(easy, i, ok)); setHard(put(hard, i, !ok)); };
+  const mark = (i: number, ok: boolean) => setMarks(put(easy, i, ok), put(hard, i, !ok));
   return (
     <div className="flex flex-col gap-4">
-      <p>Nghe cả bài khi không có lời. Sau đó nghe từng câu, tự nói lại câu đó rồi mới mở chữ để đối chiếu. Câu nào chưa nghe ra, em sẽ chép ở bước sau.</p>
+      <p>Nghe cả bài khi không có lời. Sau đó nghe từng câu, tự nói lại câu đó rồi mới mở chữ để đối chiếu. Bước sau em chép tối đa {DICTATION_CLIPS} câu, ưu tiên câu chưa nghe ra.</p>
       <div className="flex flex-wrap items-center gap-3">
         <PlayButton quest player={player} id="all" onClick={() => player.play("all")}>Nghe cả bài</PlayButton>
         <span className="font-semibold tabular" role="status" data-testid="heard-count">Nghe ra {easy.size}, chưa ra {hard.size}, trong {clips.length} câu</span>
@@ -170,14 +173,15 @@ function Dictation({ clips, player, hard, onDone }: { clips: ListeningClip[]; pl
   const [at, setAt] = useState(0);
   const [text, setText] = useState("");
   const [result, setResult] = useState<ReturnType<typeof checkClip> | null>(null);
+  const input = useRef<HTMLTextAreaElement>(null), shown = useRef<HTMLDivElement>(null);
   const i = queue[at], c = clips[i];
   if (!c) return <div className="card flex flex-col items-start gap-3 p-5"><p className="font-headline text-lg font-bold">Em đã chép xong {queue.length} câu.</p><button type="button" className="btn-quest" onClick={onDone}>Sang bước Đổi tốc độ <ArrowRight className="h-5 w-5" aria-hidden /></button></div>;
   const names = namesIn(clips, i);
-  const clear = () => { player.stop(); setText(""); setResult(null); };
+  const clear = () => { player.stop(); setText(""); setResult(null); requestAnimationFrame(() => input.current?.focus()); };
   const say = (rate: number) => player.play(`d${rate}`, { start: c.start, end: c.end, rate });
   return (
-    <form className="flex flex-col gap-4" data-testid="listening-dictation" data-sentence={c.text} onSubmit={(e) => { e.preventDefault(); if (text.trim() && !result) setResult(checkClip(c.text, text)); }}>
-      <p>Bước quan trọng nhất: nghe thật kĩ rồi chép lại, nghe bao nhiêu lần cũng được. Chép xong thì nói theo. <span className="font-semibold">Câu {at + 1}/{queue.length}.</span></p>
+    <form className="flex flex-col gap-4" data-testid="listening-dictation" data-sentence={c.text} onSubmit={(e) => { e.preventDefault(); if (text.trim() && !result) { setResult(checkClip(c.text, text)); requestAnimationFrame(() => shown.current?.focus({ preventScroll: true })); } }}>
+      <p>Bước quan trọng nhất: nghe thật kĩ rồi chép lại, nghe bao nhiêu lần cũng được. Số thì viết bằng chữ. Chép xong thì nói theo. <span className="font-semibold">Câu {at + 1}/{queue.length}.</span></p>
       {at === 0 && queue.length < DICTATION_CLIPS && <p className="text-sm text-ink-muted">Bài này ngắn nên chỉ có {queue.length} câu để chép.</p>}
       <div className="card flex flex-col gap-4 p-4 sm:p-5">
         <div className="flex flex-wrap gap-3">
@@ -186,13 +190,13 @@ function Dictation({ clips, player, hard, onDone }: { clips: ListeningClip[]; pl
         </div>
         {names.length > 0 && !result && <p className="text-sm">Tên riêng trong câu: <strong lang="en">{names.join(", ")}</strong></p>}
         {result ? (
-          <div aria-live="polite" className="flex flex-col gap-2">
+          <div ref={shown} tabIndex={-1} className="flex flex-col gap-2 outline-none">
             <p className="font-headline font-bold">{result.correct ? "Em chép đúng cả câu." : result.words.every((w) => w.ok) ? "Em chép thừa từ. Câu đúng là:" : "Từ tô đỏ là từ em thiếu hoặc chép sai:"}</p>
             <p lang="en" className="text-lg">{result.words.map((x, k) => <span key={k}><span className={x.ok ? "" : "rounded bg-error-container px-1 font-bold text-on-error-container"}>{x.text}</span> </span>)}</p>
             {!result.correct && <p>Em viết: <span lang="en">{text}</span></p>}
           </div>
         ) : (
-          <textarea rows={2} className="field" lang="en" aria-label="Câu em nghe được" value={text} maxLength={400} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); e.currentTarget.form?.requestSubmit(); } }} autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
+          <textarea ref={input} rows={2} className="field" lang="en" aria-label="Câu em nghe được" value={text} maxLength={400} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); e.currentTarget.form?.requestSubmit(); } }} autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
         )}
       </div>
       {result && <SayAlong key={i} player={player} onListen={() => player.play("say", { start: c.start, end: c.end })} />}
@@ -282,12 +286,12 @@ function Speeds({ player, onDone }: { player: ClipPlayer; onDone: () => void }) 
 }
 
 /* ---------- Bước 6 khi chưa đến hạn ---------- */
-function Later({ view, player, line, next }: { view: ListeningView; player: ClipPlayer; line: React.ReactNode; next: Props["next"] }) {
+function Later({ due, view, player, line, next }: { due: boolean; view: ListeningView; player: ClipPlayer; line: React.ReactNode; next: Props["next"] }) {
   return (
     <div className="flex flex-col gap-4">
       <div className="card flex flex-col gap-3 p-4 sm:p-5" data-testid="listening-later">
         <div className="font-headline text-lg font-bold">{line}</div>
-        <p>Đến ngày đó, trang Luyện nghe sẽ nhắc em. Nghe lại cách ngày nhớ lâu hơn nghe liền nhiều lần trong một buổi.</p>
+        <p>{due && "Đến ngày đó, trang Luyện nghe sẽ nhắc em. "}Nghe lại cách ngày nhớ lâu hơn nghe liền nhiều lần trong một buổi.</p>
         <p>Nghe chủ động: mỗi lần nghe, em tự kể lại nội dung chính bằng một, hai câu tiếng Anh. Để tiếng chạy trong lúc làm việc khác thì ít tác dụng.</p>
         <div className="flex flex-wrap gap-3">
           <PlayButton player={player} id="all" onClick={() => player.play("all")}>Nghe cả bài</PlayButton>
