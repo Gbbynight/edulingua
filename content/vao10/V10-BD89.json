@@ -1076,20 +1076,20 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nMy house / be / build / 1990 / by / my grandfather.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nThis song / be / write / 2015 / by / a student.",
           "options": [
-            "My house was build in 1990 by my grandfather.",
-            "My house built in 1990 by my grandfather.",
-            "My house has been built in 1990 by my grandfather.",
-            "My house was built in 1990 by my grandfather."
+            "This song was write in 2015 by a student.",
+            "This song written in 2015 by a student.",
+            "This song has been written in 2015 by a student.",
+            "This song was written in 2015 by a student."
           ],
           "correctIndex": 3,
           "explanationVi": "Bị động quá khứ đơn: was + V3.",
-          "whyCorrect": "Câu đúng: My house was built in 1990 by my grandfather.",
+          "whyCorrect": "Câu đúng: This song was written in 2015 by a student.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Cần V3 built."
+              "why": "Cần V3 written."
             },
             {
               "index": 1,
@@ -1097,11 +1097,11 @@
             },
             {
               "index": 2,
-              "why": "In 1990 không đi với hiện tại hoàn thành."
+              "why": "In 2015 không đi với hiện tại hoàn thành."
             }
           ],
-          "translationVi": "Ngôi nhà của tôi do ông tôi xây năm 1990.",
-          "speakEn": "My house was built in 1990 by my grandfather."
+          "translationVi": "Bài hát này do một học sinh viết năm 2015.",
+          "speakEn": "This song was written in 2015 by a student."
         },
         {
           "section": "Viết câu theo gợi ý",

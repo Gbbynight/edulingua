@@ -1037,28 +1037,28 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nThe baby **is** **cry** because **she** **is** hungry.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**The** baby **is** **cry** because **she** is hungry.",
           "options": [
+            "The",
             "is",
             "cry",
-            "she",
-            "is"
+            "she"
           ],
-          "correctIndex": 1,
+          "correctIndex": 2,
           "explanationVi": "Hiện tại tiếp diễn: is + V-ing.",
           "whyCorrect": "Câu đúng: The baby is crying because she is hungry. Sửa: cry → crying.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“is” dùng đúng trong câu này, không cần sửa."
+              "why": "“The” dùng đúng trong câu này, không cần sửa."
             },
             {
-              "index": 2,
-              "why": "“she” dùng đúng trong câu này, không cần sửa."
+              "index": 1,
+              "why": "“is” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“is” dùng đúng trong câu này, không cần sửa."
+              "why": "“she” dùng đúng trong câu này, không cần sửa."
             }
           ],
           "translationVi": "Em bé đang khóc vì đói.",

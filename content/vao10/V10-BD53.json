@@ -267,7 +267,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "This exercise is ___ than the last one.",
+          "prompt": "Driving in the city is ___ than driving in my village.",
           "options": [
             "difficulter",
             "most difficult",
@@ -276,7 +276,7 @@
           ],
           "correctIndex": 3,
           "explanationVi": "So sánh hơn của tính từ dài: more + tính từ + than.",
-          "whyCorrect": "Câu hoàn chỉnh: This exercise is more difficult than the last one.",
+          "whyCorrect": "Câu hoàn chỉnh: Driving in the city is more difficult than driving in my village.",
           "wrongOptions": [
             {
               "index": 0,
@@ -291,8 +291,8 @@
               "why": "Cần dạng so sánh hơn."
             }
           ],
-          "translationVi": "Bài tập này khó hơn bài trước.",
-          "speakEn": "This exercise is more difficult than the last one."
+          "translationVi": "Lái xe trong thành phố khó hơn lái xe ở làng tôi.",
+          "speakEn": "Driving in the city is more difficult than driving in my village."
         },
         {
           "section": "Ngữ pháp",
@@ -1248,15 +1248,15 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "“Please open your books,” the teacher said to the class.\n→ The teacher asked the class ___",
+          "prompt": "“Please fasten your seat belts,” the pilot said to the passengers.\n→ The pilot asked the passengers ___",
           "accepted": [
-            "to open their books",
-            "The teacher asked the class to open their books"
+            "to fasten their seat belts",
+            "The pilot asked the passengers to fasten their seat belts"
           ],
           "explanationVi": "Tường thuật câu yêu cầu: asked sb to V; your → their.",
-          "whyCorrect": "Câu hoàn chỉnh: The teacher asked the class to open their books.",
-          "translationVi": "Cô giáo yêu cầu cả lớp mở sách.",
-          "speakEn": "The teacher asked the class to open their books."
+          "whyCorrect": "Câu hoàn chỉnh: The pilot asked the passengers to fasten their seat belts.",
+          "translationVi": "Phi công yêu cầu hành khách thắt dây an toàn.",
+          "speakEn": "The pilot asked the passengers to fasten their seat belts."
         },
         {
           "section": "Viết lại câu",

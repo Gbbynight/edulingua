@@ -329,7 +329,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "He left the room without ___ goodbye.",
+          "prompt": "She walked past us without ___ a word.",
           "options": [
             "say",
             "to say",
@@ -338,7 +338,7 @@
           ],
           "correctIndex": 2,
           "explanationVi": "Giới từ without + V-ing.",
-          "whyCorrect": "Câu hoàn chỉnh: He left the room without saying goodbye.",
+          "whyCorrect": "Câu hoàn chỉnh: She walked past us without saying a word.",
           "wrongOptions": [
             {
               "index": 0,
@@ -353,8 +353,8 @@
               "why": "Sau without không dùng quá khứ."
             }
           ],
-          "translationVi": "Anh ấy rời phòng mà không chào tạm biệt.",
-          "speakEn": "He left the room without saying goodbye."
+          "translationVi": "Cô ấy đi ngang qua chúng tôi mà không nói một lời.",
+          "speakEn": "She walked past us without saying a word."
         },
         {
           "section": "Từ vựng",
@@ -531,14 +531,14 @@
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "Smoking is ___ to your health. (HARM)",
+          "prompt": "Too much salt is ___ to the heart. (HARM)",
           "accepted": [
             "harmful"
           ],
           "explanationVi": "Harm → harmful: có hại (tính từ sau is).",
-          "whyCorrect": "Câu hoàn chỉnh: Smoking is harmful to your health.",
-          "translationVi": "Hút thuốc có hại cho sức khỏe.",
-          "speakEn": "Smoking is harmful to your health."
+          "whyCorrect": "Câu hoàn chỉnh: Too much salt is harmful to the heart.",
+          "translationVi": "Quá nhiều muối có hại cho tim.",
+          "speakEn": "Too much salt is harmful to the heart."
         }
       ]
     },
@@ -556,7 +556,7 @@
           "options": [
             "forget",
             "remember",
-            "repeat",
+            "draw",
             "teach"
           ],
           "correctIndex": 0,
@@ -569,7 +569,7 @@
             },
             {
               "index": 2,
-              "why": "Repeat: nhắc lại."
+              "why": "Draw: vẽ."
             },
             {
               "index": 3,
@@ -1202,23 +1202,23 @@
       "part": "WRITING",
       "title": "Bài 8. Viết lại câu",
       "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
-      "summaryVi": "• Bị động quá khứ đơn: was + V3.\n• Not necessary = don't have to / don't need to: không cần.\n• Câu tường thuật: will → would, tonight → that night.\n• In spite of + danh từ/V-ing.",
+      "summaryVi": "• Bị động quá khứ đơn: was + V3.\n• Not necessary = don't have to / don't need to: không cần.\n• Câu tường thuật: will → would, tomorrow → the next day.\n• In spite of + danh từ/V-ing.",
       "questions": [
         {
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "Somebody stole my bike last night.\n→ My bike ___",
+          "prompt": "Somebody broke the kitchen window yesterday.\n→ The kitchen window ___",
           "accepted": [
-            "was stolen last night",
-            "was stolen by somebody last night",
-            "My bike was stolen last night",
-            "My bike was stolen by somebody last night"
+            "was broken yesterday",
+            "was broken by somebody yesterday",
+            "The kitchen window was broken yesterday",
+            "The kitchen window was broken by somebody yesterday"
           ],
           "explanationVi": "Bị động quá khứ đơn: was + V3.",
-          "whyCorrect": "Câu hoàn chỉnh: My bike was stolen last night.",
-          "translationVi": "Xe đạp của tôi bị lấy trộm tối qua.",
-          "speakEn": "My bike was stolen last night."
+          "whyCorrect": "Câu hoàn chỉnh: The kitchen window was broken yesterday.",
+          "translationVi": "Cửa sổ nhà bếp bị ai đó làm vỡ hôm qua.",
+          "speakEn": "The kitchen window was broken yesterday."
         },
         {
           "section": "Viết lại câu",
@@ -1242,29 +1242,37 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "“I will call you tonight,” Nga said to me.\n→ Nga told me ___",
+          "prompt": "“I will help you tomorrow,” Nga said to me.\n→ Nga told me ___",
           "accepted": [
-            "she would call me that night",
-            "she would call me that evening",
-            "that she would call me that night",
-            "that she would call me that evening",
-            "Nga told me she would call me that night",
-            "Nga told me she would call me that evening",
-            "Nga told me that she would call me that night",
-            "Nga told me that she would call me that evening",
-            "she'd call me that night",
-            "she'd call me that evening",
-            "that she'd call me that night",
-            "that she'd call me that evening",
-            "Nga told me she'd call me that night",
-            "Nga told me she'd call me that evening",
-            "Nga told me that she'd call me that night",
-            "Nga told me that she'd call me that evening"
+            "she would help me the next day",
+            "she would help me the following day",
+            "she would help me the day after",
+            "that she would help me the next day",
+            "that she would help me the following day",
+            "that she would help me the day after",
+            "Nga told me she would help me the next day",
+            "Nga told me she would help me the following day",
+            "Nga told me she would help me the day after",
+            "Nga told me that she would help me the next day",
+            "Nga told me that she would help me the following day",
+            "Nga told me that she would help me the day after",
+            "she'd help me the next day",
+            "she'd help me the following day",
+            "she'd help me the day after",
+            "that she'd help me the next day",
+            "that she'd help me the following day",
+            "that she'd help me the day after",
+            "Nga told me she'd help me the next day",
+            "Nga told me she'd help me the following day",
+            "Nga told me she'd help me the day after",
+            "Nga told me that she'd help me the next day",
+            "Nga told me that she'd help me the following day",
+            "Nga told me that she'd help me the day after"
           ],
-          "explanationVi": "Câu tường thuật: will → would, tonight → that night.",
-          "whyCorrect": "Câu hoàn chỉnh: Nga told me she would call me that night.",
-          "translationVi": "Nga nói với tôi rằng tối hôm đó bạn ấy sẽ gọi cho tôi.",
-          "speakEn": "Nga told me she would call me that night."
+          "explanationVi": "Câu tường thuật: will → would, tomorrow → the next day.",
+          "whyCorrect": "Câu hoàn chỉnh: Nga told me she would help me the next day.",
+          "translationVi": "Nga nói với tôi rằng hôm sau bạn ấy sẽ giúp tôi.",
+          "speakEn": "Nga told me she would help me the next day."
         },
         {
           "section": "Viết lại câu",

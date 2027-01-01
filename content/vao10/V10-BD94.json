@@ -975,32 +975,32 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nI **am** not **tall** enough **reach** the **top** shelf.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nThe ice **is** not **thick** enough **walk** **on**.",
           "options": [
-            "am",
-            "tall",
-            "reach",
-            "top"
+            "is",
+            "thick",
+            "walk",
+            "on"
           ],
           "correctIndex": 2,
           "explanationVi": "Enough + to V.",
-          "whyCorrect": "Câu đúng: I am not tall enough to reach the top shelf. Sửa: reach → to reach.",
+          "whyCorrect": "Câu đúng: The ice is not thick enough to walk on. Sửa: walk → to walk.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“am” dùng đúng trong câu này, không cần sửa."
+              "why": "“is” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 1,
-              "why": "“tall” dùng đúng trong câu này, không cần sửa."
+              "why": "“thick” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“top” dùng đúng trong câu này, không cần sửa."
+              "why": "“on” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Tôi không đủ cao để với tới giá trên cùng.",
-          "speakEn": "I am not tall enough to reach the top shelf."
+          "translationVi": "Lớp băng không đủ dày để đi lên.",
+          "speakEn": "The ice is not thick enough to walk on."
         },
         {
           "section": "Tìm lỗi sai",
@@ -1224,25 +1224,19 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "We have never seen such a big fish before.\n→ It is the ___",
+          "prompt": "We have never seen such a tall tree before.\n→ It is the ___",
           "accepted": [
-            "biggest fish we have ever seen",
-            "biggest fish that we have ever seen",
-            "largest fish we have ever seen",
-            "largest fish that we have ever seen",
-            "It is the biggest fish we have ever seen",
-            "It is the biggest fish that we have ever seen",
-            "It is the largest fish we have ever seen",
-            "It is the largest fish that we have ever seen",
-            "It's the biggest fish we have ever seen",
-            "It's the biggest fish that we have ever seen",
-            "It's the largest fish we have ever seen",
-            "It's the largest fish that we have ever seen"
+            "tallest tree we have ever seen",
+            "tallest tree that we have ever seen",
+            "It is the tallest tree we have ever seen",
+            "It is the tallest tree that we have ever seen",
+            "It's the tallest tree we have ever seen",
+            "It's the tallest tree that we have ever seen"
           ],
           "explanationVi": "Never … such = so sánh nhất + have ever V3.",
-          "whyCorrect": "Câu hoàn chỉnh: It is the biggest fish we have ever seen.",
-          "translationVi": "Đó là con cá to nhất chúng tôi từng thấy.",
-          "speakEn": "It is the biggest fish we have ever seen."
+          "whyCorrect": "Câu hoàn chỉnh: It is the tallest tree we have ever seen.",
+          "translationVi": "Đó là cái cây cao nhất chúng tôi từng thấy.",
+          "speakEn": "It is the tallest tree we have ever seen."
         },
         {
           "section": "Viết lại câu",

@@ -267,7 +267,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "My grandparents ___ married for fifty years.",
+          "prompt": "Mr and Mrs Lam ___ our neighbours for fifteen years.",
           "options": [
             "are",
             "were being",
@@ -276,11 +276,11 @@
           ],
           "correctIndex": 3,
           "explanationVi": "For + khoảng thời gian kéo dài đến hiện tại: hiện tại hoàn thành.",
-          "whyCorrect": "Câu hoàn chỉnh: My grandparents have been married for fifty years.",
+          "whyCorrect": "Câu hoàn chỉnh: Mr and Mrs Lam have been our neighbours for fifteen years.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Hiện tại đơn không đi với for fifty years."
+              "why": "Hiện tại đơn không đi với for fifteen years."
             },
             {
               "index": 1,
@@ -291,8 +291,8 @@
               "why": "Cần chia động từ."
             }
           ],
-          "translationVi": "Ông bà tôi đã kết hôn được năm mươi năm.",
-          "speakEn": "My grandparents have been married for fifty years."
+          "translationVi": "Ông bà Lâm đã là hàng xóm của chúng tôi mười lăm năm.",
+          "speakEn": "Mr and Mrs Lam have been our neighbours for fifteen years."
         },
         {
           "section": "Ngữ pháp",
@@ -329,16 +329,16 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "If people ___ less plastic, the sea would be cleaner.",
+          "prompt": "If more people ___ bikes to work, the air would be fresher.",
           "options": [
-            "used",
-            "use",
-            "will use",
-            "have used"
+            "rode",
+            "ride",
+            "will ride",
+            "have ridden"
           ],
           "correctIndex": 0,
           "explanationVi": "Câu điều kiện loại 2: If + quá khứ đơn, would + V.",
-          "whyCorrect": "Câu hoàn chỉnh: If people used less plastic, the sea would be cleaner.",
+          "whyCorrect": "Câu hoàn chỉnh: If more people rode bikes to work, the air would be fresher.",
           "wrongOptions": [
             {
               "index": 1,
@@ -353,8 +353,8 @@
               "why": "Không dùng hiện tại hoàn thành."
             }
           ],
-          "translationVi": "Nếu mọi người dùng ít nhựa hơn, biển sẽ sạch hơn.",
-          "speakEn": "If people used less plastic, the sea would be cleaner."
+          "translationVi": "Nếu nhiều người đạp xe đi làm hơn, không khí sẽ trong lành hơn.",
+          "speakEn": "If more people rode bikes to work, the air would be fresher."
         },
         {
           "section": "Từ vựng",

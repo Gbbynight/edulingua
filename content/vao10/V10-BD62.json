@@ -1169,20 +1169,20 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nI / sorry / I / break / your cup / yesterday.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nI / sorry / I / miss / your party / yesterday.",
           "options": [
-            "I am sorry that I break your cup yesterday.",
-            "I am sorry that I broke your cup yesterday.",
-            "I sorry that I broke your cup yesterday.",
-            "I am sorry that I have broken your cup yesterday."
+            "I am sorry that I miss your party yesterday.",
+            "I am sorry that I missed your party yesterday.",
+            "I sorry that I missed your party yesterday.",
+            "I am sorry that I have missed your party yesterday."
           ],
           "correctIndex": 1,
           "explanationVi": "Yesterday: quá khứ đơn; be sorry that.",
-          "whyCorrect": "Câu đúng: I am sorry that I broke your cup yesterday.",
+          "whyCorrect": "Câu đúng: I am sorry that I missed your party yesterday.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Cần quá khứ đơn broke."
+              "why": "Cần quá khứ đơn missed."
             },
             {
               "index": 2,
@@ -1193,8 +1193,8 @@
               "why": "Hiện tại hoàn thành không đi với yesterday."
             }
           ],
-          "translationVi": "Mình xin lỗi vì hôm qua làm vỡ cốc của bạn.",
-          "speakEn": "I am sorry that I broke your cup yesterday."
+          "translationVi": "Mình xin lỗi vì hôm qua lỡ bữa tiệc của bạn.",
+          "speakEn": "I am sorry that I missed your party yesterday."
         }
       ]
     },
@@ -1248,15 +1248,17 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "It was a boring film. We left early.\n→ The film was so ___",
+          "prompt": "It was a noisy street. We couldn't talk.\n→ The street was so ___",
           "accepted": [
-            "boring that we left early",
-            "The film was so boring that we left early"
+            "noisy that we couldn't talk",
+            "noisy that we could not talk",
+            "The street was so noisy that we couldn't talk",
+            "The street was so noisy that we could not talk"
           ],
           "explanationVi": "So + tính từ + that.",
-          "whyCorrect": "Câu hoàn chỉnh: The film was so boring that we left early.",
-          "translationVi": "Bộ phim chán đến nỗi chúng tôi về sớm.",
-          "speakEn": "The film was so boring that we left early."
+          "whyCorrect": "Câu hoàn chỉnh: The street was so noisy that we couldn't talk.",
+          "translationVi": "Con phố ồn đến nỗi chúng tôi không nói chuyện được.",
+          "speakEn": "The street was so noisy that we couldn't talk."
         },
         {
           "section": "Viết lại câu",

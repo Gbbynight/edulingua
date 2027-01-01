@@ -230,22 +230,22 @@
       "part": "LANGUAGE",
       "title": "Bài 2. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-      "summaryVi": "• Listen! báo hiệu hành động đang diễn ra: hiện tại tiếp diễn.\n• Tính từ sở hữu her + danh từ.\n• Câu điều kiện loại 1: If + hiện tại đơn, will + V.\n• Give up + V-ing: từ bỏ.\n• Be keen on: say mê, thích.\n• Hairdresser: thợ làm tóc.\n• Take off: cởi ra.\n• Từ chối lời mời ăn một cách lịch sự.",
+      "summaryVi": "• Be quiet! báo hiệu hành động đang diễn ra: hiện tại tiếp diễn.\n• Tính từ sở hữu her + danh từ.\n• Câu điều kiện loại 1: If + hiện tại đơn, will + V.\n• Give up + V-ing: từ bỏ.\n• Be keen on: say mê, thích.\n• Hairdresser: thợ làm tóc.\n• Take off: cởi ra.\n• Từ chối lời mời ăn một cách lịch sự.",
       "questions": [
         {
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Listen! Someone ___ the piano next door.",
+          "prompt": "Be quiet! Dad ___ to a customer on the phone.",
           "options": [
-            "is playing",
-            "plays",
-            "played",
-            "has played"
+            "is talking",
+            "talks",
+            "talked",
+            "has talked"
           ],
           "correctIndex": 0,
-          "explanationVi": "Listen! báo hiệu hành động đang diễn ra: hiện tại tiếp diễn.",
-          "whyCorrect": "Câu hoàn chỉnh: Listen! Someone is playing the piano next door.",
+          "explanationVi": "Be quiet! báo hiệu hành động đang diễn ra: hiện tại tiếp diễn.",
+          "whyCorrect": "Câu hoàn chỉnh: Be quiet! Dad is talking to a customer on the phone.",
           "wrongOptions": [
             {
               "index": 1,
@@ -253,15 +253,15 @@
             },
             {
               "index": 2,
-              "why": "Quá khứ đơn không hợp với Listen!"
+              "why": "Quá khứ đơn không hợp với Be quiet!"
             },
             {
               "index": 3,
               "why": "Hiện tại hoàn thành không diễn tả việc đang xảy ra."
             }
           ],
-          "translationVi": "Nghe kìa! Có ai đó đang chơi đàn piano ở nhà bên.",
-          "speakEn": "Listen! Someone is playing the piano next door."
+          "translationVi": "Im lặng nào! Bố đang nói chuyện điện thoại với khách hàng.",
+          "speakEn": "Be quiet! Dad is talking to a customer on the phone."
         },
         {
           "section": "Ngữ pháp",
@@ -422,20 +422,20 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "Please ___ your shoes before you come into the temple.",
+          "prompt": "It was warm in the room, so the guests ___ their coats.",
           "options": [
-            "take off",
+            "took off",
             "put on",
-            "try on",
-            "throw away"
+            "tried on",
+            "threw away"
           ],
           "correctIndex": 0,
           "explanationVi": "Take off: cởi ra.",
-          "whyCorrect": "Câu hoàn chỉnh: Please take off your shoes before you come into the temple.",
+          "whyCorrect": "Câu hoàn chỉnh: It was warm in the room, so the guests took off their coats.",
           "wrongOptions": [
             {
               "index": 1,
-              "why": "Put on: đi vào, mặc vào, trái ý."
+              "why": "Put on: mặc vào, trái ý."
             },
             {
               "index": 2,
@@ -446,8 +446,8 @@
               "why": "Throw away: vứt đi."
             }
           ],
-          "translationVi": "Xin hãy cởi giày trước khi vào chùa.",
-          "speakEn": "Please take off your shoes before you come into the temple."
+          "translationVi": "Trong phòng ấm nên khách cởi áo khoác ra.",
+          "speakEn": "It was warm in the room, so the guests took off their coats."
         },
         {
           "section": "Giao tiếp",
@@ -1107,16 +1107,16 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nMy parents / let / me / go / camping / last weekend.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nAunt Mai / let / us / sleep / in the tent / last night.",
           "options": [
-            "My parents let me to go camping last weekend.",
-            "My parents let me going camping last weekend.",
-            "My parents letted me go camping last weekend.",
-            "My parents let me go camping last weekend."
+            "Aunt Mai let us to sleep in the tent last night.",
+            "Aunt Mai let us sleeping in the tent last night.",
+            "Aunt Mai letted us sleep in the tent last night.",
+            "Aunt Mai let us sleep in the tent last night."
           ],
           "correctIndex": 3,
           "explanationVi": "Let + sb + V nguyên thể; quá khứ của let là let.",
-          "whyCorrect": "Câu đúng: My parents let me go camping last weekend.",
+          "whyCorrect": "Câu đúng: Aunt Mai let us sleep in the tent last night.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1131,8 +1131,8 @@
               "why": "Let không thêm -ed."
             }
           ],
-          "translationVi": "Bố mẹ cho tôi đi cắm trại cuối tuần trước.",
-          "speakEn": "My parents let me go camping last weekend."
+          "translationVi": "Tối qua dì Mai cho chúng tôi ngủ trong lều.",
+          "speakEn": "Aunt Mai let us sleep in the tent last night."
         },
         {
           "section": "Viết câu theo gợi ý",
@@ -1208,17 +1208,17 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "They built this bridge in 1998.\n→ This bridge ___",
+          "prompt": "They opened the new library in May.\n→ The new library ___",
           "accepted": [
-            "was built in 1998",
-            "was built in 1998 by them",
-            "This bridge was built in 1998",
-            "This bridge was built in 1998 by them"
+            "was opened in May",
+            "was opened in May by them",
+            "The new library was opened in May",
+            "The new library was opened in May by them"
           ],
           "explanationVi": "Bị động quá khứ đơn: was + V3.",
-          "whyCorrect": "Câu hoàn chỉnh: This bridge was built in 1998.",
-          "translationVi": "Cây cầu này được xây năm 1998.",
-          "speakEn": "This bridge was built in 1998."
+          "whyCorrect": "Câu hoàn chỉnh: The new library was opened in May.",
+          "translationVi": "Thư viện mới được mở cửa vào tháng Năm.",
+          "speakEn": "The new library was opened in May."
         },
         {
           "section": "Viết lại câu",

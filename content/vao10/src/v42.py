@@ -1,5 +1,6 @@
 from kit10 import *
 seed(42)
+import kit10; kit10.LEVEL = "VAN_DUNG"
 
 phon = ([
  p("f**a**shion|ˈfæʃn|æ|thời trang", "n**a**tion|ˈneɪʃn|eɪ|quốc gia", "st**a**tion|ˈsteɪʃn|eɪ|nhà ga", "f**a**mous|ˈfeɪməs|eɪ|nổi tiếng"),

@@ -298,16 +298,16 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "I am really looking forward ___ you again.",
+          "prompt": "The children are looking forward ___ their new puppy.",
           "options": [
-            "to see",
-            "to seeing",
-            "seeing",
-            "see"
+            "to meet",
+            "to meeting",
+            "meeting",
+            "meet"
           ],
           "correctIndex": 1,
           "explanationVi": "Look forward to + V-ing.",
-          "whyCorrect": "Câu hoàn chỉnh: I am really looking forward to seeing you again.",
+          "whyCorrect": "Câu hoàn chỉnh: The children are looking forward to meeting their new puppy.",
           "wrongOptions": [
             {
               "index": 0,
@@ -322,8 +322,8 @@
               "why": "Thiếu to và -ing."
             }
           ],
-          "translationVi": "Tôi thật sự mong được gặp lại bạn.",
-          "speakEn": "I am really looking forward to seeing you again."
+          "translationVi": "Bọn trẻ mong được gặp chú cún mới.",
+          "speakEn": "The children are looking forward to meeting their new puppy."
         },
         {
           "section": "Ngữ pháp",
@@ -975,16 +975,16 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\n**Did** you **saw** the **football** match **on** TV last night?",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**Did** your sister **bought** **this** skirt **in** Hoi An?",
           "options": [
             "Did",
-            "saw",
-            "football",
-            "on"
+            "bought",
+            "this",
+            "in"
           ],
           "correctIndex": 1,
           "explanationVi": "Sau Did dùng động từ nguyên thể.",
-          "whyCorrect": "Câu đúng: Did you see the football match on TV last night? Sửa: saw → see.",
+          "whyCorrect": "Câu đúng: Did your sister buy this skirt in Hoi An? Sửa: bought → buy.",
           "wrongOptions": [
             {
               "index": 0,
@@ -992,15 +992,15 @@
             },
             {
               "index": 2,
-              "why": "“football” dùng đúng trong câu này, không cần sửa."
+              "why": "“this” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“on” dùng đúng trong câu này, không cần sửa."
+              "why": "“in” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Tối qua bạn có xem trận bóng đá trên ti vi không?",
-          "speakEn": "Did you see the football match on TV last night?"
+          "translationVi": "Chị bạn mua chiếc váy này ở Hội An à?",
+          "speakEn": "Did your sister buy this skirt in Hoi An?"
         },
         {
           "section": "Tìm lỗi sai",
@@ -1169,16 +1169,16 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nMy teacher / advise / me / read / more / English books.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nThe doctor / advise / Dad / drink / less / coffee.",
           "options": [
-            "My teacher advised me read more English books.",
-            "My teacher advised me to read more English books.",
-            "My teacher advised me reading more English books.",
-            "My teacher advised to me to read more English books."
+            "The doctor advised Dad drink less coffee.",
+            "The doctor advised Dad to drink less coffee.",
+            "The doctor advised Dad drinking less coffee.",
+            "The doctor advised to Dad to drink less coffee."
           ],
           "correctIndex": 1,
           "explanationVi": "Advise + sb + to V.",
-          "whyCorrect": "Câu đúng: My teacher advised me to read more English books.",
+          "whyCorrect": "Câu đúng: The doctor advised Dad to drink less coffee.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1193,8 +1193,8 @@
               "why": "Advise không có to trước tân ngữ chỉ người."
             }
           ],
-          "translationVi": "Cô giáo khuyên tôi đọc thêm sách tiếng Anh.",
-          "speakEn": "My teacher advised me to read more English books."
+          "translationVi": "Bác sĩ khuyên bố uống ít cà phê hơn.",
+          "speakEn": "The doctor advised Dad to drink less coffee."
         }
       ]
     },

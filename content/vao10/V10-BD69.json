@@ -944,14 +944,14 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nShe **speaks** English **as** **fluent** **as** a native speaker.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nShe **speaks** English as **fluent** as **a** native **speaker**.",
           "options": [
             "speaks",
-            "as",
             "fluent",
-            "as"
+            "a",
+            "speaker"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "explanationVi": "Bổ nghĩa cho speaks dùng trạng từ fluently.",
           "whyCorrect": "Câu đúng: She speaks English as fluently as a native speaker. Sửa: fluent → fluently.",
           "wrongOptions": [
@@ -960,12 +960,12 @@
               "why": "“speaks” dùng đúng trong câu này, không cần sửa."
             },
             {
-              "index": 1,
-              "why": "“as” dùng đúng trong câu này, không cần sửa."
+              "index": 2,
+              "why": "“a” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“as” dùng đúng trong câu này, không cần sửa."
+              "why": "“speaker” dùng đúng trong câu này, không cần sửa."
             }
           ],
           "translationVi": "Cô ấy nói tiếng Anh trôi chảy như người bản xứ.",

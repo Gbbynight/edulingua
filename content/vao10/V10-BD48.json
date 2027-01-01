@@ -360,20 +360,20 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "Congratulations ___ passing your driving test!",
+          "prompt": "Congratulations ___ getting the scholarship!",
           "options": [
-            "for",
+            "to",
             "on",
             "with",
             "about"
           ],
           "correctIndex": 1,
           "explanationVi": "Congratulations on + V-ing/danh từ.",
-          "whyCorrect": "Câu hoàn chỉnh: Congratulations on passing your driving test!",
+          "whyCorrect": "Câu hoàn chỉnh: Congratulations on getting the scholarship!",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Không nói congratulations for."
+              "why": "To đi với người được chúc mừng."
             },
             {
               "index": 2,
@@ -384,8 +384,8 @@
               "why": "Không nói congratulations about."
             }
           ],
-          "translationVi": "Chúc mừng bạn đã đỗ kì thi lái xe!",
-          "speakEn": "Congratulations on passing your driving test!"
+          "translationVi": "Chúc mừng bạn đã giành được học bổng!",
+          "speakEn": "Congratulations on getting the scholarship!"
         },
         {
           "section": "Từ vựng",
@@ -394,7 +394,7 @@
           "prompt": "The students are collecting books and warm clothes for people in ___.",
           "options": [
             "hungry",
-            "trouble-free",
+            "help",
             "need",
             "poor"
           ],
@@ -408,7 +408,7 @@
             },
             {
               "index": 1,
-              "why": "Trouble-free: không có vấn đề gì, trái ý."
+              "why": "Không nói people in help."
             },
             {
               "index": 3,

@@ -236,16 +236,16 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Water ___ at 100 degrees Celsius.",
+          "prompt": "Oil ___ on water because it is lighter.",
           "options": [
-            "boils",
-            "is boiling",
-            "boiled",
-            "will boil"
+            "floats",
+            "is floating",
+            "floated",
+            "float"
           ],
           "correctIndex": 0,
           "explanationVi": "Sự thật hiển nhiên: dùng hiện tại đơn.",
-          "whyCorrect": "Câu hoàn chỉnh: Water boils at 100 degrees Celsius.",
+          "whyCorrect": "Câu hoàn chỉnh: Oil floats on water because it is lighter.",
           "wrongOptions": [
             {
               "index": 1,
@@ -257,11 +257,11 @@
             },
             {
               "index": 3,
-              "why": "Tương lai đơn không dùng cho sự thật hiển nhiên."
+              "why": "Oil không đếm được, dùng với động từ số ít."
             }
           ],
-          "translationVi": "Nước sôi ở 100 độ C.",
-          "speakEn": "Water boils at 100 degrees Celsius."
+          "translationVi": "Dầu nổi trên mặt nước vì nó nhẹ hơn.",
+          "speakEn": "Oil floats on water because it is lighter."
         },
         {
           "section": "Ngữ pháp",
@@ -518,14 +518,14 @@
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "He answered all the questions ___. (EASY)",
+          "prompt": "With this map, we found the small hotel ___. (EASY)",
           "accepted": [
             "easily"
           ],
           "explanationVi": "Easy → easily: dễ dàng (trạng từ, đổi y thành i).",
-          "whyCorrect": "Câu hoàn chỉnh: He answered all the questions easily.",
-          "translationVi": "Cậu ấy trả lời mọi câu hỏi một cách dễ dàng.",
-          "speakEn": "He answered all the questions easily."
+          "whyCorrect": "Câu hoàn chỉnh: With this map, we found the small hotel easily.",
+          "translationVi": "Nhờ tấm bản đồ này, chúng tôi dễ dàng tìm được khách sạn nhỏ đó.",
+          "speakEn": "With this map, we found the small hotel easily."
         },
         {
           "section": "Cấu tạo từ",
@@ -1262,19 +1262,19 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "The tea is too hot for me to drink.\n→ The tea is so ___",
+          "prompt": "The soup is too salty for me to eat.\n→ The soup is so ___",
           "accepted": [
-            "hot that I can't drink it",
-            "hot that I cannot drink it",
-            "The tea is so hot that I can't drink it",
-            "The tea is so hot that I cannot drink it",
-            "hot that I can not drink it",
-            "The tea is so hot that I can not drink it"
+            "salty that I can't eat it",
+            "salty that I cannot eat it",
+            "The soup is so salty that I can't eat it",
+            "The soup is so salty that I cannot eat it",
+            "salty that I can not eat it",
+            "The soup is so salty that I can not eat it"
           ],
           "explanationVi": "Too + tính từ + to V = so + tính từ + that + can't.",
-          "whyCorrect": "Câu hoàn chỉnh: The tea is so hot that I can't drink it.",
-          "translationVi": "Trà nóng đến nỗi tôi không uống được.",
-          "speakEn": "The tea is so hot that I can't drink it."
+          "whyCorrect": "Câu hoàn chỉnh: The soup is so salty that I can't eat it.",
+          "translationVi": "Món canh mặn đến nỗi tôi không ăn được.",
+          "speakEn": "The soup is so salty that I can't eat it."
         },
         {
           "section": "Viết lại câu",

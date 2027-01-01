@@ -230,26 +230,26 @@
       "part": "LANGUAGE",
       "title": "Bài 2. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-      "summaryVi": "• Thói quen hằng ngày: hiện tại đơn, chủ ngữ số ít thêm -es.\n• Could you …, please? dùng để nhờ giúp đỡ lịch sự.\n• So + trạng từ + that.\n• Would like + to V.\n• Be proud of: tự hào về.\n• Cut: cắt.\n• Break down: hỏng (máy móc, xe).\n• What … look like? hỏi về ngoại hình.",
+      "summaryVi": "• Thói quen hằng tuần: hiện tại đơn, chủ ngữ số ít thêm -es.\n• Could you …, please? dùng để nhờ giúp đỡ lịch sự.\n• So + trạng từ + that.\n• Would like + to V.\n• Be proud of: tự hào về.\n• Cut: cắt.\n• Break down: hỏng (máy móc, xe).\n• What … look like? hỏi về ngoại hình.",
       "questions": [
         {
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "My sister ___ her teeth twice a day.",
+          "prompt": "Our neighbour ___ his car every Saturday morning.",
           "options": [
-            "brush",
-            "is brushing",
-            "brushing",
-            "brushes"
+            "wash",
+            "is washing",
+            "washing",
+            "washes"
           ],
           "correctIndex": 3,
-          "explanationVi": "Thói quen hằng ngày: hiện tại đơn, chủ ngữ số ít thêm -es.",
-          "whyCorrect": "Câu hoàn chỉnh: My sister brushes her teeth twice a day.",
+          "explanationVi": "Thói quen hằng tuần: hiện tại đơn, chủ ngữ số ít thêm -es.",
+          "whyCorrect": "Câu hoàn chỉnh: Our neighbour washes his car every Saturday morning.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Chủ ngữ my sister là số ít."
+              "why": "Chủ ngữ our neighbour là số ít."
             },
             {
               "index": 1,
@@ -260,8 +260,8 @@
               "why": "Thiếu động từ be."
             }
           ],
-          "translationVi": "Chị gái tôi đánh răng hai lần một ngày.",
-          "speakEn": "My sister brushes her teeth twice a day."
+          "translationVi": "Sáng thứ Bảy nào bác hàng xóm cũng rửa xe.",
+          "speakEn": "Our neighbour washes his car every Saturday morning."
         },
         {
           "section": "Ngữ pháp",
@@ -453,16 +453,16 @@
           "section": "Giao tiếp",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "Ben: “What does your new teacher look like?” – Chi: “___”",
+          "prompt": "Ben: “What does your cousin from Da Lat look like?” – Chi: “___”",
           "options": [
             "She's tall and has short hair.",
             "She likes music and books.",
             "She's very well, thanks.",
-            "She's teaching maths now."
+            "She's washing her hair now."
           ],
           "correctIndex": 0,
           "explanationVi": "What … look like? hỏi về ngoại hình.",
-          "whyCorrect": "Câu hoàn chỉnh: Ben: “What does your new teacher look like?” Chi: “She's tall and has short hair.”",
+          "whyCorrect": "Câu hoàn chỉnh: Ben: “What does your cousin from Da Lat look like?” Chi: “She's tall and has short hair.”",
           "wrongOptions": [
             {
               "index": 1,
@@ -477,8 +477,8 @@
               "why": "Trả lời What is she doing?"
             }
           ],
-          "translationVi": "Ben: “Cô giáo mới của bạn trông thế nào?” – Chi: “Cô cao và tóc ngắn.”",
-          "speakEn": "Ben: “What does your new teacher look like?” Chi: “She's tall and has short hair.”"
+          "translationVi": "Ben: “Chị họ ở Đà Lạt của bạn trông thế nào?” – Chi: “Chị ấy cao và tóc ngắn.”",
+          "speakEn": "Ben: “What does your cousin from Da Lat look like?” Chi: “She's tall and has short hair.”"
         }
       ]
     },
@@ -938,7 +938,7 @@
       "part": "LANGUAGE",
       "title": "Bài 6. Tìm phần gạch chân sai",
       "instructions": "Mỗi câu có bốn phần gạch chân, một phần bị sai. Chọn phần sai.",
-      "summaryVi": "• So sánh nhất + in our family.\n• How long + hiện tại hoàn thành: has … worked.\n• So nêu kết quả: nên.\n• Chủ ngữ số nhiều these flowers: smell.",
+      "summaryVi": "• So sánh nhất + in our family.\n• How long + hiện tại hoàn thành: has … stood.\n• So nêu kết quả: nên.\n• Chủ ngữ số nhiều these flowers: smell.",
       "questions": [
         {
           "section": "Tìm lỗi sai",
@@ -975,16 +975,16 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nHow **long** **does** your father **worked** **in** this factory?",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nHow **long** **does** this tree **stood** **in** the yard?",
           "options": [
             "long",
             "does",
-            "worked",
+            "stood",
             "in"
           ],
           "correctIndex": 1,
-          "explanationVi": "How long + hiện tại hoàn thành: has … worked.",
-          "whyCorrect": "Câu đúng: How long has your father worked in this factory? Sửa: does → has.",
+          "explanationVi": "How long + hiện tại hoàn thành: has … stood.",
+          "whyCorrect": "Câu đúng: How long has this tree stood in the yard? Sửa: does → has.",
           "wrongOptions": [
             {
               "index": 0,
@@ -992,15 +992,15 @@
             },
             {
               "index": 2,
-              "why": "“worked” dùng đúng trong câu này, không cần sửa."
+              "why": "“stood” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
               "why": "“in” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Bố bạn làm ở nhà máy này bao lâu rồi?",
-          "speakEn": "How long has your father worked in this factory?"
+          "translationVi": "Cái cây này đứng ở sân bao lâu rồi?",
+          "speakEn": "How long has this tree stood in the yard?"
         },
         {
           "section": "Tìm lỗi sai",
@@ -1226,15 +1226,15 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "“Please open your books,” the teacher said to us.\n→ The teacher asked us ___",
+          "prompt": "“Please wait outside,” the nurse said to us.\n→ The nurse asked us ___",
           "accepted": [
-            "to open our books",
-            "The teacher asked us to open our books"
+            "to wait outside",
+            "The nurse asked us to wait outside"
           ],
           "explanationVi": "Ask sb to V.",
-          "whyCorrect": "Câu hoàn chỉnh: The teacher asked us to open our books.",
-          "translationVi": "Cô giáo bảo chúng tôi mở sách ra.",
-          "speakEn": "The teacher asked us to open our books."
+          "whyCorrect": "Câu hoàn chỉnh: The nurse asked us to wait outside.",
+          "translationVi": "Cô y tá bảo chúng tôi đợi bên ngoài.",
+          "speakEn": "The nurse asked us to wait outside."
         },
         {
           "section": "Viết lại câu",

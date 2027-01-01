@@ -230,7 +230,7 @@
       "part": "LANGUAGE",
       "title": "Bài 2. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-      "summaryVi": "• Quá khứ tiếp diễn: việc đang diễn ra khi một việc khác xảy ra.\n• So sánh bốn mùa: like … best.\n• Bị động của make sb V: be made to V.\n• Câu điều kiện loại 2: If + quá khứ đơn, would + V.\n• Complain about: phàn nàn về.\n• Medicine: thuốc.\n• Turn on: bật.\n• Chào khi gặp lần đầu.",
+      "summaryVi": "• Quá khứ tiếp diễn: việc đang diễn ra khi một việc khác xảy ra.\n• So sánh nhiều loại quả: like … best.\n• Bị động của make sb V: be made to V.\n• Câu điều kiện loại 2: If + quá khứ đơn, would + V.\n• Complain about: phàn nàn về.\n• Medicine: thuốc.\n• Turn on: bật.\n• Chào khi gặp lần đầu.",
       "questions": [
         {
           "section": "Ngữ pháp",
@@ -267,7 +267,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Of the four seasons, I like autumn ___.",
+          "prompt": "Of all the fruits in our garden, Dad likes mangoes ___.",
           "options": [
             "better",
             "good",
@@ -275,8 +275,8 @@
             "best"
           ],
           "correctIndex": 3,
-          "explanationVi": "So sánh bốn mùa: like … best.",
-          "whyCorrect": "Câu hoàn chỉnh: Of the four seasons, I like autumn best.",
+          "explanationVi": "So sánh nhiều loại quả: like … best.",
+          "whyCorrect": "Câu hoàn chỉnh: Of all the fruits in our garden, Dad likes mangoes best.",
           "wrongOptions": [
             {
               "index": 0,
@@ -291,8 +291,8 @@
               "why": "Well không thể hiện so sánh nhất."
             }
           ],
-          "translationVi": "Trong bốn mùa, tôi thích mùa thu nhất.",
-          "speakEn": "Of the four seasons, I like autumn best."
+          "translationVi": "Trong các loại quả trong vườn, bố thích xoài nhất.",
+          "speakEn": "Of all the fruits in our garden, Dad likes mangoes best."
         },
         {
           "section": "Ngữ pháp",

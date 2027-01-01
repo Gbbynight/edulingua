@@ -236,16 +236,16 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "The sun ___ in the west.",
+          "prompt": "The Mekong River ___ into the East Sea.",
           "options": [
-            "set",
-            "sets",
-            "is setting",
-            "will set"
+            "flowed",
+            "flows",
+            "is flowing",
+            "flow"
           ],
           "correctIndex": 1,
           "explanationVi": "Chân lí: hiện tại đơn.",
-          "whyCorrect": "Câu hoàn chỉnh: The sun sets in the west.",
+          "whyCorrect": "Câu hoàn chỉnh: The Mekong River flows into the East Sea.",
           "wrongOptions": [
             {
               "index": 0,
@@ -257,11 +257,11 @@
             },
             {
               "index": 3,
-              "why": "Chân lí không dùng tương lai."
+              "why": "The Mekong River là số ít."
             }
           ],
-          "translationVi": "Mặt trời lặn ở đằng tây.",
-          "speakEn": "The sun sets in the west."
+          "translationVi": "Sông Mê Kông chảy ra Biển Đông.",
+          "speakEn": "The Mekong River flows into the East Sea."
         },
         {
           "section": "Ngữ pháp",
@@ -1208,17 +1208,17 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "Someone has taken my umbrella.\n→ My umbrella ___",
+          "prompt": "Someone has painted the front gate.\n→ The front gate ___",
           "accepted": [
-            "has been taken",
-            "has been taken by someone",
-            "My umbrella has been taken",
-            "My umbrella has been taken by someone"
+            "has been painted",
+            "has been painted by someone",
+            "The front gate has been painted",
+            "The front gate has been painted by someone"
           ],
           "explanationVi": "Bị động hiện tại hoàn thành: has been V3.",
-          "whyCorrect": "Câu hoàn chỉnh: My umbrella has been taken.",
-          "translationVi": "Ô của tôi đã bị ai đó lấy.",
-          "speakEn": "My umbrella has been taken."
+          "whyCorrect": "Câu hoàn chỉnh: The front gate has been painted.",
+          "translationVi": "Cổng trước đã được sơn.",
+          "speakEn": "The front gate has been painted."
         },
         {
           "section": "Viết lại câu",

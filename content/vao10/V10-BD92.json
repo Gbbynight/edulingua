@@ -486,20 +486,20 @@
       "part": "LANGUAGE",
       "title": "Bài 3. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-      "summaryVi": "• Value → valuable: có giá trị (tính từ trước danh từ painting).\n• Compose → composer: nhà soạn nhạc (danh từ chỉ người).\n• Gentle → gently: dịu dàng (trạng từ bổ nghĩa cho smiled).\n• Discover → discovery: phát hiện (danh từ sau tính từ important).",
+      "summaryVi": "• Value → valuable: có giá trị (tính từ trước danh từ thing).\n• Compose → composer: nhà soạn nhạc (danh từ chỉ người).\n• Gentle → gently: dịu dàng (trạng từ bổ nghĩa cho smiled).\n• Discover → discovery: phát hiện (danh từ sau tính từ important).",
       "questions": [
         {
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "This is the most ___ painting in the museum. (VALUE)",
+          "prompt": "This is the most ___ thing that my grandfather left us. (VALUE)",
           "accepted": [
             "valuable"
           ],
-          "explanationVi": "Value → valuable: có giá trị (tính từ trước danh từ painting).",
-          "whyCorrect": "Câu hoàn chỉnh: This is the most valuable painting in the museum.",
-          "translationVi": "Đây là bức tranh giá trị nhất trong bảo tàng.",
-          "speakEn": "This is the most valuable painting in the museum."
+          "explanationVi": "Value → valuable: có giá trị (tính từ trước danh từ thing).",
+          "whyCorrect": "Câu hoàn chỉnh: This is the most valuable thing that my grandfather left us.",
+          "translationVi": "Đây là thứ giá trị nhất ông để lại cho chúng tôi.",
+          "speakEn": "This is the most valuable thing that my grandfather left us."
         },
         {
           "section": "Cấu tạo từ",
@@ -975,16 +975,16 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nLan **has** **studied** French **since** three **years**.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nThe shop **has** **been** closed **since** three **weeks**.",
           "options": [
             "has",
-            "studied",
+            "been",
             "since",
-            "years"
+            "weeks"
           ],
           "correctIndex": 2,
           "explanationVi": "For + khoảng thời gian.",
-          "whyCorrect": "Câu đúng: Lan has studied French for three years. Sửa: since → for.",
+          "whyCorrect": "Câu đúng: The shop has been closed for three weeks. Sửa: since → for.",
           "wrongOptions": [
             {
               "index": 0,
@@ -992,15 +992,15 @@
             },
             {
               "index": 1,
-              "why": "“studied” dùng đúng trong câu này, không cần sửa."
+              "why": "“been” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“years” dùng đúng trong câu này, không cần sửa."
+              "why": "“weeks” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Lan học tiếng Pháp được ba năm.",
-          "speakEn": "Lan has studied French for three years."
+          "translationVi": "Cửa hàng đã đóng cửa ba tuần nay.",
+          "speakEn": "The shop has been closed for three weeks."
         },
         {
           "section": "Tìm lỗi sai",

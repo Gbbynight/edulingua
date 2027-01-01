@@ -455,7 +455,7 @@
           "type": "MCQ",
           "prompt": "Daughter: “Do you mind if I use your laptop for a while, Dad?” – Father: “___”",
           "options": [
-            "Yes, please do.",
+            "You're welcome.",
             "I don't think so.",
             "No, go ahead.",
             "That's all right, thank you."
@@ -466,7 +466,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Yes nghĩa là có phiền, mâu thuẫn với please do."
+              "why": "Đáp lại lời cảm ơn."
             },
             {
               "index": 1,

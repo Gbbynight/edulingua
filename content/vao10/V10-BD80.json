@@ -298,16 +298,16 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "She said she ___ me the next day.",
+          "prompt": "The baker said he ___ our cake the following morning.",
           "options": [
-            "will phone",
-            "phones",
-            "has phoned",
-            "would phone"
+            "will deliver",
+            "delivers",
+            "has delivered",
+            "would deliver"
           ],
           "correctIndex": 3,
           "explanationVi": "Câu tường thuật: will → would.",
-          "whyCorrect": "Câu hoàn chỉnh: She said she would phone me the next day.",
+          "whyCorrect": "Câu hoàn chỉnh: The baker said he would deliver our cake the following morning.",
           "wrongOptions": [
             {
               "index": 0,
@@ -319,11 +319,11 @@
             },
             {
               "index": 2,
-              "why": "Hiện tại hoàn thành không đi với the next day."
+              "why": "Hiện tại hoàn thành không đi với the following morning."
             }
           ],
-          "translationVi": "Cô ấy nói hôm sau sẽ gọi cho tôi.",
-          "speakEn": "She said she would phone me the next day."
+          "translationVi": "Người thợ làm bánh nói sáng hôm sau sẽ giao bánh cho chúng tôi.",
+          "speakEn": "The baker said he would deliver our cake the following morning."
         },
         {
           "section": "Ngữ pháp",
@@ -1169,20 +1169,20 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nIt / such / interesting / book / I / read / twice.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nIt / such / exciting / match / we / forget / the time.",
           "options": [
-            "It was so an interesting book that I read it twice.",
-            "It was such interesting book that I read it twice.",
-            "It was such an interested book that I read it twice.",
-            "It was such an interesting book that I read it twice."
+            "It was so an exciting match that we forgot the time.",
+            "It was such exciting match that we forgot the time.",
+            "It was such an excited match that we forgot the time.",
+            "It was such an exciting match that we forgot the time."
           ],
           "correctIndex": 3,
           "explanationVi": "Such + a/an + tính từ + danh từ + that.",
-          "whyCorrect": "Câu đúng: It was such an interesting book that I read it twice.",
+          "whyCorrect": "Câu đúng: It was such an exciting match that we forgot the time.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "So không đi với an interesting book theo trật tự này."
+              "why": "So không đi với an exciting match theo trật tự này."
             },
             {
               "index": 1,
@@ -1193,8 +1193,8 @@
               "why": "Vật dùng tính từ -ing."
             }
           ],
-          "translationVi": "Cuốn sách hay đến nỗi tôi đọc hai lần.",
-          "speakEn": "It was such an interesting book that I read it twice."
+          "translationVi": "Trận đấu hấp dẫn đến nỗi chúng tôi quên cả thời gian.",
+          "speakEn": "It was such an exciting match that we forgot the time."
         }
       ]
     },

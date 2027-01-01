@@ -975,16 +975,16 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nMy brother **can** **to play** **the** guitar very **well**.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nPenguins **can** **to swim** **fast** but they can't **fly**.",
           "options": [
             "can",
-            "to play",
-            "the",
-            "well"
+            "to swim",
+            "fast",
+            "fly"
           ],
           "correctIndex": 1,
           "explanationVi": "Sau can dùng nguyên thể không to.",
-          "whyCorrect": "Câu đúng: My brother can play the guitar very well. Sửa: to play → play.",
+          "whyCorrect": "Câu đúng: Penguins can swim fast but they can't fly. Sửa: to swim → swim.",
           "wrongOptions": [
             {
               "index": 0,
@@ -992,15 +992,15 @@
             },
             {
               "index": 2,
-              "why": "“the” dùng đúng trong câu này, không cần sửa."
+              "why": "“fast” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“well” dùng đúng trong câu này, không cần sửa."
+              "why": "“fly” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Anh tôi chơi ghi-ta rất giỏi.",
-          "speakEn": "My brother can play the guitar very well."
+          "translationVi": "Chim cánh cụt bơi nhanh nhưng không biết bay.",
+          "speakEn": "Penguins can swim fast but they can't fly."
         },
         {
           "section": "Tìm lỗi sai",
@@ -1169,16 +1169,16 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nWhen / I / arrive / the station / the train / leave / already.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nWhen / we / arrive / the theatre / the play / start / already.",
           "options": [
-            "When I arrived at the station, the train has already left.",
-            "When I arrived to the station, the train had already left.",
-            "When I arrived at the station, the train had already leave.",
-            "When I arrived at the station, the train had already left."
+            "When we arrived at the theatre, the play has already started.",
+            "When we arrived to the theatre, the play had already started.",
+            "When we arrived at the theatre, the play had already start.",
+            "When we arrived at the theatre, the play had already started."
           ],
           "correctIndex": 3,
           "explanationVi": "Quá khứ hoàn thành cho việc xảy ra trước.",
-          "whyCorrect": "Câu đúng: When I arrived at the station, the train had already left.",
+          "whyCorrect": "Câu đúng: When we arrived at the theatre, the play had already started.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1190,11 +1190,11 @@
             },
             {
               "index": 2,
-              "why": "Cần V3 là left."
+              "why": "Cần V3 là started."
             }
           ],
-          "translationVi": "Khi tôi đến ga, tàu đã chạy mất.",
-          "speakEn": "When I arrived at the station, the train had already left."
+          "translationVi": "Khi chúng tôi đến nhà hát, vở kịch đã bắt đầu rồi.",
+          "speakEn": "When we arrived at the theatre, the play had already started."
         }
       ]
     },

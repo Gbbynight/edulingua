@@ -1037,11 +1037,11 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nRice **is** **growing** **in** many countries **in** Asia.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nRice **is** **growing** in **many** countries **in** Asia.",
           "options": [
             "is",
             "growing",
-            "in",
+            "many",
             "in"
           ],
           "correctIndex": 1,
@@ -1054,7 +1054,7 @@
             },
             {
               "index": 2,
-              "why": "“in” dùng đúng trong câu này, không cần sửa."
+              "why": "“many” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
@@ -1070,7 +1070,7 @@
       "part": "WRITING",
       "title": "Bài 7. Chọn câu viết đúng",
       "instructions": "Chọn câu phù hợp nhất được viết từ các từ gợi ý.",
-      "summaryVi": "• Câu mệnh lệnh bắt đầu bằng V; việc đang xảy ra dùng is V-ing.\n• It is + tính từ chỉ tính cách + of sb + to V.\n• How long + have + S + V3.\n• Enough + danh từ + to V.",
+      "summaryVi": "• Câu mệnh lệnh bắt đầu bằng V; việc đang xảy ra dùng is V-ing.\n• It is + tính từ chỉ tính cách + of sb + to V.\n• How long + has + S + V3.\n• Enough + danh từ + to V.",
       "questions": [
         {
           "section": "Viết câu theo gợi ý",
@@ -1107,20 +1107,20 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nIt / be / kind / you / carry / the bag / for me.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nIt / be / clever / you / solve / the puzzle / so quickly.",
           "options": [
-            "It is kind for you to carry the bag for me.",
-            "It is kind of you to carry the bag for me.",
-            "It is kind of you carrying the bag for me.",
-            "It is kindly of you to carry the bag for me."
+            "It is clever for you to solve the puzzle so quickly.",
+            "It is clever of you to solve the puzzle so quickly.",
+            "It is clever of you solving the puzzle so quickly.",
+            "It is cleverly of you to solve the puzzle so quickly."
           ],
           "correctIndex": 1,
           "explanationVi": "It is + tính từ chỉ tính cách + of sb + to V.",
-          "whyCorrect": "Câu đúng: It is kind of you to carry the bag for me.",
+          "whyCorrect": "Câu đúng: It is clever of you to solve the puzzle so quickly.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Kind đi với of."
+              "why": "Clever đi với of."
             },
             {
               "index": 2,
@@ -1128,42 +1128,42 @@
             },
             {
               "index": 3,
-              "why": "Sau is cần tính từ kind."
+              "why": "Sau is cần tính từ clever."
             }
           ],
-          "translationVi": "Bạn thật tốt khi xách túi giúp tôi.",
-          "speakEn": "It is kind of you to carry the bag for me."
+          "translationVi": "Bạn thật thông minh khi giải câu đố nhanh như vậy.",
+          "speakEn": "It is clever of you to solve the puzzle so quickly."
         },
         {
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nHow long / you / learn / English?",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nHow long / your father / work / in this factory?",
           "options": [
-            "How long have you learnt English?",
-            "How long do you have learnt English?",
-            "How long have you learn English?",
-            "How long you have learnt English?"
+            "How long has your father worked in this factory?",
+            "How long does your father have worked in this factory?",
+            "How long has your father work in this factory?",
+            "How long your father has worked in this factory?"
           ],
           "correctIndex": 0,
-          "explanationVi": "How long + have + S + V3.",
-          "whyCorrect": "Câu đúng: How long have you learnt English?",
+          "explanationVi": "How long + has + S + V3.",
+          "whyCorrect": "Câu đúng: How long has your father worked in this factory?",
           "wrongOptions": [
             {
               "index": 1,
-              "why": "Không dùng do cùng have V3."
+              "why": "Không dùng does cùng have V3."
             },
             {
               "index": 2,
-              "why": "Cần V3 là learnt."
+              "why": "Cần V3 là worked."
             },
             {
               "index": 3,
-              "why": "Phải đảo have lên trước you."
+              "why": "Phải đảo has lên trước your father."
             }
           ],
-          "translationVi": "Bạn học tiếng Anh được bao lâu rồi?",
-          "speakEn": "How long have you learnt English?"
+          "translationVi": "Bố bạn làm ở nhà máy này được bao lâu rồi?",
+          "speakEn": "How long has your father worked in this factory?"
         },
         {
           "section": "Viết câu theo gợi ý",
@@ -1224,15 +1224,15 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "“Where do you live?” the policeman asked the boy.\n→ The policeman asked the boy ___",
+          "prompt": "“When does the shop open?” the woman asked Nhan.\n→ The woman asked Nhan ___",
           "accepted": [
-            "where he lived",
-            "The policeman asked the boy where he lived"
+            "when the shop opened",
+            "The woman asked Nhan when the shop opened"
           ],
           "explanationVi": "Câu hỏi gián tiếp: từ để hỏi + S + V lùi thì.",
-          "whyCorrect": "Câu hoàn chỉnh: The policeman asked the boy where he lived.",
-          "translationVi": "Chú công an hỏi cậu bé sống ở đâu.",
-          "speakEn": "The policeman asked the boy where he lived."
+          "whyCorrect": "Câu hoàn chỉnh: The woman asked Nhan when the shop opened.",
+          "translationVi": "Người phụ nữ hỏi Nhân khi nào cửa hàng mở cửa.",
+          "speakEn": "The woman asked Nhan when the shop opened."
         },
         {
           "section": "Viết lại câu",

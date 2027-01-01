@@ -230,7 +230,7 @@
       "part": "LANGUAGE",
       "title": "Bài 2. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-      "summaryVi": "• Quá khứ tiếp diễn: việc đang diễn ra thì việc khác xen vào.\n• A lot of đi với cả danh từ số nhiều và không đếm được.\n• Decide + to V: quyết định làm gì.\n• Whose + danh từ: chỉ sự sở hữu (chiếc xe của cậu bé).\n• Between … and …: ở giữa hai vật.\n• Autumn: mùa thu.\n• Take off: cất cánh.\n• What … look like? hỏi về ngoại hình.",
+      "summaryVi": "• Quá khứ tiếp diễn: việc đang diễn ra thì việc khác xen vào.\n• A lot of đi với cả danh từ số nhiều và không đếm được.\n• Decide + to V: quyết định làm gì.\n• Whose + danh từ: chỉ sự sở hữu (con mèo của người hàng xóm).\n• Between … and …: ở giữa hai vật.\n• Autumn: mùa thu.\n• Take off: cất cánh.\n• What … look like? hỏi về ngoại hình.",
       "questions": [
         {
           "section": "Ngữ pháp",
@@ -267,7 +267,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "There are ___ people in the market on Sundays.",
+          "prompt": "There are ___ boats on the river this morning.",
           "options": [
             "a little",
             "a lot of",
@@ -276,7 +276,7 @@
           ],
           "correctIndex": 1,
           "explanationVi": "A lot of đi với cả danh từ số nhiều và không đếm được.",
-          "whyCorrect": "Câu hoàn chỉnh: There are a lot of people in the market on Sundays.",
+          "whyCorrect": "Câu hoàn chỉnh: There are a lot of boats on the river this morning.",
           "wrongOptions": [
             {
               "index": 0,
@@ -291,8 +291,8 @@
               "why": "Any không dùng trong câu khẳng định ở nghĩa này."
             }
           ],
-          "translationVi": "Chủ nhật có rất nhiều người ở chợ.",
-          "speakEn": "There are a lot of people in the market on Sundays."
+          "translationVi": "Sáng nay có rất nhiều thuyền trên sông.",
+          "speakEn": "There are a lot of boats on the river this morning."
         },
         {
           "section": "Ngữ pháp",
@@ -329,7 +329,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "The boy ___ bike was stolen went to the police.",
+          "prompt": "The neighbour ___ cat was lost put up a notice on the gate.",
           "options": [
             "who",
             "which",
@@ -337,12 +337,12 @@
             "whose"
           ],
           "correctIndex": 3,
-          "explanationVi": "Whose + danh từ: chỉ sự sở hữu (chiếc xe của cậu bé).",
-          "whyCorrect": "Câu hoàn chỉnh: The boy whose bike was stolen went to the police.",
+          "explanationVi": "Whose + danh từ: chỉ sự sở hữu (con mèo của người hàng xóm).",
+          "whyCorrect": "Câu hoàn chỉnh: The neighbour whose cat was lost put up a notice on the gate.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Who làm chủ ngữ, không đứng trước danh từ bike."
+              "why": "Who làm chủ ngữ, không đứng trước danh từ cat."
             },
             {
               "index": 1,
@@ -353,8 +353,8 @@
               "why": "That không chỉ sở hữu."
             }
           ],
-          "translationVi": "Cậu bé bị mất xe đạp đã đến báo công an.",
-          "speakEn": "The boy whose bike was stolen went to the police."
+          "translationVi": "Người hàng xóm bị lạc mèo đã dán thông báo ở cổng.",
+          "speakEn": "The neighbour whose cat was lost put up a notice on the gate."
         },
         {
           "section": "Từ vựng",
@@ -391,16 +391,16 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "In ___, leaves turn yellow and fall from the trees.",
+          "prompt": "Yellow leaves covered the park path when ___ came.",
           "options": [
             "spring",
             "autumn",
             "summer",
-            "morning"
+            "May"
           ],
           "correctIndex": 1,
           "explanationVi": "Autumn: mùa thu.",
-          "whyCorrect": "Câu hoàn chỉnh: In autumn, leaves turn yellow and fall from the trees.",
+          "whyCorrect": "Câu hoàn chỉnh: Yellow leaves covered the park path when autumn came.",
           "wrongOptions": [
             {
               "index": 0,
@@ -412,11 +412,11 @@
             },
             {
               "index": 3,
-              "why": "Morning: buổi sáng."
+              "why": "May: tháng Năm."
             }
           ],
-          "translationVi": "Vào mùa thu, lá chuyển vàng và rụng khỏi cây.",
-          "speakEn": "In autumn, leaves turn yellow and fall from the trees."
+          "translationVi": "Lá vàng phủ kín lối đi trong công viên khi mùa thu đến.",
+          "speakEn": "Yellow leaves covered the park path when autumn came."
         },
         {
           "section": "Từ vựng",
@@ -931,8 +931,8 @@
           "speakEn": "Why are the boys happy at the end of each holiday? Because they like their own homes, too."
         }
       ],
-      "passage": "Binh and his cousin Khoa are both fifteen, but their lives are very different. Binh lives in the centre of Ha Noi, and Khoa lives in a village in Bac Giang.\n\nBinh's flat is on the twelfth floor of a tall building. There are many shops, cinemas and restaurants near his home, and he can go anywhere by bus. There is also a big hospital only five minutes away. However, the streets are noisy from early morning until late at night, and the air is not clean. Binh does not know most of the people in his building.\n\nKhoa's house is small, but it has a large garden with a pond. He can hear birds in the morning and see stars at night. Everyone in the village knows each other, and they often share vegetables and fruit. On the other hand, there is not much to do in the evening. The nearest cinema is thirty kilometres away, and the Internet is sometimes slow.\n\nEvery summer, Binh spends two weeks in Khoa's village, and then Khoa comes to Ha Noi for two weeks. Binh loves swimming in the river and picking lychees. Khoa enjoys eating ice cream and going to bookshops. At the end of each holiday, they are both a little sad, but they are also happy to go home. “Each place has something special,” says Khoa.",
-      "passageVi": "Bình và em họ Khoa đều mười lăm tuổi, nhưng cuộc sống của hai bạn rất khác nhau. Bình sống ở trung tâm Hà Nội, còn Khoa sống ở một ngôi làng tại Bắc Giang.\n\nCăn hộ của Bình ở tầng mười hai của một tòa nhà cao. Gần nhà bạn có nhiều cửa hàng, rạp chiếu phim và nhà hàng, và bạn có thể đi bất cứ đâu bằng xe buýt. Chỉ cách năm phút còn có một bệnh viện lớn. Tuy nhiên, đường phố ồn ào từ sáng sớm đến khuya, và không khí không sạch. Bình không quen phần lớn mọi người trong tòa nhà.\n\nNhà Khoa nhỏ nhưng có khu vườn rộng với một cái ao. Buổi sáng bạn nghe tiếng chim và ban đêm ngắm sao. Mọi người trong làng đều quen nhau và hay chia nhau rau quả. Mặt khác, buổi tối không có nhiều việc để làm. Rạp chiếu phim gần nhất cách ba mươi ki-lô-mét, và mạng Internet đôi khi chậm.\n\nMùa hè nào Bình cũng ở làng của Khoa hai tuần, rồi Khoa lên Hà Nội hai tuần. Bình thích bơi ở sông và hái vải. Khoa thích ăn kem và đi hiệu sách. Cuối mỗi kì nghỉ, cả hai đều hơi buồn nhưng cũng vui vì được về nhà. “Nơi nào cũng có điều đặc biệt,” Khoa nói."
+      "passage": "Binh and his cousin Khoa are both fifteen, but their lives are very different. Binh lives in the centre of Ha Noi, and Khoa lives in a village in Bac Ninh.\n\nBinh's flat is on the twelfth floor of a tall building. There are many shops, cinemas and restaurants near his home, and he can go anywhere by bus. There is also a big hospital only five minutes away. However, the streets are noisy from early morning until late at night, and the air is not clean. Binh does not know most of the people in his building.\n\nKhoa's house is small, but it has a large garden with a pond. He can hear birds in the morning and see stars at night. Everyone in the village knows each other, and they often share vegetables and fruit. On the other hand, there is not much to do in the evening. The nearest cinema is thirty kilometres away, and the Internet is sometimes slow.\n\nEvery summer, Binh spends two weeks in Khoa's village, and then Khoa comes to Ha Noi for two weeks. Binh loves swimming in the river and picking lychees. Khoa enjoys eating ice cream and going to bookshops. At the end of each holiday, they are both a little sad, but they are also happy to go home. “Each place has something special,” says Khoa.",
+      "passageVi": "Bình và em họ Khoa đều mười lăm tuổi, nhưng cuộc sống của hai bạn rất khác nhau. Bình sống ở trung tâm Hà Nội, còn Khoa sống ở một ngôi làng tại Bắc Ninh.\n\nCăn hộ của Bình ở tầng mười hai của một tòa nhà cao. Gần nhà bạn có nhiều cửa hàng, rạp chiếu phim và nhà hàng, và bạn có thể đi bất cứ đâu bằng xe buýt. Chỉ cách năm phút còn có một bệnh viện lớn. Tuy nhiên, đường phố ồn ào từ sáng sớm đến khuya, và không khí không sạch. Bình không quen phần lớn mọi người trong tòa nhà.\n\nNhà Khoa nhỏ nhưng có khu vườn rộng với một cái ao. Buổi sáng bạn nghe tiếng chim và ban đêm ngắm sao. Mọi người trong làng đều quen nhau và hay chia nhau rau quả. Mặt khác, buổi tối không có nhiều việc để làm. Rạp chiếu phim gần nhất cách ba mươi ki-lô-mét, và mạng Internet đôi khi chậm.\n\nMùa hè nào Bình cũng ở làng của Khoa hai tuần, rồi Khoa lên Hà Nội hai tuần. Bình thích bơi ở sông và hái vải. Khoa thích ăn kem và đi hiệu sách. Cuối mỗi kì nghỉ, cả hai đều hơi buồn nhưng cũng vui vì được về nhà. “Nơi nào cũng có điều đặc biệt,” Khoa nói."
     },
     {
       "part": "LANGUAGE",
@@ -975,20 +975,20 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nMy new shoes **are** **more** **comfortable** **as** my old ones.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nThis sofa **is** **more** **comfortable** **as** the wooden chair.",
           "options": [
-            "are",
+            "is",
             "more",
             "comfortable",
             "as"
           ],
           "correctIndex": 3,
           "explanationVi": "So sánh hơn: more + tính từ + than.",
-          "whyCorrect": "Câu đúng: My new shoes are more comfortable than my old ones. Sửa: as → than.",
+          "whyCorrect": "Câu đúng: This sofa is more comfortable than the wooden chair. Sửa: as → than.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“are” dùng đúng trong câu này, không cần sửa."
+              "why": "“is” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 1,
@@ -999,8 +999,8 @@
               "why": "“comfortable” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Đôi giày mới của tôi thoải mái hơn đôi cũ.",
-          "speakEn": "My new shoes are more comfortable than my old ones."
+          "translationVi": "Chiếc ghế sofa này thoải mái hơn ghế gỗ.",
+          "speakEn": "This sofa is more comfortable than the wooden chair."
         },
         {
           "section": "Tìm lỗi sai",
@@ -1070,26 +1070,26 @@
       "part": "WRITING",
       "title": "Bài 7. Chọn câu viết đúng",
       "instructions": "Chọn câu phù hợp nhất được viết từ các từ gợi ý.",
-      "summaryVi": "• Quá khứ tiếp diễn cho việc đang làm ở một giờ cụ thể trong quá khứ.\n• Ask somebody not to V: yêu cầu ai đừng làm gì.\n• Prefer V-ing to V-ing: thích làm gì hơn làm gì.\n• Because + mệnh đề, mệnh đề chính không có so.",
+      "summaryVi": "• Quá khứ tiếp diễn cho việc đang làm khi việc khác xảy ra trong quá khứ.\n• Ask somebody not to V: yêu cầu ai đừng làm gì.\n• Prefer V-ing to V-ing: thích làm gì hơn làm gì.\n• Because + mệnh đề, mệnh đề chính không có so.",
       "questions": [
         {
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nWhat / you / do / at 8 p.m. / yesterday?",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nWhat / you / do / when / the storm / come?",
           "options": [
-            "What are you doing at 8 p.m. yesterday?",
-            "What you were doing at 8 p.m. yesterday?",
-            "What were you do at 8 p.m. yesterday?",
-            "What were you doing at 8 p.m. yesterday?"
+            "What are you doing when the storm came?",
+            "What you were doing when the storm came?",
+            "What were you do when the storm came?",
+            "What were you doing when the storm came?"
           ],
           "correctIndex": 3,
-          "explanationVi": "Quá khứ tiếp diễn cho việc đang làm ở một giờ cụ thể trong quá khứ.",
-          "whyCorrect": "Câu đúng: What were you doing at 8 p.m. yesterday?",
+          "explanationVi": "Quá khứ tiếp diễn cho việc đang làm khi việc khác xảy ra trong quá khứ.",
+          "whyCorrect": "Câu đúng: What were you doing when the storm came?",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Yesterday không đi với hiện tại tiếp diễn."
+              "why": "When the storm came không đi với hiện tại tiếp diễn."
             },
             {
               "index": 1,
@@ -1100,8 +1100,8 @@
               "why": "Do phải ở dạng doing."
             }
           ],
-          "translationVi": "Tám giờ tối qua bạn đang làm gì?",
-          "speakEn": "What were you doing at 8 p.m. yesterday?"
+          "translationVi": "Khi cơn bão đến, bạn đang làm gì?",
+          "speakEn": "What were you doing when the storm came?"
         },
         {
           "section": "Viết câu theo gợi ý",
@@ -1264,17 +1264,17 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "They sell fresh fish at this market.\n→ Fresh fish ___",
+          "prompt": "They grow coffee in this province.\n→ Coffee ___",
           "accepted": [
-            "is sold at this market",
-            "is sold at this market by them",
-            "Fresh fish is sold at this market",
-            "Fresh fish is sold at this market by them"
+            "is grown in this province",
+            "is grown in this province by them",
+            "Coffee is grown in this province",
+            "Coffee is grown in this province by them"
           ],
           "explanationVi": "Bị động hiện tại đơn: is + V3.",
-          "whyCorrect": "Câu hoàn chỉnh: Fresh fish is sold at this market.",
-          "translationVi": "Cá tươi được bán ở chợ này.",
-          "speakEn": "Fresh fish is sold at this market."
+          "whyCorrect": "Câu hoàn chỉnh: Coffee is grown in this province.",
+          "translationVi": "Cà phê được trồng ở tỉnh này.",
+          "speakEn": "Coffee is grown in this province."
         }
       ]
     }

@@ -1138,16 +1138,16 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nThis / is / second time / we / visit / Hoi An.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nThis / is / second time / we / climb / this mountain.",
           "options": [
-            "This is the second time we visit Hoi An.",
-            "This is the second time we have visited Hoi An.",
-            "This is second time we have visited Hoi An.",
-            "This is the second time we have visit Hoi An."
+            "This is the second time we climb this mountain.",
+            "This is the second time we have climbed this mountain.",
+            "This is second time we have climbed this mountain.",
+            "This is the second time we have climb this mountain."
           ],
           "correctIndex": 1,
           "explanationVi": "This is the second time + hiện tại hoàn thành.",
-          "whyCorrect": "Câu đúng: This is the second time we have visited Hoi An.",
+          "whyCorrect": "Câu đúng: This is the second time we have climbed this mountain.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1159,11 +1159,11 @@
             },
             {
               "index": 3,
-              "why": "Cần V3 visited."
+              "why": "Cần V3 climbed."
             }
           ],
-          "translationVi": "Đây là lần thứ hai chúng tôi đến Hội An.",
-          "speakEn": "This is the second time we have visited Hoi An."
+          "translationVi": "Đây là lần thứ hai chúng tôi leo ngọn núi này.",
+          "speakEn": "This is the second time we have climbed this mountain."
         },
         {
           "section": "Viết câu theo gợi ý",

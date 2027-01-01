@@ -236,16 +236,16 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Listen! Someone ___ at the door.",
+          "prompt": "Listen! The dog ___ at a stranger.",
           "options": [
-            "knocks",
-            "knocked",
-            "is knocking",
-            "has knocked"
+            "barks",
+            "barked",
+            "is barking",
+            "has barked"
           ],
           "correctIndex": 2,
           "explanationVi": "Listen! chỉ việc đang diễn ra: hiện tại tiếp diễn.",
-          "whyCorrect": "Câu hoàn chỉnh: Listen! Someone is knocking at the door.",
+          "whyCorrect": "Câu hoàn chỉnh: Listen! The dog is barking at a stranger.",
           "wrongOptions": [
             {
               "index": 0,
@@ -260,8 +260,8 @@
               "why": "Hiện tại hoàn thành không chỉ việc đang diễn ra."
             }
           ],
-          "translationVi": "Nghe kìa! Có ai đang gõ cửa.",
-          "speakEn": "Listen! Someone is knocking at the door."
+          "translationVi": "Nghe kìa! Con chó đang sủa người lạ.",
+          "speakEn": "Listen! The dog is barking at a stranger."
         },
         {
           "section": "Ngữ pháp",
@@ -360,7 +360,7 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "The shop is open ___ 8 a.m. to 9 p.m.",
+          "prompt": "The summer course runs ___ June to August.",
           "options": [
             "at",
             "since",
@@ -369,11 +369,11 @@
           ],
           "correctIndex": 3,
           "explanationVi": "From … to …: từ … đến ….",
-          "whyCorrect": "Câu hoàn chỉnh: The shop is open from 8 a.m. to 9 p.m.",
+          "whyCorrect": "Câu hoàn chỉnh: The summer course runs from June to August.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "At chỉ một thời điểm."
+              "why": "At đi với giờ cụ thể."
             },
             {
               "index": 1,
@@ -384,8 +384,8 @@
               "why": "Between đi với and."
             }
           ],
-          "translationVi": "Cửa hàng mở cửa từ 8 giờ sáng đến 9 giờ tối.",
-          "speakEn": "The shop is open from 8 a.m. to 9 p.m."
+          "translationVi": "Khóa học hè kéo dài từ tháng Sáu đến tháng Tám.",
+          "speakEn": "The summer course runs from June to August."
         },
         {
           "section": "Từ vựng",

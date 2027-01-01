@@ -1107,16 +1107,16 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nHow far / it / your house / the nearest / hospital?",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nHow far / it / this village / the nearest / airport?",
           "options": [
-            "How far it is from your house to the nearest hospital?",
-            "How far is it between your house to the nearest hospital?",
-            "How far is it from your house to the nearest hospital?",
-            "How long far is it from your house to the nearest hospital?"
+            "How far it is from this village to the nearest airport?",
+            "How far is it between this village to the nearest airport?",
+            "How far is it from this village to the nearest airport?",
+            "How long far is it from this village to the nearest airport?"
           ],
           "correctIndex": 2,
           "explanationVi": "How far is it from … to …?",
-          "whyCorrect": "Câu đúng: How far is it from your house to the nearest hospital?",
+          "whyCorrect": "Câu đúng: How far is it from this village to the nearest airport?",
           "wrongOptions": [
             {
               "index": 0,
@@ -1131,8 +1131,8 @@
               "why": "Thừa long."
             }
           ],
-          "translationVi": "Từ nhà bạn đến bệnh viện gần nhất bao xa?",
-          "speakEn": "How far is it from your house to the nearest hospital?"
+          "translationVi": "Từ làng này đến sân bay gần nhất bao xa?",
+          "speakEn": "How far is it from this village to the nearest airport?"
         },
         {
           "section": "Viết câu theo gợi ý",
@@ -1238,17 +1238,17 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "“I can't find my keys,” Dad said.\n→ Dad said that ___",
+          "prompt": "“I can't remember my password,” Khoi said.\n→ Khoi said that ___",
           "accepted": [
-            "he couldn't find his keys",
-            "he could not find his keys",
-            "Dad said that he couldn't find his keys",
-            "Dad said that he could not find his keys"
+            "he couldn't remember his password",
+            "he could not remember his password",
+            "Khoi said that he couldn't remember his password",
+            "Khoi said that he could not remember his password"
           ],
           "explanationVi": "Câu tường thuật: can't → couldn't, my → his.",
-          "whyCorrect": "Câu hoàn chỉnh: Dad said that he couldn't find his keys.",
-          "translationVi": "Bố nói không tìm thấy chìa khóa.",
-          "speakEn": "Dad said that he couldn't find his keys."
+          "whyCorrect": "Câu hoàn chỉnh: Khoi said that he couldn't remember his password.",
+          "translationVi": "Khôi nói không nhớ được mật khẩu của mình.",
+          "speakEn": "Khoi said that he couldn't remember his password."
         },
         {
           "section": "Viết lại câu",

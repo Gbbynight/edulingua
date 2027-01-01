@@ -709,10 +709,10 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (6): If you have some free time next summer, do not ___ the opportunity to see this wonderful place.",
           "options": [
-            "lose",
-            "fail",
+            "break",
+            "hit",
             "miss",
-            "forget"
+            "drop"
           ],
           "correctIndex": 2,
           "explanationVi": "Miss an opportunity: bỏ lỡ cơ hội.",
@@ -720,15 +720,15 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Lose: đánh mất, sai cụm."
+              "why": "Break: làm vỡ, sai cụm."
             },
             {
               "index": 1,
-              "why": "Fail: thất bại, trượt."
+              "why": "Hit: đánh, sai cụm."
             },
             {
               "index": 3,
-              "why": "Forget: quên, sai cụm."
+              "why": "Drop: đánh rơi, sai cụm."
             }
           ],
           "translationVi": "Nếu hè tới bạn có thời gian rảnh, đừng bỏ lỡ cơ hội ngắm nơi tuyệt vời này.",
@@ -1276,25 +1276,25 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "My sister cooks better than I do.\n→ I don't ___",
+          "prompt": "Huong swims better than I do.\n→ I don't ___",
           "accepted": [
-            "cook as well as my sister",
-            "cook as well as my sister does",
-            "cook so well as my sister",
-            "cook so well as my sister does",
-            "I don't cook as well as my sister",
-            "I don't cook as well as my sister does",
-            "I don't cook so well as my sister",
-            "I don't cook so well as my sister does",
-            "I do not cook as well as my sister",
-            "I do not cook as well as my sister does",
-            "I do not cook so well as my sister",
-            "I do not cook so well as my sister does"
+            "swim as well as Huong",
+            "swim as well as Huong does",
+            "swim so well as Huong",
+            "swim so well as Huong does",
+            "I don't swim as well as Huong",
+            "I don't swim as well as Huong does",
+            "I don't swim so well as Huong",
+            "I don't swim so well as Huong does",
+            "I do not swim as well as Huong",
+            "I do not swim as well as Huong does",
+            "I do not swim so well as Huong",
+            "I do not swim so well as Huong does"
           ],
           "explanationVi": "better than = not as well as.",
-          "whyCorrect": "Câu hoàn chỉnh: I don't cook as well as my sister.",
-          "translationVi": "Tôi nấu ăn không giỏi bằng chị tôi.",
-          "speakEn": "I don't cook as well as my sister."
+          "whyCorrect": "Câu hoàn chỉnh: I don't swim as well as Huong.",
+          "translationVi": "Tôi bơi không giỏi bằng Hương.",
+          "speakEn": "I don't swim as well as Huong."
         }
       ]
     }

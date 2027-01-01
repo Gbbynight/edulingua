@@ -1037,16 +1037,16 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nWould you **mind** **turn** **down** the music? I'm trying **to study**.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nWould you **mind** **move** **your** motorbike? I need **to get** my car out.",
           "options": [
             "mind",
-            "turn",
-            "down",
-            "to study"
+            "move",
+            "your",
+            "to get"
           ],
           "correctIndex": 1,
           "explanationVi": "Would you mind + V-ing.",
-          "whyCorrect": "Câu đúng: Would you mind turning down the music? I'm trying to study. Sửa: turn → turning.",
+          "whyCorrect": "Câu đúng: Would you mind moving your motorbike? I need to get my car out. Sửa: move → moving.",
           "wrongOptions": [
             {
               "index": 0,
@@ -1054,15 +1054,15 @@
             },
             {
               "index": 2,
-              "why": "“down” dùng đúng trong câu này, không cần sửa."
+              "why": "“your” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“to study” dùng đúng trong câu này, không cần sửa."
+              "why": "“to get” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Bạn vặn nhỏ nhạc được không? Mình đang cố học bài.",
-          "speakEn": "Would you mind turning down the music? I'm trying to study."
+          "translationVi": "Anh dời xe máy của anh được không? Tôi cần đưa ô tô ra.",
+          "speakEn": "Would you mind moving your motorbike? I need to get my car out."
         }
       ]
     },

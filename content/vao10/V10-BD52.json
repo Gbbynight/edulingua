@@ -230,38 +230,38 @@
       "part": "LANGUAGE",
       "title": "Bài 2. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-      "summaryVi": "• Hiện tại hoàn thành + for + khoảng thời gian.\n• Câu hỏi gián tiếp: từ để hỏi + S + be.\n• Can't + V: không thể.\n• Who thay cho người, làm chủ ngữ của mệnh đề quan hệ.\n• On + ngày hoặc buổi của một ngày cụ thể.\n• Scissors: cái kéo.\n• Get on well with: hòa thuận với.\n• Can I help you? là lời chào của người bán hàng; đáp bằng nhu cầu của mình.",
+      "summaryVi": "• Hiện tại hoàn thành + since + mốc thời gian.\n• Câu hỏi gián tiếp: từ để hỏi + S + be.\n• Can't + V: không thể.\n• Who thay cho người, làm chủ ngữ của mệnh đề quan hệ.\n• On + ngày hoặc buổi của một ngày cụ thể.\n• Scissors: cái kéo.\n• Get on well with: hòa thuận với.\n• Can I help you? là lời chào của người bán hàng; đáp bằng nhu cầu của mình.",
       "questions": [
         {
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "My parents ___ married for twenty years.",
+          "prompt": "My uncle and aunt ___ away from home since May.",
           "options": [
             "are",
-            "were",
+            "being",
             "have been",
             "has been"
           ],
           "correctIndex": 2,
-          "explanationVi": "Hiện tại hoàn thành + for + khoảng thời gian.",
-          "whyCorrect": "Câu hoàn chỉnh: My parents have been married for twenty years.",
+          "explanationVi": "Hiện tại hoàn thành + since + mốc thời gian.",
+          "whyCorrect": "Câu hoàn chỉnh: My uncle and aunt have been away from home since May.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Hiện tại đơn không đi với for twenty years ở nghĩa này."
+              "why": "Hiện tại đơn không đi với since."
             },
             {
               "index": 1,
-              "why": "Were cho thấy giờ không còn là vợ chồng, ít hợp nghĩa."
+              "why": "Being không làm động từ chính."
             },
             {
               "index": 3,
-              "why": "My parents là số nhiều."
+              "why": "Chủ ngữ là số nhiều."
             }
           ],
-          "translationVi": "Bố mẹ tôi đã lấy nhau được hai mươi năm.",
-          "speakEn": "My parents have been married for twenty years."
+          "translationVi": "Chú dì tôi đã xa nhà từ tháng Năm.",
+          "speakEn": "My uncle and aunt have been away from home since May."
         },
         {
           "section": "Ngữ pháp",

@@ -236,16 +236,16 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Water ___ at 100 degrees Celsius.",
+          "prompt": "Ice ___ when it gets warm.",
           "options": [
-            "boiled",
-            "is boiling",
-            "will boil",
-            "boils"
+            "melted",
+            "is melting",
+            "will be melted",
+            "melts"
           ],
           "correctIndex": 3,
           "explanationVi": "Sự thật hiển nhiên dùng hiện tại đơn.",
-          "whyCorrect": "Câu hoàn chỉnh: Water boils at 100 degrees Celsius.",
+          "whyCorrect": "Câu hoàn chỉnh: Ice melts when it gets warm.",
           "wrongOptions": [
             {
               "index": 0,
@@ -257,11 +257,11 @@
             },
             {
               "index": 2,
-              "why": "Chân lí không dùng tương lai."
+              "why": "Bị động và tương lai không hợp với chân lí."
             }
           ],
-          "translationVi": "Nước sôi ở 100 độ C.",
-          "speakEn": "Water boils at 100 degrees Celsius."
+          "translationVi": "Đá tan khi ấm lên.",
+          "speakEn": "Ice melts when it gets warm."
         },
         {
           "section": "Ngữ pháp",
@@ -360,7 +360,7 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "We arrived ___ the station just in time.",
+          "prompt": "The doctor arrived ___ the hospital at midnight.",
           "options": [
             "to",
             "on",
@@ -369,7 +369,7 @@
           ],
           "correctIndex": 2,
           "explanationVi": "Arrive at + địa điểm nhỏ.",
-          "whyCorrect": "Câu hoàn chỉnh: We arrived at the station just in time.",
+          "whyCorrect": "Câu hoàn chỉnh: The doctor arrived at the hospital at midnight.",
           "wrongOptions": [
             {
               "index": 0,
@@ -377,15 +377,15 @@
             },
             {
               "index": 1,
-              "why": "Không nói arrive on the station."
+              "why": "Không nói arrive on the hospital."
             },
             {
               "index": 3,
-              "why": "Không nói arrive for the station."
+              "why": "Không nói arrive for the hospital."
             }
           ],
-          "translationVi": "Chúng tôi đến ga vừa kịp giờ.",
-          "speakEn": "We arrived at the station just in time."
+          "translationVi": "Bác sĩ đến bệnh viện lúc nửa đêm.",
+          "speakEn": "The doctor arrived at the hospital at midnight."
         },
         {
           "section": "Từ vựng",
@@ -422,16 +422,16 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "If you don't know this word, ___ it up in the dictionary.",
+          "prompt": "I didn't know the capital of Peru, so I ___ it up on the Internet.",
           "options": [
-            "take",
-            "give",
-            "pick",
-            "look"
+            "took",
+            "gave",
+            "picked",
+            "looked"
           ],
           "correctIndex": 3,
           "explanationVi": "Look up: tra cứu.",
-          "whyCorrect": "Câu hoàn chỉnh: If you don't know this word, look it up in the dictionary.",
+          "whyCorrect": "Câu hoàn chỉnh: I didn't know the capital of Peru, so I looked it up on the Internet.",
           "wrongOptions": [
             {
               "index": 0,
@@ -446,8 +446,8 @@
               "why": "Pick up: nhặt, đón."
             }
           ],
-          "translationVi": "Nếu không biết từ này, hãy tra từ điển.",
-          "speakEn": "If you don't know this word, look it up in the dictionary."
+          "translationVi": "Tôi không biết thủ đô của Peru nên đã tra trên mạng.",
+          "speakEn": "I didn't know the capital of Peru, so I looked it up on the Internet."
         },
         {
           "section": "Giao tiếp",
@@ -486,7 +486,7 @@
       "part": "LANGUAGE",
       "title": "Bài 3. Cấu tạo từ",
       "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-      "summaryVi": "• Sing → singer: ca sĩ (danh từ chỉ người).\n• Slow → slowly: chậm (trạng từ bổ nghĩa cho speak).\n• Care → careless: bất cẩn (để cửa mở cả đêm).\n• Inform → information: thông tin (danh từ không đếm được).",
+      "summaryVi": "• Sing → singer: ca sĩ (danh từ chỉ người).\n• Slow → slowly: chậm (trạng từ bổ nghĩa cho climbed).\n• Care → careless: bất cẩn (làm vỡ hai chiếc cốc).\n• Inform → information: thông tin (danh từ không đếm được).",
       "questions": [
         {
           "section": "Cấu tạo từ",
@@ -505,27 +505,27 @@
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "Could you speak more ___, please? I can't follow you. (SLOW)",
+          "prompt": "The old bus climbed the hill very ___. (SLOW)",
           "accepted": [
             "slowly"
           ],
-          "explanationVi": "Slow → slowly: chậm (trạng từ bổ nghĩa cho speak).",
-          "whyCorrect": "Câu hoàn chỉnh: Could you speak more slowly, please? I can't follow you.",
-          "translationVi": "Bạn nói chậm hơn được không? Mình không theo kịp.",
-          "speakEn": "Could you speak more slowly, please? I can't follow you."
+          "explanationVi": "Slow → slowly: chậm (trạng từ bổ nghĩa cho climbed).",
+          "whyCorrect": "Câu hoàn chỉnh: The old bus climbed the hill very slowly.",
+          "translationVi": "Chiếc xe buýt cũ leo dốc rất chậm.",
+          "speakEn": "The old bus climbed the hill very slowly."
         },
         {
           "section": "Cấu tạo từ",
           "skill": "Vocabulary",
           "type": "TEXT",
-          "prompt": "It was ___ of you to leave the door open all night. (CARE)",
+          "prompt": "The ___ boy broke two glasses in one day. (CARE)",
           "accepted": [
             "careless"
           ],
-          "explanationVi": "Care → careless: bất cẩn (để cửa mở cả đêm).",
-          "whyCorrect": "Câu hoàn chỉnh: It was careless of you to leave the door open all night.",
-          "translationVi": "Bạn thật bất cẩn khi để cửa mở cả đêm.",
-          "speakEn": "It was careless of you to leave the door open all night."
+          "explanationVi": "Care → careless: bất cẩn (làm vỡ hai chiếc cốc).",
+          "whyCorrect": "Câu hoàn chỉnh: The careless boy broke two glasses in one day.",
+          "translationVi": "Cậu bé bất cẩn làm vỡ hai chiếc cốc trong một ngày.",
+          "speakEn": "The careless boy broke two glasses in one day."
         },
         {
           "section": "Cấu tạo từ",
@@ -975,32 +975,32 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nHe **is** interested **on** **learning** about **the** stars.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nMany **tourists** are interested **on** **buying** **handmade** hats.",
           "options": [
-            "is",
+            "tourists",
             "on",
-            "learning",
-            "the"
+            "buying",
+            "handmade"
           ],
           "correctIndex": 1,
           "explanationVi": "Be interested in.",
-          "whyCorrect": "Câu đúng: He is interested in learning about the stars. Sửa: on → in.",
+          "whyCorrect": "Câu đúng: Many tourists are interested in buying handmade hats. Sửa: on → in.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“is” dùng đúng trong câu này, không cần sửa."
+              "why": "“tourists” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 2,
-              "why": "“learning” dùng đúng trong câu này, không cần sửa."
+              "why": "“buying” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 3,
-              "why": "“the” dùng đúng trong câu này, không cần sửa."
+              "why": "“handmade” dùng đúng trong câu này, không cần sửa."
             }
           ],
-          "translationVi": "Cậu ấy thích tìm hiểu về các vì sao.",
-          "speakEn": "He is interested in learning about the stars."
+          "translationVi": "Nhiều du khách thích mua nón làm bằng tay.",
+          "speakEn": "Many tourists are interested in buying handmade hats."
         },
         {
           "section": "Tìm lỗi sai",
@@ -1242,29 +1242,21 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "I haven't been to the dentist for a year.\n→ The last time ___",
+          "prompt": "Mum hasn't baked a cake for a month.\n→ The last time ___",
           "accepted": [
-            "I went to the dentist was a year ago",
-            "I went to the dentist was one year ago",
-            "I went at the dentist was a year ago",
-            "I went at the dentist was one year ago",
-            "I was to the dentist was a year ago",
-            "I was to the dentist was one year ago",
-            "I was at the dentist was a year ago",
-            "I was at the dentist was one year ago",
-            "The last time I went to the dentist was a year ago",
-            "The last time I went to the dentist was one year ago",
-            "The last time I went at the dentist was a year ago",
-            "The last time I went at the dentist was one year ago",
-            "The last time I was to the dentist was a year ago",
-            "The last time I was to the dentist was one year ago",
-            "The last time I was at the dentist was a year ago",
-            "The last time I was at the dentist was one year ago"
+            "Mum baked a cake was a month ago",
+            "Mum baked a cake was one month ago",
+            "she baked a cake was a month ago",
+            "she baked a cake was one month ago",
+            "The last time Mum baked a cake was a month ago",
+            "The last time Mum baked a cake was one month ago",
+            "The last time she baked a cake was a month ago",
+            "The last time she baked a cake was one month ago"
           ],
           "explanationVi": "The last time + S + V2 + was … ago.",
-          "whyCorrect": "Câu hoàn chỉnh: The last time I went to the dentist was a year ago.",
-          "translationVi": "Lần cuối tôi đi nha sĩ là một năm trước.",
-          "speakEn": "The last time I went to the dentist was a year ago."
+          "whyCorrect": "Câu hoàn chỉnh: The last time Mum baked a cake was a month ago.",
+          "translationVi": "Lần cuối mẹ nướng bánh là một tháng trước.",
+          "speakEn": "The last time Mum baked a cake was a month ago."
         },
         {
           "section": "Viết lại câu",

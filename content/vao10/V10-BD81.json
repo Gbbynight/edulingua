@@ -1037,11 +1037,11 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nOf **the** three dresses, this **one** suits you **the** **better**.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\nOf the **three** dresses, this **one** **suits** you the **better**.",
           "options": [
-            "the",
+            "three",
             "one",
-            "the",
+            "suits",
             "better"
           ],
           "correctIndex": 3,
@@ -1050,7 +1050,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“the” dùng đúng trong câu này, không cần sửa."
+              "why": "“three” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 1,
@@ -1058,7 +1058,7 @@
             },
             {
               "index": 2,
-              "why": "“the” dùng đúng trong câu này, không cần sửa."
+              "why": "“suits” dùng đúng trong câu này, không cần sửa."
             }
           ],
           "translationVi": "Trong ba chiếc váy, chiếc này hợp với bạn nhất.",

@@ -236,7 +236,7 @@
           "section": "Ngữ pháp",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "The film had ___ started when we found our seats.",
+          "prompt": "The train had ___ left when Mr Dat reached the platform.",
           "options": [
             "yet",
             "already",
@@ -245,7 +245,7 @@
           ],
           "correctIndex": 1,
           "explanationVi": "Already đứng giữa had và V3: đã … rồi.",
-          "whyCorrect": "Câu hoàn chỉnh: The film had already started when we found our seats.",
+          "whyCorrect": "Câu hoàn chỉnh: The train had already left when Mr Dat reached the platform.",
           "wrongOptions": [
             {
               "index": 0,
@@ -260,8 +260,8 @@
               "why": "Still không đứng ở vị trí này với nghĩa đã rồi."
             }
           ],
-          "translationVi": "Phim đã bắt đầu rồi khi chúng tôi tìm được chỗ ngồi.",
-          "speakEn": "The film had already started when we found our seats."
+          "translationVi": "Tàu đã chạy rồi khi ông Đạt ra đến sân ga.",
+          "speakEn": "The train had already left when Mr Dat reached the platform."
         },
         {
           "section": "Ngữ pháp",
@@ -1208,21 +1208,21 @@
           "section": "Viết lại câu",
           "skill": "Writing",
           "type": "TEXT",
-          "prompt": "“Did you lock the door?” my mother asked me.\n→ My mother asked me ___",
+          "prompt": "“Did you feed the fish?” my aunt asked me.\n→ My aunt asked me ___",
           "accepted": [
-            "if I had locked the door",
-            "if I locked the door",
-            "whether I had locked the door",
-            "whether I locked the door",
-            "My mother asked me if I had locked the door",
-            "My mother asked me if I locked the door",
-            "My mother asked me whether I had locked the door",
-            "My mother asked me whether I locked the door"
+            "if I had fed the fish",
+            "if I fed the fish",
+            "whether I had fed the fish",
+            "whether I fed the fish",
+            "My aunt asked me if I had fed the fish",
+            "My aunt asked me if I fed the fish",
+            "My aunt asked me whether I had fed the fish",
+            "My aunt asked me whether I fed the fish"
           ],
           "explanationVi": "Tường thuật câu hỏi Yes/No: if/whether + S + had V3.",
-          "whyCorrect": "Câu hoàn chỉnh: My mother asked me if I had locked the door.",
-          "translationVi": "Mẹ hỏi tôi đã khóa cửa chưa.",
-          "speakEn": "My mother asked me if I had locked the door."
+          "whyCorrect": "Câu hoàn chỉnh: My aunt asked me if I had fed the fish.",
+          "translationVi": "Cô hỏi tôi đã cho cá ăn chưa.",
+          "speakEn": "My aunt asked me if I had fed the fish."
         },
         {
           "section": "Viết lại câu",

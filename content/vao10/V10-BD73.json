@@ -230,7 +230,7 @@
       "part": "LANGUAGE",
       "title": "Bài 2. Chọn đáp án đúng",
       "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-      "summaryVi": "• Usually chỉ thói quen: hiện tại đơn.\n• Sở hữu cách: Nam's = Nam's pencil case.\n• Despite + V-ing/danh từ.\n• Chủ ngữ số nhiều students, bị động quá khứ: were invited.\n• Be popular with: được … yêu thích.\n• Light: đèn.\n• Grow up: lớn lên.\n• Lời chào tạm biệt.",
+      "summaryVi": "• Usually chỉ thói quen: hiện tại đơn.\n• Sở hữu cách: Nam's = Nam's pencil case.\n• Despite + V-ing/danh từ.\n• Chủ ngữ số nhiều students, bị động quá khứ: were invited.\n• Be popular with: được … yêu thích.\n• Lamp: đèn.\n• Grow up: lớn lên.\n• Lời chào tạm biệt.",
       "questions": [
         {
           "section": "Ngữ pháp",
@@ -391,32 +391,32 @@
           "section": "Từ vựng",
           "skill": "Vocabulary",
           "type": "MCQ",
-          "prompt": "It's very dark in here. Please turn on the ___.",
+          "prompt": "Don't forget to switch off the ___ before you go to sleep.",
           "options": [
-            "tap",
-            "radio",
-            "oven",
-            "light"
+            "pillow",
+            "blanket",
+            "window",
+            "lamp"
           ],
           "correctIndex": 3,
-          "explanationVi": "Light: đèn.",
-          "whyCorrect": "Câu hoàn chỉnh: It's very dark in here. Please turn on the light.",
+          "explanationVi": "Lamp: đèn.",
+          "whyCorrect": "Câu hoàn chỉnh: Don't forget to switch off the lamp before you go to sleep.",
           "wrongOptions": [
             {
               "index": 0,
-              "why": "Tap: vòi nước."
+              "why": "Pillow: gối."
             },
             {
               "index": 1,
-              "why": "Radio: đài."
+              "why": "Blanket: chăn."
             },
             {
               "index": 2,
-              "why": "Oven: lò nướng."
+              "why": "Window: cửa sổ."
             }
           ],
-          "translationVi": "Ở đây tối quá. Làm ơn bật đèn lên.",
-          "speakEn": "It's very dark in here. Please turn on the light."
+          "translationVi": "Đừng quên tắt đèn trước khi đi ngủ.",
+          "speakEn": "Don't forget to switch off the lamp before you go to sleep."
         },
         {
           "section": "Từ vựng",
@@ -1138,16 +1138,16 @@
           "section": "Viết câu theo gợi ý",
           "skill": "Writing",
           "type": "MCQ",
-          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nWe / look forward / hear / from you / soon.",
+          "prompt": "Chọn câu viết đúng từ các từ gợi ý:\nI / look forward / visit / your farm / in June.",
           "options": [
-            "We are looking forward to hearing from you soon.",
-            "We are looking forward to hear from you soon.",
-            "We are looking forward hearing from you soon.",
-            "We looking forward to hearing from you soon."
+            "I am looking forward to visiting your farm in June.",
+            "I am looking forward to visit your farm in June.",
+            "I am looking forward visiting your farm in June.",
+            "I looking forward to visiting your farm in June."
           ],
           "correctIndex": 0,
           "explanationVi": "Look forward to + V-ing.",
-          "whyCorrect": "Câu đúng: We are looking forward to hearing from you soon.",
+          "whyCorrect": "Câu đúng: I am looking forward to visiting your farm in June.",
           "wrongOptions": [
             {
               "index": 1,
@@ -1159,11 +1159,11 @@
             },
             {
               "index": 3,
-              "why": "Thiếu động từ are."
+              "why": "Thiếu động từ am."
             }
           ],
-          "translationVi": "Chúng tôi mong sớm nhận được tin của bạn.",
-          "speakEn": "We are looking forward to hearing from you soon."
+          "translationVi": "Tôi mong đến thăm trang trại của bạn vào tháng Sáu.",
+          "speakEn": "I am looking forward to visiting your farm in June."
         },
         {
           "section": "Viết câu theo gợi ý",
