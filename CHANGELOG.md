@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.21.4] – 01/01/2027 – Bộ đề 51–100 lớp 7
+- HSG7-BD51 … HSG7-BD100 → Bộ đề 51 … 100 lớp 7: năm mươi đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
+- Không đổi mã ứng dụng. Không có migration, không cần `db:update-content`. Các đề chỉ hiện với học sinh sau khi quản trị viên nhập và phát hành.
+
 ## [0.21.3] – 01/01/2027 – Quy trình làm nhiều PR cùng lúc
 - Mỗi PR ghi thay đổi vào một tệp riêng trong `changes/`; mỗi đợt gom các PR vào một nhánh phát hành, `npm run release` đổi số phiên bản một lần. Không đổi giao diện, không có migration.
 
