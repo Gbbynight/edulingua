@@ -7,10 +7,12 @@ const load = (code: string) => importExamSchema.parse(JSON.parse(readFileSync(`c
 
 /** Bộ đề 3–100 (mã BD07–BD104): cùng một khuôn. Mọi Bộ đề lớp 9 có 2 bài nghe, 11 câu ở đầu đề. */
 const NINE_PART_SETS = Array.from({ length: 98 }, (_, i) => `HSG9-BD${String(i + 7).padStart(2, "0")}`);
+/** 20 chuyên đề Ngữ âm (200 bài × 5 câu), dựng từ content/hsg9/src/phonetics.json. */
+const PHONETIC_SETS = Array.from({ length: 20 }, (_, i) => `HSG9-PA${String(i + 2).padStart(2, "0")}`);
 const LISTENING_SETS = ["HSG9-BD05", "HSG9-BD06", ...NINE_PART_SETS];
 
 /** Các bộ lớp 9 mở chế độ "Luyện từng câu": câu nào cũng phải có bản dịch và câu đọc mẫu, bài nào cũng có giải thích chung. */
-describe.each([["HSG9-DH01", 24], ["HSG9-NP01", 40], ["HSG9-PA01", 30], ["HSG9-VT01", 18], ["HSG9-BD05", 80], ["HSG9-BD06", 80], ...NINE_PART_SETS.map((c) => [c, 73] as const)] as const)("%s", (code, total) => {
+describe.each([["HSG9-DH01", 24], ["HSG9-NP01", 40], ["HSG9-PA01", 30], ["HSG9-VT01", 18], ["HSG9-BD05", 80], ["HSG9-BD06", 80], ...PHONETIC_SETS.map((c) => [c, 50] as const), ...NINE_PART_SETS.map((c) => [c, 73] as const)] as const)("%s", (code, total) => {
   const exam = load(code);
   const questions = exam.groups.flatMap((g) => g.questions);
   it("đủ dữ liệu để luyện từng câu", () => {
@@ -54,6 +56,46 @@ describe("HSG9-PA01: phát âm, trọng âm", () => {
   it("từ nào cũng có phiên âm và nghĩa; đáp án rải đều A–D", () => {
     for (const x of groups.flatMap((g) => g.questions)) expect(x.vocabulary?.map((v) => v.term), x.speakEn).toEqual(x.options!.map((o) => o.replaceAll("**", "")));
     for (const g of groups) for (const k of [0, 1, 2, 3]) expect(g.questions.filter((x) => x.correctIndex === k).length).toBeGreaterThanOrEqual(3);
+  });
+});
+
+describe("HSG9-PA02–PA21: 200 bài Ngữ âm", () => {
+  type Source = { lessons: { t: "P" | "S"; k: number; w: string[] }[][] }[];
+  const source = JSON.parse(readFileSync("content/hsg9/src/phonetics.json", "utf8")) as Source;
+  const tips = readFileSync("content/hsg9/src/phonetics_tips.py", "utf8");
+  /** Âm tiết mang dấu ˈ, đếm theo phiên âm. */
+  const stressOf = (ipa: string) => (ipa.slice(0, ipa.indexOf("ˈ")).match(/[iuɑɔɜ]ː|[aeɔ]ɪ|[aə]ʊ|[ɪeʊ]ə|[ɪeæɒʌʊəiu]/g)?.length ?? 0) + 1;
+  it.each(PHONETIC_SETS.map((c, i) => [c, i] as const))("%s: 10 bài, mỗi bài 5 câu, mỗi câu đúng một từ khác", (code, i) => {
+    const groups = load(code).groups;
+    expect(groups.map((g) => g.questions.length)).toEqual(Array(10).fill(5));
+    groups.forEach((g, n) => {
+      const used = g.questions.flatMap((x) => x.options!.map((o) => o.replaceAll("**", "").toLowerCase()));
+      expect(new Set(used).size, `${code} bài ${n + 1}: không lặp từ`).toBe(20);
+      for (const a of [0, 1, 2, 3]) expect(g.questions.some((x) => x.correctIndex === a), `${code} bài ${n + 1}: đáp án rải A–D`).toBe(true);
+      g.questions.forEach((x, m) => {
+        const s = source[i].lessons[n][m];
+        const rows = s.w.map((w) => w.split("|"));
+        expect(x.options, "chạy lại build_phonetics.py").toEqual(rows.map((r) => r[0]));
+        expect(x.correctIndex).toBe(s.k);
+        expect(x.vocabulary?.map((v) => v.note)).toEqual(rows.map((r) => `/${r[1]}/`));
+        expect(x.vocabulary?.map((v) => v.meaningVi)).toEqual(rows.map((r) => r[3]));
+        for (const rule of x.grammar ?? []) expect(tips, "chạy lại build_phonetics.py").toContain(rule);
+        if (s.t === "S") {
+          expect(x.whyCorrect).toContain(rows[s.k][5]);
+          for (const r of rows) expect(r[1], r[0]).toContain("ˈ");
+        }
+        const rest = rows.filter((_, j) => j !== s.k).map((r) => r[2]);
+        expect(new Set(rest).size, x.speakEn).toBe(1);
+        expect(rows[s.k][2], x.speakEn).not.toBe(rest[0]);
+        for (const r of rows) {
+          if (s.t === "S") expect(stressOf(r[1]), r[0]).toBe(Number(r[2]));
+          else if (r[2] !== "-") expect(r[1].replace("ˈ", ""), r[0]).toContain(r[2]);
+        }
+      });
+    });
+  });
+  it("bốn chuyên đề Vào đề đúng cấu trúc đề tỉnh: 2 câu phát âm, 3 câu trọng âm", () => {
+    for (const code of PHONETIC_SETS.slice(16)) for (const g of load(code).groups) expect(g.questions.map((x) => x.section)).toEqual(["Phát âm", "Phát âm", "Trọng âm", "Trọng âm", "Trọng âm"]);
   });
 });
 
@@ -139,7 +181,7 @@ describe.each(LISTENING_SETS)("%s: phần Nghe", (code) => {
 
 it("không có hai câu trùng nhau trong mọi đề lớp 9", () => {
   const seen = new Map<string, string>();
-  for (const code of ["HSG9-DH01", "HSG9-NP01", "HSG9-PA01", "HSG9-VT01", ...LISTENING_SETS])
+  for (const code of ["HSG9-DH01", "HSG9-NP01", "HSG9-PA01", "HSG9-VT01", ...PHONETIC_SETS, ...LISTENING_SETS])
     for (const q of load(code).groups.flatMap((g) => g.questions)) {
       const h = questionHash(q);
       expect(seen.get(h), `${code}: ${q.prompt}`).toBeUndefined();

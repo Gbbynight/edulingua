@@ -11,6 +11,9 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 | HSG9-NP01 | Chuyên đề Ngữ pháp, từ vựng: 20 trắc nghiệm, 8 biến đổi từ, 4 sửa lỗi, 4 giới từ, 4 viết lại câu | 40 |
 | HSG9-DH01 | Chuyên đề Đọc hiểu: 3 bài đọc mới × 8 câu | 24 |
 | HSG9-PA01 | Chuyên đề Phát âm, trọng âm | 30 |
+| HSG9-PA02 … HSG9-PA09 | Chuyên đề Phát âm 1 … 8 – mỗi chuyên đề 10 bài × 5 câu | 50 mỗi chuyên đề |
+| HSG9-PA10 … HSG9-PA17 | Chuyên đề Trọng âm 1 … 8 – mỗi chuyên đề 10 bài × 5 câu | 50 mỗi chuyên đề |
+| HSG9-PA18 … HSG9-PA21 | Chuyên đề Vào đề 1 … 4 – mỗi bài đúng cấu trúc phần Ngữ âm của đề tỉnh: 2 câu phát âm, 3 câu trọng âm | 50 mỗi chuyên đề |
 | HSG9-VT01 | Chuyên đề Viết | 18 |
 | HSG9-BD05, HSG9-BD06 | Bộ đề 1, 2 (đánh số lại 30/12/2026, trước là 5, 6; mã giữ nguyên) – đề tổng hợp 12 bài: nghe trắc nghiệm 5, nghe điền từ 6, phát âm 5, trọng âm 5, trắc nghiệm 15, cấu tạo từ 8, sửa lỗi 5, giới từ 6, điền từ vào đoạn văn 8, đọc hiểu 6, viết lại câu 6, viết lại với từ cho sẵn 5 | 80 mỗi bộ |
 | HSG9-BD07 … HSG9-BD16 | Bộ đề 3 … 12 – đề tổng hợp 11 bài: nghe trắc nghiệm 5, nghe điền từ 6, trắc nghiệm 12, cấu tạo từ 8, sửa lỗi 5, giới từ 5, điền từ trắc nghiệm 8, đọc hiểu 5, điền một từ 8, viết lại câu 6, viết lại với từ cho sẵn 5 | 73 mỗi bộ |
@@ -73,3 +76,8 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 - Soạn bằng tệp chữ `content/hsg9/src/sets/<số mã>.txt`, mỗi đề một tệp; định dạng ghi ở đầu `kit9_txt.py`. Sửa nội dung thì sửa tệp `.txt` rồi chạy `python3 kit9_txt.py 57 58` để sinh lại JSON. Phiên âm IPA của từ vựng lấy từ `ipa9.json`.
 - Phần Nghe: không dùng bản thu trong sách; giọng máy đọc như Bộ đề 13–22. Đổi lời bài nghe thì chạy lại `make_audio.py`.
 - Rà soát độc lập (AI) cả 3.504 câu qua ba lượt (sửa 680 chỗ), có tra cứu các sự kiện chính trong bài đọc. Chưa có giáo viên rà soát.
+
+## 200 bài Ngữ âm (01/01/2027)
+- HSG9-PA02 … PA21: 200 bài, 1.000 câu (480 phát âm, 520 trọng âm), theo ma trận, đặc tả và cấu trúc đề tham khảo thi chọn HSG lớp 9 tỉnh Lạng Sơn 2024–2025. File gốc không đưa lên GitHub, không chép câu nào.
+- Sửa nội dung trong `src/phonetics.json` (mỗi câu một dòng) hoặc `src/phonetics_tips.py` (quy tắc), rồi chạy `python3 content/hsg9/src/build_phonetics.py`.
+- Phiên âm Anh – Anh. Từng từ được đối chiếu tự động giữa dữ liệu từ điển của dự án và ba bộ phiên âm mở (Britfone, ipa-dict, CMUdict); bỏ từ có hai cách nhấn hoặc hai cách đọc đúng phần đang hỏi.
