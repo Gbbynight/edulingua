@@ -1,4 +1,4 @@
-stage: Âm cuối và trọng âm | Phần hay mất điểm nhất khi thi
+stage: Âm cuối và trọng âm | Phần người Việt dễ đọc sai
 
 lesson: final | Right, ride hay rice?
 intro: Tiếng Việt “nuốt” phụ âm cuối, còn tiếng Anh thì phải nghe được. Bỏ âm cuối, ba từ “right”, “ride”, “rice” nghe như nhau.
@@ -15,7 +15,7 @@ pair: play=pleɪ=chơi / place=pleɪs=nơi chốn
 pair: see=siː=nhìn thấy / seed=siːd=hạt giống
 pair: no=nəʊ=không / nose=nəʊz=mũi
 pair: guess=ɡes=đoán / guest=ɡest=khách
-pair: fine=faɪn=tốt, khỏe / find=faɪnd=tìm thấy
+pair: car=kɑː(r)=ô tô / card=kɑːd=tấm thẻ
 pair: ten=ten=số mười / tent=tent=cái lều
 pair: like=laɪk=thích / light=laɪt=ánh sáng
 spell: 0 | Âm cuối giống tiếng Việt | nhưng cần nhả nhẹ | ca[t]=kæ[t]; ba[ck]=bæ[k]; sto[p]=stɒ[p]
@@ -62,8 +62,8 @@ say: Tom like{1:s} bus{3:es}, train{2:s} and bike{1:s}. | Tom thích xe buýt, t
 q: map[s]=mæp[s]; cat[s]=kæt[s]; dog[s]=dɒɡ[z]; book[s]=bʊk[s]
 q: watch[es]=ˈwɒtʃ[ɪz]; box[es]=ˈbɒks[ɪz]; dish[es]=ˈdɪʃ[ɪz]; liv[es]=lɪv[z]
 q: cup[s]=kʌp[s]; pen[s]=pen[z]; day[s]=deɪ[z]; car[s]=kɑː[z]
-q: laugh[s]=lɑːf[s]; month[s]=mʌnθ[s]; bed[s]=bed[z]; stop[s]=stɒp[s]
-q: want[s]=wɒnt[s]; like[s]=laɪk[s]; help[s]=help[s]; run[s]=rʌn[z]
+q: laugh[s]=lɑːf[s]; month[s]=mʌnθ[s]; bed[s]=bed[z]; map[s]=mæp[s]
+q: hat[s]=hæt[s]; like[s]=laɪk[s]; help[s]=help[s]; run[s]=rʌn[z]
 q: pag[es]=ˈpeɪdʒ[ɪz]; chang[es]=ˈtʃeɪndʒ[ɪz]; tabl[es]=ˈteɪbl[z]; orang[es]=ˈɒrɪndʒ[ɪz]
 q: roof[s]=ruːf[s]; road[s]=rəʊd[z]; boat[s]=bəʊt[s]; lake[s]=leɪk[s]
 rem: Âm xì thì /ɪz/; âm không rung thì /s/; còn lại thì /z/.
@@ -83,19 +83,19 @@ pair: work=wɜːk=làm việc / worked=wɜːkt=đã làm việc
 pair: wash=wɒʃ=rửa, giặt / washed=wɒʃt=đã rửa
 pair: stop=stɒp=dừng lại / stopped=stɒpt=đã dừng lại
 pair: play=pleɪ=chơi / played=pleɪd=đã chơi
-pair: call=kɔːl=gọi / called=kɔːld=đã gọi
+pair: clean=kliːn=lau dọn / cleaned=kliːnd=đã lau dọn
 pair: love=lʌv=yêu / loved=lʌvd=đã yêu
 pair: want=wɒnt=muốn / wanted=ˈwɒntɪd=đã muốn
 pair: need=niːd=cần / needed=ˈniːdɪd=đã cần
 spell: 1 | Đọc /t/ | sau /p/, /k/, /f/, /s/, /ʃ/, /tʃ/ | help[ed]=help[t]; work[ed]=wɜːk[t]; laugh[ed]=lɑːf[t]; miss[ed]=mɪs[t]; wash[ed]=wɒʃ[t]; watch[ed]=wɒtʃ[t]
-spell: 2 | Đọc /d/ | sau nguyên âm và phụ âm rung | play[ed]=pleɪ[d]; open[ed]=ˈəʊpən[d]; liv[ed]=lɪv[d]; call[ed]=kɔːl[d]; clean[ed]=kliːn[d]
+spell: 2 | Đọc /d/ | sau nguyên âm và phụ âm rung | play[ed]=pleɪ[d]; open[ed]=ˈəʊpən[d]; liv[ed]=lɪv[d]; rain[ed]=reɪn[d]; clean[ed]=kliːn[d]
 spell: 3 | Đọc /ɪd/ | sau /t/ và /d/ | want[ed]=ˈwɒnt[ɪd]; need[ed]=ˈniːd[ɪd]; start[ed]=ˈstɑːt[ɪd]; decid[ed]=dɪˈsaɪd[ɪd]
 spell: 3 | Tính từ cần nhớ riêng | | crook[ed]=ˈkrʊk[ɪd]; wick[ed]=ˈwɪk[ɪd]; sacr[ed]=ˈseɪkr[ɪd]
 say: We play{2:ed} football and watch{1:ed} a film. | Chúng tớ đã chơi bóng đá và xem một bộ phim.
 say: She want{3:ed} to help, so she wash{1:ed} the dishes. | Cô ấy muốn giúp nên đã rửa bát.
 say: He stopp{1:ed}, open{2:ed} the door and wait{3:ed}. | Anh ấy dừng lại, mở cửa và chờ.
 q: want[ed]=ˈwɒnt[ɪd]; need[ed]=ˈniːd[ɪd]; visit[ed]=ˈvɪzɪt[ɪd]; play[ed]=pleɪ[d]
-q: work[ed]=wɜːk[t]; call[ed]=kɔːl[d]; watch[ed]=wɒtʃ[t]; wash[ed]=wɒʃ[t]
+q: work[ed]=wɜːk[t]; rain[ed]=reɪn[d]; watch[ed]=wɒtʃ[t]; wash[ed]=wɒʃ[t]
 q: help[ed]=help[t]; laugh[ed]=lɑːf[t]; clean[ed]=kliːn[d]; stopp[ed]=stɒp[t]
 q: look[ed]=lʊk[t]; open[ed]=ˈəʊpən[d]; liv[ed]=lɪv[d]; stay[ed]=steɪ[d]
 q: start[ed]=ˈstɑːt[ɪd]; decid[ed]=dɪˈsaɪd[ɪd]; invit[ed]=ɪnˈvaɪt[ɪd]; danc[ed]=dɑːns[t]

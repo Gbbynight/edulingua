@@ -7,6 +7,6 @@ title: Học phát âm
 - Từ và câu trong bài có file nghe giọng Anh – Anh (giọng máy), nghe được cả khi điện thoại không có giọng tiếng Anh.
 
 ## PROGRESS
-- **Đã làm:** 24 bài, 190 câu bài tập, 834 từ và 72 câu có file nghe; không migration, không cần `db:update-content`. Cách soạn: `content/pronunciation/README.md`.
-- **Đã kiểm tra:** phiên âm đối chiếu từ điển Britfone; đáp án do `build.py` tính từ phiên âm; từng file nghe được Whisper nghe lại (`audio-check.json`); unit, integration, E2E ở khung 390px.
-- **Còn thiếu:** giáo viên chưa rà soát nội dung; giọng đọc là giọng máy, một số từ máy chưa nhận ra khi nghe riêng lẻ cần người nghe lại; chưa thử trên điện thoại thật.
+- **Đã làm:** 24 bài, 190 câu bài tập, 827 từ và 72 câu có file nghe; không migration, không cần `db:update-content`. Cách soạn: `content/pronunciation/README.md`.
+- **Đã kiểm tra:** phiên âm đối chiếu từ điển Britfone; đáp án do `build.py` tính từ phiên âm; từng file nghe được hai mô hình Whisper nghe lại, hai từ trong mỗi cặp nghe ra khác nhau (`pair-check.json`); unit, integration, E2E ở khung 390px.
+- **Còn thiếu:** giáo viên chưa rà soát nội dung; giọng đọc là giọng máy, chưa có người bản xứ hay giáo viên nghe lại; chưa thử trên điện thoại thật.

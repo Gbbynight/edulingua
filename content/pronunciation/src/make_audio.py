@@ -1,5 +1,5 @@
 """Tạo file nghe cho mục Học phát âm bằng giọng đọc máy Kokoro-82M (giấy phép Apache-2.0), giọng Anh – Anh bf_isabella.
-Chạy: python3 make_audio.py <kokoro-v1.0.onnx> <voices-v1.0.bin> <britfone.csv>   (cần pip install kokoro-onnx onnx faster-whisper soundfile, và ffmpeg)
+Chạy: python3 make_audio.py <kokoro-v1.0.onnx> <voices-v1.0.bin> <britfone.csv> [mô hình Whisper, mặc định base.en; từ khó nên chạy lại với small.en]   (cần pip install kokoro-onnx onnx faster-whisper soundfile, và ffmpeg)
 - Từ được đọc từ chính phiên âm trong lessons.json, không để máy tự đoán cách đọc.
 - Máy nhận dạng giọng nói (Whisper base.en) nghe lại; chưa nhận ra đúng từ thì thử cách đọc khác, giữ bản tốt nhất.
   Đọc từ đơn một mình máy hay thêm tiếng lạ, nên có thêm cách đọc trong câu dẫn rồi cắt riêng từ đó ra theo mốc thời gian của chính mô hình.
@@ -50,10 +50,11 @@ def sentence_ipa(text, tts, known):
         if new and "ˈ" in ph[i]: ph[i] = new + re.sub(r"[^.,?!]", "", ph[i])
     return " ".join(ph)
 
-def tidy(a, sr, word):
+def tidy(a, sr, word, tight=False):
     if word:  # cắt tiếng lạ ở đuôi từ đơn
         m = int(sr * .02); e = np.array([np.sqrt(np.mean(a[i:i + m] ** 2)) for i in range(0, len(a) - m, m)]); top = int(e.argmax())
-        end = next((j for j in range(top, len(e) - 3) if (e[j:j + 3] < e.max() * 10 ** (-36 / 20)).all()), len(e)); a = a[:end * m].copy()
+        n, floor = (6, -25) if tight else (3, -36)  # tight: bỏ cả tiếng nhả hơi kéo dài ở cuối
+        end = next((j for j in range(top, len(e) - n) if (e[j:j + n] < e.max() * 10 ** (floor / 20)).all()), len(e)); a = a[:end * m].copy()
         d = min(len(a), int(sr * .03)); a[-d:] *= np.linspace(1, 0, d)
     return np.concatenate([np.zeros(sr // 20, dtype="f4"), a * (.8 / max(abs(a))), np.zeros(sr // 8, dtype="f4")])
 
@@ -74,10 +75,10 @@ def say(tts, style, lead, ipa, end, speed):
     return a[max(0, int(at[n]) - 1800):int(at[n + len(tts._tokenize(ipa)) + 1])]
 
 def work(args):
-    todo, known, model, voices, britfone = args
+    todo, known, model, voices, britfone, listener = args
     from faster_whisper import WhisperModel
     from kokoro_onnx import Kokoro
-    tts, asr = Kokoro(model, voices), WhisperModel("base.en", compute_type="int8", cpu_threads=1)
+    tts, asr = Kokoro(model, voices), WhisperModel(listener, compute_type="int8", cpu_threads=1)
     one = rt.SessionOptions(); one.intra_op_num_threads = 1; tts.sess = rt.InferenceSession(model, one)
     brit = {}
     for r in csv.reader(open(britfone, encoding="utf-8")): brit.setdefault(re.sub(r"\(\d+\)", "", r[0]).lower(), set()).add(re.sub("[ˈˌ ]", "", r[1]))
@@ -89,8 +90,8 @@ def work(args):
     for name, text, ipa in todo:
         same = lambda h: h == text.lower() or bool(brit.get(h, set()) & brit.get(text.lower(), set())) or h == NUMBERS.get(text.lower())
         best = None
-        for lead, end, speed in VARIANTS if ipa else [("", "", x) for x in (.9, .85, .95, .8, 1, .88, .92, .83)]:
-            a = tidy(say(tts, style, lead, kokoro_ipa(ipa) if ipa else sentence_ipa(text, tts, known), end, speed), sr, bool(ipa))
+        for lead, end, speed, tight in [(*v, t) for t in (False, True) for v in VARIANTS] if ipa else [("", "", x, False) for x in (.9, .85, .95, .8, 1, .88, .92, .83)]:
+            a = tidy(say(tts, style, lead, kokoro_ipa(ipa) if ipa else sentence_ipa(text, tts, known), end, speed), sr, bool(ipa), tight)
             heard = hear(a, "Vocabulary words: apple. book. cat. house." if ipa else None)
             score = int(same(heard)) + int(same(heard) and same(hear(a, None))) if ipa else 2 * (heard.replace("'", "") in (plain(text), re.sub("[^a-z0-9]", "", text.lower())))
             if best is None or score > best[0]: best = (score, a, heard)
@@ -112,6 +113,6 @@ if __name__ == "__main__":
     check = {k: v for k, v in (json.loads(CHECK.read_text()) if CHECK.exists() else {}).items() if k in every}
     model, known = with_times(sys.argv[1]), {n: v[1] for n, v in every.items() if v[1]}
     with ProcessPoolExecutor(4) as ex:
-        for found in ex.map(work, [(todo[i::40], known, model, *sys.argv[2:4]) for i in range(40)]):
+        for found in ex.map(work, [(todo[i::40], known, model, *sys.argv[2:4], sys.argv[4] if len(sys.argv) > 4 else "base.en") for i in range(40)]):
             check.update(found); CHECK.write_text(json.dumps(dict(sorted(check.items())), indent=0) + "\n")
     print("xong; máy chưa nhận ra:", ", ".join(k for k, v in check.items() if v == 0))
