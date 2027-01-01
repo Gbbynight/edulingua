@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.24.6] – 01/01/2027 – Micro ở bước Chép, nói theo
+- Luyện nghe, bước 4: micro hiện ngay từ đầu, không phải chép xong và bấm Kiểm tra mới thấy. Khi ghi có đồng hồ giây và thanh âm lượng; ghi xong nghe lại được giọng mình để so với giọng mẫu.
+- Bấm nghe câu lúc đang ghi thì tự dừng ghi, để không thu lẫn tiếng mẫu. Bản ghi vẫn chỉ ở trên máy học sinh, không gửi lên web, không chấm điểm.
+
 ## [0.24.5] – 01/01/2027 – Bộ đề 53–100 lớp 9
 - HSG9-BD57 … HSG9-BD104 → Bộ đề 53 … 100 lớp 9: bốn mươi tám đề, mỗi đề 73 câu trong 11 bài, 105 phút, đủ 4 kĩ năng (Nghe, Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Mỗi đề có 2 bài nghe giọng máy đọc.
 - Trang Luyện nghe 6 bước thêm 96 bài: có mốc từng câu, chạm từ nào cũng có nghĩa (bổ sung 191 từ vào bảng nghĩa).

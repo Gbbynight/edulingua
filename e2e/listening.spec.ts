@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { ACCOUNTS, login } from "./helpers";
-import { hideSet, ID, publishSet, QUESTIONS, watchAudio } from "./listening-helpers";
+import { audio, hideSet, ID, publishSet, QUESTIONS, watchAudio } from "./listening-helpers";
 
 test.beforeAll(async ({ browser }) => publishSet(browser));
 test.afterAll(async () => { await hideSet(); });
@@ -30,11 +30,42 @@ test("luyện nghe trên máy tính: mạng lỗi thì báo, không mất lượ
   page.on("request", (r) => { if (r.method() === "POST") uploads.push(r.url()); });
   await page.getByRole("button", { name: /Bước 4/ }).click();
   const d = page.getByTestId("listening-dictation");
+  // Micro có ngay từ đầu bước, chưa cần chép xong; bản ghi còn nguyên sau khi kiểm tra câu chép
+  const voice = page.getByTestId("my-voice");
+  await d.getByRole("button", { name: "Ghi giọng em" }).click();
+  await expect(page.getByTestId("mic-live")).toContainText(/[1-9]\d*\/20 giây/);
+  await shot("d2-mic");
+  await d.getByRole("button", { name: "Dừng ghi" }).click();
+  await expect(voice).toBeVisible();
   await d.getByRole("textbox").fill((await d.getAttribute("data-sentence"))!);
   await d.getByRole("button", { name: "Kiểm tra" }).click();
-  await page.getByRole("button", { name: "Ghi giọng em" }).click();
-  await page.getByRole("button", { name: "Dừng ghi" }).click();
-  await expect(page.getByTestId("my-voice")).toBeVisible();
+  await expect(voice).toBeVisible();
+  // Đang ghi mà bấm nghe câu thì tự dừng ghi, không thu lẫn tiếng mẫu
+  await d.getByRole("button", { name: "Ghi lại" }).click();
+  await expect(page.getByTestId("mic-live")).toContainText(/[1-9]\d*\/20 giây/);
+  await d.getByRole("button", { name: "Nghe câu" }).click();
+  await expect(page.getByTestId("mic-live")).toHaveCount(0);
+  await expect(voice).toBeVisible();
+  // Bấm nghe câu trong lúc micro còn đang mở: bắt đầu ghi thì tiếng mẫu phải tắt
+  await page.evaluate(() => { const m = navigator.mediaDevices, real = m.getUserMedia.bind(m); m.getUserMedia = async (c) => { await new Promise((r) => setTimeout(r, 700)); return real(c); }; });
+  await d.getByRole("button", { name: "Ghi lại" }).click();
+  await d.getByRole("button", { name: "Nghe câu" }).click();
+  await expect(page.getByTestId("mic-live")).toBeVisible();
+  expect((await audio(page))!.paused).toBe(true);
+  await expect(page.getByTestId("mic-live")).toContainText(/[1-9]\d*\/20 giây/);
+  await d.getByRole("button", { name: "Dừng ghi" }).click();
+  await expect(voice).toBeVisible();
+  // Khung ghi âm vừa màn hình điện thoại 390 px
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+  await d.getByRole("button", { name: "Ghi lại" }).click();
+  await expect(page.getByTestId("mic-live")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+  await shot("d2-mic-390");
+  await page.setViewportSize({ width: 1280, height: 720 });
+  // Sang câu khác thì bỏ bản ghi cũ
+  await d.getByRole("button", { name: "Tiếp" }).click();
+  await expect(voice).toHaveCount(0);
   expect(uploads).toEqual([]);
 
   // Bài điền từ
