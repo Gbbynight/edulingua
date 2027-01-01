@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import timings from "../../content/listening/timings.json";
 import timings8 from "../../content/listening/timings-8.json";
 import senses from "../../content/listening/senses.json";
+import senses8 from "../../content/listening/senses-8.json";
 import glossary from "../../content/listening/glossary.json";
 import glossary8 from "../../content/listening/glossary-8.json";
 import { buildClips, clipKey, lookupWord, nameKind, type ClipRow, type NameKind } from "@/lib/listening";
@@ -57,7 +58,7 @@ describe("tra từ trong bài nghe", () => {
     for (const [w, want] of [["rang", "gọi điện"], ["torn", "xé"], ["closes", "đóng"], ["rocks", "đá"], ["liked", "thích"], ["books", "sách"], ["lights", "đèn"], ["trainers", "giày"], ["shorts", "quần"], ["arms", "cánh tay"], ["means", "có nghĩa"], ["sticks", "dán"], ["don't", undefined], ["children's", undefined]] as const)
       if (want) expect(await meaning(w), w).toContain(want);
       else expect((await look(w)).entry, w).toBeTruthy();
-    for (const w of Object.keys(senses)) expect((await look(w)).sense, w).toBeTruthy();
+    for (const w of Object.keys({ ...senses, ...senses8 })) expect((await look(w)).sense, w).toBeTruthy();
   });
   it("số, chữ cái, tên riêng", async () => {
     expect(["twenty-two", "Ninety-five", "ninth", "thirtieth", "twenty-first", "forty-first", "fortieth", "table"].map(numberMeaning)).toEqual(["số 22", "số 95", "số thứ tự 9; ngày 9 trong tháng", "số thứ tự 30; ngày 30 trong tháng", "số thứ tự 21; ngày 21 trong tháng", "số thứ tự 41", "số thứ tự 40", null]);
