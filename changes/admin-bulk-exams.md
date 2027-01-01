@@ -9,5 +9,5 @@ title: Nhập và phát hành nhiều đề HSG cùng lúc
 
 ## PROGRESS
 - **Đã làm:** nhập nhiều file (`BulkExamImport`), chọn và phát hành nhiều đề (`ExamSelection`, `PUT /api/v1/admin/exams/publish`), nhật ký ghi riêng từng đề.
-- **Đã kiểm tra:** kiểm thử đơn vị, tích hợp và E2E (điện thoại 390px), gồm mất mạng giữa chừng, file lỗi, trùng mã, sai quyền.
+- **Đã kiểm tra:** kiểm thử đơn vị, tích hợp và E2E (điện thoại 390px), gồm mất mạng giữa chừng, file lỗi, trùng mã, sai quyền; chạy thử với 50 file `HSG7-BD51` … `BD100` trên CSDL mẫu. Rà soát độc lập (AI): sửa 6 chỗ, gồm đề đã lưu nhưng mất phản hồi bị báo là bỏ qua, và hai file trùng câu nhau tạo đề thiếu câu.
 - **Còn thiếu:** thay bản nháp và cập nhật lời giải vẫn làm từng file, vì cần xem trước và xác nhận riêng.

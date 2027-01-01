@@ -2,12 +2,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { AlertTriangle } from "lucide-react";
-import { apiFetch, ClientApiError } from "@/lib/client-api";
+import { apiFetch, ClientApiError, isOutcomeUnknown } from "@/lib/client-api";
 import { classifyBulkPreview, type BulkPreview } from "@/lib/exam-bulk";
 import { useExamSelection } from "./ExamSelection";
 
 type State = "waiting" | "checking" | "ready" | "skipped" | "invalid" | "importing" | "done" | "failed";
-type Row = { file: File; state: State; code?: string; note: string; complete?: boolean };
+type Row = { file: File; state: State; code?: string; note: string; kept?: number; complete?: boolean; /** Lượt nhập trước mất phản hồi: có thể đề đã được lưu. */ maybeSaved?: boolean };
 
 const LABEL: Record<State, string> = { waiting: "Chờ kiểm tra", checking: "Đang kiểm tra…", ready: "Sẵn sàng", skipped: "Bỏ qua", invalid: "File lỗi", importing: "Đang nhập…", done: "Đã nhập", failed: "Chưa xong" };
 const TONE: Record<State, string> = { waiting: "text-ink-muted", checking: "text-ink-muted", ready: "text-[#0A524B]", skipped: "text-ink-muted", invalid: "text-[#8F2A0B]", importing: "text-ink-muted", done: "text-[#0A524B]", failed: "text-[#8F2A0B]" };
@@ -32,7 +32,7 @@ async function checkFile(data: unknown): Promise<{ ok: true; preview: BulkPrevie
 /** Nhập nhiều file: kiểm tra lần lượt từng file (chưa ghi gì), rồi nhập các đề mới ở trạng thái Bản nháp. */
 export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy: boolean) => void }) {
   const router = useRouter();
-  const { replace } = useExamSelection();
+  const { publishable, replace } = useExamSelection();
   const [rows, setRows] = useState<Row[]>(() => files.map((file) => ({ file, state: "waiting", note: "" })));
   const [running, setRunning] = useState<"check" | "import" | null>(null);
   const [stopped, setStopped] = useState<string | null>(null);
@@ -49,8 +49,10 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
       if (r.state !== "waiting" && r.state !== "failed") continue;
       patch(i, { state: "checking", note: "" });
       try {
+        let text: string;
+        try { text = await r.file.text(); } catch { patch(i, { state: "invalid", note: "Không đọc được file. File có thể đã bị sửa, xóa hoặc chuyển chỗ; hãy chọn lại." }); continue; }
         let data: unknown;
-        try { data = JSON.parse(await r.file.text()); } catch { patch(i, { state: "invalid", note: "File không phải JSON hợp lệ." }); continue; }
+        try { data = JSON.parse(text); } catch { patch(i, { state: "invalid", note: "File không phải JSON hợp lệ." }); continue; }
         const c = await checkFile(data);
         if (mine !== turn.current) return;
         if (!c.ok) { patch(i, { state: "invalid", note: `${c.errors[0]}${c.errors.length > 1 ? ` (và ${c.errors.length - 1} lỗi khác – chọn riêng file này để xem đủ)` : ""}` }); continue; }
@@ -58,8 +60,15 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
         const first = owner.get(code);
         if (first) { patch(i, { state: "skipped", code, note: `Trùng mã đề với file ${first}.` }); continue; }
         const v = classifyBulkPreview(c.preview);
+        if (r.maybeSaved && c.preview.codeExists) {
+          const same = v.same;
+          owner.set(code, r.file.name);
+          router.refresh(); // đề đã có trong bảng nhưng lần tải trước có thể lỗi mạng
+          patch(i, { state: "done", code, complete: same, maybeSaved: false, note: same ? "Đã lưu ở lần nhập trước." : "Có thể đã lưu ở lần nhập trước nhưng khác file này. Xem lại đề trước khi phát hành." });
+          continue;
+        }
         if (v.ready) owner.set(code, r.file.name);
-        patch(i, { state: v.ready ? "ready" : "skipped", code, note: v.note });
+        patch(i, { state: v.ready ? "ready" : "skipped", code, kept: c.preview.kept, note: v.note });
       } catch (e) {
         if (mine !== turn.current) return;
         patch(i, { state: "failed", note: messageOf(e) });
@@ -68,7 +77,7 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
     }
     if (mine !== turn.current) return;
     setRunning(null); onBusy(false);
-  }, [onBusy, patch]);
+  }, [onBusy, patch, router]);
 
   const importAll = async () => {
     const mine = ++turn.current;
@@ -77,13 +86,13 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
       if (r.state !== "ready") continue;
       patch(i, { state: "importing" });
       try {
-        const res = await apiFetch<{ code: string; imported: number; duplicates: unknown[] }>("/api/v1/admin/exams/import?commit=1", { method: "POST", json: JSON.parse(await r.file.text()) });
+        const res = await apiFetch<{ code: string; imported: number; duplicates: unknown[] }>(`/api/v1/admin/exams/import?commit=1&expect=${r.kept}`, { method: "POST", json: JSON.parse(await r.file.text()) });
         if (mine !== turn.current) return;
         const dup = res.duplicates.length;
         patch(i, { state: "done", complete: dup === 0, note: dup > 0 ? `${res.imported} câu, đã bỏ ${dup} câu trùng. Xem lại đề này trước khi phát hành.` : `${res.imported} câu.` });
       } catch (e) {
         if (mine !== turn.current) return;
-        patch(i, { state: "failed", note: messageOf(e) });
+        patch(i, { state: "failed", maybeSaved: isOutcomeUnknown(e), note: messageOf(e) });
         if (isFatal(e)) { setStopped(messageOf(e)); break; }
       }
     }
@@ -112,7 +121,9 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
   const ready = n("ready");
   const retry = n("waiting", "failed");
   const imported = rows.filter((r) => r.state === "done");
-  const complete = imported.filter((r) => r.complete).map((r) => r.code!);
+  // Chỉ tính đề đủ câu và còn phát hành được
+  const open = new Set(publishable.map((p) => p.code));
+  const complete = imported.filter((r) => r.complete && open.has(r.code!)).map((r) => r.code!);
 
   return (
     <div className="flex flex-col gap-3 rounded-xl bg-nen p-3 text-sm" data-testid="bulk-import">
@@ -125,7 +136,7 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
       <ul className="max-h-80 overflow-y-auto rounded-xl bg-surface" tabIndex={0} aria-label="Kết quả từng file">
         {rows.map((r, i) => (
           <li key={i} className="border-b border-ke px-3 py-2 last:border-b-0" data-testid="bulk-import-row">
-            <span className="break-all font-bold">{r.code ?? r.file.name}</span> <span className={`font-semibold ${TONE[r.state]}`}>{LABEL[r.state]}</span>
+            <span className="break-all font-bold">{r.file.name}</span>{r.code && <span className="break-all"> · {r.code}</span>} <span className={`font-semibold ${TONE[r.state]}`}>{LABEL[r.state]}</span>
             {r.note && <span className="block break-words text-ink-muted">{r.note}</span>}
           </li>
         ))}

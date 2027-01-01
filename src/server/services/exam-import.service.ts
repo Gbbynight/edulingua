@@ -93,12 +93,14 @@ export async function previewImport(db: DB, raw: unknown): Promise<ImportPreview
  * Không ghi đè bộ đề đã có (tránh làm sai kết quả các lượt làm bài cũ). Ngoại lệ (v0.13.4): `replaceDraft` thay một
  * bản nháp CHƯA có dữ liệu nào của học sinh; bản nháp cũ bị xóa trong cùng giao dịch, lỗi giữa chừng thì giữ nguyên bản cũ.
  */
-export async function importExam(db: DB, raw: unknown, actorId: string, ip?: string | null, opts: { replaceDraft?: boolean } = {}) {
+export async function importExam(db: DB, raw: unknown, actorId: string, ip?: string | null, opts: { replaceDraft?: boolean; expectedKept?: number } = {}) {
   const p = await previewImport(db, raw);
   if (!p.ok) throw new ApiError(422, "INVALID_IMPORT", p.errors.join("\n"));
   const replacing = p.codeExists && Boolean(opts.replaceDraft);
   if (replacing && !p.replaceable) throw new ApiError(409, "NOT_REPLACEABLE", notReplaceable(p.exam.code));
   if (p.codeExists && !replacing) throw new ApiError(409, "CODE_EXISTS", `Mã đề ${p.exam.code} đã có. Hãy đặt mã mới – không ghi đè đề cũ.`);
+  // Nhập nhiều file: đề nhập trước trong cùng lượt có thể chứa câu của đề này → không lặng lẽ nhập đề thiếu câu
+  if (opts.expectedKept !== undefined && p.kept !== opts.expectedKept) throw new ApiError(409, "KEPT_CHANGED", `Chỉ còn nhập được ${p.kept} câu thay vì ${opts.expectedKept} câu, vì trùng với đề vừa nhập. Hãy kiểm tra lại file này.`);
   if (p.kept === 0) throw new ApiError(422, "ALL_DUPLICATES", "Mọi câu trong file đều trùng với câu đã có.");
   const { exam } = p;
   const usedGroups = [...new Set(p.plan.map((k) => k.groupIndex))];
@@ -185,7 +187,7 @@ export async function setExamStatus(db: DB, code: string, status: (typeof EXAM_S
 
 /**
  * Phát hành nhiều bộ đề trong một giao dịch. Chỉ nhận Bản nháp và Thử nghiệm có câu hỏi; đề khác được bỏ qua kèm lý do.
- * Khóa dòng bộ đề để không phát hành nhầm đề vừa bị lưu trữ hoặc thay bản khác.
+ * Khóa dòng bộ đề rồi mới kiểm tra, để không phát hành nhầm đề vừa bị lưu trữ.
  */
 export async function publishExamSets(db: DB, codes: string[], actorId: string, ip?: string | null) {
   const wanted = [...new Set(codes)];

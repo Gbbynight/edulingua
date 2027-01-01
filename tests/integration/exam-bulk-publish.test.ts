@@ -48,6 +48,17 @@ describe("Phát hành nhiều bộ đề", () => {
     expect((await db.execute(sql`select 1 from audit_logs`)).rows).toHaveLength(0);
   });
 
+  it("số câu nhập được khác lúc xem trước (trùng với đề vừa nhập) → từ chối, không tạo đề thiếu câu", async () => {
+    const a = make("BULK-7");
+    const b = { ...JSON.parse(JSON.stringify(a)), code: "BULK-8" };
+    b.groups[0].questions[0].prompt += " mới";
+    expect(await imp.previewImport(db, b)).toMatchObject({ ok: true, kept: 3 });
+    await imp.importExam(db, a, admin, null, { expectedKept: 3 });
+    await expect(imp.importExam(db, b, admin, null, { expectedKept: 3 })).rejects.toMatchObject({ status: 409, code: "KEPT_CHANGED" });
+    expect((await db.execute(sql`select 1 from exam_sets where code = 'BULK-8'`)).rows).toHaveLength(0);
+    await expect(imp.importExam(db, b, admin, null, { expectedKept: 1 })).resolves.toMatchObject({ imported: 1 });
+  });
+
   it("vẫn nhận ra câu trùng với câu cũ chưa lưu dấu vân tay", async () => {
     await db.execute(sql`update exam_questions set content_hash = null where exam_set_id = (select id from exam_sets where code = 'BULK-1')`);
     const again = { ...make("BULK-1"), code: "BULK-6" };

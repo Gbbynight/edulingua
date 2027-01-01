@@ -31,14 +31,15 @@ test("nhập nhiều đề cùng lúc rồi phát hành cùng lúc", async ({ pa
   await expect(page.getByTestId("exam-row").filter({ hasText: stamp })).toHaveCount(0);
 
   // Mất mạng ở đề thứ hai: dừng, báo rõ, kiểm tra lại rồi nhập tiếp được
+  // (đề đã lưu ở máy chủ nhưng phản hồi không về tới → lần kiểm tra lại phải nhận là đã nhập)
   let calls = 0;
-  await page.route("**/api/v1/admin/exams/import?commit=1", (r) => (++calls === 2 ? r.abort() : r.continue()));
+  await page.route("**/api/v1/admin/exams/import?commit=1*", async (r) => { if (++calls === 2) { await r.fetch(); await r.abort(); } else await r.continue(); });
   await page.getByTestId("bulk-import-commit").click();
   await expect(page.getByTestId("bulk-import")).toContainText("Đã dừng: Không kết nối được máy chủ");
   await expect(rows.nth(0)).toContainText("Đã nhập");
   await page.getByTestId("bulk-import-retry").click();
-  await page.getByTestId("bulk-import-commit").click();
-  await expect(rows.nth(1)).toContainText("Đã nhập");
+  await expect(rows.nth(1)).toContainText("Đã lưu ở lần nhập trước");
+  await expect(page.getByTestId("bulk-import-commit")).toHaveCount(0);
   const mine = page.getByTestId("exam-row").filter({ hasText: stamp });
   await expect(mine).toHaveCount(2);
   await expect(mine.getByTestId("exam-status")).toHaveText(["Bản nháp", "Bản nháp"]);
@@ -56,6 +57,8 @@ test("nhập nhiều đề cùng lúc rồi phát hành cùng lúc", async ({ pa
   await expect(mine.getByTestId("exam-status")).toHaveText(["Đã phát hành", "Đã phát hành"]);
   await expect(mine.getByTestId("exam-select")).toHaveCount(0);
 
+  await expect(page.getByTestId("bulk-import-select")).toHaveCount(0);
+
   // Không tràn ngang
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
 
@@ -70,6 +73,7 @@ test("nhập nhiều đề cùng lúc rồi phát hành cùng lúc", async ({ pa
     await login(other, who);
     const status = await other.evaluate(async (code) => (await fetch("/api/v1/admin/exams/publish", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ codes: [code] }) })).status, a);
     expect(status).toBe(403);
+    await other.context().close();
   }
 
   // Dọn: lưu trữ hai đề kiểm thử (CSDL E2E dùng chung)

@@ -2,24 +2,27 @@
 import { createContext, useContext, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { AlertTriangle, CheckCircle2 } from "lucide-react";
-import { apiFetch, ClientApiError } from "@/lib/client-api";
+import { apiFetch, ClientApiError, isOutcomeUnknown } from "@/lib/client-api";
 import { chunk, MAX_BULK_PUBLISH } from "@/lib/exam-bulk";
 import { ENTRANCE_GRADE } from "@/lib/exam-grade";
 import { ConfirmAction } from "@/components/ui/ConfirmAction";
 
-type Selection = { selected: ReadonlySet<string>; toggle: (code: string) => void; replace: (codes: string[]) => void };
+type Publishable = { code: string; grade: number };
+type Selection = { publishable: Publishable[]; selected: ReadonlySet<string>; toggle: (code: string) => void; replace: (codes: string[]) => void; remove: (codes: string[]) => void };
 const Ctx = createContext<Selection | null>(null);
 
 /** Giữ danh sách đề đang chọn, dùng chung cho bảng bộ đề, khung nhập file và thanh phát hành. */
-export function ExamSelectionProvider({ children }: { children: React.ReactNode }) {
+export function ExamSelectionProvider({ publishable, children }: { publishable: Publishable[]; children: React.ReactNode }) {
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set());
   const value = useMemo<Selection>(
     () => ({
+      publishable,
       selected,
       toggle: (code) => setSelected((s) => { const n = new Set(s); if (!n.delete(code)) n.add(code); return n; }),
       replace: (codes) => setSelected(new Set(codes)),
+      remove: (codes) => setSelected((s) => { const n = new Set(s); for (const c of codes) n.delete(c); return n; }),
     }),
-    [selected],
+    [publishable, selected],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
@@ -42,9 +45,9 @@ export function ExamSelectBox({ code }: { code: string }) {
 const SHOWN = 6;
 
 /** Phát hành nhiều đề: chọn theo lớp, chọn tất cả hoặc tích từng đề trong bảng, rồi xác nhận một lần. */
-export function BulkPublishBar({ publishable }: { publishable: { code: string; grade: number }[] }) {
+export function BulkPublishBar() {
   const router = useRouter();
-  const { selected, replace } = useExamSelection();
+  const { publishable, selected, replace, remove } = useExamSelection();
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string; skipped: { code: string; reason: string }[] } | null>(null);
   // Chỉ tính đề còn phát hành được: đề vừa đổi trạng thái hoặc đã bị thay thì tự rời khỏi danh sách
@@ -58,6 +61,7 @@ export function BulkPublishBar({ publishable }: { publishable: { code: string; g
     const published: string[] = [];
     const skipped: { code: string; reason: string }[] = [];
     let error: string | null = null;
+    let unknown = false; // máy chủ có thể đã phát hành nhưng phản hồi không về tới
     try {
       for (const codes of chunk(chosen, MAX_BULK_PUBLISH)) {
         const r = await apiFetch<{ published: string[]; skipped: { code: string; reason: string }[] }>("/api/v1/admin/exams/publish", { method: "PUT", json: { codes } });
@@ -66,10 +70,10 @@ export function BulkPublishBar({ publishable }: { publishable: { code: string; g
       }
     } catch (e) {
       error = e instanceof ClientApiError ? e.message : "Phát hành không thành công.";
+      unknown = isOutcomeUnknown(e);
     }
-    const done = new Set(published);
-    replace(chosen.filter((c) => !done.has(c)));
-    setMsg({ ok: !error && skipped.length === 0, text: `Đã phát hành ${published.length}/${chosen.length} đề.${error ? ` ${error}` : ""}`, skipped });
+    remove(published);
+    setMsg({ ok: !error && skipped.length === 0, text: unknown ? `Chưa rõ kết quả: ${error} Xem cột Trạng thái trong bảng trước khi bấm lại.` : `Đã phát hành ${published.length}/${chosen.length} đề.${error ? ` ${error}` : ""}`, skipped });
     setBusy(false);
     router.refresh();
   };

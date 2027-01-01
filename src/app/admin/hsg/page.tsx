@@ -18,9 +18,9 @@ export default async function AdminHsgPage() {
         <h1 className="font-headline text-2xl font-bold">Đề Ôn luyện HSG</h1>
         <p className="text-sm text-ink-muted">Nhập đề mới, trình chiếu để rà soát, rồi phát hành cho học sinh. Học sinh chỉ thấy bộ đề “Thử nghiệm” hoặc “Đã phát hành”.</p>
       </div>
-      <ExamSelectionProvider>
+      <ExamSelectionProvider publishable={rows.filter(isPublishable).map((r) => ({ code: r.code, grade: r.grade }))}>
         <AdminExamImport />
-        <BulkPublishBar publishable={rows.filter(isPublishable).map((r) => ({ code: r.code, grade: r.grade }))} />
+        <BulkPublishBar />
         <ExamSetTable
           rows={rows}
           presentBase="/admin/hsg/present"

@@ -10,14 +10,14 @@ export const isPublishable = (r: { status: string; questions: number }) => (r.st
 export type BulkPreview = { code: string; codeExists: boolean; replaceable: boolean; update: { errors: string[]; changed: boolean } | null; total: number; kept: number };
 
 /** Nhập nhiều file chỉ tạo đề MỚI. Đề đã có thì bỏ qua và hướng dẫn chọn riêng file đó để xem trước, xác nhận. */
-export function classifyBulkPreview(p: BulkPreview): { ready: boolean; note: string } {
+export function classifyBulkPreview(p: BulkPreview): { ready: boolean; same: boolean; note: string } {
   if (p.codeExists) {
-    if (p.update && p.update.errors.length === 0 && !p.update.changed) return { ready: false, note: "Đã có, giống hệt – bỏ qua." };
-    return { ready: false, note: "Mã đề đã có, nội dung khác – bỏ qua. Chọn riêng file này để thay hoặc cập nhật." };
+    if (p.update && p.update.errors.length === 0 && !p.update.changed) return { ready: false, same: true, note: "Đã có, giống hệt – bỏ qua." };
+    return { ready: false, same: false, note: "Mã đề đã có, nội dung khác – bỏ qua. Chọn riêng file này để thay hoặc cập nhật." };
   }
-  if (p.kept === 0) return { ready: false, note: "Mọi câu đều trùng với câu đã có – bỏ qua." };
+  if (p.kept === 0) return { ready: false, same: false, note: "Mọi câu đều trùng với câu đã có – bỏ qua." };
   const dup = p.total - p.kept;
-  return { ready: true, note: dup > 0 ? `Sẽ nhập ${p.kept}/${p.total} câu, bỏ ${dup} câu trùng.` : `Sẽ nhập ${p.kept} câu.` };
+  return { ready: true, same: false, note: dup > 0 ? `Sẽ nhập ${p.kept}/${p.total} câu, bỏ ${dup} câu trùng.` : `Sẽ nhập ${p.kept} câu.` };
 }
 
 export function chunk<T>(items: T[], size: number): T[][] {
