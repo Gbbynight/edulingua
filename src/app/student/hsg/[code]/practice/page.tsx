@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getPracticeView } from "@/server/services/exam-practice.service";
+import { LISTENING_GRADES } from "@/server/services/listening.service";
 import { listSkillLessons } from "@/server/services/skill-lessons.service";
 import { EXAM_CATEGORIES } from "@/lib/exam-category";
 import { lessonHref, nextLesson, setRef } from "@/lib/skill-lessons";
@@ -59,7 +60,7 @@ export default async function PracticePage({ params, searchParams }: { params: P
         <p className="font-mono text-xs font-bold text-aurora-blue">{setRef(view.set)} • {gradeLabel(view.set.grade)} • Luyện từng câu</p>
         <h1 className="font-headline text-2xl font-extrabold">{view.set.title}</h1>
         <p className="mt-1 text-sm text-ink-muted">Làm từng câu rồi bấm “Kiểm tra”. Kiểm tra hết các câu của một bài, em sẽ xem được giải thích chi tiết toàn bài. Phần nghe dùng giọng máy của thiết bị.</p>
-        {view.hasListening && <p className="mt-1 text-sm text-ink-muted" data-testid="practice-no-listening">Bài nghe không có ở đây. Em làm phần Nghe khi bấm “Bắt đầu làm bài” ở trang bộ đề nhé.</p>}
+        {view.hasListening && <p className="mt-1 text-sm text-ink-muted" data-testid="practice-no-listening">Bài nghe không có ở đây. Em làm phần Nghe khi bấm “Bắt đầu làm bài” ở trang bộ đề{LISTENING_GRADES.includes(view.set.grade) && <>, hoặc luyện kĩ hơn ở mục <Link href="/student/listening" className="font-bold text-aurora-blue underline">Luyện nghe 6 bước</Link></>} nhé.</p>}
       </header>
       <PracticeSession view={view} userId={user.id} />
     </div>

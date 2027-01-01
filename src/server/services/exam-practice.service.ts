@@ -62,7 +62,7 @@ export type PracticeFeedback = {
 };
 
 /** Câu đang có trong Kho câu sai: vừa xem lời giải → 12 giờ tới là lượt có hỗ trợ. */
-async function markAssisted(db: DB, userId: string, questionIds: string[]) {
+export async function markAssisted(db: DB, userId: string, questionIds: string[]) {
   const until = new Date(Date.now() + ASSIST_WINDOW_MS).toISOString();
   await db
     .update(mistakeEntries)
