@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Emma kể với Jack về chuyến tham quan một đài thiên văn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• telescope: kính thiên văn.\n• planet: hành tinh.\n• cloud: mây.\n• dome: mái vòm.\n• queue: xếp hàng.",
+   "summaryVi": "• telescope: kính thiên văn.\n• planet: hành tinh.\n• cloud: mây.\n• dome: mái vòm.\n• flask: bình giữ nhiệt.",
    "transcript": "Jack: How was your night at the observatory, Emma? Did you see any stars?\nEmma: Not one! It was cloudy from eight o'clock until midnight.\nJack: What a pity. Did you go home early?\nEmma: No, and I'm glad that I didn't. The old man who looks after the telescope told us stories for three hours. He once discovered a planet.\nJack: Really? What's it called?\nEmma: It isn't called anything. He found it on a Monday, and on the Tuesday he realised that it was a fly. It had been sitting on the glass.\nJack: I like him already. Did you get to touch the telescope?\nEmma: We were allowed to turn the roof. You push a green button, and the whole dome moves with a noise like an old lion.\nJack: So was it worth twelve pounds?\nEmma: It was free. Because of the clouds they gave us our money back, and a card to come again any time this year.\nJack: Can I go with you?\nEmma: Only if you check the weather first. And bring a flask of soup. There's no heating up there.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg9/HSG9-BD67-1.mp3",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Simon gọi điện cho trường ngoại khóa để hỏi về lớp lập trình. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• coding: lập trình.\n• laptop: máy tính xách tay.\n• robot: rô-bốt.\n• holiday: kì nghỉ.\n• lift: chở đi nhờ.",
+   "summaryVi": "• coding: lập trình.\n• laptop: máy tính xách tay.\n• robot: rô-bốt.\n• beginner: người mới.\n• poster: áp phích.",
    "transcript": "Clara: Saturday School, Clara speaking.\nSimon: Hello. I saw a poster about your coding class. Is it suitable for somebody who has never done it before?\nClara: Oh yes. Most of our students are beginners. How old are you?\nSimon: I'm fourteen.\nClara: Good. That's the group from thirteen to sixteen. They meet in the library at ten.\nSimon: Do I need my own laptop?\nClara: No, but please bring a notebook. Our teacher, Mr Shaw, believes in paper.\nSimon: What do you make in the class?\nClara: In the first month, a small game. At the end of the course every group builds a robot that can carry a cup of tea.\nSimon: My mother will like that. How much does it cost?\nClara: Eight pounds a lesson. The first one is free.\nSimon: And when do you start?\nClara: On the ninth of January. There are only three places left.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg9/HSG9-BD67-2.mp3",
@@ -1583,7 +1583,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (6): So there are twenty-four legs ___ on the ground.",
      "accepted": [
-      "left"
+      "left",
+      "still",
+      "remaining"
      ],
      "explanationVi": "There are … left: còn lại.",
      "whyCorrect": "Câu hoàn chỉnh: So there are twenty-four legs left on the ground.",
@@ -1609,7 +1611,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (8): It had taken her less time than it takes to fry ___ egg.",
      "accepted": [
-      "an"
+      "an",
+      "one"
      ],
      "explanationVi": "An egg.",
      "whyCorrect": "Câu hoàn chỉnh: It had taken her less time than it takes to fry an egg.",
@@ -1659,7 +1662,10 @@
       "couldn't come",
       "could not come",
       "couldn't go",
-      "could not go"
+      "could not go",
+      "wasn't able to come",
+      "was not able to come",
+      "was unable to come"
      ],
      "explanationVi": "Câu gián tiếp: can → could.",
      "whyCorrect": "→ couldn't come",
@@ -1676,8 +1682,11 @@
       "has been working",
       "had worked",
       "had been working",
+      "has been",
+      "had been",
       "'s worked",
-      "'s been working"
+      "'s been working",
+      "'s been"
      ],
      "explanationVi": "since + hiện tại/quá khứ hoàn thành.",
      "whyCorrect": "→ has worked",
@@ -1691,7 +1700,9 @@
      "prompt": "He trusted the woman more than the machine. → He didn't trust the machine ___ the woman.",
      "accepted": [
       "as much as",
-      "so much as"
+      "so much as",
+      "as much as he trusted",
+      "as much as he did"
      ],
      "explanationVi": "not as much as.",
      "whyCorrect": "→ as much as",
@@ -1790,7 +1801,9 @@
      "accepted": [
       "came back",
       "was back",
-      "got back"
+      "got back",
+      "had come back",
+      "had got back"
      ],
      "explanationVi": "come back = return.",
      "whyCorrect": "→ came back",

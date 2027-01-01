@@ -432,7 +432,7 @@
       "to answer",
       "answering",
       "answer",
-      "that answered it"
+      "for answering"
      ],
      "correctIndex": 0,
      "explanationVi": "wait for sb/sth to V.",
@@ -815,7 +815,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• since + quá khứ đơn.\n• wait for sb to V.\n• so much + N không đếm được + that.\n• avoid V-ing: tránh.\n• So sánh hơn với than.",
+   "summaryVi": "Điểm cần nhớ:\n• since + quá khứ đơn.\n• wait for sb to V.\n• so much + N không đếm được + that (hoặc such a noise that).\n• avoid V-ing: tránh.\n• So sánh hơn với than.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -824,6 +824,7 @@
      "prompt": "The girl has been feeding the crows since she [is] four.",
      "accepted": [
       "was",
+      "turned",
       "was four",
       "she was",
       "she was four",
@@ -843,7 +844,27 @@
       "girl has been feeding the crows since she was four",
       "The girl has been feeding the crows since she was",
       "The girl has been feeding the crows since she was four",
-      "The girl has been feeding the crows since she was four."
+      "The girl has been feeding the crows since she was four.",
+      "turned four",
+      "she turned",
+      "she turned four",
+      "since she turned",
+      "since she turned four",
+      "crows since she turned",
+      "crows since she turned four",
+      "the crows since she turned",
+      "the crows since she turned four",
+      "feeding the crows since she turned",
+      "feeding the crows since she turned four",
+      "been feeding the crows since she turned",
+      "been feeding the crows since she turned four",
+      "has been feeding the crows since she turned",
+      "has been feeding the crows since she turned four",
+      "girl has been feeding the crows since she turned",
+      "girl has been feeding the crows since she turned four",
+      "The girl has been feeding the crows since she turned",
+      "The girl has been feeding the crows since she turned four",
+      "The girl has been feeding the crows since she turned four."
      ],
      "explanationVi": "since + quá khứ đơn.",
      "whyCorrect": "Sửa: is → was. Câu đúng: The girl has been feeding the crows since she was four.",
@@ -898,6 +919,7 @@
      "prompt": "The bird made [such many] noise that everybody looked up.",
      "accepted": [
       "so much",
+      "such a",
       "so much noise",
       "so much noise that",
       "so much noise that everybody",
@@ -921,9 +943,33 @@
       "The bird made so much noise that everybody",
       "The bird made so much noise that everybody looked",
       "The bird made so much noise that everybody looked up",
-      "The bird made so much noise that everybody looked up."
+      "The bird made so much noise that everybody looked up.",
+      "such a noise",
+      "such a noise that",
+      "such a noise that everybody",
+      "such a noise that everybody looked",
+      "such a noise that everybody looked up",
+      "made such a",
+      "made such a noise",
+      "made such a noise that",
+      "made such a noise that everybody",
+      "made such a noise that everybody looked",
+      "made such a noise that everybody looked up",
+      "bird made such a",
+      "bird made such a noise",
+      "bird made such a noise that",
+      "bird made such a noise that everybody",
+      "bird made such a noise that everybody looked",
+      "bird made such a noise that everybody looked up",
+      "The bird made such a",
+      "The bird made such a noise",
+      "The bird made such a noise that",
+      "The bird made such a noise that everybody",
+      "The bird made such a noise that everybody looked",
+      "The bird made such a noise that everybody looked up",
+      "The bird made such a noise that everybody looked up."
      ],
-     "explanationVi": "so much + N không đếm được + that.",
+     "explanationVi": "so much + N không đếm được + that (hoặc such a noise that).",
      "whyCorrect": "Sửa: such many → so much. Câu đúng: The bird made so much noise that everybody looked up.",
      "translationVi": "Con chim kêu to đến nỗi ai cũng ngước lên.",
      "speakEn": "The bird made so much noise that everybody looked up."
@@ -1122,7 +1168,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (2): The crows watched her, and by the time she went to school they were waiting for her at the bus stop ___ afternoon.",
      "options": [
-      "all",
+      "most",
       "each of",
       "every",
       "whole"
@@ -1133,7 +1179,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Cần all afternoon với nghĩa khác."
+       "why": "Most + N số nhiều."
       },
       {
        "index": 1,
@@ -1514,7 +1560,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): He came in with the vegetables two years ago and has ___ left.",
      "accepted": [
-      "never"
+      "never",
+      "not"
      ],
      "explanationVi": "Has never left: chưa bao giờ rời đi.",
      "whyCorrect": "Câu hoàn chỉnh: He came in with the vegetables two years ago and has never left.",
@@ -1527,7 +1574,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (2): In the morning, before the doors are opened, he has breakfast ___ the bakery.",
      "accepted": [
-      "in"
+      "in",
+      "at"
      ],
      "explanationVi": "In the bakery: trong quầy bánh.",
      "whyCorrect": "Câu hoàn chỉnh: In the morning, before the doors are opened, he has breakfast in the bakery.",
@@ -1566,7 +1614,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (5): Customers began to bring (4) … children to see him, and the children made their parents buy things, ___ in the end the manager put the net away.",
      "accepted": [
-      "so"
+      "so",
+      "and",
+      "until"
      ],
      "explanationVi": "So: vì thế.",
      "whyCorrect": "Câu hoàn chỉnh: Customers began to bring their children to see him, and the children made their parents buy things, so in the end the manager put the net away.",
@@ -1579,7 +1629,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (6): He ___ whether there were any animals in the building.",
      "accepted": [
-      "asked"
+      "asked",
+      "enquired",
+      "inquired"
      ],
      "explanationVi": "Ask whether: hỏi liệu.",
      "whyCorrect": "Câu hoàn chỉnh: He asked whether there were any animals in the building.",
@@ -1699,6 +1751,8 @@
      "accepted": [
       "idea that birds could do",
       "idea birds could do",
+      "idea that birds were able to do",
+      "idea birds were able to do",
       "idea that birds could do things like"
      ],
      "explanationVi": "have no idea: không biết.",
@@ -1734,7 +1788,11 @@
      "type": "TEXT",
      "prompt": "The crows come every morning. (MISS) → The crows ___ a morning.",
      "accepted": [
-      "never miss"
+      "never miss",
+      "don't miss",
+      "do not miss",
+      "don't ever miss",
+      "do not ever miss"
      ],
      "explanationVi": "never miss: không bỏ lỡ.",
      "whyCorrect": "→ never miss",

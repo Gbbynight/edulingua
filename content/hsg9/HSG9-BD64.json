@@ -1286,7 +1286,7 @@
      "prompt": "Chỗ trống (7): In the 1980s, on some South African farms, thousands of kudu died ___ no reason that anyone could see.",
      "options": [
       "of",
-      "with",
+      "by",
       "for",
       "in"
      ],
@@ -1536,7 +1536,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (2): They ripen in June, and everyone who walks past our gate looks up and says how well Grandfather is ___.",
      "accepted": [
-      "looking"
+      "looking",
+      "doing"
      ],
      "explanationVi": "Look well: trông khỏe.",
      "whyCorrect": "Câu hoàn chỉnh: They ripen in June, and everyone who walks past our gate looks up and says how well Grandfather is looking.",
@@ -1550,7 +1551,8 @@
      "prompt": "Chỗ trống (3): He fills their bags and tells each of them the same story about the stone, ___ they have all heard it before.",
      "accepted": [
       "although",
-      "though"
+      "though",
+      "but"
      ],
      "explanationVi": "Although: mặc dù.",
      "whyCorrect": "Câu hoàn chỉnh: He fills their bags and tells each of them the same story about the stone, although they have all heard it before.",
@@ -1563,7 +1565,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (4): Last year a man in a suit offered ___ a lot of money for the land.",
      "accepted": [
-      "him"
+      "him",
+      "us"
      ],
      "explanationVi": "Offer sb money: trả tiền cho ai.",
      "whyCorrect": "Câu hoàn chỉnh: Last year a man in a suit offered him a lot of money for the land.",
@@ -1578,7 +1581,8 @@
      "accepted": [
       "into",
       "up",
-      "inside"
+      "inside",
+      "onto"
      ],
      "explanationVi": "Into his sleeve: vào tay áo.",
      "whyCorrect": "Câu hoàn chỉnh: The juice ran down the man's arm and into his expensive sleeve.",
@@ -1700,6 +1704,9 @@
       "there is rain",
       "there's rain",
       "we have rain",
+      "they have rain",
+      "there is some rain",
+      "there's some rain",
       "they get rain",
       "it rains soon"
      ],
@@ -1740,8 +1747,11 @@
      "accepted": [
       "is home to",
       "is the home of",
+      "is a home to",
+      "provides a home for",
       "'s home to",
-      "'s the home of"
+      "'s the home of",
+      "'s a home to"
      ],
      "explanationVi": "be home to: là nơi sinh sống của.",
      "whyCorrect": "→ is home to",
@@ -1796,7 +1806,9 @@
      "type": "TEXT",
      "prompt": "We walked quietly because we didn't want to frighten the owl. (AS) → We walked quietly ___ the owl.",
      "accepted": [
-      "so as not to frighten"
+      "so as not to frighten",
+      "as we didn't want to frighten",
+      "as we did not want to frighten"
      ],
      "explanationVi": "so as not to V: để không.",
      "whyCorrect": "→ so as not to frighten",

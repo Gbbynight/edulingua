@@ -489,7 +489,7 @@
      "section": "Từ vựng",
      "skill": "Vocabulary",
      "type": "MCQ",
-     "prompt": "He was so quiet that you could hear a ___ drop.",
+     "prompt": "It was so quiet that you could hear a ___ drop.",
      "options": [
       "pen",
       "ball",
@@ -498,7 +498,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "hear a pin drop: im phăng phắc.",
-     "whyCorrect": "Đáp án đúng là “pin”: He was so quiet that you could hear a pin drop.",
+     "whyCorrect": "Đáp án đúng là “pin”: It was so quiet that you could hear a pin drop.",
      "wrongOptions": [
       {
        "index": 0,
@@ -514,7 +514,7 @@
       }
      ],
      "translationVi": "Yên lặng đến nỗi nghe được cả tiếng kim rơi.",
-     "speakEn": "He was so quiet that you could hear a pin drop."
+     "speakEn": "It was so quiet that you could hear a pin drop."
     },
     {
      "section": "Từ vựng",
@@ -646,25 +646,25 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• explode → explosion: vụ nổ.\n• deaf → deafen: làm điếc tai.\n• complete → completely: hoàn toàn.\n• press → pressure: áp suất.\n• possibility → impossible: không thể.\n• nature → unnaturally: khác thường.\n• destroy → destruction: sự tàn phá.\n• silent → silence: sự im lặng.",
+   "summaryVi": "Điểm cần nhớ:\n• village → villager: dân làng.\n• deaf → deafen: làm điếc tai.\n• complete → completely: hoàn toàn.\n• press → pressure: áp suất.\n• possibility → impossible: không thể.\n• nature → unnaturally: khác thường.\n• destroy → destruction: sự tàn phá.\n• silent → silence: sự im lặng.",
    "questions": [
     {
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The ___ of the volcano was heard far away. (EXPLODE)",
+     "prompt": "The ___ on the coast had no time to escape. (VILLAGE)",
      "accepted": [
-      "explosion"
+      "villagers"
      ],
-     "explanationVi": "explode → explosion: vụ nổ.",
-     "whyCorrect": "Câu hoàn chỉnh: The explosion of the volcano was heard far away.",
-     "translationVi": "Vụ nổ của ngọn núi lửa vang rất xa.",
-     "speakEn": "The explosion of the volcano was heard far away.",
+     "explanationVi": "village → villager: dân làng.",
+     "whyCorrect": "Câu hoàn chỉnh: The villagers on the coast had no time to escape.",
+     "translationVi": "Dân làng ven biển không kịp chạy thoát.",
+     "speakEn": "The villagers on the coast had no time to escape.",
      "vocabulary": [
       {
-       "term": "explosion",
-       "meaningVi": "vụ nổ",
-       "note": "/ɪkˈspləʊʒn/"
+       "term": "villagers",
+       "meaningVi": "dân làng",
+       "note": "/ˈvɪlɪdʒəz/"
       }
      ]
     },
@@ -783,7 +783,7 @@
      "vocabulary": [
       {
        "term": "destruction",
-       "meaningVi": "sự phá hủy",
+       "meaningVi": "sự tàn phá",
        "note": "/dɪˈstrʌkʃn/"
       }
      ]
@@ -814,7 +814,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• Mệnh đề quan hệ không lặp chủ ngữ.\n• used to V: trước đây thường.\n• khoảng cách cụ thể + away from.\n• speak + trạng từ.\n• Bị động: be shouted at.",
+   "summaryVi": "Điểm cần nhớ:\n• Mệnh đề quan hệ không lặp chủ ngữ.\n• used to V: trước đây thường. (Cũng đúng: be used to V-ing: quen với việc.).\n• khoảng cách cụ thể + away from.\n• speak + trạng từ.\n• Bị động: be shouted at.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -873,6 +873,8 @@
      "prompt": "They [were used to hear] the trains at night when they lived by the station.",
      "accepted": [
       "used to hear",
+      "were used to hearing",
+      "would hear",
       "used to hear the trains",
       "used to hear the trains at",
       "used to hear the trains at night",
@@ -890,9 +892,45 @@
       "They used to hear the trains at night when they lived",
       "They used to hear the trains at night when they lived by",
       "They used to hear the trains at night when they lived by the station",
-      "They used to hear the trains at night when they lived by the station."
+      "They used to hear the trains at night when they lived by the station.",
+      "were used to hearing the trains",
+      "were used to hearing the trains at",
+      "were used to hearing the trains at night",
+      "were used to hearing the trains at night when",
+      "were used to hearing the trains at night when they",
+      "were used to hearing the trains at night when they lived",
+      "were used to hearing the trains at night when they lived by",
+      "were used to hearing the trains at night when they lived by the station",
+      "They were used to hearing",
+      "They were used to hearing the trains",
+      "They were used to hearing the trains at",
+      "They were used to hearing the trains at night",
+      "They were used to hearing the trains at night when",
+      "They were used to hearing the trains at night when they",
+      "They were used to hearing the trains at night when they lived",
+      "They were used to hearing the trains at night when they lived by",
+      "They were used to hearing the trains at night when they lived by the station",
+      "They were used to hearing the trains at night when they lived by the station.",
+      "would hear the trains",
+      "would hear the trains at",
+      "would hear the trains at night",
+      "would hear the trains at night when",
+      "would hear the trains at night when they",
+      "would hear the trains at night when they lived",
+      "would hear the trains at night when they lived by",
+      "would hear the trains at night when they lived by the station",
+      "They would hear",
+      "They would hear the trains",
+      "They would hear the trains at",
+      "They would hear the trains at night",
+      "They would hear the trains at night when",
+      "They would hear the trains at night when they",
+      "They would hear the trains at night when they lived",
+      "They would hear the trains at night when they lived by",
+      "They would hear the trains at night when they lived by the station",
+      "They would hear the trains at night when they lived by the station."
      ],
-     "explanationVi": "used to V: trước đây thường.",
+     "explanationVi": "used to V: trước đây thường. (Cũng đúng: be used to V-ing: quen với việc.)",
      "whyCorrect": "Sửa: were used to hear → used to hear. Câu đúng: They used to hear the trains at night when they lived by the station.",
      "translationVi": "Hồi sống cạnh ga, đêm nào họ cũng nghe tiếng tàu.",
      "speakEn": "They used to hear the trains at night when they lived by the station."
@@ -982,7 +1020,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• from/at a distance: từ xa.\n• put one's hands over one's ears: bịt tai.\n• mistake A for B: nhầm A với B.\n• all over the world: khắp thế giới.\n• at the sound of: khi nghe tiếng.",
+   "summaryVi": "Điểm cần nhớ:\n• from/at a distance: từ xa (over/across: qua một quãng xa).\n• put one's hands over one's ears: bịt tai.\n• mistake A for B: nhầm A với B.\n• all over the world: khắp thế giới.\n• at the sound of: khi nghe tiếng.",
    "questions": [
     {
      "section": "Giới từ",
@@ -991,9 +1029,11 @@
      "prompt": "The noise could be heard ___ a great distance.",
      "accepted": [
       "from",
-      "at"
+      "at",
+      "over",
+      "across"
      ],
-     "explanationVi": "from/at a distance: từ xa.",
+     "explanationVi": "from/at a distance: từ xa (over/across: qua một quãng xa).",
      "whyCorrect": "Câu hoàn chỉnh: The noise could be heard from a great distance.",
      "translationVi": "Tiếng động có thể nghe được từ rất xa.",
      "speakEn": "The noise could be heard from a great distance."
@@ -1034,7 +1074,8 @@
      "accepted": [
       "over",
       "around",
-      "round"
+      "round",
+      "across"
      ],
      "explanationVi": "all over the world: khắp thế giới.",
      "whyCorrect": "Câu hoàn chỉnh: People all over the world saw the red sky.",
@@ -1257,7 +1298,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (7): The music can only be heard when you keep ___ the speed limit, so that drivers slow down (8) … enjoy it.",
      "options": [
-      "at",
+      "by",
       "on",
       "to",
       "with"
@@ -1320,8 +1361,8 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về tiếng nổ to nhất lịch sử và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• I am convinced that the Day of Judgement has come.\n• The east was right, but there was no ship.\n• when the wave had gone once round the Earth, they jumped again.\n• nearly all of them in the giant waves that struck the coast.\n• the sunsets turned blood red, and in some American towns firemen hurried out.",
-   "passage": "At two minutes past ten on the morning of 27 August 1883, the island of Krakatoa, between Java and Sumatra, tore itself apart. On a British ship sixty-five kilometres away the captain wrote that the eardrums of half his crew had been broken. “My last thoughts are with my dear wife,” he added. “I am convinced that the Day of Judgement has come.”\n\nWhat happened next is hard to believe. On the island of Rodrigues, near Africa, a police chief noted that he could hear the distant roar of heavy guns, coming from the east. He supposed that a ship was in trouble. The east was right, but there was no ship. The sound had crossed four thousand eight hundred kilometres of ocean, and it had needed four hours to do so. If somebody fired a gun in Ha Noi and you heard it in Dubai, you would be as surprised as he was.\n\nBeyond that distance no human ear could catch it, yet it had not finished. In the cities of Europe and America there were instruments that measured the pressure of the air. About seven hours after the explosion, the one in Calcutta jumped. Then, hour by hour, it was the turn of the others, all round the globe. After thirty-four hours, when the wave had gone once round the Earth, they jumped again. This went on for five days.\n\nMore than thirty-six thousand people lost their lives, nearly all of them in the giant waves that struck the coast. For them there had been no warning. The rest of the world only noticed that the evenings had become strangely beautiful. So much fine dust hung in the sky that the sunsets turned blood red, and in some American towns firemen hurried out of their stations with horses and hoses, looking for the fire.",
-   "passageVi": "Lúc mười giờ hai phút sáng ngày 27 tháng Tám năm 1883, hòn đảo Krakatoa, nằm giữa Java và Sumatra, tự xé mình tan tành. Trên một con tàu Anh cách đó sáu mươi lăm ki-lô-mét, thuyền trưởng viết rằng màng nhĩ của một nửa thủy thủ đoàn đã bị thủng. “Ý nghĩ cuối cùng của tôi dành cho người vợ yêu dấu,” ông viết thêm. “Tôi tin chắc rằng Ngày Phán Xét đã đến.”\n\nChuyện xảy ra tiếp theo thật khó tin. Trên đảo Rodrigues, gần châu Phi, một cảnh sát trưởng ghi lại rằng ông nghe tiếng gầm xa xa của đại bác, vọng lại từ phía đông. Ông cho rằng có con tàu đang gặp nạn. Hướng đông thì đúng, nhưng chẳng có con tàu nào. Âm thanh đã vượt bốn nghìn tám trăm ki-lô-mét đại dương, và mất bốn tiếng để làm việc đó. Nếu ai đó bắn một phát súng ở Hà Nội mà bạn nghe thấy ở Dubai, bạn sẽ ngạc nhiên như ông vậy.\n\nXa hơn khoảng cách ấy, không tai người nào nghe được nó nữa, nhưng nó vẫn chưa xong. Ở các thành phố châu Âu và châu Mỹ có những dụng cụ đo áp suất không khí. Khoảng bảy tiếng sau vụ nổ, chiếc ở Calcutta nhảy lên. Rồi từng giờ một, đến lượt những chiếc khác, khắp địa cầu. Sau ba mươi tư tiếng, khi làn sóng đã đi hết một vòng Trái Đất, chúng lại nhảy lên. Chuyện này kéo dài năm ngày.\n\nHơn ba mươi sáu nghìn người thiệt mạng, gần như tất cả là trong những con sóng khổng lồ ập vào bờ. Với họ đã không có lời cảnh báo nào. Phần còn lại của thế giới chỉ nhận thấy những buổi chiều tối trở nên đẹp lạ lùng. Nhiều bụi mịn lơ lửng trên trời đến nỗi hoàng hôn đỏ như máu, và ở một số thị trấn Mỹ, lính cứu hỏa vội lao ra khỏi trạm với ngựa và vòi rồng, đi tìm đám cháy.",
+   "passage": "At two minutes past ten on the morning of 27 August 1883, the island of Krakatoa, between Java and Sumatra, tore itself apart. On a British ship sixty-five kilometres away the captain wrote that the eardrums of half his crew had been broken. “My last thoughts are with my dear wife,” he added. “I am convinced that the Day of Judgement has come.”\n\nWhat happened next is hard to believe. On the island of Rodrigues, near Africa, a police chief noted that he could hear the distant roar of heavy guns, coming from the east. He supposed that a ship was in trouble. The east was right, but there was no ship. The sound had crossed four thousand eight hundred kilometres of ocean, and it had needed four hours to do so. If somebody fired a gun in Ha Noi and you heard it in Dubai, you would be as surprised as he was.\n\nBeyond that distance no human ear could catch it, yet it had not finished. In big cities all over the world there were instruments that measured the pressure of the air. About seven hours after the explosion, the one in Calcutta jumped. Then, hour by hour, it was the turn of the others, all round the globe. After thirty-four hours, when the wave had gone once round the Earth, they jumped again. This went on for five days.\n\nMore than thirty-six thousand people lost their lives, nearly all of them in the giant waves that struck the coast. For them there had been no warning. The rest of the world only noticed that the evenings had become strangely beautiful. So much fine dust hung in the sky that the sunsets turned blood red, and in some American towns firemen hurried out of their stations with horses and hoses, looking for the fire.",
+   "passageVi": "Lúc mười giờ hai phút sáng ngày 27 tháng Tám năm 1883, hòn đảo Krakatoa, nằm giữa Java và Sumatra, tự xé mình tan tành. Trên một con tàu Anh cách đó sáu mươi lăm ki-lô-mét, thuyền trưởng viết rằng màng nhĩ của một nửa thủy thủ đoàn đã bị thủng. “Ý nghĩ cuối cùng của tôi dành cho người vợ yêu dấu,” ông viết thêm. “Tôi tin chắc rằng Ngày Phán Xét đã đến.”\n\nChuyện xảy ra tiếp theo thật khó tin. Trên đảo Rodrigues, gần châu Phi, một cảnh sát trưởng ghi lại rằng ông nghe tiếng gầm xa xa của đại bác, vọng lại từ phía đông. Ông cho rằng có con tàu đang gặp nạn. Hướng đông thì đúng, nhưng chẳng có con tàu nào. Âm thanh đã vượt bốn nghìn tám trăm ki-lô-mét đại dương, và mất bốn tiếng để làm việc đó. Nếu ai đó bắn một phát súng ở Hà Nội mà bạn nghe thấy ở Dubai, bạn sẽ ngạc nhiên như ông vậy.\n\nXa hơn khoảng cách ấy, không tai người nào nghe được nó nữa, nhưng nó vẫn chưa xong. Ở các thành phố lớn khắp thế giới có những dụng cụ đo áp suất không khí. Khoảng bảy tiếng sau vụ nổ, chiếc ở Calcutta nhảy lên. Rồi từng giờ một, đến lượt những chiếc khác, khắp địa cầu. Sau ba mươi tư tiếng, khi làn sóng đã đi hết một vòng Trái Đất, chúng lại nhảy lên. Chuyện này kéo dài năm ngày.\n\nHơn ba mươi sáu nghìn người thiệt mạng, gần như tất cả là trong những con sóng khổng lồ ập vào bờ. Với họ đã không có lời cảnh báo nào. Phần còn lại của thế giới chỉ nhận thấy những buổi chiều tối trở nên đẹp lạ lùng. Nhiều bụi mịn lơ lửng trên trời đến nỗi hoàng hôn đỏ như máu, và ở một số thị trấn Mỹ, lính cứu hỏa vội lao ra khỏi trạm với ngựa và vòi rồng, đi tìm đám cháy.",
    "questions": [
     {
      "section": "Đọc hiểu",
@@ -1483,8 +1524,8 @@
   {
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
-   "instructions": "Đọc bài về người em khiếm thính và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Or: hay.\n• Faster than I am.\n• But: nhưng.\n• Tell sb to V: bảo làm gì.\n• Could tell: có thể nhận ra.\n• So + adj + that.\n• Take off: cởi.\n• As if: như thể.",
+   "instructions": "Đọc bài về người chị khiếm thính và điền MỘT từ thích hợp vào mỗi chỗ trống.",
+   "summaryVi": "Điểm cần nhớ:\n• Or: hay.\n• Faster than I am.\n• But: nhưng.\n• Tell sb to V: bảo làm gì.\n• Could + V: đã có thể.\n• So + adj + that.\n• Take off: cởi.\n• As if: như thể.",
    "passage": "My sister Ngoc cannot hear. She has never heard rain, or our mother's voice, (1) ___ me. We talk with our hands. She is much faster than I (2) ___ and tells better jokes.\n\nWhen I got my first drum, the neighbours were unhappy, (3) ___ Ngoc was delighted. She sat on the floor with her back against it and told me (4) ___ play. “Louder,” said her hands. “Now slower.” After a week she (5) ___ tell me exactly which note was wrong.\n\nLast month I played in the school concert. Two hundred people were sitting in the dark, and I was (6) ___ nervous that I lost the rhythm in the middle of the first song. I looked down. In the front row a girl in a yellow dress had taken (7) ___ her shoes. Her bare feet were flat on the wooden floor, and she was beating time on her knee, slowly, (8) ___ if nobody else were there. I watched her hand, and I found my way back.\n\nThey clapped for a long time. Ngoc did not clap. She held both hands up and shook them like leaves, which is how we do it at home.",
    "passageVi": "Chị Ngọc của tôi không nghe được. Chị chưa từng nghe tiếng mưa, hay giọng mẹ, (1) hay tôi. Chúng tôi nói chuyện bằng tay. Chị nhanh hơn (2) tôi nhiều và kể chuyện cười hay hơn.\n\nKhi tôi có chiếc trống đầu tiên, hàng xóm không vui, (3) nhưng chị Ngọc thì mê lắm. Chị ngồi trên sàn, tựa lưng vào nó và (4) bảo tôi chơi. “To hơn,” đôi tay chị nói. “Giờ chậm lại.” Sau một tuần, chị (5) có thể chỉ cho tôi chính xác nốt nào sai.\n\nTháng trước tôi chơi trong buổi hòa nhạc của trường. Hai trăm người ngồi trong bóng tối, và tôi (6) hồi hộp đến nỗi lạc nhịp giữa bài đầu tiên. Tôi nhìn xuống. Ở hàng ghế đầu, một cô gái mặc váy vàng đã (7) cởi giày. Đôi chân trần đặt phẳng trên sàn gỗ, và cô gõ nhịp lên đầu gối, chậm rãi, (8) như thể không có ai khác ở đó. Tôi nhìn bàn tay cô, và tìm được đường trở lại.\n\nMọi người vỗ tay rất lâu. Chị Ngọc không vỗ. Chị giơ cả hai tay lên và lắc như lá cây, đó là cách chúng tôi làm ở nhà.",
    "questions": [
@@ -1522,7 +1563,9 @@
      "prompt": "Chỗ trống (3): When I got my first drum, the neighbours were unhappy, ___ Ngoc was delighted.",
      "accepted": [
       "but",
-      "yet"
+      "yet",
+      "though",
+      "while"
      ],
      "explanationVi": "But: nhưng.",
      "whyCorrect": "Câu hoàn chỉnh: When I got my first drum, the neighbours were unhappy, but Ngoc was delighted.",
@@ -1550,7 +1593,7 @@
      "accepted": [
       "could"
      ],
-     "explanationVi": "Could tell: có thể nhận ra.",
+     "explanationVi": "Could + V: đã có thể.",
      "whyCorrect": "Câu hoàn chỉnh: After a week she could tell me exactly which note was wrong.",
      "translationVi": "Sau một tuần, chị có thể chỉ cho tôi chính xác nốt nào sai.",
      "speakEn": "After a week she could tell me exactly which note was wrong."
@@ -1635,14 +1678,14 @@
      "section": "Viết lại câu",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "The music was so loud that we couldn't talk. → The music was too loud ___ talk.",
+     "prompt": "The smoke was so thick that we couldn't see the coast. → The smoke was too thick ___ the coast.",
      "accepted": [
-      "for us to"
+      "for us to see"
      ],
      "explanationVi": "too + adj + for sb to V.",
-     "whyCorrect": "→ for us to",
-     "translationVi": "Nhạc to quá nên chúng tôi không nói chuyện được.",
-     "speakEn": "The music was too loud for us to talk."
+     "whyCorrect": "→ for us to see",
+     "translationVi": "Khói dày quá nên chúng tôi không nhìn thấy bờ biển.",
+     "speakEn": "The smoke was too thick for us to see the coast."
     },
     {
      "section": "Viết lại câu",
@@ -1653,7 +1696,8 @@
       "could play",
       "played",
       "were able to play",
-      "was able to play"
+      "was able to play",
+      "knew how to play"
      ],
      "explanationVi": "wish + quá khứ.",
      "whyCorrect": "→ could play",
@@ -1759,7 +1803,11 @@
       "do not make noise",
       "stop making noise",
       "stop making a noise",
-      "stop making so much noise"
+      "stop making so much noise",
+      "don't make so much noise",
+      "do not make so much noise",
+      "don't make too much noise",
+      "do not make too much noise"
      ],
      "explanationVi": "make a noise: làm ồn.",
      "whyCorrect": "→ don't make any noise",

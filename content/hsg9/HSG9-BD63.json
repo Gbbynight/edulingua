@@ -816,7 +816,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• the only man who → động từ số ít; lùi thì.\n• so + adj + that.\n• let sb/sth V.\n• know không chia tiếp diễn.\n• hardly … when.",
+   "summaryVi": "Điểm cần nhớ:\n• the only man who → động từ số ít; lùi thì.\n• so + adj + that.\n• let sb/sth V.\n• know không chia tiếp diễn.\n• hardly … when/before.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -970,6 +970,7 @@
      "prompt": "He had hardly fallen asleep [than] a wave came over the side.",
      "accepted": [
       "when",
+      "before",
       "when a wave",
       "when a wave came",
       "when a wave came over",
@@ -999,9 +1000,39 @@
       "He had hardly fallen asleep when a wave came",
       "He had hardly fallen asleep when a wave came over",
       "He had hardly fallen asleep when a wave came over the side",
-      "He had hardly fallen asleep when a wave came over the side."
+      "He had hardly fallen asleep when a wave came over the side.",
+      "before a wave",
+      "before a wave came",
+      "before a wave came over",
+      "before a wave came over the side",
+      "asleep before",
+      "asleep before a wave",
+      "asleep before a wave came",
+      "asleep before a wave came over",
+      "asleep before a wave came over the side",
+      "fallen asleep before",
+      "fallen asleep before a wave",
+      "fallen asleep before a wave came",
+      "fallen asleep before a wave came over",
+      "fallen asleep before a wave came over the side",
+      "hardly fallen asleep before",
+      "hardly fallen asleep before a wave",
+      "hardly fallen asleep before a wave came",
+      "hardly fallen asleep before a wave came over",
+      "hardly fallen asleep before a wave came over the side",
+      "had hardly fallen asleep before",
+      "had hardly fallen asleep before a wave",
+      "had hardly fallen asleep before a wave came",
+      "had hardly fallen asleep before a wave came over",
+      "had hardly fallen asleep before a wave came over the side",
+      "He had hardly fallen asleep before",
+      "He had hardly fallen asleep before a wave",
+      "He had hardly fallen asleep before a wave came",
+      "He had hardly fallen asleep before a wave came over",
+      "He had hardly fallen asleep before a wave came over the side",
+      "He had hardly fallen asleep before a wave came over the side."
      ],
-     "explanationVi": "hardly … when.",
+     "explanationVi": "hardly … when/before.",
      "whyCorrect": "Sửa: than → when. Câu đúng: He had hardly fallen asleep when a wave came over the side.",
      "translationVi": "Anh vừa chợp mắt thì một con sóng tràn qua mạn.",
      "speakEn": "He had hardly fallen asleep when a wave came over the side."
@@ -1088,8 +1119,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về tiếng còi của những con tàu và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Câu phủ định + either: cũng không.\n• Almost everywhere: gần như khắp nơi.\n• What on earth are you doing?: đang làm cái quái gì.\n• Even if: ngay cả khi.\n• Because of + danh từ.\n• Quá khứ đơn.\n• Must have been: hẳn đã.\n• Have something in one's eye: có gì vướng vào mắt.",
-   "passage": "Ships cannot see well at night, and for a long time they could not talk to each other (1) ___. A captain who wanted to say “I am turning left” had only his horn. By the middle of the nineteenth century the rules were the same (2) ___ everywhere. One short sound means “I am going to the right”. Two mean “I am going to the left”. Five or more mean, in the polite language of the sea, “What on earth are you (3) ___?”\n\nIn fog a ship must sound its horn every two minutes, (4) ___ the captain believes that he is alone. People who live near a harbour soon stop hearing it. My uncle moved from Hai Phong to the mountains and could not sleep for a month because (5) ___ the silence.\n\nThe oldest horn that he knew belonged to a ferry called the Sao Bien. When she made her last journey, every ship in the port (6) ___ her. It (7) ___ have been the loudest goodbye in the world. My uncle, who never cries, says that he had something (8) ___ his eye.",
-   "passageVi": "Ban đêm tàu thuyền không nhìn rõ, và trong một thời gian dài chúng (1) cũng không nói chuyện được với nhau. Một thuyền trưởng muốn nói “Tôi đang rẽ trái” chỉ có chiếc còi. Đến giữa thế kỉ mười chín, quy tắc đã giống nhau (2) gần như ở khắp nơi. Một tiếng còi ngắn nghĩa là “Tôi sang phải”. Hai tiếng nghĩa là “Tôi sang trái”. Năm tiếng trở lên, trong ngôn ngữ lịch sự của biển cả, nghĩa là “Anh (3) đang làm cái quái gì thế?”\n\nTrong sương mù, tàu phải kéo còi hai phút một lần, (4) ngay cả khi thuyền trưởng tin rằng chỉ có mình ông. Người sống gần cảng chẳng mấy chốc không còn nghe thấy nó nữa. Bác tôi chuyển từ Hải Phòng lên vùng núi và cả tháng không ngủ được (5) vì sự im lặng.\n\nChiếc còi già nhất mà bác biết thuộc về một con phà tên là Sao Biển. Khi nó chạy chuyến cuối, mọi con tàu trong cảng (6) đáp lời nó. Đó (7) hẳn là lời tạm biệt to nhất thế giới. Bác tôi, người không bao giờ khóc, nói rằng bác có cái gì đó vướng (8) vào mắt.",
+   "passage": "Ships cannot see well at night, and for a long time they could not talk to each other (1) ___. A captain who wanted to say “I am turning left” had only his horn. By the end of the nineteenth century the rules were the same (2) ___ everywhere. One short sound means “I am going to the right”. Two mean “I am going to the left”. Five or more mean, in the polite language of the sea, “What on earth are you (3) ___?”\n\nIn fog a ship must sound its horn every two minutes, (4) ___ the captain believes that he is alone. People who live near a harbour soon stop hearing it. My uncle moved from Hai Phong to the mountains and could not sleep for a month because (5) ___ the silence.\n\nThe oldest horn that he knew belonged to a ferry called the Sao Bien. When she made her last journey, every ship in the port (6) ___ her. It (7) ___ have been the loudest goodbye in the world. My uncle, who never cries, says that he had something (8) ___ his eye.",
+   "passageVi": "Ban đêm tàu thuyền không nhìn rõ, và trong một thời gian dài chúng (1) cũng không nói chuyện được với nhau. Một thuyền trưởng muốn nói “Tôi đang rẽ trái” chỉ có chiếc còi. Đến cuối thế kỉ mười chín, quy tắc đã giống nhau (2) gần như ở khắp nơi. Một tiếng còi ngắn nghĩa là “Tôi sang phải”. Hai tiếng nghĩa là “Tôi sang trái”. Năm tiếng trở lên, trong ngôn ngữ lịch sự của biển cả, nghĩa là “Anh (3) đang làm cái quái gì thế?”\n\nTrong sương mù, tàu phải kéo còi hai phút một lần, (4) ngay cả khi thuyền trưởng tin rằng chỉ có mình ông. Người sống gần cảng chẳng mấy chốc không còn nghe thấy nó nữa. Bác tôi chuyển từ Hải Phòng lên vùng núi và cả tháng không ngủ được (5) vì sự im lặng.\n\nChiếc còi già nhất mà bác biết thuộc về một con phà tên là Sao Biển. Khi nó chạy chuyến cuối, mọi con tàu trong cảng (6) đáp lời nó. Đó (7) hẳn là lời tạm biệt to nhất thế giới. Bác tôi, người không bao giờ khóc, nói rằng bác có cái gì đó vướng (8) vào mắt.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1126,7 +1157,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (2): By the middle of the nineteenth century the rules were the same ___ everywhere.",
+     "prompt": "Chỗ trống (2): By the end of the nineteenth century the rules were the same ___ everywhere.",
      "options": [
       "almost",
       "mostly of",
@@ -1135,7 +1166,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "Almost everywhere: gần như khắp nơi.",
-     "whyCorrect": "Câu hoàn chỉnh: By the middle of the nineteenth century the rules were the same almost everywhere.",
+     "whyCorrect": "Câu hoàn chỉnh: By the end of the nineteenth century the rules were the same almost everywhere.",
      "wrongOptions": [
       {
        "index": 1,
@@ -1150,8 +1181,8 @@
        "why": "Most + danh từ."
       }
      ],
-     "translationVi": "Đến giữa thế kỉ mười chín, quy tắc đã giống nhau gần như ở khắp nơi.",
-     "speakEn": "By the middle of the nineteenth century the rules were the same almost everywhere."
+     "translationVi": "Đến cuối thế kỉ mười chín, quy tắc đã giống nhau gần như ở khắp nơi.",
+     "speakEn": "By the end of the nineteenth century the rules were the same almost everywhere."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1252,7 +1283,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (6): When she made her last journey, every ship in the port ___ her.",
      "options": [
-      "replied to",
+      "replied",
       "answered",
       "was answering",
       "asked"
@@ -1263,7 +1294,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Thiếu tân ngữ sau to."
+       "why": "Replied cần to trước tân ngữ."
       },
       {
        "index": 2,
@@ -1511,8 +1542,8 @@
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về chiếc thuyền giấy và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Its side: thân của nó.\n• Never … again: không bao giờ … nữa.\n• A fortnight later: hai tuần sau.\n• Dưới dòng chữ của tôi.\n• So sánh hơn + than.\n• It occurs to sb: ai nảy ra ý nghĩ.\n• Before: mãi đến … mới.\n• That stream: con suối ấy.",
-   "passage": "When I was six I made a paper boat and put it in the stream behind our house. Grandfather helped me to write a message on (1) ___ side. It said, “Please send me home.” Then it went round the corner and I never saw it (2) ___. I cried all evening.\n\nA fortnight (3) ___ there was a knock at the door. Nobody was there, but on the step stood my boat. It had been dried and ironed, and (4) ___ my words somebody had written, “I have seen the sea. It is bigger (5) ___ your bath.”\n\nI kept it in a glass box for years. It never occurred (6) ___ me to compare the handwriting with the shopping lists on our fridge. I was sixteen (7) ___ I noticed that they both had the same long tail on the letter g.\n\nGrandfather has gone now. Last week my own son sent a boat down (8) ___ stream. I have a fortnight to find the iron.",
-   "passageVi": "Năm sáu tuổi, tôi làm một chiếc thuyền giấy và thả xuống con suối sau nhà. Ông giúp tôi viết một lời nhắn lên thân (1) của nó. Nó ghi: “Làm ơn gửi tôi về nhà.” Rồi nó trôi qua khúc quanh và tôi không bao giờ thấy nó (2) nữa. Tôi khóc suốt buổi tối.\n\nHai tuần (3) sau có tiếng gõ cửa. Không có ai ở đó, nhưng trên bậc thềm là chiếc thuyền của tôi. Nó đã được hong khô và là phẳng, và (4) dưới dòng chữ của tôi ai đó viết: “Tôi đã thấy biển. Nó to (5) hơn bồn tắm của bạn.”\n\nTôi giữ nó trong hộp kính nhiều năm. Tôi chưa bao giờ nảy (6) ra ý so nét chữ ấy với những tờ giấy đi chợ trên tủ lạnh nhà mình. Mãi đến (7) khi mười sáu tuổi tôi mới nhận ra cả hai đều có cái đuôi dài giống nhau ở chữ g.\n\nGiờ ông không còn nữa. Tuần trước con trai tôi thả một chiếc thuyền xuống (8) con suối ấy. Tôi có hai tuần để tìm cái bàn là.",
+   "passage": "When I was six I made a paper boat and put it in the stream behind our house. Grandfather helped me to write a message on (1) ___ side. It said, “Please send me home.” Then it went round the corner and I was sure I would never see it (2) ___. I cried all evening.\n\nA fortnight (3) ___ there was a knock at the door. Nobody was there, but on the step stood my boat. It had been dried and ironed, and (4) ___ my words somebody had written, “I have seen the sea. It is bigger (5) ___ your bath.”\n\nI kept it in a glass box for years. It never occurred (6) ___ me to compare the handwriting with the shopping lists on our fridge. I was sixteen (7) ___ I noticed that they both had the same long tail on the letter g.\n\nGrandfather has gone now. Last week my own son sent a boat down (8) ___ stream. I have a fortnight to find the iron.",
+   "passageVi": "Năm sáu tuổi, tôi làm một chiếc thuyền giấy và thả xuống con suối sau nhà. Ông giúp tôi viết một lời nhắn lên thân (1) của nó. Nó ghi: “Làm ơn gửi tôi về nhà.” Rồi nó trôi qua khúc quanh và tôi tin chắc sẽ không bao giờ thấy nó (2) nữa. Tôi khóc suốt buổi tối.\n\nHai tuần (3) sau có tiếng gõ cửa. Không có ai ở đó, nhưng trên bậc thềm là chiếc thuyền của tôi. Nó đã được hong khô và là phẳng, và (4) dưới dòng chữ của tôi ai đó viết: “Tôi đã thấy biển. Nó to (5) hơn bồn tắm của bạn.”\n\nTôi giữ nó trong hộp kính nhiều năm. Tôi chưa bao giờ nảy (6) ra ý so nét chữ ấy với những tờ giấy đi chợ trên tủ lạnh nhà mình. Mãi đến (7) khi mười sáu tuổi tôi mới nhận ra cả hai đều có cái đuôi dài giống nhau ở chữ g.\n\nGiờ ông không còn nữa. Tuần trước con trai tôi thả một chiếc thuyền xuống (8) con suối ấy. Tôi có hai tuần để tìm cái bàn là.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1520,7 +1551,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): Grandfather helped me to write a message on ___ side.",
      "accepted": [
-      "its"
+      "its",
+      "the",
+      "one"
      ],
      "explanationVi": "Its side: thân của nó.",
      "whyCorrect": "Câu hoàn chỉnh: Grandfather helped me to write a message on its side.",
@@ -1531,15 +1564,15 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (2): Then it went round the corner and I never saw it ___.",
+     "prompt": "Chỗ trống (2): Then it went round the corner and I was sure I would never see it ___.",
      "accepted": [
       "again",
       "anymore"
      ],
      "explanationVi": "Never … again: không bao giờ … nữa.",
-     "whyCorrect": "Câu hoàn chỉnh: Then it went round the corner and I never saw it again.",
-     "translationVi": "Rồi nó trôi qua khúc quanh và tôi không bao giờ thấy nó nữa.",
-     "speakEn": "Then it went round the corner and I never saw it again."
+     "whyCorrect": "Câu hoàn chỉnh: Then it went round the corner and I was sure I would never see it again.",
+     "translationVi": "Rồi nó trôi qua khúc quanh và tôi tin chắc sẽ không bao giờ thấy nó nữa.",
+     "speakEn": "Then it went round the corner and I was sure I would never see it again."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1563,7 +1596,9 @@
       "under",
       "underneath",
       "below",
-      "beneath"
+      "beneath",
+      "beside",
+      "after"
      ],
      "explanationVi": "Dưới dòng chữ của tôi.",
      "whyCorrect": "Câu hoàn chỉnh: It had been dried and ironed, and under my words somebody had written, “I have seen the sea.",
@@ -1617,7 +1652,9 @@
      "prompt": "Chỗ trống (8): Last week my own son sent a boat down ___ stream.",
      "accepted": [
       "that",
-      "the"
+      "the",
+      "this",
+      "our"
      ],
      "explanationVi": "That stream: con suối ấy.",
      "whyCorrect": "Câu hoàn chỉnh: Last week my own son sent a boat down that stream.",
@@ -1642,7 +1679,9 @@
       "he could not swim",
       "he was unable to swim",
       "he wasn't able to swim",
-      "he was not able to swim"
+      "he was not able to swim",
+      "he didn't know how to swim",
+      "he did not know how to swim"
      ],
      "explanationVi": "although + mệnh đề.",
      "whyCorrect": "→ he couldn't swim",

@@ -239,7 +239,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Price: £___",
+     "prompt": "Nora has to pay £___",
      "accepted": [
       "18",
       "eighteen"
@@ -247,7 +247,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Eighteen pounds altogether”",
      "translationVi": "Giá: mười tám bảng.",
-     "speakEn": "Price: £18"
+     "speakEn": "Nora has to pay £18"
     },
     {
      "section": "Nghe điền từ",
@@ -1022,7 +1022,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• cut oneself on/with: bị … cắt.\n• cover with: phủ bằng.\n• famous for.\n• come in all shapes and sizes.\n• press on.",
+   "summaryVi": "Điểm cần nhớ:\n• cut oneself on/with: bị … cắt.\n• cover with: phủ bằng.\n• famous for.\n• come in all shapes and sizes.\n• press on/against.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1083,9 +1083,10 @@
      "type": "TEXT",
      "prompt": "Don't press too hard ___ the wound.",
      "accepted": [
-      "on"
+      "on",
+      "against"
      ],
-     "explanationVi": "press on.",
+     "explanationVi": "press on/against.",
      "whyCorrect": "Câu hoàn chỉnh: Don't press too hard on the wound.",
      "translationVi": "Đừng ấn quá mạnh lên vết thương.",
      "speakEn": "Don't press too hard on the wound."
@@ -1210,11 +1211,11 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sai thì."
+       "why": "Sai cấu trúc."
       },
       {
        "index": 2,
-       "why": "Sai cấu trúc."
+       "why": "Sai nghĩa."
       },
       {
        "index": 3,
@@ -1519,7 +1520,7 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về bữa tối của bố và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• So: nên.\n• On the table.\n• Both right: cả hai đều đúng, both wrong: đều sai.\n• So much: nhiều đến thế.\n• For a year: suốt một năm.\n• Trông/đang mệt.\n• Ask if: hỏi liệu.\n• In her coat: còn mặc áo khoác.",
+   "summaryVi": "Điểm cần nhớ:\n• So: nên, and: và.\n• On the table.\n• Both right/correct: cả hai đều đúng, both wrong: đều sai.\n• So much: nhiều đến thế, laugh so hard: cười dữ đến thế.\n• For a year: suốt một năm.\n• Trông/đang mệt.\n• Ask if: hỏi liệu.\n• In/wearing her coat: còn mặc áo khoác.",
    "passage": "My father can cook one dish. He makes it when Mum is away. It is called “what was in the fridge”.\n\nOn Thursday Mum had to stay late at the office, (1) ___ Dad put on her apron, the one with the strawberries. He sang. There was smoke. After an hour he carried in a large black pan and put it (2) ___ the table. “Guess what it is,” he said. My sister guessed eggs. I guessed a shoe. Dad said that we were both (3) ___, and laughed until he had to sit down.\n\nWe ate everything. I do not want to say that it was good, but we had never laughed so (4) ___ at dinner. Dad told us that when he was a student, he had lived on toast (5) ___ a whole year, because he owned a toaster and nothing else.\n\nAt nine Mum came home. She (6) ___ tired. She saw the pan, the floor, and the three of us with black teeth. She opened a window. Then she asked (7) ___ there was any left. She sat down between us, still (8) ___ her coat, and ate the burnt bit straight from the pan.",
    "passageVi": "Bố tôi biết nấu một món. Bố làm món đó khi mẹ vắng nhà. Nó tên là “những gì có trong tủ lạnh”.\n\nHôm thứ Năm mẹ phải ở lại cơ quan muộn, (1) nên bố đeo tạp dề của mẹ, cái có hình dâu tây. Bố hát. Có khói. Sau một tiếng, bố bưng vào một cái chảo to đen sì và đặt nó (2) lên bàn. “Đoán xem món gì nào,” bố nói. Em gái tôi đoán là trứng. Tôi đoán là chiếc giày. Bố nói cả hai chúng tôi đều (3) đúng, và cười đến nỗi phải ngồi xuống.\n\nChúng tôi ăn hết sạch. Tôi không muốn nói là nó ngon, nhưng chúng tôi chưa bao giờ cười (4) nhiều đến thế trong bữa tối. Bố kể hồi sinh viên bố sống bằng bánh mì nướng (5) suốt cả năm, vì bố có cái máy nướng bánh và chẳng có gì khác.\n\nChín giờ mẹ về. Mẹ (6) trông mệt mỏi. Mẹ thấy cái chảo, sàn nhà, và ba bố con với hàm răng đen sì. Mẹ mở cửa sổ. Rồi mẹ hỏi (7) xem có còn chút nào không. Mẹ ngồi xuống giữa chúng tôi, vẫn (8) mặc nguyên áo khoác, và ăn chỗ cháy ngay từ trong chảo.",
    "questions": [
@@ -1529,9 +1530,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): On Thursday Mum had to stay late at the office, ___ Dad put on her apron, the one with the strawberries.",
      "accepted": [
-      "so"
+      "so",
+      "and"
      ],
-     "explanationVi": "So: nên.",
+     "explanationVi": "So: nên, and: và.",
      "whyCorrect": "Câu hoàn chỉnh: On Thursday Mum had to stay late at the office, so Dad put on her apron, the one with the strawberries.",
      "translationVi": "Hôm thứ Năm mẹ phải ở lại cơ quan muộn, nên bố đeo tạp dề của mẹ, cái có hình dâu tây.",
      "speakEn": "On Thursday Mum had to stay late at the office, so Dad put on her apron, the one with the strawberries."
@@ -1556,9 +1558,10 @@
      "prompt": "Chỗ trống (3): Dad said that we were both ___, and laughed until he had to sit down.",
      "accepted": [
       "right",
-      "wrong"
+      "wrong",
+      "correct"
      ],
-     "explanationVi": "Both right: cả hai đều đúng, both wrong: đều sai.",
+     "explanationVi": "Both right/correct: cả hai đều đúng, both wrong: đều sai.",
      "whyCorrect": "Câu hoàn chỉnh: Dad said that we were both right, and laughed until he had to sit down.",
      "translationVi": "Bố nói cả hai chúng tôi đều đúng, và cười đến nỗi phải ngồi xuống.",
      "speakEn": "Dad said that we were both right, and laughed until he had to sit down."
@@ -1569,9 +1572,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (4): I do not want to say that it was good, but we had never laughed so ___ at dinner.",
      "accepted": [
-      "much"
+      "much",
+      "hard"
      ],
-     "explanationVi": "So much: nhiều đến thế.",
+     "explanationVi": "So much: nhiều đến thế, laugh so hard: cười dữ đến thế.",
      "whyCorrect": "Câu hoàn chỉnh: I do not want to say that it was good, but we had never laughed so much at dinner.",
      "translationVi": "Tôi không muốn nói là nó ngon, nhưng chúng tôi chưa bao giờ cười nhiều đến thế trong bữa tối.",
      "speakEn": "I do not want to say that it was good, but we had never laughed so much at dinner."
@@ -1596,7 +1600,8 @@
      "prompt": "Chỗ trống (6): She ___ tired.",
      "accepted": [
       "was",
-      "looked"
+      "looked",
+      "seemed"
      ],
      "explanationVi": "Trông/đang mệt.",
      "whyCorrect": "Câu hoàn chỉnh: She was tired.",
@@ -1623,9 +1628,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (8): She sat down between us, still ___ her coat, and ate the burnt bit straight from the pan.",
      "accepted": [
-      "in"
+      "in",
+      "wearing"
      ],
-     "explanationVi": "In her coat: còn mặc áo khoác.",
+     "explanationVi": "In/wearing her coat: còn mặc áo khoác.",
      "whyCorrect": "Câu hoàn chỉnh: She sat down between us, still in her coat, and ate the burnt bit straight from the pan.",
      "translationVi": "Mẹ ngồi xuống giữa chúng tôi, vẫn mặc nguyên áo khoác, và ăn chỗ cháy ngay từ trong chảo.",
      "speakEn": "She sat down between us, still in her coat, and ate the burnt bit straight from the pan."
@@ -1678,9 +1684,14 @@
       "himself",
       "on his own",
       "alone",
+      "all alone",
       "all by himself",
+      "all on his own",
       "without help",
-      "without any help"
+      "without any help",
+      "without anyone's help",
+      "without anybody's help",
+      "without anyone helping him"
      ],
      "explanationVi": "by himself: tự mình.",
      "whyCorrect": "→ by himself",
@@ -1809,7 +1820,8 @@
       "were first on sale",
       "were put on sale",
       "first went on sale",
-      "were on sale for the first time"
+      "were on sale for the first time",
+      "were first put on sale"
      ],
      "explanationVi": "go on sale: được bán ra.",
      "whyCorrect": "→ went on sale",

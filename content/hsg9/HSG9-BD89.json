@@ -494,7 +494,7 @@
      "prompt": "Her teacher took her under his ___ and taught her everything he knew.",
      "options": [
       "arm of",
-      "roof",
+      "feather",
       "wing",
       "hand"
      ],
@@ -989,7 +989,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• save for: để dành cho.\n• in + thành phố.\n• with: với, có.\n• believe in.\n• ashamed of: xấu hổ về.",
+   "summaryVi": "Điểm cần nhớ:\n• save for/towards: để dành cho.\n• in + thành phố.\n• with: với, có.\n• believe in.\n• ashamed of: xấu hổ về.",
    "questions": [
     {
      "section": "Giới từ",
@@ -997,9 +997,11 @@
      "type": "TEXT",
      "prompt": "She saved money ___ a trip to Paris.",
      "accepted": [
-      "for"
+      "for",
+      "towards",
+      "toward"
      ],
-     "explanationVi": "save for: để dành cho.",
+     "explanationVi": "save for/towards: để dành cho.",
      "whyCorrect": "Câu hoàn chỉnh: She saved money for a trip to Paris.",
      "translationVi": "Cô để dành tiền cho chuyến đi Paris.",
      "speakEn": "She saved money for a trip to Paris."
@@ -1246,7 +1248,7 @@
       },
       {
        "index": 3,
-       "why": "Thiếu the/them."
+       "why": "Thiếu the hoặc them."
       }
      ],
      "translationVi": "Chó cũng bị thả từ khinh khí cầu xuống, và phần lớn tiếp đất trong tâm trạng bực bội.",
@@ -1538,7 +1540,8 @@
       "silent",
       "empty",
       "lonely",
-      "cold"
+      "cold",
+      "still"
      ],
      "explanationVi": "Căn hộ quá yên tĩnh/trống vắng.",
      "whyCorrect": "Câu hoàn chỉnh: “My flat is so quiet,” she said.",
@@ -1552,7 +1555,9 @@
      "prompt": "Chỗ trống (5): I told the passengers a week ___.",
      "accepted": [
       "before",
-      "earlier"
+      "earlier",
+      "ahead",
+      "beforehand"
      ],
      "explanationVi": "A week before: trước một tuần.",
      "whyCorrect": "Câu hoàn chỉnh: I told the passengers a week before.",
@@ -1604,7 +1609,7 @@
    "part": "WRITING",
    "title": "Bài 10. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
-   "summaryVi": "Điểm cần nhớ:\n• advise sb to V.\n• the first … to V.\n• in order to V.\n• Bị động của let.\n• Điều kiện loại 3.\n• more than: hơn.",
+   "summaryVi": "Điểm cần nhớ:\n• advise sb to V.\n• the first … to V.\n• in order to V / in order that + mệnh đề.\n• Bị động của let.\n• Điều kiện loại 3.\n• more than: hơn.",
    "questions": [
     {
      "section": "Viết lại câu",
@@ -1628,6 +1633,9 @@
      "accepted": [
       "to have",
       "to get",
+      "to hold",
+      "to gain",
+      "to obtain",
       "who had",
       "to receive",
       "to earn",
@@ -1645,9 +1653,12 @@
      "type": "TEXT",
      "prompt": "She took evening classes because she wanted to learn French. → She took evening classes in order ___ French.",
      "accepted": [
-      "to learn"
+      "to learn",
+      "to be able to learn",
+      "that she could learn",
+      "that she might learn"
      ],
-     "explanationVi": "in order to V.",
+     "explanationVi": "in order to V / in order that + mệnh đề.",
      "whyCorrect": "→ to learn",
      "translationVi": "Cô học lớp buổi tối để học tiếng Pháp.",
      "speakEn": "She took evening classes in order to learn French."
@@ -1675,7 +1686,10 @@
       "could have opened",
       "would have opened",
       "would have been able to open",
-      "might have opened"
+      "might have opened",
+      "could've opened",
+      "would've opened",
+      "might've opened"
      ],
      "explanationVi": "Điều kiện loại 3.",
      "whyCorrect": "→ could have opened",
@@ -1711,7 +1725,9 @@
      "prompt": "She would only fly if everybody used the same gate. (CONDITION) → She agreed to fly on ___ everybody used the same gate.",
      "accepted": [
       "condition that",
-      "the condition that"
+      "the condition that",
+      "condition",
+      "the condition"
      ],
      "explanationVi": "on condition that: với điều kiện.",
      "whyCorrect": "→ condition that",
@@ -1756,7 +1772,9 @@
       "had some difficulty saving",
       "had some difficulty in saving",
       "had great difficulty saving",
-      "had great difficulty in saving"
+      "had great difficulty in saving",
+      "had a lot of difficulty saving",
+      "had a lot of difficulty in saving"
      ],
      "explanationVi": "have difficulty (in) V-ing.",
      "whyCorrect": "→ had difficulty saving",

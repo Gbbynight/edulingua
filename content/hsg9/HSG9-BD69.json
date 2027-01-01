@@ -185,7 +185,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Number of people: ___",
+     "prompt": "The cake is for ___ people",
      "accepted": [
       "26",
       "twenty-six",
@@ -194,7 +194,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Twenty-six. Twenty-five children and me”",
      "translationVi": "Số người: hai mươi sáu.",
-     "speakEn": "Number of people: 26"
+     "speakEn": "The cake is for 26 people"
     },
     {
      "section": "Nghe điền từ",
@@ -647,7 +647,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• observe → observation: sự quan sát.\n• possible → impossible: không thể.\n• freeze → freezer: ngăn đá.\n• fight → fighter: người chiến đấu.\n• stupid → stupidity: sự ngốc nghếch.\n• inform → information: thông tin.\n• rapid → rapidly: nhanh chóng.\n• true → truly: thật sự.",
+   "summaryVi": "Điểm cần nhớ:\n• observe → observation: sự quan sát.\n• possible → impossible: không thể.\n• help → unhelpful: không giúp ích.\n• fight → fighter: người chiến đấu.\n• stupid → stupidity: sự ngốc nghếch.\n• inform → information: thông tin.\n• rapid → rapidly: nhanh chóng.\n• true → truly: thật sự.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -694,19 +694,19 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Put the bowl in the ___ overnight. (FREEZE)",
+     "prompt": "The teacher's answer was rather ___, so he had to ask somebody else. (HELP)",
      "accepted": [
-      "freezer"
+      "unhelpful"
      ],
-     "explanationVi": "freeze → freezer: ngăn đá.",
-     "whyCorrect": "Câu hoàn chỉnh: Put the bowl in the freezer overnight.",
-     "translationVi": "Để cái bát trong ngăn đá qua đêm.",
-     "speakEn": "Put the bowl in the freezer overnight.",
+     "explanationVi": "help → unhelpful: không giúp ích.",
+     "whyCorrect": "Câu hoàn chỉnh: The teacher's answer was rather unhelpful, so he had to ask somebody else.",
+     "translationVi": "Câu trả lời của thầy giáo chẳng giúp ích gì mấy, nên cậu phải hỏi người khác.",
+     "speakEn": "The teacher's answer was rather unhelpful, so he had to ask somebody else.",
      "vocabulary": [
       {
-       "term": "freezer",
-       "meaningVi": "ngăn đá",
-       "note": "/ˈfriːzə/"
+       "term": "unhelpful",
+       "meaningVi": "không giúp ích",
+       "note": "/ʌnˈhelpfl/"
       }
      ]
     },
@@ -1128,6 +1128,7 @@
      "prompt": "He made sure that every door [locked] before he left the laboratory.",
      "accepted": [
       "was locked",
+      "had been locked",
       "was locked before",
       "was locked before he",
       "was locked before he left",
@@ -1162,7 +1163,42 @@
       "He made sure that every door was locked before he",
       "He made sure that every door was locked before he left",
       "He made sure that every door was locked before he left the laboratory",
-      "He made sure that every door was locked before he left the laboratory."
+      "He made sure that every door was locked before he left the laboratory.",
+      "had been locked before",
+      "had been locked before he",
+      "had been locked before he left",
+      "had been locked before he left the laboratory",
+      "door had been locked",
+      "door had been locked before",
+      "door had been locked before he",
+      "door had been locked before he left",
+      "door had been locked before he left the laboratory",
+      "every door had been locked",
+      "every door had been locked before",
+      "every door had been locked before he",
+      "every door had been locked before he left",
+      "every door had been locked before he left the laboratory",
+      "that every door had been locked",
+      "that every door had been locked before",
+      "that every door had been locked before he",
+      "that every door had been locked before he left",
+      "that every door had been locked before he left the laboratory",
+      "sure that every door had been locked",
+      "sure that every door had been locked before",
+      "sure that every door had been locked before he",
+      "sure that every door had been locked before he left",
+      "sure that every door had been locked before he left the laboratory",
+      "made sure that every door had been locked",
+      "made sure that every door had been locked before",
+      "made sure that every door had been locked before he",
+      "made sure that every door had been locked before he left",
+      "made sure that every door had been locked before he left the laboratory",
+      "He made sure that every door had been locked",
+      "He made sure that every door had been locked before",
+      "He made sure that every door had been locked before he",
+      "He made sure that every door had been locked before he left",
+      "He made sure that every door had been locked before he left the laboratory",
+      "He made sure that every door had been locked before he left the laboratory."
      ],
      "explanationVi": "Cửa được khóa → bị động.",
      "whyCorrect": "Sửa: locked → was locked. Câu đúng: He made sure that every door was locked before he left the laboratory.",
@@ -1761,7 +1797,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (7): He talked for half an hour, drawing on the board ___ a piece of chalk no bigger than a tooth.",
      "accepted": [
-      "with"
+      "with",
+      "using"
      ],
      "explanationVi": "With a piece of chalk: bằng viên phấn.",
      "whyCorrect": "Câu hoàn chỉnh: He talked for half an hour, drawing on the board with a piece of chalk no bigger than a tooth.",
@@ -1799,8 +1836,9 @@
       "that he didn't know",
       "that he did not know",
       "he didn't know",
+      "he did not know",
       "not knowing",
-      "he did not know"
+      "to not knowing"
      ],
      "explanationVi": "admit that …: thừa nhận.",
      "whyCorrect": "→ that he didn't know",
@@ -1827,7 +1865,13 @@
      "type": "TEXT",
      "prompt": "He was the only student who asked a question. → Nobody ___ asked a question.",
      "accepted": [
-      "else"
+      "else",
+      "but him",
+      "except him",
+      "except for him",
+      "apart from him",
+      "other than him",
+      "besides him"
      ],
      "explanationVi": "nobody else: không ai khác.",
      "whyCorrect": "→ else",
@@ -1859,7 +1903,11 @@
       "that we could",
       "as to",
       "that we would",
-      "that we might"
+      "that we might",
+      "we could",
+      "we would",
+      "we might",
+      "that we'd"
      ],
      "explanationVi": "so that / so as to: để.",
      "whyCorrect": "→ that we could",

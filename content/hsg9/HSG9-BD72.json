@@ -495,7 +495,7 @@
      "prompt": "Don't worry about the exam. Just ___ it one day at a time.",
      "options": [
       "make",
-      "do",
+      "have",
       "bring",
       "take"
      ],
@@ -649,7 +649,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• survive → survival: sự sống sót.\n• experience → inexperienced: thiếu kinh nghiệm.\n• cloth → clothes: quần áo.\n• aggression → aggressive: hung dữ.\n• serious → seriously: nghiêm trọng.\n• lonely → loneliness: nỗi cô đơn.\n• hero → heroine: nữ anh hùng.\n• wise → unwise: thiếu khôn ngoan.",
+   "summaryVi": "Điểm cần nhớ:\n• survive → survival: sự sống sót.\n• experience → inexperienced: thiếu kinh nghiệm.\n• cloth → clothes: quần áo.\n• aggression → aggressive: hung dữ.\n• serious → seriously: nghiêm trọng.\n• lonely → loneliness: nỗi cô đơn.\n• honest → honestly: thành thật.\n• wise → unwise: thiếu khôn ngoan.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -776,20 +776,19 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The newspapers called her a ___. (HERO)",
+     "prompt": "She told the reporters her story very ___. (HONEST)",
      "accepted": [
-      "heroine",
-      "hero"
+      "honestly"
      ],
-     "explanationVi": "hero → heroine: nữ anh hùng.",
-     "whyCorrect": "Câu hoàn chỉnh: The newspapers called her a heroine.",
-     "translationVi": "Báo chí gọi cô là nữ anh hùng.",
-     "speakEn": "The newspapers called her a heroine.",
+     "explanationVi": "honest → honestly: thành thật.",
+     "whyCorrect": "Câu hoàn chỉnh: She told the reporters her story very honestly.",
+     "translationVi": "Cô kể chuyện của mình với phóng viên rất thành thật.",
+     "speakEn": "She told the reporters her story very honestly.",
      "vocabulary": [
       {
-       "term": "heroine",
-       "meaningVi": "nữ anh hùng",
-       "note": "/ˈherəʊɪn/"
+       "term": "honestly",
+       "meaningVi": "thành thật",
+       "note": "/ˈɒnɪstli/"
       }
      ]
     },
@@ -1076,7 +1075,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• become of: chuyện gì xảy ra với.\n• make sth from/out of.\n• blame sb for sth.\n• by sb's side: bên cạnh.\n• for + khoảng thời gian.",
+   "summaryVi": "Điểm cần nhớ:\n• become of: chuyện gì xảy ra với.\n• make sth from: làm cái gì từ.\n• blame sb for sth.\n• by sb's side: bên cạnh.\n• for + khoảng thời gian.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1097,10 +1096,9 @@
      "type": "TEXT",
      "prompt": "She made a pair of boots ___ an old seal skin.",
      "accepted": [
-      "from",
-      "out"
+      "from"
      ],
-     "explanationVi": "make sth from/out of.",
+     "explanationVi": "make sth from: làm cái gì từ.",
      "whyCorrect": "Câu hoàn chỉnh: She made a pair of boots from an old seal skin.",
      "translationVi": "Cô làm một đôi ủng từ da hải cẩu cũ.",
      "speakEn": "She made a pair of boots from an old seal skin."
@@ -1152,8 +1150,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về con mèo đi cùng đoàn thám hiểm và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Because + mệnh đề.\n• By the time: tới lúc.\n• Out of reach: ngoài tầm với.\n• Through a window: qua cửa sổ.\n• Đã ở trong nước trước khi được vớt → had been.\n• Be + V3: bị động.\n• Made of bronze: làm bằng đồng.\n• Trạng từ: đúng.",
-   "passage": "In August 1914 a ship called the Endurance left London for the Antarctic with twenty-seven men, some dogs, and a cat. The cat belonged to the carpenter, Harry McNish. (1) ___ it followed him about like a jealous wife, the sailors named it Mrs Chippy, “chippy” being a word for a carpenter. (2) ___ they discovered that Mrs Chippy was a gentleman, it was too late to change the name.\n\nHe was popular on board. He could walk along a rail as thin as a finger while the waves were ten metres high, and he used to stroll across the roofs of the dogs' kennels, just out of their (3) ___, in order to annoy them. One night he fell (4) ___ a window into the icy sea. The officer on watch heard him and turned the whole ship round. Mrs Chippy (5) ___ in the water for ten minutes, which was not good for him, but he was fished out alive.\n\nHis end was sad. The ship was crushed by the ice, and the captain decided that the animals could not be (6) ___. McNish never forgave him. He died in New Zealand, a poor man, and for years his grave had no stone. There is one now. In 2004 somebody added a life-sized cat (7) ___ bronze. It is lying on the grave, (8) ___ where it should be.",
-   "passageVi": "Tháng Tám năm 1914, con tàu Endurance rời London đi Nam Cực với hai mươi bảy người, vài con chó và một con mèo. Con mèo là của bác thợ mộc Harry McNish. (1) Vì nó cứ bám theo bác như một bà vợ hay ghen, các thủy thủ đặt tên nó là Mrs Chippy, “chippy” là từ chỉ thợ mộc. (2) Tới lúc họ phát hiện Mrs Chippy là một quý ông thì đã quá muộn để đổi tên.\n\nNó được yêu mến trên tàu. Nó đi được trên lan can mảnh như ngón tay trong khi sóng cao mười mét, và hay thong thả dạo trên nóc chuồng chó, vừa đủ ngoài (3) tầm với của chúng, để chọc tức chúng. Một đêm nó rơi (4) qua cửa sổ xuống biển băng giá. Viên sĩ quan trực nghe thấy và cho quay cả con tàu lại. Mrs Chippy (5) đã ở dưới nước mười phút, điều chẳng tốt lành gì cho nó, nhưng nó được vớt lên còn sống.\n\nKết cục của nó thật buồn. Con tàu bị băng nghiền nát, và thuyền trưởng quyết định không thể (6) giữ các con vật lại. McNish không bao giờ tha thứ cho ông. Bác mất ở New Zealand, nghèo khổ, và nhiều năm liền mộ bác không có bia. Giờ thì có rồi. Năm 2004, ai đó đặt thêm một con mèo to như thật (7) làm bằng đồng. Nó nằm trên mộ, (8) đúng nơi nó phải ở.",
+   "passage": "In 1914 a ship called the Endurance sailed for the Antarctic with twenty-eight men, some dogs, and a cat. The cat belonged to the carpenter, Harry McNish. (1) ___ it followed him about like a jealous wife, the sailors named it Mrs Chippy, “chippy” being a word for a carpenter. (2) ___ they discovered that Mrs Chippy was a gentleman, it was too late to change the name.\n\nHe was popular on board. He could walk along a rail as thin as a finger while the waves were ten metres high, and he used to stroll across the roofs of the dogs' kennels, just out of their (3) ___, in order to annoy them. One night he fell (4) ___ a window into the icy sea. The officer on watch heard him and turned the whole ship round. Mrs Chippy (5) ___ in the water for ten minutes, which was not good for him, but he was fished out alive.\n\nHis end was sad. The ship was crushed by the ice, and the captain decided that the animals could not be (6) ___. McNish never forgave him. He died in New Zealand, a poor man, and for years his grave had no stone. There is one now. In 2004 somebody added a life-sized cat (7) ___ bronze. It is lying on the grave, (8) ___ where it should be.",
+   "passageVi": "Năm 1914, con tàu Endurance lên đường đi Nam Cực với hai mươi tám người, vài con chó và một con mèo. Con mèo là của bác thợ mộc Harry McNish. (1) Vì nó cứ bám theo bác như một bà vợ hay ghen, các thủy thủ đặt tên nó là Mrs Chippy, “chippy” là từ chỉ thợ mộc. (2) Tới lúc họ phát hiện Mrs Chippy là một quý ông thì đã quá muộn để đổi tên.\n\nNó được yêu mến trên tàu. Nó đi được trên lan can mảnh như ngón tay trong khi sóng cao mười mét, và hay thong thả dạo trên nóc chuồng chó, vừa đủ ngoài (3) tầm với của chúng, để chọc tức chúng. Một đêm nó rơi (4) qua cửa sổ xuống biển băng giá. Viên sĩ quan trực nghe thấy và cho quay cả con tàu lại. Mrs Chippy (5) đã ở dưới nước mười phút, điều chẳng tốt lành gì cho nó, nhưng nó được vớt lên còn sống.\n\nKết cục của nó thật buồn. Con tàu bị băng nghiền nát, và thuyền trưởng quyết định không thể (6) giữ các con vật lại. McNish không bao giờ tha thứ cho ông. Bác mất ở New Zealand, nghèo khổ, và nhiều năm liền mộ bác không có bia. Giờ thì có rồi. Năm 2004, ai đó đặt thêm một con mèo to như thật (7) làm bằng đồng. Nó nằm trên mộ, (8) đúng nơi nó phải ở.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1410,8 +1408,8 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về cô thợ may sống sót ở Bắc Cực và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Her little boy had tuberculosis.\n• He had told them that the Arctic was a friendly place and that they could live by hunting.\n• could not get through the ice.\n• he never stopped to think how hard it is for women to take four men's place.\n• The newspapers wanted a heroine. Ada wanted her wages.",
-   "passage": "In September 1921 five people were landed on Wrangel Island, north of Siberia. Four were young men from Canada and the United States, sent to claim the island by an explorer who stayed at home himself. He had told them that the Arctic was a friendly place and that they could live by hunting, so they took food for only six months. The fifth was Ada Blackjack, an Inupiat woman of twenty-three. She could not hunt. She could sew and cook, and she had been promised fifty dollars a month, which she needed badly. Her little boy had tuberculosis, and she wanted to take him out of the children's home and pay for a doctor.\n\nThe first year was not too bad. But the ship that should have fetched them in the summer of 1922 could not get through the ice, and the animals had gone. In January three of the men set off across the frozen sea to find help. They were never seen again. Ada was left with the fourth, Lorne Knight, who was too ill to walk, and a cat called Vic.\n\nFor six months she was doctor, nurse, cook and hunter. She taught herself to set traps and, though she was terrified of guns, to shoot. Knight was often cruel to her. He told her that she was no good. She wrote in her diary that he never stopped to think how hard it is for women to take four men's place. In June he died. She was alone with Vic, the birds and the bears.\n\nShe did not lie down and wait. She built a platform above her bed so that she could see the bears coming, made a boat out of skins, and went on writing. When a ship appeared out of the fog in August, its crew found a small smiling woman in a coat of fur she had made herself. The newspapers wanted a heroine. Ada wanted her wages. She took her son to a hospital in Seattle, and he got well.",
-   "passageVi": "Tháng Chín năm 1921, năm người được thả lên đảo Wrangel, phía bắc Siberia. Bốn người là thanh niên Canada và Mỹ, được một nhà thám hiểm cử đi tuyên bố chủ quyền hòn đảo, còn bản thân ông ta thì ở nhà. Ông ta bảo họ rằng Bắc Cực là nơi thân thiện và họ có thể sống bằng săn bắn, nên họ chỉ mang thức ăn cho sáu tháng. Người thứ năm là Ada Blackjack, một phụ nữ Inupiat hai mươi ba tuổi. Cô không biết săn. Cô biết may vá và nấu ăn, và người ta hứa trả cô năm mươi đô la một tháng, khoản tiền cô rất cần. Con trai nhỏ của cô bị lao, và cô muốn đón cháu ra khỏi trại trẻ và có tiền trả bác sĩ.\n\nNăm đầu không đến nỗi nào. Nhưng con tàu đáng lẽ đón họ vào mùa hè năm 1922 không vượt qua được băng, và thú vật đã đi hết. Tháng Một, ba người đàn ông lên đường băng qua biển đóng băng để tìm người giúp. Không ai gặp lại họ nữa. Ada ở lại với người thứ tư, Lorne Knight, người quá yếu không đi nổi, và một con mèo tên Vic.\n\nSuốt sáu tháng, cô là bác sĩ, y tá, đầu bếp và thợ săn. Cô tự học đặt bẫy, và dù rất sợ súng, cô tự học bắn. Knight thường tàn nhẫn với cô. Anh ta bảo cô là đồ vô dụng. Cô viết trong nhật kí rằng anh ta chẳng bao giờ dừng lại nghĩ xem phụ nữ vất vả thế nào khi phải làm thay việc của bốn người đàn ông. Tháng Sáu anh ta chết. Cô còn lại một mình với Vic, lũ chim và đàn gấu.\n\nCô không nằm xuống chờ đợi. Cô dựng một cái bục phía trên giường để nhìn thấy gấu đến, làm một chiếc thuyền bằng da thú, và vẫn tiếp tục viết. Khi một con tàu hiện ra từ sương mù vào tháng Tám, thủy thủ đoàn thấy một người phụ nữ nhỏ bé tươi cười trong chiếc áo lông cô tự may. Báo chí muốn một nữ anh hùng. Ada muốn tiền công của mình. Cô đưa con trai đến bệnh viện ở Seattle, và cháu khỏi bệnh.",
+   "passage": "In September 1921 five people were landed on Wrangel Island, north of Siberia. Four were young men from Canada and the United States, sent to claim the island by an explorer who stayed at home himself. He had told them that the Arctic was a friendly place and that they could live by hunting, so they took food for only six months. The fifth was Ada Blackjack, an Inupiat woman of twenty-three. She could not hunt. She could sew and cook, and she had been promised fifty dollars a month, which she needed badly. Her little boy had tuberculosis, and she wanted to take him out of the children's home and pay for a doctor.\n\nThe first year was not too bad. But the ship that should have fetched them in the summer of 1922 could not get through the ice, and the animals had gone. In January three of the men set off across the frozen sea to find help. They were never seen again. Ada was left with the fourth, Lorne Knight, who was too ill to walk, and a cat called Vic.\n\nFor six months she was doctor, nurse, cook and hunter. She taught herself to set traps and, though she was terrified of guns, to shoot. Knight was often cruel to her. He told her that she was no good. She wrote in her diary that he never stopped to think how hard it is for women to take four men's place. In June he died. She was alone with Vic, the birds and the bears.\n\nShe did not lie down and wait. She built a platform above her shelter so that she could see the bears coming, made a boat out of skins, and went on writing. When a ship appeared out of the fog in August, its crew found a small smiling woman in a coat of fur she had made herself. The newspapers wanted a heroine. Ada wanted her wages. She took her son to a hospital in Seattle, and he got well.",
+   "passageVi": "Tháng Chín năm 1921, năm người được thả lên đảo Wrangel, phía bắc Siberia. Bốn người là thanh niên Canada và Mỹ, được một nhà thám hiểm cử đi tuyên bố chủ quyền hòn đảo, còn bản thân ông ta thì ở nhà. Ông ta bảo họ rằng Bắc Cực là nơi thân thiện và họ có thể sống bằng săn bắn, nên họ chỉ mang thức ăn cho sáu tháng. Người thứ năm là Ada Blackjack, một phụ nữ Inupiat hai mươi ba tuổi. Cô không biết săn. Cô biết may vá và nấu ăn, và người ta hứa trả cô năm mươi đô la một tháng, khoản tiền cô rất cần. Con trai nhỏ của cô bị lao, và cô muốn đón cháu ra khỏi trại trẻ và có tiền trả bác sĩ.\n\nNăm đầu không đến nỗi nào. Nhưng con tàu đáng lẽ đón họ vào mùa hè năm 1922 không vượt qua được băng, và thú vật đã đi hết. Tháng Một, ba người đàn ông lên đường băng qua biển đóng băng để tìm người giúp. Không ai gặp lại họ nữa. Ada ở lại với người thứ tư, Lorne Knight, người quá yếu không đi nổi, và một con mèo tên Vic.\n\nSuốt sáu tháng, cô là bác sĩ, y tá, đầu bếp và thợ săn. Cô tự học đặt bẫy, và dù rất sợ súng, cô tự học bắn. Knight thường tàn nhẫn với cô. Anh ta bảo cô là đồ vô dụng. Cô viết trong nhật kí rằng anh ta chẳng bao giờ dừng lại nghĩ xem phụ nữ vất vả thế nào khi phải làm thay việc của bốn người đàn ông. Tháng Sáu anh ta chết. Cô còn lại một mình với Vic, lũ chim và đàn gấu.\n\nCô không nằm xuống chờ đợi. Cô dựng một cái bục phía trên lều để nhìn thấy gấu đến, làm một chiếc thuyền bằng da thú, và vẫn tiếp tục viết. Khi một con tàu hiện ra từ sương mù vào tháng Tám, thủy thủ đoàn thấy một người phụ nữ nhỏ bé tươi cười trong chiếc áo lông cô tự may. Báo chí muốn một nữ anh hùng. Ada muốn tiền công của mình. Cô đưa con trai đến bệnh viện ở Seattle, và cháu khỏi bệnh.",
    "questions": [
     {
      "section": "Đọc hiểu",
@@ -1611,7 +1609,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): Something was scratching, very slowly, on the ___ side of the cloth.",
      "accepted": [
-      "other"
+      "other",
+      "far"
      ],
      "explanationVi": "On the other side: phía bên kia.",
      "whyCorrect": "Câu hoàn chỉnh: Something was scratching, very slowly, on the other side of the cloth.",
@@ -1637,7 +1636,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (5): ___ midnight I could not stand it any longer.",
      "accepted": [
-      "At"
+      "At",
+      "By",
+      "Around",
+      "After"
      ],
      "explanationVi": "At midnight: lúc nửa đêm.",
      "whyCorrect": "Câu hoàn chỉnh: At midnight I could not stand it any longer.",
@@ -1677,7 +1679,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (8): There was not ___ single star in the sky.",
      "accepted": [
-      "a"
+      "a",
+      "one"
      ],
      "explanationVi": "Not a single: không một … nào.",
      "whyCorrect": "Câu hoàn chỉnh: There was not a single star in the sky.",
@@ -1698,7 +1701,9 @@
      "type": "TEXT",
      "prompt": "Nobody saw the three men again. → The three men ___ again.",
      "accepted": [
-      "were never seen"
+      "were never seen",
+      "weren't seen",
+      "were not seen"
      ],
      "explanationVi": "Bị động quá khứ đơn.",
      "whyCorrect": "→ were never seen",
@@ -1714,7 +1719,8 @@
       "didn't know",
       "did not know",
       "hadn't known",
-      "had not known"
+      "had not known",
+      "had no idea"
      ],
      "explanationVi": "not know how to V.",
      "whyCorrect": "→ didn't know",
@@ -1731,7 +1737,8 @@
       "his cruelty",
       "him being cruel",
       "the fact that he was cruel",
-      "his cruel behaviour"
+      "his cruel behaviour",
+      "how cruel he was"
      ],
      "explanationVi": "in spite of + danh từ/V-ing.",
      "whyCorrect": "→ his being cruel",
@@ -1830,7 +1837,9 @@
       "all our food was",
       "all the food was",
       "all of our food had",
-      "all of the food had"
+      "all of the food had",
+      "all of our food was",
+      "all of the food was"
      ],
      "explanationVi": "all + N + had gone.",
      "whyCorrect": "→ all our food had",
@@ -1861,7 +1870,11 @@
      "accepted": [
       "kept her fear a secret",
       "kept her fear secret",
-      "kept it a secret that she was afraid"
+      "kept it a secret that she was afraid",
+      "kept it secret that she was afraid",
+      "kept her fear a secret from everyone",
+      "kept her fear secret from everyone",
+      "kept her fear a secret from everybody"
      ],
      "explanationVi": "keep sth (a) secret: giữ kín.",
      "whyCorrect": "→ kept her fear a secret",

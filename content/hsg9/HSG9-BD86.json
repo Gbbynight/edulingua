@@ -224,7 +224,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Price: £___",
+     "prompt": "Judith paid £___ for the puzzle",
      "accepted": [
       "14",
       "fourteen"
@@ -232,7 +232,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“I paid fourteen pounds”",
      "translationVi": "Giá: mười bốn bảng.",
-     "speakEn": "Price: £14"
+     "speakEn": "Judith paid £14 for the puzzle"
     },
     {
      "section": "Nghe điền từ",
@@ -242,7 +242,12 @@
      "accepted": [
       "5.30",
       "5:30",
-      "half past five"
+      "half past five",
+      "half-past five",
+      "five thirty",
+      "five-thirty",
+      "17:30",
+      "17.30"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“We're open until half past five today”",
@@ -308,7 +313,7 @@
      "prompt": "A brick made in 1958 still fits ___ bought yesterday.",
      "options": [
       "other",
-      "ones",
+      "them",
       "it",
       "one"
      ],
@@ -322,7 +327,7 @@
       },
       {
        "index": 1,
-       "why": "Cần số ít."
+       "why": "Them không có cụm phân từ theo sau bổ nghĩa."
       },
       {
        "index": 2,
@@ -661,7 +666,14 @@
      "explanationVi": "proud → proudly: một cách tự hào.",
      "whyCorrect": "Câu hoàn chỉnh: The boy told his father about his idea proudly.",
      "translationVi": "Cậu bé tự hào kể với bố về ý tưởng của mình.",
-     "speakEn": "The boy told his father about his idea proudly."
+     "speakEn": "The boy told his father about his idea proudly.",
+     "vocabulary": [
+      {
+       "term": "proudly",
+       "meaningVi": "một cách tự hào",
+       "note": "/ˈpraʊdli/"
+      }
+     ]
     },
     {
      "section": "Cấu tạo từ",
@@ -942,6 +954,7 @@
      "prompt": "He asked the children what [would they like] to build.",
      "accepted": [
       "they would like",
+      "they'd like",
       "they would like to",
       "they would like to build",
       "what they would like",
@@ -959,7 +972,25 @@
       "He asked the children what they would like",
       "He asked the children what they would like to",
       "He asked the children what they would like to build",
-      "He asked the children what they would like to build."
+      "He asked the children what they would like to build.",
+      "they'd like to",
+      "they'd like to build",
+      "what they'd like",
+      "what they'd like to",
+      "what they'd like to build",
+      "children what they'd like",
+      "children what they'd like to",
+      "children what they'd like to build",
+      "the children what they'd like",
+      "the children what they'd like to",
+      "the children what they'd like to build",
+      "asked the children what they'd like",
+      "asked the children what they'd like to",
+      "asked the children what they'd like to build",
+      "He asked the children what they'd like",
+      "He asked the children what they'd like to",
+      "He asked the children what they'd like to build",
+      "He asked the children what they'd like to build."
      ],
      "explanationVi": "Câu hỏi gián tiếp: S + V.",
      "whyCorrect": "Sửa: would they like → they would like. Câu đúng: He asked the children what they would like to build.",
@@ -1074,7 +1105,7 @@
   {
    "part": "READING",
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
-   "instructions": "Đọc bài về con thuyền đồ chơi vượt đại dương và chọn phương án đúng nhất cho mỗi chỗ trống.",
+   "instructions": "Đọc bài về những con vịt đồ chơi trôi trên đại dương và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Be to blame: có lỗi.\n• Apart from: ngoại trừ.\n• Of which: trong số đó.\n• On a grand scale.\n• Let sb know: báo cho biết.\n• Than expected: hơn dự kiến.\n• Freeze into: đóng băng vào.\n• Provided (that): miễn là.",
    "passage": "In January 1992 a ship was crossing the Pacific in a storm when twelve containers fell into the sea. One of them broke open, and out came 28,800 plastic bath toys: yellow ducks, red beavers, blue turtles and green frogs. Nobody was (1) ___. Nobody was very worried, either, (2) ___ a few children who waited for their ducks.\n\nTen months later the first ones arrived on a beach in Alaska. Curtis Ebbesmeyer, who studied currents, was delighted. When scientists want to follow the movement of the sea, they usually throw in about a thousand bottles, of (3) ___ perhaps twenty are ever seen again. Now somebody had done the experiment for him (4) ___ a grand scale. He asked people who walked along beaches to (5) ___ about every duck. They wrote from Alaska, from Japan and from Hawaii. Some of the toys had travelled round the North Pacific in three years, which was faster than (6) ___. Others had been frozen (7) ___ the Arctic ice.\n\nThe sun took their colour away. The yellow ducks are white now, and so are the red beavers, but the green frogs are still green. Collectors will pay a hundred dollars for a duck, (8) ___ it has been round the world.",
    "passageVi": "Tháng Giêng năm 1992, một con tàu đang vượt Thái Bình Dương trong cơn bão thì mười hai thùng hàng rơi xuống biển. Một thùng vỡ toang, và 28.800 món đồ chơi nhựa dùng khi tắm ùa ra: vịt vàng, hải ly đỏ, rùa xanh dương và ếch xanh lá. Chẳng ai (1) có lỗi. Cũng chẳng ai lo lắng lắm, (2) ngoại trừ vài đứa trẻ đang đợi con vịt của mình.\n\nMười tháng sau, những con đầu tiên dạt vào một bãi biển ở Alaska. Curtis Ebbesmeyer, người nghiên cứu hải lưu, mừng rỡ. Khi muốn theo dõi chuyển động của biển, các nhà khoa học thường thả khoảng một nghìn cái chai, (3) trong số đó có lẽ hai mươi chiếc được nhìn thấy lại. Nay có người đã làm thí nghiệm hộ ông (4) ở quy mô lớn. Ông nhờ những người đi dạo trên bãi biển (5) báo cho ông biết về từng con vịt. Họ viết thư từ Alaska, từ Nhật Bản và từ Hawaii. Vài món đồ chơi đã đi vòng quanh Bắc Thái Bình Dương trong ba năm, nhanh hơn (6) dự kiến. Những con khác bị đóng băng (7) vào lớp băng Bắc Cực.\n\nMặt trời lấy mất màu của chúng. Những con vịt vàng giờ đã trắng, hải ly đỏ cũng vậy, nhưng ếch xanh vẫn xanh. Người sưu tầm sẵn lòng trả một trăm đô la cho một con vịt, (8) miễn là nó đã đi vòng quanh thế giới.",
@@ -1534,7 +1565,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): Then she wrote everything down in a large book and told me to come back ___ a week.",
      "accepted": [
-      "in"
+      "in",
+      "after"
      ],
      "explanationVi": "In a week: một tuần nữa.",
      "whyCorrect": "Câu hoàn chỉnh: Then she wrote everything down in a large book and told me to come back in a week.",
@@ -1776,6 +1808,7 @@
      "prompt": "I prefer bricks to dolls. (RATHER) → I would ___ dolls.",
      "accepted": [
       "rather have bricks than",
+      "rather play with bricks than play with",
       "rather play with bricks than",
       "rather play with bricks than with"
      ],

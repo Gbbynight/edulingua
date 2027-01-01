@@ -9,7 +9,7 @@
   {
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
-   "instructions": "Em sẽ nghe Sophie kể với Mark về việc chuyển chiếc tủ lạnh lên căn hộ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "instructions": "Em sẽ nghe Sophie kể với Mark về việc chuyển chiếc tủ quần áo lên căn hộ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
    "summaryVi": "• move house: chuyển nhà.\n• lift: thang máy.\n• wardrobe: tủ quần áo.\n• rope: dây thừng.\n• balcony: ban công.",
    "transcript": "Mark: So how was moving day, Sophie? Are you in your new flat?\nSophie: I am. My wardrobe isn't.\nMark: What happened?\nSophie: It didn't fit into the lift. Then it didn't fit round the corner on the second floor. My brother said that we should pull it up from outside, with a rope, onto the balcony.\nMark: That sounds dangerous.\nSophie: It went very well, as far as the third floor. Then the rope got stuck. So it was hanging there, in front of Mrs Cole's window.\nMark: What did she say?\nSophie: She's ninety-one. She opened the window, opened the wardrobe and hung her coat in it.\nMark: And how did you get it down?\nSophie: We didn't. She asked if she could keep it. She'd been looking for one just like that since her husband died.\nMark: So you gave her your wardrobe?\nSophie: We swapped. I've got her sofa now. It came up in the lift, in one go, and there was a cat in it.",
    "maxPlays": 2,
@@ -112,7 +112,7 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "What did Mrs Cole do first?",
+     "prompt": "What did Mrs Cole do when she saw the wardrobe?",
      "options": [
       "She used the wardrobe.",
       "She called the police.",
@@ -136,8 +136,8 @@
        "why": "Không có chi tiết này."
       }
      ],
-     "translationVi": "Việc đầu tiên bà Cole làm là gì? – Bà dùng luôn chiếc tủ.",
-     "speakEn": "What did Mrs Cole do first? She used the wardrobe."
+     "translationVi": "Bà Cole làm gì khi thấy chiếc tủ? – Bà dùng luôn chiếc tủ.",
+     "speakEn": "What did Mrs Cole do when she saw the wardrobe? She used the wardrobe."
     },
     {
      "section": "Nghe hiểu",
@@ -185,7 +185,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Number of bikes: ___",
+     "prompt": "Diana needs ___ bikes",
      "accepted": [
       "three",
       "3"
@@ -193,7 +193,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Three. Two for adults and one for a child”",
      "translationVi": "Số xe đạp: ba.",
-     "speakEn": "Number of bikes: three"
+     "speakEn": "Diana needs three bikes"
     },
     {
      "section": "Nghe điền từ",
@@ -279,7 +279,7 @@
      "options": [
       "had walked",
       "have walked",
-      "were walked",
+      "walking",
       "walk"
      ],
      "correctIndex": 0,
@@ -292,7 +292,7 @@
       },
       {
        "index": 2,
-       "why": "Walk ở đây là chủ động."
+       "why": "Thiếu động từ chia thì."
       },
       {
        "index": 3,
@@ -985,6 +985,7 @@
      "prompt": "If only the statues [can] speak!",
      "accepted": [
       "could",
+      "would",
       "could speak",
       "statues could",
       "statues could speak",
@@ -994,7 +995,17 @@
       "only the statues could speak",
       "If only the statues could",
       "If only the statues could speak",
-      "If only the statues could speak!"
+      "If only the statues could speak!",
+      "would speak",
+      "statues would",
+      "statues would speak",
+      "the statues would",
+      "the statues would speak",
+      "only the statues would",
+      "only the statues would speak",
+      "If only the statues would",
+      "If only the statues would speak",
+      "If only the statues would speak!"
      ],
      "explanationVi": "If only + quá khứ: ước trái hiện tại.",
      "whyCorrect": "Sửa: can → could. Câu đúng: If only the statues could speak!",
@@ -1585,7 +1596,9 @@
      "prompt": "Chỗ trống (6): When Grandpa came home, he used to take off his cap and say (5) … for exactly ten minutes. ___ he put his hand on the left arm of the chair, and that meant that Dad could come and sit there.",
      "accepted": [
       "Then",
-      "Afterwards"
+      "Afterwards",
+      "Next",
+      "Finally"
      ],
      "explanationVi": "Rồi, sau đó.",
      "whyCorrect": "Câu hoàn chỉnh: When Grandpa came home, he used to take off his cap and say nothing for exactly ten minutes. Then he put his hand on the left arm of the chair, and that meant that Dad could come and sit there.",
@@ -1600,7 +1613,9 @@
      "accepted": [
       "first",
       "nearest",
-      "next"
+      "next",
+      "closest",
+      "only"
      ],
      "explanationVi": "Chiếc ghế đầu tiên, gần nhất.",
      "whyCorrect": "Câu hoàn chỉnh: I sat down in the first chair I saw, and closed my eyes.",
@@ -1651,7 +1666,10 @@
       "were not believed",
       "weren't believed by anybody",
       "were not believed by anybody",
-      "were believed by nobody"
+      "were believed by nobody",
+      "weren't believed by anyone",
+      "were not believed by anyone",
+      "were believed by no one"
      ],
      "explanationVi": "Bị động phủ định.",
      "whyCorrect": "→ weren't believed",
@@ -1784,7 +1802,9 @@
      "accepted": [
       "take pride in",
       "take great pride in",
-      "clearly take pride in"
+      "clearly take pride in",
+      "obviously take pride in",
+      "take a lot of pride in"
      ],
      "explanationVi": "take pride in: tự hào về.",
      "whyCorrect": "→ take pride in",

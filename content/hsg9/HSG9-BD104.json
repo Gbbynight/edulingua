@@ -267,7 +267,7 @@
    "part": "LANGUAGE",
    "title": "Bài 3. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• whether … or not: dù … hay không.\n• know if + hiện tại hoàn thành.\n• By the time + hiện tại → tương lai hoàn thành.\n• It takes sb + thời gian + to V.\n• can't be V3: bị động.\n• Suppose + quá khứ đơn: giả định.\n• nor + đảo ngữ: cũng không.\n• in the nick of time: vừa kịp lúc.\n• Tục ngữ: muộn còn hơn không.\n• time flies: thời gian trôi nhanh.\n• in the long run: về lâu dài.\n• Have you got the time? = Mấy giờ rồi?.",
+   "summaryVi": "Điểm cần nhớ:\n• whether … or not: dù … hay không.\n• know if + hiện tại hoàn thành.\n• By the time + hiện tại → tương lai hoàn thành.\n• It takes sb + thời gian + to V.\n• can't be V3: bị động.\n• Suppose + quá khứ đơn: giả định.\n• nor + đảo ngữ: cũng không.\n• for ages: lâu lắm rồi.\n• Tục ngữ: muộn còn hơn không.\n• time flies: thời gian trôi nhanh.\n• in the long run: về lâu dài.\n• Have you got the time? = Mấy giờ rồi?.",
    "questions": [
     {
      "section": "Ngữ pháp",
@@ -490,32 +490,32 @@
      "section": "Từ vựng",
      "skill": "Vocabulary",
      "type": "MCQ",
-     "prompt": "We arrived in the ___ of time. The train was just leaving.",
+     "prompt": "I haven't heard from her for ___. She must have moved.",
      "options": [
-      "cut",
-      "piece",
-      "nick",
-      "hit of"
+      "years of",
+      "times",
+      "ages",
+      "centuries of"
      ],
      "correctIndex": 2,
-     "explanationVi": "in the nick of time: vừa kịp lúc.",
-     "whyCorrect": "Đáp án đúng là “nick”: We arrived in the nick of time. The train was just leaving.",
+     "explanationVi": "for ages: lâu lắm rồi.",
+     "whyCorrect": "Đáp án đúng là “ages”: I haven't heard from her for ages. She must have moved.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sai thành ngữ."
+       "why": "Thừa of."
       },
       {
        "index": 1,
-       "why": "Sai thành ngữ."
+       "why": "Sai cụm từ."
       },
       {
        "index": 3,
        "why": "Thừa of."
       }
      ],
-     "translationVi": "Chúng tôi đến vừa kịp lúc. Tàu sắp chạy.",
-     "speakEn": "We arrived in the nick of time. The train was just leaving."
+     "translationVi": "Lâu lắm rồi mình không có tin cô ấy. Chắc cô ấy chuyển nhà rồi.",
+     "speakEn": "I haven't heard from her for ages. She must have moved."
     },
     {
      "section": "Từ vựng",
@@ -647,7 +647,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• simple → simplicity: sự đơn giản.\n• engine → engineer: kĩ sư.\n• patient → impatient: thiếu kiên nhẫn.\n• hard → hardly: hầu như không.\n• responsible → responsibility: trách nhiệm.\n• special → specially: riêng, đặc biệt.\n• sense → sensible: hợp lí.\n• distance → distant: xa xôi.",
+   "summaryVi": "Điểm cần nhớ:\n• simple → simplicity: sự đơn giản.\n• engine → engineer: kĩ sư.\n• patient → impatient: thiếu kiên nhẫn.\n• hard → hardly: hầu như không.\n• responsible → responsibility: trách nhiệm.\n• special → specially: riêng, đặc biệt.\n• sense → sensible: hợp lí.\n• long → length: độ dài.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -713,14 +713,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The bells will ___ play the same melody twice. (HARD)",
+     "prompt": "There is ___ anything in the clock worth stealing. (HARD)",
      "accepted": [
       "hardly"
      ],
      "explanationVi": "hard → hardly: hầu như không.",
-     "whyCorrect": "Câu hoàn chỉnh: The bells will hardly play the same melody twice.",
-     "translationVi": "Những quả chuông hầu như sẽ không chơi lại cùng một giai điệu.",
-     "speakEn": "The bells will hardly play the same melody twice.",
+     "whyCorrect": "Câu hoàn chỉnh: There is hardly anything in the clock worth stealing.",
+     "translationVi": "Trong chiếc đồng hồ hầu như không có gì đáng lấy trộm.",
+     "speakEn": "There is hardly anything in the clock worth stealing.",
      "vocabulary": [
       {
        "term": "hardly",
@@ -793,19 +793,19 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Nobody can say anything certain about the ___ future. (DISTANCE)",
+     "prompt": "It is hard to imagine such a ___ of time. (LONG)",
      "accepted": [
-      "distant"
+      "length"
      ],
-     "explanationVi": "distance → distant: xa xôi.",
-     "whyCorrect": "Câu hoàn chỉnh: Nobody can say anything certain about the distant future.",
-     "translationVi": "Không ai nói chắc được điều gì về tương lai xa xôi.",
-     "speakEn": "Nobody can say anything certain about the distant future.",
+     "explanationVi": "long → length: độ dài.",
+     "whyCorrect": "Câu hoàn chỉnh: It is hard to imagine such a length of time.",
+     "translationVi": "Khó mà hình dung một quãng thời gian dài đến thế.",
+     "speakEn": "It is hard to imagine such a length of time.",
      "vocabulary": [
       {
-       "term": "distant",
-       "meaningVi": "xa xôi",
-       "note": "/ˈdɪstənt/"
+       "term": "length",
+       "meaningVi": "độ dài",
+       "note": "/leŋθ/"
       }
      ]
     }
@@ -826,6 +826,7 @@
       "a",
       "per",
       "every",
+      "each",
       "a year",
       "once a",
       "once a year",
@@ -861,7 +862,19 @@
       "clock ticks only once every year",
       "The clock ticks only once every",
       "The clock ticks only once every year",
-      "The clock ticks only once every year."
+      "The clock ticks only once every year.",
+      "each year",
+      "once each",
+      "once each year",
+      "only once each",
+      "only once each year",
+      "ticks only once each",
+      "ticks only once each year",
+      "clock ticks only once each",
+      "clock ticks only once each year",
+      "The clock ticks only once each",
+      "The clock ticks only once each year",
+      "The clock ticks only once each year."
      ],
      "explanationVi": "once a year: mỗi năm một lần.",
      "whyCorrect": "Sửa: the → a. Câu đúng: The clock ticks only once a year.",
@@ -990,9 +1003,11 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "It is time we [start] thinking about our great-grandchildren.",
+     "prompt": "It is time we [will start] thinking about our great-grandchildren.",
      "accepted": [
       "started",
+      "start",
+      "should start",
       "started thinking",
       "started thinking about",
       "started thinking about our",
@@ -1017,10 +1032,60 @@
       "It is time we started thinking about",
       "It is time we started thinking about our",
       "It is time we started thinking about our great-grandchildren",
-      "It is time we started thinking about our great-grandchildren."
+      "It is time we started thinking about our great-grandchildren.",
+      "start thinking",
+      "start thinking about",
+      "start thinking about our",
+      "start thinking about our great-grandchildren",
+      "we start",
+      "we start thinking",
+      "we start thinking about",
+      "we start thinking about our",
+      "we start thinking about our great-grandchildren",
+      "time we start",
+      "time we start thinking",
+      "time we start thinking about",
+      "time we start thinking about our",
+      "time we start thinking about our great-grandchildren",
+      "is time we start",
+      "is time we start thinking",
+      "is time we start thinking about",
+      "is time we start thinking about our",
+      "is time we start thinking about our great-grandchildren",
+      "It is time we start",
+      "It is time we start thinking",
+      "It is time we start thinking about",
+      "It is time we start thinking about our",
+      "It is time we start thinking about our great-grandchildren",
+      "It is time we start thinking about our great-grandchildren.",
+      "should start thinking",
+      "should start thinking about",
+      "should start thinking about our",
+      "should start thinking about our great-grandchildren",
+      "we should start",
+      "we should start thinking",
+      "we should start thinking about",
+      "we should start thinking about our",
+      "we should start thinking about our great-grandchildren",
+      "time we should start",
+      "time we should start thinking",
+      "time we should start thinking about",
+      "time we should start thinking about our",
+      "time we should start thinking about our great-grandchildren",
+      "is time we should start",
+      "is time we should start thinking",
+      "is time we should start thinking about",
+      "is time we should start thinking about our",
+      "is time we should start thinking about our great-grandchildren",
+      "It is time we should start",
+      "It is time we should start thinking",
+      "It is time we should start thinking about",
+      "It is time we should start thinking about our",
+      "It is time we should start thinking about our great-grandchildren",
+      "It is time we should start thinking about our great-grandchildren."
      ],
      "explanationVi": "It is time + S + quá khứ đơn.",
-     "whyCorrect": "Sửa: start → started. Câu đúng: It is time we started thinking about our great-grandchildren.",
+     "whyCorrect": "Sửa: will start → started. Câu đúng: It is time we started thinking about our great-grandchildren.",
      "translationVi": "Đã đến lúc ta bắt đầu nghĩ đến chắt của mình.",
      "speakEn": "It is time we started thinking about our great-grandchildren."
     }
@@ -1299,7 +1364,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (7): Since the room was theirs, in a way, they behaved as they did ___ home.",
      "options": [
-      "in the",
+      "in",
       "on",
       "to",
       "at"
@@ -1310,7 +1375,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Thừa the."
+       "why": "Sai giới từ."
       },
       {
        "index": 1,
@@ -1526,9 +1591,9 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về bức thư gửi cho chính mình và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Đại từ phản thân.\n• In ten years: mười năm nữa.\n• On the stairs, at the window.\n• How are you?.\n• Bây giờ.\n• Could not feel.\n• Đại từ quan hệ.\n• Need to V: cần.",
+   "summaryVi": "Điểm cần nhớ:\n• Đại từ phản thân.\n• In ten years: mười năm nữa.\n• On the stairs: trên cầu thang.\n• How are you?.\n• Bây giờ.\n• Could not feel: không cảm thấy được.\n• Đại từ quan hệ.\n• Need to V: cần.",
    "passage": "In our last week at primary school we had to write a letter to (1) ___. Our teacher, Mrs Ly, collected the envelopes. “I shall post them (2) ___ ten years,” she said. We forgot about it, of course.\n\nMine came on a rainy day in March. I had just lost my job. I was sitting (3) ___ the stairs in my old coat when the postman gave it to me. The stamp was upside down. I knew the handwriting. It was mine, only rounder.\n\n“Dear me,” it said. “How (4) ___ you? I hope that you have a dog (5) ___. I hope you are not a dentist. Today I jumped off the high board. I was so afraid that I (6) ___ not feel my legs. But I thought, tomorrow I shall have done it.”\n\nI read the last sentence three times. On the back there was something else, in red ink. It was not from me. “You were the only one (7) ___ jumped,” Mrs Ly had written. “I thought that you might need (8) ___ know.”",
-   "passageVi": "Tuần cuối ở trường tiểu học, chúng tôi phải viết một lá thư cho (1) chính mình. Cô giáo chúng tôi, cô Ly, thu các phong bì lại. “Mười năm (2) nữa cô sẽ gửi,” cô nói. Tất nhiên là chúng tôi quên mất.\n\nThư của tôi đến vào một ngày mưa tháng Ba. Tôi vừa mất việc. Tôi đang ngồi (3) trên cầu thang trong chiếc áo khoác cũ thì người đưa thư đưa nó cho tôi. Con tem dán ngược. Tôi nhận ra nét chữ. Đó là chữ của tôi, chỉ tròn hơn.\n\n“Tôi thân mến,” thư viết. “Bạn (4) khỏe không? Tôi hi vọng (5) giờ bạn đã có một con chó. Tôi hi vọng bạn không làm nha sĩ. Hôm nay tôi đã nhảy từ cầu cao xuống. Tôi sợ đến mức (6) không cảm thấy chân mình nữa. Nhưng tôi nghĩ, ngày mai thì mình đã làm được rồi.”\n\nTôi đọc câu cuối ba lần. Ở mặt sau còn có gì đó viết bằng mực đỏ. Không phải của tôi. “Em là người duy nhất (7) đã nhảy,” cô Ly viết. “Cô nghĩ có thể em sẽ (8) cần biết điều đó.”",
+   "passageVi": "Tuần cuối ở trường tiểu học, chúng tôi phải viết một lá thư cho (1) chính mình. Cô giáo chúng tôi, cô Ly, thu các phong bì lại. “Mười năm (2) nữa cô sẽ gửi,” cô nói. Tất nhiên là chúng tôi quên mất.\n\nThư của tôi đến vào một ngày mưa tháng Ba. Tôi vừa mất việc. Tôi đang ngồi (3) trên cầu thang trong chiếc áo khoác cũ thì người đưa thư đưa nó cho tôi. Con tem dán ngược. Tôi nhận ra nét chữ. Đó là chữ của tôi, chỉ tròn hơn.\n\n“Tôi thân mến,” thư viết. “Bạn (4) khỏe không? Tôi hi vọng (5) giờ bạn đã có một con chó. Tôi hi vọng bạn không làm nha sĩ. Hôm nay tôi đã nhảy từ cầu nhảy cao xuống. Tôi sợ đến mức (6) không cảm thấy chân mình nữa. Nhưng tôi nghĩ, ngày mai thì mình đã làm được rồi.”\n\nTôi đọc câu cuối ba lần. Ở mặt sau còn có gì đó viết bằng mực đỏ. Không phải của tôi. “Em là người duy nhất (7) đã nhảy,” cô Ly viết. “Cô nghĩ có thể em sẽ (8) cần biết điều đó.”",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1562,10 +1627,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): I was sitting ___ the stairs in my old coat when the postman gave it to me.",
      "accepted": [
-      "on",
-      "at"
+      "on"
      ],
-     "explanationVi": "On the stairs, at the window.",
+     "explanationVi": "On the stairs: trên cầu thang.",
      "whyCorrect": "Câu hoàn chỉnh: I was sitting on the stairs in my old coat when the postman gave it to me.",
      "translationVi": "Tôi đang ngồi trên cầu thang trong chiếc áo khoác cũ thì người đưa thư đưa nó cho tôi.",
      "speakEn": "I was sitting on the stairs in my old coat when the postman gave it to me."
@@ -1590,7 +1654,7 @@
      "prompt": "Chỗ trống (5): I hope that you have a dog ___.",
      "accepted": [
       "now",
-      "by now"
+      "already"
      ],
      "explanationVi": "Bây giờ.",
      "whyCorrect": "Câu hoàn chỉnh: I hope that you have a dog now.",
@@ -1603,9 +1667,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (6): I was so afraid that I ___ not feel my legs.",
      "accepted": [
-      "could"
+      "could",
+      "did"
      ],
-     "explanationVi": "Could not feel.",
+     "explanationVi": "Could not feel: không cảm thấy được.",
      "whyCorrect": "Câu hoàn chỉnh: I was so afraid that I could not feel my legs.",
      "translationVi": "Tôi sợ đến mức không cảm thấy chân mình nữa.",
      "speakEn": "I was so afraid that I could not feel my legs."
@@ -1722,7 +1787,9 @@
      "type": "TEXT",
      "prompt": "The stairs are so dark that you need a lamp. → The stairs are too dark to climb ___ a lamp.",
      "accepted": [
-      "without"
+      "without",
+      "without using",
+      "without having"
      ],
      "explanationVi": "without + danh từ: nếu không có.",
      "whyCorrect": "→ without",
@@ -1760,7 +1827,12 @@
       "there is still time",
       "there's still time",
       "we still have time",
-      "we still have the time"
+      "we still have the time",
+      "there is time",
+      "there's time",
+      "we have time",
+      "we have the time",
+      "we've still got time"
      ],
      "explanationVi": "while there is still time: khi còn kịp.",
      "whyCorrect": "→ there is still time",
@@ -1776,7 +1848,11 @@
       "unlikely that anybody",
       "unlikely that anyone",
       "unlikely anybody",
-      "unlikely anyone"
+      "unlikely anyone",
+      "unlikely that somebody",
+      "unlikely that someone",
+      "unlikely somebody",
+      "unlikely someone"
      ],
      "explanationVi": "it is unlikely that.",
      "whyCorrect": "→ unlikely that anybody",
@@ -1791,7 +1867,9 @@
      "accepted": [
       "runs without electricity",
       "runs without any electricity",
-      "runs without using electricity"
+      "runs without using electricity",
+      "runs without needing electricity",
+      "runs without needing any electricity"
      ],
      "explanationVi": "run without: chạy không cần.",
      "whyCorrect": "→ runs without electricity",

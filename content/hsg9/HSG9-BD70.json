@@ -795,14 +795,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The judges treated the old carpenter very ___. (FAIR)",
+     "prompt": "The judges treated the old carpenter very ___, so he complained to the king. (FAIR)",
      "accepted": [
       "unfairly"
      ],
      "explanationVi": "fair → unfairly: một cách bất công.",
-     "whyCorrect": "Câu hoàn chỉnh: The judges treated the old carpenter very unfairly.",
-     "translationVi": "Ban giám khảo đối xử rất bất công với ông thợ mộc già.",
-     "speakEn": "The judges treated the old carpenter very unfairly.",
+     "whyCorrect": "Câu hoàn chỉnh: The judges treated the old carpenter very unfairly, so he complained to the king.",
+     "translationVi": "Ban giám khảo đối xử rất bất công với ông thợ mộc già, nên ông than phiền với nhà vua.",
+     "speakEn": "The judges treated the old carpenter very unfairly, so he complained to the king.",
      "vocabulary": [
       {
        "term": "unfairly",
@@ -1142,8 +1142,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về con đường mà ong kiến mở ra và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• A little more: thêm một chút.\n• So: vì vậy.\n• Been + V3.\n• Tính từ trước danh từ: tưởng tượng.\n• Worked + trạng từ.\n• Though cuối mệnh đề: tuy vậy.\n• Until: cho tới khi.\n• Thay cho certain people → whom.",
-   "passage": "Ants are almost blind, but they seldom get lost. An ant that has found food walks home and leaves a thin line of scent on the ground. The others follow it, and since each of them adds a little (1) ___ scent, the line grows stronger. If two roads lead to the same piece of cake, the shorter one wins. The ants on it come back sooner, (2) ___ it is used more often and smells better. Nobody has given an order. The road has simply been (3) ___ by thousands of small feet.\n\nIn the 1990s some engineers began to copy this idea. They sent (4) ___ ants through a computer to find the best way for lorries and telephone calls. It worked surprisingly (5) ___.\n\nAnts do make one terrible mistake, (6) ___. If the line by accident forms a circle, each ant follows the one in front, and they walk round and round (7) ___ they are too tired to go on. An American scientist once saw such a circle in the jungle. It was hundreds of metres long. He wrote that he had thought of certain people he knew, but he was too polite to say (8) ___.",
-   "passageVi": "Kiến gần như mù, nhưng hiếm khi lạc. Con kiến nào tìm được thức ăn sẽ đi về tổ và để lại trên mặt đất một vệt mùi mảnh. Những con khác đi theo, và vì mỗi con thêm vào (1) một chút mùi nữa, vệt ấy ngày càng đậm. Nếu hai con đường cùng dẫn tới một mẩu bánh, con đường ngắn hơn sẽ thắng. Kiến đi đường ấy quay về sớm hơn, (2) vì vậy nó được dùng nhiều hơn và thơm hơn. Chẳng ai ra lệnh cả. Con đường đơn giản là (3) được chọn bởi hàng nghìn bàn chân bé nhỏ.\n\nNhững năm 1990, một số kĩ sư bắt đầu bắt chước ý tưởng này. Họ thả những con kiến (4) tưởng tượng vào máy tính để tìm đường tốt nhất cho xe tải và các cuộc điện thoại. Nó hiệu quả (5) đến bất ngờ.\n\n(6) Tuy vậy, kiến có mắc một sai lầm khủng khiếp. Nếu vệt mùi tình cờ khép thành vòng tròn, con nào cũng đi theo con phía trước, và chúng cứ đi vòng vòng (7) cho tới khi kiệt sức không đi nổi nữa. Một nhà khoa học Mỹ từng thấy một vòng như vậy trong rừng. Nó dài hàng trăm mét. Ông viết rằng ông đã nghĩ tới vài người mình quen, nhưng ông quá lịch sự nên không nói (8) là ai.",
+   "passage": "Ants are almost blind, but they seldom get lost. An ant that has found food walks home and leaves a thin line of scent on the ground. The others follow it, and since each of them adds a little (1) ___ scent, the line grows stronger. If two roads lead to the same piece of cake, the shorter one wins. The ants on it come back sooner, (2) ___ it is used more often and smells better. Nobody has given an order. The road has simply been (3) ___ by thousands of small feet.\n\nIn the 1990s some engineers began to copy this idea. They sent (4) ___ ants through a computer to find the best way for lorries and telephone calls. It worked surprisingly (5) ___.\n\nAnts do make one terrible mistake, (6) ___. If the line by accident forms a circle, each ant follows the one in front, and they walk round and round (7) ___ they are too tired to go on. An American scientist once saw such a circle in the jungle. It was hundreds of metres long. It reminds me of certain people I know, but I am too polite to say (8) ___.",
+   "passageVi": "Kiến gần như mù, nhưng hiếm khi lạc. Con kiến nào tìm được thức ăn sẽ đi về tổ và để lại trên mặt đất một vệt mùi mảnh. Những con khác đi theo, và vì mỗi con thêm vào (1) một chút mùi nữa, vệt ấy ngày càng đậm. Nếu hai con đường cùng dẫn tới một mẩu bánh, con đường ngắn hơn sẽ thắng. Kiến đi đường ấy quay về sớm hơn, (2) vì vậy nó được dùng nhiều hơn và thơm hơn. Chẳng ai ra lệnh cả. Con đường đơn giản là (3) được chọn bởi hàng nghìn bàn chân bé nhỏ.\n\nNhững năm 1990, một số kĩ sư bắt đầu bắt chước ý tưởng này. Họ thả những con kiến (4) tưởng tượng vào máy tính để tìm đường tốt nhất cho xe tải và các cuộc điện thoại. Nó hiệu quả (5) đến bất ngờ.\n\n(6) Tuy vậy, kiến có mắc một sai lầm khủng khiếp. Nếu vệt mùi tình cờ khép thành vòng tròn, con nào cũng đi theo con phía trước, và chúng cứ đi vòng vòng (7) cho tới khi kiệt sức không đi nổi nữa. Một nhà khoa học Mỹ từng thấy một vòng như vậy trong rừng. Nó dài hàng trăm mét. Nó làm tôi nhớ tới vài người mình quen, nhưng tôi quá lịch sự nên không nói (8) là ai.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1366,20 +1366,20 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (8): He wrote that he had thought of certain people he knew, but he was too polite to say ___.",
+     "prompt": "Chỗ trống (8): It reminds me of certain people I know, but I am too polite to say ___.",
      "options": [
-      "which",
+      "whoever",
       "whom",
       "whose",
-      "that"
+      "them"
      ],
      "correctIndex": 1,
      "explanationVi": "Thay cho certain people → whom.",
-     "whyCorrect": "Câu hoàn chỉnh: He wrote that he had thought of certain people he knew, but he was too polite to say whom.",
+     "whyCorrect": "Câu hoàn chỉnh: It reminds me of certain people I know, but I am too polite to say whom.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Which không chỉ người."
+       "why": "Whoever là bất cứ ai, sai nghĩa."
       },
       {
        "index": 2,
@@ -1387,11 +1387,11 @@
       },
       {
        "index": 3,
-       "why": "That không đứng cuối như vậy."
+       "why": "Cần từ để hỏi."
       }
      ],
-     "translationVi": "Ông viết rằng ông đã nghĩ tới vài người mình quen, nhưng ông quá lịch sự nên không nói là ai.",
-     "speakEn": "He wrote that he had thought of certain people he knew, but he was too polite to say whom."
+     "translationVi": "Nó làm tôi nhớ tới vài người mình quen, nhưng tôi quá lịch sự nên không nói là ai.",
+     "speakEn": "It reminds me of certain people I know, but I am too polite to say whom."
     }
    ]
   },
@@ -1400,8 +1400,8 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về người thợ mộc và chiếc đồng hồ đi biển và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• you had to know the time at home and compare it with the time on board.\n• were sure that the answer must lie in the sky.\n• But Harrison could see only its faults.\n• not a big clock at all but a watch, which you could hold in your hand.\n• could not believe that a carpenter had beaten them.",
-   "passage": "In October 1707 four British warships ran onto the rocks near the Isles of Scilly, and about fourteen hundred men were drowned. The admiral had thought that he was somewhere else. Sailors in those days could work out from the sun how far north or south they were, but not how far east or west. For that you had to know the time at home and compare it with the time on board, and no clock in the world could keep time on a rolling ship. It was too hot, then too cold, and always wet.\n\nIn 1714 Parliament offered a prize of twenty thousand pounds, several million in today's money, to anyone who could solve the problem. The great scientists, Newton among them, were sure that the answer must lie in the sky. The prize brought them some very odd letters, and they stopped reading most of them.\n\nJohn Harrison was a carpenter from a village in the north. He had taught himself to build clocks, and made some of them out of wood. He spent six years on his first sea clock, which weighed as much as a man and looked like a brass insect. It worked. But Harrison could see only its faults, so he asked for a little money to build a better one. The third took him nineteen years. Then he changed his mind completely. His fourth was not a big clock at all but a watch, which you could hold in your hand. On a voyage to Jamaica in 1761 it lost five seconds.\n\nHe had won, but the judges, who were astronomers, could not believe that a carpenter had beaten them. They asked for another test, and then another, and took his watches away to examine them. In the end Harrison's son wrote to the king. George III tried one of the watches himself for ten weeks. “By God, Harrison,” he is supposed to have said, “I will see you righted!” The old man got his money in 1773. He was eighty.",
-   "passageVi": "Tháng Mười năm 1707, bốn tàu chiến Anh lao vào đá ngầm gần quần đảo Scilly, và khoảng một nghìn bốn trăm người chết đuối. Vị đô đốc đã nghĩ mình đang ở chỗ khác. Thủy thủ thời ấy có thể nhìn mặt trời mà tính ra mình ở xa về phía bắc hay nam bao nhiêu, nhưng không biết xa về phía đông hay tây bao nhiêu. Muốn thế phải biết giờ ở quê nhà và so với giờ trên tàu, mà không chiếc đồng hồ nào trên đời chạy đúng trên một con tàu tròng trành. Lúc thì quá nóng, lúc thì quá lạnh, và luôn ẩm ướt.\n\nNăm 1714, Quốc hội treo giải hai mươi nghìn bảng, bằng vài triệu bảng ngày nay, cho ai giải được vấn đề. Các nhà khoa học lớn, trong đó có Newton, tin chắc câu trả lời phải nằm trên bầu trời. Giải thưởng đem đến cho họ những lá thư rất kì quặc, và họ thôi không đọc phần lớn số đó nữa.\n\nJohn Harrison là thợ mộc ở một ngôi làng miền bắc. Ông tự học làm đồng hồ, và làm vài chiếc bằng gỗ. Ông mất sáu năm cho chiếc đồng hồ đi biển đầu tiên, nặng bằng một người và trông như con côn trùng bằng đồng. Nó chạy tốt. Nhưng Harrison chỉ thấy khuyết điểm của nó, nên ông xin một ít tiền để làm chiếc tốt hơn. Chiếc thứ ba tốn của ông mười chín năm. Rồi ông đổi hẳn ý. Chiếc thứ tư hoàn toàn không phải đồng hồ lớn mà là đồng hồ bỏ túi, có thể cầm trong tay. Trong chuyến đi Jamaica năm 1761, nó chậm năm giây.\n\nÔng đã thắng, nhưng các giám khảo, vốn là nhà thiên văn, không thể tin một người thợ mộc lại hơn họ. Họ đòi thử thêm lần nữa, rồi lần nữa, và lấy đồng hồ của ông đi để kiểm tra. Cuối cùng con trai Harrison viết thư cho nhà vua. George III tự mình thử một chiếc trong mười tuần. Người ta kể rằng ông nói: “Có Chúa chứng giám, Harrison, ta sẽ đòi lại công bằng cho ông!” Ông già nhận được tiền năm 1773. Ông tám mươi tuổi.",
+   "passage": "In October 1707 four British warships ran onto the rocks near the Isles of Scilly, and about fourteen hundred men were drowned. The admiral had thought that he was somewhere else. Sailors in those days could work out from the sun how far north or south they were, but not how far east or west. For that you had to know the time at home and compare it with the time on board, and no clock in the world could keep time on a rolling ship. It was too hot, then too cold, and always wet.\n\nIn 1714 Parliament offered a prize of twenty thousand pounds, several million in today's money, to anyone who could solve the problem. The great scientists, Newton among them, were sure that the answer must lie in the sky. The prize brought them some very odd letters, and they stopped reading most of them.\n\nJohn Harrison was a carpenter from a village in the north. He had taught himself to build clocks, and made some of them out of wood. He spent six years on his first sea clock, which weighed thirty-four kilos and looked like a brass insect. It worked. But Harrison could see only its faults, so he asked for a little money to build a better one. The third took him nineteen years. Then he changed his mind completely. His fourth was not a big clock at all but a watch, which you could hold in your hand. On a voyage to Jamaica in 1761 it lost five seconds.\n\nHe had won, but the judges, some of whom were astronomers, could not believe that a carpenter had beaten them. They asked for another test, and then another, and took his watches away to examine them. In the end Harrison's son wrote to the king. George III tried one of the watches himself for ten weeks. “By God, Harrison,” he is supposed to have said, “I will see you righted!” The old man got his money in 1773. He was eighty.",
+   "passageVi": "Tháng Mười năm 1707, bốn tàu chiến Anh lao vào đá ngầm gần quần đảo Scilly, và khoảng một nghìn bốn trăm người chết đuối. Vị đô đốc đã nghĩ mình đang ở chỗ khác. Thủy thủ thời ấy có thể nhìn mặt trời mà tính ra mình ở xa về phía bắc hay nam bao nhiêu, nhưng không biết xa về phía đông hay tây bao nhiêu. Muốn thế phải biết giờ ở quê nhà và so với giờ trên tàu, mà không chiếc đồng hồ nào trên đời chạy đúng trên một con tàu tròng trành. Lúc thì quá nóng, lúc thì quá lạnh, và luôn ẩm ướt.\n\nNăm 1714, Quốc hội treo giải hai mươi nghìn bảng, bằng vài triệu bảng ngày nay, cho ai giải được vấn đề. Các nhà khoa học lớn, trong đó có Newton, tin chắc câu trả lời phải nằm trên bầu trời. Giải thưởng đem đến cho họ những lá thư rất kì quặc, và họ thôi không đọc phần lớn số đó nữa.\n\nJohn Harrison là thợ mộc ở một ngôi làng miền bắc. Ông tự học làm đồng hồ, và làm vài chiếc bằng gỗ. Ông mất sáu năm cho chiếc đồng hồ đi biển đầu tiên, nặng ba mươi tư cân và trông như con côn trùng bằng đồng. Nó chạy tốt. Nhưng Harrison chỉ thấy khuyết điểm của nó, nên ông xin một ít tiền để làm chiếc tốt hơn. Chiếc thứ ba tốn của ông mười chín năm. Rồi ông đổi hẳn ý. Chiếc thứ tư hoàn toàn không phải đồng hồ lớn mà là đồng hồ bỏ túi, có thể cầm trong tay. Trong chuyến đi Jamaica năm 1761, nó chậm năm giây.\n\nÔng đã thắng, nhưng các giám khảo, trong đó có những nhà thiên văn, không thể tin một người thợ mộc lại hơn họ. Họ đòi thử thêm lần nữa, rồi lần nữa, và lấy đồng hồ của ông đi để kiểm tra. Cuối cùng con trai Harrison viết thư cho nhà vua. George III tự mình thử một chiếc trong mười tuần. Người ta kể rằng ông nói: “Có Chúa chứng giám, Harrison, ta sẽ đòi lại công bằng cho ông!” Ông già nhận được tiền năm 1773. Ông tám mươi tuổi.",
    "questions": [
     {
      "section": "Đọc hiểu",
@@ -1564,7 +1564,7 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về cái la bàn của chú và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Take … from/out of: lấy ra.\n• Then: rồi.\n• Do as sb says: làm theo lời ai.\n• Get lost: lạc đường.\n• When I passed: khi tôi thi đỗ.\n• On a ship: trên tàu.\n• Point to: chỉ về phía.\n• Wherever: bất cứ nơi nào.",
+   "summaryVi": "Điểm cần nhớ:\n• Take … from: lấy ra từ.\n• Then: rồi.\n• Do as sb says: làm theo lời ai.\n• Get lost: lạc đường.\n• When I passed: khi tôi thi đỗ.\n• On a ship: trên tàu.\n• Point to: chỉ về phía.\n• Wherever: bất cứ nơi nào.",
    "passage": "Uncle Hoa was a lorry driver for thirty-one years, and he never used a map. When people asked him how he found his way, he took a small compass (1) ___ his shirt pocket and winked.\n\nI loved that compass. On long trips I was allowed to hold it. The red needle trembled and (2) ___ stood still, and I shouted “Left!” or “Straight on!”, and he always (3) ___ as I said. We never once got (4) ___.\n\nHe gave it to me (5) ___ I passed my driving test. I was so happy that I showed it to a friend who works (6) ___ a ship. He turned it round in his hand and looked at me strangely. “This needle points (7) ___ the door,” he said. “It would point to the door (8) ___ you stood. It must have been broken for years.”\n\nI phoned my uncle that evening. He laughed so much that he had to put the phone down. “You were such a serious little boy,” he said. “I knew the road. But you needed a job.”",
    "passageVi": "Chú Hòa lái xe tải ba mươi mốt năm và chưa bao giờ dùng bản đồ. Khi người ta hỏi chú tìm đường thế nào, chú lấy (1) từ túi áo sơ mi ra một chiếc la bàn nhỏ và nháy mắt.\n\nTôi mê chiếc la bàn đó. Những chuyến đi xa, tôi được phép cầm nó. Cây kim đỏ run run (2) rồi đứng yên, và tôi hét “Rẽ trái!” hoặc “Đi thẳng!”, và lúc nào chú cũng (3) làm theo lời tôi. Chúng tôi chưa một lần nào (4) lạc đường.\n\nChú tặng nó cho tôi (5) khi tôi thi đỗ bằng lái. Tôi vui đến mức đem khoe một người bạn làm việc (6) trên tàu biển. Anh xoay nó trong tay rồi nhìn tôi lạ lùng. “Cây kim này chỉ (7) về phía cửa,” anh nói. “Cậu đứng (8) bất cứ đâu nó cũng chỉ về phía cửa. Chắc nó hỏng nhiều năm rồi.”\n\nTối đó tôi gọi cho chú. Chú cười đến mức phải đặt điện thoại xuống. “Hồi bé cháu nghiêm túc lắm,” chú nói. “Chú thuộc đường mà. Nhưng cháu cần có việc để làm.”",
    "questions": [
@@ -1574,10 +1574,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): When people asked him how he found his way, he took a small compass ___ his shirt pocket and winked.",
      "accepted": [
-      "from",
-      "out"
+      "from"
      ],
-     "explanationVi": "Take … from/out of: lấy ra.",
+     "explanationVi": "Take … from: lấy ra từ.",
      "whyCorrect": "Câu hoàn chỉnh: When people asked him how he found his way, he took a small compass from his shirt pocket and winked.",
      "translationVi": "Khi người ta hỏi chú tìm đường thế nào, chú lấy từ túi áo sơ mi ra một chiếc la bàn nhỏ và nháy mắt.",
      "speakEn": "When people asked him how he found his way, he took a small compass from his shirt pocket and winked."
@@ -1589,7 +1588,9 @@
      "prompt": "Chỗ trống (2): The red needle trembled and ___ stood still, and I shouted “Left!” or “Straight on!”, and he always (3) … as I said.",
      "accepted": [
       "then",
-      "always"
+      "always",
+      "finally",
+      "eventually"
      ],
      "explanationVi": "Then: rồi.",
      "whyCorrect": "Câu hoàn chỉnh: The red needle trembled and then stood still, and I shouted “Left!” or “Straight on!”, and he always did as I said.",
@@ -1628,7 +1629,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (5): He gave it to me ___ I passed my driving test.",
      "accepted": [
-      "when"
+      "when",
+      "after",
+      "once"
      ],
      "explanationVi": "When I passed: khi tôi thi đỗ.",
      "whyCorrect": "Câu hoàn chỉnh: He gave it to me when I passed my driving test.",
@@ -1657,7 +1660,8 @@
      "accepted": [
       "to",
       "towards",
-      "toward"
+      "toward",
+      "at"
      ],
      "explanationVi": "Point to: chỉ về phía.",
      "whyCorrect": "Câu hoàn chỉnh: “This needle points to the door,” he said.",
@@ -1693,7 +1697,11 @@
      "prompt": "The judges refused to give him the prize. → He ___ the prize by the judges.",
      "accepted": [
       "wasn't given",
-      "was not given"
+      "was not given",
+      "was refused",
+      "was denied",
+      "wasn't awarded",
+      "was not awarded"
      ],
      "explanationVi": "Bị động với hai tân ngữ.",
      "whyCorrect": "→ wasn't given",
@@ -1837,7 +1845,9 @@
      "prompt": "We were lost, but we stayed calm. (THOUGH) → We stayed calm ___ lost.",
      "accepted": [
       "even though we were",
-      "though we were"
+      "though we were",
+      "though",
+      "even though"
      ],
      "explanationVi": "even though + mệnh đề.",
      "whyCorrect": "→ even though we were",

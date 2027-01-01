@@ -225,7 +225,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Price: £___",
+     "prompt": "Price of the wedding cards: £___",
      "accepted": [
       "65",
       "sixty-five"
@@ -233,7 +233,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“That'll be sixty-five pounds”",
      "translationVi": "Giá: sáu mươi lăm bảng.",
-     "speakEn": "Price: £65"
+     "speakEn": "Price of the wedding cards: £65"
     },
     {
      "section": "Nghe điền từ",
@@ -268,7 +268,7 @@
    "part": "LANGUAGE",
    "title": "Bài 3. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• , which thay cho cả mệnh đề.\n• Bị động với could.\n• all of which: mệnh đề quan hệ.\n• however + adj: dù … đến đâu.\n• forget to V: quên phải làm.\n• would rather + S + quá khứ đơn.\n• what … meant: nghĩa là gì.\n• Tục ngữ: một bức tranh đáng giá ngàn lời.\n• don't get me wrong: đừng hiểu lầm mình.\n• Tục ngữ: việc làm hơn lời nói.\n• put sb in the picture: cho ai biết tình hình.\n• Trả lời câu hỏi đã nhận tin chưa.",
+   "summaryVi": "Điểm cần nhớ:\n• , which thay cho cả mệnh đề.\n• Bị động với could.\n• all of which: mệnh đề quan hệ.\n• however + adj: dù … đến đâu.\n• forget to V: quên phải làm.\n• would rather + S + quá khứ đơn.\n• what … meant: nghĩa là gì.\n• hit the nail on the head: nói trúng phóc.\n• don't get me wrong: đừng hiểu lầm mình.\n• Tục ngữ: việc làm hơn lời nói.\n• put sb in the picture: cho ai biết tình hình.\n• Trả lời câu hỏi đã nhận tin chưa.",
    "questions": [
     {
      "section": "Ngữ pháp",
@@ -367,7 +367,7 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "The museum bought the pictures, ___ small they are.",
+     "prompt": "The museum collects pictures like these, ___ small they are.",
      "options": [
       "whatever",
       "how",
@@ -376,7 +376,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "however + adj: dù … đến đâu.",
-     "whyCorrect": "Đáp án đúng là “however”: The museum bought the pictures, however small they are.",
+     "whyCorrect": "Đáp án đúng là “however”: The museum collects pictures like these, however small they are.",
      "wrongOptions": [
       {
        "index": 0,
@@ -391,8 +391,8 @@
        "why": "Although + S + V."
       }
      ],
-     "translationVi": "Bảo tàng đã mua những bức hình, dù chúng nhỏ đến đâu.",
-     "speakEn": "The museum bought the pictures, however small they are."
+     "translationVi": "Bảo tàng sưu tầm những bức hình như thế, dù chúng nhỏ đến đâu.",
+     "speakEn": "The museum collects pictures like these, however small they are."
     },
     {
      "section": "Ngữ pháp",
@@ -431,7 +431,7 @@
      "type": "MCQ",
      "prompt": "He would rather his children ___ letters now and then.",
      "options": [
-      "write",
+      "writing",
       "to write",
       "wrote",
       "have written"
@@ -491,32 +491,32 @@
      "section": "Từ vựng",
      "skill": "Vocabulary",
      "type": "MCQ",
-     "prompt": "A picture is worth a thousand ___.",
+     "prompt": "You've hit the nail on the ___. That's exactly what I meant.",
      "options": [
-      "letters",
-      "books",
-      "words",
-      "sentences of"
+      "nose",
+      "foot of",
+      "head",
+      "top of"
      ],
      "correctIndex": 2,
-     "explanationVi": "Tục ngữ: một bức tranh đáng giá ngàn lời.",
-     "whyCorrect": "Đáp án đúng là “words”: A picture is worth a thousand words.",
+     "explanationVi": "hit the nail on the head: nói trúng phóc.",
+     "whyCorrect": "Đáp án đúng là “head”: You've hit the nail on the head. That's exactly what I meant.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sai tục ngữ."
+       "why": "Sai thành ngữ."
       },
       {
        "index": 1,
-       "why": "Sai tục ngữ."
+       "why": "Thừa of."
       },
       {
        "index": 3,
        "why": "Thừa of."
       }
      ],
-     "translationVi": "Một bức tranh đáng giá ngàn lời.",
-     "speakEn": "A picture is worth a thousand words."
+     "translationVi": "Bạn nói trúng phóc. Đó chính là ý mình.",
+     "speakEn": "You've hit the nail on the head. That's exactly what I meant."
     },
     {
      "section": "Từ vựng",
@@ -648,7 +648,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• invent → inventor: nhà phát minh.\n• understand → misunderstood: bị hiểu lầm.\n• write → handwriting: chữ viết tay.\n• child → childish: trẻ con.\n• mean → meaning: ý nghĩa.\n• colour → colourful: nhiều màu sắc.\n• emotional → emotion: cảm xúc.\n• aware → unaware: không hay biết.",
+   "summaryVi": "Điểm cần nhớ:\n• invent → inventor: nhà phát minh.\n• understand → misunderstood: bị hiểu lầm.\n• write → handwriting: chữ viết tay.\n• child → childish / childlike: trẻ con, như trẻ con.\n• mean → meaning: ý nghĩa.\n• colour → colourful: nhiều màu sắc.\n• emotional → emotion: cảm xúc.\n• aware → unaware: không hay biết.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -717,16 +717,17 @@
      "type": "TEXT",
      "prompt": "Many people find the symbols ___. (CHILD)",
      "accepted": [
-      "childish"
+      "childish",
+      "childlike"
      ],
-     "explanationVi": "child → childish: trẻ con.",
+     "explanationVi": "child → childish / childlike: trẻ con, như trẻ con.",
      "whyCorrect": "Câu hoàn chỉnh: Many people find the symbols childish.",
      "translationVi": "Nhiều người thấy những biểu tượng ấy trẻ con.",
      "speakEn": "Many people find the symbols childish.",
      "vocabulary": [
       {
        "term": "childish",
-       "meaningVi": "trẻ con",
+       "meaningVi": "trẻ con, như trẻ con",
        "note": "/ˈtʃaɪldɪʃ/"
       }
      ]
@@ -811,7 +812,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• Câu hỏi gián tiếp: S + V.\n• one of the + so sánh nhất.\n• prefer V-ing to V-ing.\n• It was … who/that.",
+   "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• Câu hỏi gián tiếp: S + V.\n• one of the + so sánh nhất + danh từ số nhiều.\n• prefer V-ing to V-ing.\n• It was … who/that.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -908,47 +909,39 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "The heart is one of the [more] popular pictures in the world.",
+     "prompt": "The heart is one of the most popular [picture] in the world.",
      "accepted": [
-      "most",
-      "most popular",
+      "pictures",
+      "pictures in",
+      "pictures in the world",
+      "popular pictures",
+      "popular pictures in",
+      "popular pictures in the world",
       "most popular pictures",
       "most popular pictures in",
       "most popular pictures in the world",
-      "the most",
-      "the most popular",
       "the most popular pictures",
       "the most popular pictures in",
       "the most popular pictures in the world",
-      "of the most",
-      "of the most popular",
       "of the most popular pictures",
       "of the most popular pictures in",
       "of the most popular pictures in the world",
-      "one of the most",
-      "one of the most popular",
       "one of the most popular pictures",
       "one of the most popular pictures in",
       "one of the most popular pictures in the world",
-      "is one of the most",
-      "is one of the most popular",
       "is one of the most popular pictures",
       "is one of the most popular pictures in",
       "is one of the most popular pictures in the world",
-      "heart is one of the most",
-      "heart is one of the most popular",
       "heart is one of the most popular pictures",
       "heart is one of the most popular pictures in",
       "heart is one of the most popular pictures in the world",
-      "The heart is one of the most",
-      "The heart is one of the most popular",
       "The heart is one of the most popular pictures",
       "The heart is one of the most popular pictures in",
       "The heart is one of the most popular pictures in the world",
       "The heart is one of the most popular pictures in the world."
      ],
-     "explanationVi": "one of the + so sánh nhất.",
-     "whyCorrect": "Sửa: more → most. Câu đúng: The heart is one of the most popular pictures in the world.",
+     "explanationVi": "one of the + so sánh nhất + danh từ số nhiều.",
+     "whyCorrect": "Sửa: picture → pictures. Câu đúng: The heart is one of the most popular pictures in the world.",
      "translationVi": "Trái tim là một trong những hình được ưa chuộng nhất thế giới.",
      "speakEn": "The heart is one of the most popular pictures in the world."
     },
@@ -959,6 +952,8 @@
      "prompt": "My uncle still prefers phoning [than] writing.",
      "accepted": [
       "to",
+      "over",
+      "rather than",
       "to writing",
       "phoning to",
       "phoning to writing",
@@ -970,7 +965,31 @@
       "uncle still prefers phoning to writing",
       "My uncle still prefers phoning to",
       "My uncle still prefers phoning to writing",
-      "My uncle still prefers phoning to writing."
+      "My uncle still prefers phoning to writing.",
+      "over writing",
+      "phoning over",
+      "phoning over writing",
+      "prefers phoning over",
+      "prefers phoning over writing",
+      "still prefers phoning over",
+      "still prefers phoning over writing",
+      "uncle still prefers phoning over",
+      "uncle still prefers phoning over writing",
+      "My uncle still prefers phoning over",
+      "My uncle still prefers phoning over writing",
+      "My uncle still prefers phoning over writing.",
+      "rather than writing",
+      "phoning rather than",
+      "phoning rather than writing",
+      "prefers phoning rather than",
+      "prefers phoning rather than writing",
+      "still prefers phoning rather than",
+      "still prefers phoning rather than writing",
+      "uncle still prefers phoning rather than",
+      "uncle still prefers phoning rather than writing",
+      "My uncle still prefers phoning rather than",
+      "My uncle still prefers phoning rather than writing",
+      "My uncle still prefers phoning rather than writing."
      ],
      "explanationVi": "prefer V-ing to V-ing.",
      "whyCorrect": "Sửa: than → to. Câu đúng: My uncle still prefers phoning to writing.",
@@ -1097,7 +1116,7 @@
    "instructions": "Đọc bài về dấu câu bị lãng quên và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Find out: tìm ra.\n• Unhappy with.\n• Although + mệnh đề.\n• On top of: chồng lên.\n• Had: có.\n• As its sign: làm biểu tượng.\n• So that + would (quá khứ).\n• Anyway: dù sao.",
    "passage": "Between words there used to be nothing. INOLDBOOKSEVERYTHINGWASWRITTENLIKETHIS, and a reader had to speak the text aloud to find (1) ___ where one word stopped. Dots and commas came slowly. Some marks were born and died again. In 1962 Martin Speckter, who ran an advertising agency in New York, was unhappy (2) ___ a certain kind of sentence. “How about that?!” People used two marks, (3) ___ one would have been enough. He drew a question mark and an exclamation mark (4) ___ top of each other, and called it the interrobang.\n\nIt was a success for a few years. In 1968 you could even buy a typewriter that (5) ___ a key for it. Then the fashion passed. The library of New South Wales in Australia still uses it (6) ___ its sign, because a library, it says, is a place for questions and surprises.\n\nThere have been other ideas. A Frenchman wanted a mark for irony, so that readers (7) ___ know when he was joking. It did not work. Those who understood irony did not need the mark, and the others did not understand it (8) ___. Was that not a surprise?!",
-   "passageVi": "Ngày xưa giữa các từ chẳng có gì. TRONGSÁCHCỔMỌITHỨĐƯỢCVIẾTNHƯTHẾNÀY, và người đọc phải đọc to lên mới tìm (1) ra chỗ một từ kết thúc. Dấu chấm và dấu phẩy ra đời chậm chạp. Có những dấu sinh ra rồi lại chết đi. Năm 1962, Martin Speckter, người điều hành một công ti quảng cáo ở New York, không hài lòng (2) với một kiểu câu. “Thế thì sao?!” Người ta dùng hai dấu, (3) dù một dấu là đủ. Ông vẽ dấu hỏi và dấu chấm than chồng (4) lên nhau, và gọi nó là interrobang.\n\nNó thành công được vài năm. Năm 1968, người ta còn mua được máy chữ (5) có phím dành cho nó. Rồi mốt ấy qua đi. Thư viện bang New South Wales ở Úc vẫn dùng nó (6) làm biểu tượng, vì họ nói thư viện là nơi dành cho những câu hỏi và điều bất ngờ.\n\nCòn những ý tưởng khác nữa. Một người Pháp muốn có dấu cho sự mỉa mai, để độc giả (7) sẽ biết khi nào ông đùa. Nó không hiệu quả. Người hiểu mỉa mai thì không cần dấu, còn người khác (8) dù sao cũng chẳng hiểu. Chẳng phải bất ngờ lắm sao?!",
+   "passageVi": "Ngày xưa giữa các từ chẳng có gì. TRONGSÁCHCỔMỌITHỨĐƯỢCVIẾTNHƯTHẾNÀY, và người đọc phải đọc to lên mới tìm (1) ra chỗ một từ kết thúc. Dấu chấm và dấu phẩy ra đời chậm chạp. Có những dấu sinh ra rồi lại chết đi. Năm 1962, Martin Speckter, người điều hành một công ti quảng cáo ở New York, không hài lòng (2) với một kiểu câu. “Ghê chưa?!” Người ta dùng hai dấu, (3) dù một dấu là đủ. Ông vẽ dấu hỏi và dấu chấm than chồng (4) lên nhau, và gọi nó là interrobang.\n\nNó thành công được vài năm. Năm 1968, người ta còn mua được máy chữ (5) có phím dành cho nó. Rồi mốt ấy qua đi. Thư viện bang New South Wales ở Úc vẫn dùng nó (6) làm biểu tượng, vì họ nói thư viện là nơi dành cho những câu hỏi và điều bất ngờ.\n\nCòn những ý tưởng khác nữa. Một người Pháp muốn có dấu cho sự mỉa mai, để độc giả (7) sẽ biết khi nào ông đùa. Nó không hiệu quả. Người hiểu mỉa mai thì không cần dấu, còn người khác (8) dù sao cũng chẳng hiểu. Chẳng phải bất ngờ lắm sao?!",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1262,7 +1281,7 @@
      "options": [
       "as",
       "like",
-      "for",
+      "by",
       "to"
      ],
      "correctIndex": 0,
@@ -1518,7 +1537,7 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về tấm bưu thiếp gửi chậm và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Gửi cho.\n• Do not come.\n• Any more: không còn nữa.\n• Khi.\n• Write to sb.\n• Wait for.\n• Of course: tất nhiên.\n• After all: rốt cuộc, hóa ra.",
+   "summaryVi": "Điểm cần nhớ:\n• Gửi cho.\n• Do not come.\n• Any more: không còn nữa.\n• Khi, vì.\n• Write to sb.\n• Wait for.\n• Of course: tất nhiên.\n• After all: rốt cuộc, hóa ra.",
    "passage": "In the spring my neighbour found a postcard in her letter box. It showed a lighthouse. The stamp was from 1971, and the card was (1) ___ a Miss Hoa Le. “See you on Saturday at six, under the clock,” it said. “If you do (2) ___ come, I shall understand. Your T.”\n\nNobody called Hoa lived in our building (3) ___ more. The postman was terribly sorry. The card had slipped behind a cupboard, he said, and they had only found it (4) ___ they were moving the furniture.\n\nMy neighbour could not sleep. She asked the old people in the street, and she wrote (5) ___ the newspaper. In June she finally found her. Miss Le was seventy-four and lived by the sea. She read the card standing up. Then she gave it back.\n\n“So you never knew,” said my neighbour. “You never went. And he waited (6) ___ you under the clock!”\n\n“Of (7) ___ I went,” said Miss Le. “I was there at six. I passed that clock every Saturday, and he knew it.” She called into the kitchen. “Tam! You did send a card, after (8) ___! I have not believed you for fifty years.”",
    "passageVi": "Mùa xuân, cô hàng xóm của tôi thấy một tấm bưu thiếp trong thùng thư. Trên đó là ngọn hải đăng. Con tem từ năm 1971, và tấm thiếp gửi (1) cho một cô Hoa Lê nào đó. “Hẹn gặp em thứ Bảy lúc sáu giờ, dưới chiếc đồng hồ,” thiếp ghi. “Nếu em (2) không đến, anh sẽ hiểu. T. của em.”\n\nChẳng có ai tên Hoa sống trong tòa nhà của chúng tôi (3) nữa. Người đưa thư vô cùng áy náy. Anh nói tấm thiếp bị trượt ra sau tủ, và họ chỉ tìm thấy nó (4) khi đang chuyển đồ đạc.\n\nCô hàng xóm không ngủ được. Cô hỏi những người già trong phố, và viết (5) cho tờ báo. Đến tháng Sáu thì cô tìm ra. Bà Lê bảy mươi tư tuổi và sống bên bờ biển. Bà đứng đọc tấm thiếp. Rồi bà trả lại.\n\n“Vậy là bà không hề biết,” cô hàng xóm nói. “Bà đã không đến. Còn ông ấy thì chờ (6) bà dưới chiếc đồng hồ!”\n\n“Tất (7) nhiên là tôi có đến,” bà Lê nói. “Sáu giờ tôi đã ở đó. Thứ Bảy nào tôi chẳng đi qua cái đồng hồ ấy, ông ấy biết mà.” Bà gọi vọng vào bếp. “Tâm ơi! (8) Hóa ra ông có gửi thiếp thật! Năm mươi năm nay tôi có tin ông đâu.”",
    "questions": [
@@ -1569,9 +1588,11 @@
      "prompt": "Chỗ trống (4): The card had slipped behind a cupboard, he said, and they had only found it ___ they were moving the furniture.",
      "accepted": [
       "when",
-      "while"
+      "while",
+      "because",
+      "as"
      ],
-     "explanationVi": "Khi.",
+     "explanationVi": "Khi, vì.",
      "whyCorrect": "Câu hoàn chỉnh: The card had slipped behind a cupboard, he said, and they had only found it when they were moving the furniture.",
      "translationVi": "Anh nói tấm thiếp bị trượt ra sau tủ, và họ chỉ tìm thấy nó khi đang chuyển đồ đạc.",
      "speakEn": "The card had slipped behind a cupboard, he said, and they had only found it when they were moving the furniture."
@@ -1745,14 +1766,14 @@
      "section": "Viết lại câu với từ cho sẵn",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "It has no connection with the word “emotion”. (NOTHING) → It ___ with the word “emotion”.",
+     "prompt": "His new job has no connection with computers. (NOTHING) → His new job ___ with computers.",
      "accepted": [
       "has nothing to do"
      ],
      "explanationVi": "have nothing to do with.",
      "whyCorrect": "→ has nothing to do",
-     "translationVi": "Nó chẳng liên quan gì đến từ “emotion”.",
-     "speakEn": "It has nothing to do with the word “emotion”."
+     "translationVi": "Công việc mới của anh chẳng liên quan gì đến máy tính.",
+     "speakEn": "His new job has nothing to do with computers."
     },
     {
      "section": "Viết lại câu với từ cho sẵn",
@@ -1778,7 +1799,10 @@
       "all expectations",
       "everybody's expectations",
       "everyone's expectations",
-      "expectations"
+      "expectations",
+      "people's expectations",
+      "anyone's expectations",
+      "anybody's expectations"
      ],
      "explanationVi": "beyond all expectations.",
      "whyCorrect": "→ all expectations",

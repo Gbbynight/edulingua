@@ -749,7 +749,7 @@
       {
        "term": "scientists",
        "meaningVi": "nhà khoa học",
-       "note": "/ˈsaɪəntɪst/"
+       "note": "/ˈsaɪəntɪsts/"
       }
      ]
     },
@@ -769,7 +769,7 @@
       {
        "term": "weakened",
        "meaningVi": "làm yếu đi",
-       "note": "/ˈwiːkən/"
+       "note": "/ˈwiːkənd/"
       }
      ]
     },
@@ -1293,7 +1293,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (8): It is probably ___ not to ask what for.",
      "options": [
-      "best",
+      "more good",
       "well",
       "the better",
       "better"
@@ -1304,7 +1304,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Chỉ so hai khả năng."
+       "why": "So sánh hơn của good là better."
       },
       {
        "index": 1,
@@ -1526,7 +1526,10 @@
      "prompt": "Chỗ trống (3): He hung it on the wall ___ and said that he liked it that way.",
      "accepted": [
       "anyway",
-      "anyhow"
+      "anyhow",
+      "regardless",
+      "nevertheless",
+      "nonetheless"
      ],
      "explanationVi": "Anyway: dù vậy vẫn.",
      "whyCorrect": "Câu hoàn chỉnh: He hung it on the wall anyway and said that he liked it that way.",
@@ -1630,7 +1633,8 @@
       "stealing",
       "having stolen",
       "that he stole",
-      "that he had stolen"
+      "that he had stolen",
+      "that he'd stolen"
      ],
      "explanationVi": "deny V-ing: chối.",
      "whyCorrect": "→ stealing",

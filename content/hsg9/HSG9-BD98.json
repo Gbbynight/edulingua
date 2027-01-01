@@ -308,7 +308,7 @@
      "type": "MCQ",
      "prompt": "One girl sat on her hands ___ touch the plate.",
      "options": [
-      "in order to not",
+      "in order not",
       "so that not",
       "so as not to",
       "not for to"
@@ -319,7 +319,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sai trật tự trong văn viết chuẩn."
+       "why": "Thiếu to."
       },
       {
        "index": 1,
@@ -848,24 +848,65 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "The boy pretended [to not] see the sweet.",
+     "prompt": "The boy pretended [not see] the sweet.",
      "accepted": [
-      "not to",
       "not to see",
+      "he didn't see",
+      "that he didn't see",
+      "he hadn't seen",
+      "that he hadn't seen",
+      "not to have seen",
       "not to see the sweet",
-      "pretended not to",
       "pretended not to see",
       "pretended not to see the sweet",
-      "boy pretended not to",
       "boy pretended not to see",
       "boy pretended not to see the sweet",
-      "The boy pretended not to",
       "The boy pretended not to see",
       "The boy pretended not to see the sweet",
-      "The boy pretended not to see the sweet."
+      "The boy pretended not to see the sweet.",
+      "he didn't see the sweet",
+      "pretended he didn't see",
+      "pretended he didn't see the sweet",
+      "boy pretended he didn't see",
+      "boy pretended he didn't see the sweet",
+      "The boy pretended he didn't see",
+      "The boy pretended he didn't see the sweet",
+      "The boy pretended he didn't see the sweet.",
+      "that he didn't see the sweet",
+      "pretended that he didn't see",
+      "pretended that he didn't see the sweet",
+      "boy pretended that he didn't see",
+      "boy pretended that he didn't see the sweet",
+      "The boy pretended that he didn't see",
+      "The boy pretended that he didn't see the sweet",
+      "The boy pretended that he didn't see the sweet.",
+      "he hadn't seen the sweet",
+      "pretended he hadn't seen",
+      "pretended he hadn't seen the sweet",
+      "boy pretended he hadn't seen",
+      "boy pretended he hadn't seen the sweet",
+      "The boy pretended he hadn't seen",
+      "The boy pretended he hadn't seen the sweet",
+      "The boy pretended he hadn't seen the sweet.",
+      "that he hadn't seen the sweet",
+      "pretended that he hadn't seen",
+      "pretended that he hadn't seen the sweet",
+      "boy pretended that he hadn't seen",
+      "boy pretended that he hadn't seen the sweet",
+      "The boy pretended that he hadn't seen",
+      "The boy pretended that he hadn't seen the sweet",
+      "The boy pretended that he hadn't seen the sweet.",
+      "not to have seen the sweet",
+      "pretended not to have seen",
+      "pretended not to have seen the sweet",
+      "boy pretended not to have seen",
+      "boy pretended not to have seen the sweet",
+      "The boy pretended not to have seen",
+      "The boy pretended not to have seen the sweet",
+      "The boy pretended not to have seen the sweet."
      ],
      "explanationVi": "pretend not to V.",
-     "whyCorrect": "Sửa: to not → not to. Câu đúng: The boy pretended not to see the sweet.",
+     "whyCorrect": "Sửa: not see → not to see. Câu đúng: The boy pretended not to see the sweet.",
      "translationVi": "Cậu bé giả vờ không nhìn thấy chiếc kẹo.",
      "speakEn": "The boy pretended not to see the sweet."
     },
@@ -873,9 +914,10 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "It is not fair [judging] a child by one afternoon.",
+     "prompt": "It is not fair [judge] a child by one afternoon.",
      "accepted": [
       "to judge",
+      "judging",
       "to judge a child",
       "to judge a child by",
       "to judge a child by one",
@@ -900,10 +942,35 @@
       "It is not fair to judge a child by",
       "It is not fair to judge a child by one",
       "It is not fair to judge a child by one afternoon",
-      "It is not fair to judge a child by one afternoon."
+      "It is not fair to judge a child by one afternoon.",
+      "judging a child",
+      "judging a child by",
+      "judging a child by one",
+      "judging a child by one afternoon",
+      "fair judging",
+      "fair judging a child",
+      "fair judging a child by",
+      "fair judging a child by one",
+      "fair judging a child by one afternoon",
+      "not fair judging",
+      "not fair judging a child",
+      "not fair judging a child by",
+      "not fair judging a child by one",
+      "not fair judging a child by one afternoon",
+      "is not fair judging",
+      "is not fair judging a child",
+      "is not fair judging a child by",
+      "is not fair judging a child by one",
+      "is not fair judging a child by one afternoon",
+      "It is not fair judging",
+      "It is not fair judging a child",
+      "It is not fair judging a child by",
+      "It is not fair judging a child by one",
+      "It is not fair judging a child by one afternoon",
+      "It is not fair judging a child by one afternoon."
      ],
      "explanationVi": "It is + adj + to V.",
-     "whyCorrect": "Sửa: judging → to judge. Câu đúng: It is not fair to judge a child by one afternoon.",
+     "whyCorrect": "Sửa: judge → to judge. Câu đúng: It is not fair to judge a child by one afternoon.",
      "translationVi": "Đánh giá một đứa trẻ qua một buổi chiều thì không công bằng.",
      "speakEn": "It is not fair to judge a child by one afternoon."
     },
@@ -975,7 +1042,8 @@
      "type": "TEXT",
      "prompt": "He could not take his eyes ___ the cake.",
      "accepted": [
-      "off"
+      "off",
+      "from"
      ],
      "explanationVi": "take one's eyes off: rời mắt khỏi.",
      "whyCorrect": "Câu hoàn chỉnh: He could not take his eyes off the cake.",
@@ -1041,9 +1109,9 @@
    "part": "READING",
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về con heo đất bị đập vỡ và chọn phương án đúng nhất cho mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Made of: làm bằng.\n• Used to hold: từng dùng để.\n• Have sth left: còn lại.\n• May have V3: có lẽ đã.\n• Be fond of.\n• Get out: lấy ra.\n• Think twice: nghĩ kĩ.\n• More than.",
-   "passage": "Nobody really knows why we put our coins into a pig. The best explanation begins with a kind of clay. In the Middle Ages people in England kept their money in jars made (1) ___ cheap orange clay, which was called “pygg”. The jar (2) ___ to stand in the kitchen, and a good housewife dropped a coin into it whenever she had one (3) ___. The word was forgotten in time. Some potter who was asked for a pygg jar (4) ___ have made one in the shape of an animal. Language historians are not so sure about the story, but children (5) ___ fond of it.\n\nThe first pigs had no hole in the stomach. There was only one way to get the money (6) ___, and it needed a hammer. Economists find this interesting. People who have to break something think (7) ___ before they do it. In some villages in Malawi researchers gave farmers a small metal box with a lock and a key. That was all. A year later the families with a box had saved much more (8) ___ the others. “I still had the key,” one woman said. “But I would have had to look at myself opening it.”",
-   "passageVi": "Chẳng ai thật sự biết vì sao ta bỏ tiền xu vào con heo. Lời giải thích hay nhất bắt đầu từ một loại đất sét. Thời Trung cổ, người Anh cất tiền trong những cái hũ làm (1) bằng đất sét cam rẻ tiền gọi là “pygg”. Cái hũ (2) thường đứng trong bếp, và bà nội trợ đảm đang thả vào đó một đồng xu mỗi khi (3) còn dư. Dần dần từ ấy bị quên. Một người thợ gốm nào đó, khi được đặt làm hũ pygg, (4) có lẽ đã làm một cái hình con vật. Các nhà sử học ngôn ngữ không chắc lắm về câu chuyện, nhưng trẻ con (5) rất thích nó.\n\nNhững con heo đầu tiên không có lỗ dưới bụng. Chỉ có một cách lấy tiền (6) ra, và cần đến cái búa. Các nhà kinh tế thấy điều này thú vị. Người phải đập vỡ thứ gì đó sẽ nghĩ (7) hai lần trước khi làm. Ở vài ngôi làng tại Malawi, các nhà nghiên cứu phát cho nông dân một hộp kim loại nhỏ có khóa và chìa. Chỉ thế thôi. Một năm sau, những gia đình có hộp để dành được nhiều hơn hẳn (8) so với những gia đình khác. “Tôi vẫn có chìa khóa,” một phụ nữ nói. “Nhưng tôi sẽ phải nhìn chính mình mở nó ra.”",
+   "summaryVi": "Điểm cần nhớ:\n• Made of: làm bằng.\n• Used to V: trước kia thường.\n• Have sth left: còn lại.\n• May have V3: có lẽ đã.\n• Be fond of.\n• Get out: lấy ra.\n• Think twice: nghĩ kĩ.\n• More than.",
+   "passage": "Nobody really knows why we put our coins into a pig. The best explanation begins with a kind of clay. In the Middle Ages people in England kept their money in jars made (1) ___ cheap orange clay, which was called “pygg”. The jar (2) ___ to stand in the kitchen, and a good housewife dropped a coin into it whenever she had one (3) ___. The word was forgotten in time. Some potter who was asked for a pygg jar (4) ___ have made one in the shape of an animal. Language historians are not so sure about the story, but children (5) ___ fond of it.\n\nThe first pigs had no hole in the stomach. There was only one way to get the money (6) ___, and it needed a hammer. Economists find this interesting. People who have to break something think (7) ___ before they do it. In some villages in Kenya researchers gave farmers a small metal box with a lock and a key. That was all. A year later the families with a box had saved much more (8) ___ the others. “I still had the key,” one woman said. “But I would have had to look at myself opening it.”",
+   "passageVi": "Chẳng ai thật sự biết vì sao ta bỏ tiền xu vào con heo. Lời giải thích hay nhất bắt đầu từ một loại đất sét. Thời Trung cổ, người Anh cất tiền trong những cái hũ làm (1) bằng đất sét cam rẻ tiền gọi là “pygg”. Cái hũ (2) thường đứng trong bếp, và bà nội trợ đảm đang thả vào đó một đồng xu mỗi khi (3) còn dư. Dần dần từ ấy bị quên. Một người thợ gốm nào đó, khi được đặt làm hũ pygg, (4) có lẽ đã làm một cái hình con vật. Các nhà sử học ngôn ngữ không chắc lắm về câu chuyện, nhưng trẻ con (5) rất thích nó.\n\nNhững con heo đầu tiên không có lỗ dưới bụng. Chỉ có một cách lấy tiền (6) ra, và cần đến cái búa. Các nhà kinh tế thấy điều này thú vị. Người phải đập vỡ thứ gì đó sẽ nghĩ (7) hai lần trước khi làm. Ở vài ngôi làng tại Kenya, các nhà nghiên cứu phát cho nông dân một hộp kim loại nhỏ có khóa và chìa. Chỉ thế thôi. Một năm sau, những gia đình có hộp để dành được nhiều hơn hẳn (8) so với những gia đình khác. “Tôi vẫn có chìa khóa,” một phụ nữ nói. “Nhưng tôi sẽ phải nhìn chính mình mở nó ra.”",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1088,12 +1156,12 @@
       "used"
      ],
      "correctIndex": 3,
-     "explanationVi": "Used to hold: từng dùng để.",
+     "explanationVi": "Used to V: trước kia thường.",
      "whyCorrect": "Câu hoàn chỉnh: The jar used to stand in the kitchen, and a good housewife dropped a coin into it whenever she had one left.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Be used to V là được dùng để, cần … to hold nhưng thiếu nghĩa quá khứ."
+       "why": "Be used to V là được dùng để."
       },
       {
        "index": 1,
@@ -1300,7 +1368,7 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về viên kẹo dẻo và mười lăm phút chờ đợi và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• If the child waited until he came back.\n• when his own daughters told him about their old schoolmates.\n• The other half was told, “Sorry, there are none.”\n• most of it vanished when one knew about the home that a child came from.\n• good at guessing whether the man would come back.",
-   "passage": "In a small room at a nursery school in California, around 1970, a four-year-old sat in front of a marshmallow. A friendly man had explained the game. He had to go out for a while. If the child waited until he came back, there would be two marshmallows. If not, there would only be this one. Then the door closed.\n\nSome ate it before he had finished the sentence. Others fought. They covered their eyes, sang songs, kicked the table, or turned their chairs round. One licked the underside carefully and put it back. About a third managed the full fifteen minutes. Walter Mischel, the psychologist behind the mirror, was interested in how they did it. Only later, when his own daughters told him about their old schoolmates, did he notice something else. Those who had waited were now doing better at school. He asked for their marks, and the marks said the same.\n\nThe world loved it. Here was a test of a quarter of an hour that could look into the future. Parents put sweets in front of their children and watched with a beating heart. In 2013 a young researcher called Celeste Kidd, who had once worked in a home for families without a flat, asked a simple question. What would she herself have done as a child there, where a sweet that you did not eat at once was taken by somebody else? She had children wait again. Before that, an adult promised them beautiful new crayons. One half got them. The other half was told, “Sorry, there are none.” The first group waited twelve minutes on average, and the second only three.\n\nIn 2018 the old test was repeated with more than nine hundred children from all kinds of families. The effect was still there, but it was small, and most of it vanished when one knew about the home that a child came from. Perhaps the children had never been so weak or so strong. They had just been good at guessing whether the man would come back.",
+   "passage": "In a small room at a nursery school in California, around 1970, a four-year-old sat in front of a marshmallow. A friendly man had explained the game. He had to go out for a while. If the child waited until he came back, there would be two marshmallows. If not, there would only be this one. Then the door closed.\n\nSome ate it before he had finished the sentence. Others fought. They covered their eyes, sang songs, kicked the table, or turned their chairs round. One licked the underside carefully and put it back. About a third managed the full fifteen minutes. Walter Mischel, the psychologist behind the mirror, was interested in how they did it. Only later, when his own daughters told him about their old schoolmates, did he notice something else. Those who had waited were now doing better at school. He asked for their marks, and the marks said the same.\n\nThe world loved it. Here was a test of a quarter of an hour that could look into the future. Parents put sweets in front of their children and watched with a beating heart. In 2013 a young researcher called Celeste Kidd, who had once worked in a shelter for homeless families, asked a simple question. What would she herself have done as a child there, where a sweet that you did not eat at once was taken by somebody else? She had children wait again. Before that, an adult promised them beautiful new crayons. One half got them. The other half was told, “Sorry, there are none.” The first group waited twelve minutes on average, and the second only three.\n\nIn 2018 the old test was repeated with more than nine hundred children from all kinds of families. The effect was still there, but it was small, and most of it vanished when one knew about the home that a child came from. Perhaps the children had never been so weak or so strong. They had just been good at guessing whether the man would come back.",
    "passageVi": "Trong một căn phòng nhỏ ở một trường mẫu giáo tại California, khoảng năm 1970, một đứa trẻ bốn tuổi ngồi trước một viên kẹo dẻo. Một chú thân thiện đã giải thích trò chơi. Chú phải ra ngoài một lát. Nếu đứa trẻ chờ cho đến khi chú quay lại thì sẽ có hai viên. Nếu không thì chỉ có viên này thôi. Rồi cửa đóng lại.\n\nCó đứa ăn luôn trước khi chú nói hết câu. Những đứa khác thì vật lộn. Chúng che mắt, hát, đá bàn, hoặc xoay ghế lại. Một đứa cẩn thận liếm mặt dưới rồi đặt lại chỗ cũ. Khoảng một phần ba chờ được đủ mười lăm phút. Walter Mischel, nhà tâm lí học ngồi sau tấm gương, quan tâm đến cách chúng làm được điều đó. Mãi về sau, khi các con gái ông kể về bạn học cũ, ông mới để ý một điều khác. Những đứa từng chờ nay học khá hơn. Ông xin điểm của chúng, và điểm số cũng nói vậy.\n\nCả thế giới thích mê. Đây là bài kiểm tra mười lăm phút mà có thể nhìn vào tương lai. Các bậc cha mẹ đặt kẹo trước mặt con và hồi hộp theo dõi. Năm 2013, một nhà nghiên cứu trẻ tên là Celeste Kidd, người từng làm việc ở một nhà lưu trú cho các gia đình không có chỗ ở, đặt ra một câu hỏi đơn giản. Nếu là một đứa trẻ ở đó, nơi chiếc kẹo không ăn ngay sẽ bị người khác lấy mất, thì chính cô đã làm gì? Cô cho bọn trẻ chờ lần nữa. Trước đó, một người lớn hứa với chúng những cây bút màu mới thật đẹp. Một nửa nhận được. Nửa kia được bảo: “Xin lỗi, hết rồi.” Nhóm đầu chờ trung bình mười hai phút, nhóm thứ hai chỉ ba phút.\n\nNăm 2018, bài kiểm tra cũ được lặp lại với hơn chín trăm đứa trẻ từ đủ kiểu gia đình. Tác động vẫn còn, nhưng nhỏ, và phần lớn biến mất khi người ta biết đứa trẻ xuất thân từ mái nhà thế nào. Có lẽ bọn trẻ chưa bao giờ yếu đuối hay mạnh mẽ đến thế. Chúng chỉ giỏi đoán xem chú ấy có quay lại hay không.",
    "questions": [
     {
@@ -1501,7 +1569,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): So whenever there was a last piece, I took the knife, ___ Bao chose first.",
      "accepted": [
-      "and"
+      "and",
+      "while",
+      "but"
      ],
      "explanationVi": "Và.",
      "whyCorrect": "Câu hoàn chỉnh: So whenever there was a last piece, I took the knife, and Bao chose first.",
@@ -1514,7 +1584,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (4): I used a ruler. ___ I even weighed the halves.",
      "accepted": [
-      "Once"
+      "Once",
+      "Sometimes",
+      "Occasionally",
+      "Twice"
      ],
      "explanationVi": "Có lần.",
      "whyCorrect": "Câu hoàn chỉnh: I used a ruler. Once I even weighed the halves.",
@@ -1554,7 +1627,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (7): I was ashamed of ___, but not very much.",
      "accepted": [
-      "myself"
+      "myself",
+      "it",
+      "that",
+      "this"
      ],
      "explanationVi": "Ashamed of myself: tự thấy xấu hổ.",
      "whyCorrect": "Câu hoàn chỉnh: I was ashamed of myself, but not very much.",
@@ -1568,7 +1644,12 @@
      "prompt": "Chỗ trống (8): “You were always ___ proud of your ruler,” he said.",
      "accepted": [
       "so",
-      "very"
+      "very",
+      "really",
+      "too",
+      "rather",
+      "quite",
+      "terribly"
      ],
      "explanationVi": "So proud: tự hào đến thế.",
      "whyCorrect": "Câu hoàn chỉnh: “You were always so proud of your ruler,” he said.",
@@ -1590,6 +1671,9 @@
      "prompt": "She waited for a quarter of an hour, and then she got two sweets. → She didn't get two sweets ___ for a quarter of an hour.",
      "accepted": [
       "until she had waited",
+      "until she'd waited",
+      "until she would waited",
+      "before she waited",
       "before she had waited",
       "until she waited"
      ],
@@ -1663,6 +1747,7 @@
       "the most patient",
       "the most patient child",
       "the most patient one",
+      "the most patient person",
       "more patient than anybody else",
       "more patient than anyone else"
      ],
@@ -1686,7 +1771,8 @@
      "prompt": "He couldn't stop himself from eating the sweet. (RESIST) → He couldn't ___ the sweet.",
      "accepted": [
       "resist eating",
-      "resist"
+      "resist",
+      "resist the temptation to eat"
      ],
      "explanationVi": "can't resist V-ing.",
      "whyCorrect": "→ resist eating",

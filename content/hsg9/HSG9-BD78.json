@@ -213,7 +213,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Price: £___",
+     "prompt": "The flight costs £___",
      "accepted": [
       "75",
       "seventy-five",
@@ -222,7 +222,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Seventy-five pounds”",
      "translationVi": "Giá: bảy mươi lăm bảng.",
-     "speakEn": "Price: £75"
+     "speakEn": "The flight costs £75"
     },
     {
      "section": "Nghe điền từ",
@@ -432,10 +432,10 @@
      "type": "MCQ",
      "prompt": "It ___ have been an accident. He had taken food and water for thirty hours.",
      "options": [
-      "mustn't",
+      "hadn't",
       "couldn't",
       "shouldn't",
-      "needn't"
+      "must"
      ],
      "correctIndex": 1,
      "explanationVi": "couldn't have V3: không thể nào đã.",
@@ -443,7 +443,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Mustn't không dùng suy đoán."
+       "why": "Cần động từ khuyết thiếu."
       },
       {
        "index": 2,
@@ -451,7 +451,7 @@
       },
       {
        "index": 3,
-       "why": "Needn't have là lẽ ra không cần."
+       "why": "Must have trái với chi tiết anh đã chuẩn bị sẵn."
       }
      ],
      "translationVi": "Đó không thể là tai nạn. Anh đã mang đồ ăn thức uống đủ ba mươi tiếng.",
@@ -826,6 +826,7 @@
      "prompt": "He said that he [has flown] through thick clouds the day before.",
      "accepted": [
       "had flown",
+      "flew",
       "had flown through",
       "had flown through thick",
       "had flown through thick clouds",
@@ -855,7 +856,37 @@
       "He said that he had flown through thick clouds",
       "He said that he had flown through thick clouds the day",
       "He said that he had flown through thick clouds the day before",
-      "He said that he had flown through thick clouds the day before."
+      "He said that he had flown through thick clouds the day before.",
+      "flew through",
+      "flew through thick",
+      "flew through thick clouds",
+      "flew through thick clouds the day",
+      "flew through thick clouds the day before",
+      "he flew",
+      "he flew through",
+      "he flew through thick",
+      "he flew through thick clouds",
+      "he flew through thick clouds the day",
+      "he flew through thick clouds the day before",
+      "that he flew",
+      "that he flew through",
+      "that he flew through thick",
+      "that he flew through thick clouds",
+      "that he flew through thick clouds the day",
+      "that he flew through thick clouds the day before",
+      "said that he flew",
+      "said that he flew through",
+      "said that he flew through thick",
+      "said that he flew through thick clouds",
+      "said that he flew through thick clouds the day",
+      "said that he flew through thick clouds the day before",
+      "He said that he flew",
+      "He said that he flew through",
+      "He said that he flew through thick",
+      "He said that he flew through thick clouds",
+      "He said that he flew through thick clouds the day",
+      "He said that he flew through thick clouds the day before",
+      "He said that he flew through thick clouds the day before."
      ],
      "explanationVi": "Câu gián tiếp lùi thì.",
      "whyCorrect": "Sửa: has flown → had flown. Câu đúng: He said that he had flown through thick clouds the day before.",
@@ -959,6 +990,7 @@
      "prompt": "The door of the plane was held [closing] with a piece of wire.",
      "accepted": [
       "closed",
+      "shut",
       "closed with",
       "closed with a piece",
       "closed with a piece of",
@@ -998,7 +1030,47 @@
       "The door of the plane was held closed with a piece",
       "The door of the plane was held closed with a piece of",
       "The door of the plane was held closed with a piece of wire",
-      "The door of the plane was held closed with a piece of wire."
+      "The door of the plane was held closed with a piece of wire.",
+      "shut with",
+      "shut with a piece",
+      "shut with a piece of",
+      "shut with a piece of wire",
+      "held shut",
+      "held shut with",
+      "held shut with a piece",
+      "held shut with a piece of",
+      "held shut with a piece of wire",
+      "was held shut",
+      "was held shut with",
+      "was held shut with a piece",
+      "was held shut with a piece of",
+      "was held shut with a piece of wire",
+      "plane was held shut",
+      "plane was held shut with",
+      "plane was held shut with a piece",
+      "plane was held shut with a piece of",
+      "plane was held shut with a piece of wire",
+      "the plane was held shut",
+      "the plane was held shut with",
+      "the plane was held shut with a piece",
+      "the plane was held shut with a piece of",
+      "the plane was held shut with a piece of wire",
+      "of the plane was held shut",
+      "of the plane was held shut with",
+      "of the plane was held shut with a piece",
+      "of the plane was held shut with a piece of",
+      "of the plane was held shut with a piece of wire",
+      "door of the plane was held shut",
+      "door of the plane was held shut with",
+      "door of the plane was held shut with a piece",
+      "door of the plane was held shut with a piece of",
+      "door of the plane was held shut with a piece of wire",
+      "The door of the plane was held shut",
+      "The door of the plane was held shut with",
+      "The door of the plane was held shut with a piece",
+      "The door of the plane was held shut with a piece of",
+      "The door of the plane was held shut with a piece of wire",
+      "The door of the plane was held shut with a piece of wire."
      ],
      "explanationVi": "hold sth closed: giữ cho đóng.",
      "whyCorrect": "Sửa: closing → closed. Câu đúng: The door of the plane was held closed with a piece of wire.",
@@ -1019,7 +1091,9 @@
      "type": "TEXT",
      "prompt": "He set out ___ California but arrived in Ireland.",
      "accepted": [
-      "for"
+      "for",
+      "towards",
+      "toward"
      ],
      "explanationVi": "set out for: lên đường đi.",
      "whyCorrect": "Câu hoàn chỉnh: He set out for California but arrived in Ireland.",
@@ -1089,8 +1163,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về những người đi lạc nổi tiếng và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• V-ing chỉ trạng thái kèm theo.\n• Do as you are told: làm theo lời bảo.\n• By V-ing.\n• Be + V3: bị động.\n• Learn by heart: học thuộc lòng.\n• Deal with: xử lí.\n• Not always: không phải lúc nào.\n• It seems: dường như.",
-   "passage": "Do not be ashamed if you have no sense of direction. You are in excellent company. Columbus died (1) ___ that he had been to Asia. And in April 2002 two Italian tourists of whom little is known were looking for the famous island of Capri. They typed the name into the machine in their hired car and did as they were (2) ___. Some hours later they stopped in Carpi, a quiet industrial town in the north, four hundred miles away, and asked where the sea was.\n\nOur ancestors were better at it. Sailors in Polynesia could find a tiny island in an empty ocean by (3) ___ the waves and the birds. Scientists believe that the skill is still there but falls asleep when it is not (4) ___. In London, taxi drivers must learn twenty-five thousand streets (5) ___ before they get their licence. Pictures of their brains show that the part which deals (6) ___ places grows larger while they study.\n\nSo switch the machine off now and then. Look around you. Getting lost is (7) ___ always a misfortune. The two Italians, it (8) ___, had a good lunch in Carpi, and it was a great deal cheaper than on the island.",
-   "passageVi": "Đừng xấu hổ nếu bạn không có khả năng định hướng. Có những người rất nổi tiếng giống bạn. Columbus qua đời mà vẫn (1) tin rằng mình đã đến châu Á. Và tháng Tư năm 2002, hai du khách người Ý không mấy ai rõ tên tuổi đi tìm hòn đảo Capri nổi tiếng. Họ gõ tên vào chiếc máy trong xe thuê và làm đúng như (2) được bảo. Vài giờ sau họ dừng ở Carpi, một thị trấn công nghiệp yên ả ở miền bắc, cách đó bốn trăm dặm, và hỏi biển ở đâu.\n\nTổ tiên chúng ta giỏi việc này hơn. Thủy thủ Polynesia có thể tìm ra một hòn đảo bé xíu giữa đại dương mênh mông bằng cách (3) quan sát sóng và chim. Các nhà khoa học tin rằng kĩ năng ấy vẫn còn đó nhưng ngủ quên khi không được (4) dùng đến. Ở London, tài xế taxi phải học (5) thuộc lòng hai mươi lăm nghìn con phố mới được cấp bằng. Ảnh chụp não của họ cho thấy phần phụ trách (6) về nơi chốn lớn lên trong lúc họ học.\n\nVậy thỉnh thoảng hãy tắt máy đi. Hãy nhìn quanh mình. Lạc đường (7) không phải lúc nào cũng là chuyện rủi. Hai người Ý kia, (8) hình như, đã có một bữa trưa ngon ở Carpi, mà lại rẻ hơn ngoài đảo rất nhiều.",
+   "passage": "Do not be ashamed if you have no sense of direction. You are in excellent company. Columbus died (1) ___ that he had been to Asia. And in July 2009 a Swedish couple were looking for the famous Italian island of Capri. They typed the name, with one small mistake, into the machine in their car and did as they were (2) ___. Some hours later they stopped in Carpi, a quiet industrial town in the north, four hundred miles away, and asked where the sea was.\n\nOur ancestors were better at it. Sailors in Polynesia could find a tiny island in an empty ocean by (3) ___ the waves and the birds. Scientists believe that the skill is still there but falls asleep when it is not (4) ___. In London, taxi drivers must learn twenty-five thousand streets (5) ___ before they get their licence. Pictures of their brains show that the part which deals (6) ___ places grows larger while they study.\n\nSo switch the machine off now and then. Look around you. Getting lost is (7) ___ always a misfortune. The two Swedes, it (8) ___, had a good lunch in Carpi, and it was a great deal cheaper than on the island.",
+   "passageVi": "Đừng xấu hổ nếu bạn không có khả năng định hướng. Có những người rất nổi tiếng giống bạn. Columbus qua đời mà vẫn (1) tin rằng mình đã đến châu Á. Và tháng Bảy năm 2009, một cặp vợ chồng người Thụy Điển đi tìm hòn đảo Capri nổi tiếng của Ý. Họ gõ tên, sai một chút, vào chiếc máy trong xe và làm đúng như (2) được bảo. Vài giờ sau họ dừng ở Carpi, một thị trấn công nghiệp yên ả ở miền bắc, cách đó bốn trăm dặm, và hỏi biển ở đâu.\n\nTổ tiên chúng ta giỏi việc này hơn. Thủy thủ Polynesia có thể tìm ra một hòn đảo bé xíu giữa đại dương mênh mông bằng cách (3) quan sát sóng và chim. Các nhà khoa học tin rằng kĩ năng ấy vẫn còn đó nhưng ngủ quên khi không được (4) dùng đến. Ở London, tài xế taxi phải học (5) thuộc lòng hai mươi lăm nghìn con phố mới được cấp bằng. Ảnh chụp não của họ cho thấy phần phụ trách (6) về nơi chốn lớn lên trong lúc họ học.\n\nVậy thỉnh thoảng hãy tắt máy đi. Hãy nhìn quanh mình. Lạc đường (7) không phải lúc nào cũng là chuyện rủi. Hai người Thụy Điển kia, (8) hình như, đã có một bữa trưa ngon ở Carpi, mà lại rẻ hơn ngoài đảo rất nhiều.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1127,7 +1201,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (2): They typed the name into the machine in their hired car and did as they were ___.",
+     "prompt": "Chỗ trống (2): They typed the name, with one small mistake, into the machine in their car and did as they were ___.",
      "options": [
       "told",
       "said",
@@ -1136,7 +1210,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "Do as you are told: làm theo lời bảo.",
-     "whyCorrect": "Câu hoàn chỉnh: They typed the name into the machine in their hired car and did as they were told.",
+     "whyCorrect": "Câu hoàn chỉnh: They typed the name, with one small mistake, into the machine in their car and did as they were told.",
      "wrongOptions": [
       {
        "index": 1,
@@ -1151,8 +1225,8 @@
        "why": "Sai động từ."
       }
      ],
-     "translationVi": "Họ gõ tên vào chiếc máy trong xe thuê và làm đúng như được bảo.",
-     "speakEn": "They typed the name into the machine in their hired car and did as they were told."
+     "translationVi": "Họ gõ tên, sai một chút, vào chiếc máy trong xe và làm đúng như được bảo.",
+     "speakEn": "They typed the name, with one small mistake, into the machine in their car and did as they were told."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1313,7 +1387,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (8): The two Italians, it ___, had a good lunch in Carpi, and it was a great deal cheaper than on the island.",
+     "prompt": "Chỗ trống (8): The two Swedes, it ___, had a good lunch in Carpi, and it was a great deal cheaper than on the island.",
      "options": [
       "looks",
       "is seemed",
@@ -1322,7 +1396,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "It seems: dường như.",
-     "whyCorrect": "Câu hoàn chỉnh: The two Italians, it seems, had a good lunch in Carpi, and it was a great deal cheaper than on the island.",
+     "whyCorrect": "Câu hoàn chỉnh: The two Swedes, it seems, had a good lunch in Carpi, and it was a great deal cheaper than on the island.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1337,8 +1411,8 @@
        "why": "Thiếu động từ chia thì."
       }
      ],
-     "translationVi": "Hai người Ý kia, hình như, đã có một bữa trưa ngon ở Carpi, mà lại rẻ hơn ngoài đảo rất nhiều.",
-     "speakEn": "The two Italians, it seems, had a good lunch in Carpi, and it was a great deal cheaper than on the island."
+     "translationVi": "Hai người Thụy Điển kia, hình như, đã có một bữa trưa ngon ở Carpi, mà lại rẻ hơn ngoài đảo rất nhiều.",
+     "speakEn": "The two Swedes, it seems, had a good lunch in Carpi, and it was a great deal cheaper than on the island."
     }
    ]
   },
@@ -1511,8 +1585,8 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về cô bé chỉ đường và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• At the corner: ở góc đường.\n• Until you smell bread.\n• Too far: quá xa.\n• Instead: thay vào đó.\n• Come into the newspaper.\n• Ask sb the way: hỏi đường ai.\n• No use: vô ích.\n• Want sth to be V3: muốn được.",
-   "passage": "Strangers often ask my cousin Mai the way, because she sells lottery tickets (1) ___ the corner by the bridge. She is fourteen. She never simply points.\n\n“Go straight on,” she says, “(2) ___ you smell bread. Turn left there. If the old man with the birds says good morning, you are on the right road. If a white dog barks at you, you have gone too (3) ___.”\n\nPeople smile, and some of them check their phones (4) ___. But a journalist from the city wrote down what she said, and that was how it came (5) ___ the newspaper. Now there are tourists who ask (6) ___ the way to places that they have already found.\n\nI asked her why she did not just give them the names of the streets. She was counting her money. “The names are (7) ___ use,” she said. “Somebody stole the signs in spring.” Then she looked up. “And if I say Tran Phu Street, they look at the phone. If I say the white dog, they look at the street.” She put the money in her shoe. “My street is beautiful,” she said. “I want it to (8) ___ seen.”",
+   "summaryVi": "Điểm cần nhớ:\n• At the corner: ở góc đường.\n• Until you smell bread.\n• Too far: quá xa.\n• Instead: thay vào đó.\n• Get into the newspaper: được lên báo.\n• Ask sb the way: hỏi đường ai.\n• No use: vô ích.\n• Want sth to be V3: muốn được.",
+   "passage": "Strangers often ask my cousin Mai the way, because she sells lottery tickets (1) ___ the corner by the bridge. She is fourteen. She never simply points.\n\n“Go straight on,” she says, “(2) ___ you smell bread. Turn left there. If the old man with the birds says good morning, you are on the right road. If a white dog barks at you, you have gone too (3) ___.”\n\nPeople smile, and some of them check their phones (4) ___. But a journalist from the city wrote down what she said, and that was how it got (5) ___ the newspaper. Now there are tourists who ask (6) ___ the way to places that they have already found.\n\nI asked her why she did not just give them the names of the streets. She was counting her money. “The names are (7) ___ use,” she said. “Somebody stole the signs in spring.” Then she looked up. “And if I say Tran Phu Street, they look at the phone. If I say the white dog, they look at the street.” She put the money in her shoe. “My street is beautiful,” she said. “I want it to (8) ___ seen.”",
    "passageVi": "Người lạ hay hỏi đường em họ tôi, Mai, vì em bán vé số (1) ở góc đường cạnh cây cầu. Em mười bốn tuổi. Em không bao giờ chỉ tay cho xong.\n\n“Chú đi thẳng,” em nói, “(2) cho tới khi ngửi thấy mùi bánh mì. Rẽ trái ở đó. Nếu ông cụ nuôi chim chào chú thì chú đi đúng đường. Nếu một con chó trắng sủa chú thì chú đi (3) quá xa rồi.”\n\nNgười ta mỉm cười, và vài người (4) lại đi xem điện thoại. Nhưng một nhà báo trên thành phố ghi lại lời em, và thế là nó được đưa (5) lên báo. Giờ có những du khách hỏi (6) em đường đến những nơi họ đã tìm thấy rồi.\n\nTôi hỏi sao em không nói luôn tên phố cho họ. Em đang đếm tiền. “Tên phố (7) chẳng ích gì,” em nói. “Có người lấy trộm biển tên phố hồi mùa xuân rồi.” Rồi em ngẩng lên. “Với lại nếu em bảo phố Trần Phú, họ nhìn điện thoại. Nếu em bảo con chó trắng, họ nhìn phố.” Em nhét tiền vào giày. “Phố của em đẹp lắm,” em nói. “Em muốn nó (8) được ngắm.”",
    "questions": [
     {
@@ -1563,7 +1637,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (4): People smile, and some of them check their phones ___.",
      "accepted": [
-      "instead"
+      "instead",
+      "anyway"
      ],
      "explanationVi": "Instead: thay vào đó.",
      "whyCorrect": "Câu hoàn chỉnh: People smile, and some of them check their phones instead.",
@@ -1574,15 +1649,15 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (5): But a journalist from the city wrote down what she said, and that was how it came ___ the newspaper.",
+     "prompt": "Chỗ trống (5): But a journalist from the city wrote down what she said, and that was how it got ___ the newspaper.",
      "accepted": [
       "into",
       "in"
      ],
-     "explanationVi": "Come into the newspaper.",
-     "whyCorrect": "Câu hoàn chỉnh: But a journalist from the city wrote down what she said, and that was how it came into the newspaper.",
+     "explanationVi": "Get into the newspaper: được lên báo.",
+     "whyCorrect": "Câu hoàn chỉnh: But a journalist from the city wrote down what she said, and that was how it got into the newspaper.",
      "translationVi": "Nhưng một nhà báo trên thành phố ghi lại lời em, và thế là nó được đưa lên báo.",
-     "speakEn": "But a journalist from the city wrote down what she said, and that was how it came into the newspaper."
+     "speakEn": "But a journalist from the city wrote down what she said, and that was how it got into the newspaper."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1640,7 +1715,9 @@
      "prompt": "He had asked for permission three times. They refused every time. → Each time he asked for permission, he ___.",
      "accepted": [
       "was refused",
-      "was refused it"
+      "was refused it",
+      "was refused permission",
+      "was turned down"
      ],
      "explanationVi": "Bị động quá khứ đơn.",
      "whyCorrect": "→ was refused",
@@ -1734,16 +1811,17 @@
      "type": "TEXT",
      "prompt": "He pretended that he had made a mistake. (PURPOSE) → He did it on ___ that he had made a mistake.",
      "accepted": [
+      "purpose but he pretended",
+      "purpose and he pretended",
       "purpose but pretended",
       "purpose and pretended",
       "purpose, but he pretended",
-      "purpose, but pretended",
-      "purpose but he pretended"
+      "purpose, but pretended"
      ],
      "explanationVi": "on purpose: cố ý.",
-     "whyCorrect": "→ purpose but pretended",
+     "whyCorrect": "→ purpose but he pretended",
      "translationVi": "Anh cố ý làm thế nhưng giả vờ mình nhầm.",
-     "speakEn": "He did it on purpose but pretended that he had made a mistake."
+     "speakEn": "He did it on purpose but he pretended that he had made a mistake."
     },
     {
      "section": "Viết lại câu với từ cho sẵn",
@@ -1752,9 +1830,7 @@
      "prompt": "We were surprised by his arrival. (EXPECT) → We ___ arrive.",
      "accepted": [
       "didn't expect him to",
-      "did not expect him to",
-      "hadn't expected him to",
-      "had not expected him to"
+      "did not expect him to"
      ],
      "explanationVi": "expect sb to V.",
      "whyCorrect": "→ didn't expect him to",
@@ -1795,7 +1871,9 @@
      "prompt": "It was the fault of the compass, not mine. (BLAME) → The compass, not me, ___.",
      "accepted": [
       "was to blame",
-      "is to blame"
+      "is to blame",
+      "was the one to blame",
+      "is the one to blame"
      ],
      "explanationVi": "be to blame: có lỗi.",
      "whyCorrect": "→ was to blame",

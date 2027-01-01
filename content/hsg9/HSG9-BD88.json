@@ -198,14 +198,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Meeting place: the old ___",
+     "prompt": "Harry has to go to the old ___",
      "accepted": [
       "lighthouse"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“At the old lighthouse”",
      "translationVi": "Nơi gặp: ngọn hải đăng cũ.",
-     "speakEn": "Meeting place: the old lighthouse"
+     "speakEn": "Harry has to go to the old lighthouse"
     },
     {
      "section": "Nghe điền từ",
@@ -226,14 +226,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Bring your own ___",
+     "prompt": "Volunteers need their own ___",
      "accepted": [
       "gloves"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“please bring your own gloves”",
      "translationVi": "Mang theo găng tay của mình.",
-     "speakEn": "Bring your own gloves"
+     "speakEn": "Volunteers need their own gloves"
     },
     {
      "section": "Nghe điền từ",
@@ -981,7 +981,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• through: qua.\n• reward for.\n• give up: từ bỏ.\n• a warning against/about.\n• laugh at: cười nhạo.",
+   "summaryVi": "Điểm cần nhớ:\n• come up through/from/into: chui lên qua/từ/vào.\n• reward for.\n• give up: từ bỏ.\n• a warning against/about.\n• laugh at: cười nhạo.",
    "questions": [
     {
      "section": "Giới từ",
@@ -989,9 +989,12 @@
      "type": "TEXT",
      "prompt": "The rats came up ___ the toilets.",
      "accepted": [
-      "through"
+      "through",
+      "from",
+      "into",
+      "via"
      ],
-     "explanationVi": "through: qua.",
+     "explanationVi": "come up through/from/into: chui lên qua/từ/vào.",
      "whyCorrect": "Câu hoàn chỉnh: The rats came up through the toilets.",
      "translationVi": "Chuột chui lên qua nhà vệ sinh.",
      "speakEn": "The rats came up through the toilets."
@@ -1478,7 +1481,7 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về con mèo có ba cái tên và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• For breakfast: để ăn sáng.\n• Like that: như thế.\n• To V: để.\n• Dưới/trên tấm ảnh.\n• Must be wrong: hẳn là nhầm.\n• Ba nhà: mèo có ba tên.\n• Each other: nhau.\n• Đại từ quan hệ chỉ người.",
+   "summaryVi": "Điểm cần nhớ:\n• For breakfast: để ăn sáng.\n• Like that: như thế.\n• To V: để.\n• Dưới/trên/cạnh tấm ảnh.\n• Must be wrong: hẳn là nhầm.\n• All three families: cả ba nhà, all the families: tất cả các nhà.\n• Each other: nhau.\n• Đại từ quan hệ chỉ người.",
    "passage": "We have a cat called Tiger. He is fat and grey, and he comes home (1) ___ breakfast at six. In the evening he is out. Cats are like (2) ___, my mother says.\n\nLast winter he had an accident and was in hospital at the vet's for three days. I made a poster with his photo, (3) ___ tell the neighbours that they should drive slowly. I hung it on the gate. The next morning somebody had written (4) ___ the photo: “But this is Professor! He has lunch with us!” A day later there was another line, in blue ink. “You must (5) ___ wrong. That's Princess. She sleeps on my bed.”\n\nSo we met, all (6) ___ families, at the vet's. There was old Mr Khoi, who had bought a fish, and a nurse with a small blanket. We looked at (7) ___ other. The cat looked at the wall.\n\n“What is his name?” asked the vet, (8) ___ needed it for the bill. Nobody answered. Then Mr Khoi took out his wallet. “Divide it by three,” he said.",
    "passageVi": "Nhà tôi có con mèo tên là Hổ. Nó béo và xám, sáu giờ nó về nhà (1) để ăn sáng. Buổi tối nó đi vắng. Mẹ tôi bảo mèo là (2) thế đấy.\n\nMùa đông trước nó bị tai nạn và phải nằm viện thú y ba ngày. Tôi làm một tấm áp phích có ảnh nó, (3) để nhắc hàng xóm lái xe chậm lại. Tôi treo nó lên cổng. Sáng hôm sau có ai đó đã viết (4) dưới tấm ảnh: “Nhưng đây là Giáo sư mà! Nó ăn trưa với nhà tôi!” Hôm sau nữa lại có thêm một dòng bằng mực xanh. “Chắc anh chị (5) nhầm rồi. Đó là Công chúa. Nó ngủ trên giường tôi.”\n\nThế là chúng tôi gặp nhau, cả (6) ba nhà, ở chỗ bác sĩ thú y. Có ông Khôi già mua theo một con cá, và một cô y tá mang chiếc chăn nhỏ. Chúng tôi nhìn (7) nhau. Con mèo nhìn bức tường.\n\n“Nó tên là gì ạ?” bác sĩ thú y hỏi, (8) người cần cái tên để ghi hóa đơn. Không ai trả lời. Rồi ông Khôi rút ví ra. “Chia làm ba đi,” ông nói.",
    "questions": [
@@ -1530,9 +1533,11 @@
       "under",
       "below",
       "on",
-      "beneath"
+      "beneath",
+      "beside",
+      "above"
      ],
-     "explanationVi": "Dưới/trên tấm ảnh.",
+     "explanationVi": "Dưới/trên/cạnh tấm ảnh.",
      "whyCorrect": "Câu hoàn chỉnh: The next morning somebody had written under the photo: “But this is Professor!",
      "translationVi": "Sáng hôm sau có ai đó đã viết dưới tấm ảnh: “Nhưng đây là Giáo sư mà!",
      "speakEn": "The next morning somebody had written under the photo: “But this is Professor!"
@@ -1556,9 +1561,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (6): So we met, all ___ families, at the vet's.",
      "accepted": [
-      "three"
+      "three",
+      "the"
      ],
-     "explanationVi": "Ba nhà: mèo có ba tên.",
+     "explanationVi": "All three families: cả ba nhà, all the families: tất cả các nhà.",
      "whyCorrect": "Câu hoàn chỉnh: So we met, all three families, at the vet's.",
      "translationVi": "Thế là chúng tôi gặp nhau, cả ba nhà, ở chỗ bác sĩ thú y.",
      "speakEn": "So we met, all three families, at the vet's."
@@ -1656,7 +1662,9 @@
      "prompt": "The city was clean. The sewers were new. → The city was clean because of ___.",
      "accepted": [
       "the new sewers",
-      "its new sewers"
+      "its new sewers",
+      "new sewers",
+      "the city's new sewers"
      ],
      "explanationVi": "because of + cụm danh từ.",
      "whyCorrect": "→ the new sewers",
@@ -1709,6 +1717,7 @@
       "everybody's surprise",
       "everyone's surprise",
       "their surprise",
+      "people's surprise",
       "the surprise of everybody",
       "the surprise of everyone"
      ],
@@ -1739,7 +1748,10 @@
       "wasn't really able to",
       "was not really able to",
       "was not able to",
-      "wasn't able to"
+      "wasn't able to",
+      "really wasn't able to",
+      "really was not able to",
+      "was never really able to"
      ],
      "explanationVi": "be able to V.",
      "whyCorrect": "→ wasn't really able to",

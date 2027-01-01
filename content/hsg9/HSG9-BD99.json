@@ -185,7 +185,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Number of pupils: ___",
+     "prompt": "Martin's class: ___ pupils",
      "accepted": [
       "24",
       "twenty-four"
@@ -193,7 +193,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“We're twenty-four pupils and two teachers”",
      "translationVi": "Số học sinh: hai mươi tư.",
-     "speakEn": "Number of pupils: 24"
+     "speakEn": "Martin's class: 24 pupils"
     },
     {
      "section": "Nghe điền từ",
@@ -271,7 +271,7 @@
    "part": "LANGUAGE",
    "title": "Bài 3. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• so … that.\n• have been there: đã từng đến.\n• so that + mệnh đề: để.\n• , which thay cho cả mệnh đề.\n• Đảo ngữ điều kiện loại 3.\n• what làm chủ ngữ, lùi thì.\n• hardly: hầu như không.\n• in the middle of nowhere: nơi khỉ ho cò gáy.\n• come to light: được đưa ra ánh sáng.\n• the tip of the iceberg: phần nổi của tảng băng.\n• in the same boat: cùng cảnh ngộ.\n• Chỉ đường: just go straight on.",
+   "summaryVi": "Điểm cần nhớ:\n• so … that.\n• have been there: đã từng đến.\n• so that + mệnh đề: để.\n• , which thay cho cả mệnh đề.\n• Đảo ngữ điều kiện loại 3.\n• what làm chủ ngữ, lùi thì.\n• hardly: hầu như không.\n• in the middle of nowhere: nơi khỉ ho cò gáy.\n• come to light: được đưa ra ánh sáng.\n• the tip of the iceberg: phần nổi của tảng băng.\n• keep an eye out for: để ý canh chừng.\n• Chỉ đường: just go straight on.",
    "questions": [
     {
      "section": "Ngữ pháp",
@@ -587,20 +587,20 @@
      "section": "Từ vựng",
      "skill": "Vocabulary",
      "type": "MCQ",
-     "prompt": "We're all in the same ___, so let's help each other.",
+     "prompt": "The old sailor told us to keep an ___ out for rocks.",
      "options": [
-      "ship",
-      "car",
-      "boat",
-      "train of"
+      "ear of",
+      "arm",
+      "eye",
+      "hand of"
      ],
      "correctIndex": 2,
-     "explanationVi": "in the same boat: cùng cảnh ngộ.",
-     "whyCorrect": "Đáp án đúng là “boat”: We're all in the same boat, so let's help each other.",
+     "explanationVi": "keep an eye out for: để ý canh chừng.",
+     "whyCorrect": "Đáp án đúng là “eye”: The old sailor told us to keep an eye out for rocks.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sai thành ngữ."
+       "why": "Thừa of."
       },
       {
        "index": 1,
@@ -611,8 +611,8 @@
        "why": "Thừa of."
       }
      ],
-     "translationVi": "Chúng ta đều cùng cảnh ngộ, nên hãy giúp đỡ nhau.",
-     "speakEn": "We're all in the same boat, so let's help each other."
+     "translationVi": "Người thủy thủ già dặn chúng tôi để ý canh chừng đá ngầm.",
+     "speakEn": "The old sailor told us to keep an eye out for rocks."
     },
     {
      "section": "Giao tiếp",
@@ -739,7 +739,8 @@
      "type": "TEXT",
      "prompt": "Space rubbish falls down there, far away from any ___. (SETTLE)",
      "accepted": [
-      "settlement"
+      "settlement",
+      "settlements"
      ],
      "explanationVi": "settle → settlement: khu dân cư.",
      "whyCorrect": "Câu hoàn chỉnh: Space rubbish falls down there, far away from any settlement.",
@@ -819,7 +820,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• nobody + động từ số ít, khẳng định.\n• uninhabited: không có người ở.\n• It takes … to V.\n• Câu hỏi gián tiếp: S + V.\n• such a + adj + N.",
+   "summaryVi": "Điểm cần nhớ:\n• nobody + động từ số ít, khẳng định.\n• be surrounded by: được bao quanh bởi.\n• It takes … to V.\n• Câu hỏi gián tiếp: S + V.\n• such a + adj + N.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -856,21 +857,42 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "The three nearest islands are all [uninhabiting].",
+     "prompt": "The three nearest islands are all [surrounding] by empty sea.",
      "accepted": [
-      "uninhabited",
-      "all uninhabited",
-      "are all uninhabited",
-      "islands are all uninhabited",
-      "nearest islands are all uninhabited",
-      "three nearest islands are all uninhabited",
-      "The three nearest islands are all uninhabited",
-      "The three nearest islands are all uninhabited."
+      "surrounded",
+      "surrounded by",
+      "surrounded by empty",
+      "surrounded by empty sea",
+      "all surrounded",
+      "all surrounded by",
+      "all surrounded by empty",
+      "all surrounded by empty sea",
+      "are all surrounded",
+      "are all surrounded by",
+      "are all surrounded by empty",
+      "are all surrounded by empty sea",
+      "islands are all surrounded",
+      "islands are all surrounded by",
+      "islands are all surrounded by empty",
+      "islands are all surrounded by empty sea",
+      "nearest islands are all surrounded",
+      "nearest islands are all surrounded by",
+      "nearest islands are all surrounded by empty",
+      "nearest islands are all surrounded by empty sea",
+      "three nearest islands are all surrounded",
+      "three nearest islands are all surrounded by",
+      "three nearest islands are all surrounded by empty",
+      "three nearest islands are all surrounded by empty sea",
+      "The three nearest islands are all surrounded",
+      "The three nearest islands are all surrounded by",
+      "The three nearest islands are all surrounded by empty",
+      "The three nearest islands are all surrounded by empty sea",
+      "The three nearest islands are all surrounded by empty sea."
      ],
-     "explanationVi": "uninhabited: không có người ở.",
-     "whyCorrect": "Sửa: uninhabiting → uninhabited. Câu đúng: The three nearest islands are all uninhabited.",
-     "translationVi": "Ba hòn đảo gần nhất đều không có người ở.",
-     "speakEn": "The three nearest islands are all uninhabited."
+     "explanationVi": "be surrounded by: được bao quanh bởi.",
+     "whyCorrect": "Sửa: surrounding → surrounded. Câu đúng: The three nearest islands are all surrounded by empty sea.",
+     "translationVi": "Ba hòn đảo gần nhất đều được bao quanh bởi biển vắng.",
+     "speakEn": "The three nearest islands are all surrounded by empty sea."
     },
     {
      "section": "Sửa lỗi",
@@ -1030,7 +1052,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• cut off from.\n• a character in a novel.\n• at/from a distance of.\n• sink to the bottom.\n• at midnight.",
+   "summaryVi": "Điểm cần nhớ:\n• cut off from.\n• a character in/from a novel.\n• at/from a distance of.\n• sink to the bottom.\n• at midnight.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1051,9 +1073,10 @@
      "type": "TEXT",
      "prompt": "The point was named after a character ___ a novel.",
      "accepted": [
-      "in"
+      "in",
+      "from"
      ],
-     "explanationVi": "a character in a novel.",
+     "explanationVi": "a character in/from a novel.",
      "whyCorrect": "Câu hoàn chỉnh: The point was named after a character in a novel.",
      "translationVi": "Điểm đó được đặt theo tên một nhân vật trong tiểu thuyết.",
      "speakEn": "The point was named after a character in a novel."
@@ -1090,14 +1113,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "They sailed past the point ___ midnight.",
+     "prompt": "They sailed past the point exactly ___ midnight.",
      "accepted": [
       "at"
      ],
      "explanationVi": "at midnight.",
-     "whyCorrect": "Câu hoàn chỉnh: They sailed past the point at midnight.",
-     "translationVi": "Họ đi thuyền qua điểm đó lúc nửa đêm.",
-     "speakEn": "They sailed past the point at midnight."
+     "whyCorrect": "Câu hoàn chỉnh: They sailed past the point exactly at midnight.",
+     "translationVi": "Họ đi thuyền qua điểm đó đúng lúc nửa đêm.",
+     "speakEn": "They sailed past the point exactly at midnight."
     }
    ]
   },
@@ -1105,7 +1128,7 @@
    "part": "READING",
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về ngọn hải đăng không còn người gác và chọn phương án đúng nhất cho mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Not as … as.\n• What: những gì.\n• Inside bottles: bên trong.\n• This: điều này.\n• Lùi thì: quá khứ hoàn thành.\n• Recognise: nhận ra.\n• Switch on: bật.\n• Enough of: quá đủ.",
+   "summaryVi": "Điểm cần nhớ:\n• Not as … as.\n• What + danh từ: những … nào.\n• Inside bottles: bên trong.\n• This: điều này.\n• Lùi thì: quá khứ hoàn thành.\n• Recognise: nhận ra.\n• Switch on: bật.\n• Enough of: quá đủ.",
    "passage": "For three hundred years somebody had to climb the stairs of the lighthouse every evening. It was lonely work, but the keepers were not as unhappy (1) ___ people in towns imagined. They kept chickens, mended clothes and wrote down (2) ___ ships went by. In the long evenings they built other ships, (3) ___ bottles.\n\nOn some rocks there were always three of them. There was a reason for (4) ___. Long ago, on a rock off the coast of Wales, there had been only two, who were known to quarrel. One died in an accident. The other was afraid that people would think he (5) ___ him, so he did not throw the body into the sea. He put it in a box outside the window, and the wind opened the box. When the boat came at last, weeks later, his hair had turned white. His own friends did not (6) ___ him.\n\nThe last keeper in Britain left in 1998. Now a computer (7) ___ the light on, and it never gets bored. An old keeper was asked what he missed most. Not the sea, he said. He had had (8) ___ of the sea. He missed going down in the morning, putting out the lamp, and knowing that nothing had happened.",
    "passageVi": "Suốt ba trăm năm, tối nào cũng phải có người leo cầu thang ngọn hải đăng. Đó là công việc cô đơn, nhưng những người gác đèn không buồn khổ (1) như người thành phố tưởng. Họ nuôi gà, vá quần áo và ghi lại (2) những con tàu nào đi qua. Trong những buổi tối dài, họ làm những con tàu khác, (3) bên trong chai lọ.\n\nTrên vài tảng đá bao giờ cũng có ba người. Có lí do cho (4) điều này. Ngày xưa, trên một tảng đá ngoài khơi xứ Wales, chỉ có hai người, ai cũng biết họ hay cãi nhau. Một người chết vì tai nạn. Người kia sợ người ta nghĩ mình (5) đã giết bạn, nên không dám ném xác xuống biển. Ông đặt thi thể vào cái hộp ngoài cửa sổ, và gió làm bật hộp ra. Khi chiếc thuyền cuối cùng cũng đến, nhiều tuần sau, tóc ông đã bạc trắng. Chính bạn bè cũng không (6) nhận ra ông.\n\nNgười gác đèn cuối cùng ở Anh rời đi năm 1998. Giờ một máy tính (7) bật đèn, và nó chẳng bao giờ chán. Người ta hỏi một người gác đèn già nhớ điều gì nhất. Không phải biển, ông nói. Ông đã có (8) quá đủ biển rồi. Ông nhớ lúc sáng ra đi xuống, tắt đèn, và biết rằng chẳng có chuyện gì xảy ra.",
    "questions": [
@@ -1146,22 +1169,22 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (2): They kept chickens, mended clothes and wrote down ___ ships went by.",
      "options": [
-      "that",
+      "those",
       "what",
-      "which",
-      "who"
+      "who",
+      "whom"
      ],
      "correctIndex": 1,
-     "explanationVi": "What: những gì.",
+     "explanationVi": "What + danh từ: những … nào.",
      "whyCorrect": "Câu hoàn chỉnh: They kept chickens, mended clothes and wrote down what ships went by.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Thiếu danh từ phía trước."
+       "why": "Hai mệnh đề cần từ nối."
       },
       {
        "index": 2,
-       "why": "Thiếu danh từ phía trước."
+       "why": "Chỉ người."
       },
       {
        "index": 3,
@@ -1332,7 +1355,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (8): He had had ___ of the sea.",
      "options": [
-      "plenty",
+      "many",
       "much",
       "enough",
       "lot"
@@ -1343,7 +1366,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sai cụm từ với nghĩa chán."
+       "why": "Dùng với danh từ đếm được."
       },
       {
        "index": 1,
@@ -1669,7 +1692,10 @@
      "type": "TEXT",
      "prompt": "He found the point, but he didn't go there. → He found the point ___ there.",
      "accepted": [
-      "without going"
+      "without going",
+      "without ever going",
+      "without having been",
+      "without having gone"
      ],
      "explanationVi": "without V-ing.",
      "whyCorrect": "→ without going",
@@ -1779,7 +1805,15 @@
       "little chance of",
       "not much chance of",
       "hardly any chance of",
-      "very little chance of"
+      "very little chance of",
+      "little chance of us",
+      "little chance of our",
+      "not much chance of us",
+      "only a small chance of",
+      "a small chance of",
+      "only a slim chance of",
+      "a slim chance of",
+      "not a great chance of"
      ],
      "explanationVi": "little chance of V-ing.",
      "whyCorrect": "→ little chance of",
@@ -1797,7 +1831,9 @@
       "have great difficulty pronouncing",
       "have great difficulty in pronouncing",
       "have some difficulty pronouncing",
-      "have some difficulty in pronouncing"
+      "have some difficulty in pronouncing",
+      "have a lot of difficulty pronouncing",
+      "have a lot of difficulty in pronouncing"
      ],
      "explanationVi": "have difficulty (in) V-ing.",
      "whyCorrect": "→ have difficulty pronouncing",
@@ -1815,7 +1851,11 @@
       "keepers went away except",
       "keepers went away except for",
       "keepers had left except",
-      "keepers had left except for"
+      "keepers had left except for",
+      "other keepers left except",
+      "other keepers left except for",
+      "other keepers went away except",
+      "other keepers went away except for"
      ],
      "explanationVi": "all … except: tất cả trừ.",
      "whyCorrect": "→ keepers left except",

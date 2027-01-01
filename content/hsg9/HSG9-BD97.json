@@ -175,7 +175,7 @@
   {
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
-   "instructions": "Em sẽ nghe cô Mrs Clark gọi hẹn khám mắt. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "instructions": "Em sẽ nghe bà Clark gọi hẹn khám mắt. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
    "summaryVi": "• optician: tiệm kính.\n• eye test: đo mắt.\n• appointment: cuộc hẹn.\n• frame: gọng kính.\n• blurred: mờ.",
    "transcript": "Oliver: Bright Eyes Opticians, good morning.\nMrs Clark: Good morning. I need an eye test, please.\nOliver: Have you been here before, madam?\nMrs Clark: Yes, four years ago.\nOliver: And what seems to be the trouble?\nMrs Clark: I said hello to a post box this morning. I thought that it was my neighbour.\nOliver: I see. We've got an appointment on Thursday at quarter past two.\nMrs Clark: That's fine. What does the test cost?\nOliver: It's twenty-five pounds, but it's free for people over sixty.\nMrs Clark: Then it's free for me. How long will it take?\nOliver: About half an hour. Please bring your old glasses.\nMrs Clark: I can't. I sat on them on Sunday. That's why I didn't see the post box.\nOliver: Could I have your name, please?\nMrs Clark: Ruth Clark. C, L, A, R, K.\nOliver: Thank you, Mrs Clark. We're opposite the cinema now, not the bank.\nMrs Clark: Oh. Then who have I been talking to at the bank?",
    "maxPlays": 2,
@@ -340,7 +340,7 @@
      "type": "MCQ",
      "prompt": "She insisted on ___ what was in the bottle.",
      "options": [
-      "telling her",
+      "to be told",
       "being told",
       "be told",
       "been told"
@@ -351,7 +351,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sai nghĩa."
+       "why": "Sau on cần V-ing."
       },
       {
        "index": 2,
@@ -689,14 +689,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "A doctor's ___ can help as much as his pills. (FRIEND)",
+     "prompt": "The ___ of a doctor's voice can help as much as his pills. (FRIEND)",
      "accepted": [
       "friendliness"
      ],
      "explanationVi": "friend → friendly → friendliness: sự thân thiện.",
-     "whyCorrect": "Câu hoàn chỉnh: A doctor's friendliness can help as much as his pills.",
-     "translationVi": "Sự thân thiện của bác sĩ có thể giúp ích ngang thuốc.",
-     "speakEn": "A doctor's friendliness can help as much as his pills.",
+     "whyCorrect": "Câu hoàn chỉnh: The friendliness of a doctor's voice can help as much as his pills.",
+     "translationVi": "Giọng nói thân thiện của bác sĩ có thể giúp ích ngang thuốc.",
+     "speakEn": "The friendliness of a doctor's voice can help as much as his pills.",
      "vocabulary": [
       {
        "term": "friendliness",
@@ -729,15 +729,15 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "Are there any ___ effects? (DESIRE)",
+     "prompt": "Stop taking the pills if they have any ___ effects, such as sickness. (DESIRE)",
      "accepted": [
       "undesirable",
       "undesired"
      ],
      "explanationVi": "desire → undesirable: không mong muốn.",
-     "whyCorrect": "Câu hoàn chỉnh: Are there any undesirable effects?",
-     "translationVi": "Có tác dụng phụ không mong muốn nào không?",
-     "speakEn": "Are there any undesirable effects?",
+     "whyCorrect": "Câu hoàn chỉnh: Stop taking the pills if they have any undesirable effects, such as sickness.",
+     "translationVi": "Hãy ngừng uống thuốc nếu có tác dụng không mong muốn nào, chẳng hạn buồn nôn.",
+     "speakEn": "Stop taking the pills if they have any undesirable effects, such as sickness.",
      "vocabulary": [
       {
        "term": "undesirable",
@@ -770,14 +770,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "It would be wrong to ___ the power of the mind. (ESTIMATE)",
+     "prompt": "Don't ___ the power of the mind. It is stronger than you think. (ESTIMATE)",
      "accepted": [
       "underestimate"
      ],
      "explanationVi": "estimate → underestimate: đánh giá thấp.",
-     "whyCorrect": "Câu hoàn chỉnh: It would be wrong to underestimate the power of the mind.",
-     "translationVi": "Đánh giá thấp sức mạnh tinh thần là sai lầm.",
-     "speakEn": "It would be wrong to underestimate the power of the mind.",
+     "whyCorrect": "Câu hoàn chỉnh: Don't underestimate the power of the mind. It is stronger than you think.",
+     "translationVi": "Đừng đánh giá thấp sức mạnh tinh thần. Nó mạnh hơn bạn tưởng.",
+     "speakEn": "Don't underestimate the power of the mind. It is stronger than you think.",
      "vocabulary": [
       {
        "term": "underestimate",
@@ -812,7 +812,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• Each of + động từ số ít.\n• Trạng từ bổ nghĩa cho động từ.\n• suggest that S (should) V.\n• Đại từ quan hệ that/which.\n• since + mốc thời gian.",
+   "summaryVi": "Điểm cần nhớ:\n• Each of + động từ số ít.\n• Trạng từ bổ nghĩa cho động từ.\n• suggest V-ing hoặc suggest that S (should) V.\n• Đại từ quan hệ that/which.\n• since + mốc thời gian.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -901,16 +901,25 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "The doctor suggested that she [drank] more water.",
+     "prompt": "The doctor suggested [to drink] more water.",
      "accepted": [
-      "drink",
-      "should drink",
-      "drink more",
-      "drink more water",
-      "she drink",
-      "she drink more",
-      "she drink more water",
+      "drinking",
       "that she drink",
+      "that she should drink",
+      "she drink",
+      "she should drink",
+      "drinking more",
+      "drinking more water",
+      "suggested drinking",
+      "suggested drinking more",
+      "suggested drinking more water",
+      "doctor suggested drinking",
+      "doctor suggested drinking more",
+      "doctor suggested drinking more water",
+      "The doctor suggested drinking",
+      "The doctor suggested drinking more",
+      "The doctor suggested drinking more water",
+      "The doctor suggested drinking more water.",
       "that she drink more",
       "that she drink more water",
       "suggested that she drink",
@@ -923,12 +932,6 @@
       "The doctor suggested that she drink more",
       "The doctor suggested that she drink more water",
       "The doctor suggested that she drink more water.",
-      "should drink more",
-      "should drink more water",
-      "she should drink",
-      "she should drink more",
-      "she should drink more water",
-      "that she should drink",
       "that she should drink more",
       "that she should drink more water",
       "suggested that she should drink",
@@ -940,12 +943,36 @@
       "The doctor suggested that she should drink",
       "The doctor suggested that she should drink more",
       "The doctor suggested that she should drink more water",
-      "The doctor suggested that she should drink more water."
+      "The doctor suggested that she should drink more water.",
+      "she drink more",
+      "she drink more water",
+      "suggested she drink",
+      "suggested she drink more",
+      "suggested she drink more water",
+      "doctor suggested she drink",
+      "doctor suggested she drink more",
+      "doctor suggested she drink more water",
+      "The doctor suggested she drink",
+      "The doctor suggested she drink more",
+      "The doctor suggested she drink more water",
+      "The doctor suggested she drink more water.",
+      "she should drink more",
+      "she should drink more water",
+      "suggested she should drink",
+      "suggested she should drink more",
+      "suggested she should drink more water",
+      "doctor suggested she should drink",
+      "doctor suggested she should drink more",
+      "doctor suggested she should drink more water",
+      "The doctor suggested she should drink",
+      "The doctor suggested she should drink more",
+      "The doctor suggested she should drink more water",
+      "The doctor suggested she should drink more water."
      ],
-     "explanationVi": "suggest that S (should) V.",
-     "whyCorrect": "Sửa: drank → drink. Câu đúng: The doctor suggested that she drink more water.",
+     "explanationVi": "suggest V-ing hoặc suggest that S (should) V.",
+     "whyCorrect": "Sửa: to drink → drinking. Câu đúng: The doctor suggested drinking more water.",
      "translationVi": "Bác sĩ đề nghị bà uống nhiều nước hơn.",
-     "speakEn": "The doctor suggested that she drink more water."
+     "speakEn": "The doctor suggested drinking more water."
     },
     {
      "section": "Sửa lỗi",
@@ -1008,6 +1035,7 @@
      "prompt": "She has been feeling better [until] she started walking every day.",
      "accepted": [
       "since",
+      "ever since",
       "since she",
       "since she started",
       "since she started walking",
@@ -1043,7 +1071,43 @@
       "She has been feeling better since she started walking",
       "She has been feeling better since she started walking every",
       "She has been feeling better since she started walking every day",
-      "She has been feeling better since she started walking every day."
+      "She has been feeling better since she started walking every day.",
+      "ever since she",
+      "ever since she started",
+      "ever since she started walking",
+      "ever since she started walking every",
+      "ever since she started walking every day",
+      "better ever since",
+      "better ever since she",
+      "better ever since she started",
+      "better ever since she started walking",
+      "better ever since she started walking every",
+      "better ever since she started walking every day",
+      "feeling better ever since",
+      "feeling better ever since she",
+      "feeling better ever since she started",
+      "feeling better ever since she started walking",
+      "feeling better ever since she started walking every",
+      "feeling better ever since she started walking every day",
+      "been feeling better ever since",
+      "been feeling better ever since she",
+      "been feeling better ever since she started",
+      "been feeling better ever since she started walking",
+      "been feeling better ever since she started walking every",
+      "been feeling better ever since she started walking every day",
+      "has been feeling better ever since",
+      "has been feeling better ever since she",
+      "has been feeling better ever since she started",
+      "has been feeling better ever since she started walking",
+      "has been feeling better ever since she started walking every",
+      "has been feeling better ever since she started walking every day",
+      "She has been feeling better ever since",
+      "She has been feeling better ever since she",
+      "She has been feeling better ever since she started",
+      "She has been feeling better ever since she started walking",
+      "She has been feeling better ever since she started walking every",
+      "She has been feeling better ever since she started walking every day",
+      "She has been feeling better ever since she started walking every day."
      ],
      "explanationVi": "since + mốc thời gian.",
      "whyCorrect": "Sửa: until → since. Câu đúng: She has been feeling better since she started walking every day.",
@@ -1141,7 +1205,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (1): Some people in a tall office building complained that the lift was ___ slow.",
      "options": [
-      "so",
+      "enough",
       "such",
       "too",
       "very much"
@@ -1152,7 +1216,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Cần that theo sau."
+       "why": "Enough đứng sau tính từ."
       },
       {
        "index": 1,
@@ -1390,7 +1454,7 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về viên thuốc chẳng chứa gì và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• were always a little ashamed of it.\n• an injection of salt water beats them all.\n• were told that there was no medicine in it.\n• they do not mend a broken leg.\n• Somebody listened, somebody cared.",
-   "passage": "Imagine two pills. They look the same. In one there is a medicine against headaches, and in the other there is only sugar. A doctor in a white coat gives you the second one, tells you that it is strong, and writes something on a card. Half an hour later your head is better. This is called the placebo effect, from a Latin word meaning “I shall please”. Doctors have known about it for centuries, and were always a little ashamed of it.\n\nIt follows strange rules. Four sugar pills help more than two. Large ones work better than small ones, and an injection of salt water beats them all. A pill from an expensive-looking box is stronger than the same pill from a cheap one. There is a dark side, too. If you tell people that a harmless tablet may make them feel sick, some of them will feel sick.\n\nNobody doubted that the trick depended on a lie. You could not possibly tell the patient. In 2010 Ted Kaptchuk, a professor at Harvard, did just that. He had eighty people with stomach trouble. Half of them got nothing. The others were given a bottle with the word PLACEBO on it in large letters, and were told that there was no medicine in it, but that they should take two a day. After three weeks the second group felt clearly better. One woman asked him where she could buy more.\n\nIt is important to say what placebos cannot do. They do not make a tumour smaller, and they do not mend a broken leg. They seem to work on what we feel: pain, tiredness, a nervous stomach. Kaptchuk does not think that it has much to do with the sugar. Somebody listened, somebody cared, and somebody said, “Come back in three weeks.” He believes that this is a part of medicine, too, and the only part that has no price.",
+   "passage": "Imagine two pills. They look the same. In one there is a medicine against headaches, and in the other there is only sugar. A doctor in a white coat gives you the second one, tells you that it is strong, and writes something on a card. Half an hour later your head is better. This is called the placebo effect, from a Latin word meaning “I shall please”. Doctors have known about it for centuries, and were always a little ashamed of it.\n\nIt follows strange rules. Four sugar pills help more than two. Large ones work better than small ones, and an injection of salt water beats them all. A pill from an expensive-looking box is stronger than the same pill from a cheap one. There is a dark side, too. If you tell people that a harmless tablet may make them feel sick, some of them will feel sick.\n\nNobody doubted that the trick depended on a lie. You could not possibly tell the patient. In 2010 Ted Kaptchuk, a professor at Harvard, did just that. He had eighty people with stomach trouble. Half of them got nothing. The others were given a bottle with the word PLACEBO on it in large letters, and were told that there was no medicine in it, but that they should take the pills twice a day. After three weeks the second group felt clearly better. One woman asked him where she could buy more.\n\nIt is important to say what placebos cannot do. They do not make a tumour smaller, and they do not mend a broken leg. They seem to work on what we feel: pain, tiredness, a nervous stomach. Kaptchuk does not think that it has much to do with the sugar. Somebody listened, somebody cared, and somebody said, “Come back in three weeks.” He believes that this is a part of medicine, too, and the only part that has no price.",
    "passageVi": "Hãy tưởng tượng hai viên thuốc. Trông chúng giống hệt nhau. Một viên chứa thuốc trị đau đầu, viên kia chỉ có đường. Một bác sĩ áo trắng đưa bạn viên thứ hai, bảo rằng thuốc này mạnh, và ghi gì đó lên tấm thẻ. Nửa tiếng sau đầu bạn đỡ đau. Đó gọi là hiệu ứng giả dược, tiếng Anh là placebo, từ một từ La-tinh nghĩa là “tôi sẽ làm vừa lòng”. Các bác sĩ biết chuyện này hàng thế kỉ nay, và luôn hơi xấu hổ về nó.\n\nNó tuân theo những quy luật lạ lùng. Bốn viên đường có ích hơn hai viên. Viên to hiệu quả hơn viên nhỏ, và một mũi tiêm nước muối thì hơn tất cả. Viên thuốc từ chiếc hộp trông đắt tiền mạnh hơn chính viên ấy từ chiếc hộp rẻ. Nó cũng có mặt tối. Nếu bạn bảo người ta rằng một viên thuốc vô hại có thể làm họ buồn nôn, vài người sẽ buồn nôn.\n\nKhông ai nghi ngờ rằng mẹo này dựa trên một lời nói dối. Không thể nào nói cho bệnh nhân biết được. Năm 2010, Ted Kaptchuk, giáo sư ở Harvard, làm đúng điều đó. Ông có tám mươi người bị rối loạn tiêu hóa. Một nửa không được gì. Những người còn lại được đưa một cái lọ ghi chữ GIẢ DƯỢC to tướng, và được cho biết trong đó không có thuốc, nhưng họ nên uống mỗi ngày hai lần. Sau ba tuần, nhóm thứ hai thấy khá hơn rõ rệt. Một phụ nữ hỏi ông mua thêm ở đâu.\n\nCần phải nói rõ giả dược không làm được gì. Chúng không làm khối u nhỏ đi, và không chữa lành cái chân gãy. Chúng dường như tác động lên những gì ta cảm thấy: cơn đau, sự mệt mỏi, cái dạ dày căng thẳng. Kaptchuk không nghĩ chuyện đó liên quan nhiều đến đường. Có người đã lắng nghe, có người quan tâm, và có người nói: “Ba tuần nữa quay lại nhé.” Ông tin đó cũng là một phần của y học, và là phần duy nhất không có giá tiền.",
    "questions": [
     {
@@ -1554,7 +1618,7 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về chiếc áo may mắn và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Had never been washed: chưa từng được giặt, was never washed: không bao giờ được giặt.\n• Wanted to: muốn.\n• For you.\n• Look like + danh từ: trông như.\n• Without V-ing.\n• On our shoulders: trên vai chúng tôi.\n• Tell sb about.\n• So that: để.",
+   "summaryVi": "Điểm cần nhớ:\n• Had never been V3: chưa từng được.\n• Wanted to: muốn.\n• For you.\n• Look like + danh từ: trông như.\n• Without V-ing.\n• On our shoulders: trên vai chúng tôi.\n• Tell sb about.\n• So that: để.",
    "passage": "Our goalkeeper, Tien, had a lucky shirt. It was yellow, and it (1) ___ never been washed. In that shirt he had saved nine penalties. Nobody was allowed to touch it, and nobody (2) ___ to.\n\nOn the morning of the final his phone rang. It was his mother. She sounded very pleased. “I've got a surprise (3) ___ you,” she said. “I've washed your shirt.”\n\nTien sat down on the floor. He looked (4) ___ somebody whose house has burnt down. We told him that it was only a shirt. He put on his gloves without (5) ___ a word. In the eightieth minute they got a penalty.\n\nHe saved it. He saved another one in the last minute. We carried him round the field on (6) ___ shoulders, and he smelled of flowers.\n\nIn the evening he told his mother (7) ___ it. “I'm sorry,” she said. “I wanted to wash it. But it was such an awful thing that I threw it away and bought you a new one. I cut out the label, (8) ___ that you wouldn't notice.”",
    "passageVi": "Thủ môn đội tôi, Tiến, có một chiếc áo may mắn. Nó màu vàng, và (1) chưa từng được giặt. Mặc chiếc áo đó cậu đã cản phá chín quả phạt đền. Không ai được chạm vào nó, mà cũng chẳng ai (2) muốn.\n\nSáng hôm chung kết, điện thoại của cậu reo. Là mẹ cậu. Giọng bà rất vui. “Mẹ có bất ngờ (3) cho con đây,” bà nói. “Mẹ giặt áo cho con rồi.”\n\nTiến ngồi phịch xuống sàn. Trông cậu (4) như người vừa bị cháy nhà. Chúng tôi bảo đó chỉ là cái áo thôi. Cậu đeo găng mà không (5) nói một lời. Phút tám mươi, đối phương được hưởng phạt đền.\n\nCậu cản được. Cậu cản thêm một quả nữa ở phút cuối. Chúng tôi công kênh cậu quanh sân trên vai (6) của mình, và cậu thơm mùi hoa.\n\nBuổi tối cậu kể cho mẹ nghe (7) về chuyện đó. “Mẹ xin lỗi,” bà nói. “Mẹ định giặt thật. Nhưng cái áo kinh khủng quá nên mẹ vứt đi rồi mua cho con cái mới. Mẹ đã cắt cái mác đi, (8) để con không nhận ra.”",
    "questions": [
@@ -1564,10 +1628,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): It was yellow, and it ___ never been washed.",
      "accepted": [
-      "had",
-      "was"
+      "had"
      ],
-     "explanationVi": "Had never been washed: chưa từng được giặt, was never washed: không bao giờ được giặt.",
+     "explanationVi": "Had never been V3: chưa từng được.",
      "whyCorrect": "Câu hoàn chỉnh: It was yellow, and it had never been washed.",
      "translationVi": "Nó màu vàng, và chưa từng được giặt.",
      "speakEn": "It was yellow, and it had never been washed."
@@ -1578,7 +1641,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (2): Nobody was allowed to touch it, and nobody ___ to.",
      "accepted": [
-      "wanted"
+      "wanted",
+      "dared",
+      "tried"
      ],
      "explanationVi": "Wanted to: muốn.",
      "whyCorrect": "Câu hoàn chỉnh: Nobody was allowed to touch it, and nobody wanted to.",
@@ -1617,7 +1682,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (5): He put on his gloves without ___ a word.",
      "accepted": [
-      "saying"
+      "saying",
+      "speaking",
+      "uttering"
      ],
      "explanationVi": "Without V-ing.",
      "whyCorrect": "Câu hoàn chỉnh: He put on his gloves without saying a word.",
@@ -1805,7 +1872,9 @@
       "had no effect on",
       "was of no help to",
       "was no good for",
-      "was of no use to"
+      "was of no use to",
+      "was no use to",
+      "did no good to"
      ],
      "explanationVi": "be no help to sb.",
      "whyCorrect": "→ was no help to",

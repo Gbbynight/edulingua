@@ -433,7 +433,7 @@
      "options": [
       "can't",
       "can",
-      "has",
+      "does",
       "did"
      ],
      "correctIndex": 1,
@@ -463,7 +463,7 @@
      "prompt": "I'd rather you ___ me the truth, however strange it is.",
      "options": [
       "told",
-      "tell",
+      "to tell",
       "have told",
       "will tell"
      ],
@@ -809,7 +809,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• with + N + V-ing.\n• A and B + động từ số nhiều.\n• cargo ở đây không đếm được: động từ was.\n• , which thay cho cả ý trước.\n• It is + adj + to V.",
+   "summaryVi": "Điểm cần nhớ:\n• with + N + V-ing / to V.\n• A and B + động từ số nhiều.\n• cargo ở đây không đếm được: động từ was.\n• , which thay cho cả ý trước.\n• It is + adj + to V.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -818,6 +818,7 @@
      "prompt": "The ship was sailing by itself, with nobody [steer] her.",
      "accepted": [
       "steering",
+      "to steer",
       "steering her",
       "nobody steering",
       "nobody steering her",
@@ -835,9 +836,27 @@
       "ship was sailing by itself, with nobody steering her",
       "The ship was sailing by itself, with nobody steering",
       "The ship was sailing by itself, with nobody steering her",
-      "The ship was sailing by itself, with nobody steering her."
+      "The ship was sailing by itself, with nobody steering her.",
+      "to steer her",
+      "nobody to steer",
+      "nobody to steer her",
+      "with nobody to steer",
+      "with nobody to steer her",
+      "itself, with nobody to steer",
+      "itself, with nobody to steer her",
+      "by itself, with nobody to steer",
+      "by itself, with nobody to steer her",
+      "sailing by itself, with nobody to steer",
+      "sailing by itself, with nobody to steer her",
+      "was sailing by itself, with nobody to steer",
+      "was sailing by itself, with nobody to steer her",
+      "ship was sailing by itself, with nobody to steer",
+      "ship was sailing by itself, with nobody to steer her",
+      "The ship was sailing by itself, with nobody to steer",
+      "The ship was sailing by itself, with nobody to steer her",
+      "The ship was sailing by itself, with nobody to steer her."
      ],
-     "explanationVi": "with + N + V-ing.",
+     "explanationVi": "with + N + V-ing / to V.",
      "whyCorrect": "Sửa: steer → steering. Câu đúng: The ship was sailing by itself, with nobody steering her.",
      "translationVi": "Con tàu tự chạy, không có ai cầm lái.",
      "speakEn": "The ship was sailing by itself, with nobody steering her."
@@ -1104,8 +1123,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về những bức thư trong chai và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Whoever + V: bất cứ ai.\n• Be dead: đã chết.\n• In order to V.\n• A shilling for each: một si-linh cho mỗi chiếc.\n• Quá khứ đơn phủ định.\n• Be + tính từ -ed tả người.\n• Until: cho tới khi.\n• Unless: trừ khi.",
-   "passage": "A bottle is a slow postman, but it does not ask for stamps. In April 1914 Richard Platz, a young baker, threw a beer bottle into the Baltic while he was hiking with some friends. There was a postcard in it. He asked (1) ___ found it to send it back to his address in Berlin. A fisherman pulled it out of the sea a hundred years later. Richard was long (2) ___, but his granddaughter was given the card. She had never met him. “Now I have his handwriting,” she said, and cried.\n\nScientists have sent bottles, too, in order to (3) ___ where the currents go. Between 1904 and 1906 a researcher in Plymouth dropped more than a thousand into the North Sea and promised a shilling (4) ___ each. Most of them came back quickly. One took its time. A retired postwoman found it on a German beach in 2015. The card said “Break the bottle”, but she (5) ___ to, so her husband took out the cork instead. She sent the card to Plymouth, where the researchers were as (6) ___ as children at Christmas. They looked everywhere (7) ___ they found an old shilling, and paid her.\n\nIf you want to try it yourself, use strong paper and a pencil, because ink fades. Add your address and the date. Do not say that you are on a desert island (8) ___ you really are.",
-   "passageVi": "Cái chai là một bưu tá chậm chạp, nhưng nó không đòi tem. Tháng Tư năm 1914, Richard Platz, một thợ làm bánh trẻ, ném một chai bia xuống biển Baltic trong lúc đi bộ đường dài với vài người bạn. Trong đó có một tấm bưu thiếp. Anh nhờ (1) bất cứ ai tìm thấy nó gửi lại về địa chỉ của mình ở Berlin. Một trăm năm sau, một ngư dân vớt nó lên khỏi biển. Richard (2) đã mất từ lâu, nhưng cháu gái ông được trao tấm thiếp. Bà chưa từng gặp ông. “Giờ tôi có nét chữ của ông,” bà nói rồi khóc.\n\nCác nhà khoa học cũng gửi những cái chai, để (3) tìm hiểu xem các dòng hải lưu đi đâu. Từ năm 1904 đến 1906, một nhà nghiên cứu ở Plymouth thả hơn một nghìn chai xuống Biển Bắc và hứa trả một si-linh (4) cho mỗi chiếc. Phần lớn quay về nhanh chóng. Một chiếc thì thong thả. Một nữ bưu tá đã nghỉ hưu tìm thấy nó trên một bãi biển nước Đức năm 2015. Tấm thiếp ghi “Hãy đập vỡ chai”, nhưng bà (5) không thích thế, nên chồng bà rút cái nút ra. Bà gửi tấm thiếp đến Plymouth, nơi các nhà nghiên cứu (6) ngạc nhiên như trẻ con đêm Giáng sinh. Họ tìm khắp nơi (7) cho tới khi kiếm được một đồng si-linh cũ, và trả cho bà.\n\nNếu bạn muốn tự mình thử, hãy dùng giấy dày và bút chì, vì mực sẽ phai. Ghi thêm địa chỉ và ngày tháng. Đừng viết rằng bạn đang ở trên hoang đảo (8) trừ khi đúng là như vậy.",
+   "passage": "A bottle is a slow postman, but it does not ask for stamps. In May 1913 Richard Platz, a baker's son of twenty, threw a beer bottle into the Baltic while he was hiking with some friends. There was a postcard in it. He asked (1) ___ found it to send it back to his address in Berlin. A fisherman pulled it out of the sea a hundred years later. Richard was long (2) ___, but his granddaughter was given the card. She had never met him. “Now I have his handwriting,” she said, and cried.\n\nScientists have sent bottles, too, in order to (3) ___ where the currents go. Between 1904 and 1906 a researcher in Plymouth dropped more than a thousand into the North Sea and promised a shilling (4) ___ each. Most of them came back quickly. One took its time. A retired postwoman found it on a German beach in 2015. The card said “Break the bottle”, but she (5) ___ to, so her husband first tried to get the card out. In the end they had to break it. She sent the card to Plymouth, where the researchers were as (6) ___ as children at Christmas. They looked everywhere (7) ___ they found an old shilling, and paid her.\n\nIf you want to try it yourself, use strong paper and a pencil, because ink fades. Add your address and the date. Do not say that you are on a desert island (8) ___ you really are.",
+   "passageVi": "Cái chai là một bưu tá chậm chạp, nhưng nó không đòi tem. Tháng Năm năm 1913, Richard Platz, chàng trai hai mươi tuổi con một người thợ làm bánh, ném một chai bia xuống biển Baltic trong lúc đi bộ đường dài với vài người bạn. Trong đó có một tấm bưu thiếp. Anh nhờ (1) bất cứ ai tìm thấy nó gửi lại về địa chỉ của mình ở Berlin. Một trăm năm sau, một ngư dân vớt nó lên khỏi biển. Richard (2) đã mất từ lâu, nhưng cháu gái ông được trao tấm thiếp. Bà chưa từng gặp ông. “Giờ tôi có nét chữ của ông,” bà nói rồi khóc.\n\nCác nhà khoa học cũng gửi những cái chai, để (3) tìm hiểu xem các dòng hải lưu đi đâu. Từ năm 1904 đến 1906, một nhà nghiên cứu ở Plymouth thả hơn một nghìn chai xuống Biển Bắc và hứa trả một si-linh (4) cho mỗi chiếc. Phần lớn quay về nhanh chóng. Một chiếc thì thong thả. Một nữ bưu tá đã nghỉ hưu tìm thấy nó trên một bãi biển nước Đức năm 2015. Tấm thiếp ghi “Hãy đập vỡ chai”, nhưng bà (5) không thích thế, nên chồng bà thử lấy tấm thiếp ra trước. Cuối cùng họ đành phải đập chai. Bà gửi tấm thiếp đến Plymouth, nơi các nhà nghiên cứu (6) ngạc nhiên như trẻ con đêm Giáng sinh. Họ tìm khắp nơi (7) cho tới khi kiếm được một đồng si-linh cũ, và trả cho bà.\n\nNếu bạn muốn tự mình thử, hãy dùng giấy dày và bút chì, vì mực sẽ phai. Ghi thêm địa chỉ và ngày tháng. Đừng viết rằng bạn đang ở trên hoang đảo (8) trừ khi đúng là như vậy.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1235,7 +1254,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (5): The card said “Break the bottle”, but she ___ to, so her husband took out the cork instead.",
+     "prompt": "Chỗ trống (5): The card said “Break the bottle”, but she ___ to, so her husband first tried to get the card out.",
      "options": [
       "was not like",
       "not liked",
@@ -1244,7 +1263,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "Quá khứ đơn phủ định.",
-     "whyCorrect": "Câu hoàn chỉnh: The card said “Break the bottle”, but she did not like to, so her husband took out the cork instead.",
+     "whyCorrect": "Câu hoàn chỉnh: The card said “Break the bottle”, but she did not like to, so her husband first tried to get the card out.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1259,8 +1278,8 @@
        "why": "Sai trật tự."
       }
      ],
-     "translationVi": "Tấm thiếp ghi “Hãy đập vỡ chai”, nhưng bà không thích thế, nên chồng bà rút cái nút ra.",
-     "speakEn": "The card said “Break the bottle”, but she did not like to, so her husband took out the cork instead."
+     "translationVi": "Tấm thiếp ghi “Hãy đập vỡ chai”, nhưng bà không thích thế, nên chồng bà thử lấy tấm thiếp ra trước.",
+     "speakEn": "The card said “Break the bottle”, but she did not like to, so her husband first tried to get the card out."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1361,9 +1380,9 @@
    "part": "READING",
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về con tàu không người và chọn phương án đúng nhất cho mỗi câu hỏi.",
-   "summaryVi": "Các chi tiết trả lời câu hỏi:\n• she moved like somebody walking in his sleep.\n• the sailors had left their pipes behind, which sailors do not do.\n• That version comes from a young doctor called Arthur Conan Doyle.\n• Briggs may have smelled the gas and feared that everything was about to explode.\n• watched their ship sail on without them, perfectly safe.",
-   "passage": "On 4 December 1872 the sailors of the Dei Gratia saw a ship between the Azores and Portugal that was behaving strangely. Her sails were torn, and she moved like somebody walking in his sleep. Their captain knew her. She was the Mary Celeste, and she had left New York eight days before him. Three men rowed across. They called, and nobody answered.\n\nThere was not a living soul on board. The captain, Benjamin Briggs, his wife, their two-year-old daughter and seven sailors had gone, and so had the only lifeboat. There was some water in the hold, but not enough to worry an experienced man. There was food for six months. The clothes were in their places, and the sailors had left their pipes behind, which sailors do not do. The last words in the ship's diary had been written ten days earlier. They said nothing about any danger.\n\nThe story you may have heard is better still. The cups of tea were warm, people say, and a cat was asleep beside them. That version comes from a young doctor called Arthur Conan Doyle, who later invented Sherlock Holmes. In 1884 he published a tale about a ghost ship with a similar name, and his readers took it for the truth. Since then pirates have been blamed, and a giant squid, and visitors from space.\n\nThe most likely answer is less exciting. The ship was carrying seventeen hundred barrels of alcohol, and nine of them were later found empty. Briggs may have smelled the gas and feared that everything was about to explode. He would have put his family into the boat and tied it to the ship with a long rope, meaning to wait until the danger was over. Then, if the rope broke, they must have sat there and watched their ship sail on without them, perfectly safe, smaller and smaller, until there was only the sea.",
-   "passageVi": "Ngày 4 tháng Mười Hai năm 1872, thủy thủ tàu Dei Gratia nhìn thấy giữa quần đảo Azores và Bồ Đào Nha một con tàu cư xử lạ lùng. Buồm của nó rách, và nó đi như người mộng du. Thuyền trưởng của họ biết nó. Đó là tàu Mary Celeste, và nó đã rời New York trước ông tám ngày. Ba người chèo thuyền sang. Họ gọi, và không ai trả lời.\n\nTrên tàu không một bóng người. Thuyền trưởng Benjamin Briggs, vợ ông, con gái hai tuổi của họ và bảy thủy thủ đã đi mất, và chiếc xuồng cứu sinh duy nhất cũng vậy. Trong khoang có ít nước, nhưng không đủ làm một người dày dạn lo lắng. Có thức ăn cho sáu tháng. Quần áo vẫn ở chỗ cũ, và các thủy thủ để lại cả tẩu thuốc, điều mà thủy thủ không bao giờ làm. Những lời cuối trong nhật kí tàu được viết từ mười ngày trước. Chúng không nói gì về mối nguy nào.\n\nCâu chuyện mà có lẽ bạn đã nghe còn hay hơn. Người ta kể những tách trà vẫn còn ấm, và một con mèo ngủ bên cạnh. Phiên bản đó đến từ một bác sĩ trẻ tên là Arthur Conan Doyle, người về sau sáng tạo ra Sherlock Holmes. Năm 1884 ông đăng một truyện về con tàu ma có tên tương tự, và độc giả tưởng là thật. Từ đó, người ta đổ lỗi cho cướp biển, cho một con mực khổng lồ, và cho khách từ vũ trụ.\n\nCâu trả lời có khả năng nhất thì kém li kì hơn. Con tàu chở một nghìn bảy trăm thùng cồn, và về sau người ta thấy chín thùng trống rỗng. Briggs có lẽ đã ngửi thấy khí bốc lên và sợ mọi thứ sắp nổ tung. Hẳn ông đã đưa gia đình xuống xuồng và buộc nó vào tàu bằng một sợi dây dài, định đợi cho hết nguy hiểm. Rồi, nếu sợi dây đứt, hẳn họ đã ngồi đó nhìn con tàu của mình đi tiếp mà không có họ, hoàn toàn an toàn, nhỏ dần, nhỏ dần, cho đến khi chỉ còn lại biển.",
+   "summaryVi": "Các chi tiết trả lời câu hỏi:\n• she moved like somebody walking in his sleep.\n• the sailors had left their pipes behind, which sailors do not do.\n• Stories like that began with a young doctor called Arthur Conan Doyle.\n• Briggs may have smelled the gas and feared that everything was about to explode.\n• watched their ship sail on without them, perfectly safe.",
+   "passage": "On 4 December 1872 the sailors of the Dei Gratia saw a ship between the Azores and Portugal that was behaving strangely. Her sails were torn, and she moved like somebody walking in his sleep. Their captain knew her. She was the Mary Celeste, and she had left New York eight days before him. Three men rowed across. They called, and nobody answered.\n\nThere was not a living soul on board. The captain, Benjamin Briggs, his wife, their two-year-old daughter and seven sailors had gone, and so had the only lifeboat. There was some water in the hold, but not enough to worry an experienced man. There was food for six months. The clothes were in their places, and the sailors had left their pipes behind, which sailors do not do. The last words in the ship's diary had been written ten days earlier. They said nothing about any danger.\n\nThe story you may have heard is better still. The cups of tea were warm, people say, and a cat was asleep beside them. Stories like that began with a young doctor called Arthur Conan Doyle, who later invented Sherlock Holmes. In 1884 he published a tale about a ghost ship with a similar name, and his readers took it for the truth. Since then pirates have been blamed, and a giant squid, and visitors from space.\n\nThe most likely answer is less exciting. The ship was carrying seventeen hundred barrels of alcohol, and nine of them were later found empty. Briggs may have smelled the gas and feared that everything was about to explode. He would have put his family into the boat and tied it to the ship with a long rope, meaning to wait until the danger was over. Then, if the rope broke, they must have sat there and watched their ship sail on without them, perfectly safe, smaller and smaller, until there was only the sea.",
+   "passageVi": "Ngày 4 tháng Mười Hai năm 1872, thủy thủ tàu Dei Gratia nhìn thấy giữa quần đảo Azores và Bồ Đào Nha một con tàu cư xử lạ lùng. Buồm của nó rách, và nó đi như người mộng du. Thuyền trưởng của họ biết nó. Đó là tàu Mary Celeste, và nó đã rời New York trước ông tám ngày. Ba người chèo thuyền sang. Họ gọi, và không ai trả lời.\n\nTrên tàu không một bóng người. Thuyền trưởng Benjamin Briggs, vợ ông, con gái hai tuổi của họ và bảy thủy thủ đã đi mất, và chiếc xuồng cứu sinh duy nhất cũng vậy. Trong khoang có ít nước, nhưng không đủ làm một người dày dạn lo lắng. Có thức ăn cho sáu tháng. Quần áo vẫn ở chỗ cũ, và các thủy thủ để lại cả tẩu thuốc, điều mà thủy thủ không bao giờ làm. Những lời cuối trong nhật kí tàu được viết từ mười ngày trước. Chúng không nói gì về mối nguy nào.\n\nCâu chuyện mà có lẽ bạn đã nghe còn hay hơn. Người ta kể những tách trà vẫn còn ấm, và một con mèo ngủ bên cạnh. Những chuyện như thế bắt đầu từ một bác sĩ trẻ tên là Arthur Conan Doyle, người về sau sáng tạo ra Sherlock Holmes. Năm 1884 ông đăng một truyện về con tàu ma có tên tương tự, và độc giả tưởng là thật. Từ đó, người ta đổ lỗi cho cướp biển, cho một con mực khổng lồ, và cho khách từ vũ trụ.\n\nCâu trả lời có khả năng nhất thì kém li kì hơn. Con tàu chở một nghìn bảy trăm thùng cồn, và về sau người ta thấy chín thùng trống rỗng. Briggs có lẽ đã ngửi thấy khí bốc lên và sợ mọi thứ sắp nổ tung. Hẳn ông đã đưa gia đình xuống xuồng và buộc nó vào tàu bằng một sợi dây dài, định đợi cho hết nguy hiểm. Rồi, nếu sợi dây đứt, hẳn họ đã ngồi đó nhìn con tàu của mình đi tiếp mà không có họ, hoàn toàn an toàn, nhỏ dần, nhỏ dần, cho đến khi chỉ còn lại biển.",
    "questions": [
     {
      "section": "Đọc hiểu",
@@ -1431,7 +1450,7 @@
      "section": "Đọc hiểu",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Where does the story of the warm tea come from?",
+     "prompt": "Where do stories like the one about the warm tea come from?",
      "options": [
       "The ship's diary",
       "The three sailors who went on board",
@@ -1440,23 +1459,23 @@
      ],
      "correctIndex": 3,
      "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-     "whyCorrect": "Chi tiết trong bài: That version comes from a young doctor called Arthur Conan Doyle.",
+     "whyCorrect": "Chi tiết trong bài: Stories like that began with a young doctor called Arthur Conan Doyle.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "“The ship's diary” không đúng với bài. Chi tiết cần xem: That version comes from a young doctor called Arthur Conan Doyle."
+       "why": "“The ship's diary” không đúng với bài. Chi tiết cần xem: Stories like that began with a young doctor called Arthur Conan Doyle."
       },
       {
        "index": 1,
-       "why": "“The three sailors who went on board” không đúng với bài. Chi tiết cần xem: That version comes from a young doctor called Arthur Conan Doyle."
+       "why": "“The three sailors who went on board” không đúng với bài. Chi tiết cần xem: Stories like that began with a young doctor called Arthur Conan Doyle."
       },
       {
        "index": 2,
-       "why": "“A newspaper in New York” không đúng với bài. Chi tiết cần xem: That version comes from a young doctor called Arthur Conan Doyle."
+       "why": "“A newspaper in New York” không đúng với bài. Chi tiết cần xem: Stories like that began with a young doctor called Arthur Conan Doyle."
       }
      ],
-     "translationVi": "Chuyện tách trà còn ấm từ đâu ra? – Trí tưởng tượng của một nhà văn.",
-     "speakEn": "Where does the story of the warm tea come from? A writer's imagination."
+     "translationVi": "Những chuyện như chuyện tách trà còn ấm từ đâu ra? – Trí tưởng tượng của một nhà văn.",
+     "speakEn": "Where do stories like the one about the warm tea come from? A writer's imagination."
     },
     {
      "section": "Đọc hiểu",
@@ -1654,8 +1673,12 @@
      "accepted": [
       "was ever",
       "were ever",
+      "was",
+      "were",
       "has ever been",
-      "have ever been"
+      "have ever been",
+      "has been",
+      "have been"
      ],
      "explanationVi": "neither … nor + bị động.",
      "whyCorrect": "→ was ever",
@@ -1767,7 +1790,8 @@
      "prompt": "I think that the gas frightened the captain. (BECAUSE) → I think that the captain was ___ the gas.",
      "accepted": [
       "frightened because of",
-      "afraid because of"
+      "afraid because of",
+      "scared because of"
      ],
      "explanationVi": "because of + danh từ.",
      "whyCorrect": "→ frightened because of",

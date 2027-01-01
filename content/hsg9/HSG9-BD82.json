@@ -1580,7 +1580,9 @@
      "prompt": "Chỗ trống (4): It was my ___.",
      "accepted": [
       "grandmother's",
-      "gran's"
+      "gran's",
+      "grandma's",
+      "granny's"
      ],
      "explanationVi": "Tên của bà: my grandmother's.",
      "whyCorrect": "Câu hoàn chỉnh: It was my grandmother's.",
@@ -1622,7 +1624,8 @@
      "accepted": [
       "by",
       "near",
-      "at"
+      "at",
+      "beside"
      ],
      "explanationVi": "By the bridge: cạnh cầu.",
      "whyCorrect": "Câu hoàn chỉnh: Saturday, three o'clock, by the bridge?”",
@@ -1648,7 +1651,7 @@
    "part": "WRITING",
    "title": "Bài 10. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
-   "summaryVi": "Điểm cần nhớ:\n• more … than any other.\n• Bị động quá khứ đơn.\n• Câu hỏi gián tiếp lùi thì.\n• Điều kiện loại 3 ↔ sự thật quá khứ.\n• so + adj + that.\n• haven't V3 for.",
+   "summaryVi": "Điểm cần nhớ:\n• more … than any other.\n• Bị động quá khứ đơn (start cũng dùng được như nội động từ).\n• Câu hỏi gián tiếp lùi thì.\n• Điều kiện loại 3 ↔ sự thật quá khứ.\n• so + adj + that.\n• haven't V3 for.",
    "questions": [
     {
      "section": "Viết lại câu",
@@ -1669,9 +1672,12 @@
      "type": "TEXT",
      "prompt": "They started the custom during the war. → The custom ___ during the war.",
      "accepted": [
-      "was started"
+      "was started",
+      "started",
+      "began",
+      "was begun"
      ],
-     "explanationVi": "Bị động quá khứ đơn.",
+     "explanationVi": "Bị động quá khứ đơn (start cũng dùng được như nội động từ).",
      "whyCorrect": "→ was started",
      "translationVi": "Phong tục này bắt đầu trong chiến tranh.",
      "speakEn": "The custom was started during the war."

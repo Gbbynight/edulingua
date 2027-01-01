@@ -647,7 +647,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• invent → invention: phát minh.\n• disappoint → disappointed: thất vọng.\n• vision → invisible: vô hình.\n• beautiful → beauty: sắc đẹp.\n• wealth → wealthy: giàu có.\n• gather → together: cùng nhau.\n• expertise → expert: chuyên gia.\n• fair → unfair: không công bằng.",
+   "summaryVi": "Điểm cần nhớ:\n• invent → invention: phát minh.\n• disappoint → disappointed: thất vọng.\n• vision → invisible: vô hình.\n• beautiful → beauty: sắc đẹp.\n• wealth → wealthy: giàu có.\n• gift → gifted: có tài.\n• expertise → expert: chuyên gia.\n• fair → unfair: không công bằng.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -753,19 +753,19 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The two inventors worked ___ on the idea for a year. (GATHER)",
+     "prompt": "Some people never guessed that a film star could be so ___. (GIFT)",
      "accepted": [
-      "together"
+      "gifted"
      ],
-     "explanationVi": "gather → together: cùng nhau.",
-     "whyCorrect": "Câu hoàn chỉnh: The two inventors worked together on the idea for a year.",
-     "translationVi": "Hai nhà phát minh cùng nhau phát triển ý tưởng trong một năm.",
-     "speakEn": "The two inventors worked together on the idea for a year.",
+     "explanationVi": "gift → gifted: có tài.",
+     "whyCorrect": "Câu hoàn chỉnh: Some people never guessed that a film star could be so gifted.",
+     "translationVi": "Có người không hề ngờ một ngôi sao điện ảnh lại tài năng đến thế.",
+     "speakEn": "Some people never guessed that a film star could be so gifted.",
      "vocabulary": [
       {
-       "term": "together",
-       "meaningVi": "cùng nhau",
-       "note": "/təˈɡeðə/"
+       "term": "gifted",
+       "meaningVi": "có tài",
+       "note": "/ˈɡɪftɪd/"
       }
      ]
     },
@@ -1581,7 +1581,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): It was made in 1951, and it still works if you hit it in the ___ place.",
      "accepted": [
-      "right"
+      "right",
+      "correct"
      ],
      "explanationVi": "Right place: đúng chỗ.",
      "whyCorrect": "Câu hoàn chỉnh: It was made in 1951, and it still works if you hit it in the right place.",

@@ -1243,7 +1243,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (3): Martha Haskell, a rich widow, wanted people from both countries ___ together, so in 1904 she had it built right across the border.",
      "options": [
-      "reading",
+      "for reading",
       "read",
       "to reading",
       "to read"
@@ -1368,9 +1368,9 @@
      "prompt": "Chỗ trống (7): For more than a hundred years people walked in through the same door, ___ where they had come from.",
      "options": [
       "no matter",
-      "never mind",
+      "whatever",
       "however",
-      "despite"
+      "although"
      ],
      "correctIndex": 0,
      "explanationVi": "No matter where: dù ở đâu.",
@@ -1378,7 +1378,7 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "Sai cấu trúc."
+       "why": "Whatever + danh từ."
       },
       {
        "index": 2,
@@ -1386,7 +1386,7 @@
       },
       {
        "index": 3,
-       "why": "Despite + danh từ."
+       "why": "Although + S + V."
       }
      ],
      "translationVi": "Hơn một trăm năm, người ta đi vào qua cùng một cánh cửa, dù từ đâu đến.",
@@ -1635,7 +1635,12 @@
       "cutting",
       "washing",
       "cooking",
-      "boiling"
+      "boiling",
+      "preparing",
+      "chopping",
+      "slicing",
+      "frying",
+      "mashing"
      ],
      "explanationVi": "Go on V-ing.",
      "whyCorrect": "Câu hoàn chỉnh: “Ask him what the country is called,” she said, and went on peeling potatoes.",
@@ -1780,7 +1785,11 @@
       "the heat",
       "the great heat",
       "the terrible heat",
-      "the hot weather"
+      "the hot weather",
+      "the extreme heat",
+      "the intense heat",
+      "the high temperature",
+      "the high temperatures"
      ],
      "explanationVi": "because of + cụm danh từ.",
      "whyCorrect": "→ the heat",
@@ -1827,15 +1836,15 @@
      "section": "Viết lại câu với từ cho sẵn",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sudan thinks that the second line is right. (FAVOUR) → Sudan is ___ the second line.",
+     "prompt": "Most people here support the new bridge. (FAVOUR) → Most people here are ___ the new bridge.",
      "accepted": [
       "in favour of",
       "in favor of"
      ],
      "explanationVi": "in favour of: ủng hộ.",
      "whyCorrect": "→ in favour of",
-     "translationVi": "Sudan ủng hộ đường thứ hai.",
-     "speakEn": "Sudan is in favour of the second line."
+     "translationVi": "Phần lớn người dân ở đây ủng hộ cây cầu mới.",
+     "speakEn": "Most people here are in favour of the new bridge."
     },
     {
      "section": "Viết lại câu với từ cho sẵn",
@@ -1872,7 +1881,12 @@
      "prompt": "They only go there when it has rained. (UNLESS) → They don't go there ___.",
      "accepted": [
       "unless it has rained",
-      "unless it rains"
+      "unless it's rained",
+      "unless it is rained",
+      "unless it rains",
+      "unless there has been rain",
+      "unless there's been rain",
+      "unless there is been rain"
      ],
      "explanationVi": "unless = if not.",
      "whyCorrect": "→ unless it has rained",

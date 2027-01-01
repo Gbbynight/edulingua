@@ -647,25 +647,25 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• buy → buyer: người mua.\n• possess → possession: sự sở hữu.\n• care → careless: bất cẩn.\n• remark → remarkably: đặc biệt, đáng chú ý.\n• fortune → unfortunately: thật không may.\n• reason → unreasonable: vô lí.\n• decide → decision: quyết định.\n• sudden → suddenly: đột ngột.",
+   "summaryVi": "Điểm cần nhớ:\n• profitable → profit: lợi nhuận.\n• possess → possession: sự sở hữu.\n• care → careless: bất cẩn.\n• remark → remarkably: đặc biệt, đáng chú ý.\n• fortune → unfortunately: thật không may.\n• reason → unreasonable: vô lí.\n• decide → decision: quyết định.\n• sudden → suddenly: đột ngột.",
    "questions": [
     {
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The ___ were shouting prices across the room. (BUY)",
+     "prompt": "Some people made a large ___ in a few days. (PROFITABLE)",
      "accepted": [
-      "buyers"
+      "profit"
      ],
-     "explanationVi": "buy → buyer: người mua.",
-     "whyCorrect": "Câu hoàn chỉnh: The buyers were shouting prices across the room.",
-     "translationVi": "Những người mua hô giá ầm ĩ khắp phòng.",
-     "speakEn": "The buyers were shouting prices across the room.",
+     "explanationVi": "profitable → profit: lợi nhuận.",
+     "whyCorrect": "Câu hoàn chỉnh: Some people made a large profit in a few days.",
+     "translationVi": "Vài người kiếm được món lời lớn trong vài ngày.",
+     "speakEn": "Some people made a large profit in a few days.",
      "vocabulary": [
       {
-       "term": "buyers",
-       "meaningVi": "người mua",
-       "note": "/ˈbaɪəz/"
+       "term": "profit",
+       "meaningVi": "lợi nhuận",
+       "note": "/ˈprɒfɪt/"
       }
      ]
     },
@@ -997,7 +997,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• spend money on.\n• sell for/at + giá.\n• exchange A for B: đổi lấy.\n• borrow from: vay của.\n• in cash: bằng tiền mặt.",
+   "summaryVi": "Điểm cần nhớ:\n• spend money on.\n• sell for/at + giá.\n• in an afternoon: trong một buổi chiều.\n• borrow from: vay của.\n• swap A for B: đổi lấy.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1030,14 +1030,17 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "I'd like to exchange this shirt ___ a larger one.",
+     "prompt": "He lost a fortune ___ a single afternoon.",
      "accepted": [
-      "for"
+      "in",
+      "during",
+      "over",
+      "within"
      ],
-     "explanationVi": "exchange A for B: đổi lấy.",
-     "whyCorrect": "Câu hoàn chỉnh: I'd like to exchange this shirt for a larger one.",
-     "translationVi": "Mình muốn đổi chiếc áo này lấy chiếc to hơn.",
-     "speakEn": "I'd like to exchange this shirt for a larger one."
+     "explanationVi": "in an afternoon: trong một buổi chiều.",
+     "whyCorrect": "Câu hoàn chỉnh: He lost a fortune in a single afternoon.",
+     "translationVi": "Ông mất cả gia tài chỉ trong một buổi chiều.",
+     "speakEn": "He lost a fortune in a single afternoon."
     },
     {
      "section": "Giới từ",
@@ -1057,14 +1060,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "You can pay ___ cash or by card.",
+     "prompt": "She swapped her gold ring ___ a loaf of bread.",
      "accepted": [
-      "in"
+      "for"
      ],
-     "explanationVi": "in cash: bằng tiền mặt.",
-     "whyCorrect": "Câu hoàn chỉnh: You can pay in cash or by card.",
-     "translationVi": "Bạn có thể trả tiền mặt hoặc bằng thẻ.",
-     "speakEn": "You can pay in cash or by card."
+     "explanationVi": "swap A for B: đổi lấy.",
+     "whyCorrect": "Câu hoàn chỉnh: She swapped her gold ring for a loaf of bread.",
+     "translationVi": "Bà đổi chiếc nhẫn vàng lấy một ổ bánh mì.",
+     "speakEn": "She swapped her gold ring for a loaf of bread."
     }
    ]
   },
@@ -1332,7 +1335,7 @@
    "instructions": "Đọc bài về năm hoa tulip đắt hơn ngôi nhà và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• the flames were caused by a virus.\n• which promised a bulb that was still lying in the ground.\n• another who did not intend to plant it.\n• somebody offered a pound of bulbs for sale and nobody spoke.\n• could not find a single one of them.",
    "passage": "The tulip came to Holland from Turkey in the second half of the sixteenth century, and the Dutch fell in love with it. No other flower had such strong colours. The most admired of all had petals that looked as if somebody had painted red or purple flames on them. Growers could not say which bulb would do this or when. We know today that the flames were caused by a virus, which also made the plants weak. The rarest flowers, in other words, were ill.\n\nTulips bloom for only a week or two in spring, and the bulbs can be moved only in summer. So during the winter people bought and sold pieces of paper, which promised a bulb that was still lying in the ground. Traders met in the back rooms of inns, drank wine and named their prices. A man could sell a flower he had never seen to another who did not intend to plant it. By January 1637 the price of certain bulbs was doubling in a matter of days. One was offered for as much as a fine house on a canal in Amsterdam.\n\nThen, on the first Tuesday in February, in an inn in Haarlem, somebody offered a pound of bulbs for sale and nobody spoke. He lowered his price. Still nobody spoke. Within a few days the news had run from town to town, and the pieces of paper were worth nothing.\n\nIn schoolbooks you can read that the whole country was ruined and that desperate men threw themselves into canals. Anne Goldgar, a historian who spent years among the old papers, could not find a single one of them. Most of the buyers had been rich merchants. They lost some money, and, what hurt more, they lost their trust in one another. The stories of ruin came from pamphlets, whose authors thought that flowers were a foolish thing to care about.",
-   "passageVi": "Hoa tulip đến Hà Lan từ Thổ Nhĩ Kỳ vào nửa sau thế kỉ mười sáu, và người Hà Lan đem lòng yêu nó. Không loài hoa nào khác có màu sắc mạnh mẽ đến thế. Loài được ngưỡng mộ nhất có những cánh hoa trông như thể ai đó đã vẽ lên đó những ngọn lửa đỏ hoặc tím. Người trồng không nói được củ nào sẽ cho hoa như vậy, và khi nào. Ngày nay ta biết những ngọn lửa ấy do một loại vi-rút gây ra, vi-rút này cũng làm cây yếu đi. Nói cách khác, những bông hoa hiếm nhất là hoa bị bệnh.\n\nTulip chỉ nở một hai tuần vào mùa xuân, và củ chỉ có thể đào chuyển vào mùa hè. Vì vậy trong mùa đông người ta mua bán những mảnh giấy, hứa giao một củ hoa còn đang nằm dưới đất. Các tay buôn gặp nhau ở phòng sau quán trọ, uống rượu và ra giá. Một người có thể bán bông hoa mình chưa từng thấy cho một người khác không hề định trồng nó. Đến tháng Một năm 1637, giá một số củ tăng gấp đôi chỉ trong vài ngày. Có củ được rao giá ngang một ngôi nhà đẹp bên kênh ở Amsterdam.\n\nRồi vào thứ Ba đầu tiên của tháng Hai, trong một quán trọ ở Haarlem, có người rao bán một cân củ hoa và không ai lên tiếng. Ông ta hạ giá. Vẫn không ai lên tiếng. Trong vài ngày tin tức chạy từ thị trấn này sang thị trấn khác, và những mảnh giấy chẳng còn giá trị gì.\n\nTrong sách giáo khoa, bạn có thể đọc rằng cả nước phá sản và những người tuyệt vọng lao mình xuống kênh. Anne Goldgar, một nhà sử học dành nhiều năm giữa đống giấy tờ cũ, không tìm thấy dù chỉ một người như thế. Phần lớn người mua là thương nhân giàu có. Họ mất một ít tiền, và điều đau hơn là họ mất lòng tin vào nhau. Những câu chuyện phá sản đến từ các tập sách mỏng, mà tác giả cho rằng hoa là thứ ngớ ngẩn để bận tâm.",
+   "passageVi": "Hoa tulip đến Hà Lan từ Thổ Nhĩ Kỳ vào nửa sau thế kỉ mười sáu, và người Hà Lan đem lòng yêu nó. Không loài hoa nào khác có màu sắc mạnh mẽ đến thế. Loài được ngưỡng mộ nhất có những cánh hoa trông như thể ai đó đã vẽ lên đó những ngọn lửa đỏ hoặc tím. Người trồng không nói được củ nào sẽ cho hoa như vậy, và khi nào. Ngày nay ta biết những ngọn lửa ấy do một loại vi-rút gây ra, vi-rút này cũng làm cây yếu đi. Nói cách khác, những bông hoa hiếm nhất là hoa bị bệnh.\n\nTulip chỉ nở một hai tuần vào mùa xuân, và củ chỉ có thể đào chuyển vào mùa hè. Vì vậy trong mùa đông người ta mua bán những mảnh giấy, hứa giao một củ hoa còn đang nằm dưới đất. Các tay buôn gặp nhau ở phòng sau quán trọ, uống rượu và ra giá. Một người có thể bán bông hoa mình chưa từng thấy cho một người khác không hề định trồng nó. Đến tháng Một năm 1637, giá một số củ tăng gấp đôi chỉ trong vài ngày. Có củ được rao giá ngang một ngôi nhà đẹp bên kênh ở Amsterdam.\n\nRồi vào thứ Ba đầu tiên của tháng Hai, trong một quán trọ ở Haarlem, có người rao bán nửa cân củ hoa và không ai lên tiếng. Ông ta hạ giá. Vẫn không ai lên tiếng. Trong vài ngày tin tức chạy từ thị trấn này sang thị trấn khác, và những mảnh giấy chẳng còn giá trị gì.\n\nTrong sách giáo khoa, bạn có thể đọc rằng cả nước phá sản và những người tuyệt vọng lao mình xuống kênh. Anne Goldgar, một nhà sử học dành nhiều năm giữa đống giấy tờ cũ, không tìm thấy dù chỉ một người như thế. Phần lớn người mua là thương nhân giàu có. Họ mất một ít tiền, và điều đau hơn là họ mất lòng tin vào nhau. Những câu chuyện phá sản đến từ các tập sách mỏng, mà tác giả cho rằng hoa là thứ ngớ ngẩn để bận tâm.",
    "questions": [
     {
      "section": "Đọc hiểu",
@@ -1505,7 +1508,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): For birthdays, nobody is allowed to buy ___.",
      "accepted": [
-      "anything"
+      "anything",
+      "presents",
+      "gifts"
      ],
      "explanationVi": "Câu phủ định: bất cứ thứ gì.",
      "whyCorrect": "Câu hoàn chỉnh: For birthdays, nobody is allowed to buy anything.",
@@ -1620,7 +1625,11 @@
       "for poor people",
       "for ordinary people",
       "for most people",
-      "for everyone"
+      "for everyone",
+      "for the poor",
+      "for many people",
+      "for normal people",
+      "for other people"
      ],
      "explanationVi": "too + adj + for sb to V.",
      "whyCorrect": "→ for poor people",
@@ -1635,6 +1644,7 @@
      "accepted": [
       "selling",
       "he had sold",
+      "he'd sold",
       "having sold",
       "he sold"
      ],
@@ -1708,7 +1718,7 @@
    "part": "WRITING",
    "title": "Bài 11. Viết lại câu với từ cho sẵn",
    "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
-   "summaryVi": "Điểm cần nhớ:\n• can't afford: không đủ tiền mua.\n• a rise in: sự tăng về.\n• for nothing: miễn phí.\n• no more than: chỉ có.\n• give back: trả lại.",
+   "summaryVi": "Điểm cần nhớ:\n• can't afford: không đủ tiền mua.\n• a fall in: sự giảm về.\n• for nothing: miễn phí.\n• no more than: chỉ có.\n• give back: trả lại.",
    "questions": [
     {
      "section": "Viết lại câu với từ cho sẵn",
@@ -1732,14 +1742,14 @@
      "section": "Viết lại câu với từ cho sẵn",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "The price of bread has gone up. (RISE) → There has ___ the price of bread.",
+     "prompt": "The number of customers has gone down. (FALL) → There has ___ the number of customers.",
      "accepted": [
-      "been a rise in"
+      "been a fall in"
      ],
-     "explanationVi": "a rise in: sự tăng về.",
-     "whyCorrect": "→ been a rise in",
-     "translationVi": "Giá bánh mì đã tăng.",
-     "speakEn": "There has been a rise in the price of bread."
+     "explanationVi": "a fall in: sự giảm về.",
+     "whyCorrect": "→ been a fall in",
+     "translationVi": "Số khách hàng đã giảm.",
+     "speakEn": "There has been a fall in the number of customers."
     },
     {
      "section": "Viết lại câu với từ cho sẵn",

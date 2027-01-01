@@ -21,7 +21,7 @@
      "type": "MCQ",
      "prompt": "Why did Rachel start the garden?",
      "options": [
-      "She was tired of waiting for nothing.",
+      "She was tired of just sitting and waiting.",
       "She needed food.",
       "Her school asked her to.",
       "She had lost her job."
@@ -44,7 +44,7 @@
       }
      ],
      "translationVi": "Vì sao Rachel bắt đầu khu vườn? – Cô chán cảnh ngồi đợi không.",
-     "speakEn": "Why did Rachel start the garden? She was tired of waiting for nothing."
+     "speakEn": "Why did Rachel start the garden? She was tired of just sitting and waiting."
     },
     {
      "section": "Nghe hiểu",
@@ -213,7 +213,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Kind of tree: ___",
+     "prompt": "They are going to plant ___",
      "accepted": [
       "oaks",
       "oak"
@@ -221,7 +221,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Oaks. They grow slowly”",
      "translationVi": "Loại cây: sồi.",
-     "speakEn": "Kind of tree: oaks"
+     "speakEn": "They are going to plant oaks"
     },
     {
      "section": "Nghe điền từ",
@@ -675,14 +675,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "She was the first African woman to win the prize for ___. (PEACEFUL)",
+     "prompt": "She wanted people to live together in ___. (PEACEFUL)",
      "accepted": [
       "peace"
      ],
      "explanationVi": "peaceful → peace: hòa bình.",
-     "whyCorrect": "Câu hoàn chỉnh: She was the first African woman to win the prize for peace.",
-     "translationVi": "Bà là phụ nữ châu Phi đầu tiên đoạt giải thưởng hòa bình.",
-     "speakEn": "She was the first African woman to win the prize for peace.",
+     "whyCorrect": "Câu hoàn chỉnh: She wanted people to live together in peace.",
+     "translationVi": "Bà muốn mọi người chung sống hòa bình.",
+     "speakEn": "She wanted people to live together in peace.",
      "vocabulary": [
       {
        "term": "peace",
@@ -755,14 +755,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The government saw her as a ___ person. (TROUBLE)",
+     "prompt": "The government saw her as a ___ person, because she was always protesting. (TROUBLE)",
      "accepted": [
       "troublesome"
      ],
      "explanationVi": "trouble → troublesome: gây rắc rối.",
-     "whyCorrect": "Câu hoàn chỉnh: The government saw her as a troublesome person.",
-     "translationVi": "Chính phủ coi bà là người gây rắc rối.",
-     "speakEn": "The government saw her as a troublesome person.",
+     "whyCorrect": "Câu hoàn chỉnh: The government saw her as a troublesome person, because she was always protesting.",
+     "translationVi": "Chính phủ coi bà là người gây rắc rối, vì bà luôn phản đối.",
+     "speakEn": "The government saw her as a troublesome person, because she was always protesting.",
      "vocabulary": [
       {
        "term": "troublesome",
@@ -1394,8 +1394,8 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về người phụ nữ trồng ba mươi triệu cây và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The stream was dry, and there were no frogs.\n• food that needed long cooking used too much wood.\n• as they had no diplomas.\n• a few cents for every tree that was still alive after three months.\n• But the tower was never built.",
-   "passage": "When Wangari Maathai was a child in the hills of Kenya, she fetched water for her mother from a stream beside a huge fig tree. The water was so clean that she used to put her hand in and try to lift out the frogs' eggs, which looked to her like a string of beads. Then she won a scholarship and studied in America. She became the first woman in East Africa to earn a doctorate. When she returned to her village, the fig tree had been cut down to make room for tea. The stream was dry, and there were no frogs.\n\nIn the 1970s she listened to the women of the countryside. They walked farther every year for firewood. The soil was being washed away by the rain, and their children were not eating well, because food that needed long cooking used too much wood. It seemed to her that all these troubles had one answer. “Why not plant trees?” she asked.\n\nShe began on a small scale, with seven trees in a park in Nairobi. Five of them died. Government experts told her that village women could not do the work, as they had no diplomas. Maathai did not think that you needed a diploma to put a seed in a tin. Women taught other women, and each was paid a few cents for every tree that was still alive after three months. Since then the Green Belt Movement has planted more than fifty million.\n\nShe made powerful enemies. In 1989 the president wanted to build a tower of sixty floors in the middle of the city's largest park. She wrote letters to everyone she could think of. She was insulted in parliament, and later she was beaten by the police and put in prison. But the tower was never built. In 2004 she became the first African woman to receive the Nobel Peace Prize. When the phone call came, she went outside and planted a tree.",
-   "passageVi": "Khi Wangari Maathai còn là đứa trẻ trên vùng đồi Kenya, bà lấy nước cho mẹ từ con suối cạnh một cây sung khổng lồ. Nước trong đến mức bà thường thò tay xuống cố nhấc trứng ếch lên, thứ trông với bà như một chuỗi hạt. Rồi bà giành học bổng và sang Mỹ học. Bà trở thành người phụ nữ đầu tiên ở Đông Phi có bằng tiến sĩ. Khi bà về làng, cây sung đã bị chặt để lấy chỗ trồng chè. Con suối khô cạn, và không còn ếch.\n\nNhững năm 1970, bà lắng nghe phụ nữ nông thôn. Mỗi năm họ phải đi xa hơn để kiếm củi. Đất bị mưa cuốn trôi, và con cái họ ăn uống không tốt, vì món cần nấu lâu thì tốn quá nhiều củi. Với bà, dường như mọi rắc rối ấy đều có chung một lời giải. “Sao không trồng cây?” bà hỏi.\n\nBà bắt đầu ở quy mô nhỏ, với bảy cái cây trong một công viên ở Nairobi. Năm cây chết. Các chuyên gia nhà nước bảo bà rằng phụ nữ nông thôn không làm được việc đó vì họ không có bằng cấp. Maathai không nghĩ cần bằng cấp mới đặt được một hạt giống vào hộp thiếc. Phụ nữ dạy phụ nữ, và mỗi người được trả vài xu cho mỗi cái cây còn sống sau ba tháng. Từ đó đến nay, Phong trào Vành đai Xanh đã trồng hơn năm mươi triệu cây.\n\nBà có những kẻ thù đầy quyền lực. Năm 1989, tổng thống muốn xây một tòa tháp sáu mươi tầng giữa công viên lớn nhất thành phố. Bà viết thư cho tất cả những ai bà nghĩ ra được. Bà bị lăng mạ trong quốc hội, và về sau bị cảnh sát đánh đập, bỏ tù. Nhưng tòa tháp không bao giờ được xây. Năm 2004 bà trở thành người phụ nữ châu Phi đầu tiên nhận giải Nobel Hòa bình. Khi nhận được điện thoại báo tin, bà bước ra ngoài và trồng một cái cây.",
+   "passage": "When Wangari Maathai was a child in the hills of Kenya, she fetched water for her mother from a stream beside a huge fig tree. The water was so clean that she used to put her hand in and try to lift out the frogs' eggs, which looked to her like a string of beads. Then she won a scholarship and studied in America. She became the first woman in East Africa to earn a doctorate. When she returned to her village, the fig tree had been cut down to make room for tea. The stream was dry, and there were no frogs.\n\nIn the 1970s she listened to the women of the countryside. They walked farther every year for firewood. The soil was being washed away by the rain, and their children were not eating well, because food that needed long cooking used too much wood. It seemed to her that all these troubles had one answer. “Why not plant trees?” she asked.\n\nShe began on a small scale, with seven trees in a park in Nairobi. Five of them died. Government experts told her that village women could not do the work, as they had no diplomas. Maathai did not think that you needed a diploma to put a seed in a tin. Women taught other women, and each was paid a few cents for every tree that was still alive after three months. Since then the Green Belt Movement has planted more than fifty million.\n\nShe made powerful enemies. In 1989 the president wanted to build a tower of sixty floors in the middle of the city's best-known park. She wrote letters to everyone she could think of. She was insulted in parliament, and later she was beaten by the police and put in prison. But the tower was never built. In 2004 she became the first African woman to receive the Nobel Peace Prize. When the phone call came, she went outside and planted a tree.",
+   "passageVi": "Khi Wangari Maathai còn là đứa trẻ trên vùng đồi Kenya, bà lấy nước cho mẹ từ con suối cạnh một cây sung khổng lồ. Nước trong đến mức bà thường thò tay xuống cố nhấc trứng ếch lên, thứ trông với bà như một chuỗi hạt. Rồi bà giành học bổng và sang Mỹ học. Bà trở thành người phụ nữ đầu tiên ở Đông Phi có bằng tiến sĩ. Khi bà về làng, cây sung đã bị chặt để lấy chỗ trồng chè. Con suối khô cạn, và không còn ếch.\n\nNhững năm 1970, bà lắng nghe phụ nữ nông thôn. Mỗi năm họ phải đi xa hơn để kiếm củi. Đất bị mưa cuốn trôi, và con cái họ ăn uống không tốt, vì món cần nấu lâu thì tốn quá nhiều củi. Với bà, dường như mọi rắc rối ấy đều có chung một lời giải. “Sao không trồng cây?” bà hỏi.\n\nBà bắt đầu ở quy mô nhỏ, với bảy cái cây trong một công viên ở Nairobi. Năm cây chết. Các chuyên gia nhà nước bảo bà rằng phụ nữ nông thôn không làm được việc đó vì họ không có bằng cấp. Maathai không nghĩ cần bằng cấp mới đặt được một hạt giống vào hộp thiếc. Phụ nữ dạy phụ nữ, và mỗi người được trả vài xu cho mỗi cái cây còn sống sau ba tháng. Từ đó đến nay, Phong trào Vành đai Xanh đã trồng hơn năm mươi triệu cây.\n\nBà có những kẻ thù đầy quyền lực. Năm 1989, tổng thống muốn xây một tòa tháp sáu mươi tầng giữa công viên nổi tiếng nhất thành phố. Bà viết thư cho tất cả những ai bà nghĩ ra được. Bà bị lăng mạ trong quốc hội, và về sau bị cảnh sát đánh đập, bỏ tù. Nhưng tòa tháp không bao giờ được xây. Năm 2004 bà trở thành người phụ nữ châu Phi đầu tiên nhận giải Nobel Hòa bình. Khi nhận được điện thoại báo tin, bà bước ra ngoài và trồng một cái cây.",
    "questions": [
     {
      "section": "Đọc hiểu",

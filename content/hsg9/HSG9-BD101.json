@@ -239,7 +239,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Price: £___",
+     "prompt": "Price of the bird walk: £___",
      "accepted": [
       "12",
       "twelve"
@@ -247,7 +247,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Twelve pounds”",
      "translationVi": "Giá: mười hai bảng.",
-     "speakEn": "Price: £12"
+     "speakEn": "Price of the bird walk: £12"
     },
     {
      "section": "Nghe điền từ",
@@ -1026,7 +1026,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• climb over: trèo qua.\n• covered with/in.\n• fond of.\n• keep out of: tránh.\n• come into contact with.",
+   "summaryVi": "Điểm cần nhớ:\n• climb over: trèo qua; climb up/onto: trèo lên.\n• covered with/in.\n• fond of.\n• keep out of: tránh.\n• come into contact with.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1034,9 +1034,11 @@
      "type": "TEXT",
      "prompt": "The crabs climb ___ walls, fences and sometimes beds.",
      "accepted": [
-      "over"
+      "over",
+      "up",
+      "onto"
      ],
-     "explanationVi": "climb over: trèo qua.",
+     "explanationVi": "climb over: trèo qua; climb up/onto: trèo lên.",
      "whyCorrect": "Câu hoàn chỉnh: The crabs climb over walls, fences and sometimes beds.",
      "translationVi": "Cua trèo qua tường, hàng rào và đôi khi cả giường.",
      "speakEn": "The crabs climb over walls, fences and sometimes beds."
@@ -1524,7 +1526,7 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về con rùa của lớp học và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Cạnh cửa sổ.\n• Đại từ: nó (con rùa).\n• To V: để.\n• Be gone: biến mất.\n• Cho tới khi.\n• Câu phủ định: gì.\n• Mệnh đề quan hệ.\n• Đại từ chủ ngữ.",
+   "summaryVi": "Điểm cần nhớ:\n• Cạnh cửa sổ.\n• Đại từ: nó (con rùa).\n• To V: để.\n• Be gone / be missing: biến mất.\n• Cho tới khi.\n• Câu phủ định: gì.\n• Mệnh đề quan hệ.\n• Đại từ chủ ngữ.",
    "passage": "We had a tortoise in our classroom. Her name was Speedy, and she lived in a box (1) ___ the window. At the weekend one of us was allowed to take (2) ___ home.\n\nIn May it was my turn. I put her on the grass and gave her a lettuce. I went inside (3) ___ get some water. I was away for two minutes, and when I came back she was (4) ___.\n\nWe looked for her (5) ___ it got dark. On Monday I stood in front of the class. I wanted to say that she was ill. Instead I told the truth, and nobody said (6) ___. Our teacher took the chalk and wrote on the box: “Speedy is travelling.”\n\nEight years later a man rang our bell. He had bought the house at the end of the road, (7) ___ is about three hundred metres from ours. “Is this yours?” he asked. He was holding a tortoise. On her back you could still read the small white S that we had painted there.\n\nI rang up my old teacher. She was silent for a moment. “Three hundred metres,” she said. “Tell her that (8) ___ has been marked absent.”",
    "passageVi": "Lớp tôi có một con rùa. Nó tên là Nhanh, và sống trong cái hộp (1) cạnh cửa sổ. Cuối tuần, một đứa trong lớp được mang (2) nó về nhà.\n\nTháng Năm đến lượt tôi. Tôi đặt nó lên cỏ và cho nó cây rau diếp. Tôi vào nhà (3) để lấy nước. Tôi đi có hai phút, và khi quay lại thì nó đã (4) biến mất.\n\nChúng tôi tìm (5) cho tới khi trời tối. Thứ Hai tôi đứng trước lớp. Tôi định nói là nó ốm. Thay vào đó tôi nói thật, và không ai nói (6) gì. Cô giáo cầm phấn viết lên cái hộp: “Nhanh đang đi du lịch.”\n\nTám năm sau, một người đàn ông bấm chuông nhà tôi. Ông đã mua ngôi nhà cuối phố, (7) cách nhà tôi khoảng ba trăm mét. “Con này của cháu à?” ông hỏi. Ông cầm một con rùa. Trên lưng nó vẫn đọc được chữ S trắng nhỏ mà chúng tôi đã sơn lên.\n\nTôi gọi điện cho cô giáo cũ. Cô im lặng một lát. “Ba trăm mét,” cô nói. “Bảo nó là (8) nó đã bị ghi vắng mặt.”",
    "questions": [
@@ -1576,9 +1578,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (4): I was away for two minutes, and when I came back she was ___.",
      "accepted": [
-      "gone"
+      "gone",
+      "missing"
      ],
-     "explanationVi": "Be gone: biến mất.",
+     "explanationVi": "Be gone / be missing: biến mất.",
      "whyCorrect": "Câu hoàn chỉnh: I was away for two minutes, and when I came back she was gone.",
      "translationVi": "Tôi đi có hai phút, và khi quay lại thì nó đã biến mất.",
      "speakEn": "I was away for two minutes, and when I came back she was gone."
@@ -1692,7 +1695,8 @@
      "accepted": [
       "steep for a person to",
       "steep for people to",
-      "steep for anyone to"
+      "steep for anyone to",
+      "steep to"
      ],
      "explanationVi": "too + adj + for sb + to V.",
      "whyCorrect": "→ steep for a person to",
@@ -1718,7 +1722,9 @@
      "type": "TEXT",
      "prompt": "The crabs walk through the kitchens. Nobody is angry. → Nobody is angry about the crabs ___ through the kitchens.",
      "accepted": [
-      "walking"
+      "walking",
+      "that walk",
+      "which walk"
      ],
      "explanationVi": "about sb/sth V-ing.",
      "whyCorrect": "→ walking",
@@ -1753,7 +1759,9 @@
      "prompt": "They can't survive if it doesn't rain. (UNLESS) → They can't ___.",
      "accepted": [
       "survive unless it rains",
-      "live unless it rains"
+      "live unless it rains",
+      "survive unless there is rain",
+      "survive unless there's rain"
      ],
      "explanationVi": "unless = if not.",
      "whyCorrect": "→ survive unless it rains",

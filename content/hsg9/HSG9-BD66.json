@@ -496,7 +496,7 @@
       "lay of",
       "take",
       "put",
-      "set"
+      "get"
      ],
      "correctIndex": 2,
      "explanationVi": "can't put a book down: không rời ra được.",
@@ -512,7 +512,7 @@
       },
       {
        "index": 3,
-       "why": "Set down là viết ra."
+       "why": "Get down là cúi xuống."
       }
      ],
      "translationVi": "Mình không thể đặt cuốn sách xuống. Mình đọc tới ba giờ sáng.",
@@ -939,6 +939,7 @@
      "prompt": "The teacher had us [to write] a story of ten lines.",
      "accepted": [
       "write",
+      "writing",
       "write a story",
       "write a story of",
       "write a story of ten",
@@ -963,7 +964,32 @@
       "The teacher had us write a story of",
       "The teacher had us write a story of ten",
       "The teacher had us write a story of ten lines",
-      "The teacher had us write a story of ten lines."
+      "The teacher had us write a story of ten lines.",
+      "writing a story",
+      "writing a story of",
+      "writing a story of ten",
+      "writing a story of ten lines",
+      "us writing",
+      "us writing a story",
+      "us writing a story of",
+      "us writing a story of ten",
+      "us writing a story of ten lines",
+      "had us writing",
+      "had us writing a story",
+      "had us writing a story of",
+      "had us writing a story of ten",
+      "had us writing a story of ten lines",
+      "teacher had us writing",
+      "teacher had us writing a story",
+      "teacher had us writing a story of",
+      "teacher had us writing a story of ten",
+      "teacher had us writing a story of ten lines",
+      "The teacher had us writing",
+      "The teacher had us writing a story",
+      "The teacher had us writing a story of",
+      "The teacher had us writing a story of ten",
+      "The teacher had us writing a story of ten lines",
+      "The teacher had us writing a story of ten lines."
      ],
      "explanationVi": "have sb V: bảo ai làm gì.",
      "whyCorrect": "Sửa: to write → write. Câu đúng: The teacher had us write a story of ten lines.",
@@ -1151,7 +1177,7 @@
      "prompt": "Chỗ trống (3): It had ___ disappeared when computers gave it a new life.",
      "options": [
       "almost",
-      "mostly",
+      "most",
       "nearly to",
       "hard"
      ],
@@ -1161,7 +1187,7 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "Mostly là phần lớn."
+       "why": "Most cần danh từ theo sau."
       },
       {
        "index": 2,
@@ -1502,8 +1528,8 @@
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về bài diễn văn một phút và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Famous for: nổi tiếng vì.\n• Lose one's voice: mất giọng.\n• More than: hơn.\n• Nobody: không ai.\n• On the roof: trên mái nhà.\n• Leave something out: bỏ sót điều gì.\n• Then: rồi.\n• Đại từ quan hệ làm tân ngữ chỉ người.",
-   "passage": "Our headmaster was famous (1) ___ his speeches. They were never shorter than an hour. At the end-of-year party the little ones fell asleep, and the big ones played cards behind their hats.\n\nLast May he lost his (2) ___ two days before the party. The doctor told him not to say more (3) ___ a hundred words a day. Everybody was very sorry, and (4) ___ could stop smiling.\n\nHe stood up in front of the whole school with a small card. It was so quiet that we could hear the birds (5) ___ the roof. “I have always talked too long,” he whispered, “because I was afraid of leaving (6) ___ out. Today I can choose only one thing. So here it is. You were good company.” (7) ___ he sat down.\n\nI cannot remember a single word from his other speeches, and I heard six of them. But I am thirty-four now, and when I have to say goodbye to people (8) ___ I like, I still use his.",
-   "passageVi": "Thầy hiệu trưởng của chúng tôi nổi tiếng (1) vì những bài diễn văn. Chúng không bao giờ ngắn hơn một tiếng. Ở buổi liên hoan cuối năm, các em nhỏ ngủ gật, còn các anh chị lớn chơi bài sau những chiếc mũ.\n\nTháng Năm năm ngoái thầy bị mất (2) giọng hai ngày trước buổi liên hoan. Bác sĩ bảo thầy không được nói quá (3) một trăm từ mỗi ngày. Ai cũng rất lấy làm tiếc, và (4) không ai nhịn được cười.\n\nThầy đứng dậy trước toàn trường với một tấm thẻ nhỏ. Im lặng đến nỗi chúng tôi nghe được tiếng chim (5) trên mái nhà. “Tôi luôn nói quá dài,” thầy thì thầm, “vì sợ bỏ sót (6) điều gì đó. Hôm nay tôi chỉ được chọn một điều. Vậy thì đây. Được ở bên các em thật vui.” (7) Rồi thầy ngồi xuống.\n\nTôi không nhớ nổi một từ nào trong những bài diễn văn khác của thầy, mà tôi đã nghe sáu bài. Nhưng giờ tôi ba mươi tư tuổi, và khi phải tạm biệt những người (8) mà tôi quý, tôi vẫn dùng câu của thầy.",
+   "passage": "Our headmaster was famous (1) ___ his speeches. They were never shorter than an hour. At the end-of-year party the little ones fell asleep, and the big ones played cards behind their hats.\n\nIn my last year there he lost his (2) ___ two days before the party. The doctor told him not to say more (3) ___ a hundred words a day. Everybody was very sorry, and (4) ___ could stop smiling.\n\nHe stood up in front of the whole school with a small card. It was so quiet that we could hear the birds (5) ___ the roof. “I have always talked too long,” he whispered, “because I was afraid of leaving (6) ___ out. Today I can choose only one thing. So here it is. You were good company.” (7) ___ he sat down.\n\nI cannot remember a single word from his other speeches, and I heard six of them. But I am thirty-four now, and when I have to say goodbye to people (8) ___ I like, I still use his.",
+   "passageVi": "Thầy hiệu trưởng của chúng tôi nổi tiếng (1) vì những bài diễn văn. Chúng không bao giờ ngắn hơn một tiếng. Ở buổi liên hoan cuối năm, các em nhỏ ngủ gật, còn các anh chị lớn chơi bài sau những chiếc mũ.\n\nNăm cuối tôi học ở đó, thầy bị mất (2) giọng hai ngày trước buổi liên hoan. Bác sĩ bảo thầy không được nói quá (3) một trăm từ mỗi ngày. Ai cũng rất lấy làm tiếc, và (4) không ai nhịn được cười.\n\nThầy đứng dậy trước toàn trường với một tấm thẻ nhỏ. Im lặng đến nỗi chúng tôi nghe được tiếng chim (5) trên mái nhà. “Tôi luôn nói quá dài,” thầy thì thầm, “vì sợ bỏ sót (6) điều gì đó. Hôm nay tôi chỉ được chọn một điều. Vậy thì đây. Được ở bên các em thật vui.” (7) Rồi thầy ngồi xuống.\n\nTôi không nhớ nổi một từ nào trong những bài diễn văn khác của thầy, mà tôi đã nghe sáu bài. Nhưng giờ tôi ba mươi tư tuổi, và khi phải tạm biệt những người (8) mà tôi quý, tôi vẫn dùng câu của thầy.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1522,14 +1548,14 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (2): Last May he lost his ___ two days before the party.",
+     "prompt": "Chỗ trống (2): In my last year there he lost his ___ two days before the party.",
      "accepted": [
       "voice"
      ],
      "explanationVi": "Lose one's voice: mất giọng.",
-     "whyCorrect": "Câu hoàn chỉnh: Last May he lost his voice two days before the party.",
-     "translationVi": "Tháng Năm năm ngoái thầy bị mất giọng hai ngày trước buổi liên hoan.",
-     "speakEn": "Last May he lost his voice two days before the party."
+     "whyCorrect": "Câu hoàn chỉnh: In my last year there he lost his voice two days before the party.",
+     "translationVi": "Năm cuối tôi học ở đó, thầy bị mất giọng hai ngày trước buổi liên hoan.",
+     "speakEn": "In my last year there he lost his voice two days before the party."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1768,7 +1794,11 @@
      "prompt": "She reads faster than anyone else in the class. (READER) → She ___ in the class.",
      "accepted": [
       "is the fastest reader",
-      "'s the fastest reader"
+      "is a faster reader than anyone else",
+      "is a faster reader than anybody else",
+      "'s the fastest reader",
+      "'s a faster reader than anyone else",
+      "'s a faster reader than anybody else"
      ],
      "explanationVi": "the + so sánh nhất + N.",
      "whyCorrect": "→ is the fastest reader",

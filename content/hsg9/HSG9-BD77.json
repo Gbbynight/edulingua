@@ -254,14 +254,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Job: ___",
+     "prompt": "Peter works as a ___",
      "accepted": [
       "baker"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“I'm a baker”",
      "translationVi": "Nghề nghiệp: thợ làm bánh.",
-     "speakEn": "Job: baker"
+     "speakEn": "Peter works as a baker"
     }
    ]
   },
@@ -339,7 +339,7 @@
      "type": "MCQ",
      "prompt": "Had the windows ___ earlier, many lives could have been saved.",
      "options": [
-      "opened",
+      "open",
       "were opened",
       "been opened",
       "been opening"
@@ -350,7 +350,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Cần bị động."
+       "why": "Cần V3 sau had."
       },
       {
        "index": 1,
@@ -649,7 +649,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• conditional → conditions: điều kiện.\n• organise → organiser: người tổ chức.\n• ill → illness: bệnh tật.\n• convince → convincing: thuyết phục.\n• die → death: cái chết.\n• great → greatly: rất nhiều.\n• lead → mislead → misleading: gây hiểu lầm.\n• improve → improvement: sự cải thiện.",
+   "summaryVi": "Điểm cần nhớ:\n• conditional → conditions: điều kiện.\n• organise → organiser: người tổ chức.\n• ill → illness: bệnh tật.\n• convince → convincing: thuyết phục.\n• clean → cleaning: việc dọn sạch.\n• great → greatly: rất nhiều.\n• lead → mislead → misleading: gây hiểu lầm.\n• improve → improvement: sự cải thiện.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -729,21 +729,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The number of ___ fell quickly. (DIE)",
+     "prompt": "The ___ of the hospital took only a few weeks. (CLEAN)",
      "accepted": [
-      "deaths"
+      "cleaning"
      ],
-     "explanationVi": "die → death: cái chết.",
-     "whyCorrect": "Câu hoàn chỉnh: The number of deaths fell quickly.",
-     "translationVi": "Số người chết giảm nhanh.",
-     "speakEn": "The number of deaths fell quickly.",
-     "vocabulary": [
-      {
-       "term": "deaths",
-       "meaningVi": "cái chết",
-       "note": "/deθs/"
-      }
-     ]
+     "explanationVi": "clean → cleaning: việc dọn sạch.",
+     "whyCorrect": "Câu hoàn chỉnh: The cleaning of the hospital took only a few weeks.",
+     "translationVi": "Việc dọn sạch bệnh viện chỉ mất vài tuần.",
+     "speakEn": "The cleaning of the hospital took only a few weeks."
     },
     {
      "section": "Cấu tạo từ",
@@ -858,6 +851,7 @@
      "prompt": "The queen was interested [about] her work.",
      "accepted": [
       "in",
+      "by",
       "in her",
       "in her work",
       "interested in",
@@ -872,7 +866,22 @@
       "The queen was interested in",
       "The queen was interested in her",
       "The queen was interested in her work",
-      "The queen was interested in her work."
+      "The queen was interested in her work.",
+      "by her",
+      "by her work",
+      "interested by",
+      "interested by her",
+      "interested by her work",
+      "was interested by",
+      "was interested by her",
+      "was interested by her work",
+      "queen was interested by",
+      "queen was interested by her",
+      "queen was interested by her work",
+      "The queen was interested by",
+      "The queen was interested by her",
+      "The queen was interested by her work",
+      "The queen was interested by her work."
      ],
      "explanationVi": "interested in: quan tâm đến.",
      "whyCorrect": "Sửa: about → in. Câu đúng: The queen was interested in her work.",
@@ -1039,7 +1048,8 @@
      "type": "TEXT",
      "prompt": "The chart is divided ___ twelve parts, one for each month.",
      "accepted": [
-      "into"
+      "into",
+      "in"
      ],
      "explanationVi": "divide into: chia thành.",
      "whyCorrect": "Câu hoàn chỉnh: The chart is divided into twelve parts, one for each month.",
@@ -1077,14 +1087,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The hospital is short of everything ___ beds to soap.",
+     "prompt": "The hospital needed everything ___ beds to soap.",
      "accepted": [
       "from"
      ],
      "explanationVi": "from A to B.",
-     "whyCorrect": "Câu hoàn chỉnh: The hospital is short of everything from beds to soap.",
-     "translationVi": "Bệnh viện thiếu mọi thứ, từ giường tới xà phòng.",
-     "speakEn": "The hospital is short of everything from beds to soap."
+     "whyCorrect": "Câu hoàn chỉnh: The hospital needed everything from beds to soap.",
+     "translationVi": "Bệnh viện cần mọi thứ, từ giường tới xà phòng.",
+     "speakEn": "The hospital needed everything from beds to soap."
     }
    ]
   },
@@ -1228,7 +1238,7 @@
      "options": [
       "so",
       "it",
-      "that",
+      "such",
       "this"
      ],
      "correctIndex": 0,
@@ -1351,8 +1361,8 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về cô y tá và những con số và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• What she could do better than anyone was count.\n• Ten times more of them were dying of typhus and cholera than of their wounds.\n• She had learned that ministers do not read tables.\n• The blue parts stood for deaths that could have been prevented.\n• Nobody has thought of painting her with a ruler.",
-   "passage": "Everybody knows the lady with the lamp, walking at night between rows of wounded soldiers. Florence Nightingale did walk there, and she did carry a lamp. But if that had been all, she would have been no more than a kind nurse, and there were many of those. What she could do better than anyone was count.\n\nWhen she arrived at the army hospital in Scutari in November 1854, men were lying on the floor in dirt. Ten times more of them were dying of typhus and cholera than of their wounds. Nobody seemed to know this, since nobody had written it down properly. Nightingale began to keep records, and she went on working with them for years after the war, together with William Farr, an expert on statistics.\n\nShe had learned that ministers do not read tables. They fall asleep over them. So she looked for a way of speaking to their eyes, and produced a coloured picture, a circle of twelve slices like a strange flower, with one slice for every month of the war. The blue parts stood for deaths that could have been prevented, the red for deaths from wounds. Anyone could see that the flower was almost entirely blue. After March 1855, when a team had cleaned the drains and opened the windows, the blue shrank month by month.\n\nShe sent the picture to everybody who mattered, and to the Queen, who might, she said, look at it because it had pictures. She was ill by then and seldom left her room. From her bed she wrote thousands of letters, until hospitals and barracks were rebuilt all over the country. In 1858 she became the first woman member of the Statistical Society. She is often painted with the lamp. Nobody has thought of painting her with a ruler.",
-   "passageVi": "Ai cũng biết người phụ nữ với cây đèn, đi trong đêm giữa những hàng thương binh. Florence Nightingale quả có đi ở đó, và quả có mang đèn. Nhưng nếu chỉ có thế, bà sẽ chẳng hơn gì một cô y tá tốt bụng, mà những người như vậy thì nhiều. Điều bà làm giỏi hơn bất kì ai là đếm.\n\nKhi bà đến bệnh viện quân đội ở Scutari tháng Mười Một năm 1854, binh lính nằm trên sàn bẩn thỉu. Số người chết vì sốt phát ban và dịch tả nhiều gấp mười lần số chết vì vết thương. Dường như chẳng ai biết điều này, vì chẳng ai ghi chép tử tế. Nightingale bắt đầu lập sổ sách, và bà tiếp tục làm việc với chúng nhiều năm sau chiến tranh, cùng với William Farr, một chuyên gia thống kê.\n\nBà đã hiểu ra rằng các bộ trưởng không đọc bảng số liệu. Họ ngủ gục trên đó. Vì vậy bà tìm cách nói với đôi mắt họ, và làm ra một bức hình màu, một vòng tròn gồm mười hai lát như một bông hoa lạ, mỗi lát là một tháng chiến tranh. Phần màu xanh là những cái chết lẽ ra ngăn được, màu đỏ là chết vì vết thương. Ai cũng thấy được rằng bông hoa gần như toàn màu xanh. Sau tháng Ba năm 1855, khi một đội đã dọn cống rãnh và mở các cửa sổ, màu xanh co lại từng tháng.\n\nBà gửi bức hình cho tất cả những người có vai vế, và cho Nữ hoàng, người mà bà nói là có thể sẽ xem vì nó có hình. Khi ấy bà đã ốm và hiếm khi ra khỏi phòng. Từ giường bệnh bà viết hàng nghìn lá thư, cho đến khi các bệnh viện và doanh trại khắp đất nước được xây lại. Năm 1858 bà trở thành nữ thành viên đầu tiên của Hội Thống kê. Người ta hay vẽ bà với cây đèn. Chưa ai nghĩ đến việc vẽ bà với cây thước.",
+   "passage": "Everybody knows the lady with the lamp, walking at night between rows of wounded soldiers. Florence Nightingale did walk there, and she did carry a lamp. But if that had been all, she would have been no more than a kind nurse, and there were many of those. What she could do better than anyone was count.\n\nWhen she arrived at the army hospital in Scutari in November 1854, men were lying on the floor in dirt. Ten times more of them were dying of typhus and cholera than of their wounds. Nobody seemed to know this, since nobody had written it down properly. Nightingale began to keep records, and she went on working with them for years after the war, together with William Farr, an expert on statistics.\n\nShe had learned that ministers do not read tables. They fall asleep over them. So she looked for a way of speaking to their eyes, and produced a coloured picture, a circle of twelve slices like a strange flower, with one slice for every month of the year. The blue parts stood for deaths that could have been prevented, the red for deaths from wounds. Anyone could see that the flower was almost entirely blue. After March 1855, when a team had cleaned the drains and opened the windows, the blue shrank month by month.\n\nShe sent the picture to everybody who mattered, and to the Queen, who might, she said, look at it because it had pictures. She was ill by then and seldom left her room. From her bed she wrote thousands of letters, until hospitals and barracks were rebuilt all over the country. In 1858 she became the first woman member of the Statistical Society. She is often painted with the lamp. Nobody has thought of painting her with a ruler.",
+   "passageVi": "Ai cũng biết người phụ nữ với cây đèn, đi trong đêm giữa những hàng thương binh. Florence Nightingale quả có đi ở đó, và quả có mang đèn. Nhưng nếu chỉ có thế, bà sẽ chẳng hơn gì một cô y tá tốt bụng, mà những người như vậy thì nhiều. Điều bà làm giỏi hơn bất kì ai là đếm.\n\nKhi bà đến bệnh viện quân đội ở Scutari tháng Mười Một năm 1854, binh lính nằm trên sàn bẩn thỉu. Số người chết vì sốt phát ban và dịch tả nhiều gấp mười lần số chết vì vết thương. Dường như chẳng ai biết điều này, vì chẳng ai ghi chép tử tế. Nightingale bắt đầu lập sổ sách, và bà tiếp tục làm việc với chúng nhiều năm sau chiến tranh, cùng với William Farr, một chuyên gia thống kê.\n\nBà đã hiểu ra rằng các bộ trưởng không đọc bảng số liệu. Họ ngủ gục trên đó. Vì vậy bà tìm cách nói với đôi mắt họ, và làm ra một bức hình màu, một vòng tròn gồm mười hai lát như một bông hoa lạ, mỗi lát là một tháng trong năm. Phần màu xanh là những cái chết lẽ ra ngăn được, màu đỏ là chết vì vết thương. Ai cũng thấy được rằng bông hoa gần như toàn màu xanh. Sau tháng Ba năm 1855, khi một đội đã dọn cống rãnh và mở các cửa sổ, màu xanh co lại từng tháng.\n\nBà gửi bức hình cho tất cả những người có vai vế, và cho Nữ hoàng, người mà bà nói là có thể sẽ xem vì nó có hình. Khi ấy bà đã ốm và hiếm khi ra khỏi phòng. Từ giường bệnh bà viết hàng nghìn lá thư, cho đến khi các bệnh viện và doanh trại khắp đất nước được xây lại. Năm 1858 bà trở thành nữ thành viên đầu tiên của Hội Thống kê. Người ta hay vẽ bà với cây đèn. Chưa ai nghĩ đến việc vẽ bà với cây thước.",
    "questions": [
     {
      "section": "Đọc hiểu",
@@ -1655,6 +1665,7 @@
      "accepted": [
       "being ill",
       "her illness",
+      "illness",
       "the fact that she was ill",
       "her being ill"
      ],
@@ -1669,7 +1680,10 @@
      "type": "TEXT",
      "prompt": "“Please open the windows,” she said to the men. → She asked the men ___ the windows.",
      "accepted": [
-      "to open"
+      "to open",
+      "to please open",
+      "if they would open",
+      "if they could open"
      ],
      "explanationVi": "ask sb to V.",
      "whyCorrect": "→ to open",
@@ -1730,7 +1744,9 @@
      "prompt": "I don't understand this diagram at all. (SENSE) → This diagram doesn't ___ to me.",
      "accepted": [
       "make any sense",
-      "make sense"
+      "make sense",
+      "make any sense at all",
+      "make sense at all"
      ],
      "explanationVi": "make sense: có nghĩa, hợp lí.",
      "whyCorrect": "→ make any sense",
@@ -1774,7 +1790,9 @@
      "prompt": "More soldiers died of fever than of wounds. (MANY) → Not ___ of wounds as of fever.",
      "accepted": [
       "as many soldiers died",
-      "so many soldiers died"
+      "so many soldiers died",
+      "as many died",
+      "so many died"
      ],
      "explanationVi": "not as many … as.",
      "whyCorrect": "→ as many soldiers died",

@@ -55,11 +55,11 @@
       "Chicken",
       "Only peas",
       "Food from a restaurant",
-      "A dish made of leftovers"
+      "A dish of eggs, rice and peas"
      ],
      "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“I put everything into one pan and prayed”",
+     "whyCorrect": "“There were eggs, rice, and an old tin of peas. I put everything into one pan”",
      "wrongOptions": [
       {
        "index": 0,
@@ -74,8 +74,8 @@
        "why": "Không có chi tiết này."
       }
      ],
-     "translationVi": "Cuối cùng khách ăn gì? – Món làm từ những thứ còn lại.",
-     "speakEn": "What did the guests eat in the end? A dish made of leftovers."
+     "translationVi": "Cuối cùng khách ăn gì? – Món trứng, cơm và đậu.",
+     "speakEn": "What did the guests eat in the end? A dish of eggs, rice and peas."
     },
     {
      "section": "Nghe hiểu",
@@ -224,7 +224,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Pay: £___ an hour",
+     "prompt": "The job pays £___ an hour",
      "accepted": [
       "nine",
       "9"
@@ -232,7 +232,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“The pay is nine pounds an hour”",
      "translationVi": "Lương: chín bảng một giờ.",
-     "speakEn": "Pay: £nine an hour"
+     "speakEn": "The job pays £nine an hour"
     },
     {
      "section": "Nghe điền từ",
@@ -396,7 +396,7 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "The restaurant is small, ___ it is always full.",
+     "prompt": "The restaurant is expensive, ___ it is always full.",
      "options": [
       "so",
       "yet",
@@ -405,7 +405,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "yet: tuy vậy.",
-     "whyCorrect": "Đáp án đúng là “yet”: The restaurant is small, yet it is always full.",
+     "whyCorrect": "Đáp án đúng là “yet”: The restaurant is expensive, yet it is always full.",
      "wrongOptions": [
       {
        "index": 0,
@@ -420,8 +420,8 @@
        "why": "Sai nghĩa."
       }
      ],
-     "translationVi": "Nhà hàng nhỏ, vậy mà lúc nào cũng đông.",
-     "speakEn": "The restaurant is small, yet it is always full."
+     "translationVi": "Nhà hàng đắt, vậy mà lúc nào cũng đông.",
+     "speakEn": "The restaurant is expensive, yet it is always full."
     },
     {
      "section": "Ngữ pháp",
@@ -674,7 +674,8 @@
      "type": "TEXT",
      "prompt": "The food was good, but the service was ___. (SATISFY)",
      "accepted": [
-      "unsatisfactory"
+      "unsatisfactory",
+      "unsatisfying"
      ],
      "explanationVi": "satisfy → satisfactory → unsatisfactory: không đạt yêu cầu.",
      "whyCorrect": "Câu hoàn chỉnh: The food was good, but the service was unsatisfactory.",
@@ -1402,7 +1403,7 @@
      "section": "Đọc hiểu",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "What did two stars mean at the beginning?",
+     "prompt": "What did two stars mean?",
      "options": [
       "The restaurant had two rooms.",
       "The food was good but not special.",
@@ -1426,8 +1427,8 @@
        "why": "“The hotel was near a petrol station” không đúng với bài. Chi tiết cần xem: Two meant that it was worth leaving your road for."
       }
      ],
-     "translationVi": "Lúc đầu hai sao nghĩa là gì? – Nên đổi lộ trình để đến ăn.",
-     "speakEn": "What did two stars mean at the beginning? You should change your route to eat there."
+     "translationVi": "Hai sao nghĩa là gì? – Nên đổi lộ trình để đến ăn.",
+     "speakEn": "What did two stars mean? You should change your route to eat there."
     },
     {
      "section": "Đọc hiểu",
@@ -1521,7 +1522,9 @@
      "prompt": "Chỗ trống (2): Not what you want, she says. ___ can cook that.",
      "accepted": [
       "Anybody",
-      "Anyone"
+      "Anyone",
+      "Everybody",
+      "Everyone"
      ],
      "explanationVi": "Ai cũng có thể.",
      "whyCorrect": "Câu hoàn chỉnh: Not what you want, she says. Anybody can cook that.",
@@ -1601,7 +1604,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (8): “It will get cold ___ ten minutes,” she said, and pushed the telephone across the table.",
      "accepted": [
-      "in"
+      "in",
+      "within"
      ],
      "explanationVi": "In ten minutes: trong mười phút nữa.",
      "whyCorrect": "Câu hoàn chỉnh: “It will get cold in ten minutes,” she said, and pushed the telephone across the table.",
@@ -1684,6 +1688,7 @@
      "prompt": "The meal was expensive, but it wasn't good. → Although ___, it wasn't good.",
      "accepted": [
       "the meal was expensive",
+      "it was expensive",
       "the meal was so expensive",
       "it was an expensive meal"
      ],

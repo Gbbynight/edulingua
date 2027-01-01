@@ -239,7 +239,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Price: £___",
+     "prompt": "Bob's price for the room: £___",
      "accepted": [
       "400",
       "four hundred"
@@ -247,7 +247,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“About four hundred pounds”",
      "translationVi": "Giá: bốn trăm bảng.",
-     "speakEn": "Price: £400"
+     "speakEn": "Bob's price for the room: £400"
     },
     {
      "section": "Nghe điền từ",
@@ -268,7 +268,7 @@
    "part": "LANGUAGE",
    "title": "Bài 3. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• Hardly had … when + quá khứ đơn.\n• insist that S (should) V nguyên mẫu.\n• for: vì (trang trọng).\n• dare to V, quá khứ: dared.\n• Điều kiện hỗn hợp, bị động.\n• especially + cụm chỉ cách thức.\n• need V-ing = need to be V3.\n• from the start: ngay từ đầu.\n• make a mountain out of a molehill: chuyện bé xé ra to.\n• take the blame for: nhận lỗi.\n• in full view of: ngay trước mắt.\n• Đáp lời cảnh báo: Thanks for telling me.",
+   "summaryVi": "Điểm cần nhớ:\n• Hardly had … when + quá khứ đơn.\n• insist that S (should) V nguyên mẫu.\n• for: vì (trang trọng).\n• dare to V, quá khứ: dared.\n• Điều kiện hỗn hợp, bị động.\n• especially for: dành riêng cho.\n• need V-ing = need to be V3.\n• from the start: ngay từ đầu.\n• make a mountain out of a molehill: chuyện bé xé ra to.\n• take the blame for: nhận lỗi.\n• in full view of: ngay trước mắt.\n• Đáp lời cảnh báo: Thanks for telling me.",
    "questions": [
     {
      "section": "Ngữ pháp",
@@ -429,16 +429,16 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "The museum was built ___ around the ship.",
+     "prompt": "The museum was built ___ for the ship.",
      "options": [
       "especially",
       "special",
-      "specially for",
-      "especial of"
+      "specially of",
+      "especial"
      ],
      "correctIndex": 0,
-     "explanationVi": "especially + cụm chỉ cách thức.",
-     "whyCorrect": "Đáp án đúng là “especially”: The museum was built especially around the ship.",
+     "explanationVi": "especially for: dành riêng cho.",
+     "whyCorrect": "Đáp án đúng là “especially”: The museum was built especially for the ship.",
      "wrongOptions": [
       {
        "index": 1,
@@ -446,15 +446,15 @@
       },
       {
        "index": 2,
-       "why": "Thừa for."
+       "why": "Thừa of."
       },
       {
        "index": 3,
-       "why": "Thừa of."
+       "why": "Cần trạng từ."
       }
      ],
-     "translationVi": "Bảo tàng được xây riêng quanh con tàu.",
-     "speakEn": "The museum was built especially around the ship."
+     "translationVi": "Bảo tàng được xây dành riêng cho con tàu.",
+     "speakEn": "The museum was built especially for the ship."
     },
     {
      "section": "Ngữ pháp",
@@ -736,7 +736,8 @@
      "type": "TEXT",
      "prompt": "___ examined the bones of the sailors. (ARCHAEOLOGY)",
      "accepted": [
-      "Archaeologists"
+      "Archaeologists",
+      "Archeologists"
      ],
      "explanationVi": "archaeology → archaeologist: nhà khảo cổ.",
      "whyCorrect": "Câu hoàn chỉnh: Archaeologists examined the bones of the sailors.",
@@ -817,7 +818,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• have sb V.\n• become + tính từ.\n• the only ship that → số ít.\n• spend + thời gian + V-ing.\n• Not until … + đảo ngữ.",
+   "summaryVi": "Điểm cần nhớ:\n• have sb V / V-ing.\n• become + tính từ.\n• the only ship that → số ít.\n• spend + thời gian + V-ing.\n• Not until … + đảo ngữ.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -826,6 +827,7 @@
      "prompt": "He had the sailors [to run] from one side of the ship to the other.",
      "accepted": [
       "run",
+      "running",
       "run from",
       "run from one",
       "run from one side",
@@ -865,9 +867,49 @@
       "He had the sailors run from one side of the ship",
       "He had the sailors run from one side of the ship to",
       "He had the sailors run from one side of the ship to the other",
-      "He had the sailors run from one side of the ship to the other."
+      "He had the sailors run from one side of the ship to the other.",
+      "running from",
+      "running from one",
+      "running from one side",
+      "running from one side of",
+      "running from one side of the ship",
+      "running from one side of the ship to",
+      "running from one side of the ship to the other",
+      "sailors running",
+      "sailors running from",
+      "sailors running from one",
+      "sailors running from one side",
+      "sailors running from one side of",
+      "sailors running from one side of the ship",
+      "sailors running from one side of the ship to",
+      "sailors running from one side of the ship to the other",
+      "the sailors running",
+      "the sailors running from",
+      "the sailors running from one",
+      "the sailors running from one side",
+      "the sailors running from one side of",
+      "the sailors running from one side of the ship",
+      "the sailors running from one side of the ship to",
+      "the sailors running from one side of the ship to the other",
+      "had the sailors running",
+      "had the sailors running from",
+      "had the sailors running from one",
+      "had the sailors running from one side",
+      "had the sailors running from one side of",
+      "had the sailors running from one side of the ship",
+      "had the sailors running from one side of the ship to",
+      "had the sailors running from one side of the ship to the other",
+      "He had the sailors running",
+      "He had the sailors running from",
+      "He had the sailors running from one",
+      "He had the sailors running from one side",
+      "He had the sailors running from one side of",
+      "He had the sailors running from one side of the ship",
+      "He had the sailors running from one side of the ship to",
+      "He had the sailors running from one side of the ship to the other",
+      "He had the sailors running from one side of the ship to the other."
      ],
-     "explanationVi": "have sb V.",
+     "explanationVi": "have sb V / V-ing.",
      "whyCorrect": "Sửa: to run → run. Câu đúng: He had the sailors run from one side of the ship to the other.",
      "translationVi": "Ông bắt thủy thủ chạy từ bên này sang bên kia tàu.",
      "speakEn": "He had the sailors run from one side of the ship to the other."
@@ -1062,7 +1104,8 @@
      "type": "TEXT",
      "prompt": "Thirty people lost their lives ___ the accident.",
      "accepted": [
-      "in"
+      "in",
+      "during"
      ],
      "explanationVi": "in the accident: trong vụ tai nạn.",
      "whyCorrect": "Câu hoàn chỉnh: Thirty people lost their lives in the accident.",
@@ -1221,7 +1264,7 @@
      "options": [
       "on",
       "at",
-      "inside of",
+      "for",
       "over"
      ],
      "correctIndex": 0,
@@ -1234,7 +1277,7 @@
       },
       {
        "index": 2,
-       "why": "Thừa of."
+       "why": "Sai giới từ."
       },
       {
        "index": 3,
@@ -1577,7 +1620,8 @@
      "accepted": [
       "because",
       "as",
-      "since"
+      "since",
+      "for"
      ],
      "explanationVi": "Vì.",
      "whyCorrect": "Câu hoàn chỉnh: Then there was a silence, because we were all looking at the door.",
@@ -1694,7 +1738,8 @@
       "designing",
       "having designed",
       "that he designed",
-      "that he had designed"
+      "that he had designed",
+      "that he'd designed"
      ],
      "explanationVi": "deny V-ing.",
      "whyCorrect": "→ designing",
@@ -1760,7 +1805,10 @@
      "prompt": "The king was in a hurry, and that caused the accident. (RESULT) → The accident was ___ hurry.",
      "accepted": [
       "the result of the king's",
-      "a result of the king's"
+      "a result of the king's",
+      "the result of the king being in a",
+      "a result of the king being in a",
+      "the result of the king's being in a"
      ],
      "explanationVi": "be the result of: là kết quả của.",
      "whyCorrect": "→ the result of the king's",
@@ -1809,7 +1857,9 @@
       "very keen on",
       "keen on",
       "really keen on",
-      "that keen on"
+      "that keen on",
+      "too keen on",
+      "so keen on"
      ],
      "explanationVi": "keen on: thích.",
      "whyCorrect": "→ very keen on",

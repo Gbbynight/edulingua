@@ -561,7 +561,7 @@
      "prompt": "Everyone ___ in and helped to cook.",
      "options": [
       "put",
-      "went",
+      "held",
       "took",
       "joined"
      ],
@@ -575,7 +575,7 @@
       },
       {
        "index": 1,
-       "why": "Không hợp nghĩa."
+       "why": "Hold in là kìm nén."
       },
       {
        "index": 2,
@@ -922,6 +922,8 @@
      "prompt": "All the [luggages] had to stay on the planes.",
      "accepted": [
       "luggage",
+      "baggage",
+      "pieces of luggage",
       "luggage had",
       "luggage had to",
       "luggage had to stay",
@@ -939,7 +941,43 @@
       "All the luggage had to stay",
       "All the luggage had to stay on",
       "All the luggage had to stay on the planes",
-      "All the luggage had to stay on the planes."
+      "All the luggage had to stay on the planes.",
+      "baggage had",
+      "baggage had to",
+      "baggage had to stay",
+      "baggage had to stay on",
+      "baggage had to stay on the planes",
+      "the baggage",
+      "the baggage had",
+      "the baggage had to",
+      "the baggage had to stay",
+      "the baggage had to stay on",
+      "the baggage had to stay on the planes",
+      "All the baggage",
+      "All the baggage had",
+      "All the baggage had to",
+      "All the baggage had to stay",
+      "All the baggage had to stay on",
+      "All the baggage had to stay on the planes",
+      "All the baggage had to stay on the planes.",
+      "pieces of luggage had",
+      "pieces of luggage had to",
+      "pieces of luggage had to stay",
+      "pieces of luggage had to stay on",
+      "pieces of luggage had to stay on the planes",
+      "the pieces of luggage",
+      "the pieces of luggage had",
+      "the pieces of luggage had to",
+      "the pieces of luggage had to stay",
+      "the pieces of luggage had to stay on",
+      "the pieces of luggage had to stay on the planes",
+      "All the pieces of luggage",
+      "All the pieces of luggage had",
+      "All the pieces of luggage had to",
+      "All the pieces of luggage had to stay",
+      "All the pieces of luggage had to stay on",
+      "All the pieces of luggage had to stay on the planes",
+      "All the pieces of luggage had to stay on the planes."
      ],
      "explanationVi": "luggage: không đếm được.",
      "whyCorrect": "Sửa: luggages → luggage. Câu đúng: All the luggage had to stay on the planes.",
@@ -953,6 +991,7 @@
      "prompt": "They were given [such many] sandwiches that they couldn't eat them all.",
      "accepted": [
       "so many",
+      "such a lot of",
       "so many sandwiches",
       "so many sandwiches that",
       "so many sandwiches that they",
@@ -984,7 +1023,39 @@
       "They were given so many sandwiches that they couldn't eat",
       "They were given so many sandwiches that they couldn't eat them",
       "They were given so many sandwiches that they couldn't eat them all",
-      "They were given so many sandwiches that they couldn't eat them all."
+      "They were given so many sandwiches that they couldn't eat them all.",
+      "such a lot of sandwiches",
+      "such a lot of sandwiches that",
+      "such a lot of sandwiches that they",
+      "such a lot of sandwiches that they couldn't",
+      "such a lot of sandwiches that they couldn't eat",
+      "such a lot of sandwiches that they couldn't eat them",
+      "such a lot of sandwiches that they couldn't eat them all",
+      "given such a lot of",
+      "given such a lot of sandwiches",
+      "given such a lot of sandwiches that",
+      "given such a lot of sandwiches that they",
+      "given such a lot of sandwiches that they couldn't",
+      "given such a lot of sandwiches that they couldn't eat",
+      "given such a lot of sandwiches that they couldn't eat them",
+      "given such a lot of sandwiches that they couldn't eat them all",
+      "were given such a lot of",
+      "were given such a lot of sandwiches",
+      "were given such a lot of sandwiches that",
+      "were given such a lot of sandwiches that they",
+      "were given such a lot of sandwiches that they couldn't",
+      "were given such a lot of sandwiches that they couldn't eat",
+      "were given such a lot of sandwiches that they couldn't eat them",
+      "were given such a lot of sandwiches that they couldn't eat them all",
+      "They were given such a lot of",
+      "They were given such a lot of sandwiches",
+      "They were given such a lot of sandwiches that",
+      "They were given such a lot of sandwiches that they",
+      "They were given such a lot of sandwiches that they couldn't",
+      "They were given such a lot of sandwiches that they couldn't eat",
+      "They were given such a lot of sandwiches that they couldn't eat them",
+      "They were given such a lot of sandwiches that they couldn't eat them all",
+      "They were given such a lot of sandwiches that they couldn't eat them all."
      ],
      "explanationVi": "so many + N số nhiều + that.",
      "whyCorrect": "Sửa: such many → so many. Câu đúng: They were given so many sandwiches that they couldn't eat them all.",
@@ -999,6 +1070,8 @@
      "accepted": [
       "didn't get",
       "did not get",
+      "wouldn't get",
+      "would not get",
       "didn't get bored",
       "children didn't get",
       "children didn't get bored",
@@ -1030,7 +1103,39 @@
       "teachers made sure that the children did not get bored",
       "The teachers made sure that the children did not get",
       "The teachers made sure that the children did not get bored",
-      "The teachers made sure that the children did not get bored."
+      "The teachers made sure that the children did not get bored.",
+      "wouldn't get bored",
+      "children wouldn't get",
+      "children wouldn't get bored",
+      "the children wouldn't get",
+      "the children wouldn't get bored",
+      "that the children wouldn't get",
+      "that the children wouldn't get bored",
+      "sure that the children wouldn't get",
+      "sure that the children wouldn't get bored",
+      "made sure that the children wouldn't get",
+      "made sure that the children wouldn't get bored",
+      "teachers made sure that the children wouldn't get",
+      "teachers made sure that the children wouldn't get bored",
+      "The teachers made sure that the children wouldn't get",
+      "The teachers made sure that the children wouldn't get bored",
+      "The teachers made sure that the children wouldn't get bored.",
+      "would not get bored",
+      "children would not get",
+      "children would not get bored",
+      "the children would not get",
+      "the children would not get bored",
+      "that the children would not get",
+      "that the children would not get bored",
+      "sure that the children would not get",
+      "sure that the children would not get bored",
+      "made sure that the children would not get",
+      "made sure that the children would not get bored",
+      "teachers made sure that the children would not get",
+      "teachers made sure that the children would not get bored",
+      "The teachers made sure that the children would not get",
+      "The teachers made sure that the children would not get bored",
+      "The teachers made sure that the children would not get bored."
      ],
      "explanationVi": "didn't + V nguyên mẫu.",
      "whyCorrect": "Sửa: didn't got → didn't get. Câu đúng: The teachers made sure that the children didn't get bored.",
@@ -1088,14 +1193,14 @@
      "section": "Giới từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "She looked ___ two monkeys in the airport.",
+     "prompt": "Somebody had to look ___ the two apes, feed them and keep them warm.",
      "accepted": [
       "after"
      ],
      "explanationVi": "look after: chăm sóc.",
-     "whyCorrect": "Câu hoàn chỉnh: She looked after two monkeys in the airport.",
-     "translationVi": "Cô chăm sóc hai con khỉ ở sân bay.",
-     "speakEn": "She looked after two monkeys in the airport."
+     "whyCorrect": "Câu hoàn chỉnh: Somebody had to look after the two apes, feed them and keep them warm.",
+     "translationVi": "Phải có người chăm sóc hai con vượn, cho chúng ăn và giữ ấm cho chúng.",
+     "speakEn": "Somebody had to look after the two apes, feed them and keep them warm."
     },
     {
      "section": "Giới từ",
@@ -1539,7 +1644,7 @@
    "part": "READING",
    "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc bài về cái phanh xe đạp và điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• In the middle of: ở giữa.\n• For an hour: suốt một tiếng.\n• Behind his ear: sau tai.\n• Đại từ quan hệ chỉ người.\n• Had once sat: đã từng ngồi.\n• To be rude: bất lịch sự.\n• Bend down: cúi xuống.\n• Khi ấy thì: lúc đó.",
+   "summaryVi": "Điểm cần nhớ:\n• In the middle of: ở giữa.\n• For an hour: suốt một tiếng.\n• Behind his ear: sau tai.\n• Đại từ quan hệ chỉ người.\n• Had once sat: đã từng ngồi.\n• To be rude: bất lịch sự.\n• Bend down: cúi xuống.\n• Then: lúc đó thì, otherwise: nếu không thì.",
    "passage": "My bicycle broke down (1) ___ the middle of nowhere. It was Sunday, it was hot, and the next village was nine kilometres away. I had been pushing it (2) ___ an hour when I saw a house.\n\nAn old man was sitting on the steps. He had a cigarette (3) ___ his ear. I asked him whether there was anyone here (4) ___ could repair a brake. He looked at the bicycle for a long time, and then at me. “Come in,” he said. “Have you eaten?”\n\nI had not. He made eggs. He showed me his tomatoes, a photo of his wife and the place where a bear (5) ___ once sat. It was five o'clock, and he had still not touched the bicycle. I did not want to (6) ___ rude, but I asked again.\n\n“The brake?” he said. He bent (7) ___ and turned a small screw, and it was done. It had taken four seconds.\n\n“Why didn't you do that at noon?” I asked. He put the cigarette back. “Because (8) ___ you would have gone,” he said.",
    "passageVi": "Chiếc xe đạp của tôi hỏng (1) giữa chốn đồng không mông quạnh. Đó là Chủ nhật, trời nóng, và ngôi làng kế tiếp cách chín ki-lô-mét. Tôi đã dắt xe (2) suốt một tiếng thì thấy một ngôi nhà.\n\nMột ông già ngồi trên bậc thềm. Ông gài điếu thuốc (3) sau tai. Tôi hỏi ông ở đây có ai (4) mà sửa được phanh không. Ông nhìn chiếc xe hồi lâu, rồi nhìn tôi. “Vào đi,” ông nói. “Cậu ăn gì chưa?”\n\nTôi chưa ăn. Ông rán trứng. Ông cho tôi xem cà chua của ông, một tấm ảnh vợ ông và chỗ mà một con gấu (5) đã có lần ngồi. Năm giờ chiều rồi mà ông vẫn chưa động đến chiếc xe. Tôi không muốn (6) tỏ ra bất lịch sự, nhưng tôi hỏi lại.\n\n“Cái phanh à?” ông nói. Ông cúi (7) xuống, vặn một con ốc nhỏ, và thế là xong. Mất bốn giây.\n\n“Sao ông không làm từ trưa ạ?” tôi hỏi. Ông gài điếu thuốc về chỗ cũ. “Vì (8) lúc đó thì cậu đã đi mất,” ông nói.",
    "questions": [
@@ -1588,7 +1693,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (4): I asked him whether there was anyone here ___ could repair a brake.",
      "accepted": [
-      "who"
+      "who",
+      "that"
      ],
      "explanationVi": "Đại từ quan hệ chỉ người.",
      "whyCorrect": "Câu hoàn chỉnh: I asked him whether there was anyone here who could repair a brake.",
@@ -1614,7 +1720,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (6): I did not want to ___ rude, but I asked again.",
      "accepted": [
-      "be"
+      "be",
+      "seem",
+      "sound",
+      "appear"
      ],
      "explanationVi": "To be rude: bất lịch sự.",
      "whyCorrect": "Câu hoàn chỉnh: I did not want to be rude, but I asked again.",
@@ -1628,7 +1737,8 @@
      "prompt": "Chỗ trống (7): He bent ___ and turned a small screw, and it was done.",
      "accepted": [
       "down",
-      "over"
+      "over",
+      "forward"
      ],
      "explanationVi": "Bend down: cúi xuống.",
      "whyCorrect": "Câu hoàn chỉnh: He bent down and turned a small screw, and it was done.",
@@ -1641,9 +1751,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (8): “Because ___ you would have gone,” he said.",
      "accepted": [
-      "then"
+      "then",
+      "otherwise"
      ],
-     "explanationVi": "Khi ấy thì: lúc đó.",
+     "explanationVi": "Then: lúc đó thì, otherwise: nếu không thì.",
      "whyCorrect": "Câu hoàn chỉnh: “Because then you would have gone,” he said.",
      "translationVi": "“Vì lúc đó thì cậu đã đi mất,”",
      "speakEn": "“Because then you would have gone,” he said."
@@ -1654,7 +1765,7 @@
    "part": "WRITING",
    "title": "Bài 10. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
-   "summaryVi": "Điểm cần nhớ:\n• be allowed to V.\n• how + adj + S + V.\n• Câu hỏi gián tiếp.\n• It was … before.\n• stay awake: thức.\n• If it hadn't been for.",
+   "summaryVi": "Điểm cần nhớ:\n• be allowed to V.\n• how + adj + S + V.\n• Câu hỏi gián tiếp.\n• It was … before/until.\n• stay awake: thức.\n• If it hadn't been for.",
    "questions": [
     {
      "section": "Viết lại câu",
@@ -1662,7 +1773,9 @@
      "type": "TEXT",
      "prompt": "They had to leave their suitcases on the plane. → They were not allowed ___ their suitcases with them.",
      "accepted": [
-      "to take"
+      "to take",
+      "to bring",
+      "to carry"
      ],
      "explanationVi": "be allowed to V.",
      "whyCorrect": "→ to take",
@@ -1693,7 +1806,10 @@
      "accepted": [
       "we would like",
       "we wanted",
-      "we'd like"
+      "we'd like",
+      "we would like to have",
+      "we'd like to have",
+      "we wanted to have"
      ],
      "explanationVi": "Câu hỏi gián tiếp.",
      "whyCorrect": "→ we would like",
@@ -1706,9 +1822,11 @@
      "type": "TEXT",
      "prompt": "The planes stayed there for five days. → It was five days ___ the planes left.",
      "accepted": [
-      "before"
+      "before",
+      "until",
+      "till"
      ],
-     "explanationVi": "It was … before.",
+     "explanationVi": "It was … before/until.",
      "whyCorrect": "→ before",
      "translationVi": "Năm ngày sau các máy bay mới rời đi.",
      "speakEn": "It was five days before the planes left."
@@ -1749,7 +1867,7 @@
    "part": "WRITING",
    "title": "Bài 11. Viết lại câu với từ cho sẵn",
    "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
-   "summaryVi": "Điểm cần nhớ:\n• refuse to V.\n• have no idea = not know.\n• keep in touch with.\n• put sb up: cho ở nhờ.\n• It was the first time = had never … before.",
+   "summaryVi": "Điểm cần nhớ:\n• refuse (to V) + tân ngữ.\n• have no idea = not know.\n• keep in touch with.\n• put sb up: cho ở nhờ.\n• It was the first time = had never … before.",
    "questions": [
     {
      "section": "Viết lại câu với từ cho sẵn",
@@ -1758,9 +1876,10 @@
      "prompt": "The guests wanted to pay, but the people said no. (REFUSED) → The people ___ any money from the guests.",
      "accepted": [
       "refused to take",
-      "refused to accept"
+      "refused to accept",
+      "refused"
      ],
-     "explanationVi": "refuse to V.",
+     "explanationVi": "refuse (to V) + tân ngữ.",
      "whyCorrect": "→ refused to take",
      "translationVi": "Người dân từ chối nhận tiền của khách.",
      "speakEn": "The people refused to take any money from the guests."
@@ -1788,11 +1907,17 @@
      "prompt": "We still write to each other. (TOUCH) → We ___ each other.",
      "accepted": [
       "are still in touch with",
+      "are in touch with",
+      "keep in touch with",
+      "stay in touch with",
+      "have remained in touch with",
       "still keep in touch with",
       "still stay in touch with",
       "have stayed in touch with",
       "have kept in touch with",
       "'re still in touch with",
+      "'re in touch with",
+      "'ve remained in touch with",
       "'ve stayed in touch with",
       "'ve kept in touch with"
      ],
@@ -1807,7 +1932,8 @@
      "type": "TEXT",
      "prompt": "They let two hundred people sleep in the school. (PUT) → Two hundred people were ___ the school.",
      "accepted": [
-      "put up in"
+      "put up in",
+      "put up at"
      ],
      "explanationVi": "put sb up: cho ở nhờ.",
      "whyCorrect": "→ put up in",

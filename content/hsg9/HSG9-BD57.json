@@ -928,6 +928,7 @@
      "prompt": "He asked me where [did I find] the coin.",
      "accepted": [
       "I had found",
+      "I'd found",
       "I found",
       "I had found the coin",
       "where I had found",
@@ -939,6 +940,16 @@
       "He asked me where I had found",
       "He asked me where I had found the coin",
       "He asked me where I had found the coin.",
+      "I'd found the coin",
+      "where I'd found",
+      "where I'd found the coin",
+      "me where I'd found",
+      "me where I'd found the coin",
+      "asked me where I'd found",
+      "asked me where I'd found the coin",
+      "He asked me where I'd found",
+      "He asked me where I'd found the coin",
+      "He asked me where I'd found the coin.",
       "I found the coin",
       "where I found",
       "where I found the coin",
@@ -1082,8 +1093,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về mực vô hình và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• In your own kitchen: trong bếp.\n• Bị động với can: can be V3.\n• Close to: gần.\n• Does thay cho turns brown.\n• Unless: trừ khi.\n• Pay a high price: trả giá đắt.\n• V3 rút gọn: tên là.\n• Số nhiều: teeth.",
-   "passage": "Every spy in the films has invisible ink, but you can make it (1) ___ your own kitchen. All you need is a lemon, a piece of paper and a small brush. Press the juice out of the lemon and write your message with it. Once the juice has dried, nothing (2) ___ on the page.\n\nTo read the message, hold the paper close (3) ___ a warm lamp. The juice turns brown sooner than the paper (4) ___, and the words appear as if by magic. Never use a candle, (5) ___ you want to burn both the secret and the table.\n\nLemon juice was used by real spies as well, and some of them paid a high (6) ___ for it. In 1915 a man (7) ___ Carl Muller was caught in London because the police found a lemon in his coat. He said that he needed it for his (8) ___. Nobody believed him, since the lemon had a pen mark in it.",
-   "passageVi": "Điệp viên nào trên phim cũng có mực vô hình, nhưng bạn có thể tự làm nó (1) trong bếp nhà mình. Bạn chỉ cần một quả chanh, một mảnh giấy và một cây bút lông nhỏ. Hãy vắt nước chanh rồi viết thông điệp bằng nước đó. Khi nước chanh đã khô, (2) không nhìn thấy gì trên trang giấy.\n\nĐể đọc thông điệp, hãy đưa tờ giấy lại (3) gần một bóng đèn ấm. Nước chanh ngả nâu sớm hơn (4) giấy, và các từ hiện ra như có phép màu. Đừng bao giờ dùng nến, (5) trừ khi bạn muốn đốt cả bí mật lẫn cái bàn.\n\nĐiệp viên thật cũng từng dùng nước chanh, và vài người phải trả (6) giá đắt vì nó. Năm 1915, một người đàn ông (7) tên là Carl Muller bị bắt ở London vì cảnh sát tìm thấy một quả chanh trong áo khoác của ông. Ông nói cần nó để chăm sóc (8) răng. Không ai tin ông, vì quả chanh có vết ngòi bút.",
+   "passage": "Every spy in the films has invisible ink, but you can make it (1) ___ your own kitchen. All you need is a lemon, a piece of paper and a small brush. Press the juice out of the lemon and write your message with it. Once the juice has dried, nothing (2) ___ on the page.\n\nTo read the message, hold the paper close (3) ___ a warm lamp. The juice turns brown sooner than the paper (4) ___, and the words appear as if by magic. Never use a candle, (5) ___ you want to burn both the secret and the table.\n\nLemon juice was used by real spies as well, and some of them paid a high (6) ___ for it. In 1915 a man (7) ___ Carl Muller was caught in London, and the police found a lemon in his coat. He said that he needed it for his (8) ___. Nobody believed him, since there was lemon juice on his pen.",
+   "passageVi": "Điệp viên nào trên phim cũng có mực vô hình, nhưng bạn có thể tự làm nó (1) trong bếp nhà mình. Bạn chỉ cần một quả chanh, một mảnh giấy và một cây bút lông nhỏ. Hãy vắt nước chanh rồi viết thông điệp bằng nước đó. Khi nước chanh đã khô, (2) không nhìn thấy gì trên trang giấy.\n\nĐể đọc thông điệp, hãy đưa tờ giấy lại (3) gần một bóng đèn ấm. Nước chanh ngả nâu sớm hơn (4) giấy, và các từ hiện ra như có phép màu. Đừng bao giờ dùng nến, (5) trừ khi bạn muốn đốt cả bí mật lẫn cái bàn.\n\nĐiệp viên thật cũng từng dùng nước chanh, và vài người phải trả (6) giá đắt vì nó. Năm 1915, một người đàn ông (7) tên là Carl Muller bị bắt ở London, và cảnh sát tìm thấy một quả chanh trong áo khoác của ông. Ông nói cần nó để chăm sóc (8) răng. Không ai tin ông, vì trên bút của ông có dính nước chanh.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1275,7 +1286,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (7): In 1915 a man ___ Carl Muller was caught in London because the police found a lemon in his coat.",
+     "prompt": "Chỗ trống (7): In 1915 a man ___ Carl Muller was caught in London, and the police found a lemon in his coat.",
      "options": [
       "calling",
       "called",
@@ -1284,7 +1295,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "V3 rút gọn: tên là.",
-     "whyCorrect": "Câu hoàn chỉnh: In 1915 a man called Carl Muller was caught in London because the police found a lemon in his coat.",
+     "whyCorrect": "Câu hoàn chỉnh: In 1915 a man called Carl Muller was caught in London, and the police found a lemon in his coat.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1299,8 +1310,8 @@
        "why": "Hai động từ chính."
       }
      ],
-     "translationVi": "Năm 1915, một người đàn ông tên là Carl Muller bị bắt ở London vì cảnh sát tìm thấy một quả chanh trong áo khoác của ông.",
-     "speakEn": "In 1915 a man called Carl Muller was caught in London because the police found a lemon in his coat."
+     "translationVi": "Năm 1915, một người đàn ông tên là Carl Muller bị bắt ở London, và cảnh sát tìm thấy một quả chanh trong áo khoác của ông.",
+     "speakEn": "In 1915 a man called Carl Muller was caught in London, and the police found a lemon in his coat."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1516,7 +1527,8 @@
      "accepted": [
       "because",
       "since",
-      "as"
+      "as",
+      "for"
      ],
      "explanationVi": "Nêu nguyên nhân: vì.",
      "whyCorrect": "Câu hoàn chỉnh: She invented it when I was seven, because my brother used to read my letters.",
@@ -1663,6 +1675,8 @@
      "accepted": [
       "if he had touched the book",
       "whether he had touched the book",
+      "if he'd touched the book",
+      "whether he'd touched the book",
       "if he touched the book",
       "whether he touched the book"
      ],
@@ -1720,7 +1734,7 @@
    "part": "WRITING",
    "title": "Bài 11. Viết lại câu với từ cho sẵn",
    "instructions": "Dùng từ in hoa trong ngoặc, giữ nguyên dạng đã cho, để hoàn thành câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
-   "summaryVi": "Điểm cần nhớ:\n• regret V-ing: hối tiếc đã làm.\n• prevent sb (from) V-ing.\n• There is no point (in) V-ing.\n• without V-ing: mà không.\n• not expect … to be so good.",
+   "summaryVi": "Điểm cần nhớ:\n• regret V-ing: hối tiếc đã làm.\n• prevent sb (from) V-ing.\n• No matter what + S + V: dù … gì.\n• without V-ing: mà không.\n• not expect … to be so good.",
    "questions": [
     {
      "section": "Viết lại câu với từ cho sẵn",
@@ -1756,23 +1770,14 @@
      "section": "Viết lại câu với từ cho sẵn",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "It is pointless to argue with him. (POINT) → There ___ with him.",
+     "prompt": "He wouldn't change his mind, whatever I said. (MATTER) → No ___ said, he wouldn't change his mind.",
      "accepted": [
-      "is no point in arguing",
-      "is no point arguing",
-      "isn't any point in arguing",
-      "is not any point in arguing",
-      "isn't any point arguing",
-      "is not any point arguing",
-      "'s no point in arguing",
-      "'s no point arguing",
-      "'s not any point in arguing",
-      "'s not any point arguing"
+      "matter what I"
      ],
-     "explanationVi": "There is no point (in) V-ing.",
-     "whyCorrect": "→ is no point in arguing",
-     "translationVi": "Tranh cãi với anh ta chẳng ích gì.",
-     "speakEn": "There is no point in arguing with him."
+     "explanationVi": "No matter what + S + V: dù … gì.",
+     "whyCorrect": "→ matter what I",
+     "translationVi": "Dù mình nói gì, anh ấy cũng không đổi ý.",
+     "speakEn": "No matter what I said, he wouldn't change his mind."
     },
     {
      "section": "Viết lại câu với từ cho sẵn",
