@@ -1,0 +1,382 @@
+stage: Phụ âm | 24 âm, học theo cặp cùng khẩu hình
+
+lesson: p-b | Pack hay back?
+intro: Hai âm cùng khẩu hình: hai môi khép rồi mở ra. Một âm bật hơi, không rung cổ; một âm có rung cổ.
+sound: p | pack | Bật hơi, không rung | Hai môi khép chặt, rồi bật hơi mạnh ra ngoài.
+sound: b | back | Rung cổ họng | Hai môi khép, rồi mở ra nhẹ hơn, cổ họng rung.
+tip: /p/: bật hơi mạnh ở đầu từ | Đặt tờ giấy trước miệng và đọc “pen”. Tờ giấy phải rung. Đọc “Ben” thì gần như đứng yên.
+tip: /b/: gần “b” tiếng Việt | Đặt tay lên cổ họng, em thấy rung ngay khi đọc.
+tip: Sau s thì /p/ không bật hơi | “speak”, “sport”: tiếng nghe gần như “b”, nhưng cổ họng không rung ở chỗ chữ p.
+tip: Cuối từ vẫn phải có âm | “stop”: khép hai môi ở cuối. Đừng thêm “ờ” thành “xờ-tóp-pờ”.
+pair: pack=pæk=đóng gói / back=bæk=lưng, trở lại
+pair: pig=pɪɡ=con lợn / big=bɪɡ=to
+pair: pie=paɪ=bánh nướng / buy=baɪ=mua
+pair: pear=peə(r)=quả lê / bear=beə(r)=con gấu
+pair: pea=piː=hạt đậu / bee=biː=con ong
+pair: cap=kæp=mũ lưỡi trai / cab=kæb=xe tắc xi
+pair: rope=rəʊp=dây thừng / robe=rəʊb=áo choàng
+pair: pill=pɪl=viên thuốc / bill=bɪl=hóa đơn
+spell: 1 | Chữ p và pp | | [p]en=[p]en; ha[pp]y=ˈhæ[p]i; sto[p]=stɒ[p]
+spell: 1 | Sau s, không bật hơi | | s[p]eak=s[p]iːk; s[p]ort=s[p]ɔːt; s[p]oon=s[p]uːn
+spell: 2 | Chữ b và bb | | [b]ook=[b]ʊk; ra[bb]it=ˈræ[b]ɪt; jo[b]=dʒɒ[b]
+spell: 0 | Chữ b câm | sau m ở cuối từ và trước t | clim[b]=klaɪm[]; lam[b]=læm[]; com[b]=kəʊm[]; dou[b]t=daʊ[]t
+say: {1:P}eter {1:p}ut the {1:p}en in his {1:p}ocket. | Peter bỏ chiếc bút vào túi.
+say: {2:B}en has a {2:b}ig {2:b}lue {2:b}ag. | Ben có một chiếc túi to màu xanh.
+say: The {2:b}ig {1:p}ig is {2:b}ehind the {2:b}us sto{1:p}. | Con lợn to ở phía sau trạm xe buýt.
+q: clim[b]=klaɪm[]; lam[b]=læm[]; jo[b]=dʒɒ[b]; com[b]=kəʊm[]
+q: recei[p]t=rɪˈsiː[]t; cu[p]board=ˈkʌ[]bəd; [p]sychology=[]saɪˈkɒlədʒi; [p]aper=ˈ[p]eɪpə(r)
+q: dou[b]t=daʊ[]t; ro[b]ot=ˈrəʊ[b]ɒt; de[b]t=de[]t; clim[b]=klaɪm[]
+q: ha[b]it=ˈhæ[b]ɪt; bom[b]=bɒm[]; thum[b]=θʌm[]; lam[b]=læm[]
+q: b[i]te=b[aɪ]t; b[i]g=b[ɪ]ɡ; b[i]n=b[ɪ]n; b[i]tter=ˈb[ɪ]tə(r)
+q: p[a]ck=p[æ]k; p[a]ge=p[eɪ]dʒ; p[a]n=p[æ]n; m[a]p=m[æ]p
+st: behind=bɪˈhaɪnd; become=bɪˈkʌm; baby=ˈbeɪbi; begin=bɪˈɡɪn
+st: pencil=ˈpensl; picture=ˈpɪktʃə(r); paper=ˈpeɪpə(r); prepare=prɪˈpeə(r)
+rem: /p/ bật hơi, không rung; /b/ rung cổ họng.
+rem: Chữ b câm trong “climb”, “lamb”, “comb”, “thumb”, “doubt”, “debt”.
+
+lesson: t-d | Town hay down?
+intro: Đầu lưỡi chạm lợi trên rồi bật ra. /t/ bật hơi, /d/ rung cổ họng.
+sound: t | town | Bật hơi, không rung | Đầu lưỡi chạm lợi sau răng trên, rồi bật hơi mạnh.
+sound: d | down | Rung cổ họng | Cùng vị trí lưỡi, bật nhẹ hơn, cổ họng rung.
+tip: /t/ đầu từ: có luồng hơi mạnh | “tea” nghe gần với “thi” hơn là “ti”, vì có luồng hơi bật ra. Đầu lưỡi vẫn chạm lợi, không chạm răng.
+tip: /d/: gần “đ” tiếng Việt | Đầu lưỡi đặt ở lợi trên, cổ họng rung.
+tip: Sau s thì /t/ không bật hơi | “stop”, “student”: tiếng nghe gần “t” tiếng Việt.
+tip: Cuối từ: nghe độ dài nguyên âm | “seed” có nguyên âm dài hơn “seat”. Đó là dấu hiệu dễ nghe nhất để phân biệt /d/ và /t/ ở cuối.
+pair: town=taʊn=thị trấn / down=daʊn=xuống
+pair: ten=ten=số mười / den=den=hang thú
+pair: tie=taɪ=cà vạt / die=daɪ=chết
+pair: try=traɪ=thử / dry=draɪ=khô
+pair: seat=siːt=chỗ ngồi / seed=siːd=hạt giống
+pair: write=raɪt=viết / ride=raɪd=cưỡi, đi xe
+pair: hat=hæt=cái mũ / had=hæd=đã có
+pair: bet=bet=cá cược / bed=bed=giường
+spell: 1 | Chữ t và tt | | [t]ea=[t]iː; le[tt]er=ˈle[t]ə(r); ca[t]=kæ[t]
+spell: 1 | Sau s, không bật hơi | | s[t]op=s[t]ɒp; s[t]ar=s[t]ɑː(r); s[t]udent=ˈs[t]juːdnt
+spell: 2 | Chữ d và dd | | [d]ay=[d]eɪ; la[dd]er=ˈlæ[d]ə(r); goo[d]=ɡʊ[d]
+spell: 0 | Chữ t câm | | lis[t]en=ˈlɪs[]n; cas[t]le=ˈkɑːs[]l; Chris[t]mas=ˈkrɪs[]məs
+spell: 0 | Chữ d câm | | We[d]nesday=ˈwe[]nzdeɪ; han[d]some=ˈhæn[]səm
+say: {1:T}om {1:t}ook {1:t}en {1:t}ickets {1:t}o {1:t}own. | Tom mang mười chiếc vé vào thị trấn.
+say: {2:D}a{2:d} {2:d}rove {2:d}own the roa{2:d}. | Bố lái xe dọc theo con đường.
+say: The {2:d}oc{1:t}or sa{1:t} nex{1:t} {1:t}o the {2:d}oor. | Bác sĩ ngồi cạnh cửa ra vào.
+q: lis[t]en=ˈlɪs[]n; cas[t]le=ˈkɑːs[]l; whis[t]le=ˈwɪs[]l; sis[t]er=ˈsɪs[t]ə(r)
+q: We[d]nesday=ˈwe[]nzdeɪ; Sun[d]ay=ˈsʌn[d]eɪ; han[d]some=ˈhæn[]səm; han[d]kerchief=ˈhæŋ[]kətʃɪf
+q: na[t]ure=ˈneɪ[tʃ]ə(r); pic[t]ure=ˈpɪk[tʃ]ə(r); wa[t]er=ˈwɔː[t]ə(r); fu[t]ure=ˈfjuː[tʃ]ə(r)
+q: ques[ti]on=ˈkwes[tʃ]ən; sta[ti]on=ˈsteɪ[ʃ]n; na[ti]on=ˈneɪ[ʃ]n; ac[ti]on=ˈæk[ʃ]n
+q: t[ea]=t[iː]; d[ea]d=d[e]d; t[ea]m=t[iː]m; t[ea]ch=t[iː]tʃ
+q: t[i]me=t[aɪ]m; t[i]ny=ˈt[aɪ]ni; t[i]dy=ˈt[aɪ]di; t[i]p=t[ɪ]p
+st: today=təˈdeɪ; tonight=təˈnaɪt; dinner=ˈdɪnə(r); decide=dɪˈsaɪd
+st: tennis=ˈtenɪs; hotel=həʊˈtel; student=ˈstjuːdnt; table=ˈteɪbl
+rem: /t/ đầu từ bật hơi mạnh; /d/ rung cổ họng.
+rem: “t” trong đuôi -ture đọc /tʃ/; “ti” trong đuôi -tion thường đọc /ʃ/.
+
+lesson: k-g | Coat hay goat?
+intro: Phần cuống lưỡi nâng chạm vòm mềm rồi bật ra. /k/ bật hơi, /ɡ/ rung cổ họng.
+sound: k | coat | Bật hơi, không rung | Cuống lưỡi chạm vòm mềm, chặn hơi rồi bật mạnh.
+sound: ɡ | goat | Rung cổ họng | Cùng vị trí lưỡi, bật nhẹ hơn, cổ họng rung.
+tip: /k/: “c” có thêm luồng hơi | Đọc “c” như trong “ca”, thêm hơi bật mạnh. Không đọc thành “kh”, vì “kh” là hơi thổi liên tục.
+tip: /ɡ/: chặn hẳn hơi rồi bật | “g” tiếng Việt thường để hơi lọt qua. Trong tiếng Anh phải chặn kín rồi mới bật.
+tip: Cuối từ: không bỏ âm | “back” và “bag” khác nhau ở độ dài nguyên âm: “bag” dài hơn.
+tip: Một chữ x là hai âm | “box” đọc /bɒks/, “exam” đọc /ɪɡˈzæm/. Cuối từ là /ks/; trước nguyên âm được nhấn thường là /ɡz/.
+pair: coat=kəʊt=áo khoác / goat=ɡəʊt=con dê
+pair: cap=kæp=mũ lưỡi trai / gap=ɡæp=khoảng trống
+pair: class=klɑːs=lớp học / glass=ɡlɑːs=thủy tinh; cái cốc
+pair: cold=kəʊld=lạnh / gold=ɡəʊld=vàng
+pair: back=bæk=lưng, trở lại / bag=bæɡ=cái túi
+pair: pick=pɪk=nhặt, chọn / pig=pɪɡ=con lợn
+pair: lock=lɒk=khóa / log=lɒɡ=khúc gỗ
+pair: dock=dɒk=bến tàu / dog=dɒɡ=con chó
+spell: 1 | Chữ c, k, ck | | [c]at=[k]æt; [k]ey=[k]iː; bla[ck]=blæ[k]
+spell: 1 | Chữ ch | một số từ gốc Hy Lạp | s[ch]ool=s[k]uːl; [ch]emistry=ˈ[k]emɪstri; stoma[ch]=ˈstʌmə[k]
+spell: 2 | Chữ g và gg | | [g]o=[ɡ]əʊ; bi[g]=bɪ[ɡ]; e[gg]=e[ɡ]
+spell: 0 | Chữ x | hai âm liền nhau | bo[x]=bɒ[ks]; si[x]=sɪ[ks]; e[x]am=ɪ[ɡˈz]æm
+spell: 0 | Chữ k và g câm | trước n | [k]now=[]nəʊ; [k]nife=[]naɪf; si[g]n=saɪ[]n; forei[g]n=ˈfɒrə[]n
+say: The {1:c}oo{1:k} put the {1:c}a{1:k}e in the {1:k}itchen. | Người đầu bếp đặt chiếc bánh trong bếp.
+say: The {2:g}irl {2:g}ave the do{2:g} a bi{2:g} e{2:gg}. | Cô bé cho con chó một quả trứng to.
+say: The {2:g}irl {2:g}ave her {1:c}at some {1:c}old mil{1:k}. | Cô bé cho con mèo của mình uống sữa lạnh.
+q: s[ch]ool=s[k]uːl; [ch]emist=ˈ[k]emɪst; stoma[ch]=ˈstʌmə[k]; [ch]air=[tʃ]eə(r)
+q: [k]now=[]nəʊ; [k]ey=[k]iː; [k]nife=[]naɪf; [k]nee=[]niː
+q: bo[x]=bɒ[ks]; si[x]=sɪ[ks]; e[x]am=ɪ[ɡˈz]æm; ta[x]i=ˈtæ[ks]i
+q: [g]ym=[dʒ]ɪm; [g]et=[ɡ]et; [g]ive=[ɡ]ɪv; [g]irl=[ɡ]ɜːl
+q: si[g]n=saɪ[]n; forei[g]n=ˈfɒrə[]n; desi[g]n=dɪˈzaɪ[]n; si[g]nal=ˈsɪ[ɡ]nəl
+q: [c]at=[k]æt; [c]ity=ˈ[s]ɪti; [c]up=[k]ʌp; [c]ome=[k]ʌm
+st: coffee=ˈkɒfi; college=ˈkɒlɪdʒ; degree=dɪˈɡriː; market=ˈmɑːkɪt
+st: chemistry=ˈkemɪstri; example=ɪɡˈzɑːmpl; expensive=ɪkˈspensɪv; computer=kəmˈpjuːtə(r)
+rem: /k/ bật hơi; /ɡ/ phải chặn hẳn hơi rồi mới bật, cổ họng rung.
+rem: Chữ k câm trước n: “know”, “knife”, “knee”. Chữ g câm trong “sign”, “foreign”, “design”.
+
+lesson: f-v | Fan hay van?
+intro: Răng trên chạm nhẹ môi dưới, hơi thổi qua khe. /f/ không rung, /v/ rung cổ họng.
+sound: f | fan | Chỉ có hơi | Răng trên chạm môi dưới, thổi hơi ra liên tục.
+sound: v | van | Rung cổ họng | Cùng khẩu hình, thêm rung cổ họng và môi dưới.
+tip: /f/: như “ph” tiếng Việt | Để răng trên chạm nhẹ môi dưới và thổi hơi đều.
+tip: /v/: như “v” tiếng Việt, rung rõ | Môi dưới phải thấy tê nhẹ vì rung. Không đọc thành “d” hay “gi”.
+tip: Cuối từ phải giữ khẩu hình | “five”, “leaf”: kết thúc khi răng vẫn đang chạm môi. Người Việt hay bỏ mất âm này.
+tip: Nghe độ dài nguyên âm | “leave” có nguyên âm dài hơn “leaf”.
+pair: fan=fæn=cái quạt / van=væn=xe tải nhỏ
+pair: fail=feɪl=thất bại, trượt / veil=veɪl=mạng che mặt
+pair: few=fjuː=ít / view=vjuː=quang cảnh
+pair: leaf=liːf=chiếc lá / leave=liːv=rời đi
+pair: safe=seɪf=an toàn / save=seɪv=cứu, tiết kiệm
+pair: fast=fɑːst=nhanh / vast=vɑːst=rộng lớn
+pair: proof=pruːf=bằng chứng / prove=pruːv=chứng minh
+spell: 1 | Chữ f và ff | | [f]ish=[f]ɪʃ; co[ff]ee=ˈkɒ[f]i; lea[f]=liː[f]
+spell: 1 | Chữ ph | | [ph]one=[f]əʊn; [ph]oto=ˈ[f]əʊtəʊ; ele[ph]ant=ˈelɪ[f]ənt
+spell: 1 | Chữ gh | chỉ vài từ | lau[gh]=lɑː[f]; enou[gh]=ɪˈnʌ[f]; cou[gh]=kɒ[f]
+spell: 2 | Chữ v | | [v]ery=ˈ[v]eri; se[v]en=ˈse[v]n; fi[v]e=faɪ[v]
+spell: 2 | Ngoại lệ | chữ f trong “of” đọc /v/ | o[f]=ɒ[v]
+say: {1:F}i{2:v}e {1:f}at {1:f}ish li{2:v}e in the ri{2:v}er. | Năm con cá béo sống dưới sông.
+say: I lo{2:v}e the {2:v}iew {1:f}rom the {2:v}illage. | Tớ yêu quang cảnh nhìn từ ngôi làng.
+say: My {1:f}riend le{1:f}t at hal{1:f} past {1:f}i{2:v}e. | Bạn tớ rời đi lúc năm rưỡi.
+q: lau[gh]=lɑː[f]; enou[gh]=ɪˈnʌ[f]; thou[gh]=ðəʊ[]; cou[gh]=kɒ[f]
+q: ele[ph]ant=ˈelɪ[f]ənt; she[ph]erd=ˈʃe[p]əd; [ph]oto=ˈ[f]əʊtəʊ; gra[ph]=ɡrɑː[f]
+q: o[f]=ɒ[v]; lea[f]=liː[f]; roo[f]=ruː[f]; che[f]=ʃe[f]
+q: f[i]ve=f[aɪ]v; dr[i]ve=dr[aɪ]v; h[i]ve=h[aɪ]v; g[i]ve=ɡ[ɪ]v
+q: l[o]ve=l[ʌ]v; m[o]ve=m[uː]v; gl[o]ve=ɡl[ʌ]v; ab[o]ve=əˈb[ʌ]v
+q: f[e]ver=ˈf[iː]və(r); n[e]ver=ˈn[e]və(r); s[e]ven=ˈs[e]vn; cl[e]ver=ˈkl[e]və(r)
+st: prefer=prɪˈfɜː(r); perform=pəˈfɔːm; finish=ˈfɪnɪʃ; forget=fəˈɡet
+st: very=ˈveri; village=ˈvɪlɪdʒ; arrive=əˈraɪv; value=ˈvæljuː
+rem: Răng trên phải chạm môi dưới, kể cả khi âm ở cuối từ.
+rem: “gh” đọc /f/ trong “laugh”, “enough”, “cough”; câm trong “though”, “high”.
+
+lesson: th-dh | Think và this
+intro: Tiếng Việt không có hai âm này. Đầu lưỡi phải đưa ra giữa hai hàm răng, và em nên nhìn thấy nó trong gương.
+sound: θ | think | Chỉ có hơi | Đầu lưỡi giữa hai hàm răng, thổi hơi nhẹ qua khe.
+sound: ð | this | Rung cổ họng | Cùng vị trí lưỡi, thêm rung cổ họng.
+tip: Ba bước làm đúng | Đưa đầu lưỡi ra một chút, cắn rất nhẹ, rồi thổi hơi. Với /ð/, vừa thổi vừa rung cổ.
+tip: /θ/ không phải “th” tiếng Việt | “th” tiếng Việt bật hơi từ sau răng. /θ/ là hơi thổi liên tục qua khe lưỡi và răng.
+tip: /ð/ không phải “d” hay “đ” | “they” mà đọc thành “đây” thì nghe giống “day”. Lưỡi phải ở giữa răng và hơi phải thoát ra liên tục.
+tip: Đoán âm theo loại từ | Từ nhỏ hay dùng như “this”, “they”, “then”, “there” thường là /ð/. Danh từ, động từ, số đếm thường là /θ/ khi th ở đầu từ.
+pair: thumb=θʌm=ngón tay cái / some=sʌm=một vài
+pair: thick=θɪk=dày / sick=sɪk=ốm
+pair: three=θriː=số ba / tree=triː=cái cây
+pair: thin=θɪn=gầy, mỏng / tin=tɪn=hộp thiếc
+pair: mouth=maʊθ=miệng / mouse=maʊs=con chuột
+pair: they=ðeɪ=họ / day=deɪ=ngày
+pair: then=ðen=sau đó / den=den=hang thú
+pair: breathe=briːð=hít thở / breeze=briːz=gió nhẹ
+spell: 1 | Đầu từ nội dung và số đếm | | [th]ink=[θ]ɪŋk; [th]ree=[θ]riː; [Th]ursday=ˈ[θ]ɜːzdeɪ
+spell: 1 | Cuối từ | | mou[th]=maʊ[θ]; mon[th]=mʌn[θ]; four[th]=fɔː[θ]
+spell: 2 | Từ nhỏ hay dùng | | [th]is=[ð]ɪs; [th]ey=[ð]eɪ; [th]en=[ð]en; [th]ere=[ð]eə(r)
+spell: 2 | Giữa từ, trước er | | mo[th]er=ˈmʌ[ð]ə(r); wea[th]er=ˈwe[ð]ə(r); bro[th]er=ˈbrʌ[ð]ə(r)
+spell: 2 | Cuối từ có -the | | brea[th]e=briː[ð]; ba[th]e=beɪ[ð]
+say: I {1:th}ink his bir{1:th}day is on {1:Th}ursday. | Tớ nghĩ sinh nhật cậu ấy vào thứ Năm.
+say: My mo{2:th}er and fa{2:th}er like {2:th}is wea{2:th}er. | Bố mẹ tớ thích thời tiết này.
+say: {2:Th}ose {1:th}ree bro{2:th}ers went nor{1:th}. | Ba anh em đó đã đi về phía bắc.
+q: [th]ink=[θ]ɪŋk; [th]is=[ð]ɪs; [th]ree=[θ]riː; [th]ank=[θ]æŋk
+q: mo[th]er=ˈmʌ[ð]ə(r); fa[th]er=ˈfɑː[ð]ə(r); wea[th]er=ˈwe[ð]ə(r); bir[th]day=ˈbɜː[θ]deɪ
+q: mon[th]=mʌn[θ]; too[th]=tuː[θ]; smoo[th]=smuː[ð]; mou[th]=maʊ[θ]
+q: [th]in=[θ]ɪn; [th]ey=[ð]eɪ; [th]ere=[ð]eə(r); [th]an=[ð]æn
+q: heal[th]y=ˈhel[θ]i; no[th]ing=ˈnʌ[θ]ɪŋ; some[th]ing=ˈsʌm[θ]ɪŋ; bro[th]er=ˈbrʌ[ð]ə(r)
+q: [Th]ursday=ˈ[θ]ɜːzdeɪ; [th]ousand=ˈ[θ]aʊznd; [th]ose=[ð]əʊz; [th]irty=ˈ[θ]ɜːti
+st: Thursday=ˈθɜːzdeɪ; thirteen=ˌθɜːˈtiːn; thirty=ˈθɜːti; thousand=ˈθaʊznd
+st: another=əˈnʌðə(r); together=təˈɡeðə(r); tomorrow=təˈmɒrəʊ; grandfather=ˈɡrænfɑːðə(r)
+rem: Đầu lưỡi giữa hai hàm răng, hơi thổi liên tục.
+rem: Từ nhỏ hay dùng (“this”, “they”, “there”) thường là /ð/; từ mang nghĩa (“think”, “three”, “month”) thường là /θ/.
+
+lesson: s-z | Price hay prize?
+intro: Lưỡi để gần lợi trên, hơi thoát qua khe hẹp thành tiếng xì. /s/ không rung, /z/ rung cổ họng.
+sound: s | price | Xì hơi, không rung | Hai hàm răng gần khép, hơi xì qua khe hẹp.
+sound: z | prize | Xì hơi có rung | Cùng khẩu hình, thêm rung cổ họng, nghe như tiếng ong.
+tip: /s/: như “x” tiếng Việt | Giữ hơi xì đều, không uốn lưỡi.
+tip: /z/: giữ /s/ rồi bật rung cổ | Xì “xxx”, rồi vừa xì vừa rung cổ thành “zzz”. Đặt tay lên cổ để kiểm tra.
+tip: Cuối từ đừng bỏ âm | “rice” khác “rye”, “nose” khác “no”. Giữ hơi xì đến hết từ.
+tip: Nghe độ dài nguyên âm | “prize” có nguyên âm dài hơn “price”.
+pair: price=praɪs=giá tiền / prize=praɪz=giải thưởng
+pair: ice=aɪs=băng, đá / eyes=aɪz=đôi mắt
+pair: bus=bʌs=xe buýt / buzz=bʌz=tiếng vo ve
+pair: rice=raɪs=gạo, cơm / rise=raɪz=mọc, tăng lên
+pair: peace=piːs=hòa bình / peas=piːz=đậu Hà Lan
+pair: place=pleɪs=nơi chốn / plays=pleɪz=những vở kịch; chơi
+pair: loose=luːs=lỏng / lose=luːz=thua, mất
+pair: sip=sɪp=nhấp một ngụm / zip=zɪp=khóa kéo
+spell: 1 | Chữ s và ss | | [s]un=[s]ʌn; cla[ss]=klɑː[s]; bu[s]=bʌ[s]
+spell: 1 | Chữ c trước e, i, y | | [c]ity=ˈ[s]ɪti; ri[c]e=raɪ[s]; [sc]ience=ˈ[s]aɪəns
+spell: 2 | Chữ z | | [z]oo=[z]uː; la[z]y=ˈleɪ[z]i; pri[z]e=praɪ[z]
+spell: 2 | Chữ s đọc /z/ | giữa hai nguyên âm, và trong từ nhỏ hay dùng | mu[s]ic=ˈmjuː[z]ɪk; vi[s]it=ˈvɪ[z]ɪt; i[s]=ɪ[z]; hi[s]=hɪ[z]
+spell: 0 | Chữ s câm | | i[s]land=ˈaɪ[]lənd; ai[s]le=aɪ[]l
+say: {1:S}ix {1:s}tudents {1:s}at in the {1:s}un. | Sáu học sinh ngồi dưới nắng.
+say: Hi{2:s} cou{2:s}in{2:s} are bu{2:s}y at the {2:z}oo. | Các anh chị em họ của cậu ấy đang bận rộn ở sở thú.
+say: The pri{2:z}e wa{2:s} a ni{1:c}e blue va{2:s}e. | Giải thưởng là một chiếc lọ hoa xanh xinh xắn.
+q: [c]ity=ˈ[s]ɪti; [c]entre=ˈ[s]entə(r); [c]at=[k]æt; [c]ircle=ˈ[s]ɜːkl
+q: ba[s]ic=ˈbeɪ[s]ɪk; mu[s]ic=ˈmjuː[z]ɪk; bu[s]y=ˈbɪ[z]i; vi[s]it=ˈvɪ[z]ɪt
+q: [s]ugar=ˈ[ʃ]ʊɡə(r); [s]un=[s]ʌn; [s]ea=[s]iː; [s]and=[s]ænd
+q: ro[s]e=rəʊ[z]; no[s]e=nəʊ[z]; hou[s]e=haʊ[s]; plea[s]e=pliː[z]
+q: [sc]ience=ˈ[s]aɪəns; [sc]ene=[s]iːn; mu[sc]le=ˈmʌ[s]l; [sc]arf=[sk]ɑːf
+q: i[s]land=ˈaɪ[]lənd; vi[s]it=ˈvɪ[z]ɪt; ai[s]le=aɪ[]l; i[s]le=aɪ[]l
+st: surprise=səˈpraɪz; season=ˈsiːzn; because=bɪˈkɒz; receive=rɪˈsiːv
+st: sister=ˈsɪstə(r); lesson=ˈlesn; music=ˈmjuːzɪk; success=səkˈses
+rem: /s/ chỉ có hơi; /z/ rung cổ họng như tiếng ong.
+rem: Chữ s giữa hai nguyên âm thường đọc /z/, nhưng “basic” và “house” (danh từ) đọc /s/.
+
+lesson: sh-zh | She hay see?
+intro: Lưỡi lùi về sau một chút so với /s/ và môi chu ra. /ʃ/ không rung, /ʒ/ rung cổ họng.
+sound: ʃ | she | Hơi thổi, môi chu | Môi chu ra trước, lưỡi nâng gần vòm, thổi hơi mạnh như ra hiệu im lặng.
+sound: ʒ | television | Rung cổ họng | Cùng khẩu hình, thêm rung cổ họng.
+tip: /ʃ/: như khi bảo “suỵt” | Chu môi và thổi hơi dài. Tiếng dày hơn “x” tiếng Việt.
+tip: /ʒ/: giữ /ʃ/ rồi rung cổ | Âm này hiếm và hầu như không đứng đầu từ tiếng Anh gốc. Gặp nhiều nhất ở đuôi -sion, -sure.
+tip: So môi để phân biệt với /s/ | Đọc “see”, môi dẹt. Đọc “she”, môi chu ra rồi mới kéo về.
+tip: Đuôi -tion và -sion | -tion thường đọc /ʃn/. -sion sau nguyên âm đọc /ʒn/ (“decision”), sau n đọc /ʃn/ (“pension”).
+pairhead: /ʃ/ | /s/
+pair: she=ʃiː=cô ấy / see=siː=nhìn thấy
+pair: ship=ʃɪp=con tàu / sip=sɪp=nhấp một ngụm
+pair: shave=ʃeɪv=cạo râu / save=seɪv=cứu, tiết kiệm
+pair: sheet=ʃiːt=tờ giấy / seat=siːt=chỗ ngồi
+pair: shine=ʃaɪn=tỏa sáng / sign=saɪn=biển báo; kí
+pair: shell=ʃel=vỏ sò / sell=sel=bán
+pair: shock=ʃɒk=cú sốc / sock=sɒk=chiếc tất
+spell: 1 | Chữ sh | | [sh]e=[ʃ]iː; fi[sh]=fɪ[ʃ]; [sh]op=[ʃ]ɒp
+spell: 1 | Chữ ti, ci | trong đuôi từ | sta[ti]on=ˈsteɪ[ʃ]n; spe[ci]al=ˈspe[ʃ]l; musi[ci]an=mjuˈzɪ[ʃ]n
+spell: 1 | Chữ ch và s | một số từ | ma[ch]ine=məˈ[ʃ]iːn; [ch]ef=[ʃ]ef; [s]ugar=ˈ[ʃ]ʊɡə(r)
+spell: 2 | Chữ si và s | | televi[si]on=ˈtelɪvɪ[ʒ]n; deci[si]on=dɪˈsɪ[ʒ]n; mea[s]ure=ˈme[ʒ]ə(r); u[s]ual=ˈjuː[ʒ]uəl
+say: {1:Sh}e bought fre{1:sh} fi{1:sh} at the {1:sh}op. | Cô ấy mua cá tươi ở cửa hàng.
+say: We u{2:s}ually watch televi{2:si}on after dinner. | Chúng tớ thường xem ti vi sau bữa tối.
+say: He mea{2:s}ured the {1:sh}elf for her {1:sh}oes. | Anh ấy đo chiếc kệ để giày cho cô ấy.
+q: ma[ch]ine=məˈ[ʃ]iːn; [ch]ef=[ʃ]ef; [ch]eese=[tʃ]iːz; para[ch]ute=ˈpærə[ʃ]uːt
+q: mea[s]ure=ˈme[ʒ]ə(r); plea[s]ure=ˈple[ʒ]ə(r); trea[s]ure=ˈtre[ʒ]ə(r); [s]ure=[ʃ]ʊə(r)
+q: televi[si]on=ˈtelɪvɪ[ʒ]n; pen[si]on=ˈpen[ʃ]n; deci[si]on=dɪˈsɪ[ʒ]n; vi[si]on=ˈvɪ[ʒ]n
+q: spe[ci]al=ˈspe[ʃ]l; so[ci]al=ˈsəʊ[ʃ]l; musi[ci]an=mjuˈzɪ[ʃ]n; pen[ci]l=ˈpen[s]l
+q: w[a]sh=w[ɒ]ʃ; w[a]tch=w[ɒ]tʃ; c[a]sh=k[æ]ʃ; w[a]nt=w[ɒ]nt
+q: [s]unny=ˈ[s]ʌni; u[s]ual=ˈjuː[ʒ]uəl; ca[s]ual=ˈkæ[ʒ]uəl; vi[s]ual=ˈvɪ[ʒ]uəl
+st: machine=məˈʃiːn; police=pəˈliːs; station=ˈsteɪʃn; begin=bɪˈɡɪn
+st: decision=dɪˈsɪʒn; vacation=vəˈkeɪʃn; attention=əˈtenʃn; animal=ˈænɪml
+rem: Môi chu ra là điểm khác rõ nhất giữa /ʃ/ và /s/.
+rem: -tion thường đọc /ʃn/; -sion sau nguyên âm đọc /ʒn/.
+
+lesson: ch-j | Cheap hay jeep?
+intro: Chặn hơi bằng lưỡi rồi thả ra thành tiếng xì, môi chu. /tʃ/ bật hơi, /dʒ/ rung cổ họng.
+sound: tʃ | cheap | Chặn hơi rồi bật | Lưỡi chạm phía sau lợi trên, chặn hơi rồi bật ra, môi chu.
+sound: dʒ | jeep | Rung cổ họng | Cùng khẩu hình, bật nhẹ hơn, cổ họng rung.
+tip: /tʃ/: “ch” mạnh hơn, môi chu | Đọc “ch” tiếng Việt, thêm hơi bật và chu môi.
+tip: /dʒ/: đọc như /tʃ/ nhưng rung cổ | Không đọc thành “d”, “gi” hay “ch”. Cổ họng phải rung.
+tip: /tʃ/ khác /ʃ/ | /ʃ/ thổi dài được, /tʃ/ chỉ bật một lần. So “share” với “chair”.
+tip: Cuối từ vẫn phải bật | “watch”, “bridge”: bật nhẹ ở cuối, không thêm “ờ”.
+pair: cheap=tʃiːp=rẻ / jeep=dʒiːp=xe jeep
+pair: choke=tʃəʊk=nghẹn / joke=dʒəʊk=chuyện đùa
+pair: rich=rɪtʃ=giàu / ridge=rɪdʒ=sống núi
+pair: batch=bætʃ=mẻ, lô / badge=bædʒ=huy hiệu
+pair: chair=tʃeə(r)=cái ghế / share=ʃeə(r)=chia sẻ
+pair: watch=wɒtʃ=xem, đồng hồ đeo tay / wash=wɒʃ=rửa, giặt
+pair: chop=tʃɒp=chặt, thái / shop=ʃɒp=cửa hàng
+pair: chew=tʃuː=nhai / shoe=ʃuː=chiếc giày
+spell: 1 | Chữ ch và tch | | [ch]air=[tʃ]eə(r); lun[ch]=lʌn[tʃ]; wa[tch]=wɒ[tʃ]
+spell: 1 | Chữ t trong đuôi -ture | | pic[t]ure=ˈpɪk[tʃ]ə(r); na[t]ure=ˈneɪ[tʃ]ə(r); fu[t]ure=ˈfjuː[tʃ]ə(r)
+spell: 2 | Chữ j và dge | | [j]ob=[dʒ]ɒb; en[j]oy=ɪnˈ[dʒ]ɔɪ; bri[dge]=brɪ[dʒ]
+spell: 2 | Chữ g trước e, i, y | nhiều từ, không phải tất cả | [g]ym=[dʒ]ɪm; [g]iant=ˈ[dʒ]aɪənt; pa[g]e=peɪ[dʒ]
+spell: 0 | Chữ g trước e, i nhưng đọc /ɡ/ | từ rất quen | [g]et=[ɡ]et; [g]ive=[ɡ]ɪv; [g]irl=[ɡ]ɜːl
+say: The {1:ch}ildren ate {1:ch}eese and {1:ch}icken for lun{1:ch}. | Bọn trẻ ăn phô mai và thịt gà cho bữa trưa.
+say: {2:J}ohn en{2:j}oys oran{2:g}e {2:j}uice. | John thích nước cam.
+say: {2:J}ane {1:ch}an{2:g}ed her {2:j}ob in Mar{1:ch}. | Jane đổi việc vào tháng Ba.
+q: [ch]air=[tʃ]eə(r); [ch]eap=[tʃ]iːp; [ch]ef=[ʃ]ef; lun[ch]=lʌn[tʃ]
+q: [t]ourist=ˈ[t]ʊərɪst; pic[t]ure=ˈpɪk[tʃ]ə(r); cul[t]ure=ˈkʌl[tʃ]ə(r); fu[t]ure=ˈfjuː[tʃ]ə(r)
+q: [g]ym=[dʒ]ɪm; [g]iant=ˈ[dʒ]aɪənt; [g]et=[ɡ]et; pa[g]e=peɪ[dʒ]
+q: oran[g]e=ˈɒrɪn[dʒ]; villa[g]e=ˈvɪlɪ[dʒ]; lar[g]e=lɑː[dʒ]; fin[g]er=ˈfɪŋ[ɡ]ə(r)
+q: tea[ch]=tiː[tʃ]; stoma[ch]=ˈstʌmə[k]; bea[ch]=biː[tʃ]; pea[ch]=piː[tʃ]
+q: ch[a]nge=tʃ[eɪ]ndʒ; str[a]nge=str[eɪ]ndʒ; d[a]nger=ˈd[eɪ]ndʒə(r); [a]ngry=ˈ[æ]ŋɡri
+st: enjoy=ɪnˈdʒɔɪ; engine=ˈendʒɪn; message=ˈmesɪdʒ; village=ˈvɪlɪdʒ
+st: teacher=ˈtiːtʃə(r); chicken=ˈtʃɪkɪn; children=ˈtʃɪldrən; achieve=əˈtʃiːv
+rem: /tʃ/ bật một lần, /ʃ/ thổi dài được.
+rem: “ch” có ba cách đọc: “chair” /tʃ/, “chef” /ʃ/, “school” /k/.
+
+lesson: m-n-ng | Thin hay thing?
+intro: Ba âm này hơi đều đi qua mũi. Khác nhau ở chỗ chặn: hai môi, đầu lưỡi hay cuống lưỡi.
+sound: m | some | Khép hai môi | Hai môi khép, hơi đi ra mũi.
+sound: n | sun | Đầu lưỡi chạm lợi | Đầu lưỡi chạm lợi trên, hơi đi ra mũi.
+sound: ŋ | wing | Cuống lưỡi nâng | Cuống lưỡi chạm vòm mềm, hơi đi ra mũi.
+tip: /m/ và /n/: như “m”, “n” tiếng Việt | Cuối từ kéo nhẹ cho rõ: “time” phải khép môi, “nine” phải chạm lưỡi.
+tip: /ŋ/: như “ng” ở cuối “vang” | Không thêm /ɡ/: “sing” đọc /sɪŋ/, không phải “sinh-gờ”.
+tip: Chữ n trước k đọc /ŋ/ | “think” là /θɪŋk/, “bank” là /bæŋk/.
+tip: “singer” và “finger” khác nhau | “singer” là /ˈsɪŋə(r)/, không có /ɡ/. “finger” là /ˈfɪŋɡə(r)/, có /ɡ/.
+pair: thin=θɪn=gầy, mỏng / thing=θɪŋ=đồ vật
+pair: win=wɪn=chiến thắng / wing=wɪŋ=cánh
+pair: ran=ræn=đã chạy / rang=ræŋ=đã reo
+pair: some=sʌm=một vài / sun=sʌn=mặt trời
+pair: warm=wɔːm=ấm / warn=wɔːn=cảnh báo
+pair: game=ɡeɪm=trò chơi / gain=ɡeɪn=đạt được
+pair: map=mæp=bản đồ / nap=næp=giấc ngủ ngắn
+spell: 1 | Chữ m, mm, mn | n câm sau m ở cuối từ | [m]an=[m]æn; su[mm]er=ˈsʌ[m]ə(r); autu[mn]=ˈɔːtə[m]
+spell: 2 | Chữ n, nn, kn | k câm | [n]o=[n]əʊ; di[nn]er=ˈdɪ[n]ə(r); [kn]ee=[n]iː
+spell: 3 | Chữ ng | | si[ng]=sɪ[ŋ]; lo[ng]=lɒ[ŋ]; morni[ng]=ˈmɔːnɪ[ŋ]
+spell: 3 | Chữ n trước k, c, g | | thi[n]k=θɪ[ŋ]k; ba[n]k=bæ[ŋ]k; u[n]cle=ˈʌ[ŋ]kl; E[n]glish=ˈɪ[ŋ]ɡlɪʃ
+say: {1:M}y {1:m}u{1:m} {1:m}akes ja{1:m} in su{1:mm}er. | Mẹ tớ làm mứt vào mùa hè.
+say: {2:N}i{2:n}e {2:n}ew pe{2:n}s are o{2:n} the table. | Chín chiếc bút mới ở trên bàn.
+say: The you{3:ng} ki{3:ng} sa{3:ng} a lo{3:ng} so{3:ng}. | Vị vua trẻ hát một bài hát dài.
+q: thi[n]k=θɪ[ŋ]k; ha[n]d=hæ[n]d; ba[n]k=bæ[ŋ]k; pi[n]k=pɪ[ŋ]k
+q: fi[ng]er=ˈfɪ[ŋɡ]ə(r); hu[ng]ry=ˈhʌ[ŋɡ]ri; si[ng]er=ˈsɪ[ŋ]ə(r); a[ng]ry=ˈæ[ŋɡ]ri
+q: autum[n]=ˈɔːtəm[]; colum[n]=ˈkɒləm[]; hym[n]=hɪm[]; sudde[n]=ˈsʌd[n]
+q: si[ng]=sɪ[ŋ]; cha[ng]e=tʃeɪ[ndʒ]; lo[ng]=lɒ[ŋ]; stro[ng]=strɒ[ŋ]
+q: m[a]n=m[æ]n; m[a]p=m[æ]p; n[a]me=n[eɪ]m; c[a]mp=k[æ]mp
+q: n[o]t=n[ɒ]t; n[o]se=n[əʊ]z; n[o]te=n[əʊ]t; n[o]=n[əʊ]
+st: morning=ˈmɔːnɪŋ; number=ˈnʌmbə(r); among=əˈmʌŋ; monkey=ˈmʌŋki
+st: mistake=mɪˈsteɪk; moment=ˈməʊmənt; money=ˈmʌni; manner=ˈmænə(r)
+rem: /ŋ/ không có /ɡ/ ở cuối từ: “sing”, “long”, “morning”.
+rem: Chữ n trước k đọc /ŋ/: “think”, “bank”, “pink”.
+
+lesson: l-r | Light hay right?
+intro: /l/ thì đầu lưỡi chạm lợi trên, /r/ thì lưỡi không chạm đâu cả. Đây là cặp âm nhiều học sinh hay lẫn.
+sound: l | light | Lưỡi chạm lợi | Đầu lưỡi chạm lợi trên, hơi đi ra hai bên lưỡi.
+sound: r | right | Lưỡi không chạm | Đầu lưỡi cong lên phía sau, không chạm vòm, môi hơi tròn.
+tip: /l/: như “l” tiếng Việt ở đầu từ | Giữ đầu lưỡi ở lợi trên trong lúc phát ra tiếng.
+tip: /r/: không rung lưỡi | Cong nhẹ đầu lưỡi về sau, chu môi, không để lưỡi chạm hay rung như “r” tiếng Việt.
+tip: /l/ cuối từ: vẫn phải chạm lưỡi | “ball”, “school”: trước khi kết thúc, nâng đầu lưỡi lên lợi. Đừng đọc thành “bôn” hay “xờ-cun”.
+tip: Người Anh không đọc r sau nguyên âm | “car” /kɑː/, “farm” /fɑːm/. Chỉ đọc r khi sau nó là nguyên âm: “red”, “sorry”.
+pair: light=laɪt=ánh sáng / right=raɪt=đúng; bên phải
+pair: long=lɒŋ=dài / wrong=rɒŋ=sai
+pair: late=leɪt=muộn / rate=reɪt=tỉ lệ
+pair: lock=lɒk=khóa / rock=rɒk=tảng đá
+pair: glass=ɡlɑːs=thủy tinh; cái cốc / grass=ɡrɑːs=cỏ
+pair: fly=flaɪ=bay / fry=fraɪ=rán
+pair: cloud=klaʊd=đám mây / crowd=kraʊd=đám đông
+pair: collect=kəˈlekt=sưu tầm / correct=kəˈrekt=đúng, chính xác
+spell: 1 | Chữ l và ll | | [l]eg=[l]eɡ; ye[ll]ow=ˈje[l]əʊ; ba[ll]=bɔː[l]
+spell: 2 | Chữ r, rr, wr | w câm trước r | [r]ed=[r]ed; so[rr]y=ˈsɒ[r]i; [wr]ite=[r]aɪt
+spell: 0 | Chữ l câm | | wa[l]k=wɔː[]k; ha[l]f=hɑː[]f; cou[l]d=kʊ[]d; ca[l]m=kɑː[]m
+spell: 0 | Chữ r không đọc | theo Anh – Anh | fa[r]m=fɑː[]m; wo[r]k=wɜː[]k; spo[r]t=spɔː[]t
+say: {1:L}ucy {1:l}ikes ye{1:ll}ow {1:l}emons. | Lucy thích những quả chanh vàng.
+say: {2:R}ose {2:r}ode her {2:r}ed bike a{2:r}ound the {1:l}ake. | Rose đạp chiếc xe đỏ quanh hồ.
+say: The {1:l}ong {2:r}oad is {2:r}ea{1:ll}y s{1:l}ippery. | Con đường dài thật sự rất trơn.
+q: wa[l]k=wɔː[]k; ta[l]k=tɔː[]k; he[l]p=he[l]p; ha[l]f=hɑː[]f
+q: [w]rite=[]raɪt; [w]atch=[w]ɒtʃ; [w]rong=[]rɒŋ; [w]rist=[]rɪst
+q: cou[l]d=kʊ[]d; shou[l]d=ʃʊ[]d; ca[l]m=kɑː[]m; co[l]d=kəʊ[l]d
+q: ha[r]d=hɑː[]d; so[rr]y=ˈsɒ[r]i; fa[r]m=fɑː[]m; pa[r]k=pɑː[]k | Theo Anh – Anh, chữ r sau nguyên âm và trước phụ âm không đọc.
+q: l[i]ght=l[aɪ]t; r[i]ght=r[aɪ]t; r[i]ng=r[ɪ]ŋ; n[i]ght=n[aɪ]t
+q: cl[ea]n=kl[iː]n; l[ea]ve=l[iː]v; pl[ea]se=pl[iː]z; l[ea]ther=ˈl[e]ðə(r)
+st: arrive=əˈraɪv; relax=rɪˈlæks; river=ˈrɪvə(r); polite=pəˈlaɪt
+st: yellow=ˈjeləʊ; correct=kəˈrekt; hurry=ˈhʌri; lovely=ˈlʌvli
+rem: /l/ chạm lưỡi, /r/ không chạm.
+rem: Chữ l câm trong “walk”, “talk”, “half”, “calm”, “could”, “should”.
+
+lesson: h-w-y | Heat, wet và year
+intro: Ba âm nhẹ, chỉ đứng trước nguyên âm. Bỏ mất chúng là thành từ khác.
+sound: h | heat | Thở hơi ra | Miệng mở theo nguyên âm đi sau, thở nhẹ từ họng.
+sound: w | wet | Chu tròn môi | Môi chu tròn như “u”, rồi mở nhanh sang nguyên âm sau.
+sound: j | year | Lưỡi nâng cao | Lưỡi nâng sát vòm như “i”, rồi lướt nhanh sang nguyên âm sau.
+tip: /h/: như “h” tiếng Việt | Nhẹ như hà hơi lên gương.
+tip: /w/: bắt đầu bằng “u” | “wet” gần như “u-ét” đọc thật nhanh. Răng không chạm môi, khác với /v/.
+tip: /j/: bắt đầu bằng “i” | Kí hiệu /j/ không phải chữ j. “yes” gần như “i-ét” đọc thật nhanh, không đọc thành “d” hay “gi”.
+tip: Chữ u có thể giấu âm /j/ | “music” là /ˈmjuːzɪk/, “use” là /juːz/. Vì thế ta nói “a uniform”, không nói “an uniform”.
+pair: heat=hiːt=hơi nóng / eat=iːt=ăn
+pair: hair=heə(r)=tóc / air=eə(r)=không khí
+pair: hill=hɪl=ngọn đồi / ill=ɪl=ốm
+pair: wet=wet=ướt / vet=vet=bác sĩ thú y
+pair: wine=waɪn=rượu vang / vine=vaɪn=cây leo
+pair: west=west=phía tây / vest=vest=áo lót, áo ba lỗ
+pair: year=jɪə(r)=năm / ear=ɪə(r)=tai
+pair: yet=jet=chưa, còn / jet=dʒet=máy bay phản lực
+spell: 1 | Chữ h và wh | wh trước o thường đọc /h/ | [h]at=[h]æt; be[h]ind=bɪˈ[h]aɪnd; [wh]o=[h]uː; [wh]ole=[h]əʊl
+spell: 2 | Chữ w, wh, và u sau q | | [w]e=[w]iː; [wh]at=[w]ɒt; q[u]een=k[w]iːn
+spell: 3 | Chữ y ở đầu từ | | [y]es=[j]es; [y]ellow=ˈ[j]eləʊ; [y]oung=[j]ʌŋ
+spell: 3 | Chữ u, ew đọc /juː/ | | m[u]sic=ˈm[juː]zɪk; [u]niform=ˈ[juː]nɪfɔːm; f[ew]=f[juː]
+spell: 0 | Chữ h và w câm | | [h]our=[]aʊə(r); [h]onest=ˈ[]ɒnɪst; ans[w]er=ˈɑːns[]ə(r); t[w]o=t[]uː
+say: {1:H}is {1:h}ouse is be{1:h}ind the {1:h}ill. | Nhà cậu ấy ở phía sau ngọn đồi.
+say: {2:W}e {2:w}ent for a {2:w}alk in the {2:w}oods. | Chúng tớ đi dạo trong rừng.
+say: {3:Y}es, {3:y}our {3:y}ellow {3:u}niform is here. | Đây rồi, bộ đồng phục vàng của bạn ở đây.
+q: [h]our=[]aʊə(r); [h]ot=[h]ɒt; [h]onest=ˈ[]ɒnɪst; [h]onour=ˈ[]ɒnə(r)
+q: [wh]o=[h]uː; [wh]ole=[h]əʊl; [wh]ose=[h]uːz; [wh]at=[w]ɒt
+q: ans[w]er=ˈɑːns[]ə(r); s[w]ord=s[]ɔːd; t[w]o=t[]uː; s[w]eet=s[w]iːt
+q: [y]es=[j]es; happ[y]=ˈhæp[i]; [y]ear=[j]ɪə(r); [y]oung=[j]ʌŋ
+q: [u]niform=ˈ[juː]nɪfɔːm; [u]nit=ˈ[juː]nɪt; [u]ncle=ˈ[ʌ]ŋkl; [u]niversity=ˌ[juː]nɪˈvɜːsəti
+q: h[u]man=ˈh[juː]mən; h[u]g=h[ʌ]ɡ; h[u]ngry=ˈh[ʌ]ŋɡri; h[u]nt=h[ʌ]nt
+st: behind=bɪˈhaɪnd; himself=hɪmˈself; hungry=ˈhʌŋɡri; hello=həˈləʊ
+st: window=ˈwɪndəʊ; weather=ˈweðə(r); water=ˈwɔːtə(r); without=wɪˈðaʊt
+rem: /w/ chu môi, răng không chạm môi. /v/ thì răng chạm môi.
+rem: Chữ h câm trong “hour”, “honest”, “honour”, nên ta nói “an hour”.
