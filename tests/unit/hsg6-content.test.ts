@@ -145,3 +145,28 @@ describe("Chấm tự luận Bộ đề 6–8", () => {
     for (const f of files) expect(readFileSync(path.join(dir, f), "utf8"), f).not.toMatch(/"[^"]*\b(do|does|is|are) not (we|you|they|he|she|it)\b/i);
   });
 });
+
+/** Bộ đề 32–100: cùng cấu trúc, soạn bằng content/hsg6/src/kit6.py. */
+describe("Bộ đề 32–100: đủ 60 câu, 11 bài, đáp án rải đều", () => {
+  const codes = Array.from({ length: 69 }, (_, i) => `HSG6-BD${i + 32}`);
+  it("có đủ 100 bộ đề lớp 6", () => expect(files).toHaveLength(100));
+  it.each(codes)("%s", (code) => {
+    const exam = importExamSchema.parse(JSON.parse(readFileSync(path.join(dir, `${code}.json`), "utf8")));
+    expect(exam.durationMinutes).toBe(75);
+    expect(exam.groups.map((g) => g.questions.length)).toEqual([5, 5, 10, 5, 5, 5, 5, 5, 5, 5, 5]);
+    expect(new Set(exam.groups.map((g) => g.part))).toEqual(new Set(["LANGUAGE", "READING", "WRITING"]));
+    for (const g of exam.groups) {
+      if (g.passage) expect(g.passageVi?.split("\n\n").length, g.title).toBe(g.passage.split("\n\n").length);
+      if (g.passage?.includes("(1) ___")) for (const n of [1, 2, 3, 4, 5]) expect(g.passageVi, g.title).toContain(`(${n})`);
+    }
+    const questions = exam.groups.flatMap((g) => g.questions);
+    const mcq = questions.filter((q) => q.type === "MCQ");
+    for (const k of [0, 1, 2, 3]) expect(mcq.filter((q) => q.correctIndex === k).length).toBeGreaterThanOrEqual(5);
+    for (const q of questions) {
+      if (q.type !== "TEXT") continue;
+      const ok = (given: string) => isCorrect({ id: "x", type: "TEXT", points: 1, answer: { accepted: q.accepted } }, given);
+      expect(ok(q.accepted![0].replace(/[.?]$/, "")), q.prompt).toBe(true);
+      expect(q.prompt + q.accepted!.join(" ") + q.speakEn, q.prompt).not.toMatch(/[{}|⟦⟧]| {2}/);
+    }
+  });
+});
