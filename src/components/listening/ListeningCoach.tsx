@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Check, Download, Eye, Headphones, Lock, Mic, Square, Volume2, X } from "lucide-react";
-import { checkClip, DICTATION_CLIPS, LISTEN_SPEEDS, lookupWord, namesIn, pickDictation, type ListeningClip } from "@/lib/listening";
+import { checkClip, DICTATION_CLIPS, LISTEN_SPEEDS, lookupWord, nameKind, namesIn, pickDictation, type ListeningClip, type NameKind } from "@/lib/listening";
 import { RecorderError, startRecording, type RecorderHandle } from "@/lib/recorder";
 import { isPass } from "@/lib/vocab-topics";
 import { viDate } from "@/components/vocab-topics/due";
@@ -95,7 +95,7 @@ const clipAt = (clips: ListeningClip[], t: number) => clips.findLastIndex((c) =>
 /* ---------- Bước 2 ---------- */
 function WithText({ clips, player, answers, onDone }: { clips: ListeningClip[]; player: ClipPlayer; answers: React.ReactNode; onDone: () => void }) {
   const [now, setNow] = useState(-1);
-  const [popup, setPopup] = useState<{ word: string; rect: DOMRect } | null>(null);
+  const [popup, setPopup] = useState<{ word: string; name?: NameKind; rect: DOMRect } | null>(null);
   const turns = clips.flatMap((c, i) => (i === 0 || clips[i - 1].line !== c.line ? [{ line: c.line, speaker: c.speaker, from: i }] : []));
   return (
     <div className="flex flex-col gap-4">
@@ -115,7 +115,7 @@ function WithText({ clips, player, answers, onDone }: { clips: ListeningClip[]; 
                   <p lang="en" className="py-2 text-lg leading-relaxed">
                     {c.text.split(" ").map((w, j) => {
                       const word = w.replace(/^\P{L}+|\P{L}+$/gu, "");
-                      return <span key={j}>{word ? <button type="button" className="rounded px-0.5 hover:bg-amber-100" onClick={(e) => { player.stop(); setPopup({ word: lookupWord(word), rect: e.currentTarget.getBoundingClientRect() }); }}>{w}</button> : w} </span>;
+                      return <span key={j}>{word ? <button type="button" className="rounded px-0.5 hover:bg-amber-100" onClick={(e) => { player.stop(); setPopup({ word: lookupWord(word), name: nameKind(clips, i, j, lookupWord(word)), rect: e.currentTarget.getBoundingClientRect() }); }}>{w}</button> : w} </span>;
                     })}
                   </p>
                 </div>
@@ -125,7 +125,7 @@ function WithText({ clips, player, answers, onDone }: { clips: ListeningClip[]; 
         ))}
       </div>
       <button type="button" className="btn-quest self-start" onClick={onDone}>Sang bước Nghe lại <ArrowRight className="h-5 w-5" aria-hidden /></button>
-      {popup && <WordPopup key={popup.word} word={popup.word} anchor={popup.rect} onClose={() => setPopup(null)} />}
+      {popup && <WordPopup key={`${popup.word} ${popup.name}`} word={popup.word} name={popup.name} anchor={popup.rect} onClose={() => setPopup(null)} />}
     </div>
   );
 }

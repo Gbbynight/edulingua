@@ -83,6 +83,21 @@ test("luyện nghe 6 bước: nghe thử, kèm lời, nghe lại, chép, đổi 
   await expect(page.getByTestId("word-popup")).toBeVisible();
   await shot("6-word");
   await page.keyboard.press("Escape");
+  // Dạng biến đổi ra từ gốc kèm ghi chú; từ ngoài từ điển Oxford lấy ở bảng nghĩa bổ sung (không có nút lưu sổ tay); tên riêng được báo rõ
+  const popup = page.getByTestId("word-popup");
+  const tap = async (line: number, word: string, texts: string[]) => {
+    await lines.nth(line).getByRole("button", { name: word, exact: true }).click();
+    for (const t of texts) await expect(popup).toContainText(t);
+    await noOverflow();
+    await shot(`6-word-${word.replace(/\W/g, "")}`);
+    await page.keyboard.press("Escape");
+    await expect(popup).toHaveCount(0);
+  };
+  await tap(1, "bigger", ["big", "so sánh hơn của “big”", "Lưu sổ tay"]);
+  await tap(3, "bakery", ["/ˈbeɪkəri/", "tiệm bánh"]);
+  await tap(3, "it's", ["đại từ", "Lưu sổ tay"]);
+  await tap(18, "stay", ["ở lại"]);
+  await tap(0, "Sam!", ["Tên riêng trong bài"]);
   await noOverflow();
   await page.getByRole("button", { name: "Sang bước Nghe lại" }).click();
 

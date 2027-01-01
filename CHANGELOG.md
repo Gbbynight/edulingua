@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## [0.24.1] – 01/01/2027 – Luyện nghe tra được nghĩa mọi từ
+- Luyện nghe 6 bước, bước "Nghe kèm lời": chạm vào từ nào trong 104 bài nghe cũng ra nghĩa. Trước đây khoảng một phần năm số từ báo "chưa có trong từ điển".
+- Chạm vào dạng biến đổi ("made", "came", "children", "bigger") thì hiện từ gốc kèm ghi chú, ví dụ: "made" là quá khứ và phân từ hai (V3) của "make". Từ vừa có nghĩa riêng vừa là quá khứ ("left", "lost") có thêm ghi chú.
+- Hơn 50 từ hay gặp trước đây chỉ hiện một nghĩa ít dùng nay hiện đủ nghĩa: "book" là quyển sách (trước chỉ có "đặt chỗ"), "ring" là gọi điện (trước chỉ có "nhẫn"), "like" là thích (trước chỉ có "giống như").
+- Tên riêng, số đếm, số thứ tự và chữ cái được ghi rõ.
+- Sửa lỗi tra nhầm từ gốc: "notes" ra "note" (trước ra "not"), "hated" ra "hate" (trước ra "hat"), "uses" ra "use" (trước ra "us").
+- Bảng tra từ trong Kho truyện dùng chung nên cũng được bổ sung. Từ nằm ngoài từ điển Oxford 3000 thì chưa lưu vào sổ tay được.
+
 ## [0.24.0] – 01/01/2027 – Học từ vựng bằng mind map, phần cùng vần; Học từ vựng bằng mind map, phần chủ đề
 ### Học từ vựng bằng mind map, phần cùng vần
 - **Học bằng mind map** có thêm 58 sơ đồ cùng vần, 342 từ Oxford 3000, xếp theo âm chứ không theo mặt chữ (ví dụ "cake" cùng vần với "break"). Phần cùng vần được tô màu, ghi nhớ chỉ ra cách viết dễ nhầm.

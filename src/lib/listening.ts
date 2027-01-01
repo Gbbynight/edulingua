@@ -104,3 +104,17 @@ export function lookupWord(shown: string): string {
   const whole: Record<string, string> = { "won't": "will", "can't": "can", "shan't": "shall", "let's": "let", "o'clock": "o'clock" };
   return whole[w.toLowerCase()] ?? w.replace(/n't$/i, "").replace(/'(s|m|re|ve|ll|d)$/i, "");
 }
+
+/** Từ viết hoa trong tên gọi nhưng vẫn mang nghĩa thường ("Aunt Jo", "Dad"): không ghi chú là tên riêng. */
+const CALLED = new Set("Aunt Uncle Cousin Dad Mum Grandma Grandpa Grandmother Grandfather Lady Sir Some Last".split(" "));
+/** Từ thường mà trong bài nghe là tên người; không tra nghĩa "hóa đơn", "đánh dấu", "cứng". */
+const PEOPLE = new Set(["Bill", "Mark", "Harding", "Wells"]);
+/** "sure": nằm trong tên riêng; "maybe": viết hoa chưa chắc do là tên (đầu câu), chỉ coi là tên khi không tra ra nghĩa; "letter": đang đánh vần. */
+export type NameKind = "person" | "sure" | "maybe" | "letter";
+export function nameKind(clips: ListeningClip[], index: number, position: number, word: string): NameKind | undefined {
+  const words = clips[index].text.split(" ");
+  if (/^[A-Z]$/.test(word)) return [words[position - 1], words[position + 1]].some((x) => /^[A-HJ-Z][,.]?$/.test(x ?? "")) ? "letter" : undefined;
+  if (PEOPLE.has(word)) return "person";
+  if (!/^[A-Z][a-z]/.test(word) || CALLED.has(word)) return undefined;
+  return position > 0 && namesIn(clips, index).includes(word) && !/[.!?]$/.test(words[position - 1]) ? "sure" : "maybe";
+}
