@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.28.1] – 01/01/2027 – Sửa phiên âm "politics" ở hai bộ đề
+- Bộ đề 16 ôn thi vào 10: thay từ "politics" bằng "finish" ở câu phát âm số 2, vì chữ i gạch chân trong "politics" đọc /ə/ chứ không phải /ɪ/. Đáp án đúng vẫn là "science".
+- Đề lớp 8 mã HSG8-BD87: sửa lời giải câu phát âm có từ "politics". Đáp án không đổi.
+
 ## [0.28.0] – 01/01/2027 – Giới từ lớp 6–9 dễ hiểu, dễ nhớ
 - Sáu bài giới từ của lớp 6, 7, 8 có hình tháp at, on, in bấm được (thời gian và nơi chốn), câu vè, cặp câu đối chiếu có tranh và trò ghép câu. Từ lớp 7 có thêm phần luyện trộn at, on, in và chỗ không cần giới từ. Bài thời gian lớp 8 có trục thời gian before, on, by, since, for.
 - Lớp 9 có bài mới "Giới từ: vai trò trong câu và cụm cố định" ở chặng 2: tìm danh từ chính trong câu dài, good at, depend on, arrive at/in, chỗ không cần giới từ; 48 câu bài tập và kiểm tra.
