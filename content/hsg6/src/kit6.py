@@ -11,6 +11,7 @@ SND = json.loads((HERE / "sounds6.json").read_text(encoding="utf-8"))
 IPA = SND["ipa"]
 rng, bag = random.Random(0), []
 KINDS = "MVWEPQCRXOU"
+GRADE, SEED = 6, 600  # hsg7/src/kit7_txt.py đổi GRADE, SEED, HERE, SND, IPA rồi dùng lại toàn bộ khuôn
 
 TIPS = {"s cuối": "Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.", "es": "Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
         "ed": "Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.", "ea": "ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.",
@@ -194,7 +195,7 @@ def summary(qs):
     return "Điểm cần nhớ:\n" + "\n".join(f"• {x}." for x in seen)
 
 def build(n):
-    rng.seed(600 + n); bag.clear()
+    rng.seed(SEED + n); bag.clear()
     raw = (HERE / "sets" / f"{n}.txt").read_text(encoding="utf-8")
     sec = {k: v.strip() for k, v in re.findall(r"^#(\w+)\n(.*?)(?=^#|\Z)", raw, re.S | re.M)}
     rows = lambda k: [x for x in sec[k].split("\n") if x.strip()]
@@ -224,12 +225,14 @@ def build(n):
             add(part, title, ins, qs, summary(qs))
     size = [len(g["questions"]) for g in gs]
     assert size == [5, 5, 10] + [5] * 8, (n, size)
-    d = {"code": f"HSG6-BD{n:02d}", "title": f"Bộ đề {n} – Học sinh giỏi Tiếng Anh 6", "grade": 6, "difficulty": "VAN_DUNG", "durationMinutes": 75,
-         "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.", "groups": gs}
+    d = {"code": f"HSG{GRADE}-BD{n:02d}", "title": f"Bộ đề {n} – Học sinh giỏi Tiếng Anh {GRADE}", "grade": GRADE, "difficulty": "VAN_DUNG", "durationMinutes": 75,
+         "sourceNote": f"Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp {GRADE}. Câu chữ, ngữ cảnh và bài đọc được viết mới.", "groups": gs}
     (HERE.parent / f"{d['code']}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
-if __name__ == "__main__":
+def main():
     for n in [int(x) for x in sys.argv[1:]] or [int(p.stem) for p in sorted((HERE / "sets").glob("*.txt"))]:
         try: build(n); print(n, "ok", end="; ")
         except (AssertionError, KeyError, StopIteration, ValueError) as e: print(f"\n!! {n}: {type(e).__name__} {str(e)[:400]}")
     print()
+
+if __name__ == "__main__": main()

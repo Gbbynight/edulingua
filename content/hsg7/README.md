@@ -1,6 +1,6 @@
 # Bộ đề Học sinh giỏi Tiếng Anh 7
 
-- 50 bộ đề, mã `HSG7-BD01` … `HSG7-BD50` = Bộ đề 1 … 50 của lớp 7.
+- 100 bộ đề, mã `HSG7-BD01` … `HSG7-BD100` = Bộ đề 1 … 100 của lớp 7.
 - Các file JSON là **bản biên soạn lại** theo cấu trúc tài liệu 50 đề ôn luyện HSG lớp 7: giữ dạng bài và điểm kiến thức; đổi câu chữ, ngữ cảnh, phương án; bài đọc viết mới. File đề gốc **không** đưa lên GitHub.
 - Đề gốc không có phần Nghe nên bộ đề cũng không có. Mỗi đề có 3 kĩ năng: Kiến thức ngôn ngữ, Đọc, Viết.
 - Chưa có xác nhận rà soát chuyên môn của giáo viên.
@@ -61,3 +61,11 @@ Mỗi đề 60 câu, 75 phút, 11 bài: phát âm 5, trọng âm 5, trắc nghi�
 | HSG7-BD50 | Bộ đề 50 | Đề ôn luyện số 50 |
 
 Tạo lại file: `cd content/hsg7/src && python3 bd01.py` (tương tự với các đề khác). Khuôn chung ở `kit7.py`; câu phát âm, trọng âm ở `sounds7.json`, tạo bằng `make_sounds.py`.
+
+## Bộ đề 51–100
+
+- Theo dạng bài và điểm kiến thức của đề 51–100 trong tài liệu 100 đề ôn luyện HSG lớp 7 do giáo viên cung cấp (không đưa lên GitHub). Mỗi bộ theo một chủ đề riêng, không tương ứng từng đề với tài liệu gốc; toàn bộ câu hỏi và bài đọc được viết mới.
+- Cấu trúc như Bộ đề 1–50: 60 câu, 11 bài, 75 phút, 3 kĩ năng. Bài điền từ: đề lẻ tự điền, đề chẵn chọn đáp án. Chưa có phần Nghe.
+- Bài đọc về người và sự kiện có thật được kể lại cho vừa sức học sinh; lời nói của nhân vật là diễn đạt lại, không phải trích nguyên văn.
+- Sửa nội dung ở `src/sets/NN.txt` (mỗi dòng một câu, quy ước ở đầu `content/hsg6/src/kit6.py`), rồi chạy `cd content/hsg7/src && python3 kit7_txt.py NN`. Phát âm, trọng âm ở `src/sounds51.json`, tạo bằng `python3 make_sounds.py 7 51`, sau đó đã sửa tay vài từ.
+- Chưa có xác nhận rà soát chuyên môn của giáo viên.
