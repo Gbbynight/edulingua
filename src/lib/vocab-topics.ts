@@ -41,21 +41,21 @@ export type VocabSchedule = { /** Ngày học lần đầu. */ started: string; 
 export const isPass = (a: { correct: number; total: number }) => a.total > 0 && a.correct / a.total >= VOCAB_PASS;
 
 /**
- * `attempts` xếp theo thời gian. Lần đầu hẹn ôn hôm sau. Đến hạn mà viết đạt thì giãn sang mốc kế tiếp, chưa đạt thì về mốc 1 ngày.
+ * `attempts` xếp theo thời gian. Lần đầu hẹn ôn theo mốc đầu (`days`). Đến hạn mà làm đạt thì giãn sang mốc kế tiếp, chưa đạt thì về mốc đầu.
  * Làm lại trước hạn chỉ cập nhật kết quả tốt nhất, không đẩy lịch (học dồn một ngày không thay được ôn cách ngày).
  */
-export function vocabSchedule(attempts: WriteAttempt[]): VocabSchedule | null {
+export function vocabSchedule(attempts: WriteAttempt[], days: readonly number[] = VOCAB_REVIEW_DAYS): VocabSchedule | null {
   let s: VocabSchedule | null = null;
   for (const a of attempts) {
     const score = { correct: a.correct, total: a.total };
     if (!s) {
-      s = { started: a.date, due: addDays(a.date, VOCAB_REVIEW_DAYS[0]), reviews: 0, best: score };
+      s = { started: a.date, due: addDays(a.date, days[0]), reviews: 0, best: score };
       continue;
     }
     if (a.correct / a.total > s.best.correct / s.best.total) s.best = score;
     if (s.due === null || a.date < s.due) continue;
     s.reviews = isPass(a) ? s.reviews + 1 : 0;
-    s.due = s.reviews >= VOCAB_REVIEW_DAYS.length ? null : addDays(a.date, VOCAB_REVIEW_DAYS[s.reviews]);
+    s.due = s.reviews >= days.length ? null : addDays(a.date, days[s.reviews]);
   }
   return s;
 }

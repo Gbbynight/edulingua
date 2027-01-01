@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
-import { CheckCircle2, XCircle, RotateCcw, Bookmark, Clock, Hourglass, PenLine } from "lucide-react";
+import { CheckCircle2, XCircle, RotateCcw, Bookmark, Clock, Hourglass, PenLine, Headphones } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getAttemptView } from "@/server/services/exam.service";
+import { hasListeningPractice } from "@/server/services/listening.service";
 import { ApiError } from "@/server/http";
 import { MarkedText, PromptText, StructureText } from "@/components/ui/MarkedText";
 import { answerLabel, correctLabel, isTrial, sourceNoteFor } from "@/lib/exam-labels";
@@ -111,6 +112,7 @@ export default async function ResultPage({ params, searchParams }: { params: Pro
                     <p className="mt-2 whitespace-pre-line leading-relaxed" data-testid="transcript">{g.transcript}</p>
                   </details>
                 )}
+                {hasListeningPractice(g.listeningId) && <Link href={`/student/listening/${g.listeningId}`} prefetch={false} className="btn-ghost self-start" data-testid="listening-link"><Headphones className="h-4 w-4" aria-hidden /> Luyện nghe 6 bước với bài này</Link>}
                 {g.passage && (
                   <details className="rounded-2xl border border-slate-200 bg-slate-50 p-3 text-sm">
                     <summary className="cursor-pointer font-bold text-aurora-teal">Xem lại bài đọc</summary>
