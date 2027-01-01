@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { requireRole } from "@/server/auth/current";
-import { VOCAB_MAPS, vocabMap } from "@/server/services/vocab-maps.service";
+import { mapsOf, vocabMap } from "@/server/services/vocab-maps.service";
+import { MAP_KINDS, mapListHref } from "@/lib/vocab-maps";
 import { BackLink } from "@/components/ui/BackLink";
 import { MapSession } from "@/components/vocab-maps/MapSession";
 
@@ -17,13 +18,14 @@ export default async function VocabMapPage({ params, searchParams }: Props) {
   await requireRole(["STUDENT"], `/student/vocab/so-do/${encodeURIComponent(slug)}`);
   const map = vocabMap(slug);
   if (!map) notFound();
-  const after = VOCAB_MAPS[VOCAB_MAPS.indexOf(map) + 1];
+  const same = mapsOf(map.kind);
+  const after = same[same.indexOf(map) + 1];
   const review = (await searchParams).on === "1";
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-4 px-4 py-6 sm:px-6">
       <header className="flex flex-col gap-1">
-        <BackLink href="/student/vocab/so-do" label="Mind map từ vựng" />
-        <h1 className="font-headline text-2xl font-extrabold">Họ từ: <span lang="en">{map.hub.word}</span></h1>
+        <BackLink href={mapListHref(map.kind)} label="Mind map từ vựng" />
+        <h1 className="font-headline text-2xl font-extrabold">{MAP_KINDS[map.kind].title}: <span lang="en">{map.hub.word}</span></h1>
       </header>
       <MapSession key={`${slug}/${review}`} map={map} review={review} next={after ? { href: `/student/vocab/so-do/${after.slug}`, title: after.hub.word } : null} />
     </div>

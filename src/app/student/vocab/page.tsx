@@ -38,7 +38,7 @@ export default async function VocabHub({ searchParams }: { searchParams: Promise
       </div>
       <Link href="/student/vocab/so-do" className="flex min-h-16 items-center gap-3 rounded-3xl border-2 border-ngoc bg-white p-4 hover:bg-[#FBFCF9]" data-testid="vocab-maps-link">
         <Network className="h-8 w-8 shrink-0 text-ngoc-dam" aria-hidden />
-        <span className="min-w-0 flex-1"><span className="font-headline text-lg font-semibold">Học bằng mind map</span><span className="block text-sm text-ink-muted">{VOCAB_MAPS.length} sơ đồ họ từ, {VOCAB_MAP_WORD_COUNT} từ</span>{mapsDue > 0 && <span className="block text-sm font-bold text-accent-orange">Hôm nay cần ôn {mapsDue} sơ đồ</span>}</span>
+        <span className="min-w-0 flex-1"><span className="font-headline text-lg font-semibold">Học bằng mind map</span><span className="block text-sm text-ink-muted">{VOCAB_MAPS.length} sơ đồ theo họ từ và chủ đề, {VOCAB_MAP_WORD_COUNT} từ</span>{mapsDue > 0 && <span className="block text-sm font-bold text-accent-orange">Hôm nay cần ôn {mapsDue} sơ đồ</span>}</span>
         <ChevronRight className="h-5 w-5 shrink-0" aria-hidden />
       </Link>
       <nav aria-label="Chọn khối" className="flex flex-wrap gap-2">
