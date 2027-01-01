@@ -1,4 +1,6 @@
-# Bộ đề HSG lớp 6 (Bộ đề 1–31)
+# Bộ đề HSG lớp 6 (Bộ đề 1–100)
+
+## Bộ đề 1–31
 
 - Nguồn: file 31 đề do giáo viên cung cấp (không đưa lên GitHub). Mỗi bộ được **biên soạn lại**: giữ dạng bài và điểm kiến thức, đổi câu, ngữ cảnh, phương án. Đề gốc không có đáp án, mọi đáp án do nhóm biên soạn làm.
 - Trạng thái: Bộ đề 1–29 được chủ dự án duyệt phát hành ngày 29–30/12/2026. Bộ mới nhập ở Quản trị › Đề HSG, luôn vào ở trạng thái Bản nháp.
@@ -37,3 +39,12 @@
 | HSG6-BD29 | Bộ đề 29 | 82 | 12 |
 | HSG6-BD30 | Bộ đề 30 (phần trắc nghiệm rút từ 30 còn 20 câu) | 97 | 11 |
 | HSG6-BD31 | Bộ đề 31 (phần viết đoạn chuyển thành viết câu theo gợi ý) | 99 | 12 |
+
+## Bộ đề 32–100
+
+- 69 bộ, mã `HSG6-BD32` … `HSG6-BD100`. Mỗi bộ 60 câu, 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), mỗi bộ theo một chủ đề (trường học, nhà cửa, thời tiết, Tết, rô-bốt…).
+- Nguồn tham khảo: 94 file đề ôn luyện do giáo viên cung cấp (không đưa lên GitHub). Các file này phần lớn ở mức lớp 8–9 và trùng bộ tài liệu đã dùng cho lớp 8, nên chỉ lấy **dạng bài**; toàn bộ câu hỏi, bài đọc được **viết mới** ở mức HSG lớp 6.
+- 11 bài: phát âm; trọng âm (đề lẻ) hoặc từ khác nhóm (đề chẵn); trắc nghiệm 10 câu; chia động từ; cấu tạo từ; sửa lỗi; giới từ (đề lẻ) hoặc đặt câu hỏi (đề chẵn); điền từ vào đoạn văn (đề lẻ tự điền, đề chẵn chọn đáp án); đọc hiểu; viết lại câu; viết câu theo gợi ý (đề lẻ) hoặc sắp xếp câu (đề chẵn).
+- Bài đọc về người và sự kiện có thật được kể lại cho vừa sức học sinh; lời nói của nhân vật là diễn đạt lại, không phải trích nguyên văn.
+- Sửa nội dung ở `src/sets/NN.txt` (mỗi dòng một câu, quy ước ghi ở đầu `src/kit6.py`), rồi chạy `cd content/hsg6/src && python3 kit6.py NN`. Phát âm, trọng âm, từ khác nhóm ở `src/sounds6.json` (tạo bằng `make_sounds6.py` từ các câu đã soát).
+- Chưa có xác nhận rà soát chuyên môn của giáo viên. Chưa có phần Nghe.

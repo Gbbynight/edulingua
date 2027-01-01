@@ -10,6 +10,12 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.17.1** • Giai đoạn hiệ
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
 
+## Bộ đề 32–100 lớp 6 (01/01/2027, nhánh `content/hsg6-sets-32-100`)
+- **Đã làm:** HSG6-BD32 … HSG6-BD100 (69 đề, mỗi đề 60 câu, 11 bài, 75 phút, 3 kĩ năng), đưa tổng số Bộ đề lớp 6 lên 100. Tài liệu tham khảo (94 file) phần lớn ở mức lớp 8–9 nên chỉ lấy dạng bài, câu hỏi và bài đọc viết mới ở mức HSG lớp 6, mỗi đề một chủ đề. Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, vị trí đáp án rải đều, không trùng câu với mọi đề đang có); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 4.140 câu, đã sửa 437 chỗ: chủ yếu bổ sung cách trả lời đúng còn thiếu, thay lựa chọn nhiễu cũng đúng, sửa chi tiết chưa chính xác trong bài đọc về người thật.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 69 file `HSG6-BD32.json` … `HSG6-BD100.json` trong `content/hsg6` rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
+
 ## v0.17.1 – So sánh lớp 7 (01/01/2027, nhánh `claude/comparison-grade-7`)
 - **Đã làm:** hai chuyên đề so sánh lớp 7 có bảng đổi kiểu so sánh (thêm bảng số lượng: as many, as much, more, the most), trò ghép từ thành câu (12 câu) và ba mục lý thuyết: less ... than, so sánh số lượng hơn, kém, bằng nhau. Trò ghép từ không ghi kết quả học tập. Không đổi bài tập, không có migration.
 - **Đã kiểm tra:** 2.357 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): sửa một câu đúng bị chấm sai, một câu trùng đáp án bài tập, hai chỗ lý thuyết dễ hiểu nhầm, nhãn cho trình đọc màn hình.
