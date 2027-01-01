@@ -715,14 +715,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The test is often ___. (UNDERSTAND)",
+     "prompt": "The test is often ___, so people draw the wrong conclusions from it. (UNDERSTAND)",
      "accepted": [
       "misunderstood"
      ],
      "explanationVi": "understand → misunderstood: bị hiểu sai.",
-     "whyCorrect": "Câu hoàn chỉnh: The test is often misunderstood.",
-     "translationVi": "Bài thử nghiệm này hay bị hiểu sai.",
-     "speakEn": "The test is often misunderstood.",
+     "whyCorrect": "Câu hoàn chỉnh: The test is often misunderstood, so people draw the wrong conclusions from it.",
+     "translationVi": "Bài thử nghiệm này hay bị hiểu sai nên người ta rút ra kết luận sai từ nó.",
+     "speakEn": "The test is often misunderstood, so people draw the wrong conclusions from it.",
      "vocabulary": [
       {
        "term": "misunderstood",
@@ -1110,14 +1110,14 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về con heo đất bị đập vỡ và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Made of: làm bằng.\n• Used to V: trước kia thường.\n• Have sth left: còn lại.\n• May have V3: có lẽ đã.\n• Be fond of.\n• Get out: lấy ra.\n• Think twice: nghĩ kĩ.\n• More than.",
-   "passage": "Nobody really knows why we put our coins into a pig. The best explanation begins with a kind of clay. In the Middle Ages people in England kept their money in jars made (1) ___ cheap orange clay, which was called “pygg”. The jar (2) ___ to stand in the kitchen, and a good housewife dropped a coin into it whenever she had one (3) ___. The word was forgotten in time. Some potter who was asked for a pygg jar (4) ___ have made one in the shape of an animal. Language historians are not so sure about the story, but children (5) ___ fond of it.\n\nThe first pigs had no hole in the stomach. There was only one way to get the money (6) ___, and it needed a hammer. Economists find this interesting. People who have to break something think (7) ___ before they do it. In some villages in Kenya researchers gave farmers a small metal box with a lock and a key. That was all. A year later the families with a box had saved much more (8) ___ the others. “I still had the key,” one woman said. “But I would have had to look at myself opening it.”",
-   "passageVi": "Chẳng ai thật sự biết vì sao ta bỏ tiền xu vào con heo. Lời giải thích hay nhất bắt đầu từ một loại đất sét. Thời Trung cổ, người Anh cất tiền trong những cái hũ làm (1) bằng đất sét cam rẻ tiền gọi là “pygg”. Cái hũ (2) thường đứng trong bếp, và bà nội trợ đảm đang thả vào đó một đồng xu mỗi khi (3) còn dư. Dần dần từ ấy bị quên. Một người thợ gốm nào đó, khi được đặt làm hũ pygg, (4) có lẽ đã làm một cái hình con vật. Các nhà sử học ngôn ngữ không chắc lắm về câu chuyện, nhưng trẻ con (5) rất thích nó.\n\nNhững con heo đầu tiên không có lỗ dưới bụng. Chỉ có một cách lấy tiền (6) ra, và cần đến cái búa. Các nhà kinh tế thấy điều này thú vị. Người phải đập vỡ thứ gì đó sẽ nghĩ (7) hai lần trước khi làm. Ở vài ngôi làng tại Kenya, các nhà nghiên cứu phát cho nông dân một hộp kim loại nhỏ có khóa và chìa. Chỉ thế thôi. Một năm sau, những gia đình có hộp để dành được nhiều hơn hẳn (8) so với những gia đình khác. “Tôi vẫn có chìa khóa,” một phụ nữ nói. “Nhưng tôi sẽ phải nhìn chính mình mở nó ra.”",
+   "passage": "Nobody really knows why we put our coins into a pig. The best-known story begins with a kind of clay. In the Middle Ages, it says, people in England kept their money in jars made (1) ___ cheap orange clay, which was called “pygg”. The jar (2) ___ to stand in the kitchen, and a good housewife dropped a coin into it whenever she had one (3) ___. The word was forgotten in time. Some potter who was asked for a pygg jar (4) ___ have made one in the shape of an animal. Language historians have found no trace of such a clay and do not believe the story, but children (5) ___ fond of it.\n\nThe first pigs had no hole in the stomach. There was only one way to get the money (6) ___, and it needed a hammer. Economists find this interesting. People who have to break something think (7) ___ before they do it. In some villages in Kenya researchers gave people a small metal box with a lock and a key. That was all. A year later those with a box had put aside much more for their health (8) ___ the others. They still had the key, of course. But perhaps nobody likes to watch themselves opening the box.",
+   "passageVi": "Chẳng ai thật sự biết vì sao ta bỏ tiền xu vào con heo. Câu chuyện được biết đến nhiều nhất bắt đầu từ một loại đất sét. Chuyện kể rằng thời Trung cổ, người Anh cất tiền trong những cái hũ làm (1) bằng đất sét cam rẻ tiền gọi là “pygg”. Cái hũ (2) thường đứng trong bếp, và bà nội trợ đảm đang thả vào đó một đồng xu mỗi khi (3) còn dư. Dần dần từ ấy bị quên. Một người thợ gốm nào đó, khi được đặt làm hũ pygg, (4) có lẽ đã làm một cái hình con vật. Các nhà sử học ngôn ngữ không tìm thấy dấu vết nào của loại đất sét ấy và không tin câu chuyện, nhưng trẻ con (5) rất thích nó.\n\nNhững con heo đầu tiên không có lỗ dưới bụng. Chỉ có một cách lấy tiền (6) ra, và cần đến cái búa. Các nhà kinh tế thấy điều này thú vị. Người phải đập vỡ thứ gì đó sẽ nghĩ (7) hai lần trước khi làm. Ở vài ngôi làng tại Kenya, các nhà nghiên cứu phát cho người dân một hộp kim loại nhỏ có khóa và chìa. Chỉ thế thôi. Một năm sau, những người có hộp để dành được cho sức khỏe nhiều hơn hẳn (8) so với những người khác. Dĩ nhiên họ vẫn có chìa khóa. Nhưng có lẽ chẳng ai thích nhìn chính mình mở chiếc hộp ra.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (1): In the Middle Ages people in England kept their money in jars made ___ cheap orange clay, which was called “pygg”.",
+     "prompt": "Chỗ trống (1): In the Middle Ages, it says, people in England kept their money in jars made ___ cheap orange clay, which was called “pygg”.",
      "options": [
       "by",
       "of",
@@ -1126,7 +1126,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "Made of: làm bằng.",
-     "whyCorrect": "Câu hoàn chỉnh: In the Middle Ages people in England kept their money in jars made of cheap orange clay, which was called “pygg”.",
+     "whyCorrect": "Câu hoàn chỉnh: In the Middle Ages, it says, people in England kept their money in jars made of cheap orange clay, which was called “pygg”.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1141,8 +1141,8 @@
        "why": "Sai cấu trúc."
       }
      ],
-     "translationVi": "Thời Trung cổ, người Anh cất tiền trong những cái hũ làm bằng đất sét cam rẻ tiền gọi là “pygg”.",
-     "speakEn": "In the Middle Ages people in England kept their money in jars made of cheap orange clay, which was called “pygg”."
+     "translationVi": "Chuyện kể rằng thời Trung cổ, người Anh cất tiền trong những cái hũ làm bằng đất sét cam rẻ tiền gọi là “pygg”.",
+     "speakEn": "In the Middle Ages, it says, people in England kept their money in jars made of cheap orange clay, which was called “pygg”."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1241,7 +1241,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (5): Language historians are not so sure about the story, but children ___ fond of it.",
+     "prompt": "Chỗ trống (5): Language historians have found no trace of such a clay and do not believe the story, but children ___ fond of it.",
      "options": [
       "have",
       "are",
@@ -1250,7 +1250,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "Be fond of.",
-     "whyCorrect": "Câu hoàn chỉnh: Language historians are not so sure about the story, but children are fond of it.",
+     "whyCorrect": "Câu hoàn chỉnh: Language historians have found no trace of such a clay and do not believe the story, but children are fond of it.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1265,8 +1265,8 @@
        "why": "Sai trợ động từ."
       }
      ],
-     "translationVi": "Các nhà sử học ngôn ngữ không chắc lắm về câu chuyện, nhưng trẻ con rất thích nó.",
-     "speakEn": "Language historians are not so sure about the story, but children are fond of it."
+     "translationVi": "Các nhà sử học ngôn ngữ không tìm thấy dấu vết nào của loại đất sét ấy và không tin câu chuyện, nhưng trẻ con rất thích nó.",
+     "speakEn": "Language historians have found no trace of such a clay and do not believe the story, but children are fond of it."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1334,7 +1334,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (8): A year later the families with a box had saved much more ___ the others.",
+     "prompt": "Chỗ trống (8): A year later those with a box had put aside much more for their health ___ the others.",
      "options": [
       "as",
       "that",
@@ -1343,7 +1343,7 @@
      ],
      "correctIndex": 2,
      "explanationVi": "More than.",
-     "whyCorrect": "Câu hoàn chỉnh: A year later the families with a box had saved much more than the others.",
+     "whyCorrect": "Câu hoàn chỉnh: A year later those with a box had put aside much more for their health than the others.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1358,8 +1358,8 @@
        "why": "Sai từ nối."
       }
      ],
-     "translationVi": "Một năm sau, những gia đình có hộp để dành được nhiều hơn hẳn so với những gia đình khác.",
-     "speakEn": "A year later the families with a box had saved much more than the others."
+     "translationVi": "Một năm sau, những người có hộp để dành được cho sức khỏe nhiều hơn hẳn so với những người khác.",
+     "speakEn": "A year later those with a box had put aside much more for their health than the others."
     }
    ]
   },

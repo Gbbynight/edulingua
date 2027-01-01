@@ -341,7 +341,7 @@
       "had given",
       "has given",
       "gives",
-      "was giving"
+      "has been giving"
      ],
      "correctIndex": 0,
      "explanationVi": "By the end of + mốc quá khứ → had V3.",
@@ -357,7 +357,7 @@
       },
       {
        "index": 3,
-       "why": "Việc đã hoàn thành trước mốc."
+       "why": "Mốc quá khứ không dùng has been."
       }
      ],
      "translationVi": "Đến cuối tháng ấy anh đã cho kẹo hơn một trăm đứa trẻ.",
@@ -1416,10 +1416,10 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (7): Nicholas said that the ride was smoother than ___ he had made with a modern parachute.",
      "options": [
-      "some",
-      "every of",
+      "every",
+      "much",
       "any",
-      "all"
+      "none"
      ],
      "correctIndex": 2,
      "explanationVi": "So sánh hơn + any: bất kì.",
@@ -1427,15 +1427,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Sai nghĩa."
+       "why": "Every cần danh từ theo sau."
       },
       {
        "index": 1,
-       "why": "Thừa of."
+       "why": "Much chỉ thứ không đếm được."
       },
       {
        "index": 3,
-       "why": "All cần danh từ số nhiều."
+       "why": "None mang nghĩa phủ định."
       }
      ],
      "translationVi": "Nicholas nói chuyến bay êm hơn bất kì chuyến nào ông từng nhảy bằng dù hiện đại.",

@@ -338,7 +338,7 @@
      "prompt": "I don't mind ___ you do, as long as you tell me the truth.",
      "options": [
       "what",
-      "that",
+      "that what",
       "which one of",
       "whose"
      ],
@@ -348,7 +348,7 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "That không làm tân ngữ cho do."
+       "why": "Thừa that."
       },
       {
        "index": 2,

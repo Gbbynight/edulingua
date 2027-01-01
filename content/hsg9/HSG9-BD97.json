@@ -276,7 +276,7 @@
      "section": "Ngữ pháp",
      "skill": "Grammar",
      "type": "MCQ",
-     "prompt": "The patients got better, although the pill they ___ contained nothing but sugar.",
+     "prompt": "The patients got better, although the pill they ___ contained only sugar.",
      "options": [
       "had given",
       "have been given",
@@ -285,7 +285,7 @@
      ],
      "correctIndex": 2,
      "explanationVi": "Quá khứ hoàn thành bị động.",
-     "whyCorrect": "Đáp án đúng là “had been given”: The patients got better, although the pill they had been given contained nothing but sugar.",
+     "whyCorrect": "Đáp án đúng là “had been given”: The patients got better, although the pill they had been given contained only sugar.",
      "wrongOptions": [
       {
        "index": 0,
@@ -301,7 +301,7 @@
       }
      ],
      "translationVi": "Các bệnh nhân khỏe lên, dù viên thuốc họ được cho chỉ toàn đường.",
-     "speakEn": "The patients got better, although the pill they had been given contained nothing but sugar."
+     "speakEn": "The patients got better, although the pill they had been given contained only sugar."
     },
     {
      "section": "Ngữ pháp",
@@ -818,39 +818,39 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "Each of the patients [were] told the truth about the pills.",
+     "prompt": "Each of the patients [were] given a bottle of pills.",
      "accepted": [
       "was",
-      "was told",
-      "was told the truth",
-      "was told the truth about",
-      "was told the truth about the pills",
+      "was given",
+      "was given a bottle",
+      "was given a bottle of",
+      "was given a bottle of pills",
       "patients was",
-      "patients was told",
-      "patients was told the truth",
-      "patients was told the truth about",
-      "patients was told the truth about the pills",
+      "patients was given",
+      "patients was given a bottle",
+      "patients was given a bottle of",
+      "patients was given a bottle of pills",
       "the patients was",
-      "the patients was told",
-      "the patients was told the truth",
-      "the patients was told the truth about",
-      "the patients was told the truth about the pills",
+      "the patients was given",
+      "the patients was given a bottle",
+      "the patients was given a bottle of",
+      "the patients was given a bottle of pills",
       "of the patients was",
-      "of the patients was told",
-      "of the patients was told the truth",
-      "of the patients was told the truth about",
-      "of the patients was told the truth about the pills",
+      "of the patients was given",
+      "of the patients was given a bottle",
+      "of the patients was given a bottle of",
+      "of the patients was given a bottle of pills",
       "Each of the patients was",
-      "Each of the patients was told",
-      "Each of the patients was told the truth",
-      "Each of the patients was told the truth about",
-      "Each of the patients was told the truth about the pills",
-      "Each of the patients was told the truth about the pills."
+      "Each of the patients was given",
+      "Each of the patients was given a bottle",
+      "Each of the patients was given a bottle of",
+      "Each of the patients was given a bottle of pills",
+      "Each of the patients was given a bottle of pills."
      ],
      "explanationVi": "Each of + động từ số ít.",
-     "whyCorrect": "Sửa: were → was. Câu đúng: Each of the patients was told the truth about the pills.",
-     "translationVi": "Mỗi bệnh nhân đều được nói thật về những viên thuốc.",
-     "speakEn": "Each of the patients was told the truth about the pills."
+     "whyCorrect": "Sửa: were → was. Câu đúng: Each of the patients was given a bottle of pills.",
+     "translationVi": "Mỗi bệnh nhân đều được đưa một lọ thuốc.",
+     "speakEn": "Each of the patients was given a bottle of pills."
     },
     {
      "section": "Sửa lỗi",
@@ -1454,8 +1454,8 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về viên thuốc chẳng chứa gì và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• were always a little ashamed of it.\n• an injection of salt water beats them all.\n• were told that there was no medicine in it.\n• they do not mend a broken leg.\n• Somebody listened, somebody cared.",
-   "passage": "Imagine two pills. They look the same. In one there is a medicine against headaches, and in the other there is only sugar. A doctor in a white coat gives you the second one, tells you that it is strong, and writes something on a card. Half an hour later your head is better. This is called the placebo effect, from a Latin word meaning “I shall please”. Doctors have known about it for centuries, and were always a little ashamed of it.\n\nIt follows strange rules. Four sugar pills help more than two. Large ones work better than small ones, and an injection of salt water beats them all. A pill from an expensive-looking box is stronger than the same pill from a cheap one. There is a dark side, too. If you tell people that a harmless tablet may make them feel sick, some of them will feel sick.\n\nNobody doubted that the trick depended on a lie. You could not possibly tell the patient. In 2010 Ted Kaptchuk, a professor at Harvard, did just that. He had eighty people with stomach trouble. Half of them got nothing. The others were given a bottle with the word PLACEBO on it in large letters, and were told that there was no medicine in it, but that they should take the pills twice a day. After three weeks the second group felt clearly better. One woman asked him where she could buy more.\n\nIt is important to say what placebos cannot do. They do not make a tumour smaller, and they do not mend a broken leg. They seem to work on what we feel: pain, tiredness, a nervous stomach. Kaptchuk does not think that it has much to do with the sugar. Somebody listened, somebody cared, and somebody said, “Come back in three weeks.” He believes that this is a part of medicine, too, and the only part that has no price.",
-   "passageVi": "Hãy tưởng tượng hai viên thuốc. Trông chúng giống hệt nhau. Một viên chứa thuốc trị đau đầu, viên kia chỉ có đường. Một bác sĩ áo trắng đưa bạn viên thứ hai, bảo rằng thuốc này mạnh, và ghi gì đó lên tấm thẻ. Nửa tiếng sau đầu bạn đỡ đau. Đó gọi là hiệu ứng giả dược, tiếng Anh là placebo, từ một từ La-tinh nghĩa là “tôi sẽ làm vừa lòng”. Các bác sĩ biết chuyện này hàng thế kỉ nay, và luôn hơi xấu hổ về nó.\n\nNó tuân theo những quy luật lạ lùng. Bốn viên đường có ích hơn hai viên. Viên to hiệu quả hơn viên nhỏ, và một mũi tiêm nước muối thì hơn tất cả. Viên thuốc từ chiếc hộp trông đắt tiền mạnh hơn chính viên ấy từ chiếc hộp rẻ. Nó cũng có mặt tối. Nếu bạn bảo người ta rằng một viên thuốc vô hại có thể làm họ buồn nôn, vài người sẽ buồn nôn.\n\nKhông ai nghi ngờ rằng mẹo này dựa trên một lời nói dối. Không thể nào nói cho bệnh nhân biết được. Năm 2010, Ted Kaptchuk, giáo sư ở Harvard, làm đúng điều đó. Ông có tám mươi người bị rối loạn tiêu hóa. Một nửa không được gì. Những người còn lại được đưa một cái lọ ghi chữ GIẢ DƯỢC to tướng, và được cho biết trong đó không có thuốc, nhưng họ nên uống mỗi ngày hai lần. Sau ba tuần, nhóm thứ hai thấy khá hơn rõ rệt. Một phụ nữ hỏi ông mua thêm ở đâu.\n\nCần phải nói rõ giả dược không làm được gì. Chúng không làm khối u nhỏ đi, và không chữa lành cái chân gãy. Chúng dường như tác động lên những gì ta cảm thấy: cơn đau, sự mệt mỏi, cái dạ dày căng thẳng. Kaptchuk không nghĩ chuyện đó liên quan nhiều đến đường. Có người đã lắng nghe, có người quan tâm, và có người nói: “Ba tuần nữa quay lại nhé.” Ông tin đó cũng là một phần của y học, và là phần duy nhất không có giá tiền.",
+   "passage": "Imagine two pills. They look the same. In one there is a medicine against headaches, and in the other there is only sugar. A doctor in a white coat gives you the second one, tells you that it is strong, and writes something on a card. Half an hour later your head is better. This is called the placebo effect, from a Latin word meaning “I shall please”. Doctors have known about it for centuries, and were always a little ashamed of it.\n\nIt follows strange rules. Four sugar pills help more than two. Large ones work better than small ones, and an injection of salt water beats them all. A pill from an expensive-looking box is stronger than the same pill from a cheap one. There is a dark side, too. If you tell people that a harmless tablet may make them feel sick, some of them will feel sick.\n\nNobody doubted that the trick depended on a lie. You could not possibly tell the patient. In 2010 Ted Kaptchuk, a professor at Harvard, did just that. He had eighty people with stomach trouble. Half of them got nothing. The others were given a bottle with the word PLACEBO on it in large letters, and were told that there was no medicine in it, but that they should take the pills twice a day. After three weeks the second group felt clearly better. One woman even asked if she could have more.\n\nIt is important to say what placebos cannot do. They do not make a tumour smaller, and they do not mend a broken leg. They seem to work on what we feel: pain, tiredness, a nervous stomach. Kaptchuk does not think that it has much to do with the sugar. Somebody listened, somebody cared, and somebody said, “Come back in three weeks.” He believes that this is a part of medicine, too, and the only part that has no price.",
+   "passageVi": "Hãy tưởng tượng hai viên thuốc. Trông chúng giống hệt nhau. Một viên chứa thuốc trị đau đầu, viên kia chỉ có đường. Một bác sĩ áo trắng đưa bạn viên thứ hai, bảo rằng thuốc này mạnh, và ghi gì đó lên tấm thẻ. Nửa tiếng sau đầu bạn đỡ đau. Đó gọi là hiệu ứng giả dược, tiếng Anh là placebo, từ một từ La-tinh nghĩa là “tôi sẽ làm vừa lòng”. Các bác sĩ biết chuyện này hàng thế kỉ nay, và luôn hơi xấu hổ về nó.\n\nNó tuân theo những quy luật lạ lùng. Bốn viên đường có ích hơn hai viên. Viên to hiệu quả hơn viên nhỏ, và một mũi tiêm nước muối thì hơn tất cả. Viên thuốc từ chiếc hộp trông đắt tiền mạnh hơn chính viên ấy từ chiếc hộp rẻ. Nó cũng có mặt tối. Nếu bạn bảo người ta rằng một viên thuốc vô hại có thể làm họ buồn nôn, vài người sẽ buồn nôn.\n\nKhông ai nghi ngờ rằng mẹo này dựa trên một lời nói dối. Không thể nào nói cho bệnh nhân biết được. Năm 2010, Ted Kaptchuk, giáo sư ở Harvard, làm đúng điều đó. Ông có tám mươi người bị rối loạn tiêu hóa. Một nửa không được gì. Những người còn lại được đưa một cái lọ ghi chữ GIẢ DƯỢC to tướng, và được cho biết trong đó không có thuốc, nhưng họ nên uống mỗi ngày hai lần. Sau ba tuần, nhóm thứ hai thấy khá hơn rõ rệt. Một phụ nữ thậm chí còn hỏi xin thêm.\n\nCần phải nói rõ giả dược không làm được gì. Chúng không làm khối u nhỏ đi, và không chữa lành cái chân gãy. Chúng dường như tác động lên những gì ta cảm thấy: cơn đau, sự mệt mỏi, cái dạ dày căng thẳng. Kaptchuk không nghĩ chuyện đó liên quan nhiều đến đường. Có người đã lắng nghe, có người quan tâm, và có người nói: “Ba tuần nữa quay lại nhé.” Ông tin đó cũng là một phần của y học, và là phần duy nhất không có giá tiền.",
    "questions": [
     {
      "section": "Đọc hiểu",

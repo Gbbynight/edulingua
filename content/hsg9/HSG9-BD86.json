@@ -469,7 +469,7 @@
      "options": [
       "have been opened",
       "be opening",
-      "have opened",
+      "have being opened",
       "has been opened"
      ],
      "correctIndex": 0,
@@ -482,7 +482,7 @@
       },
       {
        "index": 2,
-       "why": "Cần bị động."
+       "why": "Sai dạng."
       },
       {
        "index": 3,
@@ -827,7 +827,7 @@
      "section": "Sửa lỗi",
      "skill": "Grammar",
      "type": "TEXT",
-     "prompt": "The factory produces more wheels than any other [companies] in the world.",
+     "prompt": "The firm produces more wheels than any other [companies] in the world.",
      "accepted": [
       "company",
       "company in",
@@ -850,18 +850,18 @@
       "produces more wheels than any other company",
       "produces more wheels than any other company in",
       "produces more wheels than any other company in the world",
-      "factory produces more wheels than any other company",
-      "factory produces more wheels than any other company in",
-      "factory produces more wheels than any other company in the world",
-      "The factory produces more wheels than any other company",
-      "The factory produces more wheels than any other company in",
-      "The factory produces more wheels than any other company in the world",
-      "The factory produces more wheels than any other company in the world."
+      "firm produces more wheels than any other company",
+      "firm produces more wheels than any other company in",
+      "firm produces more wheels than any other company in the world",
+      "The firm produces more wheels than any other company",
+      "The firm produces more wheels than any other company in",
+      "The firm produces more wheels than any other company in the world",
+      "The firm produces more wheels than any other company in the world."
      ],
      "explanationVi": "any other + danh từ số ít.",
-     "whyCorrect": "Sửa: companies → company. Câu đúng: The factory produces more wheels than any other company in the world.",
-     "translationVi": "Nhà máy sản xuất nhiều bánh xe hơn bất kì công ti nào khác trên thế giới.",
-     "speakEn": "The factory produces more wheels than any other company in the world."
+     "whyCorrect": "Sửa: companies → company. Câu đúng: The firm produces more wheels than any other company in the world.",
+     "translationVi": "Hãng này sản xuất nhiều bánh xe hơn bất kì công ti nào khác trên thế giới.",
+     "speakEn": "The firm produces more wheels than any other company in the world."
     },
     {
      "section": "Sửa lỗi",
@@ -1107,8 +1107,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về những con vịt đồ chơi trôi trên đại dương và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Be to blame: có lỗi.\n• Apart from: ngoại trừ.\n• Of which: trong số đó.\n• On a grand scale.\n• Let sb know: báo cho biết.\n• Than expected: hơn dự kiến.\n• Freeze into: đóng băng vào.\n• Provided (that): miễn là.",
-   "passage": "In January 1992 a ship was crossing the Pacific in a storm when twelve containers fell into the sea. One of them broke open, and out came 28,800 plastic bath toys: yellow ducks, red beavers, blue turtles and green frogs. Nobody was (1) ___. Nobody was very worried, either, (2) ___ a few children who waited for their ducks.\n\nTen months later the first ones arrived on a beach in Alaska. Curtis Ebbesmeyer, who studied currents, was delighted. When scientists want to follow the movement of the sea, they usually throw in about a thousand bottles, of (3) ___ perhaps twenty are ever seen again. Now somebody had done the experiment for him (4) ___ a grand scale. He asked people who walked along beaches to (5) ___ about every duck. They wrote from Alaska, from Japan and from Hawaii. Some of the toys had travelled round the North Pacific in three years, which was faster than (6) ___. Others had been frozen (7) ___ the Arctic ice.\n\nThe sun took their colour away. The yellow ducks are white now, and so are the red beavers, but the green frogs are still green. Collectors will pay a hundred dollars for a duck, (8) ___ it has been round the world.",
-   "passageVi": "Tháng Giêng năm 1992, một con tàu đang vượt Thái Bình Dương trong cơn bão thì mười hai thùng hàng rơi xuống biển. Một thùng vỡ toang, và 28.800 món đồ chơi nhựa dùng khi tắm ùa ra: vịt vàng, hải ly đỏ, rùa xanh dương và ếch xanh lá. Chẳng ai (1) có lỗi. Cũng chẳng ai lo lắng lắm, (2) ngoại trừ vài đứa trẻ đang đợi con vịt của mình.\n\nMười tháng sau, những con đầu tiên dạt vào một bãi biển ở Alaska. Curtis Ebbesmeyer, người nghiên cứu hải lưu, mừng rỡ. Khi muốn theo dõi chuyển động của biển, các nhà khoa học thường thả khoảng một nghìn cái chai, (3) trong số đó có lẽ hai mươi chiếc được nhìn thấy lại. Nay có người đã làm thí nghiệm hộ ông (4) ở quy mô lớn. Ông nhờ những người đi dạo trên bãi biển (5) báo cho ông biết về từng con vịt. Họ viết thư từ Alaska, từ Nhật Bản và từ Hawaii. Vài món đồ chơi đã đi vòng quanh Bắc Thái Bình Dương trong ba năm, nhanh hơn (6) dự kiến. Những con khác bị đóng băng (7) vào lớp băng Bắc Cực.\n\nMặt trời lấy mất màu của chúng. Những con vịt vàng giờ đã trắng, hải ly đỏ cũng vậy, nhưng ếch xanh vẫn xanh. Người sưu tầm sẵn lòng trả một trăm đô la cho một con vịt, (8) miễn là nó đã đi vòng quanh thế giới.",
+   "passage": "In January 1992 a ship was crossing the Pacific in a storm when twelve containers fell into the sea. One of them broke open, and out came 28,800 plastic bath toys: yellow ducks, red beavers, blue turtles and green frogs. Nobody was (1) ___. Nobody was very worried, either, (2) ___ a few children who waited for their ducks.\n\nTen months later the first ones arrived on a beach in Alaska. Curtis Ebbesmeyer, who studied currents, was delighted. When scientists want to follow the movement of the sea, they usually throw in about a thousand bottles, of (3) ___ perhaps twenty are ever seen again. Now somebody had done the experiment for him (4) ___ a grand scale. He asked people who walked along beaches to (5) ___ about every duck. They wrote from Alaska, from Japan and from Hawaii. Some of the toys had travelled round the North Pacific in three years, which was faster than (6) ___. Others had been frozen (7) ___ the Arctic ice.\n\nThe sun took their colour away. The yellow ducks are white now, and so are the red beavers, but the green frogs are still green. In 2003 the toy company offered a hundred dollars for a duck, (8) ___ it was found on an Atlantic coast.",
+   "passageVi": "Tháng Giêng năm 1992, một con tàu đang vượt Thái Bình Dương trong cơn bão thì mười hai thùng hàng rơi xuống biển. Một thùng vỡ toang, và 28.800 món đồ chơi nhựa dùng khi tắm ùa ra: vịt vàng, hải ly đỏ, rùa xanh dương và ếch xanh lá. Chẳng ai (1) có lỗi. Cũng chẳng ai lo lắng lắm, (2) ngoại trừ vài đứa trẻ đang đợi con vịt của mình.\n\nMười tháng sau, những con đầu tiên dạt vào một bãi biển ở Alaska. Curtis Ebbesmeyer, người nghiên cứu hải lưu, mừng rỡ. Khi muốn theo dõi chuyển động của biển, các nhà khoa học thường thả khoảng một nghìn cái chai, (3) trong số đó có lẽ hai mươi chiếc được nhìn thấy lại. Nay có người đã làm thí nghiệm hộ ông (4) ở quy mô lớn. Ông nhờ những người đi dạo trên bãi biển (5) báo cho ông biết về từng con vịt. Họ viết thư từ Alaska, từ Nhật Bản và từ Hawaii. Vài món đồ chơi đã đi vòng quanh Bắc Thái Bình Dương trong ba năm, nhanh hơn (6) dự kiến. Những con khác bị đóng băng (7) vào lớp băng Bắc Cực.\n\nMặt trời lấy mất màu của chúng. Những con vịt vàng giờ đã trắng, hải ly đỏ cũng vậy, nhưng ếch xanh vẫn xanh. Năm 2003, công ti đồ chơi treo thưởng một trăm đô la cho một con vịt, (8) miễn là nó được tìm thấy ở bờ Đại Tây Dương.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1331,7 +1331,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (8): Collectors will pay a hundred dollars for a duck, ___ it has been round the world.",
+     "prompt": "Chỗ trống (8): In 2003 the toy company offered a hundred dollars for a duck, ___ it was found on an Atlantic coast.",
      "options": [
       "provided",
       "even",
@@ -1340,7 +1340,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "Provided (that): miễn là.",
-     "whyCorrect": "Câu hoàn chỉnh: Collectors will pay a hundred dollars for a duck, provided it has been round the world.",
+     "whyCorrect": "Câu hoàn chỉnh: In 2003 the toy company offered a hundred dollars for a duck, provided it was found on an Atlantic coast.",
      "wrongOptions": [
       {
        "index": 1,
@@ -1355,8 +1355,8 @@
        "why": "Trái nghĩa."
       }
      ],
-     "translationVi": "Người sưu tầm sẵn lòng trả một trăm đô la cho một con vịt, miễn là nó đã đi vòng quanh thế giới.",
-     "speakEn": "Collectors will pay a hundred dollars for a duck, provided it has been round the world."
+     "translationVi": "Năm 2003, công ti đồ chơi treo thưởng một trăm đô la cho một con vịt, miễn là nó được tìm thấy ở bờ Đại Tây Dương.",
+     "speakEn": "In 2003 the toy company offered a hundred dollars for a duck, provided it was found on an Atlantic coast."
     }
    ]
   },
@@ -1365,8 +1365,8 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về viên gạch nhựa và con vịt gỗ và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• nobody could afford a new house, or even a new chair.\n• I've saved us money today, Father.\n• He told him to go back to the station, fetch the box, and give each duck its third coat of paint.\n• what you built with them fell apart.\n• It may just be the third coat of paint.",
-   "passage": "Ole Kirk Christiansen was a carpenter in Billund, a village in the flat middle of Denmark. In the early 1930s nobody could afford a new house, or even a new chair. So he used his wood for smaller things: ironing boards, cars, and a duck on wheels that opened and closed its beak. He called his firm LEGO, from two Danish words that mean “play well”.\n\nHis son Godtfred helped him. One evening the boy came home from the station, where he had sent off a box of wooden ducks. He was in an excellent mood. “I've saved us money today, Father,” he said. He explained that he had painted the ducks twice instead of three times, and that no one would ever see the difference. His father did not praise him. He told him to go back to the station, fetch the box, and give each duck its third coat of paint, alone, even if it took all night. It did. The son never forgot it. Later he cut his father's motto into a piece of wood and hung it on the wall: “Only the best is good enough.”\n\nAfter the war they bought a machine for making things out of plastic, which cost more than they earned in a year. Shopkeepers shook their heads. A toy had to be made of wood. The first plastic bricks sold badly, and they had another fault: what you built with them fell apart. It was Godtfred, now a man of thirty-seven, who found the answer in 1958. He put small tubes inside. The bricks held together, and a child could still pull them apart.\n\nTwo years later the wooden toys were destroyed in a fire, and the family decided not to start again with them. The bricks were enough. Six of them, with eight studs each, can be put together in more than nine hundred million ways. And one that was made in 1958 still fits one from this morning. People call it clever design. It may just be the third coat of paint.",
-   "passageVi": "Ole Kirk Christiansen là thợ mộc ở Billund, một ngôi làng giữa vùng đồng bằng Đan Mạch. Đầu những năm 1930, chẳng ai đủ tiền xây nhà mới, hay thậm chí mua ghế mới. Thế là ông dùng gỗ làm những thứ nhỏ hơn: bàn để là quần áo, ô tô, và một con vịt có bánh xe biết há mỏ ngậm mỏ. Ông đặt tên hãng là LEGO, từ hai từ tiếng Đan Mạch nghĩa là “chơi vui”.\n\nCon trai ông, Godtfred, phụ giúp ông. Một tối, cậu từ ga về nhà, nơi cậu vừa gửi đi một thùng vịt gỗ. Cậu đang rất phấn khởi. “Hôm nay con tiết kiệm tiền cho nhà mình đấy, bố ạ,” cậu nói. Cậu giải thích rằng mình sơn vịt hai lần thay vì ba lần, và sẽ chẳng ai thấy khác biệt. Bố cậu không khen. Ông bảo cậu quay lại ga, lấy thùng hàng về, và sơn cho từng con vịt lớp thứ ba, một mình, dù có mất cả đêm. Mất cả đêm thật. Cậu con trai không bao giờ quên. Về sau ông khắc phương châm của bố vào một mảnh gỗ và treo lên tường: “Chỉ có tốt nhất mới là đủ tốt.”\n\nSau chiến tranh, họ mua một chiếc máy làm đồ nhựa, đắt hơn số tiền họ kiếm được trong một năm. Các chủ cửa hàng lắc đầu. Đồ chơi thì phải bằng gỗ. Những viên gạch nhựa đầu tiên bán ế, và chúng còn một khuyết điểm nữa: thứ gì dựng lên cũng đổ sụp. Chính Godtfred, lúc này đã ba mươi bảy tuổi, tìm ra lời giải năm 1958. Ông đặt những ống nhỏ bên trong. Các viên gạch bám chặt vào nhau, mà trẻ con vẫn tháo ra được.\n\nHai năm sau, đồ chơi gỗ bị thiêu rụi trong một vụ cháy, và gia đình quyết định không làm lại chúng nữa. Gạch là đủ. Sáu viên, mỗi viên tám núm, có thể ghép với nhau theo hơn chín trăm triệu cách. Và một viên làm năm 1958 vẫn khớp với viên vừa làm sáng nay. Người ta gọi đó là thiết kế thông minh. Có lẽ đó chỉ là lớp sơn thứ ba.",
+   "passage": "Ole Kirk Christiansen was a carpenter in Billund, a village in the flat middle of Denmark. In the early 1930s nobody could afford a new house, or even a new chair. So he used his wood for smaller things: ironing boards, cars, and a duck on wheels that opened and closed its beak. He called his firm LEGO, from two Danish words that mean “play well”.\n\nHis son Godtfred helped him. One evening the boy came home from the station, where he had sent off a box of wooden ducks. He was in an excellent mood. “I've saved us money today, Father,” he said. He explained that he had painted the ducks twice instead of three times, and that no one would ever see the difference. His father did not praise him. He told him to go back to the station, fetch the box, and give each duck its third coat of paint, alone, even if it took all night. It did. The son never forgot it. Later he cut his father's motto into a piece of wood and hung it on the wall: “Only the best is good enough.”\n\nAfter the war they bought a machine for making things out of plastic, which cost a great deal of money. Shopkeepers shook their heads. A toy had to be made of wood. The first plastic bricks sold badly, and they had another fault: what you built with them fell apart. It was Godtfred, now a man of thirty-seven, who found the answer in 1958. He put small tubes inside. The bricks held together, and a child could still pull them apart.\n\nTwo years later the wooden toys were destroyed in a fire, and the family decided not to start again with them. The bricks were enough. Six of them, with eight studs each, can be put together in more than nine hundred million ways. And one that was made in 1958 still fits one from this morning. People call it clever design. It may just be the third coat of paint.",
+   "passageVi": "Ole Kirk Christiansen là thợ mộc ở Billund, một ngôi làng giữa vùng đồng bằng Đan Mạch. Đầu những năm 1930, chẳng ai đủ tiền xây nhà mới, hay thậm chí mua ghế mới. Thế là ông dùng gỗ làm những thứ nhỏ hơn: bàn để là quần áo, ô tô, và một con vịt có bánh xe biết há mỏ ngậm mỏ. Ông đặt tên hãng là LEGO, từ hai từ tiếng Đan Mạch nghĩa là “chơi vui”.\n\nCon trai ông, Godtfred, phụ giúp ông. Một tối, cậu từ ga về nhà, nơi cậu vừa gửi đi một thùng vịt gỗ. Cậu đang rất phấn khởi. “Hôm nay con tiết kiệm tiền cho nhà mình đấy, bố ạ,” cậu nói. Cậu giải thích rằng mình sơn vịt hai lần thay vì ba lần, và sẽ chẳng ai thấy khác biệt. Bố cậu không khen. Ông bảo cậu quay lại ga, lấy thùng hàng về, và sơn cho từng con vịt lớp thứ ba, một mình, dù có mất cả đêm. Mất cả đêm thật. Cậu con trai không bao giờ quên. Về sau ông khắc phương châm của bố vào một mảnh gỗ và treo lên tường: “Chỉ có tốt nhất mới là đủ tốt.”\n\nSau chiến tranh, họ mua một chiếc máy làm đồ nhựa, tốn rất nhiều tiền. Các chủ cửa hàng lắc đầu. Đồ chơi thì phải bằng gỗ. Những viên gạch nhựa đầu tiên bán ế, và chúng còn một khuyết điểm nữa: thứ gì dựng lên cũng đổ sụp. Chính Godtfred, lúc này đã ba mươi bảy tuổi, tìm ra lời giải năm 1958. Ông đặt những ống nhỏ bên trong. Các viên gạch bám chặt vào nhau, mà trẻ con vẫn tháo ra được.\n\nHai năm sau, đồ chơi gỗ bị thiêu rụi trong một vụ cháy, và gia đình quyết định không làm lại chúng nữa. Gạch là đủ. Sáu viên, mỗi viên tám núm, có thể ghép với nhau theo hơn chín trăm triệu cách. Và một viên làm năm 1958 vẫn khớp với viên vừa làm sáng nay. Người ta gọi đó là thiết kế thông minh. Có lẽ đó chỉ là lớp sơn thứ ba.",
    "questions": [
     {
      "section": "Đọc hiểu",

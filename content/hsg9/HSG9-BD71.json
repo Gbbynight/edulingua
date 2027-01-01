@@ -815,7 +815,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• everybody + động từ số ít.\n• suggest V-ing.\n• not much: không nhiều.\n• since + quá khứ đơn.\n• fewer + N số nhiều.",
+   "summaryVi": "Điểm cần nhớ:\n• everybody + động từ số ít.\n• suggest V-ing.\n• nothing much / not much / little: chẳng có gì nhiều.\n• since + quá khứ đơn.\n• fewer + N số nhiều.",
    "questions": [
     {
      "section": "Sửa lỗi",
@@ -954,8 +954,30 @@
      "type": "TEXT",
      "prompt": "I've got [no much] to tell you about my neighbours.",
      "accepted": [
-      "not much",
       "nothing much",
+      "not much",
+      "little",
+      "nothing much to",
+      "nothing much to tell",
+      "nothing much to tell you",
+      "nothing much to tell you about",
+      "nothing much to tell you about my",
+      "nothing much to tell you about my neighbours",
+      "got nothing much",
+      "got nothing much to",
+      "got nothing much to tell",
+      "got nothing much to tell you",
+      "got nothing much to tell you about",
+      "got nothing much to tell you about my",
+      "got nothing much to tell you about my neighbours",
+      "I've got nothing much",
+      "I've got nothing much to",
+      "I've got nothing much to tell",
+      "I've got nothing much to tell you",
+      "I've got nothing much to tell you about",
+      "I've got nothing much to tell you about my",
+      "I've got nothing much to tell you about my neighbours",
+      "I've got nothing much to tell you about my neighbours.",
       "not much to",
       "not much to tell",
       "not much to tell you",
@@ -977,32 +999,32 @@
       "I've got not much to tell you about my",
       "I've got not much to tell you about my neighbours",
       "I've got not much to tell you about my neighbours.",
-      "nothing much to",
-      "nothing much to tell",
-      "nothing much to tell you",
-      "nothing much to tell you about",
-      "nothing much to tell you about my",
-      "nothing much to tell you about my neighbours",
-      "got nothing much",
-      "got nothing much to",
-      "got nothing much to tell",
-      "got nothing much to tell you",
-      "got nothing much to tell you about",
-      "got nothing much to tell you about my",
-      "got nothing much to tell you about my neighbours",
-      "I've got nothing much",
-      "I've got nothing much to",
-      "I've got nothing much to tell",
-      "I've got nothing much to tell you",
-      "I've got nothing much to tell you about",
-      "I've got nothing much to tell you about my",
-      "I've got nothing much to tell you about my neighbours",
-      "I've got nothing much to tell you about my neighbours."
+      "little to",
+      "little to tell",
+      "little to tell you",
+      "little to tell you about",
+      "little to tell you about my",
+      "little to tell you about my neighbours",
+      "got little",
+      "got little to",
+      "got little to tell",
+      "got little to tell you",
+      "got little to tell you about",
+      "got little to tell you about my",
+      "got little to tell you about my neighbours",
+      "I've got little",
+      "I've got little to",
+      "I've got little to tell",
+      "I've got little to tell you",
+      "I've got little to tell you about",
+      "I've got little to tell you about my",
+      "I've got little to tell you about my neighbours",
+      "I've got little to tell you about my neighbours."
      ],
-     "explanationVi": "not much: không nhiều.",
-     "whyCorrect": "Sửa: no much → not much. Câu đúng: I've got not much to tell you about my neighbours.",
+     "explanationVi": "nothing much / not much / little: chẳng có gì nhiều.",
+     "whyCorrect": "Sửa: no much → nothing much. Câu đúng: I've got nothing much to tell you about my neighbours.",
      "translationVi": "Mình chẳng có gì nhiều để kể về hàng xóm của mình.",
-     "speakEn": "I've got not much to tell you about my neighbours."
+     "speakEn": "I've got nothing much to tell you about my neighbours."
     },
     {
      "section": "Sửa lỗi",
@@ -1152,8 +1174,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về những người giữ hải đăng cuối cùng và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Job was to V.\n• At a time: mỗi đợt.\n• Since: vì.\n• In a bad mood: đang bực bội.\n• In case + quá khứ đơn (chuyện quá khứ).\n• Answer: trả lời.\n• Since then + hiện tại hoàn thành.\n• Wave to/at sb: vẫy chào.",
-   "passage": "Until the end of the twentieth century there were still people in Britain whose job was (1) ___ a light burning in the sea. A lighthouse on a rock is no place for anyone who likes company. Three men lived in it together for two months (2) ___ a time, with one small kitchen and beds that were curved like bananas, (3) ___ the walls were round.\n\nThere were rules. You did not talk about religion or politics. If a man was in a bad (4) ___, you left him the last biscuit. One of them was always awake, and he was not allowed to read, in case he (5) ___ the lamp. Many keepers learned to knit or to build ships in bottles. One of them wrote letters to his wife in the next village by lamplight, and she (6) ___ with her bedroom curtain.\n\nThe last keepers in England went home in 1998, and since then computers (7) ___ the work. They never forget the lamp, and they do not want biscuits. But sailors say that it is not the same. You cannot wave (8) ___ a computer.",
-   "passageVi": "Đến tận cuối thế kỉ hai mươi, ở Anh vẫn còn những người có công việc là (1) giữ cho một ngọn đèn cháy sáng giữa biển. Hải đăng trên mỏm đá không phải chỗ cho người thích đông vui. Ba người đàn ông sống chung trong đó hai tháng (2) mỗi đợt, với một gian bếp nhỏ và những chiếc giường cong như quả chuối, (3) vì tường hình tròn.\n\nCó những quy tắc. Không nói chuyện tôn giáo hay chính trị. Nếu ai đó đang (4) bực bội, bạn nhường anh ta chiếc bánh quy cuối cùng. Luôn có một người thức, và người ấy không được đọc sách, phòng khi (5) quên mất ngọn đèn. Nhiều người gác đèn học đan hoặc làm thuyền trong chai. Có người viết thư cho vợ ở làng bên bằng ánh đèn, và bà (6) trả lời bằng rèm cửa phòng ngủ.\n\nNhững người gác đèn cuối cùng ở Anh về nhà năm 1998, và từ đó máy tính (7) làm công việc ấy. Chúng không bao giờ quên ngọn đèn, và chẳng đòi bánh quy. Nhưng thủy thủ nói chuyện không còn như xưa. Bạn đâu thể vẫy chào (8) một chiếc máy tính.",
+   "passage": "Until the end of the twentieth century there were still people in Britain whose job was (1) ___ a light burning in the sea. A lighthouse on a rock is no place for anyone who likes company. Three men lived in it together for two months (2) ___ a time, with one small kitchen and beds that were curved like bananas, (3) ___ the walls were round.\n\nThere were rules. You did not talk about religion or politics. If a man was in a bad (4) ___, you left him the last biscuit. One of them was always awake, and he had to be careful with books, in case he (5) ___ the lamp. Many keepers learned to knit or to build ships in bottles. It is said that one of them used a lamp to send messages to his wife in a village on the coast, and she (6) ___ with her bedroom curtain.\n\nThe last keepers in England went home in 1998, and since then computers (7) ___ the work. They never forget the lamp, and they do not want biscuits. But sailors say that it is not the same. You cannot wave (8) ___ a computer.",
+   "passageVi": "Đến tận cuối thế kỉ hai mươi, ở Anh vẫn còn những người có công việc là (1) giữ cho một ngọn đèn cháy sáng giữa biển. Hải đăng trên mỏm đá không phải chỗ cho người thích đông vui. Ba người đàn ông sống chung trong đó hai tháng (2) mỗi đợt, với một gian bếp nhỏ và những chiếc giường cong như quả chuối, (3) vì tường hình tròn.\n\nCó những quy tắc. Không nói chuyện tôn giáo hay chính trị. Nếu ai đó đang (4) bực bội, bạn nhường anh ta chiếc bánh quy cuối cùng. Luôn có một người thức, và người ấy phải dè chừng với sách vở, phòng khi (5) quên mất ngọn đèn. Nhiều người gác đèn học đan hoặc làm thuyền trong chai. Người ta kể rằng có người dùng đèn nhắn tin cho vợ ở một ngôi làng ven biển, và bà (6) trả lời bằng rèm cửa phòng ngủ.\n\nNhững người gác đèn cuối cùng ở Anh về nhà năm 1998, và từ đó máy tính (7) làm công việc ấy. Chúng không bao giờ quên ngọn đèn, và chẳng đòi bánh quy. Nhưng thủy thủ nói chuyện không còn như xưa. Bạn đâu thể vẫy chào (8) một chiếc máy tính.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1283,7 +1305,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (5): One of them was always awake, and he was not allowed to read, in case he ___ the lamp.",
+     "prompt": "Chỗ trống (5): One of them was always awake, and he had to be careful with books, in case he ___ the lamp.",
      "options": [
       "forgets",
       "will forget",
@@ -1292,7 +1314,7 @@
      ],
      "correctIndex": 2,
      "explanationVi": "In case + quá khứ đơn (chuyện quá khứ).",
-     "whyCorrect": "Câu hoàn chỉnh: One of them was always awake, and he was not allowed to read, in case he forgot the lamp.",
+     "whyCorrect": "Câu hoàn chỉnh: One of them was always awake, and he had to be careful with books, in case he forgot the lamp.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1307,14 +1329,14 @@
        "why": "Sai thì."
       }
      ],
-     "translationVi": "Luôn có một người thức, và người ấy không được đọc sách, phòng khi quên mất ngọn đèn.",
-     "speakEn": "One of them was always awake, and he was not allowed to read, in case he forgot the lamp."
+     "translationVi": "Luôn có một người thức, và người ấy phải dè chừng với sách vở, phòng khi quên mất ngọn đèn.",
+     "speakEn": "One of them was always awake, and he had to be careful with books, in case he forgot the lamp."
     },
     {
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (6): One of them wrote letters to his wife in the next village by lamplight, and she ___ with her bedroom curtain.",
+     "prompt": "Chỗ trống (6): It is said that one of them used a lamp to send messages to his wife in a village on the coast, and she ___ with her bedroom curtain.",
      "options": [
       "replied him",
       "answered",
@@ -1323,7 +1345,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "Answer: trả lời.",
-     "whyCorrect": "Câu hoàn chỉnh: One of them wrote letters to his wife in the next village by lamplight, and she answered with her bedroom curtain.",
+     "whyCorrect": "Câu hoàn chỉnh: It is said that one of them used a lamp to send messages to his wife in a village on the coast, and she answered with her bedroom curtain.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1338,8 +1360,8 @@
        "why": "Sai nghĩa."
       }
      ],
-     "translationVi": "Có người viết thư cho vợ ở làng bên bằng ánh đèn, và bà trả lời bằng rèm cửa phòng ngủ.",
-     "speakEn": "One of them wrote letters to his wife in the next village by lamplight, and she answered with her bedroom curtain."
+     "translationVi": "Người ta kể rằng có người dùng đèn nhắn tin cho vợ ở một ngôi làng ven biển, và bà trả lời bằng rèm cửa phòng ngủ.",
+     "speakEn": "It is said that one of them used a lamp to send messages to his wife in a village on the coast, and she answered with her bedroom curtain."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1410,8 +1432,8 @@
    "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc bài về thị trấn nằm trong một tòa nhà và chọn phương án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• it has a single lane.\n• The army put it up in the 1950s.\n• the children walk to it through an underground passage.\n• You cannot have a quarrel in Whittier without meeting the other person in the lift.\n• But when somebody is ill, soup arrives before the doctor.",
-   "passage": "If you want to visit Whittier in Alaska, you must first wait for the mountain to open. The only road to the town goes through a tunnel four kilometres long, and it has a single lane. Cars may drive in for a quarter of an hour, then it is the turn of the cars going out, and now and then a train has the mountain to itself. At eleven o'clock at night, in winter, the gates are locked. If you are late, you sleep in your car.\n\nOn the other side you find the sea, a harbour, a great deal of snow and one tall building. It is painted in cheerful colours, it has fourteen floors, and most of the two hundred and seventy or so inhabitants live in it. The army put it up in the 1950s. When the soldiers left, ordinary people moved in, and they never saw any reason to move out again.\n\nAlmost everything they need is under the same roof. The post office and the police are downstairs. There is a shop, a small clinic, and a church in the basement. The school stands behind the building, and the children walk to it through an underground passage, so that they can come to class in slippers while the wind outside is strong enough to knock over a lorry. In a bad winter it snows more than six metres.\n\nVisitors usually ask whether it drives people mad. Some of them, yes. You cannot have a quarrel in Whittier without meeting the other person in the lift. One teacher told a reporter that her pupils could see from their bedrooms whether the light in hers was on, and that there was no use pretending she had not yet marked their homework. But when somebody is ill, soup arrives before the doctor. And in summer, when the sun hardly sets and whales swim past the harbour, nobody would dream of living anywhere else.",
-   "passageVi": "Muốn đến thăm Whittier ở Alaska, trước hết bạn phải đợi ngọn núi mở cửa. Con đường duy nhất vào thị trấn đi qua một đường hầm dài bốn ki-lô-mét, và nó chỉ có một làn. Ô tô được chạy vào trong mười lăm phút, rồi đến lượt ô tô đi ra, và thỉnh thoảng một đoàn tàu được dùng riêng cả ngọn núi. Mười một giờ đêm, vào mùa đông, cổng khóa lại. Nếu đến muộn, bạn ngủ trong xe.\n\nỞ phía bên kia, bạn thấy biển, một bến cảng, rất nhiều tuyết và một tòa nhà cao. Nó được sơn màu tươi vui, có mười bốn tầng, và phần lớn trong khoảng hai trăm bảy mươi cư dân sống ở đó. Quân đội dựng nó lên vào những năm 1950. Khi lính rời đi, người dân bình thường dọn vào, và họ chẳng thấy lí do gì để dọn ra nữa.\n\nGần như mọi thứ họ cần đều ở dưới cùng một mái nhà. Bưu điện và cảnh sát ở tầng dưới. Có một cửa hàng, một phòng khám nhỏ, và một nhà thờ dưới tầng hầm. Trường học nằm sau tòa nhà, và bọn trẻ đi bộ tới trường qua một lối đi ngầm, nhờ đó chúng có thể đi dép trong nhà đến lớp trong khi gió bên ngoài mạnh đến mức xô đổ cả xe tải. Mùa đông khắc nghiệt, tuyết rơi hơn sáu mét.\n\nKhách đến thường hỏi sống thế có phát điên không. Một số người thì có. Ở Whittier bạn không thể cãi nhau với ai mà không gặp người đó trong thang máy. Một cô giáo kể với phóng viên rằng học trò của cô nhìn từ phòng ngủ là thấy đèn phòng cô có sáng hay không, nên giả vờ chưa chấm bài cũng chẳng ích gì. Nhưng khi có người ốm, súp đến trước cả bác sĩ. Và mùa hè, khi mặt trời hầu như không lặn và cá voi bơi ngang bến cảng, chẳng ai mơ tới chuyện sống ở nơi khác.",
+   "passage": "If you want to visit Whittier in Alaska, you must first wait for the mountain to open. The only road to the town goes through a tunnel four kilometres long, and it has a single lane. Cars may drive in for a quarter of an hour, then it is the turn of the cars going out, and now and then a train has the mountain to itself. At eleven o'clock at night, in winter, the gates are locked. If you are late, you sleep in your car.\n\nOn the other side you find the sea, a harbour, a great deal of snow and one tall building. It is painted in cheerful colours, it has fourteen floors, and most of the two hundred and seventy or so inhabitants live in it. The army put it up in the 1950s. When the soldiers left, ordinary people moved in, and they never saw any reason to move out again.\n\nAlmost everything they need is under the same roof. The post office and the police are downstairs. There is a shop, a small clinic, and a church in the basement. The school stands behind the building, and the children walk to it through an underground passage, so that they can come to class in slippers while the wind outside is strong enough to knock over a lorry. In a bad winter it snows more than six metres.\n\nVisitors usually ask whether it drives people mad. Some of them, yes. You cannot have a quarrel in Whittier without meeting the other person in the lift. A teacher lives in the same building as her pupils, so she cannot hide if she has not yet marked their homework. But when somebody is ill, soup arrives before the doctor. And in summer, when the sun hardly sets and whales swim past the harbour, nobody would dream of living anywhere else.",
+   "passageVi": "Muốn đến thăm Whittier ở Alaska, trước hết bạn phải đợi ngọn núi mở cửa. Con đường duy nhất vào thị trấn đi qua một đường hầm dài bốn ki-lô-mét, và nó chỉ có một làn. Ô tô được chạy vào trong mười lăm phút, rồi đến lượt ô tô đi ra, và thỉnh thoảng một đoàn tàu được dùng riêng cả ngọn núi. Mười một giờ đêm, vào mùa đông, cổng khóa lại. Nếu đến muộn, bạn ngủ trong xe.\n\nỞ phía bên kia, bạn thấy biển, một bến cảng, rất nhiều tuyết và một tòa nhà cao. Nó được sơn màu tươi vui, có mười bốn tầng, và phần lớn trong khoảng hai trăm bảy mươi cư dân sống ở đó. Quân đội dựng nó lên vào những năm 1950. Khi lính rời đi, người dân bình thường dọn vào, và họ chẳng thấy lí do gì để dọn ra nữa.\n\nGần như mọi thứ họ cần đều ở dưới cùng một mái nhà. Bưu điện và cảnh sát ở tầng dưới. Có một cửa hàng, một phòng khám nhỏ, và một nhà thờ dưới tầng hầm. Trường học nằm sau tòa nhà, và bọn trẻ đi bộ tới trường qua một lối đi ngầm, nhờ đó chúng có thể đi dép trong nhà đến lớp trong khi gió bên ngoài mạnh đến mức xô đổ cả xe tải. Mùa đông khắc nghiệt, tuyết rơi hơn sáu mét.\n\nKhách đến thường hỏi sống thế có phát điên không. Một số người thì có. Ở Whittier bạn không thể cãi nhau với ai mà không gặp người đó trong thang máy. Cô giáo sống cùng tòa nhà với học trò, nên nếu chưa chấm xong bài thì cũng chẳng trốn đi đâu được. Nhưng khi có người ốm, súp đến trước cả bác sĩ. Và mùa hè, khi mặt trời hầu như không lặn và cá voi bơi ngang bến cảng, chẳng ai mơ tới chuyện sống ở nơi khác.",
    "questions": [
     {
      "section": "Đọc hiểu",

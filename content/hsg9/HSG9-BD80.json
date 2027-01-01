@@ -773,14 +773,14 @@
      "section": "Cấu tạo từ",
      "skill": "Vocabulary",
      "type": "TEXT",
-     "prompt": "The wax is ___ for most animals to eat. (SUIT)",
+     "prompt": "The wax is ___ for most animals, because they cannot digest it. (SUIT)",
      "accepted": [
       "unsuitable"
      ],
      "explanationVi": "suit → unsuitable: không phù hợp.",
-     "whyCorrect": "Câu hoàn chỉnh: The wax is unsuitable for most animals to eat.",
-     "translationVi": "Sáp ong không phù hợp làm thức ăn cho phần lớn động vật.",
-     "speakEn": "The wax is unsuitable for most animals to eat.",
+     "whyCorrect": "Câu hoàn chỉnh: The wax is unsuitable for most animals, because they cannot digest it.",
+     "translationVi": "Sáp ong không phù hợp với phần lớn động vật vì chúng không tiêu hóa được.",
+     "speakEn": "The wax is unsuitable for most animals, because they cannot digest it.",
      "vocabulary": [
       {
        "term": "unsuitable",
@@ -1128,8 +1128,8 @@
    "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc bài về con quạ biết tặng quà và chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Be always V-ing: lúc nào cũng.\n• Every afternoon: mỗi chiều.\n• V3 rút gọn: được in.\n• Câu phủ định + anybody.\n• May be: có thể là.\n• Quá khứ tiếp diễn sau while.\n• From the camera: từ máy quay.\n• Several times: vài lần.",
-   "passage": "Gabi Mann from Seattle began feeding crows by accident. She was four years old and (1) ___ dropping food. The crows watched her, and by the time she went to school they were waiting for her at the bus stop (2) ___ afternoon. In 2013 she and her mother started to put out peanuts and fresh water in the garden each morning.\n\nThen the presents began to arrive. They lay on the edge of the feeder as soon as the nuts were gone. There was a blue bead, a rusty screw, half of a heart, and a tiny piece of metal with the word “best” (3) ___ on it. Gabi has put each of them in a little bag with the date, and she will not let (4) ___ touch them without asking.\n\nScientists are careful. Crows like shiny things, they say, and it (5) ___ be that they simply leave one thing when they pick up another. But once Gabi's mother lost the cap of her camera in the street while she (6) ___ an eagle. Before she had even reached home, it was lying on the side of the birdbath. She looked at the pictures (7) ___ the security camera. A crow had carried it into the garden, walked to the water, and washed it (8) ___ times.",
-   "passageVi": "Gabi Mann ở Seattle bắt đầu cho quạ ăn một cách tình cờ. Em bốn tuổi và (1) lúc nào cũng làm rơi đồ ăn. Lũ quạ theo dõi em, và đến khi em đi học thì chiều (2) nào chúng cũng đợi em ở bến xe buýt. Năm 2013, em và mẹ bắt đầu đặt lạc và nước sạch ngoài vườn mỗi sáng.\n\nRồi quà bắt đầu xuất hiện. Chúng nằm ở mép khay ăn ngay khi lạc đã hết. Có một hạt cườm xanh, một con ốc gỉ, nửa hình trái tim, và một mẩu kim loại bé xíu có (3) in chữ “best”. Gabi cho từng món vào một túi nhỏ ghi ngày tháng, và em không cho (4) ai đụng vào khi chưa hỏi.\n\nCác nhà khoa học thì thận trọng. Họ nói quạ thích đồ lấp lánh, và (5) có thể chúng chỉ bỏ lại một thứ khi nhặt thứ khác. Nhưng có lần mẹ Gabi đánh rơi nắp ống kính máy ảnh ngoài phố khi (6) đang chụp một con đại bàng. Cô còn chưa về đến nhà thì nó đã nằm trên thành bồn tắm chim. Cô xem lại hình (7) từ máy quay an ninh. Một con quạ đã mang nó vào vườn, đi đến chỗ nước, và rửa nó (8) vài lần.",
+   "passage": "Gabi Mann from Seattle began feeding crows by accident. She was four years old and (1) ___ dropping food. The crows watched her, and by the time she went to school they were waiting for her at the bus stop (2) ___ afternoon. In 2013 she and her mother started to put out peanuts and fresh water in the garden each morning.\n\nThen the presents began to arrive. They lay on the edge of the feeder as soon as the nuts were gone. There was a yellow bead, a rusty screw, a heart the colour of pearl, and a tiny piece of metal with the word “best” (3) ___ on it. Gabi has put each of them in a little bag with the date, and she will not let (4) ___ touch them without asking.\n\nScientists are careful. Crows like shiny things, they say, and it (5) ___ be that they simply leave one thing when they pick up another. But once Gabi's mother lost the cap of her camera in the street while she (6) ___ an eagle. Before she had even reached home, it was lying on the side of the birdbath. She looked at the pictures (7) ___ the security camera. A crow had carried it into the garden, walked to the water, and washed it (8) ___ times.",
+   "passageVi": "Gabi Mann ở Seattle bắt đầu cho quạ ăn một cách tình cờ. Em bốn tuổi và (1) lúc nào cũng làm rơi đồ ăn. Lũ quạ theo dõi em, và đến khi em đi học thì chiều (2) nào chúng cũng đợi em ở bến xe buýt. Năm 2013, em và mẹ bắt đầu đặt lạc và nước sạch ngoài vườn mỗi sáng.\n\nRồi quà bắt đầu xuất hiện. Chúng nằm ở mép khay ăn ngay khi lạc đã hết. Có một hạt cườm vàng, một con ốc gỉ, một hình trái tim màu ngọc trai, và một mẩu kim loại bé xíu có (3) in chữ “best”. Gabi cho từng món vào một túi nhỏ ghi ngày tháng, và em không cho (4) ai đụng vào khi chưa hỏi.\n\nCác nhà khoa học thì thận trọng. Họ nói quạ thích đồ lấp lánh, và (5) có thể chúng chỉ bỏ lại một thứ khi nhặt thứ khác. Nhưng có lần mẹ Gabi đánh rơi nắp ống kính máy ảnh ngoài phố khi (6) đang chụp một con đại bàng. Cô còn chưa về đến nhà thì nó đã nằm trên thành bồn tắm chim. Cô xem lại hình (7) từ máy quay an ninh. Một con quạ đã mang nó vào vườn, đi đến chỗ nước, và rửa nó (8) vài lần.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1139,7 +1139,7 @@
      "options": [
       "ever",
       "yet",
-      "already",
+      "never",
       "always"
      ],
      "correctIndex": 3,
@@ -1156,7 +1156,7 @@
       },
       {
        "index": 2,
-       "why": "Sai nghĩa."
+       "why": "Trái nghĩa."
       }
      ],
      "translationVi": "Em bốn tuổi và lúc nào cũng làm rơi đồ ăn.",
@@ -1197,7 +1197,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (3): There was a blue bead, a rusty screw, half of a heart, and a tiny piece of metal with the word “best” ___ on it.",
+     "prompt": "Chỗ trống (3): There was a yellow bead, a rusty screw, a heart the colour of pearl, and a tiny piece of metal with the word “best” ___ on it.",
      "options": [
       "printing",
       "printed",
@@ -1206,7 +1206,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "V3 rút gọn: được in.",
-     "whyCorrect": "Câu hoàn chỉnh: There was a blue bead, a rusty screw, half of a heart, and a tiny piece of metal with the word “best” printed on it.",
+     "whyCorrect": "Câu hoàn chỉnh: There was a yellow bead, a rusty screw, a heart the colour of pearl, and a tiny piece of metal with the word “best” printed on it.",
      "wrongOptions": [
       {
        "index": 0,
@@ -1221,8 +1221,8 @@
        "why": "Cần V3."
       }
      ],
-     "translationVi": "Có một hạt cườm xanh, một con ốc gỉ, nửa hình trái tim, và một mẩu kim loại bé xíu có in chữ “best”.",
-     "speakEn": "There was a blue bead, a rusty screw, half of a heart, and a tiny piece of metal with the word “best” printed on it."
+     "translationVi": "Có một hạt cườm vàng, một con ốc gỉ, một hình trái tim màu ngọc trai, và một mẩu kim loại bé xíu có in chữ “best”.",
+     "speakEn": "There was a yellow bead, a rusty screw, a heart the colour of pearl, and a tiny piece of metal with the word “best” printed on it."
     },
     {
      "section": "Điền từ vào đoạn văn",
