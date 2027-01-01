@@ -5,6 +5,11 @@
 export function speakEnglish(text: string, opts: { rate?: number; accent?: "en-GB" | "en-US"; onEnd?: () => void; onError?: () => void } = {}) {
   const { rate = 1, accent = "en-GB", onEnd, onError } = opts;
   const synth = window.speechSynthesis;
+  if (!synth) { // trình duyệt không có giọng đọc
+    onEnd?.();
+    onError?.();
+    return;
+  }
   synth.cancel();
   const voices = synth.getVoices();
   const lang = (v: SpeechSynthesisVoice) => v.lang.replace("_", "-"); // một số máy Android ghi en_GB

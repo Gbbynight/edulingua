@@ -23,7 +23,7 @@ export default async function StudentLayout({ children }: { children: React.Reac
       <Suspense fallback={null}>
         <NavigationProgress />
       </Suspense>
-      <header className="sticky top-0 z-30 border-b border-white/10 bg-aurora-navy text-white">
+      <header className="sticky top-0 z-30 border-b border-white/10 bg-aurora-navy text-white print:hidden">
         <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:h-16">
           <Logo href="/student" tinyIconOnly />
           <DesktopNav lang={lang} />

@@ -150,6 +150,13 @@
   }
 }
 
+@media print {
+  html,
+  body {
+    background: #fff;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

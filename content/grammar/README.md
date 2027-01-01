@@ -5,6 +5,7 @@
 - `src/grade7-source.json`: tài liệu gốc (25 chuyên đề, mỗi chuyên đề 60 câu luyện tập và 15 câu kiểm tra). `src/grade7-chon.json`: 30 câu luyện tập được chọn cho mỗi chuyên đề, 2 câu cho mỗi kĩ năng ở mỗi mức.
 - `src/grade8-source.json`, `src/grade8-chon.json`: lớp 8, cùng dạng với lớp 7. `src/grade8-ra-soat.txt`: các chỗ sửa thêm sau khi rà soát, nối vào khối cùng số.
 - `src/grade9-source.json`: tài liệu gốc lớp 9 đã bỏ phần câu hỏi (câu gốc chỉ thay tên người, danh từ). Câu hỏi viết mới nằm ở `src/grade9-cau-*.txt`.
+- `src/grade9-them.json`: chuyên đề tự soạn, không có trong tài liệu gốc (số 26: Tọa độ thì). Nội dung ở `src/grade9-26.txt`, `src/grade9-cau-26.txt`; bảng bấm được ở `src/lib/tense-grid.ts`.
 - `src/gradeN-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
 - `src/gradeN-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
 

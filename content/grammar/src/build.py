@@ -5,6 +5,12 @@ from collections import Counter
 HERE = pathlib.Path(__file__).resolve().parent
 G = int(sys.argv[1])
 src = {t["order"]: t for t in json.loads((HERE / f"grade{G}-source.json").read_text("utf-8"))["topics"]}
+# Chuyên đề tự soạn, không có trong tài liệu gốc (số tiếp theo sau tài liệu gốc).
+extra = HERE / f"grade{G}-them.json"
+if extra.exists():
+    for t in json.loads(extra.read_text("utf-8"))["topics"]:
+        if t["order"] in src: sys.exit(f"{extra.name}: trùng số {t['order']}")
+        src[t["order"]] = t
 LEVEL = {"R": "recognition", "U": "understanding", "A": "application"}
 plain = lambda s: s.replace("*", "")
 split = lambda s, sep="::": [x.strip() for x in re.split(rf"\s{re.escape(sep)}\s", s)]
