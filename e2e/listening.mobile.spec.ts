@@ -116,6 +116,9 @@ test("luyện nghe 6 bước: nghe thử, kèm lời, nghe lại, chép, đổi 
 
   // Bước 4
   const dictation = page.getByTestId("listening-dictation");
+  await expect(dictation.getByRole("button", { name: "Ghi giọng em" })).toBeVisible();
+  await noOverflow();
+  await shot("8-mic", true);
   for (let i = 0; i < 5; i++) {
     const sentence = (await dictation.getAttribute("data-sentence"))!;
     if (i === 0) {
