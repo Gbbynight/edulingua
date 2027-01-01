@@ -1186,7 +1186,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• name after: đặt tên theo.\n• hide under/behind.\n• feed on: ăn (động vật).\n• take care of.\n• be used to V-ing.",
+   "summaryVi": "Điểm cần nhớ:\n• name after (Anh-Mỹ: name for): đặt tên theo.\n• hide under/behind.\n• feed on: ăn (động vật).\n• take care of.\n• be used to V-ing.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1194,9 +1194,10 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nWe named the puppy ___ my favourite footballer.",
      "accepted": [
-      "after"
+      "after",
+      "for"
      ],
-     "explanationVi": "name after: đặt tên theo.",
+     "explanationVi": "name after (Anh-Mỹ: name for): đặt tên theo.",
      "whyCorrect": "Câu hoàn chỉnh: We named the puppy after my favourite footballer.",
      "translationVi": "Chúng tôi đặt tên chó con theo cầu thủ tôi thích.",
      "speakEn": "We named the puppy after my favourite footballer."
@@ -1618,7 +1619,7 @@
    "part": "WRITING",
    "title": "Bài 11. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
-   "summaryVi": "Điểm cần nhớ:\n• when + quá khứ đơn; had V3 xảy ra trước.\n• It was … that: câu nhấn mạnh.\n• can be V3 + to V.\n• take … for a walk.\n• would rather … than.",
+   "summaryVi": "Điểm cần nhớ:\n• when + quá khứ đơn; had V3 xảy ra trước.\n• It was … that: câu nhấn mạnh.\n• can be V3 + to V.\n• take … for/on a walk.\n• would rather … than.",
    "questions": [
     {
      "section": "Viết câu theo gợi ý",
@@ -1677,9 +1678,10 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow often / you / take / your dog / a walk?",
      "accepted": [
-      "How often do you take your dog for a walk?"
+      "How often do you take your dog for a walk?",
+      "How often do you take your dog on a walk?"
      ],
-     "explanationVi": "take … for a walk.",
+     "explanationVi": "take … for/on a walk.",
      "whyCorrect": "Câu đúng: How often do you take your dog for a walk?",
      "translationVi": "Bạn bao lâu dắt chó đi dạo một lần?",
      "speakEn": "How often do you take your dog for a walk?"

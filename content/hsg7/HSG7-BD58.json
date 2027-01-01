@@ -874,7 +874,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành.\n• Lùi thì sau asked: came.\n• would like + to V.\n• wish + could.\n• Bị động hiện tại đơn, phủ định.",
+   "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành.\n• Lùi thì sau asked: came (điều vẫn còn đúng thì có thể giữ come).\n• would like + to V.\n• wish + could.\n• Bị động hiện tại đơn, phủ định.",
    "questions": [
     {
      "section": "Chia động từ",
@@ -896,9 +896,10 @@
      "type": "TEXT",
      "prompt": "When I was in London, people often asked me where I ___ (come) from.",
      "accepted": [
-      "came"
+      "came",
+      "come"
      ],
-     "explanationVi": "Lùi thì sau asked: came.",
+     "explanationVi": "Lùi thì sau asked: came (điều vẫn còn đúng thì có thể giữ come).",
      "whyCorrect": "Câu hoàn chỉnh: When I was in London, people often asked me where I came from.",
      "translationVi": "Hồi tôi ở Luân Đôn, mọi người hay hỏi tôi đến từ đâu.",
      "speakEn": "When I was in London, people often asked me where I came from."
@@ -1045,7 +1046,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• Chủ ngữ số ít → does.\n• for + khoảng thời gian.\n• well → better.\n• tell sb not to V.\n• Everyone + động từ số ít.",
+   "summaryVi": "Điểm cần nhớ:\n• Chủ ngữ số ít → does (số nhiều: do your teachers).\n• for + khoảng thời gian.\n• well → better.\n• tell sb not to V.\n• Everyone + động từ số ít.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1054,6 +1055,7 @@
      "prompt": "How many languages [do your teacher] speak?",
      "accepted": [
       "does your teacher",
+      "do your teachers",
       "does your teacher speak",
       "languages does your teacher",
       "languages does your teacher speak",
@@ -1061,9 +1063,17 @@
       "many languages does your teacher speak",
       "How many languages does your teacher",
       "How many languages does your teacher speak",
-      "How many languages does your teacher speak?"
+      "How many languages does your teacher speak?",
+      "do your teachers speak",
+      "languages do your teachers",
+      "languages do your teachers speak",
+      "many languages do your teachers",
+      "many languages do your teachers speak",
+      "How many languages do your teachers",
+      "How many languages do your teachers speak",
+      "How many languages do your teachers speak?"
      ],
-     "explanationVi": "Chủ ngữ số ít → does.",
+     "explanationVi": "Chủ ngữ số ít → does (số nhiều: do your teachers).",
      "whyCorrect": "Sửa: do your teacher → does your teacher. Câu đúng: How many languages does your teacher speak?",
      "translationVi": "Cô giáo bạn nói được mấy thứ tiếng?",
      "speakEn": "How many languages does your teacher speak?"
@@ -1726,14 +1736,14 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nChinese / speak / more people / any other language.",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nEnglish / speak / more people / any other language.",
      "accepted": [
-      "Chinese is spoken by more people than any other language."
+      "English is spoken by more people than any other language."
      ],
      "explanationVi": "Bị động + so sánh hơn.",
-     "whyCorrect": "Câu đúng: Chinese is spoken by more people than any other language.",
-     "translationVi": "Tiếng Trung được nhiều người nói hơn bất cứ ngôn ngữ nào khác.",
-     "speakEn": "Chinese is spoken by more people than any other language."
+     "whyCorrect": "Câu đúng: English is spoken by more people than any other language.",
+     "translationVi": "Tiếng Anh được nhiều người nói hơn bất cứ ngôn ngữ nào khác.",
+     "speakEn": "English is spoken by more people than any other language."
     },
     {
      "section": "Viết câu theo gợi ý",

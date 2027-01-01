@@ -1292,16 +1292,16 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nSomebody has cut their names ___ the tree.",
+     "prompt": "Điền một giới từ:\nSomebody has cut their name ___ the tree.",
      "accepted": [
       "into",
       "on",
       "in"
      ],
      "explanationVi": "cut into/on.",
-     "whyCorrect": "Câu hoàn chỉnh: Somebody has cut their names into the tree.",
+     "whyCorrect": "Câu hoàn chỉnh: Somebody has cut their name into the tree.",
      "translationVi": "Ai đó đã khắc tên lên cây.",
-     "speakEn": "Somebody has cut their names into the tree."
+     "speakEn": "Somebody has cut their name into the tree."
     },
     {
      "section": "Giới từ",
@@ -1633,7 +1633,11 @@
       "we should water the plants now",
       "I suggest we should water the plants now",
       "we water the plants now",
-      "I suggest we water the plants now"
+      "I suggest we water the plants now",
+      "you should water the plants now",
+      "I suggest you should water the plants now",
+      "you water the plants now",
+      "I suggest you water the plants now"
      ],
      "explanationVi": "suggest + V-ing.",
      "whyCorrect": "Câu hoàn chỉnh: I suggest watering the plants now.",

@@ -1054,7 +1054,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• It takes sb + time + to V.\n• much + so sánh hơn + than.\n• How about + V-ing?.\n• Đại từ quan hệ đã làm chủ ngữ, bỏ it.\n• Câu phủ định → any.",
+   "summaryVi": "Điểm cần nhớ:\n• It takes sb + time + to V.\n• much + so sánh hơn + than.\n• How about + V-ing? (thân mật: How about we go …?).\n• Đại từ quan hệ đã làm chủ ngữ, bỏ it.\n• Câu phủ định → any.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1127,6 +1127,7 @@
      "prompt": "How [about go] swimming this afternoon?",
      "accepted": [
       "about going",
+      "about we go",
       "about going swimming",
       "about going swimming this",
       "about going swimming this afternoon",
@@ -1134,9 +1135,17 @@
       "How about going swimming",
       "How about going swimming this",
       "How about going swimming this afternoon",
-      "How about going swimming this afternoon?"
+      "How about going swimming this afternoon?",
+      "about we go swimming",
+      "about we go swimming this",
+      "about we go swimming this afternoon",
+      "How about we go",
+      "How about we go swimming",
+      "How about we go swimming this",
+      "How about we go swimming this afternoon",
+      "How about we go swimming this afternoon?"
      ],
-     "explanationVi": "How about + V-ing?",
+     "explanationVi": "How about + V-ing? (thân mật: How about we go …?)",
      "whyCorrect": "Sửa: about go → about going. Câu đúng: How about going swimming this afternoon?",
      "translationVi": "Chiều nay đi bơi nhé?",
      "speakEn": "How about going swimming this afternoon?"
@@ -1287,7 +1296,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• popular with sb: được ai yêu thích.\n• under: bên dưới cầu.\n• per cent of.\n• save sb from V-ing: cứu khỏi.\n• go for a walk: đi dạo.",
+   "summaryVi": "Điểm cần nhớ:\n• popular with sb: được ai yêu thích.\n• under: bên dưới cầu.\n• per cent of.\n• save sb from V-ing: cứu khỏi.\n• go for a walk (Anh-Mỹ còn nói go on a walk): đi dạo.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1351,9 +1360,10 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nWe went ___ a walk along the beach after dinner.",
      "accepted": [
-      "for"
+      "for",
+      "on"
      ],
-     "explanationVi": "go for a walk: đi dạo.",
+     "explanationVi": "go for a walk (Anh-Mỹ còn nói go on a walk): đi dạo.",
      "whyCorrect": "Câu hoàn chỉnh: We went for a walk along the beach after dinner.",
      "translationVi": "Ăn tối xong chúng tôi đi dạo dọc bãi biển.",
      "speakEn": "We went for a walk along the beach after dinner."
@@ -1808,7 +1818,8 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow far / it / be / your hotel / the sea?",
      "accepted": [
-      "How far is it from your hotel to the sea?"
+      "How far is it from your hotel to the sea?",
+      "How far is it between your hotel and the sea?"
      ],
      "explanationVi": "How far is it from … to …?",
      "whyCorrect": "Câu đúng: How far is it from your hotel to the sea?",

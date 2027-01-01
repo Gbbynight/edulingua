@@ -895,7 +895,8 @@
      "type": "TEXT",
      "prompt": "Look! Somebody ___ (leave) the tap on. There's water everywhere!",
      "accepted": [
-      "has left"
+      "has left",
+      "left"
      ],
      "explanationVi": "Kết quả hiện tại → hoàn thành.",
      "whyCorrect": "Câu hoàn chỉnh: Look! Somebody has left the tap on. There's water everywhere!",
@@ -1679,7 +1680,8 @@
      "accepted": [
       "The fields look green because it has rained a lot recently.",
       "The fields are looking green because it has rained a lot recently.",
-      "The fields look green because it has been raining a lot recently."
+      "The fields look green because it has been raining a lot recently.",
+      "The fields look green because it rained a lot recently."
      ],
      "explanationVi": "recently → hiện tại hoàn thành.",
      "whyCorrect": "Câu đúng: The fields look green because it has rained a lot recently.",
@@ -1722,7 +1724,9 @@
       "He turned off the tap before he left the kitchen.",
       "He turns off the tap before he leaves the kitchen.",
       "He turned the tap off before he left the kitchen.",
-      "He had turned off the tap before he left the kitchen."
+      "He turns the tap off before he leaves the kitchen.",
+      "He had turned off the tap before he left the kitchen.",
+      "He had turned the tap off before he left the kitchen."
      ],
      "explanationVi": "before + quá khứ đơn.",
      "whyCorrect": "Câu đúng: He turned off the tap before he left the kitchen.",

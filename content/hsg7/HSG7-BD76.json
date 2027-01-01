@@ -1216,7 +1216,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• destroyed by.\n• in single file: hàng một.\n• come from: bốc ra từ.\n• under the ground: dưới lòng đất.\n• worry about.",
+   "summaryVi": "Điểm cần nhớ:\n• destroyed by.\n• in single file: hàng một.\n• come from / out of: bốc ra từ.\n• under the ground: dưới lòng đất.\n• worry about.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1251,9 +1251,11 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nSmoke was coming ___ the top of the mountain, so we knew the volcano was awake.",
      "accepted": [
-      "from"
+      "from",
+      "out of",
+      "off"
      ],
-     "explanationVi": "come from: bốc ra từ.",
+     "explanationVi": "come from / out of: bốc ra từ.",
      "whyCorrect": "Câu hoàn chỉnh: Smoke was coming from the top of the mountain, so we knew the volcano was awake.",
      "translationVi": "Khói bốc ra từ đỉnh núi nên chúng tôi biết núi lửa đã thức giấc.",
      "speakEn": "Smoke was coming from the top of the mountain, so we knew the volcano was awake."
@@ -1651,7 +1653,9 @@
      "prompt": "No volcano in the world is more famous than this.\n→ This is the ___",
      "accepted": [
       "most famous volcano in the world",
-      "This is the most famous volcano in the world"
+      "This is the most famous volcano in the world",
+      "world's most famous volcano",
+      "This is the world's most famous volcano"
      ],
      "explanationVi": "No … more than = the most.",
      "whyCorrect": "Câu hoàn chỉnh: This is the most famous volcano in the world.",
@@ -1731,17 +1735,17 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIf / you / feel / the ground / shake, / go / outside / quickly!",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIf / you / feel / the ground / shake, / stay / away / the windows!",
      "accepted": [
-      "If you feel the ground shaking, go outside quickly.",
-      "If you feel the ground shake, go outside quickly.",
-      "If you feel the ground shaking go outside quickly.",
-      "If you feel the ground shake go outside quickly."
+      "If you feel the ground shaking, stay away from the windows.",
+      "If you feel the ground shake, stay away from the windows.",
+      "If you feel the ground shaking stay away from the windows.",
+      "If you feel the ground shake stay away from the windows."
      ],
      "explanationVi": "feel sth V-ing; câu mệnh lệnh.",
-     "whyCorrect": "Câu đúng: If you feel the ground shaking, go outside quickly.",
-     "translationVi": "Nếu thấy mặt đất rung, hãy nhanh chóng ra ngoài!",
-     "speakEn": "If you feel the ground shaking, go outside quickly."
+     "whyCorrect": "Câu đúng: If you feel the ground shaking, stay away from the windows.",
+     "translationVi": "Nếu thấy mặt đất rung, hãy tránh xa cửa sổ!",
+     "speakEn": "If you feel the ground shaking, stay away from the windows."
     },
     {
      "section": "Viết câu theo gợi ý",

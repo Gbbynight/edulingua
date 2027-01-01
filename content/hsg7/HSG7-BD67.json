@@ -812,7 +812,7 @@
      "type": "MCQ",
      "prompt": "She gave all her old toys ___ to the children's home.",
      "options": [
-      "up",
+      "down",
       "in",
       "away",
       "off"
@@ -823,7 +823,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Give up là từ bỏ."
+       "why": "Cụm sai."
       },
       {
        "index": 1,
@@ -920,14 +920,14 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "More toys ___ (sell) in December than in any other month.",
+     "prompt": "Every year more toys ___ (sell) in December than in any other month.",
      "accepted": [
       "are sold"
      ],
      "explanationVi": "Sự thật, bị động → are sold.",
-     "whyCorrect": "Câu hoàn chỉnh: More toys are sold in December than in any other month.",
-     "translationVi": "Tháng Mười Hai bán được nhiều đồ chơi hơn mọi tháng khác.",
-     "speakEn": "More toys are sold in December than in any other month."
+     "whyCorrect": "Câu hoàn chỉnh: Every year more toys are sold in December than in any other month.",
+     "translationVi": "Hằng năm, tháng Mười Hai bán được nhiều đồ chơi hơn mọi tháng khác.",
+     "speakEn": "Every year more toys are sold in December than in any other month."
     },
     {
      "section": "Chia động từ",
@@ -956,7 +956,8 @@
      "type": "TEXT",
      "prompt": "This toy is not ___ for babies because it has small parts. (SUIT)",
      "accepted": [
-      "suitable"
+      "suitable",
+      "suited"
      ],
      "explanationVi": "suit → suitable: phù hợp.",
      "whyCorrect": "Câu hoàn chỉnh: This toy is not suitable for babies because it has small parts.",

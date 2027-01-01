@@ -597,7 +597,7 @@
      "options": [
       "suits",
       "goes",
-      "fits",
+      "dresses",
       "wears"
      ],
      "correctIndex": 1,
@@ -610,7 +610,7 @@
       },
       {
        "index": 2,
-       "why": "Fit chỉ vừa cỡ, không đi với with."
+       "why": "Dress là mặc đồ cho ai."
       },
       {
        "index": 3,
@@ -721,7 +721,7 @@
      "options": [
       "enough warm",
       "warm enough",
-      "too warm",
+      "too warmly",
       "warmly enough"
      ],
      "correctIndex": 1,
@@ -734,7 +734,7 @@
       },
       {
        "index": 2,
-       "why": "Trái ý với thicker."
+       "why": "Warmly là trạng từ."
       },
       {
        "index": 3,
@@ -844,7 +844,7 @@
      "prompt": "How much did you ___ for that hat?",
      "options": [
       "cost",
-      "spend",
+      "sell",
       "buy",
       "pay"
      ],
@@ -858,7 +858,7 @@
       },
       {
        "index": 1,
-       "why": "Spend đi với on."
+       "why": "Sell là bán, trái nghĩa."
       },
       {
        "index": 2,
@@ -988,14 +988,14 @@
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "This scarf is ___ made by an old lady in our street. (BEAUTY)",
+     "prompt": "This scarf was ___ made by an old lady in our street. (BEAUTY)",
      "accepted": [
       "beautifully"
      ],
      "explanationVi": "Bổ nghĩa cho made → trạng từ.",
-     "whyCorrect": "Câu hoàn chỉnh: This scarf is beautifully made by an old lady in our street.",
+     "whyCorrect": "Câu hoàn chỉnh: This scarf was beautifully made by an old lady in our street.",
      "translationVi": "Chiếc khăn này được một bà cụ ở phố tôi làm rất đẹp.",
-     "speakEn": "This scarf is beautifully made by an old lady in our street.",
+     "speakEn": "This scarf was beautifully made by an old lady in our street.",
      "vocabulary": [
       {
        "term": "beautifully",
@@ -1050,7 +1050,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• Màu sắc + chất liệu + danh từ.\n• so + adj + a + N + that.\n• the same as: giống như.\n• trousers luôn ở số nhiều.\n• apologize for + V-ing.",
+   "summaryVi": "Điểm cần nhớ:\n• Màu sắc + chất liệu + danh từ.\n• so + adj + a + N + that = such + a + adj + N + that.\n• the same as: giống như.\n• trousers luôn ở số nhiều.\n• apologize for + V-ing.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1089,17 +1089,10 @@
      "section": "Tìm lỗi sai",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "It was so [a beautiful dress] that everyone wanted to try it on.",
+     "prompt": "It was [so a beautiful dress] that everyone wanted to try it on.",
      "accepted": [
-      "beautiful a dress",
-      "beautiful a dress that",
-      "beautiful a dress that everyone",
-      "beautiful a dress that everyone wanted",
-      "beautiful a dress that everyone wanted to",
-      "beautiful a dress that everyone wanted to try",
-      "beautiful a dress that everyone wanted to try it",
-      "beautiful a dress that everyone wanted to try it on",
       "so beautiful a dress",
+      "such a beautiful dress",
       "so beautiful a dress that",
       "so beautiful a dress that everyone",
       "so beautiful a dress that everyone wanted",
@@ -1123,10 +1116,34 @@
       "It was so beautiful a dress that everyone wanted to try",
       "It was so beautiful a dress that everyone wanted to try it",
       "It was so beautiful a dress that everyone wanted to try it on",
-      "It was so beautiful a dress that everyone wanted to try it on."
+      "It was so beautiful a dress that everyone wanted to try it on.",
+      "such a beautiful dress that",
+      "such a beautiful dress that everyone",
+      "such a beautiful dress that everyone wanted",
+      "such a beautiful dress that everyone wanted to",
+      "such a beautiful dress that everyone wanted to try",
+      "such a beautiful dress that everyone wanted to try it",
+      "such a beautiful dress that everyone wanted to try it on",
+      "was such a beautiful dress",
+      "was such a beautiful dress that",
+      "was such a beautiful dress that everyone",
+      "was such a beautiful dress that everyone wanted",
+      "was such a beautiful dress that everyone wanted to",
+      "was such a beautiful dress that everyone wanted to try",
+      "was such a beautiful dress that everyone wanted to try it",
+      "was such a beautiful dress that everyone wanted to try it on",
+      "It was such a beautiful dress",
+      "It was such a beautiful dress that",
+      "It was such a beautiful dress that everyone",
+      "It was such a beautiful dress that everyone wanted",
+      "It was such a beautiful dress that everyone wanted to",
+      "It was such a beautiful dress that everyone wanted to try",
+      "It was such a beautiful dress that everyone wanted to try it",
+      "It was such a beautiful dress that everyone wanted to try it on",
+      "It was such a beautiful dress that everyone wanted to try it on."
      ],
-     "explanationVi": "so + adj + a + N + that.",
-     "whyCorrect": "Sửa: a beautiful dress → beautiful a dress. Câu đúng: It was so beautiful a dress that everyone wanted to try it on.",
+     "explanationVi": "so + adj + a + N + that = such + a + adj + N + that.",
+     "whyCorrect": "Sửa: so a beautiful dress → so beautiful a dress. Câu đúng: It was so beautiful a dress that everyone wanted to try it on.",
      "translationVi": "Đó là chiếc váy đẹp đến nỗi ai cũng muốn mặc thử.",
      "speakEn": "It was so beautiful a dress that everyone wanted to try it on."
     },

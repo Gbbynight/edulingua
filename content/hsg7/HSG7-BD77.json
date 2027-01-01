@@ -751,7 +751,7 @@
      "prompt": "I ___ up the phone and dialled the number.",
      "options": [
       "put",
-      "hung",
+      "made",
       "gave",
       "picked"
      ],
@@ -765,7 +765,7 @@
       },
       {
        "index": 1,
-       "why": "Hang up là cúp máy."
+       "why": "Make up là bịa ra, làm hòa."
       },
       {
        "index": 2,
@@ -938,8 +938,11 @@
      "prompt": "We ___ (not speak) to each other since we had that argument.",
      "accepted": [
       "have not spoken",
+      "have not been speaking",
       "haven't spoken",
-      "'ve not spoken"
+      "haven't been speaking",
+      "'ve not spoken",
+      "'ve not been speaking"
      ],
      "explanationVi": "since → hiện tại hoàn thành.",
      "whyCorrect": "Câu hoàn chỉnh: We have not spoken to each other since we had that argument.",

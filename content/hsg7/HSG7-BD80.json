@@ -1205,7 +1205,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• in one's own words.\n• in time with/to: đúng nhịp.\n• crazy about: mê.\n• at/in primary school.\n• be written by.",
+   "summaryVi": "Điểm cần nhớ:\n• in/with one's own words.\n• in time with/to: đúng nhịp.\n• crazy about: mê.\n• at/in primary school.\n• be written by.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1213,9 +1213,10 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nShe sang the song ___ her own words.",
      "accepted": [
-      "in"
+      "in",
+      "with"
      ],
-     "explanationVi": "in one's own words.",
+     "explanationVi": "in/with one's own words.",
      "whyCorrect": "Câu hoàn chỉnh: She sang the song in her own words.",
      "translationVi": "Cô ấy hát bài đó bằng lời của mình.",
      "speakEn": "She sang the song in her own words."

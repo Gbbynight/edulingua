@@ -1053,7 +1053,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• so sánh hơn + than.\n• fall + trạng từ.\n• weather là danh từ → tính từ terrible.\n• so sánh hơn: more + adj + than.\n• because of + cụm danh từ.",
+   "summaryVi": "Điểm cần nhớ:\n• so sánh hơn + than.\n• fall + trạng từ.\n• weather là danh từ không đếm được → tính từ terrible, không dùng a.\n• so sánh hơn: more + adj + than.\n• because of + cụm danh từ.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1115,7 +1115,7 @@
      "section": "Tìm lỗi sai",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "What a [terribly] weather we had last weekend!",
+     "prompt": "What [terribly] weather we had last weekend!",
      "accepted": [
       "terrible",
       "terrible weather",
@@ -1123,24 +1123,18 @@
       "terrible weather we had",
       "terrible weather we had last",
       "terrible weather we had last weekend",
-      "a terrible",
-      "a terrible weather",
-      "a terrible weather we",
-      "a terrible weather we had",
-      "a terrible weather we had last",
-      "a terrible weather we had last weekend",
-      "What a terrible",
-      "What a terrible weather",
-      "What a terrible weather we",
-      "What a terrible weather we had",
-      "What a terrible weather we had last",
-      "What a terrible weather we had last weekend",
-      "What a terrible weather we had last weekend!"
+      "What terrible",
+      "What terrible weather",
+      "What terrible weather we",
+      "What terrible weather we had",
+      "What terrible weather we had last",
+      "What terrible weather we had last weekend",
+      "What terrible weather we had last weekend!"
      ],
-     "explanationVi": "weather là danh từ → tính từ terrible.",
-     "whyCorrect": "Sửa: terribly → terrible. Câu đúng: What a terrible weather we had last weekend!",
+     "explanationVi": "weather là danh từ không đếm được → tính từ terrible, không dùng a.",
+     "whyCorrect": "Sửa: terribly → terrible. Câu đúng: What terrible weather we had last weekend!",
      "translationVi": "Cuối tuần trước thời tiết kinh khủng làm sao!",
-     "speakEn": "What a terrible weather we had last weekend!"
+     "speakEn": "What terrible weather we had last weekend!"
     },
     {
      "section": "Tìm lỗi sai",

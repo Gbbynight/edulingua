@@ -595,7 +595,7 @@
      "type": "MCQ",
      "prompt": "My uncle always comes ___ with strange ideas.",
      "options": [
-      "out",
+      "down",
       "up",
       "in",
       "on"
@@ -606,7 +606,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Come out là xuất hiện."
+       "why": "Come down with là mắc bệnh."
       },
       {
        "index": 2,
@@ -655,7 +655,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "He tried many times, but the engine ___ start.",
+     "prompt": "He tried many times yesterday, but the engine ___ start.",
      "options": [
       "won't",
       "wouldn't",
@@ -664,7 +664,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "wouldn't: nhất định không chịu (quá khứ).",
-     "whyCorrect": "Đáp án đúng là “wouldn't”: He tried many times, but the engine wouldn't start.",
+     "whyCorrect": "Đáp án đúng là “wouldn't”: He tried many times yesterday, but the engine wouldn't start.",
      "wrongOptions": [
       {
        "index": 0,
@@ -679,8 +679,8 @@
        "why": "Needn't là không cần."
       }
      ],
-     "translationVi": "Anh ấy thử nhiều lần mà máy không chịu nổ.",
-     "speakEn": "He tried many times, but the engine wouldn't start."
+     "translationVi": "Hôm qua anh ấy thử nhiều lần mà máy không chịu nổ.",
+     "speakEn": "He tried many times yesterday, but the engine wouldn't start."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -1664,7 +1664,10 @@
       "He thought of a way of making the work easier.",
       "He is thinking of a way to make the work easier.",
       "He has thought of a way to make the work easier.",
-      "He's thinking of a way to make the work easier."
+      "He is thinking of a way of making the work easier.",
+      "He has thought of a way of making the work easier.",
+      "He's thinking of a way to make the work easier.",
+      "He's thinking of a way of making the work easier."
      ],
      "explanationVi": "a way to V; make + O + adj.",
      "whyCorrect": "Câu đúng: He thought of a way to make the work easier.",

@@ -968,14 +968,14 @@
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "This programme is very ___. It helps me to learn ten new words a day. (USE)",
+     "prompt": "This program is very ___. It helps me to learn ten new words a day. (USE)",
      "accepted": [
       "useful"
      ],
      "explanationVi": "use → useful: hữu ích.",
-     "whyCorrect": "Câu hoàn chỉnh: This programme is very useful. It helps me to learn ten new words a day.",
+     "whyCorrect": "Câu hoàn chỉnh: This program is very useful. It helps me to learn ten new words a day.",
      "translationVi": "Chương trình này rất hữu ích. Nó giúp tôi học mười từ mới mỗi ngày.",
-     "speakEn": "This programme is very useful. It helps me to learn ten new words a day.",
+     "speakEn": "This program is very useful. It helps me to learn ten new words a day.",
      "vocabulary": [
       {
        "term": "useful",
@@ -1136,6 +1136,7 @@
      "prompt": "No one in my class can type [as faster as] Daisy.",
      "accepted": [
       "as fast as",
+      "so fast as",
       "faster than",
       "as fast as Daisy",
       "type as fast as",
@@ -1153,6 +1154,22 @@
       "No one in my class can type as fast as",
       "No one in my class can type as fast as Daisy",
       "No one in my class can type as fast as Daisy.",
+      "so fast as Daisy",
+      "type so fast as",
+      "type so fast as Daisy",
+      "can type so fast as",
+      "can type so fast as Daisy",
+      "class can type so fast as",
+      "class can type so fast as Daisy",
+      "my class can type so fast as",
+      "my class can type so fast as Daisy",
+      "in my class can type so fast as",
+      "in my class can type so fast as Daisy",
+      "one in my class can type so fast as",
+      "one in my class can type so fast as Daisy",
+      "No one in my class can type so fast as",
+      "No one in my class can type so fast as Daisy",
+      "No one in my class can type so fast as Daisy.",
       "faster than Daisy",
       "type faster than",
       "type faster than Daisy",
@@ -1389,15 +1406,15 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (3): In the end my brother found a small programme ___ makes the computer sound just like a typewriter.",
+     "prompt": "Chỗ trống (3): In the end my brother found a small program ___ makes the computer sound just like a typewriter.",
      "accepted": [
       "that",
       "which"
      ],
      "explanationVi": "Đại từ quan hệ chỉ vật.",
-     "whyCorrect": "Câu hoàn chỉnh: In the end my brother found a small programme that makes the computer sound just like a typewriter.",
+     "whyCorrect": "Câu hoàn chỉnh: In the end my brother found a small program that makes the computer sound just like a typewriter.",
      "translationVi": "Cuối cùng anh tôi tìm được một chương trình nhỏ làm máy tính kêu y như máy chữ.",
-     "speakEn": "In the end my brother found a small programme that makes the computer sound just like a typewriter."
+     "speakEn": "In the end my brother found a small program that makes the computer sound just like a typewriter."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1426,7 +1443,7 @@
      "speakEn": "People liked it so much that the newspaper asked him for another one."
     }
    ],
-   "passage": "When my grandfather bought his first computer, he was seventy-five. He had written letters (1) ___ a typewriter for fifty years, so he could type faster than any of us. But the new machine surprised him.\n\n“Where do I put the paper?” he asked. Then he wanted to know (2) ___ there was no bell at the end of the line. He missed the noise, too. In the end my brother found a small programme (3) ___ makes the computer sound just like a typewriter. Click, click, ding!\n\nNow Grandfather writes a story every week and sends it to all his friends. Most of (4) ___ are over seventy as well. Last month he made a mistake and sent a story about our family to the whole town. People liked it so much (5) ___ the newspaper asked him for another one.",
+   "passage": "When my grandfather bought his first computer, he was seventy-five. He had written letters (1) ___ a typewriter for fifty years, so he could type faster than any of us. But the new machine surprised him.\n\n“Where do I put the paper?” he asked. Then he wanted to know (2) ___ there was no bell at the end of the line. He missed the noise, too. In the end my brother found a small program (3) ___ makes the computer sound just like a typewriter. Click, click, ding!\n\nNow Grandfather writes a story every week and sends it to all his friends. Most of (4) ___ are over seventy as well. Last month he made a mistake and sent a story about our family to the whole town. People liked it so much (5) ___ the newspaper asked him for another one.",
    "passageVi": "Khi ông tôi mua chiếc máy tính đầu tiên, ông bảy mươi lăm tuổi. Ông đã viết thư (1) bằng máy chữ suốt năm mươi năm nên gõ nhanh hơn tất cả chúng tôi. Nhưng chiếc máy mới làm ông ngạc nhiên.\n\n“Cho giấy vào đâu?” ông hỏi. Rồi ông muốn biết (2) vì sao cuối dòng không có tiếng chuông. Ông nhớ cả tiếng ồn nữa. Cuối cùng anh tôi tìm được một chương trình nhỏ (3) làm máy tính kêu y như máy chữ. Cạch, cạch, keng!\n\nGiờ tuần nào ông cũng viết một câu chuyện và gửi cho tất cả bạn bè. Phần lớn (4) các cụ cũng trên bảy mươi. Tháng trước ông nhầm, gửi chuyện về nhà tôi cho cả thị trấn. Mọi người thích (5) đến nỗi tờ báo xin ông thêm một chuyện nữa."
   },
   {
@@ -1676,19 +1693,25 @@
      "section": "Viết lại câu",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "I don't know how to use this programme. I want to.\n→ I wish ___",
+     "prompt": "I don't know how to use this program. I want to.\n→ I wish ___",
      "accepted": [
+      "I knew how to use this program",
+      "I wish I knew how to use this program",
       "I knew how to use this programme",
       "I wish I knew how to use this programme",
+      "I could use this program",
+      "I wish I could use this program",
       "I could use this programme",
       "I wish I could use this programme",
+      "that I knew how to use this program",
+      "I wish that I knew how to use this program",
       "that I knew how to use this programme",
       "I wish that I knew how to use this programme"
      ],
      "explanationVi": "wish + quá khứ đơn.",
-     "whyCorrect": "Câu hoàn chỉnh: I wish I knew how to use this programme.",
+     "whyCorrect": "Câu hoàn chỉnh: I wish I knew how to use this program.",
      "translationVi": "Ước gì tôi biết dùng chương trình này.",
-     "speakEn": "I wish I knew how to use this programme."
+     "speakEn": "I wish I knew how to use this program."
     }
    ]
   },
