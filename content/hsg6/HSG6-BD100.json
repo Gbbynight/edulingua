@@ -3,12 +3,274 @@
  "title": "Bộ đề 100 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Tom nói chuyện trong ngày cuối cùng của năm học. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• last day: ngày cuối.\n• remember: nhớ.\n• prize: giải thưởng.\n• barbecue: tiệc nướng.",
+   "transcript": "Tom: Grace, I can't believe it's the last day of school!\nGrace: Me neither. What did you enjoy most this year?\nTom: The camping trip. We sang all night!\nGrace: I liked the science fair. I won second prize.\nTom: What was the worst thing?\nGrace: The cross-country run. It rained, and I lost a shoe!\nTom: Ha ha! I remember. Are you coming to Jack's barbecue later?\nGrace: Yes, at five. I'm bringing some corn.\nTom: I'm bringing my guitar.\nGrace: Good. Tom, will we be in the same class next year?\nTom: I hope so. Who else will lend me a pencil every day?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD100-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Tom enjoy most this year?",
+     "options": [
+      "The camping trip",
+      "The science fair",
+      "The long run",
+      "The barbecue"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The camping trip. We sang”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Hội thi khoa học là điều Grace thích."
+      },
+      {
+       "index": 2,
+       "why": "Cuộc chạy là điều tệ nhất với Grace."
+      },
+      {
+       "index": 3,
+       "why": "Tiệc nướng chưa diễn ra."
+      }
+     ],
+     "translationVi": "Năm nay Tom thích điều gì nhất? – Chuyến cắm trại.",
+     "speakEn": "What did Tom enjoy most this year? The camping trip."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Grace win?",
+     "options": [
+      "First prize",
+      "Third prize",
+      "Second prize",
+      "Nothing"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I won second prize”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói giải nhì."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói giải nhì."
+      },
+      {
+       "index": 3,
+       "why": "Grace có giải nhì."
+      }
+     ],
+     "translationVi": "Grace đạt giải gì? – Giải nhì.",
+     "speakEn": "What did Grace win? Second prize."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Grace on the run?",
+     "options": [
+      "She hurt her knee.",
+      "She got lost.",
+      "She came first.",
+      "She lost a shoe."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It rained, and I lost a shoe”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với Grace trong cuộc chạy? – Mất một chiếc giày.",
+     "speakEn": "What happened to Grace on the run? She lost a shoe."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What time is Jack's barbecue?",
+     "options": [
+      "At four",
+      "At five",
+      "At six",
+      "At seven"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Yes, at five”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói năm giờ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói năm giờ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói năm giờ."
+      }
+     ],
+     "translationVi": "Tiệc nướng của Jack lúc mấy giờ? – Năm giờ.",
+     "speakEn": "What time is Jack's barbecue? At five."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Grace bring to the barbecue?",
+     "options": [
+      "Some meat",
+      "A guitar",
+      "Some corn",
+      "Some drinks"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm bringing some corn”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Đàn là của Tom."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Grace sẽ mang gì đến tiệc nướng? – Ngô.",
+     "speakEn": "What will Grace bring to the barbecue? Some corn."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Tom do every day?",
+     "options": [
+      "Plays the guitar",
+      "Goes running",
+      "Sings a song",
+      "Borrows a pencil"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Who else will lend me a pencil every day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ngày nào Tom cũng làm gì? – Mượn bút chì.",
+     "speakEn": "What does Tom do every day? Borrows a pencil."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô White nói với Emma về bài tập hè. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• diary: nhật ký.\n• September: tháng Chín.\n• homework: bài tập về nhà.\n• poster: tranh áp phích.",
+   "transcript": "Mrs White: Emma, here's your list for the summer.\nEmma: Oh! Homework in the holidays?\nMrs White: Only a little. Read four books and keep a diary.\nEmma: How much should I write?\nMrs White: Five lines a day. And take some photos.\nEmma: Photos of what?\nMrs White: Birds! We're going to make a bird poster in September.\nEmma: That sounds fun! There's an owl behind my aunt's house.\nMrs White: Wonderful. Have a great summer, Emma!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD100-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of books Emma has to read: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Read four books”",
+     "translationVi": "Số sách Emma phải đọc: bốn.",
+     "speakEn": "Number of books Emma has to read: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma should write ___ lines in her diary every day.",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Five lines a day”",
+     "translationVi": "Mỗi ngày Emma nên viết năm dòng nhật ký.",
+     "speakEn": "Emma should write five lines in her diary every day."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma has to take photos of ___.",
+     "accepted": [
+      "birds"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Photos of what? … Birds”",
+     "translationVi": "Emma phải chụp ảnh các loài chim.",
+     "speakEn": "Emma has to take photos of birds."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma's class will make a poster in ___.",
+     "accepted": [
+      "September"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a bird poster in September”",
+     "translationVi": "Lớp của Emma sẽ làm áp phích vào tháng Chín.",
+     "speakEn": "Emma's class will make a poster in September."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Đồ dùng trong bếp.\n• Cảnh thiên nhiên.\n• Phòng trong nhà.\n• Côn trùng.\n• Quốc gia.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• like + V-ing.\n• Đáp lời chúc: Thank you!.\n• if + hiện tại đơn, will + V.\n• what: điều mà.\n• dream is + to V.\n• at last: cuối cùng.\n• Trong bốn mùa → so sánh nhất: best.\n• There's no place like home: không đâu bằng nhà.\n• Câu khẳng định với have → đuôi haven't.\n• give up: bỏ cuộc.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• these days → tiếp diễn.\n• last year → won.\n• always, số ít → brings.\n• decide + to V.\n• in ten years' time → will.",
    "questions": [
@@ -947,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• the + danh từ + of: beauty (vẻ đẹp).\n• her + danh từ: success.\n• make + O + tính từ: colourful.\n• think + trạng từ: positively.\n• Nghĩa cả câu: không gì là không thể → impossible.",
    "questions": [
@@ -1051,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Everyone + số ít → has.\n• by + V-ing.\n• one of the + số nhiều.\n• will + V nguyên mẫu.\n• Kết quả → so.",
    "questions": [
@@ -1233,7 +1495,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What would you like to be?: hỏi ước mơ.\n• How long: hỏi bao lâu.\n• Where + will + S + V?.\n• Why did + S + V?.\n• How many + N làm chủ ngữ.",
    "questions": [
@@ -1309,7 +1571,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• A lot of + số nhiều: mistakes.\n• Chủ ngữ: you.\n• So sánh hơn + any other.\n• In English.\n• How you learned: học bằng cách nào.",
    "questions": [
@@ -1474,7 +1736,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• When she was four, she became very ill.\n• Twice a week she took Wilma on a bus.\n• took turns to rub her leg.\n• At sixteen … Four years later, in Rome.\n• Black people and white people must celebrate together.",
    "questions": [
@@ -1639,7 +1901,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• My dream is to V = I want to V.\n• harder than the others = the most hard-working.\n• Mệnh lệnh + and = If ….\n• started … ago = have V3 for ….\n• Don't V = shouldn't V.",
    "questions": [
@@ -1743,7 +2005,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• begin with: bắt đầu bằng.\n• What do you want to be?.\n• proud of: tự hào về.\n• if + hiện tại đơn, will + V.\n• V-ing làm chủ ngữ + V-s.",
    "questions": [

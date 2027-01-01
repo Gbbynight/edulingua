@@ -1,6 +1,8 @@
+import { readFileSync } from "node:fs";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { sql } from "drizzle-orm";
 import { freshDatabase } from "../helpers/db";
+import { importExamSchema } from "@/lib/exam-import";
 import type { DB } from "@/server/db/client";
 import np01 from "../../content/hsg9/HSG9-NP01.json";
 import dh01 from "../../content/hsg9/HSG9-DH01.json";
@@ -130,5 +132,24 @@ describe("Cập nhật lời giải của bộ đề đang có (v0.13.5)", () =>
     await expect(upd.updateExamExplanations(db, d, admin)).rejects.toMatchObject({ status: 409, code: "NOT_UPDATABLE", message: expect.stringContaining(message) });
     expect(await snapshot("HSG9-NP01")).toEqual(before);
     expect((await db.execute(sql`select title from exam_sets where code = 'HSG9-NP01'`)).rows[0]).toEqual({ title: np01.title });
+  });
+
+  it("chỉ thêm phần Nghe: nhận khi đề cũ y nguyên, từ chối và không ghi gì khi file còn đổi chỗ khác", async () => {
+    type Full = { code: string; title: string; durationMinutes: number; groups: { part: string; title: string; instructions: string; questions: Q[] }[] };
+    const file = JSON.parse(readFileSync("content/hsg6/HSG6-BD02.json", "utf8")) as Full;
+    const old = { ...clone(file), durationMinutes: file.durationMinutes - 15, groups: clone(file).groups.slice(2).map((g, i) => ({ ...g, title: g.title.replace(/^Bài \d+\./, `Bài ${i + 1}.`) })) };
+    await imp.importExam(db, old, admin);
+    const only = (d: unknown) => upd.updateExamExplanations(db, d, admin, null, { listeningOnly: true });
+    const edits: ((d: Full) => void)[] = [(d) => { d.title += " (mới)"; }, (d) => { d.groups[2].title += " (mới)"; }, (d) => { d.groups[2].instructions += " (mới)"; }, (d) => { d.groups[2].questions[0].translationVi += " (mới)"; }];
+    for (const edit of edits) {
+      const d = clone(file); edit(d);
+      const before = await snapshot("HSG6-BD02");
+      expect((await upd.previewExamUpdate(db, importExamSchema.parse(d)))!.listeningOnly).toBe(false);
+      await expect(only(d)).rejects.toMatchObject({ status: 409, code: "NOT_LISTENING_ONLY" });
+      expect(await snapshot("HSG6-BD02")).toEqual(before);
+    }
+    expect(await upd.previewExamUpdate(db, importExamSchema.parse(file))).toMatchObject({ errors: [], listeningOnly: true, added: 10, addedMinutes: 15 });
+    expect(await only(file)).toMatchObject({ added: 10, updated: 0 });
+    await expect(only(file)).rejects.toMatchObject({ status: 409, code: "NO_CHANGES" });
   });
 });

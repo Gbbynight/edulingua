@@ -3,12 +3,273 @@
  "title": "Bộ đề 12 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 12) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sally gọi điện cho bố từ nhà bà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• snow: tuyết.\n• snowman: người tuyết.\n• power cut: mất điện.\n• grandma: bà.",
+   "transcript": "Sally: Hi, Dad! Guess what! It's snowing here!\nDad: Really? It's sunny here. Are you warm enough?\nSally: Yes, Grandma gave me her red jumper. It's huge!\nDad: Ha ha! What did you do today?\nSally: We made a snowman. We used a carrot for his nose.\nDad: Lovely. And what are you doing now?\nSally: We're sitting by the fire. There's a power cut, so it's dark.\nDad: Oh no! How will you cook dinner?\nSally: We'll just have bread and jam. It's fun, like camping!\nDad: Well, sleep well. I'll drive up and get you on Saturday.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD12-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the weather like where Dad is?",
+     "options": [
+      "Sunny",
+      "Snowy",
+      "Rainy",
+      "Windy"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's sunny here”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Tuyết rơi ở chỗ Sally."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Thời tiết ở chỗ bố thế nào? – Có nắng.",
+     "speakEn": "What is the weather like where Dad is? Sunny."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sally say about the jumper?",
+     "options": [
+      "It's too old.",
+      "It's very new.",
+      "It's not warm.",
+      "It's too big."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“her red jumper. It's huge”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Sally nói mình đủ ấm."
+      }
+     ],
+     "translationVi": "Sally nói gì về chiếc áo len? – Nó quá rộng.",
+     "speakEn": "What does Sally say about the jumper? It's too big."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did they use for the snowman's nose?",
+     "options": [
+      "A stone",
+      "A carrot",
+      "A candle",
+      "A potato"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We used a carrot for his nose”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Họ dùng gì làm mũi người tuyết? – Củ cà rốt.",
+     "speakEn": "What did they use for the snowman's nose? A carrot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is it dark in the house?",
+     "options": [
+      "It's very late.",
+      "The windows are small.",
+      "The power is off.",
+      "The lamp is broken."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a power cut, so it's dark”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao trong nhà tối? – Vì mất điện.",
+     "speakEn": "Why is it dark in the house? The power is off."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Sally have for dinner?",
+     "options": [
+      "Soup and bread",
+      "Rice and fish",
+      "Cheese and eggs",
+      "Bread and jam"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We'll just have bread and jam”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ không nấu được súp."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bữa tối Sally sẽ ăn gì? – Bánh mì và mứt.",
+     "speakEn": "What will Sally have for dinner? Bread and jam."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How will Sally go home?",
+     "options": [
+      "By car",
+      "By train",
+      "By bus",
+      "On foot"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll drive up and get you”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sally sẽ về nhà bằng gì? – Ô tô.",
+     "speakEn": "How will Sally go home? By car."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe bản tin thời tiết qua cuộc nói chuyện của Peter và chị dẫn chương trình. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• weather: thời tiết.\n• cloudy: nhiều mây.\n• umbrella: ô.\n• degree: độ.",
+   "transcript": "Peter: So, Mrs Snow, what's the weather like tomorrow?\nMrs Snow: In the morning it will be cloudy in the city.\nPeter: And in the afternoon?\nMrs Snow: It will rain, so don't forget your umbrella.\nPeter: Will it be cold?\nMrs Snow: Not really. It will be about twenty degrees.\nPeter: And what about Sunday?\nMrs Snow: Good news! Sunday will be sunny. It's a good day for a picnic.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD12-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tomorrow morning in the city: ___ weather",
+     "accepted": [
+      "cloudy"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it will be cloudy in the city”",
+     "translationVi": "Sáng mai ở thành phố: trời nhiều mây.",
+     "speakEn": "Tomorrow morning in the city: cloudy weather"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Take your ___ tomorrow afternoon.",
+     "accepted": [
+      "umbrella"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“don't forget your umbrella”",
+     "translationVi": "Chiều mai hãy mang theo ô.",
+     "speakEn": "Take your umbrella tomorrow afternoon."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Temperature tomorrow: about ___ degrees",
+     "accepted": [
+      "twenty",
+      "20"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“about twenty degrees”",
+     "translationVi": "Nhiệt độ ngày mai: khoảng hai mươi độ.",
+     "speakEn": "Temperature tomorrow: about twenty degrees"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sunday is a good day for a ___.",
+     "accepted": [
+      "picnic"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's a good day for a picnic”",
+     "translationVi": "Chủ nhật là ngày tốt để đi dã ngoại.",
+     "speakEn": "Sunday is a good day for a picnic."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p/, /t/, /k/, /f/, /θ/ (cups, lakes, clocks); đọc /z/ sau nguyên âm (trees).\n• -y cuối từ một âm tiết thường đọc /aɪ/ (shy, try); cuối từ hai âm tiết thường đọc /i/ (candy), trừ một số từ như reply đọc /aɪ/.\n• ea thường đọc /iː/, nhưng leather đọc /e/. • oo đứng trước k thường đọc /ʊ/ (hook).\n• or thường đọc /ɔː/ (short, sport); đứng sau w thường đọc /ɜː/ (work). • g có thể đọc /ɡ/ (gift, goat) hoặc /dʒ/ (vegetable).",
    "questions": [
@@ -546,7 +807,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Mạo từ",
+   "title": "Bài 4. Mạo từ",
    "instructions": "Điền a, an hoặc the vào mỗi chỗ trống.",
    "summaryVi": "Cách chọn mạo từ:\n• a + âm phụ âm (a blue bag, a university); an + âm nguyên âm (an office, an hour, an orange). Chọn theo âm đọc, không theo chữ viết.\n• the: vật duy nhất (the moon), vật đã nhắc đến (The tree), nhạc cụ (play the piano), phương hướng (in the east).\n• a trong three times a week nghĩa là “mỗi”.\nNhiều cụm quen thuộc không dùng mạo từ: go to school, go to work, on foot, by bus, have lunch.",
    "questions": [
@@ -729,7 +990,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 3. Viết lại câu",
+   "title": "Bài 5. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương trong bài:\nX has ↔ There are … in X; hair is long ↔ has long hair; on foot ↔ walk; height ↔ How tall; seven forty-five ↔ a quarter to eight; What does he do? ↔ What is his job?; Why don't we ↔ What about + V-ing; under ↔ above; not near ↔ far from; ba ngày trong tuần ↔ three times a week.",
    "questions": [
@@ -908,7 +1169,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 4. Tìm và sửa lỗi sai",
+   "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Đoạn văn sau có 10 lỗi sai, mỗi câu một lỗi. Tìm và viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Mười lỗi thuộc năm nhóm:\n1. Chủ ngữ – động từ: drives, eats, have, are, doesn't work.\n2. Mạo từ: an apartment. 3. Giới từ: at + giờ. 4. Số nhiều: twelve years old.\n5. So sánh và đại từ: younger than; teaches them.\nTrạng từ như usually không làm thay đổi cách chia động từ.",
    "questions": [
@@ -1427,7 +1688,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 5. Điền một từ vào đoạn văn",
+   "title": "Bài 7. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống. Chỗ có từ trong ngoặc thì cho dạng đúng của từ đó.",
    "summaryVi": "Các nhóm từ cần điền:\n• Giới từ: on Tuesdays, from … to …, in the afternoon. • Cụm từ cố định: a lot of, get up, take a shower.\n• Dạng từ: dance beautifully (trạng từ), is watching (tiếp diễn). • Đại từ tân ngữ: love her. • Từ nối: but.",
    "questions": [
@@ -1574,7 +1835,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Sắp xếp câu",
+   "title": "Bài 8. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh. Câu có ghi (câu kể) thì viết câu kể, (câu hỏi) thì viết câu hỏi.",
    "summaryVi": "Các cụm nên ghép trước khi viết câu: by the sea, How often, twice a month, What is the weather like, the oldest house in the street, big dark eyes, are going to buy.\nTrạng ngữ thời gian có thể đứng đầu hoặc cuối câu. Tính từ kích cỡ đứng trước tính từ màu sắc.",
    "questions": [
@@ -1774,7 +2035,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Tìm và sửa lỗi sai",
+   "title": "Bài 9. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi hay gặp:\n• Số nhiều: five boxes; every + danh từ số ít. • Trợ động từ: doesn't live, không phải isn't live; do these apples.\n• Chính tả và số thứ tự: ninety, twelfth. • Sở hữu cách: Lan's friend. • good là tính từ, well là trạng từ: speak well.\n• her shoes → they, không phải it.",
    "questions": [
@@ -2200,7 +2461,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 8. Chuyển câu sang số nhiều",
+   "title": "Bài 10. Chuyển câu sang số nhiều",
    "instructions": "Viết lại cả câu ở dạng số nhiều.",
    "summaryVi": "Khi chuyển câu sang số nhiều, đổi lần lượt:\n1. Từ chỉ định, đại từ: this → these; that → those; it → they; I → we.\n2. Động từ: is, am → are; has → have.\n3. Danh từ: knife → knives, woman → women, child → children, mouse → mice, dictionary → dictionaries.\n4. Bỏ a/an (có thể thêm some).",
    "questions": [
@@ -2296,7 +2557,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Đặt câu hỏi",
+   "title": "Bài 11. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Chọn từ hỏi theo phần gạch chân: sức khỏe → How; người → Who; vật → What; nơi ở → Where; thời gian → When; giá tiền → How much; chiều cao → How tall; tần suất → How often.\nGiữ giới từ ở cuối câu hỏi: What are they waiting for? Who does she go to the market with?\nNhớ đổi my → your khi hỏi.",
    "questions": [

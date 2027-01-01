@@ -9,6 +9,8 @@ test("Bộ đề 1 lớp 6: vào từ mục Bộ đề, kiểm tra từng câu, 
   test.setTimeout(180_000);
   const code = "HSG6-BD01";
   const data = JSON.parse(readFileSync(`content/hsg6/${code}.json`, "utf8"));
+  // Bản chưa có phần Nghe: luyện từng câu không dùng phần Nghe, và khối 6 vẫn chưa có bài nghe cho các kiểm thử khác
+  data.groups = data.groups.filter((g: { part: string }) => g.part !== "LISTENING");
   if ((await sql("select 1 from exam_sets where code = $1", [code])).length === 0) {
     const ctx = await browser.newContext({ baseURL: test.info().project.use.baseURL });
     const admin = await ctx.newPage();

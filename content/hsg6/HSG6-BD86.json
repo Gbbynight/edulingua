@@ -3,12 +3,275 @@
  "title": "Bộ đề 86 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Adam nói chuyện về trò chơi trên máy tính bảng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tablet: máy tính bảng.\n• level: cấp độ.\n• rule: quy định.\n• charge: sạc.",
+   "transcript": "Zoe: Adam, can I play on your tablet?\nAdam: Sorry, it needs charging. It went off ten minutes ago.\nZoe: Oh. What were you playing?\nAdam: A game about a hungry frog. I'm on level thirty!\nZoe: Wow! Do your parents let you play every day?\nAdam: No, only at weekends. And only for one hour.\nZoe: My rule is different. I have to do my homework first.\nAdam: That's fair. What do you like playing?\nZoe: Word games. I always beat my dad.\nAdam: Let's play a real game now. I have some cards.\nZoe: OK! And cards never need charging!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD86-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Zoe use the tablet?",
+     "options": [
+      "It is broken.",
+      "It has no power.",
+      "Adam is using it.",
+      "It is at school."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it needs charging”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Máy chỉ hết pin."
+      },
+      {
+       "index": 2,
+       "why": "Adam đã thôi chơi."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Zoe không dùng được máy tính bảng? – Hết pin.",
+     "speakEn": "Why can't Zoe use the tablet? It has no power."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Adam's game about?",
+     "options": [
+      "A frog",
+      "A car",
+      "A king",
+      "A word"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A game about a hungry frog”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Trò chơi chữ là của Zoe."
+      }
+     ],
+     "translationVi": "Trò chơi của Adam nói về gì? – Một con ếch.",
+     "speakEn": "What is Adam's game about? A frog."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When can Adam play computer games?",
+     "options": [
+      "Every day",
+      "After homework",
+      "At weekends",
+      "In the holidays"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, only at weekends”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Zoe hỏi vậy nhưng Adam nói không."
+      },
+      {
+       "index": 1,
+       "why": "Đây là quy định của Zoe."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Adam được chơi điện tử khi nào? – Cuối tuần.",
+     "speakEn": "When can Adam play computer games? At weekends."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What must Zoe do before she plays?",
+     "options": [
+      "The washing-up",
+      "Her piano practice",
+      "The shopping",
+      "Her homework"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have to do my homework first”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Zoe phải làm gì trước khi chơi? – Bài tập về nhà.",
+     "speakEn": "What must Zoe do before she plays? Her homework."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who does Zoe play word games with?",
+     "options": [
+      "Her mum",
+      "Her dad",
+      "Her brother",
+      "Adam"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I always beat my dad”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Adam thích trò con ếch."
+      }
+     ],
+     "translationVi": "Zoe chơi trò chơi chữ với ai? – Bố.",
+     "speakEn": "Who does Zoe play word games with? Her dad."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Zoe and Adam do next?",
+     "options": [
+      "Charge the phone",
+      "Go outside",
+      "Watch TV",
+      "Play cards"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have some cards … OK”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tiếp theo Zoe và Adam sẽ làm gì? – Chơi bài.",
+     "speakEn": "What will Zoe and Adam do next? Play cards."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ben gọi điện đến cửa hàng đồ chơi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• board game: trò chơi trên bàn cờ.\n• player: người chơi.\n• close: đóng cửa.\n• toy: đồ chơi.",
+   "transcript": "Woman: Hello, Happy Toys.\nBen: Hi. Do you have the board game Monster Island?\nWoman: Let me check. Yes, we have three left.\nBen: Great! How many people can play it?\nWoman: From two to five players.\nBen: How much is it?\nWoman: Nineteen pounds.\nBen: And when do you close today?\nWoman: At six. But come soon. Everybody wants it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD86-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Name of Ben's game: Monster ___",
+     "accepted": [
+      "Island"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the board game Monster Island”",
+     "translationVi": "Tên trò chơi của Ben: Đảo Quái Vật.",
+     "speakEn": "Name of Ben's game: Monster Island"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The toy shop has ___ of these games left.",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we have three left”",
+     "translationVi": "Cửa hàng còn ba bộ trò chơi này.",
+     "speakEn": "The toy shop has three of these games left."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of Ben's board game: £___",
+     "accepted": [
+      "nineteen",
+      "19"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Nineteen pounds”",
+     "translationVi": "Giá trò chơi của Ben: mười chín bảng.",
+     "speakEn": "Price of Ben's board game: £nineteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The toy shop closes at ___ o'clock today.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At six. But come soon”",
+     "translationVi": "Hôm nay cửa hàng đồ chơi đóng cửa lúc sáu giờ.",
+     "speakEn": "The toy shop closes at six o'clock today."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.",
    "questions": [
@@ -281,7 +544,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Đồ dùng học tập.\n• Quốc gia.\n• Côn trùng.\n• Tháng trong năm.\n• Rau củ.",
    "questions": [
@@ -554,7 +817,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• should: nên.\n• armbands: phao tay.\n• at this end: ở đầu này.\n• length: một chiều dài bể; ten + số nhiều.\n• How long: hỏi bao lâu.\n• dive into: lặn xuống.\n• towel: khăn tắm.\n• as + adj + as.\n• Neither A nor B: cả hai đều không.\n• was → quá khứ: got.",
    "questions": [
@@ -872,7 +1135,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Look at …! → tiếp diễn; gấp đôi m.\n• 2015 → won.\n• mustn't + V nguyên mẫu.\n• make + O + V nguyên mẫu.\n• was → quá khứ.",
    "questions": [
@@ -948,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• swim → swimmer (gấp đôi m).\n• be closed to: không mở cửa cho.\n• health → healthy.\n• danger → dangerous.\n• train + trạng từ: seriously.",
    "questions": [
@@ -1042,7 +1305,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• go + V-ing.\n• the + so sánh nhất.\n• many people số nhiều → aren't.\n• Can + S + V nguyên mẫu.\n• swim → swam (hoặc quá khứ hoàn thành had swum).",
    "questions": [
@@ -1256,7 +1519,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How long: hỏi chiều dài.\n• When: hỏi thời gian.\n• Who + V quá khứ.\n• Why: hỏi mục đích.\n• How much: hỏi giá.",
    "questions": [
@@ -1346,7 +1609,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• On the bank: trên bờ.\n• Our + danh từ.\n• How to V: cách làm.\n• Like a bed: như chiếc giường.\n• Beside: bên cạnh.",
    "questions": [
@@ -1511,7 +1774,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• learned to swim only eight months before the Games.\n• before the guests woke up.\n• the two others jumped too early and were sent out.\n• The crowd stood up and shouted his name.\n• Then his arms and legs became very heavy … He finished.",
    "questions": [
@@ -1676,7 +1939,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• better than → not as well as.\n• It's dangerous to V = shouldn't V.\n• deep → depth.\n• last V-ed … ago = haven't V3 for ….\n• V-ing is adj = It is adj to V.",
    "questions": [
@@ -1776,7 +2039,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• can't + V; because + mệnh đề.\n• every morning → V-s.\n• Where did + S + V?.\n• should + V; how to V.\n• Is + S + so sánh hơn + than?.",
    "questions": [

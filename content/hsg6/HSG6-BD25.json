@@ -3,12 +3,275 @@
  "title": "Bộ đề 25 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 150,
+ "durationMinutes": 165,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 25) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nick và Hannah nói chuyện về thể thao. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tennis: quần vợt.\n• win: thắng.\n• team: đội.\n• kick: đá.",
+   "transcript": "Hannah: You look sad, Nick. Did your team lose?\nNick: Yes. Three goals to one. And I missed the last kick.\nHannah: Never mind. You can win next time.\nNick: What about you? How's tennis?\nHannah: I stopped last month. I hurt my arm.\nNick: I'm sorry to hear that. So what sport do you do now?\nHannah: Running. You only need good legs!\nNick: Ha ha! Who do you run with?\nHannah: My neighbour's dog. He's faster than me.\nNick: Can I come tomorrow?\nHannah: Sure. We start at six in the morning. Don't be late!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD25-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Nick sad?",
+     "options": [
+      "His team lost.",
+      "He hurt his leg.",
+      "He is late.",
+      "He lost his ball."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Did your team lose? … Yes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Hannah mới là người bị đau."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Nick buồn? – Đội của bạn ấy thua.",
+     "speakEn": "Why is Nick sad? His team lost."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many goals did Nick's team get?",
+     "options": [
+      "Three",
+      "Two",
+      "Four",
+      "One"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Three goals to one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ba là số bàn của đội thắng."
+      },
+      {
+       "index": 1,
+       "why": "Không có số này."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Đội của Nick ghi được mấy bàn? – Một.",
+     "speakEn": "How many goals did Nick's team get? One."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Hannah stop playing tennis?",
+     "options": [
+      "She didn't like it.",
+      "She hurt her arm.",
+      "She had no time.",
+      "Her friend moved away."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I hurt my arm”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Hannah thôi chơi quần vợt? – Vì bạn ấy bị đau tay.",
+     "speakEn": "Why did Hannah stop playing tennis? She hurt her arm."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What sport does Hannah do now?",
+     "options": [
+      "Swimming",
+      "Football",
+      "Running",
+      "Cycling"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Running. You only need good legs”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Nick mới chơi bóng đá."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bây giờ Hannah chơi môn thể thao nào? – Chạy bộ.",
+     "speakEn": "What sport does Hannah do now? Running."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who does Hannah run with?",
+     "options": [
+      "Her neighbour",
+      "Her sister",
+      "A dog",
+      "Nick's team"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My neighbour's dog”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hannah chạy cùng con chó của hàng xóm, không phải hàng xóm."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Hannah chạy cùng ai? – Một con chó.",
+     "speakEn": "Who does Hannah run with? A dog."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What time will they meet tomorrow?",
+     "options": [
+      "At five",
+      "At seven",
+      "At eight",
+      "At six"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We start at six in the morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói sáu giờ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói sáu giờ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói sáu giờ."
+      }
+     ],
+     "translationVi": "Ngày mai hai bạn gặp nhau lúc mấy giờ? – Sáu giờ.",
+     "speakEn": "What time will they meet tomorrow? At six."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe chị dẫn chương trình Hill phỏng vấn nhà vô địch nhí Leo. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• medal: huy chương.\n• table tennis: bóng bàn.\n• practise: luyện tập.\n• grandpa: ông.",
+   "transcript": "Mrs Hill: Leo, you have a gold medal! Which sport do you play?\nLeo: Table tennis. I started when I was seven.\nMrs Hill: Who taught you?\nLeo: My grandpa. He still beats me sometimes!\nMrs Hill: How often do you practise?\nLeo: Every day, for two hours.\nMrs Hill: And what do you do in your free time?\nLeo: I read comics and sleep a lot!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD25-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leo started table tennis when he was ___.",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I started when I was seven”",
+     "translationVi": "Leo bắt đầu chơi bóng bàn khi bảy tuổi.",
+     "speakEn": "Leo started table tennis when he was seven."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leo's ___ taught him to play.",
+     "accepted": [
+      "grandpa",
+      "grandfather"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My grandpa”",
+     "translationVi": "Ông của Leo đã dạy bạn ấy chơi.",
+     "speakEn": "Leo's grandpa taught him to play."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leo practises for ___ hours every day.",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Every day, for two hours”",
+     "translationVi": "Mỗi ngày Leo luyện tập hai tiếng.",
+     "speakEn": "Leo practises for two hours every day."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In his free time Leo reads ___.",
+     "accepted": [
+      "comics"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I read comics”",
+     "translationVi": "Lúc rảnh Leo đọc truyện tranh.",
+     "speakEn": "In his free time Leo reads comics."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g đọc /dʒ/ trong giraffe, large, page; đọc /ɡ/ trong garden. • ee thường đọc /iː/, đứng trước r đọc /ɪə/ (deer).\n• says đọc /sez/, khác pays /peɪz/. • -tion thường đọc /ʃn/; sau s đọc /tʃən/ (suggestion). • ch trong orchid đọc /k/.\n• Đuôi -es đọc /ɪz/ sau /s/, /dʒ/ (glasses, buses, oranges); knives đọc /z/ sau /v/.",
    "questions": [
@@ -546,7 +809,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• Let's + V; mustn't (biển cấm); by train. • My friend and I = we → are. • heavy → heavier.\n• Would you like …? • help … with; talk to. • never ↔ always. • anything interesting: tính từ đứng sau anything.",
    "questions": [
@@ -1040,7 +1303,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Giới từ",
+   "title": "Bài 5. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• Thời gian: in the summer, at four o'clock, on/at weekends. • Nơi chốn: at home, on TV, in his pocket.\n• Đi với từ khác: late for, far from, listen to, wait for.",
    "questions": [
@@ -1200,7 +1463,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 4. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 6. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn về một khu vườn trường và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "• There are + danh từ số nhiều. • take care of, pick up. • class 6A waters, class 6B picks (một lớp → số ít).\n• so chỉ kết quả. • the most peaceful: so sánh nhất với tính từ dài.",
    "questions": [
@@ -1458,7 +1721,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Chia động từ",
+   "title": "Bài 7. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• at the moment, Right now, Hurry up! → hiện tại tiếp diễn. • every day → hiện tại đơn. • Tomorrow → be going to.\n• have (có), like, cost thường không chia tiếp diễn. • Minh's parents là số nhiều → go.",
    "questions": [
@@ -1601,7 +1864,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Đọc và trả lời câu hỏi",
+   "title": "Bài 8. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Bài tả các thành viên gia đình: nghề nghiệp, ngoại hình, sở thích.\nKhi trả lời, đổi my uncle → he, my grandmother → she/her. Câu hỏi có or chọn một phương án, không trả lời Yes/No.",
    "questions": [
@@ -1752,7 +2015,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Viết câu theo gợi ý",
+   "title": "Bài 9. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "• want + to V; like + V-ing; have to + V. • So sánh: longer than. • to the right of. • Câu hỏi lựa chọn dùng or.\n• Danh từ sau many ở số nhiều: many lakes. • Trạng từ tần suất đứng sau to be: is usually hot.",
    "questions": [
@@ -1906,7 +2169,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 8. Tìm phần gạch chân sai",
+   "title": "Bài 10. Tìm phần gạch chân sai",
    "instructions": "Mỗi câu có bốn phần gạch chân, trong đó có một phần sai. Chọn phần sai.",
    "summaryVi": "Các nhóm lỗi: trợ động từ (My parents don't, They don't); giới từ (by bus); lượng từ (any potatoes, How many books); thì (is cooking … now, is having a shower); trật tự từ (a big garden).",
    "questions": [
@@ -2162,7 +2425,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Điền một từ vào đoạn văn",
+   "title": "Bài 11. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn về Băng Cốc và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Từ cần điền gồm:\n• Giới từ: the capital of, with lots of, by boat, famous for. • Động từ: live, are, eat/buy, cost. • Danh từ: weather. • Từ nối: so.\nSau can, doesn't dùng động từ nguyên mẫu: can eat, doesn't cost.",
    "questions": [
@@ -2322,7 +2585,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 10. So sánh của tính từ",
+   "title": "Bài 12. So sánh của tính từ",
    "instructions": "Đọc bức thư và cho dạng so sánh đúng của tính từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• Có than → so sánh hơn: cleaner, quieter, bigger, cheaper, more delicious. • Có the và phạm vi (in Viet Nam, on the island) → so sánh nhất: largest, most modern, nearest.\n• big → bigger (gấp đôi g). • good → better → best (bất quy tắc). • Tính từ dài dùng more, most.",
    "questions": [
@@ -2450,7 +2713,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết lại câu",
+   "title": "Bài 13. Viết lại câu",
    "instructions": "Viết lại câu sao cho nghĩa không đổi. Câu 1–4: viết cả câu, dùng từ in hoa cho sẵn. Câu 5–10: chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nbehind ↔ in front of; go by plane ↔ fly; ride a bike ↔ go by bike; There are … in ↔ has; have ↔ Are there; walk ↔ go on foot; cost ↔ price; newer ↔ older; heavy ↔ weight; like best ↔ favorite.\nTừ cho sẵn không được đổi dạng.",
    "questions": [
@@ -2642,7 +2905,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 12. Cấu tạo từ",
+   "title": "Bài 14. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "• Số nhiều đặc biệt: shelves, leaves. • Chỉ người: actress, driver, businesswoman. • Tính từ: careful.\n• Ngôn ngữ: Spanish. • Danh từ -tion: pollution.",
    "questions": [
@@ -2784,7 +3047,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 13. Điền một từ vào đoạn văn",
+   "title": "Bài 15. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn tả một căn phòng và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Từ cần điền gồm:\n• Tính từ sở hữu và đại từ: Her room, Most of them. • Mạo từ: an English dictionary. • Giới từ: On the desk.\n• Động từ: There is a bed, … (theo danh từ gần nhất). • Danh từ: window, color, wall.",
    "questions": [

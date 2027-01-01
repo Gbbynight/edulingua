@@ -3,12 +3,273 @@
  "title": "Bộ đề 11 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 11) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lisa và Tim nói chuyện về con vật lạc đường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• collar: vòng cổ.\n• sandwich: bánh kẹp.\n• hungry: đói bụng.\n• cheese: phô mai.",
+   "transcript": "Tim: Look, Lisa! There's a kitten behind that bin.\nLisa: Oh, it's so small! Is it hurt?\nTim: No, I think it's just hungry.\nLisa: I have some cheese from my sandwich. Here, kitty!\nTim: Ha, it likes that! Look, there's a name on its collar.\nLisa: It says Coco. And there's a phone number, too.\nTim: Let's call. But I don't have a phone.\nLisa: We can use my mum's. She's in that shoe shop.\nTim: Good idea. Can you carry Coco? Cats make me sneeze.\nLisa: Of course. Come here, little one!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD11-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where do they find the kitten?",
+     "options": [
+      "Behind a bin",
+      "Under a car",
+      "In a shop",
+      "In a tree"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a kitten behind that bin”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Cửa hàng là nơi mẹ của Lisa đang ở."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Hai bạn tìm thấy chú mèo con ở đâu? – Sau thùng rác.",
+     "speakEn": "Where do they find the kitten? Behind a bin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Tim think is wrong with the kitten?",
+     "options": [
+      "It's hurt.",
+      "It's cold.",
+      "It's hungry.",
+      "It's ill."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I think it's just hungry”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tim nói nó không bị thương."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tim nghĩ chú mèo bị làm sao? – Nó đói.",
+     "speakEn": "What does Tim think is wrong with the kitten? It's hungry."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Lisa give the kitten?",
+     "options": [
+      "Some milk",
+      "Some fish",
+      "Some bread",
+      "Some cheese"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have some cheese from my sandwich”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Lisa chỉ cho phô mai trong bánh."
+      }
+     ],
+     "translationVi": "Lisa cho chú mèo ăn gì? – Phô mai.",
+     "speakEn": "What does Lisa give the kitten? Some cheese."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How do they know the kitten's name?",
+     "options": [
+      "A woman tells them.",
+      "It's on the collar.",
+      "Tim knows the cat.",
+      "It's on a poster."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there's a name on its collar”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Sao hai bạn biết tên chú mèo? – Tên có trên vòng cổ.",
+     "speakEn": "How do they know the kitten's name? It's on the collar."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Whose phone will they use?",
+     "options": [
+      "Tim's",
+      "Lisa's",
+      "Lisa's mum's",
+      "The shop's"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We can use my mum's”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tim không có điện thoại."
+      },
+      {
+       "index": 1,
+       "why": "Lisa dùng điện thoại của mẹ."
+      },
+      {
+       "index": 3,
+       "why": "Cửa hàng chỉ là nơi mẹ đang đứng."
+      }
+     ],
+     "translationVi": "Hai bạn sẽ dùng điện thoại của ai? – Của mẹ Lisa.",
+     "speakEn": "Whose phone will they use? Lisa's mum's."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Tim carry the kitten?",
+     "options": [
+      "Cats make him sneeze.",
+      "He is afraid of cats.",
+      "His hands are dirty.",
+      "He has a heavy bag."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Cats make me sneeze”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói Tim sợ mèo."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Tim không bế chú mèo? – Vì mèo làm bạn ấy hắt hơi.",
+     "speakEn": "Why doesn't Tim carry the kitten? Cats make him sneeze."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe David đưa chú chó của mình đến bác sĩ thú y. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• medicine: thuốc.\n• chocolate: sô-cô-la.\n• rest: nghỉ ngơi.\n• ill: bị ốm.",
+   "transcript": "Doctor: Hello, David. What's the matter with your dog?\nDavid: He ate my chocolate cake. Now he's ill.\nDoctor: Oh dear. Chocolate is very bad for dogs. What's his name?\nDavid: Bingo. He's three years old.\nDoctor: Give him this medicine after dinner.\nDavid: Can he go for a walk?\nDoctor: Not today. He must rest. Bring him back on Monday, please.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD11-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bingo is ill because he ate a chocolate ___.",
+     "accepted": [
+      "cake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He ate my chocolate cake”",
+     "translationVi": "Bingo bị ốm vì đã ăn bánh sô-cô-la.",
+     "speakEn": "Bingo is ill because he ate a chocolate cake."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bingo's age: ___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He's three years old”",
+     "translationVi": "Tuổi của Bingo: ba.",
+     "speakEn": "Bingo's age: three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Give Bingo the medicine after ___.",
+     "accepted": [
+      "dinner"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“this medicine after dinner”",
+     "translationVi": "Cho Bingo uống thuốc sau bữa tối.",
+     "speakEn": "Give Bingo the medicine after dinner."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "David must bring Bingo back on ___.",
+     "accepted": [
+      "Monday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Bring him back on Monday”",
+     "translationVi": "David phải đưa Bingo quay lại vào thứ Hai.",
+     "speakEn": "David must bring Bingo back on Monday."
+    }
+   ]
+  },
+  {
    "part": "WRITING",
-   "title": "Bài 1. Đặt câu hỏi",
+   "title": "Bài 3. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Hai điểm dễ sai trong bài:\n• Giữ giới từ ở cuối câu hỏi: What are you looking for? Where are they from?\n• Who làm chủ ngữ thì động từ chia số ít và không mượn do/does: Who plays basketball?\nCòn lại: chiều dài, khoảng thời gian → How long; số lượng → How many; nghề nghiệp, đồ vật → What; lý do → Why.",
    "questions": [
@@ -194,7 +455,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 2. Viết lại câu",
+   "title": "Bài 4. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cách viết lại trong bài:\n• always + tính từ ↔ never + từ trái nghĩa (always cool ↔ never hot). • like best ↔ favorite. • the price of ↔ How much is.\n• S + is + adj ↔ It is a + adj + N. • drive fast ↔ a fast driver. • on Tuesdays and Saturdays ↔ twice a week.",
    "questions": [
@@ -304,7 +565,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 3. Viết câu theo gợi ý",
+   "title": "Bài 5. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Chú ý thêm giới từ: at 7 o'clock, in the playground, in Hue, in October, take us to the circus, a bottle of fish sauce.\nChọn thì theo dấu hiệu: usually, often → hiện tại đơn; now → hiện tại tiếp diễn; this Sunday (kế hoạch) → be going to.",
    "questions": [
@@ -408,7 +669,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Phát âm",
+   "title": "Bài 6. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /θ/ (bath, thick, month) hoặc /ð/ (feather). • oo thường đọc /uː/ (spoon, roof); blood là từ đặc biệt, đọc /ʌ/.\n• ch thường đọc /tʃ/; stomach đọc /k/. • c đứng trước e, i, y thường đọc /s/ (face, city); trước a, o, u thường đọc /k/ (corner).\n• ea thường đọc /iː/; break đọc /eɪ/. • Đuôi -s đọc /s/ sau /p/, /t/, /k/, /f/, /θ/ (students); đuôi -es của potatoes đọc /z/ vì đứng sau nguyên âm.",
    "questions": [
@@ -946,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Chọn đáp án đúng",
+   "title": "Bài 7. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Các điểm chính trong bài:\n• Đại từ và sở hữu: Their sons; want … me to learn; Are these …? – No, they aren't.\n• Hỏi you and Nam thì trả lời we. • Số nhiều đặc biệt: knife → knives, loaf → loaves.\n• an + âm nguyên âm: an umbrella. • So sánh từ ba đối tượng trở lên: the longest.\n• Giao tiếp: How is …? hỏi thăm sức khỏe; I'm sorry → That's all right.",
    "questions": [
@@ -1428,7 +1689,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Đọc hiểu",
+   "title": "Bài 8. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn phương án đúng.",
    "summaryVi": "Bài đọc kể việc làm vườn chiều thứ Sáu của lớp 6A. Cần nắm: nơi chốn (behind the library), ba nhóm với ba việc khác nhau, thời gian (3.00–4.30), việc bán rau cuối mỗi tháng.\nCâu How long phải tính: 4.30 − 3.00 = 1 tiếng rưỡi. Câu NOT true: tìm chi tiết bị đổi (each month → every week).",
    "questions": [

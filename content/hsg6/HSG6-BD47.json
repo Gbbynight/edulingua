@@ -3,12 +3,274 @@
  "title": "Bộ đề 47 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jenny và Paul nói chuyện về bài hát trong lớp nhạc. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• guitar: đàn ghi-ta.\n• concert: buổi hòa nhạc.\n• choir: dàn hợp xướng.\n• terrible: rất tệ.",
+   "transcript": "Paul: Jenny, was that you playing the guitar?\nJenny: Yes. I'm learning a new song for the school concert.\nPaul: It sounds lovely. Is it hard?\nJenny: A bit. My fingers hurt!\nPaul: How often do you have lessons?\nJenny: Twice a week. My cousin teaches me for free.\nPaul: I want to be in the concert, too. But I can't play anything.\nJenny: You can sing in the choir. They need more boys.\nPaul: My singing is terrible! Even my cat leaves the room.\nJenny: Ha ha! Then you can sell the tickets.\nPaul: Yes! That's the job for me.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD47-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Jenny learning a new song?",
+     "options": [
+      "For a birthday party",
+      "For the school concert",
+      "For a test",
+      "For a video"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a new song for the school concert”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao Jenny tập bài hát mới? – Cho buổi hòa nhạc của trường.",
+     "speakEn": "Why is Jenny learning a new song? For the school concert."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Jenny's problem?",
+     "options": [
+      "Her fingers hurt.",
+      "Her guitar is old.",
+      "She is ill.",
+      "She has no time."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My fingers hurt”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Jenny gặp vấn đề gì? – Đau ngón tay.",
+     "speakEn": "What is Jenny's problem? Her fingers hurt."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How often does Jenny have lessons?",
+     "options": [
+      "Once a week",
+      "Every day",
+      "Two times a week",
+      "Three times a week"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Twice a week”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Twice a week là hai lần mỗi tuần."
+      },
+      {
+       "index": 1,
+       "why": "Twice a week là hai lần mỗi tuần."
+      },
+      {
+       "index": 3,
+       "why": "Twice a week là hai lần mỗi tuần."
+      }
+     ],
+     "translationVi": "Jenny học đàn mấy buổi? – Hai lần một tuần.",
+     "speakEn": "How often does Jenny have lessons? Two times a week."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who teaches Jenny the guitar?",
+     "options": [
+      "Her brother",
+      "Paul",
+      "The music teacher",
+      "Her cousin"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My cousin teaches me for free”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Paul không biết chơi nhạc cụ."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai dạy Jenny chơi ghi-ta? – Anh chị họ của bạn ấy.",
+     "speakEn": "Who teaches Jenny the guitar? Her cousin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Paul say about his singing?",
+     "options": [
+      "It's quite good.",
+      "It's very bad.",
+      "It's too quiet.",
+      "It's getting better."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My singing is terrible”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Paul nói hát rất dở."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Paul nói gì về giọng hát của mình? – Rất dở.",
+     "speakEn": "What does Paul say about his singing? It's very bad."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Paul do for the concert?",
+     "options": [
+      "Sing in the choir",
+      "Play the drum",
+      "Move the chairs",
+      "Sell tickets"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then you can sell the tickets … That's the job for me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Paul không muốn hát."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Paul sẽ làm gì cho buổi hòa nhạc? – Bán vé.",
+     "speakEn": "What will Paul do for the concert? Sell tickets."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Anna hỏi về lớp học múa. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• dance: múa.\n• lesson: buổi học.\n• shoes: giày.\n• beginner: người mới học.",
+   "transcript": "Anna: Hello, Miss Gray. I'd like to join a dance class.\nMiss Gray: Lovely! Are you a beginner?\nAnna: Yes, I am.\nMiss Gray: Then come on Wednesday at four.\nAnna: How long is the lesson?\nMiss Gray: Fifty minutes. There are nine girls and one boy.\nAnna: Do I need special shoes?\nMiss Gray: Yes, soft white ones. And bring some water.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD47-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of Anna's dance class: ___",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“come on Wednesday at four”",
+     "translationVi": "Ngày Anna học múa: thứ Tư.",
+     "speakEn": "Day of Anna's dance class: Wednesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna's dance lesson lasts ___ minutes.",
+     "accepted": [
+      "fifty",
+      "50"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Fifty minutes”",
+     "translationVi": "Buổi học múa của Anna kéo dài năm mươi phút.",
+     "speakEn": "Anna's dance lesson lasts fifty minutes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of boys in the dance class: ___",
+     "accepted": [
+      "one",
+      "1"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“nine girls and one boy”",
+     "translationVi": "Số bạn nam trong lớp múa: một.",
+     "speakEn": "Number of boys in the dance class: one"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna needs soft ___ shoes.",
+     "accepted": [
+      "white"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“soft white ones”",
+     "translationVi": "Anna cần đôi giày mềm màu trắng.",
+     "speakEn": "Anna needs soft white shoes."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• strong: khỏe.\n• look after: chăm sóc.\n• the least + adj: ít … nhất.\n• ago → couldn't: không thể (quá khứ).\n• agree with sb: đồng ý với ai.\n• home robot: rô-bốt gia đình.\n• build a sandcastle: xây lâu đài cát.\n• get + tính từ: get tired.\n• other + danh từ số nhiều.\n• How much … weigh?: nặng bao nhiêu?.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• In the past → quá khứ đơn.\n• could + V nguyên mẫu.\n• Sh! → việc đang diễn ra.\n• Sự thật → hiện tại đơn, S số ít.\n• In 2050 → will.",
    "questions": [
@@ -948,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• danger → dangerous.\n• science → scientist: nhà khoa học.\n• So sánh hơn của trạng từ.\n• different + danh từ số nhiều: opinions.\n• able → ability: khả năng.",
    "questions": [
@@ -1044,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Can + S + V nguyên mẫu.\n• good → the best.\n• things đếm được → many.\n• Last year → couldn't.\n• Số nhiều bất quy tắc: foot → feet.",
    "questions": [
@@ -1272,7 +1534,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• round the clock: suốt ngày đêm.\n• agree with: đồng ý với.\n• think of/about: nghĩ về.\n• pick up: nhấc lên.\n• belong to: thuộc về.",
    "questions": [
@@ -1347,7 +1609,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• On wheels: trên bánh xe.\n• Ask her: hỏi cô ấy.\n• Talk loudly: nói to.\n• Was + V-ing.\n• To the door: đến tận cửa.",
    "questions": [
@@ -1429,7 +1691,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• A dinosaur in a hat stood at the front desk.\n• The bedside doll thought that snoring was a question.\n• could not go outside when it rained.\n• After four years the hotel stopped using more than half of its 243 robots.\n• guests still need someone who understands them.",
    "questions": [
@@ -1594,7 +1856,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Nhanh hơn cả hai con kia = the fastest.\n• be able to + V = can + V.\n• weight → How heavy / How much … weigh.\n• impossible for sb to V (quá khứ) = couldn't V.\n• I think = In my opinion.",
    "questions": [
@@ -1690,7 +1952,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• can + V and V.\n• will be able to + V.\n• when she was → couldn't.\n• heavy → heavier.\n• last week → bought; to V chỉ mục đích.",
    "questions": [

@@ -3,12 +3,274 @@
  "title": "Bộ đề 65 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Molly và Harry nói chuyện về người bạn qua thư. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pen friend: bạn qua thư.\n• stamp: con tem.\n• reply: trả lời.\n• Japan: Nhật Bản.",
+   "transcript": "Harry: What are you reading, Molly? You're smiling.\nMolly: A letter from my pen friend in Japan. Her name is Yuki.\nHarry: A real letter? Why don't you send emails?\nMolly: Letters are more fun. She always draws little pictures.\nHarry: What does she write about?\nMolly: Her school. They clean their own classroom every day!\nHarry: Really? Our class should do that, too.\nMolly: And she sent me this paper bird. She made it herself.\nHarry: It's beautiful. When are you going to reply?\nMolly: Tonight. I want to send her a photo of our street.\nHarry: Can I have the stamp? I collect them.\nMolly: Sorry, Harry. So does my dad!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD65-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does Molly's friend live?",
+     "options": [
+      "In Japan",
+      "In China",
+      "In Korea",
+      "In France"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my pen friend in Japan”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bạn của Molly sống ở đâu? – Nhật Bản.",
+     "speakEn": "Where does Molly's friend live? In Japan."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Molly like letters?",
+     "options": [
+      "They are faster.",
+      "They are more fun.",
+      "They are free.",
+      "They are shorter."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Letters are more fun”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao Molly thích thư tay? – Vui hơn.",
+     "speakEn": "Why does Molly like letters? They are more fun."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do students do at Yuki's school every day?",
+     "options": [
+      "Draw pictures",
+      "Write letters",
+      "Clean the classroom",
+      "Make paper birds"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They clean their own classroom every day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Yuki vẽ tranh trong thư."
+      },
+      {
+       "index": 1,
+       "why": "Yuki viết thư cho Molly."
+      },
+      {
+       "index": 3,
+       "why": "Yuki tự gấp chim tặng Molly."
+      }
+     ],
+     "translationVi": "Học sinh trường Yuki làm gì hằng ngày? – Dọn lớp học.",
+     "speakEn": "What do students do at Yuki's school every day? Clean the classroom."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What present did Yuki send?",
+     "options": [
+      "A photo",
+      "A stamp",
+      "A pencil",
+      "A paper bird"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she sent me this paper bird”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ảnh là thứ Molly sẽ gửi."
+      },
+      {
+       "index": 1,
+       "why": "Con tem ở trên phong bì, không phải quà."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Yuki gửi tặng gì? – Một con chim giấy.",
+     "speakEn": "What present did Yuki send? A paper bird."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will Molly write back?",
+     "options": [
+      "Tomorrow",
+      "At the weekend",
+      "Tonight",
+      "Next week"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“When are you going to reply? … Tonight”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào Molly viết thư trả lời? – Tối nay.",
+     "speakEn": "When will Molly write back? Tonight."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Harry have the stamp?",
+     "options": [
+      "It is broken.",
+      "Molly lost it.",
+      "It is too old.",
+      "Molly's dad wants it."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I collect them … So does my dad”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Harry không được lấy con tem? – Bố của Molly cũng sưu tầm tem.",
+     "speakEn": "Why can't Harry have the stamp? Molly's dad wants it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Peter gửi bưu kiện ở bưu điện. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• parcel: bưu kiện.\n• kilo: cân.\n• by air: bằng đường hàng không.\n• birthday: sinh nhật.",
+   "transcript": "Peter: Good morning. I want to send this parcel to Spain.\nWoman: What's inside?\nPeter: A toy car for my cousin. It's his birthday.\nWoman: OK. It's two kilos. Do you want to send it by air?\nPeter: How long does that take?\nWoman: Six days. By sea it takes a month.\nPeter: By air, please. How much is it?\nWoman: Eighteen pounds. Please write your name here.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD65-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Peter is sending a parcel to ___.",
+     "accepted": [
+      "Spain"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“send this parcel to Spain”",
+     "translationVi": "Peter gửi bưu kiện đến Tây Ban Nha.",
+     "speakEn": "Peter is sending a parcel to Spain."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Inside Peter's parcel: a toy ___",
+     "accepted": [
+      "car"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A toy car for my cousin”",
+     "translationVi": "Trong bưu kiện của Peter: một chiếc ô tô đồ chơi.",
+     "speakEn": "Inside Peter's parcel: a toy car"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "By air Peter's parcel takes ___ days.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Six days. By sea”",
+     "translationVi": "Bằng đường hàng không bưu kiện của Peter mất sáu ngày.",
+     "speakEn": "By air Peter's parcel takes six days."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Peter must pay £___.",
+     "accepted": [
+      "eighteen",
+      "18"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Eighteen pounds”",
+     "translationVi": "Peter phải trả mười tám bảng.",
+     "speakEn": "Peter must pay £eighteen."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• fly a kite: thả diều.\n• tug of war: kéo co; pull: kéo.\n• blind man's buff: bịt mắt bắt dê.\n• It's your turn: đến lượt bạn.\n• make … from: làm từ.\n• How many + N + do + S + V?.\n• in the past → didn't + V.\n• from … to ….\n• marble: viên bi (quả bóng nhỏ bằng thủy tinh).\n• Đáp lời xin lỗi: That's all right.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• at the moment → tiếp diễn; gấp đôi p.\n• was → quá khứ đơn.\n• always, số ít → gets.\n• how + to V.\n• if + hiện tại đơn, số ít → breaks.",
    "questions": [
@@ -945,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• play → player: người chơi.\n• win → winner: người, đội thắng.\n• popularity → popular: phổ biến.\n• skill → skilful: khéo léo.\n• height → high (trạng từ): cao.",
    "questions": [
@@ -1048,7 +1310,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Let's + V nguyên mẫu.\n• Tính từ dài → more exciting.\n• Each + N số ít → has.\n• run + trạng từ.\n• in the shade: trong bóng râm.",
    "questions": [
@@ -1229,7 +1491,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in a circle: thành vòng tròn.\n• jump over: nhảy qua.\n• get caught in a tree: mắc trên cây.\n• face to face: mặt đối mặt.\n• at/during break time: giờ ra chơi.",
    "questions": [
@@ -1304,7 +1566,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Without his phone: không có điện thoại.\n• No electricity: không có điện.\n• Some bamboo sticks: vài thanh tre.\n• In the shape of: hình.\n• Shout with joy: hét lên vì vui.",
    "questions": [
@@ -1390,7 +1652,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• then measured the string.\n• The water was too fast for boats.\n• five dollars for the first boy or girl.\n• his kite string broke on the ice.\n• They also used them to do important jobs.",
    "questions": [
@@ -1555,7 +1817,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Let's V = Why don't we V?.\n• Mệnh đề bổ nghĩa cho the kite.\n• must not V = Don't V.\n• easier ↔ more difficult.\n• There are … in S = S has.",
    "questions": [
@@ -1655,7 +1917,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• as often as; used to.\n• how + to V.\n• Shall we + V?: rủ rê.\n• the + so sánh nhất.\n• like, prefer + V-ing/to V.",
    "questions": [

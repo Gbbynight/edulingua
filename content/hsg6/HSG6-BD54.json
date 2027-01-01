@@ -3,12 +3,273 @@
  "title": "Bộ đề 54 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Tom nói chuyện về quần áo cho buổi tiệc hóa trang. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• witch: phù thủy.\n• sheet: ga giường.\n• scary: đáng sợ.\n• glasses: cái kính.",
+   "transcript": "Tom: What are you wearing to the party tonight, Grace?\nGrace: I'm going as a witch. I have a tall hat and a broom.\nTom: Nice! I don't have anything. What can I be?\nGrace: You could be a ghost. You only need a white sheet.\nTom: All our sheets have flowers on them!\nGrace: Ha ha! A ghost with flowers isn't very scary.\nTom: I know! I'll put on Dad's suit and be a teacher.\nGrace: Great idea! Mr Hall will be at the party.\nTom: Then I need some big glasses, like his.\nGrace: I'll bring some. What time does it start?\nTom: At seven. I'll wait for you outside the school.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD54-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Grace going to be at the party?",
+     "options": [
+      "A ghost",
+      "A teacher",
+      "A witch",
+      "A princess"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm going as a witch”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ma là gợi ý cho Tom."
+      },
+      {
+       "index": 1,
+       "why": "Giáo viên là ý của Tom."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ở bữa tiệc Grace sẽ hóa trang thành gì? – Phù thủy.",
+     "speakEn": "What is Grace going to be at the party? A witch."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Grace's first idea for Tom?",
+     "options": [
+      "A ghost",
+      "A cook",
+      "A doctor",
+      "A robot"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You could be a ghost”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ý đầu tiên của Grace cho Tom là gì? – Một con ma.",
+     "speakEn": "What is Grace's first idea for Tom? A ghost."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the problem with Tom's sheets?",
+     "options": [
+      "They are dirty.",
+      "They have flowers on them.",
+      "They are too small.",
+      "They are black."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“All our sheets have flowers on them”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ga giường nhà Tom có vấn đề gì? – Có hình hoa.",
+     "speakEn": "What is the problem with Tom's sheets? They have flowers on them."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Whose clothes will Tom wear?",
+     "options": [
+      "His brother's",
+      "Mr Hall's",
+      "Grace's",
+      "His dad's"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“put on Dad's suit”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Thầy Hall là người Tom bắt chước."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tom sẽ mặc quần áo của ai? – Của bố.",
+     "speakEn": "Whose clothes will Tom wear? His dad's."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Grace bring for Tom?",
+     "options": [
+      "A hat",
+      "A broom",
+      "Shoes",
+      "Glasses"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“some big glasses … I'll bring some”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mũ là của Grace."
+      },
+      {
+       "index": 1,
+       "why": "Chổi là của Grace."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Grace sẽ mang gì cho Tom? – Kính.",
+     "speakEn": "What will Grace bring for Tom? Glasses."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where will Tom wait for Grace?",
+     "options": [
+      "Outside the school",
+      "At the bus stop",
+      "At her house",
+      "In the hall"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“wait for you outside the school”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Tom sẽ đợi Grace ở đâu? – Bên ngoài trường.",
+     "speakEn": "Where will Tom wait for Grace? Outside the school."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate mua giày ở cửa hàng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• trainers: giày thể thao.\n• pair: đôi.\n• tight: chật.\n• receipt: hóa đơn.",
+   "transcript": "Man: Hello. Can I help you?\nKate: Yes, I need some trainers for running.\nMan: What's your size?\nKate: Thirty-six, I think.\nMan: Try this blue pair.\nKate: Ouch! They're too tight.\nMan: OK, here's a bigger pair. But they're only in orange.\nKate: They're perfect! How much are they?\nMan: Thirty pounds. Keep this receipt, please.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD54-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate needs shoes for ___.",
+     "accepted": [
+      "running"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“trainers for running”",
+     "translationVi": "Kate cần giày để chạy bộ.",
+     "speakEn": "Kate needs shoes for running."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Problem with the blue shoes: too ___",
+     "accepted": [
+      "tight"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They're too tight”",
+     "translationVi": "Vấn đề của đôi giày xanh: quá chật.",
+     "speakEn": "Problem with the blue shoes: too tight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the shoes Kate buys: ___",
+     "accepted": [
+      "orange"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“they're only in orange”",
+     "translationVi": "Màu đôi giày Kate mua: cam.",
+     "speakEn": "Colour of the shoes Kate buys: orange"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of Kate's shoes: £___",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Thirty pounds. Keep”",
+     "translationVi": "Giá đôi giày của Kate: ba mươi bảng.",
+     "speakEn": "Price of Kate's shoes: £thirty"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Trái cây.\n• Quốc gia.\n• Tính từ tả tính cách.\n• Đồ dùng trong bếp.\n• Màu sắc.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Lịch tàu chạy → hiện tại đơn, V-s.\n• It takes + thời gian + to V.\n• Có than → cheaper.\n• station: nhà ga.\n• or: nếu không thì.\n• ferry: phà.\n• used to + V: đã từng (nay không còn).\n• Trả lời thói quen → hiện tại đơn.\n• seat: chỗ ngồi.\n• hot-air balloon: khinh khí cầu.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Look out! → việc đang diễn ra.\n• when he was a boy → quá khứ: rode.\n• Sự thật, số nhiều → do not + V.\n• next weekend, đã có vé → tương lai.\n• It's + adj + to V.",
    "questions": [
@@ -954,7 +1215,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• drive → driver: tài xế.\n• Có than → safer.\n• person → people.\n• Đâm vào cây → bất cẩn: carelessly.\n• tire → tiring: gây mệt mỏi.",
    "questions": [
@@ -1041,7 +1302,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• by + phương tiện.\n• on time: đúng giờ.\n• traffic không đếm được → too much.\n• Hỏi thời gian → How long.\n• arrive at + điểm đến nhỏ.",
    "questions": [
@@ -1204,7 +1465,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How: hỏi phương tiện.\n• How far: hỏi khoảng cách.\n• When: hỏi thời gian.\n• How many + N làm chủ ngữ.\n• Why + was + S + adj?.",
    "questions": [
@@ -1294,7 +1555,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Without breakfast: không ăn sáng.\n• Quá khứ: opened.\n• Look out of the window: nhìn ra ngoài cửa sổ.\n• Xe đi nhầm là số 80.\n• All the way: suốt quãng đường.",
    "questions": [
@@ -1459,7 +1720,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The children sit in a wooden box.\n• It took them two hours each way.\n• the bridge was under water.\n• they must wear a belt.\n• Now I'm sad that it takes only two minutes.",
    "questions": [
@@ -1624,7 +1885,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• go by bike = ride a bike = cycle.\n• faster ↔ slower.\n• a three-hour journey = takes three hours.\n• drive to = go to … by car.\n• Let's V = What about V-ing?.",
    "questions": [
@@ -1726,7 +1987,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• Which + N làm chủ ngữ + V-s.\n• had to + V; wait for.\n• Don't + V; get off: xuống xe.\n• Is it far from … to …?.\n• both A and B.",
    "questions": [

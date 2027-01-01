@@ -3,12 +3,273 @@
  "title": "Bộ đề 20 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 20) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Paul nói chuyện về bài kiểm tra và kế hoạch nghỉ hè. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• exam: bài thi.\n• farm: nông trại.\n• cow: con bò.\n• village: ngôi làng.",
+   "transcript": "Kate: Hooray! The exams are over! What are you doing this summer, Paul?\nPaul: I'm staying with my uncle. He has a farm in a small village.\nKate: Will you help him?\nPaul: Yes, I have to milk the cows at five in the morning.\nKate: Five! That's so early!\nPaul: I know. But in the afternoon I can fish in the river.\nKate: How long are you staying there?\nPaul: Three weeks. And you?\nKate: I'm going to a cooking class with my sister. We want to make pizza.\nPaul: Send me some photos!\nKate: I can't. Your uncle has no internet, remember?\nPaul: Oh yes. Then write me a letter!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD20-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is Paul going this summer?",
+     "options": [
+      "To his uncle's farm",
+      "To the beach",
+      "To a summer camp",
+      "To the mountains"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm staying with my uncle. He has a farm”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hè này Paul đi đâu? – Nông trại của chú.",
+     "speakEn": "Where is Paul going this summer? To his uncle's farm."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Paul do early in the morning?",
+     "options": [
+      "Goes fishing",
+      "Milks the cows",
+      "Feeds the ducks",
+      "Picks fruit"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“milk the cows at five in the morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Câu cá là việc buổi chiều."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sáng sớm Paul làm gì? – Vắt sữa bò.",
+     "speakEn": "What does Paul do early in the morning? Milks the cows."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long is Paul going to stay there?",
+     "options": [
+      "Two weeks",
+      "Three months",
+      "Three weeks",
+      "Five days"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Three weeks. And you”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói ba tuần."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói tuần, không phải tháng."
+      },
+      {
+       "index": 3,
+       "why": "Năm là giờ Paul vắt sữa bò."
+      }
+     ],
+     "translationVi": "Paul sẽ ở đó bao lâu? – Ba tuần.",
+     "speakEn": "How long is Paul going to stay there? Three weeks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is going to the cooking class with Kate?",
+     "options": [
+      "Her mum",
+      "Her friend",
+      "Paul",
+      "Her sister"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a cooking class with my sister”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Paul đi đến nông trại."
+      }
+     ],
+     "translationVi": "Ai đi học nấu ăn cùng Kate? – Chị em gái của bạn ấy.",
+     "speakEn": "Who is going to the cooking class with Kate? Her sister."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do they want to cook?",
+     "options": [
+      "Soup",
+      "Fish",
+      "Cakes",
+      "Pizza"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We want to make pizza”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Cá là thứ Paul đi câu."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Họ muốn nấu món gì? – Pizza.",
+     "speakEn": "What do they want to cook? Pizza."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How will Kate tell Paul her news?",
+     "options": [
+      "By email",
+      "By phone",
+      "In a letter",
+      "In a video"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“write me a letter”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nông trại không có mạng."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Nông trại không có mạng."
+      }
+     ],
+     "translationVi": "Kate sẽ báo tin cho Paul bằng cách nào? – Viết thư.",
+     "speakEn": "How will Kate tell Paul her news? In a letter."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Anna gọi điện đăng kí trại hè với cô Green. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• summer camp: trại hè.\n• sailing: chèo thuyền buồm.\n• cabin: nhà gỗ nhỏ.\n• sun cream: kem chống nắng.",
+   "transcript": "Mrs Green: Hello. Blue Sky Summer Camp.\nAnna: Hi. My name is Anna. Are there any places in July?\nMrs Green: Let me see. No, July is full. But we have places in August.\nAnna: That's fine. What can we do there?\nMrs Green: Sailing, climbing and tennis. And we tell stories in the evening.\nAnna: Where do we sleep?\nMrs Green: In small cabins, four children in each.\nAnna: What should I bring?\nMrs Green: Sun cream and a good hat!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD20-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna can go to the camp in ___.",
+     "accepted": [
+      "August"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we have places in August”",
+     "translationVi": "Anna có thể đến trại vào tháng Tám.",
+     "speakEn": "Anna can go to the camp in August."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Activities at Blue Sky Camp: sailing, climbing and ___",
+     "accepted": [
+      "tennis"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Sailing, climbing and tennis”",
+     "translationVi": "Hoạt động ở trại Blue Sky: thuyền buồm, leo núi và quần vợt.",
+     "speakEn": "Activities at Blue Sky Camp: sailing, climbing and tennis"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of children in each cabin: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“four children in each”",
+     "translationVi": "Số bạn trong mỗi nhà gỗ: bốn.",
+     "speakEn": "Number of children in each cabin: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna should bring sun cream and a good ___.",
+     "accepted": [
+      "hat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Sun cream and a good hat”",
+     "translationVi": "Anna nên mang kem chống nắng và một chiếc mũ tốt.",
+     "speakEn": "Anna should bring sun cream and a good hat."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch đọc /k/ trong Christmas, chorus, echo; champion đọc /tʃ/. • x thường đọc /ks/; trong example đọc /ɡz/.\n• gh đầu từ đọc /ɡ/ (ghost); cuối từ có khi đọc /f/ (enough, laugh). • c trong ocean đọc /ʃ/. • busy: u đọc /ɪ/.\n• y ở giữa từ thường đọc /ɪ/ (system, gym); cycle đọc /aɪ/. • ou thường đọc /aʊ/; shoulder đọc /əʊ/.",
    "questions": [
@@ -546,7 +807,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• What is … name? • too many + danh từ số nhiều. • tell somebody, say something. • a game of chess.\n• thousands of people nhưng two thousand people. • afraid of; would like + to V.",
    "questions": [
@@ -911,7 +1172,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chia động từ trong đoạn văn",
+   "title": "Bài 5. Chia động từ trong đoạn văn",
    "instructions": "Đọc đoạn văn và cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "Trong một đoạn văn, thì của động từ thay đổi theo dấu hiệu:\n• Every day, on Sundays → hiện tại đơn (go, studies, don't have). • now → hiện tại tiếp diễn (is washing, am making).\n• Tonight → tương lai gần (are coming, are going to have). • love chỉ sở thích nên dùng hiện tại đơn: loves.",
    "questions": [
@@ -1067,7 +1328,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 4. Viết lại câu với từ cho sẵn",
+   "title": "Bài 6. Viết lại câu với từ cho sẵn",
    "instructions": "Viết lại cả câu sao cho nghĩa không đổi, dùng từ cho sẵn viết bằng chữ in hoa.",
    "summaryVi": "Từ cho sẵn là chìa khóa để chọn cấu trúc:\nDOZEN → a dozen eggs; GRAMS → five hundred grams; IS → How much is / My uncle's nose is; TALLEST → the tallest; DON'T → Why don't we; PARENTS → Quan's parents; PLANE → by plane; HAS → Our school has; QUARTER → a quarter to seven.\nKhông đổi dạng của từ cho sẵn.",
    "questions": [
@@ -1313,7 +1574,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Tìm phần gạch chân sai",
+   "title": "Bài 7. Tìm phần gạch chân sai",
    "instructions": "Mỗi câu có bốn phần gạch chân, trong đó có một phần sai. Chọn phần sai.",
    "summaryVi": "Các nhóm lỗi: giới từ (live in, buy … for); trợ động từ (Does … have, does your brother do); tính từ sau to be (is dangerous to swim); to V (would like to have, going to do); số lần (once a month); song song (sitting and reading); No mountain + is.",
    "questions": [
@@ -1638,7 +1899,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Viết câu theo gợi ý",
+   "title": "Bài 8. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Các cụm cần nhớ: on the way to; at the moment; talk to; late for work; too many motorbikes, too much smoke; too far for us to walk; turn off the lights; come from; at home.\nalways đứng trước động từ thường (always gets up), never đứng sau to be (is never late).",
    "questions": [
@@ -1796,7 +2057,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Từ hỏi theo phần gạch chân: lý do → Why; khoảng thời gian → How long; số lượng → How many; người → Who; đặc điểm → What … like; nơi chốn → Where; chọn cái nào → Which; giờ → What time; cân nặng → How much … weigh; chiều cao → How tall.\nWhat is he like? hỏi tính cách, khác với What does he like? (thích gì).",
    "questions": [
@@ -1994,7 +2255,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn về một ngôi nhà đặc biệt và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "Bài đọc tả ngôi nhà trên thuyền. Điểm ngữ pháp:\n• an old boat; it's (= it is) khác its (của nó). • in the middle, in front of, the view from.\n• any trong câu phủ định, many reasons. • visit us: đại từ tân ngữ sau động từ.",
    "questions": [

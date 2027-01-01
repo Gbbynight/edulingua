@@ -73,7 +73,7 @@ describe("Thêm phần Nghe vào bộ đề đã phát hành (v0.13.9)", () => {
     const mine = async () => [(await attempts()).filter((a) => a.id === submitted), await rows(sql`select question_id, wrong_count, last_given from mistake_entries where user_id = ${student}`)];
     const before = [await content("HSG9-BD17"), await mine()];
     expect(await imp.previewImport(db, bd17)).toMatchObject({ codeExists: true, replaceable: false });
-    expect(await upd.previewExamUpdate(db, (await import("@/lib/exam-import")).importExamSchema.parse(bd17))).toEqual({ errors: [], changed: true, questions: 0, added: 11 });
+    expect(await upd.previewExamUpdate(db, (await import("@/lib/exam-import")).importExamSchema.parse(bd17))).toEqual({ errors: [], changed: true, questions: 0, added: 11, listeningOnly: true, addedMinutes: 15 });
     expect(await upd.updateExamExplanations(db, bd17, admin)).toEqual({ code: "HSG9-BD17", updated: 0, added: 11 });
     expect([await content("HSG9-BD17"), await mine()]).toEqual(before);
 

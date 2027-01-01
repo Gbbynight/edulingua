@@ -3,12 +3,273 @@
  "title": "Bộ đề 60 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Max nói chuyện về bài tập nhóm về đất nước Úc. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• Australia: nước Úc.\n• kangaroo: chuột túi.\n• capital: thủ đô.\n• glue: keo dán.",
+   "transcript": "Max: Lucy, did you start our project about Australia?\nLucy: Yes, I wrote two pages last night. They're about the animals.\nMax: Great! I'll draw a kangaroo for the front.\nLucy: Can you find out about the cities, too?\nMax: Sure. What's the capital? Is it Sydney?\nLucy: No, it's Canberra. Everyone gets that wrong!\nMax: Oh! OK. When do we have to finish?\nLucy: On Thursday. Let's work at my house tomorrow.\nMax: Good. I'll bring coloured paper and glue.\nLucy: And please wash your hands this time!\nMax: I know, I know. Last time my pizza was all over the map!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD60-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lucy write about?",
+     "options": [
+      "Cities",
+      "Food",
+      "Sports",
+      "Animals"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They're about the animals”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thành phố là phần của Max."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lucy đã viết về gì? – Động vật.",
+     "speakEn": "What did Lucy write about? Animals."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Max draw?",
+     "options": [
+      "A kangaroo",
+      "A koala",
+      "A map",
+      "A city"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll draw a kangaroo for the front”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Bản đồ là thứ Max từng làm bẩn."
+      },
+      {
+       "index": 3,
+       "why": "Thành phố là phần Max tìm hiểu."
+      }
+     ],
+     "translationVi": "Max sẽ vẽ gì? – Một con chuột túi.",
+     "speakEn": "What will Max draw? A kangaroo."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What mistake does Max make?",
+     "options": [
+      "He loses the pages.",
+      "He gives the wrong capital.",
+      "He draws the wrong animal.",
+      "He forgets the glue."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Is it Sydney? … No, it's Canberra”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Max nhầm điều gì? – Nói sai tên thủ đô.",
+     "speakEn": "What mistake does Max make? He gives the wrong capital."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When must the project be ready?",
+     "options": [
+      "On Tuesday",
+      "On Friday",
+      "On Thursday",
+      "Tomorrow"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“On Thursday. Let's work”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Ngày mai là lúc hai bạn cùng làm."
+      }
+     ],
+     "translationVi": "Khi nào phải xong bài tập nhóm? – Thứ Năm.",
+     "speakEn": "When must the project be ready? On Thursday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where will they work tomorrow?",
+     "options": [
+      "At Max's house",
+      "At Lucy's house",
+      "At school",
+      "In the library"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's work at my house tomorrow”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ngày mai hai bạn làm bài ở đâu? – Nhà Lucy.",
+     "speakEn": "Where will they work tomorrow? At Lucy's house."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened last time?",
+     "options": [
+      "Max was late.",
+      "Lucy lost the map.",
+      "Max's food got on the map.",
+      "They had no paper."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my pizza was all over the map”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lần trước đã có chuyện gì? – Đồ ăn của Max dính lên bản đồ.",
+     "speakEn": "What happened last time? Max's food got on the map."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lily gặp bạn mới người Canada ở trường tên là Jim. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• skate: trượt băng.\n• language: ngôn ngữ.\n• hospital: bệnh viện.\n• teach: dạy.",
+   "transcript": "Lily: Hi! You're new here. Where are you from?\nJim: I'm from Canada. My name's Jim.\nLily: Nice to meet you. When did you come here?\nJim: Nine days ago. My mum works at the hospital.\nLily: What do you like doing?\nJim: Skating. But there's no ice here!\nLily: What languages do you speak?\nJim: English and French. Can you teach me some Vietnamese?\nLily: Sure! Let's start at lunch. I'll teach you the names of the food!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD60-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim comes from ___.",
+     "accepted": [
+      "Canada"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm from Canada”",
+     "translationVi": "Jim đến từ Canada.",
+     "speakEn": "Jim comes from Canada."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim came here ___ days ago.",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Nine days ago”",
+     "translationVi": "Jim đến đây chín ngày trước.",
+     "speakEn": "Jim came here nine days ago."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim's mum works at the ___.",
+     "accepted": [
+      "hospital"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My mum works at the hospital”",
+     "translationVi": "Mẹ của Jim làm việc ở bệnh viện.",
+     "speakEn": "Jim's mum works at the hospital."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim speaks English and ___.",
+     "accepted": [
+      "French"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“English and French”",
+     "translationVi": "Jim nói tiếng Anh và tiếng Pháp.",
+     "speakEn": "Jim speaks English and French."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Nơi chốn trong thành phố.\n• Phòng trong nhà.\n• Tính từ chỉ thời tiết.\n• Phương tiện giao thông.\n• Tính từ tả ngoại hình.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• on + ngày cụ thể.\n• would love + to V.\n• candle: nến.\n• Nhận quà: cảm ơn và khen.\n• give + tân ngữ: him.\n• last week → Did + S + V?.\n• but nối hai ý trái ngược.\n• everybody + động từ số ít.\n• How about + N?: gợi ý.\n• a packet of crisps: gói khoai tây chiên.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → hiện tại tiếp diễn.\n• yesterday evening → began.\n• enjoy + V-ing.\n• Let's + V nguyên mẫu.\n• next month → will be.",
    "questions": [
@@ -949,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• invite → invitation: lời mời; invitation card: thiệp mời.\n• fun → funny: hài hước.\n• surprise party: tiệc bất ngờ (giữ nguyên dạng).\n• sing + trạng từ: loudly.\n• use → useful.",
    "questions": [
@@ -1051,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• How many + số nhiều.\n• on + thứ + buổi.\n• am + V-ing: kế hoạch.\n• was → quá khứ: brought.\n• good → better.",
    "questions": [
@@ -1260,7 +1521,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• When: hỏi thời gian.\n• How many + N làm chủ ngữ.\n• What would you like?: hỏi muốn gì.\n• Why + are + S + V-ing?.\n• What time did + S + V?.",
    "questions": [
@@ -1338,7 +1599,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Say anything: nói gì.\n• Know that + mệnh đề.\n• Open + trạng từ.\n• Everywhere: khắp nơi.\n• At the same time: cùng lúc.",
    "questions": [
@@ -1503,7 +1764,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The boy was turning thirteen.\n• She asked people to send her son a text message.\n• On the morning of his birthday she wrote a message on the Internet.\n• Most of them were strangers.\n• Best birthday ever.",
    "questions": [
@@ -1668,7 +1929,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• give sb sth.\n• Shall we + V = Let's + V.\n• 12 > 10 → older than.\n• Do you want = Would you like.\n• no one = not … anyone.",
    "questions": [
@@ -1762,7 +2023,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• Can you + V?.\n• put sth on sth.\n• make sb sth.\n• Did + S + V; have a good time.\n• too + adj + to V.",
    "questions": [
