@@ -3,12 +3,257 @@
  "title": "Bộ đề 26 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Leo nói chuyện về việc dạy bà dùng điện thoại. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• message: tin nhắn.\n• video call: cuộc gọi có hình.\n• recipe: công thức nấu ăn.\n• upside down: lộn ngược.\n• proud: tự hào.",
+   "transcript": "Emma: What are you laughing at, Leo?\nLeo: My grandma has just sent me a message. It's only got one word, and it's Hello.\nEmma: That's sweet. Did you teach her to use a phone?\nLeo: Yes, last weekend. She wanted to see my baby cousin in Australia. Phone calls weren't enough for her.\nEmma: So you showed her how to make video calls?\nLeo: I did. The first time, we only saw the top of her head. The second time, she was upside down!\nEmma: My grandad is the same. He always holds the phone next to his ear and wonders where I am.\nLeo: Was it hard to teach him?\nEmma: I drew him a picture of every step and put it on his fridge. He looks at it every day.\nLeo: That's clever. Grandma writes everything in an old notebook, next to her recipes. So now, after fish soup, there's a page about her phone.\nEmma: I love that. Is she pleased?\nLeo: She's really proud. She's going to teach her friends at the tea club on Monday.\nEmma: Be careful. You'll get a lot more messages!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD26-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Leo's grandmother want to use a phone?",
+     "options": [
+      "To learn recipes",
+      "To see a baby",
+      "To play games",
+      "To call a doctor"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She wanted to see my baby cousin in Australia”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Công thức nấu ăn bà ghi trong sổ."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến trò chơi."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bác sĩ."
+      }
+     ],
+     "translationVi": "Vì sao bà của Leo muốn dùng điện thoại? – Để nhìn thấy một em bé.",
+     "speakEn": "Why did Leo's grandmother want to use a phone? To see a baby."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened in her first video call?",
+     "options": [
+      "They couldn't hear her.",
+      "She was upside down.",
+      "She called the wrong person.",
+      "They saw only part of her head."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we only saw the top of her head”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói không nghe được."
+      },
+      {
+       "index": 1,
+       "why": "Đó là lần gọi thứ hai."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Cuộc gọi hình đầu tiên của bà thế nào? – Họ chỉ thấy một phần đầu của bà.",
+     "speakEn": "What happened in her first video call? They saw only part of her head."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Emma help her grandfather?",
+     "options": [
+      "She bought him a new phone.",
+      "She wrote him a letter.",
+      "She drew pictures for him.",
+      "She called him every day."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I drew him a picture of every step”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến mua điện thoại."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến viết thư."
+      },
+      {
+       "index": 3,
+       "why": "Ông xem tranh mỗi ngày, không phải cô gọi mỗi ngày."
+      }
+     ],
+     "translationVi": "Emma giúp ông mình thế nào? – Cô vẽ hình cho ông.",
+     "speakEn": "How did Emma help her grandfather? She drew pictures for him."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does Leo's grandmother write her notes?",
+     "options": [
+      "In a recipe notebook",
+      "On the fridge",
+      "On her phone",
+      "On a piece of card"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Grandma writes everything in an old notebook, next to her recipes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Tủ lạnh là chỗ của ông Emma."
+      },
+      {
+       "index": 2,
+       "why": "Bà không ghi trên điện thoại."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bà của Leo ghi chép ở đâu? – Trong sổ công thức nấu ăn.",
+     "speakEn": "Where does Leo's grandmother write her notes? In a recipe notebook."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Leo's grandmother going to do on Monday?",
+     "options": [
+      "Teach her friends",
+      "Visit Australia",
+      "Cook fish soup",
+      "Buy a notebook"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She's going to teach her friends at the tea club on Monday”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Em bé mới ở Úc."
+      },
+      {
+       "index": 2,
+       "why": "Súp cá chỉ là một trang trong sổ."
+      },
+      {
+       "index": 3,
+       "why": "Bà đã có sổ."
+      }
+     ],
+     "translationVi": "Thứ Hai bà của Leo sẽ làm gì? – Dạy các bạn của bà.",
+     "speakEn": "What is Leo's grandmother going to do on Monday? Teach her friends."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cuộc nói chuyện ở quầy hàng ngoài chợ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• kilo: ki-lô-gam.\n• bag: túi.\n• honey: mật ong.\n• basket: cái giỏ, cái rổ.\n• pear: quả lê.",
+   "transcript": "Man: Good morning, Lucy! What can I get you today?\nLucy: Good morning. Mum's making a fruit cake, so I need some things. How much are the pears?\nMan: Two pounds a kilo. They're very sweet.\nLucy: I'll take two kilos, please.\nMan: Here you are. Anything else?\nLucy: Do you have any lemons?\nMan: Sorry, I sold the last ones an hour ago. Try the shop beside the bank.\nLucy: OK. I'd also like a dozen eggs.\nMan: Brown or white?\nLucy: Brown, please. And is that honey from your farm?\nMan: Yes, my wife makes it. It's five pounds a jar.\nLucy: Then one jar, please. It's for my teacher. She's leaving on Friday.\nMan: That's a lovely present. Do you want a bag?\nLucy: No, thanks. I've got a basket.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD26-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy buys two kilos of ___",
+     "accepted": [
+      "pears",
+      "pear"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'll take two kilos, please”",
+     "translationVi": "Lucy mua hai ki-lô-gam lê.",
+     "speakEn": "Lucy buys two kilos of pears"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man doesn't have any ___ now",
+     "accepted": [
+      "lemons",
+      "lemon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Sorry, I sold the last ones an hour ago”",
+     "translationVi": "Giờ người bán không còn quả chanh vàng nào.",
+     "speakEn": "The man doesn't have any lemons now"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the eggs Lucy buys: ___",
+     "accepted": [
+      "brown"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Brown, please”",
+     "translationVi": "Màu trứng Lucy mua: nâu.",
+     "speakEn": "Colour of the eggs Lucy buys: brown"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of one jar of honey: ___ pounds",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's five pounds a jar”",
+     "translationVi": "Giá một lọ mật ong: năm bảng.",
+     "speakEn": "Price of one jar of honey: five pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The honey is a present for Lucy's ___",
+     "accepted": [
+      "teacher"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's for my teacher”",
+     "translationVi": "Mật ong là quà tặng cô giáo của Lucy.",
+     "speakEn": "The honey is a present for Lucy's teacher"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• concerned about. • decorated with. • V-ing làm chủ ngữ. • , which + V. • currency. • on Channel …. • have just V3. • I hope not.",
    "questions": [
@@ -879,7 +1124,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• while + was V-ing. • what to V. • haven't been V3 for. • would + V. • has always V3.",
    "questions": [
@@ -957,7 +1202,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• flexible → flexibility. • disaster(s). • Scotland → Scottish. • terribly sad. • birthday cake.",
    "questions": [
@@ -1065,7 +1310,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• height. • fifty states. • pollution causes. • used to V. • make sb V.",
    "questions": [
@@ -1138,7 +1383,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on foot • shocked by • in autumn • go for a walk • divide into",
    "questions": [
@@ -1213,7 +1458,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• even more. • a kilometre away. • take part in. • not … but …. • be sure.",
    "questions": [
@@ -1378,7 +1623,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc kể chuyện học sinh Kamaishi thoát sóng thần nhờ luyện tập.",
    "questions": [
@@ -1543,7 +1788,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• haven't V3 for. • too … for sb to V. • isn't used. • Is it necessary to V. • said that she didn't.",
    "questions": [
@@ -1643,7 +1888,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• because of + N. • one of the best. • be going to V. • would like to V. • in your free time.",
    "questions": [

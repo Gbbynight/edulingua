@@ -3,12 +3,255 @@
  "title": "Bộ đề 47 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Leo nói chuyện về thời gian chơi trò chơi điện tử. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• agreement: thỏa thuận.\n• washing-up: việc rửa bát.\n• rule: quy định.\n• mend: sửa.\n• alarm clock: đồng hồ báo thức.",
+   "transcript": "Anna: Leo, why are you playing cards? I thought you lived inside your computer.\nLeo: Very funny. I've got an agreement with my parents. One hour of games a day, and two at weekends.\nAnna: Did they make you do that?\nLeo: No, it was my idea, actually. My eyes were always red, and I got three bad marks in one month.\nAnna: Is it difficult?\nLeo: The first week was awful. I walked around the house like a lost dog. Then my sister taught me this card game.\nAnna: What else do you do with your free time?\nLeo: I've started to fix things. I've mended our old radio and my dad's alarm clock.\nAnna: And your parents? Are they happy?\nLeo: My mum is. But here's the best part. The agreement is for everyone in the family. So my dad can't watch football on his phone at dinner any more.\nAnna: Poor man! What happens if someone breaks the rule?\nLeo: They have to do the washing-up for two days. My dad has done it five times already!\nAnna: Maybe my family should try that. I hate washing up.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD47-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who first thought of the agreement?",
+     "options": [
+      "Leo",
+      "Leo's mother",
+      "Leo's father",
+      "Leo's teacher"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it was my idea, actually”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mẹ chỉ vui vì thỏa thuận."
+      },
+      {
+       "index": 2,
+       "why": "Bố hay phạm quy."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giáo viên."
+      }
+     ],
+     "translationVi": "Ai nghĩ ra thỏa thuận trước? – Leo.",
+     "speakEn": "Who first thought of the agreement? Leo."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How was the first week for Leo?",
+     "options": [
+      "Exciting",
+      "Quick",
+      "Quiet",
+      "Hard"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The first week was awful”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nói tuần đó rất tệ."
+      },
+      {
+       "index": 1,
+       "why": "Không nói trôi nhanh."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến yên tĩnh."
+      }
+     ],
+     "translationVi": "Tuần đầu của Leo thế nào? – Khó khăn.",
+     "speakEn": "How was the first week for Leo? Hard."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Leo do now in his free time?",
+     "options": [
+      "He plays football.",
+      "He walks his dog.",
+      "He repairs old things.",
+      "He listens to the radio."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've mended our old radio and my dad's alarm clock”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bóng đá là bố cậu xem."
+      },
+      {
+       "index": 1,
+       "why": "Chó chỉ là cách ví von."
+      },
+      {
+       "index": 3,
+       "why": "Cậu sửa radio chứ không nói nghe."
+      }
+     ],
+     "translationVi": "Giờ rảnh Leo làm gì? – Sửa đồ cũ.",
+     "speakEn": "What does Leo do now in his free time? He repairs old things."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can't Leo's father do now?",
+     "options": [
+      "Watch football at weekends",
+      "Use his phone at dinner",
+      "Play cards",
+      "Fix the clock"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my dad can't watch football on his phone at dinner any more”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chỉ cấm trong bữa tối."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bây giờ bố Leo không được làm gì? – Dùng điện thoại trong bữa tối.",
+     "speakEn": "What can't Leo's father do now? Use his phone at dinner."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What must people do if they break the rule?",
+     "options": [
+      "Pay some money",
+      "Cook dinner",
+      "Clean the computer",
+      "Wash the dishes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They have to do the washing-up for two days”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến nộp tiền."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến nấu ăn."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ai phạm quy phải làm gì? – Rửa bát.",
+     "speakEn": "What must people do if they break the rule? Wash the dishes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô đầu bếp trường thông báo thực đơn mới. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• menu: thực đơn.\n• canteen: căng tin.\n• tray: khay.\n• counter: quầy.\n• dessert: món tráng miệng.",
+   "transcript": "Mrs Cook: Good morning, students. I'm Mrs Cook from the canteen. Yes, that's my real name!\nMrs Cook: From next Monday, we'll have a new menu. Many of you asked for less fried food, so we listened.\nMrs Cook: On Mondays there'll be chicken with rice. On Tuesdays we'll have pasta.\nMrs Cook: Wednesday will be our green day. There won't be any meat, only vegetables, beans and eggs.\nMrs Cook: For dessert, you can choose fruit or yogurt. We won't sell cakes any more, except on birthdays.\nMrs Cook: We're also changing the opening time. The canteen will open at eleven forty, ten minutes earlier than now.\nMrs Cook: Please take only what you can eat. Last week we threw away thirty kilos of food. That's so sad!\nMrs Cook: After lunch, put your tray next to the window. And if you have any ideas, write them in the red book on the counter.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD47-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The new menu starts next ___",
+     "accepted": [
+      "Monday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“From next Monday, we'll have a new menu”",
+     "translationVi": "Thực đơn mới bắt đầu từ thứ Hai tới.",
+     "speakEn": "The new menu starts next Monday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tuesday's meal in the canteen: ___",
+     "accepted": [
+      "pasta"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On Tuesdays we'll have pasta”",
+     "translationVi": "Món ngày thứ Ba ở căng tin: mì Ý.",
+     "speakEn": "Tuesday's meal in the canteen: pasta"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On Wednesdays there won't be any ___",
+     "accepted": [
+      "meat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There won't be any meat”",
+     "translationVi": "Thứ Tư sẽ không có thịt.",
+     "speakEn": "On Wednesdays there won't be any meat"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Dessert is fruit or ___",
+     "accepted": [
+      "yogurt",
+      "yoghurt"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can choose fruit or yogurt”",
+     "translationVi": "Món tráng miệng là trái cây hoặc sữa chua.",
+     "speakEn": "Dessert is fruit or yogurt"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students should put their trays next to the ___",
+     "accepted": [
+      "window"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“put your tray next to the window”",
+     "translationVi": "Học sinh nên để khay cạnh cửa sổ.",
+     "speakEn": "Students should put their trays next to the window"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• sociable. • reach by phone. • long curly brown. • discount. • Nobody …, did they? • one … the other. • how to V. • speak more quietly. • run out of. • look like?",
    "questions": [
@@ -886,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• will be pulled. • don't have. • After had V3. • mind V-ing. • was walking.",
    "questions": [
@@ -967,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• true → truth. • unable. • invitation. • journalist. • surprisingly.",
    "questions": [
@@ -1075,7 +1318,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• has played. • Neither … nor. • enjoy ourselves. • thousands of. • 'd rather V.",
    "questions": [
@@ -1149,7 +1392,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on my way home • remind of • under • for two hours • in favour of",
    "questions": [
@@ -1228,7 +1471,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• stand up. • the same … as. • spread … apart. • once every. • about two hours.",
    "questions": [
@@ -1319,7 +1562,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Thư bạn đọc kể về một tuần không màn hình.",
    "questions": [
@@ -1484,7 +1727,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• has driven since. • Does … have. • prevent sb from V-ing. • would ring … the next day. • belong to.",
    "questions": [
@@ -1582,7 +1825,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• one of the oldest. • have known since. • spend time V-ing. • so that. • pay for.",
    "questions": [

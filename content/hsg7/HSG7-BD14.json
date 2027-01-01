@@ -3,12 +3,257 @@
  "title": "Bộ đề 14 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Luke nói chuyện về chiếc điện thoại bị mất của Zoe. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pocket: túi áo, quần.\n• ring: đổ chuông.\n• fridge: tủ lạnh.",
+   "transcript": "Zoe: Luke, I can't find my phone anywhere!\nLuke: When did you last use it?\nZoe: This morning. I took a photo of my breakfast and sent it to my aunt.\nLuke: Did you take it to school?\nZoe: I'm not sure. I've looked in my school bag and in all my pockets.\nLuke: Shall I call it? Then we can hear it ringing.\nZoe: Good idea. Wait, I turned the sound off last night because I had a headache.\nLuke: Hmm. What did you do after breakfast?\nZoe: I put the milk and the butter away, and then I ran for the bus.\nLuke: Zoe, have you looked in the fridge?\nZoe: Don't be silly. Why would it be in the fridge? Oh! It's here, behind the milk!\nLuke: I knew it! My grandmother once put her glasses in there.\nZoe: It's as cold as ice. Will it still work?\nLuke: Just dry it with a towel and wait an hour before you turn it on.\nZoe: Thanks, Luke. Please don't tell anyone at school.\nLuke: Too late. I've just told my brother.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD14-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Zoe use her phone for this morning?",
+     "options": [
+      "Taking a photo",
+      "Calling a friend",
+      "Playing a game",
+      "Checking the weather"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I took a photo of my breakfast”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô chỉ gửi ảnh, không gọi bạn."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến trò chơi."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến thời tiết."
+      }
+     ],
+     "translationVi": "Sáng nay Zoe dùng điện thoại làm gì? – Chụp ảnh.",
+     "speakEn": "What did Zoe use her phone for this morning? Taking a photo."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't they hear the phone?",
+     "options": [
+      "The battery is empty.",
+      "The sound is off.",
+      "It is at school.",
+      "It is broken."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I turned the sound off last night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến hết pin."
+      },
+      {
+       "index": 2,
+       "why": "Điện thoại ở nhà."
+      },
+      {
+       "index": 3,
+       "why": "Điện thoại không hỏng."
+      }
+     ],
+     "translationVi": "Vì sao họ không nghe được tiếng chuông? – Vì điện thoại đã tắt tiếng.",
+     "speakEn": "Why can't they hear the phone? The sound is off."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was Zoe's phone?",
+     "options": [
+      "In her school bag",
+      "On the bus",
+      "In her pocket",
+      "In the fridge"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's here, behind the milk”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô đã tìm trong cặp."
+      },
+      {
+       "index": 1,
+       "why": "Cô chạy ra xe buýt nhưng không để quên ở đó."
+      },
+      {
+       "index": 2,
+       "why": "Cô đã tìm trong túi áo."
+      }
+     ],
+     "translationVi": "Điện thoại của Zoe ở đâu? – Trong tủ lạnh.",
+     "speakEn": "Where was Zoe's phone? In the fridge."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Luke's grandmother once do?",
+     "options": [
+      "She lost her phone on a bus.",
+      "She broke a bottle of milk.",
+      "She put her glasses in a strange place.",
+      "She forgot to cook breakfast."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My grandmother once put her glasses in there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bà để nhầm kính, không phải điện thoại."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bà của Luke từng làm gì? – Bà để kính ở một chỗ lạ.",
+     "speakEn": "What did Luke's grandmother once do? She put her glasses in a strange place."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What should Zoe do with her phone first?",
+     "options": [
+      "Turn it on",
+      "Buy a new one",
+      "Dry it",
+      "Take it to a shop"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Just dry it with a towel”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Phải đợi một giờ mới bật máy."
+      },
+      {
+       "index": 1,
+       "why": "Không cần mua máy mới."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến cửa hàng."
+      }
+     ],
+     "translationVi": "Trước tiên Zoe nên làm gì với điện thoại? – Lau khô nó.",
+     "speakEn": "What should Zoe do with her phone first? Dry it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một phụ huynh gọi hỏi về trại hè. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• summer camp: trại hè.\n• cabin: nhà gỗ nhỏ.\n• climb: leo.\n• insect: côn trùng.\n• sleeping bag: túi ngủ.",
+   "transcript": "Man: Blue Lake Summer Camp. Good morning.\nMrs King: Good morning. My son would like to come to your camp. How long is it?\nMan: It's ten days. The next camp starts on the first of August.\nMrs King: What ages is it for?\nMan: Children from eleven to fifteen.\nMrs King: Good. He's thirteen. What can he do there?\nMan: In the mornings there's sailing, and in the afternoons the children can climb or paint.\nMrs King: And in the evenings?\nMan: We sit around a fire and tell stories. Everyone loves that.\nMrs King: Do the children sleep in tents?\nMan: No, in wooden cabins with six beds. They need a sleeping bag and some insect spray.\nMrs King: I see. Can he call me every day?\nMan: We ask children to leave their phones at home, but you can write to him. We give out letters at lunchtime.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD14-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The summer camp lasts ___ days",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's ten days”",
+     "translationVi": "Trại hè kéo dài mười ngày.",
+     "speakEn": "The summer camp lasts ten days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The next Blue Lake camp begins in ___",
+     "accepted": [
+      "August"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The next camp starts on the first of August”",
+     "translationVi": "Đợt trại Blue Lake tới bắt đầu vào tháng Tám.",
+     "speakEn": "The next Blue Lake camp begins in August"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Morning activity at the camp: ___",
+     "accepted": [
+      "sailing"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In the mornings there's sailing”",
+     "translationVi": "Hoạt động buổi sáng ở trại: chèo thuyền buồm.",
+     "speakEn": "Morning activity at the camp: sailing"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the evenings, the children sit around a fire and tell ___",
+     "accepted": [
+      "stories",
+      "story"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We sit around a fire and tell stories”",
+     "translationVi": "Buổi tối các em ngồi quanh đống lửa kể chuyện.",
+     "speakEn": "In the evenings, the children sit around a fire and tell stories"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Children must leave their ___ at home",
+     "accepted": [
+      "phones",
+      "phone"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We ask children to leave their phones at home”",
+     "translationVi": "Các em phải để điện thoại ở nhà.",
+     "speakEn": "Children must leave their phones at home"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• have been since. • My father does. • tell sb not to V. • the town where. • object to V-ing. • even though. • let O V. • do harm to. • If only … would.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• look forward to V-ing. • avoid V-ing. • allow sb to V. • Last week + quá khứ đơn. • Look! + is V-ing.",
    "questions": [
@@ -946,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• act → action. • unsuccessful. • wide → widen. • safe → safety. • world → worldwide.",
    "questions": [
@@ -1054,7 +1299,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• avoid V-ing. • the time when. • made from. • have sb V. • Not only … but also + chia theo B.",
    "questions": [
@@ -1130,7 +1375,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• at the age of • on the page • covered with • borrow from • run after",
    "questions": [
@@ -1205,7 +1450,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• that + mệnh đề. • spend … V-ing. • good at. • would work. • but.",
    "questions": [
@@ -1370,7 +1615,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện vui về một buổi dã ngoại gặp nhiều trục trặc.",
    "questions": [
@@ -1535,7 +1780,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• Would you mind V-ing. • used to V. • such + adj + N + that. • The last time … was … ago. • has been V3.",
    "questions": [
@@ -1635,7 +1880,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• the house where. • break down. • allow sb to V. • good at V-ing. • should be taught how to.",
    "questions": [

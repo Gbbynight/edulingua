@@ -3,12 +3,256 @@
  "title": "Bộ đề 4 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mia và Jack nói chuyện về khu vườn chung của khu phố. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• community: cộng đồng.\n• neighbour: hàng xóm.\n• weed: cỏ dại.\n• carrot: cà rốt.\n• hammer: cái búa.",
+   "transcript": "Mia: Jack, your hands are so dirty! What have you been doing?\nJack: I've been working in the community garden behind the old cinema.\nMia: I thought that place was full of rubbish.\nJack: It was. Our neighbours cleaned it in March. Now there are twenty small gardens there.\nMia: Do you grow flowers?\nJack: Some people do. My dad and I grow vegetables. We have carrots and beans, and our tomatoes are nearly ready.\nMia: Do you sell them?\nJack: No, we give most of them to the school kitchen. We only keep a few for ourselves.\nMia: That's lovely. Is it hard work?\nJack: Pulling up weeds is hard, and my back hurts after that. But I love giving the plants water, because the little children always come to help.\nMia: And everybody gets wet?\nJack: Exactly! Do you want to come next Saturday? We're going to build a small house for the birds.\nMia: I'd love to. I'm good with a hammer.\nJack: Excellent. I'm not!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD04-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the community garden?",
+     "options": [
+      "Next to the school",
+      "In front of the market",
+      "Behind the old cinema",
+      "Near Mia's house"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the community garden behind the old cinema”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trường học chỉ nhận rau."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến chợ."
+      },
+      {
+       "index": 3,
+       "why": "Không nói gần nhà Mia."
+      }
+     ],
+     "translationVi": "Khu vườn chung ở đâu? – Phía sau rạp chiếu phim cũ.",
+     "speakEn": "Where is the community garden? Behind the old cinema."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do Jack and his father grow?",
+     "options": [
+      "Flowers",
+      "Fruit trees",
+      "Rice",
+      "Vegetables"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My dad and I grow vegetables”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hoa là do một số người khác trồng."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến cây ăn quả."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến lúa."
+      }
+     ],
+     "translationVi": "Jack và bố trồng gì? – Rau củ.",
+     "speakEn": "What do Jack and his father grow? Vegetables."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who gets most of their food?",
+     "options": [
+      "The neighbours",
+      "The school kitchen",
+      "The market",
+      "Jack's cousins"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we give most of them to the school kitchen”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hàng xóm chỉ dọn khu đất."
+      },
+      {
+       "index": 2,
+       "why": "Họ không bán."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Phần lớn rau của họ được đưa cho ai? – Nhà bếp của trường.",
+     "speakEn": "Who gets most of their food? The school kitchen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which job does Jack enjoy?",
+     "options": [
+      "Giving the plants water",
+      "Pulling up weeds",
+      "Collecting rubbish",
+      "Selling tomatoes"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I love giving the plants water”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Nhổ cỏ làm cậu đau lưng."
+      },
+      {
+       "index": 2,
+       "why": "Rác đã dọn từ tháng Ba."
+      },
+      {
+       "index": 3,
+       "why": "Họ không bán cà chua."
+      }
+     ],
+     "translationVi": "Jack thích việc nào? – Tưới cây.",
+     "speakEn": "Which job does Jack enjoy? Giving the plants water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What are they going to make next Saturday?",
+     "options": [
+      "A fence",
+      "A garden chair",
+      "A bird house",
+      "A tomato salad"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“build a small house for the birds”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến hàng rào."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến ghế."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến món xa-lát."
+      }
+     ],
+     "translationVi": "Thứ Bảy tới họ sẽ làm gì? – Một ngôi nhà cho chim.",
+     "speakEn": "What are they going to make next Saturday? A bird house."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Alice thuê xe đạp ở công viên. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• hire: thuê.\n• helmet: mũ bảo hiểm.\n• path: lối đi.\n• lock: ổ khóa, khóa lại.",
+   "transcript": "Man: Good afternoon. Would you like to hire a bike?\nAlice: Yes, please. One for me and one for my little brother.\nMan: How old is he?\nAlice: He's six.\nMan: OK. The red bike is a good size for him. And you can take this black one.\nAlice: How much do they cost?\nMan: Three pounds an hour for each bike.\nAlice: We'd like them for two hours, please.\nMan: Fine. That's twelve pounds. And here are two helmets. You have to wear them all the time.\nAlice: Of course. Where can we ride?\nMan: Take the path beside the river. Don't go up the hill, because the path is broken there.\nAlice: Thank you. When do you close?\nMan: At five, so please come back before that. Oh, and take this lock. You'll need it when you stop for ice cream!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD04-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Age of Alice's brother: ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He's six”",
+     "translationVi": "Tuổi của em trai Alice: sáu.",
+     "speakEn": "Age of Alice's brother: six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of Alice's bike: ___",
+     "accepted": [
+      "black"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can take this black one”",
+     "translationVi": "Màu chiếc xe đạp của Alice: đen.",
+     "speakEn": "Colour of Alice's bike: black"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alice pays ___ pounds for the two bikes",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“That's twelve pounds”",
+     "translationVi": "Alice trả mười hai bảng cho hai chiếc xe.",
+     "speakEn": "Alice pays twelve pounds for the two bikes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They should ride beside the ___, not up the hill",
+     "accepted": [
+      "river"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Take the path beside the river”",
+     "translationVi": "Họ nên đi dọc bờ sông, không lên đồi.",
+     "speakEn": "They should ride beside the river, not up the hill"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man also gives Alice two helmets and a ___",
+     "accepted": [
+      "lock"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“take this lock”",
+     "translationVi": "Người đàn ông còn đưa cho Alice hai mũ bảo hiểm và một ổ khóa.",
+     "speakEn": "The man also gives Alice two helmets and a lock"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• has V3 since. • delighted that. • regret V-ing. • on the morning of + ngày. • while đối chiếu. • Khoảng cách + is. • thanks to. • neither of (hai). • no longer.",
    "questions": [
@@ -886,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• were V-ing lúc … last night. • told sb not to V. • Not only … but also B: chia theo B. • It takes … to V.",
    "questions": [
@@ -961,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• -ist, -ant chỉ người. • un- phủ định. • lazy → laziness. • special → especially.",
    "questions": [
@@ -1063,7 +1307,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• tall enough. • living next door. • the same height as. • careless of you. • used to V.",
    "questions": [
@@ -1138,7 +1382,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• differences between • protect from • cover with • good at • borrow from",
    "questions": [
@@ -1213,7 +1457,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• come from. • suffer from. • strict laws. • give out. • instead of V-ing.",
    "questions": [
@@ -1378,7 +1622,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc giới thiệu Giáng sinh ở Anh. Phân biệt việc ngày xưa (Long ago, In the past) với việc ngày nay (Now).",
    "questions": [
@@ -1543,7 +1787,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• haven't V3 for. • Hỏi gián tiếp: how many … there were. • wasn't introduced. • so … that couldn't. • no point in V-ing.",
    "questions": [
@@ -1645,7 +1889,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• ask sb not to V. • Most of my …. • more beautifully than. • plan to V. • It takes me … to V.",
    "questions": [

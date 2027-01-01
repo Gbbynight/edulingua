@@ -3,12 +3,256 @@
  "title": "Bộ đề 1 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Tom nói chuyện về sở thích mới của Tom. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• model: mô hình.\n• glue: keo dán, dán.\n• patient: kiên nhẫn.\n• float: nổi trên mặt nước.\n• pond: cái ao.",
+   "transcript": "Lucy: What's in that box, Tom? It looks heavy.\nTom: It isn't heavy at all. It's a model boat. I made it myself.\nLucy: Really? I thought you only liked computer games.\nTom: I did. But my grandfather was staying with us in July, and he showed me how to make one.\nLucy: How long did it take?\nTom: Nearly three weeks. Cutting the wood was easy, and painting was fun. The hard part was waiting for the glue to dry.\nLucy: You're not very patient, are you?\nTom: Not usually! But Grandpa says this hobby is good for me.\nLucy: So does your boat float?\nTom: The first one didn't. It went straight to the bottom of the pond. This one is much better.\nLucy: Can I see it on the water?\nTom: Sure. I'm going to the park on Sunday morning. I can't go on Saturday because I have a music lesson.\nLucy: Great. I'll bring some sandwiches.\nTom: And bring a towel, too. Last time I fell in!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD01-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who taught Tom how to make a model boat?",
+     "options": [
+      "His father",
+      "His grandfather",
+      "His music teacher",
+      "Lucy"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my grandfather was staying with us in July, and he showed me how to make one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài không nhắc đến bố của Tom."
+      },
+      {
+       "index": 2,
+       "why": "Thầy cô dạy nhạc chỉ liên quan đến buổi học thứ Bảy."
+      },
+      {
+       "index": 3,
+       "why": "Lucy chỉ hỏi về chiếc thuyền."
+      }
+     ],
+     "translationVi": "Ai dạy Tom làm thuyền mô hình? – Ông của cậu.",
+     "speakEn": "Who taught Tom how to make a model boat? His grandfather."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the most difficult part for Tom?",
+     "options": [
+      "Cutting the wood",
+      "Painting the boat",
+      "Waiting for the glue to dry",
+      "Carrying the box"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The hard part was waiting for the glue to dry”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cắt gỗ thì dễ."
+      },
+      {
+       "index": 1,
+       "why": "Sơn thuyền thì vui."
+      },
+      {
+       "index": 3,
+       "why": "Cái hộp không hề nặng."
+      }
+     ],
+     "translationVi": "Phần nào khó nhất với Tom? – Chờ keo khô.",
+     "speakEn": "What was the most difficult part for Tom? Waiting for the glue to dry."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Tom's first boat?",
+     "options": [
+      "It was stolen.",
+      "It caught fire.",
+      "It was sold.",
+      "It sank."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It went straight to the bottom of the pond”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết bị lấy cắp."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với chiếc thuyền đầu tiên của Tom? – Nó bị chìm.",
+     "speakEn": "What happened to Tom's first boat? It sank."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will Lucy and Tom go to the park?",
+     "options": [
+      "On Sunday morning",
+      "On Saturday morning",
+      "On Sunday evening",
+      "On Saturday evening"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm going to the park on Sunday morning”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Thứ Bảy Tom có buổi học nhạc."
+      },
+      {
+       "index": 2,
+       "why": "Tom nói buổi sáng, không phải buổi tối."
+      },
+      {
+       "index": 3,
+       "why": "Thứ Bảy Tom bận."
+      }
+     ],
+     "translationVi": "Khi nào Lucy và Tom ra công viên? – Sáng Chủ nhật.",
+     "speakEn": "When will Lucy and Tom go to the park? On Sunday morning."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Tom tell Lucy to bring a towel?",
+     "options": [
+      "They will sit on the grass.",
+      "The boat is dirty.",
+      "They may get wet.",
+      "It may be very hot."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Last time I fell in”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến việc ngồi trên cỏ."
+      },
+      {
+       "index": 1,
+       "why": "Không nói thuyền bị bẩn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến thời tiết nóng."
+      }
+     ],
+     "translationVi": "Vì sao Tom dặn Lucy mang khăn tắm? – Vì có thể họ sẽ bị ướt.",
+     "speakEn": "Why does Tom tell Lucy to bring a towel? They may get wet."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate hỏi về câu lạc bộ sở thích của trường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• join: tham gia.\n• free: miễn phí.\n• show: buổi trưng bày.\n• chess: cờ vua.",
+   "transcript": "Mr Hill: Hello, Kate. Do you want to join the hobby club?\nKate: Yes, please, Mr Hill. What can I do there?\nMr Hill: We have chess, painting and cooking this year.\nKate: I'm terrible at chess, and I cook at home. I'd like to do painting.\nMr Hill: Good. We meet every Wednesday after school.\nKate: Is it in the art room?\nMr Hill: No, the art room is too small. We use the library, because it has big tables.\nKate: How long does the club last?\nMr Hill: We start at four and finish at half past five, so it lasts ninety minutes.\nKate: Do I have to pay?\nMr Hill: The club is free, but you need to bring your own brushes. We give you the paper.\nKate: OK. Will people see our pictures?\nMr Hill: Yes. We have a show for parents in May.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD01-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate chooses this activity: ___",
+     "accepted": [
+      "painting"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like to do painting”",
+     "translationVi": "Hoạt động Kate chọn: vẽ tranh.",
+     "speakEn": "Kate chooses this activity: painting"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The hobby club meets every ___",
+     "accepted": [
+      "Wednesday",
+      "wednesdays"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We meet every Wednesday after school”",
+     "translationVi": "Câu lạc bộ sở thích họp vào thứ Tư hằng tuần.",
+     "speakEn": "The hobby club meets every Wednesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Place where the hobby club meets: the school ___",
+     "accepted": [
+      "library"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We use the library”",
+     "translationVi": "Nơi câu lạc bộ họp: thư viện trường.",
+     "speakEn": "Place where the hobby club meets: the school library"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate must bring her own ___",
+     "accepted": [
+      "brushes",
+      "paintbrushes"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you need to bring your own brushes”",
+     "translationVi": "Kate phải tự mang cọ vẽ.",
+     "speakEn": "Kate must bring her own brushes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The show for parents is in the month of ___",
+     "accepted": [
+      "May"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We have a show for parents in May”",
+     "translationVi": "Buổi trưng bày cho phụ huynh diễn ra vào tháng Năm.",
+     "speakEn": "The show for parents is in the month of May"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• apart from; free of charge. • would rather V than V. • such + good advice + that. • Neither … nor: động từ theo chủ ngữ sau. • be said to have V3. • Would you mind …? – Not at all.",
    "questions": [
@@ -900,7 +1144,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• was cooking – rang. • Listen! + is V-ing. • since + mốc thời gian → have/has V3. • If + hiện tại đơn, will. • mind + V-ing.",
    "questions": [
@@ -980,7 +1224,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• thief → theft. • -ful, -able tạo tính từ. • accidental + -ly. • suggest → suggestion.",
    "questions": [
@@ -1088,7 +1332,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• besides khác beside. • be astonished. • fast → faster. • in need. • tour guide.",
    "questions": [
@@ -1163,7 +1407,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• take pride in • take off • by profession • throw at • different from",
    "questions": [
@@ -1237,7 +1481,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• years ago. • made from. • learn how to. • alone khác lonely. • get better.",
    "questions": [
@@ -1402,7 +1646,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc giới thiệu các nguồn điện sạch: mặt trời, gió, nước và khí từ rác thải. Mỗi nguồn đều có hạn chế, nên cần dùng kết hợp.",
    "questions": [
@@ -1567,7 +1811,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• No sooner had S V3 than. • wish + had V3. • have no intention of V-ing. • It surprised everyone that. • Điều kiện loại 3.",
    "questions": [
@@ -1739,7 +1983,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• spend time V-ing. • V-ing + is. • used to V. • look forward to V-ing. • the most … I have ever V3.",
    "questions": [

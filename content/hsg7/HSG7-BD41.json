@@ -3,12 +3,256 @@
  "title": "Bộ đề 41 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và David nói chuyện về công việc hái quả trong kì nghỉ hè. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pick: hái.\n• cherry: quả anh đào.\n• ladder: cái thang.\n• basket: giỏ.\n• earn: kiếm tiền.",
+   "transcript": "Emma: David, you've got very brown! Have you been to the beach?\nDavid: No, I've been picking cherries on a farm with my older brother.\nEmma: For money?\nDavid: Yes. They paid us for every basket. I earned sixty pounds in two weeks.\nEmma: That's good. Did you eat any of the cherries?\nDavid: The farmer said we could eat as many as we liked. I ate so many on the first day that I felt ill. After that, I didn't want to see another cherry!\nEmma: Clever farmer! Was it hard work?\nDavid: Climbing the ladder wasn't bad. But we had to start at five, because it gets too hot later.\nEmma: Were there any other young people?\nDavid: Yes, some students from Spain. They sang all day, and they taught me a few songs.\nEmma: What are you going to buy with your money?\nDavid: I was thinking about new trainers. But my brother's bike was stolen last week, so I'm going to help him buy another one.\nEmma: You're a good brother, David.\nDavid: I know. I just hope he'll let me ride it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD41-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is David's skin brown?",
+     "options": [
+      "He worked outside.",
+      "He went to the beach.",
+      "He visited Spain.",
+      "He painted a fence."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've been picking cherries on a farm”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "David nói không ra biển."
+      },
+      {
+       "index": 2,
+       "why": "Các bạn sinh viên mới đến từ Tây Ban Nha."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao da David rám nắng? – Vì cậu làm việc ngoài trời.",
+     "speakEn": "Why is David's skin brown? He worked outside."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did David feel after the first day?",
+     "options": [
+      "Hungry",
+      "Lonely",
+      "Sick",
+      "Bored"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ate so many on the first day that I felt ill”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu ăn quá nhiều nên không đói."
+      },
+      {
+       "index": 1,
+       "why": "Có nhiều bạn làm cùng."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu chán."
+      }
+     ],
+     "translationVi": "Sau ngày đầu David thấy thế nào? – Khó chịu trong người.",
+     "speakEn": "How did David feel after the first day? Sick."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did they start work so early?",
+     "options": [
+      "To catch a bus",
+      "To finish before school",
+      "To keep birds away",
+      "To avoid the heat"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“because it gets too hot later”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến xe buýt."
+      },
+      {
+       "index": 1,
+       "why": "Đang là kì nghỉ hè."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến chim."
+      }
+     ],
+     "translationVi": "Vì sao họ bắt đầu làm sớm? – Để tránh nóng.",
+     "speakEn": "Why did they start work so early? To avoid the heat."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the Spanish students teach David?",
+     "options": [
+      "Some games",
+      "Some songs",
+      "Some dances",
+      "Some recipes"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they taught me a few songs”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến trò chơi."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến điệu nhảy."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến món ăn."
+      }
+     ],
+     "translationVi": "Các sinh viên Tây Ban Nha dạy David gì? – Vài bài hát.",
+     "speakEn": "What did the Spanish students teach David? Some songs."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will David's money help to buy?",
+     "options": [
+      "A bike",
+      "New trainers",
+      "A guitar",
+      "A basket"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“so I'm going to help him buy another one”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cậu từng định mua giày nhưng đổi ý."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đàn."
+      },
+      {
+       "index": 3,
+       "why": "Giỏ chỉ dùng để hái quả."
+      }
+     ],
+     "translationVi": "Tiền của David sẽ góp mua gì? – Một chiếc xe đạp.",
+     "speakEn": "What will David's money help to buy? A bike."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn gọi hỏi mua chiếc bàn học cũ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• desk: bàn học.\n• drawer: ngăn kéo.\n• scratch: vết xước.\n• wide: rộng.\n• advertisement: tin quảng cáo.",
+   "transcript": "Mrs Bell: Hello?\nOliver: Good evening. I'm calling about the desk in your advertisement. Is it still for sale?\nMrs Bell: Yes, it is. It was my son's desk, but he's gone to university.\nOliver: How big is it? My room is quite small.\nMrs Bell: It's one metre wide, and it has three drawers.\nOliver: That'll be fine. Is it in good condition?\nMrs Bell: It's strong. There's only a small scratch on one leg. My cat did that!\nOliver: I don't mind. How much would you like for it?\nMrs Bell: Forty pounds. I'll give you the lamp as well, because it's the same colour.\nOliver: Great! Can I come and see it tomorrow?\nMrs Bell: I'm working tomorrow. What about Sunday, after lunch?\nOliver: Sunday's fine. Where do you live?\nMrs Bell: In River Lane, number eleven. There's a big apple tree in front of the house.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD41-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Bell's desk has ___ drawers",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it has three drawers”",
+     "translationVi": "Bàn học của bà Bell có ba ngăn kéo.",
+     "speakEn": "Mrs Bell's desk has three drawers"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Bell's ___ made the small scratch on the desk",
+     "accepted": [
+      "cat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My cat did that”",
+     "translationVi": "Con mèo của bà Bell làm xước chiếc bàn.",
+     "speakEn": "Mrs Bell's cat made the small scratch on the desk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the desk: ___ pounds",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Forty pounds”",
+     "translationVi": "Giá chiếc bàn: bốn mươi bảng.",
+     "speakEn": "Price of the desk: forty pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oliver will also get a ___ with the desk",
+     "accepted": [
+      "lamp"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'll give you the lamp as well”",
+     "translationVi": "Oliver còn được thêm một chiếc đèn bàn.",
+     "speakEn": "Oliver will also get a lamp with the desk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There is an ___ tree in front of Mrs Bell's house",
+     "accepted": [
+      "apple"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a big apple tree in front of the house”",
+     "translationVi": "Trước nhà bà Bell có một cây táo.",
+     "speakEn": "There is an apple tree in front of Mrs Bell's house"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• be different. • Linh's. • needn't. • way. • Hardly anyone. • all their lives. • take off. • as well as. • was broken last night. • That's very kind of you.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• Be quiet! + tiếp diễn. • haven't seen since. • spend time V-ing. • If loại 1. • stop V-ing.",
    "questions": [
@@ -948,7 +1192,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• designer. • weak → weakness. • unwise. • silent → silence. • suddenly.",
    "questions": [
@@ -1056,7 +1300,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• sheep. • Where were you. • for fifteen years. • taste delicious. • be used to V-ing.",
    "questions": [
@@ -1129,7 +1373,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• arrive at • make for • talk about • by the hand • look for",
    "questions": [
@@ -1202,7 +1446,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• a policeman. • for many years. • , which. • come from. • both colours.",
    "questions": [
@@ -1280,7 +1524,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bức thư Trang gửi dì Hoa về chiếc đồng hồ không kim.",
    "questions": [
@@ -1445,7 +1689,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• the busiest. • will be announced. • Why don't we V? • run fast. • said she was waiting.",
    "questions": [
@@ -1541,7 +1785,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• There were. • interested in V-ing. • go camping because. • bigger. • ask sb to V.",
    "questions": [

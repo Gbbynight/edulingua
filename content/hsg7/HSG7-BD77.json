@@ -3,12 +3,255 @@
  "title": "Bộ đề 77 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Vicky và Will nói chuyện về chiếc máy bay không người lái. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• drone: máy bay không người lái.\n• battery: pin.\n• roof: mái nhà.\n• field: cánh đồng.\n• crow: con quạ.",
+   "transcript": "Vicky: What's wrong, Will? Why are you looking at that roof?\nWill: My drone is up there. I got it yesterday, and it only flew for three minutes.\nVicky: Did the battery run out?\nWill: No, a big crow attacked it! I think she has babies in that tree.\nVicky: Oh dear. Whose house is it?\nWill: Mr Cook's. He's the one who shouts at everybody.\nVicky: He doesn't shout. He just can't hear very well. He lent us his ladder last year.\nWill: Really? Then you talk to him, please.\nVicky: No, we'll go together. By the way, you shouldn't fly it here at all. There are too many houses.\nWill: I know. My dad said the same thing. He wanted me to wait until Saturday, when he could take me to the fields.\nVicky: So why didn't you wait?\nWill: Would you wait if you had a new drone?\nVicky: Probably not! Does it take pictures?\nWill: Yes. There's a camera under it. At least we'll have a nice photo of a very angry bird.\nVicky: Come on. Let's knock on Mr Cook's door. And smile!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD77-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the drone crash?",
+     "options": [
+      "The battery was empty.",
+      "It was too windy.",
+      "Will pressed the wrong button.",
+      "A bird hit it."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a big crow attacked it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Will nói không phải hết pin."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến gió."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao máy bay bị rơi? – Vì một con chim lao vào.",
+     "speakEn": "Why did the drone crash? A bird hit it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Vicky say about Mr Cook?",
+     "options": [
+      "He has a hearing problem.",
+      "He is always angry.",
+      "He doesn't like children.",
+      "He is a good pilot."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He just can't hear very well”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đó là điều Will nghĩ."
+      },
+      {
+       "index": 2,
+       "why": "Ông từng cho họ mượn thang."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vicky nói gì về ông Cook? – Ông nghe không rõ.",
+     "speakEn": "What does Vicky say about Mr Cook? He has a hearing problem."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where should Will fly his drone?",
+     "options": [
+      "Near the houses",
+      "In the fields",
+      "In the garden",
+      "On the beach"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he could take me to the fields”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Vicky nói ở đây quá nhiều nhà."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến vườn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bãi biển."
+      }
+     ],
+     "translationVi": "Will nên bay máy bay ở đâu? – Ngoài cánh đồng.",
+     "speakEn": "Where should Will fly his drone? In the fields."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Will's father tell him to do?",
+     "options": [
+      "Buy a bigger battery",
+      "Talk to Mr Cook",
+      "Wait until Saturday",
+      "Stay away from birds"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He wanted me to wait until Saturday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến mua pin."
+      },
+      {
+       "index": 1,
+       "why": "Đó là ý của Vicky."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bố dặn Will làm gì? – Đợi đến thứ Bảy.",
+     "speakEn": "What did Will's father tell him to do? Wait until Saturday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will they do now?",
+     "options": [
+      "Climb the tree",
+      "Call Will's father",
+      "Take a photo of the bird",
+      "Visit Mr Cook"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's knock on Mr Cook's door”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói trèo cây."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến gọi cho bố."
+      },
+      {
+       "index": 2,
+       "why": "Máy bay có lẽ đã chụp rồi."
+      }
+     ],
+     "translationVi": "Bây giờ họ sẽ làm gì? – Đến gặp ông Cook.",
+     "speakEn": "What will they do now? Visit Mr Cook."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thông báo về ngày hội thả diều. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• kite: con diều.\n• hill: ngọn đồi.\n• storm: giông bão.\n• sunglasses: kính râm.\n• windy: nhiều gió.",
+   "transcript": "Man: Good morning, kite lovers! The Windy Hill Kite Day is this Sunday, and it's going to be bigger than ever.\nMan: Teams are coming from nine countries. The team from China is bringing a dragon that's as long as a train!\nMan: The fun starts at ten. At eleven, children can learn to make a kite from paper and two sticks. It's free.\nMan: The competition begins at two o'clock. This year there's a new prize for the quietest kite!\nMan: Please don't come by car, because the road is narrow. There'll be free buses from the football stadium every fifteen minutes.\nMan: Hot food will be on sale, but bring something to sit on. The grass may be wet.\nMan: For your safety, wear sunglasses, and never fly a kite in a storm.\nMan: If there's no wind on Sunday, we'll try again the week after. See you there!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD77-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Teams from ___ countries will come to Kite Day",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Teams are coming from nine countries”",
+     "translationVi": "Các đội từ chín nước sẽ đến ngày hội diều.",
+     "speakEn": "Teams from nine countries will come to Kite Day"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The Chinese team is bringing a very long ___",
+     "accepted": [
+      "dragon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“bringing a dragon that's as long as a train”",
+     "translationVi": "Đội Trung Quốc mang đến một con rồng rất dài.",
+     "speakEn": "The Chinese team is bringing a very long dragon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Children can make a kite from ___ and two sticks",
+     "accepted": [
+      "paper"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“make a kite from paper and two sticks”",
+     "translationVi": "Trẻ em có thể làm diều từ giấy và hai cái que.",
+     "speakEn": "Children can make a kite from paper and two sticks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Free buses leave from the football ___",
+     "accepted": [
+      "stadium"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“free buses from the football stadium”",
+     "translationVi": "Xe buýt miễn phí chạy từ sân vận động bóng đá.",
+     "speakEn": "Free buses leave from the football stadium"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "For safety, people should wear ___",
+     "accepted": [
+      "sunglasses"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“wear sunglasses”",
+     "translationVi": "Để an toàn, mọi người nên đeo kính râm.",
+     "speakEn": "For safety, people should wear sunglasses"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Không nghe được → dùng tay ra dấu.\n• shake one's head: lắc đầu.\n• with + O + tính từ: miệng đầy.\n• answer + tân ngữ: trả lời.\n• be considered to be: bị coi là.\n• a bit + so sánh hơn.\n• pick up the phone: nhấc máy.\n• Nói qua điện thoại: Speaking = tôi nghe đây.\n• still + phủ định: vẫn không.\n• Không thấy nét mặt nên dễ hiểu nhầm.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Đang diễn ra → is sleeping.\n• Bị động quá khứ.\n• pretend + (not) to V.\n• wish + quá khứ đơn.\n• since → hiện tại hoàn thành.",
    "questions": [
@@ -953,7 +1196,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• communicate → communication: giao tiếp.\n• mis- + understanding: sự hiểu lầm.\n• Không bao giờ nói please → impolite.\n• laugh → laughter: tiếng cười.\n• meaning → meaningless: vô nghĩa.",
    "questions": [
@@ -1047,7 +1290,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• ask sb not to V.\n• Câu hỏi gián tiếp không đảo ngữ.\n• can't + V nguyên mẫu.\n• has never + V3.\n• on/over the phone: qua điện thoại.",
    "questions": [
@@ -1220,7 +1463,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• speak to/with sb.\n• the word for: từ để chỉ.\n• by/via email: qua thư điện tử.\n• argue about: cãi nhau về.\n• whisper in sb's ear.",
    "questions": [
@@ -1299,7 +1542,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Until then: đến lúc đó.\n• Around his neck: quanh cổ.\n• Nội dung nói chuyện: what.\n• Have to V.\n• Thích: like.",
    "questions": [
@@ -1379,7 +1622,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• never met another deaf person.\n• The teachers wanted them to read lips and speak Spanish.\n• in the playground and on the school bus.\n• had turned these into a real language with its own grammar.\n• Children had made a language.",
    "questions": [
@@ -1544,7 +1787,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• will → would; tonight → that night.\n• make sb adj = sb feel adj when.\n• Điều kiện loại 2.\n• isn't polite to V = shouldn't V.\n• more than = not as much as.",
    "questions": [
@@ -1664,7 +1907,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• how to V.\n• because + quá khứ tiếp diễn.\n• prefer V-ing to V-ing.\n• start to V / V-ing.\n• It is adj to V; while + tiếp diễn.",
    "questions": [

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.31.0] – 02/01/2027 – Phần Nghe cho 100 Bộ đề HSG lớp 7
+- **Bộ đề lớp 7 có phần Nghe:** mỗi đề thêm 2 bài ở đầu đề, gồm một hội thoại (5 câu chọn đáp án) và một bài điền từ (5 chỗ trống). Mỗi đề nay có 70 câu, 85 phút, đủ 4 kĩ năng.
+- **Mục Kĩ năng nghe lớp 7:** 200 bài nghe của các Bộ đề cũng luyện được theo 6 bước: nghe kèm lời, chạm từ xem nghĩa, chép từng câu, đổi tốc độ.
+- 200 bài viết mới, giọng máy đọc chậm; mỗi câu có dẫn chứng trong bài, lí do sai của từng phương án và bản dịch.
+
 ## [0.30.0] – 02/01/2027 – Phần Nghe cho 100 Bộ đề HSG lớp 8
 - Cả 100 Bộ đề học sinh giỏi lớp 8 có thêm phần Nghe: 2 bài, 11 câu (chọn đáp án và điền từ), lời viết mới, giọng Anh Anh do máy đọc. Mức dễ hơn lớp 9: bài ngắn hơn, đọc chậm hơn, từ vựng lớp 8. Thời gian làm bài tăng từ 75 lên 85 phút.
 - 200 bài nghe này cũng có ở mục Kĩ năng nghe lớp 8 và Luyện nghe 6 bước (nghe kèm lời, chép từng câu, chạm vào từ để xem nghĩa).

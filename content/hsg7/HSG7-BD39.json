@@ -3,12 +3,255 @@
  "title": "Bộ đề 39 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Helen hỏi chuyện dì mình, một tài xế xe buýt. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• aunt: dì, cô.\n• passenger: hành khách.\n• shift: ca làm.\n• umbrella: ô.",
+   "transcript": "Helen: Aunt May, what's it like to drive a city bus?\nAunt May: I love it, Helen. I was a secretary for nine years, and I sat in the same room every day. Now my window changes every minute!\nHelen: Was it difficult to learn?\nAunt May: The driving wasn't too bad. Learning all the streets took longer.\nHelen: What time do you start?\nAunt May: This week at five in the morning. Next week I have the evening shift.\nHelen: Do people leave things on your bus?\nAunt May: All the time. Umbrellas, hats, shopping. Once somebody left a live chicken in a box!\nHelen: No! What did you do with it?\nAunt May: I drove with it for two hours. Then an old man was waiting at the bus stop. He had cried because it was his favourite chicken.\nHelen: What's the worst thing about the job?\nAunt May: Some drivers in small cars are very rude. But the passengers are lovely. One lady gives me an orange every Monday.\nHelen: Maybe I'll be a bus driver, too.\nAunt May: First finish your homework. Then I'll show you how to open the doors.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD39-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Helen's aunt do before?",
+     "options": [
+      "She drove a taxi.",
+      "She had a farm.",
+      "She worked in an office.",
+      "She was a teacher."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was a secretary for nine years”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến taxi."
+      },
+      {
+       "index": 1,
+       "why": "Con gà là của một ông cụ."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến dạy học."
+      }
+     ],
+     "translationVi": "Trước đây dì của Helen làm gì? – Dì làm việc văn phòng.",
+     "speakEn": "What did Helen's aunt do before? She worked in an office."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the hardest thing to learn?",
+     "options": [
+      "The streets",
+      "The driving",
+      "The bus times",
+      "The rules"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Learning all the streets took longer”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Lái xe thì không quá khó."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến giờ xe."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến luật."
+      }
+     ],
+     "translationVi": "Điều gì khó học nhất? – Các con đường.",
+     "speakEn": "What was the hardest thing to learn? The streets."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to the chicken?",
+     "options": [
+      "The driver kept it.",
+      "It escaped from the bus.",
+      "Somebody ate it.",
+      "Its owner got it back."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then an old man was waiting at the bus stop”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Dì không giữ nó."
+      },
+      {
+       "index": 1,
+       "why": "Không nói nó trốn mất."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với con gà? – Chủ của nó nhận lại được.",
+     "speakEn": "What happened to the chicken? Its owner got it back."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Aunt May dislike?",
+     "options": [
+      "Early mornings",
+      "Rude drivers",
+      "Noisy passengers",
+      "Long roads"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Some drivers in small cars are very rude”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Dì không than phiền về dậy sớm."
+      },
+      {
+       "index": 2,
+       "why": "Dì nói hành khách rất dễ mến."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến đường dài."
+      }
+     ],
+     "translationVi": "Dì May không thích điều gì? – Những tài xế bất lịch sự.",
+     "speakEn": "What does Aunt May dislike? Rude drivers."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What must Helen do first?",
+     "options": [
+      "Open the doors",
+      "Her homework",
+      "Buy some oranges",
+      "Put on a uniform"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“First finish your homework”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mở cửa xe là việc sau đó."
+      },
+      {
+       "index": 2,
+       "why": "Cam là quà của một hành khách."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến mặc đồng phục."
+      }
+     ],
+     "translationVi": "Helen phải làm gì trước? – Làm bài tập.",
+     "speakEn": "What must Helen do first? Her homework."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe giới thiệu về câu lạc bộ phim của trường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• subtitle: phụ đề.\n• member: thành viên.\n• vote: bỏ phiếu.\n• cushion: gối đệm.\n• postman: người đưa thư.",
+   "transcript": "Mia: Hi, everyone. I'm Mia, and I want to tell you about the English Film Club.\nMia: We meet on the first Friday of every month, in the music room. It's the only room with good curtains!\nMia: We always watch a film with English subtitles. They help you to learn how words sound.\nMia: After the film, we talk about it for twenty minutes. Don't worry about mistakes. Nobody gives you a mark.\nMia: Every member can suggest a film, and then we vote. Last month we watched a film about a postman and his dog. I cried twice.\nMia: This month it's a film about a cooking competition, so please eat something before you come!\nMia: There aren't enough chairs for everybody, so bring a cushion.\nMia: At the moment, we have twenty-two members, and we'd love to have more. Just write your name on the list outside the library.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD39-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The Film Club meets on the first ___ of every month",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We meet on the first Friday of every month”",
+     "translationVi": "Câu lạc bộ phim họp vào thứ Sáu đầu tiên mỗi tháng.",
+     "speakEn": "The Film Club meets on the first Friday of every month"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The films have English ___",
+     "accepted": [
+      "subtitles",
+      "subtitle"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We always watch a film with English subtitles”",
+     "translationVi": "Phim có phụ đề tiếng Anh.",
+     "speakEn": "The films have English subtitles"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last month's film was about a ___ and his dog",
+     "accepted": [
+      "postman"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a film about a postman and his dog”",
+     "translationVi": "Phim tháng trước nói về người đưa thư và chú chó của ông.",
+     "speakEn": "Last month's film was about a postman and his dog"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Members should bring a ___ to sit on",
+     "accepted": [
+      "cushion"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“so bring a cushion”",
+     "translationVi": "Thành viên nên mang một chiếc gối để ngồi.",
+     "speakEn": "Members should bring a cushion to sit on"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The list for new members is outside the ___",
+     "accepted": [
+      "library"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the list outside the library”",
+     "translationVi": "Danh sách đăng kí thành viên mới ở ngoài thư viện.",
+     "speakEn": "The list for new members is outside the library"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• The older, the more patient. • is spoken. • feel + adj. • savings. • so that … would. • How much sugar. • go wrong. • have known since. • would like sb to V.",
    "questions": [
@@ -879,7 +1122,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• Hiện tại đơn. • suggest V-ing. • was sent. • hadn't slept. • afraid of being left.",
    "questions": [
@@ -955,7 +1198,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• discover → discovery. • passenger. • possible → possibility. • gentle → gently. • account → accountant.",
    "questions": [
@@ -1063,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• such a cold night. • If I were. • a house which. • tell sb to V. • Khoảng cách + số ít.",
    "questions": [
@@ -1138,7 +1381,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in a minute • laugh at • think of • on her fingers • at the post office",
    "questions": [
@@ -1214,7 +1457,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• receive a letter. • without paying. • the same. • had … on it. • was sold for.",
    "questions": [
@@ -1297,7 +1540,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bản báo cáo của lớp 7A về ngày làm sạch dòng sông.",
    "questions": [
@@ -1462,7 +1705,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• isn't old enough. • Was … built? • can't sing as well as. • offer to V. • started … ago.",
    "questions": [
@@ -1569,7 +1812,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• advise sb to V. • had already left. • is not allowed. • such a … that. • Have you ever thought of V-ing.",
    "questions": [

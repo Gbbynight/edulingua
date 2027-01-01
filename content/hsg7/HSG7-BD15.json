@@ -3,12 +3,256 @@
  "title": "Bộ đề 15 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Hoa và Paul nói chuyện về chú chó con của Paul. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• puppy: chó con.\n• chew: gặm, nhai.\n• lead: dây dắt chó.\n• cute: dễ thương.\n• motorway: đường cao tốc.",
+   "transcript": "Hoa: Is this your new puppy, Paul? He's so cute!\nPaul: He is, but he's also terrible. He's called Biscuit.\nHoa: Why Biscuit? Is it because he's brown?\nPaul: No. On his first day he ate a whole box of my biscuits.\nHoa: Oh no! Did you get him from a pet shop?\nPaul: No, from the animal centre. Somebody had left him in a box near the motorway.\nHoa: That's so sad. Well, he looks happy now.\nPaul: Yes, but we don't sleep much. He cries at night, so my dad sleeps on the sofa next to him.\nHoa: That's really kind of him.\nPaul: And he chews everything. Yesterday it was my left shoe and my mum's newspaper.\nHoa: You should give him something else to chew. When our dog was young, we gave him an old towel with a knot in it.\nPaul: That's a good idea. I'll try it tonight.\nHoa: Can I take him for a walk now?\nPaul: Sure. Here's his lead. But hold on to your hat!\nHoa: Why? It isn't windy.\nPaul: Biscuit loves hats, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD15-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the puppy called Biscuit?",
+     "options": [
+      "He is brown.",
+      "He came in a biscuit box.",
+      "He is small and sweet.",
+      "He ate Paul's biscuits."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“On his first day he ate a whole box of my biscuits”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hoa đoán vì màu nâu nhưng không phải."
+      },
+      {
+       "index": 1,
+       "why": "Cậu được bỏ trong một cái hộp, không phải hộp bánh."
+      },
+      {
+       "index": 2,
+       "why": "Không phải lí do này."
+      }
+     ],
+     "translationVi": "Vì sao chú chó tên là Biscuit? – Vì nó ăn hết bánh quy của Paul.",
+     "speakEn": "Why is the puppy called Biscuit? He ate Paul's biscuits."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Paul get the puppy?",
+     "options": [
+      "From an animal centre",
+      "From a pet shop",
+      "From Hoa's family",
+      "From his uncle"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, from the animal centre”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Paul nói không phải cửa hàng thú cưng."
+      },
+      {
+       "index": 2,
+       "why": "Nhà Hoa có con chó khác."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến chú bác."
+      }
+     ],
+     "translationVi": "Paul nhận chú chó ở đâu? – Từ trung tâm động vật.",
+     "speakEn": "Where did Paul get the puppy? From an animal centre."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Paul's father do at night?",
+     "options": [
+      "He walks the puppy.",
+      "He sleeps near the puppy.",
+      "He reads the newspaper.",
+      "He plays with the puppy."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my dad sleeps on the sofa next to him”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói bố dắt chó đi dạo."
+      },
+      {
+       "index": 2,
+       "why": "Tờ báo là của mẹ."
+      },
+      {
+       "index": 3,
+       "why": "Không nói bố chơi với chó."
+      }
+     ],
+     "translationVi": "Ban đêm bố của Paul làm gì? – Ông ngủ gần chú chó con.",
+     "speakEn": "What does Paul's father do at night? He sleeps near the puppy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Hoa tell Paul to use?",
+     "options": [
+      "An old shoe",
+      "A new box",
+      "An old towel",
+      "A soft ball"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we gave him an old towel with a knot in it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chiếc giày là thứ bị gặm."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến hộp mới."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bóng."
+      }
+     ],
+     "translationVi": "Hoa khuyên Paul dùng gì? – Một chiếc khăn cũ.",
+     "speakEn": "What does Hoa tell Paul to use? An old towel."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why must Hoa be careful with her hat?",
+     "options": [
+      "The wind is strong.",
+      "It may get wet.",
+      "It is too big for her.",
+      "Biscuit may take it."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Biscuit loves hats, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hoa nói trời không có gió."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến mưa."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến cỡ mũ."
+      }
+     ],
+     "translationVi": "Vì sao Hoa phải giữ mũ? – Vì Biscuit có thể lấy mất.",
+     "speakEn": "Why must Hoa be careful with her hat? Biscuit may take it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một vị khách đặt phòng khách sạn qua điện thoại. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• view: tầm nhìn.\n• lift: thang máy.\n• stay: ở lại.\n• include: bao gồm.\n• harbour: bến cảng.",
+   "transcript": "Receptionist: Sea View Hotel. How can I help you?\nMr Grant: Good evening. I'd like a room for two people next weekend.\nReceptionist: How many nights would you like to stay?\nMr Grant: Three, please. From Friday to Monday.\nReceptionist: We have a small room with a view of the garden, or a big one with a view of the sea.\nMr Grant: My wife loves gardens, so I'll take the small one.\nReceptionist: Good choice. It's seventy pounds a night, and breakfast is included.\nMr Grant: Is there a lift? My wife has a bad leg.\nReceptionist: There isn't, I'm afraid, but your room is on the ground floor.\nMr Grant: Perfect. Can we have dinner at the hotel?\nReceptionist: Only lunch. But there are some good fish restaurants near the harbour.\nMr Grant: Lovely. Is there anywhere to leave the car?\nReceptionist: Yes, behind the hotel. What name is it, please?\nMr Grant: Grant. G, R, A, N, T.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD15-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Grant will stay for ___ nights",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Three, please. From Friday to Monday”",
+     "translationVi": "Ông Grant sẽ ở lại ba đêm.",
+     "speakEn": "Mr Grant will stay for three nights"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Grant's room has a view of the ___",
+     "accepted": [
+      "garden"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My wife loves gardens, so I'll take the small one”",
+     "translationVi": "Phòng của ông Grant nhìn ra vườn.",
+     "speakEn": "Mr Grant's room has a view of the garden"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of Mr Grant's room: ___ pounds a night",
+     "accepted": [
+      "seventy",
+      "70"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's seventy pounds a night”",
+     "translationVi": "Giá phòng của ông Grant: bảy mươi bảng một đêm.",
+     "speakEn": "Price of Mr Grant's room: seventy pounds a night"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Meal included in the room price: ___",
+     "accepted": [
+      "breakfast"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“breakfast is included”",
+     "translationVi": "Bữa ăn đã gồm trong giá phòng: bữa sáng.",
+     "speakEn": "Meal included in the room price: breakfast"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The hotel car park is ___ the hotel",
+     "accepted": [
+      "behind"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, behind the hotel”",
+     "translationVi": "Chỗ đỗ xe nằm phía sau khách sạn.",
+     "speakEn": "The hotel car park is behind the hotel"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• shorter and shorter. • is spoken. • smell + adj. • tell me if + S + V. • take a break. • favourite. • much salt. • on purpose. • since + quá khứ đơn.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• while + was V-ing. • by V-ing. • would like sb to V. • be used to V-ing. • If + hiện tại đơn.",
    "questions": [
@@ -946,7 +1190,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• threaten → threat. • polluted. • completely. • decide → decision. • sure → ensure.",
    "questions": [
@@ -1055,7 +1299,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• the best cook. • The more …, the more …. • must be kept. • look forward to V-ing. • Let's + V.",
    "questions": [
@@ -1128,7 +1372,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in + quần áo • arrive at • go past • by oneself • cut down on",
    "questions": [
@@ -1204,7 +1448,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• love drawing. • what to V. • so much that. • pay → paid for. • leave → left sth to.",
    "questions": [
@@ -1283,7 +1527,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc kể về Louis Braille và bảng chữ nổi cho người mù.",
    "questions": [
@@ -1448,7 +1692,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• Despite + N. • have never been to … before. • Do you want. • will be repaired. • asked where he came from.",
    "questions": [
@@ -1580,7 +1824,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• old enough to V. • was raining when. • would rather V than V. • be allowed to V. • so … that.",
    "questions": [

@@ -3,12 +3,255 @@
  "title": "Bộ đề 30 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Jim nói chuyện về bài tập khoa học làm mô hình núi lửa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• volcano: núi lửa.\n• vinegar: giấm.\n• baking soda: muối nở.\n• ceiling: trần nhà.\n• explode: phun trào, nổ.",
+   "transcript": "Ruby: Jim, why is there red paint on your ceiling?\nJim: It isn't paint. It's from our science project. Tim and I made a volcano.\nRuby: How did you do that?\nJim: We made a mountain from old newspaper and put a bottle inside. Then you add baking soda, red water and some vinegar.\nRuby: And it explodes?\nJim: It should come out slowly, like in the video. But Tim thought that more was better. He used the whole bottle of vinegar.\nRuby: Oh dear! Were your parents at home?\nJim: My mum was in the garden. When she came in, the cat was pink!\nRuby: A pink cat! What did she say?\nJim: First nothing, for a long time. Then she took a photo. After that, she gave us two buckets and some soap.\nRuby: And what will you take to school tomorrow?\nJim: We'll make a new one this evening. But this time we're doing it outside.\nRuby: And who's going to measure the vinegar?\nJim: Me. Tim can hold the cat.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD30-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the mountain made of?",
+     "options": [
+      "Sand",
+      "Newspaper",
+      "Clay",
+      "Wood"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We made a mountain from old newspaper”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến cát."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đất sét."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến gỗ."
+      }
+     ],
+     "translationVi": "Ngọn núi làm bằng gì? – Giấy báo.",
+     "speakEn": "What is the mountain made of? Newspaper."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What went wrong with the project?",
+     "options": [
+      "They forgot the red water.",
+      "The bottle broke.",
+      "They used too much vinegar.",
+      "The cat ate the soda."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He used the whole bottle of vinegar”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ có dùng nước màu đỏ."
+      },
+      {
+       "index": 1,
+       "why": "Không nói chai vỡ."
+      },
+      {
+       "index": 3,
+       "why": "Con mèo chỉ bị dính màu."
+      }
+     ],
+     "translationVi": "Bài tập gặp trục trặc gì? – Họ dùng quá nhiều giấm.",
+     "speakEn": "What went wrong with the project? They used too much vinegar."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was Jim's mother when it happened?",
+     "options": [
+      "In the kitchen",
+      "At work",
+      "At school",
+      "In the garden"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My mum was in the garden”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến nhà bếp."
+      },
+      {
+       "index": 1,
+       "why": "Bà không đi làm."
+      },
+      {
+       "index": 2,
+       "why": "Bà không ở trường."
+      }
+     ],
+     "translationVi": "Lúc đó mẹ của Jim ở đâu? – Ngoài vườn.",
+     "speakEn": "Where was Jim's mother when it happened? In the garden."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Jim's mother do first?",
+     "options": [
+      "She said nothing.",
+      "She laughed.",
+      "She gave them soap.",
+      "She washed the cat."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“First nothing, for a long time”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói bà cười."
+      },
+      {
+       "index": 2,
+       "why": "Đó là việc bà làm sau cùng."
+      },
+      {
+       "index": 3,
+       "why": "Không nói bà tắm cho mèo."
+      }
+     ],
+     "translationVi": "Đầu tiên mẹ của Jim làm gì? – Bà không nói gì.",
+     "speakEn": "What did Jim's mother do first? She said nothing."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will be different about the second volcano?",
+     "options": [
+      "It will be smaller.",
+      "It will be blue.",
+      "Ruby will help them.",
+      "They will make it outside."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“But this time we're doing it outside”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói nhỏ hơn."
+      },
+      {
+       "index": 1,
+       "why": "Không nói màu xanh."
+      },
+      {
+       "index": 2,
+       "why": "Ruby không tham gia."
+      }
+     ],
+     "translationVi": "Núi lửa thứ hai có gì khác? – Họ sẽ làm ở ngoài trời.",
+     "speakEn": "What will be different about the second volcano? They will make it outside."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe hướng dẫn viên trên xe buýt du lịch thành phố. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• square: quảng trường.\n• statue: bức tượng.\n• king: nhà vua.\n• bridge: cây cầu.\n• upper deck: tầng trên.",
+   "transcript": "Guide: Good afternoon, and welcome to the City Bus Tour. I'm Jenny, and this is our driver, Bob.\nGuide: The tour takes seventy minutes, and there are nine stops. You can get on and off when you like, because your ticket is good for one day.\nGuide: On your right is the old king's palace. Today it's a hospital.\nGuide: In a moment we'll drive over the Iron Bridge. It's only twelve years younger than the palace.\nGuide: The next stop is Market Square. Look at the statue in the middle. It isn't a king or a soldier. It's a baker! He gave free bread to poor children.\nGuide: If you're hungry, try the small restaurant behind the statue. Their fish pie is famous.\nGuide: On the upper deck, please stay in your seats. Some trees are very low.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD30-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bus tour has ___ stops",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there are nine stops”",
+     "translationVi": "Chuyến xe có chín điểm dừng.",
+     "speakEn": "The bus tour has nine stops"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The old king's palace is now a ___",
+     "accepted": [
+      "hospital"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Today it's a hospital”",
+     "translationVi": "Cung điện cũ của nhà vua nay là bệnh viện.",
+     "speakEn": "The old king's palace is now a hospital"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The statue in Market Square is of a ___",
+     "accepted": [
+      "baker"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's a baker”",
+     "translationVi": "Bức tượng ở quảng trường Chợ là tượng một người làm bánh mì.",
+     "speakEn": "The statue in Market Square is of a baker"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man in the statue gave free ___ to poor children",
+     "accepted": [
+      "bread"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He gave free bread to poor children”",
+     "translationVi": "Người đàn ông được tạc tượng đã tặng bánh mì cho trẻ em nghèo.",
+     "speakEn": "The man in the statue gave free bread to poor children"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The restaurant behind the statue is famous for its ___ pie",
+     "accepted": [
+      "fish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Their fish pie is famous”",
+     "translationVi": "Nhà hàng sau bức tượng nổi tiếng với bánh cá.",
+     "speakEn": "The restaurant behind the statue is famous for its fish pie"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ar thường đọc /ɑː/ (star); đọc /ɔː/ sau w, qu (award, quarter).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• jog = run slowly. • quit = give up. • reduce. • success >< failure. • shy. • fit. • when + hiện tại đơn. • Nothing. • remember không dùng tiếp diễn.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• was driving when. • pretend not to V. • had been V3. • have met before. • It's no use V-ing.",
    "questions": [
@@ -947,7 +1190,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• entertain → entertainment. • fighting. • mathematician. • deep → depth. • impolite.",
    "questions": [
@@ -1056,7 +1299,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• look forward to V-ing. • The more, the more. • didn't + V. • stop sb from V-ing. • scissors are.",
    "questions": [
@@ -1129,7 +1372,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• due to • in his twenties • ready for • the key to • at the front of",
    "questions": [
@@ -1203,7 +1446,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• hours after. • want to sell. • When. • was punished. • wears a shirt.",
    "questions": [
@@ -1285,7 +1528,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Truyện dân gian về cô gái kể câu chuyện không có hồi kết.",
    "questions": [
@@ -1450,7 +1693,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• don't have to V. • was cancelled. • How long is. • faster than. • asked if he had ever.",
    "questions": [
@@ -1544,7 +1787,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• the first person to V. • smell sweeter. • busy V-ing. • before. • keen on V-ing.",
    "questions": [

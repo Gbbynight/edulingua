@@ -3,12 +3,256 @@
  "title": "Bộ đề 37 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Daisy và Will nói chuyện về môn cờ vua. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• chess: cờ vua.\n• move: nước đi.\n• yogurt: sữa chua.\n• strawberry: quả dâu tây.",
+   "transcript": "Daisy: Will, is it true that you lost a chess game to a seven-year-old?\nWill: Who told you that? Yes, it's true. Her name's Ivy, and she's amazing.\nDaisy: Were you being nice to her?\nWill: Not at all! I thought it would be easy. I even ate a biscuit while I was playing. She won in fifteen moves.\nDaisy: Who teaches her?\nWill: Nobody. She watches her grandpa play in the park. She says she sees the game like a story.\nDaisy: So are you going to stop playing?\nWill: No way. I've asked her to practise with me every weekend. She said yes, but I have to pay her.\nDaisy: With money?\nWill: With strawberry yogurt!\nDaisy: That's cheap. And has she taught you anything?\nWill: Yes. She told me to sit on my hands. I always move too fast, and then I'm sorry.\nDaisy: That's good advice. Is there another competition soon?\nWill: In two weeks. Ivy and I are in the same team this time.\nDaisy: Then I'm not worried about your team at all!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD37-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Will lose the game?",
+     "options": [
+      "He was ill.",
+      "He wanted Ivy to win.",
+      "He didn't know the rules.",
+      "He wasn't serious."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I thought it would be easy”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu bị ốm."
+      },
+      {
+       "index": 1,
+       "why": "Cậu nói không hề nhường."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cậu không biết luật."
+      }
+     ],
+     "translationVi": "Vì sao Will thua? – Vì cậu chủ quan.",
+     "speakEn": "Why did Will lose the game? He wasn't serious."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Ivy learn to play chess?",
+     "options": [
+      "By watching her grandfather",
+      "By reading stories",
+      "By taking lessons",
+      "By playing on a computer"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She watches her grandpa play in the park”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Truyện chỉ là cách cô bé hình dung ván cờ."
+      },
+      {
+       "index": 2,
+       "why": "Will nói không ai dạy cô bé."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến máy tính."
+      }
+     ],
+     "translationVi": "Ivy học chơi cờ bằng cách nào? – Xem ông chơi.",
+     "speakEn": "How did Ivy learn to play chess? By watching her grandfather."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Will give Ivy for her help?",
+     "options": [
+      "Money",
+      "Yogurt",
+      "Biscuits",
+      "Books"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“With strawberry yogurt”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Daisy đoán là tiền nhưng không phải."
+      },
+      {
+       "index": 2,
+       "why": "Bánh quy là Will ăn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến sách."
+      }
+     ],
+     "translationVi": "Will trả công Ivy bằng gì? – Sữa chua.",
+     "speakEn": "What does Will give Ivy for her help? Yogurt."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Will's problem when he plays chess?",
+     "options": [
+      "He talks too much.",
+      "He forgets the moves.",
+      "He moves too quickly.",
+      "He falls asleep."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I always move too fast”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu nói nhiều."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cậu quên nước đi."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu ngủ gật."
+      }
+     ],
+     "translationVi": "Nhược điểm của Will khi chơi cờ là gì? – Cậu đi quá nhanh.",
+     "speakEn": "What is Will's problem when he plays chess? He moves too quickly."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will happen in the next competition?",
+     "options": [
+      "Ivy will play against Will.",
+      "Daisy will play in the team.",
+      "Ivy and Will will play together.",
+      "Ivy's grandfather will come."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Ivy and I are in the same team this time”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ cùng đội, không đấu với nhau."
+      },
+      {
+       "index": 1,
+       "why": "Daisy chỉ tin đội sẽ tốt."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến ông đi cùng."
+      }
+     ],
+     "translationVi": "Cuộc thi tới sẽ thế nào? – Ivy và Will chơi cùng đội.",
+     "speakEn": "What will happen in the next competition? Ivy and Will will play together."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thầy giáo hướng dẫn trò chơi tìm kho báu. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• treasure hunt: trò tìm kho báu.\n• clue: manh mối.\n• envelope: phong bì.\n• bench: ghế dài.\n• well: cái giếng.",
+   "transcript": "Mr Scott: Are you ready for the treasure hunt? Here's how it works.\nMr Scott: You're in teams of five. Each team has a colour and a map.\nMr Scott: There are seven clues in the park. You'll find the first one under the stone bench near the gate.\nMr Scott: Read the clue, answer the question, and it'll tell you where to go next.\nMr Scott: Every clue is in an envelope of your team's colour. Please don't open the other envelopes.\nMr Scott: You can't use your phones. But you can ask me for help once. I'll be sitting beside the old well.\nMr Scott: Stay together all the time. If one person is missing, your team can't win.\nMr Scott: You have fifty minutes. When you hear the bell, come back here, even if you haven't finished.\nMr Scott: And the treasure? I'll only say this. You can eat it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD37-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of clues in the park: ___",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are seven clues in the park”",
+     "translationVi": "Số manh mối trong công viên: bảy.",
+     "speakEn": "Number of clues in the park: seven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The first clue is under the stone ___ near the gate",
+     "accepted": [
+      "bench"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“under the stone bench near the gate”",
+     "translationVi": "Manh mối đầu tiên ở dưới chiếc ghế đá gần cổng.",
+     "speakEn": "The first clue is under the stone bench near the gate"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Teams can't use their ___ in the treasure hunt",
+     "accepted": [
+      "phones",
+      "phone"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can't use your phones”",
+     "translationVi": "Các đội không được dùng điện thoại.",
+     "speakEn": "Teams can't use their phones in the treasure hunt"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Scott will be beside the old ___",
+     "accepted": [
+      "well"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'll be sitting beside the old well”",
+     "translationVi": "Thầy Scott sẽ ngồi cạnh cái giếng cũ.",
+     "speakEn": "Mr Scott will be beside the old well"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Come back when you hear the ___",
+     "accepted": [
+      "bell"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“When you hear the bell, come back here”",
+     "translationVi": "Hãy quay lại khi nghe tiếng chuông.",
+     "speakEn": "Come back when you hear the bell"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• jacket lying. • bleed. • under guarantee. • come over. • coffee-producing. • 'd rather V. • bring out. • as if he were. • go down. • I agree with you.",
    "questions": [
@@ -879,7 +1123,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• has been for. • By the time …, had V3. • forget to V. • bicycles made. • Lịch chiếu → hiện tại đơn.",
    "questions": [
@@ -954,7 +1198,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• urban. • think → thinker. • advertise → advertisement. • storm → stormy. • lucky.",
    "questions": [
@@ -1064,7 +1308,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• enough money. • excited. • ought to V. • so few friends. • was injured.",
    "questions": [
@@ -1137,7 +1381,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• through • in the shade • married to • look at • on purpose",
    "questions": [
@@ -1213,7 +1457,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• so much that. • between two. • one … the other. • long before that. • was added.",
    "questions": [
@@ -1378,7 +1622,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc giới thiệu những điều bất ngờ về Iceland.",
    "questions": [
@@ -1543,7 +1787,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• I wish I had. • haven't V3 since. • be made to V. • whose + N. • remind sb to V.",
    "questions": [
@@ -1644,7 +1888,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• so busy that. • teach sb how to V. • not as deep as. • were damaged by. • the man talking to.",
    "questions": [

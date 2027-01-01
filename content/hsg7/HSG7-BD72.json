@@ -3,12 +3,256 @@
  "title": "Bộ đề 72 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Luke nói chuyện về chiếc áo khoác mượn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• borrow: mượn.\n• jacket: áo khoác.\n• stain: vết bẩn.\n• wash: giặt.\n• spilt: (đã) làm đổ.",
+   "transcript": "Zoe: Luke, have you got my blue jacket? You borrowed it two weeks ago.\nLuke: Ah. Yes. I need to talk to you about that jacket.\nZoe: What have you done to it?\nLuke: I spilt some chocolate milk on it, so I washed it to get rid of the stain.\nZoe: That was nice of you. Did the stain come out?\nLuke: Yes, the stain's gone. But the water was too hot. Here it is.\nZoe: Luke! It's tiny! It would fit a teddy bear!\nLuke: I'm so sorry, Zoe. I wanted to tell you last week, but I was afraid. I've saved twelve pounds to buy you a new one.\nZoe: Oh, Luke. It wasn't even new. I got it from my cousin.\nLuke: Aren't you angry?\nZoe: A little. But I'm more annoyed that you didn't tell me. I looked for it everywhere.\nLuke: You're right. Next time I'll tell you at once.\nZoe: Next time you'll borrow your brother's jacket! Keep your money. But you can do one thing for me.\nLuke: Anything!\nZoe: My little sister has a birthday on Sunday, and she loves her teddy. Put some nice buttons on this, and it's a present!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD72-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Luke wash the jacket?",
+     "options": [
+      "It smelt bad.",
+      "There was milk on it.",
+      "Zoe asked him to.",
+      "He had dropped it in the mud."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I spilt some chocolate milk on it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến mùi."
+      },
+      {
+       "index": 2,
+       "why": "Zoe không biết chuyện."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bùn."
+      }
+     ],
+     "translationVi": "Vì sao Luke giặt chiếc áo? – Vì bị đổ sữa lên.",
+     "speakEn": "Why did Luke wash the jacket? There was milk on it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with the jacket now?",
+     "options": [
+      "It is too small.",
+      "It has a hole.",
+      "It has lost its colour.",
+      "It is still dirty."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's tiny”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến lỗ thủng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến phai màu."
+      },
+      {
+       "index": 3,
+       "why": "Vết bẩn đã sạch."
+      }
+     ],
+     "translationVi": "Giờ chiếc áo có vấn đề gì? – Nó quá nhỏ.",
+     "speakEn": "What is wrong with the jacket now? It is too small."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Zoe get the jacket?",
+     "options": [
+      "From a shop",
+      "From her sister",
+      "From Luke's brother",
+      "From her cousin"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I got it from my cousin”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Áo không phải đồ mới mua."
+      },
+      {
+       "index": 1,
+       "why": "Em gái Zoe còn nhỏ."
+      },
+      {
+       "index": 2,
+       "why": "Luke mượn áo của Zoe."
+      }
+     ],
+     "translationVi": "Zoe có chiếc áo từ đâu? – Từ chị (anh) họ.",
+     "speakEn": "Where did Zoe get the jacket? From her cousin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Zoe annoyed?",
+     "options": [
+      "The jacket was expensive.",
+      "Luke didn't say sorry.",
+      "Luke kept it a secret.",
+      "The jacket was new."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you didn't tell me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Áo không đắt."
+      },
+      {
+       "index": 1,
+       "why": "Luke đã xin lỗi."
+      },
+      {
+       "index": 3,
+       "why": "Áo không mới."
+      }
+     ],
+     "translationVi": "Vì sao Zoe khó chịu? – Vì Luke giấu chuyện đó.",
+     "speakEn": "Why is Zoe annoyed? Luke kept it a secret."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Zoe want Luke to do?",
+     "options": [
+      "Buy her a new jacket",
+      "Buy her sister a teddy",
+      "Wash the jacket again",
+      "Sew some buttons on the jacket"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Put some nice buttons on this”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô bảo cậu cứ giữ tiền."
+      },
+      {
+       "index": 1,
+       "why": "Em gái cô đã có gấu bông."
+      },
+      {
+       "index": 2,
+       "why": "Áo đã sạch."
+      }
+     ],
+     "translationVi": "Zoe muốn Luke làm gì? – Đính cúc lên chiếc áo.",
+     "speakEn": "What does Zoe want Luke to do? Sew some buttons on the jacket."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô phụ trách nhà dưỡng lão dặn các bạn tình nguyện viên. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• elderly: người cao tuổi.\n• circus: rạp xiếc, đoàn xiếc.\n• noon: buổi trưa, 12 giờ trưa.",
+   "transcript": "Mrs Grey: Hello, and thank you for coming to Rose House. Thirty-four elderly people live here, and they're very excited about your visit.\nMrs Grey: Please speak clearly, but don't shout. Most of them can hear quite well if you sit close.\nMrs Grey: This morning some of you will play cards with them in the garden. Be careful with Mr Jones. He's ninety-one, and he always cheats!\nMrs Grey: The others can help in the kitchen. We're making a big apple pie together.\nMrs Grey: Ask people about their lives. Mrs White was a pilot, and Mr Hill worked in a circus. They've got wonderful stories.\nMrs Grey: Please don't give anybody sweets, because some people are ill and can't eat sugar.\nMrs Grey: If someone wants to go for a walk, call a nurse first.\nMrs Grey: At noon we'll all sing together. Mrs White will play the piano. I hope you know some old songs!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD72-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Some volunteers will play ___ in the garden",
+     "accepted": [
+      "cards",
+      "card"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“some of you will play cards with them in the garden”",
+     "translationVi": "Một số tình nguyện viên sẽ chơi bài trong vườn.",
+     "speakEn": "Some volunteers will play cards in the garden"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The others will help to make an apple ___",
+     "accepted": [
+      "pie"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We're making a big apple pie together”",
+     "translationVi": "Những bạn khác giúp làm bánh táo.",
+     "speakEn": "The others will help to make an apple pie"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs White's old job: a ___",
+     "accepted": [
+      "pilot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Mrs White was a pilot”",
+     "translationVi": "Nghề cũ của bà White: phi công.",
+     "speakEn": "Mrs White's old job: a pilot"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Volunteers must not give people any ___",
+     "accepted": [
+      "sweets",
+      "sweet"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please don't give anybody sweets”",
+     "translationVi": "Tình nguyện viên không được cho ai kẹo.",
+     "speakEn": "Volunteers must not give people any sweets"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Before a walk, volunteers must call a ___",
+     "accepted": [
+      "nurse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“call a nurse first”",
+     "translationVi": "Trước khi đi dạo, tình nguyện viên phải gọi y tá.",
+     "speakEn": "Before a walk, volunteers must call a nurse"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• a table for + số người.\n• Would you mind + V-ing?.\n• so + adj + that.\n• bring sb sth: mang cho ai cái gì.\n• Có than → more.\n• Gọi món: I'll have ….\n• run out of: hết.\n• make up one's mind: quyết định.\n• Bị động quá khứ hoàn thành (trước asked).\n• where thay cho nơi chốn.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• for twenty years, còn tiếp tục.\n• Trước became, có yet → had washed.\n• Câu mệnh lệnh sau if.\n• see sb V/V-ing.\n• Bị động.",
    "questions": [
@@ -949,7 +1193,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Quát khách → bất lịch sự: impolite.\n• wonder → wonderful: tuyệt vời.\n• sweet → sweetness: vị ngọt.\n• vegetable → vegetarian: chay.\n• reason → reasonable: phải chăng.",
    "questions": [
@@ -1044,7 +1288,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• bread không đếm được → some.\n• cook + trạng từ.\n• Quá khứ: had to → came.\n• have never + V3.\n• Let's + V nguyên mẫu.",
    "questions": [
@@ -1303,7 +1547,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• complain about: phàn nàn về.\n• free of charge: miễn phí.\n• at/on weekends.\n• finish with: kết thúc bằng.\n• by mistake: nhầm.",
    "questions": [
@@ -1377,7 +1621,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Without + V-ing: mà không (not saying a word cũng đúng).\n• Bigger and bigger: ngày càng to hơn.\n• Every day: hằng ngày.\n• Ask sb if/whether: hỏi ai có … không.\n• So … that: đến nỗi.",
    "questions": [
@@ -1458,7 +1702,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• He couldn't find enough waiters.\n• He watched the bottles moving along on a belt.\n• the plates flew off at the corners.\n• paid for the number of plates.\n• they kept dropping it.",
    "questions": [
@@ -1623,7 +1867,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• How much … cost = What is the price of.\n• Bị động quá khứ đơn.\n• not often = hardly ever.\n• not … enough … to V = not so … that … could.\n• Câu hỏi Wh gián tiếp không đảo ngữ.",
    "questions": [
@@ -1705,7 +1949,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• would rather … than.\n• Can we have …?.\n• so + adj + that.\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• spend money (on) V-ing.",
    "questions": [

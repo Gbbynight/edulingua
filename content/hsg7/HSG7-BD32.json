@@ -3,12 +3,256 @@
  "title": "Bộ đề 32 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jane và Nam nói chuyện về người bạn qua thư của Jane. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pen friend: bạn qua thư.\n• stamp: tem.\n• Canada: nước Ca-na-đa.\n• handwriting: chữ viết tay.\n• envelope: phong bì.",
+   "transcript": "Nam: Jane, is that a real letter? With a stamp?\nJane: Yes! It's from my pen friend in Canada. Her name's Claire.\nNam: Why don't you just send emails? It's much faster.\nJane: We do that, too. But once a month we write a real letter. I love opening the envelope.\nNam: How did you meet her?\nJane: We've never met. Our English teachers know each other, and they gave us the addresses.\nNam: What does Claire write about?\nJane: This time it's about snow. She couldn't open her front door, so her family climbed out of the window!\nNam: Wow! I've never even seen snow. What's your English like in the letters?\nJane: Better than before. Claire corrects my mistakes with a green pen. I correct her Vietnamese.\nNam: She's learning Vietnamese?\nJane: Yes, because she's coming here next summer with her parents. She already knows all the names of our fruits.\nNam: Can I write to someone, too?\nJane: Claire's brother wants a pen friend. He likes basketball, like you.\nNam: Perfect. But my handwriting is terrible.\nJane: So is his!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD32-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How often does Jane write real letters to Claire?",
+     "options": [
+      "Once a week",
+      "Every day",
+      "Twice a year",
+      "Once a month"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“once a month we write a real letter”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không phải mỗi tuần."
+      },
+      {
+       "index": 1,
+       "why": "Không phải mỗi ngày."
+      },
+      {
+       "index": 2,
+       "why": "Không phải hai lần một năm."
+      }
+     ],
+     "translationVi": "Jane viết thư tay cho Claire bao lâu một lần? – Mỗi tháng một lần.",
+     "speakEn": "How often does Jane write real letters to Claire? Once a month."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Jane get Claire's address?",
+     "options": [
+      "From her brother",
+      "From a website",
+      "From her teacher",
+      "From a newspaper"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our English teachers know each other, and they gave us the addresses”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Anh em trai được nhắc là của Claire."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến trang web."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến báo."
+      }
+     ],
+     "translationVi": "Jane có địa chỉ của Claire từ đâu? – Từ giáo viên của cô.",
+     "speakEn": "How did Jane get Claire's address? From her teacher."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Claire's family leave the house?",
+     "options": [
+      "Through a window",
+      "Through the back door",
+      "Over the roof",
+      "Through the garage"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“her family climbed out of the window”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến cửa sau."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến mái nhà."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến ga-ra."
+      }
+     ],
+     "translationVi": "Gia đình Claire ra khỏi nhà bằng cách nào? – Qua cửa sổ.",
+     "speakEn": "How did Claire's family leave the house? Through a window."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Claire learning Vietnamese?",
+     "options": [
+      "Her parents speak it.",
+      "She is going to visit Vietnam.",
+      "Her teacher is Vietnamese.",
+      "She wants to sell fruit."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she's coming here next summer with her parents”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói bố mẹ cô nói tiếng Việt."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cô chỉ biết tên các loại quả."
+      }
+     ],
+     "translationVi": "Vì sao Claire học tiếng Việt? – Vì cô sắp đến thăm Việt Nam.",
+     "speakEn": "Why is Claire learning Vietnamese? She is going to visit Vietnam."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is true about Claire's brother?",
+     "options": [
+      "He hates sport.",
+      "He is a teacher.",
+      "He has never seen snow.",
+      "He writes badly."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“So is his”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu ấy thích bóng rổ."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Người chưa thấy tuyết là Nam."
+      }
+     ],
+     "translationVi": "Điều gì đúng về anh (em) trai của Claire? – Chữ cậu ấy xấu.",
+     "speakEn": "What is true about Claire's brother? He writes badly."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn gọi taxi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• taxi: xe taxi.\n• airport: sân bay.\n• suitcase: va li.\n• crossroads: ngã tư.\n• passenger: hành khách.",
+   "transcript": "Woman: Quick Cars. Where are you going?\nMark: Hello. We need a taxi to the airport tomorrow morning, please.\nWoman: What time would you like it?\nMark: Our plane leaves at nine. Is six thirty early enough?\nWoman: There are roadworks near the stadium, so six would be better.\nMark: OK, six o'clock, then.\nWoman: How many passengers are there?\nMark: Five. My parents, my two sisters and me. And we have four big suitcases.\nWoman: Then I'll send you a large car. It's thirty-two pounds. You can pay the driver.\nMark: Fine. We live at fifteen Hill Street. It's the house with the red door.\nWoman: Near the crossroads?\nMark: Yes, opposite the library.\nWoman: Good. The driver's name is Frank. He'll phone you when he arrives.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD32-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mark wants to go to the ___",
+     "accepted": [
+      "airport"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We need a taxi to the airport”",
+     "translationVi": "Mark muốn đi đến sân bay.",
+     "speakEn": "Mark wants to go to the airport"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The taxi will come at ___ o'clock",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“OK, six o'clock, then”",
+     "translationVi": "Taxi sẽ đến lúc sáu giờ.",
+     "speakEn": "The taxi will come at six o'clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of big suitcases in Mark's family: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we have four big suitcases”",
+     "translationVi": "Số va li lớn của gia đình Mark: bốn.",
+     "speakEn": "Number of big suitcases in Mark's family: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mark's house has a ___ door",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's the house with the red door”",
+     "translationVi": "Nhà Mark có cửa màu đỏ.",
+     "speakEn": "Mark's house has a red door"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mark's house is opposite the ___",
+     "accepted": [
+      "library"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, opposite the library”",
+     "translationVi": "Nhà Mark đối diện thư viện.",
+     "speakEn": "Mark's house is opposite the library"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• one of the largest. • to V: để. • promise … will. • sound + adj. • good for sb to V. • so many … that. • see sb V-ing. • the one.",
    "questions": [
@@ -886,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• be used to V-ing. • will be carried out. • while + was V-ing. • ask sb to V. • wish + quá khứ đơn.",
    "questions": [
@@ -963,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• improve → improvement. • bandage. • extremely. • national. • beginning.",
    "questions": [
@@ -1071,7 +1315,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• too … to V. • so that. • told … was. • would like to V. • these trousers.",
    "questions": [
@@ -1144,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• mad about • since • through • give back to • surprised at",
    "questions": [
@@ -1220,7 +1464,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• asleep. • close to. • destroyed. • to keep. • must be built.",
    "questions": [
@@ -1385,7 +1629,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về Quang sơ cứu một ông cụ bị ngã xe.",
    "questions": [
@@ -1550,7 +1794,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• too … to V. • have been V-ing since. • will be V3. • noisier than. • asked if he had V3.",
    "questions": [
@@ -1646,7 +1890,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• used to believe. • show sb how to V. • as much as he used to. • the highest … in the world. • sorry that.",
    "questions": [

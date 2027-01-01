@@ -3,12 +3,259 @@
  "title": "Bộ đề 10 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Amy và David nói chuyện về lễ hội đèn lồng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• lantern: đèn lồng.\n• festival: lễ hội.\n• competition: cuộc thi.\n• candle: nến.\n• dragon: con rồng.",
+   "transcript": "Amy: What are you making, David?\nDavid: A lantern for the festival next week. It's going to look like a fish.\nAmy: A fish? It looks more like a potato to me!\nDavid: Very funny. I haven't finished it yet. I still have to add the tail.\nAmy: Are you going to put a candle inside?\nDavid: No, my dad says candles are dangerous. We're using a small electric light.\nAmy: I love that festival. Last year I ate so many little cakes that I couldn't walk home.\nDavid: I remember! I liked the drums best. I could hear them from my bedroom.\nAmy: Is there a competition for the best lantern again?\nDavid: Yes. My cousin won it last year with a dragon. The prize was a new bicycle.\nAmy: Wow! What's the prize this year?\nDavid: A trip to the water park for four people.\nAmy: If you win, will you take me?\nDavid: Only if you say sorry to my fish.\nAmy: I'm very sorry, Mr Fish. You're the most beautiful potato in the world!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD10-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does David still need to do?",
+     "options": [
+      "Make the tail",
+      "Paint the eyes",
+      "Buy some paper",
+      "Find a candle"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I still have to add the tail”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến mắt."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến mua giấy."
+      },
+      {
+       "index": 3,
+       "why": "Cậu không dùng nến."
+      }
+     ],
+     "translationVi": "David còn phải làm gì? – Làm cái đuôi.",
+     "speakEn": "What does David still need to do? Make the tail."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why won't David use a candle?",
+     "options": [
+      "It costs too much.",
+      "It isn't bright enough.",
+      "It is too big.",
+      "It isn't safe."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my dad says candles are dangerous”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến giá."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến độ sáng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến kích thước."
+      }
+     ],
+     "translationVi": "Vì sao David không dùng nến? – Vì không an toàn.",
+     "speakEn": "Why won't David use a candle? It isn't safe."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Amy do at the last festival?",
+     "options": [
+      "She played the drums.",
+      "She ate a lot of cakes.",
+      "She won a bicycle.",
+      "She made a dragon."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ate so many little cakes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trống là thứ David thích nghe."
+      },
+      {
+       "index": 2,
+       "why": "Anh em họ của David thắng xe đạp."
+      },
+      {
+       "index": 3,
+       "why": "Anh em họ của David làm con rồng."
+      }
+     ],
+     "translationVi": "Lễ hội lần trước Amy đã làm gì? – Cô ăn rất nhiều bánh.",
+     "speakEn": "What did Amy do at the last festival? She ate a lot of cakes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who won the lantern competition last year?",
+     "options": [
+      "David's father",
+      "Amy",
+      "David's cousin",
+      "David"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My cousin won it last year with a dragon”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố chỉ dặn về nến."
+      },
+      {
+       "index": 1,
+       "why": "Không nói Amy thắng giải."
+      },
+      {
+       "index": 3,
+       "why": "David năm nay mới làm đèn cá."
+      }
+     ],
+     "translationVi": "Năm ngoái ai thắng cuộc thi đèn lồng? – Anh em họ của David.",
+     "speakEn": "Who won the lantern competition last year? David's cousin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the prize this year?",
+     "options": [
+      "A new bicycle",
+      "A big cake",
+      "A trip to a water park",
+      "An electric lamp"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A trip to the water park for four people”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Xe đạp là giải năm ngoái."
+      },
+      {
+       "index": 1,
+       "why": "Bánh không phải giải thưởng."
+      },
+      {
+       "index": 3,
+       "why": "Đèn điện dùng trong lồng đèn."
+      }
+     ],
+     "translationVi": "Giải thưởng năm nay là gì? – Một chuyến đi công viên nước.",
+     "speakEn": "What is the prize this year? A trip to a water park."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Laura gọi điện đặt vé xem hòa nhạc. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• concert: buổi hòa nhạc.\n• seat: chỗ ngồi.\n• row: hàng ghế.\n• band: ban nhạc.",
+   "transcript": "Man: Town Hall ticket office. Good evening.\nLaura: Good evening. Do you have any tickets for the concert on Saturday?\nMan: The Blue Birds? I'm sorry, Saturday is full. But there's another concert on Sunday.\nLaura: Sunday is fine. I'd like three tickets, please.\nMan: Would you like to sit near the front?\nLaura: Are those seats expensive?\nMan: They're twenty pounds each. The seats at the back are eleven pounds.\nLaura: At the back, then, please.\nMan: Right. That's row M. The concert starts at eight, but the doors open at seven.\nLaura: Can we bring cameras?\nMan: I'm afraid you can't. But you can buy photos of the band after the concert.\nLaura: That's nice. Shall I pay now?\nMan: No, you can pay at the door. What's your name, please?\nLaura: Laura West. W, E, S, T.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD10-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of Laura's concert: ___",
+     "accepted": [
+      "Sunday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Sunday is fine”",
+     "translationVi": "Ngày Laura đi xem hòa nhạc: Chủ nhật.",
+     "speakEn": "Day of Laura's concert: Sunday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of concert tickets Laura wants: ___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like three tickets, please”",
+     "translationVi": "Số vé Laura muốn mua: ba.",
+     "speakEn": "Number of concert tickets Laura wants: three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of one seat at the back: ___ pounds",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The seats at the back are eleven pounds”",
+     "translationVi": "Giá một ghế phía sau: mười một bảng.",
+     "speakEn": "Price of one seat at the back: eleven pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The concert hall doors open at ___",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the doors open at seven”",
+     "translationVi": "Cửa phòng hòa nhạc mở lúc bảy giờ.",
+     "speakEn": "The concert hall doors open at seven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After the concert, people can buy ___ of the band",
+     "accepted": [
+      "photos",
+      "photographs",
+      "photo"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can buy photos of the band after the concert”",
+     "translationVi": "Sau buổi diễn, mọi người có thể mua ảnh của ban nhạc.",
+     "speakEn": "After the concert, people can buy photos of the band"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
    "questions": [
@@ -281,7 +528,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +801,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• have sth V3. • let sb V. • without + N. • where + S + V. • in trouble. • northern. • harmful to. • little + N không đếm được. • worth V-ing.",
    "questions": [
@@ -872,7 +1119,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• leaves/is leaving. • is being built. • catch → caught. • spend time V-ing. • forget to V.",
    "questions": [
@@ -951,7 +1198,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• agree → agreement. • recover → recovery. • slow → slowly. • beauty → beautiful. • forbid → forbidden.",
    "questions": [
@@ -1059,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• fight against. • not … any. • Hoa and I. • work hard. • ask sb to V.",
    "questions": [
@@ -1132,7 +1379,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• afraid of • in the afternoon • for the better • from … into • keep away from",
    "questions": [
@@ -1205,7 +1452,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• bring to. • the weakest. • all that you need. • how to lose. • is taught.",
    "questions": [
@@ -1370,7 +1617,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện kể về tình bạn bắt đầu từ một chiếc nem.",
    "questions": [
@@ -1535,7 +1782,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• the best pianist. • spend time V-ing. • is being painted. • asked if he could. • If you don't …, you will.",
    "questions": [
@@ -1631,7 +1878,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• get his hair cut. • is spoken in. • not as far from … as. • so tired that. • mustn't V.",
    "questions": [

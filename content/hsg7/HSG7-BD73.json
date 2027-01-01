@@ -3,12 +3,255 @@
  "title": "Bộ đề 73 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mai và Adam nói chuyện về con rô-bốt của Adam. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• robot: rô-bốt.\n• wheel: bánh xe.\n• program: lập trình.\n• competition: cuộc thi.\n• maze: mê cung.",
+   "transcript": "Mai: Is this your robot for the competition, Adam? It's very small.\nAdam: Small is good. It has to go through a maze and pick up a tennis ball.\nMai: Did you build it on your own?\nAdam: No, there are three of us. Kate wrote the program, and Ben made the arm. I did the wheels and the body.\nMai: What's the body made of? It looks like a lunch box.\nAdam: It is a lunch box! Ben's mum is still looking for it.\nMai: Ha! Does everything work?\nAdam: Almost. It goes forwards and it stops. But it always turns left, even when we tell it to turn right.\nMai: Is there something wrong with the program?\nAdam: We thought so. Kate checked it for three days. Then my grandfather looked at the robot for one minute. One wheel is bigger than the other!\nMai: So it wasn't a computer problem at all.\nAdam: No, it was my problem. I feel so stupid.\nMai: Don't. Now you know what to fix. When's the competition?\nAdam: Tomorrow at ten. Have you got anything with two small wheels?\nMai: My old toy car! Come on, let's run to my house.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD73-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What must the robot do in the competition?",
+     "options": [
+      "Play tennis",
+      "Carry a lunch box",
+      "Draw a maze",
+      "Pick up a ball"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“go through a maze and pick up a tennis ball”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nó chỉ nhặt bóng tennis."
+      },
+      {
+       "index": 1,
+       "why": "Hộp cơm là thân rô-bốt."
+      },
+      {
+       "index": 2,
+       "why": "Nó đi qua mê cung, không vẽ."
+      }
+     ],
+     "translationVi": "Trong cuộc thi rô-bốt phải làm gì? – Nhặt một quả bóng.",
+     "speakEn": "What must the robot do in the competition? Pick up a ball."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Adam make?",
+     "options": [
+      "The wheels and the body",
+      "The arm",
+      "The program",
+      "The maze"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I did the wheels and the body”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cánh tay do Ben làm."
+      },
+      {
+       "index": 2,
+       "why": "Chương trình do Kate viết."
+      },
+      {
+       "index": 3,
+       "why": "Mê cung là của cuộc thi."
+      }
+     ],
+     "translationVi": "Adam đã làm phần nào? – Bánh xe và thân.",
+     "speakEn": "What did Adam make? The wheels and the body."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with the robot?",
+     "options": [
+      "It can't stop.",
+      "It is too heavy.",
+      "It can't turn right.",
+      "It makes a loud noise."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it always turns left, even when we tell it to turn right”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nó dừng được."
+      },
+      {
+       "index": 1,
+       "why": "Nó nhỏ."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến tiếng ồn."
+      }
+     ],
+     "translationVi": "Rô-bốt bị lỗi gì? – Nó không rẽ phải được.",
+     "speakEn": "What is wrong with the robot? It can't turn right."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who found the real problem?",
+     "options": [
+      "Kate",
+      "Adam's grandfather",
+      "Ben's mother",
+      "Mai"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then my grandfather looked at the robot for one minute”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Kate kiểm tra ba ngày mà không thấy."
+      },
+      {
+       "index": 2,
+       "why": "Mẹ Ben đang tìm hộp cơm."
+      },
+      {
+       "index": 3,
+       "why": "Mai chỉ đoán do chương trình."
+      }
+     ],
+     "translationVi": "Ai tìm ra lỗi thật sự? – Ông của Adam.",
+     "speakEn": "Who found the real problem? Adam's grandfather."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why are they going to Mai's house?",
+     "options": [
+      "To use her computer",
+      "To find a battery",
+      "To get some wheels",
+      "To have lunch"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My old toy car”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chương trình không có lỗi."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến thiếu pin."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến ăn trưa."
+      }
+     ],
+     "translationVi": "Vì sao họ đến nhà Mai? – Để lấy bánh xe.",
+     "speakEn": "Why are they going to Mai's house? To get some wheels."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn đi đo mắt ở cửa hàng kính. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• frame: gọng kính.\n• headache: đau đầu.\n• test: kiểm tra.\n• volleyball: bóng chuyền.\n• glasses: kính.\n• board: bảng.",
+   "transcript": "Woman: Hello, Lucy. Sit down here, please. Why have you come to see us?\nLucy: I can't see the board at school, and I often get headaches.\nWoman: I see. Where do you sit in class?\nLucy: At the back. I copy everything from my friend!\nWoman: Well, let's test your eyes. Can you read the letters on the third line?\nLucy: Um, E, F, and then a P. Or is it an R?\nWoman: It's a B! Yes, you need glasses, but only for school and for films.\nLucy: Can I still play volleyball without them?\nWoman: Yes, of course. Now, choose some frames. The round ones are very popular.\nLucy: I prefer these purple ones. How much are they?\nWoman: The frames are thirty pounds, and the glass is free for students.\nLucy: When will they be ready?\nWoman: Next Thursday. And please come back for another test in a year.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD73-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy often gets ___",
+     "accepted": [
+      "headaches",
+      "headache"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I often get headaches”",
+     "translationVi": "Lucy hay bị đau đầu.",
+     "speakEn": "Lucy often gets headaches"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy sits at the ___ of the class",
+     "accepted": [
+      "back"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At the back. I copy everything from my friend”",
+     "translationVi": "Lucy ngồi ở cuối lớp.",
+     "speakEn": "Lucy sits at the back of the class"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy can play ___ without her glasses",
+     "accepted": [
+      "volleyball"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can I still play volleyball without them”",
+     "translationVi": "Lucy có thể chơi bóng chuyền mà không cần kính.",
+     "speakEn": "Lucy can play volleyball without her glasses"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy chooses ___ frames",
+     "accepted": [
+      "purple"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I prefer these purple ones”",
+     "translationVi": "Lucy chọn gọng kính màu tím.",
+     "speakEn": "Lucy chooses purple frames"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy should have another eye test in a ___",
+     "accepted": [
+      "year"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“come back for another test in a year”",
+     "translationVi": "Lucy nên đo mắt lại sau một năm.",
+     "speakEn": "Lucy should have another eye test in a year"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• like being V3: bị động của V-ing.\n• not … until: cho đến khi.\n• teach oneself: tự học.\n• take a photo: chụp ảnh.\n• too + tính từ.\n• full of: đầy.\n• Cho phép: Of course.\n• V-ing thay cho mệnh đề quan hệ.\n• much + so sánh hơn.\n• switch off: tắt.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành.\n• just as: đúng lúc đang.\n• must + be + V3.\n• Mô tả ảnh → tiếp diễn.\n• remember V-ing: nhớ đã làm.",
    "questions": [
@@ -949,7 +1192,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• photograph → photographer: nhiếp ảnh gia.\n• sad → sadness: nỗi buồn.\n• Bổ nghĩa cho tính từ → relatively: tương đối.\n• invent → invention.\n• unusual: khác thường.",
    "questions": [
@@ -1043,7 +1286,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• himself: chính anh ấy.\n• so sánh hơn + than.\n• haven't + any.\n• ask sb to V.\n• photos số nhiều → make.",
    "questions": [
@@ -1208,7 +1451,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• between two: ở giữa hai.\n• look at the camera.\n• in a frame: trong khung.\n• on the morning of.\n• in the background: phía sau.",
    "questions": [
@@ -1285,7 +1528,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Almost + thời gian: gần.\n• Go to V: đi để.\n• Say nothing: không nói gì.\n• Laugh hard: cười dữ dội.\n• In which: trong đó.",
    "questions": [
@@ -1450,7 +1693,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• needed some old pictures.\n• he put the box in a cupboard.\n• She had looked after children in rich families.\n• She had died a few days before.\n• She didn't like people to come into her room.",
    "questions": [
@@ -1615,7 +1858,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Mệnh đề quan hệ, bỏ it.\n• must not be V3.\n• It's … since … last = haven't … for.\n• not as … as = so sánh hơn.\n• tell sb not to V.",
    "questions": [
@@ -1707,7 +1950,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• V-ing thay mệnh đề quan hệ.\n• since + quá khứ đơn → hoàn thành.\n• adj + enough + to V.\n• have sth V3.\n• never + hiện tại đơn.",
    "questions": [

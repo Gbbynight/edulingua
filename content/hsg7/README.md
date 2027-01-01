@@ -2,10 +2,10 @@
 
 - 100 bộ đề, mã `HSG7-BD01` … `HSG7-BD100` = Bộ đề 1 … 100 của lớp 7.
 - Các file JSON là **bản biên soạn lại** theo cấu trúc tài liệu 50 đề ôn luyện HSG lớp 7: giữ dạng bài và điểm kiến thức; đổi câu chữ, ngữ cảnh, phương án; bài đọc viết mới. File đề gốc **không** đưa lên GitHub.
-- Đề gốc không có phần Nghe nên bộ đề cũng không có. Mỗi đề có 3 kĩ năng: Kiến thức ngôn ngữ, Đọc, Viết.
+- Mỗi đề có 4 kĩ năng: Nghe, Kiến thức ngôn ngữ, Đọc, Viết. Đề gốc không có phần Nghe; phần Nghe viết mới (xem mục cuối).
 - Chưa có xác nhận rà soát chuyên môn của giáo viên.
 
-Mỗi đề 60 câu, 75 phút, 11 bài: phát âm 5, trọng âm 5, trắc nghiệm 10, chia động từ 5, cấu tạo từ 5, tìm và sửa lỗi 5, giới từ 5, điền từ vào đoạn văn 5, đọc hiểu 5, viết lại câu 5, viết câu theo gợi ý 5.
+Mỗi đề 70 câu, 85 phút, 13 bài: nghe chọn đáp án 5, nghe điền từ 5, phát âm 5, trọng âm 5, trắc nghiệm 10, chia động từ 5, cấu tạo từ 5, tìm và sửa lỗi 5, giới từ 5, điền từ vào đoạn văn 5, đọc hiểu 5, viết lại câu 5, viết câu theo gợi ý 5.
 
 | Mã | Tên | Theo cấu trúc |
 |---|---|---|
@@ -65,7 +65,14 @@ Tạo lại file: `cd content/hsg7/src && python3 bd01.py` (tương tự với c
 ## Bộ đề 51–100
 
 - Theo dạng bài và điểm kiến thức của đề 51–100 trong tài liệu 100 đề ôn luyện HSG lớp 7 do giáo viên cung cấp (không đưa lên GitHub). Mỗi bộ theo một chủ đề riêng, không tương ứng từng đề với tài liệu gốc; toàn bộ câu hỏi và bài đọc được viết mới.
-- Cấu trúc như Bộ đề 1–50: 60 câu, 11 bài, 75 phút, 3 kĩ năng. Bài điền từ: đề lẻ tự điền, đề chẵn chọn đáp án. Chưa có phần Nghe.
+- Cấu trúc như Bộ đề 1–50. Bài điền từ: đề lẻ tự điền, đề chẵn chọn đáp án.
 - Bài đọc về người và sự kiện có thật được kể lại cho vừa sức học sinh; lời nói của nhân vật là diễn đạt lại, không phải trích nguyên văn.
 - Sửa nội dung ở `src/sets/NN.txt` (mỗi dòng một câu, quy ước ở đầu `content/hsg6/src/kit6.py`), rồi chạy `cd content/hsg7/src && python3 kit7_txt.py NN`. Phát âm, trọng âm ở `src/sounds51.json`, tạo bằng `python3 make_sounds.py 7 51`, sau đó đã sửa tay vài từ.
+- Chưa có xác nhận rà soát chuyên môn của giáo viên.
+
+## Phần Nghe (01/01/2027)
+
+- Mỗi đề 2 bài ở đầu đề: một hội thoại 140–190 từ (5 câu chọn đáp án) và một bài 110–160 từ (5 chỗ trống, mỗi chỗ một từ hoặc một số). 200 bài viết mới, không dùng bản thu nào; giọng máy đọc chậm (Kokoro-82M, giấy phép Apache-2.0).
+- Lời bài nghe và câu hỏi ở `src/listening/*.txt`. Sửa xong chạy `cd content/hsg7/src && python3 listening7.py NN`. Sinh lại đề bằng `bdNN.py` hoặc `kit7_txt.py` thì cũng phải chạy lại `listening7.py`.
+- Sửa **lời bài nghe** thì chạy thêm `make_audio.py` (cách chạy ở đầu file): tạo lại file nghe và mốc từng câu `content/listening/timings-7.json`. Bài có lời không đổi được bỏ qua.
 - Chưa có xác nhận rà soát chuyên môn của giáo viên.

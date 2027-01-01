@@ -3,12 +3,258 @@
  "title": "Bộ đề 33 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Amy và Jack nói chuyện về thói quen dậy sớm của Amy. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• exercise: tập thể dục.\n• stretch: duỗi người.\n• alarm: chuông báo thức.",
+   "transcript": "Jack: Amy, I saw you in the park at six this morning! What were you doing there?\nAmy: Exercising with my grandmother's group. But why were you there so early?\nJack: My dog had run away again. So, a group of old people?\nAmy: Yes. There are fifteen of them, and the oldest lady is eighty-one. I'm the youngest, of course.\nJack: Do you run?\nAmy: No, we stretch and do slow movements with music. It looks easy, but my legs hurt for a week!\nJack: Why did you start?\nAmy: In April I was always tired. I used to watch videos in bed until midnight.\nJack: I still do that.\nAmy: I know. You fall asleep in history! Now I go to bed at nine thirty, and I don't need an alarm.\nJack: Nine thirty? My favourite programme starts then.\nAmy: You can watch it the next day. And you know the best part? After exercise, the old ladies always bring breakfast. Rice cakes, sweet potatoes, hot tea.\nJack: Breakfast? You didn't say that before! What time should I come tomorrow?\nAmy: Quarter to six. And bring your dog.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD33-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why was Jack in the park?",
+     "options": [
+      "He was running.",
+      "He was looking for his dog.",
+      "He was meeting Amy.",
+      "He was walking to school."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My dog had run away again”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu chạy bộ."
+      },
+      {
+       "index": 2,
+       "why": "Cậu chỉ tình cờ thấy Amy."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu đi học."
+      }
+     ],
+     "translationVi": "Vì sao Jack ở công viên? – Cậu đang tìm chó.",
+     "speakEn": "Why was Jack in the park? He was looking for his dog."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Amy do with the group?",
+     "options": [
+      "Fast running",
+      "Traditional singing",
+      "Long walks",
+      "Slow exercises"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we stretch and do slow movements with music”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Amy nói họ không chạy."
+      },
+      {
+       "index": 1,
+       "why": "Chỉ có nhạc nền, không hát."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đi bộ."
+      }
+     ],
+     "translationVi": "Amy làm gì cùng nhóm? – Tập các động tác chậm.",
+     "speakEn": "What does Amy do with the group? Slow exercises."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why was Amy tired in April?",
+     "options": [
+      "She got up too early.",
+      "She had too much homework.",
+      "She went to bed late.",
+      "She was ill."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I used to watch videos in bed until midnight”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Dậy sớm là thói quen sau này."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến bài tập."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cô bị ốm."
+      }
+     ],
+     "translationVi": "Vì sao hồi tháng Tư Amy mệt? – Vì cô đi ngủ muộn.",
+     "speakEn": "Why was Amy tired in April? She went to bed late."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Amy say about Jack?",
+     "options": [
+      "He sleeps in class.",
+      "He eats too much.",
+      "He hates history.",
+      "He is never on time."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You fall asleep in history”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói cậu ăn nhiều."
+      },
+      {
+       "index": 2,
+       "why": "Cậu ngủ gật chứ không nói ghét môn Sử."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Amy nói gì về Jack? – Cậu ngủ trong lớp.",
+     "speakEn": "What does Amy say about Jack? He sleeps in class."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Jack want to join the group?",
+     "options": [
+      "He loves slow music.",
+      "He wants a new habit.",
+      "He wants the breakfast.",
+      "His dog likes the ladies."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You didn't say that before”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu thích nhạc chậm."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cậu muốn đổi thói quen."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Jack muốn tham gia? – Vì cậu muốn ăn sáng.",
+     "speakEn": "Why does Jack want to join the group? He wants the breakfast."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thầy giáo thông báo về ngày trồng cây. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• plant: trồng.\n• glove: găng tay.\n• label: nhãn, thẻ tên.\n• noodle: mì, bún, phở.",
+   "transcript": "Mr Young: Good morning. I want to talk about our tree day on Saturday.\nMr Young: We're going to plant ninety young trees along the new road behind the school.\nMr Young: Each class will look after one part of the road. Class Seven A has the part near the bus stop.\nMr Young: Please come at seven thirty, before the sun gets too hot.\nMr Young: The city will give us the trees and the tools. You need to bring gloves and a hat.\nMr Young: Work in groups of four. Two people dig the hole, one person holds the tree, and one gives it water.\nMr Young: Then write your names on a label and put it on the tree. It's your tree now, so come back and water it every week.\nMr Young: After the work, the parents will cook noodles for all of us.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD33-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of young trees to plant: ___",
+     "accepted": [
+      "ninety",
+      "90"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We're going to plant ninety young trees”",
+     "translationVi": "Số cây non sẽ trồng: chín mươi.",
+     "speakEn": "Number of young trees to plant: ninety"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Class Seven A will work near the bus ___",
+     "accepted": [
+      "stop"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the part near the bus stop”",
+     "translationVi": "Lớp 7A làm ở đoạn gần trạm xe buýt.",
+     "speakEn": "Class Seven A will work near the bus stop"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students must bring a hat and ___",
+     "accepted": [
+      "gloves",
+      "glove"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You need to bring gloves and a hat”",
+     "translationVi": "Học sinh phải mang mũ và găng tay.",
+     "speakEn": "Students must bring a hat and gloves"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students will work in groups of ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Work in groups of four”",
+     "translationVi": "Học sinh làm theo nhóm bốn người.",
+     "speakEn": "Students will work in groups of four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Write your ___ on a label and put it on the tree",
+     "accepted": [
+      "names",
+      "name"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“write your names on a label”",
+     "translationVi": "Viết tên các em lên thẻ rồi gắn vào cây.",
+     "speakEn": "Write your names on a label and put it on the tree"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +527,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +800,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• If loại 2. • must: phải. • Would you mind if + quá khứ. • , who …. • love V-ing. • a bad cold. • do sb a favour. • Not until + đảo ngữ. • So do I.",
    "questions": [
@@ -872,7 +1118,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• be made to V. • was rolling when. • If + hiện tại đơn. • don't live. • is being V3.",
    "questions": [
@@ -949,7 +1195,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• helpful. • construction. • fast (adj/adv). • journalist. • various → variety.",
    "questions": [
@@ -1057,7 +1303,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• its paw. • seventy years old. • hòa hợp thì. • Hardly anyone likes. • a three-hour journey.",
    "questions": [
@@ -1131,7 +1377,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on Christmas Eve • jump over • lead to • What's the matter with • responsible for",
    "questions": [
@@ -1204,7 +1450,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• a place where. • help sb to V. • let sth V. • without V-ing. • energy.",
    "questions": [
@@ -1288,7 +1534,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc nêu bốn ý kiến về đồng phục học sinh.",
    "questions": [
@@ -1453,7 +1699,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• No sooner … than. • the best … ever. • neither … nor. • was being V3. • told sb not to V.",
    "questions": [
@@ -1547,7 +1793,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• no … left. • was built by. • prefer V-ing to V-ing. • the girl wearing. • Why don't we V?",
    "questions": [

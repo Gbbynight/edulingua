@@ -3,12 +3,259 @@
  "title": "Bộ đề 11 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jane và Peter nói chuyện về những tấm pin mặt trời trên mái trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• solar panel: tấm pin mặt trời.\n• roof: mái nhà.\n• electricity: điện.\n• save: tiết kiệm.\n• cloudy: nhiều mây.",
+   "transcript": "Jane: Peter, what are those men doing on the school roof?\nPeter: They're putting up solar panels. We're going to make our own electricity from the sun.\nJane: Cool! But what happens when it's cloudy?\nPeter: The panels still work, but they make less electricity. Then we use some from the city, too.\nJane: They must be very expensive.\nPeter: They are, but the school didn't pay for them. A local company gave them to us.\nJane: That's kind. So what will the school do with the money it saves?\nPeter: Our class wanted a bigger football field, but the head teacher has decided to buy new books for the library.\nJane: I'm happy with that. Do you have solar panels at home?\nPeter: No, we live in a flat. But my uncle has some on his farm. He uses them to heat water for his cows.\nJane: Hot showers for cows?\nPeter: No! It's for washing the milk bottles.\nJane: Oh. I liked my idea better.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD11-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happens to the panels on cloudy days?",
+     "options": [
+      "They stop working.",
+      "They are covered.",
+      "They are cleaned.",
+      "They make less electricity."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The panels still work, but they make less electricity”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chúng vẫn hoạt động."
+      },
+      {
+       "index": 1,
+       "why": "Không nói chúng bị che lại."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến lau chùi."
+      }
+     ],
+     "translationVi": "Ngày nhiều mây các tấm pin thế nào? – Chúng tạo ra ít điện hơn.",
+     "speakEn": "What happens to the panels on cloudy days? They make less electricity."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does the school get extra electricity?",
+     "options": [
+      "From a farm",
+      "From a local company",
+      "From the city",
+      "From Peter's flat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then we use some from the city, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Pin ở nông trại chỉ dùng để đun nước."
+      },
+      {
+       "index": 1,
+       "why": "Công ti tặng các tấm pin."
+      },
+      {
+       "index": 3,
+       "why": "Nhà Peter không có pin mặt trời."
+      }
+     ],
+     "translationVi": "Trường lấy thêm điện từ đâu? – Từ thành phố.",
+     "speakEn": "Where does the school get extra electricity? From the city."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who paid for the school's panels?",
+     "options": [
+      "A local company",
+      "The students",
+      "The city",
+      "Peter's uncle"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A local company gave them to us”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Học sinh không góp tiền."
+      },
+      {
+       "index": 2,
+       "why": "Thành phố chỉ cung cấp thêm điện."
+      },
+      {
+       "index": 3,
+       "why": "Chú của Peter có pin riêng ở nông trại."
+      }
+     ],
+     "translationVi": "Ai trả tiền cho các tấm pin của trường? – Một công ti địa phương.",
+     "speakEn": "Who paid for the school's panels? A local company."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How will the school use the money it saves?",
+     "options": [
+      "To make a bigger football field",
+      "To buy library books",
+      "To repair the roof",
+      "To visit a farm"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the head teacher has decided to buy new books for the library”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó là điều lớp Peter muốn."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến sửa mái."
+      },
+      {
+       "index": 3,
+       "why": "Nông trại là của chú Peter."
+      }
+     ],
+     "translationVi": "Trường sẽ dùng tiền tiết kiệm được để làm gì? – Mua sách cho thư viện.",
+     "speakEn": "How will the school use the money it saves? To buy library books."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Peter's uncle need hot water?",
+     "options": [
+      "To wash bottles",
+      "To wash his cows",
+      "To cook for his workers",
+      "To heat his house"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's for washing the milk bottles”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Jane đoán thế nhưng không đúng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến nấu ăn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến sưởi nhà."
+      }
+     ],
+     "translationVi": "Chú của Peter cần nước nóng để làm gì? – Để rửa chai sữa.",
+     "speakEn": "Why does Peter's uncle need hot water? To wash bottles."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Alex đăng kí làm thẻ thư viện. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• library card: thẻ thư viện.\n• address: địa chỉ.\n• borrow: mượn.\n• fine: tiền phạt.\n• pence: đồng xu (100 pence = 1 bảng Anh).",
+   "transcript": "Librarian: Hello. Can I help you?\nAlex: Yes, please. I've just moved here, and I'd like a library card.\nLibrarian: Welcome! What's your full name?\nAlex: Alex Hunt. H, U, N, T.\nLibrarian: And your address?\nAlex: Nineteen Garden Street.\nLibrarian: That's very near. How old are you, Alex?\nAlex: I'm twelve. I'll be thirteen next month.\nLibrarian: Fine. You can borrow five books at a time, and you can keep them for three weeks.\nAlex: Can I borrow films, too?\nLibrarian: Yes, but only two films, and only for a weekend.\nAlex: What happens if I'm late?\nLibrarian: You pay ten pence a day for each book. Now, I need a photo for the card.\nAlex: Here you are. Where are the adventure stories?\nLibrarian: They're upstairs, next to the computers. Happy reading!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD11-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alex lives at ___ Garden Street",
+     "accepted": [
+      "nineteen",
+      "19"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Nineteen Garden Street”",
+     "translationVi": "Alex sống ở số mười chín phố Garden.",
+     "speakEn": "Alex lives at nineteen Garden Street"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alex is now ___ years old",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm twelve. I'll be thirteen next month”",
+     "translationVi": "Hiện Alex mười hai tuổi.",
+     "speakEn": "Alex is now twelve years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alex can keep library books for three ___",
+     "accepted": [
+      "weeks",
+      "week"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can keep them for three weeks”",
+     "translationVi": "Alex được giữ sách trong ba tuần.",
+     "speakEn": "Alex can keep library books for three weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The librarian needs a ___ of Alex for the card",
+     "accepted": [
+      "photo",
+      "photograph",
+      "picture"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I need a photo for the card”",
+     "translationVi": "Cô thủ thư cần một tấm ảnh của Alex để làm thẻ.",
+     "speakEn": "The librarian needs a photo of Alex for the card"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The adventure stories are upstairs, next to the ___",
+     "accepted": [
+      "computers"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They're upstairs, next to the computers”",
+     "translationVi": "Truyện phiêu lưu ở tầng trên, cạnh các máy tính.",
+     "speakEn": "The adventure stories are upstairs, next to the computers"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +528,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +801,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• too … to V. • will be V3. • see sb V-ing. • How well + S + V! • so many … that. • now and then. • so as not to V. • the lighter of the two. • 'd rather S + quá khứ.",
    "questions": [
@@ -872,7 +1119,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• didn't use to. • have sth V3. • advise sb not to V. • asked if … had V3. • If loại 1.",
    "questions": [
@@ -949,7 +1196,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• own → owner. • furnish → furniture. • differ → different. • ir- phủ định. • strong → strengthen (v).",
    "questions": [
@@ -1057,7 +1304,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• as well as. • Although không đi với but. • What + adj + N số nhiều. • be used to V-ing. • Last night + quá khứ đơn.",
    "questions": [
@@ -1130,7 +1377,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• look after • on Sundays • late for • out of • remind of",
    "questions": [
@@ -1203,7 +1450,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• most of them. • had made. • across the sea. • broke into. • Which story.",
    "questions": [
@@ -1368,7 +1615,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc giới thiệu khách sạn băng ở miền bắc Thụy Điển.",
    "questions": [
@@ -1533,7 +1780,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• belong to. • have V3 for. • be made to V. • drives carefully. • advise sb to V.",
    "questions": [
@@ -1623,7 +1870,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• can speak fluently. • used to be. • next year → tương lai. • What a + adj + N! • tell sb about.",
    "questions": [

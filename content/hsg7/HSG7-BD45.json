@@ -3,12 +3,256 @@
  "title": "Bộ đề 45 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Hoa và Alex nói chuyện về buổi dọn rác ở bãi biển. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• beach: bãi biển.\n• litter: rác.\n• turtle: con rùa.\n• fishing net: lưới đánh cá.\n• clean-up: đợt dọn vệ sinh.",
+   "transcript": "Hoa: How was the beach clean-up, Alex? I saw your pictures online.\nAlex: It was hard work, but I'm glad I went. We picked up ninety bags of litter.\nHoa: Ninety! What was it, mostly? Bottles?\nAlex: We found lots of bottles, but there were even more plastic bags. They look like food to the turtles.\nHoa: That's terrible. Did you see any turtles?\nAlex: We saw one. It was caught in an old fishing net. A man from the sea centre cut the net, and we all watched it swim away.\nHoa: How wonderful! Did you find anything strange?\nAlex: I found a bottle with a letter in it! A boy from Thailand put it in the sea two years ago.\nHoa: Two years! What did it say?\nAlex: Just his name, his age and his address. I've already written back to him.\nHoa: That's the nicest litter I've ever heard of. Are you going again?\nAlex: Yes, on the last Sunday of each month. We need more people. You should come.\nHoa: I will. I'll bring my brothers. They make a lot of litter, so they should clean up, too!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD45-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did they find the most of?",
+     "options": [
+      "Bottles",
+      "Fishing nets",
+      "Plastic bags",
+      "Letters"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there were even more plastic bags”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chai lọ cũng nhiều nhưng ít hơn."
+      },
+      {
+       "index": 1,
+       "why": "Chỉ nhắc đến một tấm lưới."
+      },
+      {
+       "index": 3,
+       "why": "Chỉ có một lá thư."
+      }
+     ],
+     "translationVi": "Họ nhặt được nhiều thứ gì nhất? – Túi ni lông.",
+     "speakEn": "What did they find the most of? Plastic bags."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to the turtle?",
+     "options": [
+      "It ate a plastic bag.",
+      "Somebody helped it.",
+      "It died on the beach.",
+      "It was taken to a zoo."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A man from the sea centre cut the net”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói con rùa này ăn phải túi."
+      },
+      {
+       "index": 2,
+       "why": "Nó đã bơi đi được."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến vườn thú."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với con rùa? – Có người đã giúp nó.",
+     "speakEn": "What happened to the turtle? Somebody helped it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who put the letter in the sea?",
+     "options": [
+      "A man from the sea centre",
+      "Hoa's brother",
+      "An old fisherman",
+      "A boy from Thailand"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A boy from Thailand put it in the sea two years ago”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Người này cắt lưới cho rùa."
+      },
+      {
+       "index": 1,
+       "why": "Không phải anh em của Hoa."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ai đã thả lá thư xuống biển? – Một cậu bé người Thái Lan.",
+     "speakEn": "Who put the letter in the sea? A boy from Thailand."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What has Alex done about the letter?",
+     "options": [
+      "He has answered it.",
+      "He has lost it.",
+      "He has shown it to his teacher.",
+      "He has put it back in the sea."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've already written back to him”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói cậu làm mất."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến giáo viên."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu thả lại."
+      }
+     ],
+     "translationVi": "Alex đã làm gì với lá thư? – Cậu đã trả lời.",
+     "speakEn": "What has Alex done about the letter? He has answered it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When is the next clean-up?",
+     "options": [
+      "On the first Sunday of the month",
+      "On the last Sunday of the month",
+      "Next Saturday",
+      "In two years"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“on the last Sunday of each month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không phải Chủ nhật đầu tháng."
+      },
+      {
+       "index": 2,
+       "why": "Không phải thứ Bảy."
+      },
+      {
+       "index": 3,
+       "why": "Hai năm là tuổi của lá thư."
+      }
+     ],
+     "translationVi": "Lần dọn rác tới là khi nào? – Chủ nhật cuối tháng.",
+     "speakEn": "When is the next clean-up? On the last Sunday of the month."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thông tin về lớp kịch cuối tuần. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• theatre: nhà hát.\n• workshop: lớp thực hành.\n• mask: mặt nạ.\n• voice: giọng nói.",
+   "transcript": "Sophie: Hello, young actors! My name's Sophie, and I run the weekend theatre workshop.\nSophie: It's for anyone from eleven to sixteen. You don't have to be good at acting. You just have to love stories.\nSophie: On Saturday morning we'll do games that make your voice strong. You'll learn to speak to people at the back of a big room.\nSophie: After lunch we'll make masks from paper. They take a few hours to dry, so we'll paint them on Sunday.\nSophie: On Sunday afternoon you'll write a short play in groups. It should be five minutes long.\nSophie: At four o'clock your families can come and watch. The best seats are for grandparents!\nSophie: Please wear black trousers and a white shirt, and don't wear any jewellery.\nSophie: The workshop is in the old cinema, because our theatre has no roof at the moment!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD45-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The first games will make each student's ___ strong",
+     "accepted": [
+      "voice"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“games that make your voice strong”",
+     "translationVi": "Những trò chơi đầu tiên giúp giọng nói của học sinh khỏe hơn.",
+     "speakEn": "The first games will make each student's voice strong"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On Saturday afternoon students make paper ___",
+     "accepted": [
+      "masks",
+      "mask"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“After lunch we'll make masks from paper”",
+     "translationVi": "Chiều thứ Bảy học sinh làm mặt nạ giấy.",
+     "speakEn": "On Saturday afternoon students make paper masks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each group's play should be ___ minutes long",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It should be five minutes long”",
+     "translationVi": "Vở kịch của mỗi nhóm nên dài năm phút.",
+     "speakEn": "Each group's play should be five minutes long"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students should wear black trousers and a white ___",
+     "accepted": [
+      "shirt"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“wear black trousers and a white shirt”",
+     "translationVi": "Học sinh nên mặc quần đen và áo sơ mi trắng.",
+     "speakEn": "Students should wear black trousers and a white shirt"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The workshop is in the old ___",
+     "accepted": [
+      "cinema"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The workshop is in the old cinema”",
+     "translationVi": "Lớp học diễn ra trong rạp chiếu phim cũ.",
+     "speakEn": "The workshop is in the old cinema"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• not … until. • herself. • performance. • hasn't finished yet. • Everything …, won't it? • booked. • What a + adj + N! • none of us. • make friends with.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• was shining. • was built. • would love to V. • How often does. • If loại 2.",
    "questions": [
@@ -945,7 +1189,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• quiet. • baker. • solve → solution. • harmful. • slowly.",
    "questions": [
@@ -1053,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• taller than. • has worked for. • Let's V. • smell sweet. • a pair of shoes.",
    "questions": [
@@ -1127,7 +1371,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• from … to • full of • across • interested in • on the third floor",
    "questions": [
@@ -1200,7 +1444,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• after V-ing. • help sb to V. • more than. • came in 1857. • with egg.",
    "questions": [
@@ -1282,7 +1526,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện của Bảo, người chạy chậm nhất lớp 7C.",
    "questions": [
@@ -1447,7 +1691,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• the best … ever. • had started. • Would you mind V-ing. • write carefully. • asked where I had bought.",
    "questions": [
@@ -1551,7 +1795,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• isn't any … left. • let sb V. • It is kind of you to V. • be used to V-ing. • was arrested by.",
    "questions": [

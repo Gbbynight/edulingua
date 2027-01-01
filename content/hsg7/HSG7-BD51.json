@@ -3,12 +3,256 @@
  "title": "Bộ đề 51 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jane và Tom nói chuyện về trận quần vợt của Tom. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tennis: quần vợt.\n• racket: vợt.\n• serve: giao bóng.\n• semi-final: trận bán kết.\n• match: trận đấu.",
+   "transcript": "Jane: Tom, you look pleased. Did you win your tennis match?\nTom: I did! But I nearly didn't play. I left my racket on the bus.\nJane: Oh no! What did you do?\nTom: The other player lent me his. He had two in his bag.\nJane: That was very kind. He helped you to beat him!\nTom: I know. I felt bad about it. He just laughed and said he'd win next time.\nJane: Was it a close game?\nTom: Very close. I lost the first set, and then it rained for half an hour. During the break I ate a banana and listened to music.\nJane: And that helped?\nTom: It did. When I came back, my serve was much better. I won the next two sets.\nJane: Well done! When's your next match?\nTom: On Friday, in the semi-final. I'm playing a boy who is two heads taller than me.\nJane: Then you'd better eat two bananas! And what about your racket?\nTom: The bus driver kept it for me. I'm going to pick it up now. Do you want to come along?\nJane: Sure. And please hold on to it this time!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD51-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who gave Tom a racket for the match?",
+     "options": [
+      "The other player",
+      "The bus driver",
+      "His coach",
+      "Jane"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The other player lent me his”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Tài xế chỉ giữ hộ cây vợt bị quên."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến huấn luyện viên."
+      },
+      {
+       "index": 3,
+       "why": "Jane không có mặt ở trận đấu."
+      }
+     ],
+     "translationVi": "Ai đưa vợt cho Tom đánh trận đó? – Đối thủ của cậu.",
+     "speakEn": "Who gave Tom a racket for the match? The other player."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Tom feel about using that racket?",
+     "options": [
+      "Very angry",
+      "A little guilty",
+      "Rather proud",
+      "Quite bored"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I felt bad about it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu không tức giận."
+      },
+      {
+       "index": 2,
+       "why": "Cậu không nói tự hào về việc này."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu chán."
+      }
+     ],
+     "translationVi": "Tom thấy thế nào khi dùng cây vợt đó? – Hơi áy náy.",
+     "speakEn": "How did Tom feel about using that racket? A little guilty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What stopped the match for half an hour?",
+     "options": [
+      "Strong wind",
+      "An injury",
+      "A broken net",
+      "Rain"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“then it rained for half an hour”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến gió."
+      },
+      {
+       "index": 1,
+       "why": "Không có ai bị thương."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến lưới."
+      }
+     ],
+     "translationVi": "Điều gì làm trận đấu dừng nửa giờ? – Mưa.",
+     "speakEn": "What stopped the match for half an hour? Rain."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Tom say about his next opponent?",
+     "options": [
+      "He is very young.",
+      "He is his friend.",
+      "He is very tall.",
+      "He has won many prizes."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a boy who is two heads taller than me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến tuổi."
+      },
+      {
+       "index": 1,
+       "why": "Không nói là bạn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giải thưởng."
+      }
+     ],
+     "translationVi": "Tom nói gì về đối thủ sắp tới? – Cậu ấy rất cao.",
+     "speakEn": "What does Tom say about his next opponent? He is very tall."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Tom going to do now?",
+     "options": [
+      "Buy some bananas",
+      "Collect his racket",
+      "Practise his serve",
+      "Catch a bus home"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm going to pick it up now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chuối chỉ là lời đùa của Jane."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cậu đi tập."
+      },
+      {
+       "index": 3,
+       "why": "Cậu đi lấy vợt, không phải về nhà."
+      }
+     ],
+     "translationVi": "Bây giờ Tom định làm gì? – Đi lấy lại cây vợt.",
+     "speakEn": "What is Tom going to do now? Collect his racket."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thông báo chương trình ngày hội văn hóa các nước. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• festival: lễ hội.\n• stall: gian hàng.\n• drum: trống.\n• taste: nếm thử.\n• field: sân, cánh đồng.",
+   "transcript": "Man: Hello, everyone! Welcome to our World Festival. Today you can travel to twelve countries without a passport!\nMan: At ten there's a show of Japanese drums on the main stage. It's going to be loud!\nMan: If you want to taste food, go to the school field. The Mexican stall is next to the gate. Be careful, because some dishes are very hot.\nMan: In the library, you can learn to write your name in Arabic. Our English teacher's husband will show you.\nMan: At one o'clock there's a fashion show. Students will wear traditional clothes from their families.\nMan: Buy your food tickets from Miss Lane. One ticket is one pound, and a small dish costs two tickets.\nMan: At the end of the day, we'll all dance together in the gym.\nMan: Please use the paper plates more than once. Let's keep the world clean, too!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD51-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People can see things from ___ countries at the festival",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can travel to twelve countries”",
+     "translationVi": "Mọi người có thể tìm hiểu mười hai nước ở lễ hội.",
+     "speakEn": "People can see things from twelve countries at the festival"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At ten there is a show of Japanese ___",
+     "accepted": [
+      "drums",
+      "drum"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a show of Japanese drums on the main stage”",
+     "translationVi": "Lúc mười giờ có màn biểu diễn trống Nhật Bản.",
+     "speakEn": "At ten there is a show of Japanese drums"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The Mexican stall is next to the ___",
+     "accepted": [
+      "gate"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The Mexican stall is next to the gate”",
+     "translationVi": "Gian hàng Mê-hi-cô ở cạnh cổng.",
+     "speakEn": "The Mexican stall is next to the gate"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the library, you can learn to write your ___ in Arabic",
+     "accepted": [
+      "name"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“learn to write your name in Arabic”",
+     "translationVi": "Ở thư viện mọi người có thể học viết tên mình bằng tiếng Ả Rập.",
+     "speakEn": "In the library, you can learn to write your name in Arabic"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At the end, everyone will dance in the ___",
+     "accepted": [
+      "gym"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll all dance together in the gym”",
+     "translationVi": "Cuối ngày mọi người sẽ nhảy trong phòng thể dục.",
+     "speakEn": "At the end, everyone will dance in the gym"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• hardly: hầu như không.\n• would rather + S + quá khứ đơn: muốn ai làm gì ở hiện tại.\n• take part in: tham gia.\n• put off: hoãn lại.\n• by the time + quá khứ đơn, quá khứ hoàn thành.\n• far/much + so sánh hơn.\n• Đáp lại lời khen: Thank you.\n• cup: cúp.\n• never mang nghĩa phủ định nên đuôi khẳng định: has she?.\n• get warm: làm cơ thể ấm lên.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành (tiếp diễn).\n• while + quá khứ tiếp diễn.\n• Bị động quá khứ đơn.\n• Điều kiện loại 2: If I were you.\n• avoid + V-ing: tránh.",
    "questions": [
@@ -947,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• train → training: việc luyện tập.\n• deep → depth: độ sâu.\n• Cần trạng từ đứng đầu mệnh đề: luckily.\n• Ngầm so sánh hai đội → stronger.\n• Sau mưa lớn → không an toàn: unsafe.",
    "questions": [
@@ -1034,7 +1278,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• look + tính từ.\n• from … to …: từ … đến ….\n• Chỉ vật → which/that.\n• Neither A nor B: chia theo B (Phong).\n• Có than → so sánh hơn.",
    "questions": [
@@ -1271,7 +1515,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• pleased with: hài lòng với.\n• the reason for: lí do của.\n• first in a race: về nhất trong cuộc đua.\n• congratulate sb on (cũng dùng for) V-ing.\n• beat … by + tỉ số.",
    "questions": [
@@ -1348,7 +1592,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Had already + V3: đã rồi.\n• More than, longer than: hơn, lâu hơn.\n• Give sb sth.\n• Is going to: sẽ.\n• Decide to V.",
    "questions": [
@@ -1426,7 +1670,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• he was wearing work trousers and rubber boots.\n• he often had to run after the sheep for two or three days.\n• While they were in bed, he kept going.\n• five days and fifteen hours.\n• he gave the money to other runners.",
    "questions": [
@@ -1591,7 +1835,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• although + mệnh đề = despite + cụm danh từ.\n• so sánh nhất = never … better.\n• interest sb = be interested in.\n• so + adj = such + adj + N số nhiều.\n• It takes sb + time + to V = spend + time + V-ing.",
    "questions": [
@@ -1715,7 +1959,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• It was + adj + of sb + to V.\n• How long + hiện tại hoàn thành.\n• V-ing thay cho mệnh đề quan hệ.\n• look forward to + V-ing.\n• Điều kiện loại 1, bị động tương lai.",
    "questions": [
