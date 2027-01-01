@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.30.0] – 02/01/2027 – Phần Nghe cho 100 Bộ đề HSG lớp 8
+- Cả 100 Bộ đề học sinh giỏi lớp 8 có thêm phần Nghe: 2 bài, 11 câu (chọn đáp án và điền từ), lời viết mới, giọng Anh Anh do máy đọc. Mức dễ hơn lớp 9: bài ngắn hơn, đọc chậm hơn, từ vựng lớp 8. Thời gian làm bài tăng từ 75 lên 85 phút.
+- 200 bài nghe này cũng có ở mục Kĩ năng nghe lớp 8 và Luyện nghe 6 bước (nghe kèm lời, chép từng câu, chạm vào từ để xem nghĩa).
+- Trang Luyện nghe 6 bước có nút chọn lớp.
+- Không đổi cơ sở dữ liệu. Sau khi lên trang phải nhập lại 100 file `content/hsg8/*.json` ở Quản trị > Đề HSG để thêm câu nghe; câu cũ và kết quả của học sinh giữ nguyên.
+
 ## [0.29.0] – 01/01/2027 – Phần Nghe cho 100 Bộ đề lớp 6
 - Mỗi Bộ đề HSG lớp 6 (1–100) có thêm **2 bài nghe ngắn, 10 câu** ở đầu đề: nghe và chọn đáp án (6 câu), nghe và điền một từ hoặc một số (4 câu). Hội thoại hai người rất ngắn, đọc chậm, nghe hai lần; thời gian làm bài thêm 15 phút. Lời bài nghe viết mới, giọng máy đọc. Câu hỏi cũ giữ nguyên, chỉ đánh lại số thứ tự bài.
 - Mục **Kĩ năng nghe** có thêm lớp 6: 200 bài nghe luyện theo 6 bước, chạm vào từ để xem nghĩa.
