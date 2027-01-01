@@ -4,8 +4,8 @@ from pathlib import Path
 
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parents[3]
-POS = ("n", "v", "adj", "adv", "prep", "pron", "conj", "phr")
-KINDS = ("family", "topic")
+POS = ("n", "v", "adj", "adv", "prep", "pron", "conj", "num", "phr")
+KINDS = ("family", "topic", "rhyme")
 LEVELS = ("A1", "A2", "B1", "B2")
 
 cefr = {}
@@ -14,6 +14,12 @@ for x in json.loads((ROOT / "src/server/db/seed-data/oxford3000.json").read_text
     if x.get("cefr") in LEVELS:
         cefr[k] = min(cefr.get(k, "B2"), x["cefr"])
 
+# Nhóm của sơ đồ cùng vần, theo âm ở cuối từ
+def vowel(sound):
+    s = sound.strip("/")
+    return "Âm dài" if s[1:2] == "ː" else "Âm đôi và âm ba" if s[:2] in ("eɪ", "aɪ", "ɔɪ", "aʊ", "əʊ", "ɪə", "eə", "ʊə") else "Âm ngắn"
+bare = lambda ipa: re.sub(r"[/ˈˌ ]", "", ipa)
+
 maps, slugs, errors = [], set(), []
 for kind, path in [(k, p) for k in KINDS for p in sorted(SRC.glob(f"{k}*.txt"))]:
     for n, line in enumerate(path.read_text("utf-8").splitlines(), 1):
@@ -21,19 +27,26 @@ for kind, path in [(k, p) for k in KINDS for p in sorted(SRC.glob(f"{k}*.txt"))]
             continue
         fail = lambda msg: errors.append(f"{path.name} dòng {n}: {msg}")
         if line.startswith("# "):
-            slug, tip, *theme = line[2:].split("|")
-            if len(theme) != (kind == "topic"):
-                fail("sơ đồ chủ đề cần đúng một tên nhóm, họ từ thì không có")
+            slug, tip, *extra = line[2:].split("|")
+            if len(extra) != (kind != "family"):
+                fail("sơ đồ chủ đề cần đúng một tên nhóm, cùng vần cần đúng một âm, họ từ thì không có")
+                continue
+            group = {"topic": lambda: {"theme": extra[0]}, "rhyme": lambda: {"theme": vowel(extra[0]), "sound": extra[0]}, "family": dict}[kind]()
             if not re.fullmatch(r"[a-z]+(-[a-z]+)*", slug) or slug in slugs:
                 fail("slug sai hoặc trùng")
             slugs.add(slug)
-            maps.append({"slug": slug, "kind": kind, "tip": tip, **({"theme": theme[0]} if theme else {}), "words": []})
+            maps.append({"slug": slug, "kind": kind, "tip": tip, **group, "words": []})
             continue
         f = line.split("|")
         if len(f) not in (7, 8) or any(x != x.strip() or not x for x in f):
             fail(f"cần 7 hoặc 8 cột, không thừa dấu cách, đang có {len(f)}")
             continue
         word, pos, ipa, meaning, image, example, vi = f[:7]
+        word, rhyme_at = word.replace("_", ""), word.find("_")
+        if (rhyme_at >= 0) != (kind == "rhyme"):
+            fail("chỉ từ ở sơ đồ cùng vần mới có một dấu _ trước phần cùng vần")
+        if kind == "rhyme" and not bare(ipa).endswith(bare(maps[-1]["sound"])):
+            fail(f"{word} {ipa} không kết thúc bằng âm {maps[-1]['sound']}")
         if pos not in POS:
             fail(f"từ loại lạ: {pos}")
         if not re.fullmatch(r"/[^/]+/", ipa):
@@ -47,6 +60,8 @@ for kind, path in [(k, p) for k in KINDS for p in sorted(SRC.glob(f"{k}*.txt"))]
             w["cefr"] = cefr[word.lower()]
         if image != "-":
             w["image"] = image
+        if kind == "rhyme":
+            w["rhymeAt"] = rhyme_at
         if len(f) == 8:
             w["accept"] = [x.strip() for x in f[7].split(";")]
         if "hub" in maps[-1]:
@@ -62,18 +77,20 @@ for m in maps:
     everyone = [m["hub"], *ws]
     if len({w["meaning"] for w in everyone}) != len(everyone):
         errors.append(f"{m['slug']}: hai từ trùng nghĩa")
-    # Từ ở giữa sơ đồ chủ đề chỉ là tên chủ đề nên được trùng; các từ cần học thì không
-    for w in everyone if m["kind"] == "family" else ws:
-        if w["word"] in seen:
-            errors.append(f"{w['word']}: có ở cả {seen[w['word']]} và {m['slug']}")
-        seen[w["word"]] = m["slug"]
+    # Từ ở giữa sơ đồ chủ đề chỉ là tên chủ đề nên được trùng; các từ cần học thì không.
+    # Sơ đồ cùng vần luyện phát âm và chính tả nên được lấy lại từ của hai kiểu kia
+    for w in ws if m["kind"] == "topic" else everyone:
+        key = (m["kind"] == "rhyme", w["word"])
+        if key in seen:
+            errors.append(f"{w['word']}: có ở cả {seen[key]} và {m['slug']}")
+        seen[key] = m["slug"]
 if errors:
     sys.exit("\n".join(errors))
 
 level = lambda m: LEVELS.index(m["hub"].get("cefr", "B2"))
 for kind in KINDS:
     group = [m for m in maps if m["kind"] == kind]
-    # Họ từ: dễ trước, khó sau theo mức của từ gốc. Chủ đề: giữ thứ tự soạn, vì xếp theo nhóm
+    # Họ từ: dễ trước, khó sau theo mức của từ gốc. Chủ đề, cùng vần: giữ thứ tự soạn, vì xếp theo nhóm
     if kind == "family":
         group.sort(key=level)
     words = {w["word"].lower() for m in group for w in [m["hub"], *m["words"]]}

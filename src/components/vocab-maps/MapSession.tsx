@@ -127,7 +127,7 @@ function Fill({ map, onDone }: { map: VocabMap; onDone: () => void }) {
   const all = filled.size === map.words.length;
   return (
     <div className="flex flex-col gap-4">
-      <p>Nhìn nghĩa, nhớ lại rồi gõ từ tiếng Anh. <span className="font-semibold">Đã điền {filled.size}/{map.words.length} từ.</span></p>
+      <p>Nhìn nghĩa, nhớ lại rồi gõ từ tiếng Anh. {map.sound && <>Các từ đều kết thúc bằng âm <span className="ipa">{map.sound}</span>. </>}<span className="font-semibold">Đã điền {filled.size}/{map.words.length} từ.</span></p>
       <MindMap map={map} selected={all ? null : w.word} onSelect={pick} filled={filled} />
       {all ? (
         <div ref={done} tabIndex={-1} className="outline-none"><StepDone text={shown.size ? `Em đã điền đủ ${map.words.length} từ, trong đó ${shown.size} từ phải xem đáp án.` : `Em tự điền đủ cả ${map.words.length} từ.`} button="Sang bước Đặt vào câu" onDone={onDone} /></div>
