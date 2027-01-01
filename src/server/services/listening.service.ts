@@ -56,8 +56,29 @@ async function schedules(db: DB, userId: string): Promise<Record<string, VocabSc
   return Object.fromEntries(Object.entries(by).map(([id, a]) => [id, vocabSchedule(a, LISTEN_REVIEW_DAYS)!]));
 }
 
+/** Số bài nghe luyện được của mỗi khối, cho nút lọc ở trang HSG. Không tải lời bài nghe. */
+export async function countListening(db: DB, userId: string): Promise<Map<number, number>> {
+  const sets = (await listExamSetsForStudent(db, userId)).filter((s) => s.takeable);
+  const count = new Map<number, number>();
+  if (!sets.length) return count;
+  const rows = await db
+    .select({ setId: examQuestionGroups.examSetId, audioUrl: examQuestionGroups.audioUrl })
+    .from(examQuestionGroups)
+    .where(and(inArray(examQuestionGroups.examSetId, sets.map((s) => s.id)), eq(examQuestionGroups.part, "LISTENING"), isNotNull(examQuestionGroups.audioUrl)));
+  const grade = new Map(sets.map((s) => [s.id, s.grade]));
+  const seen = new Set<string>();
+  for (const r of rows) {
+    const id = clipKey(r.audioUrl);
+    if (!id || seen.has(id) || !Object.hasOwn(TIMINGS, id)) continue;
+    seen.add(id);
+    const g = grade.get(r.setId)!;
+    count.set(g, (count.get(g) ?? 0) + 1);
+  }
+  return count;
+}
+
 type Loaded = Awaited<ReturnType<typeof loadAll>>[number];
-const head = ({ id, set, group, locked }: Loaded) => ({ id, setId: set.id, setCode: set.code, setName: setRef(set), grade: set.grade, kind: lessonKind(group.title), topic: listeningTopic(group.instructions), locked });
+const head = ({ id, set, group, locked }: Loaded) => ({ id, setId: set.id, setCode: set.code, setName: setRef(set), grade: set.grade, kind: lessonKind(group.title), topic: listeningTopic(group.instructions), locked, inReview: set.status === "IN_REVIEW" });
 export type ListeningHead = ReturnType<typeof head> & { schedule: VocabSchedule | null };
 
 export async function listListening(db: DB, userId: string): Promise<ListeningHead[]> {

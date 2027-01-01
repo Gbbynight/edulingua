@@ -9,6 +9,7 @@
 export const EXAM_CATEGORIES = {
   PHAT_AM: "Phát âm, trọng âm",
   KIEN_THUC: "Kiến thức ngôn ngữ",
+  NGHE: "Kĩ năng nghe",
   DOC: "Kĩ năng đọc",
   VIET: "Kĩ năng viết",
   BO_DE: "Bộ đề",
@@ -45,7 +46,7 @@ export function classifyExamSet(c: PartCounts, title: string): ExamCategory {
     ["DOC", c.reading],
     ["VIET", c.writing],
   ];
-  // Đề chỉ có Nghe không thuộc 4 dạng trên → xếp vào Bộ đề.
+  // Đề chỉ có Nghe không thuộc 4 dạng trên → xếp vào Bộ đề. Mục "Kĩ năng nghe" chỉ dẫn tới từng bài nghe, không chứa đề.
   const best = scores.reduce((a, b) => (b[1] > a[1] ? b : a));
   return best[1] > 0 ? best[0] : "BO_DE";
 }
@@ -70,6 +71,7 @@ export const PHONETIC_SECTION_PATTERN = "^(ngữ âm|trọng âm|phát âm)";
 export const CATEGORY_STYLE: Record<ExamCategory, { icon: string; chip: string; active: string; badge: string; bar: string; dot: string; heading: string }> = {
   PHAT_AM: { icon: "🔊", chip: "border-violet-300 bg-violet-50 text-violet-900", active: "border-violet-700 bg-violet-700 text-white", badge: "border-violet-300 bg-violet-100 text-violet-900", bar: "border-l-violet-600", dot: "bg-violet-600", heading: "text-violet-900" },
   KIEN_THUC: { icon: "🧩", chip: "border-sky-300 bg-sky-50 text-sky-900", active: "border-sky-700 bg-sky-700 text-white", badge: "border-sky-300 bg-sky-100 text-sky-900", bar: "border-l-sky-600", dot: "bg-sky-600", heading: "text-sky-900" },
+  NGHE: { icon: "🎧", chip: "border-fuchsia-300 bg-fuchsia-50 text-fuchsia-900", active: "border-fuchsia-700 bg-fuchsia-700 text-white", badge: "border-fuchsia-300 bg-fuchsia-100 text-fuchsia-900", bar: "border-l-fuchsia-600", dot: "bg-fuchsia-600", heading: "text-fuchsia-900" },
   DOC: { icon: "📖", chip: "border-emerald-300 bg-emerald-50 text-emerald-900", active: "border-emerald-700 bg-emerald-700 text-white", badge: "border-emerald-300 bg-emerald-100 text-emerald-900", bar: "border-l-emerald-600", dot: "bg-emerald-600", heading: "text-emerald-900" },
   VIET: { icon: "✍️", chip: "border-amber-300 bg-amber-50 text-amber-900", active: "border-amber-700 bg-amber-700 text-white", badge: "border-amber-300 bg-amber-100 text-amber-900", bar: "border-l-amber-500", dot: "bg-amber-500", heading: "text-amber-900" },
   BO_DE: { icon: "🏆", chip: "border-rose-300 bg-rose-50 text-rose-900", active: "border-rose-700 bg-rose-700 text-white", badge: "border-rose-300 bg-rose-100 text-rose-900", bar: "border-l-rose-600", dot: "bg-rose-600", heading: "text-rose-900" },

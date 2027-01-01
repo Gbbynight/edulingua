@@ -1,8 +1,8 @@
 import type { ExamCategory } from "@/lib/exam-category";
 import { gradeSuffix } from "@/lib/exam-grade";
 
-/** Dạng bài luyện theo kĩ năng: 4 mục, không tính "Bộ đề". */
-export type SkillCategory = Exclude<ExamCategory, "BO_DE">;
+/** Dạng bài luyện từng câu: 4 mục, không tính "Bộ đề" và "Kĩ năng nghe" (bài nghe luyện 6 bước, xem listening.service). */
+export type SkillCategory = Exclude<ExamCategory, "BO_DE" | "NGHE">;
 
 /** Một bài trong Bộ đề hoặc chuyên đề, hiện ở mục kĩ năng. Bài vẫn nằm trong Bộ đề, không sao chép câu hỏi. */
 export type SkillLesson = {
@@ -58,7 +58,7 @@ export function classifyLesson(g: { part: string; title: string; questionCount: 
   if (g.part === "LANGUAGE") return "KIEN_THUC";
   if (g.part === "READING") return "DOC";
   if (g.part === "WRITING") return "VIET";
-  return null; // bài nghe chưa có chế độ luyện từng câu
+  return null; // bài nghe ở mục Kĩ năng nghe, luyện 6 bước thay cho luyện từng câu
 }
 
 /** Gom theo dạng bài: dạng có nhiều bài đứng trước; trong một dạng theo thứ tự bộ đề, bài. */

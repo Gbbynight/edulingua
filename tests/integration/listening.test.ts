@@ -32,7 +32,10 @@ describe("luyện nghe 6 bước", () => {
   it("đề chưa phát hành thì không có bài nghe", async () => {
     expect(await svc.listListening(db, me)).toEqual([]);
     await expect(svc.getListening(db, me, ID)).rejects.toMatchObject({ status: 404 });
+    expect((await svc.countListening(db, me)).size).toBe(0);
     await imp.setExamStatus(db, "HSG9-BD07", "PUBLISHED", admin);
+    // Số trên nút Kĩ năng nghe khớp với danh sách
+    expect([...(await svc.countListening(db, me))]).toEqual([[9, 2]]);
     expect((await svc.listListening(db, me)).map((l) => l.id)).toEqual([ID, "HSG9-BD07-2"]);
   });
 

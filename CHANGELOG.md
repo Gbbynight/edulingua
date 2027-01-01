@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.26.0] – 01/01/2027 – Mục Kĩ năng nghe
+- Trang Ôn luyện HSG có thêm nút **Kĩ năng nghe**, đặt song song với Phát âm, Kiến thức ngôn ngữ, Đọc, Viết. Mục này gom 200 bài nghe của 100 Bộ đề lớp 9 theo hai dạng (nghe chọn đáp án, nghe điền từ), bấm vào là luyện 6 bước.
+- Bộ đề giữ nguyên: không sao chép, không sửa câu hỏi, file nghe, số lần nghe, giờ làm hay cách chấm. Đang thi dở đề nào thì bài nghe của đề đó khóa.
+- Khối chưa có bài nghe (lớp 6, 7, 8, Ôn thi vào 10) thì ẩn nút, có bài là nút tự hiện. Không có migration, không cần `db:update-content`.
+
 ## [0.25.0] – 01/01/2027 – Học phát âm
 - Mục "Phát âm: bảng âm IPA" ở trang Luyện thành **Học phát âm**: 24 bài từ nguyên âm đơn, nguyên âm đôi, phụ âm đến âm cuối, đuôi -s, -ed và trọng âm. Bảng 44 âm và 12 cặp âm vẫn ở cuối trang để tra cứu.
 - Mỗi bài có hình miệng và lưỡi, mẹo đọc cho người Việt, cặp từ dễ nhầm, phần thử tai, cách đoán âm từ chữ viết, câu nói theo, nút Chạm để Nói và bài tập theo dạng đề thi. Máy chấm, có giải thích và lưu kết quả tốt nhất.
