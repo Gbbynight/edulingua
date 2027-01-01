@@ -15,8 +15,9 @@ test("bảng âm IPA: mở từ mục Luyện, xem khẩu hình, nghe từ mẫu
   await captureSpeech(page);
   await login(page, ACCOUNTS.student2);
   await page.goto("/student/practice");
-  await page.getByRole("link", { name: /bảng âm IPA/ }).click();
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("44 âm");
+  await page.getByRole("link", { name: /Học phát âm/ }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Học phát âm");
+  await expect(page.getByRole("heading", { name: /^Bảng 44 âm/ })).toBeVisible();
   await expect(page.getByTestId("sound")).toHaveCount(44);
   const th = page.getByTestId("sound").filter({ hasText: "/θ/" }).first();
   await th.locator("summary").click();

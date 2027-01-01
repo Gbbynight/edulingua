@@ -70,7 +70,7 @@ export default async function DictionaryPage({ searchParams }: { searchParams: P
                   <Link key={x.id} href={`/student/practice/sounds#${x.id}`} className="ipa inline-flex min-h-11 items-center rounded-lg border border-orange-200 bg-orange-50 px-2.5 text-xs font-bold text-accent-orange hover:bg-orange-100">/{x.a}/ – /{x.b}/</Link>
                 ))}
               </div>
-              <Link href="/student/practice/sounds" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline-offset-4 hover:underline" data-testid="ipa-link">Mở bảng {SOUND_COUNT} âm IPA</Link>
+              <Link href="/student/practice/sounds#bang-am" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline-offset-4 hover:underline" data-testid="ipa-link">Mở bảng {SOUND_COUNT} âm IPA</Link>
             </div>
           </div>
           <p className="text-[11px] leading-relaxed text-ink-muted" data-testid="dict-credit">
