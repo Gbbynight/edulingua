@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.23.0] – 01/01/2027 – Học từ vựng bằng mind map, phần họ từ
+- Mục Từ vựng có thêm **Học bằng mind map**: 113 sơ đồ họ từ, 585 từ, trong đó 343 từ thuộc danh sách Oxford 3000. Mỗi sơ đồ có từ gốc ở giữa và 3 đến 8 từ cùng họ xung quanh, kèm phiên âm, nghĩa, câu ví dụ và ghi nhớ.
+- Học theo các bước: xem sơ đồ và nghe đọc, điền lại khi từ bị che, đặt từ vào câu (máy chủ chấm), rồi web nhắc ôn sau 1, 3, 7, 14, 30 ngày.
+
 ## [0.22.0] – 01/01/2027 – Nhập và phát hành nhiều đề HSG cùng lúc
 - Quản trị › Đề HSG: chọn nhiều file JSON một lần (tối đa 200). Hệ thống kiểm tra từng file trước, báo file lỗi, câu trùng, đề đã có; bấm một nút để nhập mọi đề mới ở trạng thái Bản nháp. Đề đã có được bỏ qua, không bị ghi đè.
 - Khung “Phát hành nhiều đề”: chọn tất cả, chọn theo lớp, chọn các đề vừa nhập hoặc tích từng đề trong bảng, rồi xác nhận một lần.
