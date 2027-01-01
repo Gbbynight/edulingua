@@ -18,7 +18,9 @@ export const POST = api({ permission: "content.moderate" }, async ({ req, db, us
   }
   if (req.nextUrl.searchParams.get("update") === "1") return NextResponse.json(await updateExamExplanations(db, body, user.id, clientIp(req)));
   if (req.nextUrl.searchParams.get("commit") === "1") {
-    return NextResponse.json(await importExam(db, body, user.id, clientIp(req), { replaceDraft: req.nextUrl.searchParams.get("replace") === "1" }), { status: 201 });
+    const expect = req.nextUrl.searchParams.get("expect");
+    const expectedKept = expect && /^\d{1,4}$/.test(expect) ? Number(expect) : undefined;
+    return NextResponse.json(await importExam(db, body, user.id, clientIp(req), { replaceDraft: req.nextUrl.searchParams.get("replace") === "1", expectedKept }), { status: 201 });
   }
   const p = await previewImport(db, body);
   if (!p.ok) return NextResponse.json(p, { status: 422 });

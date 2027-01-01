@@ -1,19 +1,24 @@
-import { asc, count, eq, inArray, ne, or } from "drizzle-orm";
+import { and, asc, count, eq, inArray, isNull, ne, or } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents } from "../db/schema";
+import { auditLogs, examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents } from "../db/schema";
 import { ApiError } from "../http";
 import { audit } from "./audit";
+import { isPublishable } from "@/lib/exam-bulk";
 import { describeIssues, findDuplicates, importExamSchema, questionHash, type ImportExam, type ImportQuestion } from "@/lib/exam-import";
 
 export const PART_SKILL: Record<string, string> = { LISTENING: "Listening", LANGUAGE: "Language", READING: "Reading", WRITING: "Writing" };
 
-/** Map dấu vân tay → "MÃ-ĐỀ câu N" của mọi câu đã có trong CSDL (kể cả câu cũ chưa lưu hash). */
-export async function existingHashes(db: DB, exceptSetId?: string) {
+/**
+ * Map dấu vân tay → "MÃ-ĐỀ câu N" của các câu đã có trong CSDL mà trùng với câu của `exam` (kèm mọi câu cũ chưa lưu hash).
+ * Chỉ tải các câu cần so, không tải cả kho: nhập 50 đề liền một lượt gọi hàm này 100 lần.
+ */
+export async function existingHashes(db: DB, exam: ImportExam, exceptSetId?: string) {
+  const wanted = [...new Set(exam.groups.flatMap((g) => g.questions.map((q) => questionHash(q))))];
   const rows = await db
     .select({ prompt: examQuestions.prompt, options: examQuestions.options, hash: examQuestions.contentHash, position: examQuestions.position, code: examSets.code })
     .from(examQuestions)
     .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
-    .where(exceptSetId ? ne(examSets.id, exceptSetId) : undefined);
+    .where(and(or(inArray(examQuestions.contentHash, wanted), isNull(examQuestions.contentHash)), exceptSetId ? ne(examSets.id, exceptSetId) : undefined));
   const map = new Map<string, string>();
   for (const r of rows) map.set(r.hash ?? questionHash({ prompt: r.prompt, options: r.options }), `${r.code} câu ${r.position}`);
   return map;
@@ -77,7 +82,7 @@ export async function previewImport(db: DB, raw: unknown): Promise<ImportPreview
   const [exists] = await db.select({ id: examSets.id, status: examSets.status }).from(examSets).where(eq(examSets.code, exam.code)).limit(1);
   const replaceable = Boolean(exists && exists.status === "DRAFT" && !(await hasStudentData(db, exists.id)));
   // Thay bản nháp: câu của chính bản nháp đó không tính là trùng
-  const hashes = await existingHashes(db, replaceable ? exists.id : undefined);
+  const hashes = await existingHashes(db, exam, replaceable ? exists.id : undefined);
   const { keep, duplicates } = findDuplicates(exam, hashes);
   const total = exam.groups.reduce((n, g) => n + g.questions.length, 0);
   return { ok: true, exam, codeExists: Boolean(exists), existingId: exists?.id ?? null, replaceable, total, kept: keep.length, duplicates, plan: keep };
@@ -88,12 +93,14 @@ export async function previewImport(db: DB, raw: unknown): Promise<ImportPreview
  * Không ghi đè bộ đề đã có (tránh làm sai kết quả các lượt làm bài cũ). Ngoại lệ (v0.13.4): `replaceDraft` thay một
  * bản nháp CHƯA có dữ liệu nào của học sinh; bản nháp cũ bị xóa trong cùng giao dịch, lỗi giữa chừng thì giữ nguyên bản cũ.
  */
-export async function importExam(db: DB, raw: unknown, actorId: string, ip?: string | null, opts: { replaceDraft?: boolean } = {}) {
+export async function importExam(db: DB, raw: unknown, actorId: string, ip?: string | null, opts: { replaceDraft?: boolean; expectedKept?: number } = {}) {
   const p = await previewImport(db, raw);
   if (!p.ok) throw new ApiError(422, "INVALID_IMPORT", p.errors.join("\n"));
   const replacing = p.codeExists && Boolean(opts.replaceDraft);
   if (replacing && !p.replaceable) throw new ApiError(409, "NOT_REPLACEABLE", notReplaceable(p.exam.code));
   if (p.codeExists && !replacing) throw new ApiError(409, "CODE_EXISTS", `Mã đề ${p.exam.code} đã có. Hãy đặt mã mới – không ghi đè đề cũ.`);
+  // Nhập nhiều file: đề nhập trước trong cùng lượt có thể chứa câu của đề này → không lặng lẽ nhập đề thiếu câu
+  if (opts.expectedKept !== undefined && p.kept !== opts.expectedKept) throw new ApiError(409, "KEPT_CHANGED", `Chỉ còn nhập được ${p.kept} câu thay vì ${opts.expectedKept} câu, vì trùng với đề vừa nhập. Hãy kiểm tra lại file này.`);
   if (p.kept === 0) throw new ApiError(422, "ALL_DUPLICATES", "Mọi câu trong file đều trùng với câu đã có.");
   const { exam } = p;
   const usedGroups = [...new Set(p.plan.map((k) => k.groupIndex))];
@@ -176,6 +183,35 @@ export async function setExamStatus(db: DB, code: string, status: (typeof EXAM_S
   if (done.length === 0) throw new ApiError(409, "DRAFT_CHANGED", "Bộ đề vừa được thay bằng bản khác. Hãy tải lại trang.");
   await audit(db, { actorId, action: "exam.status", subject: code, meta: { from: set.status, to: status }, ip });
   return { code, status };
+}
+
+/**
+ * Phát hành nhiều bộ đề trong một giao dịch. Chỉ nhận Bản nháp và Thử nghiệm có câu hỏi; đề khác được bỏ qua kèm lý do.
+ * Khóa dòng bộ đề rồi mới kiểm tra, để không phát hành nhầm đề vừa bị lưu trữ.
+ */
+export async function publishExamSets(db: DB, codes: string[], actorId: string, ip?: string | null) {
+  const wanted = [...new Set(codes)];
+  return db.transaction(async (tx) => {
+    const sets = await tx.select({ id: examSets.id, code: examSets.code, status: examSets.status }).from(examSets).where(inArray(examSets.code, wanted)).orderBy(asc(examSets.id)).for("update");
+    const counts = sets.length
+      ? await tx.select({ id: examQuestions.examSetId, n: count() }).from(examQuestions).where(inArray(examQuestions.examSetId, sets.map((s) => s.id))).groupBy(examQuestions.examSetId)
+      : [];
+    const questions = new Map(counts.map((c) => [c.id, Number(c.n)]));
+    const byCode = new Map(sets.map((s) => [s.code, { ...s, questions: questions.get(s.id) ?? 0 }]));
+    const skipped: { code: string; reason: string }[] = [];
+    const ready: { id: string; code: string; status: string }[] = [];
+    for (const code of wanted) {
+      const s = byCode.get(code);
+      if (!s) skipped.push({ code, reason: "Không tìm thấy bộ đề." });
+      else if (isPublishable(s)) ready.push(s);
+      else skipped.push({ code, reason: s.status === "PUBLISHED" ? "Đã phát hành từ trước." : s.status === "ARCHIVED" ? "Đang lưu trữ, cần khôi phục trước." : "Bộ đề chưa có câu hỏi." });
+    }
+    if (ready.length > 0) {
+      await tx.update(examSets).set({ status: "PUBLISHED", updatedAt: new Date() }).where(inArray(examSets.id, ready.map((s) => s.id)));
+      await tx.insert(auditLogs).values(ready.map((s) => ({ actorId, action: "exam.status", subject: s.code, meta: { from: s.status, to: "PUBLISHED", bulk: ready.length }, ip: ip?.slice(0, 64) ?? null })));
+    }
+    return { published: ready.map((s) => s.code), skipped };
+  });
 }
 
 /** Trình chiếu (giáo viên): đề KHÔNG kèm đáp án/giải thích. Đáp án tải riêng từng câu khi bấm "Hiện". */

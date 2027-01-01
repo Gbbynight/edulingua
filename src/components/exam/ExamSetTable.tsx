@@ -7,17 +7,18 @@ export type StaffExamRow = { code: string; title: string; grade: number; status:
 
 export const STATUS_VI: Record<string, string> = { DRAFT: "Bản nháp", IN_REVIEW: "Thử nghiệm", PUBLISHED: "Đã phát hành", ARCHIVED: "Lưu trữ" };
 
-/** Bảng bộ đề cho giáo viên/quản trị; `actions` cho phép quản trị thêm nút đổi trạng thái. */
-export function ExamSetTable({ rows, presentBase, labelsBase, actions }: { rows: StaffExamRow[]; presentBase: string; labelsBase?: string; actions?: (r: StaffExamRow) => React.ReactNode }) {
+/** Bảng bộ đề cho giáo viên/quản trị; `actions` cho phép quản trị thêm nút đổi trạng thái, `select` thêm cột ô chọn. */
+export function ExamSetTable({ rows, presentBase, labelsBase, actions, select }: { rows: StaffExamRow[]; presentBase: string; labelsBase?: string; actions?: (r: StaffExamRow) => React.ReactNode; select?: (r: StaffExamRow) => React.ReactNode }) {
   return (
     <div className="overflow-x-auto rounded-2xl bg-surface shadow-[0_1px_3px_rgb(27_42_74/0.12)]">
       <table className="w-full min-w-[640px] text-sm">
         <thead className="bg-nen text-left text-ink-muted">
-          <tr><th className="p-3">Mã</th><th className="p-3">Bộ đề</th><th className="p-3">Lớp</th><th className="p-3">Số câu</th><th className="p-3">Trạng thái</th><th className="p-3">Thao tác</th></tr>
+          <tr>{select && <th className="p-3">Chọn</th>}<th className="p-3">Mã</th><th className="p-3">Bộ đề</th><th className="p-3">Lớp</th><th className="p-3">Số câu</th><th className="p-3">Trạng thái</th><th className="p-3">Thao tác</th></tr>
         </thead>
         <tbody>
           {rows.map((r) => (
             <tr key={r.code} className="border-t border-ke" data-testid="exam-row">
+              {select && <td className="px-1">{select(r)}</td>}
               <td className="p-3 font-bold">{r.code}</td>
               <td className="p-3">{r.title}{sourceNoteFor(r.sourceNote, r.status) && <span className="block text-xs text-ink-muted">{sourceNoteFor(r.sourceNote, r.status)}</span>}</td>
               <td className="p-3">{r.grade === ENTRANCE_GRADE ? "Vào 10" : r.grade}</td>

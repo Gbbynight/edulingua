@@ -6,6 +6,9 @@ export class ClientApiError extends Error {
   }
 }
 
+/** Mất kết nối hoặc lỗi máy chủ: thao tác ghi có thể đã hoàn tất dù không nhận được phản hồi. */
+export const isOutcomeUnknown = (e: unknown) => e instanceof ClientApiError && (e.status === 0 || e.status >= 500);
+
 /** Gọi API nội bộ, chuẩn hóa lỗi (kể cả mất mạng) thành thông điệp tiếng Việt. */
 export async function apiFetch<T>(url: string, init: RequestInit & { json?: unknown } = {}): Promise<T> {
   const { json, ...rest } = init;
