@@ -19,45 +19,14 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "Who gave Kiwi to Ruby?",
-     "options": [
-      "Her dad",
-      "Her neighbour",
-      "Her aunt",
-      "Her teacher"
-     ],
-     "correctIndex": 1,
-     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“he's from my neighbour”",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "Bố chỉ bị vẹt đậu lên đầu."
-      },
-      {
-       "index": 2,
-       "why": "Không được nhắc đến."
-      },
-      {
-       "index": 3,
-       "why": "Không được nhắc đến."
-      }
-     ],
-     "translationVi": "Ai cho Ruby con Kiwi? – Hàng xóm.",
-     "speakEn": "Who gave Kiwi to Ruby? Her neighbour."
-    },
-    {
-     "section": "Nghe hiểu",
-     "skill": "Listening",
-     "type": "MCQ",
      "prompt": "What kind of animal is Kiwi?",
      "options": [
       "A cat",
-      "A dog",
       "A bird",
+      "A dog",
       "A fish"
      ],
-     "correctIndex": 2,
+     "correctIndex": 1,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“He's a parrot”",
      "wrongOptions": [
@@ -66,7 +35,7 @@
        "why": "Vẹt là chim, không phải mèo."
       },
       {
-       "index": 1,
+       "index": 2,
        "why": "Vẹt là chim, không phải chó."
       },
       {
@@ -76,6 +45,37 @@
      ],
      "translationVi": "Kiwi là con gì? – Một con chim.",
      "speakEn": "What kind of animal is Kiwi? A bird."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who gave Kiwi to Ruby?",
+     "options": [
+      "Her dad",
+      "Her aunt",
+      "Her neighbour",
+      "Her teacher"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he's from my neighbour”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố chỉ bị vẹt đậu lên đầu."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai cho Ruby con Kiwi? – Hàng xóm.",
+     "speakEn": "Who gave Kiwi to Ruby? Her neighbour."
     },
     {
      "section": "Nghe hiểu",

@@ -81,63 +81,63 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "How long did Lan help her mum?",
-     "options": [
-      "Six hours",
-      "One hour",
-      "Half an hour",
-      "Two hours"
-     ],
-     "correctIndex": 3,
-     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“I helped Mum for two hours”",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "Sáu là số nem Sam đã ăn."
-      },
-      {
-       "index": 1,
-       "why": "Không có số này."
-      },
-      {
-       "index": 2,
-       "why": "Không được nhắc đến."
-      }
-     ],
-     "translationVi": "Lan giúp mẹ bao lâu? – Hai tiếng.",
-     "speakEn": "How long did Lan help her mum? Two hours."
-    },
-    {
-     "section": "Nghe hiểu",
-     "skill": "Listening",
-     "type": "MCQ",
      "prompt": "What does Lan say about making spring rolls?",
      "options": [
-      "It takes time.",
       "It's very hard.",
       "It's expensive.",
-      "It's boring."
+      "It's boring.",
+      "It takes time."
      ],
-     "correctIndex": 0,
+     "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“it takes a long time”",
      "wrongOptions": [
       {
-       "index": 1,
+       "index": 0,
        "why": "Lan nói không khó."
       },
       {
-       "index": 2,
+       "index": 1,
        "why": "Không có chi tiết này."
       },
       {
-       "index": 3,
+       "index": 2,
        "why": "Không có chi tiết này."
       }
      ],
      "translationVi": "Lan nói gì về việc làm nem? – Mất nhiều thời gian.",
      "speakEn": "What does Lan say about making spring rolls? It takes time."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long did Lan help her mum?",
+     "options": [
+      "Two hours",
+      "Six hours",
+      "One hour",
+      "Half an hour"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I helped Mum for two hours”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Sáu là số nem Sam đã ăn."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lan giúp mẹ bao lâu? – Hai tiếng.",
+     "speakEn": "How long did Lan help her mum? Two hours."
     },
     {
      "section": "Nghe hiểu",

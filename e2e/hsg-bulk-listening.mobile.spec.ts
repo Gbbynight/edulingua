@@ -45,7 +45,7 @@ test("thêm phần Nghe hàng loạt cho đề đã phát hành, rồi luyện �
   expect(await q("select 1 from exam_question_groups g join exam_sets s on s.id = g.exam_set_id where s.code = any($1) and g.part = 'LISTENING'", [CODES])).toHaveLength(0); // chưa xác nhận thì chưa ghi
   // Đề thứ hai đã lưu nhưng mất phản hồi: kiểm tra lại phải nhận là đã xong
   let calls = 0;
-  await page.route("**/api/v1/admin/exams/import?update=1", async (r) => { if (++calls === 2) { await r.fetch(); await r.abort(); } else await r.continue(); });
+  await page.route("**/api/v1/admin/exams/import?update=1&only=listening", async (r) => { if (++calls === 2) { await r.fetch(); await r.abort(); } else await r.continue(); });
   await page.getByTestId("bulk-import-commit-confirm").click();
   await expect(page.getByTestId("bulk-import-row").first()).toContainText("Đã thêm 10 câu nghe");
   await page.getByTestId("bulk-import-retry").click();

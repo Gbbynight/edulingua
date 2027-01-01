@@ -70,7 +70,9 @@ def main(asr_dir, grade="9"):
             if g["part"] != "LISTENING": continue
             key = f"{d['code']}-{i}"
             if not (pathlib.Path(asr_dir) / f"{key}.json").exists():  # không có bản nhận dạng mới: giữ mốc cũ
-                out[key] = old[key]; continue
+                if key in old: out[key] = old[key]
+                else: bad += 1; print(key, "thiếu bản nhận dạng")
+                continue
             segs = [(n, p) for n, line in enumerate(g["transcript"].split("\n")) for p in pieces(line.split(": ", 1)[1])]
             runs, breaths, dur = silences(ROOT / f"public/audio/hsg{grade}/{key}.mp3")
             asr = json.loads((pathlib.Path(asr_dir) / f"{key}.json").read_text())["w"]

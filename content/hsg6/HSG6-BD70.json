@@ -19,14 +19,45 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
+     "prompt": "What subject is this homework for?",
+     "options": [
+      "History",
+      "Science",
+      "Geography",
+      "Art"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“writing about for geography”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bài tập này thuộc môn nào? – Địa lí.",
+     "speakEn": "What subject is this homework for? Geography."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
      "prompt": "What is Jane writing about?",
      "options": [
       "A waterfall",
       "A river",
-      "A desert",
-      "A zoo"
+      "A zoo",
+      "A desert"
      ],
-     "correctIndex": 2,
+     "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“A desert in Africa”",
      "wrongOptions": [
@@ -39,7 +70,7 @@
        "why": "Sông là chủ đề cuốn sách."
       },
       {
-       "index": 3,
+       "index": 2,
        "why": "Không được nhắc đến."
       }
      ],
@@ -53,11 +84,11 @@
      "prompt": "What happened to Jane's uncle on the camel?",
      "options": [
       "He went to sleep.",
+      "He fell off.",
       "He got lost.",
-      "He was ill.",
-      "He fell off."
+      "He was ill."
      ],
-     "correctIndex": 3,
+     "correctIndex": 1,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“but he fell off”",
      "wrongOptions": [
@@ -66,11 +97,11 @@
        "why": "Không có chi tiết này."
       },
       {
-       "index": 1,
+       "index": 2,
        "why": "Không có chi tiết này."
       },
       {
-       "index": 2,
+       "index": 3,
        "why": "Không có chi tiết này."
       }
      ],
@@ -83,17 +114,17 @@
      "type": "MCQ",
      "prompt": "What was the weather like at night?",
      "options": [
-      "Hot",
       "Cold",
+      "Hot",
       "Rainy",
       "Windy"
      ],
-     "correctIndex": 1,
+     "correctIndex": 0,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“at night it was really cold”",
      "wrongOptions": [
       {
-       "index": 0,
+       "index": 1,
        "why": "Nóng là ban ngày."
       },
       {
@@ -114,21 +145,21 @@
      "type": "MCQ",
      "prompt": "How many pictures does Mark have?",
      "options": [
-      "Six",
       "Seven",
       "One",
+      "Six",
       "Five"
      ],
-     "correctIndex": 0,
+     "correctIndex": 2,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“Yes, six. But I need one more”",
      "wrongOptions": [
       {
-       "index": 1,
+       "index": 0,
        "why": "Bảy là nếu có thêm một tấm nữa."
       },
       {
-       "index": 2,
+       "index": 1,
        "why": "Một là số ảnh còn thiếu."
       },
       {
@@ -147,43 +178,12 @@
      "options": [
       "A camera",
       "A map",
-      "A book",
-      "A boat"
-     ],
-     "correctIndex": 2,
-     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“lend you his book about rivers”",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "Không được nhắc đến."
-      },
-      {
-       "index": 1,
-       "why": "Không được nhắc đến."
-      },
-      {
-       "index": 3,
-       "why": "Không được nhắc đến."
-      }
-     ],
-     "translationVi": "Chú của Jane có thể cho Mark mượn gì? – Một cuốn sách.",
-     "speakEn": "What can Jane's uncle lend Mark? A book."
-    },
-    {
-     "section": "Nghe hiểu",
-     "skill": "Listening",
-     "type": "MCQ",
-     "prompt": "What subject is this homework for?",
-     "options": [
-      "History",
-      "Science",
-      "Art",
-      "Geography"
+      "A boat",
+      "A book"
      ],
      "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“writing about for geography”",
+     "whyCorrect": "“lend you his book about rivers”",
      "wrongOptions": [
       {
        "index": 0,
@@ -198,8 +198,8 @@
        "why": "Không được nhắc đến."
       }
      ],
-     "translationVi": "Bài tập này thuộc môn nào? – Địa lí.",
-     "speakEn": "What subject is this homework for? Geography."
+     "translationVi": "Chú của Jane có thể cho Mark mượn gì? – Một cuốn sách.",
+     "speakEn": "What can Jane's uncle lend Mark? A book."
     }
    ]
   },

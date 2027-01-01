@@ -112,45 +112,14 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "What was inside the cave?",
-     "options": [
-      "Fish",
-      "Birds",
-      "Boats",
-      "Old coins"
-     ],
-     "correctIndex": 1,
-     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“there were hundreds of birds”",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "Cá là món ăn."
-      },
-      {
-       "index": 2,
-       "why": "Thuyền là phương tiện."
-      },
-      {
-       "index": 3,
-       "why": "Không có chi tiết này."
-      }
-     ],
-     "translationVi": "Trong hang có gì? – Chim.",
-     "speakEn": "What was inside the cave? Birds."
-    },
-    {
-     "section": "Nghe hiểu",
-     "skill": "Listening",
-     "type": "MCQ",
      "prompt": "How did Max feel in the cave?",
      "options": [
       "Bored",
-      "Sleepy",
       "Afraid",
+      "Sleepy",
       "Hungry"
      ],
-     "correctIndex": 2,
+     "correctIndex": 1,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“Very dark! … I ran out”",
      "wrongOptions": [
@@ -159,7 +128,7 @@
        "why": "Không nói chán."
       },
       {
-       "index": 1,
+       "index": 2,
        "why": "Không có chi tiết này."
       },
       {
@@ -169,6 +138,37 @@
      ],
      "translationVi": "Max cảm thấy thế nào trong hang? – Sợ.",
      "speakEn": "How did Max feel in the cave? Afraid."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was inside the cave?",
+     "options": [
+      "Fish",
+      "Boats",
+      "Birds",
+      "Old coins"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there were hundreds of birds”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cá là món ăn."
+      },
+      {
+       "index": 1,
+       "why": "Thuyền là phương tiện."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Trong hang có gì? – Chim.",
+     "speakEn": "What was inside the cave? Birds."
     },
     {
      "section": "Nghe hiểu",

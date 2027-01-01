@@ -216,6 +216,19 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
+     "prompt": "This bus goes to the ___, not the city centre.",
+     "accepted": [
+      "airport"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it goes to the airport”",
+     "translationVi": "Chuyến xe này đi sân bay, không đến trung tâm.",
+     "speakEn": "This bus goes to the airport, not the city centre."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
      "prompt": "Hannah needs bus number ___.",
      "accepted": [
       "nine",
@@ -238,19 +251,6 @@
      "whyCorrect": "“in front of the bank”",
      "translationVi": "Điểm dừng xe ở trước ngân hàng.",
      "speakEn": "Hannah's bus stop is in front of the bank."
-    },
-    {
-     "section": "Nghe điền từ",
-     "skill": "Listening",
-     "type": "TEXT",
-     "prompt": "This bus goes to the ___, not the city centre.",
-     "accepted": [
-      "airport"
-     ],
-     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
-     "whyCorrect": "“it goes to the airport”",
-     "translationVi": "Chuyến xe này đi sân bay, không đến trung tâm.",
-     "speakEn": "This bus goes to the airport, not the city centre."
     },
     {
      "section": "Nghe điền từ",

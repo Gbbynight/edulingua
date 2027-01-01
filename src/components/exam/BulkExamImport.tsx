@@ -88,7 +88,7 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
       patch(i, { state: "importing" });
       try {
         if (r.addListening) {
-          const res = await apiFetch<{ code: string; added: number }>("/api/v1/admin/exams/import?update=1", { method: "POST", json: JSON.parse(await r.file.text()) });
+          const res = await apiFetch<{ code: string; added: number }>("/api/v1/admin/exams/import?update=1&only=listening", { method: "POST", json: JSON.parse(await r.file.text()) });
           if (mine !== turn.current) return;
           patch(i, { state: "done", note: `Đã thêm ${res.added} câu nghe.` });
           continue;
@@ -99,6 +99,8 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
         patch(i, { state: "done", complete: dup === 0, note: dup > 0 ? `${res.imported} câu, đã bỏ ${dup} câu trùng. Xem lại đề này trước khi phát hành.` : `${res.imported} câu.` });
       } catch (e) {
         if (mine !== turn.current) return;
+        // Lần trước mất phản hồi nhưng máy chủ vẫn ghi xong
+        if (r.addListening && e instanceof ClientApiError && e.code === "NO_CHANGES") { patch(i, { state: "done", note: "Đề đã có phần Nghe này." }); continue; }
         patch(i, { state: "failed", maybeSaved: isOutcomeUnknown(e), note: messageOf(e) });
         if (isFatal(e)) { setStopped(messageOf(e)); break; }
       }

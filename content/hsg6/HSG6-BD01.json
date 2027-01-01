@@ -216,19 +216,6 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Ben's club: ___",
-     "accepted": [
-      "drawing"
-     ],
-     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
-     "whyCorrect": "“I'd like the drawing club”",
-     "translationVi": "Câu lạc bộ của Ben: vẽ.",
-     "speakEn": "Ben's club: drawing"
-    },
-    {
-     "section": "Nghe điền từ",
-     "skill": "Listening",
-     "type": "TEXT",
      "prompt": "Club day for Ben: ___",
      "accepted": [
       "Thursday"
@@ -237,6 +224,19 @@
      "whyCorrect": "“drawing on Thursday”",
      "translationVi": "Ngày sinh hoạt câu lạc bộ của Ben: thứ Năm.",
      "speakEn": "Club day for Ben: Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben's club: ___",
+     "accepted": [
+      "drawing"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like the drawing club”",
+     "translationVi": "Câu lạc bộ của Ben: vẽ.",
+     "speakEn": "Ben's club: drawing"
     },
     {
      "section": "Nghe điền từ",

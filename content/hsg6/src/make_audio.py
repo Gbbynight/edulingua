@@ -29,7 +29,8 @@ def main(model, voice_file, nums):
             p = out / f"HSG6-BD{n}-{i}.mp3"
             with tempfile.NamedTemporaryFile(suffix=".wav") as t:
                 sf.write(t.name, audio, sr)
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", t.name, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "24000", "-ac", "1", "-b:a", "56k", str(p)], check=True)
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", t.name, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "24000", "-ac", "1", "-b:a", "56k", "-f", "mp3", str(p) + ".tmp"], check=True)
+            pathlib.Path(str(p) + ".tmp").replace(p)  # dừng giữa chừng thì không để lại file cụt
             print(p.name, round(len(audio) / sr), "giây", p.stat().st_size // 1024, "KB", flush=True)
 
 

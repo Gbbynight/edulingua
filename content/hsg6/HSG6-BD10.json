@@ -143,45 +143,14 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "What is on the roof of Ella's house?",
-     "options": [
-      "A horse",
-      "A garden",
-      "A big tree",
-      "A swimming pool"
-     ],
-     "correctIndex": 1,
-     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“There's a garden on the roof”",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "Con ngựa ở tầng dưới."
-      },
-      {
-       "index": 2,
-       "why": "Ngôi nhà ở dưới gốc cây."
-      },
-      {
-       "index": 3,
-       "why": "Không có chi tiết này."
-      }
-     ],
-     "translationVi": "Trên mái nhà của Ella có gì? – Một khu vườn.",
-     "speakEn": "What is on the roof of Ella's house? A garden."
-    },
-    {
-     "section": "Nghe hiểu",
-     "skill": "Listening",
-     "type": "MCQ",
      "prompt": "Who is Miss Brown?",
      "options": [
       "Ella's aunt",
-      "Harry's robot",
       "Their teacher",
+      "Harry's robot",
       "Harry's neighbour"
      ],
-     "correctIndex": 2,
+     "correctIndex": 1,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“do my homework … Miss Brown won't like that”",
      "wrongOptions": [
@@ -190,7 +159,7 @@
        "why": "Không có chi tiết này."
       },
       {
-       "index": 1,
+       "index": 2,
        "why": "Rô-bốt không có tên."
       },
       {
@@ -200,6 +169,37 @@
      ],
      "translationVi": "Cô Brown là ai? – Cô giáo của hai bạn.",
      "speakEn": "Who is Miss Brown? Their teacher."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is on the roof of Ella's house?",
+     "options": [
+      "A horse",
+      "A big tree",
+      "A garden",
+      "A swimming pool"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a garden on the roof”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Con ngựa ở tầng dưới."
+      },
+      {
+       "index": 1,
+       "why": "Ngôi nhà ở dưới gốc cây."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Trên mái nhà của Ella có gì? – Một khu vườn.",
+     "speakEn": "What is on the roof of Ella's house? A garden."
     }
    ]
   },

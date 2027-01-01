@@ -19,50 +19,19 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "What does Sam say about Speedy?",
-     "options": [
-      "He is very noisy.",
-      "He is very slow.",
-      "He is very big.",
-      "He is very old."
-     ],
-     "correctIndex": 1,
-     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“He's the slowest pet in the world”",
-     "wrongOptions": [
-      {
-       "index": 0,
-       "why": "Nó không bao giờ kêu."
-      },
-      {
-       "index": 2,
-       "why": "Không được nhắc đến."
-      },
-      {
-       "index": 3,
-       "why": "Không được nhắc đến."
-      }
-     ],
-     "translationVi": "Sam nói gì về Speedy? – Nó rất chậm.",
-     "speakEn": "What does Sam say about Speedy? He is very slow."
-    },
-    {
-     "section": "Nghe hiểu",
-     "skill": "Listening",
-     "type": "MCQ",
      "prompt": "Who is taking Speedy home this weekend?",
      "options": [
-      "Grace",
       "Sam",
+      "Grace",
       "The teacher",
       "Sam's neighbour"
      ],
-     "correctIndex": 0,
+     "correctIndex": 1,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
      "whyCorrect": "“It's mine”",
      "wrongOptions": [
       {
-       "index": 1,
+       "index": 0,
        "why": "Sam đã mang về tuần trước."
       },
       {
@@ -76,6 +45,37 @@
      ],
      "translationVi": "Cuối tuần này ai mang Speedy về nhà? – Grace.",
      "speakEn": "Who is taking Speedy home this weekend? Grace."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sam say about Speedy?",
+     "options": [
+      "He is very slow.",
+      "He is very noisy.",
+      "He is very big.",
+      "He is very old."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's the slowest pet in the world”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Nó không bao giờ kêu."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sam nói gì về Speedy? – Nó rất chậm.",
+     "speakEn": "What does Sam say about Speedy? He is very slow."
     },
     {
      "section": "Nghe hiểu",

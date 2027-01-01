@@ -32,7 +32,7 @@ def kind(who):
 def voices(names):
     order = {"girl": ("bf_isabella", "bf_emma"), "woman": ("bf_emma", "bf_isabella"), "boy": ("bm_fable", "bm_george"), "man": ("bm_george", "bm_fable")}
     out = {}
-    for who in sorted(names, key=lambda w: kind(w) in ("girl", "boy")):  # người lớn chọn giọng trước
+    for who in sorted(names, key=lambda w: (kind(w) in ("girl", "boy"), w)):  # người lớn chọn giọng trước
         out[who] = next(v for v in order[kind(who)] if v not in out.values())
     return out
 
