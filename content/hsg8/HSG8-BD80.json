@@ -3,12 +3,269 @@
  "title": "Bộ đề 80 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Dan nói chuyện về một chú chó nghiệp vụ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• police dog: chó nghiệp vụ.\n• hide: giấu.\n• smell: đánh hơi.\n• thief: tên trộm.\n• postman: người đưa thư.",
+   "transcript": "Dan: What a lovely old dog, Lucy! Is he yours?\nLucy: He's been ours since last summer. His name's Captain, and he was a police dog for eight years.\nDan: Really? Did he catch any thieves?\nLucy: Nineteen! My uncle is a policeman, and he worked with him. When Captain got too old, my uncle asked us to take him.\nDan: Is it hard to live with a police dog?\nLucy: Sometimes. He can still smell everything. Last week my brother hid some chocolate in his school bag, and Captain sat down in front of it and didn't move.\nDan: Poor brother!\nLucy: And when the postman runs, Captain runs, too. So the postman walks very slowly now.\nDan: Does he know any tricks?\nLucy: He can open doors, and he can turn off the lights. He does that at ten every night, even if we're still reading.\nDan: I think he's still working.\nLucy: Yes. Now he's the boss of our house.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD80-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Captain come to Lucy's family?",
+     "options": [
+      "Eight years ago",
+      "Last week",
+      "Last summer",
+      "Ten years ago"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's been ours since last summer”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tám năm là thời gian chó làm việc."
+      },
+      {
+       "index": 1,
+       "why": "Tuần trước là lúc Captain tìm thấy sô-cô-la."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Captain về nhà Lucy khi nào? – Mùa hè năm ngoái.",
+     "speakEn": "When did Captain come to Lucy's family? Last summer."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Captain stop working?",
+     "options": [
+      "He was hurt.",
+      "He was too old.",
+      "He was lazy.",
+      "He was afraid of thieves."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“When Captain got too old”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Nó từng bắt được mười chín tên trộm."
+      }
+     ],
+     "translationVi": "Vì sao Captain thôi làm việc? – Nó quá già.",
+     "speakEn": "Why did Captain stop working? He was too old."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Captain find last week?",
+     "options": [
+      "A thief",
+      "A letter",
+      "Some money",
+      "Chocolate"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“hid some chocolate in his school bag”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bắt trộm là chuyện trước đây."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tuần trước Captain tìm thấy gì? – Sô-cô-la.",
+     "speakEn": "What did Captain find last week? Chocolate."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does the postman walk slowly?",
+     "options": [
+      "He doesn't want Captain to run after him.",
+      "He is tired.",
+      "His bag is heavy.",
+      "He likes to talk to Lucy."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“when the postman runs, Captain runs, too”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao người đưa thư đi chậm? – Ông không muốn bị chó đuổi theo.",
+     "speakEn": "Why does the postman walk slowly? He doesn't want Captain to run after him."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Captain do every night?",
+     "options": [
+      "He opens all the doors.",
+      "He sleeps in the kitchen.",
+      "He takes Lucy for a walk.",
+      "He turns off the lights."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He does that at ten every night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nó biết mở cửa nhưng không phải việc mỗi tối."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Mỗi tối Captain làm gì? – Tắt đèn.",
+     "speakEn": "What does Captain do every night? He turns off the lights."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mrs Reed thông báo về bữa trưa mới ở căng tin. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• canteen: căng tin.\n• dish: món ăn.\n• harbour: bến cảng.\n• throw away: vứt đi.\n• recipe: công thức.",
+   "transcript": "Mrs Reed: May I have your attention, please? From Monday there'll be some changes in our canteen.\nMrs Reed: First, lunch will start at a quarter past twelve, and not at twelve. The cooks need a little more time.\nMrs Reed: Second, we'll have two dishes every day, one with meat and one without.\nMrs Reed: On Fridays there'll be fish, and it comes straight from the harbour.\nMrs Reed: Third, please take only as much as you can eat. Last week we threw away forty kilos of food. That's as heavy as a student!\nMrs Reed: The class with the cleanest plates will get a chocolate cake at the end of each month.\nMrs Reed: There'll be no more plastic cups. Please bring your own bottle from home.\nMrs Reed: We'd also like to hear your ideas. There's a red box next to the door. Put your favourite recipe in it, and perhaps our cook will try it.\nMrs Reed: And to the person who wrote, more homework and less cabbage. Thank you. We can do the first part.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD80-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lunch will start at a ___ past twelve",
+     "accepted": [
+      "quarter"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“at a quarter past twelve”",
+     "translationVi": "Bữa trưa bắt đầu lúc mười hai giờ mười lăm.",
+     "speakEn": "Lunch will start at a quarter past twelve"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Food on Fridays: ___",
+     "accepted": [
+      "fish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On Fridays there'll be fish”",
+     "translationVi": "Món ăn thứ Sáu: cá.",
+     "speakEn": "Food on Fridays: fish"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last week they threw away ___ kilos of food",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we threw away forty kilos of food”",
+     "translationVi": "Tuần trước họ bỏ đi bốn mươi cân thức ăn.",
+     "speakEn": "Last week they threw away forty kilos of food"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Prize for the cleanest plates: a chocolate ___",
+     "accepted": [
+      "cake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“will get a chocolate cake”",
+     "translationVi": "Giải cho lớp ăn sạch đĩa nhất: bánh sô-cô-la.",
+     "speakEn": "Prize for the cleanest plates: a chocolate cake"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students should bring their own ___",
+     "accepted": [
+      "bottle",
+      "bottles"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please bring your own bottle from home”",
+     "translationVi": "Học sinh nên tự mang chai nước.",
+     "speakEn": "Students should bring their own bottle"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the box for ideas: ___",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a red box next to the door”",
+     "translationVi": "Màu hộp góp ý: đỏ.",
+     "speakEn": "Colour of the box for ideas: red"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• so + adv + that.\n• neither + danh từ số ít.\n• could + V nguyên mẫu.\n• because: bởi vì.\n• which of the two: ai trong hai.\n• since + mệnh đề quá khứ.\n• ask whether … or.\n• Do you fancy …?: bạn có muốn … không.\n• sit down: ngồi xuống.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Thói quen ở hiện tại.\n• Bị động quá khứ đơn.\n• Việc kéo dài trước → had been V-ing.\n• look forward to V-ing.\n• Let's not + V.",
    "questions": [
@@ -947,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• believe → unbelievable: không tin nổi.\n• respectful → respect: sự tôn trọng.\n• fit → fitness: thể lực.\n• judgement → judge: trọng tài.\n• confident → confidence: sự tự tin.",
    "questions": [
@@ -1041,7 +1298,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• much + so sánh hơn.\n• not only … but also.\n• so + do + S: cũng vậy.\n• whose + danh từ.\n• for + khoảng thời gian.",
    "questions": [
@@ -1220,7 +1477,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• beat sb by + tỉ số.\n• go on: tiếp diễn.\n• Bị động + by.\n• on grass: trên sân cỏ.\n• in good spirits: vui vẻ.",
    "questions": [
@@ -1293,7 +1550,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Quá khứ đơn: started.\n• Chỉ người sau dấu phẩy.\n• Fall asleep: ngủ thiếp đi.\n• Until: cho đến khi.\n• A note from: lời nhắn từ.",
    "questions": [
@@ -1458,7 +1715,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• it was getting dark.\n• a player had to win by two games.\n• nobody had ever taught it to count any higher.\n• fell on his back on the grass.\n• a new rule, so it can never happen again.",
    "questions": [
@@ -1623,7 +1880,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• the longest = no … longer.\n• will → would; tomorrow → the next day.\n• no longer = not … any longer.\n• Điều kiện loại 3.\n• not as … as.",
    "questions": [
@@ -1795,7 +2052,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• so + adj + that.\n• How long + did + S + V?.\n• stop V-ing.\n• proud of; for not V-ing.\n• would rather V than V.",
    "questions": [

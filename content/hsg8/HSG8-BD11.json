@@ -3,12 +3,269 @@
  "title": "Bộ đề 11 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Adam nói chuyện về công việc tình nguyện ở nhà dưỡng lão. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• volunteer: tình nguyện viên.\n• chess: cờ vua.\n• newspaper: báo.\n• lonely: cô đơn.\n• turn: lượt.",
+   "transcript": "Adam: Lucy, we need you for the volleyball match on Saturday.\nLucy: I'm sorry, I can't. I'm a volunteer at a home for old people on Saturdays.\nAdam: What do you do there? Do you cook?\nLucy: No, they have a cook. I read newspapers to people who can't see well, and I play chess with Mr Barnes.\nAdam: Is he any good?\nLucy: He's ninety-one, and I've never won a game. He always tells me a story when it's my turn, and then I can't think.\nAdam: Isn't it a sad place?\nLucy: Some people are lonely, but it isn't sad. Last week they had a dance. I had to sit down after half an hour, and they went on until ten.\nAdam: How did you start?\nLucy: Our neighbour moved there, and I went to see her.\nAdam: Maybe I could come one day. I can play the guitar.\nLucy: That would be wonderful. But learn some old songs first. They asked the last boy to stop after two minutes.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD11-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Lucy play volleyball on Saturday?",
+     "options": [
+      "She plays in a chess match.",
+      "She has a dance lesson.",
+      "She helps old people.",
+      "She has to cook."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm a volunteer at a home for old people”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô chỉ chơi cờ với ông Barnes ở đó."
+      },
+      {
+       "index": 1,
+       "why": "Buổi nhảy là của các cụ."
+      },
+      {
+       "index": 3,
+       "why": "Ở đó đã có đầu bếp."
+      }
+     ],
+     "translationVi": "Vì sao thứ Bảy Lucy không chơi bóng chuyền được? – Cô đi giúp người già.",
+     "speakEn": "Why can't Lucy play volleyball on Saturday? She helps old people."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Mr Barnes always win?",
+     "options": [
+      "His stories stop Lucy thinking.",
+      "Lucy lets him win.",
+      "Lucy doesn't know the rules.",
+      "He practises every day."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He always tells me a story when it's my turn”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao ông Barnes luôn thắng? – Chuyện ông kể làm Lucy không nghĩ được.",
+     "speakEn": "Why does Mr Barnes always win? His stories stop Lucy thinking."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened at the dance last week?",
+     "options": [
+      "It finished early.",
+      "Lucy got tired first.",
+      "Nobody came.",
+      "Adam played music."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I had to sit down after half an hour”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Các cụ nhảy đến mười giờ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Adam chưa từng đến đó."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra ở buổi khiêu vũ tuần trước? – Lucy mệt trước.",
+     "speakEn": "What happened at the dance last week? Lucy got tired first."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Lucy first go to the home?",
+     "options": [
+      "To earn money",
+      "To read newspapers",
+      "To do a school project",
+      "To visit a neighbour"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our neighbour moved there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Đó là việc cô làm về sau."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ban đầu vì sao Lucy đến đó? – Để thăm một người hàng xóm.",
+     "speakEn": "Why did Lucy first go to the home? To visit a neighbour."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What advice does Lucy give Adam?",
+     "options": [
+      "To learn old songs",
+      "To bring another guitar",
+      "To play very quietly",
+      "To come with a friend"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“But learn some old songs first”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lucy khuyên Adam điều gì? – Học những bài hát cũ.",
+     "speakEn": "What advice does Lucy give Adam? To learn old songs."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Emma gọi điện đặt bánh sinh nhật cho bố. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• bakery: tiệm bánh.\n• order: đặt hàng.\n• strawberry: dâu tây.\n• nut: hạt (lạc, hạnh nhân, óc chó…).\n• collect: đến lấy.",
+   "transcript": "Man: Golden Oven Bakery, good afternoon.\nEmma: Good afternoon. I'd like to order a birthday cake for my dad.\nMan: Of course. When do you need it?\nEmma: On the twentieth of May. It's a Saturday.\nMan: No problem. What kind of cake does he like? We have chocolate, lemon and strawberry.\nEmma: He loves lemon. Chocolate is my favourite, but it isn't my birthday.\nMan: How many people is it for?\nEmma: There will be fourteen of us.\nMan: Then you need the big one. It's thirty-five pounds.\nEmma: That's all right. Please don't put any nuts on it. My cousin can't eat them.\nMan: I'll remember that. And what shall I write on it?\nEmma: Just write, to the best driver in the world. He's a bus driver.\nMan: How nice! Shall we bring it to your house? It costs three pounds more.\nEmma: No, thank you. My brother will collect it at four o'clock.\nMan: Is he a careful boy?\nEmma: No, not really. Perhaps I'd better come myself.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD11-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma needs the birthday cake on the twentieth of ___",
+     "accepted": [
+      "May"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On the twentieth of May”",
+     "translationVi": "Emma cần bánh sinh nhật vào ngày hai mươi tháng Năm.",
+     "speakEn": "Emma needs the birthday cake on the twentieth of May"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kind of birthday cake: ___",
+     "accepted": [
+      "lemon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He loves lemon”",
+     "translationVi": "Loại bánh sinh nhật: bánh chanh.",
+     "speakEn": "Kind of birthday cake: lemon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There will be ___ people at the party",
+     "accepted": [
+      "fourteen",
+      "14"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There will be fourteen of us”",
+     "translationVi": "Số người dự tiệc sinh nhật: mười bốn.",
+     "speakEn": "There will be fourteen people at the party"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't put any ___ on the cake",
+     "accepted": [
+      "nuts"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please don't put any nuts on it”",
+     "translationVi": "Không cho hạt lên bánh.",
+     "speakEn": "Don't put any nuts on the cake"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Her father's job: a bus ___",
+     "accepted": [
+      "driver"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He's a bus driver”",
+     "translationVi": "Nghề của bố: lái xe buýt.",
+     "speakEn": "Her father's job: a bus driver"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The cake will be collected at ___ o'clock",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“will collect it at four o'clock”",
+     "translationVi": "Bánh sẽ được lấy lúc bốn giờ.",
+     "speakEn": "The cake will be collected at four o'clock"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• warmth. • where. • every other weekend. • injury ≠ damage. • only when … that. • needn't have V3. • nobody … did they. • Not only + đảo ngữ.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• while + quá khứ tiếp diễn. • would rather S + quá khứ. • Let sth be V3. • prevent from. • Điều kiện loại 3.",
    "questions": [
@@ -949,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• effect. • destruction. • discussion. • bravery. • unusual.",
    "questions": [
@@ -1057,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• the next day. • so small that. • since 2018. • he lives. • The more …, the more.",
    "questions": [
@@ -1131,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• stir up. • turn up. • depend on. • look forward to. • break down.",
    "questions": [
@@ -1208,7 +1465,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• the most. • look after. • for hours. • are killed. • feel lonely.",
    "questions": [
@@ -1286,7 +1543,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Tiệm bánh của ông: vấn đề, ý tưởng, kết quả; chú ý chi tiết lặp lại ở đầu và cuối.",
    "questions": [
@@ -1451,7 +1708,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• has been learning for. • she was … that day. • was stopped from. • Not only is he. • I wish I could.",
    "questions": [
@@ -1603,7 +1860,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• so. • one of the biggest. • old enough to. • The harder …, the better. • should be taught.",
    "questions": [

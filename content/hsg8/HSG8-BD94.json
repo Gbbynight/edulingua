@@ -3,12 +3,269 @@
  "title": "Bộ đề 94 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Leo nói chuyện về căn nhà trên cây. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tree house: nhà trên cây.\n• ladder: thang.\n• password: mật khẩu.\n• nail: đinh.\n• storm: bão.",
+   "transcript": "Leo: Is that your new tree house, Ruby? It's great!\nRuby: Thanks! My sister and I built it during the holidays. It took us sixteen days.\nLeo: All by yourselves?\nRuby: Dad cut the wood, but we did the rest. I hit my thumb more often than the nails.\nLeo: Ouch! Can I come up?\nRuby: Sure, but you need the password. And one cookie. That's the rule.\nLeo: I've only got an apple.\nRuby: All right, today apples are fine, too.\nLeo: Wow, you can see the river from here! What do you do up here?\nRuby: My sister paints, and I read. At night we listen to the owls. We slept here once, but we went back inside at midnight.\nLeo: Why? Was there a storm?\nRuby: No. We heard somebody climbing up the ladder very slowly. We were so afraid that we couldn't speak.\nLeo: And who was it?\nRuby: My mum, with a box of cookies. She didn't know the password, but we let her in.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD94-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who built most of the tree house?",
+     "options": [
+      "Ruby's father",
+      "Ruby and Leo",
+      "Ruby's mother",
+      "Ruby and her sister"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Dad cut the wood, but we did the rest”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố chỉ cưa gỗ."
+      },
+      {
+       "index": 1,
+       "why": "Leo lần đầu lên đây."
+      },
+      {
+       "index": 2,
+       "why": "Mẹ chỉ mang bánh lên lúc nửa đêm."
+      }
+     ],
+     "translationVi": "Ai làm phần lớn căn nhà trên cây? – Ruby và chị em gái của cô.",
+     "speakEn": "Who built most of the tree house? Ruby and her sister."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long did it take?",
+     "options": [
+      "16 days",
+      "16 weeks",
+      "One night",
+      "One month"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It took us sixteen days”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Một đêm là lần ngủ ở đó."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Họ làm mất bao lâu? – Mười sáu ngày.",
+     "speakEn": "How long did it take? 16 days."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Leo give Ruby?",
+     "options": [
+      "A cookie",
+      "A password",
+      "An apple",
+      "A book"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've only got an apple”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Leo không có bánh."
+      },
+      {
+       "index": 1,
+       "why": "Mật khẩu là thứ Ruby đòi, Leo không đưa."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Leo đưa Ruby thứ gì? – Một quả táo.",
+     "speakEn": "What did Leo give Ruby? An apple."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ruby usually do in the tree house?",
+     "options": [
+      "She paints.",
+      "She reads.",
+      "She sleeps.",
+      "She cooks."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My sister paints, and I read”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Người vẽ là chị em gái của Ruby."
+      },
+      {
+       "index": 2,
+       "why": "Họ chỉ ngủ thử một lần."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ruby thường làm gì trên nhà cây? – Đọc sách.",
+     "speakEn": "What does Ruby usually do in the tree house? She reads."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why were the girls afraid at night?",
+     "options": [
+      "Somebody was coming up.",
+      "There was a storm.",
+      "They heard an owl.",
+      "The ladder broke."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We heard somebody climbing up the ladder”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ruby nói không có bão."
+      },
+      {
+       "index": 2,
+       "why": "Họ thích nghe cú kêu."
+      },
+      {
+       "index": 3,
+       "why": "Thang không gãy, chỉ có người đang leo lên."
+      }
+     ],
+     "translationVi": "Vì sao hai chị em sợ? – Có ai đó đang leo lên.",
+     "speakEn": "Why were the girls afraid at night? Somebody was coming up."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Dan gọi điện cho một chủ nhà để nhận chăm vườn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• garden: vườn.\n• water: tưới.\n• greenhouse: nhà kính.\n• tomato: cà chua.\n• key: chìa khóa.",
+   "transcript": "Dan: Hello, this is Dan from number five. My mum says that you need some help.\nMrs Park: Hello, Dan! Yes, I do. We're going to Spain for three weeks, and I'm worried about my garden.\nDan: What should I do?\nMrs Park: Please water the flowers every evening. In the morning it gets too hot too quickly.\nDan: Every evening. Okay. And the tomatoes?\nMrs Park: They're in the greenhouse. They only need water every second day. And you can eat as many as you like.\nDan: Thank you! Is there anything dangerous?\nMrs Park: Well, please don't touch the plant with the red leaves. It makes your skin itch.\nDan: Good to know. How do I get in?\nMrs Park: The key is under the blue pot. And I'd like to give you twenty pounds a week.\nDan: That's very kind. When are you leaving?\nMrs Park: On Saturday morning. Oh, and please say hello to my roses. I talk to them every day.\nDan: What should I say?\nMrs Park: Anything you like. But be polite. They remember everything.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD94-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Park is going to ___ for three weeks",
+     "accepted": [
+      "Spain"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We're going to Spain for three weeks”",
+     "translationVi": "Cô Park sẽ đi Tây Ban Nha ba tuần.",
+     "speakEn": "Mrs Park is going to Spain for three weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Water the flowers every ___",
+     "accepted": [
+      "evening"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please water the flowers every evening”",
+     "translationVi": "Tưới hoa mỗi buổi tối.",
+     "speakEn": "Water the flowers every evening"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the greenhouse there are ___",
+     "accepted": [
+      "tomatoes",
+      "tomato"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They're in the greenhouse”",
+     "translationVi": "Trong nhà kính có cà chua.",
+     "speakEn": "In the greenhouse there are tomatoes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't touch the plant with the ___ leaves",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the plant with the red leaves”",
+     "translationVi": "Đừng chạm vào cây có lá đỏ.",
+     "speakEn": "Don't touch the plant with the red leaves"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The key is under the blue ___",
+     "accepted": [
+      "pot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The key is under the blue pot”",
+     "translationVi": "Chìa khóa ở dưới chậu cây màu xanh dương.",
+     "speakEn": "The key is under the blue pot"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Dan will get £___ a week",
+     "accepted": [
+      "twenty",
+      "20"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like to give you twenty pounds a week”",
+     "translationVi": "Dan sẽ nhận hai mươi bảng mỗi tuần.",
+     "speakEn": "Dan will get £twenty a week"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• -tion đọc /ʃn/; sau s đọc /tʃən/ (question).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• It is brave of sb to V: ai đó thật dũng cảm khi.\n• too + adj + for sb + to V.\n• refuse: từ chối.\n• keep sth out: ngăn không cho vào.\n• but: nhưng.\n• wish + quá khứ đơn.\n• So sánh hơn của trạng từ: faster.\n• Lùi thì, chủ ngữ số nhiều.\n• Đồng ý cho mượn.\n• light – lit: đốt (lửa).",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Trước một mốc quá khứ → quá khứ hoàn thành.\n• Bị động quá khứ đơn.\n• be worth V-ing.\n• seem to V.\n• Điều kiện loại 3.",
    "questions": [
@@ -945,7 +1202,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• swim → swimmer: người bơi.\n• succeed → success: thành công.\n• hear → hearing: thính giác.\n• freezing cold: lạnh buốt.\n• safe → unsafe: không an toàn.",
    "questions": [
@@ -1025,7 +1282,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• five + danh từ số nhiều.\n• let sb V.\n• nobody + ever; quá khứ hoàn thành.\n• in + năm quá khứ → quá khứ đơn.\n• not as … as.",
    "questions": [
@@ -1208,7 +1465,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• jump into.\n• on foot: đi bộ.\n• ahead of: phía trước.\n• close to: gần.\n• out of breath: hết hơi.",
    "questions": [
@@ -1282,7 +1539,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• All her life: cả đời.\n• With + N: có.\n• Quá khứ đơn: came.\n• Except: ngoại trừ.\n• Across the river: ngang qua sông.",
    "questions": [
@@ -1447,7 +1704,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• women would never be as good as men in sport.\n• her coach told someone to pull her out.\n• who sang to keep her happy.\n• \"What for?\" she asked.\n• Later she taught deaf children to swim.",
    "questions": [
@@ -1612,7 +1869,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• the first … to V.\n• despite + cụm danh từ.\n• must → had to.\n• Bị động quá khứ đơn.\n• Điều kiện loại 2.",
    "questions": [
@@ -1734,7 +1991,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• without V-ing.\n• to V chỉ mục đích.\n• would rather + S + quá khứ đơn.\n• Quá khứ của can: could.\n• V-ing làm chủ ngữ; as … as.",
    "questions": [

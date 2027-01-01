@@ -3,12 +3,270 @@
  "title": "Bộ đề 8 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Molly và Oscar nói chuyện về chuyến đi chợ nổi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• floating market: chợ nổi.\n• pineapple: dứa.\n• washing: quần áo giặt đem phơi.\n• boat: thuyền.\n• fall asleep: ngủ quên.",
+   "transcript": "Oscar: You're so brown, Molly! Where have you been?\nMolly: In the south, with my parents. We stayed near a big river and went to a floating market.\nOscar: People sell everything from their boats, don't they?\nMolly: Yes, but you have to go early. We got up at four, and by nine most of the boats had gone.\nOscar: How do you know what each boat is selling?\nMolly: They hang it on a long stick. If you see a pineapple at the top, that boat sells pineapples.\nOscar: Clever! Did you buy anything?\nMolly: My mother bought some fruit, and my father bought a hat. I wanted to have noodles, but something funny happened.\nOscar: What?\nMolly: There was a T-shirt on the stick of one boat, so Dad asked for the price. The woman laughed at him. It was just her washing!\nOscar: Did you get your noodles in the end?\nMolly: Yes. But then I fell asleep on the boat, so I missed the whole trip back.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD08-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When should people go to the floating market?",
+     "options": [
+      "At lunch time",
+      "In the afternoon",
+      "In the evening",
+      "Early in the morning"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you have to go early”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Nên đi chợ nổi vào lúc nào? – Sáng sớm.",
+     "speakEn": "When should people go to the floating market? Early in the morning."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How do people know what a boat sells?",
+     "options": [
+      "They read a sign.",
+      "They look at the stick.",
+      "They ask the driver.",
+      "They listen to the seller."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They hang it on a long stick”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ treo hàng thật chứ không viết biển."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Làm sao biết thuyền bán gì? – Nhìn lên cây sào.",
+     "speakEn": "How do people know what a boat sells? They look at the stick."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Molly's father buy?",
+     "options": [
+      "A T-shirt",
+      "Some fruit",
+      "A hat",
+      "Some noodles"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my father bought a hat”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chiếc áo chỉ là đồ phơi."
+      },
+      {
+       "index": 1,
+       "why": "Mẹ là người mua trái cây."
+      },
+      {
+       "index": 3,
+       "why": "Molly ăn mì."
+      }
+     ],
+     "translationVi": "Bố của Molly mua gì? – Một cái mũ.",
+     "speakEn": "What did Molly's father buy? A hat."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the woman laugh?",
+     "options": [
+      "The T-shirt wasn't for sale.",
+      "The T-shirt was too small.",
+      "The price was very low.",
+      "Molly's father fell down."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was just her washing”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao người phụ nữ cười? – Chiếc áo không phải để bán.",
+     "speakEn": "Why did the woman laugh? The T-shirt wasn't for sale."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Molly do on the way back?",
+     "options": [
+      "She slept.",
+      "She ate noodles.",
+      "She took photos.",
+      "She helped with the boat."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I fell asleep on the boat”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô ăn mì trước lúc về."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Trên đường về Molly làm gì? – Cô ngủ.",
+     "speakEn": "What did Molly do on the way back? She slept."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Luke gọi điện đến một tiệm sửa xe đạp. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• brake: phanh.\n• tyre: lốp xe.\n• repair: sửa chữa.\n• ready: xong, sẵn sàng.\n• bell: chuông.",
+   "transcript": "Woman: City Bikes, good morning.\nLuke: Good morning. My bike needs some repairs. Can you do it this week?\nWoman: We're quite busy, but let's see. What's wrong with it?\nLuke: The brakes don't work very well, and I think it needs a new tyre.\nWoman: The front one or the back one?\nLuke: The back one. The front one is only two months old.\nWoman: All right. A new tyre is eighteen pounds, and I'll check the brakes for free.\nLuke: That's very kind of you. When can I bring it?\nWoman: Can you bring it in tomorrow before ten? Then it will be ready on Saturday.\nLuke: Yes, that's fine. I need it for a race on Sunday.\nWoman: A race? Then I'll clean the chain, too. What colour is the bike?\nLuke: It's orange. My sister painted it, so you can't miss it.\nWoman: And what name is it, please?\nLuke: Luke Baker. Oh, and please be careful with the bell. It sounds like a cow. My sister did that, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD08-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Luke's bike needs a new ___",
+     "accepted": [
+      "tyre",
+      "tire"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it needs a new tyre”",
+     "translationVi": "Xe của Luke cần một chiếc lốp mới.",
+     "speakEn": "Luke's bike needs a new tyre"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the repair: £___",
+     "accepted": [
+      "eighteen",
+      "18"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A new tyre is eighteen pounds”",
+     "translationVi": "Giá sửa xe: mười tám bảng.",
+     "speakEn": "Price of the repair: £eighteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bring the bike tomorrow before ___ o'clock",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“bring it in tomorrow before ten”",
+     "translationVi": "Mang xe đến trước mười giờ ngày mai.",
+     "speakEn": "Bring the bike tomorrow before ten o'clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bike will be ready on ___",
+     "accepted": [
+      "Saturday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it will be ready on Saturday”",
+     "translationVi": "Xe sẽ sửa xong vào thứ Bảy.",
+     "speakEn": "The bike will be ready on Saturday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of Luke's bike: ___",
+     "accepted": [
+      "orange"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's orange”",
+     "translationVi": "Màu xe của Luke: cam.",
+     "speakEn": "Colour of Luke's bike: orange"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bell sounds like a ___",
+     "accepted": [
+      "cow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It sounds like a cow”",
+     "translationVi": "Chuông xe kêu như con bò.",
+     "speakEn": "The bell sounds like a cow"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• too … to V. • be used to V-ing. • so as to V. • will be built. • see sb V-ing. • How + trạng từ. • so many … that.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• ago + quá khứ đơn. • so far + hoàn thành. • be always V-ing. • would rather S + quá khứ. • promised … would.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• instructions. • comfortable. • mountainous. • unsuitable. • florist.",
    "questions": [
@@ -1056,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• discover ≠ invent. • good for sb to V. • made from. • strong enough. • cut – cut – cut.",
    "questions": [
@@ -1129,7 +1387,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• since. • different from. • in the … way. • covered with. • turn off.",
    "questions": [
@@ -1206,7 +1464,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• even when. • at the end of. • rain heavily. • with his coat on. • full of.",
    "questions": [
@@ -1371,7 +1629,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Đền Angkor Wat: vận chuyển đá, vai trò của nước, bảo tồn.",
    "questions": [
@@ -1536,7 +1794,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• so as to V. • asked where … was. • Would you mind V-ing. • was sent (bị động hai tân ngữ). • advise sb not to V.",
    "questions": [
@@ -1635,7 +1893,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• have sth tuned. • It took us. • hasn't been to for. • who asked. • What a pity.",
    "questions": [

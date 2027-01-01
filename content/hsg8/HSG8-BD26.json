@@ -3,12 +3,269 @@
  "title": "Bộ đề 26 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Adam nói chuyện về lần đầu đi máy bay. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• flight: chuyến bay.\n• cloud: đám mây.\n• ear: tai.\n• pilot: phi công.\n• pillow: cái gối.",
+   "transcript": "Adam: How was your flight, Kate? Was it your first time on a plane?\nKate: Yes, and I was so excited that I got to the airport four hours early.\nAdam: Four hours! What did you do all that time?\nKate: I watched the planes and ate all the food my mum had made for the trip.\nAdam: Did you have a window seat?\nKate: Yes, but there was a thick cloud, so I saw nothing. It was like sitting inside a pillow.\nAdam: Were you scared?\nKate: Only a little. My ears hurt when we came down. The lady next to me gave me a sweet, and that helped.\nAdam: And what was the best part?\nKate: At the end we got to meet the pilot. She let me sit in her chair and wear her hat.\nAdam: She? A woman pilot?\nKate: Why not? I've decided to be one, too.\nAdam: You? You get lost on the way to the library!\nKate: There are no corners in the sky, Adam.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD26-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Kate arrive at the airport?",
+     "options": [
+      "A little late",
+      "Very early",
+      "Just in time",
+      "At night"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I got to the airport four hours early”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Kate đến sớm bốn tiếng."
+      },
+      {
+       "index": 2,
+       "why": "Kate đến sớm bốn tiếng chứ không sát giờ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Kate đến sân bay khi nào? – Rất sớm.",
+     "speakEn": "When did Kate arrive at the airport? Very early."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What could Kate see from the window?",
+     "options": [
+      "The sea",
+      "The mountains",
+      "Only cloud",
+      "Her house"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there was a thick cloud, so I saw nothing”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Kate thấy gì qua cửa sổ? – Chỉ có mây.",
+     "speakEn": "What could Kate see from the window? Only cloud."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What helped when her ears hurt?",
+     "options": [
+      "Some water",
+      "Some music",
+      "A pillow",
+      "A sweet"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“gave me a sweet, and that helped”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Cái gối chỉ là cách ví với đám mây."
+      }
+     ],
+     "translationVi": "Điều gì giúp khi cô đau tai? – Một viên kẹo.",
+     "speakEn": "What helped when her ears hurt? A sweet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Kate like best?",
+     "options": [
+      "Meeting the pilot",
+      "The food on the plane",
+      "Her seat",
+      "Watching films"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“At the end we got to meet the pilot”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô ăn đồ mẹ làm ở sân bay."
+      },
+      {
+       "index": 2,
+       "why": "Chỗ ngồi chỉ nhìn thấy mây."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Kate thích điều gì nhất? – Gặp phi công.",
+     "speakEn": "What did Kate like best? Meeting the pilot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Adam laugh at Kate's plan?",
+     "options": [
+      "She is afraid of flying.",
+      "She is too young.",
+      "She often gets lost.",
+      "She doesn't like hats."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You get lost on the way to the library”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô chỉ hơi sợ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cô còn đội thử mũ của phi công."
+      }
+     ],
+     "translationVi": "Vì sao Adam cười dự định của Kate? – Cô hay bị lạc.",
+     "speakEn": "Why does Adam laugh at Kate's plan? She often gets lost."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mr Stone dặn học sinh về dự án khoa học. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• project: dự án.\n• seed: hạt giống.\n• measure: đo.\n• notebook: vở.\n• pot: chậu cây.",
+   "transcript": "Mr Stone: Good morning, class. Today we're starting our new science project. It's about plants and light.\nMr Stone: You'll work in groups of four. Each group gets three pots and some bean seeds.\nMr Stone: Put the first pot next to a window, the second in a dark cupboard, and the third under a lamp.\nMr Stone: Give each pot the same amount of water. Two spoons a day is enough. Last year one group used a whole bottle, and their beans learned to swim.\nMr Stone: Measure the plants every Tuesday, and write the numbers in your green notebook.\nMr Stone: After five weeks each group will make a poster. I want to see numbers and drawings, not photos from the internet.\nMr Stone: The best poster will go on the wall in the school hall, and the group will get a surprise.\nMr Stone: No, Peter, the surprise isn't beans.\nMr Stone: All right, everybody. Please wash your hands and come and get your pots.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD26-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of students in a science group: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You'll work in groups of four”",
+     "translationVi": "Số học sinh một nhóm khoa học: bốn.",
+     "speakEn": "Number of students in a science group: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Second pot: in a dark ___",
+     "accepted": [
+      "cupboard"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the second in a dark cupboard”",
+     "translationVi": "Chậu thứ hai: trong một chiếc tủ tối.",
+     "speakEn": "Second pot: in a dark cupboard"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Water for each pot: two ___ a day",
+     "accepted": [
+      "spoons"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two spoons a day is enough”",
+     "translationVi": "Nước cho mỗi chậu: hai thìa một ngày.",
+     "speakEn": "Water for each pot: two spoons a day"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Measure the plants every ___",
+     "accepted": [
+      "Tuesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Measure the plants every Tuesday”",
+     "translationVi": "Đo cây vào mỗi thứ Ba.",
+     "speakEn": "Measure the plants every Tuesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Make a poster after ___ weeks",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“After five weeks each group will make a poster”",
+     "translationVi": "Làm áp phích sau năm tuần.",
+     "speakEn": "Make a poster after five weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The best poster will hang in the school ___",
+     "accepted": [
+      "hall"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on the wall in the school hall”",
+     "translationVi": "Áp phích đẹp nhất sẽ treo ở hội trường.",
+     "speakEn": "The best poster will hang in the school hall"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• on your own. • get ready. • put up with. • carry out. • persuade sb to. • as if + had V3. • It's time you V2. • out of order. • only a few. • rumour.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• to be asked. • to have been V-ing. • refuse to V. • wish + had V3. • hadn't met since.",
    "questions": [
@@ -947,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• supporters. • improvement. • childish. • apology. • recommendation.",
    "questions": [
@@ -1056,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• Not until … did. • Neither have I. • the city where. • have sth V3. • essential that + V.",
    "questions": [
@@ -1131,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• pass away. • kind of you. • of which. • belong to. • demand for.",
    "questions": [
@@ -1204,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• afraid of. • not very. • hope for the best. • with. • said that.",
    "questions": [
@@ -1369,7 +1626,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Ngôi làng sạch nhất châu Á: nguyên nhân, cách làm, mặt trái của du lịch.",
    "questions": [
@@ -1534,7 +1791,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• No other … as much as. • Without the improvement in. • interested in V-ing. • Not until … did. • have sth V3.",
    "questions": [
@@ -1650,7 +1907,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• kind of sb to V. • refuse to V. • in which. • whose … this is. • have sth V3.",
    "questions": [

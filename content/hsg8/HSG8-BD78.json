@@ -3,12 +3,271 @@
  "title": "Bộ đề 78 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Ben nói chuyện về cuộc thi đánh vần. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• spell: đánh vần.\n• contest: cuộc thi.\n• nervous: hồi hộp.\n• trick: mẹo.\n• necessary: cần thiết.",
+   "transcript": "Ben: Congratulations, Anna! Second place in the spelling contest!\nAnna: Thanks, Ben. I still can't believe it. There were eighty students from the whole city.\nBen: Were you nervous?\nAnna: So nervous that I spelled my own name wrong on the list.\nBen: Ha! How did you get ready for it?\nAnna: I learned twenty words every day for three months. I put small papers all over our flat. Even on the toilet door.\nBen: What did your family say?\nAnna: My father loved it. Now he can spell rhinoceros, and he tells everybody at work.\nBen: So what was your last word?\nAnna: It was necessary. I've known that word for years, but I only put one S in it.\nBen: Oh no! And who won?\nAnna: A girl of eleven. She closes her eyes and writes the words on her hand with her finger.\nBen: That's a good trick.\nAnna: It is. I'm going to try it next year. First with my name.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD78-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What place did Anna get?",
+     "options": [
+      "First",
+      "Third",
+      "Eleventh",
+      "Second"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Second place in the spelling contest”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Một cô bé mười một tuổi mới là người thắng."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Mười một là tuổi của người thắng."
+      }
+     ],
+     "translationVi": "Anna đạt hạng mấy? – Hạng nhì.",
+     "speakEn": "What place did Anna get? Second."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Anna show that she was nervous?",
+     "options": [
+      "She cried.",
+      "She made a mistake in her name.",
+      "She came too late.",
+      "She forgot her pen."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I spelled my own name wrong on the list”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Điều gì cho thấy Anna hồi hộp? – Cô viết sai tên mình.",
+     "speakEn": "How did Anna show that she was nervous? She made a mistake in her name."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Anna learn the words?",
+     "options": [
+      "She wrote them on her hand.",
+      "She asked a teacher every day.",
+      "She put papers around her home.",
+      "She used a computer."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I put small papers all over our flat”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó là mẹo của cô bé thắng cuộc."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Anna học từ bằng cách nào? – Dán giấy khắp nhà.",
+     "speakEn": "How did Anna learn the words? She put papers around her home."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Anna say about her last word?",
+     "options": [
+      "She already knew it.",
+      "It was very new to her.",
+      "It was too long.",
+      "Her father taught it to her."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've known that word for years”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô nói đã biết từ này nhiều năm."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bố cô học đánh vần từ khác."
+      }
+     ],
+     "translationVi": "Anna nói gì về từ cuối cùng? – Cô đã biết từ đó.",
+     "speakEn": "What does Anna say about her last word? She already knew it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who won the contest?",
+     "options": [
+      "A boy from Anna's class",
+      "A younger girl",
+      "Ben",
+      "Anna's father"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A girl of eleven”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Ben chỉ chúc mừng."
+      },
+      {
+       "index": 3,
+       "why": "Bố chỉ học đánh vần theo cô."
+      }
+     ],
+     "translationVi": "Ai thắng cuộc thi? – Một cô bé nhỏ tuổi hơn.",
+     "speakEn": "Who won the contest? A younger girl."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nora hỏi cách đi xe buýt ở một thành phố lạ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• bus stop: trạm xe buýt.\n• machine: máy bán vé.\n• pharmacy: hiệu thuốc.\n• castle: lâu đài.\n• coin: tiền xu.",
+   "transcript": "Nora: Excuse me, sir. How can I get to the castle from here?\nDriver: Take the number nine bus. It stops over there, in front of the pharmacy.\nNora: Does it go all the way to the castle?\nDriver: No, you have to get off at the theatre. Then take the tram. It's the yellow line.\nNora: And how long does it take?\nDriver: About thirty-five minutes altogether.\nNora: Can I buy a ticket on the bus?\nDriver: No, there's a machine at the bus stop. It only takes coins.\nNora: How much is a ticket?\nDriver: Two pounds. But there's a day ticket for five, and that's good for all buses and trams.\nNora: I'll take the day ticket, then. When does the last tram come back?\nDriver: At eleven in the evening. But the castle closes at six.\nNora: Thank you very much!\nDriver: You're welcome. I'm the driver of the number nine.\nNora: So shouldn't you be on the bus?\nDriver: Yes. But it's my lunch break. Would you like a biscuit?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD78-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bus stop is in front of the ___",
+     "accepted": [
+      "pharmacy"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“in front of the pharmacy”",
+     "translationVi": "Trạm xe buýt ở trước hiệu thuốc.",
+     "speakEn": "The bus stop is in front of the pharmacy"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Get off the bus at the ___",
+     "accepted": [
+      "theatre",
+      "theater"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you have to get off at the theatre”",
+     "translationVi": "Xuống xe buýt ở nhà hát.",
+     "speakEn": "Get off the bus at the theatre"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Then take the tram. Colour of the line: ___",
+     "accepted": [
+      "yellow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's the yellow line”",
+     "translationVi": "Sau đó đi tàu điện, tuyến màu vàng.",
+     "speakEn": "Then take the tram. Colour of the line: yellow"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ticket machine only takes ___",
+     "accepted": [
+      "coins",
+      "coin"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It only takes coins”",
+     "translationVi": "Máy bán vé chỉ nhận tiền xu.",
+     "speakEn": "The ticket machine only takes coins"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of a day ticket: £___",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there's a day ticket for five”",
+     "translationVi": "Giá vé ngày: năm bảng.",
+     "speakEn": "Price of a day ticket: £five"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The castle closes at ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the castle closes at six”",
+     "translationVi": "Lâu đài đóng cửa lúc sáu giờ.",
+     "speakEn": "The castle closes at six"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• when + quá khứ → quá khứ đơn.\n• Việc đã kết thúc trong quá khứ → quá khứ đơn.\n• It's a shame that: thật tiếc.\n• had better + V nguyên mẫu.\n• The + so sánh hơn của trạng từ.\n• sell sth for + số tiền.\n• Hai động từ nối bằng but cùng thì quá khứ.\n• where = on which.\n• I have no idea: mình không biết.\n• come across: tình cờ thấy.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• be believed to V.\n• before + quá khứ đơn → quá khứ hoàn thành.\n• be worth V-ing.\n• Bị động quá khứ đơn.\n• Điều kiện loại 1.",
    "questions": [
@@ -948,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• remove → removal: việc lấy đi.\n• know → knowledge: kiến thức.\n• visit → visitor: du khách.\n• suddenly → sudden: đột ngột.\n• important → importance: tầm quan trọng.",
    "questions": [
@@ -1035,7 +1294,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• one of the + số nhiều.\n• so + adj + that.\n• Câu hỏi gián tiếp không đảo ngữ.\n• tooth → teeth.\n• Lùi thì sau believed.",
    "questions": [
@@ -1254,7 +1513,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• by V-ing: bằng cách; earn a living from cũng đúng.\n• under: dưới.\n• in a box: trong hộp.\n• a book about/on.\n• in all weathers: bất kể thời tiết.",
    "questions": [
@@ -1334,7 +1593,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• As … as.\n• Name after.\n• In a car.\n• Without V-ing.\n• Quá khứ đơn: was.",
    "questions": [
@@ -1499,7 +1758,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• he left his family nothing but debts.\n• when storms brought down pieces of the cliffs.\n• People thought that it was a crocodile.\n• she read everything she could.\n• wrote books in which they forgot to thank her.",
    "questions": [
@@ -1664,7 +1923,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• People believe that … = be believed to V.\n• despite + V-ing.\n• start V-ing = begin to V/V-ing.\n• Câu hỏi gián tiếp: lùi thì, đổi đại từ.\n• Nobody … more than = more than anybody else.",
    "questions": [
@@ -1782,7 +2041,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• be allowed to V.\n• Bị động + by; mệnh đề quan hệ.\n• It took sb … to V.\n• How long + did + S + V?.\n• Điều kiện loại 1 với should.",
    "questions": [

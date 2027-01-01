@@ -3,12 +3,270 @@
  "title": "Bộ đề 35 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Holly và Ben nói chuyện về đôi giày chạy may mắn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• lucky: may mắn.\n• race: cuộc đua.\n• toe: ngón chân.\n• train: luyện tập.\n• pair: đôi.",
+   "transcript": "Ben: Holly, your shoes are terrible. I can see your toes!\nHolly: Don't say that. They're my lucky shoes. I've won three races in them.\nBen: And when are you going to buy new ones?\nHolly: After the school race on Friday. My mum has already bought a pair, but they're still in the box.\nBen: It isn't the shoes, you know. You win because you train every day.\nHolly: Maybe. But last month I wore different ones, and I came ninth.\nBen: You had a cold last month!\nHolly: Oh. I'd forgotten that.\nBen: Listen. Try the new ones in training tomorrow. If you're slower, then wear the old ones on Friday.\nHolly: That's fair. But what if it rains?\nBen: Then your lucky shoes will be full of water before you start.\nHolly: All right, you win. But I'll keep the old ones in my bag.\nBen: Fine. Just keep the bag closed, please. They don't only look terrible.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD35-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with Holly's shoes?",
+     "options": [
+      "They are too small.",
+      "They have holes in them.",
+      "They are too heavy.",
+      "They are wet."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I can see your toes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ben chỉ nói nếu trời mưa."
+      }
+     ],
+     "translationVi": "Đôi giày của Holly bị sao? – Giày bị thủng.",
+     "speakEn": "What is wrong with Holly's shoes? They have holes in them."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Holly keep wearing them?",
+     "options": [
+      "She has no money.",
+      "They were a present.",
+      "She has no other shoes.",
+      "She thinks they bring luck."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They're my lucky shoes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Mẹ đã mua đôi mới."
+      }
+     ],
+     "translationVi": "Vì sao Holly vẫn đi đôi giày đó? – Cô nghĩ chúng mang lại may mắn.",
+     "speakEn": "Why does Holly keep wearing them? She thinks they bring luck."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Ben think Holly wins?",
+     "options": [
+      "She is taller than the others.",
+      "She has good shoes.",
+      "She practises a lot.",
+      "She is lucky."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You win because you train every day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Ben nói không phải do giày."
+      },
+      {
+       "index": 3,
+       "why": "Holly tin vào may mắn chứ không phải Ben."
+      }
+     ],
+     "translationVi": "Theo Ben, vì sao Holly thắng? – Cô luyện tập nhiều.",
+     "speakEn": "Why does Ben think Holly wins? She practises a lot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened last month?",
+     "options": [
+      "Holly was ill during a race.",
+      "Holly won a race.",
+      "Holly lost her shoes.",
+      "Holly didn't run."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You had a cold last month”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Lần đó cô về thứ chín."
+      },
+      {
+       "index": 2,
+       "why": "Lần đó cô chỉ đi đôi giày khác."
+      },
+      {
+       "index": 3,
+       "why": "Cô có chạy và về thứ chín."
+      }
+     ],
+     "translationVi": "Tháng trước có chuyện gì? – Holly bị ốm khi thi chạy.",
+     "speakEn": "What happened last month? Holly was ill during a race."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Holly do tomorrow?",
+     "options": [
+      "Run in her new shoes",
+      "Buy another pair",
+      "Stay at home",
+      "Run in the school race"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Try the new ones in training tomorrow”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mẹ đã mua sẵn đôi mới rồi."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cuộc thi vào thứ Sáu."
+      }
+     ],
+     "translationVi": "Ngày mai Holly sẽ làm gì? – Chạy bằng đôi giày mới.",
+     "speakEn": "What will Holly do tomorrow? Run in her new shoes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate gọi điện hỏi về việc nhận nuôi một con mèo. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• fill in: điền.\n• afraid of: sợ.\n• form: tờ đơn.\n• basket: giỏ.\n• patient: kiên nhẫn.",
+   "transcript": "Man: Happy Paws Animal Home, hello.\nKate: Hello. We'd like to give a home to a cat. Do you have any?\nMan: We have sixteen at the moment! Do you want a young one or an old one?\nKate: We don't mind. But it should like children. I have two little brothers.\nMan: Then Daisy is the one for you. She's three years old, and she's very patient.\nKate: What does she look like?\nMan: She's grey, with one white ear. She loves sleeping on newspapers.\nKate: My dad won't like that! Can we come and see her?\nMan: We're open every afternoon from one to five, except Tuesdays.\nKate: We'll come on Saturday. Is there anything that we should bring?\nMan: A basket, if you have one. And one of your parents must fill in a form.\nKate: How much do we have to pay?\nMan: Nothing. But most people give us some cat food.\nKate: All right. Oh, is Daisy afraid of birds? We have a big parrot.\nMan: No. But your parrot may be afraid of Daisy.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD35-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of cats at the animal home: ___",
+     "accepted": [
+      "sixteen",
+      "16"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We have sixteen at the moment”",
+     "translationVi": "Số mèo ở trại: mười sáu.",
+     "speakEn": "Number of cats at the animal home: sixteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Daisy is ___ years old",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She's three years old”",
+     "translationVi": "Daisy ba tuổi.",
+     "speakEn": "Daisy is three years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Daisy is grey with one white ___",
+     "accepted": [
+      "ear"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“with one white ear”",
+     "translationVi": "Daisy màu xám, có một tai trắng.",
+     "speakEn": "Daisy is grey with one white ear"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The animal home is closed on ___",
+     "accepted": [
+      "Tuesdays",
+      "Tuesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“except Tuesdays”",
+     "translationVi": "Trại đóng cửa vào thứ Ba.",
+     "speakEn": "The animal home is closed on Tuesdays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate should bring a ___",
+     "accepted": [
+      "basket"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A basket, if you have one”",
+     "translationVi": "Kate nên mang một cái giỏ.",
+     "speakEn": "Kate should bring a basket"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate's other pet: a ___",
+     "accepted": [
+      "parrot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We have a big parrot”",
+     "translationVi": "Con vật nuôi khác của Kate: một con vẹt.",
+     "speakEn": "Kate's other pet: a parrot"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• by boat. • see sb off. • Just a minute. • anything that. • based on. • It's time you V2. • capable of. • employ. • Điều kiện loại 2. • warn sb not to.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• will have worked by. • Điều kiện hỗn hợp. • notice sb V-ing. • be made to V. • delighted to V.",
    "questions": [
@@ -947,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• convenient. • subscribers. • understanding. • voluntarily. • resources.",
    "questions": [
@@ -1056,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• for having done. • spend time V-ing. • incapable of. • wish + V2. • accuse of.",
    "questions": [
@@ -1131,7 +1389,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• spread across. • congratulate on. • make into. • divert to. • in a dictionary.",
    "questions": [
@@ -1208,7 +1466,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• last. • for + khoảng thời gian. • diaries are. • go down. • help sb to V.",
    "questions": [
@@ -1373,7 +1631,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Than bùn: khái niệm, phát hiện, vai trò với khí hậu.",
    "questions": [
@@ -1538,7 +1796,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• be made to V. • Had … not V3. • although. • accuse of V-ing. • notice sb V-ing.",
    "questions": [
@@ -1630,7 +1888,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• the first time + has V3. • must be used. • congratulate on. • cheaper and cheaper. • Not until … did.",
    "questions": [

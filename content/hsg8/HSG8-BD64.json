@@ -3,12 +3,270 @@
  "title": "Bộ đề 64 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Noah nói chuyện về việc làm vòng hoa cho lễ hội. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• parade: cuộc diễu hành.\n• drum: trống.\n• harvest festival: lễ hội mùa màng.\n• drummer: người đánh trống.\n• village: làng.",
+   "transcript": "Noah: Your fingers are all yellow, Lucy. What have you been doing?\nLucy: I've been making flower rings for the harvest festival. I've done forty, and I need sixty.\nNoah: Who are they for?\nLucy: For the dancers in the parade. Every girl wears one on her head.\nNoah: Will you dance, too?\nLucy: No, I'm going to play the drum. My grandmother used to do it, and now she's teaching me.\nNoah: I thought only men played the drum in your village.\nLucy: That's what people said fifty years ago. Then the drummer broke his arm one day before the festival, and my grandmother took his place.\nNoah: And what did the village say?\nLucy: They asked her to do it again every year.\nNoah: She sounds like a strong lady. Can I help you with the flowers?\nLucy: Yes, please. But don't use the white ones. The goats like those best.\nNoah: So?\nLucy: So last year they followed the dancers through the whole village.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD64-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many flower rings does Lucy still have to make?",
+     "options": [
+      "Forty",
+      "Sixty",
+      "Ten",
+      "Twenty"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've done forty, and I need sixty”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bốn mươi là số đã làm."
+      },
+      {
+       "index": 1,
+       "why": "Sáu mươi là tổng số cần."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lucy còn phải làm bao nhiêu vòng hoa? – Hai mươi.",
+     "speakEn": "How many flower rings does Lucy still have to make? Twenty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Lucy do at the festival?",
+     "options": [
+      "Dance",
+      "Sell flowers",
+      "Play the drum",
+      "Cook"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm going to play the drum”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Các cô gái khác nhảy."
+      },
+      {
+       "index": 1,
+       "why": "Lucy làm vòng hoa cho người múa, không bán."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lucy sẽ làm gì ở lễ hội? – Đánh trống.",
+     "speakEn": "What will Lucy do at the festival? Play the drum."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did her grandmother play for the first time?",
+     "options": [
+      "The drummer was hurt.",
+      "She won a competition.",
+      "She asked the mayor.",
+      "Nobody liked the drummer."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the drummer broke his arm”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao bà chơi trống lần đầu? – Người đánh trống bị thương.",
+     "speakEn": "Why did her grandmother play for the first time? The drummer was hurt."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the village think of the grandmother?",
+     "options": [
+      "They were angry.",
+      "They liked her playing.",
+      "They didn't notice.",
+      "They wanted a man instead."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They asked her to do it again every year”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Đó là suy nghĩ của người ta trước đó."
+      }
+     ],
+     "translationVi": "Dân làng nghĩ gì về bà? – Họ thích bà chơi.",
+     "speakEn": "What did the village think of the grandmother? They liked her playing."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the problem with white flowers?",
+     "options": [
+      "They are hard to find.",
+      "Goats want to eat them.",
+      "They die quickly.",
+      "They make your fingers yellow."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The goats like those best”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ngón tay vàng là do làm vòng hoa nói chung."
+      }
+     ],
+     "translationVi": "Hoa trắng có vấn đề gì? – Dê thích ăn.",
+     "speakEn": "What is the problem with white flowers? Goats want to eat them."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một cô nhân viên siêu thị đọc thông báo. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• offer: khuyến mãi.\n• half price: nửa giá.\n• stairs: cầu thang.\n• jumper: áo len.\n• information desk: quầy thông tin.",
+   "transcript": "Woman: Good afternoon, and welcome to Green Basket. Here are today's best offers.\nWoman: All our bread is half price after six o'clock. It's fresh from this morning, and we don't want to throw it away.\nWoman: If you like cheese, come to the back of the shop. You can try eight different kinds for free.\nWoman: We have new bags made of old bottles. They cost two pounds, and for every bag we'll plant a tree.\nWoman: The lift is broken at the moment. Please use the stairs next to the flower shop.\nWoman: Now a message for a family with a blue car. Your car is fine, but your dog is driving it. Please go to the car park quickly.\nWoman: We also have a little boy here. He's wearing a green jumper, and he says his name is Batman.\nWoman: If you're Batman's mother or father, please come to the information desk.\nWoman: We close at nine tonight. Thank you for shopping with us.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD64-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After six o'clock the ___ is half price",
+     "accepted": [
+      "bread"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“All our bread is half price”",
+     "translationVi": "Sau sáu giờ bánh mì giảm một nửa.",
+     "speakEn": "After six o'clock the bread is half price"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Customers can try ___ kinds of cheese",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“try eight different kinds for free”",
+     "translationVi": "Khách có thể nếm tám loại pho mát.",
+     "speakEn": "Customers can try eight kinds of cheese"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "For every bag the shop will plant a ___",
+     "accepted": [
+      "tree"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll plant a tree”",
+     "translationVi": "Với mỗi chiếc túi, cửa hàng sẽ trồng một cây.",
+     "speakEn": "For every bag the shop will plant a tree"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ___ is broken today",
+     "accepted": [
+      "lift",
+      "elevator"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The lift is broken at the moment”",
+     "translationVi": "Hôm nay thang máy bị hỏng.",
+     "speakEn": "The lift is broken today"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The little boy is wearing a ___ jumper",
+     "accepted": [
+      "green"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He's wearing a green jumper”",
+     "translationVi": "Cậu bé mặc áo len xanh lá.",
+     "speakEn": "The little boy is wearing a green jumper"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The supermarket closes at ___ tonight",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We close at nine tonight”",
+     "translationVi": "Siêu thị đóng cửa lúc chín giờ tối nay.",
+     "speakEn": "The supermarket closes at nine tonight"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• because + nguyên nhân.\n• half asleep: nửa thức nửa ngủ.\n• shouldn't have V3: lẽ ra không nên.\n• so + adj + that.\n• between … and.\n• anything trong câu hỏi.\n• wake sb up: đại từ đứng giữa.\n• Tính từ đứng trước danh từ.\n• Gợi ý: Why don't you …?.\n• doze off: ngủ gật.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Việc kéo dài trước mốc quá khứ → had been V-ing.\n• be used to V-ing.\n• Điều kiện loại 2.\n• Bị động hiện tại đơn.\n• Ssh! → hiện tại tiếp diễn.",
    "questions": [
@@ -947,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• feel awake: tỉnh táo.\n• sleep → sleepless: mất ngủ.\n• relax → relaxing: thư giãn.\n• healthy → health: sức khỏe.\n• comfort → uncomfortable: không thoải mái.",
    "questions": [
@@ -1035,7 +1293,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành (tiếp diễn).\n• So sánh hơn với than.\n• keep sb awake / up: làm ai thức.\n• Câu gián tiếp lùi thì.\n• twenty + danh từ số nhiều.",
    "questions": [
@@ -1250,7 +1508,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• for + khoảng thời gian.\n• dream of/about.\n• set the alarm for + giờ.\n• stay up late: thức khuya.\n• without: không có.",
    "questions": [
@@ -1326,7 +1584,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Everything: mọi thứ.\n• Remember V-ing.\n• Quá khứ đơn: began.\n• Where his glasses were.\n• Be asleep: đang ngủ.",
    "questions": [
@@ -1491,7 +1749,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• They threw a coin.\n• they took him out to play basketball or to buy doughnuts.\n• had read about the experiment in a newspaper.\n• Randy beat the doctor at pinball.\n• The record book has closed this category.",
    "questions": [
@@ -1656,7 +1914,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• V-ing làm chủ ngữ.\n• not … until.\n• Câu hỏi gián tiếp: lùi thì.\n• It's + thời gian + since + quá khứ đơn.\n• too small = not big enough.",
    "questions": [
@@ -1758,7 +2016,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Điều kiện loại 1; be able to V.\n• afraid of V-ing / to V.\n• How many + danh từ + did + S + V?.\n• so that + can/could.\n• be able to V.",
    "questions": [

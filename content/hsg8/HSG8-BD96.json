@@ -3,12 +3,269 @@
  "title": "Bộ đề 96 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Holly và Adam nói chuyện về chuyến đi trong sương mù. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• fog: sương mù.\n• drive: lái xe.\n• sheep: cừu.\n• horn: còi xe.\n• slow: chậm.",
+   "transcript": "Adam: You're two hours late, Holly! We were worried.\nHolly: I'm sorry. The fog in the mountains was so thick that we couldn't see the road.\nAdam: Wasn't that dangerous?\nHolly: My uncle drove very slowly. I had to walk in front of the car with a lamp!\nAdam: You walked? For how long?\nHolly: For about half an hour. Then I walked into something soft and warm.\nAdam: What was it?\nHolly: A sheep. And behind it there were forty more. They were all sleeping on the road.\nAdam: Ha! What did you do?\nHolly: My uncle used the horn, but they just looked at him. Then an old farmer came with his dog, and in two minutes the road was empty.\nAdam: That's a good dog.\nHolly: The farmer knew the way in the fog, too. So we followed him down to the village, and he gave us hot soup.\nAdam: So you've already eaten? I've kept you some dinner.\nHolly: Is it soup?\nAdam: No. Lamb.\nHolly: Oh. I think I'll just have some bread.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD96-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Holly late?",
+     "options": [
+      "The weather was bad.",
+      "The car broke down.",
+      "She lost her lamp.",
+      "Her uncle got ill."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The fog in the mountains was so thick”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Holly đến muộn? – Thời tiết xấu.",
+     "speakEn": "Why is Holly late? The weather was bad."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Holly do to help her uncle?",
+     "options": [
+      "She drove the car.",
+      "She went in front of the car.",
+      "She pushed the car.",
+      "She phoned a farmer."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I had to walk in front of the car”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chú cô lái xe."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bác nông dân tự đi tới."
+      }
+     ],
+     "translationVi": "Holly giúp chú bằng cách nào? – Cô đi trước xe.",
+     "speakEn": "What did Holly do to help her uncle? She went in front of the car."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What were the sheep doing?",
+     "options": [
+      "They were eating grass.",
+      "They were following a dog.",
+      "They were lying on the road.",
+      "They were running away."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They were all sleeping on the road”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Con chó đến sau, lúc đó cừu đang ngủ."
+      },
+      {
+       "index": 3,
+       "why": "Khi chú bấm còi, chúng chỉ nhìn chứ không chạy."
+      }
+     ],
+     "translationVi": "Đàn cừu đang làm gì? – Nằm trên đường.",
+     "speakEn": "What were the sheep doing? They were lying on the road."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who cleared the road?",
+     "options": [
+      "Holly's uncle",
+      "Adam",
+      "The police",
+      "A farmer's dog"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“in two minutes the road was empty”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chú bấm còi nhưng không ăn thua."
+      },
+      {
+       "index": 1,
+       "why": "Adam đang ở nhà chờ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai dẹp được đường? – Chó của bác nông dân.",
+     "speakEn": "Who cleared the road? A farmer's dog."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Holly want Adam's dinner?",
+     "options": [
+      "It is cold.",
+      "It is soup again.",
+      "She doesn't like bread.",
+      "It is made from sheep meat."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No. Lamb.”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Adam nói không phải súp."
+      },
+      {
+       "index": 2,
+       "why": "Cô lại xin bánh mì."
+      }
+     ],
+     "translationVi": "Vì sao Holly không muốn ăn món của Adam? – Nó là thịt cừu.",
+     "speakEn": "Why doesn't Holly want Adam's dinner? It is made from sheep meat."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Grace gọi điện hỏi về lớp học làm gốm. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• pottery: gốm.\n• clay: đất sét.\n• bowl: bát.\n• oven: lò.\n• fingernail: móng tay.",
+   "transcript": "Man: River Pottery, hello.\nGrace: Hello. I've seen your poster. Is there still a place in the Sunday course?\nMan: Yes, there are two places left. Have you worked with clay before?\nGrace: Only when I was little. I made an elephant, but everybody thought that it was a shoe.\nMan: Then you're in the right place. The course starts on the first of March.\nGrace: And how long is each lesson?\nMan: Ninety minutes, from ten to half past eleven.\nGrace: What are we going to make?\nMan: First a bowl, and then a cup. If you're good, you can make a teapot at the end.\nGrace: How much is the course?\nMan: It's sixty pounds for six Sundays. The clay is included.\nGrace: Can I take my things home on the same day?\nMan: No, they have to dry for a week, and then they go into the oven.\nGrace: What should I bring?\nMan: An old shirt. And please cut your fingernails.\nGrace: All right. And I'll leave my elephant at home.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD96-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of places left: ___",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there are two places left”",
+     "translationVi": "Số chỗ còn lại: hai.",
+     "speakEn": "Number of places left: two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The pottery course starts on the first of ___",
+     "accepted": [
+      "March"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The course starts on the first of March”",
+     "translationVi": "Khóa học gốm bắt đầu ngày mùng một tháng Ba.",
+     "speakEn": "The pottery course starts on the first of March"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each pottery lesson is ___ minutes",
+     "accepted": [
+      "ninety",
+      "90"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Ninety minutes, from ten”",
+     "translationVi": "Mỗi buổi học gốm chín mươi phút.",
+     "speakEn": "Each pottery lesson is ninety minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "First the students will make a ___",
+     "accepted": [
+      "bowl"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“First a bowl, and then a cup”",
+     "translationVi": "Đầu tiên học viên làm một cái bát.",
+     "speakEn": "First the students will make a bowl"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The things have to dry for a ___",
+     "accepted": [
+      "week"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“they have to dry for a week”",
+     "translationVi": "Đồ gốm phải phơi khô một tuần.",
+     "speakEn": "The things have to dry for a week"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Grace should bring an old ___",
+     "accepted": [
+      "shirt"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“An old shirt”",
+     "translationVi": "Grace nên mang một chiếc áo sơ mi cũ.",
+     "speakEn": "Grace should bring an old shirt"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• sense of smell: khứu giác.\n• dare to V: dám.\n• enough + to V.\n• while: trong khi (đối lập).\n• thanks to: nhờ có.\n• for V-ing.\n• used to + V nguyên mẫu.\n• retire: nghỉ hưu.\n• Từ chối lịch sự: no thanks.\n• Bị động hiện tại đơn.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• By the time → quá khứ hoàn thành.\n• afraid of V-ing.\n• Điều kiện loại 2.\n• It is adj to V.",
    "questions": [
@@ -946,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• clever → cleverness: sự thông minh.\n• accurate → accurately: chính xác.\n• explode → explosive: dễ nổ; unexploded: chưa nổ.\n• inhabit → inhabitant: cư dân.\n• fearful → fear: nỗi sợ.",
    "questions": [
@@ -1027,7 +1284,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• so + adj + that.\n• mouse → mice.\n• Chỉ người → who/that.\n• stop V-ing: thôi làm gì.\n• fast thêm -er.",
    "questions": [
@@ -1254,7 +1511,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• interested in.\n• on a farm.\n• Bị động + by.\n• reward for.\n• frightened of.",
    "questions": [
@@ -1328,7 +1585,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• On the floor.\n• So was + S: cũng vậy.\n• So sánh kép: fatter and happier.\n• Quá khứ đơn: found.\n• Look at: nhìn.",
    "questions": [
@@ -1493,7 +1750,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• the machine stops at every old nail and every coin.\n• he scratched the earth above it.\n• far too little to set off a mine.\n• there are still millions of mines in the ground.\n• Children are running across his fields today.",
    "questions": [
@@ -1658,7 +1915,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• not as … as.\n• Bị động với hai tân ngữ.\n• V-ing làm chủ ngữ.\n• will → would.\n• so ↔ because.",
    "questions": [
@@ -1750,7 +2007,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• so far → hiện tại hoàn thành.\n• It takes … to V.\n• Câu điều kiện.\n• Mệnh đề quan hệ với giới từ cuối câu.\n• What + trợ động từ + S + V?.",
    "questions": [

@@ -3,12 +3,271 @@
  "title": "Bộ đề 42 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Sam nói chuyện về buổi diễn tập thoát hiểm ở trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• fire drill: diễn tập thoát hiểm khi có cháy.\n• alarm: chuông báo động.\n• playground: sân trường.\n• line: hàng.\n• headmaster: thầy hiệu trưởng.",
+   "transcript": "Sam: Why was your school standing in the rain this morning, Grace? I saw you from the bus.\nGrace: We had a fire drill. The alarm rang in the middle of our maths test.\nSam: Lucky you! Did you have to stop?\nGrace: Yes, and we'll do it again next week. Everybody was happy except the teacher.\nSam: So what do you do in a fire drill?\nGrace: You leave your bags, walk out in a line and meet in the playground. You mustn't run, and you can't use the lift.\nSam: How long did it take?\nGrace: Four minutes. Last time it was seven, so the headmaster was pleased.\nSam: Did everything go well?\nGrace: Almost. When they counted us, one person was missing.\nSam: Oh no! Who was it?\nGrace: The headmaster himself. He had gone back for his umbrella!\nSam: That's against the rules, isn't it?\nGrace: It is. So now he has to write a poster about fire safety. My class is going to check his spelling.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD42-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Grace doing when the alarm rang?",
+     "options": [
+      "Taking a test",
+      "Playing outside",
+      "Having lunch",
+      "Waiting for a bus"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“in the middle of our maths test”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Sam mới là người ngồi trên xe buýt."
+      }
+     ],
+     "translationVi": "Khi chuông reo Grace đang làm gì? – Làm bài kiểm tra.",
+     "speakEn": "What was Grace doing when the alarm rang? Taking a test."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What must students not do in a fire drill?",
+     "options": [
+      "Walk in a line",
+      "Leave their bags",
+      "Go to the playground",
+      "Run"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You mustn't run”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đi theo hàng là việc phải làm."
+      },
+      {
+       "index": 1,
+       "why": "Để lại cặp là việc phải làm."
+      },
+      {
+       "index": 2,
+       "why": "Sân trường là nơi tập trung."
+      }
+     ],
+     "translationVi": "Học sinh không được làm gì khi diễn tập? – Chạy.",
+     "speakEn": "What must students not do in a fire drill? Run."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why was the headmaster pleased?",
+     "options": [
+      "It stopped raining.",
+      "The students were faster.",
+      "Nobody was missing.",
+      "The test was easy."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Last time it was seven”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lúc diễn tập trời vẫn mưa."
+      },
+      {
+       "index": 2,
+       "why": "Thực ra thiếu một người."
+      },
+      {
+       "index": 3,
+       "why": "Bài kiểm tra bị dừng giữa chừng."
+      }
+     ],
+     "translationVi": "Vì sao thầy hiệu trưởng hài lòng? – Học sinh ra nhanh hơn.",
+     "speakEn": "Why was the headmaster pleased? The students were faster."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the headmaster go back?",
+     "options": [
+      "To look for a student",
+      "To turn off the alarm",
+      "To get his umbrella",
+      "To close the door"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He had gone back for his umbrella”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Người bị thiếu chính là thầy."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao thầy hiệu trưởng quay lại? – Để lấy ô.",
+     "speakEn": "Why did the headmaster go back? To get his umbrella."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the headmaster have to do now?",
+     "options": [
+      "Buy an umbrella",
+      "Write a maths test",
+      "Make a poster",
+      "Give a talk"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he has to write a poster about fire safety”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thầy đã có ô rồi."
+      },
+      {
+       "index": 1,
+       "why": "Bài kiểm tra toán là của lớp Grace."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bây giờ thầy hiệu trưởng phải làm gì? – Làm một tấm áp phích.",
+     "speakEn": "What does the headmaster have to do now? Make a poster."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Luke gọi điện đăng kí chuyến đi dã ngoại cuối tuần. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• camping: cắm trại.\n• sleeping bag: túi ngủ.\n• torch: đèn pin.\n• tent: lều.\n• fishing: câu cá.",
+   "transcript": "Woman: Young Explorers Club, can I help you?\nLuke: Hi. I'd like to go on your camping trip next weekend.\nWoman: Great. There are still four places. How old are you?\nLuke: I'm fourteen.\nWoman: Good. The bus leaves from the town hall on Saturday at seven in the morning.\nLuke: So early! Where are we going?\nWoman: To Pine Lake. You'll sleep in tents, two people in each.\nLuke: What should I bring?\nWoman: A sleeping bag, a torch and some warm clothes. We have the tents and all the food.\nLuke: What are we going to do there?\nWoman: On Saturday we'll go fishing, and on Sunday there's a long walk. In the evening we'll sing around the fire.\nLuke: How much does it cost?\nWoman: Twenty-eight pounds. You can pay on the bus.\nLuke: And what if we don't catch any fish?\nWoman: Then you'll have beans. We always bring a lot of beans.\nLuke: I see. Two people in one tent, and a lot of beans. Could I bring my own tent?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD42-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Places left on the camping trip: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are still four places”",
+     "translationVi": "Số chỗ còn lại của chuyến cắm trại: bốn.",
+     "speakEn": "Places left on the camping trip: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bus leaves from the town ___",
+     "accepted": [
+      "hall"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The bus leaves from the town hall”",
+     "translationVi": "Xe khởi hành từ tòa thị chính.",
+     "speakEn": "The bus leaves from the town hall"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bus leaves on Saturday at ___ a.m.",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on Saturday at seven in the morning”",
+     "translationVi": "Xe khởi hành lúc bảy giờ sáng thứ Bảy.",
+     "speakEn": "The bus leaves on Saturday at seven a.m."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bring warm clothes, a sleeping bag and a ___",
+     "accepted": [
+      "torch"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A sleeping bag, a torch and some warm clothes”",
+     "translationVi": "Mang quần áo ấm, túi ngủ và đèn pin.",
+     "speakEn": "Bring warm clothes, a sleeping bag and a torch"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On Saturday they will go ___",
+     "accepted": [
+      "fishing"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On Saturday we'll go fishing”",
+     "translationVi": "Thứ Bảy họ sẽ đi câu cá.",
+     "speakEn": "On Saturday they will go fishing"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Cost of the camping trip: £___",
+     "accepted": [
+      "twenty-eight",
+      "28",
+      "twenty eight"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Twenty-eight pounds”",
+     "translationVi": "Chi phí chuyến cắm trại: hai mươi tám bảng.",
+     "speakEn": "Cost of the camping trip: £twenty-eight"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• -tion đọc /ʃn/; sau s đọc /tʃən/ (question).\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• that's fine. • destroy. • sense of humour. • the first … to V. • because. • bucket. • practise V-ing. • Sure. • more quickly. • break into pieces.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• by V-ing. • are collected. • haven't finished yet. • while + were V-ing. • suggest V-ing.",
    "questions": [
@@ -947,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• dressing. • unconscious. • emergency. • dangerous. • painless.",
    "questions": [
@@ -1055,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• happily. • since + quá khứ. • kind enough. • made of. • What about V-ing.",
    "questions": [
@@ -1129,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in love with. • in the sun. • next to. • over the cut. • thank for.",
    "questions": [
@@ -1205,7 +1464,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• play music. • more than. • something different. • performs. • send back.",
    "questions": [
@@ -1370,7 +1629,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Sơ cứu người ngất: các bước, điều cấm, phòng tránh.",
    "questions": [
@@ -1535,7 +1794,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• hear from. • Why don't we. • will be taken. • is used to V. • so that.",
    "questions": [
@@ -1657,7 +1916,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• are washed. • It is nice to V. • turn down. • tall enough to V. • instead of V-ing.",
    "questions": [

@@ -3,12 +3,272 @@
  "title": "Bộ đề 3 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Sam nói chuyện về con mèo đi lạc. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• missing: mất tích.\n• poster: tờ thông báo.\n• neighbour: hàng xóm.\n• roof: mái nhà.\n• fat: béo.",
+   "transcript": "Sam: Ruby, is this your cat on the poster? I saw it at the bus stop.\nRuby: Yes, that's Tiger. He's been missing since Friday, and I'm really worried.\nSam: Have you looked in the park?\nRuby: We've looked everywhere. In the park, at the market, even on the roof of the school.\nSam: There's a cat like that at my neighbour's house.\nRuby: Really? Which neighbour?\nSam: Mrs Hart, the old lady at number nine. She told my mum that a hungry cat had come to her door. She gives him fish twice a day.\nRuby: Fish? At home we only give him dry cat food. Now I understand why he hasn't come back!\nSam: Shall we go and see her after school?\nRuby: Let's go now. It's lunch time, and it only takes five minutes.\nSam: All right. But he's much fatter than in this picture.\nRuby: I don't care. But what will Mrs Hart say?\nSam: She'll be happy. He sleeps on her bed and sings all night.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD03-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Sam see the poster?",
+     "options": [
+      "In the park",
+      "At the market",
+      "At the bus stop",
+      "At school"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I saw it at the bus stop”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ruby đã tìm mèo trong công viên."
+      },
+      {
+       "index": 1,
+       "why": "Ruby đã tìm mèo ở chợ."
+      },
+      {
+       "index": 3,
+       "why": "Ruby đã tìm trên mái trường."
+      }
+     ],
+     "translationVi": "Sam thấy tờ thông báo ở đâu? – Ở trạm xe buýt.",
+     "speakEn": "Where did Sam see the poster? At the bus stop."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Tiger disappear?",
+     "options": [
+      "On Monday",
+      "On Saturday",
+      "On Sunday",
+      "On Friday"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's been missing since Friday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tiger mất tích hôm nào? – Hôm thứ Sáu.",
+     "speakEn": "When did Tiger disappear? On Friday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Tiger stay at Mrs Hart's house?",
+     "options": [
+      "The food is better.",
+      "It is nearer the park.",
+      "There are other cats.",
+      "He can't find the way home."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She gives him fish twice a day”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ruby hiểu ra là vì đồ ăn ngon."
+      }
+     ],
+     "translationVi": "Vì sao Tiger ở lại nhà bà Hart? – Đồ ăn ngon hơn.",
+     "speakEn": "Why does Tiger stay at Mrs Hart's house? The food is better."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When are Ruby and Sam going to visit Mrs Hart?",
+     "options": [
+      "After school",
+      "At lunch time",
+      "In the evening",
+      "Tomorrow morning"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's go now. It's lunch time”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sam đề nghị sau giờ học nhưng Ruby muốn đi ngay."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Khi nào Ruby và Sam đến nhà bà Hart? – Giờ nghỉ trưa.",
+     "speakEn": "When are Ruby and Sam going to visit Mrs Hart? At lunch time."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sam say about the cat?",
+     "options": [
+      "He is fatter than before.",
+      "He is very thin.",
+      "He is ill.",
+      "He looks younger."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he's much fatter than in this picture”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ngược lại, mèo béo hơn."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sam nói gì về con mèo? – Nó béo hơn trước.",
+     "speakEn": "What does Sam say about the cat? He is fatter than before."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate gọi điện đến bể bơi để hỏi về lớp học bơi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• beginner: người mới học.\n• goggles: kính bơi.\n• cap: mũ bơi.\n• deep: sâu.\n• pool: bể bơi.",
+   "transcript": "Man: Sunny Side Swimming Pool. How can I help?\nKate: Hello. I'd like to learn to swim. Do you have a class for beginners?\nMan: Yes, we do. It's on Tuesday and Friday afternoons. Mondays and Wednesdays are for the school team.\nKate: How many people are there in a class?\nMan: No more than ten. At the moment there are seven, so you're lucky.\nKate: And how long is each lesson?\nMan: Forty-five minutes.\nKate: How much is the course?\nMan: It's sixty pounds for twelve lessons. You pay on the first day.\nKate: What should I bring?\nMan: A towel and a swimming cap. You can borrow goggles from us.\nKate: Is the water very deep?\nMan: Don't worry. In the small pool it only comes up to your chest. And your teacher, Miss Young, is very patient.\nKate: That's good to know. How long will it take me to learn?\nMan: Most people can swim after six weeks. My wife taught me in one day. She pushed me into a river!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD03-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Beginners' swimming class: Tuesday and ___ afternoons",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on Tuesday and Friday afternoons”",
+     "translationVi": "Lớp bơi cho người mới: chiều thứ Ba và thứ Sáu.",
+     "speakEn": "Beginners' swimming class: Tuesday and Friday afternoons"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Largest number of people in a class: ___",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“No more than ten”",
+     "translationVi": "Số người nhiều nhất một lớp: mười.",
+     "speakEn": "Largest number of people in a class: ten"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Length of each swimming lesson: ___ minutes",
+     "accepted": [
+      "forty-five",
+      "45",
+      "forty five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Forty-five minutes”",
+     "translationVi": "Mỗi buổi học bơi dài bốn mươi lăm phút.",
+     "speakEn": "Length of each swimming lesson: forty-five minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the swimming course: £___",
+     "accepted": [
+      "sixty",
+      "60"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's sixty pounds for twelve lessons”",
+     "translationVi": "Giá khóa học bơi: sáu mươi bảng.",
+     "speakEn": "Price of the swimming course: £sixty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bring a swimming cap and a ___",
+     "accepted": [
+      "towel"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A towel and a swimming cap”",
+     "translationVi": "Mang theo mũ bơi và khăn tắm.",
+     "speakEn": "Bring a swimming cap and a towel"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Most people can swim after ___ weeks",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Most people can swim after six weeks”",
+     "translationVi": "Hầu hết mọi người biết bơi sau sáu tuần.",
+     "speakEn": "Most people can swim after six weeks"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• mind my V-ing. • expect sb to V. • said … would. • was taken. • how to V. • make sure of. • Câu hỏi đuôi trái với vế trước.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• avoid V-ing. • have sth V3. • spend … V-ing. • Not until + đảo ngữ. • make sb V.",
    "questions": [
@@ -946,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• villager. • original. • competitor. • specialist. • separated.",
    "questions": [
@@ -1054,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• If I were you. • It's time we went. • told me not to. • despite + danh từ. • The last time + quá khứ đơn.",
    "questions": [
@@ -1133,7 +1393,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• look for. • on the third floor. • arrive in. • suffer from. • hand in.",
    "questions": [
@@ -1208,7 +1468,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• had put. • next to. • far too. • so. • whose house.",
    "questions": [
@@ -1295,7 +1555,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Ô nhiễm tiếng ồn: tác hại với người, với động vật, và cách giảm.",
    "questions": [
@@ -1460,7 +1720,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• Not until + đảo ngữ. • hate being V3. • be made to V. • The last time … was. • in spite of V-ing.",
    "questions": [
@@ -1568,7 +1828,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• Thank you for. • look forward to V-ing. • should be allowed to. • prefer V-ing to V-ing. • kind of you to V.",
    "questions": [
