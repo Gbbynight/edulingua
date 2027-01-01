@@ -21,6 +21,7 @@ test("mục Kĩ năng nghe song song 4 kĩ năng: dẫn tới luyện 6 bước,
   await expect(section.getByTestId("listening-kind")).toHaveCount(2);
   await expect(section).toContainText("Bộ đề 3");
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+  await expect(section).toContainText("nên thi trước");
   await shot("skill-390");
   await page.setViewportSize({ width: 1280, height: 800 });
   await shot("skill-1280");
@@ -28,7 +29,21 @@ test("mục Kĩ năng nghe song song 4 kĩ năng: dẫn tới luyện 6 bước,
   await section.getByTestId(`listening-skill-${ID}`).getByRole("link").click();
   await expect(page.getByTestId("listening-coach")).toBeVisible();
 
-  // Bộ đề vẫn có phần Nghe như cũ
+  await page.getByRole("link", { name: "Kĩ năng nghe", exact: true }).click();
+  await expect(page).toHaveURL(/hsg\?grade=9&type=NGHE/);
+
+  // Đang thi dở đề: cả hai bài nghe của đề đó khóa, không có liên kết
+  const [lock] = await q<{ id: string }>("insert into exam_attempts (user_id, exam_set_id, deadline_at) select u.id, s.id, now() + interval '1 hour' from users u, exam_sets s where u.email = $1 and s.code = $2 returning id", [ACCOUNTS.student, CODE]);
+  try {
+    await page.goto("/student/hsg?grade=all&type=NGHE");
+    await expect(section.locator('[data-locked="true"]')).toHaveCount(2);
+    await expect(section.locator("li").getByRole("link")).toHaveCount(0);
+    await expect(section).toContainText("Em đang thi dở đề này");
+  } finally {
+    await q("delete from exam_attempts where id = $1", [lock.id]);
+  }
+
+  // Xem và luyện không làm đổi phần Nghe trong Bộ đề
   expect(await content()).toEqual(before);
 
   // Khối chưa có bài nghe: không có nút, mở dạng khác chứ không hiện trang trống

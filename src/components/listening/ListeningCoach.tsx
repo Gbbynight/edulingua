@@ -14,10 +14,10 @@ import { useClipPlayer, type ClipPlayer } from "./useClipPlayer";
 
 const WordPopup = dynamic(() => import("@/components/stories/WordPopup").then((m) => m.WordPopup), { ssr: false });
 const STEPS = ["Nghe thử", "Nghe kèm lời", "Nghe lại", "Chép, nói theo", "Đổi tốc độ", "Nghe cách ngày"] as const;
-type Props = { view: ListeningView; today: string; /** Mở từ lời nhắc nghe lại: vào thẳng bước 6. */ review: boolean; next: { href: string; topic: string } | null };
+type Props = { listHref: string; view: ListeningView; today: string; /** Mở từ lời nhắc nghe lại: vào thẳng bước 6. */ review: boolean; next: { href: string; topic: string } | null };
 
 /** Buổi luyện một bài nghe qua 6 bước. Chỉ bước 1 và lần nghe lại được máy chủ chấm; các bước khác để luyện. */
-export function ListeningCoach({ view, today, review, next }: Props) {
+export function ListeningCoach({ view, today, review, next, listHref }: Props) {
   const player = useClipPlayer(view.audioUrl);
   const [clips, setClips] = useState(view.clips);
   const [schedule, setSchedule] = useState(view.schedule);
@@ -69,10 +69,10 @@ export function ListeningCoach({ view, today, review, next }: Props) {
               <p>Hôm nay đến hạn nghe lại. Em nghe và trả lời lại từ đầu, không mở lời bài nghe.</p>
               <ListeningTest key={round} view={view} player={player} onChecked={checked}
                 summary={(c) => <>{!isPass(c) && <p>Em xem lại lời bài nghe ở bước 2, rồi chép lại vài câu ở bước 4 nhé.</p>}{nextLine}</>}
-                actions={(c) => <>{!isPass(c) && <button type="button" className="btn-quest" onClick={() => go(1)}>Xem lại lời bài nghe</button>}<Link href="/student/listening" className={isPass(c) ? "btn-quest" : "btn-ghost"}>Về danh sách bài nghe</Link></>} />
+                actions={(c) => <>{!isPass(c) && <button type="button" className="btn-quest" onClick={() => go(1)}>Xem lại lời bài nghe</button>}<Link href={listHref} className={isPass(c) ? "btn-quest" : "btn-ghost"}>Về danh sách bài nghe</Link></>} />
             </div>
           ) : (
-            <Later due={Boolean(schedule?.due)} view={view} player={player} line={nextLine} next={next} />
+            <Later listHref={listHref} due={Boolean(schedule?.due)} view={view} player={player} line={nextLine} next={next} />
           )
         )}
       </div>
@@ -314,7 +314,7 @@ function Speeds({ player, onDone }: { player: ClipPlayer; onDone: () => void }) 
 }
 
 /* ---------- Bước 6 khi chưa đến hạn ---------- */
-function Later({ due, view, player, line, next }: { due: boolean; view: ListeningView; player: ClipPlayer; line: React.ReactNode; next: Props["next"] }) {
+function Later({ due, view, player, line, next, listHref }: { listHref: string; due: boolean; view: ListeningView; player: ClipPlayer; line: React.ReactNode; next: Props["next"] }) {
   return (
     <div className="flex flex-col gap-4">
       <div className="card flex flex-col gap-3 p-4 sm:p-5" data-testid="listening-later">
@@ -328,7 +328,7 @@ function Later({ due, view, player, line, next }: { due: boolean; view: Listenin
       </div>
       <div className="flex flex-wrap gap-3">
         {next && <Link href={next.href} prefetch={false} className="btn-quest"><Headphones className="h-5 w-5" aria-hidden /> Bài tiếp theo</Link>}
-        <Link href="/student/listening" className="btn-ghost min-h-12">Danh sách bài nghe</Link>
+        <Link href={listHref} className="btn-ghost min-h-12">Danh sách bài nghe</Link>
       </div>
     </div>
   );

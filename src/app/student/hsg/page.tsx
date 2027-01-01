@@ -31,7 +31,10 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   const [all, allLessons, listeningCounts, mistakes, recent, review] = await Promise.all([listExamSetsForStudent(db, user.id), listSkillLessons(db, user.id), countListening(db, user.id), listMistakes(db, user.id), listRecentAttempts(db, user.id, 5), reviewSummaryForRequest(db, user.id)]);
   const entrance = Number(sp.grade) === ENTRANCE_GRADE;
   const gradeParam = sp.grade === "all" ? null : Number(sp.grade ?? user.grade ?? 0) || null;
-  const listeningCount = gradeParam ? (listeningCounts.get(gradeParam) ?? 0) : [...listeningCounts.values()].reduce((a, b) => a + b, 0);
+  // Kĩ năng nghe: dẫn tới bài luyện 6 bước; bài nghe trong Bộ đề giữ nguyên. Đang xem mục này thì đếm theo đúng danh sách
+  // (danh sách bỏ bài có lời lệch file mốc), các mục khác đếm nhanh, không tải lời bài nghe.
+  const listening = sp.type === "NGHE" ? (await listListening(db, user.id)).filter((l) => !gradeParam || l.grade === gradeParam) : null;
+  const listeningCount = listening ? listening.length : gradeParam ? (listeningCounts.get(gradeParam) ?? 0) : [...listeningCounts.values()].reduce((a, b) => a + b, 0);
   // Khối chưa có bài nghe: ẩn mục Kĩ năng nghe; đổi sang khối đó thì mở dạng bài phù hợp, không hiện trang trống
   const chosen: ExamCategory | null = isExamCategory(sp.type) && (sp.type !== "NGHE" || listeningCount > 0) ? sp.type : null;
   const inGrade = all.filter((e) => !gradeParam || e.grade === gradeParam);
@@ -39,11 +42,10 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
   // 4 mục kĩ năng: bài lấy từ các Bộ đề (+ đề riêng của dạng đó nếu có)
   const lessonsInGrade = allLessons.filter((l) => !gradeParam || l.grade === gradeParam);
   const lessons = lessonsInGrade.filter((l) => l.category === type);
-  // Kĩ năng nghe: dẫn tới bài luyện 6 bước; bài nghe trong Bộ đề giữ nguyên
-  const listening = type === "NGHE" ? (await listListening(db, user.id)).filter((l) => !gradeParam || l.grade === gradeParam) : [];
+  const listeningItems = type === "NGHE" ? (listening ?? []) : [];
   const countOf = (c: ExamCategory) => (c === "NGHE" ? listeningCount : 0) + inGrade.filter((e) => e.category === c).length + lessonsInGrade.filter((l) => l.category === c).length;
   // Luôn xem một dạng bài; đề làm được đứng trước, Bộ đề theo số thứ tự.
-  const sections = [{ c: type, items: inGrade.filter((e) => e.category === type).sort(compareSets) }].filter((x) => x.items.length > 0 || lessons.length > 0 || listening.length > 0);
+  const sections = [{ c: type, items: inGrade.filter((e) => e.category === type).sort(compareSets) }].filter((x) => x.items.length > 0 || lessons.length > 0 || listeningItems.length > 0);
   const q = (o: Record<string, string | number | null>) => {
     const p = new URLSearchParams();
     // Chỉ giữ dạng bài học sinh đã tự chọn; đổi khối khi chưa chọn thì khối mới tự mở dạng phù hợp.
@@ -162,7 +164,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
               <section key={c} aria-labelledby={`type-${c}`} className="flex flex-col gap-3" data-testid={`type-section-${c}`}>
                 <h2 id={`type-${c}`} className={`flex items-center gap-2 font-headline text-xl font-extrabold ${CATEGORY_STYLE[c].heading}`}>
                   <span className={`h-6 w-1.5 rounded-full ${CATEGORY_STYLE[c].dot}`} aria-hidden />
-                  <span aria-hidden>{CATEGORY_STYLE[c].icon}</span> {EXAM_CATEGORIES[c]} <span className="text-sm font-semibold text-ink-muted">· {[lessons.length + listening.length > 0 && `${lessons.length + listening.length} bài`, items.length > 0 && `${items.length} ${c === "BO_DE" ? "bộ" : "đề riêng"}`].filter(Boolean).join(" · ")}</span>
+                  <span aria-hidden>{CATEGORY_STYLE[c].icon}</span> {EXAM_CATEGORIES[c]} <span className="text-sm font-semibold text-ink-muted">· {[lessons.length + listeningItems.length > 0 && `${lessons.length + listeningItems.length} bài`, items.length > 0 && `${items.length} ${c === "BO_DE" ? "bộ" : "đề riêng"}`].filter(Boolean).join(" · ")}</span>
                 </h2>
                 {c === "KIEN_THUC" && gradeParam !== null && GRAMMAR_GRADES.includes(gradeParam) && (
                   <Link href={`/student/grammar?grade=${gradeParam}`} className="flex min-h-14 items-center justify-between gap-3 rounded-3xl bg-white p-4 shadow-sm hover:bg-[#FBFCF9]" data-testid="grammar-link">
@@ -176,7 +178,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                     <ArrowRight className="h-5 w-5 shrink-0 text-thocam" aria-hidden />
                   </Link>
                 )}
-                {listening.length > 0 && <ListeningSkillList items={listening} showGrade={!gradeParam} today={localDate()} />}
+                {listeningItems.length > 0 && <ListeningSkillList items={listeningItems} showGrade={!gradeParam} today={localDate()} />}
                 {lessons.length > 0 && <SkillLessonList lessons={lessons} showGrade={!gradeParam} />}
                 {c !== "BO_DE" && lessons.length > 0 && items.some((e) => e.takeable) && <h3 className="mt-2 font-headline text-lg font-semibold">Làm cả đề, có tính giờ và chấm điểm</h3>}
                 {items.length > 0 && <ul className="grid grid-cols-1 gap-4 md:grid-cols-2">

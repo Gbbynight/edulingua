@@ -15,10 +15,15 @@ export function ListeningSkillList({ items, showGrade, today }: { items: Listeni
         {due > 0 && <Link href="/student/listening" className="btn-ghost" data-testid="listening-skill-due"><CalendarClock className="h-4 w-4 text-accent-orange" aria-hidden /> Hôm nay nghe lại {due} bài</Link>}
         <Link href="/student/listening/cach-hoc" className="btn-ghost"><Lightbulb className="h-4 w-4 text-accent-orange" aria-hidden /> Cách luyện nghe</Link>
       </div>
-      {kinds.map((kind) => {
+      {kinds.length > 1 && (
+        <nav className="flex flex-wrap gap-2" aria-label="Chọn dạng bài nghe">
+          {kinds.map((kind, i) => <a key={kind} href={`#nghe-${i + 1}`} className="btn-ghost">{kind} ({items.filter((l) => l.kind === kind).length})</a>)}
+        </nav>
+      )}
+      {kinds.map((kind, i) => {
         const list = items.filter((l) => l.kind === kind);
         return (
-          <div key={kind} className={`rounded-3xl border-l-[6px] bg-white p-4 shadow-sm sm:p-5 ${CATEGORY_STYLE.NGHE.bar}`} data-testid="listening-kind">
+          <div key={kind} id={`nghe-${i + 1}`} className={`scroll-mt-24 rounded-3xl border-l-[6px] bg-white p-4 shadow-sm sm:p-5 ${CATEGORY_STYLE.NGHE.bar}`} data-testid="listening-kind">
             <h3 className="font-headline text-lg font-semibold">{kind} <span className="text-sm font-semibold text-ink-muted tabular">· {list.length} bài</span></h3>
             <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
               {list.map((l) => {
@@ -36,7 +41,7 @@ export function ListeningSkillList({ items, showGrade, today }: { items: Listeni
                 const cls = "flex h-full min-h-14 items-center justify-between gap-2 rounded-2xl border-2 px-3 py-2";
                 return (
                   <li key={l.id} data-testid={`listening-skill-${l.id}`}>
-                    {l.locked ? <div className={`${cls} border-amber-200 bg-amber-50`} data-locked="true">{body}</div> : <Link href={`/student/listening/${l.id}`} prefetch={false} className={`${cls} border-slate-200 bg-white hover:border-aurora-blue`}>{body}</Link>}
+                    {l.locked ? <div className={`${cls} border-amber-200 bg-amber-50`} data-locked="true">{body}</div> : <Link href={`/student/listening/${l.id}?from=hsg`} prefetch={false} className={`${cls} border-slate-200 bg-white hover:border-aurora-blue`}>{body}</Link>}
                   </li>
                 );
               })}
