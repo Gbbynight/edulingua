@@ -3,12 +3,270 @@
  "title": "Bộ đề 4 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Ben nói chuyện về khu vườn trên mái trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• roof: mái nhà.\n• soil: đất trồng.\n• cucumber: dưa chuột.\n• water: tưới nước.\n• caretaker: bác bảo vệ.",
+   "transcript": "Ben: Grace, your hands are black! What have you been doing?\nGrace: I've been up on the school roof. Our science club is making a garden there.\nBen: On the roof? Why don't you use the school yard?\nGrace: The teachers need it for their cars. And the roof gets more sun.\nBen: What are you growing? Flowers?\nGrace: We wanted to, but the cook asked us for vegetables. So we've planted tomatoes and cucumbers.\nBen: How did you get all the soil up there? There's no lift.\nGrace: That was the hardest part. We carried it up in our school bags. It took us three afternoons.\nBen: I hope you cleaned your bag!\nGrace: Not very well. My maths book still smells of the garden.\nBen: And who waters the plants in the summer holidays?\nGrace: Mr Dean, the caretaker, will do that. He lives next door, and he loves tomatoes.\nBen: Then I hope he leaves some for the cook.\nGrace: We've thought of that. We've planted ten extra ones just for him.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD04-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why isn't the garden in the school yard?",
+     "options": [
+      "Students play there.",
+      "It is too sunny.",
+      "It is too small.",
+      "Teachers park there."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The teachers need it for their cars”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Chính mái nhà mới nhiều nắng hơn."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao vườn không ở sân trường? – Giáo viên để xe ở đó.",
+     "speakEn": "Why isn't the garden in the school yard? Teachers park there."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who asked the club to grow vegetables?",
+     "options": [
+      "The cook",
+      "The caretaker",
+      "The science teacher",
+      "Ben"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the cook asked us for vegetables”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bác bảo vệ chỉ tưới cây."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ben chỉ hỏi chuyện."
+      }
+     ],
+     "translationVi": "Ai đề nghị câu lạc bộ trồng rau? – Cô đầu bếp.",
+     "speakEn": "Who asked the club to grow vegetables? The cook."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did they get the soil to the roof?",
+     "options": [
+      "In a lift",
+      "In their school bags",
+      "In plastic boxes",
+      "By car"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We carried it up in our school bags”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ở đó không có thang máy."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Xe hơi là của giáo viên."
+      }
+     ],
+     "translationVi": "Họ đưa đất lên mái bằng cách nào? – Bằng cặp sách.",
+     "speakEn": "How did they get the soil to the roof? In their school bags."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with Grace's maths book?",
+     "options": [
+      "It is wet.",
+      "It is lost.",
+      "It has a strange smell.",
+      "Some pages are missing."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My maths book still smells of the garden”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Quyển sách toán của Grace bị sao? – Nó có mùi lạ.",
+     "speakEn": "What is wrong with Grace's maths book? It has a strange smell."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Grace say about Mr Dean?",
+     "options": [
+      "He will look after the plants in summer.",
+      "He doesn't like vegetables.",
+      "He lives far from the school.",
+      "He helped to carry the soil."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mr Dean, the caretaker, will do that”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ông rất thích cà chua."
+      },
+      {
+       "index": 2,
+       "why": "Ông ở ngay bên cạnh."
+      },
+      {
+       "index": 3,
+       "why": "Các bạn tự mang đất lên."
+      }
+     ],
+     "translationVi": "Grace nói gì về ông Dean? – Ông sẽ chăm cây vào mùa hè.",
+     "speakEn": "What does Grace say about Mr Dean? He will look after the plants in summer."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một hướng dẫn viên giới thiệu với khách thăm làng nghề dệt. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• machine: máy, khung dệt.\n• silk: lụa.\n• thread: sợi chỉ.\n• scarf: khăn quàng.\n• temple: ngôi đền.",
+   "transcript": "Guide: Welcome to Lotus Village. My name is Peter, and I'll be your guide this morning.\nGuide: People have been making silk here for four hundred years. At that time almost every family had its own machine.\nGuide: Today there are only thirty families who still do this work.\nGuide: First we'll visit the house of Mrs Lan. She is eighty years old, and she still works every day.\nGuide: She'll show you how to get the thread and how to colour it. The blue comes from leaves, and the yellow comes from flowers.\nGuide: It takes her about five days to make one scarf. So when you see the price, please don't be surprised.\nGuide: You may take photos in her house, but please don't touch the machine.\nGuide: After that we'll have tea in the garden, and then you'll have an hour to go to the shop.\nGuide: Our bus will be waiting next to the temple, not at the gate. Please be there before twelve.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD04-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People have been making silk in Lotus Village for ___ hundred years",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“for four hundred years”",
+     "translationVi": "Người dân làm lụa ở làng Sen đã bốn trăm năm.",
+     "speakEn": "People have been making silk in Lotus Village for four hundred years"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Families who still make silk today: ___",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there are only thirty families”",
+     "translationVi": "Số gia đình nay còn làm lụa: ba mươi.",
+     "speakEn": "Families who still make silk today: thirty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The blue colour comes from ___",
+     "accepted": [
+      "leaves"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The blue comes from leaves”",
+     "translationVi": "Màu xanh lam lấy từ lá cây.",
+     "speakEn": "The blue colour comes from leaves"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Lan makes one scarf in about ___ days",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It takes her about five days”",
+     "translationVi": "Bà Lan làm một chiếc khăn mất khoảng năm ngày.",
+     "speakEn": "Mrs Lan makes one scarf in about five days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors must not touch the ___",
+     "accepted": [
+      "machine"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please don't touch the machine”",
+     "translationVi": "Khách không được chạm vào khung máy.",
+     "speakEn": "Visitors must not touch the machine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bus will wait next to the ___",
+     "accepted": [
+      "temple"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“next to the temple”",
+     "translationVi": "Xe buýt sẽ đợi cạnh ngôi đền.",
+     "speakEn": "The bus will wait next to the temple"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• make up one's mind. • everyone … they. • spend V-ing. • It's … since + quá khứ đơn. • the taller of the two. • now and then. • would rather S + quá khứ.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• has been … for. • as if + were. • be made to V. • remember to V. • V3 rút gọn mệnh đề.",
    "questions": [
@@ -949,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• different. • pronunciation. • performer. • successfully. • flight.",
    "questions": [
@@ -1057,7 +1315,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• look + tính từ. • enough + N. • between hai vật. • the best. • be used to V.",
    "questions": [
@@ -1130,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• bored with. • for the better. • at + giờ. • at the top of. • pass down.",
    "questions": [
@@ -1207,7 +1465,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• get tired. • bring back. • every + N số ít. • instead of. • never … anyone.",
    "questions": [
@@ -1294,7 +1552,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bức thư kể chuyện du học: đọc theo từng đoạn, mỗi đoạn một chủ đề.",
    "questions": [
@@ -1459,7 +1717,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• the biggest … ever. • have sth V3. • Unless. • so … that … it. • be thought to have been V3.",
    "questions": [
@@ -1561,7 +1819,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• not only … but also. • look for. • in two weeks' time. • big enough to V. • seven days a week.",
    "questions": [

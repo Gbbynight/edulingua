@@ -3,12 +3,272 @@
  "title": "Bộ đề 89 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Chloe và Oscar nói chuyện về một cái cây cổ thụ sắp bị chặt. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• rare: hiếm.\n• cut down: chặt.\n• car park: bãi đỗ xe.\n• law: luật.\n• hug: ôm.",
+   "transcript": "Oscar: Why are all those people standing around the old tree, Chloe?\nChloe: The town wants to cut it down and build a car park. We're trying to stop them.\nOscar: But that tree has always been there!\nChloe: For three hundred years. My grandparents met under it. So did half of the town.\nOscar: And what are you doing to save it?\nChloe: We hold hands around it every day after school. It takes nine people to hug it.\nOscar: Does that help?\nChloe: The newspaper wrote about us, and yesterday a scientist came. She found a very rare owl at the top.\nOscar: Is that important?\nChloe: Very! By law nobody can touch a tree with an owl like that in it.\nOscar: So the tree is safe?\nChloe: Yes, they told us an hour ago. The car park will be behind the station.\nOscar: Then why are you still standing here?\nChloe: It's a party now. Come on, there's a place between me and the mayor!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD89-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the town want to cut down the tree?",
+     "options": [
+      "To make a place for cars",
+      "Because it was ill",
+      "Because it was dangerous",
+      "To build a school"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“build a car park”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao thị trấn muốn chặt cây? – Để làm chỗ đỗ xe.",
+     "speakEn": "Why did the town want to cut down the tree? To make a place for cars."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How old is the tree?",
+     "options": [
+      "90 years",
+      "300 years",
+      "100 years",
+      "900 years"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“For three hundred years”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chín là số người ôm quanh cây."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Cái cây bao nhiêu tuổi? – Ba trăm năm.",
+     "speakEn": "How old is the tree? 300 years."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Chloe's grandparents do under the tree?",
+     "options": [
+      "They planted flowers.",
+      "They found an owl.",
+      "They met there.",
+      "They had a party."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My grandparents met under it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Nhà khoa học mới tìm ra con cú."
+      },
+      {
+       "index": 3,
+       "why": "Bữa tiệc là bây giờ."
+      }
+     ],
+     "translationVi": "Ông bà Chloe đã làm gì dưới gốc cây? – Họ gặp nhau ở đó.",
+     "speakEn": "What did Chloe's grandparents do under the tree? They met there."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What saved the tree?",
+     "options": [
+      "The newspaper",
+      "The mayor",
+      "Some money",
+      "A bird"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“By law nobody can touch a tree”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Báo chỉ viết bài về nhóm."
+      },
+      {
+       "index": 1,
+       "why": "Thị trưởng chỉ đến dự tiệc."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Điều gì đã cứu cái cây? – Một con chim.",
+     "speakEn": "What saved the tree? A bird."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What are the people doing now?",
+     "options": [
+      "They are still waiting for news.",
+      "They are building a car park.",
+      "They are having a party.",
+      "They are climbing the tree."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's a party now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ đã có tin từ một tiếng trước."
+      },
+      {
+       "index": 1,
+       "why": "Bãi xe sẽ làm sau nhà ga."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bây giờ mọi người đang làm gì? – Ăn mừng.",
+     "speakEn": "What are the people doing now? They are having a party."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate hỏi mua giày đi bộ ở cửa hàng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• boots: giày cao cổ, ủng.\n• size: cỡ.\n• sock: tất.\n• waterproof: chống thấm nước.\n• thick: dày.",
+   "transcript": "Clerk: Hello. Can I help you?\nKate: Yes, please. I need some good boots. I'm going to walk in the mountains for a week.\nClerk: How nice! Where are you going?\nKate: To Switzerland, with my aunt.\nClerk: Then you need something warm and waterproof. What size are you?\nKate: I'm usually thirty-seven.\nClerk: For boots, take one size bigger, because you'll wear thick socks. Here are some in thirty-eight.\nKate: They're nice, but have you got them in another colour?\nClerk: We've got black, grey and purple.\nKate: Purple, please! How much are they?\nClerk: They were seventy pounds, but this week they're only forty-nine.\nKate: Great! I'll take them.\nClerk: Good choice. Wear them at home for a few days first. Then they won't hurt your feet.\nKate: All right. I'll wear them in bed!\nClerk: Just on the stairs is enough. And would you like some socks? They're two for the price of one.\nKate: Yes, please. That's lucky. I have two feet.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD89-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate is going to ___ with her aunt",
+     "accepted": [
+      "Switzerland"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“To Switzerland, with my aunt”",
+     "translationVi": "Kate sẽ đi Thụy Sĩ với dì.",
+     "speakEn": "Kate is going to Switzerland with her aunt"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Size of the boots: ___",
+     "accepted": [
+      "thirty-eight",
+      "38",
+      "thirty eight"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Here are some in thirty-eight”",
+     "translationVi": "Cỡ giày: ba mươi tám.",
+     "speakEn": "Size of the boots: thirty-eight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the boots: ___",
+     "accepted": [
+      "purple"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Purple, please”",
+     "translationVi": "Màu giày: tím.",
+     "speakEn": "Colour of the boots: purple"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the boots this week: £___",
+     "accepted": [
+      "forty-nine",
+      "49",
+      "forty nine"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“this week they're only forty-nine”",
+     "translationVi": "Giá giày tuần này: bốn mươi chín bảng.",
+     "speakEn": "Price of the boots this week: £forty-nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "First wear the boots at ___ for a few days",
+     "accepted": [
+      "home"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Wear them at home for a few days first”",
+     "translationVi": "Trước tiên đi giày ở nhà vài ngày.",
+     "speakEn": "First wear the boots at home for a few days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate also buys some ___",
+     "accepted": [
+      "socks",
+      "sock"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“And would you like some socks”",
+     "translationVi": "Kate mua thêm tất.",
+     "speakEn": "Kate also buys some socks"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• learn to V.\n• no matter how + adj: dù … đến đâu.\n• Điều kiện loại 2.\n• even when: kể cả khi.\n• Bị động + by.\n• come back: quay lại.\n• hold ở bị động: được tổ chức.\n• raise money: gây quỹ.\n• Động viên: Come on!.\n• who làm chủ ngữ.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• By + mốc quá khứ → quá khứ hoàn thành.\n• Bị động.\n• would rather V than V.\n• at the moment → hiện tại tiếp diễn.\n• Điều kiện loại 3.",
    "questions": [
@@ -951,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• brave → bravery: lòng dũng cảm.\n• curable → cure: cách chữa khỏi.\n• compete → competitive: hiếu thắng, thích cạnh tranh.\n• Bổ nghĩa cho gave → generously: hào phóng.\n• begin → beginning: phần đầu.",
    "questions": [
@@ -1038,7 +1298,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Hòa hợp thì quá khứ.\n• thousands of people → were.\n• instead of + danh từ.\n• The more …, the more ….\n• ask for help.",
    "questions": [
@@ -1252,7 +1512,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• on + ngày cụ thể.\n• depend on: phụ thuộc vào.\n• with + N: với.\n• in tears: khóc.\n• dip in: nhúng vào.",
    "questions": [
@@ -1327,7 +1587,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Everything: mọi thứ.\n• Quá khứ đơn: was.\n• Quá khứ hoàn thành: had gone past.\n• Say to sb.\n• Chỉ người, làm chủ ngữ.",
    "questions": [
@@ -1492,7 +1752,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• ask every Canadian for one dollar to help scientists fight cancer.\n• At first hardly anyone knew about him.\n• The cancer had come back.\n• a month before his twenty-third birthday.\n• one for every person in the country.",
    "questions": [
@@ -1657,7 +1917,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• although = but.\n• won't → wouldn't.\n• Bị động hiện tại hoàn thành.\n• so … that … not = too … to.\n• No … faster than = the fastest.",
    "questions": [
@@ -1755,7 +2015,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• decide to V; in order to V.\n• Lùi thì sau believed.\n• when + quá khứ đơn; quá khứ tiếp diễn.\n• Điều kiện loại 3.\n• How much + danh từ + did + S + V?.",
    "questions": [

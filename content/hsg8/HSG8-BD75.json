@@ -3,12 +3,270 @@
  "title": "Bộ đề 75 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Molly và Jake nói chuyện về kì nghỉ trời mưa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tent: lều.\n• couple: cặp vợ chồng.\n• camper van: xe cắm trại.\n• card game: trò chơi bài.\n• loser: người thua.",
+   "transcript": "Jake: You've got no suntan at all, Molly. Weren't you at the seaside?\nMolly: We were, for ten days. And it rained for nine of them.\nJake: Oh no! Were you in a hotel?\nMolly: In a tent. On the second night I woke up, and my shoes were swimming past my bed.\nJake: Did you go home?\nMolly: My mother wanted to. But an old couple next to us invited us into their camper van.\nJake: That was nice of them.\nMolly: They taught us card games from all over the world. We played every evening, and the loser had to cook.\nJake: Who cooked the most?\nMolly: My father. He's a terrible player, but now he can make five different soups.\nJake: So it wasn't such a bad holiday.\nMolly: It was one of the best. On the last day the sun came out, and we all ran into the sea.\nJake: At last!\nMolly: Yes. And then somebody stole my dry clothes.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD75-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many days did it rain?",
+     "options": [
+      "Ten",
+      "One",
+      "Five",
+      "Nine"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it rained for nine of them”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mười là số ngày của cả kì nghỉ."
+      },
+      {
+       "index": 1,
+       "why": "Trời chỉ nắng đúng một ngày, ngày cuối."
+      },
+      {
+       "index": 2,
+       "why": "Năm là số món súp bố biết nấu."
+      }
+     ],
+     "translationVi": "Trời mưa mấy ngày? – Chín ngày.",
+     "speakEn": "How many days did it rain? Nine."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened on the second night?",
+     "options": [
+      "Water came into the tent.",
+      "Somebody stole Molly's shoes.",
+      "The wind took the tent away.",
+      "They moved to a hotel."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my shoes were swimming past my bed”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Quần áo mới là thứ bị lấy, vào ngày cuối."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Jake chỉ hỏi về khách sạn, gia đình Molly ở lều."
+      }
+     ],
+     "translationVi": "Đêm thứ hai có chuyện gì? – Nước tràn vào lều.",
+     "speakEn": "What happened on the second night? Water came into the tent."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who helped the family?",
+     "options": [
+      "The hotel manager",
+      "An old couple",
+      "Molly's grandparents",
+      "The police"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“an old couple next to us”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai giúp gia đình Molly? – Một cặp vợ chồng già ở bên cạnh.",
+     "speakEn": "Who helped the family? An old couple."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the loser of the game have to do?",
+     "options": [
+      "Wash the dishes",
+      "Sing a song",
+      "Cook",
+      "Go shopping"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the loser had to cook”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Người thua phải làm gì? – Nấu ăn.",
+     "speakEn": "What did the loser of the game have to do? Cook."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Molly feel about the holiday?",
+     "options": [
+      "She enjoyed it.",
+      "It was boring.",
+      "It was too long.",
+      "She wants her money back."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was one of the best”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Molly cảm thấy thế nào về kì nghỉ? – Cô thích.",
+     "speakEn": "How does Molly feel about the holiday? She enjoyed it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ben gọi điện hỏi về buổi chụp ảnh lớp. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• jacket: áo khoác.\n• class photo: ảnh lớp.\n• stairs: bậc thang.\n• trick: mẹo.\n• noise: tiếng ồn.",
+   "transcript": "Woman: Miller Photo Studio, good morning.\nBen: Good morning. I'm calling from Park School. We need somebody to take our class photo.\nWoman: Sure. How many students are there?\nBen: Thirty-three, and two teachers.\nWoman: When would you like me to come?\nBen: On Tuesday, please. We have sport in the morning, so after lunch is better.\nWoman: Is half past one all right?\nBen: That's perfect. We'd like to stand in front of the library. There are some nice old stairs.\nWoman: Good idea. Then I can see everybody. What are you going to wear?\nBen: Our blue jackets. Is that okay?\nWoman: Lovely. Each photo costs three pounds. You'll get them after a week.\nBen: Great. There's just one problem. One of my friends always closes his eyes.\nWoman: I know a trick for that. I have a toy chicken, and it makes a terrible noise. Nobody can sleep then.\nBen: And what if everybody laughs?\nWoman: Then it's going to be a good photo.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD75-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of students in Ben's class: ___",
+     "accepted": [
+      "thirty-three",
+      "33",
+      "thirty three"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Thirty-three, and two teachers”",
+     "translationVi": "Số học sinh lớp Ben: ba mươi ba.",
+     "speakEn": "Number of students in Ben's class: thirty-three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the class photo: ___",
+     "accepted": [
+      "Tuesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On Tuesday, please”",
+     "translationVi": "Ngày chụp ảnh lớp: thứ Ba.",
+     "speakEn": "Day of the class photo: Tuesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The woman will come at half past ___",
+     "accepted": [
+      "one",
+      "1"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Is half past one all right”",
+     "translationVi": "Cô sẽ đến lúc một giờ rưỡi.",
+     "speakEn": "The woman will come at half past one"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Place: in front of the ___",
+     "accepted": [
+      "library"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“in front of the library”",
+     "translationVi": "Địa điểm: trước thư viện.",
+     "speakEn": "Place: in front of the library"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the jackets: ___",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our blue jackets”",
+     "translationVi": "Màu áo khoác: xanh dương.",
+     "speakEn": "Colour of the jackets: blue"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "To keep everybody's eyes open, she has a toy ___",
+     "accepted": [
+      "chicken"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I have a toy chicken”",
+     "translationVi": "Để không ai nhắm mắt, cô có một con gà đồ chơi.",
+     "speakEn": "To keep everybody's eyes open, she has a toy chicken"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• have to: phải.\n• so + kết quả.\n• make sth V.\n• open to: mở cho.\n• when + quá khứ đơn → quá khứ tiếp diễn; look at.\n• too + adj + for sb + to V.\n• who + động từ số nhiều theo drivers.\n• Điều kiện loại 1: may + V.\n• Đáp lại lời nhắc.\n• since → hiện tại hoàn thành.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• avoid V-ing.\n• Điều kiện loại 3.\n• would rather + S + quá khứ đơn.\n• these days, thay đổi dần → hiện tại tiếp diễn.",
    "questions": [
@@ -947,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• safe → safety: sự an toàn.\n• introduce → introduction: việc đưa vào sử dụng.\n• darkness → dark: tối.\n• cycle → cyclist: người đi xe đạp.\n• danger → dangerous: nguy hiểm.",
    "questions": [
@@ -1034,7 +1292,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• be taught (how) to V.\n• because of + cụm danh từ.\n• It's the first time + hiện tại hoàn thành.\n• twice as + nguyên cấp + as.\n• ask to V: xin được làm gì; ask sb for sth; ask sb to V.",
    "questions": [
@@ -1349,7 +1607,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• walk across: đi qua.\n• in front of.\n• at + tốc độ.\n• slow down: chậm lại.\n• run into: đâm vào.",
    "questions": [
@@ -1426,7 +1684,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Know sth by heart: thuộc lòng.\n• Neither did + S: cũng không.\n• Sew onto: khâu lên.\n• Without a word: không nói lời nào.\n• Out of his way: tránh đường.",
    "questions": [
@@ -1503,7 +1761,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• he used the shiny tram lines to find his way.\n• They were the eyes of a cat.\n• wiped the glass clean.\n• all street lights had to be turned off.\n• he hardly changed his life.",
    "questions": [
@@ -1668,7 +1926,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động với must.\n• Điều kiện loại 3.\n• Lùi thì: are → was.\n• never … such = the …est … ever.\n• in spite of + danh từ.",
    "questions": [
@@ -1766,7 +2024,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Mệnh đề quan hệ.\n• Câu điều kiện.\n• be stuck in.\n• V-ing làm chủ ngữ.\n• have sth V3.",
    "questions": [

@@ -1,8 +1,11 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import timings from "../../content/listening/timings.json";
+import timings8 from "../../content/listening/timings-8.json";
 import senses from "../../content/listening/senses.json";
+import senses8 from "../../content/listening/senses-8.json";
 import glossary from "../../content/listening/glossary.json";
+import glossary8 from "../../content/listening/glossary-8.json";
 import { buildClips, clipKey, lookupWord, nameKind, type ClipRow, type NameKind } from "@/lib/listening";
 import { lookupCandidates } from "@/lib/story-text";
 import { alsoNote, irregularForm, numberMeaning } from "@/lib/word-forms";
@@ -15,8 +18,9 @@ const look = (w: string, name?: NameKind) => resolveWord(w, name, search);
 describe("tra từ trong bài nghe", () => {
   it("chạm từ nào trong mọi bài nghe cũng có nghĩa, hoặc được báo là tên riêng", async () => {
     const miss = new Set<string>(), names = new Set<string>();
-    const T = timings as unknown as Record<string, ClipRow[]>;
-    const groups = readdirSync("content/hsg9").filter((f) => f.endsWith(".json")).flatMap((f) => (JSON.parse(readFileSync(`content/hsg9/${f}`, "utf8")).groups as { part: string; transcript?: string; audioUrl?: string }[]).filter((g) => g.part === "LISTENING"));
+    const T = { ...timings, ...timings8 } as unknown as Record<string, ClipRow[]>;
+    const files = ["hsg9", "hsg8"].flatMap((dir) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).map((f) => `content/${dir}/${f}`));
+    const groups = files.flatMap((f) => (JSON.parse(readFileSync(f, "utf8")).groups as { part: string; transcript?: string; audioUrl?: string }[]).filter((g) => g.part === "LISTENING"));
     expect(groups.length).toBe(Object.keys(T).length);
     for (const g of groups) {
       const id = clipKey(g.audioUrl!)!, clips = buildClips(g.transcript!, T[id])!;
@@ -54,7 +58,7 @@ describe("tra từ trong bài nghe", () => {
     for (const [w, want] of [["rang", "gọi điện"], ["torn", "xé"], ["closes", "đóng"], ["rocks", "đá"], ["liked", "thích"], ["books", "sách"], ["lights", "đèn"], ["trainers", "giày"], ["shorts", "quần"], ["arms", "cánh tay"], ["means", "có nghĩa"], ["sticks", "dán"], ["don't", undefined], ["children's", undefined]] as const)
       if (want) expect(await meaning(w), w).toContain(want);
       else expect((await look(w)).entry, w).toBeTruthy();
-    for (const w of Object.keys(senses)) expect((await look(w)).sense, w).toBeTruthy();
+    for (const w of Object.keys({ ...senses, ...senses8 })) expect((await look(w)).sense, w).toBeTruthy();
   });
   it("số, chữ cái, tên riêng", async () => {
     expect(["twenty-two", "Ninety-five", "ninth", "thirtieth", "twenty-first", "forty-first", "fortieth", "table"].map(numberMeaning)).toEqual(["số 22", "số 95", "số thứ tự 9; ngày 9 trong tháng", "số thứ tự 30; ngày 30 trong tháng", "số thứ tự 21; ngày 21 trong tháng", "số thứ tự 41", "số thứ tự 40", null]);
@@ -69,7 +73,7 @@ describe("tra từ trong bài nghe", () => {
     expect(await look("zzz")).toEqual({ note: undefined });
   });
   it("bảng nghĩa không trùng từ điển, đủ phiên âm; dạng biến đổi không che mục từ riêng", () => {
-    for (const [w, [pos, ipa, meaning]] of Object.entries(glossary)) {
+    for (const [w, [pos, ipa, meaning]] of Object.entries({ ...glossary, ...glossary8 })) {
       if (w !== "Miss") expect(lookupCandidates(w).includes(w.toLowerCase()) && HEADWORDS.has(w.toLowerCase()), w).toBe(false);
       expect(pos && meaning, w).toBeTruthy();
       expect(ipa, w).toMatch(/^\/[^/]+\/$/);

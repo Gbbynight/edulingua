@@ -3,12 +3,269 @@
  "title": "Bộ đề 30 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nora và Luke nói chuyện về người bạn qua thư ở Úc. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pen friend: bạn qua thư.\n• stamp: con tem.\n• kangaroo: chuột túi.\n• feather: lông vũ.\n• postman: người đưa thư.",
+   "transcript": "Luke: Is that a real letter, Nora? With a stamp?\nNora: Yes, it's from my pen friend, Amy. She lives on a farm in Australia.\nLuke: Why don't you write emails? They're much faster.\nNora: We do sometimes. But I love waiting for the postman. And look, she always puts something in the letter.\nLuke: What is it? A leaf?\nNora: Yes, from a tree in her garden. Last time it was a feather.\nLuke: What does she write about?\nNora: It's summer there now, and it's forty degrees. A kangaroo jumped into their swimming pool last week!\nLuke: Wow! How did they get it out?\nNora: They didn't. It had a nice swim, and then it climbed out by itself.\nLuke: And what are you going to tell her?\nNora: I don't know. Nothing exciting ever happens here.\nLuke: Tell her about the flood in our street. You went to school in a boat!\nNora: That's true. I thought that was normal.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD30-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does Amy live?",
+     "options": [
+      "In a big city",
+      "Near a school",
+      "On an island",
+      "On a farm"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She lives on a farm in Australia”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Amy sống ở đâu? – Ở một nông trại.",
+     "speakEn": "Where does Amy live? On a farm."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Nora like letters?",
+     "options": [
+      "They are cheaper than emails.",
+      "She has no computer.",
+      "She enjoys waiting for them.",
+      "They are faster."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I love waiting for the postman”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Hai bạn đôi khi vẫn viết thư điện tử."
+      },
+      {
+       "index": 3,
+       "why": "Luke nói thư điện tử nhanh hơn."
+      }
+     ],
+     "translationVi": "Vì sao Nora thích thư tay? – Cô thích cảm giác chờ thư.",
+     "speakEn": "Why does Nora like letters? She enjoys waiting for them."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Amy send this time?",
+     "options": [
+      "A leaf",
+      "A feather",
+      "A photo",
+      "A stamp"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Yes, from a tree in her garden”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Chiếc lông vũ là lần trước."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Tem chỉ dán ngoài thư."
+      }
+     ],
+     "translationVi": "Lần này Amy gửi gì? – Một chiếc lá.",
+     "speakEn": "What did Amy send this time? A leaf."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the kangaroo do?",
+     "options": [
+      "It broke a window.",
+      "It went swimming.",
+      "It ate the plants.",
+      "It jumped into a car."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It had a nice swim”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Nó nhảy vào bể bơi."
+      }
+     ],
+     "translationVi": "Con chuột túi đã làm gì? – Nó bơi.",
+     "speakEn": "What did the kangaroo do? It went swimming."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Luke want Nora to write about?",
+     "options": [
+      "The postman",
+      "The hot weather",
+      "The flood",
+      "Her new boat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Tell her about the flood in our street”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nora chỉ nói cô thích chờ người đưa thư."
+      },
+      {
+       "index": 1,
+       "why": "Trời nóng là chuyện ở Úc."
+      },
+      {
+       "index": 3,
+       "why": "Chiếc thuyền chỉ để đi học khi ngập."
+      }
+     ],
+     "translationVi": "Luke muốn Nora viết về gì? – Trận lụt.",
+     "speakEn": "What does Luke want Nora to write about? The flood."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Emma gọi điện đến hiệu sách để đặt một cuốn sách. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• bookshop: hiệu sách.\n• writer: nhà văn.\n• copy: bản, cuốn.\n• cover: bìa sách.\n• beard: bộ râu.",
+   "transcript": "Man: Corner Bookshop, good morning.\nEmma: Good morning. I'm looking for a book, but I can't remember the title.\nMan: That happens a lot. What's it about?\nEmma: It's about a girl who lives in a lighthouse. The cover is yellow.\nMan: Ah, The Last Light! It's very popular. We sold six copies yesterday.\nEmma: Do you have any left?\nMan: I'm afraid not. But we'll get some more on Wednesday. Shall I keep one for you?\nEmma: Yes, please. How much is it?\nMan: It's eleven pounds. But if you have a student card, it's only nine.\nEmma: I do. Is the second book out yet?\nMan: No, it comes out in October. But I have some good news. The writer is coming to our shop next Saturday at three o'clock.\nEmma: Really? I'd love to meet her!\nMan: It's a man, actually. He has a long beard, and he lives in a lighthouse himself.\nEmma: Then the girl has a beard, too?\nMan: You'll have to ask him!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD30-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The book is about a girl in a ___",
+     "accepted": [
+      "lighthouse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a girl who lives in a lighthouse”",
+     "translationVi": "Cuốn sách kể về cô bé ở ngọn hải đăng.",
+     "speakEn": "The book is about a girl in a lighthouse"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the book cover: ___",
+     "accepted": [
+      "yellow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The cover is yellow”",
+     "translationVi": "Màu bìa sách: vàng.",
+     "speakEn": "Colour of the book cover: yellow"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The shop will have more books on ___",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“get some more on Wednesday”",
+     "translationVi": "Hiệu sách sẽ có thêm sách vào thứ Tư.",
+     "speakEn": "The shop will have more books on Wednesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the book with a student card: £___",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it's only nine”",
+     "translationVi": "Giá sách khi có thẻ học sinh: chín bảng.",
+     "speakEn": "Price of the book with a student card: £nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The second book comes out in ___",
+     "accepted": [
+      "October"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it comes out in October”",
+     "translationVi": "Tập hai ra mắt vào tháng Mười.",
+     "speakEn": "The second book comes out in October"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The writer will be there next Saturday at ___ o'clock",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“next Saturday at three o'clock”",
+     "translationVi": "Nhà văn sẽ đến lúc ba giờ thứ Bảy tuần sau.",
+     "speakEn": "The writer will be there next Saturday at three o'clock"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• before V-ing. • access to. • let sb down. • whoever. • confused about. • I'm just looking. • be supposed to. • inaccessible. • must have V3.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• have sth V3. • after being V3. • avoid being V3. • lịch tàu: hiện tại đơn. • be going to.",
    "questions": [
@@ -950,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• addition. • worried. • photographer. • preparation. • freely.",
    "questions": [
@@ -1059,7 +1316,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• most countries. • supposed to V. • old enough to V. • advise sb not to V. • wrapped in.",
    "questions": [
@@ -1132,7 +1389,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on top of. • thank for. • accuse of. • on the edge of. • keen on.",
    "questions": [
@@ -1206,7 +1463,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• ideas about. • it doesn't matter when. • by law. • from head to toe. • later in the day.",
    "questions": [
@@ -1286,7 +1543,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Hai ý kiến về đồng phục: lập luận, ví dụ, mục đích.",
    "questions": [
@@ -1451,7 +1708,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• accuse of V-ing. • wish + had V3. • may/might be. • has been given. • tell sb not to V.",
    "questions": [
@@ -1543,7 +1800,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• be allowed to V. • pleased to V. • Hiện tại đơn. • have never V3. • Who was … by?",
    "questions": [

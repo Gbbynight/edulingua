@@ -3,12 +3,272 @@
  "title": "Bộ đề 29 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Noah nói chuyện về việc dậy sớm tập thể dục. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• alarm clock: đồng hồ báo thức.\n• jog: chạy bộ.\n• pyjamas: đồ ngủ.\n• throw: ném.\n• wake up: thức dậy.",
+   "transcript": "Noah: Ella, I saw you running in the park this morning. It was only half past five!\nElla: And I saw you at a window, in your pyjamas. I jog every morning now.\nNoah: Since when? You were always late for school.\nElla: Since my summer holiday at my grandparents' house. They go to bed at nine and get up at five.\nNoah: And you like that?\nElla: I hated it at first. But now I feel better, and I do my homework before breakfast.\nNoah: How do you get up? I never hear my alarm clock.\nElla: I put it in the bathroom. So I have to walk there to turn it off.\nNoah: That's clever. But my whole family would wake up, too.\nElla: Then come with me. I'll throw a small stone at your window.\nNoah: Please don't! That's my sister's room. She'll throw it back.\nElla: So which window is yours?\nNoah: The one with the sleeping cat. I'll be ready at six. On Sunday. Maybe.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD29-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Ella start getting up early?",
+     "options": [
+      "At New Year",
+      "Last week",
+      "When she was small",
+      "In the summer holiday"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Since my summer holiday at my grandparents' house”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ella bắt đầu dậy sớm từ khi nào? – Từ kì nghỉ hè.",
+     "speakEn": "When did Ella start getting up early? In the summer holiday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ella do before breakfast now?",
+     "options": [
+      "The washing-up",
+      "Her homework",
+      "Her shopping",
+      "Some cooking"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I do my homework before breakfast”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bây giờ Ella làm gì trước bữa sáng? – Làm bài tập.",
+     "speakEn": "What does Ella do before breakfast now? Her homework."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is Ella's alarm clock?",
+     "options": [
+      "In the bathroom",
+      "Next to her bed",
+      "In the kitchen",
+      "In the garden"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I put it in the bathroom”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đặt cạnh giường thì cô không phải đi lại."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Đồng hồ báo thức của Ella ở đâu? – Trong phòng tắm.",
+     "speakEn": "Where is Ella's alarm clock? In the bathroom."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Noah want her to throw a stone?",
+     "options": [
+      "It would hurt the cat.",
+      "It would break the clock.",
+      "It would hit his sister's window.",
+      "It would be too quiet."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That's my sister's room”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Con mèo ở cửa sổ phòng Noah."
+      },
+      {
+       "index": 1,
+       "why": "Đồng hồ nằm trong phòng tắm nhà Ella."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Noah không muốn Ella ném đá? – Đó là cửa sổ phòng em gái.",
+     "speakEn": "Why doesn't Noah want her to throw a stone? It would hit his sister's window."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can we say about Noah?",
+     "options": [
+      "He gets up before Ella.",
+      "He isn't sure he will go.",
+      "He runs every day.",
+      "He doesn't have a clock."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“On Sunday. Maybe”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lúc Ella chạy thì cậu còn mặc đồ ngủ."
+      },
+      {
+       "index": 2,
+       "why": "Ella mới chạy mỗi ngày."
+      },
+      {
+       "index": 3,
+       "why": "Cậu có đồng hồ nhưng không nghe thấy chuông."
+      }
+     ],
+     "translationVi": "Có thể nói gì về Noah? – Cậu chưa chắc sẽ đi.",
+     "speakEn": "What can we say about Noah? He isn't sure he will go."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một anh hướng dẫn viên nói với khách trên thuyền. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• captain: thuyền trưởng.\n• island: đảo.\n• cave: hang.\n• life jacket: áo phao.\n• harbour: bến cảng.",
+   "transcript": "Guide: Good morning, everybody. Welcome on board the White Bird. My name's Nick, and our captain is my father.\nGuide: First of all, please put on your life jacket. It's under your seat.\nGuide: Our trip takes five hours. We'll see more than forty islands, but we'll only stop at two of them.\nGuide: The first stop is Monkey Island. You can walk up to the top, and it takes about twenty minutes. Hold on to your hats and your bananas.\nGuide: Then we'll go into a cave by small boat. It's dark in there, and the water is very quiet. Please mind your heads.\nGuide: At twelve we'll have lunch on the boat. We have fish, rice and fresh fruit. The fish was still swimming this morning.\nGuide: After that you can swim for an hour. The water is warm, but please stay near the boat.\nGuide: We'll be back in the harbour at two. Any questions? No, sir, my father isn't asleep. He always looks like that.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD29-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "You can find the life jackets under the ___",
+     "accepted": [
+      "seats",
+      "seat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's under your seat”",
+     "translationVi": "Áo phao ở dưới ghế.",
+     "speakEn": "You can find the life jackets under the seats"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The boat trip takes ___ hours",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our trip takes five hours”",
+     "translationVi": "Chuyến đi thuyền kéo dài năm tiếng.",
+     "speakEn": "The boat trip takes five hours"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "First stop: ___ Island",
+     "accepted": [
+      "Monkey"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The first stop is Monkey Island”",
+     "translationVi": "Điểm dừng đầu: đảo Khỉ.",
+     "speakEn": "First stop: Monkey Island"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They will go into a ___ by small boat",
+     "accepted": [
+      "cave"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll go into a cave by small boat”",
+     "translationVi": "Họ sẽ vào hang bằng thuyền nhỏ.",
+     "speakEn": "They will go into a cave by small boat"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lunch on the boat is at ___",
+     "accepted": [
+      "twelve",
+      "12",
+      "noon",
+      "midday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At twelve we'll have lunch on the boat”",
+     "translationVi": "Bữa trưa trên thuyền lúc mười hai giờ.",
+     "speakEn": "Lunch on the boat is at twelve"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lunch: rice, fruit and ___",
+     "accepted": [
+      "fish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We have fish, rice and fresh fruit”",
+     "translationVi": "Bữa trưa: cơm, trái cây và cá.",
+     "speakEn": "Lunch: rice, fruit and fish"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• so. • match. • on purpose. • unless. • a five-page essay. • fascinated by. • should have V3. • What a …! • fearlessness. • come up against.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• hasn't finished yet. • realised yesterday. • as well as. • said just now. • have been destroyed since.",
    "questions": [
@@ -948,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• limitations. • confused. • addiction. • reasoning. • information.",
    "questions": [
@@ -1057,7 +1317,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• Everyone has. • such a. • allow sb to V. • adj + enough. • instead of V-ing.",
    "questions": [
@@ -1130,7 +1390,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• prevent from. • invite to. • full of. • waste time on. • through.",
    "questions": [
@@ -1205,7 +1465,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• have carried since. • pick up. • under a parachute. • seven more. • wave at.",
    "questions": [
@@ -1370,7 +1630,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Tiệm sửa đồ của bố: quy định, câu chuyện chiếc đài, thay đổi suy nghĩ.",
    "questions": [
@@ -1535,7 +1795,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• never remember. • never … such a. • Điều kiện loại 3. • regret V-ing. • such an … that.",
    "questions": [
@@ -1643,7 +1903,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• hard for sb to V. • give up V-ing. • Điều kiện loại 1. • sitting next to. • would like to V.",
    "questions": [

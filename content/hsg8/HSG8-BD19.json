@@ -3,12 +3,271 @@
  "title": "Bộ đề 19 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Jake nói chuyện về vở kịch ở trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• play: vở kịch.\n• role: vai diễn.\n• stage: sân khấu.\n• line: lời thoại.\n• costume: trang phục diễn.",
+   "transcript": "Jake: Ella, did you get a role in the school play?\nElla: Yes, but it isn't the one that I wanted. I wanted to be the queen, and I'm the tree.\nJake: A tree? Do trees speak?\nElla: This one does. I have four lines. And I'm on the stage from the beginning to the end.\nJake: So who's the queen?\nElla: My best friend, Helen. I was a bit sad at first, but she's really good.\nJake: When is the play?\nElla: On the last day of term. The problem is the costume. It's made of real branches, and there were some ants in it.\nJake: Ants! What did you do?\nElla: I danced! Our teacher thought it was so funny that she put it in the play. Now there's a dancing tree.\nJake: I have to see that. How much are the tickets?\nElla: They're free, but you have to bring a can of food for poor families.\nJake: I'll bring two. And maybe something for the ants.\nElla: Don't you dare!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD19-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What role did Ella want?",
+     "options": [
+      "The tree",
+      "The queen",
+      "The teacher",
+      "The dancer"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I wanted to be the queen”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cái cây là vai cô được nhận."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Điệu nhảy là do kiến."
+      }
+     ],
+     "translationVi": "Ella muốn đóng vai gì? – Nữ hoàng.",
+     "speakEn": "What role did Ella want? The queen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Ella feel about Helen?",
+     "options": [
+      "She is angry with Helen.",
+      "She is afraid of Helen.",
+      "She thinks Helen is good.",
+      "She thinks Helen speaks too softly."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she's really good”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô chỉ hơi buồn lúc đầu."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ella nghĩ gì về Helen? – Cô thấy Helen diễn giỏi.",
+     "speakEn": "How does Ella feel about Helen? She thinks Helen is good."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Ella dance?",
+     "options": [
+      "There were ants in her costume.",
+      "The teacher asked her to.",
+      "She was happy.",
+      "She heard some music."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there were some ants in it”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô giáo chỉ đưa điệu nhảy vào kịch sau đó."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Ella nhảy? – Có kiến trong trang phục.",
+     "speakEn": "Why did Ella dance? There were ants in her costume."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the teacher do after that?",
+     "options": [
+      "She got angry.",
+      "She threw the costume away.",
+      "She chose another tree.",
+      "She changed the play."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she put it in the play”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô thấy buồn cười."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sau đó cô giáo làm gì? – Cô sửa vở kịch.",
+     "speakEn": "What did the teacher do after that? She changed the play."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Jake need to bring to the play?",
+     "options": [
+      "Money",
+      "Food",
+      "Flowers",
+      "A costume"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“bring a can of food for poor families”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Vé miễn phí."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Jake cần mang gì đến buổi diễn? – Đồ ăn.",
+     "speakEn": "What does Jake need to bring to the play? Food."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Holly gọi điện đến trại hè tiếng Anh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• summer camp: trại hè.\n• drama: kịch.\n• wooden: bằng gỗ.\n• test: bài kiểm tra.\n• activity: hoạt động.",
+   "transcript": "Man: Blue Sky English Camp, can I help you?\nHolly: Yes, please. I'd like some information about your summer camp.\nMan: Certainly. It's for students from eleven to sixteen, and it lasts three weeks.\nHolly: When does it begin?\nMan: On the tenth of July. There's another one in August, but it's already full.\nHolly: July is fine. What do we do every day?\nMan: You have English lessons in the morning, and in the afternoon there are activities. You can choose cooking, drama or tennis.\nHolly: I'd like to do cooking. How many students are in a class?\nMan: Twelve. And all our teachers come from Australia or England.\nHolly: Do I have to take a test?\nMan: Yes, a short one on the first day. It's only to choose the right class for you.\nHolly: And where do we sleep?\nMan: In small wooden houses by the lake. There are four beds in each of them.\nHolly: Can I use my phone there?\nMan: Only for half an hour after dinner. And only in English!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD19-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The English camp lasts ___ weeks",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it lasts three weeks”",
+     "translationVi": "Trại tiếng Anh kéo dài ba tuần.",
+     "speakEn": "The English camp lasts three weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The camp begins on the ___ of July",
+     "accepted": [
+      "tenth",
+      "10th",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On the tenth of July”",
+     "translationVi": "Trại bắt đầu vào ngày mười tháng Bảy.",
+     "speakEn": "The camp begins on the tenth of July"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Activity that Holly chooses: ___",
+     "accepted": [
+      "cooking"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like to do cooking”",
+     "translationVi": "Hoạt động Holly chọn: nấu ăn.",
+     "speakEn": "Activity that Holly chooses: cooking"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of students in an English class: ___",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Twelve. And all our teachers”",
+     "translationVi": "Số học sinh trong một lớp tiếng Anh: mười hai.",
+     "speakEn": "Number of students in an English class: twelve"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On the first day there is a short ___",
+     "accepted": [
+      "test"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a short one on the first day”",
+     "translationVi": "Ngày đầu có một bài kiểm tra ngắn.",
+     "speakEn": "On the first day there is a short test"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students sleep in wooden houses by the ___",
+     "accepted": [
+      "lake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In small wooden houses by the lake”",
+     "translationVi": "Học sinh ngủ trong nhà gỗ nhỏ bên hồ.",
+     "speakEn": "Students sleep in wooden houses by the lake"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• who + V. • told … had V3. • well enough. • hasn't V3 yet. • look after. • reuse. • No, of course not. • be always V-ing.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• are spoken. • would rather S + quá khứ. • At this time yesterday. • decide to V. • since + quá khứ đơn.",
    "questions": [
@@ -945,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• industrialization. • surroundings. • unfortunately. • environmental. • organization.",
    "questions": [
@@ -1055,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• in order to V. • located in. • much water. • Did … V. • as hot as.",
    "questions": [
@@ -1132,7 +1391,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• pick up. • different from. • metres from. • cover with. • on + ngày.",
    "questions": [
@@ -1207,7 +1466,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• who. • angry. • too lazy to. • fight against. • a piece of paper.",
    "questions": [
@@ -1372,7 +1631,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Người phát minh ti vi: trình tự sự kiện và chi tiết hài hước.",
    "questions": [
@@ -1537,7 +1796,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• The last time … was. • said … were V-ing. • so as to. • the longest. • look forward to V-ing.",
    "questions": [
@@ -1625,7 +1884,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• are having. • Although. • more … than any other. • spend time V-ing. • wish … were.",
    "questions": [

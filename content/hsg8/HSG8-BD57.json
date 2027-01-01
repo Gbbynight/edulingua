@@ -3,12 +3,273 @@
  "title": "Bộ đề 57 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Noah nói chuyện về việc chọn câu lạc bộ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• club: câu lạc bộ.\n• photography: nhiếp ảnh.\n• gardening: làm vườn.\n• join: tham gia.\n• pond: ao.",
+   "transcript": "Noah: Have you chosen a school club yet, Ella? Today's the last day.\nElla: I can't decide, Noah. There are fourteen of them! I like photography, but I don't have a camera.\nNoah: You can use your phone. That's what most of them do.\nElla: And then there's the cooking club. But they meet on Friday, and I have to look after my brother on Fridays.\nNoah: What about my club? We need more people.\nElla: Which one is that?\nNoah: The gardening club. At the moment there are only two of us, me and the teacher.\nElla: That doesn't sound very exciting.\nNoah: It is! We have a pond with frogs. And next month we're going to build a house for hedgehogs.\nElla: Hedgehogs? I love hedgehogs! When do you meet?\nNoah: On Tuesdays after lunch.\nElla: Could I take photos of the frogs, too?\nNoah: Of course. Then you have two clubs in one.\nElla: All right, I'll join. What do I need?\nNoah: Old shoes. And please don't kiss the frogs. I've tried it.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD57-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Ella choose the cooking club?",
+     "options": [
+      "She can't cook.",
+      "It is full.",
+      "It is too expensive.",
+      "She is busy on that day."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have to look after my brother on Fridays”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Ella không chọn câu lạc bộ nấu ăn? – Hôm đó cô bận.",
+     "speakEn": "Why doesn't Ella choose the cooking club? She is busy on that day."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many members are there in the gardening club now?",
+     "options": [
+      "Fourteen",
+      "Three",
+      "Two",
+      "Ten"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there are only two of us”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mười bốn là số câu lạc bộ ở trường."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Câu lạc bộ làm vườn hiện có mấy người? – Hai.",
+     "speakEn": "How many members are there in the gardening club now? Two."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What makes Ella interested in Noah's club?",
+     "options": [
+      "The flowers",
+      "The hedgehogs",
+      "The teacher",
+      "The lunch"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I love hedgehogs”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Giáo viên chỉ là một trong hai thành viên của câu lạc bộ."
+      },
+      {
+       "index": 3,
+       "why": "Giờ ăn trưa chỉ liên quan đến lịch họp, sau bữa trưa thứ Ba."
+      }
+     ],
+     "translationVi": "Điều gì khiến Ella thích câu lạc bộ của Noah? – Mấy con nhím.",
+     "speakEn": "What makes Ella interested in Noah's club? The hedgehogs."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ella want to do in the garden?",
+     "options": [
+      "Take pictures",
+      "Cook for everyone",
+      "Bring her brother",
+      "Build a pond"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Could I take photos of the frogs”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Nấu ăn là của một câu lạc bộ khác."
+      },
+      {
+       "index": 2,
+       "why": "Em trai là lí do cô bận vào thứ Sáu."
+      },
+      {
+       "index": 3,
+       "why": "Ở đó đã có ao."
+      }
+     ],
+     "translationVi": "Ella muốn làm gì ở vườn? – Chụp ảnh.",
+     "speakEn": "What does Ella want to do in the garden? Take pictures."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ella need to bring?",
+     "options": [
+      "A camera",
+      "Food for the frogs",
+      "Some money",
+      "Old shoes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Old shoes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô có thể dùng điện thoại."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ella cần mang gì? – Giày cũ.",
+     "speakEn": "What does Ella need to bring? Old shoes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Tom hỏi thông tin ở phòng bán vé tàu thủy. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• ship: tàu thủy.\n• cabin: buồng ngủ trên tàu.\n• passport: hộ chiếu.\n• floor: tầng.\n• rough: động (biển).",
+   "transcript": "Woman: Good morning. Can I help you?\nTom: Yes, please. How long does the ship to Crete take?\nWoman: The fast one takes five hours, and the night ship takes nine.\nTom: We'd like to take the night ship. When does it leave?\nWoman: At nine in the evening. But please be here one hour earlier.\nTom: Is there a place to sleep?\nWoman: Yes, you can have a cabin with four beds. It's seventy euros. Or you can sleep on a chair for nothing.\nTom: We'll take a cabin. There are three of us and a dog.\nWoman: The dog can come, but he has to sleep in a special room on the top floor.\nTom: He won't like that. Is there a restaurant on the ship?\nWoman: Yes, and it's open until midnight. The pasta is very good.\nTom: Great. Do we need our passports?\nWoman: Yes, please have them ready. And what about your stomach? The sea is a bit rough tonight.\nTom: Mine's fine. But I think Dad won't need any pasta.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD57-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The night ship takes ___ hours",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the night ship takes nine”",
+     "translationVi": "Tàu đêm đi mất chín tiếng.",
+     "speakEn": "The night ship takes nine hours"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They have to be there ___ hour earlier",
+     "accepted": [
+      "one",
+      "1"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please be here one hour earlier”",
+     "translationVi": "Họ phải có mặt sớm hơn một tiếng.",
+     "speakEn": "They have to be there one hour earlier"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the cabin: ___ euros",
+     "accepted": [
+      "seventy",
+      "70"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's seventy euros”",
+     "translationVi": "Giá buồng ngủ: bảy mươi euro.",
+     "speakEn": "Price of the cabin: seventy euros"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The dog must sleep on the ___ floor",
+     "accepted": [
+      "top"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a special room on the top floor”",
+     "translationVi": "Con chó phải ngủ ở tầng trên cùng.",
+     "speakEn": "The dog must sleep on the top floor"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The restaurant on the ship is open until ___",
+     "accepted": [
+      "midnight",
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it's open until midnight”",
+     "translationVi": "Nhà hàng trên tàu mở đến nửa đêm.",
+     "speakEn": "The restaurant on the ship is open until midnight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They need their ___",
+     "accepted": [
+      "passports",
+      "passport"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Do we need our passports”",
+     "translationVi": "Họ cần hộ chiếu.",
+     "speakEn": "They need their passports"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• would rather + S + quá khứ đơn: muốn ai làm gì ở hiện tại.\n• which thay cho cả mệnh đề trước.\n• This is the first time + hiện tại hoàn thành.\n• Câu hỏi gián tiếp: how much + S + V.\n• since + mốc thời gian (mệnh đề quá khứ).\n• neither … nor: động từ theo chủ ngữ gần nhất (parents).\n• never mang nghĩa phủ định → đuôi khẳng định.\n• so + adj + that.\n• Would you mind …? đồng ý thì đáp Not at all.\n• look up: tra (từ).",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Điều kiện loại 2: if + quá khứ đơn.\n• By the time + quá khứ đơn → quá khứ hoàn thành.\n• Bị động quá khứ đơn.\n• remember V-ing: nhớ đã làm gì.\n• make sb V: bắt ai làm gì.",
    "questions": [
@@ -946,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• respond → response: câu trả lời.\n• read → unreadable: không đọc được.\n• friend → friendly: thân tình.\n• deliver → delivery: việc giao hàng.\n• collect → collector: người sưu tầm.",
    "questions": [
@@ -1040,7 +1301,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• look forward to V-ing.\n• Chỉ người → who/that.\n• Câu hỏi gián tiếp không đảo ngữ, lùi thì.\n• Câu phủ định → any.\n• Bổ nghĩa cho writes → trạng từ.",
    "questions": [
@@ -1248,7 +1509,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• hear from: nhận tin của ai.\n• in blue ink: bằng mực xanh.\n• pay for.\n• by + phương tiện.\n• good at.",
    "questions": [
@@ -1322,7 +1583,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Name of: tên của.\n• Chỉ người, làm chủ ngữ.\n• Each other: nhau.\n• Just for fun: cho vui.\n• Neither … anything: không nói gì.",
    "questions": [
@@ -1398,7 +1659,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• It was a British research station until 1962.\n• Every summer, which in Antarctica means November to March.\n• When a ship visits, the team can sometimes wash on board.\n• so that scientists can see how the birds are doing.\n• hundreds of people apply for the few jobs.",
    "questions": [
@@ -1563,7 +1824,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• told sb not to V.\n• last + quá khứ = haven't … for.\n• Bị động hiện tại hoàn thành.\n• too … to = so … that.\n• take + thời gian.",
    "questions": [
@@ -1667,7 +1928,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• should + V; before.\n• such + a/an + adj + N + that.\n• used to V; much + so sánh hơn.\n• although + mệnh đề; be worth.\n• How often + trợ động từ + S + V?.",
    "questions": [

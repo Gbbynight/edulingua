@@ -3,12 +3,271 @@
  "title": "Bộ đề 90 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Max nói chuyện về chuyến đi chợ quê cùng bà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• market: chợ.\n• cabbage: bắp cải.\n• duck: vịt.\n• basket: giỏ.\n• price: giá.",
+   "transcript": "Max: Did you have a good weekend, Ella?\nElla: I did! I went to the village market with my grandmother. We left at four in the morning.\nMax: At four? Why so early?\nElla: She wanted to sell her vegetables before it got hot. My job was to count the money.\nMax: Was it easy?\nElla: The counting was. But everybody wanted a lower price. One woman talked for twenty minutes to save ten pence!\nMax: And did your grandmother agree?\nElla: In the end she gave her the cabbage for nothing. They've been friends since school. They do that every week.\nMax: That's funny. Did you buy anything for yourself?\nElla: I wanted a straw hat, but then I saw a small white duck in a basket.\nMax: You didn't buy a duck!\nElla: No. My grandmother did. She said that it had looked at her.\nMax: Will you eat it?\nElla: Eat it? It sleeps in her kitchen, and it already has a name.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD90-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ella do at the market?",
+     "options": [
+      "She carried the vegetables.",
+      "She cooked breakfast.",
+      "She counted the money.",
+      "She looked after the ducks."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My job was to count the money”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Rau là thứ bà đem bán, việc của Ella là đếm tiền."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ella chỉ thấy một con vịt trong giỏ."
+      }
+     ],
+     "translationVi": "Ella làm gì ở chợ? – Đếm tiền.",
+     "speakEn": "What did Ella do at the market? She counted the money."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did they leave so early?",
+     "options": [
+      "To get the best place",
+      "To catch a bus",
+      "To meet a friend",
+      "To sell before the hot hours"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“before it got hot”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao họ đi sớm như vậy? – Để bán trước khi trời nóng.",
+     "speakEn": "Why did they leave so early? To sell before the hot hours."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the woman get for free?",
+     "options": [
+      "A cabbage",
+      "A hat",
+      "A duck",
+      "A basket"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she gave her the cabbage for nothing”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ella mới là người muốn mua mũ."
+      },
+      {
+       "index": 2,
+       "why": "Con vịt do bà mua."
+      },
+      {
+       "index": 3,
+       "why": "Chiếc giỏ là chỗ con vịt nằm."
+      }
+     ],
+     "translationVi": "Người phụ nữ được cho không thứ gì? – Một cây bắp cải.",
+     "speakEn": "What did the woman get for free? A cabbage."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is the woman?",
+     "options": [
+      "A new customer",
+      "An old friend of the grandmother",
+      "Ella's teacher",
+      "Max's aunt"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They've been friends since school”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tuần nào bà ấy cũng đến mặc cả."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Người phụ nữ là ai? – Bạn cũ của bà.",
+     "speakEn": "Who is the woman? An old friend of the grandmother."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What has happened to the duck?",
+     "options": [
+      "The family has eaten it.",
+      "It lives with the grandmother.",
+      "Ella has sold it.",
+      "It has run away."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It sleeps in her kitchen”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ella nói sẽ không ăn nó."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì đã xảy ra với con vịt? – Nó sống cùng bà.",
+     "speakEn": "What has happened to the duck? It lives with the grandmother."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mr Ford thông báo về chuyến thăm đài thiên văn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• telescope: kính thiên văn.\n• moon: mặt trăng.\n• cloud: mây.\n• coat: áo khoác.\n• parents: bố mẹ.",
+   "transcript": "Mr Ford: Good morning, class. Our trip to the star house is next Tuesday, so please write this down.\nMr Ford: It's an evening trip, because there aren't many stars at lunchtime.\nMr Ford: The bus leaves at half past six from the car park, and we'll be back at ten.\nMr Ford: First we'll see a short film about the moon. After that you'll look through a telescope that's nine metres long.\nMr Ford: It can get very cold up there, because they have to open the roof. So bring a thick coat, even if it's warm here.\nMr Ford: Please don't use your phones inside. The light makes it hard to see the stars.\nMr Ford: If there are clouds on Tuesday, we'll go on Thursday.\nMr Ford: The trip costs five pounds. Bring the money and the letter from your parents by Friday.\nMr Ford: And one last thing. Last year a boy told me that he'd found a new star. It was the red light on a plane. So look twice before you phone the newspaper.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD90-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bus to the star house leaves at half past ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The bus leaves at half past six”",
+     "translationVi": "Xe buýt đi đài thiên văn rời lúc sáu giờ rưỡi.",
+     "speakEn": "The bus to the star house leaves at half past six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "First they'll see a film about the ___",
+     "accepted": [
+      "moon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a short film about the moon”",
+     "translationVi": "Đầu tiên các bạn sẽ xem phim về mặt trăng.",
+     "speakEn": "First they'll see a film about the moon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The telescope is ___ metres long",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a telescope that's nine metres long”",
+     "translationVi": "Kính thiên văn dài chín mét.",
+     "speakEn": "The telescope is nine metres long"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students should bring a thick ___",
+     "accepted": [
+      "coat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“So bring a thick coat”",
+     "translationVi": "Học sinh nên mang áo khoác dày.",
+     "speakEn": "Students should bring a thick coat"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "If there are clouds, they'll go on ___",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll go on Thursday”",
+     "translationVi": "Nếu trời có mây, lớp sẽ đi vào thứ Năm.",
+     "speakEn": "If there are clouds, they'll go on Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last year's new star was the light on a ___",
+     "accepted": [
+      "plane",
+      "airplane",
+      "aeroplane"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It was the red light on a plane”",
+     "translationVi": "Ngôi sao mới năm ngoái hóa ra là đèn máy bay.",
+     "speakEn": "Last year's new star was the light on a plane"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Bổ nghĩa cho moving → slowly.\n• its own: của riêng nó.\n• in cash: bằng tiền mặt.\n• information không đếm được.\n• who làm chủ ngữ.\n• as … as: bằng.\n• since + quá khứ đơn, hiện tại hoàn thành.\n• give back: trả lại.\n• Hỏi tổng số tiền.\n• look at: xem.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• for … đến giờ → hiện tại hoàn thành tiếp diễn.\n• It's no use V-ing.\n• Điều kiện loại 2.\n• next month → tương lai, bị động.",
    "questions": [
@@ -953,7 +1212,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• choose → choice: sự lựa chọn.\n• build → building: tòa nhà.\n• popularity → popular: phổ biến.\n• custom → customer: khách hàng.\n• satisfy → dissatisfied: không hài lòng.",
    "questions": [
@@ -1048,7 +1307,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Chủ ngữ là the price → số ít.\n• make sb V.\n• yesterday → quá khứ đơn.\n• without V-ing.\n• where = in which.",
    "questions": [
@@ -1321,7 +1580,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• from … to …: từ … đến ….\n• pay for.\n• on/at the corner of.\n• look for: tìm.\n• on the shelf: trên kệ.",
    "questions": [
@@ -1395,7 +1654,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Hiện tại đơn: keeps.\n• The answer: kết quả.\n• While + mệnh đề.\n• The neck of.\n• Before: trước khi.",
    "questions": [
@@ -1560,7 +1819,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The queues in his shops were too long.\n• He put four fingers into the sand.\n• every letter is made of dots and lines.\n• There were no small computers.\n• a packet of chewing gum.",
    "questions": [
@@ -1725,7 +1984,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• not necessary = don't have to.\n• Câu hỏi gián tiếp: lùi thì.\n• so … that = such a … that.\n• Bị động quá khứ đơn.\n• never … as … as = the most … ever.",
    "questions": [
@@ -1819,7 +2078,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• wait in line: xếp hàng.\n• Bị động quá khứ đơn.\n• much → more; little → less.\n• prefer V-ing to V-ing.\n• Rút gọn mệnh đề quan hệ.",
    "questions": [

@@ -3,12 +3,271 @@
  "title": "Bộ đề 46 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Dan nói chuyện về chiếc khăn len tự đan. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• knit: đan len.\n• scarf: khăn quàng.\n• wool: len.\n• colour: màu.\n• share: dùng chung.",
+   "transcript": "Dan: What's that long thing, Ella? Is it for a snake?\nElla: It's a scarf for you, Dan. Happy birthday!\nDan: For me? Did you make it?\nElla: Yes, it's the first thing I've ever knitted. My aunt taught me.\nDan: Thank you! But it's almost three metres long.\nElla: I know. I didn't know how to stop. My aunt was away for a week, so I just went on.\nDan: And why does the colour change in the middle?\nElla: The red wool was finished, and the shop only had orange.\nDan: I like it. I can share it with my brother. He can have the orange part.\nElla: You two would have to walk very close to each other.\nDan: That's a problem. We can't go ten metres without fighting.\nElla: Then it's a scarf that makes peace!\nDan: You should sell them. Can you make one for my sister, too?\nElla: I'd love to. But first I have to call my aunt. I've started a hat, and it's already as big as a tent.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD46-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Ella give Dan a scarf?",
+     "options": [
+      "He is cold.",
+      "It's his birthday.",
+      "He asked for it.",
+      "He has lost his old one."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Happy birthday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Ella tặng Dan khăn? – Hôm nay sinh nhật cậu.",
+     "speakEn": "Why does Ella give Dan a scarf? It's his birthday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the scarf so long?",
+     "options": [
+      "Dan is very tall.",
+      "It is for two people.",
+      "Ella didn't know how to finish it.",
+      "Ella had a lot of time."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I didn't know how to stop”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Dan chỉ nghĩ ra việc dùng chung sau đó."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao khăn dài thế? – Ella không biết cách kết thúc.",
+     "speakEn": "Why is the scarf so long? Ella didn't know how to finish it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does the scarf have two colours?",
+     "options": [
+      "There was no more red wool.",
+      "Dan likes two colours.",
+      "Ella's aunt chose them.",
+      "Orange wool was cheaper."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The red wool was finished”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Lúc đó dì đi vắng."
+      },
+      {
+       "index": 3,
+       "why": "Cửa hàng chỉ còn màu cam."
+      }
+     ],
+     "translationVi": "Vì sao khăn có hai màu? – Hết len đỏ.",
+     "speakEn": "Why does the scarf have two colours? There was no more red wool."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Dan say about his brother?",
+     "options": [
+      "They are twins.",
+      "He likes orange.",
+      "He is very tall.",
+      "They often fight."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We can't go ten metres without fighting”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Dan chỉ nói em có thể dùng phần màu cam."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Dan nói gì về em trai? – Hai anh em hay cãi nhau.",
+     "speakEn": "What does Dan say about his brother? They often fight."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Ella making now?",
+     "options": [
+      "A hat",
+      "A tent",
+      "A second scarf",
+      "A bag"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've started a hat”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cái lều chỉ là cách ví."
+      },
+      {
+       "index": 2,
+       "why": "Dan nhờ nhưng cô chưa làm."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ella đang làm gì? – Một chiếc mũ.",
+     "speakEn": "What is Ella making now? A hat."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Oscar gọi điện hỏi về việc thuê xe đạp đôi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• hill: đồi.\n• helmet: mũ bảo hiểm.\n• alone: một mình.\n• map: bản đồ.\n• break: bị hỏng.",
+   "transcript": "Woman: Island Bikes, good morning.\nOscar: Good morning. Do you have bikes for two people?\nWoman: Yes, we have three of those. When do you need one?\nOscar: Tomorrow morning. My cousin Lucy is visiting us, and she can't ride a bike alone.\nWoman: No problem. We open at nine. How long do you want it for?\nOscar: How much is it for the whole day?\nWoman: Twenty-two pounds. Half a day is thirteen.\nOscar: Half a day is enough, I think.\nWoman: Good idea. The island isn't very big. You can go round it in four hours.\nOscar: Are there any hills?\nWoman: Only one, near the lighthouse. I'll give you a map.\nOscar: Do we have to wear helmets?\nWoman: Yes, but they're free. Please bring some sun cream. There are no trees.\nOscar: And what should we do if something breaks?\nWoman: Just call me. But last week someone called me five times because he was hungry. I'm not a pizza shop!\nOscar: I'll remember that. Is there a pizza shop?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD46-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oscar needs a bike for ___ people",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Do you have bikes for two people”",
+     "translationVi": "Oscar cần xe đạp cho hai người.",
+     "speakEn": "Oscar needs a bike for two people"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bike shop opens at ___ a.m.",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We open at nine”",
+     "translationVi": "Cửa hàng xe đạp mở cửa lúc chín giờ sáng.",
+     "speakEn": "The bike shop opens at nine a.m."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oscar will pay £___",
+     "accepted": [
+      "thirteen",
+      "13"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Half a day is thirteen”",
+     "translationVi": "Oscar sẽ trả mười ba bảng.",
+     "speakEn": "Oscar will pay £thirteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The only hill is near the ___",
+     "accepted": [
+      "lighthouse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Only one, near the lighthouse”",
+     "translationVi": "Ngọn đồi duy nhất ở gần ngọn hải đăng.",
+     "speakEn": "The only hill is near the lighthouse"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Free things: a map and ___",
+     "accepted": [
+      "helmets",
+      "helmet"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, but they're free”",
+     "translationVi": "Đồ miễn phí: bản đồ và mũ bảo hiểm.",
+     "speakEn": "Free things: a map and helmets"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They should bring sun ___",
+     "accepted": [
+      "cream"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please bring some sun cream”",
+     "translationVi": "Họ nên mang kem chống nắng.",
+     "speakEn": "They should bring sun cream"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• hold up. • congratulate on. • make out. • drawback. • That + mệnh đề. • Had it not been for. • because of. • what makes. • deep regret. • Thank you.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• is being painted. • mind V-ing. • has been crying. • remember being V3. • fed up with sb V-ing.",
    "questions": [
@@ -947,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• monuments. • agreement. • encouraging. • impossible. • clearly.",
    "questions": [
@@ -1055,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• where. • have gone. • famous for. • Most of the. • amazing.",
    "questions": [
@@ -1130,7 +1389,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in the end. • afraid of. • climb over. • stay at. • for sale.",
    "questions": [
@@ -1206,7 +1465,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• which. • a better way. • hide. • take + thời gian. • mend.",
    "questions": [
@@ -1371,7 +1630,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Hầm hạt giống Svalbard: mục đích, cách hoạt động, lần dùng đầu tiên.",
    "questions": [
@@ -1536,7 +1795,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• No one … as well as. • This is the first time. • is being repaired. • such a … that. • asked if.",
    "questions": [
@@ -1645,7 +1904,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• ask for. • last; were cancelled. • did you feel when. • would rather V than V. • be known for.",
    "questions": [

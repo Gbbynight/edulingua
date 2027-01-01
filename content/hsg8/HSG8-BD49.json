@@ -3,12 +3,271 @@
  "title": "Bộ đề 49 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Holly và Noah nói chuyện về việc trồng rừng ngập mặn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• wave: sóng.\n• mud: bùn.\n• boot: ủng.\n• storm: bão.\n• protect: bảo vệ.",
+   "transcript": "Noah: Holly, where's your other boot?\nHolly: It's in the mud, somewhere near the sea. I'll never see it again.\nNoah: What were you doing there?\nHolly: We were planting trees with the youth club. They're special trees that can grow in salt water.\nNoah: Why do we need trees in the sea?\nHolly: They protect the village from big waves. After the last storm, half of the beach was gone.\nNoah: How many did you plant?\nHolly: Four hundred! There were fifty of us, and we only had three hours.\nNoah: Why only three?\nHolly: Because then the water comes back. You have to be fast. I was too slow, and that's how I lost my boot.\nNoah: Did you walk home with one boot?\nHolly: No, a fisherman carried me on his back. Everybody took photos.\nNoah: I want to see them!\nHolly: Only if you come with us next month. There are six hundred more trees.\nNoah: Fine. But I'll tie my boots to my legs.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD49-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Holly lose her boot?",
+     "options": [
+      "In the mud",
+      "In the sea",
+      "At the youth club",
+      "On a boat"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's in the mud”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Nó ở chỗ bùn gần biển."
+      },
+      {
+       "index": 2,
+       "why": "Câu lạc bộ là nhóm đi trồng cây cùng cô."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Holly mất chiếc ủng ở đâu? – Trong bùn.",
+     "speakEn": "Where did Holly lose her boot? In the mud."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why are the trees important?",
+     "options": [
+      "They give fruit.",
+      "They clean the air.",
+      "They give wood for houses.",
+      "They stop big waves."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They protect the village from big waves”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao những cái cây quan trọng? – Chúng chắn sóng lớn.",
+     "speakEn": "Why are the trees important? They stop big waves."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did they have to work quickly?",
+     "options": [
+      "It was getting dark.",
+      "A storm was coming.",
+      "The water was coming back.",
+      "The bus was waiting."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“then the water comes back”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Cơn bão là chuyện trước đó."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao họ phải làm nhanh? – Nước sắp dâng lên.",
+     "speakEn": "Why did they have to work quickly? The water was coming back."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who helped Holly get home?",
+     "options": [
+      "Noah",
+      "A fisherman",
+      "Her teacher",
+      "Her father"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a fisherman carried me on his back”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Noah không có ở đó."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai giúp Holly về nhà? – Một ngư dân.",
+     "speakEn": "Who helped Holly get home? A fisherman."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Holly want Noah to do?",
+     "options": [
+      "Find her boot",
+      "Delete the photos",
+      "Plant trees with her",
+      "Buy new boots"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Only if you come with us next month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Holly nói sẽ không bao giờ thấy lại chiếc ủng."
+      },
+      {
+       "index": 1,
+       "why": "Noah muốn xem ảnh, Holly không bảo xóa."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Holly muốn Noah làm gì? – Đi trồng cây cùng cô.",
+     "speakEn": "What does Holly want Noah to do? Plant trees with her."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một nữ phát thanh viên giới thiệu lễ hội hoa. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• flower festival: lễ hội hoa.\n• parade: diễu hành.\n• gardener: người làm vườn.\n• guest: khách mời.\n• pick: hái.",
+   "transcript": "Presenter: Good morning! The sun is shining, and here's some news about our flower festival.\nPresenter: It begins this Friday, and it goes on for six days. There'll be more than a million flowers in the city park.\nPresenter: You can visit the park from eight in the morning until ten at night. Children under twelve don't pay. Everybody else pays two pounds.\nPresenter: On Saturday afternoon there's a big parade. It starts at the post office and ends at the river. So don't come by car. The roads will be closed.\nPresenter: This year's special guest is a gardener from Holland. He has grown a blue rose, and he'll show it to us on Sunday.\nPresenter: We also need your help. Take the best photo of the festival and send it to us. You can win a trip for two to the mountains.\nPresenter: And please, don't pick the flowers. Last year a young man took two hundred roses for his girlfriend.\nPresenter: She said no.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD49-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The flower festival lasts ___ days",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it goes on for six days”",
+     "translationVi": "Lễ hội hoa kéo dài sáu ngày.",
+     "speakEn": "The flower festival lasts six days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The park closes at ___ at night",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“until ten at night”",
+     "translationVi": "Công viên đóng cửa lúc mười giờ tối.",
+     "speakEn": "The park closes at ten at night"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Children under ___ don't pay",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Children under twelve don't pay”",
+     "translationVi": "Trẻ dưới mười hai tuổi không phải trả tiền.",
+     "speakEn": "Children under twelve don't pay"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The parade starts at the post ___",
+     "accepted": [
+      "office"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It starts at the post office”",
+     "translationVi": "Đoàn diễu hành bắt đầu từ bưu điện.",
+     "speakEn": "The parade starts at the post office"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The guest from Holland will show a blue ___",
+     "accepted": [
+      "rose"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He has grown a blue rose”",
+     "translationVi": "Vị khách từ Hà Lan sẽ giới thiệu một bông hồng màu xanh dương.",
+     "speakEn": "The guest from Holland will show a blue rose"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "For the competition, send the best ___",
+     "accepted": [
+      "photo",
+      "picture"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Take the best photo of the festival”",
+     "translationVi": "Để dự thi, hãy gửi bức ảnh đẹp nhất.",
+     "speakEn": "For the competition, send the best photo"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• until + hiện tại. • unless + bị động. • broken. • watch sth V. • readable. • V3 rút gọn. • It doesn't matter where. • were doing. • much colder. • What's … like?",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• will be waiting. • were singing. • enjoy V-ing. • without V-ing. • has just bought.",
    "questions": [
@@ -949,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• hopeless. • sunny. • proud of. • carelessly. • usually.",
    "questions": [
@@ -1057,7 +1316,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• the most. • they talk. • make a snowman. • because + mệnh đề. • ability.",
    "questions": [
@@ -1133,7 +1392,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• at the end of. • from … to. • on Christmas Eve. • at midnight. • a pen on you.",
    "questions": [
@@ -1207,7 +1466,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• contain. • them. • so. • over. • without V-ing.",
    "questions": [
@@ -1287,7 +1546,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Hòn đảo xa nhất thế giới: đời sống, lịch sử, suy luận.",
    "questions": [
@@ -1452,7 +1711,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• not as … as. • take care of. • asked if. • were cancelled. • hasn't had … for.",
    "questions": [
@@ -1554,7 +1813,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• get + so sánh hơn. • Which … best. • too … for … to. • on an island. • Wherever.",
    "questions": [

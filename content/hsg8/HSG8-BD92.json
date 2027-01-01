@@ -3,12 +3,271 @@
  "title": "Bộ đề 92 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nora và Tom nói chuyện về người hàng xóm làm nhà cho chim. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• neighbour: hàng xóm.\n• carpenter: thợ mộc.\n• wood: gỗ.\n• garden: vườn.\n• mosquito: muỗi.",
+   "transcript": "Tom: What are all those little houses in your street, Nora? There's one on every tree!\nNora: They're for birds. Mr Hoa makes them. He was a carpenter, and he can't sit still.\nTom: How many has he made?\nNora: More than sixty. He uses old doors and broken tables, so he doesn't pay for the wood.\nTom: And do the birds really live in them?\nNora: Oh yes. At first nobody came. Then he made the door smaller, because the cats could put their feet in.\nTom: Clever! And what do the neighbours say?\nNora: They're happy. There used to be lots of mosquitoes here in summer. Now the birds eat them.\nTom: I'd like one for our garden.\nNora: You can't buy them. But he'll give you one if you help him for an afternoon.\nTom: Did you help him, too?\nNora: Yes, I painted ours. It looks just like our house. There's only one difference.\nTom: What's that?\nNora: The neighbours in there get up at four and sing.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD92-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Mr Hoa's job?",
+     "options": [
+      "He sold birds.",
+      "He was a painter.",
+      "He worked with wood.",
+      "He was a gardener."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He was a carpenter”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Nora mới là người sơn nhà chim."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ông Hoa từng làm nghề gì? – Thợ mộc.",
+     "speakEn": "What was Mr Hoa's job? He worked with wood."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why are the houses cheap to make?",
+     "options": [
+      "He uses old things.",
+      "The town pays for them.",
+      "The neighbours give him money.",
+      "They are very small."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He uses old doors and broken tables”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao làm nhà chim không tốn kém? – Ông dùng đồ cũ.",
+     "speakEn": "Why are the houses cheap to make? He uses old things."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did he make the doors smaller?",
+     "options": [
+      "To save wood",
+      "To keep the birds safe",
+      "To keep the rain out",
+      "To make them prettier"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the cats could put their feet in”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao ông làm cửa nhỏ lại? – Để chim được an toàn.",
+     "speakEn": "Why did he make the doors smaller? To keep the birds safe."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why are the neighbours happy?",
+     "options": [
+      "There are no more cats.",
+      "The street is quieter.",
+      "They earn some money.",
+      "There are fewer mosquitoes."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Now the birds eat them”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mèo chỉ không thò chân vào nhà chim được nữa."
+      },
+      {
+       "index": 1,
+       "why": "Chim hót từ bốn giờ sáng."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao hàng xóm vui? – Ít muỗi hơn.",
+     "speakEn": "Why are the neighbours happy? There are fewer mosquitoes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How can Tom get a bird house?",
+     "options": [
+      "By paying for it",
+      "By painting Nora's house",
+      "By writing to the town",
+      "By helping Mr Hoa"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he'll give you one if you help him”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nora nói không mua được."
+      },
+      {
+       "index": 1,
+       "why": "Nora tự sơn nhà chim của mình."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Làm sao Tom có được nhà chim? – Giúp ông Hoa.",
+     "speakEn": "How can Tom get a bird house? By helping Mr Hoa."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Sophie gọi điện cho xưởng sửa máy tính. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• laptop: máy tính xách tay.\n• keyboard: bàn phím.\n• juice: nước quả.\n• save: lưu.\n• project: dự án.",
+   "transcript": "Man: Computer Doctor, hello.\nSophie: Hello. I need help, please. My laptop has stopped working.\nMan: What happened to it?\nSophie: My brother poured orange juice on the keyboard last night.\nMan: Oh dear. Did you turn it off?\nSophie: Yes, at once. Then my mother put it in a bag of rice.\nMan: Well, that's better than in soup. Can you bring it here today? We close at seven.\nSophie: Yes, I can come after school. The most important thing is my science project. I have to give it to my teacher on Wednesday.\nMan: Don't worry, I can probably save your files. How old is the laptop?\nSophie: Two years old.\nMan: Good. I need two days for it. A new keyboard costs thirty-two pounds.\nSophie: My brother will pay for that. Where's your shop?\nMan: We're opposite the post office. Look for the blue door.\nSophie: Thank you. Is there anything that I should do before I come?\nMan: Yes. Take out the rice, please. Last time I found a whole dinner.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD92-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sophie's brother poured orange ___ on the keyboard",
+     "accepted": [
+      "juice"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“poured orange juice on the keyboard”",
+     "translationVi": "Anh (em) trai Sophie làm đổ nước cam lên bàn phím.",
+     "speakEn": "Sophie's brother poured orange juice on the keyboard"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The computer shop closes at ___",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We close at seven”",
+     "translationVi": "Cửa hàng máy tính đóng cửa lúc bảy giờ.",
+     "speakEn": "The computer shop closes at seven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sophie needs her ___ project for Wednesday",
+     "accepted": [
+      "science"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The most important thing is my science project”",
+     "translationVi": "Sophie cần dự án khoa học cho thứ Tư.",
+     "speakEn": "Sophie needs her science project for Wednesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sophie's laptop is ___ years old",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two years old”",
+     "translationVi": "Máy tính đã dùng hai năm.",
+     "speakEn": "Sophie's laptop is two years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of a new keyboard: £___",
+     "accepted": [
+      "thirty-two",
+      "32",
+      "thirty two"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A new keyboard costs thirty-two pounds”",
+     "translationVi": "Giá bàn phím mới: ba mươi hai bảng.",
+     "speakEn": "Price of a new keyboard: £thirty-two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The computer shop is opposite the ___ office",
+     "accepted": [
+      "post"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We're opposite the post office”",
+     "translationVi": "Cửa hàng máy tính ở đối diện bưu điện.",
+     "speakEn": "The computer shop is opposite the post office"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• shoot at: bắn vào.\n• seldom: hiếm khi.\n• right to: đến tận.\n• Câu phủ định → đuôi khẳng định.\n• It is adj to V.\n• who làm chủ ngữ.\n• Câu phủ định → anything.\n• So sánh hơn: larger than.\n• would rather + V: thích … hơn.\n• turn over: lật úp.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• while + quá khứ tiếp diễn (cũng có thể dùng quá khứ đơn).\n• would like sb to V.\n• since → hiện tại hoàn thành.\n• Điều kiện loại 2.",
    "questions": [
@@ -950,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• able → ability: khả năng.\n• hunt → hunter: kẻ đi săn.\n• Bổ nghĩa cho looked → closely: chăm chú.\n• give up V-ing.\n• amaze → amazing: đáng kinh ngạc.",
    "questions": [
@@ -1030,7 +1289,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• high là trạng từ: cao; highly nghĩa là rất.\n• water không đếm được → much.\n• teach sb (how) to V.\n• fish ở đây là số nhiều (are) → live.\n• Lùi thì sau said.",
    "questions": [
@@ -1319,7 +1578,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• below the surface.\n• throw into.\n• safe for.\n• for dinner.\n• in groups: theo đàn.",
    "questions": [
@@ -1397,7 +1656,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Never … anything.\n• Be allowed to V.\n• At six o'clock.\n• Your + danh từ.\n• Wake up: đánh thức.",
    "questions": [
@@ -1562,7 +1821,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• When it sees an insect on a leaf.\n• the insect is not really where the fish sees it.\n• All the water arrives at the same moment.\n• fish which had only watched a good shooter.\n• The fish learned to recognise it among forty-four others.",
    "questions": [
@@ -1727,7 +1986,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• to V chỉ mục đích.\n• easy → easily.\n• never … such = the … est … ever.\n• tell sb not to V.\n• Bị động với must.",
    "questions": [
@@ -1819,7 +2078,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• so + adj + that.\n• It takes sb … to V.\n• unless = if … not.\n• so sánh nhất + hiện tại hoàn thành.\n• be allowed to V.",
    "questions": [

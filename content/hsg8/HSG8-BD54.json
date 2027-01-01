@@ -3,12 +3,271 @@
  "title": "Bộ đề 54 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Luke nói chuyện về một ngày làm việc ở tiệm bánh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• bakery: tiệm bánh.\n• loaf: ổ bánh.\n• bowl: cái bát.\n• goat: con dê.\n• accent: giọng nói (vùng miền).",
+   "transcript": "Luke: How was your work experience, Anna? You were at the bakery, weren't you?\nAnna: Yes, for three days. I had to start at four in the morning!\nLuke: That's the middle of the night. What did you do there?\nAnna: On the first day I only washed bowls. On the second day I made bread rolls. They were as hard as stones.\nLuke: What did the baker say?\nAnna: Nothing. He put them in a bag and gave them to his neighbour. She has goats.\nLuke: And on the third day?\nAnna: I worked in the shop. That was the best part. I like talking to people.\nLuke: Did everything go well there?\nAnna: Almost. A man asked for one loaf of brown bread, and I gave him eleven.\nLuke: Eleven! Why?\nAnna: He had a strange accent. He took them all and said thank you.\nLuke: So would you like to be a baker?\nAnna: No, but I'd like to have a shop. One that opens at ten.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD54-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long did Anna work at the bakery?",
+     "options": [
+      "One day",
+      "Three days",
+      "Four days",
+      "A week"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Yes, for three days”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bốn là giờ bắt đầu làm việc."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Anna làm ở tiệm bánh bao lâu? – Ba ngày.",
+     "speakEn": "How long did Anna work at the bakery? Three days."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was wrong with her bread rolls?",
+     "options": [
+      "They were too small.",
+      "They were burned.",
+      "They were too hard.",
+      "They were too salty."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They were as hard as stones”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bánh mì của cô bị sao? – Quá cứng.",
+     "speakEn": "What was wrong with her bread rolls? They were too hard."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who got the bread rolls?",
+     "options": [
+      "Luke",
+      "The customers",
+      "Anna's family",
+      "Some animals"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She has goats”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai được ăn những ổ bánh? – Mấy con vật.",
+     "speakEn": "Who got the bread rolls? Some animals."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Anna enjoy most?",
+     "options": [
+      "Meeting people",
+      "Washing bowls",
+      "Making bread",
+      "Getting up early"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I like talking to people”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đó là việc ngày đầu."
+      },
+      {
+       "index": 2,
+       "why": "Bánh cô làm bị hỏng."
+      },
+      {
+       "index": 3,
+       "why": "Cô muốn cửa hàng mở lúc mười giờ."
+      }
+     ],
+     "translationVi": "Anna thích điều gì nhất? – Gặp gỡ mọi người.",
+     "speakEn": "What did Anna enjoy most? Meeting people."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What mistake did she make in the shop?",
+     "options": [
+      "She gave a man the wrong change.",
+      "She forgot to say thank you.",
+      "She closed too early.",
+      "She sold a man too much bread."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“and I gave him eleven”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Người nói cảm ơn là vị khách, Anna không quên điều đó."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Cô mắc lỗi gì ở cửa hàng? – Cô đưa khách quá nhiều bánh.",
+     "speakEn": "What mistake did she make in the shop? She sold a man too much bread."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một chị hướng dẫn nói với nhóm khách đi xem chim. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• nest: tổ chim.\n• binoculars: ống nhòm.\n• whisper: nói thầm.\n• crane: con sếu.\n• platform: sàn cao.",
+   "transcript": "Woman: Good morning. It's only five o'clock, so thank you for getting up so early. My name's Alice.\nWoman: We're going to walk to the lake and watch the birds. It takes about thirty minutes to get there.\nWoman: Please don't talk loudly. If you want to say something, whisper. And turn off your phones now.\nWoman: This park has more than two hundred kinds of birds. The most famous one is the red crane. It comes here in January and stays until April.\nWoman: If we're lucky, we'll see it dancing. They dance when they're in love.\nWoman: Everybody gets a pair of binoculars. Please hang them around your neck. Two of them are already in the lake.\nWoman: Don't touch any nests, please, even if they're empty.\nWoman: At seven we'll have breakfast on a wooden platform in the trees. There's hot tea and bread with honey.\nWoman: One last thing. Please don't wear your red jacket, sir. The cranes might fall in love with you.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD54-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It takes about ___ minutes to get to the lake",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It takes about thirty minutes”",
+     "translationVi": "Đi ra hồ mất khoảng ba mươi phút.",
+     "speakEn": "It takes about thirty minutes to get to the lake"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Turn off your ___",
+     "accepted": [
+      "phones",
+      "phone"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“turn off your phones now”",
+     "translationVi": "Hãy tắt điện thoại.",
+     "speakEn": "Turn off your phones"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There are more than ___ hundred kinds of birds in the park",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“more than two hundred kinds of birds”",
+     "translationVi": "Công viên có hơn hai trăm loài chim.",
+     "speakEn": "There are more than two hundred kinds of birds in the park"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The red crane stays until ___",
+     "accepted": [
+      "April"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“stays until April”",
+     "translationVi": "Sếu đầu đỏ ở lại đến tháng Tư.",
+     "speakEn": "The red crane stays until April"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors mustn't touch any ___",
+     "accepted": [
+      "nests",
+      "nest"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Don't touch any nests”",
+     "translationVi": "Khách không được chạm vào tổ chim.",
+     "speakEn": "Visitors mustn't touch any nests"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Breakfast: hot tea and bread with ___",
+     "accepted": [
+      "honey"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's hot tea and bread with honey”",
+     "translationVi": "Bữa sáng: trà nóng và bánh mì với mật ong.",
+     "speakEn": "Breakfast: hot tea and bread with honey"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• be told not to V. • Would you like. • interested in. • where the lift is. • mother tongue. • dangerous to V. • used to V. • mind V-ing. • the best. • delighted.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• see sb V-ing. • have sth V3. • was bitten. • has played since. • spend time V-ing.",
    "questions": [
@@ -947,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• independent. • opening. • unhealthy. • familiarity. • agreement.",
    "questions": [
@@ -1055,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• work hard. • have been to. • good at V-ing. • old enough. • the longer … the angrier.",
    "questions": [
@@ -1128,7 +1387,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in ten minutes. • keen on. • absent from. • prefer … to. • except for.",
    "questions": [
@@ -1202,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• think much of. • worked. • from one to another. • received. • never … anything.",
    "questions": [
@@ -1367,7 +1626,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Nhật kí tàu xuyên Siberia: chi tiết từng ngày, giọng hài.",
    "questions": [
@@ -1532,7 +1791,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• old enough. • told sb to V. • have studied for. • It is … to V. • not as well as.",
    "questions": [
@@ -1656,7 +1915,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• delighted to V. • in order to. • mind V-ing. • the longest … ever. • have sth V3.",
    "questions": [

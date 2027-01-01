@@ -3,12 +3,269 @@
  "title": "Bộ đề 100 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Harry nói chuyện về ngày cuối cùng của năm học. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• laugh: cười.\n• metal: kim loại.\n• bury: chôn.\n• imagine: tưởng tượng.\n• fail: trượt.",
+   "transcript": "Harry: What are you putting in that metal box, Anna?\nAnna: Everybody in our class puts one thing in it. Then we'll bury it behind the school and open it in ten years.\nHarry: Ten years! We'll be twenty-four then.\nAnna: I know. I can't imagine it. I'm putting in my old phone. Maybe people will laugh at it.\nHarry: And what are the others giving?\nAnna: Jim has written a list of all the lunches we didn't like. Sara is putting in her glasses, because she's just got new ones.\nHarry: And our teacher?\nAnna: She's written a letter to each of us. She's told us what she thinks we'll become.\nHarry: I'd love to know what's in mine!\nAnna: You'll have to wait, like everybody else. What are you going to put in?\nHarry: My English test from last week.\nAnna: But you failed it!\nHarry: Exactly. That's the safest place for it. My parents won't find it for ten years.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD100-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will the class do with the box?",
+     "options": [
+      "Send it to another school",
+      "Give it to the teacher",
+      "Put it in the ground",
+      "Sell it"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we'll bury it behind the school”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lớp sẽ làm gì với chiếc hộp? – Chôn xuống đất.",
+     "speakEn": "What will the class do with the box? Put it in the ground."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How old is Harry now?",
+     "options": [
+      "14",
+      "10",
+      "24",
+      "34"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We'll be twenty-four then”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mười là số năm phải chờ."
+      },
+      {
+       "index": 2,
+       "why": "Hai mươi tư là tuổi lúc mở hộp."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bây giờ Harry bao nhiêu tuổi? – Mười bốn.",
+     "speakEn": "How old is Harry now? 14."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Jim's list about?",
+     "options": [
+      "Friends",
+      "Food",
+      "Books",
+      "Teachers"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a list of all the lunches we didn't like”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Danh sách của Jim nói về gì? – Đồ ăn.",
+     "speakEn": "What is Jim's list about? Food."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What has the teacher written about?",
+     "options": [
+      "The school's history",
+      "Her own childhood",
+      "Their test results",
+      "The students' future"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“what she thinks we'll become”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài kiểm tra là thứ Harry bỏ vào."
+      }
+     ],
+     "translationVi": "Cô giáo viết về điều gì? – Tương lai của học sinh.",
+     "speakEn": "What has the teacher written about? The students' future."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Harry choose his test?",
+     "options": [
+      "He is proud of it.",
+      "He has nothing else.",
+      "He wants to hide it.",
+      "The teacher told him to."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My parents won't find it for ten years”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Anna nói cậu làm bài kém."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Harry chọn bài kiểm tra? – Cậu muốn giấu nó.",
+     "speakEn": "Why does Harry choose his test? He wants to hide it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Molly gọi điện hỏi thông tin trại hè quốc tế. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• summer camp: trại hè.\n• sail: lái thuyền buồm.\n• campfire: lửa trại.\n• wooden: bằng gỗ.\n• form: mẫu đơn.",
+   "transcript": "Woman: World Camp, good morning.\nMolly: Good morning. A friend told me about your summer camp. Can I still come this year?\nWoman: Yes, there's one camp with free places. It starts on the twelfth of July.\nMolly: And how long is it?\nWoman: Ten days. We'll have young people from eight different countries.\nMolly: That sounds great! Where is it?\nWoman: It's in the north, next to a big lake. You'll sleep in small wooden houses, six people in each.\nMolly: What can we do there?\nWoman: In the morning there are English games. In the afternoon you can go climbing or learn to sail. And every evening there's a campfire.\nMolly: Can we use our phones?\nWoman: Only for one hour a day, after dinner.\nMolly: My mum will love that! How much does it cost?\nWoman: Two hundred and fifty pounds. And please ask your doctor to fill in the health form.\nMolly: I will. Do I need anything special?\nWoman: Yes. Bring a song from your country. And some earplugs for the singing.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD100-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The camp starts on the twelfth of ___",
+     "accepted": [
+      "July"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It starts on the twelfth of July”",
+     "translationVi": "Trại bắt đầu ngày mười hai tháng Bảy.",
+     "speakEn": "The camp starts on the twelfth of July"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Length of the camp: ___ days",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Ten days. We'll have young people”",
+     "translationVi": "Trại kéo dài: mười ngày.",
+     "speakEn": "Length of the camp: ten days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People come from ___ different countries",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“from eight different countries”",
+     "translationVi": "Mọi người đến từ tám nước khác nhau.",
+     "speakEn": "People come from eight different countries"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The camp is next to a big ___",
+     "accepted": [
+      "lake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“next to a big lake”",
+     "translationVi": "Trại ở cạnh một hồ lớn.",
+     "speakEn": "The camp is next to a big lake"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the afternoon they can go climbing or learn to ___",
+     "accepted": [
+      "sail"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“go climbing or learn to sail”",
+     "translationVi": "Buổi chiều có thể leo núi hoặc học lái thuyền buồm.",
+     "speakEn": "In the afternoon they can go climbing or learn to sail"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Campers can use their phones for one ___ a day",
+     "accepted": [
+      "hour"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Only for one hour a day”",
+     "translationVi": "Trại viên được dùng điện thoại một tiếng mỗi ngày.",
+     "speakEn": "Campers can use their phones for one hour a day"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• nobody + will ever: không ai sẽ từng.\n• Bị động tương lai: will be V3.\n• what will … be like: sẽ ra sao.\n• those who: những người.\n• no matter what: dù chuyện gì.\n• as + adj + a + N + as.\n• By + mốc tương lai → tương lai hoàn thành.\n• would rather + V.\n• Chào tạm biệt: Keep in touch!.\n• do one's best: cố hết sức.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành.\n• Điều kiện loại 2.\n• be asked not to V.\n• yesterday → quá khứ đơn.\n• imagine V-ing.",
    "questions": [
@@ -946,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• imagine → imagination: trí tưởng tượng.\n• surprise → surprising: đáng ngạc nhiên.\n• manage → management: sự quản lí.\n• compete → competition: cuộc thi.\n• Trạng từ đầu câu, nghĩa phủ định: unfortunately.",
    "questions": [
@@ -1040,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Chủ ngữ số ít → contains.\n• promise (not) to V.\n• whose + danh từ.\n• a thousand + danh từ số nhiều.\n• look forward to V-ing.",
    "questions": [
@@ -1298,7 +1555,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• … from: cách.\n• add sth to.\n• in the future.\n• Bị động + by.\n• come to the end of: đến cuối.",
    "questions": [
@@ -1371,7 +1628,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Someone: một ai đó.\n• So sánh hơn + than.\n• Everything: mọi thứ.\n• Shouldn't have V3.\n• My + danh từ.",
    "questions": [
@@ -1536,7 +1793,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• they will be cut down and made into paper.\n• She told people the title, Scribbler Moon, and not a word more.\n• It can be a novel, a poem or a single word.\n• You can read the names of the writers, but not a word of their stories.\n• the library is a sign of trust.",
    "questions": [
@@ -1701,7 +1958,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động tương lai đơn.\n• Câu hỏi gián tiếp: lùi thì.\n• wish + could.\n• the most … ever = never … such.\n• both … and.",
    "questions": [
@@ -1803,7 +2060,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Điều kiện loại 1.\n• be allowed to V.\n• hope + will; so sánh hơn.\n• Câu hỏi gián tiếp ở tương lai.\n• Tương lai đơn.",
    "questions": [
