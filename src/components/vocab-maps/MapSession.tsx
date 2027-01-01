@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { speakEnglish } from "@/lib/speech";
-import type { VocabMap } from "@/lib/vocab-maps";
+import { MAP_KINDS, type VocabMap } from "@/lib/vocab-maps";
 import { isPass, isRightWord, POS_VI, shuffle, type VocabSchedule, type VocabWord, type WriteResult } from "@/lib/vocab-topics";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { viDate } from "@/components/vocab-topics/due";
@@ -47,7 +47,7 @@ export function MapSession({ map, review, next }: Props) {
           <WordForm<Check>
             key={round}
             items={gaps}
-            intro={`Viết từ cùng họ với “${map.hub.word}” vào chỗ trống, không dùng lại chính từ “${map.hub.word}”. Xong cả bài, em bấm Nộp bài.`}
+            intro={`${MAP_KINDS[map.kind].ask(map.hub.word)} Xong cả bài, em bấm Nộp bài.`}
             url={`/api/v1/vocab-maps/${map.slug}`}
             body={{}}
             summary={(c) => (
@@ -138,7 +138,7 @@ function Fill({ map, onDone }: { map: VocabMap; onDone: () => void }) {
           <p className="min-h-6 text-sm" role="status">
             {right && !wrong && !help && <>Đúng rồi: <strong lang="en">{right}</strong>. Tiếp từ này nhé.</>}
             {wrong ? <><s lang="en">{wrong}</s> chưa đúng, em thử lại. </> : null}
-            {help === 1 && <>Bắt đầu bằng <strong lang="en">{w.word.slice(0, 2)}</strong>, có {w.word.replace(/[^a-z]/gi, "").length} chữ cái.</>}
+            {help === 1 && <>Bắt đầu bằng <strong lang="en">{w.word.slice(0, 2)}</strong>, {w.word.includes(" ") && `gồm ${w.word.split(" ").length} từ, `}có {w.word.replace(/[^a-z]/gi, "").length} chữ cái.</>}
             {help === 2 && <>Đáp án: <strong lang="en">{w.word}</strong>. Em gõ lại từ này nhé.</>}
           </p>
           <div className="flex flex-wrap gap-3">

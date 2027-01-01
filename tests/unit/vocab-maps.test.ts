@@ -1,20 +1,23 @@
 import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import family from "../../content/vocab/maps/family.json";
-import { mapCells, mapRef, parseMapRef, sharedPart, type VocabMap } from "@/lib/vocab-maps";
+import topic from "../../content/vocab/maps/topic.json";
+import { MAP_KINDS, mapCells, mapKindOf, mapListHref, mapRef, parseMapRef, sharedPart, type VocabMap } from "@/lib/vocab-maps";
 import { isRightWord, parseWriteRef, POS_VI } from "@/lib/vocab-topics";
 
-const maps = family as unknown as VocabMap[];
+const maps = [...family, ...topic] as unknown as VocabMap[];
 
 describe("mind map từ vựng", () => {
   it("học liệu: 3 đến 8 từ quanh từ gốc, không trùng từ hay nghĩa, hình có thật, câu ví dụ chứa từ", () => {
     expect(new Set(maps.map((m) => m.slug)).size).toBe(maps.length);
-    const every = maps.flatMap((m) => [m.hub, ...m.words]);
+    // Từ ở giữa sơ đồ chủ đề chỉ là tên chủ đề nên được trùng
+    const every = maps.flatMap((m) => (m.kind === "family" ? [m.hub, ...m.words] : m.words));
     expect(new Set(every.map((w) => w.word)).size).toBe(every.length);
     for (const m of maps) {
       const all = [m.hub, ...m.words];
       expect(mapCells(m.words.length).length, m.slug).toBe(m.words.length);
       expect(new Set(all.map((w) => w.meaning)).size, m.slug).toBe(all.length);
+      expect(Boolean(m.theme), m.slug).toBe(m.kind === "topic");
       expect(m.tip.split("**").length % 2, m.slug).toBe(1);
       for (const w of all) {
         expect(POS_VI[w.pos], w.word).toBeTruthy();
@@ -24,6 +27,13 @@ describe("mind map từ vựng", () => {
       // Không từ nào trong sơ đồ được chấm đúng bằng đáp án của từ khác
       for (const a of m.words) for (const b of all) if (a !== b) expect(isRightWord(a, b.word), `${a.word}/${b.word}`).toBe(false);
     }
+  });
+
+  it("kiểu sơ đồ đọc từ địa chỉ; giá trị lạ thì về họ từ", () => {
+    for (const k of ["family", "topic"] as const) expect(mapKindOf(new URLSearchParams(mapListHref(k).split("?")[1]).get("kieu")!)).toBe(k);
+    expect(mapKindOf("abc")).toBe("family");
+    expect(mapKindOf()).toBe("family");
+    expect(MAP_KINDS.topic.ask("sea")).toContain("“sea”");
   });
 
   it("ô của sơ đồ không trùng nhau và không đè lên từ gốc", () => {

@@ -30,6 +30,13 @@ describe("mind map từ vựng", () => {
     expect(await (await import("@/server/services/vocab-topics.service")).vocabProgressAll(db, me)).toEqual({});
   });
 
+  it("sơ đồ chủ đề chấm và hẹn ôn như họ từ, có trong danh sách đến hạn chung", async () => {
+    const map = svc.mapsOf("topic")[0];
+    const done = await svc.checkMap(db, other, map.slug, Object.fromEntries(map.words.map((w) => [w.word, w.word])), new Date("2026-12-30T03:00:00Z"));
+    expect(done).toMatchObject({ correct: map.words.length, total: map.words.length, schedule: { due: "2026-12-31" } });
+    expect(svc.dueMaps(await svc.mapProgress(db, other), "2026-12-31").map((m) => m.slug)).toEqual([map.slug]);
+  });
+
   it("từ chối sơ đồ không có và bài để trống", async () => {
     await expect(svc.checkMap(db, me, "khong-co", { a: "b" })).rejects.toMatchObject({ status: 404 });
     await expect(svc.checkMap(db, me, "act", { actor: " " })).rejects.toMatchObject({ status: 422 });

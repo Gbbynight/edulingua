@@ -1,10 +1,11 @@
-"""Dựng content/vocab/maps/family.json từ src/family*.txt: python3 -I content/vocab/maps/src/build.py"""
+"""Dựng content/vocab/maps/<kiểu>.json từ src/<kiểu>*.txt: python3 -I content/vocab/maps/src/build.py"""
 import json, re, sys
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parents[3]
 POS = ("n", "v", "adj", "adv", "prep", "pron", "conj", "phr")
+KINDS = ("family", "topic")
 LEVELS = ("A1", "A2", "B1", "B2")
 
 cefr = {}
@@ -14,17 +15,19 @@ for x in json.loads((ROOT / "src/server/db/seed-data/oxford3000.json").read_text
         cefr[k] = min(cefr.get(k, "B2"), x["cefr"])
 
 maps, slugs, errors = [], set(), []
-for path in sorted(SRC.glob("family*.txt")):
+for kind, path in [(k, p) for k in KINDS for p in sorted(SRC.glob(f"{k}*.txt"))]:
     for n, line in enumerate(path.read_text("utf-8").splitlines(), 1):
         if not line.strip():
             continue
         fail = lambda msg: errors.append(f"{path.name} dòng {n}: {msg}")
         if line.startswith("# "):
-            slug, tip = line[2:].split("|")
+            slug, tip, *theme = line[2:].split("|")
+            if len(theme) != (kind == "topic"):
+                fail("sơ đồ chủ đề cần đúng một tên nhóm, họ từ thì không có")
             if not re.fullmatch(r"[a-z]+(-[a-z]+)*", slug) or slug in slugs:
                 fail("slug sai hoặc trùng")
             slugs.add(slug)
-            maps.append({"slug": slug, "kind": "family", "tip": tip, "words": []})
+            maps.append({"slug": slug, "kind": kind, "tip": tip, **({"theme": theme[0]} if theme else {}), "words": []})
             continue
         f = line.split("|")
         if len(f) not in (7, 8) or any(x != x.strip() or not x for x in f):
@@ -59,14 +62,20 @@ for m in maps:
     everyone = [m["hub"], *ws]
     if len({w["meaning"] for w in everyone}) != len(everyone):
         errors.append(f"{m['slug']}: hai từ trùng nghĩa")
-    for w in everyone:
+    # Từ ở giữa sơ đồ chủ đề chỉ là tên chủ đề nên được trùng; các từ cần học thì không
+    for w in everyone if m["kind"] == "family" else ws:
         if w["word"] in seen:
             errors.append(f"{w['word']}: có ở cả {seen[w['word']]} và {m['slug']}")
         seen[w["word"]] = m["slug"]
 if errors:
     sys.exit("\n".join(errors))
 
-# Dễ trước, khó sau: theo mức của từ gốc, cùng mức thì giữ thứ tự soạn
-maps.sort(key=lambda m: LEVELS.index(m["hub"].get("cefr", "B2")))
-(SRC.parent / "family.json").write_text(json.dumps(maps, ensure_ascii=False, indent=1) + "\n", "utf-8")
-print(f"{len(maps)} sơ đồ, {len(seen)} từ, {sum(w in cefr for w in map(str.lower, seen))} từ thuộc Oxford 3000")
+level = lambda m: LEVELS.index(m["hub"].get("cefr", "B2"))
+for kind in KINDS:
+    group = [m for m in maps if m["kind"] == kind]
+    # Họ từ: dễ trước, khó sau theo mức của từ gốc. Chủ đề: giữ thứ tự soạn, vì xếp theo nhóm
+    if kind == "family":
+        group.sort(key=level)
+    words = {w["word"].lower() for m in group for w in [m["hub"], *m["words"]]}
+    (SRC.parent / f"{kind}.json").write_text(json.dumps(group, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    print(f"{kind}: {len(group)} sơ đồ, {len(words)} từ, {sum(w in cefr for w in words)} từ thuộc Oxford 3000")

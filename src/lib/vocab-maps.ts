@@ -1,7 +1,16 @@
 import type { VocabWord } from "./vocab-topics";
 
 /** Mind map từ vựng: kiểu dữ liệu và hàm thuần. Nội dung ở content/vocab/maps. */
-export type VocabMap = { slug: string; kind: "family"; /** Ghi chú; từ tiếng Anh nằm giữa hai dấu **. */ tip: string; hub: VocabWord; words: VocabWord[] };
+export type MapKind = "family" | "topic";
+export type VocabMap = { slug: string; kind: MapKind; /** Nhóm của sơ đồ chủ đề, ví dụ "Thiên nhiên". */ theme?: string; /** Ghi chú; từ tiếng Anh nằm giữa hai dấu **. */ tip: string; hub: VocabWord; words: VocabWord[] };
+
+/** Chữ hiển thị riêng cho từng kiểu sơ đồ; `query` là giá trị ?kieu= ở trang danh sách. */
+export const MAP_KINDS = {
+  family: { title: "Họ từ", query: "ho-tu", around: "từ cùng họ", intro: "Mỗi sơ đồ là một họ từ: biết từ ở giữa, em đoán được các từ quanh nó.", ask: (hub: string) => `Viết từ cùng họ với “${hub}” vào chỗ trống, không dùng lại chính từ “${hub}”.` },
+  topic: { title: "Chủ đề", query: "chu-de", around: "từ cùng chủ đề", intro: "Mỗi sơ đồ là một chủ đề gần gũi, các từ quanh nó hay đi cùng nhau trong một tình huống.", ask: (hub: string) => `Viết một từ trong sơ đồ “${hub}” vào chỗ trống, không dùng chính từ “${hub}”.` },
+} as const satisfies Record<MapKind, unknown>;
+export const mapKindOf = (query?: string): MapKind => (query === MAP_KINDS.topic.query ? "topic" : "family");
+export const mapListHref = (kind: MapKind) => `/student/vocab/so-do?kieu=${MAP_KINDS[kind].query}`;
 
 /** Phần chung dài nhất với từ gốc (từ 3 chữ) để tô màu: [trước, chung, sau]. */
 export function sharedPart(hub: string, word: string): [string, string, string] {
