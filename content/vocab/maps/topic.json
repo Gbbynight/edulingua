@@ -1,0 +1,5824 @@
+[
+ {
+  "slug": "nha-bep",
+  "kind": "topic",
+  "tip": "**Boil the water, then pour it into a bowl.** (Đun sôi nước rồi rót vào bát.)",
+  "theme": "Nhà cửa và sinh hoạt",
+  "words": [
+   {
+    "word": "oven",
+    "pos": "n",
+    "ipa": "/ˈʌvn/",
+    "meaning": "lò nướng",
+    "example": "The cake is still in the *oven*.",
+    "exampleVi": "Cái bánh vẫn còn trong lò nướng.",
+    "cefr": "A2"
+   },
+   {
+    "word": "fridge",
+    "pos": "n",
+    "ipa": "/frɪdʒ/",
+    "meaning": "tủ lạnh",
+    "example": "Put the milk back in the *fridge*.",
+    "exampleVi": "Cất sữa lại vào tủ lạnh đi.",
+    "cefr": "A2",
+    "accept": [
+     "refrigerator"
+    ]
+   },
+   {
+    "word": "bowl",
+    "pos": "n",
+    "ipa": "/bəʊl/",
+    "meaning": "cái bát",
+    "example": "She ate a *bowl* of soup.",
+    "exampleVi": "Cô ấy đã ăn một bát súp.",
+    "cefr": "A2",
+    "image": "bowl-with-spoon"
+   },
+   {
+    "word": "knife",
+    "pos": "n",
+    "ipa": "/naɪf/",
+    "meaning": "con dao",
+    "example": "Be careful with that sharp *knife*.",
+    "exampleVi": "Cẩn thận với con dao sắc đó nhé.",
+    "cefr": "A2",
+    "image": "kitchen-knife"
+   },
+   {
+    "word": "boil",
+    "pos": "v",
+    "ipa": "/bɔɪl/",
+    "meaning": "đun sôi, luộc",
+    "example": "*Boil* the eggs for ten minutes.",
+    "exampleVi": "Luộc trứng trong mười phút.",
+    "cefr": "A2"
+   },
+   {
+    "word": "pour",
+    "pos": "v",
+    "ipa": "/pɔː(r)/",
+    "meaning": "rót, đổ",
+    "example": "Can you *pour* me some tea?",
+    "exampleVi": "Bạn rót cho tớ ít trà được không?",
+    "cefr": "B1"
+   },
+   {
+    "word": "bake",
+    "pos": "v",
+    "ipa": "/beɪk/",
+    "meaning": "nướng (bánh)",
+    "example": "They *bake* fresh bread every morning.",
+    "exampleVi": "Họ nướng bánh mì mới mỗi sáng.",
+    "cefr": "B1",
+    "image": "bread"
+   }
+  ],
+  "hub": {
+   "word": "kitchen",
+   "pos": "n",
+   "ipa": "/ˈkɪtʃɪn/",
+   "meaning": "nhà bếp",
+   "example": "Mum is in the *kitchen*.",
+   "exampleVi": "Mẹ đang ở trong bếp.",
+   "cefr": "A1",
+   "image": "cooking"
+  }
+ },
+ {
+  "slug": "bua-an",
+  "kind": "topic",
+  "tip": "**I ordered a spicy dish and asked for the bill.** (Tớ gọi một món cay rồi xin hóa đơn.)",
+  "theme": "Ăn uống",
+  "words": [
+   {
+    "word": "menu",
+    "pos": "n",
+    "ipa": "/ˈmenjuː/",
+    "meaning": "thực đơn",
+    "example": "Could I see the *menu*, please?",
+    "exampleVi": "Cho tôi xem thực đơn được không ạ?",
+    "cefr": "A1"
+   },
+   {
+    "word": "waiter",
+    "pos": "n",
+    "ipa": "/ˈweɪtə(r)/",
+    "meaning": "nam phục vụ bàn",
+    "example": "The *waiter* brought our food.",
+    "exampleVi": "Người phục vụ bàn mang đồ ăn ra cho chúng tớ.",
+    "cefr": "A1"
+   },
+   {
+    "word": "order",
+    "pos": "v",
+    "ipa": "/ˈɔːdə(r)/",
+    "meaning": "gọi món, đặt hàng",
+    "example": "Are you ready to *order*?",
+    "exampleVi": "Quý khách đã sẵn sàng gọi món chưa ạ?",
+    "cefr": "A1"
+   },
+   {
+    "word": "meal",
+    "pos": "n",
+    "ipa": "/miːl/",
+    "meaning": "bữa ăn",
+    "example": "Dinner is our main *meal* of the day.",
+    "exampleVi": "Bữa tối là bữa ăn chính trong ngày của nhà tớ.",
+    "cefr": "A1",
+    "image": "pot-of-food"
+   },
+   {
+    "word": "bill",
+    "pos": "n",
+    "ipa": "/bɪl/",
+    "meaning": "hóa đơn",
+    "example": "Dad asked the waiter for the *bill*.",
+    "exampleVi": "Bố xin người phục vụ hóa đơn.",
+    "cefr": "A1",
+    "image": "receipt",
+    "accept": [
+     "check"
+    ]
+   },
+   {
+    "word": "spicy",
+    "pos": "adj",
+    "ipa": "/ˈspaɪsi/",
+    "meaning": "cay",
+    "example": "This soup is too *spicy* for me.",
+    "exampleVi": "Món canh này cay quá với tớ.",
+    "cefr": "B1",
+    "image": "hot-pepper"
+   },
+   {
+    "word": "hungry",
+    "pos": "adj",
+    "ipa": "/ˈhʌŋɡri/",
+    "meaning": "đói",
+    "example": "I was so *hungry* that I ate three plates of rice.",
+    "exampleVi": "Tớ đói đến mức ăn hết ba đĩa cơm.",
+    "cefr": "A1"
+   }
+  ],
+  "hub": {
+   "word": "restaurant",
+   "pos": "n",
+   "ipa": "/ˈrestrɒnt/",
+   "meaning": "nhà hàng",
+   "example": "We had dinner at a small *restaurant*.",
+   "exampleVi": "Chúng tớ ăn tối ở một nhà hàng nhỏ.",
+   "cefr": "A1",
+   "image": "fork-and-knife-with-plate"
+  }
+ },
+ {
+  "slug": "tra-banh",
+  "kind": "topic",
+  "tip": "**Would you like a slice of sweet lemon cake?** (Bạn ăn một lát bánh chanh ngọt không?)",
+  "theme": "Ăn uống",
+  "words": [
+   {
+    "word": "sweet",
+    "pos": "adj",
+    "ipa": "/swiːt/",
+    "meaning": "ngọt",
+    "example": "This cake is too *sweet*.",
+    "exampleVi": "Cái bánh này ngọt quá.",
+    "cefr": "A2",
+    "image": "candy"
+   },
+   {
+    "word": "bitter",
+    "pos": "adj",
+    "ipa": "/ˈbɪtə(r)/",
+    "meaning": "đắng",
+    "example": "Coffee without sugar tastes *bitter*.",
+    "exampleVi": "Cà phê không đường có vị đắng.",
+    "cefr": "B2"
+   },
+   {
+    "word": "slice",
+    "pos": "n",
+    "ipa": "/slaɪs/",
+    "meaning": "lát, miếng mỏng",
+    "example": "She cut me a *slice* of bread.",
+    "exampleVi": "Cô ấy cắt cho tớ một lát bánh mì.",
+    "cefr": "B1"
+   },
+   {
+    "word": "cream",
+    "pos": "n",
+    "ipa": "/kriːm/",
+    "meaning": "kem tươi",
+    "example": "Strawberries taste great with *cream*.",
+    "exampleVi": "Dâu tây ăn với kem tươi rất ngon.",
+    "cefr": "A1"
+   },
+   {
+    "word": "lemon",
+    "pos": "n",
+    "ipa": "/ˈlemən/",
+    "meaning": "quả chanh vàng",
+    "example": "Add some *lemon* to your tea.",
+    "exampleVi": "Thêm chút chanh vào trà đi.",
+    "cefr": "A2",
+    "image": "lemon"
+   },
+   {
+    "word": "biscuit",
+    "pos": "n",
+    "ipa": "/ˈbɪskɪt/",
+    "meaning": "bánh quy",
+    "example": "He had a *biscuit* with his milk.",
+    "exampleVi": "Cậu ấy ăn một cái bánh quy với sữa.",
+    "cefr": "A2",
+    "image": "cookie",
+    "accept": [
+     "cookie"
+    ]
+   },
+   {
+    "word": "mix",
+    "pos": "v",
+    "ipa": "/mɪks/",
+    "meaning": "trộn",
+    "example": "*Mix* the flour with two eggs.",
+    "exampleVi": "Trộn bột với hai quả trứng.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "dessert",
+   "pos": "n",
+   "ipa": "/dɪˈzɜːt/",
+   "meaning": "món tráng miệng",
+   "example": "What would you like for *dessert*?",
+   "exampleVi": "Bạn muốn ăn gì tráng miệng?",
+   "image": "shortcake"
+  }
+ },
+ {
+  "slug": "mui-vi",
+  "kind": "topic",
+  "tip": "**The soup smells good, but it tastes awful.** (Món súp ngửi thì thơm nhưng ăn dở tệ.)",
+  "theme": "Ăn uống",
+  "words": [
+   {
+    "word": "smell",
+    "pos": "v",
+    "ipa": "/smel/",
+    "meaning": "ngửi, có mùi",
+    "example": "These flowers *smell* lovely.",
+    "exampleVi": "Những bông hoa này có mùi thật thơm.",
+    "cefr": "A2",
+    "image": "nose"
+   },
+   {
+    "word": "raw",
+    "pos": "adj",
+    "ipa": "/rɔː/",
+    "meaning": "sống, chưa nấu",
+    "example": "Sushi is often made with *raw* fish.",
+    "exampleVi": "Sushi thường làm bằng cá sống.",
+    "cefr": "B2",
+    "image": "sushi"
+   },
+   {
+    "word": "fresh",
+    "pos": "adj",
+    "ipa": "/freʃ/",
+    "meaning": "tươi",
+    "example": "We buy *fresh* vegetables at the market.",
+    "exampleVi": "Chúng tớ mua rau tươi ở chợ.",
+    "cefr": "A2",
+    "image": "leafy-green"
+   },
+   {
+    "word": "awful",
+    "pos": "adj",
+    "ipa": "/ˈɔːfl/",
+    "meaning": "tồi tệ, kinh khủng",
+    "example": "The medicine tastes *awful*.",
+    "exampleVi": "Thuốc này vị kinh khủng.",
+    "cefr": "A2",
+    "image": "nauseated-face",
+    "accept": [
+     "terrible",
+     "horrible"
+    ]
+   },
+   {
+    "word": "sauce",
+    "pos": "n",
+    "ipa": "/sɔːs/",
+    "meaning": "nước xốt, nước chấm",
+    "example": "Dip the spring rolls in the *sauce*.",
+    "exampleVi": "Chấm nem vào nước chấm.",
+    "cefr": "A2"
+   },
+   {
+    "word": "chef",
+    "pos": "n",
+    "ipa": "/ʃef/",
+    "meaning": "đầu bếp",
+    "example": "The *chef* cooked a special dish for us.",
+    "exampleVi": "Đầu bếp nấu một món đặc biệt cho chúng tớ.",
+    "cefr": "A2",
+    "image": "man-cook",
+    "accept": [
+     "cook"
+    ]
+   },
+   {
+    "word": "tongue",
+    "pos": "n",
+    "ipa": "/tʌŋ/",
+    "meaning": "cái lưỡi",
+    "example": "The hot tea burned my *tongue*.",
+    "exampleVi": "Trà nóng làm bỏng lưỡi tớ.",
+    "cefr": "B1",
+    "image": "tongue"
+   }
+  ],
+  "hub": {
+   "word": "taste",
+   "pos": "v",
+   "ipa": "/teɪst/",
+   "meaning": "có vị; nếm",
+   "example": "Does the soup *taste* good?",
+   "exampleVi": "Món súp có ngon không?",
+   "cefr": "A2",
+   "image": "face-savoring-food"
+  }
+ },
+ {
+  "slug": "ngoi-nha",
+  "kind": "topic",
+  "tip": "**Lock the gate and go upstairs.** (Khóa cổng rồi lên gác đi.)",
+  "theme": "Nhà cửa và sinh hoạt",
+  "words": [
+   {
+    "word": "gate",
+    "pos": "n",
+    "ipa": "/ɡeɪt/",
+    "meaning": "cái cổng",
+    "example": "Please close the garden *gate*.",
+    "exampleVi": "Làm ơn đóng cổng vườn lại.",
+    "cefr": "A2"
+   },
+   {
+    "word": "yard",
+    "pos": "n",
+    "ipa": "/jɑːd/",
+    "meaning": "cái sân",
+    "example": "The children are playing in the *yard*.",
+    "exampleVi": "Bọn trẻ đang chơi ngoài sân.",
+    "cefr": "B1"
+   },
+   {
+    "word": "garage",
+    "pos": "n",
+    "ipa": "/ˈɡærɑːʒ/",
+    "meaning": "nhà để ô tô",
+    "example": "Dad parks the car in the *garage*.",
+    "exampleVi": "Bố đỗ xe trong nhà để ô tô.",
+    "cefr": "B1"
+   },
+   {
+    "word": "ceiling",
+    "pos": "n",
+    "ipa": "/ˈsiːlɪŋ/",
+    "meaning": "trần nhà",
+    "example": "A lamp hangs from the *ceiling*.",
+    "exampleVi": "Một chiếc đèn treo trên trần nhà.",
+    "cefr": "B1"
+   },
+   {
+    "word": "stair",
+    "pos": "n",
+    "ipa": "/steə(r)/",
+    "meaning": "bậc cầu thang",
+    "example": "Be careful, the bottom *stair* is broken.",
+    "exampleVi": "Cẩn thận, bậc thang dưới cùng bị hỏng.",
+    "cefr": "A2",
+    "accept": [
+     "step"
+    ]
+   },
+   {
+    "word": "upstairs",
+    "pos": "adv",
+    "ipa": "/ˌʌpˈsteəz/",
+    "meaning": "ở trên gác, lên gác",
+    "example": "My room is *upstairs*, next to the bathroom.",
+    "exampleVi": "Phòng tớ ở trên gác, cạnh phòng tắm.",
+    "cefr": "A1"
+   },
+   {
+    "word": "neighbour",
+    "pos": "n",
+    "ipa": "/ˈneɪbə(r)/",
+    "meaning": "hàng xóm",
+    "example": "Our *neighbour* grows roses.",
+    "exampleVi": "Bác hàng xóm nhà tớ trồng hoa hồng.",
+    "cefr": "A1",
+    "image": "houses",
+    "accept": [
+     "neighbor"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "home",
+   "pos": "n",
+   "ipa": "/həʊm/",
+   "meaning": "nhà, tổ ấm",
+   "example": "There is no place like *home*.",
+   "exampleVi": "Không đâu bằng nhà mình.",
+   "cefr": "A1",
+   "image": "house-with-garden"
+  }
+ },
+ {
+  "slug": "phong-khach",
+  "kind": "topic",
+  "tip": "**He switched on the lamp and sat on the carpet.** (Cậu ấy bật đèn rồi ngồi xuống thảm.)",
+  "theme": "Nhà cửa và sinh hoạt",
+  "words": [
+   {
+    "word": "carpet",
+    "pos": "n",
+    "ipa": "/ˈkɑːpɪt/",
+    "meaning": "tấm thảm",
+    "example": "The cat sleeps on the *carpet*.",
+    "exampleVi": "Con mèo ngủ trên tấm thảm.",
+    "cefr": "A2",
+    "accept": [
+     "rug"
+    ]
+   },
+   {
+    "word": "curtain",
+    "pos": "n",
+    "ipa": "/ˈkɜːtn/",
+    "meaning": "rèm cửa",
+    "example": "She opened the *curtain* to let in the sun.",
+    "exampleVi": "Cô ấy mở rèm cho nắng vào.",
+    "cefr": "B1"
+   },
+   {
+    "word": "lamp",
+    "pos": "n",
+    "ipa": "/læmp/",
+    "meaning": "đèn (bàn, ngủ)",
+    "example": "I read by the light of a small *lamp*.",
+    "exampleVi": "Tớ đọc sách dưới ánh một chiếc đèn nhỏ.",
+    "cefr": "A2"
+   },
+   {
+    "word": "mirror",
+    "pos": "n",
+    "ipa": "/ˈmɪrə(r)/",
+    "meaning": "cái gương",
+    "example": "She looked at herself in the *mirror*.",
+    "exampleVi": "Cô ấy ngắm mình trong gương.",
+    "cefr": "A2",
+    "image": "mirror"
+   },
+   {
+    "word": "switch",
+    "pos": "n",
+    "ipa": "/swɪtʃ/",
+    "meaning": "công tắc",
+    "example": "The light *switch* is by the door.",
+    "exampleVi": "Công tắc đèn ở cạnh cửa.",
+    "cefr": "B1"
+   },
+   {
+    "word": "wall",
+    "pos": "n",
+    "ipa": "/wɔːl/",
+    "meaning": "bức tường",
+    "example": "There is a map on the *wall*.",
+    "exampleVi": "Có một tấm bản đồ trên tường.",
+    "cefr": "A1",
+    "image": "brick"
+   },
+   {
+    "word": "comfy",
+    "pos": "adj",
+    "ipa": "/ˈkʌmfi/",
+    "meaning": "êm ái, dễ chịu (thân mật)",
+    "example": "This old sofa is really *comfy*.",
+    "exampleVi": "Cái ghế sofa cũ này êm thật.",
+    "image": "couch-and-lamp",
+    "accept": [
+     "comfortable"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "apartment",
+   "pos": "n",
+   "ipa": "/əˈpɑːtmənt/",
+   "meaning": "căn hộ",
+   "example": "They live in a small *apartment*.",
+   "exampleVi": "Họ sống trong một căn hộ nhỏ.",
+   "cefr": "A1",
+   "image": "office-building"
+  }
+ },
+ {
+  "slug": "don-dep",
+  "kind": "topic",
+  "tip": "**Sweep the floor and wash the dirty towel.** (Quét nhà và giặt cái khăn bẩn đi.)",
+  "theme": "Nhà cửa và sinh hoạt",
+  "words": [
+   {
+    "word": "sweep",
+    "pos": "v",
+    "ipa": "/swiːp/",
+    "meaning": "quét",
+    "example": "Could you *sweep* the kitchen floor?",
+    "exampleVi": "Bạn quét sàn bếp được không?",
+    "cefr": "B2",
+    "image": "broom"
+   },
+   {
+    "word": "wash",
+    "pos": "v",
+    "ipa": "/wɒʃ/",
+    "meaning": "rửa, giặt",
+    "example": "*Wash* your hands before dinner.",
+    "exampleVi": "Rửa tay trước bữa tối nhé.",
+    "cefr": "A1"
+   },
+   {
+    "word": "dust",
+    "pos": "n",
+    "ipa": "/dʌst/",
+    "meaning": "bụi",
+    "example": "There was *dust* all over the old books.",
+    "exampleVi": "Bụi phủ đầy những cuốn sách cũ.",
+    "cefr": "B1"
+   },
+   {
+    "word": "tidy",
+    "pos": "adj",
+    "ipa": "/ˈtaɪdi/",
+    "meaning": "gọn gàng",
+    "example": "Her desk is always *tidy*.",
+    "exampleVi": "Bàn học của cô ấy lúc nào cũng gọn gàng.",
+    "cefr": "A2",
+    "accept": [
+     "neat"
+    ]
+   },
+   {
+    "word": "mess",
+    "pos": "n",
+    "ipa": "/mes/",
+    "meaning": "sự bừa bộn",
+    "example": "Your room is a *mess*!",
+    "exampleVi": "Phòng con là cả một đống bừa bộn!",
+    "cefr": "B1"
+   },
+   {
+    "word": "towel",
+    "pos": "n",
+    "ipa": "/ˈtaʊəl/",
+    "meaning": "khăn tắm, khăn lau",
+    "example": "He dried his hair with a *towel*.",
+    "exampleVi": "Cậu ấy lau khô tóc bằng khăn tắm.",
+    "cefr": "A2"
+   },
+   {
+    "word": "pile",
+    "pos": "n",
+    "ipa": "/paɪl/",
+    "meaning": "chồng, đống",
+    "example": "There is a *pile* of clothes on the chair.",
+    "exampleVi": "Có một đống quần áo trên ghế.",
+    "cefr": "B2",
+    "accept": [
+     "heap",
+     "stack"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "clean",
+   "pos": "v",
+   "ipa": "/kliːn/",
+   "meaning": "lau dọn, làm sạch",
+   "example": "We *clean* our classroom every Friday.",
+   "exampleVi": "Chúng tớ dọn lớp học vào mỗi thứ Sáu.",
+   "cefr": "A1",
+   "image": "sponge"
+  }
+ },
+ {
+  "slug": "sua-chua",
+  "kind": "topic",
+  "tip": "**A nail, a rope and a good tool can fix anything.** (Một cái đinh, sợi dây và dụng cụ tốt thì sửa được mọi thứ.)",
+  "theme": "Nhà cửa và sinh hoạt",
+  "words": [
+   {
+    "word": "nail",
+    "pos": "n",
+    "ipa": "/neɪl/",
+    "meaning": "cái đinh",
+    "example": "Hang the picture on that *nail*.",
+    "exampleVi": "Treo bức tranh lên cái đinh kia.",
+    "cefr": "B1"
+   },
+   {
+    "word": "rope",
+    "pos": "n",
+    "ipa": "/rəʊp/",
+    "meaning": "dây thừng",
+    "example": "They tied the boat with a *rope*.",
+    "exampleVi": "Họ buộc thuyền bằng dây thừng.",
+    "cefr": "B1",
+    "image": "knot"
+   },
+   {
+    "word": "stick",
+    "pos": "v",
+    "ipa": "/stɪk/",
+    "meaning": "dán, dính",
+    "example": "*Stick* the stamp on the envelope.",
+    "exampleVi": "Dán con tem lên phong bì.",
+    "cefr": "B1"
+   },
+   {
+    "word": "hang",
+    "pos": "v",
+    "ipa": "/hæŋ/",
+    "meaning": "treo",
+    "example": "You can *hang* your coat here.",
+    "exampleVi": "Bạn treo áo khoác ở đây được.",
+    "cefr": "B1"
+   },
+   {
+    "word": "measure",
+    "pos": "v",
+    "ipa": "/ˈmeʒə(r)/",
+    "meaning": "đo",
+    "example": "*Measure* the table before you buy the cloth.",
+    "exampleVi": "Đo cái bàn trước khi mua khăn trải.",
+    "cefr": "B1",
+    "image": "straight-ruler"
+   },
+   {
+    "word": "tape",
+    "pos": "n",
+    "ipa": "/teɪp/",
+    "meaning": "băng dính",
+    "example": "Use some *tape* to close the box.",
+    "exampleVi": "Dùng ít băng dính để dán hộp lại.",
+    "cefr": "B1"
+   },
+   {
+    "word": "install",
+    "pos": "v",
+    "ipa": "/ɪnˈstɔːl/",
+    "meaning": "lắp đặt, cài đặt",
+    "example": "Two men came to *install* the new washing machine.",
+    "exampleVi": "Hai người thợ đến lắp máy giặt mới.",
+    "cefr": "B2"
+   }
+  ],
+  "hub": {
+   "word": "tool",
+   "pos": "n",
+   "ipa": "/tuːl/",
+   "meaning": "dụng cụ",
+   "example": "A hammer is a useful *tool*.",
+   "exampleVi": "Búa là một dụng cụ hữu ích.",
+   "cefr": "A2",
+   "image": "toolbox"
+  }
+ },
+ {
+  "slug": "quan-ao",
+  "kind": "topic",
+  "tip": "**If the trousers are too tight, try a bigger size.** (Nếu quần chật quá thì thử cỡ to hơn.)",
+  "theme": "Nhà cửa và sinh hoạt",
+  "words": [
+   {
+    "word": "trousers",
+    "pos": "n",
+    "ipa": "/ˈtraʊzəz/",
+    "meaning": "quần dài",
+    "example": "These *trousers* are too long for me.",
+    "exampleVi": "Cái quần này dài quá so với tớ.",
+    "cefr": "A1",
+    "image": "jeans",
+    "accept": [
+     "pants"
+    ]
+   },
+   {
+    "word": "sweater",
+    "pos": "n",
+    "ipa": "/ˈswetə(r)/",
+    "meaning": "áo len",
+    "example": "Grandma knitted me a red *sweater*.",
+    "exampleVi": "Bà đan cho tớ một chiếc áo len đỏ.",
+    "cefr": "A1",
+    "accept": [
+     "jumper",
+     "pullover"
+    ]
+   },
+   {
+    "word": "sock",
+    "pos": "n",
+    "ipa": "/sɒk/",
+    "meaning": "chiếc tất",
+    "example": "I can't find my other *sock*.",
+    "exampleVi": "Tớ không tìm thấy chiếc tất còn lại.",
+    "cefr": "A2",
+    "image": "socks"
+   },
+   {
+    "word": "glove",
+    "pos": "n",
+    "ipa": "/ɡlʌv/",
+    "meaning": "găng tay",
+    "example": "He lost a *glove* on the bus.",
+    "exampleVi": "Cậu ấy đánh rơi một chiếc găng tay trên xe buýt.",
+    "cefr": "B1",
+    "image": "gloves"
+   },
+   {
+    "word": "tight",
+    "pos": "adj",
+    "ipa": "/taɪt/",
+    "meaning": "chật, bó",
+    "example": "These shoes are too *tight*. They hurt my feet.",
+    "exampleVi": "Đôi giày này chật quá, làm đau chân tớ.",
+    "cefr": "B1"
+   },
+   {
+    "word": "loose",
+    "pos": "adj",
+    "ipa": "/luːs/",
+    "meaning": "rộng, lỏng",
+    "example": "In summer I wear *loose* cotton shirts.",
+    "exampleVi": "Mùa hè tớ mặc áo cotton rộng.",
+    "cefr": "B2"
+   },
+   {
+    "word": "size",
+    "pos": "n",
+    "ipa": "/saɪz/",
+    "meaning": "kích cỡ",
+    "example": "What *size* do you wear?",
+    "exampleVi": "Bạn mặc cỡ nào?",
+    "cefr": "A2"
+   }
+  ],
+  "hub": {
+   "word": "clothes",
+   "pos": "n",
+   "ipa": "/kləʊðz/",
+   "meaning": "quần áo",
+   "example": "She packed some warm *clothes*.",
+   "exampleVi": "Cô ấy xếp vài bộ quần áo ấm.",
+   "cefr": "A1",
+   "image": "t-shirt"
+  }
+ },
+ {
+  "slug": "vai-voc",
+  "kind": "topic",
+  "tip": "**Her warm coat is made of soft wool.** (Chiếc áo ấm của cô ấy làm bằng len mềm.)",
+  "theme": "Nhà cửa và sinh hoạt",
+  "words": [
+   {
+    "word": "wool",
+    "pos": "n",
+    "ipa": "/wʊl/",
+    "meaning": "len",
+    "example": "We get *wool* from sheep.",
+    "exampleVi": "Chúng ta lấy len từ cừu.",
+    "cefr": "B1",
+    "image": "yarn"
+   },
+   {
+    "word": "leather",
+    "pos": "n",
+    "ipa": "/ˈleðə(r)/",
+    "meaning": "da thuộc",
+    "example": "He bought a pair of *leather* shoes.",
+    "exampleVi": "Anh ấy mua một đôi giày da.",
+    "cefr": "B1"
+   },
+   {
+    "word": "cotton",
+    "pos": "n",
+    "ipa": "/ˈkɒtn/",
+    "meaning": "vải bông, cotton",
+    "example": "A *cotton* T-shirt keeps you cool.",
+    "exampleVi": "Áo phông cotton giúp bạn mát mẻ.",
+    "cefr": "B1"
+   },
+   {
+    "word": "silk",
+    "pos": "n",
+    "ipa": "/sɪlk/",
+    "meaning": "lụa",
+    "example": "Van Phuc village is famous for its *silk*.",
+    "exampleVi": "Làng Vạn Phúc nổi tiếng về lụa.",
+    "cefr": "B2"
+   },
+   {
+    "word": "soft",
+    "pos": "adj",
+    "ipa": "/sɒft/",
+    "meaning": "mềm mại",
+    "example": "The baby's skin is so *soft*.",
+    "exampleVi": "Da em bé thật mềm.",
+    "cefr": "A2"
+   },
+   {
+    "word": "button",
+    "pos": "n",
+    "ipa": "/ˈbʌtn/",
+    "meaning": "cái cúc; cái nút",
+    "example": "A *button* came off my shirt.",
+    "exampleVi": "Áo tớ bị rơi một cái cúc.",
+    "cefr": "A2"
+   },
+   {
+    "word": "fold",
+    "pos": "v",
+    "ipa": "/fəʊld/",
+    "meaning": "gấp lại",
+    "example": "Please *fold* your clothes neatly.",
+    "exampleVi": "Con gấp quần áo cho gọn nhé.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "material",
+   "pos": "n",
+   "ipa": "/məˈtɪəriəl/",
+   "meaning": "chất liệu, vật liệu",
+   "example": "What *material* is this bag made of?",
+   "exampleVi": "Cái túi này làm bằng chất liệu gì?",
+   "cefr": "A2"
+  }
+ },
+ {
+  "slug": "ngoai-hinh",
+  "kind": "topic",
+  "tip": "**She has blonde hair and wears shiny jewellery.** (Cô ấy tóc vàng và đeo trang sức lấp lánh.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "hair",
+    "pos": "n",
+    "ipa": "/heə(r)/",
+    "meaning": "tóc",
+    "example": "He washes his *hair* every day.",
+    "exampleVi": "Cậu ấy gội đầu mỗi ngày.",
+    "cefr": "A1",
+    "image": "woman-curly-hair"
+   },
+   {
+    "word": "blonde",
+    "pos": "adj",
+    "ipa": "/blɒnd/",
+    "meaning": "(tóc) vàng hoe",
+    "example": "My English teacher has *blonde* hair.",
+    "exampleVi": "Cô giáo tiếng Anh của tớ có tóc vàng.",
+    "cefr": "A1",
+    "accept": [
+     "blond"
+    ]
+   },
+   {
+    "word": "jewellery",
+    "pos": "n",
+    "ipa": "/ˈdʒuːəlri/",
+    "meaning": "đồ trang sức",
+    "example": "Students should not wear expensive *jewellery* to school.",
+    "exampleVi": "Học sinh không nên đeo trang sức đắt tiền đến trường.",
+    "cefr": "A2",
+    "image": "ring",
+    "accept": [
+     "jewelry"
+    ]
+   },
+   {
+    "word": "diamond",
+    "pos": "n",
+    "ipa": "/ˈdaɪəmənd/",
+    "meaning": "kim cương",
+    "example": "A *diamond* is harder than any other stone.",
+    "exampleVi": "Kim cương cứng hơn mọi loại đá khác.",
+    "cefr": "B1",
+    "image": "gem-stone"
+   },
+   {
+    "word": "slim",
+    "pos": "adj",
+    "ipa": "/slɪm/",
+    "meaning": "mảnh mai, thon thả",
+    "example": "She stays *slim* by swimming every day.",
+    "exampleVi": "Cô ấy giữ dáng thon thả nhờ bơi mỗi ngày.",
+    "accept": [
+     "slender"
+    ]
+   },
+   {
+    "word": "handsome",
+    "pos": "adj",
+    "ipa": "/ˈhænsəm/",
+    "meaning": "đẹp trai",
+    "example": "The prince in the story is tall and *handsome*.",
+    "exampleVi": "Chàng hoàng tử trong truyện cao và đẹp trai.",
+    "accept": [
+     "good-looking"
+    ]
+   },
+   {
+    "word": "old-fashioned",
+    "pos": "adj",
+    "ipa": "/ˌəʊld ˈfæʃnd/",
+    "meaning": "lỗi thời, lỗi mốt",
+    "example": "His hat looks a bit *old-fashioned*.",
+    "exampleVi": "Chiếc mũ của ông ấy trông hơi lỗi mốt.",
+    "cefr": "B1",
+    "image": "top-hat",
+    "accept": [
+     "outdated",
+     "unfashionable"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "fashion",
+   "pos": "n",
+   "ipa": "/ˈfæʃn/",
+   "meaning": "thời trang",
+   "example": "She is interested in *fashion* and music.",
+   "exampleVi": "Cô ấy thích thời trang và âm nhạc.",
+   "cefr": "A2",
+   "image": "dress"
+  }
+ },
+ {
+  "slug": "co-the",
+  "kind": "topic",
+  "tip": "**Bend your knees and touch your toes.** (Gập đầu gối và chạm vào các ngón chân.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "bone",
+    "pos": "n",
+    "ipa": "/bəʊn/",
+    "meaning": "cái xương",
+    "example": "The dog is playing with a *bone*.",
+    "exampleVi": "Con chó đang nghịch một khúc xương.",
+    "cefr": "A2",
+    "image": "bone"
+   },
+   {
+    "word": "knee",
+    "pos": "n",
+    "ipa": "/niː/",
+    "meaning": "đầu gối",
+    "example": "She fell and hurt her *knee*.",
+    "exampleVi": "Cô ấy ngã và bị đau đầu gối.",
+    "cefr": "A2"
+   },
+   {
+    "word": "ankle",
+    "pos": "n",
+    "ipa": "/ˈæŋkl/",
+    "meaning": "mắt cá chân",
+    "example": "He hurt his *ankle* playing football.",
+    "exampleVi": "Cậu ấy bị đau mắt cá chân khi đá bóng.",
+    "cefr": "A2"
+   },
+   {
+    "word": "finger",
+    "pos": "n",
+    "ipa": "/ˈfɪŋɡə(r)/",
+    "meaning": "ngón tay",
+    "example": "I cut my *finger* with a knife.",
+    "exampleVi": "Tớ bị dao cắt vào ngón tay.",
+    "cefr": "A2",
+    "image": "backhand-index-pointing-up"
+   },
+   {
+    "word": "toe",
+    "pos": "n",
+    "ipa": "/təʊ/",
+    "meaning": "ngón chân",
+    "example": "There is a hole in my sock and my *toe* sticks out.",
+    "exampleVi": "Tất tớ thủng một lỗ, ngón chân thò ra ngoài.",
+    "cefr": "B1"
+   },
+   {
+    "word": "neck",
+    "pos": "n",
+    "ipa": "/nek/",
+    "meaning": "cái cổ",
+    "example": "A giraffe has a very long *neck*.",
+    "exampleVi": "Hươu cao cổ có cái cổ rất dài.",
+    "cefr": "A2",
+    "image": "giraffe"
+   },
+   {
+    "word": "bend",
+    "pos": "v",
+    "ipa": "/bend/",
+    "meaning": "gập, uốn cong",
+    "example": "*Bend* your legs when you lift heavy boxes.",
+    "exampleVi": "Gập chân lại khi nhấc thùng nặng.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "skeleton",
+   "pos": "n",
+   "ipa": "/ˈskelɪtn/",
+   "meaning": "bộ xương",
+   "example": "An adult *skeleton* has 206 bones.",
+   "exampleVi": "Bộ xương người trưởng thành có 206 cái xương."
+  }
+ },
+ {
+  "slug": "ben-trong-co-the",
+  "kind": "topic",
+  "tip": "**The heart pumps blood, and the lungs take in air.** (Tim bơm máu, còn phổi hít không khí.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "blood",
+    "pos": "n",
+    "ipa": "/blʌd/",
+    "meaning": "máu",
+    "example": "She gives *blood* twice a year.",
+    "exampleVi": "Cô ấy hiến máu mỗi năm hai lần.",
+    "cefr": "A2",
+    "image": "drop-of-blood"
+   },
+   {
+    "word": "brain",
+    "pos": "n",
+    "ipa": "/breɪn/",
+    "meaning": "bộ não",
+    "example": "Your *brain* needs enough sleep.",
+    "exampleVi": "Não của bạn cần ngủ đủ giấc.",
+    "cefr": "A2",
+    "image": "brain"
+   },
+   {
+    "word": "lung",
+    "pos": "n",
+    "ipa": "/lʌŋ/",
+    "meaning": "lá phổi",
+    "example": "Smoking can cause *lung* disease.",
+    "exampleVi": "Hút thuốc có thể gây bệnh phổi.",
+    "cefr": "B2",
+    "image": "lungs"
+   },
+   {
+    "word": "stomach",
+    "pos": "n",
+    "ipa": "/ˈstʌmək/",
+    "meaning": "dạ dày, bụng",
+    "example": "Don't swim on a full *stomach*.",
+    "exampleVi": "Đừng bơi khi bụng no.",
+    "cefr": "A2"
+   },
+   {
+    "word": "skin",
+    "pos": "n",
+    "ipa": "/skɪn/",
+    "meaning": "làn da",
+    "example": "Too much sun is bad for your *skin*.",
+    "exampleVi": "Nắng quá nhiều có hại cho da.",
+    "cefr": "A2"
+   },
+   {
+    "word": "breathe",
+    "pos": "v",
+    "ipa": "/briːð/",
+    "meaning": "hít thở",
+    "example": "Fish can *breathe* under water.",
+    "exampleVi": "Cá có thể thở dưới nước.",
+    "cefr": "B1"
+   },
+   {
+    "word": "beat",
+    "pos": "v",
+    "ipa": "/biːt/",
+    "meaning": "(tim) đập",
+    "example": "Your heart can *beat* faster when you run.",
+    "exampleVi": "Tim bạn có thể đập nhanh hơn khi chạy.",
+    "cefr": "A2",
+    "image": "beating-heart"
+   }
+  ],
+  "hub": {
+   "word": "organ",
+   "pos": "n",
+   "ipa": "/ˈɔːɡən/",
+   "meaning": "cơ quan (trong cơ thể)",
+   "example": "The heart is an important *organ*.",
+   "exampleVi": "Tim là một cơ quan quan trọng.",
+   "cefr": "B2",
+   "image": "anatomical-heart"
+  }
+ },
+ {
+  "slug": "benh-vien",
+  "kind": "topic",
+  "tip": "**After surgery, take your medicine and you will recover soon.** (Sau ca phẫu thuật, uống thuốc thì bạn sẽ sớm hồi phục.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "nurse",
+    "pos": "n",
+    "ipa": "/nɜːs/",
+    "meaning": "y tá",
+    "example": "The *nurse* took my temperature.",
+    "exampleVi": "Cô y tá đo nhiệt độ cho tớ.",
+    "cefr": "A1",
+    "image": "health-worker"
+   },
+   {
+    "word": "medicine",
+    "pos": "n",
+    "ipa": "/ˈmedsn/",
+    "meaning": "thuốc",
+    "example": "Take this *medicine* after meals.",
+    "exampleVi": "Uống thuốc này sau bữa ăn.",
+    "cefr": "A2",
+    "image": "pill"
+   },
+   {
+    "word": "surgery",
+    "pos": "n",
+    "ipa": "/ˈsɜːdʒəri/",
+    "meaning": "sự phẫu thuật",
+    "example": "He had *surgery* on his eyes.",
+    "exampleVi": "Ông ấy đã phẫu thuật mắt.",
+    "cefr": "B2",
+    "accept": [
+     "operation"
+    ]
+   },
+   {
+    "word": "recover",
+    "pos": "v",
+    "ipa": "/rɪˈkʌvə(r)/",
+    "meaning": "hồi phục",
+    "example": "It took her two weeks to *recover* from the flu.",
+    "exampleVi": "Cô ấy mất hai tuần để hồi phục sau cúm.",
+    "cefr": "B2"
+   },
+   {
+    "word": "cure",
+    "pos": "v",
+    "ipa": "/kjʊə(r)/",
+    "meaning": "chữa khỏi",
+    "example": "Doctors can *cure* many diseases today.",
+    "exampleVi": "Ngày nay bác sĩ chữa khỏi được nhiều bệnh.",
+    "cefr": "B2"
+   },
+   {
+    "word": "emergency",
+    "pos": "n",
+    "ipa": "/ɪˈmɜːdʒənsi/",
+    "meaning": "trường hợp khẩn cấp",
+    "example": "Call 115 in an *emergency*.",
+    "exampleVi": "Hãy gọi 115 khi có trường hợp khẩn cấp.",
+    "cefr": "B1",
+    "image": "ambulance"
+   },
+   {
+    "word": "dentist",
+    "pos": "n",
+    "ipa": "/ˈdentɪst/",
+    "meaning": "nha sĩ",
+    "example": "I see the *dentist* every six months.",
+    "exampleVi": "Tớ đi khám nha sĩ sáu tháng một lần.",
+    "cefr": "A2",
+    "image": "tooth"
+   }
+  ],
+  "hub": {
+   "word": "hospital",
+   "pos": "n",
+   "ipa": "/ˈhɒspɪtl/",
+   "meaning": "bệnh viện",
+   "example": "Grandpa stayed in *hospital* for a week.",
+   "exampleVi": "Ông nằm viện một tuần.",
+   "cefr": "A1",
+   "image": "hospital"
+  }
+ },
+ {
+  "slug": "om-dau",
+  "kind": "topic",
+  "tip": "**He has a fever and a sore throat, so he must rest.** (Cậu ấy bị sốt và đau họng nên phải nghỉ ngơi.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "flu",
+    "pos": "n",
+    "ipa": "/fluː/",
+    "meaning": "bệnh cúm",
+    "example": "Half of the class has the *flu*.",
+    "exampleVi": "Nửa lớp bị cúm.",
+    "cefr": "A2",
+    "image": "sneezing-face"
+   },
+   {
+    "word": "throat",
+    "pos": "n",
+    "ipa": "/θrəʊt/",
+    "meaning": "cổ họng",
+    "example": "I have a sore *throat*.",
+    "exampleVi": "Tớ bị đau họng.",
+    "cefr": "B1"
+   },
+   {
+    "word": "temperature",
+    "pos": "n",
+    "ipa": "/ˈtemprətʃə(r)/",
+    "meaning": "nhiệt độ",
+    "example": "The nurse checked his *temperature*.",
+    "exampleVi": "Y tá kiểm tra nhiệt độ của cậu ấy.",
+    "cefr": "A2",
+    "image": "thermometer"
+   },
+   {
+    "word": "symptom",
+    "pos": "n",
+    "ipa": "/ˈsɪmptəm/",
+    "meaning": "triệu chứng",
+    "example": "A cough is a common *symptom* of a cold.",
+    "exampleVi": "Ho là triệu chứng thường gặp của cảm lạnh.",
+    "cefr": "B1"
+   },
+   {
+    "word": "rest",
+    "pos": "v",
+    "ipa": "/rest/",
+    "meaning": "nghỉ ngơi",
+    "example": "You should *rest* and drink more water.",
+    "exampleVi": "Bạn nên nghỉ ngơi và uống thêm nước.",
+    "cefr": "A2"
+   },
+   {
+    "word": "weak",
+    "pos": "adj",
+    "ipa": "/wiːk/",
+    "meaning": "yếu",
+    "example": "He still feels *weak* after his illness.",
+    "exampleVi": "Cậu ấy vẫn thấy yếu sau trận ốm.",
+    "cefr": "A2"
+   },
+   {
+    "word": "infection",
+    "pos": "n",
+    "ipa": "/ɪnˈfekʃn/",
+    "meaning": "sự nhiễm trùng",
+    "example": "Wash the cut to prevent *infection*.",
+    "exampleVi": "Rửa vết cắt để tránh nhiễm trùng.",
+    "cefr": "B2",
+    "image": "microbe"
+   }
+  ],
+  "hub": {
+   "word": "ill",
+   "pos": "adj",
+   "ipa": "/ɪl/",
+   "meaning": "ốm, bệnh",
+   "example": "She was *ill* and missed school.",
+   "exampleVi": "Cô ấy bị ốm nên nghỉ học.",
+   "cefr": "A2",
+   "image": "face-with-thermometer"
+  }
+ },
+ {
+  "slug": "bi-thuong",
+  "kind": "topic",
+  "tip": "**I slipped, and now my wound will not stop bleeding.** (Tớ trượt chân và giờ vết thương cứ chảy máu.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "slip",
+    "pos": "v",
+    "ipa": "/slɪp/",
+    "meaning": "trượt chân",
+    "example": "Be careful not to *slip* on the wet floor.",
+    "exampleVi": "Cẩn thận kẻo trượt chân trên sàn ướt.",
+    "cefr": "B2"
+   },
+   {
+    "word": "wound",
+    "pos": "n",
+    "ipa": "/wuːnd/",
+    "meaning": "vết thương",
+    "example": "The nurse covered the *wound* with a clean cloth.",
+    "exampleVi": "Y tá che vết thương bằng miếng vải sạch.",
+    "cefr": "B2"
+   },
+   {
+    "word": "burn",
+    "pos": "v",
+    "ipa": "/bɜːn/",
+    "meaning": "đốt; làm bỏng",
+    "example": "Don't touch the pan or you will *burn* your hand.",
+    "exampleVi": "Đừng chạm vào chảo kẻo bỏng tay.",
+    "cefr": "A2",
+    "image": "fire"
+   },
+   {
+    "word": "blind",
+    "pos": "adj",
+    "ipa": "/blaɪnd/",
+    "meaning": "mù",
+    "example": "The dog helps the *blind* man cross the road.",
+    "exampleVi": "Chú chó giúp người đàn ông mù qua đường.",
+    "cefr": "B2"
+   },
+   {
+    "word": "rescue",
+    "pos": "v",
+    "ipa": "/ˈreskjuː/",
+    "meaning": "giải cứu",
+    "example": "They managed to *rescue* all the passengers.",
+    "exampleVi": "Họ đã giải cứu được tất cả hành khách.",
+    "cefr": "B2",
+    "image": "ring-buoy",
+    "accept": [
+     "save"
+    ]
+   },
+   {
+    "word": "bite",
+    "pos": "v",
+    "ipa": "/baɪt/",
+    "meaning": "cắn",
+    "example": "Don't worry, my dog doesn't *bite*.",
+    "exampleVi": "Đừng lo, chó nhà tớ không cắn đâu.",
+    "cefr": "B1"
+   },
+   {
+    "word": "severe",
+    "pos": "adj",
+    "ipa": "/sɪˈvɪə(r)/",
+    "meaning": "nghiêm trọng, dữ dội",
+    "example": "She woke up with *severe* back pain.",
+    "exampleVi": "Cô ấy tỉnh dậy với cơn đau lưng dữ dội.",
+    "cefr": "B2",
+    "accept": [
+     "serious"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "injury",
+   "pos": "n",
+   "ipa": "/ˈɪndʒəri/",
+   "meaning": "chấn thương",
+   "example": "He missed the match because of an *injury*.",
+   "exampleVi": "Cậu ấy lỡ trận đấu vì chấn thương.",
+   "cefr": "A2",
+   "image": "adhesive-bandage"
+  }
+ },
+ {
+  "slug": "cuoc-doi",
+  "kind": "topic",
+  "tip": "**From birth to death, youth passes quickly.** (Từ lúc sinh ra đến khi mất đi, tuổi trẻ qua nhanh.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "birth",
+    "pos": "n",
+    "ipa": "/bɜːθ/",
+    "meaning": "sự ra đời",
+    "example": "Please write your date of *birth* here.",
+    "exampleVi": "Vui lòng ghi ngày sinh vào đây.",
+    "cefr": "A2",
+    "image": "hatching-chick"
+   },
+   {
+    "word": "youth",
+    "pos": "n",
+    "ipa": "/juːθ/",
+    "meaning": "tuổi trẻ",
+    "example": "In her *youth*, Grandma was a dancer.",
+    "exampleVi": "Thời trẻ, bà là diễn viên múa.",
+    "cefr": "B1"
+   },
+   {
+    "word": "adult",
+    "pos": "n",
+    "ipa": "/ˈædʌlt/",
+    "meaning": "người lớn",
+    "example": "Children must come with an *adult*.",
+    "exampleVi": "Trẻ em phải đi cùng người lớn.",
+    "cefr": "A1",
+    "accept": [
+     "grown-up"
+    ]
+   },
+   {
+    "word": "pregnant",
+    "pos": "adj",
+    "ipa": "/ˈpreɡnənt/",
+    "meaning": "mang thai",
+    "example": "He gave his seat to a *pregnant* woman.",
+    "exampleVi": "Cậu ấy nhường ghế cho một phụ nữ mang thai.",
+    "cefr": "B2"
+   },
+   {
+    "word": "retire",
+    "pos": "v",
+    "ipa": "/rɪˈtaɪə(r)/",
+    "meaning": "nghỉ hưu",
+    "example": "My grandfather will *retire* next year.",
+    "exampleVi": "Năm sau ông tớ sẽ nghỉ hưu.",
+    "cefr": "B1"
+   },
+   {
+    "word": "death",
+    "pos": "n",
+    "ipa": "/deθ/",
+    "meaning": "cái chết, sự qua đời",
+    "example": "After his father's *death*, he moved to the city.",
+    "exampleVi": "Sau khi cha qua đời, anh ấy chuyển lên thành phố.",
+    "cefr": "A2"
+   },
+   {
+    "word": "bury",
+    "pos": "v",
+    "ipa": "/ˈberi/",
+    "meaning": "chôn cất",
+    "example": "They will *bury* him next to his wife.",
+    "exampleVi": "Họ sẽ chôn cất ông cạnh vợ ông.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "life",
+   "pos": "n",
+   "ipa": "/laɪf/",
+   "meaning": "cuộc đời, cuộc sống",
+   "example": "He lived a long and happy *life*.",
+   "exampleVi": "Ông ấy đã sống một cuộc đời dài và hạnh phúc.",
+   "cefr": "A1",
+   "image": "hourglass-not-done"
+  }
+ },
+ {
+  "slug": "gia-dinh",
+  "kind": "topic",
+  "tip": "**My cousin is the only son of my aunt.** (Anh họ tớ là con trai duy nhất của cô tớ.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "cousin",
+    "pos": "n",
+    "ipa": "/ˈkʌzn/",
+    "meaning": "anh chị em họ",
+    "example": "My *cousin* and I are the same age.",
+    "exampleVi": "Tớ và em họ bằng tuổi nhau.",
+    "cefr": "A1"
+   },
+   {
+    "word": "aunt",
+    "pos": "n",
+    "ipa": "/ɑːnt/",
+    "meaning": "cô, dì, bác gái",
+    "example": "My *aunt* teaches English in Hue.",
+    "exampleVi": "Cô tớ dạy tiếng Anh ở Huế.",
+    "cefr": "A1"
+   },
+   {
+    "word": "husband",
+    "pos": "n",
+    "ipa": "/ˈhʌzbənd/",
+    "meaning": "chồng",
+    "example": "Her *husband* does the cooking.",
+    "exampleVi": "Chồng cô ấy lo việc nấu ăn.",
+    "cefr": "A1"
+   },
+   {
+    "word": "couple",
+    "pos": "n",
+    "ipa": "/ˈkʌpl/",
+    "meaning": "cặp vợ chồng, đôi",
+    "example": "The young *couple* bought their first house.",
+    "exampleVi": "Đôi vợ chồng trẻ mua căn nhà đầu tiên.",
+    "cefr": "A2"
+   },
+   {
+    "word": "divorced",
+    "pos": "adj",
+    "ipa": "/dɪˈvɔːst/",
+    "meaning": "đã ly hôn",
+    "example": "His parents are *divorced*, but they are still friends.",
+    "exampleVi": "Bố mẹ cậu ấy đã ly hôn nhưng vẫn là bạn.",
+    "cefr": "A2",
+    "image": "broken-heart"
+   },
+   {
+    "word": "depend on",
+    "pos": "phr",
+    "ipa": "/dɪˈpend ɒn/",
+    "meaning": "phụ thuộc vào",
+    "example": "Babies *depend on* their parents for everything.",
+    "exampleVi": "Em bé phụ thuộc vào bố mẹ trong mọi việc.",
+    "accept": [
+     "rely on"
+    ]
+   },
+   {
+    "word": "argue",
+    "pos": "v",
+    "ipa": "/ˈɑːɡjuː/",
+    "meaning": "cãi nhau",
+    "example": "My brothers often *argue* about the computer.",
+    "exampleVi": "Mấy anh em trai tớ hay cãi nhau vì cái máy tính.",
+    "cefr": "A2",
+    "accept": [
+     "quarrel"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "family",
+   "pos": "n",
+   "ipa": "/ˈfæməli/",
+   "meaning": "gia đình",
+   "example": "There are five people in my *family*.",
+   "exampleVi": "Gia đình tớ có năm người.",
+   "cefr": "A1"
+  }
+ },
+ {
+  "slug": "dam-cuoi",
+  "kind": "topic",
+  "tip": "**The bride wore a white dress, and every guest brought a gift.** (Cô dâu mặc váy trắng, khách nào cũng mang quà.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "bride",
+    "pos": "n",
+    "ipa": "/braɪd/",
+    "meaning": "cô dâu",
+    "example": "The *bride* wore a red ao dai.",
+    "exampleVi": "Cô dâu mặc áo dài đỏ.",
+    "cefr": "B1"
+   },
+   {
+    "word": "guest",
+    "pos": "n",
+    "ipa": "/ɡest/",
+    "meaning": "khách mời",
+    "example": "Each *guest* brought some flowers.",
+    "exampleVi": "Mỗi vị khách mang theo ít hoa.",
+    "cefr": "A2"
+   },
+   {
+    "word": "invite",
+    "pos": "v",
+    "ipa": "/ɪnˈvaɪt/",
+    "meaning": "mời",
+    "example": "They want to *invite* the whole village.",
+    "exampleVi": "Họ muốn mời cả làng.",
+    "cefr": "A2",
+    "image": "love-letter"
+   },
+   {
+    "word": "gift",
+    "pos": "n",
+    "ipa": "/ɡɪft/",
+    "meaning": "món quà",
+    "example": "Thank you for the lovely *gift*.",
+    "exampleVi": "Cảm ơn bạn vì món quà dễ thương.",
+    "cefr": "A2",
+    "image": "wrapped-gift",
+    "accept": [
+     "present"
+    ]
+   },
+   {
+    "word": "ring",
+    "pos": "n",
+    "ipa": "/rɪŋ/",
+    "meaning": "chiếc nhẫn",
+    "example": "He put the *ring* on her finger.",
+    "exampleVi": "Anh ấy đeo nhẫn vào ngón tay cô.",
+    "cefr": "A2",
+    "image": "ring"
+   },
+   {
+    "word": "romantic",
+    "pos": "adj",
+    "ipa": "/rəʊˈmæntɪk/",
+    "meaning": "lãng mạn",
+    "example": "They had a *romantic* dinner by the sea.",
+    "exampleVi": "Họ có một bữa tối lãng mạn bên bờ biển.",
+    "cefr": "B1",
+    "image": "smiling-face-with-hearts"
+   },
+   {
+    "word": "promise to",
+    "pos": "phr",
+    "ipa": "/ˈprɒmɪs tə/",
+    "meaning": "hứa sẽ (làm gì), gồm 2 từ",
+    "example": "I *promise to* love you forever.",
+    "exampleVi": "Anh hứa sẽ yêu em mãi mãi."
+   }
+  ],
+  "hub": {
+   "word": "wedding",
+   "pos": "n",
+   "ipa": "/ˈwedɪŋ/",
+   "meaning": "đám cưới",
+   "example": "My sister's *wedding* is in May.",
+   "exampleVi": "Đám cưới chị tớ vào tháng Năm.",
+   "cefr": "A2",
+   "image": "wedding"
+  }
+ },
+ {
+  "slug": "tinh-cach",
+  "kind": "topic",
+  "tip": "**Be brave, but do not be rude.** (Hãy dũng cảm nhưng đừng thô lỗ.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "brave",
+    "pos": "adj",
+    "ipa": "/breɪv/",
+    "meaning": "dũng cảm",
+    "example": "The *brave* firefighter saved two children.",
+    "exampleVi": "Người lính cứu hỏa dũng cảm đã cứu hai đứa trẻ.",
+    "cefr": "B1",
+    "image": "firefighter",
+    "accept": [
+     "courageous"
+    ]
+   },
+   {
+    "word": "rude",
+    "pos": "adj",
+    "ipa": "/ruːd/",
+    "meaning": "thô lỗ",
+    "example": "It is *rude* to talk with your mouth full.",
+    "exampleVi": "Vừa nhai vừa nói là thô lỗ.",
+    "cefr": "A2",
+    "accept": [
+     "impolite"
+    ]
+   },
+   {
+    "word": "lazy",
+    "pos": "adj",
+    "ipa": "/ˈleɪzi/",
+    "meaning": "lười biếng",
+    "example": "He is too *lazy* to clean his room.",
+    "exampleVi": "Cậu ấy lười đến mức không dọn phòng.",
+    "cefr": "A2",
+    "image": "sleeping-face"
+   },
+   {
+    "word": "wise",
+    "pos": "adj",
+    "ipa": "/waɪz/",
+    "meaning": "khôn ngoan, thông thái",
+    "example": "My grandmother is a *wise* woman.",
+    "exampleVi": "Bà tớ là một người thông thái.",
+    "cefr": "B2",
+    "image": "owl"
+   },
+   {
+    "word": "ambitious",
+    "pos": "adj",
+    "ipa": "/æmˈbɪʃəs/",
+    "meaning": "có hoài bão, tham vọng",
+    "example": "She is *ambitious* and wants to be a doctor.",
+    "exampleVi": "Cô ấy có hoài bão và muốn làm bác sĩ.",
+    "cefr": "B1"
+   },
+   {
+    "word": "silly",
+    "pos": "adj",
+    "ipa": "/ˈsɪli/",
+    "meaning": "ngớ ngẩn",
+    "example": "Don't be *silly*. There are no ghosts here.",
+    "exampleVi": "Đừng ngớ ngẩn. Ở đây làm gì có ma.",
+    "cefr": "B1",
+    "image": "zany-face",
+    "accept": [
+     "foolish"
+    ]
+   },
+   {
+    "word": "mad",
+    "pos": "adj",
+    "ipa": "/mæd/",
+    "meaning": "tức giận; điên",
+    "example": "Mum was *mad* at me for coming home late.",
+    "exampleVi": "Mẹ giận tớ vì về nhà muộn.",
+    "cefr": "B1",
+    "image": "pouting-face",
+    "accept": [
+     "angry"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "character trait",
+   "pos": "n",
+   "ipa": "/ˈkærəktə treɪt/",
+   "meaning": "nét tính cách",
+   "example": "Being honest is a good *character trait*.",
+   "exampleVi": "Trung thực là một nét tính cách tốt."
+  }
+ },
+ {
+  "slug": "cam-xuc",
+  "kind": "topic",
+  "tip": "**Take a deep breath and stay calm.** (Hít một hơi sâu và giữ bình tĩnh.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "calm",
+    "pos": "adj",
+    "ipa": "/kɑːm/",
+    "meaning": "bình tĩnh",
+    "example": "Stay *calm* and call for help.",
+    "exampleVi": "Hãy bình tĩnh và gọi người giúp.",
+    "cefr": "B1",
+    "image": "person-in-lotus-position"
+   },
+   {
+    "word": "nervous",
+    "pos": "adj",
+    "ipa": "/ˈnɜːvəs/",
+    "meaning": "hồi hộp, lo lắng",
+    "example": "I always feel *nervous* before an exam.",
+    "exampleVi": "Tớ luôn hồi hộp trước kỳ thi.",
+    "cefr": "A2",
+    "image": "anxious-face-with-sweat",
+    "accept": [
+     "anxious",
+     "worried"
+    ]
+   },
+   {
+    "word": "lonely",
+    "pos": "adj",
+    "ipa": "/ˈləʊnli/",
+    "meaning": "cô đơn",
+    "example": "He felt *lonely* in the big city.",
+    "exampleVi": "Anh ấy thấy cô đơn giữa thành phố lớn.",
+    "cefr": "B1"
+   },
+   {
+    "word": "jealous",
+    "pos": "adj",
+    "ipa": "/ˈdʒeləs/",
+    "meaning": "ghen tị",
+    "example": "She was *jealous* of her sister's new bike.",
+    "exampleVi": "Cô ấy ghen tị với chiếc xe đạp mới của chị.",
+    "accept": [
+     "envious"
+    ]
+   },
+   {
+    "word": "ashamed",
+    "pos": "adj",
+    "ipa": "/əˈʃeɪmd/",
+    "meaning": "xấu hổ, hổ thẹn",
+    "example": "He was *ashamed* of his lie.",
+    "exampleVi": "Cậu ấy xấu hổ vì đã nói dối.",
+    "cefr": "B2"
+   },
+   {
+    "word": "grateful",
+    "pos": "adj",
+    "ipa": "/ˈɡreɪtfl/",
+    "meaning": "biết ơn",
+    "example": "I am *grateful* for your help.",
+    "exampleVi": "Tớ rất biết ơn sự giúp đỡ của bạn.",
+    "cefr": "B1",
+    "image": "folded-hands",
+    "accept": [
+     "thankful"
+    ]
+   },
+   {
+    "word": "cry",
+    "pos": "v",
+    "ipa": "/kraɪ/",
+    "meaning": "khóc",
+    "example": "Sad films always make me *cry*.",
+    "exampleVi": "Phim buồn luôn làm tớ khóc.",
+    "cefr": "A2",
+    "image": "loudly-crying-face"
+   }
+  ],
+  "hub": {
+   "word": "emotion",
+   "pos": "n",
+   "ipa": "/ɪˈməʊʃn/",
+   "meaning": "cảm xúc",
+   "example": "Music can show *emotion* without words.",
+   "exampleVi": "Âm nhạc có thể thể hiện cảm xúc mà không cần lời.",
+   "cefr": "B1"
+  }
+ },
+ {
+  "slug": "tinh-ban",
+  "kind": "topic",
+  "tip": "**A good friend keeps your secret and never cheats.** (Bạn tốt giữ bí mật cho bạn và không bao giờ gian dối.)",
+  "theme": "Con người",
+  "words": [
+   {
+    "word": "trust",
+    "pos": "v",
+    "ipa": "/trʌst/",
+    "meaning": "tin tưởng",
+    "example": "You can *trust* him with your keys.",
+    "exampleVi": "Bạn có thể tin tưởng giao chìa khóa cho cậu ấy.",
+    "cefr": "B2",
+    "image": "handshake"
+   },
+   {
+    "word": "secret",
+    "pos": "n",
+    "ipa": "/ˈsiːkrət/",
+    "meaning": "bí mật",
+    "example": "Can you keep a *secret*?",
+    "exampleVi": "Bạn giữ bí mật được không?",
+    "cefr": "A2",
+    "image": "shushing-face"
+   },
+   {
+    "word": "apologize",
+    "pos": "v",
+    "ipa": "/əˈpɒlədʒaɪz/",
+    "meaning": "xin lỗi",
+    "example": "You should *apologize* to your sister.",
+    "exampleVi": "Con nên xin lỗi em gái.",
+    "cefr": "B1",
+    "accept": [
+     "apologise"
+    ]
+   },
+   {
+    "word": "forgive",
+    "pos": "v",
+    "ipa": "/fəˈɡɪv/",
+    "meaning": "tha thứ",
+    "example": "I will never *forgive* you for that lie.",
+    "exampleVi": "Tớ sẽ không bao giờ tha thứ cho lời nói dối đó của bạn.",
+    "cefr": "B2",
+    "image": "dove"
+   },
+   {
+    "word": "encourage",
+    "pos": "v",
+    "ipa": "/ɪnˈkʌrɪdʒ/",
+    "meaning": "động viên, khuyến khích",
+    "example": "Good friends *encourage* each other.",
+    "exampleVi": "Bạn tốt luôn động viên nhau.",
+    "cefr": "B1"
+   },
+   {
+    "word": "joke",
+    "pos": "n",
+    "ipa": "/dʒəʊk/",
+    "meaning": "câu nói đùa",
+    "example": "He told a *joke* and everyone laughed.",
+    "exampleVi": "Cậu ấy kể một câu đùa và mọi người đều cười.",
+    "cefr": "A2",
+    "image": "face-with-tears-of-joy"
+   },
+   {
+    "word": "hug",
+    "pos": "n",
+    "ipa": "/hʌɡ/",
+    "meaning": "cái ôm",
+    "example": "She gave me a big *hug*.",
+    "exampleVi": "Cô ấy ôm tớ thật chặt.",
+    "image": "people-hugging"
+   }
+  ],
+  "hub": {
+   "word": "relationship",
+   "pos": "n",
+   "ipa": "/rɪˈleɪʃnʃɪp/",
+   "meaning": "mối quan hệ",
+   "example": "She has a good *relationship* with her teachers.",
+   "exampleVi": "Cô ấy có mối quan hệ tốt với thầy cô.",
+   "cefr": "A2"
+  }
+ },
+ {
+  "slug": "duong-pho",
+  "kind": "topic",
+  "tip": "**Go straight, cross the bridge and turn left at the corner.** (Đi thẳng, qua cầu rồi rẽ trái ở góc phố.)",
+  "theme": "Đi lại và du lịch",
+  "words": [
+   {
+    "word": "bridge",
+    "pos": "n",
+    "ipa": "/brɪdʒ/",
+    "meaning": "cây cầu",
+    "example": "We walked across the *bridge*.",
+    "exampleVi": "Chúng tớ đi bộ qua cầu.",
+    "cefr": "A2",
+    "image": "bridge-at-night"
+   },
+   {
+    "word": "corner",
+    "pos": "n",
+    "ipa": "/ˈkɔːnə(r)/",
+    "meaning": "góc phố, góc",
+    "example": "The bakery is on the *corner*.",
+    "exampleVi": "Tiệm bánh ở góc phố.",
+    "cefr": "A2"
+   },
+   {
+    "word": "crowd",
+    "pos": "n",
+    "ipa": "/kraʊd/",
+    "meaning": "đám đông",
+    "example": "He got lost in the *crowd*.",
+    "exampleVi": "Cậu ấy bị lạc trong đám đông.",
+    "cefr": "A2",
+    "image": "busts-in-silhouette"
+   },
+   {
+    "word": "straight",
+    "pos": "adv",
+    "ipa": "/streɪt/",
+    "meaning": "thẳng",
+    "example": "Go *straight* and you will see the school.",
+    "exampleVi": "Cứ đi thẳng là bạn sẽ thấy trường.",
+    "cefr": "A2",
+    "image": "up-arrow"
+   },
+   {
+    "word": "loud",
+    "pos": "adj",
+    "ipa": "/laʊd/",
+    "meaning": "ồn, to tiếng",
+    "example": "The music from the shop is too *loud*.",
+    "exampleVi": "Nhạc từ cửa hàng to quá.",
+    "cefr": "A2",
+    "image": "megaphone",
+    "accept": [
+     "noisy"
+    ]
+   },
+   {
+    "word": "bench",
+    "pos": "n",
+    "ipa": "/bentʃ/",
+    "meaning": "ghế băng dài",
+    "example": "They sat on a *bench* in the park.",
+    "exampleVi": "Họ ngồi trên một chiếc ghế băng trong công viên."
+   },
+   {
+    "word": "lost",
+    "pos": "adj",
+    "ipa": "/lɒst/",
+    "meaning": "bị lạc",
+    "example": "We were *lost*, so we looked at the map.",
+    "exampleVi": "Chúng tớ bị lạc nên xem bản đồ.",
+    "cefr": "A2",
+    "image": "world-map"
+   }
+  ],
+  "hub": {
+   "word": "city",
+   "pos": "n",
+   "ipa": "/ˈsɪti/",
+   "meaning": "thành phố",
+   "example": "Da Nang is a beautiful *city*.",
+   "exampleVi": "Đà Nẵng là một thành phố đẹp.",
+   "cefr": "A1",
+   "image": "cityscape"
+  }
+ },
+ {
+  "slug": "giao-thong",
+  "kind": "topic",
+  "tip": "**The driver hit the brakes, but the crash was still bad.** (Tài xế đạp phanh nhưng vụ đâm xe vẫn nghiêm trọng.)",
+  "theme": "Đi lại và du lịch",
+  "words": [
+   {
+    "word": "lorry",
+    "pos": "n",
+    "ipa": "/ˈlɒri/",
+    "meaning": "xe tải",
+    "example": "The *lorry* is carrying fruit to the market.",
+    "exampleVi": "Chiếc xe tải đang chở trái cây ra chợ.",
+    "cefr": "A2",
+    "image": "delivery-truck",
+    "accept": [
+     "truck"
+    ]
+   },
+   {
+    "word": "motorcycle",
+    "pos": "n",
+    "ipa": "/ˈməʊtəsaɪkl/",
+    "meaning": "xe máy",
+    "example": "Wear a helmet when you ride a *motorcycle*.",
+    "exampleVi": "Hãy đội mũ bảo hiểm khi đi xe máy.",
+    "cefr": "A2",
+    "image": "motorcycle",
+    "accept": [
+     "motorbike"
+    ]
+   },
+   {
+    "word": "wheel",
+    "pos": "n",
+    "ipa": "/wiːl/",
+    "meaning": "bánh xe",
+    "example": "A *wheel* came off his old bike.",
+    "exampleVi": "Một bánh xe rơi khỏi chiếc xe đạp cũ của cậu ấy.",
+    "cefr": "A2",
+    "image": "wheel"
+   },
+   {
+    "word": "petrol",
+    "pos": "n",
+    "ipa": "/ˈpetrəl/",
+    "meaning": "xăng",
+    "example": "Our car needs some *petrol*.",
+    "exampleVi": "Xe nhà tớ cần đổ ít xăng.",
+    "cefr": "A2",
+    "image": "fuel-pump",
+    "accept": [
+     "gas",
+     "gasoline"
+    ]
+   },
+   {
+    "word": "crash",
+    "pos": "n",
+    "ipa": "/kræʃ/",
+    "meaning": "vụ đâm xe",
+    "example": "Two people were hurt in the *crash*.",
+    "exampleVi": "Hai người bị thương trong vụ đâm xe.",
+    "cefr": "B2",
+    "image": "collision",
+    "accept": [
+     "accident",
+     "collision"
+    ]
+   },
+   {
+    "word": "licence",
+    "pos": "n",
+    "ipa": "/ˈlaɪsns/",
+    "meaning": "giấy phép, bằng lái",
+    "example": "You need a *licence* to drive a car.",
+    "exampleVi": "Bạn cần có bằng lái để lái ô tô.",
+    "cefr": "B2",
+    "accept": [
+     "license"
+    ]
+   },
+   {
+    "word": "route",
+    "pos": "n",
+    "ipa": "/ruːt/",
+    "meaning": "tuyến đường",
+    "example": "This is the fastest *route* to school.",
+    "exampleVi": "Đây là tuyến đường nhanh nhất đến trường.",
+    "cefr": "A2",
+    "image": "world-map"
+   }
+  ],
+  "hub": {
+   "word": "traffic",
+   "pos": "n",
+   "ipa": "/ˈtræfɪk/",
+   "meaning": "giao thông, xe cộ",
+   "example": "There is heavy *traffic* at five o'clock.",
+   "exampleVi": "Lúc năm giờ xe cộ rất đông.",
+   "cefr": "A1",
+   "image": "vertical-traffic-light"
+  }
+ },
+ {
+  "slug": "san-bay",
+  "kind": "topic",
+  "tip": "**Show your passport, then find your seat.** (Trình hộ chiếu rồi tìm chỗ ngồi.)",
+  "theme": "Đi lại và du lịch",
+  "words": [
+   {
+    "word": "flight",
+    "pos": "n",
+    "ipa": "/flaɪt/",
+    "meaning": "chuyến bay",
+    "example": "Our *flight* to Hanoi leaves at nine.",
+    "exampleVi": "Chuyến bay đi Hà Nội của chúng tớ cất cánh lúc chín giờ.",
+    "cefr": "A1",
+    "image": "airplane-departure"
+   },
+   {
+    "word": "passport",
+    "pos": "n",
+    "ipa": "/ˈpɑːspɔːt/",
+    "meaning": "hộ chiếu",
+    "example": "Don't forget your *passport*!",
+    "exampleVi": "Đừng quên hộ chiếu nhé!",
+    "cefr": "A1",
+    "image": "passport-control"
+   },
+   {
+    "word": "luggage",
+    "pos": "n",
+    "ipa": "/ˈlʌɡɪdʒ/",
+    "meaning": "hành lý",
+    "example": "My *luggage* is too heavy to carry.",
+    "exampleVi": "Hành lý của tớ nặng quá không xách nổi.",
+    "image": "luggage",
+    "accept": [
+     "baggage"
+    ]
+   },
+   {
+    "word": "seat",
+    "pos": "n",
+    "ipa": "/siːt/",
+    "meaning": "chỗ ngồi",
+    "example": "Is this *seat* free?",
+    "exampleVi": "Chỗ này có ai ngồi chưa ạ?",
+    "cefr": "A2",
+    "image": "seat"
+   },
+   {
+    "word": "land",
+    "pos": "v",
+    "ipa": "/lænd/",
+    "meaning": "hạ cánh",
+    "example": "The plane will *land* in ten minutes.",
+    "exampleVi": "Máy bay sẽ hạ cánh trong mười phút nữa.",
+    "cefr": "A1",
+    "image": "airplane-arrival"
+   },
+   {
+    "word": "queue",
+    "pos": "v",
+    "ipa": "/kjuː/",
+    "meaning": "xếp hàng",
+    "example": "We had to *queue* for an hour.",
+    "exampleVi": "Chúng tớ phải xếp hàng cả tiếng đồng hồ.",
+    "cefr": "B1",
+    "accept": [
+     "line up"
+    ]
+   },
+   {
+    "word": "abroad",
+    "pos": "adv",
+    "ipa": "/əˈbrɔːd/",
+    "meaning": "ở nước ngoài, ra nước ngoài",
+    "example": "She wants to study *abroad*.",
+    "exampleVi": "Cô ấy muốn đi du học nước ngoài.",
+    "cefr": "A2",
+    "image": "globe-showing-europe-africa",
+    "accept": [
+     "overseas"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "airport",
+   "pos": "n",
+   "ipa": "/ˈeəpɔːt/",
+   "meaning": "sân bay",
+   "example": "We arrived at the *airport* two hours early.",
+   "exampleVi": "Chúng tớ đến sân bay sớm hai tiếng.",
+   "cefr": "A1",
+   "image": "airplane"
+  }
+ },
+ {
+  "slug": "ky-nghi",
+  "kind": "topic",
+  "tip": "**We booked a hotel, but our tent had the best view.** (Nhà tớ đặt khách sạn, nhưng lều mới có cảnh đẹp nhất.)",
+  "theme": "Đi lại và du lịch",
+  "words": [
+   {
+    "word": "hotel",
+    "pos": "n",
+    "ipa": "/həʊˈtel/",
+    "meaning": "khách sạn",
+    "example": "The *hotel* is near the beach.",
+    "exampleVi": "Khách sạn ở gần bãi biển.",
+    "cefr": "A1",
+    "image": "hotel"
+   },
+   {
+    "word": "reservation",
+    "pos": "n",
+    "ipa": "/ˌrezəˈveɪʃn/",
+    "meaning": "sự đặt chỗ trước",
+    "example": "I have a *reservation* for two nights.",
+    "exampleVi": "Tôi có đặt phòng trước hai đêm.",
+    "cefr": "B1",
+    "image": "bellhop-bell",
+    "accept": [
+     "booking"
+    ]
+   },
+   {
+    "word": "tent",
+    "pos": "n",
+    "ipa": "/tent/",
+    "meaning": "cái lều",
+    "example": "They slept in a *tent* by the lake.",
+    "exampleVi": "Họ ngủ trong lều bên hồ.",
+    "cefr": "B1",
+    "image": "tent"
+   },
+   {
+    "word": "view",
+    "pos": "n",
+    "ipa": "/vjuː/",
+    "meaning": "tầm nhìn, quang cảnh",
+    "example": "Our room has a *view* of the sea.",
+    "exampleVi": "Phòng chúng tớ nhìn ra biển.",
+    "cefr": "A2",
+    "image": "sunrise-over-mountains"
+   },
+   {
+    "word": "relax",
+    "pos": "v",
+    "ipa": "/rɪˈlæks/",
+    "meaning": "thư giãn",
+    "example": "I like to *relax* with a good book.",
+    "exampleVi": "Tớ thích thư giãn với một cuốn sách hay.",
+    "cefr": "A1"
+   },
+   {
+    "word": "adventure",
+    "pos": "n",
+    "ipa": "/ədˈventʃə(r)/",
+    "meaning": "cuộc phiêu lưu",
+    "example": "Camping in the forest was a real *adventure*.",
+    "exampleVi": "Cắm trại trong rừng đúng là một cuộc phiêu lưu.",
+    "cefr": "A2",
+    "image": "canoe"
+   },
+   {
+    "word": "guidebook",
+    "pos": "n",
+    "ipa": "/ˈɡaɪdbʊk/",
+    "meaning": "sách hướng dẫn du lịch",
+    "example": "This *guidebook* lists all the best beaches.",
+    "exampleVi": "Cuốn sách hướng dẫn này liệt kê mọi bãi biển đẹp nhất."
+   }
+  ],
+  "hub": {
+   "word": "holiday",
+   "pos": "n",
+   "ipa": "/ˈhɒlədeɪ/",
+   "meaning": "kỳ nghỉ",
+   "example": "We went to Nha Trang on *holiday*.",
+   "exampleVi": "Nhà tớ đi nghỉ ở Nha Trang.",
+   "cefr": "A1",
+   "image": "beach-with-umbrella"
+  }
+ },
+ {
+  "slug": "tren-bien",
+  "kind": "topic",
+  "tip": "**The captain steered the ship safely to the coast.** (Thuyền trưởng lái con tàu an toàn vào bờ.)",
+  "theme": "Đi lại và du lịch",
+  "words": [
+   {
+    "word": "captain",
+    "pos": "n",
+    "ipa": "/ˈkæptɪn/",
+    "meaning": "thuyền trưởng; đội trưởng",
+    "example": "The *captain* was the last to leave the ship.",
+    "exampleVi": "Thuyền trưởng là người cuối cùng rời tàu.",
+    "cefr": "B1",
+    "image": "ship"
+   },
+   {
+    "word": "coast",
+    "pos": "n",
+    "ipa": "/kəʊst/",
+    "meaning": "bờ biển, vùng ven biển",
+    "example": "They live in a village on the *coast*.",
+    "exampleVi": "Họ sống ở một ngôi làng ven biển.",
+    "cefr": "A2"
+   },
+   {
+    "word": "wave",
+    "pos": "n",
+    "ipa": "/weɪv/",
+    "meaning": "con sóng",
+    "example": "A big *wave* knocked him over.",
+    "exampleVi": "Một con sóng lớn xô ngã cậu ấy.",
+    "cefr": "A2",
+    "image": "person-surfing"
+   },
+   {
+    "word": "sand",
+    "pos": "n",
+    "ipa": "/sænd/",
+    "meaning": "cát",
+    "example": "The kids made a castle out of *sand*.",
+    "exampleVi": "Bọn trẻ xây lâu đài bằng cát.",
+    "cefr": "B1"
+   },
+   {
+    "word": "deep",
+    "pos": "adj",
+    "ipa": "/diːp/",
+    "meaning": "sâu",
+    "example": "The water is too *deep* to stand in.",
+    "exampleVi": "Nước sâu quá, không đứng được.",
+    "cefr": "A2",
+    "image": "diving-mask"
+   },
+   {
+    "word": "harbour",
+    "pos": "n",
+    "ipa": "/ˈhɑːbə(r)/",
+    "meaning": "bến cảng",
+    "example": "Twenty fishing boats are in the *harbour*.",
+    "exampleVi": "Có hai mươi chiếc thuyền đánh cá trong bến cảng.",
+    "image": "anchor",
+    "accept": [
+     "harbor",
+     "port"
+    ]
+   },
+   {
+    "word": "pirate",
+    "pos": "n",
+    "ipa": "/ˈpaɪrət/",
+    "meaning": "cướp biển",
+    "example": "The *pirate* hid his gold on an island.",
+    "exampleVi": "Tên cướp biển giấu vàng trên một hòn đảo.",
+    "image": "pirate-flag"
+   }
+  ],
+  "hub": {
+   "word": "sea",
+   "pos": "n",
+   "ipa": "/siː/",
+   "meaning": "biển",
+   "example": "The *sea* is very calm today.",
+   "exampleVi": "Hôm nay biển rất lặng.",
+   "cefr": "A1",
+   "image": "water-wave"
+  }
+ },
+ {
+  "slug": "thoi-tiet",
+  "kind": "topic",
+  "tip": "**A cool wind blew, and thick clouds hid the sun.** (Một cơn gió mát thổi qua, và mây dày che khuất mặt trời.)",
+  "theme": "Thiên nhiên",
+  "words": [
+   {
+    "word": "cloud",
+    "pos": "n",
+    "ipa": "/klaʊd/",
+    "meaning": "đám mây",
+    "example": "There isn't a *cloud* in the sky.",
+    "exampleVi": "Trên trời không có lấy một đám mây.",
+    "cefr": "A2",
+    "image": "cloud"
+   },
+   {
+    "word": "wind",
+    "pos": "n",
+    "ipa": "/wɪnd/",
+    "meaning": "gió",
+    "example": "The *wind* blew my hat off.",
+    "exampleVi": "Gió thổi bay mũ của tớ.",
+    "cefr": "A2",
+    "image": "wind-face"
+   },
+   {
+    "word": "snow",
+    "pos": "n",
+    "ipa": "/snəʊ/",
+    "meaning": "tuyết",
+    "example": "The mountain was covered in *snow*.",
+    "exampleVi": "Ngọn núi phủ đầy tuyết.",
+    "cefr": "A1",
+    "image": "snowflake"
+   },
+   {
+    "word": "ice",
+    "pos": "n",
+    "ipa": "/aɪs/",
+    "meaning": "băng, nước đá",
+    "example": "Would you like some *ice* in your juice?",
+    "exampleVi": "Bạn có muốn thêm đá vào nước ép không?",
+    "cefr": "A1",
+    "image": "ice"
+   },
+   {
+    "word": "cool",
+    "pos": "adj",
+    "ipa": "/kuːl/",
+    "meaning": "mát mẻ",
+    "example": "It is *cool* in Da Lat all year round.",
+    "exampleVi": "Đà Lạt mát mẻ quanh năm.",
+    "cefr": "A1"
+   },
+   {
+    "word": "wet",
+    "pos": "adj",
+    "ipa": "/wet/",
+    "meaning": "ướt",
+    "example": "I forgot my umbrella and got *wet*.",
+    "exampleVi": "Tớ quên ô nên bị ướt.",
+    "cefr": "A2",
+    "image": "umbrella-with-rain-drops"
+   },
+   {
+    "word": "freeze",
+    "pos": "v",
+    "ipa": "/friːz/",
+    "meaning": "đóng băng",
+    "example": "Water begins to *freeze* at zero degrees.",
+    "exampleVi": "Nước bắt đầu đóng băng ở không độ.",
+    "cefr": "B1",
+    "image": "cold-face"
+   }
+  ],
+  "hub": {
+   "word": "weather",
+   "pos": "n",
+   "ipa": "/ˈweðə(r)/",
+   "meaning": "thời tiết",
+   "example": "What is the *weather* like today?",
+   "exampleVi": "Hôm nay thời tiết thế nào?",
+   "cefr": "A1",
+   "image": "sun-behind-cloud"
+  }
+ },
+ {
+  "slug": "thien-tai",
+  "kind": "topic",
+  "tip": "**The hurricane was severe, but a shelter kept us alive.** (Cơn bão rất dữ dội, nhưng nơi trú ẩn đã giúp chúng tôi sống sót.)",
+  "theme": "Thiên nhiên",
+  "words": [
+   {
+    "word": "hurricane",
+    "pos": "n",
+    "ipa": "/ˈhʌrɪkən/",
+    "meaning": "bão lớn (ở Đại Tây Dương)",
+    "example": "The *hurricane* destroyed hundreds of houses.",
+    "exampleVi": "Cơn bão lớn phá hủy hàng trăm ngôi nhà.",
+    "cefr": "B1",
+    "image": "cyclone"
+   },
+   {
+    "word": "volcano",
+    "pos": "n",
+    "ipa": "/vɒlˈkeɪnəʊ/",
+    "meaning": "núi lửa",
+    "example": "The *volcano* has been quiet for 200 years.",
+    "exampleVi": "Ngọn núi lửa đã im lìm 200 năm.",
+    "image": "volcano"
+   },
+   {
+    "word": "mud",
+    "pos": "n",
+    "ipa": "/mʌd/",
+    "meaning": "bùn",
+    "example": "After the flood, the streets were full of *mud*.",
+    "exampleVi": "Sau trận lụt, đường phố đầy bùn.",
+    "cefr": "B1"
+   },
+   {
+    "word": "survive",
+    "pos": "v",
+    "ipa": "/səˈvaɪv/",
+    "meaning": "sống sót",
+    "example": "Only two trees managed to *survive* the fire.",
+    "exampleVi": "Chỉ hai cái cây sống sót qua trận cháy.",
+    "cefr": "B1"
+   },
+   {
+    "word": "shelter",
+    "pos": "n",
+    "ipa": "/ˈʃeltə(r)/",
+    "meaning": "nơi trú ẩn",
+    "example": "They found *shelter* from the rain in a cave.",
+    "exampleVi": "Họ tìm được chỗ trú mưa trong một hang động.",
+    "cefr": "B2",
+    "image": "hut"
+   },
+   {
+    "word": "escape",
+    "pos": "v",
+    "ipa": "/ɪˈskeɪp/",
+    "meaning": "chạy thoát",
+    "example": "We used the back door to *escape* from the fire.",
+    "exampleVi": "Chúng tôi chạy thoát khỏi đám cháy bằng cửa sau.",
+    "cefr": "B1"
+   },
+   {
+    "word": "sudden",
+    "pos": "adj",
+    "ipa": "/ˈsʌdn/",
+    "meaning": "đột ngột",
+    "example": "There was a *sudden* change in the weather.",
+    "exampleVi": "Thời tiết thay đổi đột ngột.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "warning",
+   "pos": "n",
+   "ipa": "/ˈwɔːnɪŋ/",
+   "meaning": "lời cảnh báo",
+   "example": "The village got a storm *warning* on the radio.",
+   "exampleVi": "Ngôi làng nhận được cảnh báo bão trên đài.",
+   "cefr": "B1",
+   "image": "warning"
+  }
+ },
+ {
+  "slug": "rung-nui",
+  "kind": "topic",
+  "tip": "**We climbed a steep hill above the valley.** (Chúng tớ leo một ngọn đồi dốc phía trên thung lũng.)",
+  "theme": "Thiên nhiên",
+  "words": [
+   {
+    "word": "hill",
+    "pos": "n",
+    "ipa": "/hɪl/",
+    "meaning": "ngọn đồi",
+    "example": "Our school is on a small *hill*.",
+    "exampleVi": "Trường tớ nằm trên một ngọn đồi nhỏ.",
+    "cefr": "A2"
+   },
+   {
+    "word": "valley",
+    "pos": "n",
+    "ipa": "/ˈvæli/",
+    "meaning": "thung lũng",
+    "example": "A river runs through the *valley*.",
+    "exampleVi": "Một con sông chảy qua thung lũng.",
+    "cefr": "A2"
+   },
+   {
+    "word": "climb",
+    "pos": "v",
+    "ipa": "/klaɪm/",
+    "meaning": "leo, trèo",
+    "example": "It took them five hours to *climb* to the top.",
+    "exampleVi": "Họ mất năm tiếng để leo lên đỉnh.",
+    "cefr": "A1",
+    "image": "person-climbing"
+   },
+   {
+    "word": "steep",
+    "pos": "adj",
+    "ipa": "/stiːp/",
+    "meaning": "dốc",
+    "example": "The path is too *steep* for bikes.",
+    "exampleVi": "Con đường này dốc quá, không đi xe đạp được.",
+    "cefr": "B2"
+   },
+   {
+    "word": "path",
+    "pos": "n",
+    "ipa": "/pɑːθ/",
+    "meaning": "đường mòn, lối đi",
+    "example": "Follow this *path* to the waterfall.",
+    "exampleVi": "Đi theo lối mòn này là tới thác nước.",
+    "cefr": "B1",
+    "image": "footprints",
+    "accept": [
+     "trail",
+     "track"
+    ]
+   },
+   {
+    "word": "cave",
+    "pos": "n",
+    "ipa": "/keɪv/",
+    "meaning": "hang động",
+    "example": "Son Doong is the largest *cave* in the world.",
+    "exampleVi": "Sơn Đoòng là hang động lớn nhất thế giới."
+   },
+   {
+    "word": "wild",
+    "pos": "adj",
+    "ipa": "/waɪld/",
+    "meaning": "hoang dã",
+    "example": "You can see *wild* animals in this national park.",
+    "exampleVi": "Bạn có thể thấy động vật hoang dã ở vườn quốc gia này.",
+    "cefr": "A2",
+    "image": "boar"
+   }
+  ],
+  "hub": {
+   "word": "mountain",
+   "pos": "n",
+   "ipa": "/ˈmaʊntən/",
+   "meaning": "ngọn núi",
+   "example": "Fansipan is the highest *mountain* in Viet Nam.",
+   "exampleVi": "Fansipan là ngọn núi cao nhất Việt Nam.",
+   "cefr": "A1",
+   "image": "mountain"
+  }
+ },
+ {
+  "slug": "trong-vuon",
+  "kind": "topic",
+  "tip": "**Dig a hole, plant the seed and watch it grow.** (Đào một cái lỗ, gieo hạt và ngắm nó lớn lên.)",
+  "theme": "Thiên nhiên",
+  "words": [
+   {
+    "word": "seed",
+    "pos": "n",
+    "ipa": "/siːd/",
+    "meaning": "hạt giống",
+    "example": "A tall tree grows from a tiny *seed*.",
+    "exampleVi": "Một cái cây cao lớn lên từ một hạt giống bé xíu.",
+    "cefr": "B1",
+    "image": "beans"
+   },
+   {
+    "word": "root",
+    "pos": "n",
+    "ipa": "/ruːt/",
+    "meaning": "rễ cây",
+    "example": "A carrot is the *root* of a plant.",
+    "exampleVi": "Củ cà rốt là rễ của cây.",
+    "cefr": "B2"
+   },
+   {
+    "word": "leaf",
+    "pos": "n",
+    "ipa": "/liːf/",
+    "meaning": "chiếc lá",
+    "example": "A yellow *leaf* fell on her book.",
+    "exampleVi": "Một chiếc lá vàng rơi xuống sách của cô ấy.",
+    "cefr": "B1",
+    "image": "leaf-fluttering-in-wind"
+   },
+   {
+    "word": "branch",
+    "pos": "n",
+    "ipa": "/brɑːntʃ/",
+    "meaning": "cành cây",
+    "example": "A bird is singing on that *branch*.",
+    "exampleVi": "Một chú chim đang hót trên cành cây kia.",
+    "cefr": "B1"
+   },
+   {
+    "word": "grass",
+    "pos": "n",
+    "ipa": "/ɡrɑːs/",
+    "meaning": "cỏ",
+    "example": "Please keep off the *grass*.",
+    "exampleVi": "Vui lòng không giẫm lên cỏ.",
+    "cefr": "A2"
+   },
+   {
+    "word": "dig",
+    "pos": "v",
+    "ipa": "/dɪɡ/",
+    "meaning": "đào",
+    "example": "Dogs love to *dig* holes in the garden.",
+    "exampleVi": "Chó thích đào lỗ trong vườn.",
+    "cefr": "B2"
+   },
+   {
+    "word": "grow",
+    "pos": "v",
+    "ipa": "/ɡrəʊ/",
+    "meaning": "lớn lên, mọc",
+    "example": "Rice needs a lot of water to *grow*.",
+    "exampleVi": "Lúa cần nhiều nước để lớn lên.",
+    "cefr": "A1",
+    "image": "seedling"
+   }
+  ],
+  "hub": {
+   "word": "garden",
+   "pos": "n",
+   "ipa": "/ˈɡɑːdn/",
+   "meaning": "khu vườn",
+   "example": "Grandpa grows tomatoes in his *garden*.",
+   "exampleVi": "Ông trồng cà chua trong vườn.",
+   "cefr": "A1",
+   "image": "school-garden"
+  }
+ },
+ {
+  "slug": "dong-vat",
+  "kind": "topic",
+  "tip": "**A lion has thick fur and a long tail.** (Sư tử có bộ lông dày và cái đuôi dài.)",
+  "theme": "Thiên nhiên",
+  "words": [
+   {
+    "word": "lion",
+    "pos": "n",
+    "ipa": "/ˈlaɪən/",
+    "meaning": "sư tử",
+    "example": "The *lion* is sleeping under a tree.",
+    "exampleVi": "Con sư tử đang ngủ dưới gốc cây.",
+    "cefr": "A1",
+    "image": "lion"
+   },
+   {
+    "word": "tail",
+    "pos": "n",
+    "ipa": "/teɪl/",
+    "meaning": "cái đuôi",
+    "example": "The dog wags its *tail* when it is happy.",
+    "exampleVi": "Con chó vẫy đuôi khi nó vui.",
+    "cefr": "B1"
+   },
+   {
+    "word": "wing",
+    "pos": "n",
+    "ipa": "/wɪŋ/",
+    "meaning": "cái cánh",
+    "example": "The bird has a broken *wing* and can't fly.",
+    "exampleVi": "Con chim bị gãy cánh nên không bay được.",
+    "cefr": "B1"
+   },
+   {
+    "word": "fur",
+    "pos": "n",
+    "ipa": "/fɜː(r)/",
+    "meaning": "lông thú",
+    "example": "Polar bears have thick *fur*.",
+    "exampleVi": "Gấu Bắc Cực có bộ lông dày.",
+    "cefr": "B1"
+   },
+   {
+    "word": "chase",
+    "pos": "v",
+    "ipa": "/tʃeɪs/",
+    "meaning": "đuổi theo",
+    "example": "Cats love to *chase* mice.",
+    "exampleVi": "Mèo thích đuổi chuột."
+   },
+   {
+    "word": "extinct",
+    "pos": "adj",
+    "ipa": "/ɪkˈstɪŋkt/",
+    "meaning": "tuyệt chủng",
+    "example": "Dinosaurs became *extinct* millions of years ago.",
+    "exampleVi": "Khủng long tuyệt chủng hàng triệu năm trước.",
+    "image": "t-rex"
+   },
+   {
+    "word": "tame",
+    "pos": "adj",
+    "ipa": "/teɪm/",
+    "meaning": "đã thuần, hiền (thú)",
+    "example": "The deer are so *tame* that they eat from your hand.",
+    "exampleVi": "Lũ hươu hiền đến mức ăn ngay trên tay bạn."
+   }
+  ],
+  "hub": {
+   "word": "animal",
+   "pos": "n",
+   "ipa": "/ˈænɪml/",
+   "meaning": "động vật",
+   "example": "The elephant is the largest land *animal*.",
+   "exampleVi": "Voi là động vật lớn nhất trên cạn.",
+   "cefr": "A1",
+   "image": "paw-prints"
+  }
+ },
+ {
+  "slug": "con-vat-nho",
+  "kind": "topic",
+  "tip": "**A snake hid in a hole near a poisonous mushroom.** (Một con rắn trốn trong cái hang gần một cây nấm độc.)",
+  "theme": "Thiên nhiên",
+  "words": [
+   {
+    "word": "snake",
+    "pos": "n",
+    "ipa": "/sneɪk/",
+    "meaning": "con rắn",
+    "example": "There is a *snake* in the grass!",
+    "exampleVi": "Có một con rắn trong bụi cỏ!",
+    "cefr": "A1",
+    "image": "snake"
+   },
+   {
+    "word": "spider",
+    "pos": "n",
+    "ipa": "/ˈspaɪdə(r)/",
+    "meaning": "con nhện",
+    "example": "A *spider* has eight legs.",
+    "exampleVi": "Con nhện có tám chân.",
+    "cefr": "A2",
+    "image": "spider"
+   },
+   {
+    "word": "bee",
+    "pos": "n",
+    "ipa": "/biː/",
+    "meaning": "con ong",
+    "example": "A *bee* flies from flower to flower.",
+    "exampleVi": "Con ong bay từ bông hoa này sang bông hoa khác.",
+    "cefr": "B1",
+    "image": "honeybee"
+   },
+   {
+    "word": "monkey",
+    "pos": "n",
+    "ipa": "/ˈmʌŋki/",
+    "meaning": "con khỉ",
+    "example": "The *monkey* stole my banana.",
+    "exampleVi": "Con khỉ lấy trộm quả chuối của tớ.",
+    "cefr": "A2",
+    "image": "monkey"
+   },
+   {
+    "word": "hole",
+    "pos": "n",
+    "ipa": "/həʊl/",
+    "meaning": "cái lỗ, cái hang",
+    "example": "The mouse ran into a *hole* in the wall.",
+    "exampleVi": "Con chuột chạy vào một cái lỗ trên tường.",
+    "cefr": "A2",
+    "image": "hole"
+   },
+   {
+    "word": "poisonous",
+    "pos": "adj",
+    "ipa": "/ˈpɔɪzənəs/",
+    "meaning": "có độc",
+    "example": "Don't eat that mushroom. It may be *poisonous*.",
+    "exampleVi": "Đừng ăn cây nấm đó. Nó có thể có độc.",
+    "cefr": "B1",
+    "image": "mushroom",
+    "accept": [
+     "toxic"
+    ]
+   },
+   {
+    "word": "trap",
+    "pos": "n",
+    "ipa": "/træp/",
+    "meaning": "cái bẫy",
+    "example": "The mouse was caught in a *trap*.",
+    "exampleVi": "Con chuột mắc vào một cái bẫy.",
+    "image": "mouse-trap"
+   }
+  ],
+  "hub": {
+   "word": "wildlife",
+   "pos": "n",
+   "ipa": "/ˈwaɪldlaɪf/",
+   "meaning": "động vật hoang dã",
+   "example": "This park protects local *wildlife*.",
+   "exampleVi": "Công viên này bảo vệ động vật hoang dã trong vùng.",
+   "cefr": "B2"
+  }
+ },
+ {
+  "slug": "moi-truong-khi-hau",
+  "kind": "topic",
+  "tip": "**Burning fuel makes smoke and heats the earth.** (Đốt nhiên liệu sinh ra khói và làm Trái Đất nóng lên.)",
+  "theme": "Thiên nhiên",
+  "words": [
+   {
+    "word": "earth",
+    "pos": "n",
+    "ipa": "/ɜːθ/",
+    "meaning": "Trái Đất",
+    "example": "The moon goes around the *earth*.",
+    "exampleVi": "Mặt Trăng quay quanh Trái Đất.",
+    "cefr": "A2",
+    "image": "globe-showing-asia-australia"
+   },
+   {
+    "word": "fuel",
+    "pos": "n",
+    "ipa": "/ˈfjuːəl/",
+    "meaning": "nhiên liệu",
+    "example": "Planes use a huge amount of *fuel*.",
+    "exampleVi": "Máy bay dùng một lượng nhiên liệu khổng lồ.",
+    "cefr": "B1",
+    "image": "oil-drum"
+   },
+   {
+    "word": "smoke",
+    "pos": "n",
+    "ipa": "/sməʊk/",
+    "meaning": "khói",
+    "example": "Black *smoke* came out of the factory.",
+    "exampleVi": "Khói đen bốc ra từ nhà máy.",
+    "cefr": "A2"
+   },
+   {
+    "word": "waste",
+    "pos": "n",
+    "ipa": "/weɪst/",
+    "meaning": "rác thải; sự lãng phí",
+    "example": "We must not throw *waste* into rivers.",
+    "exampleVi": "Chúng ta không được vứt rác thải xuống sông.",
+    "cefr": "B1",
+    "image": "wastebasket",
+    "accept": [
+     "rubbish",
+     "garbage",
+     "trash"
+    ]
+   },
+   {
+    "word": "melt",
+    "pos": "v",
+    "ipa": "/melt/",
+    "meaning": "tan chảy",
+    "example": "The ice will *melt* in the sun.",
+    "exampleVi": "Đá sẽ tan dưới nắng.",
+    "cefr": "B2",
+    "image": "melting-face"
+   },
+   {
+    "word": "global",
+    "pos": "adj",
+    "ipa": "/ˈɡləʊbl/",
+    "meaning": "toàn cầu",
+    "example": "Plastic waste is a *global* problem.",
+    "exampleVi": "Rác thải nhựa là một vấn đề toàn cầu.",
+    "cefr": "B1"
+   },
+   {
+    "word": "tropical",
+    "pos": "adj",
+    "ipa": "/ˈtrɒpɪkl/",
+    "meaning": "nhiệt đới",
+    "example": "Mangoes grow well in *tropical* countries.",
+    "exampleVi": "Xoài mọc tốt ở các nước nhiệt đới.",
+    "cefr": "B2",
+    "image": "palm-tree"
+   }
+  ],
+  "hub": {
+   "word": "climate",
+   "pos": "n",
+   "ipa": "/ˈklaɪmət/",
+   "meaning": "khí hậu",
+   "example": "Viet Nam has a hot and wet *climate*.",
+   "exampleVi": "Việt Nam có khí hậu nóng ẩm.",
+   "cefr": "A2",
+   "image": "globe-showing-americas"
+  }
+ },
+ {
+  "slug": "vu-tru",
+  "kind": "topic",
+  "tip": "**The rocket left our world and went beyond the moon.** (Tên lửa rời thế giới của chúng ta và đi xa hơn Mặt Trăng.)",
+  "theme": "Khoa học và công nghệ",
+  "words": [
+   {
+    "word": "moon",
+    "pos": "n",
+    "ipa": "/muːn/",
+    "meaning": "Mặt Trăng",
+    "example": "The *moon* is very bright tonight.",
+    "exampleVi": "Tối nay trăng rất sáng.",
+    "cefr": "A2",
+    "image": "full-moon"
+   },
+   {
+    "word": "satellite",
+    "pos": "n",
+    "ipa": "/ˈsætəlaɪt/",
+    "meaning": "vệ tinh",
+    "example": "The *satellite* sends pictures back to scientists.",
+    "exampleVi": "Vệ tinh gửi ảnh về cho các nhà khoa học.",
+    "cefr": "B2",
+    "image": "satellite"
+   },
+   {
+    "word": "launch",
+    "pos": "v",
+    "ipa": "/lɔːntʃ/",
+    "meaning": "phóng (tên lửa); ra mắt",
+    "example": "They will *launch* the rocket tomorrow.",
+    "exampleVi": "Ngày mai họ sẽ phóng tên lửa.",
+    "cefr": "B2",
+    "image": "rocket"
+   },
+   {
+    "word": "alien",
+    "pos": "n",
+    "ipa": "/ˈeɪliən/",
+    "meaning": "người ngoài hành tinh",
+    "example": "The film is about a friendly *alien*.",
+    "exampleVi": "Bộ phim kể về một người ngoài hành tinh thân thiện.",
+    "image": "alien"
+   },
+   {
+    "word": "distant",
+    "pos": "adj",
+    "ipa": "/ˈdɪstənt/",
+    "meaning": "xa xôi",
+    "example": "We can see *distant* stars with this telescope.",
+    "exampleVi": "Chúng ta có thể thấy những ngôi sao xa xôi bằng kính này.",
+    "accept": [
+     "faraway"
+    ]
+   },
+   {
+    "word": "oxygen",
+    "pos": "n",
+    "ipa": "/ˈɒksɪdʒən/",
+    "meaning": "khí ô-xi",
+    "example": "There is no *oxygen* to breathe on the moon.",
+    "exampleVi": "Trên Mặt Trăng không có ô-xi để thở."
+   },
+   {
+    "word": "mission",
+    "pos": "n",
+    "ipa": "/ˈmɪʃn/",
+    "meaning": "nhiệm vụ, sứ mệnh",
+    "example": "Their *mission* is to find water on Mars.",
+    "exampleVi": "Nhiệm vụ của họ là tìm nước trên Sao Hỏa.",
+    "cefr": "B2",
+    "image": "astronaut"
+   }
+  ],
+  "hub": {
+   "word": "universe",
+   "pos": "n",
+   "ipa": "/ˈjuːnɪvɜːs/",
+   "meaning": "vũ trụ",
+   "example": "No one knows how big the *universe* is.",
+   "exampleVi": "Không ai biết vũ trụ rộng lớn đến đâu.",
+   "cefr": "B2",
+   "image": "milky-way"
+  }
+ },
+ {
+  "slug": "phong-thi-nghiem",
+  "kind": "topic",
+  "tip": "**Examine the liquid, then record the result.** (Xem xét chất lỏng rồi ghi lại kết quả.)",
+  "theme": "Khoa học và công nghệ",
+  "words": [
+   {
+    "word": "liquid",
+    "pos": "n",
+    "ipa": "/ˈlɪkwɪd/",
+    "meaning": "chất lỏng",
+    "example": "Water is a *liquid*, but ice is solid.",
+    "exampleVi": "Nước là chất lỏng, còn đá là chất rắn.",
+    "cefr": "B1",
+    "image": "test-tube"
+   },
+   {
+    "word": "chemical",
+    "pos": "n",
+    "ipa": "/ˈkemɪkl/",
+    "meaning": "hóa chất",
+    "example": "Don't touch that *chemical* without gloves.",
+    "exampleVi": "Đừng chạm vào hóa chất đó khi không đeo găng tay.",
+    "cefr": "B1"
+   },
+   {
+    "word": "theory",
+    "pos": "n",
+    "ipa": "/ˈθɪəri/",
+    "meaning": "lý thuyết, giả thuyết",
+    "example": "He tested his *theory* many times.",
+    "exampleVi": "Ông ấy kiểm tra giả thuyết của mình nhiều lần.",
+    "cefr": "B1",
+    "accept": [
+     "hypothesis"
+    ]
+   },
+   {
+    "word": "prove",
+    "pos": "v",
+    "ipa": "/pruːv/",
+    "meaning": "chứng minh",
+    "example": "Can you *prove* that your answer is right?",
+    "exampleVi": "Bạn có thể chứng minh câu trả lời của mình đúng không?",
+    "cefr": "B1"
+   },
+   {
+    "word": "evidence",
+    "pos": "n",
+    "ipa": "/ˈevɪdəns/",
+    "meaning": "bằng chứng",
+    "example": "There is no *evidence* of life on Mars.",
+    "exampleVi": "Không có bằng chứng về sự sống trên Sao Hỏa.",
+    "cefr": "A2",
+    "accept": [
+     "proof"
+    ]
+   },
+   {
+    "word": "examine",
+    "pos": "v",
+    "ipa": "/ɪɡˈzæmɪn/",
+    "meaning": "xem xét kỹ, kiểm tra",
+    "example": "Let's *examine* the leaf under a microscope.",
+    "exampleVi": "Hãy xem xét chiếc lá dưới kính hiển vi.",
+    "cefr": "B1",
+    "image": "magnifying-glass-tilted-left"
+   },
+   {
+    "word": "result",
+    "pos": "n",
+    "ipa": "/rɪˈzʌlt/",
+    "meaning": "kết quả",
+    "example": "The *result* of the test surprised everyone.",
+    "exampleVi": "Kết quả thí nghiệm làm mọi người ngạc nhiên.",
+    "cefr": "A1"
+   }
+  ],
+  "hub": {
+   "word": "research",
+   "pos": "n",
+   "ipa": "/rɪˈsɜːtʃ/",
+   "meaning": "sự nghiên cứu",
+   "example": "She is doing *research* on sea animals.",
+   "exampleVi": "Cô ấy đang làm nghiên cứu về động vật biển.",
+   "cefr": "A2",
+   "image": "microscope"
+  }
+ },
+ {
+  "slug": "may-tinh",
+  "kind": "topic",
+  "tip": "**Save the file before the system crashes.** (Hãy lưu tệp trước khi hệ thống bị treo.)",
+  "theme": "Khoa học và công nghệ",
+  "words": [
+   {
+    "word": "keyboard",
+    "pos": "n",
+    "ipa": "/ˈkiːbɔːd/",
+    "meaning": "bàn phím",
+    "example": "He typed the letter on an old *keyboard*.",
+    "exampleVi": "Cậu ấy gõ lá thư trên một bàn phím cũ.",
+    "cefr": "B1",
+    "image": "keyboard"
+   },
+   {
+    "word": "file",
+    "pos": "n",
+    "ipa": "/faɪl/",
+    "meaning": "tệp; hồ sơ",
+    "example": "I sent you the *file* by email.",
+    "exampleVi": "Tớ gửi tệp cho bạn qua email rồi.",
+    "cefr": "B1",
+    "image": "file-folder"
+   },
+   {
+    "word": "download",
+    "pos": "v",
+    "ipa": "/ˌdaʊnˈləʊd/",
+    "meaning": "tải xuống",
+    "example": "You can *download* this app for free.",
+    "exampleVi": "Bạn có thể tải ứng dụng này miễn phí.",
+    "cefr": "A2",
+    "image": "inbox-tray"
+   },
+   {
+    "word": "device",
+    "pos": "n",
+    "ipa": "/dɪˈvaɪs/",
+    "meaning": "thiết bị",
+    "example": "A phone is a small but powerful *device*.",
+    "exampleVi": "Điện thoại là một thiết bị nhỏ nhưng mạnh.",
+    "cefr": "A2",
+    "image": "mobile-phone",
+    "accept": [
+     "gadget"
+    ]
+   },
+   {
+    "word": "update",
+    "pos": "v",
+    "ipa": "/ˌʌpˈdeɪt/",
+    "meaning": "cập nhật",
+    "example": "You should *update* your phone regularly.",
+    "exampleVi": "Bạn nên cập nhật điện thoại thường xuyên.",
+    "cefr": "B1"
+   },
+   {
+    "word": "link",
+    "pos": "n",
+    "ipa": "/lɪŋk/",
+    "meaning": "đường dẫn, mối liên hệ",
+    "example": "Click on this *link* to see the photos.",
+    "exampleVi": "Bấm vào đường dẫn này để xem ảnh.",
+    "cefr": "A2",
+    "image": "link"
+   },
+   {
+    "word": "online",
+    "pos": "adj",
+    "ipa": "/ˌɒnˈlaɪn/",
+    "meaning": "trực tuyến",
+    "example": "We had *online* lessons during the storm.",
+    "exampleVi": "Chúng tớ học trực tuyến trong mấy ngày bão.",
+    "cefr": "A1"
+   }
+  ],
+  "hub": {
+   "word": "internet",
+   "pos": "n",
+   "ipa": "/ˈɪntənet/",
+   "meaning": "mạng Internet",
+   "example": "I use the *internet* to learn English.",
+   "exampleVi": "Tớ dùng Internet để học tiếng Anh.",
+   "cefr": "A1",
+   "image": "globe-with-meridians"
+  }
+ },
+ {
+  "slug": "may-moc",
+  "kind": "topic",
+  "tip": "**The engine makes noise, but it runs on solar power.** (Động cơ kêu ồn nhưng chạy bằng năng lượng mặt trời.)",
+  "theme": "Khoa học và công nghệ",
+  "words": [
+   {
+    "word": "engine",
+    "pos": "n",
+    "ipa": "/ˈendʒɪn/",
+    "meaning": "động cơ",
+    "example": "The car stopped because the *engine* was too hot.",
+    "exampleVi": "Xe dừng lại vì động cơ nóng quá.",
+    "cefr": "A2",
+    "image": "locomotive",
+    "accept": [
+     "motor"
+    ]
+   },
+   {
+    "word": "battery",
+    "pos": "n",
+    "ipa": "/ˈbætri/",
+    "meaning": "pin",
+    "example": "My phone *battery* is dead.",
+    "exampleVi": "Pin điện thoại tớ hết rồi.",
+    "cefr": "B1",
+    "image": "battery"
+   },
+   {
+    "word": "wire",
+    "pos": "n",
+    "ipa": "/ˈwaɪə(r)/",
+    "meaning": "dây điện, dây kim loại",
+    "example": "Never touch a broken electric *wire*.",
+    "exampleVi": "Đừng bao giờ chạm vào dây điện bị đứt.",
+    "cefr": "B2",
+    "image": "electric-plug",
+    "accept": [
+     "cable"
+    ]
+   },
+   {
+    "word": "operate",
+    "pos": "v",
+    "ipa": "/ˈɒpəreɪt/",
+    "meaning": "vận hành",
+    "example": "He learned to *operate* the new machine.",
+    "exampleVi": "Anh ấy học cách vận hành chiếc máy mới.",
+    "cefr": "B2"
+   },
+   {
+    "word": "automatic",
+    "pos": "adj",
+    "ipa": "/ˌɔːtəˈmætɪk/",
+    "meaning": "tự động",
+    "example": "The shop has *automatic* doors.",
+    "exampleVi": "Cửa hàng có cửa tự động."
+   },
+   {
+    "word": "powerful",
+    "pos": "adj",
+    "ipa": "/ˈpaʊəfl/",
+    "meaning": "mạnh, có công suất lớn",
+    "example": "This computer is small but very *powerful*.",
+    "exampleVi": "Chiếc máy tính này nhỏ nhưng rất mạnh.",
+    "cefr": "B1",
+    "image": "high-voltage"
+   },
+   {
+    "word": "noise",
+    "pos": "n",
+    "ipa": "/nɔɪz/",
+    "meaning": "tiếng ồn",
+    "example": "The fan makes a strange *noise*.",
+    "exampleVi": "Cái quạt phát ra tiếng kêu lạ.",
+    "cefr": "A2"
+   }
+  ],
+  "hub": {
+   "word": "machine",
+   "pos": "n",
+   "ipa": "/məˈʃiːn/",
+   "meaning": "máy móc",
+   "example": "This *machine* makes 100 bottles a minute.",
+   "exampleVi": "Cái máy này làm ra 100 chai mỗi phút.",
+   "cefr": "A1",
+   "image": "gear"
+  }
+ },
+ {
+  "slug": "lop-hoc",
+  "kind": "topic",
+  "tip": "**Raise your hand if you do not understand the question.** (Giơ tay nếu em không hiểu câu hỏi.)",
+  "theme": "Học tập",
+  "words": [
+   {
+    "word": "pupil",
+    "pos": "n",
+    "ipa": "/ˈpjuːpl/",
+    "meaning": "học sinh",
+    "example": "Every *pupil* has a library card.",
+    "exampleVi": "Mỗi học sinh đều có thẻ thư viện.",
+    "cefr": "B2",
+    "image": "school-bag",
+    "accept": [
+     "student"
+    ]
+   },
+   {
+    "word": "explain",
+    "pos": "v",
+    "ipa": "/ɪkˈspleɪn/",
+    "meaning": "giải thích",
+    "example": "Could you *explain* this word to me?",
+    "exampleVi": "Thầy giải thích từ này cho em được không ạ?",
+    "cefr": "A1"
+   },
+   {
+    "word": "question",
+    "pos": "n",
+    "ipa": "/ˈkwestʃən/",
+    "meaning": "câu hỏi",
+    "example": "May I ask a *question*?",
+    "exampleVi": "Em hỏi một câu được không ạ?",
+    "cefr": "A1",
+    "image": "red-question-mark"
+   },
+   {
+    "word": "understand",
+    "pos": "v",
+    "ipa": "/ˌʌndəˈstænd/",
+    "meaning": "hiểu",
+    "example": "I don't *understand* this exercise.",
+    "exampleVi": "Em không hiểu bài tập này.",
+    "cefr": "A1"
+   },
+   {
+    "word": "attend",
+    "pos": "v",
+    "ipa": "/əˈtend/",
+    "meaning": "đi học, tham dự",
+    "example": "All students must *attend* the meeting.",
+    "exampleVi": "Tất cả học sinh phải tham dự buổi họp.",
+    "cefr": "A2"
+   },
+   {
+    "word": "absent",
+    "pos": "adj",
+    "ipa": "/ˈæbsənt/",
+    "meaning": "vắng mặt",
+    "example": "Nam was *absent* yesterday because he was ill.",
+    "exampleVi": "Hôm qua Nam vắng mặt vì bị ốm."
+   },
+   {
+    "word": "strict",
+    "pos": "adj",
+    "ipa": "/strɪkt/",
+    "meaning": "nghiêm khắc",
+    "example": "Our teacher is *strict* but very kind.",
+    "exampleVi": "Cô giáo chúng tớ nghiêm khắc nhưng rất tốt bụng.",
+    "cefr": "B2"
+   }
+  ],
+  "hub": {
+   "word": "lesson",
+   "pos": "n",
+   "ipa": "/ˈlesn/",
+   "meaning": "bài học, tiết học",
+   "example": "Our first *lesson* today is maths.",
+   "exampleVi": "Tiết học đầu tiên hôm nay là toán.",
+   "cefr": "A1",
+   "image": "teacher"
+  }
+ },
+ {
+  "slug": "thi-cu",
+  "kind": "topic",
+  "tip": "**Revise every chapter if you want to pass.** (Hãy ôn hết các chương nếu muốn đỗ.)",
+  "theme": "Học tập",
+  "words": [
+   {
+    "word": "revise",
+    "pos": "v",
+    "ipa": "/rɪˈvaɪz/",
+    "meaning": "ôn tập",
+    "example": "I need to *revise* for my history test.",
+    "exampleVi": "Tớ cần ôn tập cho bài kiểm tra lịch sử.",
+    "cefr": "B1",
+    "image": "books",
+    "accept": [
+     "review"
+    ]
+   },
+   {
+    "word": "pass",
+    "pos": "v",
+    "ipa": "/pɑːs/",
+    "meaning": "đỗ, vượt qua",
+    "example": "She studied hard to *pass* the test.",
+    "exampleVi": "Cô ấy học chăm để vượt qua bài kiểm tra.",
+    "cefr": "A2",
+    "image": "check-mark-button"
+   },
+   {
+    "word": "fail",
+    "pos": "v",
+    "ipa": "/feɪl/",
+    "meaning": "trượt; thất bại",
+    "example": "If you don't study, you may *fail*.",
+    "exampleVi": "Nếu không học, bạn có thể trượt.",
+    "cefr": "A2",
+    "image": "cross-mark"
+   },
+   {
+    "word": "mark",
+    "pos": "n",
+    "ipa": "/mɑːk/",
+    "meaning": "điểm số",
+    "example": "She got the highest *mark* in the class.",
+    "exampleVi": "Cô ấy được điểm cao nhất lớp.",
+    "cefr": "A2",
+    "image": "hundred-points",
+    "accept": [
+     "grade",
+     "score"
+    ]
+   },
+   {
+    "word": "mistake",
+    "pos": "n",
+    "ipa": "/mɪˈsteɪk/",
+    "meaning": "lỗi sai",
+    "example": "Everyone makes a *mistake* sometimes.",
+    "exampleVi": "Ai cũng có lúc mắc lỗi.",
+    "cefr": "A1",
+    "accept": [
+     "error"
+    ]
+   },
+   {
+    "word": "cheat",
+    "pos": "v",
+    "ipa": "/tʃiːt/",
+    "meaning": "gian lận",
+    "example": "Students who *cheat* will get no marks.",
+    "exampleVi": "Học sinh gian lận sẽ không có điểm.",
+    "cefr": "B1"
+   },
+   {
+    "word": "qualification",
+    "pos": "n",
+    "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+    "meaning": "bằng cấp, trình độ",
+    "example": "You need a teaching *qualification* for this job.",
+    "exampleVi": "Bạn cần có bằng sư phạm để làm công việc này.",
+    "cefr": "B1",
+    "image": "graduation-cap"
+   }
+  ],
+  "hub": {
+   "word": "exam",
+   "pos": "n",
+   "ipa": "/ɪɡˈzæm/",
+   "meaning": "kỳ thi",
+   "example": "I have an English *exam* tomorrow.",
+   "exampleVi": "Mai tớ có bài thi tiếng Anh.",
+   "cefr": "A1",
+   "image": "memo"
+  }
+ },
+ {
+  "slug": "dai-hoc",
+  "kind": "topic",
+  "tip": "**The professor gave a lecture on a difficult subject.** (Giáo sư giảng bài về một chủ đề khó.)",
+  "theme": "Học tập",
+  "words": [
+   {
+    "word": "subject",
+    "pos": "n",
+    "ipa": "/ˈsʌbdʒɪkt/",
+    "meaning": "môn học; chủ đề",
+    "example": "My favourite *subject* is biology.",
+    "exampleVi": "Môn học tớ thích nhất là sinh học.",
+    "cefr": "A1"
+   },
+   {
+    "word": "lecture",
+    "pos": "n",
+    "ipa": "/ˈlektʃə(r)/",
+    "meaning": "bài giảng",
+    "example": "The *lecture* lasted two hours.",
+    "exampleVi": "Bài giảng kéo dài hai tiếng.",
+    "cefr": "A2"
+   },
+   {
+    "word": "professor",
+    "pos": "n",
+    "ipa": "/prəˈfesə(r)/",
+    "meaning": "giáo sư",
+    "example": "The *professor* has written ten books.",
+    "exampleVi": "Vị giáo sư đã viết mười cuốn sách.",
+    "cefr": "A2"
+   },
+   {
+    "word": "degree",
+    "pos": "n",
+    "ipa": "/dɪˈɡriː/",
+    "meaning": "bằng đại học; độ",
+    "example": "She has a *degree* in law.",
+    "exampleVi": "Cô ấy có bằng đại học ngành luật.",
+    "cefr": "A2"
+   },
+   {
+    "word": "graduate",
+    "pos": "v",
+    "ipa": "/ˈɡrædʒueɪt/",
+    "meaning": "tốt nghiệp",
+    "example": "He will *graduate* next summer.",
+    "exampleVi": "Anh ấy sẽ tốt nghiệp vào mùa hè tới.",
+    "cefr": "B1"
+   },
+   {
+    "word": "fee",
+    "pos": "n",
+    "ipa": "/fiː/",
+    "meaning": "học phí, lệ phí",
+    "example": "The school *fee* is quite low.",
+    "exampleVi": "Học phí của trường khá thấp.",
+    "cefr": "B2",
+    "image": "money-bag"
+   },
+   {
+    "word": "scholarship",
+    "pos": "n",
+    "ipa": "/ˈskɒləʃɪp/",
+    "meaning": "học bổng",
+    "example": "She won a *scholarship* to study in Japan.",
+    "exampleVi": "Cô ấy giành được học bổng du học Nhật Bản."
+   }
+  ],
+  "hub": {
+   "word": "university",
+   "pos": "n",
+   "ipa": "/ˌjuːnɪˈvɜːsəti/",
+   "meaning": "trường đại học",
+   "example": "My brother studies at *university*.",
+   "exampleVi": "Anh trai tớ học đại học.",
+   "cefr": "A1",
+   "image": "classical-building"
+  }
+ },
+ {
+  "slug": "tu-dien",
+  "kind": "topic",
+  "tip": "**Look up the phrase and check its spelling.** (Tra cụm từ đó và kiểm tra chính tả.)",
+  "theme": "Học tập",
+  "words": [
+   {
+    "word": "dictionary",
+    "pos": "n",
+    "ipa": "/ˈdɪkʃənri/",
+    "meaning": "từ điển",
+    "example": "Look up the word in a *dictionary*.",
+    "exampleVi": "Hãy tra từ đó trong từ điển.",
+    "cefr": "A1",
+    "image": "open-book"
+   },
+   {
+    "word": "spelling",
+    "pos": "n",
+    "ipa": "/ˈspelɪŋ/",
+    "meaning": "chính tả, cách đánh vần",
+    "example": "Check your *spelling* before you hand in the essay.",
+    "exampleVi": "Kiểm tra chính tả trước khi nộp bài luận nhé.",
+    "cefr": "A1"
+   },
+   {
+    "word": "pronounce",
+    "pos": "v",
+    "ipa": "/prəˈnaʊns/",
+    "meaning": "phát âm",
+    "example": "How do you *pronounce* this name?",
+    "exampleVi": "Tên này phát âm thế nào?",
+    "cefr": "A2",
+    "image": "speaking-head"
+   },
+   {
+    "word": "accent",
+    "pos": "n",
+    "ipa": "/ˈæksent/",
+    "meaning": "giọng (theo vùng, theo nước)",
+    "example": "He speaks English with a French *accent*.",
+    "exampleVi": "Anh ấy nói tiếng Anh với giọng Pháp."
+   },
+   {
+    "word": "sentence",
+    "pos": "n",
+    "ipa": "/ˈsentəns/",
+    "meaning": "câu",
+    "example": "Write a *sentence* with this new word.",
+    "exampleVi": "Viết một câu có từ mới này.",
+    "cefr": "A1"
+   },
+   {
+    "word": "repeat",
+    "pos": "v",
+    "ipa": "/rɪˈpiːt/",
+    "meaning": "nhắc lại, lặp lại",
+    "example": "Listen and *repeat* after me.",
+    "exampleVi": "Hãy nghe và nhắc lại theo cô.",
+    "cefr": "A1",
+    "image": "repeat-button"
+   },
+   {
+    "word": "fluent",
+    "pos": "adj",
+    "ipa": "/ˈfluːənt/",
+    "meaning": "lưu loát",
+    "example": "She is *fluent* in three languages.",
+    "exampleVi": "Cô ấy nói lưu loát ba thứ tiếng."
+   }
+  ],
+  "hub": {
+   "word": "language",
+   "pos": "n",
+   "ipa": "/ˈlæŋɡwɪdʒ/",
+   "meaning": "ngôn ngữ",
+   "example": "English is an international *language*.",
+   "exampleVi": "Tiếng Anh là một ngôn ngữ quốc tế.",
+   "cefr": "A1",
+   "image": "speech-balloon"
+  }
+ },
+ {
+  "slug": "viet-bai",
+  "kind": "topic",
+  "tip": "**First write a draft, then add a clear conclusion.** (Đầu tiên viết nháp, sau đó thêm kết luận rõ ràng.)",
+  "theme": "Học tập",
+  "words": [
+   {
+    "word": "draft",
+    "pos": "n",
+    "ipa": "/drɑːft/",
+    "meaning": "bản nháp",
+    "example": "This is only the first *draft*.",
+    "exampleVi": "Đây mới chỉ là bản nháp đầu tiên.",
+    "cefr": "B2"
+   },
+   {
+    "word": "paragraph",
+    "pos": "n",
+    "ipa": "/ˈpærəɡrɑːf/",
+    "meaning": "đoạn văn",
+    "example": "Start each new idea in a new *paragraph*.",
+    "exampleVi": "Mỗi ý mới hãy bắt đầu bằng một đoạn văn mới.",
+    "cefr": "A1",
+    "image": "page-facing-up"
+   },
+   {
+    "word": "introduction",
+    "pos": "n",
+    "ipa": "/ˌɪntrəˈdʌkʃn/",
+    "meaning": "phần mở đầu; sự giới thiệu",
+    "example": "Your *introduction* should be short.",
+    "exampleVi": "Phần mở đầu của em nên ngắn gọn.",
+    "cefr": "A2"
+   },
+   {
+    "word": "conclusion",
+    "pos": "n",
+    "ipa": "/kənˈkluːʒn/",
+    "meaning": "phần kết luận",
+    "example": "Give your opinion in the *conclusion*.",
+    "exampleVi": "Hãy nêu ý kiến của em trong phần kết luận.",
+    "cefr": "B1"
+   },
+   {
+    "word": "describe",
+    "pos": "v",
+    "ipa": "/dɪˈskraɪb/",
+    "meaning": "miêu tả",
+    "example": "*Describe* your best friend in 50 words.",
+    "exampleVi": "Hãy miêu tả bạn thân của em bằng 50 từ.",
+    "cefr": "A1"
+   },
+   {
+    "word": "brief",
+    "pos": "adj",
+    "ipa": "/briːf/",
+    "meaning": "ngắn gọn",
+    "example": "Keep your answer *brief*.",
+    "exampleVi": "Hãy trả lời ngắn gọn.",
+    "cefr": "B2",
+    "accept": [
+     "short",
+     "concise"
+    ]
+   },
+   {
+    "word": "title",
+    "pos": "n",
+    "ipa": "/ˈtaɪtl/",
+    "meaning": "tựa đề",
+    "example": "What is the *title* of your story?",
+    "exampleVi": "Tựa đề truyện của bạn là gì?",
+    "cefr": "A1"
+   }
+  ],
+  "hub": {
+   "word": "essay",
+   "pos": "n",
+   "ipa": "/ˈeseɪ/",
+   "meaning": "bài luận",
+   "example": "We have to write an *essay* about our village.",
+   "exampleVi": "Chúng tớ phải viết bài luận về làng mình.",
+   "cefr": "A2",
+   "image": "writing-hand"
+  }
+ },
+ {
+  "slug": "van-phong",
+  "kind": "topic",
+  "tip": "**The boss arranged a meeting before the deadline.** (Sếp xếp một cuộc họp trước hạn chót.)",
+  "theme": "Công việc và tiền bạc",
+  "words": [
+   {
+    "word": "boss",
+    "pos": "n",
+    "ipa": "/bɒs/",
+    "meaning": "sếp",
+    "example": "My *boss* lets me work from home.",
+    "exampleVi": "Sếp cho tôi làm việc ở nhà.",
+    "cefr": "A2"
+   },
+   {
+    "word": "colleague",
+    "pos": "n",
+    "ipa": "/ˈkɒliːɡ/",
+    "meaning": "đồng nghiệp",
+    "example": "He had lunch with a *colleague*.",
+    "exampleVi": "Anh ấy ăn trưa với một đồng nghiệp.",
+    "cefr": "A2",
+    "accept": [
+     "coworker",
+     "co-worker"
+    ]
+   },
+   {
+    "word": "meeting",
+    "pos": "n",
+    "ipa": "/ˈmiːtɪŋ/",
+    "meaning": "cuộc họp",
+    "example": "The *meeting* starts at two o'clock.",
+    "exampleVi": "Cuộc họp bắt đầu lúc hai giờ.",
+    "cefr": "A1"
+   },
+   {
+    "word": "deadline",
+    "pos": "n",
+    "ipa": "/ˈdedlaɪn/",
+    "meaning": "hạn chót",
+    "example": "The *deadline* for the report is Friday.",
+    "exampleVi": "Hạn chót nộp báo cáo là thứ Sáu.",
+    "image": "calendar"
+   },
+   {
+    "word": "desk",
+    "pos": "n",
+    "ipa": "/desk/",
+    "meaning": "bàn làm việc",
+    "example": "There is a computer on her *desk*.",
+    "exampleVi": "Có một chiếc máy tính trên bàn làm việc của cô ấy.",
+    "cefr": "A1"
+   },
+   {
+    "word": "arrange",
+    "pos": "v",
+    "ipa": "/əˈreɪndʒ/",
+    "meaning": "sắp xếp",
+    "example": "I will *arrange* a visit to the factory.",
+    "exampleVi": "Tôi sẽ sắp xếp một chuyến thăm nhà máy.",
+    "cefr": "A2"
+   },
+   {
+    "word": "busy with",
+    "pos": "phr",
+    "ipa": "/ˈbɪzi wɪð/",
+    "meaning": "bận với (việc gì), gồm 2 từ",
+    "example": "Mum is *busy with* her work today.",
+    "exampleVi": "Hôm nay mẹ bận với công việc."
+   }
+  ],
+  "hub": {
+   "word": "office",
+   "pos": "n",
+   "ipa": "/ˈɒfɪs/",
+   "meaning": "văn phòng",
+   "example": "She works in an *office* in the city centre.",
+   "exampleVi": "Cô ấy làm việc ở một văn phòng trong trung tâm thành phố.",
+   "cefr": "A1",
+   "image": "office-building"
+  }
+ },
+ {
+  "slug": "xin-viec",
+  "kind": "topic",
+  "tip": "**To get a job, she needs experience and a good interview.** (Muốn có việc, cô ấy cần kinh nghiệm và buổi phỏng vấn tốt.)",
+  "theme": "Công việc và tiền bạc",
+  "words": [
+   {
+    "word": "apply",
+    "pos": "v",
+    "ipa": "/əˈplaɪ/",
+    "meaning": "nộp đơn",
+    "example": "You can *apply* for this job online.",
+    "exampleVi": "Bạn có thể nộp đơn xin việc này trên mạng.",
+    "cefr": "A2",
+    "image": "outbox-tray"
+   },
+   {
+    "word": "salary",
+    "pos": "n",
+    "ipa": "/ˈsæləri/",
+    "meaning": "tiền lương",
+    "example": "Her monthly *salary* is quite high.",
+    "exampleVi": "Lương tháng của cô ấy khá cao.",
+    "cefr": "A2",
+    "image": "money-bag",
+    "accept": [
+     "wage",
+     "pay"
+    ]
+   },
+   {
+    "word": "candidate",
+    "pos": "n",
+    "ipa": "/ˈkændɪdət/",
+    "meaning": "ứng viên",
+    "example": "Each *candidate* must answer five questions.",
+    "exampleVi": "Mỗi ứng viên phải trả lời năm câu hỏi.",
+    "cefr": "B1",
+    "accept": [
+     "applicant"
+    ]
+   },
+   {
+    "word": "hire",
+    "pos": "v",
+    "ipa": "/ˈhaɪə(r)/",
+    "meaning": "thuê (người)",
+    "example": "The shop wants to *hire* two more people.",
+    "exampleVi": "Cửa hàng muốn thuê thêm hai người.",
+    "cefr": "B1",
+    "accept": [
+     "employ"
+    ]
+   },
+   {
+    "word": "skilled",
+    "pos": "adj",
+    "ipa": "/skɪld/",
+    "meaning": "lành nghề",
+    "example": "He is a *skilled* mechanic.",
+    "exampleVi": "Anh ấy là một thợ máy lành nghề.",
+    "image": "mechanic",
+    "accept": [
+     "skilful",
+     "skillful"
+    ]
+   },
+   {
+    "word": "quit",
+    "pos": "v",
+    "ipa": "/kwɪt/",
+    "meaning": "bỏ (việc, thói quen)",
+    "example": "She decided to *quit* her job and travel.",
+    "exampleVi": "Cô ấy quyết định bỏ việc để đi du lịch.",
+    "cefr": "B1",
+    "accept": [
+     "leave"
+    ]
+   },
+   {
+    "word": "reference",
+    "pos": "n",
+    "ipa": "/ˈrefrəns/",
+    "meaning": "thư giới thiệu; sự tham khảo",
+    "example": "My old teacher wrote me a *reference*.",
+    "exampleVi": "Cô giáo cũ viết cho tôi một thư giới thiệu.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "job",
+   "pos": "n",
+   "ipa": "/dʒɒb/",
+   "meaning": "việc làm",
+   "example": "He is looking for a new *job*.",
+   "exampleVi": "Anh ấy đang tìm một việc làm mới.",
+   "cefr": "A1",
+   "image": "briefcase"
+  }
+ },
+ {
+  "slug": "nghe-nghiep",
+  "kind": "topic",
+  "tip": "**The lawyer wore a suit, and the pilot wore a uniform.** (Luật sư mặc vest, còn phi công mặc đồng phục.)",
+  "theme": "Công việc và tiền bạc",
+  "words": [
+   {
+    "word": "lawyer",
+    "pos": "n",
+    "ipa": "/ˈlɔːjə(r)/",
+    "meaning": "luật sư",
+    "example": "You should talk to a *lawyer* first.",
+    "exampleVi": "Bạn nên nói chuyện với luật sư trước.",
+    "cefr": "A2",
+    "image": "balance-scale"
+   },
+   {
+    "word": "pilot",
+    "pos": "n",
+    "ipa": "/ˈpaɪlət/",
+    "meaning": "phi công",
+    "example": "The *pilot* landed the plane safely.",
+    "exampleVi": "Phi công hạ cánh máy bay an toàn.",
+    "cefr": "A2",
+    "image": "pilot"
+   },
+   {
+    "word": "engineer",
+    "pos": "n",
+    "ipa": "/ˌendʒɪˈnɪə(r)/",
+    "meaning": "kỹ sư",
+    "example": "The *engineer* designed a new bridge.",
+    "exampleVi": "Người kỹ sư thiết kế một cây cầu mới.",
+    "cefr": "A2",
+    "image": "construction-worker"
+   },
+   {
+    "word": "journalist",
+    "pos": "n",
+    "ipa": "/ˈdʒɜːnəlɪst/",
+    "meaning": "nhà báo",
+    "example": "The *journalist* asked the mayor many questions.",
+    "exampleVi": "Nhà báo hỏi thị trưởng nhiều câu hỏi.",
+    "cefr": "A2",
+    "image": "newspaper",
+    "accept": [
+     "reporter"
+    ]
+   },
+   {
+    "word": "architect",
+    "pos": "n",
+    "ipa": "/ˈɑːkɪtekt/",
+    "meaning": "kiến trúc sư",
+    "example": "A famous *architect* drew the plans for this house.",
+    "exampleVi": "Một kiến trúc sư nổi tiếng đã vẽ thiết kế ngôi nhà này.",
+    "cefr": "A2"
+   },
+   {
+    "word": "soldier",
+    "pos": "n",
+    "ipa": "/ˈsəʊldʒə(r)/",
+    "meaning": "bộ đội, người lính",
+    "example": "My grandfather was a *soldier* in the war.",
+    "exampleVi": "Ông tớ từng là bộ đội trong chiến tranh.",
+    "cefr": "A2",
+    "image": "military-helmet"
+   },
+   {
+    "word": "secretary",
+    "pos": "n",
+    "ipa": "/ˈsekrətri/",
+    "meaning": "thư ký",
+    "example": "Please leave a message with my *secretary*.",
+    "exampleVi": "Xin hãy để lại lời nhắn cho thư ký của tôi.",
+    "cefr": "A2"
+   }
+  ],
+  "hub": {
+   "word": "profession",
+   "pos": "n",
+   "ipa": "/prəˈfeʃn/",
+   "meaning": "nghề chuyên môn",
+   "example": "Teaching is a noble *profession*.",
+   "exampleVi": "Dạy học là một nghề cao quý.",
+   "cefr": "B1"
+  }
+ },
+ {
+  "slug": "nha-may",
+  "kind": "topic",
+  "tip": "**The company supplies goods to a foreign market.** (Công ty cung cấp hàng cho thị trường nước ngoài.)",
+  "theme": "Công việc và tiền bạc",
+  "words": [
+   {
+    "word": "factory",
+    "pos": "n",
+    "ipa": "/ˈfæktri/",
+    "meaning": "nhà máy",
+    "example": "The *factory* makes 500 bikes a day.",
+    "exampleVi": "Nhà máy sản xuất 500 chiếc xe đạp mỗi ngày.",
+    "cefr": "A2",
+    "image": "factory"
+   },
+   {
+    "word": "export",
+    "pos": "v",
+    "ipa": "/ɪkˈspɔːt/",
+    "meaning": "xuất khẩu",
+    "example": "Viet Nam can *export* more coffee this year.",
+    "exampleVi": "Năm nay Việt Nam có thể xuất khẩu nhiều cà phê hơn.",
+    "cefr": "B1",
+    "image": "ship"
+   },
+   {
+    "word": "industry",
+    "pos": "n",
+    "ipa": "/ˈɪndəstri/",
+    "meaning": "ngành công nghiệp",
+    "example": "The car *industry* is growing fast.",
+    "exampleVi": "Ngành công nghiệp ô tô đang phát triển nhanh.",
+    "cefr": "A2"
+   },
+   {
+    "word": "market",
+    "pos": "n",
+    "ipa": "/ˈmɑːkɪt/",
+    "meaning": "chợ, thị trường",
+    "example": "The company wants to enter the Asian *market*.",
+    "exampleVi": "Công ty muốn gia nhập thị trường châu Á.",
+    "cefr": "A1"
+   },
+   {
+    "word": "supply",
+    "pos": "v",
+    "ipa": "/səˈplaɪ/",
+    "meaning": "cung cấp",
+    "example": "Local farms *supply* milk to our school.",
+    "exampleVi": "Các trang trại gần đây cung cấp sữa cho trường tớ.",
+    "cefr": "B1",
+    "accept": [
+     "provide"
+    ]
+   },
+   {
+    "word": "foreign",
+    "pos": "adj",
+    "ipa": "/ˈfɒrən/",
+    "meaning": "thuộc nước ngoài",
+    "example": "Many *foreign* visitors love pho.",
+    "exampleVi": "Nhiều du khách nước ngoài mê món phở.",
+    "cefr": "A2"
+   },
+   {
+    "word": "deal",
+    "pos": "n",
+    "ipa": "/diːl/",
+    "meaning": "thỏa thuận (mua bán)",
+    "example": "The two companies made a *deal*.",
+    "exampleVi": "Hai công ty đã đạt được thỏa thuận.",
+    "cefr": "A2",
+    "image": "handshake",
+    "accept": [
+     "agreement"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "company",
+   "pos": "n",
+   "ipa": "/ˈkʌmpəni/",
+   "meaning": "công ty",
+   "example": "My uncle runs a small *company*.",
+   "exampleVi": "Chú tớ điều hành một công ty nhỏ.",
+   "cefr": "A1"
+  }
+ },
+ {
+  "slug": "tien-bac",
+  "kind": "topic",
+  "tip": "**He spent all his cash, so he had to borrow some.** (Cậu ấy tiêu hết tiền mặt nên phải đi vay.)",
+  "theme": "Công việc và tiền bạc",
+  "words": [
+   {
+    "word": "cash",
+    "pos": "n",
+    "ipa": "/kæʃ/",
+    "meaning": "tiền mặt",
+    "example": "Can I pay in *cash*?",
+    "exampleVi": "Tôi trả bằng tiền mặt được không?",
+    "cefr": "A2",
+    "image": "coin"
+   },
+   {
+    "word": "spend",
+    "pos": "v",
+    "ipa": "/spend/",
+    "meaning": "tiêu (tiền); dành (thời gian)",
+    "example": "Don't *spend* all your pocket money on sweets.",
+    "exampleVi": "Đừng tiêu hết tiền tiêu vặt vào kẹo.",
+    "cefr": "A1",
+    "image": "money-with-wings"
+   },
+   {
+    "word": "earn",
+    "pos": "v",
+    "ipa": "/ɜːn/",
+    "meaning": "kiếm được (tiền)",
+    "example": "Nurses should *earn* more money.",
+    "exampleVi": "Y tá đáng được kiếm nhiều tiền hơn.",
+    "cefr": "A2",
+    "accept": [
+     "make"
+    ]
+   },
+   {
+    "word": "borrow",
+    "pos": "v",
+    "ipa": "/ˈbɒrəʊ/",
+    "meaning": "mượn, vay",
+    "example": "Can I *borrow* your pen for a minute?",
+    "exampleVi": "Cho tớ mượn bút của bạn một phút được không?",
+    "cefr": "A2"
+   },
+   {
+    "word": "debt",
+    "pos": "n",
+    "ipa": "/det/",
+    "meaning": "món nợ",
+    "example": "It took him ten years to pay off his *debt*.",
+    "exampleVi": "Ông ấy mất mười năm để trả hết nợ.",
+    "cefr": "B2"
+   },
+   {
+    "word": "poor",
+    "pos": "adj",
+    "ipa": "/pɔː(r)/",
+    "meaning": "nghèo; kém",
+    "example": "She came from a *poor* family.",
+    "exampleVi": "Cô ấy xuất thân từ một gia đình nghèo.",
+    "cefr": "A1"
+   },
+   {
+    "word": "bank account",
+    "pos": "n",
+    "ipa": "/ˈbæŋk əkaʊnt/",
+    "meaning": "tài khoản ngân hàng",
+    "example": "He opened a *bank account* when he was eighteen.",
+    "exampleVi": "Anh ấy mở tài khoản ngân hàng năm mười tám tuổi.",
+    "image": "bank"
+   }
+  ],
+  "hub": {
+   "word": "money",
+   "pos": "n",
+   "ipa": "/ˈmʌni/",
+   "meaning": "tiền",
+   "example": "I don't have enough *money* for a new phone.",
+   "exampleVi": "Tớ không đủ tiền mua điện thoại mới.",
+   "cefr": "A1",
+   "image": "dollar-banknote"
+  }
+ },
+ {
+  "slug": "mua-sam",
+  "kind": "topic",
+  "tip": "**Keep the receipt in case you want a refund.** (Giữ biên lai phòng khi bạn muốn được hoàn tiền.)",
+  "theme": "Công việc và tiền bạc",
+  "words": [
+   {
+    "word": "expensive",
+    "pos": "adj",
+    "ipa": "/ɪkˈspensɪv/",
+    "meaning": "đắt tiền",
+    "example": "That watch is too *expensive* for me.",
+    "exampleVi": "Cái đồng hồ đó đắt quá với tớ.",
+    "cefr": "A1",
+    "image": "gem-stone"
+   },
+   {
+    "word": "sale",
+    "pos": "n",
+    "ipa": "/seɪl/",
+    "meaning": "đợt giảm giá; sự bán",
+    "example": "I bought this shirt in the summer *sale*.",
+    "exampleVi": "Tớ mua cái áo này trong đợt giảm giá mùa hè.",
+    "cefr": "A2",
+    "image": "label"
+   },
+   {
+    "word": "receipt",
+    "pos": "n",
+    "ipa": "/rɪˈsiːt/",
+    "meaning": "biên lai",
+    "example": "You can't return the shoes without a *receipt*.",
+    "exampleVi": "Bạn không thể trả lại giày nếu không có biên lai.",
+    "cefr": "B1",
+    "image": "receipt"
+   },
+   {
+    "word": "refund",
+    "pos": "n",
+    "ipa": "/ˈriːfʌnd/",
+    "meaning": "tiền hoàn lại",
+    "example": "The phone was broken, so I asked for a *refund*.",
+    "exampleVi": "Điện thoại bị hỏng nên tôi đòi hoàn tiền."
+   },
+   {
+    "word": "customer service",
+    "pos": "n",
+    "ipa": "/ˌkʌstəmə ˈsɜːvɪs/",
+    "meaning": "dịch vụ chăm sóc khách hàng",
+    "example": "Call *customer service* if you have a problem.",
+    "exampleVi": "Hãy gọi bộ phận chăm sóc khách hàng nếu có vấn đề.",
+    "image": "headphone"
+   },
+   {
+    "word": "trolley",
+    "pos": "n",
+    "ipa": "/ˈtrɒli/",
+    "meaning": "xe đẩy hàng",
+    "example": "He put the vegetables in the *trolley*.",
+    "exampleVi": "Anh ấy cho rau vào xe đẩy hàng.",
+    "image": "shopping-cart",
+    "accept": [
+     "cart",
+     "shopping cart"
+    ]
+   },
+   {
+    "word": "worth",
+    "pos": "adj",
+    "ipa": "/wɜːθ/",
+    "meaning": "có giá trị (bao nhiêu tiền), đáng",
+    "example": "The old painting is *worth* a lot of money.",
+    "exampleVi": "Bức tranh cổ đáng giá rất nhiều tiền.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "shop",
+   "pos": "n",
+   "ipa": "/ʃɒp/",
+   "meaning": "cửa hàng",
+   "example": "The *shop* closes at nine.",
+   "exampleVi": "Cửa hàng đóng cửa lúc chín giờ.",
+   "cefr": "A1",
+   "image": "convenience-store"
+  }
+ },
+ {
+  "slug": "tin-tuc",
+  "kind": "topic",
+  "tip": "**The editor says tonight's episode is a true story.** (Biên tập viên nói tập tối nay là chuyện có thật.)",
+  "theme": "Giải trí và truyền thông",
+  "words": [
+   {
+    "word": "article",
+    "pos": "n",
+    "ipa": "/ˈɑːtɪkl/",
+    "meaning": "bài báo",
+    "example": "I read an *article* about sharks.",
+    "exampleVi": "Tớ đọc một bài báo về cá mập.",
+    "cefr": "A1"
+   },
+   {
+    "word": "editor",
+    "pos": "n",
+    "ipa": "/ˈedɪtə(r)/",
+    "meaning": "biên tập viên",
+    "example": "The *editor* changed the title of my story.",
+    "exampleVi": "Biên tập viên đã đổi tựa đề truyện của tôi.",
+    "cefr": "B1"
+   },
+   {
+    "word": "publish",
+    "pos": "v",
+    "ipa": "/ˈpʌblɪʃ/",
+    "meaning": "xuất bản, đăng",
+    "example": "They will *publish* her first book in May.",
+    "exampleVi": "Họ sẽ xuất bản cuốn sách đầu tiên của cô ấy vào tháng Năm.",
+    "cefr": "A2"
+   },
+   {
+    "word": "broadcast",
+    "pos": "v",
+    "ipa": "/ˈbrɔːdkɑːst/",
+    "meaning": "phát sóng",
+    "example": "They will *broadcast* the match live.",
+    "exampleVi": "Họ sẽ phát sóng trực tiếp trận đấu.",
+    "cefr": "B2",
+    "image": "satellite-antenna"
+   },
+   {
+    "word": "fake",
+    "pos": "adj",
+    "ipa": "/feɪk/",
+    "meaning": "giả",
+    "example": "Don't share *fake* news.",
+    "exampleVi": "Đừng chia sẻ tin giả.",
+    "accept": [
+     "false"
+    ]
+   },
+   {
+    "word": "announce",
+    "pos": "v",
+    "ipa": "/əˈnaʊns/",
+    "meaning": "thông báo, công bố",
+    "example": "They will *announce* the winner tonight.",
+    "exampleVi": "Tối nay họ sẽ công bố người thắng cuộc.",
+    "cefr": "B1",
+    "image": "megaphone"
+   },
+   {
+    "word": "recent",
+    "pos": "adj",
+    "ipa": "/ˈriːsnt/",
+    "meaning": "gần đây",
+    "example": "This is a *recent* photo of my family.",
+    "exampleVi": "Đây là bức ảnh gần đây của gia đình tớ.",
+    "cefr": "A2"
+   }
+  ],
+  "hub": {
+   "word": "news",
+   "pos": "n",
+   "ipa": "/njuːz/",
+   "meaning": "tin tức",
+   "example": "Dad watches the *news* every evening.",
+   "exampleVi": "Tối nào bố cũng xem tin tức.",
+   "cefr": "A1",
+   "image": "newspaper"
+  }
+ },
+ {
+  "slug": "phim-anh",
+  "kind": "topic",
+  "tip": "**The hero dies in the final scene, so the audience cried.** (Người hùng chết ở cảnh cuối nên khán giả đã khóc.)",
+  "theme": "Giải trí và truyền thông",
+  "words": [
+   {
+    "word": "hero",
+    "pos": "n",
+    "ipa": "/ˈhɪərəʊ/",
+    "meaning": "anh hùng, nhân vật chính",
+    "example": "The *hero* of the story is a young girl.",
+    "exampleVi": "Nhân vật chính của câu chuyện là một cô bé.",
+    "cefr": "A2"
+   },
+   {
+    "word": "plot",
+    "pos": "n",
+    "ipa": "/plɒt/",
+    "meaning": "cốt truyện",
+    "example": "The *plot* is simple, but the acting is great.",
+    "exampleVi": "Cốt truyện đơn giản nhưng diễn xuất rất hay.",
+    "cefr": "B1"
+   },
+   {
+    "word": "audience",
+    "pos": "n",
+    "ipa": "/ˈɔːdiəns/",
+    "meaning": "khán giả",
+    "example": "The *audience* stood up and clapped.",
+    "exampleVi": "Khán giả đứng dậy vỗ tay.",
+    "cefr": "A2"
+   },
+   {
+    "word": "episode",
+    "pos": "n",
+    "ipa": "/ˈepɪsəʊd/",
+    "meaning": "tập phim",
+    "example": "I missed the last *episode* of the series.",
+    "exampleVi": "Tớ bỏ lỡ tập cuối của bộ phim.",
+    "cefr": "B1",
+    "image": "television"
+   },
+   {
+    "word": "scary",
+    "pos": "adj",
+    "ipa": "/ˈskeəri/",
+    "meaning": "đáng sợ",
+    "example": "The film was too *scary* for my sister.",
+    "exampleVi": "Bộ phim quá đáng sợ với em gái tớ.",
+    "cefr": "A2",
+    "image": "ghost",
+    "accept": [
+     "frightening"
+    ]
+   },
+   {
+    "word": "horror",
+    "pos": "n",
+    "ipa": "/ˈhɒrə(r)/",
+    "meaning": "(thể loại) kinh dị",
+    "example": "I never watch *horror* films at night.",
+    "exampleVi": "Tớ không bao giờ xem phim kinh dị vào ban đêm.",
+    "cefr": "B1"
+   },
+   {
+    "word": "trailer",
+    "pos": "n",
+    "ipa": "/ˈtreɪlə(r)/",
+    "meaning": "đoạn phim giới thiệu",
+    "example": "The *trailer* looks exciting, so let's watch the film.",
+    "exampleVi": "Đoạn phim giới thiệu trông hấp dẫn đấy, mình xem phim này đi."
+   }
+  ],
+  "hub": {
+   "word": "film",
+   "pos": "n",
+   "ipa": "/fɪlm/",
+   "meaning": "bộ phim",
+   "example": "This *film* lasts three hours.",
+   "exampleVi": "Bộ phim này dài ba tiếng.",
+   "cefr": "A1",
+   "image": "film-frames",
+   "accept": [
+    "movie"
+   ]
+  }
+ },
+ {
+  "slug": "am-nhac",
+  "kind": "topic",
+  "tip": "**The band played a slow tune, and we sang along.** (Ban nhạc chơi một giai điệu chậm và chúng tớ hát theo.)",
+  "theme": "Giải trí và truyền thông",
+  "words": [
+   {
+    "word": "song",
+    "pos": "n",
+    "ipa": "/sɒŋ/",
+    "meaning": "bài hát",
+    "example": "This is my favourite *song*.",
+    "exampleVi": "Đây là bài hát tớ thích nhất.",
+    "cefr": "A1",
+    "image": "microphone"
+   },
+   {
+    "word": "drum",
+    "pos": "n",
+    "ipa": "/drʌm/",
+    "meaning": "cái trống",
+    "example": "He plays the *drum* in the school band.",
+    "exampleVi": "Cậu ấy chơi trống trong ban nhạc trường.",
+    "cefr": "B1",
+    "image": "drum"
+   },
+   {
+    "word": "band",
+    "pos": "n",
+    "ipa": "/bænd/",
+    "meaning": "ban nhạc",
+    "example": "My brother plays the guitar in a *band*.",
+    "exampleVi": "Anh tớ chơi ghi-ta trong một ban nhạc.",
+    "cefr": "A1"
+   },
+   {
+    "word": "voice",
+    "pos": "n",
+    "ipa": "/vɔɪs/",
+    "meaning": "giọng nói, giọng hát",
+    "example": "The singer has a beautiful *voice*.",
+    "exampleVi": "Ca sĩ có giọng hát rất hay.",
+    "cefr": "A2"
+   },
+   {
+    "word": "rhythm",
+    "pos": "n",
+    "ipa": "/ˈrɪðəm/",
+    "meaning": "nhịp điệu",
+    "example": "Clap your hands to the *rhythm*.",
+    "exampleVi": "Hãy vỗ tay theo nhịp điệu.",
+    "cefr": "B2",
+    "accept": [
+     "beat"
+    ]
+   },
+   {
+    "word": "instrument",
+    "pos": "n",
+    "ipa": "/ˈɪnstrəmənt/",
+    "meaning": "nhạc cụ",
+    "example": "Can you play a musical *instrument*?",
+    "exampleVi": "Bạn có biết chơi nhạc cụ nào không?",
+    "cefr": "A2",
+    "image": "violin"
+   },
+   {
+    "word": "audition",
+    "pos": "n",
+    "ipa": "/ɔːˈdɪʃn/",
+    "meaning": "buổi thử giọng, thử vai",
+    "example": "She sang two songs at the *audition*.",
+    "exampleVi": "Cô ấy hát hai bài ở buổi thử giọng.",
+    "image": "studio-microphone"
+   }
+  ],
+  "hub": {
+   "word": "music",
+   "pos": "n",
+   "ipa": "/ˈmjuːzɪk/",
+   "meaning": "âm nhạc",
+   "example": "She listens to *music* on the bus.",
+   "exampleVi": "Cô ấy nghe nhạc trên xe buýt.",
+   "cefr": "A1",
+   "image": "musical-notes"
+  }
+ },
+ {
+  "slug": "sach-truyen",
+  "kind": "topic",
+  "tip": "**In this chapter, the evil ghost meets the princess.** (Ở chương này, con ma độc ác gặp công chúa.)",
+  "theme": "Giải trí và truyền thông",
+  "words": [
+   {
+    "word": "novel",
+    "pos": "n",
+    "ipa": "/ˈnɒvl/",
+    "meaning": "tiểu thuyết",
+    "example": "He is writing his first *novel*.",
+    "exampleVi": "Anh ấy đang viết cuốn tiểu thuyết đầu tay.",
+    "cefr": "A2",
+    "image": "books"
+   },
+   {
+    "word": "chapter",
+    "pos": "n",
+    "ipa": "/ˈtʃæptə(r)/",
+    "meaning": "chương sách",
+    "example": "I read one *chapter* before bed.",
+    "exampleVi": "Tớ đọc một chương trước khi đi ngủ.",
+    "cefr": "B1"
+   },
+   {
+    "word": "princess",
+    "pos": "n",
+    "ipa": "/ˌprɪnˈses/",
+    "meaning": "công chúa",
+    "example": "The *princess* lived in a tall tower.",
+    "exampleVi": "Nàng công chúa sống trong một tòa tháp cao.",
+    "cefr": "B1",
+    "image": "princess"
+   },
+   {
+    "word": "ghost",
+    "pos": "n",
+    "ipa": "/ɡəʊst/",
+    "meaning": "con ma",
+    "example": "Do you believe there is a *ghost* in that house?",
+    "exampleVi": "Bạn có tin là có ma trong ngôi nhà đó không?",
+    "cefr": "B1",
+    "image": "ghost"
+   },
+   {
+    "word": "evil",
+    "pos": "adj",
+    "ipa": "/ˈiːvl/",
+    "meaning": "độc ác, xấu xa",
+    "example": "The *evil* king wanted all the gold.",
+    "exampleVi": "Ông vua độc ác muốn chiếm hết vàng.",
+    "cefr": "B2",
+    "image": "angry-face-with-horns",
+    "accept": [
+     "wicked"
+    ]
+   },
+   {
+    "word": "magic",
+    "pos": "n",
+    "ipa": "/ˈmædʒɪk/",
+    "meaning": "phép thuật",
+    "example": "The old man used *magic* to help the boy.",
+    "exampleVi": "Ông lão dùng phép thuật để giúp cậu bé.",
+    "cefr": "B1",
+    "image": "magic-wand"
+   },
+   {
+    "word": "poem",
+    "pos": "n",
+    "ipa": "/ˈpəʊɪm/",
+    "meaning": "bài thơ",
+    "example": "We learned a *poem* about our country.",
+    "exampleVi": "Chúng tớ học một bài thơ về đất nước mình.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "story",
+   "pos": "n",
+   "ipa": "/ˈstɔːri/",
+   "meaning": "câu chuyện",
+   "example": "Grandma told us a *story* every night.",
+   "exampleVi": "Tối nào bà cũng kể cho chúng tớ nghe một câu chuyện.",
+   "cefr": "A1",
+   "image": "open-book"
+  }
+ },
+ {
+  "slug": "the-thao",
+  "kind": "topic",
+  "tip": "**The coach told his team to attack and score a goal.** (Huấn luyện viên bảo cả đội tấn công và ghi bàn.)",
+  "theme": "Giải trí và truyền thông",
+  "words": [
+   {
+    "word": "coach",
+    "pos": "n",
+    "ipa": "/kəʊtʃ/",
+    "meaning": "huấn luyện viên",
+    "example": "The *coach* chose the best eleven players.",
+    "exampleVi": "Huấn luyện viên chọn mười một cầu thủ giỏi nhất.",
+    "cefr": "A2",
+    "accept": [
+     "trainer"
+    ]
+   },
+   {
+    "word": "team",
+    "pos": "n",
+    "ipa": "/tiːm/",
+    "meaning": "đội",
+    "example": "Our *team* won three games.",
+    "exampleVi": "Đội chúng tớ thắng ba trận.",
+    "cefr": "A1"
+   },
+   {
+    "word": "athlete",
+    "pos": "n",
+    "ipa": "/ˈæθliːt/",
+    "meaning": "vận động viên",
+    "example": "The *athlete* trains six hours a day.",
+    "exampleVi": "Vận động viên đó tập sáu tiếng mỗi ngày.",
+    "cefr": "A2",
+    "image": "person-running"
+   },
+   {
+    "word": "stadium",
+    "pos": "n",
+    "ipa": "/ˈsteɪdiəm/",
+    "meaning": "sân vận động",
+    "example": "The *stadium* holds 40,000 people.",
+    "exampleVi": "Sân vận động chứa được 40.000 người.",
+    "cefr": "B1",
+    "image": "stadium"
+   },
+   {
+    "word": "defeat",
+    "pos": "v",
+    "ipa": "/dɪˈfiːt/",
+    "meaning": "đánh bại",
+    "example": "It will be hard to *defeat* last year's winners.",
+    "exampleVi": "Sẽ khó đánh bại đội vô địch năm ngoái.",
+    "cefr": "B2",
+    "image": "boxing-glove",
+    "accept": [
+     "beat"
+    ]
+   },
+   {
+    "word": "race",
+    "pos": "n",
+    "ipa": "/reɪs/",
+    "meaning": "cuộc đua",
+    "example": "He came second in the *race*.",
+    "exampleVi": "Cậu ấy về nhì trong cuộc đua.",
+    "cefr": "A2",
+    "image": "chequered-flag"
+   },
+   {
+    "word": "kick",
+    "pos": "v",
+    "ipa": "/kɪk/",
+    "meaning": "đá",
+    "example": "*Kick* the ball to me!",
+    "exampleVi": "Đá bóng cho tớ đi!",
+    "cefr": "B1",
+    "image": "soccer-ball"
+   }
+  ],
+  "hub": {
+   "word": "sport",
+   "pos": "n",
+   "ipa": "/spɔːt/",
+   "meaning": "thể thao",
+   "example": "Football is the most popular *sport* here.",
+   "exampleVi": "Bóng đá là môn thể thao được yêu thích nhất ở đây.",
+   "cefr": "A1",
+   "image": "sports-medal"
+  }
+ },
+ {
+  "slug": "nghe-thuat",
+  "kind": "topic",
+  "tip": "**He drew a simple picture with a curved line.** (Cậu ấy vẽ một bức tranh đơn giản với một đường cong.)",
+  "theme": "Giải trí và truyền thông",
+  "words": [
+   {
+    "word": "draw",
+    "pos": "v",
+    "ipa": "/drɔː/",
+    "meaning": "vẽ",
+    "example": "He can *draw* animals very well.",
+    "exampleVi": "Cậu ấy vẽ động vật rất giỏi.",
+    "cefr": "A1",
+    "image": "pencil"
+   },
+   {
+    "word": "picture",
+    "pos": "n",
+    "ipa": "/ˈpɪktʃə(r)/",
+    "meaning": "bức tranh, bức ảnh",
+    "example": "There is a *picture* of a horse on the wall.",
+    "exampleVi": "Trên tường có một bức tranh con ngựa.",
+    "cefr": "A1",
+    "image": "framed-picture",
+    "accept": [
+     "painting"
+    ]
+   },
+   {
+    "word": "design",
+    "pos": "v",
+    "ipa": "/dɪˈzaɪn/",
+    "meaning": "thiết kế",
+    "example": "Students will *design* a poster for the festival.",
+    "exampleVi": "Học sinh sẽ thiết kế áp phích cho lễ hội.",
+    "cefr": "A1"
+   },
+   {
+    "word": "shape",
+    "pos": "n",
+    "ipa": "/ʃeɪp/",
+    "meaning": "hình dạng",
+    "example": "The cake is in the *shape* of a heart.",
+    "exampleVi": "Cái bánh có hình trái tim.",
+    "cefr": "A2",
+    "image": "heart-with-ribbon"
+   },
+   {
+    "word": "pattern",
+    "pos": "n",
+    "ipa": "/ˈpætn/",
+    "meaning": "họa tiết, khuôn mẫu",
+    "example": "Her dress has a flower *pattern*.",
+    "exampleVi": "Váy của cô ấy có họa tiết hoa.",
+    "cefr": "A2"
+   },
+   {
+    "word": "purple",
+    "pos": "adj",
+    "ipa": "/ˈpɜːpl/",
+    "meaning": "màu tím",
+    "example": "She painted the sky *purple*.",
+    "exampleVi": "Cô ấy vẽ bầu trời màu tím.",
+    "cefr": "A1",
+    "image": "grapes",
+    "accept": [
+     "violet"
+    ]
+   },
+   {
+    "word": "clay",
+    "pos": "n",
+    "ipa": "/kleɪ/",
+    "meaning": "đất sét",
+    "example": "They make pots out of *clay*.",
+    "exampleVi": "Họ làm bình gốm từ đất sét.",
+    "image": "amphora"
+   }
+  ],
+  "hub": {
+   "word": "museum",
+   "pos": "n",
+   "ipa": "/mjuˈziːəm/",
+   "meaning": "bảo tàng",
+   "example": "We saw old coins at the *museum*.",
+   "exampleVi": "Chúng tớ xem tiền xu cổ ở bảo tàng.",
+   "cefr": "A1",
+   "image": "classical-building"
+  }
+ },
+ {
+  "slug": "toi-pham",
+  "kind": "topic",
+  "tip": "**The police arrested the thief who stole the diamond.** (Cảnh sát bắt tên trộm đã lấy cắp viên kim cương.)",
+  "theme": "Xã hội",
+  "words": [
+   {
+    "word": "thief",
+    "pos": "n",
+    "ipa": "/θiːf/",
+    "meaning": "kẻ trộm",
+    "example": "The *thief* broke a window to get in.",
+    "exampleVi": "Tên trộm đập vỡ cửa sổ để vào nhà.",
+    "cefr": "A2",
+    "accept": [
+     "burglar"
+    ]
+   },
+   {
+    "word": "steal",
+    "pos": "v",
+    "ipa": "/stiːl/",
+    "meaning": "lấy trộm",
+    "example": "Someone tried to *steal* my bike.",
+    "exampleVi": "Có kẻ định lấy trộm xe đạp của tớ.",
+    "cefr": "A2"
+   },
+   {
+    "word": "arrest",
+    "pos": "v",
+    "ipa": "/əˈrest/",
+    "meaning": "bắt giữ",
+    "example": "The police came to *arrest* him.",
+    "exampleVi": "Cảnh sát đến bắt giữ anh ta.",
+    "cefr": "B1",
+    "image": "police-officer"
+   },
+   {
+    "word": "clue",
+    "pos": "n",
+    "ipa": "/kluː/",
+    "meaning": "manh mối",
+    "example": "The police found a *clue* near the door.",
+    "exampleVi": "Cảnh sát tìm thấy một manh mối gần cửa.",
+    "cefr": "B1",
+    "image": "footprints"
+   },
+   {
+    "word": "suspect",
+    "pos": "n",
+    "ipa": "/ˈsʌspekt/",
+    "meaning": "nghi phạm",
+    "example": "The *suspect* said he was at home that night.",
+    "exampleVi": "Nghi phạm nói tối đó anh ta ở nhà.",
+    "cefr": "B2"
+   },
+   {
+    "word": "gun",
+    "pos": "n",
+    "ipa": "/ɡʌn/",
+    "meaning": "khẩu súng",
+    "example": "The police took the *gun* away from him.",
+    "exampleVi": "Cảnh sát tước khẩu súng của hắn.",
+    "cefr": "A2"
+   },
+   {
+    "word": "violence",
+    "pos": "n",
+    "ipa": "/ˈvaɪələns/",
+    "meaning": "bạo lực",
+    "example": "We must stop *violence* in schools.",
+    "exampleVi": "Chúng ta phải chấm dứt bạo lực học đường.",
+    "cefr": "B2"
+   }
+  ],
+  "hub": {
+   "word": "crime",
+   "pos": "n",
+   "ipa": "/kraɪm/",
+   "meaning": "tội phạm, tội ác",
+   "example": "There is very little *crime* in this town.",
+   "exampleVi": "Thị trấn này rất ít tội phạm.",
+   "cefr": "A2",
+   "image": "police-car-light"
+  }
+ },
+ {
+  "slug": "toa-an",
+  "kind": "topic",
+  "tip": "**The judge found him guilty and sent him to prison.** (Thẩm phán tuyên anh ta có tội và bỏ tù.)",
+  "theme": "Xã hội",
+  "words": [
+   {
+    "word": "judge",
+    "pos": "n",
+    "ipa": "/dʒʌdʒ/",
+    "meaning": "thẩm phán, giám khảo",
+    "example": "The *judge* listened to both sides.",
+    "exampleVi": "Thẩm phán lắng nghe cả hai bên.",
+    "cefr": "B1",
+    "image": "judge"
+   },
+   {
+    "word": "court",
+    "pos": "n",
+    "ipa": "/kɔːt/",
+    "meaning": "tòa án",
+    "example": "He has to appear in *court* next week.",
+    "exampleVi": "Anh ta phải ra tòa tuần tới.",
+    "cefr": "B1"
+   },
+   {
+    "word": "guilty",
+    "pos": "adj",
+    "ipa": "/ˈɡɪlti/",
+    "meaning": "có tội",
+    "example": "The court decided that he was *guilty*.",
+    "exampleVi": "Tòa án kết luận ông ta có tội.",
+    "cefr": "B1"
+   },
+   {
+    "word": "witness",
+    "pos": "n",
+    "ipa": "/ˈwɪtnəs/",
+    "meaning": "nhân chứng",
+    "example": "A *witness* saw the man run away.",
+    "exampleVi": "Một nhân chứng thấy người đàn ông bỏ chạy.",
+    "cefr": "B2",
+    "image": "eyes"
+   },
+   {
+    "word": "prison",
+    "pos": "n",
+    "ipa": "/ˈprɪzn/",
+    "meaning": "nhà tù",
+    "example": "He spent two years in *prison*.",
+    "exampleVi": "Anh ta ngồi tù hai năm.",
+    "cefr": "A2",
+    "image": "locked",
+    "accept": [
+     "jail"
+    ]
+   },
+   {
+    "word": "punish",
+    "pos": "v",
+    "ipa": "/ˈpʌnɪʃ/",
+    "meaning": "trừng phạt",
+    "example": "The school will *punish* students who fight.",
+    "exampleVi": "Nhà trường sẽ phạt học sinh đánh nhau.",
+    "cefr": "B1"
+   },
+   {
+    "word": "deny",
+    "pos": "v",
+    "ipa": "/dɪˈnaɪ/",
+    "meaning": "phủ nhận",
+    "example": "You cannot *deny* the truth.",
+    "exampleVi": "Bạn không thể phủ nhận sự thật.",
+    "cefr": "B2"
+   }
+  ],
+  "hub": {
+   "word": "law",
+   "pos": "n",
+   "ipa": "/lɔː/",
+   "meaning": "luật pháp",
+   "example": "It is against the *law* to drive without a licence.",
+   "exampleVi": "Lái xe không có bằng là trái luật.",
+   "cefr": "A2",
+   "image": "balance-scale"
+  }
+ },
+ {
+  "slug": "chinh-tri",
+  "kind": "topic",
+  "tip": "**Citizens vote to elect a new leader.** (Công dân bỏ phiếu để bầu lãnh đạo mới.)",
+  "theme": "Xã hội",
+  "words": [
+   {
+    "word": "vote",
+    "pos": "v",
+    "ipa": "/vəʊt/",
+    "meaning": "bỏ phiếu",
+    "example": "You can *vote* when you are eighteen.",
+    "exampleVi": "Bạn có thể bỏ phiếu khi đủ mười tám tuổi.",
+    "cefr": "B1",
+    "image": "ballot-box-with-ballot"
+   },
+   {
+    "word": "leader",
+    "pos": "n",
+    "ipa": "/ˈliːdə(r)/",
+    "meaning": "người lãnh đạo",
+    "example": "A good *leader* listens to other people.",
+    "exampleVi": "Một người lãnh đạo tốt biết lắng nghe người khác.",
+    "cefr": "A2"
+   },
+   {
+    "word": "citizen",
+    "pos": "n",
+    "ipa": "/ˈsɪtɪzn/",
+    "meaning": "công dân",
+    "example": "He became a Japanese *citizen* last year.",
+    "exampleVi": "Năm ngoái anh ấy trở thành công dân Nhật Bản.",
+    "cefr": "B2"
+   },
+   {
+    "word": "policy",
+    "pos": "n",
+    "ipa": "/ˈpɒləsi/",
+    "meaning": "chính sách",
+    "example": "The school has a new *policy* on phones.",
+    "exampleVi": "Trường có chính sách mới về điện thoại.",
+    "cefr": "B1",
+    "image": "scroll"
+   },
+   {
+    "word": "freedom",
+    "pos": "n",
+    "ipa": "/ˈfriːdəm/",
+    "meaning": "sự tự do",
+    "example": "They fought for their *freedom*.",
+    "exampleVi": "Họ đã chiến đấu vì tự do.",
+    "cefr": "B2",
+    "image": "dove",
+    "accept": [
+     "liberty"
+    ]
+   },
+   {
+    "word": "tax",
+    "pos": "n",
+    "ipa": "/tæks/",
+    "meaning": "thuế",
+    "example": "The *tax* on petrol is going up.",
+    "exampleVi": "Thuế xăng đang tăng.",
+    "cefr": "B1"
+   },
+   {
+    "word": "election",
+    "pos": "n",
+    "ipa": "/ɪˈlekʃn/",
+    "meaning": "cuộc bầu cử",
+    "example": "The *election* will be held in May.",
+    "exampleVi": "Cuộc bầu cử sẽ diễn ra vào tháng Năm.",
+    "cefr": "B1"
+   }
+  ],
+  "hub": {
+   "word": "government",
+   "pos": "n",
+   "ipa": "/ˈɡʌvənmənt/",
+   "meaning": "chính phủ",
+   "example": "The *government* will build more schools.",
+   "exampleVi": "Chính phủ sẽ xây thêm trường học.",
+   "cefr": "A2",
+   "image": "classical-building"
+  }
+ },
+ {
+  "slug": "chien-tranh",
+  "kind": "topic",
+  "tip": "**The army won the battle, but many brave men died.** (Quân đội thắng trận nhưng nhiều người dũng cảm đã hy sinh.)",
+  "theme": "Xã hội",
+  "words": [
+   {
+    "word": "army",
+    "pos": "n",
+    "ipa": "/ˈɑːmi/",
+    "meaning": "quân đội",
+    "example": "He joined the *army* at eighteen.",
+    "exampleVi": "Anh ấy nhập ngũ năm mười tám tuổi.",
+    "cefr": "A2",
+    "image": "military-helmet"
+   },
+   {
+    "word": "enemy",
+    "pos": "n",
+    "ipa": "/ˈenəmi/",
+    "meaning": "kẻ thù",
+    "example": "The soldiers hid from the *enemy*.",
+    "exampleVi": "Những người lính ẩn nấp để kẻ thù không thấy.",
+    "cefr": "B1"
+   },
+   {
+    "word": "weapon",
+    "pos": "n",
+    "ipa": "/ˈwepən/",
+    "meaning": "vũ khí",
+    "example": "The sword is an old *weapon*.",
+    "exampleVi": "Kiếm là một loại vũ khí cổ.",
+    "cefr": "B1",
+    "image": "crossed-swords"
+   },
+   {
+    "word": "bomb",
+    "pos": "n",
+    "ipa": "/bɒm/",
+    "meaning": "quả bom",
+    "example": "They found an old *bomb* in the field.",
+    "exampleVi": "Họ tìm thấy một quả bom cũ ngoài đồng.",
+    "cefr": "B1",
+    "image": "bomb"
+   },
+   {
+    "word": "defend",
+    "pos": "v",
+    "ipa": "/dɪˈfend/",
+    "meaning": "bảo vệ, phòng thủ",
+    "example": "They were ready to *defend* their country.",
+    "exampleVi": "Họ sẵn sàng bảo vệ đất nước.",
+    "cefr": "B2",
+    "image": "shield",
+    "accept": [
+     "protect"
+    ]
+   },
+   {
+    "word": "flag",
+    "pos": "n",
+    "ipa": "/flæɡ/",
+    "meaning": "lá cờ",
+    "example": "The Vietnamese *flag* is red with a yellow star.",
+    "exampleVi": "Lá cờ Việt Nam màu đỏ có sao vàng.",
+    "cefr": "B1"
+   },
+   {
+    "word": "victory",
+    "pos": "n",
+    "ipa": "/ˈvɪktəri/",
+    "meaning": "chiến thắng",
+    "example": "The whole country celebrated the *victory*.",
+    "exampleVi": "Cả nước ăn mừng chiến thắng.",
+    "cefr": "B2",
+    "accept": [
+     "win"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "war",
+   "pos": "n",
+   "ipa": "/wɔː(r)/",
+   "meaning": "chiến tranh",
+   "example": "The *war* ended in 1975.",
+   "exampleVi": "Chiến tranh kết thúc năm 1975.",
+   "cefr": "A2"
+  }
+ },
+ {
+  "slug": "cong-dong",
+  "kind": "topic",
+  "tip": "**People gather to help homeless families in rural areas.** (Mọi người tụ họp để giúp các gia đình vô gia cư ở vùng nông thôn.)",
+  "theme": "Xã hội",
+  "words": [
+   {
+    "word": "poverty",
+    "pos": "n",
+    "ipa": "/ˈpɒvəti/",
+    "meaning": "sự nghèo đói",
+    "example": "Many children still live in *poverty*.",
+    "exampleVi": "Nhiều trẻ em vẫn sống trong nghèo đói.",
+    "cefr": "B1"
+   },
+   {
+    "word": "homeless",
+    "pos": "adj",
+    "ipa": "/ˈhəʊmləs/",
+    "meaning": "vô gia cư",
+    "example": "They give hot meals to *homeless* people.",
+    "exampleVi": "Họ phát bữa ăn nóng cho người vô gia cư."
+   },
+   {
+    "word": "gather",
+    "pos": "v",
+    "ipa": "/ˈɡæðə(r)/",
+    "meaning": "tụ họp, thu gom",
+    "example": "Families *gather* together at Tet.",
+    "exampleVi": "Các gia đình tụ họp bên nhau dịp Tết.",
+    "cefr": "B1"
+   },
+   {
+    "word": "campaign",
+    "pos": "n",
+    "ipa": "/kæmˈpeɪn/",
+    "meaning": "chiến dịch",
+    "example": "Our school started a *campaign* against plastic.",
+    "exampleVi": "Trường tớ phát động chiến dịch chống rác nhựa.",
+    "cefr": "B1"
+   },
+   {
+    "word": "council",
+    "pos": "n",
+    "ipa": "/ˈkaʊnsl/",
+    "meaning": "hội đồng",
+    "example": "The student *council* meets on Mondays.",
+    "exampleVi": "Hội đồng học sinh họp vào các ngày thứ Hai.",
+    "cefr": "B2"
+   },
+   {
+    "word": "individual",
+    "pos": "n",
+    "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+    "meaning": "cá nhân",
+    "example": "Each *individual* can help in a different way.",
+    "exampleVi": "Mỗi cá nhân có thể giúp theo một cách khác nhau.",
+    "cefr": "A2"
+   },
+   {
+    "word": "rural",
+    "pos": "adj",
+    "ipa": "/ˈrʊərəl/",
+    "meaning": "thuộc nông thôn",
+    "example": "My mother grew up in a *rural* area.",
+    "exampleVi": "Mẹ tớ lớn lên ở vùng nông thôn.",
+    "cefr": "B2"
+   }
+  ],
+  "hub": {
+   "word": "society",
+   "pos": "n",
+   "ipa": "/səˈsaɪəti/",
+   "meaning": "xã hội",
+   "example": "Every person has a role in *society*.",
+   "exampleVi": "Mỗi người đều có một vai trò trong xã hội.",
+   "cefr": "A2"
+  }
+ },
+ {
+  "slug": "le-nghi",
+  "kind": "topic",
+  "tip": "**People pray in the temple and eat special food.** (Mọi người cầu nguyện trong đền và ăn những món đặc biệt.)",
+  "theme": "Xã hội",
+  "words": [
+   {
+    "word": "church",
+    "pos": "n",
+    "ipa": "/tʃɜːtʃ/",
+    "meaning": "nhà thờ",
+    "example": "The *church* bells ring every Sunday.",
+    "exampleVi": "Chuông nhà thờ ngân vang mỗi Chủ nhật.",
+    "cefr": "A2",
+    "image": "church"
+   },
+   {
+    "word": "god",
+    "pos": "n",
+    "ipa": "/ɡɒd/",
+    "meaning": "vị thần",
+    "example": "They believed in a *god* of the sea.",
+    "exampleVi": "Họ tin vào một vị thần biển.",
+    "cefr": "A2"
+   },
+   {
+    "word": "spirit",
+    "pos": "n",
+    "ipa": "/ˈspɪrɪt/",
+    "meaning": "tinh thần; linh hồn",
+    "example": "The team has a strong fighting *spirit*.",
+    "exampleVi": "Cả đội có tinh thần chiến đấu cao.",
+    "cefr": "B1"
+   },
+   {
+    "word": "heaven",
+    "pos": "n",
+    "ipa": "/ˈhevn/",
+    "meaning": "thiên đường",
+    "example": "The child asked if dogs go to *heaven*.",
+    "exampleVi": "Đứa trẻ hỏi chó có lên thiên đường không.",
+    "cefr": "B2"
+   },
+   {
+    "word": "holy",
+    "pos": "adj",
+    "ipa": "/ˈhəʊli/",
+    "meaning": "linh thiêng",
+    "example": "This river is *holy* to many Indians.",
+    "exampleVi": "Dòng sông này linh thiêng với nhiều người Ấn Độ.",
+    "cefr": "B2",
+    "image": "hindu-temple",
+    "accept": [
+     "sacred"
+    ]
+   },
+   {
+    "word": "candle",
+    "pos": "n",
+    "ipa": "/ˈkændl/",
+    "meaning": "cây nến",
+    "example": "Light a *candle* and make a wish.",
+    "exampleVi": "Hãy thắp một cây nến và ước một điều.",
+    "image": "candle"
+   },
+   {
+    "word": "temple",
+    "pos": "n",
+    "ipa": "/ˈtempl/",
+    "meaning": "đền, chùa",
+    "example": "We visited an old *temple* on the hill.",
+    "exampleVi": "Chúng tớ thăm một ngôi đền cổ trên đồi.",
+    "accept": [
+     "pagoda"
+    ]
+   }
+  ],
+  "hub": {
+   "word": "religion",
+   "pos": "n",
+   "ipa": "/rɪˈlɪdʒən/",
+   "meaning": "tôn giáo",
+   "example": "People of every *religion* are welcome here.",
+   "exampleVi": "Người theo tôn giáo nào cũng được chào đón ở đây.",
+   "cefr": "B1",
+   "image": "place-of-worship"
+  }
+ },
+ {
+  "slug": "thoi-gian",
+  "kind": "topic",
+  "tip": "**Later, she realized that the clock was five minutes slow.** (Sau đó cô ấy mới nhận ra đồng hồ chậm năm phút.)",
+  "theme": "Suy nghĩ và giao tiếp",
+  "words": [
+   {
+    "word": "century",
+    "pos": "n",
+    "ipa": "/ˈsentʃəri/",
+    "meaning": "thế kỷ",
+    "example": "This house was built in the 19th *century*.",
+    "exampleVi": "Ngôi nhà này được xây vào thế kỷ 19.",
+    "cefr": "A1"
+   },
+   {
+    "word": "decade",
+    "pos": "n",
+    "ipa": "/ˈdekeɪd/",
+    "meaning": "thập kỷ",
+    "example": "The city has changed a lot in the last *decade*.",
+    "exampleVi": "Thành phố thay đổi nhiều trong thập kỷ qua.",
+    "cefr": "B1"
+   },
+   {
+    "word": "schedule",
+    "pos": "n",
+    "ipa": "/ˈʃedjuːl/",
+    "meaning": "lịch trình",
+    "example": "I have a very full *schedule* this week.",
+    "exampleVi": "Tuần này lịch của tớ kín mít.",
+    "cefr": "A2",
+    "image": "spiral-calendar",
+    "accept": [
+     "timetable"
+    ]
+   },
+   {
+    "word": "due",
+    "pos": "adj",
+    "ipa": "/djuː/",
+    "meaning": "đến hạn, dự kiến",
+    "example": "The homework is *due* on Monday.",
+    "exampleVi": "Bài tập về nhà đến hạn nộp vào thứ Hai.",
+    "cefr": "B1"
+   },
+   {
+    "word": "immediately",
+    "pos": "adv",
+    "ipa": "/ɪˈmiːdiətli/",
+    "meaning": "ngay lập tức",
+    "example": "Call me *immediately* if you need help.",
+    "exampleVi": "Hãy gọi tớ ngay lập tức nếu cần giúp.",
+    "cefr": "A2",
+    "accept": [
+     "right away",
+     "at once",
+     "straight away",
+     "instantly"
+    ]
+   },
+   {
+    "word": "rarely",
+    "pos": "adv",
+    "ipa": "/ˈreəli/",
+    "meaning": "hiếm khi",
+    "example": "It *rarely* snows in Viet Nam.",
+    "exampleVi": "Ở Việt Nam hiếm khi có tuyết.",
+    "cefr": "B1",
+    "accept": [
+     "seldom",
+     "hardly ever"
+    ]
+   },
+   {
+    "word": "wait",
+    "pos": "v",
+    "ipa": "/weɪt/",
+    "meaning": "chờ đợi",
+    "example": "*Wait* for me at the school gate.",
+    "exampleVi": "Chờ tớ ở cổng trường nhé.",
+    "cefr": "A1",
+    "image": "hourglass-not-done"
+   }
+  ],
+  "hub": {
+   "word": "time",
+   "pos": "n",
+   "ipa": "/taɪm/",
+   "meaning": "thời gian",
+   "example": "We don't have much *time* left.",
+   "exampleVi": "Chúng ta không còn nhiều thời gian.",
+   "cefr": "A1",
+   "image": "mantelpiece-clock"
+  }
+ },
+ {
+  "slug": "y-kien",
+  "kind": "topic",
+  "tip": "**In my opinion, the reason is obvious, so we need no debate.** (Theo ý kiến của tớ, lý do đã rõ ràng nên không cần tranh luận.)",
+  "theme": "Suy nghĩ và giao tiếp",
+  "words": [
+   {
+    "word": "reason",
+    "pos": "n",
+    "ipa": "/ˈriːzn/",
+    "meaning": "lý do",
+    "example": "What is the *reason* for your decision?",
+    "exampleVi": "Lý do cho quyết định của bạn là gì?",
+    "cefr": "A1"
+   },
+   {
+    "word": "suggest",
+    "pos": "v",
+    "ipa": "/səˈdʒest/",
+    "meaning": "đề nghị, gợi ý",
+    "example": "I *suggest* going by train.",
+    "exampleVi": "Tớ đề nghị đi bằng tàu hỏa.",
+    "cefr": "A2",
+    "image": "light-bulb",
+    "accept": [
+     "recommend",
+     "propose"
+    ]
+   },
+   {
+    "word": "convince",
+    "pos": "v",
+    "ipa": "/kənˈvɪns/",
+    "meaning": "thuyết phục",
+    "example": "It was hard to *convince* my parents.",
+    "exampleVi": "Thật khó thuyết phục bố mẹ tớ.",
+    "cefr": "B1",
+    "accept": [
+     "persuade"
+    ]
+   },
+   {
+    "word": "doubt",
+    "pos": "v",
+    "ipa": "/daʊt/",
+    "meaning": "nghi ngờ, không chắc",
+    "example": "I *doubt* that he will come.",
+    "exampleVi": "Tớ không chắc là cậu ấy sẽ đến.",
+    "cefr": "B1",
+    "image": "thinking-face"
+   },
+   {
+    "word": "debate",
+    "pos": "n",
+    "ipa": "/dɪˈbeɪt/",
+    "meaning": "cuộc tranh luận",
+    "example": "We had a *debate* about school uniforms.",
+    "exampleVi": "Chúng tớ có một cuộc tranh luận về đồng phục.",
+    "cefr": "B2"
+   },
+   {
+    "word": "obvious",
+    "pos": "adj",
+    "ipa": "/ˈɒbviəs/",
+    "meaning": "hiển nhiên, rõ ràng",
+    "example": "It was *obvious* that she was lying.",
+    "exampleVi": "Rõ ràng là cô ấy đang nói dối.",
+    "cefr": "B1",
+    "accept": [
+     "clear"
+    ]
+   },
+   {
+    "word": "point out",
+    "pos": "phr",
+    "ipa": "/pɔɪnt ˈaʊt/",
+    "meaning": "chỉ ra",
+    "example": "Please *point out* any mistakes.",
+    "exampleVi": "Làm ơn chỉ ra lỗi sai nếu có."
+   }
+  ],
+  "hub": {
+   "word": "opinion",
+   "pos": "n",
+   "ipa": "/əˈpɪnjən/",
+   "meaning": "ý kiến",
+   "example": "In my *opinion*, this book is better than the film.",
+   "exampleVi": "Theo ý kiến của tớ, cuốn sách này hay hơn bộ phim.",
+   "cefr": "A1",
+   "image": "thought-balloon"
+  }
+ },
+ {
+  "slug": "hoi-thoai",
+  "kind": "topic",
+  "tip": "**Do not interrupt or shout: listen and reply politely.** (Đừng ngắt lời hay la hét, hãy lắng nghe và đáp lại lịch sự.)",
+  "theme": "Suy nghĩ và giao tiếp",
+  "words": [
+   {
+    "word": "whisper",
+    "pos": "v",
+    "ipa": "/ˈwɪspə(r)/",
+    "meaning": "nói thầm",
+    "example": "You have to *whisper* in the library.",
+    "exampleVi": "Trong thư viện bạn phải nói thầm.",
+    "cefr": "B2"
+   },
+   {
+    "word": "shout",
+    "pos": "v",
+    "ipa": "/ʃaʊt/",
+    "meaning": "la hét",
+    "example": "There is no need to *shout*. I can hear you.",
+    "exampleVi": "Không cần hét đâu, tớ nghe thấy mà.",
+    "cefr": "A2",
+    "accept": [
+     "yell",
+     "scream"
+    ]
+   },
+   {
+    "word": "interrupt",
+    "pos": "v",
+    "ipa": "/ˌɪntəˈrʌpt/",
+    "meaning": "ngắt lời",
+    "example": "Sorry to *interrupt*, but it's time to go.",
+    "exampleVi": "Xin lỗi đã ngắt lời, nhưng đến giờ đi rồi.",
+    "cefr": "B2"
+   },
+   {
+    "word": "reply",
+    "pos": "v",
+    "ipa": "/rɪˈplaɪ/",
+    "meaning": "hồi đáp (thư, tin nhắn)",
+    "example": "She didn't *reply* to my email.",
+    "exampleVi": "Cô ấy không hồi đáp email của tớ.",
+    "cefr": "A2",
+    "image": "envelope",
+    "accept": [
+     "respond"
+    ]
+   },
+   {
+    "word": "mention",
+    "pos": "v",
+    "ipa": "/ˈmenʃn/",
+    "meaning": "nhắc đến",
+    "example": "Did he *mention* my name?",
+    "exampleVi": "Cậu ấy có nhắc đến tên tớ không?",
+    "cefr": "A2"
+   },
+   {
+    "word": "greeting",
+    "pos": "n",
+    "ipa": "/ˈɡriːtɪŋ/",
+    "meaning": "lời chào",
+    "example": "\"Hi\" is a friendly *greeting*.",
+    "exampleVi": "\"Hi\" là một lời chào thân thiện.",
+    "image": "waving-hand"
+   },
+   {
+    "word": "gossip",
+    "pos": "n",
+    "ipa": "/ˈɡɒsɪp/",
+    "meaning": "chuyện ngồi lê đôi mách",
+    "example": "Don't listen to *gossip* about other people.",
+    "exampleVi": "Đừng nghe những chuyện ngồi lê đôi mách về người khác."
+   }
+  ],
+  "hub": {
+   "word": "conversation",
+   "pos": "n",
+   "ipa": "/ˌkɒnvəˈseɪʃn/",
+   "meaning": "cuộc trò chuyện",
+   "example": "We had a long *conversation* about music.",
+   "exampleVi": "Chúng tớ có một cuộc trò chuyện dài về âm nhạc.",
+   "cefr": "A1",
+   "image": "speech-balloon"
+  }
+ },
+ {
+  "slug": "muc-tieu",
+  "kind": "topic",
+  "tip": "**Make a plan, face each challenge and never give up.** (Hãy lập kế hoạch, đối mặt từng thử thách và không bỏ cuộc.)",
+  "theme": "Suy nghĩ và giao tiếp",
+  "words": [
+   {
+    "word": "plan",
+    "pos": "n",
+    "ipa": "/plæn/",
+    "meaning": "kế hoạch",
+    "example": "What is your *plan* for the summer?",
+    "exampleVi": "Kế hoạch mùa hè của bạn là gì?",
+    "cefr": "A1",
+    "image": "clipboard"
+   },
+   {
+    "word": "challenge",
+    "pos": "n",
+    "ipa": "/ˈtʃælɪndʒ/",
+    "meaning": "thử thách",
+    "example": "Learning Chinese is a big *challenge*.",
+    "exampleVi": "Học tiếng Trung là một thử thách lớn.",
+    "cefr": "B1",
+    "image": "person-lifting-weights"
+   },
+   {
+    "word": "achieve",
+    "pos": "v",
+    "ipa": "/əˈtʃiːv/",
+    "meaning": "đạt được",
+    "example": "You can *achieve* anything if you try hard.",
+    "exampleVi": "Bạn có thể đạt được mọi thứ nếu cố gắng.",
+    "cefr": "A2",
+    "image": "trophy",
+    "accept": [
+     "accomplish"
+    ]
+   },
+   {
+    "word": "improve",
+    "pos": "v",
+    "ipa": "/ɪmˈpruːv/",
+    "meaning": "cải thiện",
+    "example": "I want to *improve* my listening skills.",
+    "exampleVi": "Tớ muốn cải thiện kỹ năng nghe.",
+    "cefr": "A1",
+    "image": "chart-increasing"
+   },
+   {
+    "word": "effort",
+    "pos": "n",
+    "ipa": "/ˈefət/",
+    "meaning": "nỗ lực",
+    "example": "He made a great *effort* to finish on time.",
+    "exampleVi": "Cậu ấy đã rất nỗ lực để hoàn thành đúng hạn.",
+    "cefr": "B1"
+   },
+   {
+    "word": "give up",
+    "pos": "phr",
+    "ipa": "/ɡɪv ˈʌp/",
+    "meaning": "bỏ cuộc, từ bỏ",
+    "example": "Don't *give up*! You are nearly there.",
+    "exampleVi": "Đừng bỏ cuộc! Bạn sắp làm được rồi."
+   },
+   {
+    "word": "step",
+    "pos": "n",
+    "ipa": "/step/",
+    "meaning": "bước, bậc",
+    "example": "The first *step* is to write down your ideas.",
+    "exampleVi": "Bước đầu tiên là viết ra các ý tưởng của bạn.",
+    "cefr": "A2"
+   }
+  ],
+  "hub": {
+   "word": "goal",
+   "pos": "n",
+   "ipa": "/ɡəʊl/",
+   "meaning": "mục tiêu; bàn thắng",
+   "example": "My *goal* is to read twenty books this year.",
+   "exampleVi": "Mục tiêu của tớ là đọc hai mươi cuốn sách trong năm nay.",
+   "cefr": "A2",
+   "image": "bullseye"
+  }
+ },
+ {
+  "slug": "so-lieu",
+  "kind": "topic",
+  "tip": "**The average has doubled, so the increase is huge.** (Mức trung bình đã gấp đôi, tức là tăng rất lớn.)",
+  "theme": "Suy nghĩ và giao tiếp",
+  "words": [
+   {
+    "word": "average",
+    "pos": "adj",
+    "ipa": "/ˈævərɪdʒ/",
+    "meaning": "trung bình",
+    "example": "The *average* age of the players is 22.",
+    "exampleVi": "Độ tuổi trung bình của các cầu thủ là 22.",
+    "cefr": "A2"
+   },
+   {
+    "word": "increase",
+    "pos": "v",
+    "ipa": "/ɪnˈkriːs/",
+    "meaning": "tăng lên",
+    "example": "The price will *increase* next month.",
+    "exampleVi": "Giá sẽ tăng vào tháng tới.",
+    "cefr": "A2",
+    "image": "chart-increasing",
+    "accept": [
+     "rise",
+     "go up"
+    ]
+   },
+   {
+    "word": "double",
+    "pos": "v",
+    "ipa": "/ˈdʌbl/",
+    "meaning": "tăng gấp đôi",
+    "example": "They hope to *double* their sales this year.",
+    "exampleVi": "Họ hy vọng tăng gấp đôi doanh số trong năm nay.",
+    "cefr": "B1"
+   },
+   {
+    "word": "quarter",
+    "pos": "n",
+    "ipa": "/ˈkwɔːtə(r)/",
+    "meaning": "một phần tư",
+    "example": "He ate a *quarter* of the pizza.",
+    "exampleVi": "Cậu ấy ăn một phần tư cái bánh pizza.",
+    "cefr": "A1",
+    "image": "pizza"
+   },
+   {
+    "word": "huge",
+    "pos": "adj",
+    "ipa": "/hjuːdʒ/",
+    "meaning": "khổng lồ",
+    "example": "A blue whale is a *huge* animal.",
+    "exampleVi": "Cá voi xanh là một loài vật khổng lồ.",
+    "cefr": "A2",
+    "image": "whale",
+    "accept": [
+     "enormous",
+     "giant",
+     "massive"
+    ]
+   },
+   {
+    "word": "percentage",
+    "pos": "n",
+    "ipa": "/pəˈsentɪdʒ/",
+    "meaning": "tỉ lệ phần trăm",
+    "example": "A high *percentage* of students walk to school.",
+    "exampleVi": "Tỉ lệ học sinh đi bộ đến trường rất cao.",
+    "cefr": "B1"
+   },
+   {
+    "word": "enough",
+    "pos": "adj",
+    "ipa": "/ɪˈnʌf/",
+    "meaning": "đủ",
+    "example": "Do we have *enough* chairs for everyone?",
+    "exampleVi": "Chúng ta có đủ ghế cho mọi người không?",
+    "cefr": "A1"
+   }
+  ],
+  "hub": {
+   "word": "amount",
+   "pos": "n",
+   "ipa": "/əˈmaʊnt/",
+   "meaning": "lượng (thứ không đếm được)",
+   "example": "A small *amount* of salt is enough.",
+   "exampleVi": "Một lượng muối nhỏ là đủ.",
+   "cefr": "A2"
+  }
+ }
+]

@@ -4,14 +4,17 @@ import { learningActivities } from "../db/schema";
 import { ApiError } from "../http";
 import { recordActivity } from "./activity.service";
 import { mark, type VocabCheck } from "./vocab-topics.service";
-import { mapRef, parseMapRef, type VocabMap } from "@/lib/vocab-maps";
+import { mapRef, parseMapRef, type MapKind, type VocabMap } from "@/lib/vocab-maps";
 import { vocabSchedule, type VocabSchedule, type WriteAttempt } from "@/lib/vocab-topics";
 import family from "../../../content/vocab/maps/family.json";
+import rhyme from "../../../content/vocab/maps/rhyme.json";
+import topic from "../../../content/vocab/maps/topic.json";
 
 const KIND = "vocab.map";
-/** Xếp sẵn từ dễ đến khó. */
-export const VOCAB_MAPS = family as unknown as VocabMap[];
-export const VOCAB_MAP_WORD_COUNT = VOCAB_MAPS.reduce((n, m) => n + m.words.length + 1, 0);
+/** Họ từ xếp sẵn từ dễ đến khó, chủ đề và cùng vần xếp sẵn theo nhóm. */
+export const VOCAB_MAPS = [...family, ...topic, ...rhyme] as unknown as VocabMap[];
+export const mapsOf = (kind: MapKind) => VOCAB_MAPS.filter((m) => m.kind === kind);
+export const VOCAB_MAP_WORD_COUNT = new Set(VOCAB_MAPS.flatMap((m) => [m.hub, ...m.words]).map((w) => w.word)).size;
 export const vocabMap = (slug: string) => VOCAB_MAPS.find((m) => m.slug === slug) ?? null;
 
 /** Lịch ôn từng sơ đồ của học sinh, khóa là slug. */

@@ -1,20 +1,24 @@
 import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import family from "../../content/vocab/maps/family.json";
-import { mapCells, mapRef, parseMapRef, sharedPart, type VocabMap } from "@/lib/vocab-maps";
+import rhyme from "../../content/vocab/maps/rhyme.json";
+import topic from "../../content/vocab/maps/topic.json";
+import { colouredPart, MAP_KINDS, type MapKind, mapCells, mapKindOf, mapListHref, mapRef, parseMapRef, sharedPart, type VocabMap } from "@/lib/vocab-maps";
 import { isRightWord, parseWriteRef, POS_VI } from "@/lib/vocab-topics";
 
-const maps = family as unknown as VocabMap[];
+const maps = [...family, ...topic, ...rhyme] as unknown as VocabMap[];
 
 describe("mind map từ vựng", () => {
   it("học liệu: 3 đến 8 từ quanh từ gốc, không trùng từ hay nghĩa, hình có thật, câu ví dụ chứa từ", () => {
     expect(new Set(maps.map((m) => m.slug)).size).toBe(maps.length);
-    const every = maps.flatMap((m) => [m.hub, ...m.words]);
-    expect(new Set(every.map((w) => w.word)).size).toBe(every.length);
+    // Từ ở giữa sơ đồ chủ đề chỉ là tên chủ đề nên được trùng
+    const every = maps.flatMap((m) => (m.kind === "topic" ? m.words : [m.hub, ...m.words]).map((w) => `${m.kind === "rhyme"} ${w.word}`));
+    expect(new Set(every).size).toBe(every.length);
     for (const m of maps) {
       const all = [m.hub, ...m.words];
       expect(mapCells(m.words.length).length, m.slug).toBe(m.words.length);
       expect(new Set(all.map((w) => w.meaning)).size, m.slug).toBe(all.length);
+      expect(Boolean(m.theme), m.slug).toBe(m.kind !== "family");
       expect(m.tip.split("**").length % 2, m.slug).toBe(1);
       for (const w of all) {
         expect(POS_VI[w.pos], w.word).toBeTruthy();
@@ -26,6 +30,13 @@ describe("mind map từ vựng", () => {
     }
   });
 
+  it("kiểu sơ đồ đọc từ địa chỉ; giá trị lạ thì về họ từ", () => {
+    for (const k of Object.keys(MAP_KINDS) as MapKind[]) expect(mapKindOf(new URLSearchParams(mapListHref(k).split("?")[1]).get("kieu")!)).toBe(k);
+    expect(mapKindOf("abc")).toBe("family");
+    expect(mapKindOf()).toBe("family");
+    expect(MAP_KINDS.topic.ask("sea")).toContain("“sea”");
+  });
+
   it("ô của sơ đồ không trùng nhau và không đè lên từ gốc", () => {
     for (let n = 3; n <= 8; n++) {
       const keys = mapCells(n).map((c) => c.join());
@@ -35,6 +46,10 @@ describe("mind map từ vựng", () => {
   });
 
   it("phần chung với từ gốc; mã kết quả đọc lại được và không lẫn với nhóm từ", () => {
+    const cake = maps.find((m) => m.slug === "van-cake")!;
+    expect(colouredPart(cake, cake.words.find((w) => w.word === "break")!)).toEqual(["br", "eak", ""]);
+    const sea = maps.find((m) => m.kind === "topic")!;
+    expect(colouredPart(sea, sea.words[0])).toEqual([sea.words[0].word, "", ""]);
     expect(sharedPart("act", "reaction")).toEqual(["re", "act", "ion"]);
     expect(sharedPart("happy", "unhappily")).toEqual(["un", "happ", "ily"]);
     expect(sharedPart("able", "ability")).toEqual(["ability", "", ""]);

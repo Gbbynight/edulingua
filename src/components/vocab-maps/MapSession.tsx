@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { speakEnglish } from "@/lib/speech";
-import type { VocabMap } from "@/lib/vocab-maps";
+import { MAP_KINDS, type VocabMap } from "@/lib/vocab-maps";
 import { isPass, isRightWord, POS_VI, shuffle, type VocabSchedule, type VocabWord, type WriteResult } from "@/lib/vocab-topics";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { viDate } from "@/components/vocab-topics/due";
@@ -47,7 +47,7 @@ export function MapSession({ map, review, next }: Props) {
           <WordForm<Check>
             key={round}
             items={gaps}
-            intro={`Viết từ cùng họ với “${map.hub.word}” vào chỗ trống, không dùng lại chính từ “${map.hub.word}”. Xong cả bài, em bấm Nộp bài.`}
+            intro={`${MAP_KINDS[map.kind].ask(map.hub.word)} Xong cả bài, em bấm Nộp bài.`}
             url={`/api/v1/vocab-maps/${map.slug}`}
             body={{}}
             summary={(c) => (
@@ -127,7 +127,7 @@ function Fill({ map, onDone }: { map: VocabMap; onDone: () => void }) {
   const all = filled.size === map.words.length;
   return (
     <div className="flex flex-col gap-4">
-      <p>Nhìn nghĩa, nhớ lại rồi gõ từ tiếng Anh. <span className="font-semibold">Đã điền {filled.size}/{map.words.length} từ.</span></p>
+      <p>Nhìn nghĩa, nhớ lại rồi gõ từ tiếng Anh. {map.sound && <>Các từ đều kết thúc bằng âm <span className="ipa">{map.sound}</span>. </>}<span className="font-semibold">Đã điền {filled.size}/{map.words.length} từ.</span></p>
       <MindMap map={map} selected={all ? null : w.word} onSelect={pick} filled={filled} />
       {all ? (
         <div ref={done} tabIndex={-1} className="outline-none"><StepDone text={shown.size ? `Em đã điền đủ ${map.words.length} từ, trong đó ${shown.size} từ phải xem đáp án.` : `Em tự điền đủ cả ${map.words.length} từ.`} button="Sang bước Đặt vào câu" onDone={onDone} /></div>
@@ -138,7 +138,7 @@ function Fill({ map, onDone }: { map: VocabMap; onDone: () => void }) {
           <p className="min-h-6 text-sm" role="status">
             {right && !wrong && !help && <>Đúng rồi: <strong lang="en">{right}</strong>. Tiếp từ này nhé.</>}
             {wrong ? <><s lang="en">{wrong}</s> chưa đúng, em thử lại. </> : null}
-            {help === 1 && <>Bắt đầu bằng <strong lang="en">{w.word.slice(0, 2)}</strong>, có {w.word.replace(/[^a-z]/gi, "").length} chữ cái.</>}
+            {help === 1 && <>Bắt đầu bằng <strong lang="en">{w.word.slice(0, 2)}</strong>, {w.word.includes(" ") && `gồm ${w.word.split(" ").length} từ, `}có {w.word.replace(/[^a-z]/gi, "").length} chữ cái.</>}
             {help === 2 && <>Đáp án: <strong lang="en">{w.word}</strong>. Em gõ lại từ này nhé.</>}
           </p>
           <div className="flex flex-wrap gap-3">

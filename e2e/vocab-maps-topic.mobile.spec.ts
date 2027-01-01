@@ -1,0 +1,31 @@
+import { test, expect } from "@playwright/test";
+import topic from "../content/vocab/maps/topic.json";
+import { ACCOUNTS, login } from "./helpers";
+
+test("mind map theo chủ đề: chọn chủ đề, xem sơ đồ, đặt vào câu rồi quay lại danh sách", async ({ page }) => {
+  const shot = (name: string) => (process.env.VOCAB_SHOTS ? page.screenshot({ path: `${process.env.VOCAB_SHOTS}/${name}.png` }) : null);
+  const noOverflow = async () => expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+  const map = topic.find((m) => m.slug === "thoi-tiet")!;
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/vocab/so-do");
+  await page.getByRole("link", { name: `Chủ đề (${topic.length})` }).click();
+  await expect(page.getByTestId("map-link")).toHaveCount(topic.length);
+  await expect(page.getByRole("heading", { name: /Thiên nhiên/ })).toBeVisible();
+  await noOverflow();
+  await shot("t1-hub");
+  await page.locator('[data-testid=map-link][href$="/thoi-tiet"]').click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Chủ đề: weather");
+  await page.locator('[data-testid=map-node][data-word="cloud"]').click();
+  await expect(page.getByTestId("map-detail")).toContainText("đám mây");
+  await noOverflow();
+  await shot("t2-look");
+  await page.getByRole("button", { name: /Bước 3/ }).click();
+  for (const w of map.words) await page.locator(`[data-testid=vocab-write][data-word="${w.word}"]`).getByRole("textbox").fill(w.word);
+  await shot("t3-gap");
+  await page.getByRole("button", { name: "Nộp bài" }).click();
+  await expect(page.getByTestId("vocab-score")).toContainText(`đúng ${map.words.length}/${map.words.length} từ`);
+  await noOverflow();
+  await page.getByTestId("back-link").click();
+  await expect(page.getByText(`Đã học 1/${topic.length} sơ đồ chủ đề`)).toBeVisible();
+  await expect(page.locator('[data-testid=map-link][href$="/thoi-tiet"]')).toContainText("Ôn lại ngày");
+});
