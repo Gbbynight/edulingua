@@ -12,9 +12,9 @@ import { dueText } from "@/components/vocab-topics/due";
 
 export const metadata: Metadata = { title: "Mind map từ vựng" };
 
-/** Họ từ chia theo độ khó của từ gốc, chủ đề chia theo nhóm. */
+/** Họ từ chia theo độ khó của từ gốc, chủ đề và cùng vần chia theo nhóm. */
 function sections(kind: MapKind, maps: VocabMap[]) {
-  const title = (m: VocabMap) => (kind === "topic" ? m.theme! : m.hub.cefr === "A1" ? "Dễ" : m.hub.cefr === "A2" ? "Vừa" : "Khó hơn");
+  const title = (m: VocabMap) => (m.theme ? m.theme : m.hub.cefr === "A1" ? "Dễ" : m.hub.cefr === "A2" ? "Vừa" : "Khó hơn");
   return [...new Set(maps.map(title))].map((t) => ({ title: t, maps: maps.filter((m) => title(m) === t) }));
 }
 
@@ -49,9 +49,9 @@ export default async function VocabMapsPage({ searchParams }: { searchParams: Pr
           </ul>
         </section>
       )}
-      <nav aria-label="Kiểu sơ đồ" className="grid grid-cols-2 gap-2 sm:max-w-md">
+      <nav aria-label="Kiểu sơ đồ" className="grid grid-cols-3 gap-1.5 sm:max-w-xl">
         {(Object.keys(MAP_KINDS) as MapKind[]).map((k) => (
-          <Link key={k} href={mapListHref(k)} aria-current={k === kind ? "page" : undefined} className={`flex min-h-12 items-center justify-center rounded-2xl border-2 px-2 text-center font-bold ${k === kind ? "border-cham bg-cham text-white" : "border-slate-300 bg-white hover:border-ngoc"}`}>{MAP_KINDS[k].title} ({mapsOf(k).length})</Link>
+          <Link key={k} href={mapListHref(k)} aria-current={k === kind ? "page" : undefined} className={`flex min-h-12 items-center justify-center rounded-2xl border-2 px-1 text-center text-sm font-bold sm:text-base ${k === kind ? "border-cham bg-cham text-white" : "border-slate-300 bg-white hover:border-ngoc"}`}>{MAP_KINDS[k].title} ({mapsOf(k).length})</Link>
         ))}
       </nav>
       {sections(kind, all).map(({ title, maps }, n) => {
@@ -65,7 +65,7 @@ export default async function VocabMapsPage({ searchParams }: { searchParams: Pr
                   <li key={m.slug}>
                     <Link href={`/student/vocab/so-do/${m.slug}`} prefetch={false} className="flex h-full min-h-20 flex-col rounded-2xl border border-ke bg-white p-3 hover:border-ngoc" data-testid="map-link">
                       <span className="flex items-center justify-between gap-1"><span lang="en" className="font-headline text-lg font-semibold">{m.hub.word}</span>{s && <Check className="h-5 w-5 shrink-0 text-success" aria-label="Đã học" />}</span>
-                      <span className="text-sm text-ink-muted">{m.hub.meaning}</span>
+                      <span className={`text-sm text-ink-muted ${m.sound ? "ipa" : ""}`}>{m.sound ?? m.hub.meaning}</span>
                       <span className="mt-auto pt-1 text-sm font-semibold text-ngoc-dam">{s ? dueText(s, today) : `${m.words.length} ${MAP_KINDS[kind].around}`}</span>
                     </Link>
                   </li>
