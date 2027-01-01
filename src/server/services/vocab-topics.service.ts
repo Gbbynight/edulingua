@@ -50,7 +50,7 @@ export async function vocabTests(db: DB, userId: string, grade: number): Promise
   return best;
 }
 
-function mark(words: VocabWord[], answers: Record<string, string>) {
+export function mark(words: VocabWord[], answers: Record<string, string>) {
   if (!words.some((w) => answers[w.word]?.trim())) throw new ApiError(422, "EMPTY", "Em chưa viết từ nào. Hãy viết ít nhất một từ rồi nộp.");
   const results = words.map((w): WriteResult => ({ word: w.word, given: answers[w.word]?.trim() ?? "", correct: isRightWord(w, answers[w.word]) }));
   return { correct: results.filter((r) => r.correct).length, total: results.length, results };
