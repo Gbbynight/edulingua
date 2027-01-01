@@ -1,0 +1,4348 @@
+{
+ "grade": 6,
+ "topics": [
+  {
+   "slug": "my-new-school",
+   "unit": 1,
+   "titleEn": "My New School",
+   "titleVi": "Trường học mới của em",
+   "groups": [
+    {
+     "title": "Đồ dùng học tập và môn học",
+     "words": [
+      {
+       "word": "calculator",
+       "pos": "n",
+       "ipa": "/ˈkælkjuleɪtə(r)/",
+       "meaning": "máy tính bỏ túi",
+       "example": "You can use a *calculator* in this maths lesson.",
+       "exampleVi": "Trong tiết toán này, các em được dùng máy tính bỏ túi.",
+       "image": "calculator",
+       "family": [
+        {
+         "word": "calculate",
+         "pos": "v",
+         "meaning": "tính toán"
+        }
+       ],
+       "hint": "calculate (tính) + -or (máy làm việc đó) = máy tính."
+      },
+      {
+       "word": "compass",
+       "pos": "n",
+       "ipa": "/ˈkʌmpəs/",
+       "meaning": "com-pa",
+       "example": "I draw a circle with my *compass*.",
+       "exampleVi": "Tớ vẽ hình tròn bằng com-pa.",
+       "image": "compass",
+       "accept": [
+        "compasses"
+       ],
+       "patterns": [
+        {
+         "en": "draw a circle with a compass",
+         "vi": "vẽ hình tròn bằng com-pa"
+        }
+       ],
+       "hint": "\"Com-pa\" trong tiếng Việt cùng gốc với compass, em nhớ thêm hai chữ s ở cuối."
+      },
+      {
+       "word": "pencil case",
+       "pos": "n",
+       "ipa": "/ˈpensl keɪs/",
+       "meaning": "hộp bút",
+       "example": "There are three pens in my *pencil case*.",
+       "exampleVi": "Có ba cái bút trong hộp bút của tớ.",
+       "image": "pencil-case",
+       "hint": "pencil (bút chì) + case (hộp, bao đựng) = hộp bút."
+      },
+      {
+       "word": "rubber",
+       "pos": "n",
+       "ipa": "/ˈrʌbə(r)/",
+       "meaning": "cục tẩy",
+       "example": "Can I borrow your *rubber*, please?",
+       "exampleVi": "Cho tớ mượn cục tẩy của bạn được không?",
+       "image": "rubber",
+       "accept": [
+        "eraser"
+       ],
+       "family": [
+        {
+         "word": "rub",
+         "pos": "v",
+         "meaning": "chà, xát"
+        }
+       ],
+       "hint": "rub (chà) + -er = đồ để chà cho sạch. Người Mỹ gọi là eraser."
+      },
+      {
+       "word": "school bag",
+       "pos": "n",
+       "ipa": "/ˈskuːl bæɡ/",
+       "meaning": "cặp sách",
+       "example": "My *school bag* is very heavy today.",
+       "exampleVi": "Hôm nay cặp sách của tớ rất nặng.",
+       "image": "school-bag",
+       "accept": [
+        "schoolbag"
+       ],
+       "patterns": [
+        {
+         "en": "carry a school bag",
+         "vi": "mang cặp sách"
+        }
+       ],
+       "hint": "school (trường) + bag (túi) = cặp đi học."
+      },
+      {
+       "word": "textbook",
+       "pos": "n",
+       "ipa": "/ˈtekstbʊk/",
+       "meaning": "sách giáo khoa",
+       "example": "Open your *textbook* at page ten, please.",
+       "exampleVi": "Các em mở sách giáo khoa trang mười.",
+       "cefr": "B2",
+       "image": "textbook",
+       "hint": "text (bài đọc) + book (sách) = sách có bài học."
+      },
+      {
+       "word": "uniform",
+       "pos": "n",
+       "ipa": "/ˈjuːnɪfɔːm/",
+       "meaning": "đồng phục",
+       "example": "We wear our *uniform* on Mondays.",
+       "exampleVi": "Chúng tớ mặc đồng phục vào thứ Hai.",
+       "cefr": "A2",
+       "image": "uniform",
+       "patterns": [
+        {
+         "en": "wear a uniform",
+         "vi": "mặc đồng phục"
+        }
+       ],
+       "hint": "uni- (một) + form (kiểu dáng): cả trường mặc cùng một kiểu."
+      },
+      {
+       "word": "art",
+       "pos": "n",
+       "ipa": "/ɑːt/",
+       "meaning": "môn mĩ thuật",
+       "example": "We have *art* on Friday morning.",
+       "exampleVi": "Chúng tớ học mĩ thuật vào sáng thứ Sáu.",
+       "cefr": "A1",
+       "image": "art",
+       "family": [
+        {
+         "word": "artist",
+         "pos": "n",
+         "meaning": "họa sĩ, nghệ sĩ"
+        },
+        {
+         "word": "artistic",
+         "pos": "adj",
+         "meaning": "có tính nghệ thuật"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Trường lớp và bạn bè",
+     "words": [
+      {
+       "word": "library",
+       "pos": "n",
+       "ipa": "/ˈlaɪbrəri/",
+       "meaning": "thư viện",
+       "example": "I often read books in the *library*.",
+       "exampleVi": "Tớ thường đọc sách ở thư viện.",
+       "cefr": "A1",
+       "image": "library",
+       "family": [
+        {
+         "word": "librarian",
+         "pos": "n",
+         "meaning": "người làm ở thư viện"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "borrow a book from the library",
+         "vi": "mượn sách ở thư viện"
+        }
+       ]
+      },
+      {
+       "word": "playground",
+       "pos": "n",
+       "ipa": "/ˈpleɪɡraʊnd/",
+       "meaning": "sân chơi",
+       "example": "The children are running around the *playground*.",
+       "exampleVi": "Bọn trẻ đang chạy quanh sân chơi.",
+       "image": "playground",
+       "family": [
+        {
+         "word": "play",
+         "pos": "v",
+         "meaning": "chơi"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "in the playground",
+         "vi": "ở sân chơi"
+        }
+       ],
+       "hint": "play (chơi) + ground (mặt đất) = khoảng sân để chơi."
+      },
+      {
+       "word": "swimming pool",
+       "pos": "n",
+       "ipa": "/ˈswɪmɪŋ puːl/",
+       "meaning": "bể bơi",
+       "example": "Our school has a big *swimming pool*.",
+       "exampleVi": "Trường tớ có một bể bơi lớn.",
+       "image": "swimming-pool",
+       "family": [
+        {
+         "word": "swim",
+         "pos": "v",
+         "meaning": "bơi"
+        },
+        {
+         "word": "swimmer",
+         "pos": "n",
+         "meaning": "người bơi"
+        }
+       ]
+      },
+      {
+       "word": "computer room",
+       "pos": "n",
+       "ipa": "/kəmˈpjuːtə ruːm/",
+       "meaning": "phòng máy tính",
+       "example": "There are thirty computers in the *computer room*.",
+       "exampleVi": "Có ba mươi chiếc máy tính trong phòng máy tính.",
+       "image": "computer-room",
+       "hint": "computer (máy tính) + room (phòng)."
+      },
+      {
+       "word": "school garden",
+       "pos": "n",
+       "ipa": "/ˌskuːl ˈɡɑːdn/",
+       "meaning": "vườn trường",
+       "example": "We grow vegetables in the *school garden*.",
+       "exampleVi": "Chúng tớ trồng rau trong vườn trường.",
+       "image": "school-garden",
+       "family": [
+        {
+         "word": "gardener",
+         "pos": "n",
+         "meaning": "người làm vườn"
+        },
+        {
+         "word": "gardening",
+         "pos": "n",
+         "meaning": "việc làm vườn"
+        }
+       ]
+      },
+      {
+       "word": "boarding school",
+       "pos": "n",
+       "ipa": "/ˈbɔːdɪŋ skuːl/",
+       "meaning": "trường nội trú",
+       "example": "Nam lives and studies at a *boarding school*.",
+       "exampleVi": "Nam ăn ở và học tại một trường nội trú.",
+       "image": "school",
+       "family": [
+        {
+         "word": "boarder",
+         "pos": "n",
+         "meaning": "học sinh nội trú"
+        }
+       ],
+       "hint": "board ở đây nghĩa là ăn ở trọ: trường cho học sinh ăn ở luôn tại đó."
+      },
+      {
+       "word": "classmate",
+       "pos": "n",
+       "ipa": "/ˈklɑːsmeɪt/",
+       "meaning": "bạn cùng lớp",
+       "example": "Mai is my new *classmate*.",
+       "exampleVi": "Mai là bạn cùng lớp mới của tớ.",
+       "image": "classmate",
+       "hint": "class (lớp) + mate (bạn). Tương tự: roommate là bạn cùng phòng."
+      },
+      {
+       "word": "international",
+       "pos": "adj",
+       "ipa": "/ˌɪntəˈnæʃnəl/",
+       "meaning": "quốc tế",
+       "example": "Students from ten countries study at this *international* school.",
+       "exampleVi": "Học sinh từ mười nước học ở ngôi trường quốc tế này.",
+       "cefr": "A2",
+       "image": "international",
+       "family": [
+        {
+         "word": "nation",
+         "pos": "n",
+         "meaning": "quốc gia"
+        },
+        {
+         "word": "national",
+         "pos": "adj",
+         "meaning": "thuộc về quốc gia"
+        }
+       ],
+       "hint": "inter- (giữa) + national (quốc gia) = giữa nhiều nước."
+      }
+     ]
+    },
+    {
+     "title": "Hoạt động ở trường",
+     "words": [
+      {
+       "word": "activity",
+       "pos": "n",
+       "ipa": "/ækˈtɪvəti/",
+       "meaning": "hoạt động",
+       "example": "Singing is a fun *activity* for the whole class.",
+       "exampleVi": "Ca hát là một hoạt động vui cho cả lớp.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "act",
+         "pos": "v",
+         "meaning": "hành động"
+        },
+        {
+         "word": "active",
+         "pos": "adj",
+         "meaning": "năng động"
+        },
+        {
+         "word": "actively",
+         "pos": "adv",
+         "meaning": "một cách tích cực"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "take part in an activity",
+         "vi": "tham gia một hoạt động"
+        }
+       ]
+      },
+      {
+       "word": "interview",
+       "pos": "n",
+       "ipa": "/ˈɪntəvjuː/",
+       "meaning": "cuộc phỏng vấn",
+       "example": "I have an *interview* with the school newspaper.",
+       "exampleVi": "Tớ có một cuộc phỏng vấn với báo trường.",
+       "cefr": "A1",
+       "image": "interview",
+       "family": [
+        {
+         "word": "interview",
+         "pos": "v",
+         "meaning": "phỏng vấn"
+        },
+        {
+         "word": "interviewer",
+         "pos": "n",
+         "meaning": "người phỏng vấn"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "have an interview with sb",
+         "vi": "có cuộc phỏng vấn với ai"
+        }
+       ]
+      },
+      {
+       "word": "knock",
+       "pos": "v",
+       "ipa": "/nɒk/",
+       "meaning": "gõ (cửa)",
+       "example": "Please *knock* on the door before you come in.",
+       "exampleVi": "Hãy gõ cửa trước khi vào.",
+       "cefr": "A2",
+       "image": "knock",
+       "patterns": [
+        {
+         "en": "knock on the door",
+         "vi": "gõ cửa"
+        }
+       ],
+       "hint": "Chữ k đứng đầu không đọc, giống know, knee."
+      },
+      {
+       "word": "remember",
+       "pos": "v",
+       "ipa": "/rɪˈmembə(r)/",
+       "meaning": "nhớ, ghi nhớ",
+       "example": "I can't *remember* her name.",
+       "exampleVi": "Tớ không nhớ được tên bạn ấy.",
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "remember to do sth",
+         "vi": "nhớ phải làm gì"
+        },
+        {
+         "en": "remember doing sth",
+         "vi": "nhớ là đã làm gì"
+        }
+       ]
+      },
+      {
+       "word": "share",
+       "pos": "v",
+       "ipa": "/ʃeə(r)/",
+       "meaning": "chia sẻ, dùng chung",
+       "example": "Let's *share* this book.",
+       "exampleVi": "Chúng mình dùng chung quyển sách này nhé.",
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "share sth with sb",
+         "vi": "chia sẻ cái gì với ai"
+        }
+       ],
+       "hint": "Tưởng tượng em bẻ đôi chiếc bánh mì đưa cho bạn."
+      },
+      {
+       "word": "help",
+       "pos": "v",
+       "ipa": "/help/",
+       "meaning": "giúp đỡ",
+       "example": "My friends always *help* me with my homework.",
+       "exampleVi": "Các bạn luôn giúp tớ làm bài tập về nhà.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "helpful",
+         "pos": "adj",
+         "meaning": "có ích, hay giúp đỡ"
+        },
+        {
+         "word": "helper",
+         "pos": "n",
+         "meaning": "người giúp đỡ"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "help sb with sth",
+         "vi": "giúp ai việc gì"
+        },
+        {
+         "en": "help sb (to) do sth",
+         "vi": "giúp ai làm gì"
+        }
+       ]
+      },
+      {
+       "word": "favourite",
+       "pos": "adj",
+       "ipa": "/ˈfeɪvərɪt/",
+       "meaning": "được yêu thích nhất",
+       "example": "English is my *favourite* subject.",
+       "exampleVi": "Tiếng Anh là môn học tớ thích nhất.",
+       "cefr": "A1",
+       "image": "favourite",
+       "accept": [
+        "favorite"
+       ],
+       "patterns": [
+        {
+         "en": "my favourite subject",
+         "vi": "môn học tớ thích nhất"
+        }
+       ],
+       "hint": "Đã có nghĩa \"nhất\" nên không thêm the most phía trước."
+      },
+      {
+       "word": "smart",
+       "pos": "adj",
+       "ipa": "/smɑːt/",
+       "meaning": "gọn gàng, lịch sự (trang phục)",
+       "example": "You look *smart* in your new uniform.",
+       "exampleVi": "Bạn mặc đồng phục mới trông thật gọn gàng.",
+       "cefr": "B1",
+       "image": "smart",
+       "family": [
+        {
+         "word": "smartly",
+         "pos": "adv",
+         "meaning": "một cách gọn gàng"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "look smart",
+         "vi": "trông gọn gàng, lịch sự"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "my-house",
+   "unit": 2,
+   "titleEn": "My House",
+   "titleVi": "Ngôi nhà của em",
+   "groups": [
+    {
+     "title": "Nhà và phòng",
+     "words": [
+      {
+       "word": "town house",
+       "pos": "n",
+       "ipa": "/ˈtaʊn haʊs/",
+       "meaning": "nhà phố",
+       "example": "My uncle's *town house* has four floors.",
+       "exampleVi": "Nhà phố của chú tớ có bốn tầng.",
+       "image": "houses",
+       "accept": [
+        "townhouse"
+       ],
+       "hint": "town (thị trấn, phố) + house (nhà)."
+      },
+      {
+       "word": "country house",
+       "pos": "n",
+       "ipa": "/ˌkʌntri ˈhaʊs/",
+       "meaning": "nhà ở nông thôn",
+       "example": "Our *country house* has a big garden.",
+       "exampleVi": "Ngôi nhà ở quê của nhà tớ có vườn rộng.",
+       "image": "house-with-garden",
+       "hint": "country vừa là đất nước, vừa là vùng quê. Ở đây là vùng quê."
+      },
+      {
+       "word": "flat",
+       "pos": "n",
+       "ipa": "/flæt/",
+       "meaning": "căn hộ",
+       "example": "They live in a *flat* on the third floor.",
+       "exampleVi": "Họ sống trong một căn hộ ở tầng ba.",
+       "cefr": "A1",
+       "image": "office-building",
+       "accept": [
+        "apartment"
+       ],
+       "patterns": [
+        {
+         "en": "a block of flats",
+         "vi": "một tòa nhà chung cư"
+        }
+       ],
+       "hint": "Người Mỹ gọi là apartment."
+      },
+      {
+       "word": "stilt house",
+       "pos": "n",
+       "ipa": "/ˈstɪlt haʊs/",
+       "meaning": "nhà sàn",
+       "example": "The *stilt house* stands on wooden posts.",
+       "exampleVi": "Ngôi nhà sàn đứng trên những cây cột gỗ.",
+       "hint": "stilt là cái cọc, cái cà kheo: nhà đứng trên cọc."
+      },
+      {
+       "word": "hall",
+       "pos": "n",
+       "ipa": "/hɔːl/",
+       "meaning": "sảnh, tiền sảnh",
+       "example": "Please leave your shoes in the *hall*.",
+       "exampleVi": "Bạn để giày ở sảnh nhé.",
+       "cefr": "A2"
+      },
+      {
+       "word": "living room",
+       "pos": "n",
+       "ipa": "/ˈlɪvɪŋ ruːm/",
+       "meaning": "phòng khách",
+       "example": "We watch TV together in the *living room*.",
+       "exampleVi": "Cả nhà tớ cùng xem ti vi ở phòng khách.",
+       "image": "couch-and-lamp",
+       "accept": [
+        "sitting room",
+        "lounge"
+       ],
+       "family": [
+        {
+         "word": "live",
+         "pos": "v",
+         "meaning": "sống"
+        }
+       ]
+      },
+      {
+       "word": "kitchen",
+       "pos": "n",
+       "ipa": "/ˈkɪtʃɪn/",
+       "meaning": "nhà bếp",
+       "example": "My father is cooking in the *kitchen*.",
+       "exampleVi": "Bố tớ đang nấu ăn trong bếp.",
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "in the kitchen",
+         "vi": "trong bếp"
+        }
+       ]
+      },
+      {
+       "word": "bathroom",
+       "pos": "n",
+       "ipa": "/ˈbɑːθruːm/",
+       "meaning": "phòng tắm",
+       "example": "There is a mirror in the *bathroom*.",
+       "exampleVi": "Có một chiếc gương trong phòng tắm.",
+       "cefr": "A1",
+       "image": "bathtub",
+       "family": [
+        {
+         "word": "bath",
+         "pos": "n",
+         "meaning": "việc tắm bồn, bồn tắm"
+        }
+       ],
+       "hint": "bath (tắm) + room (phòng)."
+      }
+     ]
+    },
+    {
+     "title": "Đồ đạc trong nhà",
+     "words": [
+      {
+       "word": "furniture",
+       "pos": "n",
+       "ipa": "/ˈfɜːnɪtʃə(r)/",
+       "meaning": "đồ đạc trong nhà",
+       "example": "We need some new *furniture* for the living room.",
+       "exampleVi": "Nhà tớ cần ít đồ đạc mới cho phòng khách.",
+       "cefr": "A2",
+       "patterns": [
+        {
+         "en": "a piece of furniture",
+         "vi": "một món đồ đạc"
+        }
+       ],
+       "hint": "Danh từ không đếm được, không thêm -s."
+      },
+      {
+       "word": "cupboard",
+       "pos": "n",
+       "ipa": "/ˈkʌbəd/",
+       "meaning": "tủ đựng bát đĩa, tủ có cánh",
+       "example": "The cups are in the *cupboard*.",
+       "exampleVi": "Mấy cái cốc ở trong tủ bát.",
+       "cefr": "A2",
+       "hint": "cup (cốc) + board (tấm ván). Chữ p không đọc."
+      },
+      {
+       "word": "wardrobe",
+       "pos": "n",
+       "ipa": "/ˈwɔːdrəʊb/",
+       "meaning": "tủ quần áo",
+       "example": "My coat is in the *wardrobe*.",
+       "exampleVi": "Áo khoác của tớ ở trong tủ quần áo."
+      },
+      {
+       "word": "chest of drawers",
+       "pos": "n",
+       "ipa": "/ˌtʃest əv ˈdrɔːz/",
+       "meaning": "tủ có nhiều ngăn kéo",
+       "example": "I keep my socks in the *chest of drawers*.",
+       "exampleVi": "Tớ cất tất trong tủ ngăn kéo.",
+       "family": [
+        {
+         "word": "drawer",
+         "pos": "n",
+         "meaning": "ngăn kéo"
+        }
+       ],
+       "hint": "chest (cái hòm) + drawers (các ngăn kéo)."
+      },
+      {
+       "word": "shelf",
+       "pos": "n",
+       "ipa": "/ʃelf/",
+       "meaning": "giá, kệ",
+       "example": "Put the dictionary on the top *shelf*.",
+       "exampleVi": "Bạn đặt cuốn từ điển lên kệ trên cùng nhé.",
+       "cefr": "B1",
+       "hint": "Số nhiều đổi f thành ves: shelves."
+      },
+      {
+       "word": "sink",
+       "pos": "n",
+       "ipa": "/sɪŋk/",
+       "meaning": "bồn rửa",
+       "example": "The dirty dishes are in the *sink*.",
+       "exampleVi": "Bát đĩa bẩn ở trong bồn rửa."
+      },
+      {
+       "word": "cooker",
+       "pos": "n",
+       "ipa": "/ˈkʊkə(r)/",
+       "meaning": "bếp nấu",
+       "example": "Turn off the *cooker* when the soup is ready.",
+       "exampleVi": "Khi canh chín thì tắt bếp nhé.",
+       "cefr": "A2",
+       "accept": [
+        "stove"
+       ],
+       "family": [
+        {
+         "word": "cook",
+         "pos": "v",
+         "meaning": "nấu ăn"
+        },
+        {
+         "word": "cook",
+         "pos": "n",
+         "meaning": "người nấu ăn, đầu bếp"
+        }
+       ],
+       "hint": "cooker là cái bếp, không phải người nấu ăn."
+      },
+      {
+       "word": "dishwasher",
+       "pos": "n",
+       "ipa": "/ˈdɪʃwɒʃə(r)/",
+       "meaning": "máy rửa bát",
+       "example": "The *dishwasher* cleans our plates every evening.",
+       "exampleVi": "Tối nào máy rửa bát cũng rửa đĩa cho nhà tớ.",
+       "hint": "dish (bát đĩa) + wash (rửa) + -er (máy làm việc đó)."
+      }
+     ]
+    },
+    {
+     "title": "Vị trí và miêu tả",
+     "words": [
+      {
+       "word": "between",
+       "pos": "prep",
+       "ipa": "/bɪˈtwiːn/",
+       "meaning": "ở giữa (hai người, vật)",
+       "example": "The lamp is *between* the bed and the desk.",
+       "exampleVi": "Cái đèn ở giữa giường và bàn học.",
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "between A and B",
+         "vi": "ở giữa A và B"
+        }
+       ]
+      },
+      {
+       "word": "behind",
+       "pos": "prep",
+       "ipa": "/bɪˈhaɪnd/",
+       "meaning": "ở phía sau",
+       "example": "The cat is hiding *behind* the door.",
+       "exampleVi": "Con mèo đang trốn sau cánh cửa.",
+       "cefr": "A1"
+      },
+      {
+       "word": "in front of",
+       "pos": "prep",
+       "ipa": "/ɪn ˈfrʌnt əv/",
+       "meaning": "ở phía trước",
+       "example": "There is a tree *in front of* my house.",
+       "exampleVi": "Có một cái cây trước nhà tớ.",
+       "hint": "front là mặt trước. Trái nghĩa với behind."
+      },
+      {
+       "word": "next to",
+       "pos": "prep",
+       "ipa": "/ˈnekst tə/",
+       "meaning": "ở ngay bên cạnh",
+       "example": "My room is *next to* my sister's room.",
+       "exampleVi": "Phòng tớ ở ngay cạnh phòng chị tớ.",
+       "cefr": "A1",
+       "accept": [
+        "beside"
+       ]
+      },
+      {
+       "word": "under",
+       "pos": "prep",
+       "ipa": "/ˈʌndə(r)/",
+       "meaning": "ở phía dưới",
+       "example": "The dog is sleeping *under* the table.",
+       "exampleVi": "Con chó đang ngủ dưới gầm bàn.",
+       "cefr": "A1"
+      },
+      {
+       "word": "messy",
+       "pos": "adj",
+       "ipa": "/ˈmesi/",
+       "meaning": "bừa bộn",
+       "example": "My brother's room is always *messy*.",
+       "exampleVi": "Phòng em trai tớ lúc nào cũng bừa bộn.",
+       "accept": [
+        "untidy"
+       ],
+       "family": [
+        {
+         "word": "mess",
+         "pos": "n",
+         "meaning": "sự bừa bộn"
+        }
+       ]
+      },
+      {
+       "word": "strange",
+       "pos": "adj",
+       "ipa": "/streɪndʒ/",
+       "meaning": "kì lạ",
+       "example": "That house has a *strange* shape.",
+       "exampleVi": "Ngôi nhà kia có hình dáng kì lạ.",
+       "cefr": "A2",
+       "accept": [
+        "weird"
+       ],
+       "family": [
+        {
+         "word": "stranger",
+         "pos": "n",
+         "meaning": "người lạ"
+        },
+        {
+         "word": "strangely",
+         "pos": "adv",
+         "meaning": "một cách kì lạ"
+        }
+       ]
+      },
+      {
+       "word": "crazy",
+       "pos": "adj",
+       "ipa": "/ˈkreɪzi/",
+       "meaning": "điên rồ, không giống ai",
+       "example": "Jumping into the cold lake is a *crazy* idea.",
+       "exampleVi": "Nhảy xuống hồ nước lạnh là một ý tưởng điên rồ.",
+       "cefr": "A2",
+       "image": "zany-face"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "my-friends",
+   "unit": 3,
+   "titleEn": "My Friends",
+   "titleVi": "Bạn bè của em",
+   "groups": [
+    {
+     "title": "Ngoại hình",
+     "words": [
+      {
+       "word": "appearance",
+       "pos": "n",
+       "ipa": "/əˈpɪərəns/",
+       "meaning": "ngoại hình, vẻ bề ngoài",
+       "example": "Don't judge people by their *appearance*.",
+       "exampleVi": "Đừng đánh giá người khác qua vẻ bề ngoài.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "appear",
+         "pos": "v",
+         "meaning": "xuất hiện, trông có vẻ"
+        }
+       ]
+      },
+      {
+       "word": "cheek",
+       "pos": "n",
+       "ipa": "/tʃiːk/",
+       "meaning": "má",
+       "example": "She kissed the baby on the *cheek*.",
+       "exampleVi": "Cô ấy hôn lên má em bé.",
+       "cefr": "B2"
+      },
+      {
+       "word": "shoulder",
+       "pos": "n",
+       "ipa": "/ˈʃəʊldə(r)/",
+       "meaning": "vai",
+       "example": "She carries a bag on her *shoulder*.",
+       "exampleVi": "Bạn ấy đeo túi trên vai.",
+       "cefr": "A2"
+      },
+      {
+       "word": "nose",
+       "pos": "n",
+       "ipa": "/nəʊz/",
+       "meaning": "mũi",
+       "example": "My grandfather has a big *nose*.",
+       "exampleVi": "Ông tớ có cái mũi to.",
+       "cefr": "A1",
+       "image": "nose"
+      },
+      {
+       "word": "slim",
+       "pos": "adj",
+       "ipa": "/slɪm/",
+       "meaning": "mảnh mai, thon thả",
+       "example": "She is tall and *slim*.",
+       "exampleVi": "Bạn ấy cao và mảnh mai.",
+       "hint": "slim là gầy đẹp, còn thin chỉ là gầy."
+      },
+      {
+       "word": "curly",
+       "pos": "adj",
+       "ipa": "/ˈkɜːli/",
+       "meaning": "xoăn (tóc)",
+       "example": "My best friend has *curly* hair.",
+       "exampleVi": "Bạn thân của tớ có tóc xoăn.",
+       "cefr": "A2",
+       "image": "woman-curly-hair",
+       "family": [
+        {
+         "word": "curl",
+         "pos": "n",
+         "meaning": "lọn tóc xoăn"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "have curly hair",
+         "vi": "có tóc xoăn"
+        }
+       ]
+      },
+      {
+       "word": "glasses",
+       "pos": "n",
+       "ipa": "/ˈɡlɑːsɪz/",
+       "meaning": "kính mắt",
+       "example": "Duy wears *glasses* when he reads.",
+       "exampleVi": "Duy đeo kính khi đọc sách.",
+       "image": "glasses",
+       "patterns": [
+        {
+         "en": "wear glasses",
+         "vi": "đeo kính"
+        }
+       ],
+       "hint": "Luôn ở dạng số nhiều vì có hai mắt kính."
+      }
+     ]
+    },
+    {
+     "title": "Tính cách với bạn bè",
+     "words": [
+      {
+       "word": "personality",
+       "pos": "n",
+       "ipa": "/ˌpɜːsəˈnæləti/",
+       "meaning": "tính cách",
+       "example": "She has a warm *personality*.",
+       "exampleVi": "Bạn ấy có tính cách ấm áp.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "person",
+         "pos": "n",
+         "meaning": "người"
+        },
+        {
+         "word": "personal",
+         "pos": "adj",
+         "meaning": "cá nhân, riêng tư"
+        }
+       ]
+      },
+      {
+       "word": "caring",
+       "pos": "adj",
+       "ipa": "/ˈkeərɪŋ/",
+       "meaning": "chu đáo, biết quan tâm",
+       "example": "My mother is a very *caring* person.",
+       "exampleVi": "Mẹ tớ là người rất chu đáo.",
+       "image": "people-hugging",
+       "family": [
+        {
+         "word": "care",
+         "pos": "v",
+         "meaning": "quan tâm"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "care about sb",
+         "vi": "quan tâm đến ai"
+        }
+       ]
+      },
+      {
+       "word": "friendly",
+       "pos": "adj",
+       "ipa": "/ˈfrendli/",
+       "meaning": "thân thiện",
+       "example": "Our new neighbours are *friendly*.",
+       "exampleVi": "Hàng xóm mới của nhà tớ rất thân thiện.",
+       "cefr": "A1",
+       "image": "slightly-smiling-face",
+       "family": [
+        {
+         "word": "friend",
+         "pos": "n",
+         "meaning": "bạn bè"
+        },
+        {
+         "word": "friendship",
+         "pos": "n",
+         "meaning": "tình bạn"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be friendly to sb",
+         "vi": "thân thiện với ai"
+        }
+       ],
+       "hint": "Có đuôi -ly nhưng là tính từ, không phải trạng từ."
+      },
+      {
+       "word": "kind",
+       "pos": "adj",
+       "ipa": "/kaɪnd/",
+       "meaning": "tốt bụng",
+       "example": "It is *kind* of you to help the old lady.",
+       "exampleVi": "Bạn thật tốt bụng khi giúp bà cụ.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "kindness",
+         "pos": "n",
+         "meaning": "lòng tốt"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be kind to sb",
+         "vi": "tốt với ai"
+        }
+       ]
+      },
+      {
+       "word": "loving",
+       "pos": "adj",
+       "ipa": "/ˈlʌvɪŋ/",
+       "meaning": "giàu tình yêu thương",
+       "example": "I live in a *loving* family.",
+       "exampleVi": "Tớ sống trong một gia đình đầy yêu thương.",
+       "image": "smiling-face-with-hearts",
+       "family": [
+        {
+         "word": "love",
+         "pos": "v",
+         "meaning": "yêu thương"
+        },
+        {
+         "word": "lovely",
+         "pos": "adj",
+         "meaning": "đáng yêu"
+        }
+       ]
+      },
+      {
+       "word": "generous",
+       "pos": "adj",
+       "ipa": "/ˈdʒenərəs/",
+       "meaning": "hào phóng, rộng lượng",
+       "example": "He is *generous* and always shares his snacks.",
+       "exampleVi": "Bạn ấy hào phóng, lúc nào cũng chia đồ ăn vặt.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "generosity",
+         "pos": "n",
+         "meaning": "sự hào phóng"
+        }
+       ]
+      },
+      {
+       "word": "funny",
+       "pos": "adj",
+       "ipa": "/ˈfʌni/",
+       "meaning": "hài hước, buồn cười",
+       "example": "Minh tells us *funny* stories.",
+       "exampleVi": "Minh kể cho chúng tớ nghe chuyện buồn cười.",
+       "cefr": "A1",
+       "image": "face-with-tears-of-joy",
+       "family": [
+        {
+         "word": "fun",
+         "pos": "n",
+         "meaning": "niềm vui"
+        }
+       ]
+      },
+      {
+       "word": "shy",
+       "pos": "adj",
+       "ipa": "/ʃaɪ/",
+       "meaning": "nhút nhát, hay ngại",
+       "example": "He is *shy* and doesn't talk much in class.",
+       "exampleVi": "Bạn ấy nhút nhát và ít nói trong lớp.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "shyness",
+         "pos": "n",
+         "meaning": "sự nhút nhát"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Tính cách trong học tập",
+     "words": [
+      {
+       "word": "active",
+       "pos": "adj",
+       "ipa": "/ˈæktɪv/",
+       "meaning": "năng động",
+       "example": "My grandmother is seventy but still *active*.",
+       "exampleVi": "Bà tớ bảy mươi tuổi nhưng vẫn năng động.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "activity",
+         "pos": "n",
+         "meaning": "hoạt động"
+        }
+       ]
+      },
+      {
+       "word": "careful",
+       "pos": "adj",
+       "ipa": "/ˈkeəfl/",
+       "meaning": "cẩn thận",
+       "example": "Be *careful* when you cross the street.",
+       "exampleVi": "Hãy cẩn thận khi sang đường.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "carefully",
+         "pos": "adv",
+         "meaning": "một cách cẩn thận"
+        },
+        {
+         "word": "careless",
+         "pos": "adj",
+         "meaning": "bất cẩn"
+        }
+       ],
+       "hint": "care (quan tâm) + -ful (đầy): để tâm nhiều nên cẩn thận."
+      },
+      {
+       "word": "clever",
+       "pos": "adj",
+       "ipa": "/ˈklevə(r)/",
+       "meaning": "thông minh, lanh lợi",
+       "example": "She is *clever* and learns new words fast.",
+       "exampleVi": "Bạn ấy thông minh và học từ mới nhanh.",
+       "cefr": "A2",
+       "accept": [
+        "smart",
+        "intelligent"
+       ],
+       "patterns": [
+        {
+         "en": "be clever at sth",
+         "vi": "giỏi việc gì"
+        }
+       ]
+      },
+      {
+       "word": "confident",
+       "pos": "adj",
+       "ipa": "/ˈkɒnfɪdənt/",
+       "meaning": "tự tin",
+       "example": "I feel *confident* when I speak English.",
+       "exampleVi": "Tớ thấy tự tin khi nói tiếng Anh.",
+       "cefr": "B1",
+       "image": "smiling-face-with-sunglasses",
+       "family": [
+        {
+         "word": "confidence",
+         "pos": "n",
+         "meaning": "sự tự tin"
+        },
+        {
+         "word": "confidently",
+         "pos": "adv",
+         "meaning": "một cách tự tin"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be confident about sth",
+         "vi": "tự tin về việc gì"
+        }
+       ]
+      },
+      {
+       "word": "creative",
+       "pos": "adj",
+       "ipa": "/kriˈeɪtɪv/",
+       "meaning": "sáng tạo",
+       "example": "Lan is *creative* and draws funny comics.",
+       "exampleVi": "Lan sáng tạo và vẽ truyện tranh rất vui.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "create",
+         "pos": "v",
+         "meaning": "tạo ra"
+        },
+        {
+         "word": "creativity",
+         "pos": "n",
+         "meaning": "sự sáng tạo"
+        }
+       ]
+      },
+      {
+       "word": "hard-working",
+       "pos": "adj",
+       "ipa": "/ˌhɑːd ˈwɜːkɪŋ/",
+       "meaning": "chăm chỉ",
+       "example": "Our monitor is the most *hard-working* student in class.",
+       "exampleVi": "Lớp trưởng là bạn chăm chỉ nhất lớp tớ.",
+       "accept": [
+        "hardworking"
+       ],
+       "family": [
+        {
+         "word": "work hard",
+         "pos": "phr",
+         "meaning": "làm việc, học tập chăm chỉ"
+        }
+       ]
+      },
+      {
+       "word": "patient",
+       "pos": "adj",
+       "ipa": "/ˈpeɪʃnt/",
+       "meaning": "kiên nhẫn",
+       "example": "Our teacher is *patient* and explains things many times.",
+       "exampleVi": "Cô giáo tớ kiên nhẫn và giảng đi giảng lại nhiều lần.",
+       "cefr": "B2",
+       "family": [
+        {
+         "word": "patience",
+         "pos": "n",
+         "meaning": "sự kiên nhẫn"
+        },
+        {
+         "word": "impatient",
+         "pos": "adj",
+         "meaning": "thiếu kiên nhẫn"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be patient with sb",
+         "vi": "kiên nhẫn với ai"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "my-neighbourhood",
+   "unit": 4,
+   "titleEn": "My Neighbourhood",
+   "titleVi": "Khu phố của em",
+   "groups": [
+    {
+     "title": "Địa điểm",
+     "words": [
+      {
+       "word": "square",
+       "pos": "n",
+       "ipa": "/skweə(r)/",
+       "meaning": "quảng trường",
+       "example": "People dance in the *square* every evening.",
+       "exampleVi": "Tối nào mọi người cũng nhảy ở quảng trường.",
+       "cefr": "A2",
+       "hint": "square còn là hình vuông: quảng trường thường có hình vuông."
+      },
+      {
+       "word": "art gallery",
+       "pos": "n",
+       "ipa": "/ˈɑːt ɡæləri/",
+       "meaning": "phòng trưng bày tranh",
+       "example": "We saw some famous paintings at the *art gallery*.",
+       "exampleVi": "Chúng tớ xem vài bức tranh nổi tiếng ở phòng tranh.",
+       "image": "framed-picture"
+      },
+      {
+       "word": "cathedral",
+       "pos": "n",
+       "ipa": "/kəˈθiːdrəl/",
+       "meaning": "nhà thờ lớn",
+       "example": "The *cathedral* is more than one hundred years old.",
+       "exampleVi": "Nhà thờ lớn này hơn một trăm năm tuổi.",
+       "image": "church"
+      },
+      {
+       "word": "temple",
+       "pos": "n",
+       "ipa": "/ˈtempl/",
+       "meaning": "đền, miếu",
+       "example": "My grandparents visit the *temple* every month.",
+       "exampleVi": "Ông bà tớ đi đền hằng tháng.",
+       "cefr": "B2",
+       "image": "hindu-temple"
+      },
+      {
+       "word": "railway station",
+       "pos": "n",
+       "ipa": "/ˈreɪlweɪ steɪʃn/",
+       "meaning": "ga tàu hỏa",
+       "example": "My aunt is waiting for us at the *railway station*.",
+       "exampleVi": "Cô tớ đang đợi nhà tớ ở ga tàu.",
+       "image": "station",
+       "accept": [
+        "train station"
+       ],
+       "hint": "rail (đường ray) + way (đường) + station (ga)."
+      },
+      {
+       "word": "workshop",
+       "pos": "n",
+       "ipa": "/ˈwɜːkʃɒp/",
+       "meaning": "xưởng, phân xưởng",
+       "example": "My uncle repairs bikes in his *workshop*.",
+       "exampleVi": "Chú tớ sửa xe đạp trong xưởng của chú.",
+       "hint": "work (làm việc) + shop."
+      },
+      {
+       "word": "suburb",
+       "pos": "n",
+       "ipa": "/ˈsʌbɜːb/",
+       "meaning": "khu ngoại ô",
+       "example": "We live in a quiet *suburb* of Ha Noi.",
+       "exampleVi": "Nhà tớ ở một khu ngoại ô yên tĩnh của Hà Nội.",
+       "cefr": "B2",
+       "family": [
+        {
+         "word": "suburban",
+         "pos": "adj",
+         "meaning": "thuộc ngoại ô"
+        }
+       ]
+      },
+      {
+       "word": "backyard",
+       "pos": "n",
+       "ipa": "/ˌbækˈjɑːd/",
+       "meaning": "sân sau",
+       "example": "My dog likes playing in the *backyard*.",
+       "exampleVi": "Con chó của tớ thích chơi ở sân sau.",
+       "hint": "back (phía sau) + yard (sân)."
+      }
+     ]
+    },
+    {
+     "title": "Tính từ miêu tả nơi ở",
+     "words": [
+      {
+       "word": "busy",
+       "pos": "adj",
+       "ipa": "/ˈbɪzi/",
+       "meaning": "nhộn nhịp, tấp nập",
+       "example": "This is a *busy* street with many shops.",
+       "exampleVi": "Đây là một con phố nhộn nhịp có nhiều cửa hàng.",
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "be busy with sth",
+         "vi": "bận việc gì"
+        }
+       ],
+       "hint": "Nói về người thì busy là bận rộn."
+      },
+      {
+       "word": "famous",
+       "pos": "adj",
+       "ipa": "/ˈfeɪməs/",
+       "meaning": "nổi tiếng",
+       "example": "Hoi An is *famous* for its old houses.",
+       "exampleVi": "Hội An nổi tiếng vì những ngôi nhà cổ.",
+       "cefr": "A1",
+       "image": "glowing-star",
+       "family": [
+        {
+         "word": "fame",
+         "pos": "n",
+         "meaning": "danh tiếng"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be famous for sth",
+         "vi": "nổi tiếng vì cái gì"
+        }
+       ]
+      },
+      {
+       "word": "narrow",
+       "pos": "adj",
+       "ipa": "/ˈnærəʊ/",
+       "meaning": "hẹp",
+       "example": "The street is too *narrow* for cars.",
+       "exampleVi": "Con phố quá hẹp, ô tô không đi được.",
+       "cefr": "A2",
+       "hint": "Trái nghĩa với wide (rộng)."
+      },
+      {
+       "word": "quiet",
+       "pos": "adj",
+       "ipa": "/ˈkwaɪət/",
+       "meaning": "yên tĩnh",
+       "example": "The library is a *quiet* place.",
+       "exampleVi": "Thư viện là một nơi yên tĩnh.",
+       "cefr": "A1",
+       "image": "shushing-face",
+       "family": [
+        {
+         "word": "quietly",
+         "pos": "adv",
+         "meaning": "một cách yên lặng"
+        }
+       ],
+       "hint": "Đừng nhầm với quite (khá là)."
+      },
+      {
+       "word": "modern",
+       "pos": "adj",
+       "ipa": "/ˈmɒdn/",
+       "meaning": "hiện đại",
+       "example": "There are many *modern* buildings in the city centre.",
+       "exampleVi": "Ở trung tâm thành phố có nhiều tòa nhà hiện đại.",
+       "cefr": "A1",
+       "image": "cityscape"
+      },
+      {
+       "word": "outdoor",
+       "pos": "adj",
+       "ipa": "/ˈaʊtdɔː(r)/",
+       "meaning": "ngoài trời",
+       "example": "We like *outdoor* games such as football.",
+       "exampleVi": "Chúng tớ thích các trò chơi ngoài trời như bóng đá.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "outdoors",
+         "pos": "adv",
+         "meaning": "ở ngoài trời"
+        }
+       ],
+       "hint": "out (ngoài) + door (cửa) = ra khỏi cửa. Trái nghĩa: indoor."
+      },
+      {
+       "word": "sandy",
+       "pos": "adj",
+       "ipa": "/ˈsændi/",
+       "meaning": "có cát, phủ cát",
+       "example": "Nha Trang has a long *sandy* beach.",
+       "exampleVi": "Nha Trang có bãi cát dài.",
+       "image": "beach-with-umbrella",
+       "family": [
+        {
+         "word": "sand",
+         "pos": "n",
+         "meaning": "cát"
+        }
+       ]
+      },
+      {
+       "word": "convenient",
+       "pos": "adj",
+       "ipa": "/kənˈviːniənt/",
+       "meaning": "thuận tiện",
+       "example": "It is *convenient* to live near the market.",
+       "exampleVi": "Sống gần chợ thật thuận tiện.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "convenience",
+         "pos": "n",
+         "meaning": "sự thuận tiện"
+        },
+        {
+         "word": "inconvenient",
+         "pos": "adj",
+         "meaning": "bất tiện"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be convenient for sb",
+         "vi": "thuận tiện cho ai"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hỏi đường",
+     "words": [
+      {
+       "word": "cross",
+       "pos": "v",
+       "ipa": "/krɒs/",
+       "meaning": "băng qua, sang đường",
+       "example": "Look left and right before you *cross* the road.",
+       "exampleVi": "Nhìn trái nhìn phải trước khi sang đường.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "crossing",
+         "pos": "n",
+         "meaning": "chỗ sang đường"
+        }
+       ],
+       "hint": "Hình chữ thập (cross) là hai đường cắt ngang nhau."
+      },
+      {
+       "word": "turning",
+       "pos": "n",
+       "ipa": "/ˈtɜːnɪŋ/",
+       "meaning": "chỗ rẽ, ngã rẽ",
+       "example": "Take the second *turning* on the left.",
+       "exampleVi": "Bạn rẽ ở ngã rẽ thứ hai bên trái.",
+       "image": "right-arrow-curving-up",
+       "accept": [
+        "turn"
+       ],
+       "family": [
+        {
+         "word": "turn",
+         "pos": "v",
+         "meaning": "rẽ"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "take the first turning on the right",
+         "vi": "rẽ ở ngã rẽ đầu tiên bên phải"
+        }
+       ]
+      },
+      {
+       "word": "faraway",
+       "pos": "adj",
+       "ipa": "/ˈfɑːrəweɪ/",
+       "meaning": "xa xôi",
+       "example": "He dreams of visiting *faraway* places.",
+       "exampleVi": "Bạn ấy mơ được đến những nơi xa xôi.",
+       "hint": "far (xa) + away (cách xa). Đứng trước danh từ thì viết liền."
+      },
+      {
+       "word": "finally",
+       "pos": "adv",
+       "ipa": "/ˈfaɪnəli/",
+       "meaning": "cuối cùng",
+       "example": "Go straight, turn left and *finally* cross the bridge.",
+       "exampleVi": "Đi thẳng, rẽ trái và cuối cùng đi qua cầu.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "final",
+         "pos": "adj",
+         "meaning": "cuối cùng"
+        }
+       ]
+      },
+      {
+       "word": "dislike",
+       "pos": "v",
+       "ipa": "/dɪsˈlaɪk/",
+       "meaning": "không thích",
+       "example": "I *dislike* the noise in my street.",
+       "exampleVi": "Tớ không thích tiếng ồn ở phố nhà tớ.",
+       "cefr": "B1",
+       "image": "thumbs-down",
+       "family": [
+        {
+         "word": "like",
+         "pos": "v",
+         "meaning": "thích"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "dislike doing sth",
+         "vi": "không thích làm gì"
+        }
+       ],
+       "hint": "dis- (không) + like (thích)."
+      },
+      {
+       "word": "go straight",
+       "pos": "phr",
+       "ipa": "/ˌɡəʊ ˈstreɪt/",
+       "meaning": "đi thẳng",
+       "example": "*Go straight* and you will see the bank.",
+       "exampleVi": "Bạn cứ đi thẳng là thấy ngân hàng.",
+       "image": "up-arrow",
+       "patterns": [
+        {
+         "en": "go straight on",
+         "vi": "đi thẳng tiếp"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "natural-wonders",
+   "unit": 5,
+   "titleEn": "Natural Wonders of Viet Nam",
+   "titleVi": "Kì quan thiên nhiên Việt Nam",
+   "groups": [
+    {
+     "title": "Cảnh thiên nhiên",
+     "words": [
+      {
+       "word": "natural wonder",
+       "pos": "n",
+       "ipa": "/ˌnætʃrəl ˈwʌndə(r)/",
+       "meaning": "kì quan thiên nhiên",
+       "example": "Ha Long Bay is a *natural wonder*.",
+       "exampleVi": "Vịnh Hạ Long là một kì quan thiên nhiên.",
+       "family": [
+        {
+         "word": "nature",
+         "pos": "n",
+         "meaning": "thiên nhiên"
+        },
+        {
+         "word": "wonderful",
+         "pos": "adj",
+         "meaning": "tuyệt vời"
+        }
+       ],
+       "hint": "natural (tự nhiên) + wonder (điều kì diệu)."
+      },
+      {
+       "word": "island",
+       "pos": "n",
+       "ipa": "/ˈaɪlənd/",
+       "meaning": "hòn đảo",
+       "example": "Phu Quoc is a beautiful *island*.",
+       "exampleVi": "Phú Quốc là một hòn đảo đẹp.",
+       "cefr": "A1",
+       "image": "desert-island",
+       "patterns": [
+        {
+         "en": "on an island",
+         "vi": "trên một hòn đảo"
+        }
+       ],
+       "hint": "Chữ s không đọc."
+      },
+      {
+       "word": "waterfall",
+       "pos": "n",
+       "ipa": "/ˈwɔːtəfɔːl/",
+       "meaning": "thác nước",
+       "example": "We could hear the *waterfall* from far away.",
+       "exampleVi": "Chúng tớ nghe tiếng thác nước từ xa.",
+       "hint": "water (nước) + fall (rơi) = nước rơi xuống."
+      },
+      {
+       "word": "desert",
+       "pos": "n",
+       "ipa": "/ˈdezət/",
+       "meaning": "sa mạc",
+       "example": "It is very hot in the *desert* during the day.",
+       "exampleVi": "Ban ngày ở sa mạc rất nóng.",
+       "cefr": "A2",
+       "image": "desert",
+       "hint": "desert (sa mạc) một chữ s; dessert (món tráng miệng) hai chữ s."
+      },
+      {
+       "word": "mountain range",
+       "pos": "n",
+       "ipa": "/ˈmaʊntən reɪndʒ/",
+       "meaning": "dãy núi",
+       "example": "Hoang Lien Son is a long *mountain range*.",
+       "exampleVi": "Hoàng Liên Sơn là một dãy núi dài.",
+       "image": "snow-capped-mountain",
+       "family": [
+        {
+         "word": "mountainous",
+         "pos": "adj",
+         "meaning": "nhiều núi"
+        }
+       ]
+      },
+      {
+       "word": "cave",
+       "pos": "n",
+       "ipa": "/keɪv/",
+       "meaning": "hang động",
+       "example": "It is dark and cool inside the *cave*.",
+       "exampleVi": "Trong hang tối và mát.",
+       "cefr": "B2"
+      },
+      {
+       "word": "forest",
+       "pos": "n",
+       "ipa": "/ˈfɒrɪst/",
+       "meaning": "rừng",
+       "example": "Many animals live in this *forest*.",
+       "exampleVi": "Nhiều loài vật sống trong khu rừng này.",
+       "cefr": "A2",
+       "image": "evergreen-tree"
+      },
+      {
+       "word": "rock",
+       "pos": "n",
+       "ipa": "/rɒk/",
+       "meaning": "tảng đá",
+       "example": "We sat on a big *rock* near the river.",
+       "exampleVi": "Chúng tớ ngồi trên một tảng đá to gần sông.",
+       "cefr": "A2",
+       "image": "rock",
+       "family": [
+        {
+         "word": "rocky",
+         "pos": "adj",
+         "meaning": "nhiều đá"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Đồ mang theo khi đi chơi",
+     "words": [
+      {
+       "word": "backpack",
+       "pos": "n",
+       "ipa": "/ˈbækpæk/",
+       "meaning": "ba lô",
+       "example": "Pack your *backpack* before the trip.",
+       "exampleVi": "Xếp đồ vào ba lô trước chuyến đi nhé.",
+       "image": "backpack",
+       "hint": "back (lưng) + pack (gói đồ) = túi đeo sau lưng."
+      },
+      {
+       "word": "suncream",
+       "pos": "n",
+       "ipa": "/ˈsʌnkriːm/",
+       "meaning": "kem chống nắng",
+       "example": "Put on some *suncream* before you swim.",
+       "exampleVi": "Bôi kem chống nắng trước khi bơi nhé.",
+       "image": "lotion-bottle",
+       "accept": [
+        "sun cream",
+        "sunscreen"
+       ],
+       "patterns": [
+        {
+         "en": "put on suncream",
+         "vi": "bôi kem chống nắng"
+        }
+       ],
+       "hint": "sun (mặt trời) + cream (kem)."
+      },
+      {
+       "word": "plaster",
+       "pos": "n",
+       "ipa": "/ˈplɑːstə(r)/",
+       "meaning": "băng dán vết thương",
+       "example": "I cut my finger, so I need a *plaster*.",
+       "exampleVi": "Tớ bị đứt tay nên cần một miếng băng dán.",
+       "image": "adhesive-bandage"
+      },
+      {
+       "word": "scissors",
+       "pos": "n",
+       "ipa": "/ˈsɪzəz/",
+       "meaning": "cái kéo",
+       "example": "Cut the paper with these *scissors*.",
+       "exampleVi": "Cắt giấy bằng cái kéo này.",
+       "image": "scissors",
+       "patterns": [
+        {
+         "en": "a pair of scissors",
+         "vi": "một cái kéo"
+        }
+       ],
+       "hint": "Luôn ở dạng số nhiều vì có hai lưỡi."
+      },
+      {
+       "word": "sleeping bag",
+       "pos": "n",
+       "ipa": "/ˈsliːpɪŋ bæɡ/",
+       "meaning": "túi ngủ",
+       "example": "It is cold at night, so bring a *sleeping bag*.",
+       "exampleVi": "Ban đêm lạnh nên hãy mang túi ngủ.",
+       "family": [
+        {
+         "word": "sleep",
+         "pos": "v",
+         "meaning": "ngủ"
+        }
+       ]
+      },
+      {
+       "word": "torch",
+       "pos": "n",
+       "ipa": "/tɔːtʃ/",
+       "meaning": "đèn pin",
+       "example": "We need a *torch* to go into the cave.",
+       "exampleVi": "Chúng mình cần đèn pin để vào hang.",
+       "image": "flashlight",
+       "accept": [
+        "flashlight"
+       ],
+       "hint": "Người Mỹ gọi là flashlight."
+      },
+      {
+       "word": "boat",
+       "pos": "n",
+       "ipa": "/bəʊt/",
+       "meaning": "thuyền",
+       "example": "We travelled around the bay by *boat*.",
+       "exampleVi": "Chúng tớ đi quanh vịnh bằng thuyền.",
+       "cefr": "A1",
+       "image": "canoe",
+       "patterns": [
+        {
+         "en": "by boat",
+         "vi": "bằng thuyền"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Nói về chuyến đi",
+     "words": [
+      {
+       "word": "landscape",
+       "pos": "n",
+       "ipa": "/ˈlændskeɪp/",
+       "meaning": "phong cảnh",
+       "example": "The *landscape* in Mui Ne is amazing.",
+       "exampleVi": "Phong cảnh ở Mũi Né thật tuyệt.",
+       "cefr": "B2",
+       "image": "national-park",
+       "accept": [
+        "scenery"
+       ],
+       "hint": "land (đất) + -scape (cảnh). Tương tự: seascape là cảnh biển."
+      },
+      {
+       "word": "amazing",
+       "pos": "adj",
+       "ipa": "/əˈmeɪzɪŋ/",
+       "meaning": "tuyệt vời, đáng kinh ngạc",
+       "example": "The view from the mountain is *amazing*.",
+       "exampleVi": "Cảnh nhìn từ trên núi thật tuyệt vời.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "amazed",
+         "pos": "adj",
+         "meaning": "ngạc nhiên"
+        },
+        {
+         "word": "amaze",
+         "pos": "v",
+         "meaning": "làm kinh ngạc"
+        }
+       ],
+       "hint": "Vật thì amazing, người cảm thấy thì amazed."
+      },
+      {
+       "word": "man-made",
+       "pos": "adj",
+       "ipa": "/ˌmæn ˈmeɪd/",
+       "meaning": "nhân tạo",
+       "example": "This is a *man-made* lake, not a natural one.",
+       "exampleVi": "Đây là hồ nhân tạo, không phải hồ tự nhiên.",
+       "accept": [
+        "manmade",
+        "artificial"
+       ],
+       "hint": "man (con người) + made (làm ra)."
+      },
+      {
+       "word": "diverse",
+       "pos": "adj",
+       "ipa": "/daɪˈvɜːs/",
+       "meaning": "đa dạng",
+       "example": "The plants in this forest are very *diverse*.",
+       "exampleVi": "Cây cối trong khu rừng này rất đa dạng.",
+       "cefr": "B2",
+       "family": [
+        {
+         "word": "diversity",
+         "pos": "n",
+         "meaning": "sự đa dạng"
+        }
+       ]
+      },
+      {
+       "word": "litter",
+       "pos": "v",
+       "ipa": "/ˈlɪtə(r)/",
+       "meaning": "vứt rác bừa bãi",
+       "example": "You mustn't *litter* in the park.",
+       "exampleVi": "Không được vứt rác bừa bãi trong công viên.",
+       "image": "no-littering",
+       "family": [
+        {
+         "word": "litter",
+         "pos": "n",
+         "meaning": "rác vứt bừa bãi"
+        }
+       ]
+      },
+      {
+       "word": "join in",
+       "pos": "phr",
+       "ipa": "/ˌdʒɔɪn ˈɪn/",
+       "meaning": "cùng tham gia",
+       "example": "They are singing, so let's *join in*.",
+       "exampleVi": "Họ đang hát, chúng mình cùng tham gia đi.",
+       "patterns": [
+        {
+         "en": "join in sth",
+         "vi": "tham gia vào việc gì"
+        }
+       ]
+      },
+      {
+       "word": "explore",
+       "pos": "v",
+       "ipa": "/ɪkˈsplɔː(r)/",
+       "meaning": "khám phá",
+       "example": "We want to *explore* the caves in Quang Binh.",
+       "exampleVi": "Chúng tớ muốn khám phá các hang động ở Quảng Bình.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "explorer",
+         "pos": "n",
+         "meaning": "nhà thám hiểm"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "our-tet-holiday",
+   "unit": 6,
+   "titleEn": "Our Tet Holiday",
+   "titleVi": "Tết của chúng em",
+   "groups": [
+    {
+     "title": "Đón Tết",
+     "words": [
+      {
+       "word": "celebrate",
+       "pos": "v",
+       "ipa": "/ˈselɪbreɪt/",
+       "meaning": "ăn mừng, đón (lễ)",
+       "example": "We *celebrate* Tet in January or February.",
+       "exampleVi": "Chúng tớ đón Tết vào tháng Một hoặc tháng Hai.",
+       "cefr": "A2",
+       "image": "party-popper",
+       "family": [
+        {
+         "word": "celebration",
+         "pos": "n",
+         "meaning": "lễ kỉ niệm"
+        }
+       ]
+      },
+      {
+       "word": "decorate",
+       "pos": "v",
+       "ipa": "/ˈdekəreɪt/",
+       "meaning": "trang trí",
+       "example": "We *decorate* our house with flowers.",
+       "exampleVi": "Nhà tớ trang trí nhà cửa bằng hoa.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "decoration",
+         "pos": "n",
+         "meaning": "sự trang trí, đồ trang trí"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "decorate sth with sth",
+         "vi": "trang trí cái gì bằng cái gì"
+        }
+       ]
+      },
+      {
+       "word": "family gathering",
+       "pos": "n",
+       "ipa": "/ˌfæməli ˈɡæðərɪŋ/",
+       "meaning": "buổi sum họp gia đình",
+       "example": "We have a big *family gathering* at Tet.",
+       "exampleVi": "Nhà tớ có buổi sum họp gia đình lớn vào dịp Tết.",
+       "family": [
+        {
+         "word": "gather",
+         "pos": "v",
+         "meaning": "tụ họp"
+        }
+       ]
+      },
+      {
+       "word": "relative",
+       "pos": "n",
+       "ipa": "/ˈrelətɪv/",
+       "meaning": "họ hàng",
+       "example": "My aunt is my favourite *relative*.",
+       "exampleVi": "Cô là người họ hàng tớ quý nhất.",
+       "cefr": "B1",
+       "image": "busts-in-silhouette",
+       "patterns": [
+        {
+         "en": "visit relatives",
+         "vi": "thăm họ hàng"
+        }
+       ]
+      },
+      {
+       "word": "firework",
+       "pos": "n",
+       "ipa": "/ˈfaɪəwɜːk/",
+       "meaning": "pháo hoa",
+       "example": "A big *firework* lit up the sky.",
+       "exampleVi": "Một quả pháo hoa lớn thắp sáng bầu trời.",
+       "cefr": "B2",
+       "image": "fireworks",
+       "patterns": [
+        {
+         "en": "watch the fireworks",
+         "vi": "xem pháo hoa"
+        }
+       ],
+       "hint": "fire (lửa) + work (tác phẩm)."
+      },
+      {
+       "word": "strike",
+       "pos": "v",
+       "ipa": "/straɪk/",
+       "meaning": "(đồng hồ) điểm",
+       "example": "The clocks *strike* twelve at midnight.",
+       "exampleVi": "Lúc nửa đêm đồng hồ điểm mười hai tiếng.",
+       "patterns": [
+        {
+         "en": "strike midnight",
+         "vi": "điểm nửa đêm"
+        }
+       ],
+       "hint": "Dạng quá khứ: struck."
+      },
+      {
+       "word": "calendar",
+       "pos": "n",
+       "ipa": "/ˈkælɪndə(r)/",
+       "meaning": "lịch",
+       "example": "Hang the new *calendar* on the wall.",
+       "exampleVi": "Treo cuốn lịch mới lên tường nhé.",
+       "image": "calendar"
+      },
+      {
+       "word": "peach blossom",
+       "pos": "n",
+       "ipa": "/ˈpiːtʃ blɒsəm/",
+       "meaning": "hoa đào",
+       "example": "We buy a branch of *peach blossom* before Tet.",
+       "exampleVi": "Nhà tớ mua một cành đào trước Tết.",
+       "image": "cherry-blossom",
+       "hint": "peach (quả đào) + blossom (hoa của cây ăn quả)."
+      }
+     ]
+    },
+    {
+     "title": "Phong tục và lời chúc",
+     "words": [
+      {
+       "word": "lucky money",
+       "pos": "n",
+       "ipa": "/ˌlʌki ˈmʌni/",
+       "meaning": "tiền lì xì",
+       "example": "Children get *lucky money* at Tet.",
+       "exampleVi": "Trẻ con được nhận tiền lì xì vào dịp Tết.",
+       "image": "red-envelope",
+       "family": [
+        {
+         "word": "luck",
+         "pos": "n",
+         "meaning": "sự may mắn"
+        },
+        {
+         "word": "unlucky",
+         "pos": "adj",
+         "meaning": "không may"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "give sb lucky money",
+         "vi": "lì xì cho ai"
+        }
+       ]
+      },
+      {
+       "word": "wish",
+       "pos": "v",
+       "ipa": "/wɪʃ/",
+       "meaning": "chúc",
+       "example": "I *wish* you a happy new year.",
+       "exampleVi": "Tớ chúc bạn năm mới vui vẻ.",
+       "family": [
+        {
+         "word": "wish",
+         "pos": "n",
+         "meaning": "lời chúc, điều ước"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "wish sb sth",
+         "vi": "chúc ai điều gì"
+        },
+        {
+         "en": "make a wish",
+         "vi": "ước một điều"
+        }
+       ]
+      },
+      {
+       "word": "behave",
+       "pos": "v",
+       "ipa": "/bɪˈheɪv/",
+       "meaning": "cư xử",
+       "example": "Children should *behave* well at Tet.",
+       "exampleVi": "Trẻ con nên cư xử ngoan vào dịp Tết.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "behaviour",
+         "pos": "n",
+         "meaning": "cách cư xử"
+        }
+       ]
+      },
+      {
+       "word": "welcome",
+       "pos": "v",
+       "ipa": "/ˈwelkəm/",
+       "meaning": "chào đón",
+       "example": "We *welcome* the new year with fireworks.",
+       "exampleVi": "Chúng tớ chào đón năm mới bằng pháo hoa.",
+       "cefr": "A1"
+      },
+      {
+       "word": "cheer",
+       "pos": "v",
+       "ipa": "/tʃɪə(r)/",
+       "meaning": "reo hò, cổ vũ",
+       "example": "People *cheer* when the fireworks begin.",
+       "exampleVi": "Mọi người reo hò khi pháo hoa bắt đầu.",
+       "cefr": "B2",
+       "family": [
+        {
+         "word": "cheerful",
+         "pos": "adj",
+         "meaning": "vui vẻ"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "cheer sb up",
+         "vi": "làm ai vui lên"
+        }
+       ]
+      },
+      {
+       "word": "first-footer",
+       "pos": "n",
+       "ipa": "/ˌfɜːst ˈfʊtə(r)/",
+       "meaning": "người xông đất",
+       "example": "My uncle is our *first-footer* this year.",
+       "exampleVi": "Năm nay chú tớ là người xông đất nhà tớ.",
+       "image": "footprints",
+       "hint": "first (đầu tiên) + foot (bàn chân): người đầu tiên đặt chân vào nhà."
+      },
+      {
+       "word": "pagoda",
+       "pos": "n",
+       "ipa": "/pəˈɡəʊdə/",
+       "meaning": "chùa",
+       "example": "We go to the *pagoda* on the first day of Tet.",
+       "exampleVi": "Nhà tớ đi chùa vào mùng Một Tết.",
+       "patterns": [
+        {
+         "en": "go to a pagoda",
+         "vi": "đi chùa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Việc nên và không nên làm",
+     "words": [
+      {
+       "word": "rubbish",
+       "pos": "n",
+       "ipa": "/ˈrʌbɪʃ/",
+       "meaning": "rác",
+       "example": "Don't sweep the *rubbish* on the first day of Tet.",
+       "exampleVi": "Đừng quét rác vào mùng Một Tết.",
+       "cefr": "A2",
+       "image": "wastebasket",
+       "accept": [
+        "garbage",
+        "trash"
+       ],
+       "patterns": [
+        {
+         "en": "take out the rubbish",
+         "vi": "đi đổ rác"
+        }
+       ]
+      },
+      {
+       "word": "throw",
+       "pos": "v",
+       "ipa": "/θrəʊ/",
+       "meaning": "ném, vứt",
+       "example": "Don't *throw* things out of the window.",
+       "exampleVi": "Đừng ném đồ ra ngoài cửa sổ.",
+       "cefr": "A2",
+       "patterns": [
+        {
+         "en": "throw sth away",
+         "vi": "vứt cái gì đi"
+        }
+       ]
+      },
+      {
+       "word": "remove",
+       "pos": "v",
+       "ipa": "/rɪˈmuːv/",
+       "meaning": "bỏ đi, dọn đi",
+       "example": "Please *remove* the old pictures from the wall.",
+       "exampleVi": "Bạn gỡ mấy bức tranh cũ trên tường đi nhé.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "removal",
+         "pos": "n",
+         "meaning": "việc bỏ đi"
+        }
+       ]
+      },
+      {
+       "word": "break",
+       "pos": "v",
+       "ipa": "/breɪk/",
+       "meaning": "làm vỡ",
+       "example": "Be careful and don't *break* any glasses.",
+       "exampleVi": "Cẩn thận, đừng làm vỡ cái cốc nào.",
+       "cefr": "A1",
+       "image": "broken-heart",
+       "family": [
+        {
+         "word": "broken",
+         "pos": "adj",
+         "meaning": "bị vỡ, bị hỏng"
+        }
+       ],
+       "hint": "Dạng quá khứ: broke, broken."
+      },
+      {
+       "word": "rooster",
+       "pos": "n",
+       "ipa": "/ˈruːstə(r)/",
+       "meaning": "gà trống",
+       "example": "A *rooster* wakes us up every morning.",
+       "exampleVi": "Sáng nào gà trống cũng gọi nhà tớ dậy.",
+       "image": "rooster"
+      },
+      {
+       "word": "feather",
+       "pos": "n",
+       "ipa": "/ˈfeðə(r)/",
+       "meaning": "lông vũ",
+       "example": "The bird lost a white *feather*.",
+       "exampleVi": "Con chim rụng một chiếc lông trắng.",
+       "cefr": "B2",
+       "image": "feather"
+      },
+      {
+       "word": "fun",
+       "pos": "n",
+       "ipa": "/fʌn/",
+       "meaning": "niềm vui",
+       "example": "We have a lot of *fun* at Tet.",
+       "exampleVi": "Chúng tớ rất vui vào dịp Tết.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "funny",
+         "pos": "adj",
+         "meaning": "buồn cười"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "have fun",
+         "vi": "vui chơi, vui vẻ"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "television",
+   "unit": 7,
+   "titleEn": "Television",
+   "titleVi": "Truyền hình",
+   "groups": [
+    {
+     "title": "Các chương trình truyền hình",
+     "words": [
+      {
+       "word": "programme",
+       "pos": "n",
+       "ipa": "/ˈprəʊɡræm/",
+       "meaning": "chương trình",
+       "example": "My favourite *programme* starts at eight.",
+       "exampleVi": "Chương trình tớ thích bắt đầu lúc tám giờ.",
+       "cefr": "A1",
+       "image": "television",
+       "accept": [
+        "program",
+        "show"
+       ]
+      },
+      {
+       "word": "channel",
+       "pos": "n",
+       "ipa": "/ˈtʃænl/",
+       "meaning": "kênh truyền hình",
+       "example": "This *channel* shows cartoons all day.",
+       "exampleVi": "Kênh này chiếu hoạt hình cả ngày.",
+       "cefr": "B1",
+       "patterns": [
+        {
+         "en": "on this channel",
+         "vi": "trên kênh này"
+        }
+       ]
+      },
+      {
+       "word": "cartoon",
+       "pos": "n",
+       "ipa": "/kɑːˈtuːn/",
+       "meaning": "phim hoạt hình",
+       "example": "My little brother loves this *cartoon*.",
+       "exampleVi": "Em trai tớ rất thích bộ phim hoạt hình này.",
+       "cefr": "A2"
+      },
+      {
+       "word": "comedy",
+       "pos": "n",
+       "ipa": "/ˈkɒmədi/",
+       "meaning": "phim hài",
+       "example": "We laughed a lot at the *comedy*.",
+       "exampleVi": "Chúng tớ cười rất nhiều khi xem phim hài đó.",
+       "cefr": "A2",
+       "image": "performing-arts",
+       "family": [
+        {
+         "word": "comedian",
+         "pos": "n",
+         "meaning": "diễn viên hài"
+        }
+       ]
+      },
+      {
+       "word": "talent show",
+       "pos": "n",
+       "ipa": "/ˈtælənt ʃəʊ/",
+       "meaning": "cuộc thi tài năng",
+       "example": "She sang in a *talent show* last week.",
+       "exampleVi": "Tuần trước bạn ấy hát ở một cuộc thi tài năng.",
+       "family": [
+        {
+         "word": "talented",
+         "pos": "adj",
+         "meaning": "có tài"
+        }
+       ]
+      },
+      {
+       "word": "game show",
+       "pos": "n",
+       "ipa": "/ˈɡeɪm ʃəʊ/",
+       "meaning": "trò chơi truyền hình",
+       "example": "He won a prize on a *game show*.",
+       "exampleVi": "Anh ấy giành giải trong một trò chơi truyền hình."
+      },
+      {
+       "word": "clip",
+       "pos": "n",
+       "ipa": "/klɪp/",
+       "meaning": "đoạn phim ngắn",
+       "example": "I watched a short *clip* about tigers.",
+       "exampleVi": "Tớ xem một đoạn phim ngắn về loài hổ.",
+       "cefr": "B2",
+       "image": "film-frames"
+      },
+      {
+       "word": "TV guide",
+       "pos": "n",
+       "ipa": "/ˌtiː ˈviː ɡaɪd/",
+       "meaning": "lịch chiếu truyền hình",
+       "example": "Look at the *TV guide* to see what's on tonight.",
+       "exampleVi": "Xem lịch chiếu để biết tối nay có gì nhé.",
+       "hint": "guide là bản hướng dẫn: hướng dẫn giờ chiếu trên ti vi."
+      }
+     ]
+    },
+    {
+     "title": "Người và nhân vật",
+     "words": [
+      {
+       "word": "character",
+       "pos": "n",
+       "ipa": "/ˈkærəktə(r)/",
+       "meaning": "nhân vật",
+       "example": "Jerry is a famous cartoon *character*.",
+       "exampleVi": "Jerry là một nhân vật hoạt hình nổi tiếng.",
+       "cefr": "A2",
+       "hint": "ch ở đây đọc là /k/."
+      },
+      {
+       "word": "viewer",
+       "pos": "n",
+       "ipa": "/ˈvjuːə(r)/",
+       "meaning": "người xem truyền hình",
+       "example": "Every *viewer* can vote for the best singer.",
+       "exampleVi": "Mỗi người xem đều có thể bình chọn ca sĩ hay nhất.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "view",
+         "pos": "v",
+         "meaning": "xem"
+        }
+       ],
+       "hint": "view (xem) + -er (người)."
+      },
+      {
+       "word": "MC",
+       "pos": "n",
+       "ipa": "/ˌem ˈsiː/",
+       "meaning": "người dẫn chương trình",
+       "example": "The *MC* told many funny jokes.",
+       "exampleVi": "Người dẫn chương trình kể nhiều chuyện cười.",
+       "image": "microphone",
+       "accept": [
+        "host",
+        "presenter"
+       ]
+      },
+      {
+       "word": "dolphin",
+       "pos": "n",
+       "ipa": "/ˈdɒlfɪn/",
+       "meaning": "cá heo",
+       "example": "A *dolphin* is a very clever animal.",
+       "exampleVi": "Cá heo là loài vật rất thông minh.",
+       "image": "dolphin"
+      },
+      {
+       "word": "compete",
+       "pos": "v",
+       "ipa": "/kəmˈpiːt/",
+       "meaning": "thi đấu, tranh tài",
+       "example": "Ten children *compete* in the show.",
+       "exampleVi": "Mười bạn nhỏ tranh tài trong chương trình.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "competition",
+         "pos": "n",
+         "meaning": "cuộc thi"
+        },
+        {
+         "word": "competitor",
+         "pos": "n",
+         "meaning": "người dự thi"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "compete with sb",
+         "vi": "tranh tài với ai"
+        }
+       ]
+      },
+      {
+       "word": "educate",
+       "pos": "v",
+       "ipa": "/ˈedʒukeɪt/",
+       "meaning": "giáo dục",
+       "example": "Good programmes can *educate* children.",
+       "exampleVi": "Chương trình hay có thể giáo dục trẻ em.",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "education",
+         "pos": "n",
+         "meaning": "nền giáo dục"
+        },
+        {
+         "word": "educational",
+         "pos": "adj",
+         "meaning": "mang tính giáo dục"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Nhận xét chương trình",
+     "words": [
+      {
+       "word": "animated",
+       "pos": "adj",
+       "ipa": "/ˈænɪmeɪtɪd/",
+       "meaning": "(phim) hoạt hình",
+       "example": "*Animated* films are popular with children.",
+       "exampleVi": "Phim hoạt hình được trẻ em ưa thích.",
+       "family": [
+        {
+         "word": "animation",
+         "pos": "n",
+         "meaning": "phim hoạt hình, kĩ thuật làm hoạt hình"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "an animated film",
+         "vi": "một bộ phim hoạt hình"
+        }
+       ]
+      },
+      {
+       "word": "educational",
+       "pos": "adj",
+       "ipa": "/ˌedʒuˈkeɪʃənl/",
+       "meaning": "mang tính giáo dục",
+       "example": "This programme is *educational* and fun.",
+       "exampleVi": "Chương trình này vừa mang tính giáo dục vừa vui.",
+       "cefr": "B1",
+       "image": "graduation-cap",
+       "family": [
+        {
+         "word": "educate",
+         "pos": "v",
+         "meaning": "giáo dục"
+        }
+       ]
+      },
+      {
+       "word": "live",
+       "pos": "adj",
+       "ipa": "/laɪv/",
+       "meaning": "(phát) trực tiếp",
+       "example": "We are watching a *live* football match.",
+       "exampleVi": "Chúng tớ đang xem một trận bóng đá trực tiếp.",
+       "hint": "Tính từ live đọc /laɪv/, động từ live (sống) đọc /lɪv/."
+      },
+      {
+       "word": "cute",
+       "pos": "adj",
+       "ipa": "/kjuːt/",
+       "meaning": "dễ thương",
+       "example": "The baby panda is so *cute*.",
+       "exampleVi": "Chú gấu trúc con dễ thương quá.",
+       "cefr": "B2",
+       "image": "panda"
+      },
+      {
+       "word": "popular",
+       "pos": "adj",
+       "ipa": "/ˈpɒpjələ(r)/",
+       "meaning": "được nhiều người ưa thích",
+       "example": "Football is a *popular* sport in Viet Nam.",
+       "exampleVi": "Bóng đá là môn thể thao được ưa thích ở Việt Nam.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "popularity",
+         "pos": "n",
+         "meaning": "sự phổ biến"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be popular with sb",
+         "vi": "được ai ưa thích"
+        }
+       ]
+      },
+      {
+       "word": "boring",
+       "pos": "adj",
+       "ipa": "/ˈbɔːrɪŋ/",
+       "meaning": "nhàm chán",
+       "example": "The film was so *boring* that I fell asleep.",
+       "exampleVi": "Phim chán đến nỗi tớ ngủ quên.",
+       "cefr": "A1",
+       "image": "unamused-face",
+       "family": [
+        {
+         "word": "bored",
+         "pos": "adj",
+         "meaning": "cảm thấy chán"
+        },
+        {
+         "word": "bore",
+         "pos": "v",
+         "meaning": "làm cho chán"
+        }
+       ],
+       "hint": "Phim thì boring, người xem thì bored."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "sports-and-games",
+   "unit": 8,
+   "titleEn": "Sports and Games",
+   "titleVi": "Thể thao và trò chơi",
+   "groups": [
+    {
+     "title": "Môn thể thao và dụng cụ",
+     "words": [
+      {
+       "word": "aerobics",
+       "pos": "n",
+       "ipa": "/eəˈrəʊbɪks/",
+       "meaning": "thể dục nhịp điệu",
+       "example": "My mother does *aerobics* every morning.",
+       "exampleVi": "Sáng nào mẹ tớ cũng tập thể dục nhịp điệu.",
+       "patterns": [
+        {
+         "en": "do aerobics",
+         "vi": "tập thể dục nhịp điệu"
+        }
+       ]
+      },
+      {
+       "word": "karate",
+       "pos": "n",
+       "ipa": "/kəˈrɑːti/",
+       "meaning": "võ ka-ra-te",
+       "example": "My brother does *karate* twice a week.",
+       "exampleVi": "Anh tớ tập ka-ra-te mỗi tuần hai buổi.",
+       "image": "martial-arts-uniform",
+       "patterns": [
+        {
+         "en": "do karate",
+         "vi": "tập ka-ra-te"
+        }
+       ]
+      },
+      {
+       "word": "marathon",
+       "pos": "n",
+       "ipa": "/ˈmærəθən/",
+       "meaning": "cuộc chạy ma-ra-tông",
+       "example": "She finished the *marathon* in four hours.",
+       "exampleVi": "Cô ấy hoàn thành cuộc chạy ma-ra-tông trong bốn giờ.",
+       "cefr": "B2",
+       "patterns": [
+        {
+         "en": "run a marathon",
+         "vi": "chạy ma-ra-tông"
+        }
+       ]
+      },
+      {
+       "word": "racket",
+       "pos": "n",
+       "ipa": "/ˈrækɪt/",
+       "meaning": "cây vợt",
+       "example": "I need a new badminton *racket*.",
+       "exampleVi": "Tớ cần một cây vợt cầu lông mới."
+      },
+      {
+       "word": "goggles",
+       "pos": "n",
+       "ipa": "/ˈɡɒɡlz/",
+       "meaning": "kính bơi, kính bảo hộ",
+       "example": "Wear your *goggles* when you swim.",
+       "exampleVi": "Đeo kính bơi khi bơi nhé.",
+       "image": "goggles",
+       "patterns": [
+        {
+         "en": "a pair of goggles",
+         "vi": "một chiếc kính bơi"
+        }
+       ],
+       "hint": "Luôn ở dạng số nhiều như glasses."
+      },
+      {
+       "word": "equipment",
+       "pos": "n",
+       "ipa": "/ɪˈkwɪpmənt/",
+       "meaning": "thiết bị, dụng cụ",
+       "example": "The gym has a lot of modern *equipment*.",
+       "exampleVi": "Phòng tập có nhiều dụng cụ hiện đại.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "equip",
+         "pos": "v",
+         "meaning": "trang bị"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "sports equipment",
+         "vi": "dụng cụ thể thao"
+        }
+       ],
+       "hint": "Không đếm được, không thêm -s."
+      },
+      {
+       "word": "gym",
+       "pos": "n",
+       "ipa": "/dʒɪm/",
+       "meaning": "phòng tập thể dục",
+       "example": "They go to the *gym* after school.",
+       "exampleVi": "Tan học họ đi tới phòng tập thể dục.",
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "go to the gym",
+         "vi": "đến phòng tập"
+        }
+       ]
+      },
+      {
+       "word": "boat race",
+       "pos": "n",
+       "ipa": "/ˈbəʊt reɪs/",
+       "meaning": "cuộc đua thuyền",
+       "example": "We watched a *boat race* on the river.",
+       "exampleVi": "Chúng tớ xem một cuộc đua thuyền trên sông.",
+       "image": "person-rowing-boat",
+       "hint": "boat (thuyền) + race (cuộc đua)."
+      }
+     ]
+    },
+    {
+     "title": "Thi đấu",
+     "words": [
+      {
+       "word": "competition",
+       "pos": "n",
+       "ipa": "/ˌkɒmpəˈtɪʃn/",
+       "meaning": "cuộc thi",
+       "example": "Our team won the swimming *competition*.",
+       "exampleVi": "Đội tớ thắng cuộc thi bơi.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "compete",
+         "pos": "v",
+         "meaning": "tranh tài"
+        },
+        {
+         "word": "competitive",
+         "pos": "adj",
+         "meaning": "có tính cạnh tranh"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "take part in a competition",
+         "vi": "tham gia một cuộc thi"
+        }
+       ]
+      },
+      {
+       "word": "tournament",
+       "pos": "n",
+       "ipa": "/ˈtʊənəmənt/",
+       "meaning": "giải đấu",
+       "example": "Eight teams play in the *tournament*.",
+       "exampleVi": "Tám đội thi đấu trong giải.",
+       "cefr": "B2",
+       "image": "trophy"
+      },
+      {
+       "word": "score",
+       "pos": "v",
+       "ipa": "/skɔː(r)/",
+       "meaning": "ghi bàn, ghi điểm",
+       "example": "He can *score* from far away.",
+       "exampleVi": "Anh ấy có thể ghi bàn từ xa.",
+       "cefr": "A2",
+       "image": "goal-net",
+       "family": [
+        {
+         "word": "score",
+         "pos": "n",
+         "meaning": "tỉ số, điểm số"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "score a goal",
+         "vi": "ghi một bàn thắng"
+        }
+       ]
+      },
+      {
+       "word": "shoot",
+       "pos": "v",
+       "ipa": "/ʃuːt/",
+       "meaning": "sút (bóng)",
+       "example": "*Shoot* the ball into the goal!",
+       "exampleVi": "Sút bóng vào khung thành đi!",
+       "family": [
+        {
+         "word": "shot",
+         "pos": "n",
+         "meaning": "cú sút"
+        }
+       ],
+       "hint": "Dạng quá khứ: shot."
+      },
+      {
+       "word": "last",
+       "pos": "v",
+       "ipa": "/lɑːst/",
+       "meaning": "kéo dài",
+       "example": "Football matches *last* ninety minutes.",
+       "exampleVi": "Các trận bóng đá kéo dài chín mươi phút.",
+       "cefr": "A2",
+       "patterns": [
+        {
+         "en": "last for two hours",
+         "vi": "kéo dài hai tiếng"
+        }
+       ]
+      },
+      {
+       "word": "take place",
+       "pos": "phr",
+       "ipa": "/ˌteɪk ˈpleɪs/",
+       "meaning": "diễn ra",
+       "example": "The match will *take place* on Sunday.",
+       "exampleVi": "Trận đấu sẽ diễn ra vào Chủ nhật.",
+       "hint": "Đồng nghĩa với happen, dùng cho việc có kế hoạch."
+      },
+      {
+       "word": "winner",
+       "pos": "n",
+       "ipa": "/ˈwɪnə(r)/",
+       "meaning": "người thắng cuộc",
+       "example": "The *winner* got a gold medal.",
+       "exampleVi": "Người thắng cuộc nhận huy chương vàng.",
+       "cefr": "A2",
+       "image": "1st-place-medal",
+       "family": [
+        {
+         "word": "win",
+         "pos": "v",
+         "meaning": "thắng"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Con người và thể thao",
+     "words": [
+      {
+       "word": "fit",
+       "pos": "adj",
+       "ipa": "/fɪt/",
+       "meaning": "khỏe khoắn, cân đối",
+       "example": "I go jogging every day to keep *fit*.",
+       "exampleVi": "Tớ chạy bộ hằng ngày để giữ dáng khỏe.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "fitness",
+         "pos": "n",
+         "meaning": "sự khỏe khoắn"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "keep fit",
+         "vi": "giữ cơ thể khỏe mạnh"
+        }
+       ]
+      },
+      {
+       "word": "sporty",
+       "pos": "adj",
+       "ipa": "/ˈspɔːti/",
+       "meaning": "ham thể thao, giỏi thể thao",
+       "example": "My sister is very *sporty*.",
+       "exampleVi": "Chị tớ rất ham thể thao.",
+       "image": "person-bouncing-ball",
+       "family": [
+        {
+         "word": "sport",
+         "pos": "n",
+         "meaning": "thể thao"
+        }
+       ]
+      },
+      {
+       "word": "fantastic",
+       "pos": "adj",
+       "ipa": "/fænˈtæstɪk/",
+       "meaning": "tuyệt vời",
+       "example": "They played a *fantastic* match.",
+       "exampleVi": "Họ đã chơi một trận tuyệt vời.",
+       "cefr": "A1",
+       "image": "star-struck"
+      },
+      {
+       "word": "career",
+       "pos": "n",
+       "ipa": "/kəˈrɪə(r)/",
+       "meaning": "sự nghiệp",
+       "example": "Pelé began his football *career* at fifteen.",
+       "exampleVi": "Pelé bắt đầu sự nghiệp bóng đá năm mười lăm tuổi.",
+       "cefr": "A1"
+      },
+      {
+       "word": "congratulations",
+       "pos": "n",
+       "ipa": "/kənˌɡrætʃuˈleɪʃnz/",
+       "meaning": "xin chúc mừng",
+       "example": "*Congratulations*! You won the first prize.",
+       "exampleVi": "Xin chúc mừng! Bạn đã giành giải nhất.",
+       "image": "bouquet",
+       "family": [
+        {
+         "word": "congratulate",
+         "pos": "v",
+         "meaning": "chúc mừng"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "congratulations on sth",
+         "vi": "chúc mừng về việc gì"
+        }
+       ],
+       "hint": "Khi chúc mừng luôn thêm -s."
+      },
+      {
+       "word": "champion",
+       "pos": "n",
+       "ipa": "/ˈtʃæmpiən/",
+       "meaning": "nhà vô địch",
+       "example": "She is the world *champion* in karate.",
+       "exampleVi": "Cô ấy là nhà vô địch ka-ra-te thế giới.",
+       "cefr": "B1",
+       "image": "sports-medal",
+       "family": [
+        {
+         "word": "championship",
+         "pos": "n",
+         "meaning": "giải vô địch"
+        }
+       ]
+      },
+      {
+       "word": "fan",
+       "pos": "n",
+       "ipa": "/fæn/",
+       "meaning": "người hâm mộ",
+       "example": "I am a big *fan* of this team.",
+       "exampleVi": "Tớ là người hâm mộ cuồng nhiệt của đội này.",
+       "cefr": "A2",
+       "patterns": [
+        {
+         "en": "be a fan of sth",
+         "vi": "là người hâm mộ của gì"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cities-of-the-world",
+   "unit": 9,
+   "titleEn": "Cities of the World",
+   "titleVi": "Các thành phố trên thế giới",
+   "groups": [
+    {
+     "title": "Cảnh vật thành phố",
+     "words": [
+      {
+       "word": "landmark",
+       "pos": "n",
+       "ipa": "/ˈlændmɑːk/",
+       "meaning": "địa danh nổi bật",
+       "example": "Big Ben is a famous *landmark* in London.",
+       "exampleVi": "Big Ben là một địa danh nổi tiếng ở London.",
+       "image": "statue-of-liberty",
+       "hint": "land (đất) + mark (dấu): dấu để nhận ra một vùng đất."
+      },
+      {
+       "word": "palace",
+       "pos": "n",
+       "ipa": "/ˈpæləs/",
+       "meaning": "cung điện",
+       "example": "The queen lived in a beautiful *palace*.",
+       "exampleVi": "Nữ hoàng sống trong một cung điện đẹp.",
+       "cefr": "A2"
+      },
+      {
+       "word": "tower",
+       "pos": "n",
+       "ipa": "/ˈtaʊə(r)/",
+       "meaning": "tòa tháp",
+       "example": "You can see the whole city from the *tower*.",
+       "exampleVi": "Từ tòa tháp bạn có thể nhìn thấy cả thành phố.",
+       "cefr": "A2",
+       "image": "tokyo-tower"
+      },
+      {
+       "word": "river bank",
+       "pos": "n",
+       "ipa": "/ˈrɪvə bæŋk/",
+       "meaning": "bờ sông",
+       "example": "We had a picnic on the *river bank*.",
+       "exampleVi": "Chúng tớ đi dã ngoại trên bờ sông.",
+       "accept": [
+        "riverbank"
+       ],
+       "hint": "bank vừa là ngân hàng, vừa là bờ sông."
+      },
+      {
+       "word": "floating market",
+       "pos": "n",
+       "ipa": "/ˌfləʊtɪŋ ˈmɑːkɪt/",
+       "meaning": "chợ nổi",
+       "example": "They sell fruit at the *floating market*.",
+       "exampleVi": "Họ bán hoa quả ở chợ nổi.",
+       "family": [
+        {
+         "word": "float",
+         "pos": "v",
+         "meaning": "nổi"
+        }
+       ]
+      },
+      {
+       "word": "street food",
+       "pos": "n",
+       "ipa": "/ˈstriːt fuːd/",
+       "meaning": "món ăn đường phố",
+       "example": "Bangkok is famous for its *street food*.",
+       "exampleVi": "Bangkok nổi tiếng với món ăn đường phố."
+      },
+      {
+       "word": "stall",
+       "pos": "n",
+       "ipa": "/stɔːl/",
+       "meaning": "quầy hàng, sạp hàng",
+       "example": "She sells drinks at a small *stall*.",
+       "exampleVi": "Cô ấy bán nước ở một quầy hàng nhỏ.",
+       "cefr": "B2"
+      },
+      {
+       "word": "helmet",
+       "pos": "n",
+       "ipa": "/ˈhelmɪt/",
+       "meaning": "mũ bảo hiểm",
+       "example": "Wear a *helmet* when you ride a motorbike.",
+       "exampleVi": "Đội mũ bảo hiểm khi đi xe máy.",
+       "cefr": "B2",
+       "image": "rescue-workers-helmet",
+       "patterns": [
+        {
+         "en": "wear a helmet",
+         "vi": "đội mũ bảo hiểm"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Đi du lịch",
+     "words": [
+      {
+       "word": "city map",
+       "pos": "n",
+       "ipa": "/ˈsɪti mæp/",
+       "meaning": "bản đồ thành phố",
+       "example": "We bought a *city map* at the airport.",
+       "exampleVi": "Chúng tớ mua bản đồ thành phố ở sân bay."
+      },
+      {
+       "word": "postcard",
+       "pos": "n",
+       "ipa": "/ˈpəʊstkɑːd/",
+       "meaning": "bưu thiếp",
+       "example": "I sent my grandma a *postcard* from Paris.",
+       "exampleVi": "Tớ gửi bà một tấm bưu thiếp từ Paris.",
+       "hint": "post (bưu điện) + card (thẻ)."
+      },
+      {
+       "word": "rent",
+       "pos": "v",
+       "ipa": "/rent/",
+       "meaning": "thuê",
+       "example": "You can *rent* a bike and ride around the city.",
+       "exampleVi": "Bạn có thể thuê xe đạp đi quanh thành phố.",
+       "cefr": "B1",
+       "accept": [
+        "hire"
+       ],
+       "family": [
+        {
+         "word": "rent",
+         "pos": "n",
+         "meaning": "tiền thuê"
+        }
+       ]
+      },
+      {
+       "word": "vacation",
+       "pos": "n",
+       "ipa": "/veɪˈkeɪʃn/",
+       "meaning": "kì nghỉ",
+       "example": "They are on *vacation* in Sydney.",
+       "exampleVi": "Họ đang đi nghỉ ở Sydney.",
+       "cefr": "A1",
+       "accept": [
+        "holiday"
+       ],
+       "patterns": [
+        {
+         "en": "be on vacation",
+         "vi": "đang đi nghỉ"
+        }
+       ],
+       "hint": "Từ của người Mỹ; người Anh nói holiday."
+      },
+      {
+       "word": "shell",
+       "pos": "n",
+       "ipa": "/ʃel/",
+       "meaning": "vỏ sò, vỏ ốc",
+       "example": "She found a pretty *shell* on the beach.",
+       "exampleVi": "Bạn ấy nhặt được một vỏ sò đẹp trên bãi biển.",
+       "cefr": "B1",
+       "image": "spiral-shell",
+       "accept": [
+        "seashell"
+       ]
+      },
+      {
+       "word": "visit",
+       "pos": "v",
+       "ipa": "/ˈvɪzɪt/",
+       "meaning": "tham quan, ghé thăm",
+       "example": "We are going to *visit* the Royal Palace.",
+       "exampleVi": "Chúng tớ sắp đi tham quan Cung điện Hoàng gia.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "visitor",
+         "pos": "n",
+         "meaning": "khách tham quan"
+        }
+       ]
+      },
+      {
+       "word": "souvenir",
+       "pos": "n",
+       "ipa": "/ˌsuːvəˈnɪə(r)/",
+       "meaning": "quà lưu niệm",
+       "example": "This key ring is a *souvenir* from Singapore.",
+       "exampleVi": "Móc khóa này là quà lưu niệm từ Singapore."
+      }
+     ]
+    },
+    {
+     "title": "Miêu tả thành phố",
+     "words": [
+      {
+       "word": "crowded",
+       "pos": "adj",
+       "ipa": "/ˈkraʊdɪd/",
+       "meaning": "đông người, chật chội",
+       "example": "The bus is *crowded* in the morning.",
+       "exampleVi": "Buổi sáng xe buýt rất đông.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "crowd",
+         "pos": "n",
+         "meaning": "đám đông"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be crowded with people",
+         "vi": "chật kín người"
+        }
+       ]
+      },
+      {
+       "word": "helpful",
+       "pos": "adj",
+       "ipa": "/ˈhelpfl/",
+       "meaning": "hay giúp đỡ, có ích",
+       "example": "The people in this city are *helpful*.",
+       "exampleVi": "Người dân thành phố này rất hay giúp đỡ.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "help",
+         "pos": "v",
+         "meaning": "giúp đỡ"
+        },
+        {
+         "word": "helpless",
+         "pos": "adj",
+         "meaning": "bất lực"
+        }
+       ]
+      },
+      {
+       "word": "exciting",
+       "pos": "adj",
+       "ipa": "/ɪkˈsaɪtɪŋ/",
+       "meaning": "thú vị, sôi động",
+       "example": "New York is an *exciting* city.",
+       "exampleVi": "New York là một thành phố sôi động.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "excited",
+         "pos": "adj",
+         "meaning": "hào hứng"
+        },
+        {
+         "word": "excitement",
+         "pos": "n",
+         "meaning": "sự hào hứng"
+        }
+       ]
+      },
+      {
+       "word": "delicious",
+       "pos": "adj",
+       "ipa": "/dɪˈlɪʃəs/",
+       "meaning": "ngon",
+       "example": "The noodles here are cheap and *delicious*.",
+       "exampleVi": "Mì ở đây rẻ và ngon.",
+       "cefr": "A1",
+       "image": "face-savoring-food",
+       "hint": "Đã có nghĩa \"rất ngon\" nên thường không dùng với very."
+      },
+      {
+       "word": "ancient",
+       "pos": "adj",
+       "ipa": "/ˈeɪnʃənt/",
+       "meaning": "cổ, cổ xưa",
+       "example": "Rome is an *ancient* city.",
+       "exampleVi": "Rome là một thành phố cổ.",
+       "cefr": "A2",
+       "image": "classical-building"
+      },
+      {
+       "word": "friendliness",
+       "pos": "n",
+       "ipa": "/ˈfrendlinəs/",
+       "meaning": "sự thân thiện",
+       "example": "I love the *friendliness* of the local people.",
+       "exampleVi": "Tớ rất thích sự thân thiện của người dân địa phương.",
+       "family": [
+        {
+         "word": "friendly",
+         "pos": "adj",
+         "meaning": "thân thiện"
+        }
+       ],
+       "hint": "friendly đổi y thành i rồi thêm -ness thành danh từ."
+      },
+      {
+       "word": "rainy",
+       "pos": "adj",
+       "ipa": "/ˈreɪni/",
+       "meaning": "có mưa, hay mưa",
+       "example": "It was a *rainy* day in London.",
+       "exampleVi": "Đó là một ngày mưa ở London.",
+       "image": "cloud-with-rain",
+       "family": [
+        {
+         "word": "rain",
+         "pos": "n",
+         "meaning": "mưa"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "houses-in-the-future",
+   "unit": 10,
+   "titleEn": "Our Houses in the Future",
+   "titleVi": "Ngôi nhà tương lai",
+   "groups": [
+    {
+     "title": "Thiết bị trong nhà",
+     "words": [
+      {
+       "word": "appliance",
+       "pos": "n",
+       "ipa": "/əˈplaɪəns/",
+       "meaning": "thiết bị gia dụng",
+       "example": "The cooker is a useful *appliance*.",
+       "exampleVi": "Bếp nấu là một thiết bị gia dụng hữu ích.",
+       "patterns": [
+        {
+         "en": "electric appliances",
+         "vi": "đồ điện gia dụng"
+        }
+       ]
+      },
+      {
+       "word": "electric cooker",
+       "pos": "n",
+       "ipa": "/ɪˌlektrɪk ˈkʊkə(r)/",
+       "meaning": "bếp điện",
+       "example": "My grandma doesn't use an *electric cooker*.",
+       "exampleVi": "Bà tớ không dùng bếp điện.",
+       "family": [
+        {
+         "word": "electricity",
+         "pos": "n",
+         "meaning": "điện"
+        }
+       ]
+      },
+      {
+       "word": "washing machine",
+       "pos": "n",
+       "ipa": "/ˈwɒʃɪŋ məʃiːn/",
+       "meaning": "máy giặt",
+       "example": "Put your dirty clothes in the *washing machine*.",
+       "exampleVi": "Bỏ quần áo bẩn vào máy giặt nhé.",
+       "hint": "washing (việc giặt) + machine (máy)."
+      },
+      {
+       "word": "electric fan",
+       "pos": "n",
+       "ipa": "/ɪˌlektrɪk ˈfæn/",
+       "meaning": "quạt điện",
+       "example": "Turn on the *electric fan* because it's hot.",
+       "exampleVi": "Bật quạt điện lên vì trời nóng quá."
+      },
+      {
+       "word": "smart TV",
+       "pos": "n",
+       "ipa": "/ˌsmɑːt tiː ˈviː/",
+       "meaning": "ti vi thông minh",
+       "example": "We can surf the internet on our *smart TV*.",
+       "exampleVi": "Nhà tớ có thể lướt mạng trên ti vi thông minh.",
+       "accept": [
+        "smart television"
+       ]
+      },
+      {
+       "word": "computer",
+       "pos": "n",
+       "ipa": "/kəmˈpjuːtə(r)/",
+       "meaning": "máy tính",
+       "example": "A *computer* will help me do my homework.",
+       "exampleVi": "Máy tính sẽ giúp tớ làm bài tập về nhà.",
+       "cefr": "A1",
+       "image": "laptop"
+      },
+      {
+       "word": "solar energy",
+       "pos": "n",
+       "ipa": "/ˌsəʊlər ˈenədʒi/",
+       "meaning": "năng lượng mặt trời",
+       "example": "My future house will use *solar energy*.",
+       "exampleVi": "Ngôi nhà tương lai của tớ sẽ dùng năng lượng mặt trời.",
+       "image": "sun",
+       "hint": "solar là \"của mặt trời\": solar system là hệ mặt trời."
+      }
+     ]
+    },
+    {
+     "title": "Loại nhà và nơi ở",
+     "words": [
+      {
+       "word": "cottage",
+       "pos": "n",
+       "ipa": "/ˈkɒtɪdʒ/",
+       "meaning": "nhà nhỏ ở nông thôn",
+       "example": "They live in a *cottage* near the forest.",
+       "exampleVi": "Họ sống trong một ngôi nhà nhỏ gần rừng.",
+       "cefr": "B1",
+       "image": "hut"
+      },
+      {
+       "word": "location",
+       "pos": "n",
+       "ipa": "/ləʊˈkeɪʃn/",
+       "meaning": "vị trí, địa điểm",
+       "example": "The house is in a quiet *location*.",
+       "exampleVi": "Ngôi nhà ở một vị trí yên tĩnh.",
+       "cefr": "B1",
+       "image": "round-pushpin",
+       "family": [
+        {
+         "word": "locate",
+         "pos": "v",
+         "meaning": "xác định vị trí"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "be located in",
+         "vi": "nằm ở"
+        }
+       ]
+      },
+      {
+       "word": "ocean",
+       "pos": "n",
+       "ipa": "/ˈəʊʃn/",
+       "meaning": "đại dương",
+       "example": "My house will be under the *ocean*.",
+       "exampleVi": "Nhà tớ sẽ nằm dưới đại dương.",
+       "cefr": "A2",
+       "image": "water-wave"
+      },
+      {
+       "word": "space",
+       "pos": "n",
+       "ipa": "/speɪs/",
+       "meaning": "vũ trụ",
+       "example": "People may live in *space* one day.",
+       "exampleVi": "Một ngày nào đó con người có thể sống ngoài vũ trụ.",
+       "cefr": "A1",
+       "image": "milky-way",
+       "patterns": [
+        {
+         "en": "in space",
+         "vi": "trong vũ trụ"
+        }
+       ],
+       "hint": "space còn có nghĩa là khoảng trống."
+      },
+      {
+       "word": "outside",
+       "pos": "prep",
+       "ipa": "/ˌaʊtˈsaɪd/",
+       "meaning": "bên ngoài",
+       "example": "There is a swimming pool *outside* the house.",
+       "exampleVi": "Có một bể bơi bên ngoài ngôi nhà.",
+       "cefr": "A2",
+       "hint": "Trái nghĩa với inside."
+      },
+      {
+       "word": "helicopter",
+       "pos": "n",
+       "ipa": "/ˈhelɪkɒptə(r)/",
+       "meaning": "máy bay trực thăng",
+       "example": "He goes to work by *helicopter*.",
+       "exampleVi": "Chú ấy đi làm bằng máy bay trực thăng.",
+       "cefr": "B1",
+       "image": "helicopter"
+      },
+      {
+       "word": "UFO",
+       "pos": "n",
+       "ipa": "/ˌjuː ef ˈəʊ/",
+       "meaning": "vật thể bay không xác định",
+       "example": "My house will look like a *UFO*.",
+       "exampleVi": "Nhà tớ sẽ trông giống một vật thể bay không xác định.",
+       "image": "flying-saucer",
+       "hint": "Viết tắt của Unidentified Flying Object."
+      }
+     ]
+    },
+    {
+     "title": "Tính năng và việc nhà",
+     "words": [
+      {
+       "word": "type",
+       "pos": "n",
+       "ipa": "/taɪp/",
+       "meaning": "kiểu, loại",
+       "example": "What *type* of house do you like?",
+       "exampleVi": "Bạn thích kiểu nhà nào?",
+       "cefr": "A1",
+       "accept": [
+        "kind",
+        "sort"
+       ],
+       "patterns": [
+        {
+         "en": "a type of house",
+         "vi": "một kiểu nhà"
+        }
+       ]
+      },
+      {
+       "word": "housework",
+       "pos": "n",
+       "ipa": "/ˈhaʊswɜːk/",
+       "meaning": "việc nhà",
+       "example": "Robots will do the *housework* for us.",
+       "exampleVi": "Rô-bốt sẽ làm việc nhà cho chúng ta.",
+       "image": "broom",
+       "patterns": [
+        {
+         "en": "do the housework",
+         "vi": "làm việc nhà"
+        }
+       ],
+       "hint": "housework (việc nhà) khác homework (bài tập về nhà)."
+      },
+      {
+       "word": "look after",
+       "pos": "phr",
+       "ipa": "/ˌlʊk ˈɑːftə(r)/",
+       "meaning": "chăm sóc, trông nom",
+       "example": "My robot will *look after* my dog.",
+       "exampleVi": "Rô-bốt của tớ sẽ trông con chó.",
+       "accept": [
+        "take care of"
+       ],
+       "hint": "Đồng nghĩa với take care of."
+      },
+      {
+       "word": "dry",
+       "pos": "v",
+       "ipa": "/draɪ/",
+       "meaning": "làm khô, lau khô, sấy khô",
+       "example": "This machine can wash and *dry* clothes.",
+       "exampleVi": "Máy này có thể giặt và sấy khô quần áo.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "dry",
+         "pos": "adj",
+         "meaning": "khô"
+        }
+       ]
+      },
+      {
+       "word": "hi-tech",
+       "pos": "adj",
+       "ipa": "/ˌhaɪ ˈtek/",
+       "meaning": "công nghệ cao",
+       "example": "We will live in *hi-tech* houses.",
+       "exampleVi": "Chúng ta sẽ sống trong những ngôi nhà công nghệ cao.",
+       "accept": [
+        "high-tech"
+       ],
+       "hint": "hi = high (cao), tech = technology (công nghệ)."
+      },
+      {
+       "word": "wireless",
+       "pos": "adj",
+       "ipa": "/ˈwaɪələs/",
+       "meaning": "không dây",
+       "example": "All the machines are *wireless*.",
+       "exampleVi": "Tất cả máy móc đều không dây.",
+       "image": "wireless",
+       "family": [
+        {
+         "word": "wire",
+         "pos": "n",
+         "meaning": "dây điện, dây kim loại"
+        }
+       ],
+       "hint": "wire (dây) + -less (không có)."
+      },
+      {
+       "word": "comfortable",
+       "pos": "adj",
+       "ipa": "/ˈkʌmftəbl/",
+       "meaning": "thoải mái, dễ chịu",
+       "example": "My room is small but *comfortable*.",
+       "exampleVi": "Phòng tớ nhỏ nhưng thoải mái.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "comfort",
+         "pos": "n",
+         "meaning": "sự thoải mái"
+        },
+        {
+         "word": "uncomfortable",
+         "pos": "adj",
+         "meaning": "không thoải mái"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "our-greener-world",
+   "unit": 11,
+   "titleEn": "Our Greener World",
+   "titleVi": "Thế giới xanh hơn",
+   "groups": [
+    {
+     "title": "Ba chữ R và đồ vật",
+     "words": [
+      {
+       "word": "reduce",
+       "pos": "v",
+       "ipa": "/rɪˈdjuːs/",
+       "meaning": "giảm bớt",
+       "example": "We should *reduce* the use of plastic bags.",
+       "exampleVi": "Chúng ta nên giảm dùng túi ni lông.",
+       "cefr": "A2",
+       "image": "chart-decreasing",
+       "family": [
+        {
+         "word": "reduction",
+         "pos": "n",
+         "meaning": "sự giảm bớt"
+        }
+       ],
+       "hint": "Nhớ bộ ba 3R: reduce, reuse, recycle."
+      },
+      {
+       "word": "reuse",
+       "pos": "v",
+       "ipa": "/ˌriːˈjuːz/",
+       "meaning": "dùng lại",
+       "example": "You can *reuse* this glass bottle.",
+       "exampleVi": "Bạn có thể dùng lại chai thủy tinh này.",
+       "family": [
+        {
+         "word": "reusable",
+         "pos": "adj",
+         "meaning": "có thể dùng lại"
+        }
+       ],
+       "hint": "re- (lại) + use (dùng)."
+      },
+      {
+       "word": "recycle",
+       "pos": "v",
+       "ipa": "/ˌriːˈsaɪkl/",
+       "meaning": "tái chế",
+       "example": "They *recycle* old paper and cans.",
+       "exampleVi": "Họ tái chế giấy cũ và lon.",
+       "cefr": "A2",
+       "image": "recycling-symbol",
+       "family": [
+        {
+         "word": "recycling",
+         "pos": "n",
+         "meaning": "việc tái chế"
+        },
+        {
+         "word": "recyclable",
+         "pos": "adj",
+         "meaning": "có thể tái chế"
+        }
+       ]
+      },
+      {
+       "word": "recycling bin",
+       "pos": "n",
+       "ipa": "/ˌriːˈsaɪklɪŋ bɪn/",
+       "meaning": "thùng rác tái chế",
+       "example": "Put the empty cans in the *recycling bin*.",
+       "exampleVi": "Bỏ lon rỗng vào thùng rác tái chế."
+      },
+      {
+       "word": "container",
+       "pos": "n",
+       "ipa": "/kənˈteɪnə(r)/",
+       "meaning": "đồ đựng, hộp đựng",
+       "example": "Keep the rice in this *container*.",
+       "exampleVi": "Cất cơm trong hộp này nhé.",
+       "cefr": "B1",
+       "image": "takeout-box",
+       "family": [
+        {
+         "word": "contain",
+         "pos": "v",
+         "meaning": "chứa, đựng"
+        }
+       ]
+      },
+      {
+       "word": "plastic bag",
+       "pos": "n",
+       "ipa": "/ˌplæstɪk ˈbæɡ/",
+       "meaning": "túi ni lông",
+       "example": "Don't use a *plastic bag* only once.",
+       "exampleVi": "Đừng dùng túi ni lông chỉ một lần."
+      },
+      {
+       "word": "reusable",
+       "pos": "adj",
+       "ipa": "/ˌriːˈjuːzəbl/",
+       "meaning": "có thể dùng lại",
+       "example": "I take a *reusable* bag to the shop.",
+       "exampleVi": "Tớ mang túi dùng lại được đến cửa hàng.",
+       "family": [
+        {
+         "word": "reuse",
+         "pos": "v",
+         "meaning": "dùng lại"
+        }
+       ],
+       "hint": "re- (lại) + use (dùng) + -able (có thể)."
+      }
+     ]
+    },
+    {
+     "title": "Hành động xanh",
+     "words": [
+      {
+       "word": "go green",
+       "pos": "phr",
+       "ipa": "/ˌɡəʊ ˈɡriːn/",
+       "meaning": "sống xanh, bảo vệ môi trường",
+       "example": "Our school wants to *go green*.",
+       "exampleVi": "Trường tớ muốn sống xanh.",
+       "image": "seedling"
+      },
+      {
+       "word": "pick up",
+       "pos": "phr",
+       "ipa": "/ˌpɪk ˈʌp/",
+       "meaning": "nhặt lên",
+       "example": "Let's *pick up* the rubbish on the beach.",
+       "exampleVi": "Chúng mình cùng nhặt rác trên bãi biển nhé.",
+       "patterns": [
+        {
+         "en": "pick sth up",
+         "vi": "nhặt cái gì lên"
+        }
+       ]
+      },
+      {
+       "word": "wrap",
+       "pos": "v",
+       "ipa": "/ræp/",
+       "meaning": "gói, bọc",
+       "example": "I *wrap* presents in old newspaper.",
+       "exampleVi": "Tớ gói quà bằng báo cũ.",
+       "cefr": "B2",
+       "image": "wrapped-gift",
+       "patterns": [
+        {
+         "en": "wrap sth in sth",
+         "vi": "gói cái gì bằng cái gì"
+        }
+       ],
+       "hint": "Chữ w đứng đầu không đọc."
+      },
+      {
+       "word": "exchange",
+       "pos": "v",
+       "ipa": "/ɪksˈtʃeɪndʒ/",
+       "meaning": "trao đổi",
+       "example": "We *exchange* old books with our friends.",
+       "exampleVi": "Chúng tớ trao đổi sách cũ với bạn bè.",
+       "cefr": "B1",
+       "accept": [
+        "swap"
+       ],
+       "family": [
+        {
+         "word": "exchange",
+         "pos": "n",
+         "meaning": "sự trao đổi"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "exchange sth with sb",
+         "vi": "trao đổi cái gì với ai"
+        }
+       ]
+      },
+      {
+       "word": "plant",
+       "pos": "v",
+       "ipa": "/plɑːnt/",
+       "meaning": "trồng (cây)",
+       "example": "We *plant* trees in the schoolyard in spring.",
+       "exampleVi": "Mùa xuân chúng tớ trồng cây ở sân trường.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "plant",
+         "pos": "n",
+         "meaning": "cây"
+        }
+       ]
+      },
+      {
+       "word": "do a survey",
+       "pos": "phr",
+       "ipa": "/ˌduː ə ˈsɜːveɪ/",
+       "meaning": "làm khảo sát",
+       "example": "Our class will *do a survey* on recycling.",
+       "exampleVi": "Lớp tớ sẽ làm khảo sát về việc tái chế.",
+       "image": "clipboard",
+       "patterns": [
+        {
+         "en": "do a survey on sth",
+         "vi": "làm khảo sát về việc gì"
+        }
+       ]
+      },
+      {
+       "word": "instead of",
+       "pos": "prep",
+       "ipa": "/ɪnˈsted əv/",
+       "meaning": "thay vì",
+       "example": "Walk *instead of* taking a taxi.",
+       "exampleVi": "Hãy đi bộ thay vì đi taxi.",
+       "patterns": [
+        {
+         "en": "instead of doing sth",
+         "vi": "thay vì làm gì"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Cộng đồng và môi trường",
+     "words": [
+      {
+       "word": "environment",
+       "pos": "n",
+       "ipa": "/ɪnˈvaɪrənmənt/",
+       "meaning": "môi trường",
+       "example": "We must protect the *environment*.",
+       "exampleVi": "Chúng ta phải bảo vệ môi trường.",
+       "cefr": "A2",
+       "image": "globe-showing-europe-africa",
+       "family": [
+        {
+         "word": "environmental",
+         "pos": "adj",
+         "meaning": "thuộc về môi trường"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "protect the environment",
+         "vi": "bảo vệ môi trường"
+        }
+       ]
+      },
+      {
+       "word": "charity",
+       "pos": "n",
+       "ipa": "/ˈtʃærəti/",
+       "meaning": "hội từ thiện, việc từ thiện",
+       "example": "I give my old clothes to *charity*.",
+       "exampleVi": "Tớ tặng quần áo cũ cho hội từ thiện.",
+       "cefr": "A2"
+      },
+      {
+       "word": "in need",
+       "pos": "phr",
+       "ipa": "/ɪn ˈniːd/",
+       "meaning": "gặp khó khăn, cần giúp đỡ",
+       "example": "We collect books for children *in need*.",
+       "exampleVi": "Chúng tớ quyên góp sách cho trẻ em khó khăn.",
+       "patterns": [
+        {
+         "en": "people in need",
+         "vi": "những người cần giúp đỡ"
+        }
+       ]
+      },
+      {
+       "word": "fair",
+       "pos": "n",
+       "ipa": "/feə(r)/",
+       "meaning": "hội chợ",
+       "example": "Our school has a book *fair* every spring.",
+       "exampleVi": "Mùa xuân nào trường tớ cũng có hội chợ sách."
+      },
+      {
+       "word": "president",
+       "pos": "n",
+       "ipa": "/ˈprezɪdənt/",
+       "meaning": "chủ tịch (câu lạc bộ, nước)",
+       "example": "She is the *president* of the green club.",
+       "exampleVi": "Bạn ấy là chủ tịch câu lạc bộ xanh.",
+       "cefr": "A2"
+      },
+      {
+       "word": "tip",
+       "pos": "n",
+       "ipa": "/tɪp/",
+       "meaning": "mẹo, lời khuyên nhỏ",
+       "example": "Here is a *tip* for saving water.",
+       "exampleVi": "Đây là một mẹo để tiết kiệm nước.",
+       "cefr": "A2",
+       "image": "light-bulb",
+       "patterns": [
+        {
+         "en": "a tip for doing sth",
+         "vi": "mẹo để làm việc gì"
+        }
+       ]
+      },
+      {
+       "word": "pollution",
+       "pos": "n",
+       "ipa": "/pəˈluːʃn/",
+       "meaning": "sự ô nhiễm",
+       "example": "Air *pollution* is bad for our health.",
+       "exampleVi": "Ô nhiễm không khí có hại cho sức khỏe.",
+       "cefr": "A2",
+       "image": "factory",
+       "family": [
+        {
+         "word": "pollute",
+         "pos": "v",
+         "meaning": "làm ô nhiễm"
+        },
+        {
+         "word": "polluted",
+         "pos": "adj",
+         "meaning": "bị ô nhiễm"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "robots",
+   "unit": 12,
+   "titleEn": "Robots",
+   "titleVi": "Rô-bốt",
+   "groups": [
+    {
+     "title": "Rô-bốt làm việc nhà",
+     "words": [
+      {
+       "word": "robot",
+       "pos": "n",
+       "ipa": "/ˈrəʊbɒt/",
+       "meaning": "người máy, rô-bốt",
+       "example": "This *robot* can make coffee.",
+       "exampleVi": "Con rô-bốt này biết pha cà phê.",
+       "cefr": "B1",
+       "image": "robot"
+      },
+      {
+       "word": "do the dishes",
+       "pos": "phr",
+       "ipa": "/ˌduː ðə ˈdɪʃɪz/",
+       "meaning": "rửa bát",
+       "example": "I *do the dishes* after dinner.",
+       "exampleVi": "Tớ rửa bát sau bữa tối.",
+       "accept": [
+        "wash the dishes",
+        "do the washing-up",
+        "wash up"
+       ]
+      },
+      {
+       "word": "do the washing",
+       "pos": "phr",
+       "ipa": "/ˌduː ðə ˈwɒʃɪŋ/",
+       "meaning": "giặt quần áo",
+       "example": "My father can *do the washing* and cook.",
+       "exampleVi": "Bố tớ biết giặt quần áo và nấu ăn.",
+       "accept": [
+        "do the laundry"
+       ]
+      },
+      {
+       "word": "iron",
+       "pos": "v",
+       "ipa": "/ˈaɪən/",
+       "meaning": "là, ủi (quần áo)",
+       "example": "Can you *iron* this shirt for me?",
+       "exampleVi": "Bạn là giúp tớ cái áo này được không?",
+       "cefr": "B1",
+       "family": [
+        {
+         "word": "iron",
+         "pos": "n",
+         "meaning": "bàn là; sắt"
+        }
+       ],
+       "hint": "Chữ r không đọc kiểu Anh: /ˈaɪən/."
+      },
+      {
+       "word": "put away",
+       "pos": "phr",
+       "ipa": "/ˌpʊt əˈweɪ/",
+       "meaning": "cất đi, dọn đi",
+       "example": "Please *put away* your toys.",
+       "exampleVi": "Con cất đồ chơi đi nhé.",
+       "patterns": [
+        {
+         "en": "put sth away",
+         "vi": "cất cái gì đi"
+        }
+       ]
+      },
+      {
+       "word": "repair",
+       "pos": "v",
+       "ipa": "/rɪˈpeə(r)/",
+       "meaning": "sửa chữa",
+       "example": "This robot can *repair* cars.",
+       "exampleVi": "Con rô-bốt này biết sửa ô tô.",
+       "cefr": "A2",
+       "image": "wrench",
+       "accept": [
+        "fix"
+       ],
+       "family": [
+        {
+         "word": "repair",
+         "pos": "n",
+         "meaning": "sự sửa chữa"
+        }
+       ]
+      },
+      {
+       "word": "pick",
+       "pos": "v",
+       "ipa": "/pɪk/",
+       "meaning": "hái, nhặt",
+       "example": "Robots can *pick* fruit from trees.",
+       "exampleVi": "Rô-bốt có thể hái quả trên cây.",
+       "image": "red-apple"
+      },
+      {
+       "word": "water",
+       "pos": "v",
+       "ipa": "/ˈwɔːtə(r)/",
+       "meaning": "tưới (cây)",
+       "example": "Who will *water* the plants today?",
+       "exampleVi": "Hôm nay ai sẽ tưới cây?",
+       "cefr": "B1",
+       "image": "potted-plant",
+       "family": [
+        {
+         "word": "water",
+         "pos": "n",
+         "meaning": "nước"
+        }
+       ],
+       "hint": "Cùng một từ: danh từ là nước, động từ là tưới nước."
+      }
+     ]
+    },
+    {
+     "title": "Thông tin về rô-bốt",
+     "words": [
+      {
+       "word": "age",
+       "pos": "n",
+       "ipa": "/eɪdʒ/",
+       "meaning": "tuổi",
+       "example": "What is the *age* of this robot?",
+       "exampleVi": "Con rô-bốt này bao nhiêu tuổi?",
+       "cefr": "A1",
+       "patterns": [
+        {
+         "en": "at the age of ten",
+         "vi": "lúc mười tuổi"
+        }
+       ]
+      },
+      {
+       "word": "height",
+       "pos": "n",
+       "ipa": "/haɪt/",
+       "meaning": "chiều cao",
+       "example": "The *height* of the robot is one metre.",
+       "exampleVi": "Chiều cao của con rô-bốt là một mét.",
+       "cefr": "A2",
+       "image": "straight-ruler",
+       "family": [
+        {
+         "word": "high",
+         "pos": "adj",
+         "meaning": "cao"
+        }
+       ]
+      },
+      {
+       "word": "weight",
+       "pos": "n",
+       "ipa": "/weɪt/",
+       "meaning": "cân nặng",
+       "example": "Its *weight* is twenty kilos.",
+       "exampleVi": "Cân nặng của nó là hai mươi ki-lô.",
+       "cefr": "A2",
+       "image": "balance-scale",
+       "family": [
+        {
+         "word": "weigh",
+         "pos": "v",
+         "meaning": "nặng (bao nhiêu); cân"
+        }
+       ],
+       "hint": "gh trong weight không đọc, giống height."
+      },
+      {
+       "word": "price",
+       "pos": "n",
+       "ipa": "/praɪs/",
+       "meaning": "giá tiền",
+       "example": "The *price* of this robot is very high.",
+       "exampleVi": "Giá của con rô-bốt này rất cao.",
+       "cefr": "A1"
+      },
+      {
+       "word": "choice",
+       "pos": "n",
+       "ipa": "/tʃɔɪs/",
+       "meaning": "sự lựa chọn",
+       "example": "You made a good *choice*.",
+       "exampleVi": "Bạn đã lựa chọn đúng.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "choose",
+         "pos": "v",
+         "meaning": "chọn"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "make a choice",
+         "vi": "đưa ra lựa chọn"
+        }
+       ]
+      },
+      {
+       "word": "useful",
+       "pos": "adj",
+       "ipa": "/ˈjuːsfl/",
+       "meaning": "hữu ích",
+       "example": "Robots are *useful* in hospitals.",
+       "exampleVi": "Rô-bốt rất hữu ích trong bệnh viện.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "use",
+         "pos": "v",
+         "meaning": "dùng"
+        },
+        {
+         "word": "useless",
+         "pos": "adj",
+         "meaning": "vô ích"
+        }
+       ]
+      },
+      {
+       "word": "broken",
+       "pos": "adj",
+       "ipa": "/ˈbrəʊkən/",
+       "meaning": "bị hỏng, bị vỡ",
+       "example": "My robot is *broken* and can't move.",
+       "exampleVi": "Rô-bốt của tớ bị hỏng, không cử động được.",
+       "cefr": "A2",
+       "family": [
+        {
+         "word": "break",
+         "pos": "v",
+         "meaning": "làm vỡ, làm hỏng"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Rô-bốt trong tương lai",
+     "words": [
+      {
+       "word": "guard",
+       "pos": "n",
+       "ipa": "/ɡɑːd/",
+       "meaning": "người bảo vệ",
+       "example": "The robot works as a *guard* at night.",
+       "exampleVi": "Ban đêm con rô-bốt làm bảo vệ.",
+       "cefr": "B1",
+       "image": "guard",
+       "family": [
+        {
+         "word": "guard",
+         "pos": "v",
+         "meaning": "canh gác"
+        }
+       ],
+       "patterns": [
+        {
+         "en": "work as a guard",
+         "vi": "làm bảo vệ"
+        }
+       ],
+       "hint": "Chữ u không đọc."
+      },
+      {
+       "word": "space station",
+       "pos": "n",
+       "ipa": "/ˈspeɪs steɪʃn/",
+       "meaning": "trạm vũ trụ",
+       "example": "Robots help people on the *space station*.",
+       "exampleVi": "Rô-bốt giúp con người trên trạm vũ trụ.",
+       "image": "satellite"
+      },
+      {
+       "word": "planet",
+       "pos": "n",
+       "ipa": "/ˈplænɪt/",
+       "meaning": "hành tinh",
+       "example": "They sent a robot to another *planet*.",
+       "exampleVi": "Họ đã gửi một con rô-bốt đến hành tinh khác.",
+       "cefr": "A2",
+       "image": "ringed-planet"
+      },
+      {
+       "word": "feeling",
+       "pos": "n",
+       "ipa": "/ˈfiːlɪŋ/",
+       "meaning": "cảm xúc",
+       "example": "Can a robot have a *feeling* like love?",
+       "exampleVi": "Rô-bốt có thể có cảm xúc như tình yêu không?",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "feel",
+         "pos": "v",
+         "meaning": "cảm thấy"
+        }
+       ]
+      },
+      {
+       "word": "move",
+       "pos": "v",
+       "ipa": "/muːv/",
+       "meaning": "di chuyển, cử động",
+       "example": "This robot can *move* heavy things.",
+       "exampleVi": "Con rô-bốt này có thể di chuyển đồ nặng.",
+       "cefr": "A1",
+       "family": [
+        {
+         "word": "movement",
+         "pos": "n",
+         "meaning": "sự chuyển động"
+        },
+        {
+         "word": "moving",
+         "pos": "adj",
+         "meaning": "cảm động"
+        }
+       ]
+      },
+      {
+       "word": "strong",
+       "pos": "adj",
+       "ipa": "/strɒŋ/",
+       "meaning": "khỏe, mạnh",
+       "example": "The new robot is very *strong*.",
+       "exampleVi": "Con rô-bốt mới rất khỏe.",
+       "cefr": "A1",
+       "image": "flexed-biceps",
+       "family": [
+        {
+         "word": "strength",
+         "pos": "n",
+         "meaning": "sức mạnh"
+        },
+        {
+         "word": "strongly",
+         "pos": "adv",
+         "meaning": "một cách mạnh mẽ"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

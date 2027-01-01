@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { Trophy, School, Mic, GraduationCap, ClipboardCheck, AudioLines, BookOpenCheck } from "lucide-react";
+import { Trophy, School, Mic, GraduationCap, ClipboardCheck, AudioLines, BookOpenCheck, Shapes } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getStudentDashboard } from "@/server/services/student.service";
 import { GRAMMAR_GRADES, GRAMMAR_TOPIC_COUNT } from "@/server/services/grammar.service";
+import { VOCAB_GRADES, VOCAB_WORD_COUNT } from "@/server/services/vocab-topics.service";
 import { SOUND_COUNT, SOUND_PAIRS } from "@/lib/ipa-sounds";
 import { HubHeader, HubList } from "@/components/student/HubList";
 import { ENTRANCE_GRADE } from "@/lib/exam-grade";
@@ -25,6 +26,7 @@ export default async function PracticeHub() {
           { href: "/student/hsg", title: "Ôn luyện HSG", note: `${d.catalog.examSets} đề · thi thử 4 kỹ năng`, Icon: Trophy, tint: "bg-[#F1E3F4] text-[#6A2C77]" },
           { href: `/student/hsg?grade=${ENTRANCE_GRADE}`, title: "Ôn thi vào 10 THPT", note: d.catalog.entranceSetsOpen > 0 ? `${d.catalog.entranceSetsOpen} bộ đề theo cấu trúc thi tuyển sinh` : "Đang chuẩn bị bộ đề", Icon: School, tint: "bg-[#DCE8F8] text-[#1D4480]" },
           { href: "/student/grammar", title: "Ôn luyện ngữ pháp", note: `${GRAMMAR_TOPIC_COUNT} chuyên đề lớp ${GRAMMAR_GRADES.join(", ")} · lý thuyết, ví dụ, bài tập`, Icon: BookOpenCheck, tint: "bg-[#DDEFEC] text-[#0A524B]" },
+          { href: "/student/vocab", title: "Từ vựng theo chủ đề", note: `${VOCAB_WORD_COUNT} từ lớp ${VOCAB_GRADES.join(", ")} · học bằng hình, tự viết, nhắc ôn`, Icon: Shapes, tint: "bg-[#FBE4D2] text-[#7A3409]" },
           { href: "/student/speaking", title: "Luyện nói theo chủ đề", note: `${d.catalog.speakingTopics.length} chủ đề · quy trình 5 bước`, Icon: Mic, tint: "bg-[#DDEFEC] text-[#0A524B]" },
           { href: "/student/practice/sounds", title: "Phát âm: bảng âm IPA", note: `${SOUND_COUNT} âm tiếng Anh · ${SOUND_PAIRS.length} cặp âm dễ nhầm`, Icon: AudioLines, tint: "bg-[#FBE4D2] text-[#7A3409]" },
           { href: "/student/placement", title: "Kiểm tra đầu vào", note: "Biết em mạnh, yếu ở kỹ năng nào", Icon: ClipboardCheck, tint: "bg-[#ECEEF2] text-cham" },

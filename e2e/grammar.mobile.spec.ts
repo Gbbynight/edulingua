@@ -178,3 +178,20 @@ test("so sánh trạng từ lớp 8: bảng đổi câu, ghép câu và không t
   await puzzle.getByRole("button", { name: "Kiểm tra" }).click();
   await expect(puzzle.getByTestId("puzzle-result")).toContainText("Rabbits run faster than tortoises.");
 });
+
+test("tọa độ thì lớp 9: chọn ô, đổi bị động, ô hiếm gặp và không tràn ngang", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  for (const width of [360, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto("/student/grammar/9/tense-coordinates");
+    const grid = page.getByTestId("tense-grid"), detail = page.getByTestId("tense-detail");
+    await grid.getByRole("button", { name: /Tương lai hoàn thành tiếp diễn/ }).click();
+    await expect(detail).toContainText("will have been writing");
+    await grid.getByRole("button", { name: /Quá khứ đơn/ }).click();
+    await grid.getByRole("button", { name: "Bị động" }).click();
+    await expect(detail).toContainText("The letter was written yesterday.");
+    await grid.getByRole("button", { name: /Hiện tại hoàn thành tiếp diễn/ }).click();
+    await expect(detail).toContainText("rất hiếm gặp");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), `${width}px`).toBeLessThanOrEqual(1);
+  }
+});
