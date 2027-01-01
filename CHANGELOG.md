@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.24.5] – 01/01/2027 – Bộ đề 53–100 lớp 9
+- HSG9-BD57 … HSG9-BD104 → Bộ đề 53 … 100 lớp 9: bốn mươi tám đề, mỗi đề 73 câu trong 11 bài, 105 phút, đủ 4 kĩ năng (Nghe, Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Mỗi đề có 2 bài nghe giọng máy đọc.
+- Trang Luyện nghe 6 bước thêm 96 bài: có mốc từng câu, chạm từ nào cũng có nghĩa (bổ sung 191 từ vào bảng nghĩa).
+- Không có migration, không cần `db:update-content`. Các đề chỉ hiện với học sinh sau khi quản trị viên nhập và phát hành.
+
 ## [0.24.4] – 01/01/2027 – Mind map từ vựng ra trang Luyện
 - Trang Luyện có thêm mục "Từ vựng bằng mind map", nằm ngay dưới "Từ vựng theo chủ đề". Khi có sơ đồ đến hạn ôn, mục này báo số sơ đồ cần ôn hôm nay.
 - Trang Từ vựng theo chủ đề bỏ khung lớn, chỉ còn một liên kết nhỏ ở cuối trang. Kết quả và lịch ôn của học sinh giữ nguyên.
