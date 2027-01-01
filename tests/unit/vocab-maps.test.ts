@@ -1,0 +1,45 @@
+import { describe, expect, it } from "vitest";
+import { existsSync } from "node:fs";
+import family from "../../content/vocab/maps/family.json";
+import { mapCells, mapRef, parseMapRef, sharedPart, type VocabMap } from "@/lib/vocab-maps";
+import { isRightWord, parseWriteRef, POS_VI } from "@/lib/vocab-topics";
+
+const maps = family as unknown as VocabMap[];
+
+describe("mind map từ vựng", () => {
+  it("học liệu: 3 đến 8 từ quanh từ gốc, không trùng từ hay nghĩa, hình có thật, câu ví dụ chứa từ", () => {
+    expect(new Set(maps.map((m) => m.slug)).size).toBe(maps.length);
+    const every = maps.flatMap((m) => [m.hub, ...m.words]);
+    expect(new Set(every.map((w) => w.word)).size).toBe(every.length);
+    for (const m of maps) {
+      const all = [m.hub, ...m.words];
+      expect(mapCells(m.words.length).length, m.slug).toBe(m.words.length);
+      expect(new Set(all.map((w) => w.meaning)).size, m.slug).toBe(all.length);
+      expect(m.tip.split("**").length % 2, m.slug).toBe(1);
+      for (const w of all) {
+        expect(POS_VI[w.pos], w.word).toBeTruthy();
+        if (w.image) expect(existsSync(`public/vocab/${w.image}.svg`), w.image).toBe(true);
+        expect(isRightWord(w, w.example.split("*")[1]), w.word).toBe(true);
+      }
+      // Không từ nào trong sơ đồ được chấm đúng bằng đáp án của từ khác
+      for (const a of m.words) for (const b of all) if (a !== b) expect(isRightWord(a, b.word), `${a.word}/${b.word}`).toBe(false);
+    }
+  });
+
+  it("ô của sơ đồ không trùng nhau và không đè lên từ gốc", () => {
+    for (let n = 3; n <= 8; n++) {
+      const keys = mapCells(n).map((c) => c.join());
+      expect(new Set(keys).size).toBe(n);
+      expect(keys).not.toContain("2,2");
+    }
+  });
+
+  it("phần chung với từ gốc; mã kết quả đọc lại được và không lẫn với nhóm từ", () => {
+    expect(sharedPart("act", "reaction")).toEqual(["re", "act", "ion"]);
+    expect(sharedPart("happy", "unhappily")).toEqual(["un", "happ", "ily"]);
+    expect(sharedPart("able", "ability")).toEqual(["ability", "", ""]);
+    expect(parseMapRef(mapRef("act", 6, 7))).toEqual({ slug: "act", correct: 6, total: 7 });
+    expect(parseMapRef("g6-my-new-school-1:write:7/8")).toBeNull();
+    expect(parseWriteRef(mapRef("act", 6, 7))).toBeNull();
+  });
+});
