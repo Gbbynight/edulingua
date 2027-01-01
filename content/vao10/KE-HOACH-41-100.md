@@ -4,16 +4,12 @@ Người dùng đã đồng ý: 60 đề theo ma trận, đặc tả 2026-2027 c
 20 đề nhỉnh hơn một chút ("nâng": 41, 42 và 45, 48, 51 … 96). Được phép gộp và đăng lên web khi đã soát thật kĩ, không còn lỗi.
 
 ## Trạng thái
-- 41, 42: xong, đã có một lượt giải độc lập.
-- Các đề khác: đề nào có `src/sets/NN.txt` là đã soạn. Xem bảng "Đã soát" ở cuối tệp để biết đề nào đã giải lại độc lập.
-- Chưa đề nào trong 41–100 được nhập lên web.
+- Đã soạn đủ 41–100, mỗi đề đã có một lượt giải độc lập khi chưa xem đáp án; các câu đã sửa được giải lại lần hai. Bảng "Đã soát" ở cuối tệp.
+- Còn lại: nhập và phát hành trên web ở `/admin/hsg`; giáo viên chưa rà soát chuyên môn.
 
-## Việc còn lại theo thứ tự
-1. Soạn nốt `src/sets/NN.txt`, chạy `python3 kit10_txt.py NN` trong `src/` (không được còn cảnh báo `!!`, `??`).
-2. Sửa danh sách mã đề trong `tests/unit/vao10-content.test.ts` đến V10-BD100, chạy `npx vitest run tests/unit/vao10-content.test.ts`.
-3. So câu gần trùng với đề cũ vào 10, đề HSG 6–9 và giữa các đề mới.
-4. Cho một agent riêng giải đề khi chưa thấy đáp án, rồi đối chiếu đáp án, giải thích, bản dịch; sửa hết lỗi.
-5. Hoàn tất PR, phát hành theo `changes/README.md`, rồi nhập từng `V10-BDnn.json` ở trang `/admin/hsg` và bấm phát hành.
+## Khi sửa một đề
+1. Sửa `src/sets/NN.txt`, chạy `python3 kit10_txt.py NN` trong `src/` (không được còn cảnh báo `!!`, `??`), rồi `npx vitest run tests/unit/vao10-content.test.ts`.
+2. Phát hành theo `changes/README.md`, rồi nhập lại tệp JSON ở `/admin/hsg`.
 
 ## Định dạng `src/sets/NN.txt` (đáp án đúng đứng đầu, máy tự xáo)
 - `#T` thường / nâng.
@@ -41,4 +37,4 @@ Người dùng đã đồng ý: 60 đề theo ma trận, đặc tả 2026-2027 c
 | Đề | Giải độc lập | Đã sửa lỗi | Đã lên web |
 | --- | --- | --- | --- |
 | 41, 42 | rồi | rồi | chưa |
-| 43–100 | chưa | chưa | chưa |
+| 43–100 | rồi (01/01/2027) | rồi | chưa |

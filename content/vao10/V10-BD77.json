@@ -944,9 +944,9 @@
           "section": "Tìm lỗi sai",
           "skill": "Grammar",
           "type": "MCQ",
-          "prompt": "Chọn phần gạch chân có lỗi sai:\nThere **isn't** **some** **bread** **left** for breakfast.",
+          "prompt": "Chọn phần gạch chân có lỗi sai:\n**There** isn't **some** **bread** **left** for breakfast.",
           "options": [
-            "isn't",
+            "There",
             "some",
             "bread",
             "left"
@@ -957,7 +957,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "“isn't” dùng đúng trong câu này, không cần sửa."
+              "why": "“There” dùng đúng trong câu này, không cần sửa."
             },
             {
               "index": 2,

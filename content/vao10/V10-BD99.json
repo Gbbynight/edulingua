@@ -554,7 +554,7 @@
           "type": "MCQ",
           "prompt": "Chỗ trống (1): The rules are not difficult, and most children can learn ___ in an afternoon.",
           "options": [
-            "it",
+            "they",
             "its",
             "them",
             "their"
@@ -565,7 +565,7 @@
           "wrongOptions": [
             {
               "index": 0,
-              "why": "It là số ít."
+              "why": "They làm chủ ngữ, không đứng sau động từ learn."
             },
             {
               "index": 1,
