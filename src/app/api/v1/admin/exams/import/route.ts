@@ -16,7 +16,7 @@ export const POST = api({ permission: "content.moderate" }, async ({ req, db, us
     if (e instanceof SyntaxError) return NextResponse.json({ ok: false, errors: ["File không phải JSON hợp lệ."] }, { status: 422 });
     throw e;
   }
-  if (req.nextUrl.searchParams.get("update") === "1") return NextResponse.json(await updateExamExplanations(db, body, user.id, clientIp(req)));
+  if (req.nextUrl.searchParams.get("update") === "1") return NextResponse.json(await updateExamExplanations(db, body, user.id, clientIp(req), { listeningOnly: req.nextUrl.searchParams.get("only") === "listening" }));
   if (req.nextUrl.searchParams.get("commit") === "1") {
     const expect = req.nextUrl.searchParams.get("expect");
     const expectedKept = expect && /^\d{1,4}$/.test(expect) ? Number(expect) : undefined;

@@ -3,12 +3,273 @@
  "title": "Bộ đề 61 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Leo nói chuyện về bữa sáng cuối tuần. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pancake: bánh kếp.\n• honey: mật ong.\n• flip: lật.\n• fridge: tủ lạnh.",
+   "transcript": "Leo: Mmm, pancakes! Are they for me, Kate?\nKate: Some of them. Dad and Grandpa want some, too.\nLeo: I'm so hungry! Can I have mine with honey?\nKate: There's no honey left. We have strawberries in the fridge.\nLeo: OK. Can I flip the next one?\nKate: Be careful. Do it slowly.\nLeo: One, two, three! Wow, it went so high!\nKate: Leo, where is it? It didn't come down.\nLeo: Look up. It's on the lamp!\nKate: Oh no! Now we have only five.\nLeo: Don't worry, the cat can wait under it.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD61-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who are the pancakes for?",
+     "options": [
+      "Only Leo",
+      "The whole family",
+      "Only Grandpa",
+      "Kate's friends"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Some of them. Dad and Grandpa want some, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố và ông cũng ăn."
+      },
+      {
+       "index": 2,
+       "why": "Leo và bố cũng ăn."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bánh kếp dành cho ai? – Cả nhà.",
+     "speakEn": "Who are the pancakes for? The whole family."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Leo ask for on his pancakes?",
+     "options": [
+      "Strawberries",
+      "Chocolate",
+      "Butter",
+      "Honey"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can I have mine with honey”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Dâu là thứ có trong tủ lạnh."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Leo xin ăn bánh kếp với gì? – Mật ong.",
+     "speakEn": "What does Leo ask for on his pancakes? Honey."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where are the strawberries?",
+     "options": [
+      "On the table",
+      "In the garden",
+      "In the fridge",
+      "In a box"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We have strawberries in the fridge”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Dâu tây ở đâu? – Trong tủ lạnh.",
+     "speakEn": "Where are the strawberries? In the fridge."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Leo want to do?",
+     "options": [
+      "Flip a pancake",
+      "Wash the plates",
+      "Cut the fruit",
+      "Feed the cat"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can I flip the next one”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Leo muốn làm gì? – Lật bánh kếp.",
+     "speakEn": "What does Leo want to do? Flip a pancake."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is Leo's pancake now?",
+     "options": [
+      "On the floor",
+      "On his plate",
+      "On the lamp",
+      "On the cat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's on the lamp”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bây giờ chiếc bánh của Leo ở đâu? – Trên cái đèn.",
+     "speakEn": "Where is Leo's pancake now? On the lamp."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many pancakes are left?",
+     "options": [
+      "Six",
+      "Five",
+      "Three",
+      "Four"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Now we have only five”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có số này."
+      },
+      {
+       "index": 2,
+       "why": "Ba chỉ là tiếng đếm của Leo."
+      },
+      {
+       "index": 3,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Còn lại mấy chiếc bánh kếp? – Năm.",
+     "speakEn": "How many pancakes are left? Five."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mia gọi món ở quán cà phê. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• tuna: cá ngừ.\n• chocolate: sô-cô-la.\n• sandwich: bánh kẹp.\n• salad: món sa-lát.",
+   "transcript": "Waiter: Hi there. Are you ready to order?\nMia: Yes. Can I have a tuna sandwich, please?\nWaiter: Sure. Would you like chips with that?\nMia: No, thanks. Just a small salad.\nWaiter: And to drink?\nMia: Hot chocolate, please. How much is that?\nWaiter: Eleven pounds. Where are you sitting?\nMia: At table six, near the door.\nWaiter: OK. It'll be ready in five minutes.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD61-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia orders a ___ sandwich.",
+     "accepted": [
+      "tuna"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can I have a tuna sandwich”",
+     "translationVi": "Mia gọi bánh kẹp cá ngừ.",
+     "speakEn": "Mia orders a tuna sandwich."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia doesn't want any ___.",
+     "accepted": [
+      "chips"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Would you like chips with that? … No, thanks”",
+     "translationVi": "Mia không muốn khoai tây chiên.",
+     "speakEn": "Mia doesn't want any chips."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia's drink: hot ___",
+     "accepted": [
+      "chocolate"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Hot chocolate, please”",
+     "translationVi": "Đồ uống của Mia: sô-cô-la nóng.",
+     "speakEn": "Mia's drink: hot chocolate"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia is sitting at table ___.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At table six”",
+     "translationVi": "Mia ngồi ở bàn số sáu.",
+     "speakEn": "Mia is sitting at table six."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• every morning, S số ít → waters (tưới).\n• gardener: người làm vườn.\n• honey: mật ong.\n• These roses số nhiều → smell.\n• fewer … than.\n• sign: biển báo.\n• root: rễ.\n• ripe: chín.\n• was born → quá khứ: planted.\n• dry: khô.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• at the moment → tiếp diễn; gấp đôi g.\n• Sự thật, số nhiều → turn.\n• this morning (đã qua) → picked.\n• remember + to V: nhớ phải làm.\n• to V chỉ mục đích.",
    "questions": [
@@ -948,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• tradition → traditional.\n• garden → gardening: việc làm vườn.\n• the most common + danh từ: colour.\n• grow + trạng từ: well.\n• grow → growth: sự phát triển.",
    "questions": [
@@ -1029,7 +1290,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• leaf → leaves.\n• good at + V-ing.\n• water không đếm được → much.\n• there is + số ít.\n• give sth to sb.",
    "questions": [
@@ -1185,7 +1446,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• from … to ….\n• cover … with: phủ bằng.\n• behind: phía sau.\n• full of: đầy.\n• wait for: chờ.",
    "questions": [
@@ -1258,7 +1519,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Teach + tân ngữ: me.\n• Every day: hằng ngày.\n• Still: vẫn.\n• It thay cho the pot.\n• So sánh hơn + than.",
    "questions": [
@@ -1337,7 +1598,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• He had to drive for forty-five minutes to buy a fresh apple.\n• between his house and the street.\n• \"It's free.\".\n• he had to remove the plants.\n• children who grow vegetables will eat vegetables too.",
    "questions": [
@@ -1502,7 +1763,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• There are … in S = S has ….\n• not necessary = don't need to / don't have to.\n• Bị động quá khứ: was planted by.\n• more … than any other = the most ….\n• hobby → like / enjoy + V-ing.",
    "questions": [
@@ -1620,7 +1881,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• twice a week → hiện tại đơn.\n• What kind of + N?.\n• yesterday → there were.\n• should + V; in a … place.\n• more beautiful than.",
    "questions": [

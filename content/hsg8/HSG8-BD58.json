@@ -3,12 +3,271 @@
  "title": "Bộ đề 58 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Ben nói chuyện về một sự việc bên bờ kênh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• shout: hét.\n• canal: kênh.\n• coach: huấn luyện viên.\n• panic: hoảng loạn.\n• shake: run.",
+   "transcript": "Ben: Is it true that you saved a boy last week, Grace?\nGrace: Well, yes. But I didn't jump into the water. Everybody thinks I did.\nBen: So what happened?\nGrace: I was walking home along the canal when I heard somebody shouting. A little boy had fallen in.\nBen: You're a good swimmer. Why didn't you swim to him?\nGrace: Our coach always tells us not to do that. A person in panic can pull you down.\nBen: What did you do, then?\nGrace: I shouted for help, and I lay down and held out my school bag. He caught it, and I pulled.\nBen: And he was all right?\nGrace: Yes, just cold and very wet. His mother came and hugged us both.\nBen: You're a hero!\nGrace: I don't feel like one. My knees were shaking for an hour.\nBen: And your homework?\nGrace: That was in the bag. For once my teacher believed my story.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD58-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the boy's problem?",
+     "options": [
+      "He was lost.",
+      "He was in the water.",
+      "He had lost his bag.",
+      "He was hungry."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A little boy had fallen in”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Cặp là của Grace."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Cậu bé gặp chuyện gì? – Cậu bị rơi xuống nước.",
+     "speakEn": "What was the boy's problem? He was in the water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Grace swim to the boy?",
+     "options": [
+      "She can't swim.",
+      "The water was too cold.",
+      "The boy was too far away.",
+      "It was dangerous."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A person in panic can pull you down”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ben nói cô bơi giỏi."
+      },
+      {
+       "index": 1,
+       "why": "Cậu bé bị lạnh, nhưng đó không phải lí do Grace không bơi ra."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Grace không bơi ra? – Việc đó nguy hiểm.",
+     "speakEn": "Why didn't Grace swim to the boy? It was dangerous."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Grace use to help the boy?",
+     "options": [
+      "A rope",
+      "A long stick",
+      "Her bag",
+      "Her jacket"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“held out my school bag”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Grace dùng gì để giúp cậu bé? – Chiếc cặp.",
+     "speakEn": "What did Grace use to help the boy? Her bag."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Grace feel afterwards?",
+     "options": [
+      "She was still frightened.",
+      "She was proud.",
+      "She was angry.",
+      "She was bored."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My knees were shaking for an hour”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô nói không thấy mình là anh hùng."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sau đó Grace cảm thấy thế nào? – Cô vẫn còn sợ.",
+     "speakEn": "How did Grace feel afterwards? She was still frightened."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to her homework?",
+     "options": [
+      "The boy took it.",
+      "Her teacher lost it.",
+      "It got wet.",
+      "She forgot to do it."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That was in the bag”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu bé chỉ nắm lấy chiếc cặp để được kéo lên."
+      },
+      {
+       "index": 1,
+       "why": "Giáo viên chỉ nghe và tin câu chuyện của Grace."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bài tập của cô bị sao? – Bị ướt.",
+     "speakEn": "What happened to her homework? It got wet."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bác nhân viên bảo tàng giới thiệu ngôi nhà của một nhà phát minh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• inventor: nhà phát minh.\n• attic: gác mái.\n• bed: giường.\n• boil: luộc.\n• model: mô hình.",
+   "transcript": "Man: Welcome to the house of Arthur Penn. He was an inventor, and he lived here from eighteen ninety until he died.\nMan: He had two hundred ideas, but only six of them worked. Let me show you the best ones.\nMan: Here in the kitchen you can see his egg machine. It boils an egg and then rings a bell. It was popular in hotels.\nMan: Upstairs there's his famous bed. At seven in the morning it lifted one side and threw him on the floor. His wife slept in another room.\nMan: In the garden you'll find a bicycle for three people. The family went to church on it every Sunday.\nMan: The last room is the attic. He worked there at night, and his lamp is still on the table.\nMan: You can buy a small model of the bed in our shop. It costs nine pounds.\nMan: We close at half past four today. And please don't lie down on the bed. It still works.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD58-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Only ___ of Arthur Penn's ideas worked",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“only six of them worked”",
+     "translationVi": "Chỉ sáu ý tưởng của Arthur Penn thành công.",
+     "speakEn": "Only six of Arthur Penn's ideas worked"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The egg machine in the kitchen also rings a ___",
+     "accepted": [
+      "bell"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“then rings a bell”",
+     "translationVi": "Chiếc máy luộc trứng trong bếp còn rung chuông.",
+     "speakEn": "The egg machine in the kitchen also rings a bell"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The famous ___ is upstairs",
+     "accepted": [
+      "bed"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Upstairs there's his famous bed”",
+     "translationVi": "Chiếc giường nổi tiếng ở trên lầu.",
+     "speakEn": "The famous bed is upstairs"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the garden: a ___ for three people",
+     "accepted": [
+      "bicycle",
+      "bike"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a bicycle for three people”",
+     "translationVi": "Trong vườn: xe đạp cho ba người.",
+     "speakEn": "In the garden: a bicycle for three people"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the small model: £___",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It costs nine pounds”",
+     "translationVi": "Giá mô hình nhỏ: chín bảng.",
+     "speakEn": "Price of the small model: £nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The house closes at half past ___ today",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We close at half past four today”",
+     "translationVi": "Hôm nay nhà đóng cửa lúc bốn rưỡi.",
+     "speakEn": "The house closes at half past four today"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• whether + to V.\n• So sánh nhất: the most + adj.\n• have sth done: nhờ người làm gì.\n• tell the difference: phân biệt.\n• So sánh kép: ngày càng tối.\n• had better not + V.\n• Câu hỏi gián tiếp: không đảo ngữ, lùi thì.\n• Khen một thay đổi: It suits you.\n• enough + danh từ: đủ.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• wish + quá khứ đơn: ước trái hiện tại.\n• It is adj to V.\n• since → hiện tại hoàn thành.\n• Điều kiện loại 0: sự thật.",
    "questions": [
@@ -945,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• much + so sánh hơn: brighter.\n• colour → colourful: sinh động, nhiều màu sắc.\n• choose → choice: sự lựa chọn.\n• art → artist: họa sĩ.\n• possible → impossible: không thể.",
    "questions": [
@@ -1047,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Chỉ vật → that/which.\n• enjoy V-ing.\n• each of + số nhiều → động từ số ít.\n• the same … as.\n• Bổ nghĩa cho painted → trạng từ.",
    "questions": [
@@ -1257,7 +1516,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• dress in + màu.\n• from … to.\n• the colour of.\n• proud of.\n• cover sth with.",
    "questions": [
@@ -1331,7 +1590,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Quá khứ đơn: drove.\n• With: mang theo.\n• Be closed: đóng cửa.\n• Roll up sleeves: xắn tay áo.\n• Since: kể từ đó.",
    "questions": [
@@ -1496,7 +1755,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• It is a stage.\n• Today he also brings home bottle tops, pens, drinking straws and clothes pegs.\n• brings up the young birds alone.\n• Males often steal from each other.\n• they spend much of that time practising.",
    "questions": [
@@ -1661,7 +1920,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại tiếp diễn.\n• not as … as.\n• Câu hỏi gián tiếp: lùi thì, đổi đại từ.\n• not necessary = don't need to/have to.\n• Đổi mệnh đề thời gian.",
    "questions": [
@@ -1759,7 +2018,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• so sánh nhất + hiện tại hoàn thành.\n• Điều kiện loại 2: If I were you.\n• in + trang phục.\n• spend time V-ing.\n• so + adj + that.",
    "questions": [

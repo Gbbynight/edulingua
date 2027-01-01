@@ -3,12 +3,270 @@
  "title": "Bộ đề 83 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mia và Luke nói chuyện về một giải thưởng bất ngờ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• prize: giải thưởng.\n• envelope: phong bì.\n• balloon: khinh khí cầu.\n• height: độ cao.\n• brave: can đảm.",
+   "transcript": "Luke: What's in that gold envelope, Mia?\nMia: I won a prize in the supermarket! I was their ten thousandth customer.\nLuke: Wow! What did you win? Money?\nMia: No. A balloon trip for two people. I've never been so happy.\nLuke: And who are you going to take with you?\nMia: That's the problem. My mother is afraid of heights, and my father weighs too much.\nLuke: What about your grandmother?\nMia: I asked her for fun, and she was ready in five minutes. She's seventy-seven!\nLuke: She's braver than I am. When are you flying?\nMia: On Saturday at five in the morning. There's no wind then.\nLuke: And where will you land?\nMia: Nobody knows. That's the exciting part. My parents will follow us by car.\nLuke: What did you buy in the supermarket, by the way?\nMia: Just a bag of onions. My mother sent me back three times because I kept forgetting them.\nLuke: Then it's really her prize!\nMia: Please don't tell her that.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD83-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Mia win the prize?",
+     "options": [
+      "At school",
+      "On the radio",
+      "In a supermarket",
+      "In a newspaper"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I won a prize in the supermarket”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Mia trúng thưởng ở đâu? – Ở siêu thị.",
+     "speakEn": "Where did Mia win the prize? In a supermarket."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the prize?",
+     "options": [
+      "Some money",
+      "A new car",
+      "A bag of food",
+      "A trip in the sky"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A balloon trip for two people”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Luke đoán là tiền nhưng sai."
+      },
+      {
+       "index": 1,
+       "why": "Xe hơi là của bố mẹ."
+      },
+      {
+       "index": 2,
+       "why": "Cô chỉ mua hành."
+      }
+     ],
+     "translationVi": "Giải thưởng là gì? – Một chuyến bay trên trời.",
+     "speakEn": "What is the prize? A trip in the sky."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is going with Mia?",
+     "options": [
+      "Her grandmother",
+      "Her mother",
+      "Her father",
+      "Luke"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she was ready in five minutes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mẹ sợ độ cao."
+      },
+      {
+       "index": 2,
+       "why": "Bố nặng quá."
+      },
+      {
+       "index": 3,
+       "why": "Luke nói bà can đảm hơn mình."
+      }
+     ],
+     "translationVi": "Ai sẽ đi cùng Mia? – Bà của cô.",
+     "speakEn": "Who is going with Mia? Her grandmother."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does the trip start so early?",
+     "options": [
+      "It is cheaper.",
+      "There is no wind.",
+      "The sun isn't too hot.",
+      "There are fewer cars."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's no wind then”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao chuyến đi bắt đầu sớm vậy? – Lúc đó không có gió.",
+     "speakEn": "Why does the trip start so early? There is no wind."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Mia go to the supermarket so many times?",
+     "options": [
+      "She forgot something.",
+      "She wanted to win.",
+      "The shop was closed.",
+      "She lost her money."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I kept forgetting them”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Mia đi siêu thị nhiều lần? – Cô quên mua đồ.",
+     "speakEn": "Why did Mia go to the supermarket so many times? She forgot something."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một chú hướng dẫn giới thiệu cách chăm sóc ngựa. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• horse: ngựa.\n• brush: chải.\n• stable: chuồng ngựa.\n• apple: táo.\n• kick: đá.",
+   "transcript": "Man: Hello, boys and girls. Welcome to your first day at our riding school. My name's Frank.\nMan: Today you won't ride. First you have to make friends with your horse.\nMan: Always walk up to a horse from the side. Never stand behind it. It can't see you there, and it might kick.\nMan: Speak softly and let it smell your hand. Keep your hand flat when you give it an apple. I have nine fingers, and I'd like you all to keep ten.\nMan: Every morning you'll brush your horse for fifteen minutes.\nMan: A horse drinks about forty litres of water a day, so check its water often.\nMan: The smallest one over there is called Thunder. He looks sweet, but he opens doors. Please lock his stable twice.\nMan: You'll need strong boots and a helmet. We have helmets, but not boots.\nMan: Tomorrow we'll start riding at eight. Now, who wants to say hello to Thunder? Oh. Where is he?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD83-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Never stand ___ a horse",
+     "accepted": [
+      "behind"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Never stand behind it”",
+     "translationVi": "Không bao giờ đứng phía sau con ngựa.",
+     "speakEn": "Never stand behind a horse"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Keep your hand ___ when you give the horse an apple",
+     "accepted": [
+      "flat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Keep your hand flat”",
+     "translationVi": "Xòe phẳng bàn tay khi cho ngựa ăn táo.",
+     "speakEn": "Keep your hand flat when you give the horse an apple"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Brush the horse for ___ minutes every morning",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you'll brush your horse for fifteen minutes”",
+     "translationVi": "Mỗi sáng chải lông ngựa mười lăm phút.",
+     "speakEn": "Brush the horse for fifteen minutes every morning"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A horse drinks about ___ litres of water a day",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“about forty litres of water a day”",
+     "translationVi": "Một con ngựa uống khoảng bốn mươi lít nước mỗi ngày.",
+     "speakEn": "A horse drinks about forty litres of water a day"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Name of the smallest horse: ___",
+     "accepted": [
+      "Thunder"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The smallest one over there is called Thunder”",
+     "translationVi": "Tên con ngựa nhỏ nhất: Thunder.",
+     "speakEn": "Name of the smallest horse: Thunder"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Children need to bring strong ___",
+     "accepted": [
+      "boots",
+      "boot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You'll need strong boots”",
+     "translationVi": "Các bạn cần mang ủng chắc chắn.",
+     "speakEn": "Children need to bring strong boots"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• that làm tân ngữ, chỉ vật.\n• hear sb/sth V-ing.\n• except for: ngoại trừ.\n• amazed: kinh ngạc (tả người).\n• which làm chủ ngữ.\n• so as not to V: để không.\n• the most + adj + ever.\n• Bị động + by + người.\n• sound like: nghe giống.\n• turn down: vặn nhỏ.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành (tiếp diễn).\n• teach sb (not) to V.\n• last year → quá khứ đơn; have lost cũng đúng nếu hiểu last year bổ nghĩa cho the fires.\n• Bị động.\n• Điều kiện loại 2.",
    "questions": [
@@ -951,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• imitate → imitator: kẻ bắt chước.\n• grace → graceful: duyên dáng.\n• south → southern: thuộc phía nam.\n• protect → protection: sự bảo vệ.\n• Bổ nghĩa cho growing → quickly.",
    "questions": [
@@ -1038,7 +1296,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• be + tính từ.\n• ten thousand + danh từ số nhiều.\n• neither … nor.\n• whose + danh từ.\n• spend time V-ing.",
    "questions": [
@@ -1245,7 +1503,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in front of.\n• among the leaves.\n• in danger of V-ing.\n• tell A from B: phân biệt.\n• to himself: một mình.",
    "questions": [
@@ -1324,7 +1582,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Know how: biết cách nào.\n• All of us: tất cả chúng tôi.\n• The day after: hôm sau nữa.\n• There was + không đếm được.\n• Strange how: lạ là … đến thế.",
    "questions": [
@@ -1402,7 +1660,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• you may find that there is only one.\n• begins his concert.\n• the more sounds a male knows, the better his chances are.\n• none of them had ever met one.\n• He had learned to cry exactly like a human baby.",
    "questions": [
@@ -1567,7 +1825,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• so sánh nhất = no other … as … as.\n• so that + would.\n• Câu cảm thán → câu kể, lùi thì.\n• last + quá khứ = haven't … since.\n• Bị động quá khứ đơn.",
    "questions": [
@@ -1679,7 +1937,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• The + so sánh hơn, the + so sánh hơn.\n• have never V3.\n• Bị động: be taught to V.\n• It was … when.\n• Have you ever V3?.",
    "questions": [

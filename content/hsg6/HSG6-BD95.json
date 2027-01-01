@@ -3,12 +3,273 @@
  "title": "Bộ đề 95 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Molly và Alex nói chuyện về một đồ vật lạ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• coin: đồng xu.\n• dig: đào.\n• museum: bảo tàng.\n• chocolate: sô-cô-la.",
+   "transcript": "Alex: Molly, what's that dirty thing in your hand?\nMolly: It's an old coin. I found it in our garden.\nAlex: How did you find it?\nMolly: My dog was digging a hole. He found it, really.\nAlex: Clever dog! Are you going to sell it?\nMolly: No, I'm going to show it to my history teacher.\nAlex: There's a picture of a horse on it.\nMolly: Yes, and some strange letters.\nAlex: It may be two thousand years old!\nMolly: I hope so. Then it can go in a museum.\nAlex: Um, Molly? Look at the other side. It says chocolate!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD95-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Molly find?",
+     "options": [
+      "A ring",
+      "A bone",
+      "A key",
+      "A coin"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's an old coin”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Molly tìm thấy gì? – Một đồng xu.",
+     "speakEn": "What did Molly find? A coin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was the coin before Molly found it?",
+     "options": [
+      "At school",
+      "In a museum",
+      "In the garden",
+      "On the beach"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I found it in our garden”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Bảo tàng là nơi Molly muốn gửi đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trước khi được tìm thấy, đồng xu ở đâu? – Trong vườn.",
+     "speakEn": "Where was the coin before Molly found it? In the garden."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who really found the coin?",
+     "options": [
+      "Molly's dog",
+      "Alex",
+      "Molly's dad",
+      "The teacher"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My dog was digging a hole. He found it, really”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ai mới thật sự tìm ra đồng xu? – Con chó của Molly.",
+     "speakEn": "Who really found the coin? Molly's dog."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Molly do with the coin?",
+     "options": [
+      "Sell it",
+      "Show it to a teacher",
+      "Give it to Alex",
+      "Throw it away"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“show it to my history teacher”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Molly nói không bán."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Molly sẽ làm gì với đồng xu? – Cho giáo viên xem.",
+     "speakEn": "What will Molly do with the coin? Show it to a teacher."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What picture is on Molly's coin?",
+     "options": [
+      "A horse",
+      "A king",
+      "A ship",
+      "A dog"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a picture of a horse on it”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Chó là con vật tìm ra đồng xu."
+      }
+     ],
+     "translationVi": "Trên đồng xu của Molly có hình gì? – Một con ngựa.",
+     "speakEn": "What picture is on Molly's coin? A horse."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do we learn about the coin at the end?",
+     "options": [
+      "It is made of gold.",
+      "It isn't really old.",
+      "It belongs to Alex.",
+      "It came from a museum."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It says chocolate”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Molly chỉ muốn gửi nó vào bảo tàng."
+      }
+     ],
+     "translationVi": "Cuối bài ta biết gì về đồng xu? – Nó không thật sự cổ.",
+     "speakEn": "What do we learn about the coin at the end? It isn't really old."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Max thăm một ngôi nhà cổ cùng cô hướng dẫn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• kitchen: nhà bếp.\n• ghost: con ma.\n• children: trẻ em.\n• garden: khu vườn.",
+   "transcript": "Guide Helen: Welcome to Oak House, Max. It's three hundred years old.\nMax: Wow! Who lived here?\nGuide Helen: A rich doctor. He had nine children.\nMax: Was there a bathroom?\nGuide Helen: No, they washed in the kitchen.\nMax: Ha ha! What's behind that small door?\nGuide Helen: Some secret stairs. They go to the garden.\nMax: Is there a ghost?\nGuide Helen: People say so. They hear a piano at night!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD95-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oak House is ___ hundred years old.",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's three hundred years old”",
+     "translationVi": "Ngôi nhà Oak đã ba trăm năm tuổi.",
+     "speakEn": "Oak House is three hundred years old."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A rich ___ lived in Oak House.",
+     "accepted": [
+      "doctor"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A rich doctor”",
+     "translationVi": "Một bác sĩ giàu có từng sống ở nhà Oak.",
+     "speakEn": "A rich doctor lived in Oak House."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The people in Oak House washed in the ___.",
+     "accepted": [
+      "kitchen"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“they washed in the kitchen”",
+     "translationVi": "Người ở nhà Oak tắm rửa trong bếp.",
+     "speakEn": "The people in Oak House washed in the kitchen."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The secret stairs go to the ___.",
+     "accepted": [
+      "garden"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They go to the garden”",
+     "translationVi": "Cầu thang bí mật dẫn ra vườn.",
+     "speakEn": "The secret stairs go to the garden."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• inventor: nhà phát minh.\n• had → quá khứ: used.\n• fridge: tủ lạnh.\n• button: nút bấm.\n• be used for: được dùng để làm gì.\n• much + so sánh hơn.\n• Who làm chủ ngữ + V quá khứ.\n• work: hoạt động.\n• the most + adj dài.\n• Khen ngợi: Well done!.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• these days → tiếp diễn.\n• 1930s → made.\n• Sự thật, số ít → uses.\n• can + V nguyên mẫu.\n• use sth for + V-ing.",
    "questions": [
@@ -945,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• invent → invention: phát minh.\n• use → useful.\n• simply → simple: đơn giản.\n• success → successful: thành công.\n• electric → electricity: điện.",
    "questions": [
@@ -1039,7 +1300,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• computer số ít → was.\n• be used to V / for V-ing.\n• these toys số nhiều → do.\n• one of the + so sánh nhất.\n• Tự mình: himself / by himself.",
    "questions": [
@@ -1223,7 +1484,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in + năm.\n• plug into: cắm vào.\n• run on: chạy bằng.\n• the idea for/of: ý tưởng về.\n• thanks to: nhờ có.",
    "questions": [
@@ -1300,7 +1561,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• For + V-ing.\n• Come down: hạ xuống.\n• Work well: hoạt động tốt.\n• With a light: có đèn.\n• And nối hai việc.",
    "questions": [
@@ -1377,7 +1638,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The cup stayed outside all night with the stick in it.\n• the night was very cold.\n• His own children always called it \"Pop's 'sicle\".\n• finished a way of reading with the fingers.\n• because his ears were always cold.",
    "questions": [
@@ -1542,7 +1803,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ: was discovered by.\n• be used to V / for V-ing.\n• not easy = difficult.\n• more … than any other = the most ….\n• Mệnh đề quan hệ bổ nghĩa cho the lamp.",
    "questions": [
@@ -1636,7 +1897,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• did + S + V.\n• use sth to V.\n• Quá khứ: was, had.\n• want to V; to V chỉ mục đích.\n• good → better.",
    "questions": [

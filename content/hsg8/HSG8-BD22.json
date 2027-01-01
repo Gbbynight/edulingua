@@ -3,12 +3,270 @@
  "title": "Bộ đề 22 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Megan và Max nói chuyện về việc chuyển từ thành phố về quê. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• milk: vắt sữa.\n• quiet: yên tĩnh.\n• village: ngôi làng.\n• cow: con bò.\n• miss: nhớ.",
+   "transcript": "Max: Megan! How's life in the village?\nMegan: Quiet! On the first night I couldn't sleep, because there was no noise at all.\nMax: My street is so loud that I sleep with music on. What's your new school like?\nMegan: Tiny. There are only nine students in my class, so the teacher asks me a question every five minutes.\nMax: You can't hide!\nMegan: No, but I've become much better at maths.\nMax: What do you do in your free time? Is there a cinema?\nMegan: There isn't even a coffee shop. But I've learned to ride a horse, and I know how to milk a cow.\nMax: You? You were afraid of my hamster!\nMegan: I know. Cows are bigger, but they don't bite.\nMax: And do you miss anything?\nMegan: My friends, of course. And fast internet. I'm standing on a chair in the garden right now. It's the only place where my phone works.\nMax: Then don't fall!\nMegan: Too late. The neighbour's goat is eating my chair.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD22-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why couldn't Megan sleep on the first night?",
+     "options": [
+      "The animals were noisy.",
+      "She was cold.",
+      "It was too quiet.",
+      "She was playing music."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there was no noise at all”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Max mới là người bật nhạc khi ngủ."
+      }
+     ],
+     "translationVi": "Vì sao đêm đầu Megan không ngủ được? – Quá yên tĩnh.",
+     "speakEn": "Why couldn't Megan sleep on the first night? It was too quiet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is special about Megan's class?",
+     "options": [
+      "It has no teacher.",
+      "It is very small.",
+      "It is very noisy.",
+      "It only studies maths."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There are only nine students in my class”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lớp của Megan có gì đặc biệt? – Lớp rất nhỏ.",
+     "speakEn": "What is special about Megan's class? It is very small."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can Megan do now?",
+     "options": [
+      "Ride a horse",
+      "Drive a car",
+      "Make coffee",
+      "Look after a hamster"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've learned to ride a horse”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Ở đó không có quán cà phê."
+      },
+      {
+       "index": 3,
+       "why": "Chuột hamster là của Max."
+      }
+     ],
+     "translationVi": "Giờ Megan biết làm gì? – Cưỡi ngựa.",
+     "speakEn": "What can Megan do now? Ride a horse."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Megan miss?",
+     "options": [
+      "The cinema and the shops",
+      "Her old teacher",
+      "Her cat",
+      "Her friends and the internet"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My friends, of course. And fast internet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô chỉ nói làng không có rạp."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Megan nhớ điều gì? – Bạn bè và mạng internet.",
+     "speakEn": "What does Megan miss? Her friends and the internet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Megan standing in the garden?",
+     "options": [
+      "To feed the goat",
+      "To pick some fruit",
+      "To use her phone",
+      "To look for her chair"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's the only place where my phone works”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Con dê là của hàng xóm và đang gặm ghế."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cô đang đứng trên ghế, không phải đi tìm ghế."
+      }
+     ],
+     "translationVi": "Vì sao Megan đứng ngoài vườn? – Để dùng điện thoại.",
+     "speakEn": "Why is Megan standing in the garden? To use her phone."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lucy gọi điện đến phòng khám thú y. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• vet: bác sĩ thú y.\n• puppy: chó con.\n• injection: mũi tiêm.\n• waiting room: phòng chờ.\n• button: cúc áo.",
+   "transcript": "Man: Animal Care Centre, how can I help you?\nLucy: Hello. We've just got a puppy, and we think he should see a vet.\nMan: Congratulations! Is he ill?\nLucy: No, he's fine. But my dad says he needs an injection.\nMan: Your dad's right. How old is the puppy?\nLucy: He's nine weeks old.\nMan: And what's his name?\nLucy: Button. He ate two buttons from my coat on the first day.\nMan: Oh dear. Can you bring him on Monday afternoon?\nLucy: I have a piano lesson then. What about Tuesday?\nMan: Tuesday at twenty past five?\nLucy: Yes, that's fine. How much will it cost?\nMan: The injection is thirty pounds. And please don't give him any food two hours before you come. Could you bring him in a box? We have some big dogs in the waiting room.\nLucy: All right. I'll use the box from our new printer.\nMan: And where's the printer now?\nLucy: Under my bed. Button can't get there. I hope.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD22-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy's puppy is ___ weeks old",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He's nine weeks old”",
+     "translationVi": "Chó con của Lucy chín tuần tuổi.",
+     "speakEn": "Lucy's puppy is nine weeks old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The puppy's name is ___",
+     "accepted": [
+      "Button"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Button. He ate two buttons”",
+     "translationVi": "Tên chó con là Button.",
+     "speakEn": "The puppy's name is Button"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day to see the vet: ___",
+     "accepted": [
+      "Tuesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Tuesday at twenty past five”",
+     "translationVi": "Ngày đến gặp bác sĩ thú y: thứ Ba.",
+     "speakEn": "Day to see the vet: Tuesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the injection: £___",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The injection is thirty pounds”",
+     "translationVi": "Giá mũi tiêm: ba mươi bảng.",
+     "speakEn": "Price of the injection: £thirty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "No food ___ hours before they come",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“two hours before you come”",
+     "translationVi": "Không cho ăn trong hai tiếng trước khi đến.",
+     "speakEn": "No food two hours before they come"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy should bring the puppy in a ___",
+     "accepted": [
+      "box"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Could you bring him in a box”",
+     "translationVi": "Lucy nên mang chó con đến trong một cái hộp.",
+     "speakEn": "Lucy should bring the puppy in a box"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• follow rules. • very little. • make an appointment. • heavy traffic. • would like sb to V. • Most of the. • Shall I? • the latest.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• had a cold. • sit and talk. • good at V-ing. • to V chỉ mục đích. • was written.",
    "questions": [
@@ -947,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• addictive. • unpleasant. • energetic. • in addition to. • decorator.",
    "questions": [
@@ -1055,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• more slowly. • two-week trip. • couldn't → borrowed. • more than. • a member of.",
    "questions": [
@@ -1128,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in public places. • until. • in English. • take part in. • within walking distance of.",
    "questions": [
@@ -1207,7 +1465,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• in front of. • for twenty years. • like a ghost. • nothing. • when.",
    "questions": [
@@ -1286,7 +1544,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Giấc mơ bay theo cách khác: hiểu cảm xúc và lời nói ẩn ý.",
    "questions": [
@@ -1451,7 +1709,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• speak fluently. • There are … in. • favourite. • the biggest. • While + was V-ing.",
    "questions": [
@@ -1554,7 +1812,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• the best way to V. • suitable for. • How long have you been. • a picture of … on it. • Điều kiện loại 2.",
    "questions": [

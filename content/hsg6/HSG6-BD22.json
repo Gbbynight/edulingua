@@ -3,12 +3,274 @@
  "title": "Bộ đề 22 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 22) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jenny và Toby nói chuyện về buổi biểu diễn của trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• play: vở kịch.\n• king: nhà vua.\n• costume: trang phục.\n• purple: màu tím.",
+   "transcript": "Jenny: Toby, are you in the school play?\nToby: Yes! I'm the king. And you?\nJenny: I'm a tree. I don't say anything.\nToby: That's easy! I have to learn so many words.\nJenny: Do you need any help?\nToby: Yes, please. Can we practise at your house after school?\nJenny: Sure. My mum is making your costume, so you can try it on.\nToby: Brilliant! Is it gold?\nJenny: No, purple. And the crown is made of paper.\nToby: I hope I don't fall off the stage again.\nJenny: Me too. Last year you fell on the music teacher!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD22-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Jenny in the play?",
+     "options": [
+      "A queen",
+      "A tree",
+      "A flower",
+      "A teacher"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm a tree”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Toby là vua, không có nữ hoàng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Thầy cô là người bị ngã trúng."
+      }
+     ],
+     "translationVi": "Trong vở kịch Jenny đóng vai gì? – Cái cây.",
+     "speakEn": "What is Jenny in the play? A tree."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Toby need help?",
+     "options": [
+      "He can't sing.",
+      "He lost his crown.",
+      "He has a lot to learn.",
+      "He can't read well."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have to learn so many words”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Toby cần giúp? – Vì có nhiều lời phải học.",
+     "speakEn": "Why does Toby need help? He has a lot to learn."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where will they practise?",
+     "options": [
+      "At school",
+      "At Toby's house",
+      "In the park",
+      "At Jenny's house"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“at your house after school”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ tập sau giờ học."
+      },
+      {
+       "index": 1,
+       "why": "Toby xin đến nhà Jenny."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hai bạn sẽ tập ở đâu? – Nhà Jenny.",
+     "speakEn": "Where will they practise? At Jenny's house."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is making the king's costume?",
+     "options": [
+      "Jenny's mum",
+      "Toby's mum",
+      "The music teacher",
+      "Jenny"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My mum is making your costume”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Thầy cô nhạc chỉ bị ngã trúng."
+      },
+      {
+       "index": 3,
+       "why": "Mẹ của Jenny làm."
+      }
+     ],
+     "translationVi": "Ai may trang phục nhà vua? – Mẹ của Jenny.",
+     "speakEn": "Who is making the king's costume? Jenny's mum."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What colour is the costume?",
+     "options": [
+      "Gold",
+      "Purple",
+      "Red",
+      "White"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, purple”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Toby đoán màu vàng nhưng không đúng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trang phục màu gì? – Màu tím.",
+     "speakEn": "What colour is the costume? Purple."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Toby last year?",
+     "options": [
+      "He fell off the stage.",
+      "He forgot his words.",
+      "He was ill.",
+      "He broke his arm."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I don't fall off the stage again”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Năm ngoái chuyện gì xảy ra với Toby? – Bạn ấy ngã khỏi sân khấu.",
+     "speakEn": "What happened to Toby last year? He fell off the stage."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Oscar mua vé xem kịch của trường từ cô Hill. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• row: hàng ghế.\n• grandma: bà.\n• ticket: vé.\n• photo: bức ảnh.",
+   "transcript": "Oscar: Miss Hill, can I have some tickets for the play?\nMiss Hill: Yes, Oscar. Which day? Thursday or Friday?\nOscar: Friday, please. My dad works on Thursday.\nMiss Hill: How many people?\nOscar: Four. Mum, Dad, my sister and my grandma.\nMiss Hill: OK. Your family is in row two. It starts at seven.\nOscar: Can they take photos?\nMiss Hill: Not during the play. But they can take some after it.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD22-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the play for Oscar's family: ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Friday, please”",
+     "translationVi": "Ngày gia đình Oscar xem kịch: thứ Sáu.",
+     "speakEn": "Day of the play for Oscar's family: Friday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of tickets for Oscar's family: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Four. Mum, Dad”",
+     "translationVi": "Số vé cho gia đình Oscar: bốn.",
+     "speakEn": "Number of tickets for Oscar's family: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Their seats are in row ___.",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Your family is in row two”",
+     "translationVi": "Ghế của họ ở hàng số hai.",
+     "speakEn": "Their seats are in row two."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oscar's family can take ___ after the play.",
+     "accepted": [
+      "photos"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can they take photos … they can take some after it”",
+     "translationVi": "Gia đình Oscar có thể chụp ảnh sau vở kịch.",
+     "speakEn": "Oscar's family can take photos after the play."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a trước e câm thường đọc /eɪ/; đuôi -age trong village đọc /ɪdʒ/. • a trước ll thường đọc /ɔː/.\n• ch đọc /ʃ/ trong machine, chef, parachute. • s trong sugar đọc /ʃ/. • th cuối từ teeth đọc /θ/.\n• Đuôi -es đọc /ɪz/ sau /s/, /tʃ/; likes đọc /s/ vì đứng sau /k/. • ear thường đọc /ɪə/; wear đọc /eə/. • ow đọc /aʊ/ hoặc /əʊ/.",
    "questions": [
@@ -546,7 +808,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• Please don't + V. • little + danh từ không đếm được (rất ít). • How many … are there? • What would you like to do? → I'd like to …\n• What about, good at + V-ing. • turn right. • children's room.",
    "questions": [
@@ -878,7 +1140,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Tìm và sửa lỗi sai",
+   "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi trong bài:\n• Our village, My favorite (tính từ sở hữu trước danh từ). • four lessons; There are some bridges.\n• in winter; good for your health. • The sun. • often play. • football là môn thể thao, không thêm -s. • When it is cold: không được thiếu is.",
    "questions": [
@@ -1406,7 +1668,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• now, at the moment, Listen! → hiện tại tiếp diễn. • always, on Sundays → hiện tại đơn.\n• understand, mean, have (có) thường không chia tiếp diễn. • scissors đi với are. • carry → carrying nhưng carries.",
    "questions": [
@@ -1590,7 +1852,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 5. Điền một từ vào hội thoại",
+   "title": "Bài 7. Điền một từ vào hội thoại",
    "instructions": "Dựa vào lịch tuần tới của Dũng, điền MỘT từ thích hợp vào mỗi chỗ trống trong đoạn hội thoại.",
    "summaryVi": "Đối chiếu từng ngày trong lịch với lời thoại. Hiện tại tiếp diễn dùng để nói kế hoạch đã định: On Saturday, my class is going to the museum.\nLời mời và từ chối: Would you like to …? – I'd love to, but I can't. Gợi ý ngày khác: How about Tuesday? Rảnh: I'm free.",
    "questions": [
@@ -1723,7 +1985,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Đặt câu hỏi",
+   "title": "Bài 8. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Từ hỏi theo phần gạch chân: phương tiện → How; nơi chốn → Where; vật → What; số lượng → How many; người làm chủ ngữ → Who; tần suất → How often; khối lớp → Which grade; giờ → What time.\nWho is reading …? hỏi chủ ngữ nên giữ nguyên thứ tự câu.",
    "questions": [
@@ -1916,7 +2178,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Viết lại câu",
+   "title": "Bài 9. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nHoa's hair is long ↔ Hoa has long hair (không dùng a); ride a bike ↔ go by bike; drive ↔ travel by car; Let's ↔ What about + V-ing; height ↔ How high; lighter ↔ heavier; drives carefully ↔ a careful driver; job ↔ What does … do?",
    "questions": [
@@ -2101,7 +2363,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 8. Sắp xếp câu",
+   "title": "Bài 10. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "• There is + danh từ + nơi chốn; đưa nơi chốn lên đầu câu vẫn đúng. • How many + danh từ số nhiều + are there …?\n• Hai động từ nối bằng and cùng dạng: gets up and goes jogging. • on the tenth floor; next to the bakery; on a farm.",
    "questions": [
@@ -2295,7 +2557,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Chọn câu đúng",
+   "title": "Bài 11. Chọn câu đúng",
    "instructions": "Chọn câu được ghép đúng từ các từ cho sẵn.",
    "summaryVi": "Khi ghép câu, xác định trước: chủ ngữ, động từ, tân ngữ, rồi mới đến thời gian và nơi chốn.\n• Tân ngữ đứng ngay sau động từ: waters the flowers. • Tính từ đứng trước danh từ: a tall boy, wild animals.\n• Kiểu tóc trước, màu sắc sau: curly brown hair. • How often + do + chủ ngữ + V.",
    "questions": [

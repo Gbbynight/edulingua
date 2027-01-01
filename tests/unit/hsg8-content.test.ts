@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { importExamSchema, questionHash } from "@/lib/exam-import";
 import { isCorrect } from "@/lib/grading";
@@ -15,10 +15,10 @@ it("Bộ đề lớp 8: đánh số liên tục từ 1 đến 100", () => {
 describe.each(CODES)("%s", (code) => {
   const exam = load("hsg8", `${code}.json`);
   const questions = exam.groups.flatMap((g) => g.questions);
-  it("đúng cấu trúc: 60 câu, 11 bài, 75 phút, 3 kĩ năng", () => {
-    expect(exam.durationMinutes).toBe(75);
-    expect(exam.groups.map((g) => g.questions.length)).toEqual([5, 5, 10, 5, 5, 5, 5, 5, 5, 5, 5]);
-    expect(new Set(exam.groups.map((g) => g.part))).toEqual(new Set(["LANGUAGE", "READING", "WRITING"]));
+  it("đúng cấu trúc: 71 câu, 13 bài, 85 phút, 4 kĩ năng", () => {
+    expect(exam.durationMinutes).toBe(85);
+    expect(exam.groups.map((g) => g.questions.length)).toEqual([5, 6, 5, 5, 10, 5, 5, 5, 5, 5, 5, 5, 5]);
+    expect(new Set(exam.groups.map((g) => g.part))).toEqual(new Set(["LISTENING", "LANGUAGE", "READING", "WRITING"]));
   });
   it("đủ dữ liệu để luyện từng câu", () => {
     for (const g of exam.groups) {
@@ -35,9 +35,19 @@ describe.each(CODES)("%s", (code) => {
       if (!/lỗi/i.test(q.section)) expect(right.some((a) => q.speakEn!.toLowerCase().includes(a.replace(/\*\*|\.$/g, "").toLowerCase())), `${q.prompt} | ${q.speakEn}`).toBe(true);
     }
   });
+  it("phần Nghe: có file âm thanh, lời thoại đúng dạng, đáp án điền từ nghe được trong lời", () => {
+    const listening = exam.groups.filter((g) => g.part === "LISTENING");
+    expect(listening.map((g) => g.audioUrl)).toEqual([1, 2].map((i) => `/audio/hsg8/${code}-${i}.mp3`));
+    for (const g of listening) {
+      expect(existsSync(`public${g.audioUrl}`), g.audioUrl!).toBe(true);
+      for (const line of g.transcript!.split("\n")) expect(line).toMatch(/^[A-Z][A-Za-z ]+: [^\d:"]+$/);
+      const said = g.transcript!.toLowerCase();
+      for (const q of g.questions) if (q.type === "TEXT") expect(q.accepted!.some((a) => new RegExp(`\\b${a.toLowerCase()}`).test(said)), q.prompt).toBe(true);
+    }
+  });
   it("trắc nghiệm: đáp án rải đều, không lặp phương án, giải thích đủ ba phương án sai", () => {
     const mcq = questions.filter((q) => q.type === "MCQ");
-    expect([25, 30]).toContain(mcq.length);
+    expect([30, 35]).toContain(mcq.length);
     for (const k of [0, 1, 2, 3]) expect(mcq.filter((q) => q.correctIndex === k).length).toBeGreaterThanOrEqual(5);
     for (const q of mcq) {
       expect(new Set(q.options).size, q.prompt).toBe(4);

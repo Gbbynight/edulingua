@@ -3,12 +3,276 @@
  "title": "Bộ đề 69 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Hannah và Eric nói chuyện trên tàu hỏa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• seat: chỗ ngồi.\n• tunnel: đường hầm.\n• snack: đồ ăn vặt.\n• window: cửa sổ.",
+   "transcript": "Eric: Is this seat free, Hannah?\nHannah: Yes, sit here. You can look out of the window.\nEric: Thanks. How long is it to Da Nang?\nHannah: Three more hours. Do you want a snack?\nEric: No, thanks. I feel a bit sick.\nHannah: Oh! Close your eyes and listen to some music.\nEric: Good idea. Hey! Why is it so dark?\nHannah: We're in a tunnel. Don't worry.\nEric: Wow, look! Now I can see the sea!\nHannah: Isn't it beautiful? Do you feel better?\nEric: Much better! Um, do you still have that snack?\nHannah: Sorry. I ate it in the tunnel!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD69-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does Eric sit?",
+     "options": [
+      "Next to the window",
+      "Next to the door",
+      "On the floor",
+      "Behind Hannah"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You can look out of the window”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Eric ngồi ở đâu? – Cạnh cửa sổ.",
+     "speakEn": "Where does Eric sit? Next to the window."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much longer is the journey?",
+     "options": [
+      "Two hours",
+      "Four hours",
+      "One hour",
+      "Three hours"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Three more hours”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói còn ba tiếng."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói còn ba tiếng."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói còn ba tiếng."
+      }
+     ],
+     "translationVi": "Chuyến đi còn bao lâu nữa? – Ba tiếng.",
+     "speakEn": "How much longer is the journey? Three hours."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Eric want to eat at first?",
+     "options": [
+      "He isn't hungry.",
+      "He doesn't like snacks.",
+      "He feels ill.",
+      "He is asleep."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I feel a bit sick”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao lúc đầu Eric không muốn ăn? – Bạn ấy thấy khó chịu.",
+     "speakEn": "Why doesn't Eric want to eat at first? He feels ill."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Hannah tell Eric to do?",
+     "options": [
+      "Drink some water",
+      "Listen to music",
+      "Read a book",
+      "Go for a walk"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“listen to some music”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hannah bảo Eric làm gì? – Nghe nhạc.",
+     "speakEn": "What does Hannah tell Eric to do? Listen to music."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Eric see after the tunnel?",
+     "options": [
+      "A mountain",
+      "The sea",
+      "A city",
+      "A farm"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Now I can see the sea”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sau đường hầm Eric nhìn thấy gì? – Biển.",
+     "speakEn": "What does Eric see after the tunnel? The sea."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to the snack?",
+     "options": [
+      "Eric dropped it.",
+      "It got wet.",
+      "Hannah gave it away.",
+      "Hannah ate it."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ate it in the tunnel”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với món đồ ăn vặt? – Hannah ăn rồi.",
+     "speakEn": "What happened to the snack? Hannah ate it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mary hỏi về giờ tàu qua điện thoại. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• change: đổi tàu.\n• direct: thẳng.\n• platform: sân ga.\n• ticket: vé.",
+   "transcript": "Man: Good morning, City Trains.\nMary: Hello. When is the next train to Oxford?\nMan: There's one at twenty past ten.\nMary: Do I have to change trains?\nMan: No, it's direct. It takes fifty minutes.\nMary: Good. How much is a child's ticket?\nMan: Seven pounds.\nMary: Which platform is it?\nMan: Platform nine. But come early. It's market day, and it's very busy.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD69-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mary's train leaves at twenty past ___.",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“at twenty past ten”",
+     "translationVi": "Tàu của Mary khởi hành lúc mười giờ hai mươi.",
+     "speakEn": "Mary's train leaves at twenty past ten."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mary's train journey takes ___ minutes.",
+     "accepted": [
+      "fifty",
+      "50"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It takes fifty minutes”",
+     "translationVi": "Chuyến tàu của Mary mất năm mươi phút.",
+     "speakEn": "Mary's train journey takes fifty minutes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mary's train ticket costs £___.",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Seven pounds”",
+     "translationVi": "Vé tàu của Mary giá bảy bảng.",
+     "speakEn": "Mary's train ticket costs £seven."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mary needs platform ___.",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Platform nine”",
+     "translationVi": "Mary cần đến sân ga số chín.",
+     "speakEn": "Mary needs platform nine."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +545,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +818,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• pen pal: bạn qua thư.\n• look like: hỏi ngoại hình.\n• write back: viết thư trả lời.\n• 2015 sau 2014 → ít tuổi hơn.\n• 100 kilometres north of: cách … về phía bắc.\n• look up: tra (từ điển).\n• have never + V3: met.\n• best wishes to: gửi lời chúc tới.\n• How many + số nhiều.\n• a photo of herself: ảnh của chính mình.",
    "questions": [
@@ -872,7 +1136,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Đang làm khi viết thư → tiếp diễn.\n• come from: quê quán → hiện tại đơn.\n• ago → got.\n• said + would V (lời gián tiếp).\n• for not + V-ing.",
    "questions": [
@@ -946,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• excite → exciting.\n• nation → nationality: quốc tịch.\n• friend → friendship: tình bạn.\n• be well: khỏe (giữ nguyên).\n• Thư bị trả về → viết sai: in- + correctly.",
    "questions": [
@@ -1033,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• name số ít → is.\n• for + khoảng thời gian.\n• Tả sự vật → interesting.\n• send + tân ngữ: her.\n• We → V nguyên mẫu.",
    "questions": [
@@ -1170,7 +1434,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• thank you for: cảm ơn vì.\n• tell sb about sth.\n• look forward to + V-ing.\n• hear from: nhận tin từ ai.\n• keen on: thích, say mê.",
    "questions": [
@@ -1243,7 +1507,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Name + is.\n• Live with: sống cùng.\n• Near: gần (in the mountains: ở vùng núi).\n• For the first time: lần đầu tiên.\n• Any + số nhiều trong câu hỏi.",
    "questions": [
@@ -1324,7 +1588,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• A teacher gave Rose his name.\n• he did not stop writing.\n• They met for the first time in 2002.\n• I didn't know his voice.\n• You can read it again tomorrow.",
    "questions": [
@@ -1489,7 +1753,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• What is X's name? = What is X called?.\n• come from + nước = be + quốc tịch.\n• haven't V3 for … = last V-ed … ago.\n• Gộp hai câu, bị động quá khứ.\n• make sb happy = sb be happy.",
    "questions": [
@@ -1593,7 +1857,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• S số ít → lives; in the south of.\n• write to sb.\n• send → sent; photos of.\n• good at; every day → V-s.\n• for the first time: lần đầu.",
    "questions": [

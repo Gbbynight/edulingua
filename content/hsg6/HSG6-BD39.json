@@ -3,12 +3,274 @@
  "title": "Bộ đề 39 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Ben nói chuyện về đồ cũ trong phòng của ông. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• photo: bức ảnh.\n• army: quân đội.\n• letter: lá thư.\n• grandma: bà.",
+   "transcript": "Kate: What's in this old box, Ben?\nBen: Let's see. Photos! Is this Grandpa?\nKate: Yes! He was so thin. He's wearing a uniform.\nBen: Was he in the army?\nKate: No, he was a postman. He walked ten kilometres every day.\nBen: Wow! And who's this girl on the bike?\nKate: That's Grandma. They met when he brought her a letter.\nBen: How sweet! What did the letter say?\nKate: It was from her dentist!\nBen: Ha ha! That's not very romantic. Let's show them these photos at dinner.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD39-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do Kate and Ben find in the box?",
+     "options": [
+      "Photos",
+      "Toys",
+      "Clothes",
+      "Books"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's see. Photos”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Kate và Ben tìm thấy gì trong hộp? – Những bức ảnh.",
+     "speakEn": "What do Kate and Ben find in the box? Photos."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Grandpa's job?",
+     "options": [
+      "A soldier",
+      "A postman",
+      "A dentist",
+      "A driver"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he was a postman”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ben đoán ông là bộ đội nhưng không đúng."
+      },
+      {
+       "index": 2,
+       "why": "Nha sĩ là người gửi thư cho bà."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ông từng làm nghề gì? – Người đưa thư.",
+     "speakEn": "What was Grandpa's job? A postman."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How far did Grandpa walk every day?",
+     "options": [
+      "Two kilometres",
+      "Twelve kilometres",
+      "Twenty kilometres",
+      "Ten kilometres"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He walked ten kilometres every day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói mười ki-lô-mét."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói mười ki-lô-mét."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói mười ki-lô-mét."
+      }
+     ],
+     "translationVi": "Mỗi ngày ông đi bộ bao xa? – Mười ki-lô-mét.",
+     "speakEn": "How far did Grandpa walk every day? Ten kilometres."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is the girl on the bike?",
+     "options": [
+      "Kate",
+      "Mum",
+      "Grandma",
+      "Aunt Sue"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That's Grandma”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Kate là người đang xem ảnh."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cô gái trên xe đạp là ai? – Bà.",
+     "speakEn": "Who is the girl on the bike? Grandma."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who wrote the letter?",
+     "options": [
+      "Grandpa",
+      "A friend",
+      "A dentist",
+      "A teacher"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was from her dentist”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ông chỉ mang thư đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai đã viết lá thư? – Nha sĩ.",
+     "speakEn": "Who wrote the letter? A dentist."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will they show the photos?",
+     "options": [
+      "At dinner",
+      "At breakfast",
+      "Tomorrow",
+      "On Sunday"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“show them these photos at dinner”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào hai bạn cho ông bà xem ảnh? – Lúc ăn tối.",
+     "speakEn": "When will they show the photos? At dinner."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nick hỏi bà về thời bà còn nhỏ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• radio: đài.\n• river: con sông.\n• lantern: đèn lồng.\n• grandma: bà.",
+   "transcript": "Nick: Grandma, did you have a TV when you were a child?\nGrandma: No, dear. We listened to the radio every night.\nNick: How did you go to school?\nGrandma: On foot. It took forty minutes!\nNick: And what games did you play?\nGrandma: We swam in the river and made lanterns from paper.\nNick: How many brothers and sisters did you have?\nGrandma: Five. We all slept in one room! It was noisy, but we were happy.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD39-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Every night Nick's grandma listened to the ___.",
+     "accepted": [
+      "radio"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We listened to the radio every night”",
+     "translationVi": "Tối nào bà của Nick cũng nghe đài.",
+     "speakEn": "Every night Nick's grandma listened to the radio."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Grandma's walk to school took ___ minutes.",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It took forty minutes”",
+     "translationVi": "Bà đi bộ đến trường mất bốn mươi phút.",
+     "speakEn": "Grandma's walk to school took forty minutes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Grandma made lanterns from ___.",
+     "accepted": [
+      "paper"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“made lanterns from paper”",
+     "translationVi": "Bà làm đèn lồng bằng giấy.",
+     "speakEn": "Grandma made lanterns from paper."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Grandma had ___ brothers and sisters.",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Five. We all slept”",
+     "translationVi": "Bà có năm anh chị em.",
+     "speakEn": "Grandma had five brothers and sisters."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• take the … turning: rẽ ở ngã rẽ thứ ….\n• opposite + N: đối diện.\n• but nối ý trái ngược: quiet ↔ noisy.\n• pharmacy: hiệu thuốc.\n• no + danh từ = not a/any.\n• crowded: đông đúc.\n• How far: hỏi khoảng cách.\n• the + so sánh nhất.\n• zebra crossing: vạch sang đường.\n• Từ chối lịch sự khi không biết đường.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• every ten minutes → hiện tại đơn.\n• ago → quá khứ đơn; there was + số ít.\n• now → hiện tại tiếp diễn.\n• must + V nguyên mẫu.\n• mind + V-ing.",
    "questions": [
@@ -946,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Sau the next cần danh từ.\n• pollute → polluted (tính từ): bị ô nhiễm.\n• tour → tourist: khách du lịch; many + số nhiều.\n• help + -ful = helpful: hay giúp đỡ.\n• peace → peaceful; có than → more peaceful.",
    "questions": [
@@ -1034,7 +1296,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• shops số nhiều → aren't.\n• next to + N: bên cạnh.\n• walk across: đi bộ qua.\n• Có than → so sánh hơn.\n• many restaurants số nhiều → Are.",
    "questions": [
@@ -1205,7 +1467,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• on/at the corner: ở góc phố.\n• between A and B: ở giữa.\n• at + điểm dừng.\n• from … to …: từ … đến ….\n• famous for: nổi tiếng về.",
    "questions": [
@@ -1279,7 +1541,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• In his flat: ở căn hộ.\n• Everything looked: mọi thứ trông.\n• Ask for help: nhờ giúp.\n• With me: cùng tôi.\n• Until: cho đến khi.",
    "questions": [
@@ -1357,7 +1619,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The houses were grey, there was rubbish everywhere.\n• painted her front door bright orange.\n• they brought tables into the street and ate dinner together.\n• tourists come to Brook just to take photos.\n• I only had one tin of paint.",
    "questions": [
@@ -1522,7 +1784,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• behind trái nghĩa với in front of.\n• How far = What is the distance …?.\n• It's wrong to V = shouldn't / mustn't + V.\n• There are … on S = S has ….\n• A more … than B = B isn't as … as A.",
    "questions": [
@@ -1620,7 +1882,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Mệnh lệnh; at the traffic lights.\n• there is + số ít.\n• Can/Could you + V?; the way to.\n• So sánh hơn: quieter than.\n• What + do + you + like about …?.",
    "questions": [

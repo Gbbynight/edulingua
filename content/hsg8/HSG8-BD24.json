@@ -3,12 +3,269 @@
  "title": "Bộ đề 24 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Molly và Jack nói chuyện về lần Molly lên nhầm tàu. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• notice: để ý thấy.\n• sign: biển báo.\n• ticket inspector: người soát vé.\n• beach: bãi biển.\n• turn round: quay lại.",
+   "transcript": "Jack: Molly, you were supposed to be at Grandma's on Saturday. What happened?\nMolly: I took the wrong train, Jack. Two trains were standing there, and I didn't read the sign.\nJack: Didn't you notice?\nMolly: No, I was reading my book. Then I looked out of the window, and I saw the sea.\nJack: But Grandma lives in the mountains!\nMolly: I asked the ticket inspector, and he said that the next stop was in fifty minutes.\nJack: Did you have to pay more?\nMolly: No, he was very kind. He phoned Grandma for me, and he gave me a free ticket back.\nJack: So you turned round right away?\nMolly: Well, the next train back was at four. So I had three hours, and I went to the beach. I had an ice cream.\nJack: So it wasn't such a bad day.\nMolly: It was the best day of the holidays! And Grandma wasn't angry. She wants to come with me next time.\nJack: To the mountains?\nMolly: No, silly. To the wrong place!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD24-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Molly take the wrong train?",
+     "options": [
+      "She didn't look at the sign.",
+      "She was late.",
+      "Somebody told her the wrong thing.",
+      "The trains were the same colour."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I didn't read the sign”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Molly lên nhầm tàu? – Cô không nhìn biển.",
+     "speakEn": "Why did Molly take the wrong train? She didn't look at the sign."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Molly know that something was wrong?",
+     "options": [
+      "She checked her ticket.",
+      "The train stopped.",
+      "She saw the sea.",
+      "Her grandmother phoned."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I saw the sea”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Người soát vé là người gọi cho bà."
+      }
+     ],
+     "translationVi": "Làm sao Molly biết có gì đó sai? – Cô nhìn thấy biển.",
+     "speakEn": "How did Molly know that something was wrong? She saw the sea."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the ticket inspector do?",
+     "options": [
+      "He asked for more money.",
+      "He called Molly's grandmother.",
+      "He bought her an ice cream.",
+      "He told her to get off at once."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He phoned Grandma for me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô không phải trả thêm."
+      },
+      {
+       "index": 2,
+       "why": "Cô tự ăn kem ở bãi biển."
+      },
+      {
+       "index": 3,
+       "why": "Ga sau còn năm mươi phút nữa."
+      }
+     ],
+     "translationVi": "Người soát vé đã làm gì? – Ông gọi điện cho bà của Molly.",
+     "speakEn": "What did the ticket inspector do? He called Molly's grandmother."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Molly do before her train back?",
+     "options": [
+      "She did some shopping.",
+      "She slept at the station.",
+      "She finished her book.",
+      "She visited the beach."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I went to the beach”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Cô đọc sách trên chuyến tàu đi, không nói là đã đọc xong."
+      }
+     ],
+     "translationVi": "Molly làm gì trước chuyến tàu về? – Cô ra bãi biển.",
+     "speakEn": "What did Molly do before her train back? She visited the beach."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Grandma want to do?",
+     "options": [
+      "Visit Jack",
+      "Go to the sea with Molly",
+      "Buy Molly a map",
+      "Go to the mountains"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She wants to come with me next time”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Molly nói không phải lên núi."
+      }
+     ],
+     "translationVi": "Bà muốn làm gì? – Đi biển với Molly.",
+     "speakEn": "What does Grandma want to do? Go to the sea with Molly."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Harry gọi điện đăng kí tham gia cuộc thi nấu ăn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• main dish: món chính.\n• apron: tạp dề.\n• judge: giám khảo.\n• partner: bạn cùng nhóm.\n• oven: lò nướng.",
+   "transcript": "Woman: Young Cooks Competition, good afternoon.\nHarry: Good afternoon. I'd like to enter the competition. Is it too late?\nWoman: No, you have until Friday. What's your name?\nHarry: Harry Woods. I'm in grade eight.\nWoman: Will you cook alone or with a partner?\nHarry: With my sister. She's ten.\nWoman: That's fine, but one of you has to be at least twelve, because you'll use an oven.\nHarry: I'm thirteen, so that's fine. What do we have to cook?\nWoman: One main dish for two people. You'll have ninety minutes, and you can't spend more than eight pounds.\nHarry: We'd like to make vegetable pie.\nWoman: We've already got five chicken dishes, so the judges will be happy.\nHarry: Where is the competition?\nWoman: In the kitchen of the Park Hotel. Please bring your own apron. We have everything else.\nHarry: And what can we win?\nWoman: A weekend in London, with a lesson from a famous chef.\nHarry: Wow! Then I have to teach my sister something quickly.\nWoman: How to cook?\nHarry: No, how to wash up!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD24-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last day to enter the cooking competition: ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you have until Friday”",
+     "translationVi": "Hạn chót đăng kí thi nấu ăn: thứ Sáu.",
+     "speakEn": "Last day to enter the cooking competition: Friday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Time for cooking: ___ minutes",
+     "accepted": [
+      "ninety",
+      "90"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You'll have ninety minutes”",
+     "translationVi": "Thời gian nấu: chín mươi phút.",
+     "speakEn": "Time for cooking: ninety minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They can't spend more than £___",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can't spend more than eight pounds”",
+     "translationVi": "Không được tiêu quá tám bảng.",
+     "speakEn": "They can't spend more than £eight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Harry's dish: vegetable ___",
+     "accepted": [
+      "pie"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We'd like to make vegetable pie”",
+     "translationVi": "Món của Harry: bánh nướng nhân rau.",
+     "speakEn": "Harry's dish: vegetable pie"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Place: the kitchen of the Park ___",
+     "accepted": [
+      "Hotel"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the kitchen of the Park Hotel”",
+     "translationVi": "Địa điểm: bếp của khách sạn Park.",
+     "speakEn": "Place: the kitchen of the Park Hotel"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Harry has to bring his own ___",
+     "accepted": [
+      "apron"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please bring your own apron”",
+     "translationVi": "Harry phải tự mang tạp dề.",
+     "speakEn": "Harry has to bring his own apron"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• neither are. • get used to V-ing. • tell sb that. • Never before have. • V-ing kèm theo. • the more … the more. • Điều kiện loại 3. • although. • research.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• will give. • would rather V. • can be prevented. • V-ing rút gọn. • By the time … had V3.",
    "questions": [
@@ -946,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• pianist. • confidence. • thick. • selection. • astronomers.",
    "questions": [
@@ -1054,7 +1311,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• The number of … is. • regard as. • had better V. • hardly. • would rather V.",
    "questions": [
@@ -1127,7 +1384,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• go with. • on duty. • shout for help. • by mistake. • under construction.",
    "questions": [
@@ -1201,7 +1458,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• study. • music. • show. • reach us. • last.",
    "questions": [
@@ -1366,7 +1623,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Ella Fitzgerald: trình tự sự việc, nguyên nhân, tính cách.",
    "questions": [
@@ -1531,7 +1788,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• prefer V-ing to V-ing. • can be prevented. • V-ing is not allowed. • Điều kiện loại 3. • the older … the more.",
    "questions": [
@@ -1661,7 +1918,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• be + N. • one of the greatest + Ns. • do me a favour. • without V-ing. • for fear of V-ing.",
    "questions": [

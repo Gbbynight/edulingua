@@ -3,12 +3,269 @@
  "title": "Bộ đề 76 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Sam nói chuyện về lá thư gửi cho ông thị trưởng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• park: công viên.\n• torch: đèn pin.\n• dark: tối.\n• lamp: đèn.\n• mayor: thị trưởng.",
+   "transcript": "Sam: Why is there a photo of you in the newspaper, Ruby?\nRuby: Because of my letter to the mayor. I wrote to him about the park.\nSam: What's wrong with the park?\nRuby: There are no lamps. In winter it's dark at five, and my grandmother fell over a stone there.\nSam: Was she hurt?\nRuby: She couldn't walk for two weeks. So I asked everyone in our street to sign my letter. I got two hundred names.\nSam: And did the mayor answer?\nRuby: Not for a month. So I sent him another letter and a torch.\nSam: A torch? Why?\nRuby: I wrote, please take a walk in our park at six o'clock, and take this with you.\nSam: Did he do it?\nRuby: He did! He fell over the same stone.\nSam: No! Was he angry?\nRuby: He called me the next morning and said, you were right. The new lamps are coming on Monday.\nSam: And the stone?\nRuby: He's got it on his desk now.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD76-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ruby want?",
+     "options": [
+      "A new park",
+      "Lights in the park",
+      "More benches",
+      "A bigger path"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There are no lamps”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ruby muốn gì? – Có đèn trong công viên.",
+     "speakEn": "What did Ruby want? Lights in the park."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to her grandmother?",
+     "options": [
+      "She got lost.",
+      "She lost her torch.",
+      "She fell in the park.",
+      "She met the mayor."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my grandmother fell over a stone there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Đèn pin là do Ruby gửi thị trưởng."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với bà của Ruby? – Bà bị ngã trong công viên.",
+     "speakEn": "What happened to her grandmother? She fell in the park."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ruby do when the mayor didn't answer?",
+     "options": [
+      "She went to his office.",
+      "She called him.",
+      "She talked to a newspaper.",
+      "She wrote to him again."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I sent him another letter and a torch”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Thị trưởng là người gọi cho cô."
+      },
+      {
+       "index": 2,
+       "why": "Báo chỉ đăng ảnh của Ruby."
+      }
+     ],
+     "translationVi": "Ruby làm gì khi thị trưởng không trả lời? – Cô lại viết thư.",
+     "speakEn": "What did Ruby do when the mayor didn't answer? She wrote to him again."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to the mayor?",
+     "options": [
+      "He had the same accident.",
+      "He lost the letter.",
+      "He broke the torch.",
+      "He bought a lamp for his house."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He fell over the same stone”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với ông thị trưởng? – Ông bị ngã y như vậy.",
+     "speakEn": "What happened to the mayor? He had the same accident."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the stone now?",
+     "options": [
+      "In the park",
+      "In Ruby's garden",
+      "At the newspaper",
+      "In the mayor's office"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's got it on his desk now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trước đây hòn đá ở công viên, giờ không còn ở đó."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Báo chỉ đăng ảnh của Ruby."
+      }
+     ],
+     "translationVi": "Giờ hòn đá ở đâu? – Trong phòng làm việc của thị trưởng.",
+     "speakEn": "Where is the stone now? In the mayor's office."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lily gọi điện đến phòng tổ chức lễ hội diều. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• kite: con diều.\n• festival: lễ hội.\n• bamboo: tre.\n• wind: gió.\n• silk: lụa.",
+   "transcript": "Man: Kite Festival office, hello.\nLily: Hello. I'd like to take part in the kite festival. How can I do that?\nMan: I just need your name and your age.\nLily: Lily Scott. I'm thirteen.\nMan: Thank you. So you're in the group for twelve to sixteen. Have you made the kite yourself?\nLily: Yes, with my uncle. It's a big owl. Its wings are three metres wide.\nMan: Wow! What's it made of?\nLily: Bamboo and silk.\nMan: Beautiful. The festival is on the beach on Sunday the seventh. Please be there at nine and show us your kite.\nLily: How long must it stay in the air?\nMan: At least ten minutes. There are prizes for the highest kite and for the most beautiful one.\nLily: What's the prize?\nMan: A weekend in Da Nang for two.\nLily: Great! What happens if there's no wind?\nMan: Then we'll all have a picnic. But don't worry. Last year the wind was so strong that we lost two kites and a policeman's hat.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD76-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lily's kite looks like an ___",
+     "accepted": [
+      "owl"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's a big owl”",
+     "translationVi": "Diều của Lily có hình con cú.",
+     "speakEn": "Lily's kite looks like an owl"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The kite is made of bamboo and ___",
+     "accepted": [
+      "silk"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Bamboo and silk”",
+     "translationVi": "Diều làm bằng tre và lụa.",
+     "speakEn": "The kite is made of bamboo and silk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Place of the kite festival: the ___",
+     "accepted": [
+      "beach"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The festival is on the beach”",
+     "translationVi": "Nơi tổ chức lễ hội diều: bãi biển.",
+     "speakEn": "Place of the kite festival: the beach"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lily has to be there at ___ a.m.",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please be there at nine”",
+     "translationVi": "Lily phải có mặt lúc chín giờ sáng.",
+     "speakEn": "Lily has to be there at nine a.m."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The kite must stay in the air for at least ___ minutes",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At least ten minutes”",
+     "translationVi": "Diều phải bay ít nhất mười phút.",
+     "speakEn": "The kite must stay in the air for at least ten minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "If there is no wind, they will have a ___",
+     "accepted": [
+      "picnic"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then we'll all have a picnic”",
+     "translationVi": "Nếu không có gió, họ sẽ đi dã ngoại.",
+     "speakEn": "If there is no wind, they will have a picnic"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• look after: chăm sóc.\n• more + danh từ + than.\n• who làm chủ ngữ, chỉ người.\n• so + adj + that.\n• By the time + hiện tại → tương lai hoàn thành.\n• still: vẫn.\n• neither of + số nhiều → động từ số ít.\n• Câu quá khứ: was having.\n• take after: giống (bố mẹ).\n• bring up: nuôi nấng.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• must not + V.\n• give up V-ing.\n• Việc kéo dài đến một mốc → hoàn thành.\n• Bị động quá khứ đơn.\n• when + quá khứ → quá khứ đơn.",
    "questions": [
@@ -948,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• warm → warmth: hơi ấm.\n• marry → marriage: hôn nhân.\n• love → loving: giàu tình thương.\n• child → childhood: tuổi thơ.\n• help → helpless: bất lực.",
    "questions": [
@@ -1042,7 +1299,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• keep sth + tính từ.\n• can + V nguyên mẫu.\n• each other: nhau.\n• would rather V than V.\n• one of the + số nhiều.",
    "questions": [
@@ -1281,7 +1538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• under: bên dưới.\n• patient with.\n• live on/off: sống bằng.\n• since + mốc.\n• on business: đi công tác.",
    "questions": [
@@ -1360,7 +1617,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Quá khứ đơn: wrote.\n• Everything that.\n• Among: giữa (nhiều thứ).\n• Turn over: lật lại.\n• Quá khứ đơn: held.",
    "questions": [
@@ -1525,7 +1782,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• when the Antarctic winter is beginning.\n• she must go back to the sea to eat.\n• so that everybody has a turn.\n• by his voice.\n• Only then does he walk to the sea for his first meal.",
    "questions": [
@@ -1690,7 +1947,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• better cook = cook better.\n• tell sb to V.\n• too young = not old enough.\n• Bị động hiện tại đơn.\n• It's … since = haven't … for.",
    "questions": [
@@ -1788,7 +2045,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• be used to V-ing.\n• as soon as.\n• spend time V-ing; more … than.\n• although + mệnh đề.\n• Quá khứ đơn.",
    "questions": [

@@ -3,12 +3,274 @@
  "title": "Bộ đề 79 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sara và Mark nói chuyện về đồ uống họ bán ở trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• lemonade: nước chanh.\n• stall: quầy hàng.\n• thirsty: khát.\n• sour: chua.",
+   "transcript": "Mark: Sara, our lemonade stall is ready! Where are the customers?\nSara: Wait a bit. School finishes in five minutes.\nMark: How much is one cup?\nSara: Fifty pence. Or two cups for eighty pence.\nMark: Can I try some? I'm thirsty. Ugh! It's so sour!\nSara: Oh no! Did you put the sugar in?\nMark: Me? I thought that was your job!\nSara: Quick, run to the kitchen and get some!\nMark: OK. Look, Mr King is coming. He's buying a cup!\nSara: Stop, Mr King! Don't drink it! Oh, his face is turning red!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD79-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What are Sara and Mark selling?",
+     "options": [
+      "Drinks",
+      "Cakes",
+      "Fruit",
+      "Books"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“our lemonade stall is ready”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sara và Mark bán gì? – Đồ uống.",
+     "speakEn": "What are Sara and Mark selling? Drinks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why are there no customers yet?",
+     "options": [
+      "It is raining.",
+      "It costs too much.",
+      "School isn't over.",
+      "They have no cups."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“School finishes in five minutes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao chưa có khách? – Chưa tan học.",
+     "speakEn": "Why are there no customers yet? School isn't over."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much are two cups?",
+     "options": [
+      "Fifty pence",
+      "Eighty pence",
+      "One pound",
+      "Eighteen pence"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“two cups for eighty pence”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Năm mươi là giá một cốc."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      },
+      {
+       "index": 3,
+       "why": "Tám mươi, không phải mười tám."
+      }
+     ],
+     "translationVi": "Hai cốc giá bao nhiêu? – Tám mươi xu.",
+     "speakEn": "How much are two cups? Eighty pence."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with the lemonade?",
+     "options": [
+      "It is too hot.",
+      "It is dirty.",
+      "It is too sweet.",
+      "It has no sugar."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's so sour … Did you put the sugar in”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Nước bị chua chứ không ngọt."
+      }
+     ],
+     "translationVi": "Nước chanh có vấn đề gì? – Không có đường.",
+     "speakEn": "What is wrong with the lemonade? It has no sugar."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does Mark have to go?",
+     "options": [
+      "To the shop",
+      "To the classroom",
+      "To the gate",
+      "To the kitchen"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“run to the kitchen and get some”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mark phải đi đâu? – Nhà bếp.",
+     "speakEn": "Where does Mark have to go? To the kitchen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happens to Mr King?",
+     "options": [
+      "He drinks the bad lemonade.",
+      "He falls over.",
+      "He loses his money.",
+      "He brings some sugar."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's buying a cup … his face is turning red”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với thầy King? – Thầy uống phải cốc nước chanh chua.",
+     "speakEn": "What happens to Mr King? He drinks the bad lemonade."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate hỏi chủ quán về công thức sinh tố. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• smoothie: sinh tố.\n• ice: đá.\n• yoghurt: sữa chua.\n• banana: quả chuối.",
+   "transcript": "Kate: This banana smoothie is delicious! How do you make it?\nWoman: It's easy. Take two bananas and cut them up.\nKate: And then?\nWoman: Add a cup of yoghurt and some honey.\nKate: How much honey?\nWoman: One spoon. Then put in six pieces of ice.\nKate: And mix it all together?\nWoman: Yes, for one minute. Drink it cold!\nKate: Great! I'll make it for my sister. She's feeling ill.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD79-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of bananas in Kate's smoothie: ___",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Take two bananas”",
+     "translationVi": "Số chuối trong món sinh tố của Kate: hai.",
+     "speakEn": "Number of bananas in Kate's smoothie: two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate needs a cup of yoghurt and some ___.",
+     "accepted": [
+      "honey"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Add a cup of yoghurt and some honey”",
+     "translationVi": "Kate cần một cốc sữa chua và chút mật ong.",
+     "speakEn": "Kate needs a cup of yoghurt and some honey."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate puts in ___ pieces of ice.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“six pieces of ice”",
+     "translationVi": "Kate cho vào sáu viên đá.",
+     "speakEn": "Kate puts in six pieces of ice."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate will make the smoothie for her ___.",
+     "accepted": [
+      "sister"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'll make it for my sister”",
+     "translationVi": "Kate sẽ làm sinh tố cho chị em gái.",
+     "speakEn": "Kate will make the smoothie for her sister."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• make … from: làm từ.\n• can be + V3: được tái chế.\n• dustbin: thùng rác.\n• vegetable waste: rau thừa.\n• plastic không đếm được, dùng ít hơn → less.\n• instead of: thay vì.\n• wrap: bọc.\n• can + V: có thể.\n• a week: mỗi tuần.\n• second-hand: đồ cũ, đã qua sử dụng.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• in 2025, đã xảy ra → stopped.\n• now → tiếp diễn.\n• never, số ít → buys.\n• It's + adj + to V.\n• if + hiện tại đơn, will + V (sự thật chung: happens).",
    "questions": [
@@ -947,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• recycle → recyclable: có thể tái chế (recycled: được tái chế).\n• use + -less = useless: vô dụng.\n• create → creative.\n• solve → solution: giải pháp.\n• differ → difference: sự khác nhau.",
    "questions": [
@@ -1035,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• should + V nguyên mẫu.\n• rubbish không đếm được → is.\n• Có than → stronger.\n• Don't + V nguyên mẫu.\n• them → số nhiều: newspapers.",
    "questions": [
@@ -1189,7 +1451,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• fill … with: đổ đầy.\n• sort into: phân thành.\n• made from: làm từ.\n• take … to: mang đến.\n• a hole in: lỗ trên (at the top: ở phía trên cùng).",
    "questions": [
@@ -1267,7 +1529,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Throw away/out: vứt đi.\n• And nối các danh từ.\n• No money: không có tiền.\n• For + khoảng thời gian.\n• The eyes of: mắt của.",
    "questions": [
@@ -1346,7 +1608,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• people in Kamikatsu burned everything in a big hole.\n• could not pay for a modern machine.\n• sort everything into forty-five groups.\n• because it took so much time.\n• a shop where everything is free.",
    "questions": [
@@ -1511,7 +1773,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại: are made from.\n• instead of + V-ing.\n• be used again = be reusable.\n• better than → not as good as.\n• It took me … to V = I spent … V-ing.",
    "questions": [
@@ -1613,7 +1875,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• should + V; in different bins.\n• did + S + V.\n• always + V-s; take … to.\n• if + hiện tại đơn, will + V.\n• useful for + V-ing.",
    "questions": [

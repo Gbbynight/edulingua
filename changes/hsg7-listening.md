@@ -9,7 +9,7 @@ title: Phần Nghe cho 100 Bộ đề HSG lớp 7
 
 ## PROGRESS
 
-- Không đổi CSDL, không cần `db:update-content`. **Bộ đề đã có trên trang phải nhập lại 100 file `content/hsg7/HSG7-BD*.json`** ở Quản trị › Đề HSG để thêm phần Nghe; câu cũ và kết quả cũ giữ nguyên. Đề đang có học sinh làm dở thì đợi nộp bài xong mới thêm được.
+- Không đổi CSDL, không cần `db:update-content`. **Bộ đề đã có trên trang phải nhập lại 100 file `content/hsg7/HSG7-BD*.json`** ở Quản trị › Đề HSG để thêm phần Nghe (chọn cả 100 file một lượt); câu cũ và kết quả cũ giữ nguyên. Đề đang có học sinh làm dở thì đợi nộp bài xong mới thêm được.
 - Mốc từng câu lấy thẳng lúc ghép file nghe (`content/hsg7/src/make_audio.py`), không qua máy nhận dạng giọng nói. Lớp 7 dùng tệp riêng `timings-7.json`, `glossary-7.json`, `senses-7.json`.
 - Kiểm thử: `tests/unit/listening-7.test.ts` (cấu trúc, dẫn chứng có trong lời, mốc khớp file, từ nào cũng có nghĩa), `tests/unit/hsg7-content.test.ts` (không trùng câu với các khối khác), `e2e/hsg7-listening.mobile.spec.ts` (thêm phần Nghe cho đề đã phát hành, rồi làm ở cả hai nơi, 390px).
 - Còn thiếu: chưa có xác nhận rà soát chuyên môn của giáo viên.

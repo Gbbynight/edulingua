@@ -3,7 +3,7 @@ seed(16)
 
 phon = ([
  p("touch**ed**|tʌtʃt|t|đã chạm", "land**ed**|ˈlændɪd|ɪd|đã hạ cánh", "report**ed**|rɪˈpɔːtɪd|ɪd|đã báo cáo", "want**ed**|ˈwɒntɪd|ɪd|đã muốn"),
- p("sc**i**ence|ˈsaɪəns|aɪ|khoa học", "pol**i**tics|ˈpɒlətɪks|ɪ|chính trị", "act**i**vity|ækˈtɪvəti|ɪ|hoạt động", "v**i**sit|ˈvɪzɪt|ɪ|thăm"),
+ p("sc**i**ence|ˈsaɪəns|aɪ|khoa học", "f**i**nish|ˈfɪnɪʃ|ɪ|hoàn thành", "act**i**vity|ækˈtɪvəti|ɪ|hoạt động", "v**i**sit|ˈvɪzɪt|ɪ|thăm"),
  p("sh**y**|ʃaɪ|aɪ|nhút nhát", "ugl**y**|ˈʌɡli|i|xấu xí", "nois**y**|ˈnɔɪzi|i|ồn ào", "health**y**|ˈhelθi|i|khỏe mạnh"),
  p("c**o**ntact|ˈkɒntækt|ɒ|liên lạc", "c**o**mpare|kəmˈpeə|ə|so sánh", "c**o**mplete|kəmˈpliːt|ə|hoàn thành", "c**o**ntrol|kənˈtrəʊl|ə|kiểm soát"),
  p("**th**ose|ðəʊz|ð|những cái đó", "**th**umb|θʌm|θ|ngón tay cái", "**th**eatre|ˈθɪətə|θ|nhà hát", "heal**th**|helθ|θ|sức khỏe"),

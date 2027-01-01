@@ -3,12 +3,272 @@
  "title": "Bộ đề 88 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Dan nói chuyện về ngày làm giáo viên thay. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• Teachers' Day: ngày Nhà giáo.\n• geography: địa lý.\n• crisps: khoai tây chiên giòn.\n• loud: ồn ào.\n• voice: giọng.",
+   "transcript": "Dan: What happened to your voice, Ruby? I can hardly hear you.\nRuby: It was Teachers' Day yesterday. The students taught the lessons, and the teachers sat in our seats.\nDan: And what did you teach?\nRuby: Geography, to class six. I'd prepared a talk of forty minutes, and I finished it in seven.\nDan: Oh dear. What did you do with the rest of the time?\nRuby: I told them to draw a map of their way to school. They loved it, but they were so loud!\nDan: And how were the teachers?\nRuby: Terrible! Mr Cook ate crisps in the lesson. Miss Gray wrote letters to her neighbour. And the headmistress asked to go to the toilet four times.\nDan: They had a good time, then.\nRuby: They did. But afterwards all of them had to do homework.\nDan: What homework?\nRuby: They had to write one page about why students are always tired.\nDan: I'd like to read that!\nRuby: Mr Cook hasn't given me his. He says that his dog ate it.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD88-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Ruby's voice weak?",
+     "options": [
+      "She has a cold.",
+      "She sang in a concert.",
+      "She spoke a lot yesterday.",
+      "She shouted at a dog."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The students taught the lessons”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Con chó là lời bào chữa của thầy Cook."
+      }
+     ],
+     "translationVi": "Vì sao giọng Ruby yếu? – Hôm qua cô nói quá nhiều.",
+     "speakEn": "Why is Ruby's voice weak? She spoke a lot yesterday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the problem with Ruby's talk?",
+     "options": [
+      "It was too difficult.",
+      "It was too short.",
+      "It was about the wrong subject.",
+      "She lost it."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I finished it in seven”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bài giảng của Ruby có vấn đề gì? – Quá ngắn.",
+     "speakEn": "What was the problem with Ruby's talk? It was too short."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did class six do after the talk?",
+     "options": [
+      "They wrote letters.",
+      "They went home.",
+      "They read a story.",
+      "They drew maps."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“draw a map of their way to school”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Viết thư là cô Gray."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sau bài giảng lớp sáu làm gì? – Vẽ bản đồ.",
+     "speakEn": "What did class six do after the talk? They drew maps."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mr Cook do in the lesson?",
+     "options": [
+      "He ate something.",
+      "He slept.",
+      "He wrote letters.",
+      "He left the room."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mr Cook ate crisps in the lesson”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Người viết thư là cô Gray."
+      },
+      {
+       "index": 3,
+       "why": "Người xin ra ngoài là cô hiệu trưởng."
+      }
+     ],
+     "translationVi": "Thầy Cook làm gì trong giờ? – Thầy ăn vặt.",
+     "speakEn": "What did Mr Cook do in the lesson? He ate something."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the teachers have to do after school?",
+     "options": [
+      "Clean the classrooms",
+      "Buy a present",
+      "Write something",
+      "Look after a dog"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They had to write one page”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Con chó chỉ là lời bào chữa của thầy Cook."
+      }
+     ],
+     "translationVi": "Sau giờ học giáo viên phải làm gì? – Viết một bài.",
+     "speakEn": "What did the teachers have to do after school? Write something."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Leo gọi điện hỏi về chuyến tham quan nhà máy sô-cô-la. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• factory: nhà máy.\n• chocolate: sô-cô-la.\n• tour: chuyến tham quan.\n• ring: nhẫn.\n• visitor: khách tham quan.",
+   "transcript": "Woman: Happy Chocolate Factory, good morning.\nLeo: Good morning. Can visitors see your factory?\nWoman: Yes, we have a tour every Tuesday and Saturday.\nLeo: Saturday is better for us. How long is the tour?\nWoman: It's seventy-five minutes. You can see how we make the chocolate, and then you can make your own.\nLeo: Fantastic! How much does it cost?\nWoman: Nine pounds. And you can take home the chocolate that you've made.\nLeo: Are there any rules?\nWoman: Yes. You have to wear a white hat over your hair, and please take off all your rings and watches. Last year we found a watch in a cake.\nLeo: Was it still working?\nWoman: Yes, and the cake was always on time.\nLeo: Ha! Can we eat chocolate during the tour?\nWoman: As much as you like. But nobody can eat more than ten pieces.\nLeo: You don't know my sister. Can I have three tickets, please?\nWoman: Sure. Please be here at half past ten.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD88-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leo will visit the factory on ___",
+     "accepted": [
+      "Saturday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Saturday is better for us”",
+     "translationVi": "Leo sẽ thăm nhà máy vào thứ Bảy.",
+     "speakEn": "Leo will visit the factory on Saturday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The factory tour takes ___ minutes",
+     "accepted": [
+      "seventy-five",
+      "75",
+      "seventy five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's seventy-five minutes”",
+     "translationVi": "Chuyến tham quan nhà máy kéo dài bảy mươi lăm phút.",
+     "speakEn": "The factory tour takes seventy-five minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the factory tour: £___",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Nine pounds. And you can take home”",
+     "translationVi": "Giá tham quan nhà máy: chín bảng.",
+     "speakEn": "Price of the factory tour: £nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors have to wear a white ___",
+     "accepted": [
+      "hat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You have to wear a white hat”",
+     "translationVi": "Khách phải đội mũ trắng.",
+     "speakEn": "Visitors have to wear a white hat"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors must take off their rings and ___",
+     "accepted": [
+      "watches",
+      "watch"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“all your rings and watches”",
+     "translationVi": "Khách phải tháo nhẫn và đồng hồ.",
+     "speakEn": "Visitors must take off their rings and watches"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of tickets Leo wants: ___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can I have three tickets, please”",
+     "translationVi": "Số vé Leo muốn: ba.",
+     "speakEn": "Number of tickets Leo wants: three"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• from … away: từ cách xa.\n• feel + tính từ.\n• nobody → they; câu phủ định → đuôi khẳng định.\n• much + so sánh hơn.\n• yet → hiện tại hoàn thành, bị động.\n• since + mốc.\n• wish + could.\n• in fact: thực ra.\n• Đáp lại tử tế.\n• turn up: vặn to.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• while + quá khứ tiếp diễn.\n• hope to V.\n• Điều kiện loại 1: hiện tại đơn.\n• before + mốc quá khứ → quá khứ hoàn thành.",
    "questions": [
@@ -945,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• sing → song: bài hát.\n• deep → depth: độ sâu.\n• usual → unusual: khác thường.\n• friend → friendship: tình bạn.\n• Bổ nghĩa cho bigger → considerably: đáng kể.",
    "questions": [
@@ -1041,7 +1301,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• So sánh nhất.\n• Sau dấu phẩy dùng which.\n• Câu hỏi gián tiếp: if/whether.\n• like + danh từ: giống như.\n• Bổ nghĩa cho listened → trạng từ.",
    "questions": [
@@ -1234,7 +1494,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• thousands of.\n• a song about.\n• out of sight of: không nhìn thấy.\n• get used to V-ing.\n• come up for air: ngoi lên lấy không khí.",
    "questions": [
@@ -1308,7 +1568,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Where: nơi.\n• Far away/off: ở xa.\n• Himself: tự mình.\n• It costs nothing: chẳng mất gì.\n• Nine of them.",
    "questions": [
@@ -1384,7 +1644,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• This one was singing at fifty-two hertz.\n• It travelled from Alaska towards the south.\n• people who were lonely themselves.\n• other whales can probably hear it quite well.\n• we are the ones who needed a friend.",
    "questions": [
@@ -1549,7 +1809,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• No other … as … as = higher than any other.\n• Bị động hiện tại hoàn thành.\n• Câu hỏi gián tiếp: if/whether.\n• didn't stop … until.\n• in spite of + cụm danh từ.",
    "questions": [
@@ -1699,7 +1959,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• It is adj to V.\n• in order to V.\n• so + adj + that.\n• Câu hỏi gián tiếp.\n• Have you ever V3?.",
    "questions": [

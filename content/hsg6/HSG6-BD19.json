@@ -3,12 +3,274 @@
  "title": "Bộ đề 19 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 19) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Max nói chuyện về việc bảo vệ môi trường ở trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• recycle: tái chế.\n• plastic: nhựa.\n• bin: thùng rác.\n• environment: môi trường.",
+   "transcript": "Max: What are these boxes for, Ella?\nElla: They're our new recycling bins. The green one is for paper.\nMax: And the yellow one?\nElla: That's for plastic bottles. We start today.\nMax: Great! What can we do with the old bottles?\nElla: Our art teacher will make a big fish with them!\nMax: Wow! I have about twenty bottles at home.\nElla: Bring them tomorrow. Oh, and Max, where's your lunch box?\nMax: I don't have one. I use plastic bags.\nElla: That's bad for the environment! Here, take my old lunch box.\nMax: Thanks. But it has a pink princess on it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD19-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What goes in the green box?",
+     "options": [
+      "Bottles",
+      "Food",
+      "Paper",
+      "Plastic bags"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The green one is for paper”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chai nhựa để vào thùng vàng."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Túi nhựa là thứ Max dùng đựng đồ ăn."
+      }
+     ],
+     "translationVi": "Cho gì vào thùng màu xanh? – Giấy.",
+     "speakEn": "What goes in the green box? Paper."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When do they start using the new bins?",
+     "options": [
+      "Tomorrow",
+      "Next week",
+      "On Monday",
+      "Today"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We start today”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ngày mai là lúc Max mang chai đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào các bạn bắt đầu dùng thùng rác mới? – Hôm nay.",
+     "speakEn": "When do they start using the new bins? Today."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will the art teacher make?",
+     "options": [
+      "A fish",
+      "A boat",
+      "A house",
+      "A princess"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“make a big fish with them”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Công chúa là hình trên hộp cơm."
+      }
+     ],
+     "translationVi": "Cô giáo mĩ thuật sẽ làm gì? – Một con cá.",
+     "speakEn": "What will the art teacher make? A fish."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many bottles does Max have at home?",
+     "options": [
+      "About ten",
+      "About twenty",
+      "About twelve",
+      "About thirty"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have about twenty bottles”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói khoảng hai mươi."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói khoảng hai mươi."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói khoảng hai mươi."
+      }
+     ],
+     "translationVi": "Ở nhà Max có bao nhiêu chai? – Khoảng hai mươi.",
+     "speakEn": "How many bottles does Max have at home? About twenty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why isn't Ella happy with Max?",
+     "options": [
+      "He forgets his lunch.",
+      "He drops paper.",
+      "He uses plastic bags.",
+      "He breaks a box."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I use plastic bags … That's bad for the environment”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Max không quên bữa trưa."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Ella không hài lòng với Max? – Vì bạn ấy dùng túi nhựa.",
+     "speakEn": "Why isn't Ella happy with Max? He uses plastic bags."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the problem with the lunch box for Max?",
+     "options": [
+      "The size of it",
+      "It's broken.",
+      "It's dirty.",
+      "The picture on it"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it has a pink princess on it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Với Max, hộp cơm có vấn đề gì? – Hình vẽ trên hộp.",
+     "speakEn": "What is the problem with the lunch box for Max? The picture on it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô Brown nói với Nam về ngày dọn dẹp công viên. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• gloves: găng tay.\n• plant: trồng.\n• rubbish: rác.\n• ice cream: kem.",
+   "transcript": "Mrs Brown: Nam, would you like to help us clean the park?\nNam: Yes, Mrs Brown. When is it?\nMrs Brown: This Sunday at nine in the morning.\nNam: What should I bring?\nMrs Brown: Some gloves, please. We have bags for the rubbish.\nNam: How many people are going?\nMrs Brown: About thirty. After that, we're going to plant some flowers by the gate.\nNam: And then?\nMrs Brown: And then there's free ice cream for everyone!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD19-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Time to clean the park: Sunday at ___ in the morning",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“This Sunday at nine in the morning”",
+     "translationVi": "Giờ dọn công viên: chín giờ sáng Chủ nhật.",
+     "speakEn": "Time to clean the park: Sunday at nine in the morning"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam should bring some ___.",
+     "accepted": [
+      "gloves"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Some gloves, please”",
+     "translationVi": "Nam nên mang găng tay.",
+     "speakEn": "Nam should bring some gloves."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of people cleaning the park: about ___",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About thirty”",
+     "translationVi": "Số người dọn công viên: khoảng ba mươi.",
+     "speakEn": "Number of people cleaning the park: about thirty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They will plant some ___ by the gate.",
+     "accepted": [
+      "flowers"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“plant some flowers by the gate”",
+     "translationVi": "Mọi người sẽ trồng hoa cạnh cổng.",
+     "speakEn": "They will plant some flowers by the gate."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a đứng sau w, wh thường đọc /ɒ/ (wash, watch, what); wave đọc /eɪ/ vì có e câm ở cuối.\n• ea thường đọc /iː/; steak đọc /eɪ/. • ch trong ache đọc /k/. • o đọc /ʌ/ trong cover, lovely, front; move đọc /uː/.\n• Đuôi -s đọc /s/ sau /f/ (chefs), đọc /z/ sau nguyên âm và phụ âm hữu thanh như /d/ (clouds). • Đuôi -es đọc /ɪz/ sau /z/, /dʒ/, /tʃ/ (vases, cages, lunches).",
    "questions": [
@@ -546,7 +808,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• How about + V-ing; want + to V. • Trạng từ tần suất đứng trước động từ thường: never goes.\n• anyone trong câu phủ định. • a uniform (âm /j/ là âm phụ âm). • How tall (người), What is … about (nội dung).",
    "questions": [
@@ -878,7 +1140,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Tìm và sửa lỗi sai",
+   "title": "Bài 5. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi trong bài:\n• Vị trí trạng từ: often plays. • Let's + V nguyên mẫu. • Chính tả: eating (không gấp đôi t).\n• there (có) khác they (họ). • five hundred kilos (không thêm -s), nhưng hundreds of people.\n• with her; two glasses; work in/at a hospital; food đi với is.",
    "questions": [
@@ -1276,7 +1538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• usually, always → hiện tại đơn. • now, at present, Look! → hiện tại tiếp diễn. • next weekend → be going to.\n• must + V nguyên mẫu. • food to eat: danh từ + to V. • or, and nối hai động từ cùng dạng: plays … or watches.",
    "questions": [
@@ -1509,7 +1771,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 5. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 7. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn về các bữa ăn của người Anh và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "Bài đọc kể ba bữa ăn của người Anh. Điểm ngữ pháp:\n• people đi với động từ số nhiều: have, drink. • between six and eight (đi với and); from six to eight (đi với to).\n• a sandwich (đếm được); bread, rice (không đếm được). • at school, at work.",
    "questions": [
@@ -1767,7 +2029,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Đọc và trả lời câu hỏi",
+   "title": "Bài 8. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn về Hanna và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Bài đọc giới thiệu một bác sĩ thú y. Khi trả lời cần:\n• Đổi Hanna thành she, Hanna và Elsa thành they. • mind: phiền, ngại; doesn't mind: không phiền.\n• Câu 5: bài nói go skating nên trả lời No, they don't.",
    "questions": [
@@ -1965,7 +2227,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Viết lại câu",
+   "title": "Bài 9. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nHow tall ↔ height; bigger than ↔ smaller than; cost ↔ How much is; favorite ↔ like best; There are … in X ↔ X has; Why don't we ↔ What about + V-ing; walk ↔ go on foot; want ↔ 'd like; belongs to Nga ↔ Nga's umbrella.\nThese flowers are very beautiful → These are very beautiful flowers: danh từ số nhiều không dùng a.",
    "questions": [
@@ -2130,7 +2392,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 8. Cấu tạo từ",
+   "title": "Bài 10. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu. Có thể cần nhiều hơn một từ.",
    "summaryVi": "• So sánh: the longest (tính từ ngắn), more expensive (tính từ dài). • Chỉ người: librarian, painter.\n• Số nhiều đặc biệt: wolf → wolves. • -ful: peaceful; -ly: slowly; -ing: building (danh từ).",
    "questions": [
@@ -2291,7 +2553,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 11. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn về bữa ăn của một vận động viên bơi và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "Khi điền từ, đọc cả câu trước và câu sau:\n• chicken or beef → meat; very good pho there → restaurant; it isn't good for him → fast food.\n• a bowl of noodles, a glass of milk. • doesn't + anything. • at + giờ, on + thứ. • can + V nguyên mẫu.",
    "questions": [
@@ -2611,7 +2873,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 10. Đọc và trả lời câu hỏi",
+   "title": "Bài 12. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn về các mùa ở Thành phố Hồ Chí Minh và trả lời câu hỏi. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Bài đọc so sánh hai mùa: dry season (tháng 12 – tháng 4, nắng nóng) và rainy season (tháng 5 – tháng 11, mưa buổi chiều).\nCâu hỏi có or không trả lời Yes/No. Câu Is it cold …? trả lời No, it isn't vì bài nói sunny and hot.",
    "questions": [
@@ -2823,7 +3085,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 11. Đọc và chọn đúng hoặc sai",
+   "title": "Bài 13. Đọc và chọn đúng hoặc sai",
    "instructions": "Đọc câu chuyện, sau đó chọn True (đúng) hoặc False (sai) cho mỗi câu.",
    "summaryVi": "Có câu trả lời trực tiếp trong bài (works at night), có câu phải suy luận: five minutes from his house = gần; smiles and gives them bread = không tức giận.\nGạch chân chi tiết cần kiểm tra trong mỗi câu: at night, drives, far, noise, angry, two hours.",
    "questions": [

@@ -3,12 +3,273 @@
  "title": "Bộ đề 23 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 23) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Peter nói chuyện về núi Fansipan và chuyến leo núi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• mountain: núi.\n• climb: leo.\n• cable car: cáp treo.\n• foggy: có sương mù.",
+   "transcript": "Peter: Hi, Lily. Did you enjoy your holiday in Sa Pa?\nLily: I loved it! We went up a very high mountain.\nPeter: Did you climb it?\nLily: No way! We took the cable car. It was fast.\nPeter: What could you see from the top?\nLily: Nothing! It was so foggy. I couldn't even see my dad.\nPeter: Oh no! What else did you do?\nLily: We walked to a village and bought a beautiful scarf for Mum.\nPeter: Was it cold there?\nLily: Yes! I wore three jumpers. And I ate hot corn every night.\nPeter: Mmm! Now I'm hungry.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD23-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Lily get to the top of the mountain?",
+     "options": [
+      "On foot",
+      "By cable car",
+      "By bus",
+      "By motorbike"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We took the cable car”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lily không leo núi."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lily lên đỉnh núi bằng gì? – Cáp treo.",
+     "speakEn": "How did Lily get to the top of the mountain? By cable car."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why couldn't Lily see anything at the top?",
+     "options": [
+      "It was foggy.",
+      "It was dark.",
+      "It was raining.",
+      "She lost her glasses."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was so foggy”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao lên đỉnh Lily không nhìn thấy gì? – Vì có sương mù.",
+     "speakEn": "Why couldn't Lily see anything at the top? It was foggy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did they buy in the village?",
+     "options": [
+      "A hat",
+      "A jumper",
+      "A scarf",
+      "Some corn"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“bought a beautiful scarf for Mum”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Áo len là thứ Lily mặc."
+      },
+      {
+       "index": 3,
+       "why": "Ngô là món ăn mỗi tối."
+      }
+     ],
+     "translationVi": "Họ mua gì ở ngôi làng? – Một chiếc khăn quàng.",
+     "speakEn": "What did they buy in the village? A scarf."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who was the present for?",
+     "options": [
+      "Lily's dad",
+      "Peter",
+      "Lily's sister",
+      "Lily's mum"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a beautiful scarf for Mum”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố đi cùng Lily."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Món quà dành cho ai? – Mẹ của Lily.",
+     "speakEn": "Who was the present for? Lily's mum."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many jumpers did Lily wear?",
+     "options": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I wore three jumpers”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói ba cái."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói ba cái."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói ba cái."
+      }
+     ],
+     "translationVi": "Lily mặc mấy chiếc áo len? – Ba.",
+     "speakEn": "How many jumpers did Lily wear? Three."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lily eat every night?",
+     "options": [
+      "Soup",
+      "Rice",
+      "Chicken",
+      "Corn"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ate hot corn every night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Tối nào Lily cũng ăn gì? – Ngô.",
+     "speakEn": "What did Lily eat every night? Corn."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô hướng dẫn viên Helen nói với Nick về một hang động. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• cave: hang động.\n• discover: phát hiện.\n• metre: mét.\n• stone: đá.",
+   "transcript": "Nick: Is this cave very old, Helen?\nGuide Helen: Yes, but people only found it in the last century. A farmer discovered it.\nNick: How high is it?\nGuide Helen: This part is fifty metres high.\nNick: Wow! What's that big stone? It looks like an animal.\nGuide Helen: We call it the elephant. Be careful, the floor is wet.\nNick: Can we swim in the river inside the cave?\nGuide Helen: No, but we can take a boat. It leaves in ten minutes.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD23-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A ___ discovered the cave.",
+     "accepted": [
+      "farmer"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A farmer discovered it”",
+     "translationVi": "Một người nông dân đã phát hiện ra hang động.",
+     "speakEn": "A farmer discovered the cave."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "This part of the cave is ___ metres high.",
+     "accepted": [
+      "fifty",
+      "50"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“fifty metres high”",
+     "translationVi": "Phần này của hang cao năm mươi mét.",
+     "speakEn": "This part of the cave is fifty metres high."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Name of the big stone in the cave: the ___",
+     "accepted": [
+      "elephant"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We call it the elephant”",
+     "translationVi": "Tên tảng đá lớn trong hang: con voi.",
+     "speakEn": "Name of the big stone in the cave: the elephant"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nick can go on the cave river by ___.",
+     "accepted": [
+      "boat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we can take a boat”",
+     "translationVi": "Nick có thể đi trên sông trong hang bằng thuyền.",
+     "speakEn": "Nick can go on the cave river by boat."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Chọn đáp án đúng",
+   "title": "Bài 3. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• shouldn't + V; want + to V; go + V-ing. • twice a week. • their: của họ. • for dinner. • an old man. • a tube of toothpaste.",
    "questions": [
@@ -354,7 +615,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Cấu tạo từ",
+   "title": "Bài 4. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "• Nơi chốn: bakery. • Chỉ người: actor, businessman. • Số nhiều: knives, dictionaries.\n• Danh từ: nationality, pollution. • Tính từ: careless (bất cẩn), windy. • Tiếng Nhật: Japanese.",
    "questions": [
@@ -536,7 +797,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 3. Đọc hiểu",
+   "title": "Bài 5. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn phương án đúng.",
    "summaryVi": "Bài đọc kể ba bữa ăn của hai vợ chồng bác sĩ. Người kể là Rosa nên my parents = bố mẹ Rosa.\nGạch chân giờ ăn (a quarter to seven, half past twelve, eight o'clock) và món ăn của từng bữa. On Sundays là chi tiết khác ngày thường.",
    "questions": [
@@ -732,7 +993,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 4. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 6. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Chọn từ trong khung điền vào mỗi chỗ trống. Mỗi từ dùng một lần. Khung từ: apartment – bed – breakfast – but – cinema – listen – on – students – teach – walk.",
    "summaryVi": "Cách làm: xem từ đứng cạnh chỗ trống để đoán loại từ.\n• Động từ: teach math, walk to school, listen to music. • Danh từ: apartment, students, breakfast, cinema, bed.\n• but nối hai ý trái ngược; on Saturday mornings. • go to bed (không có the), go to the cinema (có the).",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 5. Điền từ và trả lời câu hỏi",
+   "title": "Bài 7. Điền từ và trả lời câu hỏi",
    "instructions": "Câu 1–9: chọn từ trong khung điền vào chỗ trống, mỗi từ dùng một lần. Khung từ: are – beach – days – flowers – seasons – skiing – so – starts – time. Câu 10–14: trả lời câu hỏi theo bài đọc, ngắn gọn hoặc cả câu.",
    "summaryVi": "Các mùa ở miền nam nước Úc ngược với ở Việt Nam: mùa hè từ tháng 12 đến tháng 2, mùa đông bắt đầu từ tháng 6.\n• Từ điền: four seasons, they are, so (kết quả), on the beach, a good time for, go skiing, many flowers.\n• Trả lời: câu hỏi Is it …? trả lời Yes/No; What is the weather like? trả lời bằng tính từ.",
    "questions": [
@@ -1172,7 +1433,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Đọc và chọn đúng hoặc sai",
+   "title": "Bài 8. Đọc và chọn đúng hoặc sai",
    "instructions": "Đọc đoạn văn, sau đó chọn True (đúng) hoặc False (sai) cho mỗi câu.",
    "summaryVi": "Chú ý cách nói giờ: a quarter to six = 5.45; a quarter past six = 6.15; half past six = 6.30.\nCó câu phải suy luận: fifteen girls and thirteen boys → more girls than boys; go by bike = cycle.\nDễ nhầm giờ rời nhà (6.30) với giờ vào học (7.00).",
    "questions": [
@@ -1350,7 +1611,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Viết lại câu",
+   "title": "Bài 9. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nOur garden is small ↔ We have a small garden; go on foot ↔ walk; There are … in ↔ has; nine thirty ↔ half past nine; favorite ↔ like best; behind ↔ in front of.",
    "questions": [
@@ -1458,7 +1719,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 8. Sắp xếp câu",
+   "title": "Bài 10. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "• Câu hỏi: từ hỏi + trợ động từ + chủ ngữ + động từ. • your sister's favorite subject: sở hữu cách đứng trước favorite.\n• big brown eyes: kích thước trước, màu sắc sau. • never đứng sau to be: are never late.",
    "questions": [

@@ -3,12 +3,269 @@
  "title": "Bộ đề 6 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Max nói chuyện về trận bão vừa qua. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• storm: cơn bão.\n• pipe: ống nước.\n• village: ngôi làng.\n• shake: rung, lắc.\n• luckily: may thay.",
+   "transcript": "Max: Lily! I heard the storm was terrible in your village.\nLily: We're fine, thanks. The wind was so strong that the whole house was shaking.\nMax: Were you scared?\nLily: A little. But my grandfather wasn't. He told us to fill every bottle with water before it arrived.\nMax: Why water? You had rain!\nLily: Because the pipes often break. And he was right. We had no clean water for two days.\nMax: Did you lose anything?\nLily: Our kitchen window broke, and the old mango tree fell down. Luckily it fell on the road and not on the house.\nLily: The funny thing is that fifty people came to help us cut it up, and everybody went home with a bag of mangoes.\nMax: And what about school?\nLily: It's closed until Thursday, because people are still sleeping there. Their houses were under water.\nMax: My class wants to help. What do they need most?\nLily: They have enough food and clothes now. But the children have lost all their school books.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD06-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lily's grandfather tell the family to do?",
+     "options": [
+      "To buy more food",
+      "To leave the house",
+      "To fill bottles with water",
+      "To cut down the tree"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He told us to fill every bottle with water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cây tự đổ vì bão."
+      }
+     ],
+     "translationVi": "Ông của Lily bảo cả nhà làm gì? – Đổ đầy nước vào chai.",
+     "speakEn": "What did Lily's grandfather tell the family to do? To fill bottles with water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to the mango tree?",
+     "options": [
+      "It fell on the house.",
+      "It fell on the road.",
+      "It lost its leaves.",
+      "It broke the school wall."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Luckily it fell on the road”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cây không đổ vào nhà."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với cây xoài? – Nó đổ xuống đường.",
+     "speakEn": "What happened to the mango tree? It fell on the road."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the neighbours take home?",
+     "options": [
+      "Mangoes",
+      "Wood",
+      "Bottles of water",
+      "Clothes"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“everybody went home with a bag of mangoes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Họ chỉ giúp cưa cây, không nói mang gỗ về."
+      },
+      {
+       "index": 2,
+       "why": "Nước là của nhà Lily."
+      },
+      {
+       "index": 3,
+       "why": "Quần áo là cho người mất nhà."
+      }
+     ],
+     "translationVi": "Hàng xóm mang gì về nhà? – Xoài.",
+     "speakEn": "What did the neighbours take home? Mangoes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the school closed?",
+     "options": [
+      "It has no roof.",
+      "It is under water.",
+      "The teachers are ill.",
+      "People are living there."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“people are still sleeping there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Nhà của dân bị ngập chứ không phải trường."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao trường đóng cửa? – Có người đang ở đó.",
+     "speakEn": "Why is the school closed? People are living there."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do the children need most?",
+     "options": [
+      "Food",
+      "Clothes",
+      "Books",
+      "Water"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the children have lost all their school books”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ đã đủ thức ăn."
+      },
+      {
+       "index": 1,
+       "why": "Họ đã đủ quần áo."
+      },
+      {
+       "index": 3,
+       "why": "Không nói là cần nước."
+      }
+     ],
+     "translationVi": "Trẻ em cần gì nhất? – Sách.",
+     "speakEn": "What do the children need most? Books."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nora gọi điện báo mất chiếc ba lô trên xe buýt. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• lost property: đồ thất lạc.\n• backpack: ba lô.\n• pocket: túi nhỏ.\n• town centre: trung tâm thị trấn.\n• get off: xuống xe.",
+   "transcript": "Man: Lost property office. Can I help you?\nNora: I hope so. I left my backpack on a bus this morning.\nMan: Which bus was it?\nNora: Number sixteen, from the hospital to the town centre. I got off at the market.\nMan: And what does the backpack look like?\nNora: It's green, and it has a small white rabbit on the front pocket.\nMan: What was in it?\nNora: My English books, my lunch and a pair of glasses. The glasses are the most important thing. I can't read without them.\nMan: Let me look. I have a green one here. What kind of lunch was it?\nNora: A cheese sandwich and a banana.\nMan: Well, there's no sandwich in it. Only a banana.\nNora: Somebody has eaten my sandwich!\nMan: I'm afraid so. But your glasses are here. You can come and get it today. We close at six.\nNora: Thank you! Where are you?\nMan: We're in the bus station, behind the ticket office. And please bring your student card.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD06-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nora was on bus number ___",
+     "accepted": [
+      "sixteen",
+      "16"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Number sixteen, from the hospital”",
+     "translationVi": "Nora đi xe buýt số mười sáu.",
+     "speakEn": "Nora was on bus number sixteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nora got off the bus at the ___",
+     "accepted": [
+      "market"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I got off at the market”",
+     "translationVi": "Nora xuống xe ở chợ.",
+     "speakEn": "Nora got off the bus at the market"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Picture on the pocket: a white ___",
+     "accepted": [
+      "rabbit"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it has a small white rabbit”",
+     "translationVi": "Hình trên túi: một con thỏ trắng.",
+     "speakEn": "Picture on the pocket: a white rabbit"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The most important thing in the backpack: her ___",
+     "accepted": [
+      "glasses"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The glasses are the most important thing”",
+     "translationVi": "Thứ quan trọng nhất trong ba lô: cặp kính.",
+     "speakEn": "The most important thing in the backpack: her glasses"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The lost property office closes at ___ p.m.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We close at six”",
+     "translationVi": "Phòng đồ thất lạc đóng cửa lúc sáu giờ tối.",
+     "speakEn": "The lost property office closes at six p.m."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The office is behind the ___ office",
+     "accepted": [
+      "ticket"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“behind the ticket office”",
+     "translationVi": "Văn phòng ở phía sau phòng bán vé.",
+     "speakEn": "The office is behind the ticket office"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• -tion đọc /ʃn/; sau s đọc /tʃən/ (question).\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• concerned about. • V-ing làm chủ ngữ. • , which + cả mệnh đề. • currency. • otherwise. • go on V-ing.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• stop … from V-ing. • Điều kiện loại 1. • insist on V-ing. • are cut. • would V.",
    "questions": [
@@ -946,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• documentary. • global. • threat. • flexibility. • unhealthy.",
    "questions": [
@@ -1054,7 +1311,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• so … that. • different from. • should V. • eye problems. • because of + N.",
    "questions": [
@@ -1131,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on Channel 3. • out of date. • as a result of. • on strike. • talk about.",
    "questions": [
@@ -1204,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• more … than. • give up. • a wall that. • turn into. • before.",
    "questions": [
@@ -1369,7 +1626,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Thị trấn một người: đọc kĩ các vai trò của bà Elsie.",
    "questions": [
@@ -1534,7 +1791,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• used to V. • advise sb to V. • spend V-ing. • Because. • Điều kiện loại 2.",
    "questions": [
@@ -1640,7 +1897,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• is spoken. • before V-ing. • be used to V-ing. • How long did it take. • Điều kiện loại 1.",
    "questions": [

@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## [0.30.0] – 02/01/2027 – Phần Nghe cho 100 Bộ đề HSG lớp 8
+- Cả 100 Bộ đề học sinh giỏi lớp 8 có thêm phần Nghe: 2 bài, 11 câu (chọn đáp án và điền từ), lời viết mới, giọng Anh Anh do máy đọc. Mức dễ hơn lớp 9: bài ngắn hơn, đọc chậm hơn, từ vựng lớp 8. Thời gian làm bài tăng từ 75 lên 85 phút.
+- 200 bài nghe này cũng có ở mục Kĩ năng nghe lớp 8 và Luyện nghe 6 bước (nghe kèm lời, chép từng câu, chạm vào từ để xem nghĩa).
+- Trang Luyện nghe 6 bước có nút chọn lớp.
+- Không đổi cơ sở dữ liệu. Sau khi lên trang phải nhập lại 100 file `content/hsg8/*.json` ở Quản trị > Đề HSG để thêm câu nghe; câu cũ và kết quả của học sinh giữ nguyên.
+
+## [0.29.0] – 01/01/2027 – Phần Nghe cho 100 Bộ đề lớp 6
+- Mỗi Bộ đề HSG lớp 6 (1–100) có thêm **2 bài nghe ngắn, 10 câu** ở đầu đề: nghe và chọn đáp án (6 câu), nghe và điền một từ hoặc một số (4 câu). Hội thoại hai người rất ngắn, đọc chậm, nghe hai lần; thời gian làm bài thêm 15 phút. Lời bài nghe viết mới, giọng máy đọc. Câu hỏi cũ giữ nguyên, chỉ đánh lại số thứ tự bài.
+- Mục **Kĩ năng nghe** có thêm lớp 6: 200 bài nghe luyện theo 6 bước, chạm vào từ để xem nghĩa.
+- Quản trị › Đề HSG: chọn nhiều file của các đề đã có thì **thêm phần Nghe cho tất cả trong một lượt** (trước đây phải làm từng đề). Chỉ làm khi mọi câu cũ trong file khớp hẳn với đề đang có; đề khác nội dung thì bỏ qua và báo rõ.
+- Không có migration, không cần `db:update-content`. Sau khi lên bản mới, quản trị viên chọn 100 file `content/hsg6/HSG6-BD*.json` để thêm phần Nghe vào các đề đang phát hành.
+
+## [0.28.1] – 01/01/2027 – Sửa phiên âm "politics" ở hai bộ đề
+- Bộ đề 16 ôn thi vào 10: thay từ "politics" bằng "finish" ở câu phát âm số 2, vì chữ i gạch chân trong "politics" đọc /ə/ chứ không phải /ɪ/. Đáp án đúng vẫn là "science".
+- Đề lớp 8 mã HSG8-BD87: sửa lời giải câu phát âm có từ "politics". Đáp án không đổi.
+
 ## [0.28.0] – 01/01/2027 – Giới từ lớp 6–9 dễ hiểu, dễ nhớ
 - Sáu bài giới từ của lớp 6, 7, 8 có hình tháp at, on, in bấm được (thời gian và nơi chốn), câu vè, cặp câu đối chiếu có tranh và trò ghép câu. Từ lớp 7 có thêm phần luyện trộn at, on, in và chỗ không cần giới từ. Bài thời gian lớp 8 có trục thời gian before, on, by, since, for.
 - Lớp 9 có bài mới "Giới từ: vai trò trong câu và cụm cố định" ở chặng 2: tìm danh từ chính trong câu dài, good at, depend on, arrive at/in, chỗ không cần giới từ; 48 câu bài tập và kiểm tra.

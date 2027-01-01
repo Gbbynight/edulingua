@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { describeIssues, findDuplicates, importExamSchema } from "@/lib/exam-import";
@@ -6,6 +6,9 @@ import { classifyExamSet } from "@/lib/exam-category";
 import { isCorrect, normalizeText } from "@/lib/grading";
 
 const dir = path.resolve(__dirname, "../../content/hsg6");
+type RawGroup = { part: string; questions: { accepted: string[] }[] };
+/** Các bài viết của bộ đề, không tính hai bài Nghe đặt ở đầu đề. Số bài trong kiểm thử chấm tự luận đếm theo danh sách này. */
+const written = (n: string) => (JSON.parse(readFileSync(path.join(dir, `HSG6-BD${n}.json`), "utf8")).groups as RawGroup[]).filter((g) => g.part !== "LISTENING");
 const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
 
 describe("Bộ đề HSG lớp 6 (content/hsg6)", () => {
@@ -40,9 +43,8 @@ describe("Bộ đề HSG lớp 6 (content/hsg6)", () => {
 
 /** Nguyên tắc: tự luận nhận đủ các cách trả lời đúng tương đương, không nhận câu sai hoặc mất thông tin. */
 describe("Chấm tự luận Bộ đề 1–2", () => {
-  const load = (n: string) => JSON.parse(readFileSync(path.join(dir, `HSG6-BD${n}.json`), "utf8"));
-  const ok = (n: string, bai: number, cau: number, given: string) => {
-    const q = load(n).groups[bai - 1].questions[cau - 1];
+    const ok = (n: string, bai: number, cau: number, given: string) => {
+    const q = written(n)[bai - 1].questions[cau - 1];
     return isCorrect({ id: "q", type: "TEXT", points: 1, answer: { accepted: q.accepted } }, given);
   };
   it.each([
@@ -58,7 +60,7 @@ describe("Chấm tự luận Bộ đề 1–2", () => {
 
 describe("Chấm tự luận Bộ đề 3–5", () => {
   const ok = (n: string, bai: number, cau: number, given: string) => {
-    const q = JSON.parse(readFileSync(path.join(dir, `HSG6-BD${n}.json`), "utf8")).groups[bai - 1].questions[cau - 1];
+    const q = written(n)[bai - 1].questions[cau - 1];
     return isCorrect({ id: "q", type: "TEXT", points: 1, answer: { accepted: q.accepted } }, given);
   };
   it.each([
@@ -73,7 +75,7 @@ describe("Chấm tự luận Bộ đề 3–5", () => {
 
 describe("Chấm tự luận Bộ đề 6–8", () => {
   const ok = (n: string, bai: number, cau: number, given: string) => {
-    const q = JSON.parse(readFileSync(path.join(dir, `HSG6-BD${n}.json`), "utf8")).groups[bai - 1].questions[cau - 1];
+    const q = written(n)[bai - 1].questions[cau - 1];
     return isCorrect({ id: "q", type: "TEXT", points: 1, answer: { accepted: q.accepted } }, given);
   };
   it.each([
@@ -147,12 +149,13 @@ describe("Chấm tự luận Bộ đề 6–8", () => {
 });
 
 /** Bộ đề 32–100: cùng cấu trúc, soạn bằng content/hsg6/src/kit6.py. */
-describe("Bộ đề 32–100: đủ 60 câu, 11 bài, đáp án rải đều", () => {
+describe("Bộ đề 32–100: ngoài phần Nghe có đủ 60 câu, 11 bài, đáp án rải đều", () => {
   const codes = Array.from({ length: 69 }, (_, i) => `HSG6-BD${i + 32}`);
   it("có đủ 100 bộ đề lớp 6", () => expect(files).toHaveLength(100));
   it.each(codes)("%s", (code) => {
     const exam = importExamSchema.parse(JSON.parse(readFileSync(path.join(dir, `${code}.json`), "utf8")));
-    expect(exam.durationMinutes).toBe(75);
+    expect(exam.durationMinutes).toBe(90);
+    exam.groups = exam.groups.filter((g) => g.part !== "LISTENING");
     expect(exam.groups.map((g) => g.questions.length)).toEqual([5, 5, 10, 5, 5, 5, 5, 5, 5, 5, 5]);
     expect(new Set(exam.groups.map((g) => g.part))).toEqual(new Set(["LANGUAGE", "READING", "WRITING"]));
     for (const g of exam.groups) {
@@ -168,5 +171,46 @@ describe("Bộ đề 32–100: đủ 60 câu, 11 bài, đáp án rải đều", 
       expect(ok(q.accepted![0].replace(/[.?]$/, "")), q.prompt).toBe(true);
       expect(q.prompt + q.accepted!.join(" ") + q.speakEn, q.prompt).not.toMatch(/[{}|⟦⟧]| {2}/);
     }
+  });
+});
+
+/** Phần Nghe: 2 bài, 10 câu, soạn bằng content/hsg6/src/listening6.py. */
+describe("Phần Nghe của 100 Bộ đề lớp 6", () => {
+  const exams = files.map((f) => importExamSchema.parse(JSON.parse(readFileSync(path.join(dir, f), "utf8"))));
+  const plain = (s: string) => s.replace(/\s+/g, " ").toLowerCase();
+  it.each(exams.map((e) => [e.code, e] as const))("%s", (code, exam) => {
+    const [a, b, ...rest] = exam.groups;
+    expect([a.part, b.part]).toEqual(["LISTENING", "LISTENING"]);
+    expect(rest.some((g) => g.part === "LISTENING")).toBe(false);
+    exam.groups.forEach((g, i) => expect(g.title).toMatch(new RegExp(`^Bài ${i + 1}\\. `)));
+    expect(a.questions.map((q) => q.type)).toEqual(Array(6).fill("MCQ"));
+    expect(b.questions.map((q) => q.type)).toEqual(Array(4).fill("TEXT"));
+    for (const [i, g] of [a, b].entries()) {
+      expect(g.audioUrl).toBe(`/audio/hsg6/${code}-${i + 1}.mp3`);
+      expect(statSync(`public${g.audioUrl}`).size).toBeGreaterThan(100_000);
+      expect(g.maxPlays).toBe(2);
+      const lines = g.transcript!.split("\n").map((l) => l.split(": "));
+      for (const l of lines) expect(l, l.join(": ")).toHaveLength(2);
+      expect(new Set(lines.map((l) => l[0])).size).toBe(2);
+      expect(g.transcript!.replace(/^[^:]+: /gm, ""), code).not.toMatch(/\d/); // số viết bằng chữ để giọng máy đọc đúng
+      // Câu dẫn chứng có thật trong lời, và các câu hỏi đi theo thứ tự bài nghe
+      const said = plain(lines.map((l) => l[1]).join(" "));
+      let from = 0;
+      for (const q of g.questions) {
+        const parts = /“(.+)”/.exec(q.whyCorrect!)![1].split(" … ").map(plain);
+        const at = said.indexOf(parts[0], from);
+        expect(at, `${code}: ${q.prompt} – “${parts[0]}”`).toBeGreaterThanOrEqual(0);
+        for (const p of parts) expect(said, `${code}: ${p}`).toContain(p);
+        from = at;
+      }
+    }
+    // Từ cần điền phải nghe được trong dẫn chứng
+    for (const q of b.questions) expect(plain(q.whyCorrect!), q.prompt).toContain(q.accepted![0].toLowerCase());
+    expect(new Set(a.questions.map((q) => q.correctIndex)).size).toBeGreaterThanOrEqual(3);
+  });
+  it("câu hỏi nghe không trùng giữa các bộ đề", () => {
+    const prompts = exams.flatMap((e) => e.groups.slice(0, 2).flatMap((g) => g.questions.map((q) => normalizeText(q.prompt))));
+    expect(prompts).toHaveLength(1000);
+    expect(new Set(prompts).size).toBe(1000);
   });
 });

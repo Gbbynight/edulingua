@@ -3,12 +3,269 @@
  "title": "Bộ đề 7 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sophie và Jack nói chuyện về buổi thử món ăn nước ngoài. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• festival: lễ hội.\n• spicy: cay.\n• headmaster: thầy hiệu trưởng.\n• queue: hàng người xếp hàng.\n• recipe: công thức nấu ăn.",
+   "transcript": "Jack: Hi, Sophie. How was the food festival at your school?\nSophie: Great! There were twelve tables, and each class cooked food from a different country.\nJack: Which country did your class have?\nSophie: We wanted Italy, because everybody can make pizza. But another class had already taken it, so we got India.\nJack: My uncle has an Indian restaurant.\nSophie: I know! We asked him for a recipe. He gave us one for chicken curry.\nJack: And did people like it?\nSophie: At first nobody came to our table. They thought it would be too spicy. Then the headmaster tried some, and he asked for more.\nJack: So you had a long queue.\nSophie: Yes, and we sold everything in half an hour. Then we had nothing left for our own lunch.\nJack: What did you eat, then?\nSophie: Cold pizza from the next table.\nJack: And what about the money?\nSophie: The school is going to buy new computers for the library with it. But the headmaster wants curry every Friday!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD07-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Sophie's class choose Italy?",
+     "options": [
+      "Pizza was too difficult.",
+      "Another class had chosen it.",
+      "Nobody likes Italian food.",
+      "The teacher didn't agree."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“another class had already taken it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ai cũng làm được pizza."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao lớp Sophie không chọn nước Ý? – Lớp khác đã chọn rồi.",
+     "speakEn": "Why didn't Sophie's class choose Italy? Another class had chosen it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who gave the class a recipe?",
+     "options": [
+      "The headmaster",
+      "Sophie's mother",
+      "A teacher",
+      "Jack's uncle"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We asked him for a recipe”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thầy hiệu trưởng chỉ nếm thử."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai cho lớp công thức nấu ăn? – Chú của Jack.",
+     "speakEn": "Who gave the class a recipe? Jack's uncle."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did nobody come to the table at first?",
+     "options": [
+      "They were afraid that the food was too hot.",
+      "The food wasn't ready.",
+      "The price was too high.",
+      "They had already eaten."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They thought it would be too spicy”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao lúc đầu không ai đến bàn? – Họ sợ món ăn quá cay.",
+     "speakEn": "Why did nobody come to the table at first? They were afraid that the food was too hot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Sophie have for lunch?",
+     "options": [
+      "Curry",
+      "A sandwich",
+      "Pizza",
+      "Nothing"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Cold pizza from the next table”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cà ri đã bán hết."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cô ăn pizza nguội của bàn bên."
+      }
+     ],
+     "translationVi": "Sophie ăn gì vào bữa trưa? – Pizza.",
+     "speakEn": "What did Sophie have for lunch? Pizza."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will the school do with the money?",
+     "options": [
+      "Buy books",
+      "Build a kitchen",
+      "Buy computers",
+      "Have a party"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“buy new computers for the library”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mua máy tính cho thư viện, không phải sách."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Nhà trường sẽ dùng tiền làm gì? – Mua máy tính.",
+     "speakEn": "What will the school do with the money? Buy computers."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một chị dẫn chương trình nói về cuộc thi viết của đài phát thanh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• competition: cuộc thi.\n• prize: giải thưởng.\n• topic: chủ đề.\n• judge: giám khảo.\n• dictionary: từ điển.",
+   "transcript": "Presenter: And now some good news for our young listeners. Radio Sunshine is looking for the best short story of the year.\nPresenter: The competition is for students from twelve to fifteen.\nPresenter: This year's topic is a journey. It can be a real one or one that you have only dreamed about.\nPresenter: Your story mustn't be longer than five hundred words. Our judges are kind, but they get tired.\nPresenter: You can write it by hand or on a computer. Please put your name and your school on the back, not on the front.\nPresenter: The first prize is a new laptop. The next ten winners will each get a dictionary.\nPresenter: Send your story to us before the end of March. We'll read the best one on the radio in April.\nPresenter: Last year's winner wrote about a boy who travelled to the moon to find his lost sock. He didn't find it, but he found everybody else's!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD07-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The story competition is for students from twelve to ___ years old",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“for students from twelve to fifteen”",
+     "translationVi": "Cuộc thi viết truyện dành cho học sinh từ mười hai đến mười lăm tuổi.",
+     "speakEn": "The story competition is for students from twelve to fifteen years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "This year's topic: a ___",
+     "accepted": [
+      "journey"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“This year's topic is a journey”",
+     "translationVi": "Chủ đề năm nay: một chuyến đi.",
+     "speakEn": "This year's topic: a journey"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Longest story: ___ hundred words",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“five hundred words”",
+     "translationVi": "Truyện dài nhất: năm trăm từ.",
+     "speakEn": "Longest story: five hundred words"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Write your name and school on the ___ of the story",
+     "accepted": [
+      "back"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on the back, not on the front”",
+     "translationVi": "Ghi tên và trường ở mặt sau của truyện.",
+     "speakEn": "Write your name and school on the back of the story"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "First prize of the story competition: a new ___",
+     "accepted": [
+      "laptop"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The first prize is a new laptop”",
+     "translationVi": "Giải nhất cuộc thi viết truyện: một máy tính xách tay mới.",
+     "speakEn": "First prize of the story competition: a new laptop"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Send the story before the end of ___",
+     "accepted": [
+      "March"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“before the end of March”",
+     "translationVi": "Gửi truyện trước cuối tháng Ba.",
+     "speakEn": "Send the story before the end of March"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• know không tiếp diễn. • fit. • when + quá khứ tiếp diễn. • are being followed. • lay the table. • keen on. • larger than any other + N.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• when + hiện tại đơn. • prefer V-ing to V-ing. • was flown. • was having when. • has lived since.",
    "questions": [
@@ -946,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• flight. • entertainment. • useless. • childhood. • symbol.",
    "questions": [
@@ -1054,7 +1311,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• make sb V. • whether/if. • two miles. • warn sb not to V. • one of + số nhiều.",
    "questions": [
@@ -1128,7 +1385,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• take off. • from … to. • good at. • go for a run. • treat with.",
    "questions": [
@@ -1202,7 +1459,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• had just taken. • with + đặc điểm. • too … for. • himself. • as … as ever.",
    "questions": [
@@ -1280,7 +1537,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện chiếc nồi thủng: chú ý trình tự thời gian và chi tiết ẩn ý.",
    "questions": [
@@ -1445,7 +1702,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• wasn't seen. • asked if … would. • the hardest. • haven't seen since. • because of + N.",
    "questions": [
@@ -1567,7 +1824,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• tell sb to V. • used to V until. • V-ing + is. • spend a week in. • Unless.",
    "questions": [

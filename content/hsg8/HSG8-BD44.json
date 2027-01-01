@@ -3,12 +3,268 @@
  "title": "Bộ đề 44 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Chloe và Max nói chuyện về việc học chơi cờ vua với máy. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• chess: cờ vua.\n• level: cấp độ.\n• computer: máy tính.\n• champion: nhà vô địch.\n• beat: đánh bại.",
+   "transcript": "Max: You look tired, Chloe. Did you go to bed late?\nChloe: At midnight. I was playing chess on the computer, and I couldn't stop.\nMax: Did you win?\nChloe: I lost eleven games. It has ten levels, and I'm still on level two.\nMax: Why don't you play with a real person?\nChloe: I used to play with my uncle, but he moved to another city last month.\nMax: There's a chess club at the community centre. My sister goes there every Tuesday.\nChloe: Is she good?\nMax: She was the school champion last year. But the best player there is a boy of eight.\nChloe: Eight! He'll beat me in two minutes.\nMax: He beats everybody. Then he gives them a sweet and explains their mistakes.\nChloe: That's better than my computer. It only says, game over.\nMax: So come with us tomorrow. It starts at half past five.\nChloe: All right. Shall I bring anything?\nMax: Just a pencil to write down your mistakes. Or maybe two pencils.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD44-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Chloe tired?",
+     "options": [
+      "She did a lot of homework.",
+      "She got up early.",
+      "She had a long journey.",
+      "She played until very late."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“At midnight. I was playing chess”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Chloe mệt? – Cô chơi đến rất khuya.",
+     "speakEn": "Why is Chloe tired? She played until very late."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Chloe play with her uncle now?",
+     "options": [
+      "He always wins.",
+      "He is too busy.",
+      "He lives in another city.",
+      "He prefers the computer."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he moved to another city last month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao giờ Chloe không chơi với chú? – Chú sống ở thành phố khác.",
+     "speakEn": "Why doesn't Chloe play with her uncle now? He lives in another city."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is the best player in the club?",
+     "options": [
+      "A young boy",
+      "Max's sister",
+      "Max",
+      "The teacher"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the best player there is a boy of eight”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Chị của Max chỉ là nhà vô địch của trường."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai chơi giỏi nhất câu lạc bộ? – Một cậu bé.",
+     "speakEn": "Who is the best player in the club? A young boy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the boy do after a game?",
+     "options": [
+      "He laughs at people.",
+      "He explains what went wrong.",
+      "He goes home.",
+      "He asks for a sweet."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“explains their mistakes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cậu bé cho kẹo chứ không xin."
+      }
+     ],
+     "translationVi": "Sau ván cờ cậu bé làm gì? – Giải thích chỗ sai.",
+     "speakEn": "What does the boy do after a game? He explains what went wrong."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will Chloe go to the club?",
+     "options": [
+      "Tomorrow",
+      "Tonight",
+      "At the weekend",
+      "Next month"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“So come with us tomorrow”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Khi nào Chloe đến câu lạc bộ? – Ngày mai.",
+     "speakEn": "When will Chloe go to the club? Tomorrow."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nora hỏi chú bảo vệ ở viện bảo tàng về đồ vật bị rơi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• sticker: hình dán.\n• camera: máy ảnh.\n• floor: tầng.\n• lose: đánh mất.\n• toilet: nhà vệ sinh.",
+   "transcript": "Nora: Excuse me. I've lost something in the museum. Can you help me?\nOfficer: I'll try. What have you lost?\nNora: My mother's camera. It's small and black.\nOfficer: When did you last have it?\nNora: At about eleven. I took a picture of the old cars.\nOfficer: So you were on the first floor. Where did you go after that?\nNora: To the café for a hot chocolate, and then to the gift shop.\nOfficer: Did you put it on a table?\nNora: Maybe. I can't remember.\nOfficer: Let me call the café. Hello, Jim? Have you found a camera? Yes? Under a chair?\nNora: Is it the right one?\nOfficer: He says there's a sticker of a penguin on it.\nNora: Yes, that's ours!\nOfficer: Good. Before you go there, please write your name and your phone number here.\nNora: Here you are. Thank you so much!\nOfficer: You're welcome. People lose things here every day. Last week somebody left two teeth in the toilet.\nNora: Did they come back for them?\nOfficer: No, but they still smile at me.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD44-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nora has lost a ___",
+     "accepted": [
+      "camera"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My mother's camera”",
+     "translationVi": "Nora làm mất một chiếc máy ảnh.",
+     "speakEn": "Nora has lost a camera"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At eleven she took a picture of old ___",
+     "accepted": [
+      "cars"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I took a picture of the old cars”",
+     "translationVi": "Lúc mười một giờ cô chụp ảnh những chiếc ô tô cổ.",
+     "speakEn": "At eleven she took a picture of old cars"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After that she had a hot ___ in the café",
+     "accepted": [
+      "chocolate"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“To the café for a hot chocolate”",
+     "translationVi": "Sau đó cô uống sô-cô-la nóng ở quán.",
+     "speakEn": "After that she had a hot chocolate in the café"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim found it under a ___",
+     "accepted": [
+      "chair"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Under a chair”",
+     "translationVi": "Jim tìm thấy nó dưới một chiếc ghế.",
+     "speakEn": "Jim found it under a chair"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There is a sticker of a ___ on it",
+     "accepted": [
+      "penguin"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there's a sticker of a penguin on it”",
+     "translationVi": "Trên đó có hình dán chim cánh cụt.",
+     "speakEn": "There is a sticker of a penguin on it"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nora has to write her name and her ___ number",
+     "accepted": [
+      "phone",
+      "telephone"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“your name and your phone number”",
+     "translationVi": "Nora phải ghi tên và số điện thoại.",
+     "speakEn": "Nora has to write her name and her phone number"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +537,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +810,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• little. • in general. • take up. • unlikely to V. • Despite V-ing. • shouldn't have V3. • V-ing rút gọn. • get + V3. • want sb to V. • How do you do?",
    "questions": [
@@ -872,7 +1128,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• would rather V. • appeared ago. • had waited. • was hidden. • will have started.",
    "questions": [
@@ -948,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• performance. • inhabitants. • powerful. • illness. • incorrect.",
    "questions": [
@@ -1057,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• the heaviest. • not only … but also. • colourful. • thừa chủ ngữ. • stop V-ing.",
    "questions": [
@@ -1133,7 +1389,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• based on. • tired of. • below zero. • belong to. • take care of.",
    "questions": [
@@ -1208,7 +1464,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• too. • ask for. • hurt. • in this way. • take place.",
    "questions": [
@@ -1373,7 +1629,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Gấu ngủ đông và y học: sự thật, nghiên cứu, ứng dụng.",
    "questions": [
@@ -1538,7 +1794,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• can't be. • expect sb to V. • no difficulty V-ing. • If I were you. • too … to.",
    "questions": [
@@ -1648,7 +1904,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• at the age of. • It isn't certain that. • has heard. • do people do. • the more … the healthier.",
    "questions": [

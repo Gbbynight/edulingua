@@ -5,7 +5,7 @@ Người dùng đã đồng ý: 60 đề theo ma trận, đặc tả 2026-2027 c
 
 ## Trạng thái
 - Đã soạn đủ 41–100, mỗi đề đã có một lượt giải độc lập khi chưa xem đáp án; các câu đã sửa được giải lại lần hai. Bảng "Đã soát" ở cuối tệp.
-- Còn lại: nhập và phát hành trên web ở `/admin/hsg`; giáo viên chưa rà soát chuyên môn.
+- Đã nhập và phát hành đủ 60 đề trên web ngày 01/01/2027 (PR #94, bản v0.27.0). Còn lại: giáo viên rà soát chuyên môn.
 
 ## Khi sửa một đề
 1. Sửa `src/sets/NN.txt`, chạy `python3 kit10_txt.py NN` trong `src/` (không được còn cảnh báo `!!`, `??`), rồi `npx vitest run tests/unit/vao10-content.test.ts`.
@@ -36,5 +36,5 @@ Người dùng đã đồng ý: 60 đề theo ma trận, đặc tả 2026-2027 c
 ## Đã soát
 | Đề | Giải độc lập | Đã sửa lỗi | Đã lên web |
 | --- | --- | --- | --- |
-| 41, 42 | rồi | rồi | chưa |
-| 43–100 | rồi (01/01/2027) | rồi | chưa |
+| 41, 42 | rồi | rồi | rồi (01/01/2027) |
+| 43–100 | rồi (01/01/2027) | rồi | rồi (01/01/2027) |

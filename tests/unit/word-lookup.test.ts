@@ -1,13 +1,20 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import timings from "../../content/listening/timings.json";
-import senses from "../../content/listening/senses.json";
-import glossary from "../../content/listening/glossary.json";
+import timings9 from "../../content/listening/timings.json";
+import timings6 from "../../content/listening/timings-6.json";
+import timings8 from "../../content/listening/timings-8.json";
+import senses9 from "../../content/listening/senses.json";
+import senses6 from "../../content/listening/senses-6.json";
+import senses8 from "../../content/listening/senses-8.json";
+import glossary9 from "../../content/listening/glossary.json";
+import glossary6 from "../../content/listening/glossary-6.json";
+import glossary8 from "../../content/listening/glossary-8.json";
 import { buildClips, clipKey, lookupWord, nameKind, type ClipRow, type NameKind } from "@/lib/listening";
 import { lookupCandidates } from "@/lib/story-text";
 import { alsoNote, irregularForm, numberMeaning } from "@/lib/word-forms";
 import { resolveWord } from "@/lib/word-lookup";
 
+const senses = { ...senses9, ...senses6, ...senses8 }, glossary = { ...glossary9, ...glossary6, ...glossary8 };
 const HEADWORDS = new Set((JSON.parse(readFileSync("src/server/db/seed-data/oxford3000.json", "utf8")) as { headword: string }[]).map((e) => e.headword.toLowerCase()));
 const search = async (q: string) => (HEADWORDS.has(q.toLowerCase()) ? q : null);
 const look = (w: string, name?: NameKind) => resolveWord(w, name, search);
@@ -15,8 +22,8 @@ const look = (w: string, name?: NameKind) => resolveWord(w, name, search);
 describe("tra từ trong bài nghe", () => {
   it("chạm từ nào trong mọi bài nghe cũng có nghĩa, hoặc được báo là tên riêng", async () => {
     const miss = new Set<string>(), names = new Set<string>();
-    const T = timings as unknown as Record<string, ClipRow[]>;
-    const groups = readdirSync("content/hsg9").filter((f) => f.endsWith(".json")).flatMap((f) => (JSON.parse(readFileSync(`content/hsg9/${f}`, "utf8")).groups as { part: string; transcript?: string; audioUrl?: string }[]).filter((g) => g.part === "LISTENING"));
+    const T = { ...timings9, ...timings6, ...timings8 } as unknown as Record<string, ClipRow[]>;
+    const groups = ["hsg9", "hsg8", "hsg6"].flatMap((dir) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).map((f) => `content/${dir}/${f}`)).flatMap((f) => (JSON.parse(readFileSync(f, "utf8")).groups as { part: string; transcript?: string; audioUrl?: string }[]).filter((g) => g.part === "LISTENING"));
     expect(groups.length).toBe(Object.keys(T).length);
     for (const g of groups) {
       const id = clipKey(g.audioUrl!)!, clips = buildClips(g.transcript!, T[id])!;

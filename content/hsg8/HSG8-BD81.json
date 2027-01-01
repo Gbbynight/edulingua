@@ -3,12 +3,270 @@
  "title": "Bộ đề 81 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Adam nói chuyện về việc ngủ trong bảo tàng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• dinosaur: khủng long.\n• torch: đèn pin.\n• guard: bảo vệ.\n• whale: cá voi.\n• ceiling: trần nhà.",
+   "transcript": "Adam: You look sleepy, Grace. Where were you last night?\nGrace: At the Nature Museum. My class slept there!\nAdam: In the museum? Is that allowed?\nGrace: Yes, once a year. We had our sleeping bags under the big whale. It hangs from the ceiling.\nAdam: I'd be afraid that it might fall on me.\nGrace: Our teacher was afraid, too. She slept next to the door.\nAdam: What did you do there all night?\nGrace: First we had a tour with torches. In the dark the lions looked alive. Then we had to find ten things, like the smallest egg and the longest tooth.\nAdam: Did you sleep at all?\nGrace: Not much. At two o'clock we heard slow steps and a strange noise. We all thought that it was a dinosaur.\nAdam: And what was it?\nGrace: The night guard. He was eating an apple.\nAdam: I want to do that, too!\nGrace: Eat an apple?\nAdam: No, sleep next to a dinosaur.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD81-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Grace sleep?",
+     "options": [
+      "Next to a door",
+      "Near the lions",
+      "In a tent",
+      "Under a whale"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We had our sleeping bags under the big whale”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cạnh cửa là chỗ của cô giáo."
+      },
+      {
+       "index": 1,
+       "why": "Các bạn chỉ đi ngang qua sư tử."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Grace ngủ ở đâu? – Dưới con cá voi.",
+     "speakEn": "Where did Grace sleep? Under a whale."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How often can a class do this?",
+     "options": [
+      "Once a year",
+      "Every night",
+      "Once a month",
+      "Every weekend"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Yes, once a year”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bao lâu một lớp được làm việc này một lần? – Mỗi năm một lần.",
+     "speakEn": "How often can a class do this? Once a year."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the teacher sleep next to the door?",
+     "options": [
+      "She wanted to go home early.",
+      "She was worried about the whale.",
+      "She didn't like the noise.",
+      "She had to count the students."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our teacher was afraid, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Tiếng động lạ mãi hai giờ sáng mới có."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao cô giáo ngủ cạnh cửa? – Cô sợ con cá voi rơi xuống.",
+     "speakEn": "Why did the teacher sleep next to the door? She was worried about the whale."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the children have to do with the torches?",
+     "options": [
+      "Draw a lion",
+      "Write a report",
+      "Look for some things",
+      "Wake up the guard"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then we had to find ten things”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Các bạn chỉ nhìn thấy sư tử khi tham quan."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Người bảo vệ vốn đang thức."
+      }
+     ],
+     "translationVi": "Các bạn phải làm gì với đèn pin? – Đi tìm một số thứ.",
+     "speakEn": "What did the children have to do with the torches? Look for some things."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the noise at two o'clock?",
+     "options": [
+      "A dinosaur",
+      "A student crying",
+      "A man eating",
+      "The wind"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He was eating an apple”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cả lớp chỉ tưởng vậy."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tiếng động lúc hai giờ là gì? – Một người đang ăn.",
+     "speakEn": "What was the noise at two o'clock? A man eating."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Emma gọi điện mua vé xem phim cho cả câu lạc bộ tiếng Anh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• English club: câu lạc bộ tiếng Anh.\n• subtitle: phụ đề.\n• popcorn: bỏng ngô.\n• wolf: chó sói.\n• chewing gum: kẹo cao su.",
+   "transcript": "Man: Moonlight Cinema, good afternoon.\nEmma: Good afternoon. Our English club would like to see a film in English. Have you got one this week?\nMan: Yes, we've got The Snow Queen on Wednesday, at a quarter past four.\nEmma: Are there any subtitles?\nMan: Yes, in English, so you can read and listen.\nEmma: That's great for us. There are seventeen of us.\nMan: Oh, a big group! Groups of more than ten pay only three pounds each.\nEmma: Wonderful! Is the film for our age? We're all thirteen or fourteen.\nMan: Yes, it's for everybody over eight. It's about two sisters and a talking wolf.\nEmma: Could we ask somebody questions about the film afterwards?\nMan: Well, you can ask me. I've seen it fifty times.\nEmma: Really? You must know every word.\nMan: I do. Please sit in front, in the first two rows. And no chewing gum, please. I have to clean the chairs.\nEmma: Don't worry. We only eat popcorn.\nMan: I have to clean that up, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD81-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Title of the film: The Snow ___",
+     "accepted": [
+      "Queen"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we've got The Snow Queen”",
+     "translationVi": "Tên phim: Nữ hoàng Tuyết.",
+     "speakEn": "Title of the film: The Snow Queen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the film in English: ___",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The Snow Queen on Wednesday”",
+     "translationVi": "Ngày chiếu phim tiếng Anh: thứ Tư.",
+     "speakEn": "Day of the film in English: Wednesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of people in the English club: ___",
+     "accepted": [
+      "seventeen",
+      "17"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are seventeen of us”",
+     "translationVi": "Số người trong câu lạc bộ tiếng Anh: mười bảy.",
+     "speakEn": "Number of people in the English club: seventeen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price for each person in the group: £___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“pay only three pounds each”",
+     "translationVi": "Giá mỗi người trong nhóm: ba bảng.",
+     "speakEn": "Price for each person in the group: £three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The film is about two ___ and a wolf",
+     "accepted": [
+      "sisters",
+      "sister"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“two sisters and a talking wolf”",
+     "translationVi": "Phim kể về hai chị em gái và một con sói.",
+     "speakEn": "The film is about two sisters and a wolf"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man doesn't want any chewing ___",
+     "accepted": [
+      "gum"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“And no chewing gum, please”",
+     "translationVi": "Người đàn ông không muốn có kẹo cao su.",
+     "speakEn": "The man doesn't want any chewing gum"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• -tion đọc /ʃn/; sau s đọc /tʃən/ (question).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• must: chắc hẳn.\n• So sánh hơn + than.\n• What should I do?: mình nên làm gì.\n• be covered with + danh từ không đếm được.\n• so + trạng từ + that.\n• as long as: miễn là.\n• V-ing chỉ việc xảy ra cùng lúc.\n• be worth V-ing: đáng làm gì.\n• crash ở đây là máy bị treo.\n• turn off: tắt.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• Việc kéo dài trước → had been V-ing.\n• want sb to V.\n• Điều kiện loại 0.\n• Bị động quá khứ đơn.",
    "questions": [
@@ -946,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• develop → development: sự phát triển.\n• program → programmer: lập trình viên.\n• fool → foolish: ngớ ngẩn.\n• Bổ nghĩa cho well → surprisingly.\n• instruct → instructions: hướng dẫn.",
    "questions": [
@@ -1033,7 +1291,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• too + adj + to V.\n• Mệnh đề quan hệ làm chủ ngữ.\n• be used to V-ing.\n• every + danh từ số ít.\n• Câu hỏi gián tiếp không đảo ngữ.",
    "questions": [
@@ -1210,7 +1468,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in line + số.\n• consist of: gồm có.\n• together with.\n• instead of V-ing.\n• next to: bên cạnh.",
    "questions": [
@@ -1287,7 +1545,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Every part: mọi bộ phận.\n• Hit it: đánh nó.\n• On the floor.\n• Ask if: hỏi có … không.\n• Take back home: dắt về.",
    "questions": [
@@ -1364,7 +1622,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• it was giving wrong answers.\n• stuck it in their notebook with a piece of tape.\n• since the time of Thomas Edison.\n• Hopper believed that people should be able to use words.\n• things don't always have to be done in the same old way.",
    "questions": [
@@ -1529,7 +1787,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• tell sb not to V.\n• bought … ago = has had … for.\n• Nobody … better than = the best.\n• Bị động hiện tại tiếp diễn.\n• wish + could.",
    "questions": [
@@ -1629,7 +1887,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• as … as.\n• the first person to V.\n• spend time V-ing.\n• Câu điều kiện.\n• How many + danh từ + V?.",
    "questions": [

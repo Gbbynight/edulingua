@@ -107,8 +107,8 @@ export function lookupWord(shown: string): string {
 
 /** Từ viết hoa trong tên gọi nhưng vẫn mang nghĩa thường ("Aunt Jo", "Dad"): không ghi chú là tên riêng. */
 const CALLED = new Set("Aunt Uncle Cousin Dad Mum Grandma Grandpa Grandmother Grandfather Lady Sir Some Last".split(" "));
-/** Từ thường mà trong bài nghe là tên người; không tra nghĩa "hóa đơn", "đánh dấu", "cứng". */
-const PEOPLE = new Set(["Bill", "Mark", "Harding", "Wells"]);
+/** Từ thường mà trong bài nghe là tên người; không tra nghĩa "hóa đơn", "đánh dấu", "cứng", "con sếu". */
+const PEOPLE = new Set(["Bill", "Mark", "Harding", "Wells", "Crane", "Snowy"]);
 /** "sure": nằm trong tên riêng; "maybe": viết hoa chưa chắc do là tên (đầu câu), chỉ coi là tên khi không tra ra nghĩa; "letter": đang đánh vần. */
 export type NameKind = "person" | "sure" | "maybe" | "letter";
 export function nameKind(clips: ListeningClip[], index: number, position: number, word: string): NameKind | undefined {

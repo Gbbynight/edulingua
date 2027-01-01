@@ -3,12 +3,269 @@
  "title": "Bộ đề 36 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Leo nói chuyện về ngày mất điện. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• power cut: sự cố mất điện.\n• joke: chuyện cười.\n• lift: thang máy.\n• stairs: cầu thang.\n• melt: tan chảy.",
+   "transcript": "Leo: Did you have a power cut last night, Emma? Our street was completely dark.\nEmma: Yes, from seven to ten. And I was in the lift when it happened!\nLeo: Oh no! Were you alone?\nEmma: No, there were two of us. An old lady from the fifth floor was with me. We were in there for twenty minutes.\nLeo: Were you frightened?\nEmma: I was, but she wasn't. She took some biscuits out of her bag and started to tell jokes.\nLeo: Who got you out?\nEmma: My father and a neighbour. They opened the door with a big piece of metal.\nLeo: And what did you do for the rest of the evening?\nEmma: The ice cream in the freezer was melting, so we invited all the neighbours and ate it on the stairs.\nLeo: That sounds like a party!\nEmma: It was. People who never say hello sat there and sang together.\nLeo: We just went to bed. I hope it happens again tonight.\nEmma: Me too. But I'll take the stairs.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD36-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was Emma when the lights went out?",
+     "options": [
+      "On the stairs",
+      "In the lift",
+      "In the kitchen",
+      "In the street"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was in the lift when it happened”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cầu thang là chỗ ăn kem sau đó."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Leo nói về con phố của mình."
+      }
+     ],
+     "translationVi": "Emma ở đâu khi mất điện? – Trong thang máy.",
+     "speakEn": "Where was Emma when the lights went out? In the lift."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the old lady do?",
+     "options": [
+      "She cried.",
+      "She phoned her son.",
+      "She told funny stories.",
+      "She went to sleep."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“started to tell jokes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bà không sợ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bà cụ đã làm gì? – Bà kể chuyện cười.",
+     "speakEn": "What did the old lady do? She told funny stories."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who opened the door of the lift?",
+     "options": [
+      "Emma's father and a neighbour",
+      "The police",
+      "Leo",
+      "The old lady"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My father and a neighbour”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Leo ở nhà mình."
+      },
+      {
+       "index": 3,
+       "why": "Bà bị kẹt cùng Emma."
+      }
+     ],
+     "translationVi": "Ai mở cửa thang máy? – Bố Emma và một người hàng xóm.",
+     "speakEn": "Who opened the door of the lift? Emma's father and a neighbour."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did they eat the ice cream?",
+     "options": [
+      "It was somebody's birthday.",
+      "They had no dinner.",
+      "It was very hot outside.",
+      "It was getting soft."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The ice cream in the freezer was melting”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao họ ăn kem? – Kem đang chảy.",
+     "speakEn": "Why did they eat the ice cream? It was getting soft."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Emma like about the evening?",
+     "options": [
+      "She went to bed early.",
+      "There was no homework.",
+      "The neighbours came together.",
+      "The street was quiet."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“sat there and sang together”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Leo mới là người đi ngủ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Leo chỉ nói con phố của mình tối om."
+      }
+     ],
+     "translationVi": "Emma thích điều gì ở buổi tối đó? – Hàng xóm quây quần bên nhau.",
+     "speakEn": "What did Emma like about the evening? The neighbours came together."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Sam gọi điện đến phòng vé bảo tàng khoa học. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• science museum: bảo tàng khoa học.\n• dinosaur: khủng long.\n• guide: hướng dẫn viên.\n• guard: người bảo vệ.\n• group: nhóm.",
+   "transcript": "Woman: Science Museum, good morning.\nSam: Good morning. I'd like to bring my science club to the museum. Is there anything new?\nWoman: Yes, we've got a wonderful dinosaur show. It's here until the end of August.\nSam: Great! How long does it take to see it?\nWoman: About ninety minutes with a guide.\nSam: How much does a guide cost?\nWoman: Twenty pounds for a group. And the tickets are three pounds each.\nSam: There are fifteen of us. Can we come on a Friday?\nWoman: Yes, but not in the morning. We have schools then. How about two o'clock?\nSam: Two o'clock is perfect. Can we take photos?\nWoman: Yes, but without flash. It's bad for the old bones.\nSam: And is there a place to leave our bags?\nWoman: Yes, next to the stairs. By the way, don't be afraid in the last room. The big one moves its head.\nSam: I'm not afraid of dinosaurs.\nWoman: That's what our new guard said. He works in the café now.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD36-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "New at the science museum: a ___ show",
+     "accepted": [
+      "dinosaur"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a wonderful dinosaur show”",
+     "translationVi": "Có gì mới ở bảo tàng khoa học: triển lãm khủng long.",
+     "speakEn": "New at the science museum: a dinosaur show"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The show ends at the end of ___",
+     "accepted": [
+      "August"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“until the end of August”",
+     "translationVi": "Triển lãm kết thúc cuối tháng Tám.",
+     "speakEn": "The show ends at the end of August"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of a guide: £___",
+     "accepted": [
+      "twenty",
+      "20"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Twenty pounds for a group”",
+     "translationVi": "Giá thuê hướng dẫn viên: hai mươi bảng.",
+     "speakEn": "Price of a guide: £twenty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of people in the science club group: ___",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are fifteen of us”",
+     "translationVi": "Số người trong nhóm câu lạc bộ khoa học: mười lăm.",
+     "speakEn": "Number of people in the science club group: fifteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the museum visit: ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can we come on a Friday”",
+     "translationVi": "Ngày đến bảo tàng: thứ Sáu.",
+     "speakEn": "Day of the museum visit: Friday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leave your bags next to the ___",
+     "accepted": [
+      "stairs"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“next to the stairs”",
+     "translationVi": "Để túi cạnh cầu thang.",
+     "speakEn": "Leave your bags next to the stairs"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• or thường đọc /ɔː/ (sport); đọc /ɜː/ sau w (work, world).\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• but. • can't stand V-ing. • mustn't. • trạng từ + tính từ. • too much. • Nobody has …, have they. • make a complaint. • take advantage of. • the funniest … that.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• so … that couldn't. • have known since. • pointless V-ing. • manage to V. • has been talking for.",
    "questions": [
@@ -948,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• competitors. • thoughtless. • breathtaking. • marriage. • warm.",
    "questions": [
@@ -1056,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• the least. • make use of. • argument. • effect on. • pay attention to.",
    "questions": [
@@ -1129,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• make contact with. • in three months. • prefer A to B. • in our hands. • burst into tears.",
    "questions": [
@@ -1203,7 +1460,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• at the same time. • take + thời gian. • look after. • in front of. • as small as.",
    "questions": [
@@ -1281,7 +1538,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bà Tư học dùng điện thoại: chi tiết, trình tự, ý chính.",
    "questions": [
@@ -1446,7 +1703,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• never … a better. • so … that. • invite sb to V. • don't have to. • was stolen.",
    "questions": [
@@ -1558,7 +1815,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• come to an agreement. • have a conversation with. • the most … of. • mustn't. • How long did it take.",
    "questions": [
