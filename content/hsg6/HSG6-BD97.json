@@ -3,12 +3,274 @@
  "title": "Bộ đề 97 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Peter nói chuyện về thành phố trong tương lai. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• city of the future: thành phố tương lai.\n• flying car: ô tô bay.\n• solar power: năng lượng mặt trời.\n• underground: dưới lòng đất.",
+   "transcript": "Ella: Peter, what are you drawing?\nPeter: My city of the future. Look, all the cars can fly!\nElla: So where are the roads?\nPeter: There aren't any. They're parks now.\nElla: I love that! Where do people live?\nPeter: In tall glass houses. They get power from the sun.\nElla: And what are those green boxes on the roofs?\nPeter: Small farms. Everyone grows their own food.\nElla: Is there a school?\nPeter: Yes, but only two days a week. Robots teach sport!\nElla: What about the other days?\nPeter: We sleep and fly around!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD97-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Peter doing?",
+     "options": [
+      "Writing a story",
+      "Making a picture",
+      "Playing a game",
+      "Building a toy"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Peter, what are you drawing”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Peter đang làm gì? – Vẽ tranh.",
+     "speakEn": "What is Peter doing? Making a picture."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is there instead of roads?",
+     "options": [
+      "Rivers",
+      "Shops",
+      "Farms",
+      "Parks"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There aren't any. They're parks now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Nông trại nhỏ ở trên mái nhà."
+      }
+     ],
+     "translationVi": "Thay cho đường phố là gì? – Công viên.",
+     "speakEn": "What is there instead of roads? Parks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What are the houses made of?",
+     "options": [
+      "Glass",
+      "Wood",
+      "Stone",
+      "Paper"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“In tall glass houses”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Nhà được làm bằng gì? – Kính.",
+     "speakEn": "What are the houses made of? Glass."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where do people grow food?",
+     "options": [
+      "In the parks",
+      "Under the houses",
+      "On the roofs",
+      "In the schools"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“boxes on the roofs … Small farms”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Mọi người trồng thức ăn ở đâu? – Trên mái nhà.",
+     "speakEn": "Where do people grow food? On the roofs."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many days a week is there school?",
+     "options": [
+      "Three",
+      "Two",
+      "Five",
+      "Four"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“only two days a week”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói hai ngày."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói hai ngày."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói hai ngày."
+      }
+     ],
+     "translationVi": "Mỗi tuần đi học mấy ngày? – Hai.",
+     "speakEn": "How many days a week is there school? Two."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do robots do in Peter's city?",
+     "options": [
+      "Cook food",
+      "Drive cars",
+      "Teach sport",
+      "Clean houses"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Robots teach sport”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ở thành phố của Peter rô-bốt làm gì? – Dạy thể thao.",
+     "speakEn": "What do robots do in Peter's city? Teach sport."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Hannah phỏng vấn cô Lamp, một nhà phát minh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• inventor: nhà phát minh.\n• umbrella: cái ô.\n• light: đèn.\n• idea: ý tưởng.",
+   "transcript": "Hannah: Miss Lamp, what did you invent?\nMiss Lamp: An umbrella with a light inside. You can see it in the dark.\nHannah: How clever! When did you have the idea?\nMiss Lamp: One rainy night in November. I walked into a tree!\nHannah: Oh no! How long did you work on it?\nMiss Lamp: Two years. The first ten umbrellas didn't work.\nHannah: How much does it cost?\nMiss Lamp: Twenty-five pounds. Would you like to try it?\nHannah: Yes, please. But it isn't raining!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD97-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Miss Lamp invented an umbrella with a ___ inside.",
+     "accepted": [
+      "light"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“An umbrella with a light inside”",
+     "translationVi": "Cô Lamp phát minh chiếc ô có đèn bên trong.",
+     "speakEn": "Miss Lamp invented an umbrella with a light inside."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Miss Lamp had her idea one night in ___.",
+     "accepted": [
+      "November"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“One rainy night in November”",
+     "translationVi": "Cô Lamp nảy ra ý tưởng vào một đêm tháng Mười một.",
+     "speakEn": "Miss Lamp had her idea one night in November."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Miss Lamp worked on it for ___ years.",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two years. The first”",
+     "translationVi": "Cô Lamp làm việc đó trong hai năm.",
+     "speakEn": "Miss Lamp worked on it for two years."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of Miss Lamp's umbrella: £___",
+     "accepted": [
+      "twenty-five",
+      "25"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Twenty-five pounds”",
+     "translationVi": "Giá chiếc ô của cô Lamp: hai mươi lăm bảng.",
+     "speakEn": "Price of Miss Lamp's umbrella: £twenty-five"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• for fifty years, vẫn còn → hiện tại hoàn thành.\n• was → quá khứ: couldn't.\n• glasses: kính mắt.\n• tell a story: kể chuyện.\n• Next year → will be.\n• more slowly than.\n• listen to: lắng nghe.\n• any + số nhiều: teeth.\n• so: vì vậy.\n• How is …?: hỏi thăm sức khỏe.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Đang diễn ra → tiếp diễn.\n• in 1968 → met.\n• always, số ít → goes.\n• enjoy + V-ing.\n• next weekend → tương lai.",
    "questions": [
@@ -951,7 +1213,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• a lot of + số nhiều: memories (kí ức).\n• wisdom → wise: thông thái.\n• wed → wedding: đám cưới.\n• forget → forgetful: hay quên.\n• smile + trạng từ: happily.",
    "questions": [
@@ -1038,7 +1300,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• My grandmother số ít → makes.\n• My grandfather số ít → was.\n• Tả sự vật → interesting.\n• love + V-ing / to V.\n• So sánh hai người → older than.",
    "questions": [
@@ -1198,7 +1460,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• good at + V-ing.\n• on + ngày cụ thể.\n• on their wedding day.\n• with the help of: nhờ có.\n• wait for: đợi.",
    "questions": [
@@ -1272,7 +1534,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Dự đoán tương lai: will.\n• And nối hai danh từ.\n• Ask + tân ngữ: him.\n• A ring: một quầng sáng.\n• Read sth to sb.",
    "questions": [
@@ -1351,7 +1613,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• his family was too poor to pay for school.\n• Maruge heard the news on the radio.\n• he cut his trousers to make school shorts.\n• because he could not hear well.\n• went to school for the first time when he was eighty-four.",
    "questions": [
@@ -1516,7 +1778,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• 75 − 70 = 5 → five years younger than.\n• started … ago = has V3 for ….\n• better than anyone = the best.\n• It's … since = haven't V3 for ….\n• too … to = so … that … can't.",
    "questions": [
@@ -1602,7 +1864,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Hiện tại đơn; in the park.\n• when + quá khứ; did + S + V.\n• give → gave; on my birthday.\n• should + V.\n• can't + V; read sth to sb.",
    "questions": [

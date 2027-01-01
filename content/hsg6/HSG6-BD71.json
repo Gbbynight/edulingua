@@ -3,12 +3,275 @@
  "title": "Bộ đề 71 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Billy nói chuyện về tiền tiêu vặt. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pocket money: tiền tiêu vặt.\n• save: để dành.\n• drone: máy bay không người lái.\n• spend: tiêu.",
+   "transcript": "Billy: Ella, how much pocket money do you get?\nElla: Three pounds a week. What about you?\nBilly: Two. But I wash Dad's car and get two more.\nElla: That's four! What do you do with it?\nBilly: I'm saving for a drone. It costs sixty pounds.\nElla: Wow! How much do you have now?\nBilly: Fifty-five. I only need five more!\nElla: Good for you. I spend all my money on stickers.\nBilly: All of it? Every week?\nElla: Yes. Look, I have nine hundred!\nBilly: Can I have one for my drone?\nElla: Sure. That's fifty pence, please!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD71-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much pocket money does Ella get a week?",
+     "options": [
+      "Two pounds",
+      "Four pounds",
+      "Three pounds",
+      "Five pounds"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Three pounds a week”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hai bảng là của Billy."
+      },
+      {
+       "index": 1,
+       "why": "Bốn bảng là tổng của Billy."
+      },
+      {
+       "index": 3,
+       "why": "Năm bảng là số Billy còn thiếu."
+      }
+     ],
+     "translationVi": "Mỗi tuần Ella được bao nhiêu tiền tiêu vặt? – Ba bảng.",
+     "speakEn": "How much pocket money does Ella get a week? Three pounds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Billy get more money?",
+     "options": [
+      "He sells toys.",
+      "He washes a car.",
+      "He walks dogs.",
+      "He cuts the grass."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I wash Dad's car and get two more”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Billy kiếm thêm tiền bằng cách nào? – Rửa xe.",
+     "speakEn": "How does Billy get more money? He washes a car."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Billy want to buy?",
+     "options": [
+      "A bike",
+      "A phone",
+      "Some stickers",
+      "A drone"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm saving for a drone”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Hình dán là thứ Ella mua."
+      }
+     ],
+     "translationVi": "Billy muốn mua gì? – Máy bay không người lái.",
+     "speakEn": "What does Billy want to buy? A drone."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much more does Billy need?",
+     "options": [
+      "Five pounds",
+      "Fifty-five pounds",
+      "Sixty pounds",
+      "Fifty pounds"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I only need five more”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Năm mươi lăm là số đã có."
+      },
+      {
+       "index": 2,
+       "why": "Sáu mươi là giá tiền."
+      },
+      {
+       "index": 3,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Billy còn cần bao nhiêu nữa? – Năm bảng.",
+     "speakEn": "How much more does Billy need? Five pounds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ella spend her money on?",
+     "options": [
+      "Stickers",
+      "Sweets",
+      "Books",
+      "Clothes"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I spend all my money on stickers”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ella tiêu tiền vào gì? – Hình dán.",
+     "speakEn": "What does Ella spend her money on? Stickers."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ella want Billy to do?",
+     "options": [
+      "Wash her car",
+      "Pay for a sticker",
+      "Share his drone",
+      "Count her money"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can I have one … That's fifty pence, please”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ella muốn Billy làm gì? – Trả tiền mua hình dán.",
+     "speakEn": "What does Ella want Billy to do? Pay for a sticker."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Sam bán đồ cũ ở hội chợ của trường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• second-hand: đồ cũ.\n• puzzle: trò xếp hình.\n• missing: bị thiếu.\n• cheap: rẻ.",
+   "transcript": "Woman: Hello, young man. How much is this puzzle?\nSam: Only one pound. But one piece is missing!\nWoman: Oh! And this lamp?\nSam: Four pounds. It was in my grandma's bedroom.\nWoman: It's pretty. Does it work?\nSam: Yes, perfectly.\nWoman: I'll take it. And what are you going to do with the money?\nSam: It's for new books for our library.\nWoman: In that case, here's ten pounds. Keep it all!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD71-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of pieces missing from Sam's puzzle: ___",
+     "accepted": [
+      "one",
+      "1"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“But one piece is missing”",
+     "translationVi": "Số miếng thiếu trong bộ xếp hình của Sam: một.",
+     "speakEn": "Number of pieces missing from Sam's puzzle: one"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the lamp Sam is selling: £___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“And this lamp? … Four pounds”",
+     "translationVi": "Giá cái đèn Sam bán: bốn bảng.",
+     "speakEn": "Price of the lamp Sam is selling: £four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sam's money is for new library ___.",
+     "accepted": [
+      "books"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“new books for our library”",
+     "translationVi": "Tiền của Sam dùng mua sách mới cho thư viện.",
+     "speakEn": "Sam's money is for new library books."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The woman gives Sam £___.",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“here's ten pounds”",
+     "translationVi": "Người phụ nữ đưa Sam mười bảng.",
+     "speakEn": "The woman gives Sam £ten."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +544,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +817,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• raincoat: áo mưa.\n• trousers số nhiều → are.\n• size: cỡ.\n• today, đang mặc → is wearing.\n• feet: bàn chân → shoes.\n• take off: cởi ra.\n• in + quần áo, giày: mặc, đi.\n• be + not.\n• cap: mũ lưỡi trai.\n• Đáp lời khen: Thanks.",
    "questions": [
@@ -872,7 +1135,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn; gấp đôi t.\n• Thói quen, số nhiều → do not + V.\n• climbed → quá khứ: tore.\n• mind + V-ing.\n• let + O + V nguyên mẫu.",
    "questions": [
@@ -947,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• are + tính từ: comfortable.\n• design → designer: nhà thiết kế.\n• fashion → fashionable: hợp mốt.\n• un- + tidy: bừa bộn.\n• hang + trạng từ: neatly.",
    "questions": [
@@ -1034,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• jeans luôn số nhiều → a pair of jeans.\n• those shoes số nhiều → do.\n• Tính từ nhận xét đứng trước chất liệu.\n• Có than → thicker.\n• socks số nhiều → are.",
    "questions": [
@@ -1161,7 +1424,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• go with: hợp với.\n• dressed in + màu.\n• sew … on: đính vào.\n• in a bigger size.\n• in the drawer: trong ngăn kéo.",
    "questions": [
@@ -1238,7 +1501,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Couldn't + V: không tìm thấy.\n• In the fridge: trong tủ lạnh (under, behind, on cũng đúng ngữ pháp).\n• Your + danh từ.\n• With different shoes: với giày khác nhau.\n• Half of: một nửa.",
    "questions": [
@@ -1322,7 +1585,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• they worked on their knees in the mud and stones all day.\n• Jacob Davis was a tailor.\n• he was always tearing his pockets.\n• Jacob needed money to protect his idea.\n• The little metal pieces are still on your pockets today.",
    "questions": [
@@ -1487,7 +1750,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• not as … as → nicer than.\n• costs more ↔ cheaper.\n• Whose … are these = Who do these … belong to?.\n• the same size as = the same size.\n• because ↔ so.",
    "questions": [
@@ -1597,7 +1860,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• did + S + V.\n• doesn't like + V-ing.\n• jeans → are; look + tính từ.\n• every day → hiện tại đơn.\n• at the moment → tiếp diễn.",
    "questions": [

@@ -3,12 +3,274 @@
  "title": "Bộ đề 99 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lisa và Leo nói chuyện về một ngày đi câu cá. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• fishing rod: cần câu.\n• boot: chiếc ủng.\n• catch: bắt được.\n• patient: kiên nhẫn.",
+   "transcript": "Leo: Lisa, did you catch anything at the river?\nLisa: Yes! An old boot and a plastic bag.\nLeo: Ha ha! No fish?\nLisa: Not one. I sat there for four hours.\nLeo: You're so patient! I can't sit still for four minutes.\nLisa: My uncle got three fish. He's very good at it.\nLeo: Did you eat them for dinner?\nLisa: No, he put them back in the water.\nLeo: That's kind. So what did you have for dinner?\nLisa: Fish and chips, from the shop near the bridge!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD99-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lisa catch?",
+     "options": [
+      "A small fish",
+      "A crab",
+      "An old boot",
+      "A hat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“An old boot and a plastic bag”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lisa không bắt được con cá nào."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lisa câu được gì? – Một chiếc ủng cũ.",
+     "speakEn": "What did Lisa catch? An old boot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long was Lisa at the river?",
+     "options": [
+      "Four hours",
+      "Three hours",
+      "Four minutes",
+      "Half a day"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I sat there for four hours”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ba là số cá của chú."
+      },
+      {
+       "index": 2,
+       "why": "Bốn phút là điều Leo nói về mình."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lisa ở bờ sông bao lâu? – Bốn tiếng.",
+     "speakEn": "How long was Lisa at the river? Four hours."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Leo say about himself?",
+     "options": [
+      "He loves fishing.",
+      "He is always hungry.",
+      "He can't swim.",
+      "He can't sit still."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I can't sit still for four minutes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Leo nói gì về mình? – Không thể ngồi yên.",
+     "speakEn": "What does Leo say about himself? He can't sit still."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many fish did Lisa's uncle catch?",
+     "options": [
+      "Four",
+      "Three",
+      "One",
+      "None"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My uncle got three fish”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bốn là số tiếng."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      },
+      {
+       "index": 3,
+       "why": "Người không câu được cá là Lisa."
+      }
+     ],
+     "translationVi": "Chú của Lisa câu được mấy con cá? – Ba.",
+     "speakEn": "How many fish did Lisa's uncle catch? Three."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lisa's uncle do with the fish?",
+     "options": [
+      "He cooked them.",
+      "He sold them.",
+      "He let them go.",
+      "He gave them to a cat."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he put them back in the water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chú của Lisa làm gì với cá? – Thả chúng đi.",
+     "speakEn": "What did Lisa's uncle do with the fish? He let them go."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Lisa's dinner come from?",
+     "options": [
+      "The river",
+      "A shop",
+      "Her garden",
+      "A restaurant"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“from the shop near the bridge”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cá ở sông đã được thả."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bữa tối của Lisa từ đâu ra? – Một cửa hàng.",
+     "speakEn": "Where did Lisa's dinner come from? A shop."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ben đặt vé tham quan nhà máy sô-cô-la. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• factory: nhà máy.\n• tour: chuyến tham quan.\n• taste: nếm.\n• free: miễn phí.",
+   "transcript": "Woman: Hello, Sweet Dreams Chocolate Factory.\nBen: Hi! I'd like to book a tour for my class.\nWoman: Lovely. How many children?\nBen: Twenty-four, and our teacher.\nWoman: Is Wednesday morning OK?\nBen: Yes, perfect. How long is the tour?\nWoman: Ninety minutes. At the end, you can make your own chocolate.\nBen: Can we eat it?\nWoman: Of course! And teachers go free.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD99-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of children going to Ben's factory tour: ___",
+     "accepted": [
+      "twenty-four",
+      "24"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Twenty-four, and our teacher”",
+     "translationVi": "Số học sinh đi tham quan nhà máy cùng Ben: hai mươi tư.",
+     "speakEn": "Number of children going to Ben's factory tour: twenty-four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben's factory tour is on ___ morning.",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Is Wednesday morning OK? … Yes”",
+     "translationVi": "Chuyến tham quan nhà máy của Ben vào sáng thứ Tư.",
+     "speakEn": "Ben's factory tour is on Wednesday morning."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben's factory tour takes ___ minutes.",
+     "accepted": [
+      "ninety",
+      "90"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Ninety minutes”",
+     "translationVi": "Chuyến tham quan nhà máy của Ben kéo dài chín mươi phút.",
+     "speakEn": "Ben's factory tour takes ninety minutes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At the end the children can make their own ___.",
+     "accepted": [
+      "chocolate"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“make your own chocolate”",
+     "translationVi": "Cuối buổi các bạn có thể tự làm sô-cô-la.",
+     "speakEn": "At the end the children can make their own chocolate."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• summer camp: trại hè.\n• say one's name: nói tên.\n• tính từ trước danh từ: different.\n• make the bed: dọn giường.\n• on + ngày cụ thể.\n• at first: lúc đầu.\n• because of + danh từ.\n• his + danh từ.\n• the best + N.\n• have to + V, quá khứ: had to.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn.\n• the first day (đã qua) → made.\n• every morning, số ít → wakes.\n• hope + will.\n• stop + V-ing: ngừng.",
    "questions": [
@@ -947,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• active → activity; many + số nhiều.\n• win → winner.\n• Phải chia tay → unhappy: buồn.\n• talent → talented: tài năng.\n• direct → directions: chỉ dẫn đường đi.",
    "questions": [
@@ -1027,7 +1289,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• forty children số nhiều → were.\n• last year → quá khứ.\n• good → better + than.\n• must + V nguyên mẫu.\n• send sb sth: không có to.",
    "questions": [
@@ -1184,7 +1446,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in a tent: trong lều.\n• share with: chung với.\n• for: dành cho.\n• take part in: tham gia.\n• nervous about + V-ing.",
    "questions": [
@@ -1259,7 +1521,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Share with.\n• In different ways.\n• Cook for sb.\n• Salt không đếm được: too much.\n• So: vì vậy.",
    "questions": [
@@ -1335,7 +1597,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• they practise juggling and walking on a rope.\n• It is very hot, so work starts at five in the morning.\n• Age: 12–17.\n• Green Farm Camp has no phones and no computers.\n• brothers and sisters pay half price … 200 dollars a week.",
    "questions": [
@@ -1500,7 +1762,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• so adj that = such a/an adj N that.\n• like A more than B = prefer A to B.\n• There were … at S = S had ….\n• It took us … to V = We spent … V-ing.\n• better than → not as good as.",
    "questions": [
@@ -1594,7 +1856,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• last week → went; go swimming.\n• the best thing about.\n• look forward to + V-ing.\n• tell sb not to V.\n• if + hiện tại đơn, will + V.",
    "questions": [

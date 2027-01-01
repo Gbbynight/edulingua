@@ -3,12 +3,272 @@
  "title": "Bộ đề 91 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Nam nói chuyện về trò chơi dân gian. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• traditional game: trò chơi dân gian.\n• marble: viên bi.\n• hide: trốn.\n• count: đếm.",
+   "transcript": "Nam: Emma, do you want to learn a Vietnamese game?\nEmma: Sure! What do we need?\nNam: Ten chopsticks and a small ball. It's a very old game.\nEmma: How do you play it?\nNam: Throw the ball up, take a stick, and catch the ball again.\nEmma: It sounds easy. Oh no! The ball hit my nose!\nNam: Ha ha! My grandma is the best. She's seventy, and she never drops it.\nEmma: Who taught you?\nNam: She did, when I was five.\nEmma: In England, I play hide and seek with my cousins.\nNam: We play that, too! Let's play it now. You count!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD91-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do they need for Nam's game?",
+     "options": [
+      "Some sticks and a ball",
+      "Some cards",
+      "A rope",
+      "Some stones"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Ten chopsticks and a small ball”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trò chơi của Nam cần gì? – Que và bóng.",
+     "speakEn": "What do they need for Nam's game? Some sticks and a ball."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happens when Emma plays?",
+     "options": [
+      "She breaks a stick.",
+      "She wins.",
+      "The ball hits her.",
+      "She loses the ball."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The ball hit my nose”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Khi Emma chơi thì có chuyện gì? – Bóng rơi trúng bạn ấy.",
+     "speakEn": "What happens when Emma plays? The ball hits her."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How old is Nam's grandma?",
+     "options": [
+      "Seventeen",
+      "Sixty",
+      "Seventy-five",
+      "Seventy"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She's seventy”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bảy mươi, không phải mười bảy."
+      },
+      {
+       "index": 1,
+       "why": "Không có số này."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Bà của Nam bao nhiêu tuổi? – Bảy mươi.",
+     "speakEn": "How old is Nam's grandma? Seventy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who taught Nam the game?",
+     "options": [
+      "His mum",
+      "His grandma",
+      "His cousin",
+      "His teacher"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She did, when I was five”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Anh chị em họ là của Emma."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai dạy Nam trò chơi này? – Bà.",
+     "speakEn": "Who taught Nam the game? His grandma."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who does Emma play with in England?",
+     "options": [
+      "Her sisters",
+      "Her cousins",
+      "Her classmates",
+      "Her grandma"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“hide and seek with my cousins”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Bà là của Nam."
+      }
+     ],
+     "translationVi": "Ở Anh Emma chơi với ai? – Anh chị em họ.",
+     "speakEn": "Who does Emma play with in England? Her cousins."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Nam and Emma do now?",
+     "options": [
+      "Play with a rope",
+      "Visit Grandma",
+      "Have dinner",
+      "Play hide and seek"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's play it now. You count”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bây giờ Nam và Emma sẽ làm gì? – Chơi trốn tìm.",
+     "speakEn": "What will Nam and Emma do now? Play hide and seek."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Jane học gấp giấy cùng bác Long. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• origami: gấp giấy.\n• fold: gấp.\n• square: hình vuông.\n• corner: góc.",
+   "transcript": "Jane: Mr Long, can you teach me to make a paper boat?\nMr Long: Yes. First, choose a colour.\nJane: Pink, please.\nMr Long: Now fold the paper in half. Good.\nJane: Is this right?\nMr Long: Yes. Next, bring these two corners down. It looks like a hat!\nJane: Ha ha! How many boats can I make in an hour?\nMr Long: Maybe twelve. I made a thousand for my daughter's wedding!\nJane: Wow! Does it really float?\nMr Long: Of course. Try it in the sink.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD91-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of Jane's paper: ___",
+     "accepted": [
+      "pink"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Pink, please”",
+     "translationVi": "Màu giấy của Jane: hồng.",
+     "speakEn": "Colour of Jane's paper: pink"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "First, Jane folds the paper in ___.",
+     "accepted": [
+      "half"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“fold the paper in half”",
+     "translationVi": "Trước tiên Jane gấp đôi tờ giấy.",
+     "speakEn": "First, Jane folds the paper in half."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After that Jane's paper looks like a ___.",
+     "accepted": [
+      "hat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It looks like a hat”",
+     "translationVi": "Sau đó tờ giấy của Jane trông giống cái mũ.",
+     "speakEn": "After that Jane's paper looks like a hat."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jane can try her boat in the ___.",
+     "accepted": [
+      "sink"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Try it in the sink”",
+     "translationVi": "Jane có thể thử thuyền trong bồn rửa.",
+     "speakEn": "Jane can try her boat in the sink."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• send a letter: gửi thư.\n• stamp: tem.\n• postman: người đưa thư.\n• How much is it to V?.\n• letter bắt đầu bằng phụ âm, số ít → a.\n• letters đếm được, ít hơn → fewer.\n• around the corner: ngay góc phố.\n• address: địa chỉ.\n• haven't … yet: chưa.\n• I'd like + to V: muốn (lịch sự).",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Look → tiếp diễn.\n• in 1840 → quá khứ đơn.\n• Lịch cố định, số ít → does not + V.\n• forget + to V: quên phải làm.\n• I think, tương lai → will.",
    "questions": [
@@ -949,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• collect → collector: người sưu tầm.\n• please → pleasant: dễ chịu, thú vị.\n• handwritten → handwriting: chữ viết tay.\n• Thư bị trả → sai: in- + correct.\n• the + so sánh nhất: quickest.",
    "questions": [
@@ -1036,7 +1296,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• three + số nhiều.\n• work in/at a post office.\n• yesterday → wrote.\n• Có than → heavier.\n• can + V nguyên mẫu.",
    "questions": [
@@ -1184,7 +1444,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• from sb: từ ai.\n• at the top of.\n• in the envelope: trong phong bì.\n• send sth to sb.\n• in + ngôn ngữ.",
    "questions": [
@@ -1259,7 +1519,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• The letter said: thư viết.\n• In the letter box: vào hòm thư.\n• There was + số ít, quá khứ.\n• Your + danh từ.\n• Say hello to: chào.",
    "questions": [
@@ -1341,7 +1601,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• a French postman called Ferdinand Cheval.\n• because he thought people would laugh.\n• It was so strange and beautiful that he put it in his pocket.\n• He worked at night by the light of an oil lamp.\n• he finished his palace after thirty-three years.",
    "questions": [
@@ -1506,7 +1766,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• A send B sth = B get sth from A.\n• price = How much.\n• Bị động quá khứ: was opened.\n• don't need to = not necessary to.\n• behind ↔ in front of.",
    "questions": [
@@ -1590,7 +1850,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• last week → sent; send sth to sb.\n• How long does it take + O + to V?.\n• yet → hasn't come.\n• prefer V-ing to V-ing.\n• there are + số nhiều.",
    "questions": [

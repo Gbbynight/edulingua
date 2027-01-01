@@ -3,12 +3,273 @@
  "title": "Bộ đề 84 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Dan nói chuyện về bữa tối ở nhà hàng với gia đình. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• restaurant: nhà hàng.\n• chopsticks: đũa.\n• spicy: cay.\n• dessert: món tráng miệng.",
+   "transcript": "Dan: Ruby, how was the Thai restaurant last night?\nRuby: The food was lovely, but my soup was very spicy!\nDan: Did you finish it?\nRuby: No, I drank six glasses of water!\nDan: Ha ha! Who did you go with?\nRuby: My parents and my uncle Bill. It was Mum's birthday.\nDan: Did you use chopsticks?\nRuby: Mum did. I used a spoon. Uncle Bill used his fingers!\nDan: What did you have for dessert?\nRuby: Mango with sticky rice. It was the best part!\nDan: I want to go there, too. But no soup for me!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD84-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the problem with Ruby's soup?",
+     "options": [
+      "It was too hot and spicy.",
+      "It was cold.",
+      "It had a fly in it.",
+      "It was expensive."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my soup was very spicy”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Món xúp của Ruby có vấn đề gì? – Quá cay.",
+     "speakEn": "What was the problem with Ruby's soup? It was too hot and spicy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ruby drink a lot of?",
+     "options": [
+      "Milk",
+      "Water",
+      "Juice",
+      "Tea"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I drank six glasses of water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ruby đã uống nhiều gì? – Nước.",
+     "speakEn": "What did Ruby drink a lot of? Water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Ruby's family go to the restaurant?",
+     "options": [
+      "It was Sunday.",
+      "Uncle Bill works there.",
+      "Dad was tired of cooking.",
+      "It was Mum's birthday."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was Mum's birthday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao gia đình Ruby đi nhà hàng? – Sinh nhật mẹ.",
+     "speakEn": "Why did Ruby's family go to the restaurant? It was Mum's birthday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who used chopsticks?",
+     "options": [
+      "Ruby",
+      "Uncle Bill",
+      "Ruby's mum",
+      "Dan"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Did you use chopsticks? … Mum did”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ruby dùng thìa."
+      },
+      {
+       "index": 1,
+       "why": "Chú Bill ăn bằng tay."
+      },
+      {
+       "index": 3,
+       "why": "Dan không có mặt ở đó."
+      }
+     ],
+     "translationVi": "Ai dùng đũa? – Mẹ của Ruby.",
+     "speakEn": "Who used chopsticks? Ruby's mum."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What fruit was in the dessert?",
+     "options": [
+      "Banana",
+      "Orange",
+      "Apple",
+      "Mango"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mango with sticky rice”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Món tráng miệng có quả gì? – Xoài.",
+     "speakEn": "What fruit was in the dessert? Mango."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What won't Dan order?",
+     "options": [
+      "The rice",
+      "The soup",
+      "The fruit",
+      "The water"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“But no soup for me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Dan sẽ không gọi món gì? – Món xúp.",
+     "speakEn": "What won't Dan order? The soup."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lucy gọi điện đặt bánh pizza. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• pizza: bánh pizza.\n• mushroom: nấm.\n• deliver: giao hàng.\n• knock: gõ cửa.",
+   "transcript": "Man: Hello, Tony's Pizza. What would you like?\nLucy: Two large pizzas, please. One with cheese and one with mushrooms.\nMan: Anything to drink?\nLucy: Yes, a bottle of cola.\nMan: Where do you live?\nLucy: Nineteen Park Road. It's the house with a red door.\nMan: OK. It'll be there in half an hour.\nLucy: Please knock. Don't ring the bell. The baby is sleeping.\nMan: No problem. That's seventeen pounds.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD84-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy wants one pizza with cheese and one with ___.",
+     "accepted": [
+      "mushrooms"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“one with mushrooms”",
+     "translationVi": "Lucy muốn một bánh phô mai và một bánh nấm.",
+     "speakEn": "Lucy wants one pizza with cheese and one with mushrooms."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy lives at ___ Park Road.",
+     "accepted": [
+      "nineteen",
+      "19"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Nineteen Park Road”",
+     "translationVi": "Lucy sống ở số mười chín đường Park.",
+     "speakEn": "Lucy lives at nineteen Park Road."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy's house has a ___ door.",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the house with a red door”",
+     "translationVi": "Nhà Lucy có cửa màu đỏ.",
+     "speakEn": "Lucy's house has a red door."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The pizza man must be quiet because the ___ is sleeping.",
+     "accepted": [
+      "baby"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The baby is sleeping”",
+     "translationVi": "Người giao bánh phải giữ yên lặng vì em bé đang ngủ.",
+     "speakEn": "The pizza man must be quiet because the baby is sleeping."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Nhạc cụ.\n• Môn học.\n• Động vật bốn chân.\n• Người trong gia đình.\n• Nghề nghiệp.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• boring: nhàm chán (tả phim).\n• front row: hàng đầu.\n• How many + N + did + S + V?.\n• comedy: phim hài.\n• miss: lỡ.\n• turn off: tắt.\n• who thay cho người.\n• Từ chối: Sorry, I can't.\n• another + one: một cái khác.\n• about: nói về.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Sh! → đang diễn ra.\n• laughed → quá khứ: saw.\n• can + V nguyên mẫu.\n• hardly ever → hiện tại đơn.\n• promise + will/won't.",
    "questions": [
@@ -949,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• act → actor: nam diễn viên.\n• end → ending: kết thúc (của phim, truyện).\n• frighten → frightening: đáng sợ.\n• direct → director: đạo diễn.\n• sing, dance + trạng từ.",
    "questions": [
@@ -1036,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• on + tối của ngày có tên thứ.\n• didn't + V nguyên mẫu.\n• funny → funniest (y → i).\n• How much is …?: hỏi giá.\n• five people số nhiều → were.",
    "questions": [
@@ -1179,7 +1440,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How long: hỏi thời gian kéo dài.\n• What + are + S + going to V?.\n• Who + V quá khứ.\n• Who did … with?.\n• Where: hỏi nơi chốn.",
    "questions": [
@@ -1259,7 +1520,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Times a year: lần một năm.\n• Between two trees: giữa hai cây.\n• Move so much: lay động nhiều.\n• Fall on: rơi vào.\n• The best + N: so sánh nhất.",
    "questions": [
@@ -1424,7 +1685,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• in a room under a café in Paris.\n• The films were less than a minute long.\n• The water hit the man in the face.\n• Many experts say this is not true.\n• not sure that people would be interested in films for very long.",
    "questions": [
@@ -1589,7 +1850,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• like A better than B = prefer A to B.\n• Từ 7 đến 9 giờ = hai tiếng.\n• N is adj = has a/an adj N.\n• no empty seats = full.\n• because ↔ so.",
    "questions": [
@@ -1677,7 +1938,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• What was the name of …?.\n• always + V-s; fall asleep.\n• can + V; for free: miễn phí.\n• can't stop + V-ing.\n• Did + S + V … or …?.",
    "questions": [

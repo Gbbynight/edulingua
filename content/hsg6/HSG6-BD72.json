@@ -3,12 +3,273 @@
  "title": "Bộ đề 72 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Nick nói chuyện về cái tay bị gãy. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• broken: bị gãy.\n• plaster: bó bột.\n• sign: kí tên.\n• left hand: tay trái.",
+   "transcript": "Zoe: Nick! What happened to your arm?\nNick: I broke it on Sunday. I fell off my skateboard.\nZoe: Ouch! Did you cry?\nNick: A little. But the nurse gave me a toy car.\nZoe: Can you write?\nNick: Yes, it's my left arm, and I write with my right hand.\nZoe: So you still have to do the homework!\nNick: I know. It's not fair! Do you want to sign my plaster?\nZoe: Sure! Can I draw a flower?\nNick: No flowers, please. Draw a shark!\nZoe: OK. How long will you have it on?\nNick: Six weeks. So draw a good one!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD72-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Nick break his arm?",
+     "options": [
+      "On his bike",
+      "In the bath",
+      "On his skateboard",
+      "At football"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I fell off my skateboard”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Nick bị gãy tay thế nào? – Ngã ván trượt.",
+     "speakEn": "How did Nick break his arm? On his skateboard."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the nurse give Nick?",
+     "options": [
+      "A sweet",
+      "A book",
+      "A pen",
+      "A toy"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the nurse gave me a toy car”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cô y tá cho Nick cái gì? – Một món đồ chơi.",
+     "speakEn": "What did the nurse give Nick? A toy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can Nick still write?",
+     "options": [
+      "He uses a computer.",
+      "His right arm is fine.",
+      "Zoe helps him.",
+      "He writes with his foot."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's my left arm, and I write with my right hand”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Nick vẫn viết được? – Tay phải không sao.",
+     "speakEn": "Why can Nick still write? His right arm is fine."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nick think isn't fair?",
+     "options": [
+      "Doing homework",
+      "Going to hospital",
+      "Staying in bed",
+      "Missing football"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you still have to do the homework … It's not fair”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Nick cho rằng điều gì không công bằng? – Vẫn phải làm bài tập.",
+     "speakEn": "What does Nick think isn't fair? Doing homework."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Zoe draw?",
+     "options": [
+      "A flower",
+      "A car",
+      "A shark",
+      "A cat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No flowers, please. Draw a shark”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nick không muốn vẽ hoa."
+      },
+      {
+       "index": 1,
+       "why": "Ô tô là món đồ chơi cô y tá cho."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Zoe sẽ vẽ gì? – Một con cá mập.",
+     "speakEn": "What will Zoe draw? A shark."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long will Nick have the plaster?",
+     "options": [
+      "Two weeks",
+      "Six days",
+      "Five weeks",
+      "Six weeks"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Six weeks. So draw”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói sáu tuần."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói sáu tuần."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói sáu tuần."
+      }
+     ],
+     "translationVi": "Nick phải bó bột bao lâu? – Sáu tuần.",
+     "speakEn": "How long will Nick have the plaster? Six weeks."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lucy gọi điện đặt lịch khám răng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• dentist: nha sĩ.\n• toothache: đau răng.\n• appointment: lịch hẹn.\n• brush: chải.",
+   "transcript": "Woman: Hello, Bright Smile Dentist.\nLucy: Hi, I have a toothache. Can I see Dr King today?\nWoman: I'm sorry, he's busy today. Is tomorrow OK?\nLucy: Yes, after school, please.\nWoman: How about quarter past four?\nLucy: That's fine. My name is Lucy Bird.\nWoman: Bird, like the animal?\nLucy: Yes. What should I do tonight?\nWoman: Don't eat any sweets. And brush your teeth for two minutes.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD72-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy's problem: a ___",
+     "accepted": [
+      "toothache"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I have a toothache”",
+     "translationVi": "Vấn đề của Lucy: đau răng.",
+     "speakEn": "Lucy's problem: a toothache"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy can see Dr King at quarter past ___.",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“quarter past four”",
+     "translationVi": "Lucy có thể gặp bác sĩ King lúc bốn giờ mười lăm.",
+     "speakEn": "Lucy can see Dr King at quarter past four."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy's family name is ___.",
+     "accepted": [
+      "Bird"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My name is Lucy Bird”",
+     "translationVi": "Họ của Lucy là Bird.",
+     "speakEn": "Lucy's family name is Bird."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tonight Lucy mustn't eat any ___.",
+     "accepted": [
+      "sweets"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Don't eat any sweets”",
+     "translationVi": "Tối nay Lucy không được ăn kẹo.",
+     "speakEn": "Tonight Lucy mustn't eat any sweets."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Tính từ tả ngoại hình.\n• Đồ nội thất.\n• Rau củ.\n• Đồ uống.\n• Phòng trong nhà.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• order: gọi món.\n• bill: hóa đơn.\n• waiter: bồi bàn.\n• a table for four: bàn cho bốn người.\n• Would you like …?: mời.\n• because: vì.\n• starter: món khai vị.\n• a few + số nhiều.\n• the most: nhiều nhất.\n• fly: con ruồi.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn.\n• last night → ate.\n• ask + O + to V.\n• How much + does + S + cost?.\n• Quyết định khi gọi món → I'll have.",
    "questions": [
@@ -948,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• own → owner: chủ.\n• salt → salty: mặn.\n• Không quay lại → bất lịch sự: im- + polite.\n• the outside tables: bàn ngoài trời.\n• vary → variety: sự đa dạng.",
    "questions": [
@@ -1043,7 +1304,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Chỉ một quả, bắt đầu bằng nguyên âm → an.\n• Câu phủ định → any.\n• Tân ngữ → us.\n• you → do.\n• cheap → the cheapest.",
    "questions": [
@@ -1192,7 +1453,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What would you like?: hỏi muốn ăn gì.\n• How often: hỏi mức độ thường xuyên.\n• Where: hỏi nơi chốn.\n• What + do + S + need?.\n• Who + V-s.",
    "questions": [
@@ -1272,7 +1533,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• But nối ý trái ngược.\n• In fact: thật ra.\n• Have trouble + V-ing: gặp khó khăn.\n• Sit down: ngồi xuống.\n• Taste + tính từ: good.",
    "questions": [
@@ -1437,7 +1698,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• These fried potatoes are too thick.\n• George was angry.\n• But the guest loved them.\n• Cookbooks from thirty years before George already had recipes.\n• there was a basket of chips on every table.",
    "questions": [
@@ -1602,7 +1863,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Can I have = I'd like.\n• Both A and B + V số nhiều.\n• There is … in S = S has … in it.\n• S + be/taste adj → What a + adj + N!.\n• want = would like.",
    "questions": [
@@ -1718,7 +1979,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• Would you like A or B?.\n• at the next table: ở bàn bên.\n• had to + V; wait for.\n• Is there anything + tính từ?.\n• leave → left.",
    "questions": [

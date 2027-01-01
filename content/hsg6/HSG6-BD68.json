@@ -3,12 +3,273 @@
  "title": "Bộ đề 68 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lisa và Tom nói chuyện về việc quyên góp đồ chơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• charity: từ thiện.\n• teddy bear: gấu bông.\n• collect: thu gom.\n• hospital: bệnh viện.",
+   "transcript": "Tom: What are you doing with all those toys, Lisa?\nLisa: I'm giving them away. They're for sick children in hospital.\nTom: That's really kind. Can I help?\nLisa: Yes! Do you have any old toys?\nTom: I have some cars and a train. Oh, and a teddy bear.\nLisa: Is the bear clean?\nTom: No, it smells like my dog. I'll wash it tonight.\nLisa: Great. We're taking everything there on Saturday.\nTom: Who's driving?\nLisa: My dad. We already have five big boxes!\nTom: I'll miss my bear. But I'm happy he'll have a new friend.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD68-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who are the toys for?",
+     "options": [
+      "Lisa's cousins",
+      "Young students",
+      "Sick children",
+      "Tom's brother"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They're for sick children in hospital”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Đồ chơi dành cho ai? – Trẻ em bị bệnh.",
+     "speakEn": "Who are the toys for? Sick children."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which toy does Tom have?",
+     "options": [
+      "A plane",
+      "A train",
+      "A doll",
+      "A ball"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have some cars and a train”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Tom có món đồ chơi nào? – Một chiếc tàu hỏa.",
+     "speakEn": "Which toy does Tom have? A train."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the problem with Tom's bear?",
+     "options": [
+      "It is dirty.",
+      "It has one eye.",
+      "It is too big.",
+      "It is lost."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, it smells like my dog”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Con gấu của Tom có vấn đề gì? – Nó bẩn.",
+     "speakEn": "What is the problem with Tom's bear? It is dirty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When are they taking the toys?",
+     "options": [
+      "On Sunday",
+      "Tonight",
+      "On Friday",
+      "On Saturday"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We're taking everything there on Saturday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Tối nay là lúc Tom giặt gấu."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào các bạn mang đồ chơi đi? – Thứ Bảy.",
+     "speakEn": "When are they taking the toys? On Saturday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many boxes does Lisa have?",
+     "options": [
+      "Four",
+      "Five",
+      "Nine",
+      "Three"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We already have five big boxes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói năm hộp."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói năm hộp."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói năm hộp."
+      }
+     ],
+     "translationVi": "Lisa có mấy hộp? – Năm.",
+     "speakEn": "How many boxes does Lisa have? Five."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Tom feel at the end?",
+     "options": [
+      "Happy for his bear",
+      "Angry with Lisa",
+      "Tired of his toys",
+      "Afraid of hospitals"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm happy he'll have a new friend”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Cuối cùng Tom cảm thấy thế nào? – Vui cho chú gấu.",
+     "speakEn": "How does Tom feel at the end? Happy for his bear."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nam gọi điện hỏi về buổi chạy bộ từ thiện. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• charity run: chạy từ thiện.\n• medal: huy chương.\n• number: con số.\n• raise: quyên góp.",
+   "transcript": "Nam: Hello. Can children join the charity run?\nWoman: Yes. There's a two-kilometre run for children.\nNam: Great. Where does it start?\nWoman: At the football stadium, at half past eight.\nNam: What do I get?\nWoman: A T-shirt and a medal.\nNam: And what's the money for?\nWoman: We're building a new playground for a small school.\nNam: Wonderful! My dog runs, too. Can he have a medal?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD68-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam's run is ___ kilometres long.",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a two-kilometre run for children”",
+     "translationVi": "Quãng đường chạy của Nam dài hai ki-lô-mét.",
+     "speakEn": "Nam's run is two kilometres long."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam's run starts at the football ___.",
+     "accepted": [
+      "stadium"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At the football stadium”",
+     "translationVi": "Nam xuất phát ở sân vận động bóng đá.",
+     "speakEn": "Nam's run starts at the football stadium."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam will get a T-shirt and a ___.",
+     "accepted": [
+      "medal"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A T-shirt and a medal”",
+     "translationVi": "Nam sẽ nhận một áo phông và một huy chương.",
+     "speakEn": "Nam will get a T-shirt and a medal."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The money will build a new ___ for a school.",
+     "accepted": [
+      "playground"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“building a new playground”",
+     "translationVi": "Số tiền sẽ dùng xây một sân chơi mới cho một ngôi trường.",
+     "speakEn": "The money will build a new playground for a school."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Nhạc cụ.\n• Môn học.\n• Động vật bốn chân.\n• Quần áo.\n• Trái cây.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• to V chỉ mục đích.\n• password: mật khẩu.\n• is + tính từ: slow.\n• time không đếm được → too much.\n• click on: nhấp vào.\n• download: tải xuống.\n• keyboard: bàn phím.\n• last night → couldn't.\n• if …, mệnh lệnh: V nguyên mẫu.\n• May I …?: xin phép.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• at the moment → tiếp diễn; gấp đôi t.\n• Quá khứ, số nhiều → were.\n• in 1989 → quá khứ đơn.\n• finish + V-ing.\n• Sự thật, số ít → does not + V.",
    "questions": [
@@ -947,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• use → useful.\n• inform → information (không đếm được).\n• program → programmer: lập trình viên.\n• ease → easy: dễ.\n• think + trạng từ: carefully.",
    "questions": [
@@ -1048,7 +1309,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• is + V-ing.\n• information không đếm được.\n• can + V nguyên mẫu.\n• shouldn't + V nguyên mẫu.\n• Có than → thinner (gấp đôi n).",
    "questions": [
@@ -1203,7 +1464,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How long / How many hours a day: hỏi mấy tiếng mỗi ngày.\n• When did + S + V?.\n• Who + V quá khứ.\n• Where: hỏi nơi chốn.\n• Why / What … for: hỏi mục đích.",
    "questions": [
@@ -1288,7 +1549,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Decide + to V.\n• For + tân ngữ: her.\n• And nối hai hành động.\n• Give up: bỏ cuộc.\n• See each other: gặp nhau.",
    "questions": [
@@ -1453,7 +1714,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• it was Richard's job to look after them.\n• After one night they knew that he was not real.\n• the lions stayed away from a moving light.\n• Richard was only eleven.\n• today farmers in many places use them.",
    "questions": [
@@ -1618,7 +1879,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• so ↔ because.\n• heavier ↔ lighter.\n• Let me V = I will V.\n• V-ing isn't good = shouldn't V.\n• know how to V = can V.",
    "questions": [
@@ -1718,7 +1979,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• Do you have to + V?.\n• like + V-ing.\n• help + O + V.\n• How many hours + do + S + spend?.\n• should + V.",
    "questions": [

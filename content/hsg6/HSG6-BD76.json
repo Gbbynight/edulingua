@@ -3,12 +3,273 @@
  "title": "Bộ đề 76 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Toby nói chuyện về hai anh em sinh đôi trong lớp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• twin: anh em sinh đôi.\n• same: giống nhau.\n• different: khác nhau.\n• freckle: tàn nhang.",
+   "transcript": "Lily: Toby, I can never tell Jim and Joe apart!\nToby: It's easy. Jim has short hair now.\nLily: But yesterday they both had long hair.\nToby: Yes, Jim went to the barber's last night.\nLily: Are they different in other ways?\nToby: Oh yes. Joe is quiet and loves reading. Jim never stops talking!\nLily: Do they like the same food?\nToby: No. Joe hates cheese, but Jim eats it every day.\nLily: Good morning, Jim! I like your new hair!\nToby: Lily, that's Joe. He went to the barber's this morning.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD76-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is difficult for Lily?",
+     "options": [
+      "Talking to Jim",
+      "Knowing who is who",
+      "Finding a barber",
+      "Reading with Joe"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I can never tell Jim and Joe apart”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lily thấy điều gì khó? – Phân biệt ai là ai.",
+     "speakEn": "What is difficult for Lily? Knowing who is who."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Jim get his hair cut?",
+     "options": [
+      "This morning",
+      "Last week",
+      "Last night",
+      "At lunchtime"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Jim went to the barber's last night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sáng nay là Joe."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Jim cắt tóc khi nào? – Tối qua.",
+     "speakEn": "When did Jim get his hair cut? Last night."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Joe like?",
+     "options": [
+      "Funny",
+      "Noisy",
+      "Lazy",
+      "Quiet"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Joe is quiet and loves reading”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Người nói nhiều là Jim."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Joe là người thế nào? – Ít nói.",
+     "speakEn": "What is Joe like? Quiet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Jim do all the time?",
+     "options": [
+      "Talks",
+      "Reads",
+      "Sings",
+      "Sleeps"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Jim never stops talking”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Thích đọc là Joe."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Jim lúc nào cũng làm gì? – Nói chuyện.",
+     "speakEn": "What does Jim do all the time? Talks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What food does Joe hate?",
+     "options": [
+      "Fish",
+      "Cheese",
+      "Eggs",
+      "Carrots"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Joe hates cheese”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Joe ghét món gì? – Phô mai.",
+     "speakEn": "What food does Joe hate? Cheese."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What mistake does Lily make?",
+     "options": [
+      "She forgets Toby's name.",
+      "She cuts Joe's hair.",
+      "She calls Joe the wrong name.",
+      "She sits in Jim's chair."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Good morning, Jim … that's Joe”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lily mắc lỗi gì? – Gọi nhầm tên Joe.",
+     "speakEn": "What mistake does Lily make? She calls Joe the wrong name."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nam cắt tóc ở tiệm. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• barber: thợ cắt tóc.\n• fringe: tóc mái.\n• short: ngắn.\n• wedding: đám cưới.",
+   "transcript": "Man: Hi, Nam. How do you want your hair today?\nNam: Short at the back, please. But not too short on top.\nMan: OK. Is it for something special?\nNam: Yes, it's my aunt's wedding on Saturday.\nMan: Lovely! Keep your head still, please.\nNam: Sorry. How long will it take?\nMan: Fifteen minutes. Would you like a comic?\nNam: Yes, please. Ouch! That was my ear!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD76-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam wants his hair ___ at the back.",
+     "accepted": [
+      "short"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Short at the back, please”",
+     "translationVi": "Nam muốn tóc phía sau cắt ngắn.",
+     "speakEn": "Nam wants his hair short at the back."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On Saturday there is Nam's aunt's ___.",
+     "accepted": [
+      "wedding"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“my aunt's wedding on Saturday”",
+     "translationVi": "Thứ Bảy là đám cưới của cô Nam.",
+     "speakEn": "On Saturday there is Nam's aunt's wedding."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam's haircut takes ___ minutes.",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Fifteen minutes”",
+     "translationVi": "Nam cắt tóc mất mười lăm phút.",
+     "speakEn": "Nam's haircut takes fifteen minutes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man gives Nam a ___ to read.",
+     "accepted": [
+      "comic"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Would you like a comic? … Yes, please”",
+     "translationVi": "Chú thợ đưa Nam một cuốn truyện tranh để đọc.",
+     "speakEn": "The man gives Nam a comic to read."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Nơi chốn trong thành phố.\n• Màu sắc.\n• Quần áo.\n• Tính từ tả tính cách.\n• Đồ dùng trong bếp.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Trees số nhiều → give.\n• Giấy làm từ gỗ cây.\n• cut down: chặt hạ.\n• compass: la bàn.\n• lose leaves: rụng lá.\n• Năm người ôm không xuể → to.\n• How many + số nhiều.\n• mustn't + V: light a fire (đốt lửa).\n• under the tree: dưới gốc cây.\n• Nhận lời mời: I'd love to.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Look → tiếp diễn.\n• for + khoảng thời gian, vẫn còn → has stood.\n• last → planted.\n• if + hiện tại đơn.\n• every year, số nhiều → kill.",
    "questions": [
@@ -947,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• many + số nhiều: kinds.\n• destroy → destruction: sự tàn phá.\n• silence → silent: tĩnh lặng.\n• beauty → beautiful.\n• guardian → guard: forest guard (kiểm lâm).",
    "questions": [
@@ -1041,7 +1302,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• leaf → leaves.\n• trees đếm được → fewer.\n• enjoy + V-ing.\n• men số nhiều → were.\n• A tree số ít → needs.",
    "questions": [
@@ -1194,7 +1455,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How old: hỏi tuổi.\n• Where + do + S + live?.\n• Why did + S + V?.\n• How long did + S + V?.\n• What + can + S + see?.",
    "questions": [
@@ -1276,7 +1537,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Tính từ chỉ màu: red.\n• Quá khứ: made.\n• Be afraid of: sợ.\n• Write to: viết cho.\n• When: khi.",
    "questions": [
@@ -1441,7 +1702,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• There was no shade there, and the sun had killed them.\n• nothing could grow there.\n• ants make the soil better.\n• his forest is larger than Central Park in New York.\n• a photographer saw the trees from his boat.",
    "questions": [
@@ -1606,7 +1867,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• taller than all the others = the tallest.\n• must be quiet = Don't make a noise.\n• have more rain = there will be more rain.\n• good at V-ing = can V well.\n• 8 > 5 → more than.",
    "questions": [
@@ -1706,7 +1967,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• in the middle of: ở giữa.\n• Can you + V?.\n• every spring → hiện tại đơn.\n• How long does it take + to V?.\n• N + giới từ + N làm chủ ngữ.",
    "questions": [

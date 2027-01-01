@@ -3,12 +3,274 @@
  "title": "Bộ đề 90 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mary và David nói chuyện về buổi sáng ở chợ nổi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• floating market: chợ nổi.\n• boat: thuyền.\n• pineapple: quả dứa.\n• sell: bán.",
+   "transcript": "David: Mary, is this market really on the river?\nMary: Yes, everybody sells things from their boats.\nDavid: What time did you go?\nMary: At five in the morning. It was still dark!\nDavid: Why so early?\nMary: Because most boats leave before nine.\nDavid: What did you have for breakfast?\nMary: Hot noodles from a woman in a tiny boat.\nDavid: On the water? Didn't you drop anything?\nMary: My dad dropped his spoon. And his glasses!\nDavid: Oh no! What's that fruit on the long stick?\nMary: A pineapple. It shows people what the boat is selling.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD90-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where do people sell things at this market?",
+     "options": [
+      "On bikes",
+      "In shops",
+      "On boats",
+      "Under trees"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“everybody sells things from their boats”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ở chợ này mọi người bán hàng ở đâu? – Trên thuyền.",
+     "speakEn": "Where do people sell things at this market? On boats."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What time did Mary go to the market?",
+     "options": [
+      "At nine",
+      "At five",
+      "At six",
+      "At seven"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“At five in the morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chín giờ là lúc thuyền đã rời đi."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mary đi chợ lúc mấy giờ? – Năm giờ.",
+     "speakEn": "What time did Mary go to the market? At five."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why do people go there early?",
+     "options": [
+      "It is hot later.",
+      "The food is free.",
+      "The road is busy.",
+      "The boats don't stay long."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“most boats leave before nine”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao mọi người đến sớm? – Thuyền không ở lại lâu.",
+     "speakEn": "Why do people go there early? The boats don't stay long."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mary eat there?",
+     "options": [
+      "Noodles",
+      "Bread",
+      "Rice",
+      "Fruit"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Hot noodles from a woman”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Dứa chỉ treo trên sào."
+      }
+     ],
+     "translationVi": "Mary đã ăn gì ở đó? – Mì.",
+     "speakEn": "What did Mary eat there? Noodles."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mary's dad lose?",
+     "options": [
+      "His glasses",
+      "His hat",
+      "His phone",
+      "His money"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My dad dropped his spoon. And his glasses”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bố của Mary làm mất gì? – Kính.",
+     "speakEn": "What did Mary's dad lose? His glasses."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is there a pineapple on the long stick?",
+     "options": [
+      "To keep it dry",
+      "To show what they sell",
+      "To make it sweet",
+      "To scare the birds"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It shows people what the boat is selling”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao có quả dứa trên cây sào? – Để cho biết thuyền bán gì.",
+     "speakEn": "Why is there a pineapple on the long stick? To show what they sell."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Luke đi chợ mua đồ giúp mẹ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• potato: khoai tây.\n• onion: hành tây.\n• heavy: nặng.\n• fresh: tươi.",
+   "transcript": "Farmer: Good morning! What can I get you?\nLuke: Two kilos of potatoes, please. And four onions.\nFarmer: Here you are. Anything else?\nLuke: Are these carrots fresh?\nFarmer: Yes, I picked them this morning!\nLuke: I'll have five, then. My rabbit loves them.\nFarmer: Ha ha! That's six pounds, please.\nLuke: Oh, this bag is so heavy!\nFarmer: Here, take this box. It has wheels.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD90-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Luke buys two kilos of ___.",
+     "accepted": [
+      "potatoes"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two kilos of potatoes”",
+     "translationVi": "Luke mua hai cân khoai tây.",
+     "speakEn": "Luke buys two kilos of potatoes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of onions Luke buys: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“And four onions”",
+     "translationVi": "Số hành tây Luke mua: bốn.",
+     "speakEn": "Number of onions Luke buys: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Luke buys carrots for his ___.",
+     "accepted": [
+      "rabbit"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My rabbit loves them”",
+     "translationVi": "Luke mua cà rốt cho con thỏ.",
+     "speakEn": "Luke buys carrots for his rabbit."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Luke pays the farmer £___.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“That's six pounds”",
+     "translationVi": "Luke trả bác nông dân sáu bảng.",
+     "speakEn": "Luke pays the farmer £six."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Đồ nội thất.\n• Tính từ chỉ thời tiết.\n• Bộ phận cơ thể.\n• Động vật bốn chân.\n• Môn học.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• dentist: nha sĩ.\n• much + so sánh hơn.\n• take one's temperature: đo nhiệt độ.\n• tablet: viên thuốc.\n• be in hospital: nằm viện.\n• mustn't: không được.\n• What's wrong with …?.\n• tell + O + to V.\n• sore throat: đau họng.\n• ambulance: xe cứu thương.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn.\n• was cooking → quá khứ: cut (không đổi).\n• if + hiện tại đơn.\n• Sự thật, số nhiều → work.\n• make + O + V nguyên mẫu.",
    "questions": [
@@ -947,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• pain → painful: đau.\n• operate → operation: ca phẫu thuật.\n• weakness → weak: yếu.\n• care → careful / caring.\n• nerve → nervous: lo lắng.",
    "questions": [
@@ -1042,7 +1304,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• foot → feet.\n• should + V nguyên mẫu.\n• it → không đếm được: medicine.\n• teeth đếm được → many.\n• yesterday → had.",
    "questions": [
@@ -1214,7 +1476,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What's the matter with …?.\n• How often should + S + V?.\n• Where + does + S + V?.\n• Why + was + S + adj?.\n• What did + S + V?.",
    "questions": [
@@ -1303,7 +1565,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Is + V-ing.\n• Can + V nguyên mẫu.\n• With a sore throat: vì đau họng.\n• Him thay cho Homework.\n• Quá khứ: knew.",
    "questions": [
@@ -1468,7 +1730,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• big white ships with operating rooms, many hospital beds.\n• news goes out on the radio.\n• they do not get any money.\n• a boy who could not see.\n• saw his mother for the first time in his life.",
    "questions": [
@@ -1633,7 +1895,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• the matter = wrong.\n• My tooth hurts = have a toothache.\n• ought to V = had better V.\n• too … to V = so … that … couldn't.\n• told sb to V.",
    "questions": [
@@ -1721,7 +1983,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• should + V.\n• How long + has + S + been?.\n• ask sb some questions.\n• Is there a + N?.\n• better … than.",
    "questions": [

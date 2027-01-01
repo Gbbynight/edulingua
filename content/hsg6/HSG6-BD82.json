@@ -3,12 +3,275 @@
  "title": "Bộ đề 82 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Hannah và Tim nói chuyện về buổi học đạp xe cho em gái Tim. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• learn to ride: học đi xe.\n• balance: thăng bằng.\n• hold: giữ.\n• pond: cái ao.",
+   "transcript": "Hannah: Is that your little sister on the bike, Tim?\nTim: Yes, Ivy is learning to ride. I'm her teacher.\nHannah: How old is she?\nTim: Six. She started on Saturday.\nHannah: She's doing really well!\nTim: I know. But she doesn't like stopping!\nHannah: Does she have any help?\nTim: I hold the back of the bike. Oh!\nHannah: Tim, you're not holding it now!\nTim: Ivy! Turn right! Not left! There's a pond!\nHannah: Phew! She's fine. But the ducks are very angry!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD82-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Tim teaching Ivy?",
+     "options": [
+      "To ride a bike",
+      "To swim",
+      "To drive",
+      "To skate"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Ivy is learning to ride”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Tim dạy Ivy làm gì? – Đi xe đạp.",
+     "speakEn": "What is Tim teaching Ivy? To ride a bike."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How old is Ivy?",
+     "options": [
+      "Five",
+      "Seven",
+      "Six",
+      "Eight"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Six. She started on Saturday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói sáu tuổi."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói sáu tuổi."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói sáu tuổi."
+      }
+     ],
+     "translationVi": "Ivy mấy tuổi? – Sáu.",
+     "speakEn": "How old is Ivy? Six."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Ivy start?",
+     "options": [
+      "On Sunday",
+      "On Saturday",
+      "Yesterday",
+      "Last month"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She started on Saturday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ivy bắt đầu học khi nào? – Thứ Bảy.",
+     "speakEn": "When did Ivy start? On Saturday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What doesn't Ivy like?",
+     "options": [
+      "Turning",
+      "Falling",
+      "Going fast",
+      "Stopping"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she doesn't like stopping”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ivy không thích điều gì? – Dừng lại.",
+     "speakEn": "What doesn't Ivy like? Stopping."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Tim help Ivy?",
+     "options": [
+      "He runs in front.",
+      "He holds her hand.",
+      "He rings a bell.",
+      "He holds the bike."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I hold the back of the bike”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tim giúp Ivy bằng cách nào? – Giữ chiếc xe.",
+     "speakEn": "How does Tim help Ivy? He holds the bike."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which animals does Ivy surprise?",
+     "options": [
+      "Dogs",
+      "Cats",
+      "Ducks",
+      "Horses"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the ducks are very angry”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ivy làm những con vật nào giật mình? – Vịt.",
+     "speakEn": "Which animals does Ivy surprise? Ducks."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Jack thuê xe đạp cùng bố. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• rent: thuê.\n• basket: giỏ xe.\n• flat tyre: lốp xẹp.\n• return: trả lại.",
+   "transcript": "Man: Morning! Do you want to rent some bikes?\nJack: Yes, two please. One for me and one for my dad.\nMan: For how long?\nJack: Until lunchtime, so three hours.\nMan: That's sixteen pounds. Do you want baskets?\nJack: One basket, please. We have a picnic.\nMan: Here you are. Call me if you get a flat tyre.\nJack: Thanks. Where's a nice place to go?\nMan: Follow the river. There's an old mill.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD82-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of bikes Jack rents: ___",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, two please”",
+     "translationVi": "Số xe đạp Jack thuê: hai.",
+     "speakEn": "Number of bikes Jack rents: two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack rents the bikes for ___ hours.",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“so three hours”",
+     "translationVi": "Jack thuê xe ba tiếng.",
+     "speakEn": "Jack rents the bikes for three hours."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack pays £___ for the bikes.",
+     "accepted": [
+      "sixteen",
+      "16"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“That's sixteen pounds”",
+     "translationVi": "Jack trả mười sáu bảng tiền thuê xe.",
+     "speakEn": "Jack pays £sixteen for the bikes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack and his dad should follow the ___.",
+     "accepted": [
+      "river"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Follow the river”",
+     "translationVi": "Jack và bố nên đi dọc con sông.",
+     "speakEn": "Jack and his dad should follow the river."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.",
    "questions": [
@@ -281,7 +544,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Trái cây.\n• Bộ phận cơ thể.\n• Loài chim.\n• Phòng trong nhà.\n• Môn thể thao.",
    "questions": [
@@ -554,7 +817,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• pottery: gốm.\n• by hand: bằng tay.\n• teach sb how to V.\n• sharp: sắc.\n• glue: keo dán.\n• although: mặc dù.\n• So sánh hai vật → better.\n• souvenir: quà lưu niệm.\n• It takes + O + to V.\n• Don't + V nguyên mẫu.",
    "questions": [
@@ -872,7 +1135,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• at the moment → tiếp diễn.\n• for …, vẫn còn → have made.\n• was → taught.\n• hobby is + V-ing / to V.\n• if + hiện tại đơn.",
    "questions": [
@@ -948,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• silk scarf: khăn lụa.\n• carve → carver: thợ chạm khắc.\n• wood → wooden: bằng gỗ.\n• patient → patience: sự kiên nhẫn.\n• can + động từ: decorate.",
    "questions": [
@@ -1021,7 +1284,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• good at + V-ing.\n• My brother số ít → collects.\n• made of: làm bằng chất liệu.\n• What a + adj + N!.\n• how + to V.",
    "questions": [
@@ -1224,7 +1487,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What … made of?: hỏi chất liệu.\n• Where + do + S + V?.\n• How many + N + has + S + V3?.\n• Who … from?.\n• Which: hỏi lựa chọn.",
    "questions": [
@@ -1309,7 +1572,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Fold into: gấp thành.\n• If + hiện tại đơn, will + V.\n• No + danh từ.\n• Full of: đầy.\n• All over the world: khắp thế giới.",
    "questions": [
@@ -1474,7 +1737,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• held together with ugly metal pins.\n• put gold powder on the lines.\n• the glue needs several weeks to dry.\n• kintsugi, \"joining with gold\".\n• they can make us stronger.",
    "questions": [
@@ -1639,7 +1902,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• V + adv = be a + adj + danh từ chỉ người.\n• older than any other = the oldest.\n• It isn't adj to V = V-ing isn't adj.\n• started … ago = has V3 for ….\n• How about V-ing = Let's V.",
    "questions": [
@@ -1777,7 +2040,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• be made in: được làm ở.\n• show sb how to V.\n• V-ing làm chủ ngữ + V-s.\n• look like: trông giống.\n• Which of + N + did + S + V?.",
    "questions": [

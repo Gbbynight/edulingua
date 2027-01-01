@@ -3,12 +3,274 @@
  "title": "Bộ đề 92 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Hannah và Billy nói chuyện về chuyến bay khinh khí cầu. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• hot-air balloon: khinh khí cầu.\n• basket: giỏ.\n• field: cánh đồng.\n• pilot: người lái.",
+   "transcript": "Billy: Hannah, guess what! I went up in a hot-air balloon!\nHannah: No way! Were you scared?\nBilly: Only when it left the ground. Then it was very quiet.\nHannah: Who was with you?\nBilly: My dad and the pilot. Mum stayed on the ground and waved.\nHannah: What could you see?\nBilly: Our school! It looked like a small box.\nHannah: How long did you fly?\nBilly: Fifty minutes. Then we landed in a field.\nHannah: Was it a soft landing?\nBilly: Yes, but there was a big cow, and it ran after us!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD92-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When was Billy scared?",
+     "options": [
+      "At the end",
+      "All the time",
+      "At the beginning",
+      "When he saw the school"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Only when it left the ground”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Billy sợ khi nào? – Lúc đầu.",
+     "speakEn": "When was Billy scared? At the beginning."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who didn't go up with Billy?",
+     "options": [
+      "His dad",
+      "The pilot",
+      "His friends",
+      "His mum"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mum stayed on the ground”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố có đi cùng."
+      },
+      {
+       "index": 1,
+       "why": "Người lái có đi cùng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai không bay cùng Billy? – Mẹ.",
+     "speakEn": "Who didn't go up with Billy? His mum."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the school look like from the air?",
+     "options": [
+      "A box",
+      "A ball",
+      "A ship",
+      "A cake"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It looked like a small box”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Từ trên cao ngôi trường trông giống gì? – Một cái hộp.",
+     "speakEn": "What did the school look like from the air? A box."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long was Billy in the air?",
+     "options": [
+      "Fifteen minutes",
+      "Fifty minutes",
+      "Two hours",
+      "Five minutes"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Fifty minutes. Then we landed”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Năm mươi, không phải mười lăm."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      },
+      {
+       "index": 3,
+       "why": "Năm mươi, không phải năm."
+      }
+     ],
+     "translationVi": "Billy bay trong bao lâu? – Năm mươi phút.",
+     "speakEn": "How long was Billy in the air? Fifty minutes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did the balloon land?",
+     "options": [
+      "On a road",
+      "At the school",
+      "In a river",
+      "In a field"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we landed in a field”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khinh khí cầu hạ cánh ở đâu? – Trên cánh đồng.",
+     "speakEn": "Where did the balloon land? In a field."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened after they landed?",
+     "options": [
+      "It started to rain.",
+      "An animal ran after them.",
+      "Mum was angry.",
+      "They got lost."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there was a big cow, and it ran after us”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra sau khi hạ cánh? – Một con vật đuổi theo.",
+     "speakEn": "What happened after they landed? An animal ran after them."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Grace hỏi về chuyến đi thuyền trên sông. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• boat trip: chuyến đi thuyền.\n• leave: khởi hành.\n• bridge: cây cầu.\n• duck: con vịt.",
+   "transcript": "Grace: Excuse me. When does the next boat trip leave?\nMan: In fifteen minutes, at ten o'clock.\nGrace: Where does it go?\nMan: To the old mill and back. You go under five bridges.\nGrace: Can I buy a drink on the boat?\nMan: Yes, tea and orange juice.\nGrace: One ticket, please. I'm eleven.\nMan: Then it's four pounds. Here's some bread for the ducks.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD92-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Grace's boat leaves at ___ o'clock.",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“at ten o'clock”",
+     "translationVi": "Thuyền của Grace khởi hành lúc mười giờ.",
+     "speakEn": "Grace's boat leaves at ten o'clock."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Grace's boat goes under five ___.",
+     "accepted": [
+      "bridges"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You go under five bridges”",
+     "translationVi": "Thuyền của Grace đi qua dưới năm cây cầu.",
+     "speakEn": "Grace's boat goes under five bridges."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Grace's ticket costs £___.",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then it's four pounds”",
+     "translationVi": "Vé của Grace giá bốn bảng.",
+     "speakEn": "Grace's ticket costs £four."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man gives Grace some ___ for the ducks.",
+     "accepted": [
+      "bread"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“some bread for the ducks”",
+     "translationVi": "Chú ấy cho Grace ít bánh mì để cho vịt ăn.",
+     "speakEn": "The man gives Grace some bread for the ducks."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Tính từ tả tính cách.\n• Đồ uống.\n• Nhạc cụ.\n• Trái cây.\n• Tính từ tả ngoại hình.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• call: gọi điện (số 114: cứu hỏa ở Việt Nam).\n• lift: thang máy.\n• play with: nghịch.\n• saved → quá khứ: came.\n• smoke: khói.\n• turn off: tắt.\n• did + S + V nguyên mẫu.\n• stay calm: giữ bình tĩnh.\n• Chăn ướt dập được đám cháy nhỏ.\n• be + V3: hurt (bị thương).",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Đang diễn ra → tiếp diễn.\n• last Friday → began.\n• must not + V nguyên mẫu.\n• twice a year, số ít → has.\n• if …, mệnh lệnh.",
    "questions": [
@@ -946,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• danger → dangerous.\n• bravely → brave: dũng cảm.\n• walk + trạng từ: quietly.\n• safe → safety: an toàn.\n• explode → explosion: vụ nổ.",
    "questions": [
@@ -1047,7 +1309,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• many people số nhiều → were.\n• Don't + V nguyên mẫu.\n• big → bigger (gấp đôi g).\n• Firefighters số nhiều → work.\n• away from: xa khỏi.",
    "questions": [
@@ -1174,7 +1436,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How long did it take … to V? / How soon …?.\n• Where did + S + V?.\n• Who + V quá khứ.\n• Why do + S + have to V?.\n• What did + S + use to V?.",
    "questions": [
@@ -1255,7 +1517,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Quá khứ: rang.\n• In a line: thành hàng.\n• One + is.\n• Quá khứ: found.\n• Must + V nguyên mẫu.",
    "questions": [
@@ -1420,7 +1682,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• a fire started in the shop of Thomas Farriner, the king's baker.\n• he went back to bed.\n• hid his expensive cheese in it.\n• so the fire could not jump across.\n• houses in London must be built of brick or stone.",
    "questions": [
@@ -1585,7 +1847,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Nobody was in = be empty.\n• Mệnh lệnh + or = If you don't.\n• It's adj to V = V-ing is adj.\n• in an hour = It took … an hour to V.\n• a brave man → How brave he is!.",
    "questions": [
@@ -1675,7 +1937,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• Câu hỏi gián tiếp: where + S + is.\n• more dangerous than.\n• must + V; at once: ngay lập tức.\n• thank sb for + V-ing.\n• What should + S + do + if …?.",
    "questions": [

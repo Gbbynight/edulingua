@@ -3,12 +3,273 @@
  "title": "Bộ đề 81 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Luke nói chuyện về thư viện lưu động trên xe buýt. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• mobile library: thư viện lưu động.\n• park: đỗ xe.\n• shelf: kệ sách.\n• driver: tài xế.",
+   "transcript": "Luke: Emma, why is there a red bus in front of the school?\nEmma: It's not a bus. It's a library on wheels!\nLuke: Really? Are there books inside?\nEmma: Yes, about two thousand. And soft chairs at the back.\nLuke: When does it come here?\nEmma: Every second Monday. It visits nine villages.\nLuke: Can I borrow a comic?\nEmma: Of course. But you need a card. The driver can make you one.\nLuke: The driver? He's also the librarian?\nEmma: Yes, and he reads stories to little children, too.\nLuke: I know that man! He's the one who sells ice cream in summer!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD81-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the red bus?",
+     "options": [
+      "A shop",
+      "A school bus",
+      "A library",
+      "A café"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's a library on wheels”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Chiếc xe buýt đỏ là gì? – Một thư viện.",
+     "speakEn": "What is the red bus? A library."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is at the back of the bus?",
+     "options": [
+      "Computers",
+      "Toys",
+      "A toilet",
+      "Chairs"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“soft chairs at the back”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cuối xe có gì? – Những chiếc ghế.",
+     "speakEn": "What is at the back of the bus? Chairs."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many villages does it visit?",
+     "options": [
+      "Nine",
+      "Two",
+      "Five",
+      "Twenty"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It visits nine villages”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Hai nghìn là số sách."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      },
+      {
+       "index": 3,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Xe đến bao nhiêu ngôi làng? – Chín.",
+     "speakEn": "How many villages does it visit? Nine."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Luke need to borrow a comic?",
+     "options": [
+      "Some money",
+      "A card",
+      "A photo",
+      "A letter"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“But you need a card”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Luke cần gì để mượn truyện? – Một tấm thẻ.",
+     "speakEn": "What does Luke need to borrow a comic? A card."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who reads stories to the children?",
+     "options": [
+      "The driver",
+      "The teacher",
+      "Emma",
+      "A writer"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he reads stories to little children”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai đọc truyện cho các em nhỏ? – Bác tài xế.",
+     "speakEn": "Who reads stories to the children? The driver."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the man do in summer?",
+     "options": [
+      "Writes books",
+      "Visits schools",
+      "Drives a taxi",
+      "Sells ice cream"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“sells ice cream in summer”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mùa hè người đàn ông làm gì? – Bán kem.",
+     "speakEn": "What does the man do in summer? Sells ice cream."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Alex xin ý kiến bà về cuốn truyện em viết. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• chapter: chương.\n• hero: nhân vật chính.\n• dragon: con rồng.\n• title: nhan đề.",
+   "transcript": "Alex: Grandma, I'm writing a story. Can I read it to you?\nGrandma: Of course, dear. What's it about?\nAlex: A boy and his lazy dragon.\nGrandma: I like it already! How many chapters are there?\nAlex: Seven. I finished the last one this morning.\nGrandma: What's the title?\nAlex: The Sleepy Dragon.\nGrandma: Very nice. Is there a grandma in it?\nAlex: Yes! She makes soup for the dragon.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD81-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alex's story is about a boy and a ___.",
+     "accepted": [
+      "dragon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A boy and his lazy dragon”",
+     "translationVi": "Truyện của Alex kể về một cậu bé và một con rồng.",
+     "speakEn": "Alex's story is about a boy and a dragon."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of chapters in Alex's story: ___",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Seven. I finished”",
+     "translationVi": "Số chương trong truyện của Alex: bảy.",
+     "speakEn": "Number of chapters in Alex's story: seven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Title of Alex's story: The ___ Dragon",
+     "accepted": [
+      "Sleepy"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The Sleepy Dragon”",
+     "translationVi": "Nhan đề truyện của Alex: Con rồng buồn ngủ.",
+     "speakEn": "Title of Alex's story: The Sleepy Dragon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In Alex's story the grandma makes ___.",
+     "accepted": [
+      "soup"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She makes soup for the dragon”",
+     "translationVi": "Trong truyện của Alex bà nấu xúp.",
+     "speakEn": "In Alex's story the grandma makes soup."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• times: lần.\n• Lúa chín: đồng vàng óng.\n• buffalo: con trâu.\n• from … to ….\n• used to + V: thói quen trong quá khứ.\n• kilo dùng để đo gạo.\n• Có than → more quickly.\n• if + hiện tại đơn, will + V.\n• every day: hằng ngày.\n• in the sun: dưới nắng.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn.\n• rice không đếm được → needs.\n• last month → sold.\n• stop + V-ing: ngừng làm.\n• next week → tương lai.",
    "questions": [
@@ -947,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• one of the + số nhiều: exporters.\n• tire → tiring: gây mệt.\n• tasty → taste: vị.\n• walk + trạng từ: patiently.\n• richness → rich: màu mỡ.",
    "questions": [
@@ -1041,7 +1302,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Số nhiều không có dấu sở hữu: buffaloes.\n• water không đếm được → much.\n• Farmers số nhiều → get.\n• by bike: bằng xe đạp.\n• good → better.",
    "questions": [
@@ -1257,7 +1518,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in + nơi chốn.\n• on one's back: trên lưng.\n• full of.\n• happy about/with.\n• made from: làm từ (đã biến đổi).",
    "questions": [
@@ -1331,7 +1592,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Job is to V.\n• And nối hai hành động.\n• Come with sth: mang theo.\n• Up to: đến tận.\n• By the end of.",
    "questions": [
@@ -1406,7 +1667,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• when the village wanted more tourists.\n• visitors climb a tower to look down at them.\n• a mountain and a few words.\n• to show where each colour goes.\n• The picture is most beautiful in July and August.",
    "questions": [
@@ -1571,7 +1832,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Gộp hai câu: adj + N.\n• Both A and B + are.\n• It takes … to V = S needs … to V.\n• not easy = difficult/hard.\n• so ↔ because.",
    "questions": [
@@ -1669,7 +1930,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Sự thật → hiện tại đơn.\n• When + do + S + usually + V?.\n• although + mệnh đề.\n• yesterday → there were.\n• be going to; help sb (to) V.",
    "questions": [

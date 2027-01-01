@@ -3,12 +3,272 @@
  "title": "Bộ đề 94 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nina và Jack nói chuyện về người bà nổi tiếng của Nina. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• famous: nổi tiếng.\n• video: đoạn phim.\n• knit: đan.\n• follower: người theo dõi.",
+   "transcript": "Jack: Nina, is that your grandma in this video?\nNina: Yes! She's famous now. She teaches people to knit.\nJack: That's so cool! Who makes the videos?\nNina: I do, every Sunday. It takes about two hours.\nJack: How many people watch them?\nNina: Nine thousand last week!\nJack: Wow! What is she making this time?\nNina: A jumper for a penguin.\nJack: For a penguin? Why?\nNina: The zoo asked her. He lost some of his feathers, and he's cold.\nJack: She's amazing. Can she make one for me?\nNina: Sure. But you'll look like a penguin, too!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD94-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nina's grandma teach?",
+     "options": [
+      "Cooking",
+      "Knitting",
+      "Singing",
+      "Painting"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She teaches people to knit”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bà của Nina dạy gì? – Đan len.",
+     "speakEn": "What does Nina's grandma teach? Knitting."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who makes the videos?",
+     "options": [
+      "Nina",
+      "Jack",
+      "Nina's mum",
+      "The zoo"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Who makes the videos? … I do”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ai làm các đoạn phim? – Nina.",
+     "speakEn": "Who makes the videos? Nina."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When do they make the videos?",
+     "options": [
+      "On Saturdays",
+      "On Mondays",
+      "On Sundays",
+      "On Fridays"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“every Sunday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Họ quay phim vào ngày nào? – Chủ nhật.",
+     "speakEn": "When do they make the videos? On Sundays."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many people watched last week?",
+     "options": [
+      "Nineteen",
+      "Nine hundred",
+      "Two thousand",
+      "Nine thousand"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Nine thousand last week”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chín nghìn, không phải mười chín."
+      },
+      {
+       "index": 1,
+       "why": "Chín nghìn, không phải chín trăm."
+      },
+      {
+       "index": 2,
+       "why": "Hai là số tiếng quay phim."
+      }
+     ],
+     "translationVi": "Tuần trước có bao nhiêu người xem? – Chín nghìn.",
+     "speakEn": "How many people watched last week? Nine thousand."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Grandma making now?",
+     "options": [
+      "A scarf",
+      "A jumper",
+      "A hat",
+      "Gloves"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A jumper for a penguin”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bây giờ bà đang đan gì? – Áo len.",
+     "speakEn": "What is Grandma making now? A jumper."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does the penguin need it?",
+     "options": [
+      "He is small.",
+      "He is famous.",
+      "He is cold.",
+      "He is lonely."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He lost some of his feathers, and he's cold”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao chim cánh cụt cần nó? – Nó bị lạnh.",
+     "speakEn": "Why does the penguin need it? He is cold."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Peter mời chú Bill đến tiệc bất ngờ cho bố. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• surprise: bất ngờ.\n• hide: trốn.\n• behind: phía sau.\n• invite: mời.",
+   "transcript": "Peter: Uncle Bill, can you come to Dad's party on Saturday?\nUncle Bill: Sure! What time?\nPeter: At six. But come at half past five. It's a surprise!\nUncle Bill: OK. Should I bring anything?\nPeter: Can you bring your guitar?\nUncle Bill: Of course. Where are we going to hide?\nPeter: Behind the sofa. And please don't wear your noisy boots.\nUncle Bill: Ha ha! All right. How old is he now?\nPeter: Forty-five!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD94-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Dad's surprise party is on ___.",
+     "accepted": [
+      "Saturday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Dad's party on Saturday”",
+     "translationVi": "Tiệc bất ngờ của bố vào thứ Bảy.",
+     "speakEn": "Dad's surprise party is on Saturday."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Uncle Bill will bring his ___ to the party.",
+     "accepted": [
+      "guitar"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can you bring your guitar? … Of course”",
+     "translationVi": "Chú Bill sẽ mang đàn ghi-ta đến tiệc.",
+     "speakEn": "Uncle Bill will bring his guitar to the party."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They will hide behind the ___.",
+     "accepted": [
+      "sofa"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Behind the sofa”",
+     "translationVi": "Mọi người sẽ trốn sau ghế sofa.",
+     "speakEn": "They will hide behind the sofa."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Peter doesn't want Uncle Bill to wear his noisy ___.",
+     "accepted": [
+      "boots"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“don't wear your noisy boots”",
+     "translationVi": "Peter không muốn chú Bill đi đôi ủng kêu to.",
+     "speakEn": "Peter doesn't want Uncle Bill to wear his noisy boots."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Đồ dùng trong bếp.\n• Đồ dùng học tập.\n• Mùa trong năm.\n• Tháng trong năm.\n• Cảnh thiên nhiên.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• speak a language: nói một ngôn ngữ.\n• mean: có nghĩa là.\n• spell: đánh vần.\n• speak + trạng từ: more slowly.\n• Bị động: is + V3 spoken.\n• the best way + to V.\n• What is … in English?.\n• make a mistake: mắc lỗi.\n• like + N: giống như.\n• words đếm được → a few.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn.\n• worked → quá khứ: spoke.\n• Sự thật, số nhiều → speak.\n• for …, vẫn còn → have learned.\n• by + V-ing: bằng cách.",
    "questions": [
@@ -951,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• pronounce → pronunciation: phát âm.\n• speak + trạng từ: fluently.\n• two + số nhiều: meanings (nghĩa).\n• translate → translator: dịch giả.\n• challenge → challenging: nhiều thử thách.",
    "questions": [
@@ -1031,7 +1291,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• She → speaks.\n• do + S + V nguyên mẫu.\n• my + danh từ.\n• useful đọc là /ˈjuːsfl/, âm đầu là phụ âm → A.\n• Tính từ dài → more difficult.",
    "questions": [
@@ -1169,7 +1429,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What language: hỏi ngôn ngữ.\n• How: hỏi cách thức.\n• How many + số nhiều.\n• Who + V-s.\n• When did + S + V?.",
    "questions": [
@@ -1251,7 +1511,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Not A or B.\n• Lift one's eyebrows: nhướng mày (ý hỏi).\n• Until lunch: đến bữa trưa.\n• One hundred and twenty.\n• Again: lần nữa.",
    "questions": [
@@ -1416,7 +1676,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• farmers used it to send news.\n• a strong whistle can travel more than three kilometres.\n• It is Spanish, but every sound becomes a high or low whistle.\n• When people got telephones, young islanders stopped learning Silbo.\n• every child on La Gomera must learn it at school.",
    "questions": [
@@ -1581,7 +1841,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• the English word for = How do you say … in English?.\n• better than → not as good as.\n• Bị động hiện tại: is spoken.\n• speak … well = be a good speaker of ….\n• V-ing is adj = It is adj to V.",
    "questions": [
@@ -1673,7 +1933,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• translate … into: dịch sang.\n• the most + adj + to V.\n• often đứng trước động từ thường.\n• because + mệnh đề.\n• Do + S + ever + V?.",
    "questions": [

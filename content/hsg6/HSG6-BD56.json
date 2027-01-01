@@ -3,12 +3,273 @@
  "title": "Bộ đề 56 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mary và Adam nói chuyện về việc tiết kiệm nước. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• save: tiết kiệm.\n• tap: vòi nước.\n• shower: vòi sen.\n• waste: lãng phí.",
+   "transcript": "Mary: Adam, you left the tap on again!\nAdam: Oh, sorry. I was brushing my teeth.\nMary: You waste six litres every minute!\nAdam: Really? That's a lot. What else can we do?\nMary: Have short showers. Mine is only four minutes.\nAdam: Mine is fifteen! I like singing in there.\nMary: Then sing a shorter song! And we can use rainwater for the plants.\nAdam: Good idea. I'll put a big box in the garden.\nMary: A box? Water will run out of it! Use a bucket.\nAdam: Ha ha! You're right. I'll wash the car with it, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD56-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Adam forget to do?",
+     "options": [
+      "Brush his teeth",
+      "Close the door",
+      "Turn off the water",
+      "Water the plants"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you left the tap on again”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Adam đang đánh răng."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Tưới cây là ý nói sau đó."
+      }
+     ],
+     "translationVi": "Adam quên làm gì? – Khóa vòi nước.",
+     "speakEn": "What did Adam forget to do? Turn off the water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long is Mary's shower?",
+     "options": [
+      "Four minutes",
+      "Six minutes",
+      "Fifteen minutes",
+      "Five minutes"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mine is only four minutes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Sáu là số lít nước."
+      },
+      {
+       "index": 2,
+       "why": "Mười lăm phút là của Adam."
+      },
+      {
+       "index": 3,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Mary tắm vòi sen bao lâu? – Bốn phút.",
+     "speakEn": "How long is Mary's shower? Four minutes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Adam like doing in the shower?",
+     "options": [
+      "Dancing",
+      "Reading",
+      "Thinking",
+      "Singing"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I like singing in there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Adam thích làm gì khi tắm? – Hát.",
+     "speakEn": "What does Adam like doing in the shower? Singing."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can they use for the plants?",
+     "options": [
+      "Bath water",
+      "Rainwater",
+      "Sea water",
+      "Hot water"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we can use rainwater for the plants”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Có thể dùng gì để tưới cây? – Nước mưa.",
+     "speakEn": "What can they use for the plants? Rainwater."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is a box a bad idea?",
+     "options": [
+      "It can't hold water.",
+      "It's too heavy.",
+      "It's too small.",
+      "It's very ugly."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Water will run out of it”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao dùng cái hộp là không hay? – Nó không giữ được nước.",
+     "speakEn": "Why is a box a bad idea? It can't hold water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What else will Adam do with the water?",
+     "options": [
+      "Clean the floor",
+      "Make some tea",
+      "Give it to the dog",
+      "Wash the car"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll wash the car with it, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Adam còn dùng nước làm gì nữa? – Rửa xe.",
+     "speakEn": "What else will Adam do with the water? Wash the car."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thầy Hall phỏng vấn Lan về ngày không dùng điện ở nhà. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• candle: cây nến.\n• electricity: điện.\n• lift: thang máy.\n• cards: bài lá.",
+   "transcript": "Mr Hall: Lan, your family had a day without electricity. When was it?\nLan: Last Sunday. It was my mum's idea.\nMr Hall: What was the hardest thing?\nLan: The stairs! We live on the eighth floor, and we didn't use the lift.\nMr Hall: What did you eat?\nLan: Bread, salad and cold chicken.\nMr Hall: And in the evening?\nLan: We lit candles and played cards. I won every game!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD56-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lan's day without electricity was last ___.",
+     "accepted": [
+      "Sunday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Last Sunday”",
+     "translationVi": "Ngày không dùng điện của nhà Lan là Chủ nhật tuần trước.",
+     "speakEn": "Lan's day without electricity was last Sunday."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lan lives on the ___ floor.",
+     "accepted": [
+      "eighth",
+      "8th"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We live on the eighth floor”",
+     "translationVi": "Lan sống ở tầng tám.",
+     "speakEn": "Lan lives on the eighth floor."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "That day Lan's family ate bread, salad and cold ___.",
+     "accepted": [
+      "chicken"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Bread, salad and cold chicken”",
+     "translationVi": "Hôm đó nhà Lan ăn bánh mì, sa-lát và thịt gà nguội.",
+     "speakEn": "That day Lan's family ate bread, salad and cold chicken."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the evening Lan's family played ___.",
+     "accepted": [
+      "cards"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“lit candles and played cards”",
+     "translationVi": "Buổi tối nhà Lan chơi bài lá.",
+     "speakEn": "In the evening Lan's family played cards."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Trái cây.\n• Đồ nội thất.\n• Môn học.\n• Đồ uống.\n• Môn thể thao.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• architect: kiến trúc sư.\n• when: khi.\n• work as + nghề nghiệp.\n• firefighter: lính cứu hỏa.\n• he + has to + V.\n• farmer làm việc ngoài đồng.\n• less + không đếm được + than.\n• since 2020, vẫn còn → hiện tại hoàn thành.\n• accountant: kế toán, cần giỏi toán.\n• What's … job?: làm nghề gì.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• every week → flies.\n• now → hiện tại tiếp diễn.\n• became → quá khứ.\n• hope + will + V (hoặc hiện tại đơn).\n• tired of + V-ing.",
    "questions": [
@@ -949,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• entertain → entertainer: nghệ sĩ giải trí.\n• electric → electrician: thợ điện.\n• occupy → occupation: nghề nghiệp.\n• be + tính từ: dangerous.\n• busy → business: việc kinh doanh.",
    "questions": [
@@ -1036,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• engineer bắt đầu bằng nguyên âm → an.\n• your uncle số ít → does.\n• hard (trạng từ): chăm chỉ; hardly: hầu như không.\n• a teacher at/in a school.\n• man → men.",
    "questions": [
@@ -1208,7 +1469,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What does … do?: hỏi nghề nghiệp.\n• Where: hỏi nơi chốn.\n• How many hours: hỏi mấy tiếng.\n• Why did + S + V?.\n• Who + V-s.",
    "questions": [
@@ -1294,7 +1555,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Of course: tất nhiên.\n• To V chỉ mục đích.\n• Its + danh từ: đầu của nó.\n• Can't + V: không thể.\n• What + is + S số ít.",
    "questions": [
@@ -1459,7 +1720,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• They paid somebody to wake them.\n• walked through the dark streets at three or four in the morning.\n• She used a long tube and blew dried peas at the glass.\n• when alarm clocks became cheap.\n• Most of them slept during the day.",
    "questions": [
@@ -1624,7 +1885,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• What is X's job? = What does X do?.\n• teach English = be an English teacher.\n• drive a truck = be a truck driver.\n• not as much … as → more … than.\n• like = be interested in.",
    "questions": [
@@ -1714,7 +1975,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• work at + nơi làm.\n• Would you like to be …?.\n• must be + tính từ.\n• How many people + V?.\n• doesn't want + to V.",
    "questions": [

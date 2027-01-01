@@ -3,12 +3,274 @@
  "title": "Bộ đề 89 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Oscar nói chuyện về việc bảo vệ rùa biển. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• sea turtle: rùa biển.\n• plastic bag: túi nhựa.\n• beach: bãi biển.\n• lay eggs: đẻ trứng.",
+   "transcript": "Oscar: Hi, Lily. How was your weekend on the island?\nLily: Amazing! We helped to clean the beach for the turtles.\nOscar: Why do turtles need a clean beach?\nLily: They come there at night to lay their eggs.\nOscar: How much rubbish did you find?\nLily: Forty bags! Most of it was plastic bottles.\nOscar: That's terrible. Did you see any turtles?\nLily: Yes, one big mother. We had to be very quiet and turn off our torches.\nOscar: Why?\nLily: Because they don't like light.\nOscar: I'd like to go next time.\nLily: Then you have to stop snoring!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD89-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was Lily at the weekend?",
+     "options": [
+      "On an island",
+      "In the mountains",
+      "At the zoo",
+      "In the city"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“your weekend on the island”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cuối tuần Lily ở đâu? – Trên một hòn đảo.",
+     "speakEn": "Where was Lily at the weekend? On an island."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lily do there?",
+     "options": [
+      "Swam with turtles",
+      "Fed some fish",
+      "Picked up rubbish",
+      "Built a boat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We helped to clean the beach”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lily đã làm gì ở đó? – Nhặt rác.",
+     "speakEn": "What did Lily do there? Picked up rubbish."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When do the turtles come to the beach?",
+     "options": [
+      "In the morning",
+      "At noon",
+      "In the afternoon",
+      "At night"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They come there at night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Rùa lên bãi biển khi nào? – Ban đêm.",
+     "speakEn": "When do the turtles come to the beach? At night."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did they find a lot of?",
+     "options": [
+      "Shells",
+      "Bottles",
+      "Shoes",
+      "Eggs"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Most of it was plastic bottles”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Trứng là của rùa."
+      }
+     ],
+     "translationVi": "Các bạn tìm thấy nhiều thứ gì? – Chai nhựa.",
+     "speakEn": "What did they find a lot of? Bottles."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did they turn off their torches?",
+     "options": [
+      "It was morning.",
+      "Turtles don't like light.",
+      "They were broken.",
+      "They wanted to sleep."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Because they don't like light”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao các bạn tắt đèn pin? – Rùa không thích ánh sáng.",
+     "speakEn": "Why did they turn off their torches? Turtles don't like light."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Lily say about Oscar?",
+     "options": [
+      "He is always late.",
+      "He is afraid of the sea.",
+      "He can't swim.",
+      "He is noisy at night."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you have to stop snoring”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lily nói gì về Oscar? – Ban đêm bạn ấy gây ồn.",
+     "speakEn": "What does Lily say about Oscar? He is noisy at night."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nick nói chuyện với bác Blue về câu lạc bộ xanh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• volunteer: tình nguyện viên.\n• plant trees: trồng cây.\n• badge: huy hiệu.\n• meet: gặp.",
+   "transcript": "Nick: Mr Blue, can I join the Green Club?\nMr Blue: Of course! We meet on Thursdays after school.\nNick: Where?\nMr Blue: In the science lab.\nNick: What are you doing this month?\nMr Blue: We're planting fifty trees by the road.\nNick: Great! Do I get a badge?\nMr Blue: Yes, after you plant your first tree!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD89-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Blue's club meets on ___.",
+     "accepted": [
+      "Thursdays",
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We meet on Thursdays”",
+     "translationVi": "Câu lạc bộ của bác Blue họp vào thứ Năm.",
+     "speakEn": "Mr Blue's club meets on Thursdays."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Blue's club meets in the science ___.",
+     "accepted": [
+      "lab"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In the science lab”",
+     "translationVi": "Câu lạc bộ của bác Blue họp ở phòng thí nghiệm.",
+     "speakEn": "Mr Blue's club meets in the science lab."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of trees the club is planting: ___",
+     "accepted": [
+      "fifty",
+      "50"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“planting fifty trees”",
+     "translationVi": "Số cây câu lạc bộ trồng: năm mươi.",
+     "speakEn": "Number of trees the club is planting: fifty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nick will get a ___ after his first tree.",
+     "accepted": [
+      "badge"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Do I get a badge? … Yes”",
+     "translationVi": "Nick sẽ nhận huy hiệu sau khi trồng cây đầu tiên.",
+     "speakEn": "Nick will get a badge after his first tree."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• single room: phòng đơn.\n• front desk: quầy lễ tân.\n• lift: thang máy.\n• Bị động: is served.\n• as + adj + as.\n• full: kín chỗ.\n• Which floor + are + S + V-ing …?.\n• to V chỉ mục đích.\n• with: có.\n• when: khi.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Sự thật, số ít → has.\n• Đang diễn ra → tiếp diễn.\n• last winter → stayed.\n• should + V nguyên mẫu.\n• would rather + V nguyên mẫu.",
    "questions": [
@@ -946,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• receive → receptionist: lễ tân.\n• Phàn nàn với quản lí → unhappy.\n• a warm + danh từ: welcome.\n• locate → location: vị trí.\n• Trạng từ bổ nghĩa cho decorated.",
    "questions": [
@@ -1033,7 +1295,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• stay in/at a hotel.\n• air bắt đầu bằng nguyên âm → an.\n• child → children → children's.\n• the best.\n• We → don't.",
    "questions": [
@@ -1189,7 +1451,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• at the end of.\n• pay for: trả tiền cho.\n• check in: nhận phòng.\n• on foot: đi bộ.\n• out of: ra khỏi.",
    "questions": [
@@ -1262,7 +1524,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Stay in/at a hotel.\n• On the bed: trên giường.\n• With a cup: với chiếc cốc.\n• Made of: làm bằng.\n• Who thay cho người.",
    "questions": [
@@ -1340,7 +1602,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Every spring it melts and runs back into the river.\n• Some visitors had no place to stay.\n• cut huge blocks of ice from the River Torne.\n• artists from many countries arrive and make the rooms.\n• somebody wakes them with a cup of hot juice.",
    "questions": [
@@ -1505,7 +1767,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• S has = There is … in S.\n• not as … as → bigger than.\n• How much is = How much does … cost?.\n• Bị động hiện tại đơn: are cleaned.\n• so … that + mệnh đề.",
    "questions": [
@@ -1593,7 +1855,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• How many + N + are you going to V?.\n• between A and B.\n• because + mệnh đề.\n• yesterday → forgot.\n• Can you + V, please?.",
    "questions": [

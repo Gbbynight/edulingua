@@ -3,12 +3,272 @@
  "title": "Bộ đề 98 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jenny và Harry nói chuyện về kế hoạch năm mới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• resolution: quyết tâm năm mới.\n• habit: thói quen.\n• promise: hứa.\n• late: muộn.",
+   "transcript": "Jenny: Happy New Year, Harry! Do you have any plans for this year?\nHarry: Yes, I have three. First, I'll get up earlier.\nJenny: That's good. You were late for school every day!\nHarry: I know. Second, I'll read one book a month.\nJenny: And the third one?\nHarry: I won't eat so many sweets. What about you?\nJenny: I want to learn to play the violin.\nHarry: The violin? You live next door to me!\nJenny: So you can listen for free!\nHarry: Then I have a new plan. I'll buy some earplugs!\nJenny: Very funny. Hey, what's in your mouth?\nHarry: Um... a sweet.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD98-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many plans does Harry have at first?",
+     "options": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Yes, I have three”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói ba."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói ba."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói ba."
+      }
+     ],
+     "translationVi": "Lúc đầu Harry có mấy kế hoạch? – Ba.",
+     "speakEn": "How many plans does Harry have at first? Three."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Harry's problem at school last year?",
+     "options": [
+      "He was often late.",
+      "He was noisy.",
+      "He was often ill.",
+      "He forgot his books."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You were late for school every day”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Năm ngoái ở trường Harry có vấn đề gì? – Hay đi muộn.",
+     "speakEn": "What was Harry's problem at school last year? He was often late."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many books will Harry read?",
+     "options": [
+      "One a week",
+      "Two a month",
+      "One a month",
+      "One a year"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll read one book a month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói mỗi tháng một cuốn."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói mỗi tháng một cuốn."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói mỗi tháng một cuốn."
+      }
+     ],
+     "translationVi": "Harry sẽ đọc bao nhiêu sách? – Mỗi tháng một cuốn.",
+     "speakEn": "How many books will Harry read? One a month."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Jenny want to learn?",
+     "options": [
+      "The piano",
+      "The guitar",
+      "The drums",
+      "The violin"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“learn to play the violin”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Jenny muốn học chơi gì? – Đàn vĩ cầm.",
+     "speakEn": "What does Jenny want to learn? The violin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why isn't Harry happy about Jenny's plan?",
+     "options": [
+      "He wants to play, too.",
+      "He lives next to her.",
+      "He hates music.",
+      "He has no money."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You live next door to me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Harry không vui với kế hoạch của Jenny? – Nhà hai bạn sát nhau.",
+     "speakEn": "Why isn't Harry happy about Jenny's plan? He lives next to her."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Harry doing at the end?",
+     "options": [
+      "Eating a sweet",
+      "Reading a book",
+      "Buying earplugs",
+      "Sleeping"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“what's in your mouth … a sweet”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Cuối bài Harry đang làm gì? – Ăn kẹo.",
+     "speakEn": "What is Harry doing at the end? Eating a sweet."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nam kể cho cô Green về đêm giao thừa. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• fireworks: pháo hoa.\n• lucky money: tiền lì xì.\n• midnight: nửa đêm.\n• visit: thăm.",
+   "transcript": "Mrs Green: Nam, what does your family do on New Year's Eve?\nNam: We cook a big dinner and clean the house.\nMrs Green: Do you stay up late?\nNam: Yes! At midnight we watch the fireworks from the bridge.\nMrs Green: How lovely! And the next day?\nNam: We visit my grandparents. They give us lucky money in red envelopes.\nMrs Green: What do you buy with it?\nNam: Last year I bought a fishing rod. Now I want a kite.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD98-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At midnight Nam's family watches the ___.",
+     "accepted": [
+      "fireworks"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we watch the fireworks”",
+     "translationVi": "Nửa đêm gia đình Nam xem pháo hoa.",
+     "speakEn": "At midnight Nam's family watches the fireworks."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam's family watches from the ___.",
+     "accepted": [
+      "bridge"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“from the bridge”",
+     "translationVi": "Gia đình Nam đứng xem trên cầu.",
+     "speakEn": "Nam's family watches from the bridge."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam gets lucky money in ___ envelopes.",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“in red envelopes”",
+     "translationVi": "Nam nhận tiền lì xì trong phong bao đỏ.",
+     "speakEn": "Nam gets lucky money in red envelopes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "This year Nam wants to buy a ___.",
+     "accepted": [
+      "kite"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Now I want a kite”",
+     "translationVi": "Năm nay Nam muốn mua một chiếc diều.",
+     "speakEn": "This year Nam wants to buy a kite."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Quốc gia.\n• Phương tiện giao thông.\n• Môn thể thao.\n• Đồ uống.\n• Động vật bốn chân.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• neighbour: hàng xóm.\n• lend sb sth: cho ai mượn.\n• S số ít → feeds.\n• after + giờ: sau.\n• some + số nhiều, câu khẳng định.\n• say hello to sb.\n• each other: lẫn nhau.\n• mind + V-ing.\n• even + so sánh hơn: thậm chí.\n• children's: của bọn trẻ.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• this morning, vừa xong → painted / has painted.\n• Listen! → tiếp diễn.\n• often, số ít → takes.\n• invite sb + to V.\n• if + hiện tại đơn.",
    "questions": [
@@ -946,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• neighbour → neighbourhood: khu phố.\n• Không bao giờ chào → unfriendly.\n• invite → invitation: lời mời.\n• argue → argument: cuộc cãi vã.\n• a great + danh từ: success.",
    "questions": [
@@ -1041,7 +1301,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• neighbours số nhiều → are.\n• help + tân ngữ: us.\n• Câu hỏi có/không → any.\n• Có than → friendlier.\n• here không có to phía trước.",
    "questions": [
@@ -1199,7 +1459,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• Where … from?.\n• How old: hỏi tuổi.\n• When did + S + V?.\n• Why did + S + V?.\n• Who + V quá khứ.",
    "questions": [
@@ -1284,7 +1544,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Why: vì sao.\n• Không có quả → useless: vô dụng.\n• Each hand: mỗi tay.\n• But nối ý trái ngược.\n• Together: cùng nhau.",
    "questions": [
@@ -1449,7 +1709,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• turned his lamp on and off three times.\n• because of an illness in his legs.\n• they talked with light for a whole winter.\n• he crossed the street and climbed the stairs to the third floor.\n• I was only trying to fix it.",
    "questions": [
@@ -1614,7 +1874,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• live next to = be a neighbour.\n• borrow (mượn) ↔ lend (cho mượn).\n• so … that … can't = too … for sb to V.\n• Why don't you V? = You should V.\n• Câu hỏi gián tiếp: what + S + is.",
    "questions": [
@@ -1706,7 +1966,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• ready to V.\n• Does + S + have?.\n• share sth with sb.\n• Who + V-s.\n• better than.",
    "questions": [

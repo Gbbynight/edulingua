@@ -3,12 +3,272 @@
  "title": "Bộ đề 62 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Rose và David nói chuyện về vụ trộm bánh bí ẩn trong lớp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• disappear: biến mất.\n• crumb: vụn bánh.\n• mystery: bí ẩn.\n• squirrel: con sóc.",
+   "transcript": "Rose: David, my biscuits disappeared! I left them on my desk.\nDavid: When did you last see them?\nRose: Before the music lesson. Now the bag is empty.\nDavid: This is a mystery! Who was in the classroom?\nRose: Nobody. The door was closed.\nDavid: Look! There are crumbs on the floor. They go to the window.\nRose: The window is open. But we're on the second floor!\nDavid: I can see something in the tree. It's small and brown.\nRose: It's a squirrel! And it's holding my last biscuit!\nDavid: Case closed! Do you want half of my apple?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD62-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Rose lose?",
+     "options": [
+      "Her bag",
+      "Her pencil",
+      "Her biscuits",
+      "Her apple"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my biscuits disappeared”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cái túi vẫn còn nhưng trống."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Táo là của David."
+      }
+     ],
+     "translationVi": "Rose mất gì? – Bánh quy.",
+     "speakEn": "What did Rose lose? Her biscuits."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Rose last see them?",
+     "options": [
+      "After lunch",
+      "Before school",
+      "After music",
+      "Before music"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Before the music lesson”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Sau giờ nhạc thì đã mất."
+      }
+     ],
+     "translationVi": "Lần cuối Rose nhìn thấy chúng là khi nào? – Trước giờ âm nhạc.",
+     "speakEn": "When did Rose last see them? Before music."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does David see on the floor?",
+     "options": [
+      "Some water",
+      "Small pieces of food",
+      "A feather",
+      "A key"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There are crumbs on the floor”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "David thấy gì trên sàn? – Vụn đồ ăn.",
+     "speakEn": "What does David see on the floor? Small pieces of food."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did the thief get in?",
+     "options": [
+      "Through the window",
+      "Through the door",
+      "Through the roof",
+      "Under the floor"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They go to the window … The window is open”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cửa ra vào đóng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Kẻ trộm vào bằng đường nào? – Cửa sổ.",
+     "speakEn": "How did the thief get in? Through the window."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who took Rose's food?",
+     "options": [
+      "A teacher",
+      "A student",
+      "An animal",
+      "David"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's a squirrel! And it's holding my last biscuit”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai đã lấy đồ ăn của Rose? – Một con vật.",
+     "speakEn": "Who took Rose's food? An animal."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does David do at the end?",
+     "options": [
+      "He buys some food.",
+      "He closes the window.",
+      "He climbs the tree.",
+      "He shares his fruit."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Do you want half of my apple”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Cuối cùng David làm gì? – Chia quả táo của mình.",
+     "speakEn": "What does David do at the end? He shares his fruit."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe chú bảo vệ hỏi Ella về chú chó đi lạc trong công viên. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• collar: vòng cổ.\n• tail: đuôi.\n• bark: sủa.\n• owner: người chủ.",
+   "transcript": "Guard: Hello. Are you looking for a dog?\nElla: Yes! Did you find one?\nGuard: Maybe. What does yours look like?\nElla: She's small and white, with a black tail.\nGuard: Is she wearing a collar?\nElla: Yes, a green one. Her name is Daisy.\nGuard: I think she's in my office. She's eating my sandwich!\nElla: That's her! She loves ham.\nGuard: Come with me. And please keep her close next time.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD62-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of Daisy's tail: ___",
+     "accepted": [
+      "black"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“with a black tail”",
+     "translationVi": "Màu đuôi của Daisy: đen.",
+     "speakEn": "Colour of Daisy's tail: black"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Daisy is wearing a green ___.",
+     "accepted": [
+      "collar"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Is she wearing a collar? … Yes, a green one”",
+     "translationVi": "Daisy đeo vòng cổ màu xanh lá.",
+     "speakEn": "Daisy is wearing a green collar."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Daisy is in the guard's ___.",
+     "accepted": [
+      "office"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“she's in my office”",
+     "translationVi": "Daisy đang ở văn phòng của chú bảo vệ.",
+     "speakEn": "Daisy is in the guard's office."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Food Daisy loves: ___",
+     "accepted": [
+      "ham"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She loves ham”",
+     "translationVi": "Món Daisy rất thích: giăm bông.",
+     "speakEn": "Food Daisy loves: ham"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Loài chim.\n• Nhạc cụ.\n• Mùa trong năm.\n• Côn trùng.\n• Rau củ.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• in a boat (có a) – by boat (không mạo từ).\n• with + dụng cụ, bộ phận cơ thể.\n• số + metres + deep: sâu … mét.\n• Is it …? → No, it isn't.\n• without: không có.\n• fisherman → fishermen.\n• or: nếu không thì.\n• one of the + so sánh nhất + số nhiều.\n• since + mốc thời gian.\n• heavy: nặng.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Sh! → tiếp diễn.\n• last night → sank.\n• never + V-s: sự thật.\n• learn + to V.\n• if + hiện tại đơn, will + V.",
    "questions": [
@@ -946,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• un- + wise: không khôn ngoan.\n• value → valuable: quý giá.\n• equip → equipment: dụng cụ.\n• sit + trạng từ: silently.\n• Có than → shallower: nông hơn.",
    "questions": [
@@ -1042,7 +1302,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• fish: số nhiều thường giữ nguyên.\n• children số nhiều → are.\n• can't + V nguyên mẫu.\n• yesterday → rained.\n• What a + adj + N!.",
    "questions": [
@@ -1241,7 +1501,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How long: hỏi chiều dài.\n• When: hỏi thời gian.\n• Who + V quá khứ.\n• What … for?: tìm gì.\n• How: hỏi cách thức.",
    "questions": [
@@ -1319,7 +1579,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Fourteen years old.\n• Fall → fell (ngã).\n• For + khoảng thời gian.\n• In the end: cuối cùng.\n• Than + me.",
    "questions": [
@@ -1484,7 +1744,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• your hands are free to hold the net.\n• When you stand up, you can see everything.\n• I fell into the lake every day for a month.\n• because the water is not so clean.\n• We need to clean our lake.",
    "questions": [
@@ -1649,7 +1909,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• deep → depth.\n• V-ing + is + adj = It is + adj + to V.\n• more than anyone else = the most.\n• swim fast = be a fast swimmer.\n• if … not = or.",
    "questions": [
@@ -1739,7 +1999,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• how + to V.\n• Are there any + số nhiều?.\n• sell → sold.\n• cleaner … than.\n• Never + V: mệnh lệnh phủ định.",
    "questions": [

@@ -3,12 +3,273 @@
  "title": "Bộ đề 88 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sue và Jim nói chuyện về một ngày tuyết rơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• snowman: người tuyết.\n• carrot: củ cà rốt.\n• sledge: xe trượt tuyết.\n• melt: tan chảy.",
+   "transcript": "Jim: Sue, wake up! It snowed last night!\nSue: Really? Hooray! Is the school open?\nJim: No, it's closed today. Let's make a snowman!\nSue: OK. Where are my gloves?\nJim: On the heater in the hall. I need a carrot for his nose.\nSue: We don't have any carrots. Use this red pepper.\nJim: Ha ha! He'll have a big red nose, like a clown!\nSue: What shall we call him?\nJim: Mr Pepper, of course.\nSue: Good. After that, can we go down the hill on our sledge?\nJim: Yes, but it's my turn to sit in front!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD88-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why aren't Sue and Jim at school?",
+     "options": [
+      "It is Sunday.",
+      "They are ill.",
+      "They got up late.",
+      "The school is closed."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, it's closed today”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao Sue và Jim không ở trường? – Trường đóng cửa.",
+     "speakEn": "Why aren't Sue and Jim at school? The school is closed."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where are Sue's gloves?",
+     "options": [
+      "In her room",
+      "In the hall",
+      "In the kitchen",
+      "In the snow"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“On the heater in the hall”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Găng tay của Sue ở đâu? – Ở hành lang.",
+     "speakEn": "Where are Sue's gloves? In the hall."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do they use for the snowman's nose?",
+     "options": [
+      "A carrot",
+      "A stone",
+      "A pepper",
+      "An apple"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Use this red pepper”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nhà không còn cà rốt."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hai bạn dùng gì làm mũi người tuyết? – Quả ớt chuông.",
+     "speakEn": "What do they use for the snowman's nose? A pepper."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who does the snowman look like?",
+     "options": [
+      "A clown",
+      "A king",
+      "Their dad",
+      "A teacher"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a big red nose, like a clown”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Người tuyết trông giống ai? – Chú hề.",
+     "speakEn": "Who does the snowman look like? A clown."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do they want to do after that?",
+     "options": [
+      "Ride on the sledge",
+      "Have hot chocolate",
+      "Go shopping",
+      "Make another snowman"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“go down the hill on our sledge”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sau đó hai bạn muốn làm gì? – Trượt xe trượt tuyết.",
+     "speakEn": "What do they want to do after that? Ride on the sledge."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Jim want?",
+     "options": [
+      "To go home",
+      "To sit in front",
+      "To change the name",
+      "To wear Sue's gloves"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's my turn to sit in front”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Jim muốn gì? – Ngồi phía trước.",
+     "speakEn": "What does Jim want? To sit in front."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate học trượt băng với huấn luyện viên Kim. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• ice rink: sân băng.\n• skates: giày trượt băng.\n• slowly: chậm.\n• knee: đầu gối.",
+   "transcript": "Coach Kim: Hi, Kate. Is this your first time on the ice?\nKate: Yes. I'm a bit afraid.\nCoach Kim: Don't worry. What's your shoe size?\nKate: Thirty-five.\nCoach Kim: Here are your skates. Now bend your knees and walk slowly.\nKate: Like this? Whoa! I fell down!\nCoach Kim: That's OK. Hold this blue penguin. It helps beginners.\nKate: This is better! How long is the lesson?\nCoach Kim: Forty-five minutes. You'll skate alone by the end!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD88-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate should bend her ___ on the ice.",
+     "accepted": [
+      "knees"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“bend your knees”",
+     "translationVi": "Kate nên khuỵu đầu gối khi ở trên băng.",
+     "speakEn": "Kate should bend her knees on the ice."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Coach Kim tells Kate to walk ___.",
+     "accepted": [
+      "slowly"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“walk slowly”",
+     "translationVi": "Huấn luyện viên Kim bảo Kate đi chậm.",
+     "speakEn": "Coach Kim tells Kate to walk slowly."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate holds a blue ___.",
+     "accepted": [
+      "penguin"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Hold this blue penguin”",
+     "translationVi": "Kate vịn vào một chú chim cánh cụt màu xanh dương.",
+     "speakEn": "Kate holds a blue penguin."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of minutes in Kate's skating lesson: ___",
+     "accepted": [
+      "forty-five",
+      "45"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Forty-five minutes”",
+     "translationVi": "Số phút của buổi học trượt băng của Kate: bốn mươi lăm.",
+     "speakEn": "Number of minutes in Kate's skating lesson: forty-five"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Màu sắc.\n• Côn trùng.\n• Quần áo.\n• Người trong gia đình.\n• Loài chim.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• passport: hộ chiếu.\n• take off: cất cánh.\n• flight attendant: tiếp viên hàng không.\n• early: sớm.\n• too + adj + to V.\n• When: hỏi thời gian.\n• by the window: cạnh cửa sổ.\n• but nêu ý trái ngược: nhanh nhưng đắt.\n• had never + V3: flown.\n• fasten: thắt.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Look! → tiếp diễn.\n• in 1903 → made.\n• Lịch bay → hiện tại đơn.\n• may not + V nguyên mẫu.\n• tomorrow → tương lai.",
    "questions": [
@@ -950,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• fly → flight: chuyến bay.\n• pass → passengers: hành khách.\n• arrive → arrival: sự đến nơi.\n• be frightened of: sợ.\n• un- + comfortable.",
    "questions": [
@@ -1044,7 +1305,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• arrive at + sân bay.\n• people số nhiều → are.\n• fly → flies.\n• can't + V nguyên mẫu.\n• suitcases đếm được → many.",
    "questions": [
@@ -1180,7 +1441,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How long: hỏi thời gian.\n• Where: hỏi nơi chốn.\n• How much … weigh?.\n• Who + V-s.\n• Why + was + S + adj?.",
    "questions": [
@@ -1264,7 +1525,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Be afraid: sợ.\n• Wave to: vẫy chào.\n• Hold + trạng từ: tightly.\n• Have + V3: looked.\n• Won't + V nguyên mẫu.",
    "questions": [
@@ -1429,7 +1690,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• the plane broke into pieces in the air.\n• The thick trees made her fall slower.\n• her father had taught her an important lesson.\n• She had only a bag of sweets to eat.\n• She was the only person who lived.",
    "questions": [
@@ -1594,7 +1855,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• fly = go by plane.\n• three hours → a three-hour flight.\n• Don't V = mustn't V.\n• lighter ↔ heavier.\n• first time = have never V3 before.",
    "questions": [
@@ -1710,7 +1971,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• What time + does + S + V?.\n• must be + nơi chốn.\n• during + danh từ.\n• Can I + V?.\n• want + to V; like: giống như.",
    "questions": [

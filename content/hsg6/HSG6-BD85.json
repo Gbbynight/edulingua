@@ -3,12 +3,274 @@
  "title": "Bộ đề 85 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Amy và Paul nói chuyện về một con vật bị thương. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• wild animal: động vật hoang dã.\n• injured: bị thương.\n• wing: cánh.\n• release: thả.",
+   "transcript": "Paul: Amy, what's in that box? I heard something move.\nAmy: Shh! It's a small owl. I found it under a tree.\nPaul: Is it hurt?\nAmy: Yes, its wing is broken. I'm taking it to the animal centre.\nPaul: Can I come with you?\nAmy: Sure. It's only ten minutes from here.\nPaul: What will they do?\nAmy: The vet will help it. It has to stay there for a month.\nPaul: And after that?\nAmy: They'll take it back to the forest. We can watch!\nPaul: Should we give it a name?\nAmy: I already have one. It's Professor!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD85-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is in the box?",
+     "options": [
+      "A cat",
+      "A snake",
+      "A bird",
+      "A mouse"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's a small owl”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trong hộp có gì? – Một con chim.",
+     "speakEn": "What is in the box? A bird."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Amy find the animal?",
+     "options": [
+      "By the road",
+      "Under a tree",
+      "In the park",
+      "On the roof"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I found it under a tree”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Amy tìm thấy con vật ở đâu? – Dưới một cái cây.",
+     "speakEn": "Where did Amy find the animal? Under a tree."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with the animal?",
+     "options": [
+      "It is hungry.",
+      "It can't see.",
+      "Its leg is broken.",
+      "Its wing is hurt."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“its wing is broken”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Gãy cánh chứ không phải chân."
+      }
+     ],
+     "translationVi": "Con vật bị sao? – Bị thương ở cánh.",
+     "speakEn": "What is wrong with the animal? Its wing is hurt."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How far is the animal centre?",
+     "options": [
+      "Ten minutes away",
+      "Two minutes away",
+      "Half an hour away",
+      "One hour away"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's only ten minutes from here”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nói mười phút."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói mười phút."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói mười phút."
+      }
+     ],
+     "translationVi": "Trung tâm động vật cách bao xa? – Mười phút.",
+     "speakEn": "How far is the animal centre? Ten minutes away."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long will the animal stay there?",
+     "options": [
+      "One week",
+      "Ten days",
+      "One month",
+      "Two months"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“stay there for a month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Con vật sẽ ở đó bao lâu? – Một tháng.",
+     "speakEn": "How long will the animal stay there? One month."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where will the animal go in the end?",
+     "options": [
+      "To a zoo",
+      "To Amy's house",
+      "To Paul's garden",
+      "To the forest"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They'll take it back to the forest”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cuối cùng con vật sẽ về đâu? – Khu rừng.",
+     "speakEn": "Where will the animal go in the end? To the forest."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Eric đi xem chim với chú hướng dẫn viên. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• birdwatching: ngắm chim.\n• binoculars: ống nhòm.\n• nest: cái tổ.\n• quiet: yên lặng.",
+   "transcript": "Guide: Good morning, Eric. You're early! It's only six.\nEric: I want to see all the birds!\nGuide: Here are some binoculars. Look at the top of that tree.\nEric: I can see a nest! How many eggs are there?\nGuide: Four. The mother is the brown bird.\nEric: And the father?\nGuide: He's the blue one. He's bringing some food.\nEric: What is it?\nGuide: A big worm. Breakfast is ready!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD85-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Eric meets the guide at ___ o'clock.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's only six”",
+     "translationVi": "Eric gặp chú hướng dẫn viên lúc sáu giờ.",
+     "speakEn": "Eric meets the guide at six o'clock."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of eggs in the nest Eric sees: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Four. The mother”",
+     "translationVi": "Số trứng trong tổ Eric thấy: bốn.",
+     "speakEn": "Number of eggs in the nest Eric sees: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the father bird: ___",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He's the blue one”",
+     "translationVi": "Màu của chim bố: xanh dương.",
+     "speakEn": "Colour of the father bird: blue"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The father bird is bringing a big ___.",
+     "accepted": [
+      "worm"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A big worm”",
+     "translationVi": "Chim bố đang mang về một con giun to.",
+     "speakEn": "The father bird is bringing a big worm."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• piece: quân cờ.\n• your + danh từ (turn).\n• every → hiện tại đơn, số ít.\n• join a club: tham gia câu lạc bộ.\n• before: trước khi.\n• know không dùng tiếp diễn.\n• draw: trận hòa.\n• against the rules: trái luật.\n• Ngày càng giỏi → thường luyện tập.\n• play against: đấu với.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Quiet! → đang diễn ra.\n• was → quá khứ: became.\n• always, số ít → thinks.\n• to V chỉ mục đích.\n• next term → tương lai.",
    "questions": [
@@ -950,7 +1212,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• thought → thoughtful: hay suy nghĩ.\n• compete → competitor: người dự thi.\n• succeed → success: thành công.\n• im- + patient: thiếu kiên nhẫn.\n• play + trạng từ: intelligently.",
    "questions": [
@@ -1037,7 +1299,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• thirty members số nhiều → are.\n• well → better + than.\n• Phủ định: don't + V.\n• would like + to V.\n• last Sunday → won.",
    "questions": [
@@ -1187,7 +1449,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• at the end of.\n• belong to: thuộc về.\n• in the hall (at the school hall cũng đúng).\n• quick at: nhanh về.\n• interested in.",
    "questions": [
@@ -1261,7 +1523,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• A + danh từ số ít.\n• For + khoảng thời gian.\n• Listen to.\n• In my hand.\n• I must: tôi phải.",
    "questions": [
@@ -1342,7 +1604,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• because she wanted to know where he went every afternoon.\n• The children also got a cup of porridge.\n• A four-year-old girl explained the pieces to her.\n• at eleven she became the junior girls' champion.\n• finished school and went to university in America.",
    "questions": [
@@ -1507,7 +1769,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• the best = No one … better than.\n• joined … ago = have been in … for.\n• S is adj to V = It is adj to V S.\n• there are … in S = S has.\n• because ↔ so.",
    "questions": [
@@ -1595,7 +1857,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• help sb (to) V.\n• How long + have + S + V3?.\n• yesterday → quá khứ.\n• mustn't + V.\n• since + quá khứ đơn → has played.",
    "questions": [

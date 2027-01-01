@@ -3,12 +3,273 @@
  "title": "Bộ đề 70 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jane và Mark nói chuyện về bài tập môn Địa lí. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• waterfall: thác nước.\n• desert: sa mạc.\n• camel: lạc đà.\n• sand: cát.",
+   "transcript": "Mark: Jane, which place are you writing about for geography?\nJane: A desert in Africa. My uncle went there last year.\nMark: Did he ride a camel?\nJane: Yes, but he fell off! Camels are very tall.\nMark: Ha ha! Was it hot?\nJane: In the day, yes. But at night it was really cold.\nMark: I didn't know that. I'm writing about a waterfall.\nJane: Do you have any pictures?\nMark: Yes, six. But I need one more for the first page.\nJane: My uncle can lend you his book about rivers.\nMark: Great! Did he fall into a river, too?\nJane: Yes, twice!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD70-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Jane writing about?",
+     "options": [
+      "A waterfall",
+      "A river",
+      "A desert",
+      "A zoo"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A desert in Africa”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thác nước là bài của Mark."
+      },
+      {
+       "index": 1,
+       "why": "Sông là chủ đề cuốn sách."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Jane viết về gì? – Một sa mạc.",
+     "speakEn": "What is Jane writing about? A desert."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Jane's uncle on the camel?",
+     "options": [
+      "He went to sleep.",
+      "He got lost.",
+      "He was ill.",
+      "He fell off."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“but he fell off”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với chú của Jane khi cưỡi lạc đà? – Chú bị ngã.",
+     "speakEn": "What happened to Jane's uncle on the camel? He fell off."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the weather like at night?",
+     "options": [
+      "Hot",
+      "Cold",
+      "Rainy",
+      "Windy"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“at night it was really cold”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nóng là ban ngày."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ban đêm thời tiết thế nào? – Lạnh.",
+     "speakEn": "What was the weather like at night? Cold."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many pictures does Mark have?",
+     "options": [
+      "Six",
+      "Seven",
+      "One",
+      "Five"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Yes, six. But I need one more”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bảy là nếu có thêm một tấm nữa."
+      },
+      {
+       "index": 2,
+       "why": "Một là số ảnh còn thiếu."
+      },
+      {
+       "index": 3,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Mark có mấy bức ảnh? – Sáu.",
+     "speakEn": "How many pictures does Mark have? Six."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can Jane's uncle lend Mark?",
+     "options": [
+      "A camera",
+      "A map",
+      "A book",
+      "A boat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“lend you his book about rivers”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Chú của Jane có thể cho Mark mượn gì? – Một cuốn sách.",
+     "speakEn": "What can Jane's uncle lend Mark? A book."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What subject is this homework for?",
+     "options": [
+      "History",
+      "Science",
+      "Art",
+      "Geography"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“writing about for geography”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bài tập này thuộc môn nào? – Địa lí.",
+     "speakEn": "What subject is this homework for? Geography."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Jack hỏi bác Snow về cuộc sống ở châu Nam Cực. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• Antarctica: châu Nam Cực.\n• seal: hải cẩu.\n• tinned food: đồ hộp.\n• month: tháng.",
+   "transcript": "Jack: Mr Snow, how long did you live in Antarctica?\nMr Snow: Five months. It was very cold!\nJack: What animals did you see?\nMr Snow: Seals and thousands of penguins. They weren't afraid of me.\nJack: What did you eat?\nMr Snow: Food from tins. I missed fresh fruit, really.\nJack: What was the hardest thing?\nMr Snow: In summer, the sun never goes down. I couldn't sleep!\nJack: Wow! I could play all night!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD70-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Snow lived in Antarctica for ___ months.",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Five months”",
+     "translationVi": "Bác Snow sống ở châu Nam Cực năm tháng.",
+     "speakEn": "Mr Snow lived in Antarctica for five months."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Animals Mr Snow saw: seals and ___",
+     "accepted": [
+      "penguins"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Seals and thousands of penguins”",
+     "translationVi": "Con vật bác Snow thấy: hải cẩu và chim cánh cụt.",
+     "speakEn": "Animals Mr Snow saw: seals and penguins"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In Antarctica Mr Snow missed fresh ___.",
+     "accepted": [
+      "fruit"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I missed fresh fruit”",
+     "translationVi": "Ở châu Nam Cực bác Snow thèm trái cây tươi.",
+     "speakEn": "In Antarctica Mr Snow missed fresh fruit."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In summer there, the ___ never goes down.",
+     "accepted": [
+      "sun"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the sun never goes down”",
+     "translationVi": "Mùa hè ở đó mặt trời không bao giờ lặn.",
+     "speakEn": "In summer there, the sun never goes down."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Quốc gia.\n• Ngày trong tuần.\n• Tính từ chỉ thời tiết.\n• Tính từ tả tính cách.\n• Mùa trong năm.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Nửa tiếng = 30 phút.\n• a quarter to six: sáu giờ kém mười lăm.\n• Số thứ tự: second.\n• fast: chạy nhanh.\n• Thứ Tư đứng trước thứ Năm: before.\n• hurry: nhanh lên.\n• What's the date?: hỏi ngày tháng.\n• since + mốc thời gian.\n• century: thế kỉ.\n• late: muộn.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn.\n• got up → quá khứ: did not + V.\n• Sự thật → takes.\n• waste time + V-ing.\n• In ten years' time → will be.",
    "questions": [
@@ -948,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• punctuality → punctual: đúng giờ.\n• one → first: đầu tiên.\n• day → daily: hằng ngày.\n• Trạng từ bổ nghĩa cho late: extremely.\n• nation → national: thuộc quốc gia.",
    "questions": [
@@ -1042,7 +1303,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• in + tháng.\n• Câu hỏi đảo is lên trước it.\n• twelve + số nhiều.\n• on + ngày cụ thể.\n• We → don't.",
    "questions": [
@@ -1194,7 +1455,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What time is it?: hỏi giờ.\n• What day: hỏi thứ.\n• When was + S + born?.\n• How long: hỏi khoảng thời gian.\n• How many + số nhiều.",
    "questions": [
@@ -1287,7 +1548,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Belong to, quá khứ: belonged.\n• Come out: đi ra.\n• With tape: bằng băng dính.\n• Get up late: dậy muộn.\n• Fewer + số nhiều.",
    "questions": [
@@ -1452,7 +1713,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• it is easy to share.\n• The Egyptians used the shadow of a tall stone.\n• what could they do at night or on a cloudy day? They made water clocks.\n• a different smell for every hour.\n• they could be wrong by fifteen minutes a day.",
    "questions": [
@@ -1617,7 +1878,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Đến sau giờ học 10 phút = ten minutes late.\n• What's the time? = What time is it?.\n• be born on = birthday is on.\n• began … ago = has lasted for ….\n• in + khoảng thời gian: trong vòng.",
    "questions": [
@@ -1735,7 +1996,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• Could you + V?: hỏi lịch sự.\n• be always late for.\n• since + mốc → hiện tại hoàn thành.\n• What + do + S + do?.\n• There are + số nhiều.",
    "questions": [

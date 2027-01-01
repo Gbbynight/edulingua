@@ -3,12 +3,276 @@
  "title": "Bộ đề 73 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Molly và Peter nói chuyện về công trình mới trong thị trấn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• skate park: sân trượt.\n• build: xây.\n• mayor: thị trưởng.\n• cinema: rạp chiếu phim.",
+   "transcript": "Peter: Molly, what are they building behind the market?\nMolly: I think it's a car park.\nPeter: No, look at the sign. It says skate park!\nMolly: Really? That's wonderful! When will it open?\nPeter: In September. We have to wait five months.\nMolly: I can't skate. Will you teach me?\nPeter: Yes, but you need to buy a helmet.\nMolly: I have one already, for my bike.\nPeter: Good. What else does our town need?\nMolly: A cinema! The nearest one is an hour away.\nPeter: Let's write a letter to the mayor.\nMolly: OK. But first, tell him thank you for the skate park!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD73-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Molly think they are building at first?",
+     "options": [
+      "A market",
+      "A cinema",
+      "A car park",
+      "A school"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I think it's a car park”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chợ đã có sẵn."
+      },
+      {
+       "index": 1,
+       "why": "Rạp phim là điều Molly mong có."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lúc đầu Molly nghĩ họ đang xây gì? – Bãi đỗ xe.",
+     "speakEn": "What does Molly think they are building at first? A car park."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Peter know about the new place?",
+     "options": [
+      "He asked a worker.",
+      "He read a sign.",
+      "He saw it on TV.",
+      "His dad told him."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“look at the sign. It says skate park”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Peter biết về nơi mới? – Đọc biển báo.",
+     "speakEn": "How does Peter know about the new place? He read a sign."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will the new place open?",
+     "options": [
+      "In May",
+      "In December",
+      "Next week",
+      "In September"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“In September. We have to wait”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào nơi mới mở cửa? – Tháng Chín.",
+     "speakEn": "When will the new place open? In September."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Molly have a helmet?",
+     "options": [
+      "She rides a bike.",
+      "She can skate.",
+      "She rides horses.",
+      "She plays hockey."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have one already, for my bike”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Molly nói mình chưa biết trượt."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao Molly có mũ bảo hiểm? – Bạn ấy đi xe đạp.",
+     "speakEn": "Why does Molly have a helmet? She rides a bike."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How far is the nearest cinema?",
+     "options": [
+      "Five minutes away",
+      "Two hours away",
+      "Half an hour away",
+      "An hour away"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The nearest one is an hour away”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói một tiếng."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói một tiếng."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói một tiếng."
+      }
+     ],
+     "translationVi": "Rạp phim gần nhất cách bao xa? – Một tiếng đi đường.",
+     "speakEn": "How far is the nearest cinema? An hour away."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Peter and Molly do?",
+     "options": [
+      "Write a letter",
+      "Buy a helmet",
+      "Build a cinema",
+      "Make a sign"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's write a letter to the mayor … OK”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Molly đã có mũ."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Peter và Molly sẽ làm gì? – Viết một lá thư.",
+     "speakEn": "What will Peter and Molly do? Write a letter."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Rose hỏi chú bảo vệ ở công viên nước. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• water park: công viên nước.\n• slide: máng trượt.\n• locker: tủ đồ.\n• lifeguard: cứu hộ.",
+   "transcript": "Rose: Excuse me. Where can I leave my bag?\nGuard: In the lockers, next to the toilets.\nRose: Do I have to pay?\nGuard: Yes, one pound.\nRose: And can I go on the big slide? I'm ten.\nGuard: How tall are you? You must be one metre forty.\nRose: I am! What time does it close?\nGuard: The slide closes at five, and the park closes at six.\nRose: Thanks. Is the water cold?\nGuard: Very! You'll love it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD73-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Rose can leave her bag in the ___.",
+     "accepted": [
+      "lockers",
+      "locker"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In the lockers”",
+     "translationVi": "Rose có thể để túi trong tủ đồ.",
+     "speakEn": "Rose can leave her bag in the lockers."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price to leave Rose's bag: £___",
+     "accepted": [
+      "one",
+      "1"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, one pound”",
+     "translationVi": "Giá gửi túi của Rose: một bảng.",
+     "speakEn": "Price to leave Rose's bag: £one"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Age of Rose: ___ years old",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm ten”",
+     "translationVi": "Tuổi của Rose: mười tuổi.",
+     "speakEn": "Age of Rose: ten years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The big slide closes at ___ o'clock.",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The slide closes at five”",
+     "translationVi": "Máng trượt lớn đóng cửa lúc năm giờ.",
+     "speakEn": "The big slide closes at five o'clock."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.",
    "questions": [
@@ -281,7 +545,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +818,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• meal: bữa ăn.\n• a glass of milk: một cốc sữa.\n• Luôn đói lúc mười giờ → không bao giờ ăn sáng.\n• or: hay (lựa chọn).\n• butter không đếm được → too little: quá ít.\n• because: vì.\n• too + adj + to V.\n• Did you …? – No, I didn't.\n• in one's tea: vào trà.\n• good → better + than.",
    "questions": [
@@ -872,7 +1136,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Đang diễn ra → tiếp diễn.\n• always, số nhiều → have.\n• had → quá khứ: burned/burnt.\n• had better + V nguyên mẫu.\n• without + V-ing.",
    "questions": [
@@ -947,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• strong → strength: sức lực.\n• noise → noisily: ồn ào.\n• them → số nhiều: strawberries.\n• Thói quen xấu → unhealthy.\n• bake → baker: người làm bánh.",
    "questions": [
@@ -1048,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• My father số ít → has.\n• egg bắt đầu bằng nguyên âm → an.\n• do + S + V nguyên mẫu.\n• would like + to V.\n• drink → drank.",
    "questions": [
@@ -1192,7 +1456,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• at + giờ.\n• cut … into: cắt thành.\n• pour … into: rót vào.\n• with: cùng với.\n• out of: ra khỏi.",
    "questions": [
@@ -1267,7 +1531,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• And nối các món.\n• With: gồm có.\n• On toast: lên bánh mì.\n• In Viet Nam.\n• On the corner: ở góc phố.",
    "questions": [
@@ -1349,7 +1613,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• the goats did not want to sleep.\n• He tried some himself.\n• threw them into the fire.\n• a wonderful smell filled the room.\n• more coffee than any other country except Brazil.",
    "questions": [
@@ -1514,7 +1778,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• have = eat.\n• V-ing isn't good = It isn't good to V.\n• no = not any.\n• the best = No one … better … than.\n• before + mệnh đề / V-ing.",
    "questions": [
@@ -1616,7 +1880,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• usually → hiện tại đơn.\n• did + S + V; slices of bread.\n• have time for + N.\n• milk không đếm được → was.\n• V-ing làm chủ ngữ + V-s.",
    "questions": [

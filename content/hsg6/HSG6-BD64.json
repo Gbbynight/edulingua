@@ -3,12 +3,275 @@
  "title": "Bộ đề 64 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sara và Ben nói chuyện trong giờ ra chơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• skipping rope: dây nhảy.\n• break: giờ ra chơi.\n• chess: cờ vua.\n• whisper: thì thầm.",
+   "transcript": "Ben: Sara, it's break time! Let's go outside and play football.\nSara: I can't. I hurt my ankle when I was skipping.\nBen: Oh no! Then let's stay here and play chess.\nSara: OK. But I don't know the rules very well.\nBen: I'll teach you. This is the horse. It jumps.\nSara: And this one is the king. He's the tallest.\nBen: Right! If you lose him, the game is over.\nSara: Is this a good move?\nBen: Um... yes. Very good. Where did you learn that?\nSara: I didn't. Your sister is whispering behind you!\nBen: Anna! That's not fair!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD64-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Sara play football?",
+     "options": [
+      "She doesn't like it.",
+      "It is raining.",
+      "Her foot hurts.",
+      "She has no ball."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I hurt my ankle”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vì sao Sara không chơi bóng đá được? – Bạn ấy đau chân.",
+     "speakEn": "Why can't Sara play football? Her foot hurts."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Sara doing when she got hurt?",
+     "options": [
+      "Running",
+      "Skipping",
+      "Dancing",
+      "Cycling"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“when I was skipping”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sara đang làm gì thì bị đau? – Nhảy dây.",
+     "speakEn": "What was Sara doing when she got hurt? Skipping."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What game do Sara and Ben play?",
+     "options": [
+      "Chess",
+      "Cards",
+      "Football",
+      "A word game"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“stay here and play chess”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Sara không chơi bóng đá được."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sara và Ben chơi trò gì? – Cờ vua.",
+     "speakEn": "What game do Sara and Ben play? Chess."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ben say about the horse?",
+     "options": [
+      "It is the tallest.",
+      "It is slow.",
+      "It is black.",
+      "It jumps."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“This is the horse. It jumps”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cao nhất là vua."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ben nói gì về quân mã? – Nó nhảy.",
+     "speakEn": "What does Ben say about the horse? It jumps."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When is the game over?",
+     "options": [
+      "When a player loses the king",
+      "When the bell rings",
+      "When a player loses the horse",
+      "When both are tired"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“If you lose him, the game is over”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào ván cờ kết thúc? – Khi một bên mất quân vua.",
+     "speakEn": "When is the game over? When a player loses the king."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is helping Sara?",
+     "options": [
+      "Her teacher",
+      "Ben's sister",
+      "Her brother",
+      "Ben's friend"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Your sister is whispering behind you”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai đang giúp Sara? – Chị em gái của Ben.",
+     "speakEn": "Who is helping Sara? Ben's sister."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Alex hỏi về thẻ bơi ở bể bơi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• swimming pool: bể bơi.\n• towel: khăn tắm.\n• deep: sâu.\n• cap: mũ bơi.",
+   "transcript": "Alex: Hi. Can I swim here every day?\nWoman: Every day but Monday. We clean the pool on Mondays.\nAlex: How much is it for children?\nWoman: Three pounds. Or you can buy ten tickets for twenty pounds.\nAlex: Just one for today, please. Do I need a cap?\nWoman: Yes, everyone must wear one.\nAlex: How deep is the big pool?\nWoman: Two metres. The small one is only one metre.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD64-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alex can't swim there on ___.",
+     "accepted": [
+      "Mondays",
+      "Monday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We clean the pool on Mondays”",
+     "translationVi": "Alex không thể bơi ở đó vào thứ Hai.",
+     "speakEn": "Alex can't swim there on Mondays."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "One swimming ticket for Alex: £___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Three pounds. Or you can buy”",
+     "translationVi": "Một vé bơi cho Alex: ba bảng.",
+     "speakEn": "One swimming ticket for Alex: £three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Everyone at Alex's pool must wear a ___.",
+     "accepted": [
+      "cap"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Do I need a cap? … Yes, everyone must wear one”",
+     "translationVi": "Ở bể bơi Alex đến, ai cũng phải đội mũ bơi.",
+     "speakEn": "Everyone at Alex's pool must wear a cap."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The big pool is ___ metres deep.",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two metres. The small one”",
+     "translationVi": "Bể lớn sâu hai mét.",
+     "speakEn": "The big pool is two metres deep."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.",
    "questions": [
@@ -281,7 +544,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Đồ dùng học tập.\n• Quần áo.\n• Người trong gia đình.\n• Bộ phận cơ thể.\n• Tháng trong năm.",
    "questions": [
@@ -554,7 +817,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• museum: bảo tàng.\n• must not: không được.\n• How much does it cost + to V?.\n• on + thứ.\n• millions of: hàng triệu.\n• May I …? → Yes, you may.\n• Sau động từ dùng tân ngữ: us.\n• ancient: cổ.\n• the whole + danh từ số ít.\n• be interested in: thích thú (người).",
    "questions": [
@@ -872,7 +1135,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → tiếp diễn.\n• ago → made.\n• have to + V nguyên mẫu.\n• next Friday → tương lai.\n• every year, số ít → has.",
    "questions": [
@@ -951,7 +1214,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• collect → collection: bộ sưu tập.\n• art → artist: họa sĩ.\n• educate → educational: bổ ích.\n• exhibit → exhibition: triển lãm.\n• discover → discovery: phát hiện.",
    "questions": [
@@ -1045,7 +1308,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• visit + nơi chốn, không có to.\n• Please + V nguyên mẫu.\n• many + số nhiều.\n• heavy → heavier (y → i).\n• Children số nhiều → don't.",
    "questions": [
@@ -1195,7 +1458,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What time: hỏi giờ.\n• How much: hỏi giá.\n• Where: hỏi nơi chốn.\n• What did + S + V?.\n• Who did … go with?.",
    "questions": [
@@ -1280,7 +1543,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• So … that: quá … đến nỗi.\n• Quá khứ: answered.\n• Dig a well: đào giếng.\n• Let + O + V nguyên mẫu.\n• As … as: bằng.",
    "questions": [
@@ -1445,7 +1708,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Robot found a hole under a fallen tree.\n• they saw horses, bulls and deer on the walls.\n• A few days later they told their teacher.\n• the breath of so many people was bad for the pictures.\n• a perfect copy near the real cave.",
    "questions": [
@@ -1610,7 +1873,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• It is wrong to V = must not V.\n• sth interest sb = sb be interested in sth.\n• cheaper ↔ more expensive.\n• never … such = the …est … ever.\n• Can I = Do you mind if I ….",
    "questions": [
@@ -1702,7 +1965,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• There are over + số.\n• Which floor … on?.\n• must + V.\n• the oldest + N.\n• Did + S + V?.",
    "questions": [
