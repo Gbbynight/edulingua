@@ -24,7 +24,7 @@
 **4.6 Teacher Dashboard** – theo dõi tiến độ, nghe ghi âm, Teacher Override, xuất Excel/PDF, đề xuất học liệu.
 **4.7 Admin Portal** – CMS + import/export, kiểm duyệt, giám sát AI/chi phí/quota, sao lưu/khôi phục, quy trình xóa dữ liệu.
 
-Mỗi hạng mục: migration → service + test → API + test phân quyền → UI theo Stitch → E2E → cập nhật PROGRESS/CHANGELOG.
+Mỗi hạng mục: migration → service + test → API + test phân quyền → UI theo Stitch → E2E → thêm tệp ghi thay đổi vào `changes/`.
 
 ## Phụ thuộc cần nhà trường/khách hàng cung cấp
 1. Học liệu đã rà soát (1.000 từ, 10 đề, 5 truyện + audio) hoặc phân công giáo viên rà soát bản khởi tạo.
