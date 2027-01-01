@@ -7,7 +7,8 @@ import { GRAMMAR_GRADES, GRAMMAR_TOPIC_COUNT } from "@/server/services/grammar.s
 import { VOCAB_GRADES, VOCAB_WORD_COUNT } from "@/server/services/vocab-topics.service";
 import { dueMaps, mapProgress, VOCAB_MAP_WORD_COUNT, VOCAB_MAPS } from "@/server/services/vocab-maps.service";
 import { localDate } from "@/lib/learning";
-import { SOUND_COUNT, SOUND_PAIRS } from "@/lib/ipa-sounds";
+import { PRONUNCIATION_LESSON_COUNT } from "@/server/services/pronunciation-lessons.service";
+import { SOUND_COUNT } from "@/lib/ipa-sounds";
 import { HubHeader, HubList } from "@/components/student/HubList";
 import { ENTRANCE_GRADE } from "@/lib/exam-grade";
 
@@ -33,7 +34,7 @@ export default async function PracticeHub() {
           { href: "/student/vocab/so-do", title: "Từ vựng bằng mind map", note: mapsDue > 0 ? `Hôm nay cần ôn ${mapsDue} sơ đồ` : `${VOCAB_MAPS.length} sơ đồ, ${VOCAB_MAP_WORD_COUNT} từ · theo họ từ, chủ đề, vần`, Icon: Network, tint: "bg-[#F1E3F4] text-[#6A2C77]" },
           { href: "/student/listening", title: "Luyện nghe 6 bước", note: "Bài nghe lớp 9 · nghe kèm lời, chép từng câu, đổi tốc độ", Icon: Headphones, tint: "bg-[#DCE8F8] text-[#1D4480]" },
           { href: "/student/speaking", title: "Luyện nói theo chủ đề", note: `${d.catalog.speakingTopics.length} chủ đề · quy trình 5 bước`, Icon: Mic, tint: "bg-[#DDEFEC] text-[#0A524B]" },
-          { href: "/student/practice/sounds", title: "Phát âm: bảng âm IPA", note: `${SOUND_COUNT} âm tiếng Anh · ${SOUND_PAIRS.length} cặp âm dễ nhầm`, Icon: AudioLines, tint: "bg-[#FBE4D2] text-[#7A3409]" },
+          { href: "/student/practice/sounds", title: "Học phát âm", note: `${PRONUNCIATION_LESSON_COUNT} bài có hình miệng, mẹo đọc, bài tập · bảng ${SOUND_COUNT} âm IPA`, Icon: AudioLines, tint: "bg-[#FBE4D2] text-[#7A3409]" },
           { href: "/student/placement", title: "Kiểm tra đầu vào", note: "Biết em mạnh, yếu ở kỹ năng nào", Icon: ClipboardCheck, tint: "bg-[#ECEEF2] text-cham" },
         ]}
       />
