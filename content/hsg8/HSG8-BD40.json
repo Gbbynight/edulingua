@@ -3,12 +3,270 @@
  "title": "Bộ đề 40 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Jack nói chuyện về việc nấu cơm lần đầu. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• burn: làm cháy.\n• salt: muối.\n• sugar: đường.\n• fire brigade: đội cứu hỏa.\n• surprise: điều bất ngờ.",
+   "transcript": "Jack: Is it true that the fire brigade came to your house, Anna?\nAnna: Please don't tell the whole school! I only wanted to cook dinner for my parents.\nJack: Why? Was it a special day?\nAnna: It was their wedding day, fifteen years ago. So I wanted to give them a surprise.\nJack: And they got one! What happened?\nAnna: I put the rice on the cooker, and then my friend called me. We talked for forty minutes.\nJack: Oh dear. So the rice burned.\nAnna: It was black, and there was smoke everywhere. Our neighbour saw it and called the fire brigade.\nJack: Were your parents cross?\nAnna: No. They came home with five firemen in the kitchen, and they laughed until they cried.\nJack: So nobody had any dinner?\nAnna: We all went to a restaurant. But I'm going to try again next month.\nJack: Shall I come and help?\nAnna: Yes. You can hold my phone. Just don't give it to me!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD40-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Anna want to cook?",
+     "options": [
+      "Her parents were ill.",
+      "It was a special day for her parents.",
+      "She was hungry.",
+      "It was her birthday."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was their wedding day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Anna muốn nấu ăn? – Hôm đó là ngày đặc biệt của bố mẹ.",
+     "speakEn": "Why did Anna want to cook? It was a special day for her parents."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What made Anna forget the rice?",
+     "options": [
+      "A phone call",
+      "A film",
+      "A visitor",
+      "Her homework"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“then my friend called me”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Điều gì khiến Anna quên nồi cơm? – Một cuộc gọi.",
+     "speakEn": "What made Anna forget the rice? A phone call."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who called the fire brigade?",
+     "options": [
+      "Anna",
+      "Jack",
+      "A neighbour",
+      "Anna's parents"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our neighbour saw it and called the fire brigade”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bố mẹ về khi lính cứu hỏa đã ở đó."
+      }
+     ],
+     "translationVi": "Ai gọi đội cứu hỏa? – Một người hàng xóm.",
+     "speakEn": "Who called the fire brigade? A neighbour."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Anna's parents feel?",
+     "options": [
+      "They were angry.",
+      "They were sad.",
+      "They were worried about money.",
+      "They thought it was funny."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they laughed until they cried”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Anna nói họ không giận."
+      },
+      {
+       "index": 1,
+       "why": "Họ khóc vì cười nhiều."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bố mẹ Anna cảm thấy thế nào? – Họ thấy buồn cười.",
+     "speakEn": "How did Anna's parents feel? They thought it was funny."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Jack do next month?",
+     "options": [
+      "Cook the rice",
+      "Keep Anna's phone",
+      "Book a restaurant",
+      "Invite the firemen"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You can hold my phone”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Anna mới là người nấu."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tháng sau Jack sẽ làm gì? – Giữ điện thoại của Anna.",
+     "speakEn": "What will Jack do next month? Keep Anna's phone."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một cô nhân viên bưu điện hướng dẫn Ben gửi bưu phẩm. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• parcel: bưu phẩm.\n• send: gửi.\n• weigh: cân.\n• address: địa chỉ.\n• customs: hải quan.",
+   "transcript": "Ben: Good morning. I'd like to send this parcel to my sister in Germany, please.\nWoman: Of course. What's in it?\nBen: Some tea and a pair of gloves. My mum knitted them.\nWoman: How nice! Put it here, please. Well, it weighs two kilos.\nBen: Is that too heavy?\nWoman: No, that's fine. Do you want to send it by plane or by ship? By plane it takes six days. By ship it takes a month.\nBen: It's her birthday next week, so by plane, please.\nWoman: That'll be seventeen pounds. Now write the address here, and your own name on the back.\nBen: My sister's or mine?\nWoman: Yours. Then it can come back to you if nobody is at home.\nBen: All right. Do I need to fill in a form, too?\nWoman: Yes, this green one. Don't use a pencil, please. I'll give you a pen.\nBen: Thank you. Will she have to open it at the airport?\nWoman: No. But they might open it. I hope they don't like tea.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD40-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The parcel is for Ben's sister in ___",
+     "accepted": [
+      "Germany"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“to my sister in Germany”",
+     "translationVi": "Bưu phẩm gửi cho chị của Ben ở Đức.",
+     "speakEn": "The parcel is for Ben's sister in Germany"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the parcel: tea and a pair of ___",
+     "accepted": [
+      "gloves"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Some tea and a pair of gloves”",
+     "translationVi": "Trong bưu phẩm: trà và một đôi găng tay.",
+     "speakEn": "In the parcel: tea and a pair of gloves"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Weight of the parcel: ___ kilos",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it weighs two kilos”",
+     "translationVi": "Bưu phẩm nặng hai cân.",
+     "speakEn": "Weight of the parcel: two kilos"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "By plane the parcel takes ___ days",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“By plane it takes six days”",
+     "translationVi": "Gửi bằng máy bay mất sáu ngày.",
+     "speakEn": "By plane the parcel takes six days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Cost of sending the parcel: £___",
+     "accepted": [
+      "seventeen",
+      "17"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“That'll be seventeen pounds”",
+     "translationVi": "Cước gửi: mười bảy bảng.",
+     "speakEn": "Cost of sending the parcel: £seventeen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the form: ___",
+     "accepted": [
+      "green"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, this green one”",
+     "translationVi": "Màu tờ khai: xanh lá.",
+     "speakEn": "Colour of the form: green"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• carpenter. • What + N số nhiều! • Whatever. • few. • Nobody …, are they. • mother-in-law. • different from. • look alike. • the capital. • No, of course not.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• are climbing. • are sold. • haven't heard since. • avoid V-ing. • rarely watches.",
    "questions": [
@@ -947,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• forgetfulness. • fashion. • comfortable. • depends on. • handsome.",
    "questions": [
@@ -1056,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• V-ing + is. • one of the + Ns. • Câu hỏi gián tiếp. • work for. • There are.",
    "questions": [
@@ -1132,7 +1390,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• all over the world. • made from. • except. • with + đặc điểm. • arrive in.",
    "questions": [
@@ -1213,7 +1471,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• sell to. • whose. • quá khứ đơn. • write to. • ban.",
    "questions": [
@@ -1378,7 +1636,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Nhật kí đội trưởng: suy luận, câu đùa, tinh thần đồng đội.",
    "questions": [
@@ -1543,7 +1801,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• What + tính từ + N số nhiều! • V-ing chủ ngữ. • will be V3. • have V3 for. • asked where.",
    "questions": [
@@ -1635,7 +1893,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• popular with. • have sth V3. • not as … as. • Why didn't you. • It is a long time since.",
    "questions": [

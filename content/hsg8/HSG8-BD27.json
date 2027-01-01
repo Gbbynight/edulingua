@@ -3,12 +3,270 @@
  "title": "Bộ đề 27 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Sam nói chuyện về một chiếc ví nhặt được. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• wallet: ví.\n• police station: đồn công an.\n• owner: chủ.\n• reward: phần thưởng.\n• honest: thật thà.",
+   "transcript": "Sam: You look happy, Zoe. Did you pass your test?\nZoe: We don't get the results until Monday. But something nice happened. I found a wallet in the park.\nSam: How much money was in it?\nZoe: A lot, but I didn't count it. I looked for a name, and there was only a photo of a white dog.\nSam: So you took it to the police station?\nZoe: I was going to. Then I saw the same dog near the gate, and it was walking with an old man.\nSam: You're joking!\nZoe: No! He was looking for his wallet under every bench. When I gave it to him, he nearly cried.\nSam: Did he give you any money?\nZoe: He tried to, but I said no. So he bought me an ice cream, and the dog had one as well.\nSam: What an honest girl! I hope someone like you finds my key.\nZoe: Have you lost it?\nSam: Yes, this morning. And I don't have a photo of a dog.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD27-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Zoe happy?",
+     "options": [
+      "She helped somebody.",
+      "She passed a test.",
+      "She got a dog.",
+      "She found her key."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“something nice happened”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đến thứ Hai mới có kết quả."
+      },
+      {
+       "index": 2,
+       "why": "Con chó là của ông cụ."
+      },
+      {
+       "index": 3,
+       "why": "Sam mới là người mất chìa khóa."
+      }
+     ],
+     "translationVi": "Vì sao Zoe vui? – Cô đã giúp được một người.",
+     "speakEn": "Why is Zoe happy? She helped somebody."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was in the wallet besides money?",
+     "options": [
+      "A name card",
+      "A key",
+      "A ticket",
+      "A picture"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there was only a photo of a white dog”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô tìm tên nhưng không có."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Trong ví ngoài tiền còn có gì? – Một bức ảnh.",
+     "speakEn": "What was in the wallet besides money? A picture."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Zoe find the owner?",
+     "options": [
+      "She asked the police.",
+      "She saw his dog.",
+      "She phoned him.",
+      "She waited at the bench."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I saw the same dog near the gate”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô định đến đồn nhưng chưa đi."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Zoe tìm ra chủ chiếc ví bằng cách nào? – Cô thấy con chó của ông.",
+     "speakEn": "How did Zoe find the owner? She saw his dog."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Zoe get from the old man?",
+     "options": [
+      "Some money",
+      "A photo",
+      "An ice cream",
+      "A new wallet"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he bought me an ice cream”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ông định cho tiền nhưng cô từ chối."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Zoe được ông cụ tặng gì? – Một cây kem.",
+     "speakEn": "What did Zoe get from the old man? An ice cream."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Sam's problem?",
+     "options": [
+      "He has lost his wallet.",
+      "He can't find his key.",
+      "He failed the test.",
+      "He is afraid of dogs."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I hope someone like you finds my key”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ví là của ông cụ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sam gặp chuyện gì? – Cậu không tìm thấy chìa khóa.",
+     "speakEn": "What is Sam's problem? He can't find his key."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ruby gọi điện hỏi về khóa học đánh trống. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• drum: trống.\n• instrument: nhạc cụ.\n• lesson: buổi học.\n• perform: biểu diễn.\n• noisy: ồn ào.",
+   "transcript": "Man: City Music School, good afternoon.\nRuby: Good afternoon. Do you teach the drums?\nMan: We do. Have you played before?\nRuby: No, only the piano. My parents think that it's a quieter instrument.\nMan: They're right! Our lessons are on Monday evenings, from six to seven.\nRuby: How many lessons are there?\nMan: Ten, and at the end there's a small concert for the families.\nRuby: How much does the course cost?\nMan: It's eighty-five pounds. You also need to buy two drum sticks. They're about four pounds.\nRuby: Do I have to buy a drum, too?\nMan: No, you can practise on a cushion at home. Many people do.\nRuby: My dad will be happy to hear that. Who's the teacher?\nMan: It's Miss Carter. She plays in a rock band.\nRuby: Cool! Where is your school?\nMan: On Market Street, above the bank. The bank is closed in the evening, so nobody complains.\nRuby: Great! I'll come next week. Could you please not tell my grandmother? She lives with us.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD27-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Instrument that Ruby already plays: the ___",
+     "accepted": [
+      "piano"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“No, only the piano”",
+     "translationVi": "Nhạc cụ Ruby đã biết chơi: đàn piano.",
+     "speakEn": "Instrument that Ruby already plays: the piano"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Drum lessons are on ___ evenings",
+     "accepted": [
+      "Monday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on Monday evenings”",
+     "translationVi": "Học trống vào các tối thứ Hai.",
+     "speakEn": "Drum lessons are on Monday evenings"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of drum lessons: ___",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Ten, and at the end”",
+     "translationVi": "Số buổi học trống: mười.",
+     "speakEn": "Number of drum lessons: ten"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the drum course: £___",
+     "accepted": [
+      "eighty-five",
+      "85",
+      "eighty five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's eighty-five pounds”",
+     "translationVi": "Giá khóa học trống: tám mươi lăm bảng.",
+     "speakEn": "Price of the drum course: £eighty-five"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At home she can practise on a ___",
+     "accepted": [
+      "cushion"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“practise on a cushion at home”",
+     "translationVi": "Ở nhà cô có thể tập trên một chiếc gối tựa.",
+     "speakEn": "At home she can practise on a cushion"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The music school is above the ___",
+     "accepted": [
+      "bank"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“above the bank”",
+     "translationVi": "Trường nhạc ở phía trên ngân hàng.",
+     "speakEn": "The music school is above the bank"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• which sau dấu phẩy. • hear of. • determined to. • get on well with. • flexibility. • take up. • suit. • in case. • Never mind.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• needn't have V3. • has lived since. • agree to V. • was postponed. • I wonder.",
    "questions": [
@@ -950,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• announcement. • investigation. • stubborn. • permission. • personalities.",
    "questions": [
@@ -1058,7 +1316,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• have time. • opposite. • adjust. • during. • Câu hỏi gián tiếp.",
    "questions": [
@@ -1137,7 +1395,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in red letters. • get into. • on television. • at fault. • by Friday.",
    "questions": [
@@ -1211,7 +1469,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• a few minutes. • every day. • in + nước. • hour. • more … than.",
    "questions": [
@@ -1376,7 +1634,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Chuyến bay của chim choắt mỏ thẳng: số liệu, cách thích nghi, mối đe dọa.",
    "questions": [
@@ -1541,7 +1799,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• contain. • one year older. • No decision will be made. • wish + had V3. • needn't have V3.",
    "questions": [
@@ -1635,7 +1893,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• have seen since. • had flu. • Because of; was put off. • fit. • be believed to have V3.",
    "questions": [

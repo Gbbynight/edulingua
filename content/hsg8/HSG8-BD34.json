@@ -3,12 +3,270 @@
  "title": "Bộ đề 34 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Megan và Dan nói chuyện về vườn rau trong chai nhựa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• plastic bottle: chai nhựa.\n• balcony: ban công.\n• lettuce: rau xà lách.\n• snail: ốc sên.\n• fresh: tươi.",
+   "transcript": "Dan: Megan, why are there so many bottles on your balcony?\nMegan: That's my garden. I cut the bottles in half, hang them on the wall and grow lettuce in them.\nDan: But your flat is on the ninth floor!\nMegan: That's good. There's a lot of sun up here, and no snails.\nDan: How many plants have you got?\nMegan: About thirty. Every evening my mother picks some leaves for our dinner.\nDan: It must cost a lot.\nMegan: Not really. The bottles are free, and I only had to buy the seeds. They were two dollars.\nDan: And where did you learn that?\nMegan: From an old man in our building. He grows pumpkins on the roof.\nDan: My family throws away ten bottles a week. Would you like to have them?\nMegan: Yes, please! I want to try strawberries next.\nDan: And do I get some of them?\nMegan: Of course. You bring the bottles, and I give you a salad. But no dressing. That's your job.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD34-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is Megan's garden?",
+     "options": [
+      "On a balcony",
+      "On a roof",
+      "In a park",
+      "Behind a house"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“why are there so many bottles on your balcony”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Trên mái là vườn của ông hàng xóm."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vườn của Megan ở đâu? – Trên ban công.",
+     "speakEn": "Where is Megan's garden? On a balcony."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is good about the ninth floor?",
+     "options": [
+      "It is quiet.",
+      "It is cool.",
+      "It is cheap.",
+      "It is sunny."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a lot of sun up here”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tầng chín có gì tốt? – Nhiều nắng.",
+     "speakEn": "What is good about the ninth floor? It is sunny."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Megan pay for?",
+     "options": [
+      "The bottles",
+      "The seeds",
+      "The soil",
+      "The lamps"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I only had to buy the seeds”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chai lấy được miễn phí."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Megan phải trả tiền cho thứ gì? – Hạt giống.",
+     "speakEn": "What did Megan pay for? The seeds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who taught Megan?",
+     "options": [
+      "Her mother",
+      "Her teacher",
+      "A neighbour",
+      "Dan"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“From an old man in our building”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mẹ chỉ hái rau."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Dan chỉ hỏi chuyện."
+      }
+     ],
+     "translationVi": "Ai dạy Megan? – Một người hàng xóm.",
+     "speakEn": "Who taught Megan? A neighbour."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Dan give Megan?",
+     "options": [
+      "Strawberries",
+      "A salad",
+      "Seeds",
+      "Bottles"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You bring the bottles”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Dâu là thứ Megan định trồng."
+      },
+      {
+       "index": 1,
+       "why": "Megan sẽ tặng Dan món rau."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Dan sẽ cho Megan thứ gì? – Chai.",
+     "speakEn": "What will Dan give Megan? Bottles."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mrs Fox nói với học sinh về ngày hội đọc sách. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• book fair: hội sách.\n• character: nhân vật.\n• comic: truyện tranh.\n• swap: trao đổi.\n• donate: tặng, quyên góp.",
+   "transcript": "Mrs Fox: Good morning, everyone. I have some news about our book fair.\nMrs Fox: It'll be on the last Friday of this month, in the gym, from nine to three.\nMrs Fox: There are three things you can do. First, bring some books that you've already read and swap them for others.\nMrs Fox: Please bring clean books. Last year I found a fried egg between two pages.\nMrs Fox: Second, come as your favourite character. I'm going to be a witch this year. No, Jake, I'm not going to come as I am.\nMrs Fox: The best costume wins five new comics.\nMrs Fox: Third, a writer will visit us at eleven. He writes detective stories, and he'll tell you how to hide a secret.\nMrs Fox: The books that nobody takes will go to a small school on an island. They only have thirty-five books there.\nMrs Fox: We need eight students to help with the tables on Thursday afternoon. Please tell me today if you can come.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD34-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The book fair will be in the ___",
+     "accepted": [
+      "gym"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“in the gym, from nine to three”",
+     "translationVi": "Hội sách sẽ ở nhà thể chất.",
+     "speakEn": "The book fair will be in the gym"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The book fair finishes at ___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“from nine to three”",
+     "translationVi": "Hội sách kết thúc lúc ba giờ.",
+     "speakEn": "The book fair finishes at three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Fox will come as a ___",
+     "accepted": [
+      "witch"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm going to be a witch this year”",
+     "translationVi": "Cô Fox sẽ hóa trang thành phù thủy.",
+     "speakEn": "Mrs Fox will come as a witch"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Prize for the best costume: five ___",
+     "accepted": [
+      "comics"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“wins five new comics”",
+     "translationVi": "Giải trang phục đẹp nhất: năm cuốn truyện tranh.",
+     "speakEn": "Prize for the best costume: five comics"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The writer will arrive at ___ o'clock",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a writer will visit us at eleven”",
+     "translationVi": "Nhà văn sẽ đến lúc mười một giờ.",
+     "speakEn": "The writer will arrive at eleven o'clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of students needed for the tables: ___",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We need eight students”",
+     "translationVi": "Số học sinh cần để kê bàn: tám.",
+     "speakEn": "Number of students needed for the tables: eight"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• reward. • no point in V-ing. • die out. • No sooner had … than. • On being told. • spectators. • environmentalist. • reason for. • his own.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• to have been injured. • pride oneself on V-ing. • a waste of time V-ing. • until … had gone. • decide to V.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• deforestation. • careless. • solution. • instructions. • unreasonable.",
    "questions": [
@@ -1056,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• so much that. • in favour of. • where. • needn't + V. • Each of … has.",
    "questions": [
@@ -1134,7 +1392,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• get on with. • second thoughts about. • famous for. • to my surprise. • across the bridge.",
    "questions": [
@@ -1210,7 +1468,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• send him. • a year. • blow away. • the other side. • complain less.",
    "questions": [
@@ -1292,7 +1550,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Phóng sự quán cơm nắm: chi tiết, so sánh, suy luận.",
    "questions": [
@@ -1457,7 +1715,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• No sooner had … than. • no point in V-ing. • be said to be. • needn't have V3. • Only when … did.",
    "questions": [
@@ -1551,7 +1809,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• are dying out. • relationship with. • reason to V. • full of. • so … that.",
    "questions": [

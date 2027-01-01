@@ -3,12 +3,270 @@
  "title": "Bộ đề 39 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Tom nói chuyện về một giấc mơ trở thành thợ lặn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• diver: thợ lặn.\n• coral: san hô.\n• breathe: thở.\n• deep: sâu.\n• sea turtle: rùa biển.",
+   "transcript": "Tom: Your hair is wet, Kate. Have you been swimming?\nKate: Yes, I had my first diving lesson. It was in the school pool, but it felt like the sea.\nTom: Diving? Isn't that dangerous?\nKate: Not if you follow the rules. The most important one is to breathe slowly all the time.\nTom: Why do you want to learn it?\nKate: My uncle works on an island. He plants coral on the sea floor, because a lot of it has died.\nTom: I didn't know that people could plant coral.\nKate: It's like gardening under water. He says I can help him next summer, if I pass the test.\nTom: When is the test?\nKate: In May. I have to swim two hundred metres and stay under water for ten minutes.\nTom: That sounds hard. What was the first lesson like?\nKate: I saw a sea turtle!\nTom: In the school pool?\nKate: Well, it was green and it was moving. But it was only our teacher's hat.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD39-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was Kate's first lesson?",
+     "options": [
+      "In the sea",
+      "On an island",
+      "In a lake",
+      "In a swimming pool"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was in the school pool”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô chỉ nói cảm giác giống biển."
+      },
+      {
+       "index": 1,
+       "why": "Hòn đảo là nơi chú làm việc."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Buổi học đầu của Kate ở đâu? – Trong bể bơi.",
+     "speakEn": "Where was Kate's first lesson? In a swimming pool."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the most important rule?",
+     "options": [
+      "To swim fast",
+      "To stay near the teacher",
+      "To breathe slowly",
+      "To keep your eyes open"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“breathe slowly all the time”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Quy tắc quan trọng nhất là gì? – Thở chậm.",
+     "speakEn": "What is the most important rule? To breathe slowly."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Kate's uncle do?",
+     "options": [
+      "He catches fish.",
+      "He plants coral.",
+      "He teaches swimming.",
+      "He looks after turtles."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He plants coral on the sea floor”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Rùa chỉ là thứ Kate nhìn nhầm."
+      }
+     ],
+     "translationVi": "Chú của Kate làm gì? – Trồng san hô.",
+     "speakEn": "What does Kate's uncle do? He plants coral."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What must Kate do before next summer?",
+     "options": [
+      "Pass a test",
+      "Buy a boat",
+      "Visit the island",
+      "Find a teacher"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“if I pass the test”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Cô chỉ ra đảo sau khi đỗ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Trước mùa hè tới Kate phải làm gì? – Vượt qua bài kiểm tra.",
+     "speakEn": "What must Kate do before next summer? Pass a test."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Kate really see in the pool?",
+     "options": [
+      "A turtle",
+      "A fish",
+      "A hat",
+      "A plant"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it was only our teacher's hat”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô tưởng là rùa."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Thực ra Kate nhìn thấy gì trong bể? – Một cái mũ.",
+     "speakEn": "What did Kate really see in the pool? A hat."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mia gọi điện đến cửa hàng quần áo để đổi chiếc váy. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• dress: váy liền.\n• exchange: đổi hàng.\n• receipt: hóa đơn.\n• sleeve: tay áo.\n• refund: hoàn tiền.",
+   "transcript": "Man: Bella Fashion, good morning.\nMia: Good morning. I bought a dress from you yesterday, but there's a problem with it.\nMan: I'm sorry to hear that. What's wrong?\nMia: One of the buttons is missing. And it's a bit too long, too.\nMan: I see. Would you like your money back, or another dress?\nMia: Another one, please, but a smaller size. I need it for a wedding on Sunday.\nMan: Was it the red one or the blue one?\nMia: The blue one, with short sleeves. It cost thirty-two pounds.\nMan: Let me check. Yes, we have one left. I'll put it under the desk for you.\nMia: Thank you! Can I come this afternoon?\nMan: Yes, we're open until half past six. Please bring the receipt with you.\nMia: I've got it here. Oh, no. I've written my shopping list on it.\nMan: That's all right, as long as I can read the price.\nMia: You can. It's between the eggs and the onions.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD39-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Problem with the dress: a ___ is missing",
+     "accepted": [
+      "button"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“One of the buttons is missing”",
+     "translationVi": "Váy có vấn đề: thiếu một chiếc cúc.",
+     "speakEn": "Problem with the dress: a button is missing"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia needs the dress for a ___",
+     "accepted": [
+      "wedding"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I need it for a wedding on Sunday”",
+     "translationVi": "Mia cần váy để đi đám cưới.",
+     "speakEn": "Mia needs the dress for a wedding"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the dress: ___",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The blue one, with short sleeves”",
+     "translationVi": "Màu váy: xanh dương.",
+     "speakEn": "Colour of the dress: blue"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the dress: £___",
+     "accepted": [
+      "thirty-two",
+      "32",
+      "thirty two"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It cost thirty-two pounds”",
+     "translationVi": "Giá váy: ba mươi hai bảng.",
+     "speakEn": "Price of the dress: £thirty-two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The clothes shop closes at half past ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“open until half past six”",
+     "translationVi": "Cửa hàng quần áo đóng cửa lúc sáu rưỡi.",
+     "speakEn": "The clothes shop closes at half past six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia has to bring the ___",
+     "accepted": [
+      "receipt"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please bring the receipt with you”",
+     "translationVi": "Mia phải mang theo hóa đơn.",
+     "speakEn": "Mia has to bring the receipt"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• forgetful. • grateful to. • everyone but. • in charge of. • otherwise. • known as. • spoilt. • give away. • yet. • Either will do.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• mind V-ing. • Điều kiện loại 2. • is made from. • will be having. • haven't done yet.",
    "questions": [
@@ -949,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• growth. • villagers. • thefts. • legal. • safety.",
    "questions": [
@@ -1057,7 +1315,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• in my experience. • such a. • unless. • established. • because + mệnh đề.",
    "questions": [
@@ -1133,7 +1391,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• get on with. • expert on. • mix with. • of great concern. • at the beginning of.",
    "questions": [
@@ -1209,7 +1467,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• would. • little to eat. • sit down. • the village. • a month.",
    "questions": [
@@ -1291,7 +1549,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Lucy: phát hiện, ý nghĩa khoa học, điều còn tranh luận.",
    "questions": [
@@ -1456,7 +1714,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• the richest. • Điều kiện loại 0/1. • will be V3. • wish + V2. • not old enough.",
    "questions": [
@@ -1602,7 +1860,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• someone (whom) … talk to. • encourage sb to V. • warn sb not to V. • in danger of V-ing. • used to V.",
    "questions": [

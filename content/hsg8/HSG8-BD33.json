@@ -3,12 +3,269 @@
  "title": "Bộ đề 33 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sophie và Oscar nói chuyện về việc tập làm phóng viên trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• reporter: phóng viên.\n• interview: phỏng vấn.\n• headline: tiêu đề.\n• cook: đầu bếp.\n• recipe: công thức.",
+   "transcript": "Oscar: What are you writing, Sophie? More homework?\nSophie: No, it's for the school newspaper. I'm a reporter now.\nOscar: Great! Who have you interviewed?\nSophie: I wanted to talk to the headmistress, but she was busy. So I talked to Mr Lee, the school cook.\nOscar: The cook? What can he say? We have soup on Mondays?\nSophie: You'll be surprised. He was a sailor for twelve years. He cooked on a ship and visited fifty countries.\nOscar: Really? He never says anything.\nSophie: Nobody ever asks him. He speaks five languages, and he once met a king.\nOscar: Did he cook for the king?\nSophie: Yes. The king ate his fish soup and asked for the recipe.\nOscar: The same fish soup that we leave on our plates?\nSophie: The same one. So that's my headline. The soup that a king loved.\nOscar: I think I'll have two bowls tomorrow.\nSophie: You'll have to be quick. After Friday everybody will want some.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD33-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Sophie interview the headmistress?",
+     "options": [
+      "She had no time.",
+      "She didn't want to talk.",
+      "She was away.",
+      "Sophie was afraid of her."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she was busy”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Sophie không phỏng vấn cô hiệu trưởng? – Cô không có thời gian.",
+     "speakEn": "Why didn't Sophie interview the headmistress? She had no time."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Mr Lee's job before?",
+     "options": [
+      "He taught languages.",
+      "He worked on a ship.",
+      "He wrote for a newspaper.",
+      "He had a restaurant."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He cooked on a ship”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ông nói được năm thứ tiếng nhưng không dạy."
+      },
+      {
+       "index": 2,
+       "why": "Sophie mới là phóng viên."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Trước đây ông Lee làm gì? – Làm việc trên tàu biển.",
+     "speakEn": "What was Mr Lee's job before? He worked on a ship."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why don't students know Mr Lee's stories?",
+     "options": [
+      "He can't speak English.",
+      "He is new at the school.",
+      "They never ask him.",
+      "He asked Sophie to keep quiet."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Nobody ever asks him”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao học sinh không biết chuyện của ông Lee? – Họ không bao giờ hỏi.",
+     "speakEn": "Why don't students know Mr Lee's stories? They never ask him."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the king want?",
+     "options": [
+      "Some more fish",
+      "A new cook",
+      "A trip by ship",
+      "The recipe"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“asked for the recipe”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Nhà vua muốn gì? – Công thức nấu món súp.",
+     "speakEn": "What did the king want? The recipe."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Oscar plan to do?",
+     "options": [
+      "Write a story",
+      "Eat more soup",
+      "Learn to cook",
+      "Meet the king"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I think I'll have two bowls tomorrow”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sophie mới là người viết bài."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Oscar định làm gì? – Ăn nhiều súp hơn.",
+     "speakEn": "What does Oscar plan to do? Eat more soup."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lily hỏi thuê trang phục cho buổi diễn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• costume: trang phục.\n• rent: thuê.\n• size: cỡ.\n• pirate: cướp biển.\n• deposit: tiền đặt cọc.",
+   "transcript": "Clerk: Good afternoon. Welcome to Fun Costumes. What can I do for you?\nLily: Hi. Our class is doing a play about pirates, and we need some costumes.\nClerk: You've come to the right place. How many do you need?\nLily: Nine. Six for boys and three for girls.\nClerk: And when is the play?\nLily: On Saturday evening, but we'd like to have them on Thursday.\nClerk: No problem. Each costume costs five pounds for the weekend.\nLily: Do they come with hats?\nClerk: Yes, with hats and belts. The swords are plastic, of course.\nLily: That's good. Our teacher will be happy. Can we try them on here?\nClerk: Sure. The changing room is behind that curtain. Please don't eat or drink in the costumes.\nLily: We won't. When do we have to bring them back?\nClerk: On Monday before six. And please wash the shirts.\nLily: One more question. Do you have a parrot?\nClerk: A toy one, yes. The real one is mine, and he's too shy for the theatre.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD33-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The play is about ___",
+     "accepted": [
+      "pirates"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a play about pirates”",
+     "translationVi": "Vở kịch nói về cướp biển.",
+     "speakEn": "The play is about pirates"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of costumes: ___",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Nine. Six for boys and three for girls”",
+     "translationVi": "Số trang phục: chín.",
+     "speakEn": "Number of costumes: nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lily wants to get the costumes on ___",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'd like to have them on Thursday”",
+     "translationVi": "Lily muốn lấy trang phục vào thứ Năm.",
+     "speakEn": "Lily wants to get the costumes on Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of each costume: £___",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Each costume costs five pounds”",
+     "translationVi": "Giá mỗi bộ: năm bảng.",
+     "speakEn": "Price of each costume: £five"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The costumes come with belts and ___",
+     "accepted": [
+      "hats"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“with hats and belts”",
+     "translationVi": "Trang phục kèm thắt lưng và mũ.",
+     "speakEn": "The costumes come with belts and hats"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They have to wash the ___",
+     "accepted": [
+      "shirts"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please wash the shirts”",
+     "translationVi": "Họ phải giặt áo.",
+     "speakEn": "They have to wash the shirts"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• defined as. • capable of. • have difficulty V-ing. • It was not until … that. • the world. • make an effort. • despite. • confusing. • would rather … than.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• has fallen since. • was milking. • want sb to V. • must be protected. • good of sb to V.",
    "questions": [
@@ -946,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• use. • treatment. • retirement. • contribution. • endangered.",
    "questions": [
@@ -1056,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• aware of. • get on well with. • be made to V. • the more … the better. • in the world.",
    "questions": [
@@ -1130,7 +1387,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• depend on. • angry with. • deal with. • difference between. • increase in.",
    "questions": [
@@ -1205,7 +1462,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• safer. • could. • the most important. • build dams. • due to.",
    "questions": [
@@ -1370,7 +1627,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Lời khuyên của một bạn khiếm thị: mục đích, chi tiết, giọng văn.",
    "questions": [
@@ -1535,7 +1792,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• It was not until … that. • have no difficulty V-ing. • which made us V. • in spite of. • get on well with.",
    "questions": [
@@ -1648,7 +1905,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• fluent in. • sorry to keep sb V-ing. • spend money V-ing. • is not allowed. • had better … in case.",
    "questions": [

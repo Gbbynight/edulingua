@@ -3,12 +3,270 @@
  "title": "Bộ đề 41 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sophie và Harry nói chuyện về chiếc xe buýt thư viện. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• village: làng.\n• mobile library: thư viện lưu động.\n• driver: tài xế.\n• horn: còi xe.\n• shelf: giá sách.",
+   "transcript": "Harry: What's that noise outside, Sophie? Is it an ice cream van?\nSophie: No, it's better than that. It's our library bus! It comes every second Monday.\nHarry: A library on a bus? I've never seen one.\nSophie: Our village is too small for a real library. So the bus brings eight hundred books to us.\nHarry: How does it work?\nSophie: You choose your books, and the driver writes your name down. You can keep them until the bus comes back.\nHarry: And if you've lost a book?\nSophie: Then you bake a cake for the driver. That's his rule!\nHarry: I like him already. What are you going to get today?\nSophie: I want a book about horses. And my grandfather needs a love story. He says they help him to sleep.\nHarry: Can I borrow something, too? I'm only here for the weekend.\nSophie: You can use my name. But please bring it back in time.\nHarry: Why? Are you worried about the bus?\nSophie: No. I can't bake.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD41-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How often does the bus come?",
+     "options": [
+      "Every day",
+      "Every two weeks",
+      "Every week",
+      "Once a month"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It comes every second Monday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Cứ hai thứ Hai mới có một lần."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Xe buýt đến bao lâu một lần? – Hai tuần một lần.",
+     "speakEn": "How often does the bus come? Every two weeks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does the village need the bus?",
+     "options": [
+      "It has no library.",
+      "It has no school.",
+      "It is far from the sea.",
+      "Its library has burned down."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our village is too small for a real library”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao làng cần chiếc xe? – Làng không có thư viện.",
+     "speakEn": "Why does the village need the bus? It has no library."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What must people do if they lose a book?",
+     "options": [
+      "Pay some money",
+      "Buy a new one",
+      "Make a cake",
+      "Write a letter"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then you bake a cake for the driver”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai làm mất sách thì phải làm gì? – Làm một cái bánh.",
+     "speakEn": "What must people do if they lose a book? Make a cake."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What kind of book does the grandfather want?",
+     "options": [
+      "A book about horses",
+      "A cook book",
+      "A travel book",
+      "A love story"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my grandfather needs a love story”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sách về ngựa là của Sophie."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ông muốn đọc loại sách nào? – Truyện tình yêu.",
+     "speakEn": "What kind of book does the grandfather want? A love story."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why must Harry bring the book back in time?",
+     "options": [
+      "The bus leaves early.",
+      "Sophie wants to read it.",
+      "Sophie can't make cakes.",
+      "The driver is angry."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I can't bake”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Harry phải trả sách đúng hạn? – Sophie không biết làm bánh.",
+     "speakEn": "Why must Harry bring the book back in time? Sophie can't make cakes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ella gọi điện đến tiệm cắt tóc. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• hairdresser: thợ cắt tóc.\n• curly: xoăn.\n• appointment: lịch hẹn.\n• short: ngắn.\n• wash: gội.",
+   "transcript": "Man: Magic Hair, good morning.\nElla: Good morning. I'd like to have my hair cut this week, please.\nMan: Certainly. We're quite full, but I have something on Thursday at ten past five.\nElla: I have basketball practice on Thursdays. Is there anything on Friday?\nMan: Yes, at twenty past four.\nElla: That's great. How much is it?\nMan: A cut is fourteen pounds, and if you want us to wash it, it's three pounds more.\nElla: Just the cut, please. I'll wash it at home.\nMan: Fine. Have you been here before?\nElla: Yes, last summer. A lady called Rosa cut my hair, and it was lovely.\nMan: Rosa is on holiday, I'm afraid. But Mario will look after you. He's very good.\nElla: Okay. I'd like to have it short. I've got a picture of a singer.\nMan: Bring the picture with you. Is your hair curly?\nElla: No, it's straight.\nMan: And the singer's?\nElla: Very curly. Is that a problem?\nMan: Not for you. But poor Mario!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD41-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of Ella's haircut: ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Is there anything on Friday”",
+     "translationVi": "Ngày Ella cắt tóc: thứ Sáu.",
+     "speakEn": "Day of Ella's haircut: Friday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Time of the haircut: twenty past ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, at twenty past four”",
+     "translationVi": "Giờ cắt tóc: bốn giờ hai mươi.",
+     "speakEn": "Time of the haircut: twenty past four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ella will pay £___",
+     "accepted": [
+      "fourteen",
+      "14"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A cut is fourteen pounds”",
+     "translationVi": "Ella sẽ trả mười bốn bảng.",
+     "speakEn": "Ella will pay £fourteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Rosa can't cut her hair because she is on ___",
+     "accepted": [
+      "holiday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Rosa is on holiday”",
+     "translationVi": "Rosa không cắt được vì đang đi nghỉ.",
+     "speakEn": "Rosa can't cut her hair because she is on holiday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ella wants her hair to be ___",
+     "accepted": [
+      "short"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like to have it short”",
+     "translationVi": "Ella muốn để tóc ngắn.",
+     "speakEn": "Ella wants her hair to be short"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ella should bring a ___ of the singer",
+     "accepted": [
+      "picture",
+      "photo"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Bring the picture with you”",
+     "translationVi": "Ella nên mang theo ảnh của ca sĩ.",
+     "speakEn": "Ella should bring a picture of the singer"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• I'd rather you didn't. • so … that. • are moving in. • more and more. • orphanage. • How long is it since. • but. • for + khoảng thời gian. • less popular. • Speaking.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• lịch chiếu: hiện tại đơn. • will telephone. • too … to. • V3 rút gọn. • have known for.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• speech. • wisdom. • worldwide. • voluntary. • beautifully.",
    "questions": [
@@ -1057,7 +1315,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• one of the + Ns. • the fastest. • have flown. • in the centre of. • give up.",
    "questions": [
@@ -1131,7 +1389,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in order to. • go for a walk. • at the traffic lights. • work with. • pick up.",
    "questions": [
@@ -1205,7 +1463,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• listener. • hate V-ing. • idea from. • take away. • when he had finished.",
    "questions": [
@@ -1284,7 +1542,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Tháp Eiffel: lịch sử, lí do được giữ lại, chuyện lạ.",
    "questions": [
@@ -1449,7 +1707,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• haven't been for. • tell sb not to V. • not as well as. • has been taken. • can.",
    "questions": [
@@ -1555,7 +1813,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• was designed by. • while + hiện tại. • has never ridden. • be going to. • How many people speak.",
    "questions": [

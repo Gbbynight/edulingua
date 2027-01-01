@@ -3,12 +3,270 @@
  "title": "Bộ đề 38 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Noah nói chuyện về một người hàng xóm mới từ Nhật. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• neighbour: hàng xóm.\n• bow: cúi chào.\n• slippers: dép đi trong nhà.\n• chopsticks: đũa.\n• polite: lịch sự.",
+   "transcript": "Noah: Have you met your new neighbours yet, Lily?\nLily: Yes, they're from Japan. They have a son called Ken. He's our age, and he'll go to our school.\nNoah: Does he speak English?\nLily: Better than us! He lived in London for two years.\nNoah: So what did you do?\nLily: My mum made an apple pie, and we took it to them. I made a mistake at the door, though. I walked in with my shoes on.\nNoah: What's wrong with that?\nLily: In Japan people take them off. There were slippers for us, but I didn't see them.\nNoah: Were they angry?\nLily: No, they were too polite. Ken's mother only looked at my feet and smiled.\nNoah: Poor you! And did they like the pie?\nLily: They loved it. And the next day they brought us some rice cakes. They were shaped like little rabbits.\nNoah: How did they taste?\nLily: I don't know. My sister has given them names, and now we can't eat them.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD38-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is Ken?",
+     "options": [
+      "Lily's cousin",
+      "Noah's brother",
+      "Lily's new neighbour",
+      "Lily's teacher"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They have a son called Ken”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ken là ai? – Hàng xóm mới của Lily.",
+     "speakEn": "Who is Ken? Lily's new neighbour."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Ken's English good?",
+     "options": [
+      "His mother is English.",
+      "He lived in England.",
+      "He watches films.",
+      "He had a private teacher."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He lived in London for two years”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Ken giỏi tiếng Anh? – Cậu từng sống ở Anh.",
+     "speakEn": "Why is Ken's English good? He lived in England."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lily do wrong?",
+     "options": [
+      "She forgot the pie.",
+      "She came too late.",
+      "She dropped a cake.",
+      "She didn't take off her shoes."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I walked in with my shoes on”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ mang bánh sang đầy đủ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lily đã làm sai điều gì? – Cô không cởi giày.",
+     "speakEn": "What did Lily do wrong? She didn't take off her shoes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ken's family bring?",
+     "options": [
+      "Rice cakes",
+      "Slippers",
+      "An apple pie",
+      "Chopsticks"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they brought us some rice cakes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Dép để sẵn ở nhà Ken."
+      },
+      {
+       "index": 2,
+       "why": "Bánh táo là của mẹ Lily."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Gia đình Ken mang gì sang? – Bánh gạo.",
+     "speakEn": "What did Ken's family bring? Rice cakes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why hasn't Lily tried the cakes?",
+     "options": [
+      "They are too hard.",
+      "Her sister wants to keep them.",
+      "Her sister has eaten them.",
+      "She doesn't like rice."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My sister has given them names”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Em gái đặt tên cho bánh chứ không ăn."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Lily chưa ăn thử bánh? – Em gái muốn giữ lại.",
+     "speakEn": "Why hasn't Lily tried the cakes? Her sister wants to keep them."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Max gọi điện hỏi về vé xem bóng đá. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• stadium: sân vận động.\n• match: trận đấu.\n• seat: chỗ ngồi.\n• gate: cổng.\n• scarf: khăn quàng cổ.",
+   "transcript": "Woman: Green Park Stadium, ticket office.\nMax: Hello. Have you got any tickets for the match against Spain?\nWoman: We've got a few. How many would you like?\nMax: Two, please. One for me and one for my grandfather.\nWoman: There are some behind the goal, or you can sit near the middle. The middle is better, but it's dearer.\nMax: How much is it behind the goal?\nWoman: Thirteen pounds each.\nMax: We'll take those, please.\nWoman: Good. The match starts at a quarter to eight. The gates open at six.\nMax: Which gate do we need?\nWoman: Gate five. It's next to the car park. And please don't bring any glass bottles.\nMax: We won't. Can my grandfather bring his old trumpet? He's taken it to every match since he was young.\nWoman: A trumpet? Well, all right. But not during the other team's song.\nMax: I'll tell him. Is it going to be cold?\nWoman: Yes, very. Bring a warm scarf. And perhaps something for your ears.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD38-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The match is against ___",
+     "accepted": [
+      "Spain"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the match against Spain”",
+     "translationVi": "Trận đấu gặp đội Tây Ban Nha.",
+     "speakEn": "The match is against Spain"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Max and his grandfather will sit behind the ___",
+     "accepted": [
+      "goal"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“How much is it behind the goal”",
+     "translationVi": "Max và ông sẽ ngồi sau khung thành.",
+     "speakEn": "Max and his grandfather will sit behind the goal"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of each football ticket: £___",
+     "accepted": [
+      "thirteen",
+      "13"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Thirteen pounds each”",
+     "translationVi": "Giá mỗi vé bóng đá: mười ba bảng.",
+     "speakEn": "Price of each football ticket: £thirteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The match starts at a quarter to ___",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“starts at a quarter to eight”",
+     "translationVi": "Trận đấu bắt đầu lúc tám giờ kém mười lăm.",
+     "speakEn": "The match starts at a quarter to eight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Use gate number ___",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Gate five. It's next to the car park”",
+     "translationVi": "Đi cổng số năm.",
+     "speakEn": "Use gate number five"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't bring any ___ bottles",
+     "accepted": [
+      "glass"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please don't bring any glass bottles”",
+     "translationVi": "Không mang chai thủy tinh.",
+     "speakEn": "Don't bring any glass bottles"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• find it difficult to. • Had we known. • make up. • warn against. • Hardly had … when. • have sb V. • V3 rút gọn. • Either … or. • set up.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• had worked before. • will be lying. • forbidden to V. • would rather V. • deny V-ing.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• collections. • irresponsible. • luckily. • illiteracy. • uncomfortable.",
    "questions": [
@@ -1056,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• a means of. • keep up with. • look forward to V-ing. • who. • enjoy themselves.",
    "questions": [
@@ -1130,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• compete for. • ban from. • divide into. • insist on. • behind schedule.",
    "questions": [
@@ -1204,7 +1462,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• had not. • made of wood. • could. • write down. • the place where.",
    "questions": [
@@ -1369,7 +1627,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Người thầy một ngày: diễn biến, cảm xúc, bài học.",
    "questions": [
@@ -1534,7 +1792,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• had better. • haven't seen since. • too … to. • deny V-ing. • Hardly had … when.",
    "questions": [
@@ -1616,7 +1874,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• If I were you. • find it hard to V. • Neither of. • After V-ing. • generous of sb to V.",
    "questions": [

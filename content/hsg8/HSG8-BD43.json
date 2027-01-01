@@ -3,12 +3,269 @@
  "title": "Bộ đề 43 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Molly và Leo nói chuyện về bức tranh tường ở cổng trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• wall: bức tường.\n• paint: sơn, vẽ.\n• brush: cọ.\n• whale: cá voi.\n• ladder: cái thang.",
+   "transcript": "Leo: Wow, Molly! Did you paint that whole wall by yourself?\nMolly: Of course not. Twenty of us worked on it for two weekends.\nLeo: It used to be such an ugly grey wall. Whose idea was it?\nMolly: The art teacher's. She wanted flowers, but we voted for the sea.\nLeo: I love the whale. Who painted it?\nMolly: I did, with my friend Nina. We stood on a ladder all day, and my neck still hurts.\nLeo: Was the paint expensive?\nMolly: A shop gave it to us for free. They only asked us to write their name in a corner.\nLeo: I can't see any name.\nMolly: Look at the small red fish. It's written on its tail.\nLeo: Oh yes! And why is one of the dolphins green?\nMolly: That wasn't the plan. We ran out of blue on the last day.\nLeo: I think it's the best one. It looks a bit sick, but very friendly.\nMolly: My teacher says that it's been on the school bus.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD43-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many people painted the wall?",
+     "options": [
+      "Two",
+      "Ten",
+      "Twenty",
+      "One"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Twenty of us worked on it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hai là số cuối tuần họ làm."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Molly không làm một mình."
+      }
+     ],
+     "translationVi": "Bao nhiêu người vẽ bức tường? – Hai mươi.",
+     "speakEn": "How many people painted the wall? Twenty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the art teacher want?",
+     "options": [
+      "The sea",
+      "A whale",
+      "Green dolphins",
+      "Flowers"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She wanted flowers”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Biển là do học sinh bình chọn."
+      },
+      {
+       "index": 1,
+       "why": "Cá voi là phần Molly và Nina vẽ."
+      },
+      {
+       "index": 2,
+       "why": "Cá heo xanh lá là vì hết sơn."
+      }
+     ],
+     "translationVi": "Cô giáo mĩ thuật muốn vẽ gì? – Hoa.",
+     "speakEn": "What did the art teacher want? Flowers."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Molly's neck hurt?",
+     "options": [
+      "She painted on a ladder all day.",
+      "She fell off a ladder.",
+      "She carried heavy paint.",
+      "She slept badly."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We stood on a ladder all day”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô đứng trên thang chứ không ngã."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao cổ Molly đau? – Cô đứng vẽ trên thang cả ngày.",
+     "speakEn": "Why does Molly's neck hurt? She painted on a ladder all day."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the name of the shop?",
+     "options": [
+      "On the whale",
+      "On a fish",
+      "On the ladder",
+      "Next to the gate"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's written on its tail”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tên cửa hàng ở đâu? – Trên một con cá.",
+     "speakEn": "Where is the name of the shop? On a fish."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is one dolphin green?",
+     "options": [
+      "There was no more blue paint.",
+      "Nina likes green.",
+      "The teacher asked for it.",
+      "It is a joke about a shop."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We ran out of blue on the last day”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao một con cá heo màu xanh lá? – Hết sơn xanh dương.",
+     "speakEn": "Why is one dolphin green? There was no more blue paint."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một cô giáo thông báo về chương trình trao đổi học sinh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• exchange programme: chương trình trao đổi.\n• host family: gia đình tiếp đón.\n• passport: hộ chiếu.\n• meeting: cuộc họp.\n• parents: bố mẹ.",
+   "transcript": "Teacher: Good afternoon. I have some exciting news for grade eight.\nTeacher: This spring ten of you can go to our partner school in Denmark. You'll stay there for twelve days.\nTeacher: You won't live in a hotel. Each of you will stay with a family that has a child of your age.\nTeacher: In the mornings you'll go to school with them, and in the afternoons you'll visit museums and ride bikes. Everybody rides a bike there.\nTeacher: The trip itself is free, but you need some pocket money. About fifty euros is enough.\nTeacher: You must have a passport. If you don't have one, please ask your parents to get it this month.\nTeacher: To join, write me a letter in English. Tell me about your family and your hobbies. One page is enough.\nTeacher: I need your letters by next Monday.\nTeacher: There will be a meeting for parents in the music room on the third of February.\nTeacher: And please, don't all write that you love cheese. I know what you eat for lunch.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD43-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The partner school is in ___",
+     "accepted": [
+      "Denmark"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“our partner school in Denmark”",
+     "translationVi": "Trường kết nghĩa ở Đan Mạch.",
+     "speakEn": "The partner school is in Denmark"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Length of the school exchange: ___ days",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You'll stay there for twelve days”",
+     "translationVi": "Thời gian trao đổi: mười hai ngày.",
+     "speakEn": "Length of the school exchange: twelve days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each student will stay with a ___",
+     "accepted": [
+      "family"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“stay with a family”",
+     "translationVi": "Mỗi học sinh sẽ ở với một gia đình.",
+     "speakEn": "Each student will stay with a family"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Pocket money: about ___ euros",
+     "accepted": [
+      "fifty",
+      "50"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About fifty euros is enough”",
+     "translationVi": "Tiền tiêu vặt: khoảng năm mươi euro.",
+     "speakEn": "Pocket money: about fifty euros"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "To join, write a ___ in English",
+     "accepted": [
+      "letter"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“write me a letter in English”",
+     "translationVi": "Muốn tham gia, hãy viết một lá thư bằng tiếng Anh.",
+     "speakEn": "To join, write a letter in English"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Meeting for parents: third of ___",
+     "accepted": [
+      "February"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on the third of February”",
+     "translationVi": "Họp phụ huynh: ngày ba tháng Hai.",
+     "speakEn": "Meeting for parents: third of February"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• worth V-ing. • when to V. • burst into laughter. • turn red. • hardly. • ten-day trip. • V-ing rút gọn. • productive. • to what extent. • Don't worry.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• has been studying. • must have been V3. • Điều kiện loại 2/hỗn hợp. • apologise for V-ing. • importance of V-ing.",
    "questions": [
@@ -950,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• resistant to. • building. • fashionable. • expectations. • excitement.",
    "questions": [
@@ -1059,7 +1316,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• because of. • amount of money. • compared with. • good health. • hardly.",
    "questions": [
@@ -1137,7 +1394,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• benefit from. • familiar with. • in general. • assist in. • from … to.",
    "questions": [
@@ -1211,7 +1468,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• but. • it. • with words. • another. • earlier than.",
    "questions": [
@@ -1297,7 +1554,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Con phố tranh tường: nguyên nhân, tác động, tình cảm.",
    "questions": [
@@ -1462,7 +1719,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• isn't worth V-ing. • both … and. • suggest V-ing. • Điều kiện loại 2. • whose.",
    "questions": [
@@ -1573,7 +1830,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• dress smartly. • hasn't V3 for. • five-day trip. • used to V. • how to get to.",
    "questions": [

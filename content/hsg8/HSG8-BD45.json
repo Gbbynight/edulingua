@@ -3,12 +3,269 @@
  "title": "Bộ đề 45 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Ben nói chuyện về một chuyến đi bằng xe ngựa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• carriage: xe ngựa.\n• umbrella: ô.\n• slow: chậm.\n• countryside: vùng quê.\n• carrot: cà rốt.",
+   "transcript": "Ben: Did you enjoy your birthday, Zoe?\nZoe: Very much! My parents gave me a ride in the countryside, in a real horse carriage.\nBen: Like a princess!\nZoe: Not exactly. It started to rain after five minutes, and there was no roof.\nBen: Did you go back?\nZoe: No, the driver gave us a big umbrella. It was green and yellow, and it had the name of a bank on it.\nBen: So much for the princess. Where did you go?\nZoe: Past the old mill and along the river. The horse was very slow. A man on a bike passed us, and then an old lady with a shopping bag.\nBen: Maybe he was tired.\nZoe: No, he was clever. I had some carrots in my bag for a snack. Every few minutes he stopped and waited for one.\nBen: How did he know?\nZoe: I think he could smell them. When they were finished, he ran all the way home!\nBen: So next year you'd like a car?\nZoe: No, more carrots.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD45-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Zoe go on the trip?",
+     "options": [
+      "It was her birthday.",
+      "She won a prize.",
+      "It was a school trip.",
+      "She wanted to buy a horse."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Did you enjoy your birthday”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Zoe đi chuyến này? – Nhân sinh nhật cô.",
+     "speakEn": "Why did Zoe go on the trip? It was her birthday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the problem with the carriage?",
+     "options": [
+      "It was too small.",
+      "It didn't have a roof.",
+      "It lost a wheel.",
+      "It was very old."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there was no roof”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Cỗ xe có vấn đề gì? – Không có mui.",
+     "speakEn": "What was the problem with the carriage? It didn't have a roof."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was on the umbrella?",
+     "options": [
+      "A picture of a horse",
+      "A princess",
+      "The driver's name",
+      "The name of a bank"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it had the name of a bank on it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Công chúa là lời ví của Ben."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Trên chiếc ô có gì? – Tên một ngân hàng.",
+     "speakEn": "What was on the umbrella? The name of a bank."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the horse stop so often?",
+     "options": [
+      "He was tired.",
+      "He was old.",
+      "He wanted carrots.",
+      "He was afraid of bikes."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he stopped and waited for one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Zoe nói ngựa không mệt."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao con ngựa hay dừng? – Nó muốn ăn cà rốt.",
+     "speakEn": "Why did the horse stop so often? He wanted carrots."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did the horse run?",
+     "options": [
+      "At the beginning",
+      "After the last carrot",
+      "When it started to rain",
+      "When he saw the river"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“When they were finished, he ran all the way home”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Con ngựa chạy khi nào? – Sau củ cà rốt cuối cùng.",
+     "speakEn": "When did the horse run? After the last carrot."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một thầy giáo dặn học sinh trước kì thi tiếng Anh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• exam: kì thi.\n• listening: phần nghe.\n• pencil: bút chì.\n• essay: bài luận.\n• result: kết quả.",
+   "transcript": "Teacher: Please listen, everybody. Here's some information about your English exam.\nTeacher: It's on Wednesday the sixth of June, in the big hall. It starts at nine, but please be there at a quarter to nine.\nTeacher: There are four parts, and you'll have two hours for everything.\nTeacher: First comes the listening. You'll hear each text twice, so don't panic if you miss something the first time.\nTeacher: In the writing part you can choose between a letter and a story. Write about one hundred and twenty words.\nTeacher: You'll need two pens and a bottle of water. Dictionaries aren't allowed, and your phones must stay at home.\nTeacher: If you finish early, check your answers again. You can't leave the hall before half past ten.\nTeacher: The night before, don't study until midnight. Go to bed early and sleep well.\nTeacher: I'll give you the results after one week. I have ninety papers to read, and a lot of chocolate to eat while I'm reading them.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD45-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The English exam is on the sixth of ___",
+     "accepted": [
+      "June"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on Wednesday the sixth of June”",
+     "translationVi": "Kì thi tiếng Anh vào ngày sáu tháng Sáu.",
+     "speakEn": "The English exam is on the sixth of June"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of parts in the English exam: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are four parts”",
+     "translationVi": "Số phần của bài thi tiếng Anh: bốn.",
+     "speakEn": "Number of parts in the English exam: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Writing: choose between a letter and a ___",
+     "accepted": [
+      "story"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“between a letter and a story”",
+     "translationVi": "Phần viết: chọn giữa bức thư và câu chuyện.",
+     "speakEn": "Writing: choose between a letter and a story"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bring two pens and a bottle of ___",
+     "accepted": [
+      "water"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“two pens and a bottle of water”",
+     "translationVi": "Mang hai cây bút và một chai nước.",
+     "speakEn": "Bring two pens and a bottle of water"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nobody can leave before half past ___",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“before half past ten”",
+     "translationVi": "Không ai được ra trước mười giờ rưỡi.",
+     "speakEn": "Nobody can leave before half past ten"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Results: after one ___",
+     "accepted": [
+      "week"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the results after one week”",
+     "translationVi": "Kết quả: sau một tuần.",
+     "speakEn": "Results: after one week"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• as soon as + hiện tại. • married to. • floods. • neither … nor. • emigrate. • insist that + V. • The number of … is. • used to V-ing. • V-ing rút gọn. • I hope not.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• have sb V. • the harder … the worse. • was lying. • should be kept. • have written.",
    "questions": [
@@ -946,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• activity. • unsuitable. • creativity. • keep fresh. • in real life.",
    "questions": [
@@ -1054,7 +1311,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• known as. • covered with. • more slowly. • which/that. • had finished.",
    "questions": [
@@ -1131,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• wrap in. • look forward to. • allergic to. • name after. • in front of.",
    "questions": [
@@ -1205,7 +1462,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• stand still. • them. • over. • one of them. • Câu hỏi gián tiếp where.",
    "questions": [
@@ -1286,7 +1543,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Đi bộ đêm trong rừng: quy định, lí do, suy luận.",
    "questions": [
@@ -1451,7 +1708,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• has worked for. • Nobody … as … as. • such a … that. • offer to V. • unless.",
    "questions": [
@@ -1587,7 +1844,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• each + số ít. • the most important. • better than it did. • stop V-ing. • communicate with.",
    "questions": [

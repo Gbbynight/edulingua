@@ -3,12 +3,269 @@
  "title": "Bộ đề 51 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mia và Jack nói chuyện về con đường đi học qua cầu treo. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• bridge: cây cầu.\n• rope: dây thừng.\n• wood: gỗ.\n• repair: sửa.\n• brave: dũng cảm.",
+   "transcript": "Jack: Is this your way to school, Mia? Over that bridge?\nMia: Yes, twice a day. Don't worry, it only looks dangerous.\nJack: It's moving! How old is it?\nMia: My grandfather helped to build it when he was twenty. The ropes are new, though. They change them every three years.\nJack: And what do you do when it rains?\nMia: We take off our shoes. The wood gets wet, and it's easy to fall.\nJack: Has anybody ever fallen into the river?\nMia: Only our teacher. He was reading our tests while he was walking, and he didn't look.\nJack: Oh no! Was he hurt?\nMia: No, he swam to the other side. But the tests were gone, so we all got a ten.\nJack: That's my favourite bridge in the world!\nMia: They're building a new one next year, for cars and motorbikes.\nJack: Are you happy about that?\nMia: My mother is. But I'll miss this one. You can hear the birds here.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD51-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mia say about the bridge?",
+     "options": [
+      "It is safer than it looks.",
+      "It is very new.",
+      "It is closed in the rain.",
+      "It is only for cars."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it only looks dangerous”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ông cô đã giúp xây từ lâu."
+      },
+      {
+       "index": 2,
+       "why": "Trời mưa họ vẫn đi, chỉ cởi giày."
+      },
+      {
+       "index": 3,
+       "why": "Cầu mới mới dành cho ô tô."
+      }
+     ],
+     "translationVi": "Mia nói gì về cây cầu? – Nó an toàn hơn vẻ ngoài.",
+     "speakEn": "What does Mia say about the bridge? It is safer than it looks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How often do they change the ropes?",
+     "options": [
+      "Every year",
+      "Every three years",
+      "Every twenty years",
+      "Every month"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They change them every three years”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Hai mươi là tuổi của ông khi xây cầu."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bao lâu họ thay dây một lần? – Ba năm một lần.",
+     "speakEn": "How often do they change the ropes? Every three years."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the teacher fall into the river?",
+     "options": [
+      "The wood was wet.",
+      "The rope broke.",
+      "He was reading.",
+      "He was running."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He was reading our tests while he was walking”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao thầy giáo rơi xuống sông? – Thầy đang mải đọc.",
+     "speakEn": "Why did the teacher fall into the river? He was reading."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to the tests?",
+     "options": [
+      "The teacher gave them back.",
+      "The students wrote them again.",
+      "Jack found them.",
+      "They were lost."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the tests were gone”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Cả lớp được điểm mười luôn."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Những bài kiểm tra ra sao? – Bị mất.",
+     "speakEn": "What happened to the tests? They were lost."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Mia feel about the new bridge?",
+     "options": [
+      "She is angry.",
+      "She is very excited.",
+      "She is afraid.",
+      "She is a little sad."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll miss this one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Mẹ cô mới là người vui."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Mia cảm thấy thế nào về cầu mới? – Hơi buồn.",
+     "speakEn": "How does Mia feel about the new bridge? She is a little sad."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Harry hỏi về công việc tình nguyện ở trạm cứu hộ rùa biển. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• sea turtle: rùa biển.\n• volunteer: tình nguyện viên.\n• egg: trứng.\n• beach: bãi biển.\n• insurance: bảo hiểm.",
+   "transcript": "Woman: Turtle Beach Centre, can I help you?\nHarry: Hello. I'd like to work with you as a volunteer this summer.\nWoman: Wonderful. Are you coming alone?\nHarry: No, with my older sister. She's nineteen.\nWoman: Good, because you need an adult with you. You can stay for one week or two.\nHarry: Two weeks, please. What does a volunteer do?\nWoman: At night you walk along the beach and look for eggs. Then we move them to a safe place.\nHarry: And during the day?\nWoman: You sleep until ten. Then you clean the beach. Last summer we found sixty bags of plastic.\nHarry: That's terrible. What should I bring?\nWoman: Dark clothes, because turtles are afraid of white. And a lot of water.\nHarry: How do I get there?\nWoman: There's a boat from the town every morning at half past eight.\nHarry: Will I see baby turtles?\nWoman: In July, yes. Hundreds of them. They run to the sea and never say thank you.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD51-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Harry will go there with his ___",
+     "accepted": [
+      "sister"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“with my older sister”",
+     "translationVi": "Harry sẽ đi cùng chị gái.",
+     "speakEn": "Harry will go there with his sister"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Harry wants to stay for ___ weeks",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two weeks, please”",
+     "translationVi": "Harry muốn ở hai tuần.",
+     "speakEn": "Harry wants to stay for two weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At night volunteers look for turtle ___",
+     "accepted": [
+      "eggs"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“look for eggs”",
+     "translationVi": "Ban đêm tình nguyện viên đi tìm trứng rùa.",
+     "speakEn": "At night volunteers look for turtle eggs"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last summer they found ___ bags of plastic",
+     "accepted": [
+      "sixty",
+      "60"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we found sixty bags of plastic”",
+     "translationVi": "Mùa hè trước họ nhặt được sáu mươi túi nhựa.",
+     "speakEn": "Last summer they found sixty bags of plastic"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of clothes: ___, not white",
+     "accepted": [
+      "dark"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Dark clothes, because turtles are afraid of white”",
+     "translationVi": "Màu quần áo: tối màu, không phải trắng.",
+     "speakEn": "Colour of clothes: dark, not white"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Every morning there is a ___ from the town",
+     "accepted": [
+      "boat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a boat from the town”",
+     "translationVi": "Mỗi sáng có một chuyến thuyền từ thị trấn.",
+     "speakEn": "Every morning there is a boat from the town"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• Why not + V? • However. • twice as much as. • never …, does she. • strike. • spend time V-ing. • V-ing đầu câu. • would have. • energy-saving. • I'd love to, but.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• is often taken. • Điều kiện loại 1. • advise sb to V. • were you doing. • has become.",
    "questions": [
@@ -947,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• naturally. • singer. • uneconomical. • description. • knowledge.",
    "questions": [
@@ -1055,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• suggest V-ing. • which/that. • hotter and hotter. • be used to V-ing. • for five years.",
    "questions": [
@@ -1133,7 +1390,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• for breakfast. • keep in touch with. • between. • by V-ing. • at the foot of.",
    "questions": [
@@ -1206,7 +1463,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• covered with. • three times. • called. • because. • pay tax.",
    "questions": [
@@ -1287,7 +1544,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Tối mất điện: trình tự, cảm xúc, thay đổi quan hệ.",
    "questions": [
@@ -1452,7 +1709,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• more … than. • had better. • ask sb to V. • are being cleaned. • never … a taller.",
    "questions": [
@@ -1566,7 +1823,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• impressed by. • a time when. • If I were you. • help sb V. • go out.",
    "questions": [

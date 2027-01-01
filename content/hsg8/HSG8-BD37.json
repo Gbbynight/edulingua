@@ -3,12 +3,269 @@
  "title": "Bộ đề 37 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Adam nói chuyện về một người thợ làm đồ chơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• wooden: bằng gỗ.\n• toy: đồ chơi.\n• workshop: xưởng.\n• puppet: con rối.\n• hospital: bệnh viện.",
+   "transcript": "Adam: Where did you get that wooden puppet, Ruby? It's fantastic.\nRuby: Mr Hill gave it to me. He's the toy maker at the end of our street.\nAdam: I thought that shop had closed.\nRuby: It closed last year. Children don't buy wooden toys any more. But he still makes them every day.\nAdam: Why? He can't sell them.\nRuby: He gives them to the children's hospital. He takes a box there every Friday.\nAdam: That's so kind. And what were you doing there?\nRuby: I was returning his cat. Then he showed me how to paint a face. Mine looks a bit angry.\nAdam: A bit? It looks like our maths teacher!\nRuby: I'm going back on Saturday. He needs somebody to help him, because his eyes aren't good.\nAdam: Could I come, too? I'm good at painting.\nRuby: Sure. But he talks a lot, and he doesn't like phones.\nAdam: No problem. Can I paint the history teacher?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD37-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do we know about Mr Hill's shop?",
+     "options": [
+      "It is very popular.",
+      "It is new.",
+      "It isn't open any more.",
+      "It sells phones."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It closed last year”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trẻ em không còn mua đồ chơi gỗ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ông không thích điện thoại."
+      }
+     ],
+     "translationVi": "Ta biết gì về cửa hàng của ông Hill? – Nó không còn mở cửa.",
+     "speakEn": "What do we know about Mr Hill's shop? It isn't open any more."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who gets Mr Hill's toys now?",
+     "options": [
+      "His grandchildren",
+      "Ruby's classmates",
+      "Tourists",
+      "Children in hospital"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He gives them to the children's hospital”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Giờ ai nhận đồ chơi của ông Hill? – Trẻ em ở bệnh viện.",
+     "speakEn": "Who gets Mr Hill's toys now? Children in hospital."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Ruby go to see Mr Hill?",
+     "options": [
+      "To take his cat back",
+      "To buy a puppet",
+      "To learn to paint",
+      "To help him cook"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was returning his cat”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Con rối là ông tặng."
+      },
+      {
+       "index": 2,
+       "why": "Ông dạy cô vẽ sau khi cô đã đến."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Ruby đến gặp ông Hill? – Để trả lại con mèo.",
+     "speakEn": "Why did Ruby go to see Mr Hill? To take his cat back."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Mr Hill need help?",
+     "options": [
+      "He is moving house.",
+      "He can't see well.",
+      "He has hurt his hand.",
+      "He has too many visitors."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“his eyes aren't good”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao ông Hill cần giúp? – Mắt ông kém.",
+     "speakEn": "Why does Mr Hill need help? He can't see well."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ruby say about Mr Hill?",
+     "options": [
+      "He is often angry.",
+      "He paints badly.",
+      "He likes talking.",
+      "He uses his phone a lot."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he talks a lot”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Khuôn mặt cô vẽ trông giận dữ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ông không thích điện thoại."
+      }
+     ],
+     "translationVi": "Ruby nói gì về ông Hill? – Ông thích nói chuyện.",
+     "speakEn": "What does Ruby say about Mr Hill? He likes talking."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bác nông dân giới thiệu nông trại dâu tây. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• strawberry: dâu tây.\n• pick: hái.\n• basket: giỏ.\n• weigh: cân.\n• jam: mứt.",
+   "transcript": "Farmer: Hello, everybody, and welcome to Red Hill Farm. I'm John, and these are my strawberries.\nFarmer: We have four fields, but today you can only go into the one behind the barn. The others aren't ready.\nFarmer: Here are your baskets. Pick only the red ones, please. The green ones taste like soap.\nFarmer: You may eat some while you're working. Most people eat more than they carry.\nFarmer: When your basket is full, bring it to my wife. She'll weigh it. One kilo costs six pounds.\nFarmer: It's very sunny today, so please wear a hat and drink a lot of water.\nFarmer: At eleven my daughter will show you how to make jam. You can take a small jar home with you.\nFarmer: Please close the gate behind you. We have two donkeys, and they love strawberries even more than you do.\nFarmer: Yesterday they ate a whole basket, and then they ate the basket, too.\nFarmer: Right, off you go! We'll meet here again at ten to eleven.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD37-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of fields at Red Hill Farm: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We have four fields”",
+     "translationVi": "Số cánh đồng ở nông trại Red Hill: bốn.",
+     "speakEn": "Number of fields at Red Hill Farm: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors can go into the field behind the ___",
+     "accepted": [
+      "barn"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the one behind the barn”",
+     "translationVi": "Khách được vào cánh đồng phía sau nhà kho.",
+     "speakEn": "Visitors can go into the field behind the barn"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "One kilo of strawberries costs £___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“One kilo costs six pounds”",
+     "translationVi": "Một cân dâu giá sáu bảng.",
+     "speakEn": "One kilo of strawberries costs £six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Because of the sun, wear a ___",
+     "accepted": [
+      "hat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please wear a hat”",
+     "translationVi": "Trời nắng nên hãy đội mũ.",
+     "speakEn": "Because of the sun, wear a hat"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At eleven you can learn to make ___",
+     "accepted": [
+      "jam"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“show you how to make jam”",
+     "translationVi": "Lúc mười một giờ có thể học làm mứt.",
+     "speakEn": "At eleven you can learn to make jam"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The farm has two ___",
+     "accepted": [
+      "donkeys"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We have two donkeys”",
+     "translationVi": "Nông trại có hai con lừa.",
+     "speakEn": "The farm has two donkeys"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• little by little. • get to. • go with. • unless. • order sb not to V. • run out of. • earn. • any news. • filling station.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• is being V3. • has been used. • have been looking. • Điều kiện loại 2. • was talking when.",
    "questions": [
@@ -949,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• typists. • explanation. • fascinating. • ease. • proof.",
    "questions": [
@@ -1058,7 +1315,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• make mistakes. • miss a train. • lend. • tell sb. • turn on the light.",
    "questions": [
@@ -1133,7 +1390,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• because of. • look for. • different from. • bark at. • in time for.",
    "questions": [
@@ -1208,7 +1465,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• from … to. • the same way. • Instead. • find out. • because.",
    "questions": [
@@ -1373,7 +1630,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Sự thật về chim dodo: đúng, sai, bài học.",
    "questions": [
@@ -1538,7 +1795,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• as tall as. • What does sb do? • is … from. • the first time. • unless.",
    "questions": [
@@ -1644,7 +1901,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• the pictures (that) we took. • was cancelled because of. • tell sb not to V. • is spoken. • the harder … the more.",
    "questions": [

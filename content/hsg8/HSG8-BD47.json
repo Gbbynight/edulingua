@@ -3,12 +3,270 @@
  "title": "Bộ đề 47 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Adam nói chuyện về con suối bị ô nhiễm. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• stream: con suối.\n• pollution: ô nhiễm.\n• factory: nhà máy.\n• mayor: thị trưởng.\n• fish: cá.",
+   "transcript": "Adam: I remember this stream, Lucy. We used to catch fish here.\nLucy: There aren't any fish now. Look at the colour of the water. It's been brown since spring.\nAdam: Where does it come from?\nLucy: Everybody thought it was the new factory. But our science class tested the water, and the factory is clean.\nAdam: So who did it?\nLucy: We did! All of us. People from our village wash their motorbikes here, and the oil goes into the stream.\nAdam: Have you told them?\nLucy: Yes. We made posters, but nobody read them. So we invited the mayor to have a cup of tea with us.\nAdam: How can tea help?\nLucy: We told her that the water came from the stream.\nAdam: You didn't!\nLucy: It wasn't true, of course. But she stopped drinking, and the next day there was a new rule. Now people must wash their bikes at the garage.\nAdam: That was very clever. And the fish?\nLucy: I saw a small one last Sunday. He looked surprised.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD47-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Adam and Lucy do here in the past?",
+     "options": [
+      "They went swimming.",
+      "They caught fish.",
+      "They washed bikes.",
+      "They had tea."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We used to catch fish here”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Rửa xe là việc của dân làng."
+      },
+      {
+       "index": 3,
+       "why": "Trà là chuyện mời thị trưởng."
+      }
+     ],
+     "translationVi": "Trước đây Adam và Lucy làm gì ở đây? – Bắt cá.",
+     "speakEn": "What did Adam and Lucy do here in the past? They caught fish."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What makes the water dirty?",
+     "options": [
+      "The new factory",
+      "Plastic bags",
+      "The garage",
+      "Oil from motorbikes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the oil goes into the stream”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nhà máy được chứng minh là sạch."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Giờ người ta rửa xe ở gara để giữ suối sạch."
+      }
+     ],
+     "translationVi": "Điều gì làm nước bẩn? – Dầu từ xe máy.",
+     "speakEn": "What makes the water dirty? Oil from motorbikes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the problem with the posters?",
+     "options": [
+      "Nobody read them.",
+      "They were too small.",
+      "The rain destroyed them.",
+      "The mayor didn't like them."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“nobody read them”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Áp phích có vấn đề gì? – Không ai đọc.",
+     "speakEn": "What was the problem with the posters? Nobody read them."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the mayor stop drinking her tea?",
+     "options": [
+      "It was too hot.",
+      "She doesn't like tea.",
+      "She thought the water was dirty.",
+      "She was in a hurry."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the water came from the stream”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao bà thị trưởng ngừng uống trà? – Bà tưởng nước bẩn.",
+     "speakEn": "Why did the mayor stop drinking her tea? She thought the water was dirty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the new rule about?",
+     "options": [
+      "Catching fish",
+      "Drinking water",
+      "Building factories",
+      "Washing motorbikes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“people must wash their bikes at the garage”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Quy định mới nói về điều gì? – Việc rửa xe máy.",
+     "speakEn": "What is the new rule about? Washing motorbikes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Megan gọi điện đặt hoa cho cô giáo. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• bouquet: bó hoa.\n• sunflower: hoa hướng dương.\n• deliver: giao.\n• card: thiệp.\n• ribbon: ruy băng.",
+   "transcript": "Man: Rose Garden Flowers, hello.\nMegan: Hello. I'd like to order some flowers for our teacher. She's leaving the school.\nMan: How sad. What kind of flowers does she like?\nMegan: She loves sunflowers. She has a picture of them on her cup.\nMan: Good choice. How many would you like?\nMegan: Ten, please. How much are they?\nMan: They're two pounds each, so that's twenty pounds.\nMegan: We have twenty-five. Can we get something else with the rest?\nMan: How about a small box of chocolates? It's exactly five pounds.\nMegan: Perfect! Can you bring everything to the school?\nMan: Sure. What's the address?\nMegan: It's Hill School, in Station Road. Please come on Friday at two o'clock.\nMan: Shall I write a card for you?\nMegan: Yes, please. Write, thank you from class eight.\nMan: And what colour paper would you like? Red or white?\nMegan: White, please. And could you come to the back door? She sees everything that comes through the front.\nMan: I know. She was my teacher, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD47-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The flowers are for a ___",
+     "accepted": [
+      "teacher"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“some flowers for our teacher”",
+     "translationVi": "Hoa dành tặng một cô giáo.",
+     "speakEn": "The flowers are for a teacher"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kind of flowers: ___",
+     "accepted": [
+      "sunflowers",
+      "sunflower"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She loves sunflowers”",
+     "translationVi": "Loại hoa: hướng dương.",
+     "speakEn": "Kind of flowers: sunflowers"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of flowers: ___",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Ten, please. How much are they”",
+     "translationVi": "Số bông hoa: mười.",
+     "speakEn": "Number of flowers: ten"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Also order a small box of ___",
+     "accepted": [
+      "chocolates",
+      "chocolate"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a small box of chocolates”",
+     "translationVi": "Đặt thêm một hộp sô-cô-la nhỏ.",
+     "speakEn": "Also order a small box of chocolates"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bring the flowers on ___ at two o'clock",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please come on Friday at two o'clock”",
+     "translationVi": "Giao hoa vào hai giờ thứ Sáu.",
+     "speakEn": "Bring the flowers on Friday at two o'clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the paper: ___",
+     "accepted": [
+      "white"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“White, please”",
+     "translationVi": "Màu giấy gói: trắng.",
+     "speakEn": "Colour of the paper: white"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ar thường đọc /ɑː/ (star); đọc /ɔː/ sau w, qu (award, quarter).\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• It's … since I last saw. • when + hiện tại. • keen on. • show sb the way. • so that. • fascinating. • had to. • fit. • số tiền + is. • How far.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• be used to V-ing. • Lịch trình. • be made to V. • when we found. • must be sent.",
    "questions": [
@@ -946,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• sociable. • flights. • kindness. • successfully. • Vietnamese.",
    "questions": [
@@ -1054,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• Câu hỏi gián tiếp. • since 2015. • luggage is. • Let's …, shall we? • so many … that.",
    "questions": [
@@ -1128,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• thank for. • on the ceiling. • in ten minutes. • translate from. • live by.",
    "questions": [
@@ -1201,7 +1459,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• is. • had died. • him. • until. • where.",
    "questions": [
@@ -1280,7 +1538,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Shackleton: thất bại về mục tiêu, thành công về con người.",
    "questions": [
@@ -1445,7 +1703,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• in spite of. • has played since. • advise sb to V. • the longest. • enough for sb to V.",
    "questions": [
@@ -1547,7 +1805,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• fond of V-ing. • was tied to. • Have you ever. • used to V. • remember to V.",
    "questions": [

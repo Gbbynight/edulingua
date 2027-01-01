@@ -3,12 +3,270 @@
  "title": "Bộ đề 28 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mia và Harry nói chuyện về một ngày ở cánh đồng lúa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• harvest: thu hoạch.\n• straw: rơm.\n• buffalo: con trâu.\n• mud: bùn.\n• tractor: máy kéo.",
+   "transcript": "Harry: Why are you walking like an old lady, Mia?\nMia: Don't laugh! I helped my aunt with the rice harvest yesterday, and now my back hurts.\nHarry: I thought they used machines these days.\nMia: Most people do. But my aunt's field is on the side of a hill, so machines can't get there.\nHarry: So you did everything by hand?\nMia: Yes. We started at six, when it was still cool. I was very slow. My cousin is only ten, and she cut twice as much as I did.\nHarry: What was lunch like?\nMia: Just rice, eggs and vegetables, but I had three bowls.\nHarry: And did you ride a buffalo?\nMia: I tried. He didn't like me, so he sat down in the mud. And I sat down next to him.\nHarry: I'd love to have a picture of that!\nMia: My cousin took one. She has shown it to the whole village.\nHarry: So you won't go again.\nMia: Of course I will. I have to win back my good name!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD28-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Mia walking strangely?",
+     "options": [
+      "Her back hurts.",
+      "She is wearing new shoes.",
+      "She fell off a bike.",
+      "She is copying an old lady."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“now my back hurts”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Đó là lời trêu của Harry."
+      }
+     ],
+     "translationVi": "Vì sao Mia đi lạ vậy? – Cô đau lưng.",
+     "speakEn": "Why is Mia walking strangely? Her back hurts."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't they use machines?",
+     "options": [
+      "Machines are too expensive.",
+      "The machine was broken.",
+      "The field is too wet.",
+      "The field is on a hill."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“machines can't get there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bùn là chỗ con trâu ngồi."
+      }
+     ],
+     "translationVi": "Vì sao họ không dùng máy? – Ruộng nằm trên đồi.",
+     "speakEn": "Why didn't they use machines? The field is on a hill."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mia say about her cousin?",
+     "options": [
+      "She was too young to help.",
+      "She was afraid of the buffalo.",
+      "She worked faster than Mia.",
+      "She cooked lunch."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she cut twice as much as I did”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Em mới mười tuổi nhưng cắt lúa giỏi."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Mia nói gì về em họ? – Em làm nhanh hơn Mia.",
+     "speakEn": "What does Mia say about her cousin? She worked faster than Mia."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the buffalo do?",
+     "options": [
+      "It ran away.",
+      "It sat down.",
+      "It ate the rice.",
+      "It carried Mia home."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he sat down in the mud”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Con trâu đã làm gì? – Nó ngồi xuống.",
+     "speakEn": "What did the buffalo do? It sat down."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Mia do in the future?",
+     "options": [
+      "Stay at home",
+      "Help her aunt again",
+      "Buy a machine",
+      "Delete the photo"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Of course I will”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Harry đoán vậy nhưng sai."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sau này Mia sẽ làm gì? – Lại giúp dì.",
+     "speakEn": "What will Mia do in the future? Help her aunt again."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ben gọi điện đến cửa hàng sửa máy tính. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• laptop: máy tính xách tay.\n• screen: màn hình.\n• spill: làm đổ.\n• repair: sửa.\n• save: lưu, cứu.",
+   "transcript": "Woman: Quick Fix Computers, hello.\nBen: Hello. I've got a problem with my laptop. It doesn't turn on.\nWoman: What happened to it?\nBen: My little brother spilled milk on it last night.\nWoman: Oh dear. Did you turn it over and let it dry?\nBen: Yes, and I put it in front of a fan for an hour.\nWoman: Good. How old is the laptop?\nBen: It's two years old.\nWoman: All right. Bring it in, and we'll open it. Looking at it costs ten pounds. If we can't repair it, you don't pay.\nBen: That's fair. How long will it take?\nWoman: About four days. We're open until seven every evening, but we're closed on Mondays.\nBen: My biggest worry is my history homework. I need it on Thursday.\nWoman: Don't worry. We can usually save the files, even when the laptop is dead.\nBen: Thank you so much. Where's your shop?\nWoman: On Bridge Road, opposite the cinema. And Ben, tell your brother to drink water!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD28-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben's brother spilled ___ on the laptop",
+     "accepted": [
+      "milk"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My little brother spilled milk on it”",
+     "translationVi": "Em trai Ben làm đổ sữa lên máy tính.",
+     "speakEn": "Ben's brother spilled milk on the laptop"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The laptop is ___ years old",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's two years old”",
+     "translationVi": "Máy tính đã dùng hai năm.",
+     "speakEn": "The laptop is two years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The repair will take about ___ days",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About four days”",
+     "translationVi": "Sửa máy mất khoảng bốn ngày.",
+     "speakEn": "The repair will take about four days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The computer shop is closed on ___",
+     "accepted": [
+      "Mondays",
+      "Monday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we're closed on Mondays”",
+     "translationVi": "Cửa hàng máy tính đóng cửa vào thứ Hai.",
+     "speakEn": "The computer shop is closed on Mondays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben is worried about his ___ homework",
+     "accepted": [
+      "history"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“my history homework”",
+     "translationVi": "Ben lo cho bài tập Lịch sử.",
+     "speakEn": "Ben is worried about his history homework"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The computer shop is opposite the ___",
+     "accepted": [
+      "cinema"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“opposite the cinema”",
+     "translationVi": "Cửa hàng máy tính đối diện rạp chiếu phim.",
+     "speakEn": "The computer shop is opposite the cinema"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• But for. • neither of which. • Therefore. • get on with. • a lack of. • not … until. • turn up. • more carefully. • take action.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• so far. • were invented. • the first time + have V3. • as soon as + hiện tại. • It was not until … that.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• extinction. • peaceful. • violence. • employer. • description.",
    "questions": [
@@ -1056,7 +1314,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• while. • more … than. • let sb V. • Two of … work. • the man who.",
    "questions": [
@@ -1132,7 +1390,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• contrary to. • responsible for. • excited about. • suffer from. • drive off.",
    "questions": [
@@ -1208,7 +1466,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• had fallen. • had told. • on land. • so … that. • like her parents.",
    "questions": [
@@ -1287,7 +1545,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Công việc mặc đồ gấu trúc: chi tiết, ẩn ý, bài học.",
    "questions": [
@@ -1452,7 +1710,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• asked how. • not … until. • the fastest swimmer. • in spite of V-ing. • Điều kiện loại 3.",
    "questions": [
@@ -1572,7 +1830,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• contrary to. • has lived since. • should be V3 so that. • the first time + have V3. • ought to V.",
    "questions": [

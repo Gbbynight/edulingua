@@ -3,12 +3,270 @@
  "title": "Bộ đề 25 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Tom nói chuyện về món quà tặng bà ngoại. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• glasses: kính.\n• heavy: nặng.\n• photo album: cuốn ảnh.\n• grandchild: cháu.\n• cry: khóc.",
+   "transcript": "Tom: Hi, Lucy. What are you doing with all those old photos?\nLucy: I'm making a photo album for my grandmother. She'll be seventy next Sunday.\nTom: That's a lovely idea. Why don't you just put them on a phone for her?\nLucy: We gave her a phone last year. She keeps it in a drawer, because she's afraid of breaking it.\nTom: Who's this little boy with no front teeth?\nLucy: That's my father! He was six. He hates this picture, so I'm putting it on the first page.\nTom: And what are you going to write under it?\nLucy: Nothing. I want Grandma to tell us the stories herself, and my sister will write them down.\nTom: Can I help you?\nLucy: Yes, please. Could you cut these photos? But be careful. We only have one of each.\nTom: Sure. Oh no! I think I've just cut off your uncle's head.\nLucy: Don't worry. He never liked his hair in that picture.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD25-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How old will Lucy's grandmother be?",
+     "options": [
+      "Sixty",
+      "Sixty-six",
+      "Seventy",
+      "Seventy-six"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She'll be seventy next Sunday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bà của Lucy sắp bao nhiêu tuổi? – Bảy mươi.",
+     "speakEn": "How old will Lucy's grandmother be? Seventy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't the grandmother use her phone?",
+     "options": [
+      "She has lost it.",
+      "She is afraid it might break.",
+      "It is too old.",
+      "She can't hear well."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she's afraid of breaking it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bà cất nó trong ngăn kéo chứ không mất."
+      },
+      {
+       "index": 2,
+       "why": "Điện thoại mới tặng năm ngoái."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao bà không dùng điện thoại? – Bà sợ làm hỏng.",
+     "speakEn": "Why doesn't the grandmother use her phone? She is afraid it might break."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is the boy in the picture?",
+     "options": [
+      "Lucy's uncle",
+      "Lucy's brother",
+      "Tom",
+      "Lucy's father"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That's my father”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ảnh của chú là tấm khác."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Tom chỉ hỏi về bức ảnh."
+      }
+     ],
+     "translationVi": "Cậu bé trong ảnh là ai? – Bố của Lucy.",
+     "speakEn": "Who is the boy in the picture? Lucy's father."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Lucy's sister do?",
+     "options": [
+      "Write the stories down",
+      "Take more photos",
+      "Cut the photos",
+      "Buy the album"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my sister will write them down”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Tom là người giúp cắt ảnh."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chị của Lucy sẽ làm gì? – Ghi lại các câu chuyện.",
+     "speakEn": "What will Lucy's sister do? Write the stories down."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What mistake does Tom make?",
+     "options": [
+      "He loses a photo.",
+      "He writes on a photo.",
+      "He drops the album.",
+      "He cuts a photo badly."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've just cut off your uncle's head”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tom làm sai điều gì? – Cậu cắt hỏng một tấm ảnh.",
+     "speakEn": "What mistake does Tom make? He cuts a photo badly."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Jack gọi điện đặt phòng ở một nhà nghỉ trên núi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• guesthouse: nhà nghỉ.\n• view: quang cảnh.\n• blanket: chăn.\n• include: bao gồm.\n• market: chợ phiên.",
+   "transcript": "Woman: Cloud Guesthouse, good morning.\nJack: Good morning. My family would like to stay with you in December. Do you have a room?\nWoman: For which nights, please?\nJack: From the eighteenth to the twentieth. So two nights.\nWoman: And how many people?\nJack: Four. My parents, my sister and me.\nWoman: We have a big family room. It's forty dollars a night, and breakfast is included.\nJack: That sounds good. Can we see the mountains from the room?\nWoman: Yes, but only if the clouds go away. The garden is always there, at least.\nJack: Is it cold in December?\nWoman: Very. Please bring warm socks. We'll give you extra blankets.\nJack: What can we do there?\nWoman: There's a market on Saturdays, and you can visit a cave. It's three kilometres from here.\nJack: Great! How do we get to you from the station?\nWoman: My son will meet you. He has a red motorbike.\nJack: A motorbike? For four people?\nWoman: Oh, you're right. I'll ask my brother. He has a truck.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD25-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack's family will stay at the guesthouse in ___",
+     "accepted": [
+      "December"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“stay with you in December”",
+     "translationVi": "Gia đình Jack sẽ ở nhà nghỉ vào tháng Mười hai.",
+     "speakEn": "Jack's family will stay at the guesthouse in December"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the family room: $___ a night",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's forty dollars a night”",
+     "translationVi": "Giá phòng gia đình: bốn mươi đô-la một đêm.",
+     "speakEn": "Price of the family room: $forty a night"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The price includes ___",
+     "accepted": [
+      "breakfast"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“breakfast is included”",
+     "translationVi": "Giá đã gồm bữa sáng.",
+     "speakEn": "The price includes breakfast"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They should bring warm ___",
+     "accepted": [
+      "socks"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please bring warm socks”",
+     "translationVi": "Họ nên mang tất ấm.",
+     "speakEn": "They should bring warm socks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the market: ___",
+     "accepted": [
+      "Saturday",
+      "Saturdays"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a market on Saturdays”",
+     "translationVi": "Ngày họp chợ: thứ Bảy.",
+     "speakEn": "Day of the market: Saturday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The cave is ___ kilometres away",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's three kilometres from here”",
+     "translationVi": "Hang động cách đó ba ki-lô-mét.",
+     "speakEn": "The cave is three kilometres away"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• source of information. • come up with. • possible for sb to V. • do business with. • hand of a clock. • raise a question. • apart from. • go down with. • tip of my tongue.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• the last … to V. • object to V-ing. • worth V-ing. • to have been stolen. • I'd rather you didn't.",
    "questions": [
@@ -946,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• experienced. • remarkably. • nervously. • attract. • harmful.",
    "questions": [
@@ -1054,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• such bad weather. • Only by … can we. • no matter how. • which/that. • ask first.",
    "questions": [
@@ -1128,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in her arms. • blend in with. • think of. • wrong with. • surprised at.",
    "questions": [
@@ -1204,7 +1462,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• so … that. • have. • shout at. • above. • every + N số ít.",
    "questions": [
@@ -1286,7 +1544,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Thư kể về trường mới: chi tiết, suy luận, cảm xúc.",
    "questions": [
@@ -1451,7 +1709,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• No matter how. • to have been V3. • object to being V3. • such an. • Only by … can.",
    "questions": [
@@ -1539,7 +1797,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• at the end of. • quit. • V-ing đầu câu. • target of. • the first … to V.",
    "questions": [
