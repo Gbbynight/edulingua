@@ -26,7 +26,7 @@ def main(model, voices, nums, only=0):
                 parts.append(wav); last = who
             audio = np.concatenate([np.zeros(sr // 2, dtype=np.float32), *parts, np.zeros(sr // 2, dtype=np.float32)])
             wpm = words * 60 * sr / len(audio)
-            tempo = min(1.1, max(0.92, min(WPM[1], max(WPM[0], wpm)) / wpm))  # chỉnh nhẹ bằng atempo, giữ nguyên cao độ
+            tempo = min(1.1, max(0.85, min(WPM[1], max(WPM[0], wpm)) / wpm))  # chỉnh nhẹ bằng atempo, giữ nguyên cao độ
             p = out / f"{d['code']}-{i}.mp3"
             with tempfile.NamedTemporaryFile(suffix=".wav") as t:
                 sf.write(t.name, audio, sr)
