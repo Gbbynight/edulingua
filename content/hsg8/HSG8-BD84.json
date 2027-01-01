@@ -3,12 +3,270 @@
  "title": "Bộ đề 84 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sophie và Tom nói chuyện về việc viết sách nấu ăn của lớp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• recipe: công thức.\n• page: trang.\n• print: in.\n• sell: bán.\n• secret: bí mật.",
+   "transcript": "Tom: Is that the class cook book, Sophie? Can I see it?\nSophie: Of course. It has thirty recipes, one from each of us. We printed two hundred copies.\nTom: Which one is yours?\nSophie: Page seventeen. My great-grandmother's fish cakes. She never wrote the recipe down, so I had to watch her and write.\nTom: That sounds easy.\nSophie: It wasn't! I asked, how much salt? She said, enough. I asked, how long? She said, until it smells right.\nTom: That's how my dad cooks. Only without the good smell.\nSophie: So I cooked them eight times before they were good. My family doesn't want to see a fish again.\nTom: What are you going to do with the money?\nSophie: We want to buy a new oven for the school kitchen.\nTom: I'd like two books, please. One for my dad and one for his birthday.\nSophie: That's the same person.\nTom: I know. He burned the last one.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD84-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many recipes are in the book?",
+     "options": [
+      "Seventeen",
+      "Thirty",
+      "Two hundred",
+      "Eight"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It has thirty recipes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mười bảy là số trang."
+      },
+      {
+       "index": 2,
+       "why": "Hai trăm là số bản in."
+      },
+      {
+       "index": 3,
+       "why": "Tám là số lần Sophie nấu thử."
+      }
+     ],
+     "translationVi": "Cuốn sách có bao nhiêu công thức? – Ba mươi.",
+     "speakEn": "How many recipes are in the book? Thirty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why was it hard to write the recipe?",
+     "options": [
+      "Great-grandmother forgot it.",
+      "The family didn't help.",
+      "Great-grandmother gave no exact numbers.",
+      "The handwriting was bad."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“how much salt? She said, enough”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Cụ chưa bao giờ viết công thức ra."
+      }
+     ],
+     "translationVi": "Vì sao khó viết lại công thức? – Cụ không nói con số chính xác.",
+     "speakEn": "Why was it hard to write the recipe? Great-grandmother gave no exact numbers."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Sophie's family tired of fish?",
+     "options": [
+      "She cooked it too often.",
+      "It was too salty.",
+      "They live near the sea.",
+      "It always burned."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I cooked them eight times”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Người làm cháy là bố của Tom."
+      }
+     ],
+     "translationVi": "Vì sao gia đình Sophie ngán cá? – Cô nấu quá nhiều lần.",
+     "speakEn": "Why is Sophie's family tired of fish? She cooked it too often."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will the class buy?",
+     "options": [
+      "New books",
+      "A fridge",
+      "Plates",
+      "An oven"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a new oven for the school kitchen”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lớp sẽ mua gì? – Một cái lò nướng.",
+     "speakEn": "What will the class buy? An oven."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Tom say about his father?",
+     "options": [
+      "He is a famous cook.",
+      "He doesn't cook well.",
+      "He loves fish cakes.",
+      "He wrote a book."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He burned the last one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tom nói gì về bố? – Ông nấu ăn không giỏi.",
+     "speakEn": "What does Tom say about his father? He doesn't cook well."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ella gọi điện báo cho bạn biết lịch tập đàn thay đổi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• rehearsal: buổi tập.\n• band: ban nhạc.\n• change: thay đổi.\n• drummer: tay trống.\n• garage: nhà để xe.",
+   "transcript": "Ella: Hi, Jake. It's Ella. I'm calling about the band.\nJake: Hi, Ella. Is something wrong?\nElla: No, but we have to change the plan. We can't practise on Thursday, because Mum needs the garage for her car.\nJake: So when shall we meet?\nElla: How about Friday at five? We can use my uncle's barn.\nJake: Friday is fine. Where's the barn?\nElla: It's behind the old windmill. It takes ten minutes by bike.\nJake: Okay. Does the barn have electricity?\nElla: Yes, but only one plug. Could you bring a long cable?\nJake: No problem. Which songs are we going to play?\nElla: The three new ones, and then our song for the school party. That's in two weeks!\nJake: I know. I'm still bad at the second part.\nElla: Me too. Oh, and there's another thing. There are about thirty hens in the barn.\nJake: Will they be quiet?\nElla: No, but they're great singers. My uncle says that they lay more eggs when there's music.\nJake: Then they've never heard our drummer.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD84-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "New day for the band: ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“How about Friday at five”",
+     "translationVi": "Ngày tập mới của ban nhạc: thứ Sáu.",
+     "speakEn": "New day for the band: Friday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Time to meet: ___ o'clock",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“How about Friday at five”",
+     "translationVi": "Giờ gặp nhau: năm giờ.",
+     "speakEn": "Time to meet: five o'clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The barn is behind the old ___",
+     "accepted": [
+      "windmill"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's behind the old windmill”",
+     "translationVi": "Nhà kho ở phía sau cối xay gió cũ.",
+     "speakEn": "The barn is behind the old windmill"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jake should bring a long ___",
+     "accepted": [
+      "cable"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Could you bring a long cable”",
+     "translationVi": "Jake nên mang một sợi dây cáp dài.",
+     "speakEn": "Jake should bring a long cable"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The school party is in ___ weeks",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“That's in two weeks”",
+     "translationVi": "Còn hai tuần nữa là tiệc của trường.",
+     "speakEn": "The school party is in two weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Animals in the barn: about thirty ___",
+     "accepted": [
+      "hens",
+      "hen"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“about thirty hens in the barn”",
+     "translationVi": "Con vật trong nhà kho: khoảng ba mươi con gà mái.",
+     "speakEn": "Animals in the barn: about thirty hens"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• travel around the world: đi vòng quanh thế giới.\n• Lùi thì sau said: can → could.\n• one + danh từ số ít.\n• Đảo ngữ điều kiện loại 3: Had + S + V3.\n• ask sb to V.\n• apart from: ngoại trừ.\n• dream of V-ing: mơ được.\n• so + adj + that.\n• Đáp lời chúc đi đường.\n• set off: khởi hành.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Việc kéo dài trước → had been V-ing.\n• Bị động quá khứ đơn.\n• feel like V-ing: muốn.\n• at this time tomorrow → tương lai tiếp diễn.\n• never → hiện tại hoàn thành.",
    "questions": [
@@ -950,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• journal → journalist: nhà báo.\n• prepare → preparation: sự chuẩn bị.\n• forget → unforgettable: không thể quên.\n• depart → departure: giờ khởi hành.\n• distant → distance: khoảng cách.",
    "questions": [
@@ -1038,7 +1296,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• the first … to V.\n• for + khoảng thời gian.\n• tiring: gây mệt (tả vật).\n• Chỉ vật → which/that.\n• suggest V-ing (hoặc suggest that + S + (should) + V).",
    "questions": [
@@ -1531,7 +1789,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• after + khoảng thời gian.\n• in/on a boat.\n• in time for: kịp.\n• write about.\n• at the airport.",
    "questions": [
@@ -1607,7 +1865,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• A map of.\n• Chỉ người, làm chủ ngữ.\n• Quá khứ đơn: stuck.\n• Take along: mang theo.\n• For a long time.",
    "questions": [
@@ -1772,7 +2030,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• A woman would need a protector.\n• carried one small bag.\n• he didn't really believe that she would break his hero's record.\n• Another magazine had sent a woman too.\n• Elizabeth arrived four and a half days later.",
    "questions": [
@@ -1937,7 +2195,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• be surprised that + mệnh đề.\n• can't → couldn't.\n• not as … as ↔ more … than.\n• Bị động quá khứ đơn.\n• Điều kiện loại 3.",
    "questions": [
@@ -2067,7 +2325,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• It took sb … to V.\n• So sánh hơn + than; most of the.\n• before V-ing; say goodbye to.\n• Câu điều kiện.\n• so far → hiện tại hoàn thành.",
    "questions": [

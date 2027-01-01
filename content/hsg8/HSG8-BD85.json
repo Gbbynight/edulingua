@@ -3,12 +3,272 @@
  "title": "Bộ đề 85 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Megan và Ben nói chuyện về chiếc xe điện của bà nội. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• scooter: xe tay ga.\n• charge: sạc.\n• helmet: mũ bảo hiểm.\n• silent: im lặng.\n• licence: giấy phép.",
+   "transcript": "Ben: Was that your grandmother on the green scooter, Megan?\nMegan: Yes! She bought it last week. It's electric, so you can't hear it coming.\nBen: I noticed! She nearly scared me to death. How old is she?\nMegan: Sixty-nine. She says that the bus is too slow for her.\nBen: Isn't your grandfather worried?\nMegan: He was. But then she took him to the sea on it. Now he wants to go somewhere every day.\nBen: How far can it go?\nMegan: About sixty kilometres. Then you have to charge it for four hours.\nBen: That's far enough. What happens if the battery is empty?\nMegan: It happened on Sunday. They stopped at a farm and asked for electricity. The farmer gave them dinner, too.\nBen: That's a good way to make friends.\nMegan: Yes. They're going back next weekend, and this time the battery will be full.\nBen: So why are they going?\nMegan: For the dinner, of course!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD85-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What surprised Ben about the scooter?",
+     "options": [
+      "It is very old.",
+      "It is very big.",
+      "It has three wheels.",
+      "It makes no noise."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you can't hear it coming”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bà mới mua tuần trước."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chiếc xe làm Ben ngạc nhiên điều gì? – Nó không kêu.",
+     "speakEn": "What surprised Ben about the scooter? It makes no noise."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the grandmother buy it?",
+     "options": [
+      "She doesn't like waiting for slow buses.",
+      "Her car broke down.",
+      "Her husband asked for it.",
+      "She lives on a farm."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the bus is too slow for her”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Lúc đầu ông còn lo lắng."
+      },
+      {
+       "index": 3,
+       "why": "Nông trại là nơi họ dừng lại."
+      }
+     ],
+     "translationVi": "Vì sao bà mua xe? – Bà thấy xe buýt quá chậm.",
+     "speakEn": "Why did the grandmother buy it? She doesn't like waiting for slow buses."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does the grandfather feel now?",
+     "options": [
+      "He is still worried.",
+      "He is angry.",
+      "He loves the trips.",
+      "He is bored."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Now he wants to go somewhere every day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lúc đầu ông mới lo."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Giờ ông cảm thấy thế nào? – Ông thích những chuyến đi.",
+     "speakEn": "How does the grandfather feel now? He loves the trips."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened on Sunday?",
+     "options": [
+      "They had an accident.",
+      "The scooter stopped working for a while.",
+      "They got lost at sea.",
+      "They bought a farm."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“What happens if the battery is empty”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chủ nhật có chuyện gì? – Chiếc xe hết điện giữa đường.",
+     "speakEn": "What happened on Sunday? The scooter stopped working for a while."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why are they going back to the farm?",
+     "options": [
+      "To eat there",
+      "To charge the scooter",
+      "To buy some milk",
+      "To look for a helmet"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“For the dinner, of course”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Lần này pin sẽ đầy."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao họ quay lại nông trại? – Để ăn tối.",
+     "speakEn": "Why are they going back to the farm? To eat there."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một chị phát thanh viên nói về ngày không ô tô. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• car-free day: ngày không ô tô.\n• centre: trung tâm.\n• bike: xe đạp.\n• street food: đồ ăn đường phố.\n• air: không khí.",
+   "transcript": "Presenter: Good morning, listeners. Next Sunday is our city's car-free day, so please leave your cars at home.\nPresenter: No cars can drive in the centre from seven in the morning to six in the evening.\nPresenter: All buses will be free, and there'll be an extra bus every ten minutes.\nPresenter: What can you do with an empty street? A lot! On Queen Street you can play badminton and table tennis, and on King Street there'll be street food from fourteen countries.\nPresenter: If your bike needs a check, come to the town hall. Students from the technical school will repair it for nothing.\nPresenter: At three o'clock there's a slow bike race. The last person wins! Last year's winner needed twenty-two minutes for one hundred metres.\nPresenter: Doctors say that the air was much cleaner last year, and people slept better, too.\nPresenter: And for children there's a big drawing competition. You can draw on the road with chalk. Your teachers can't say anything, because they'll be drawing, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD85-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the car-free day: next ___",
+     "accepted": [
+      "Sunday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Next Sunday is our city's car-free day”",
+     "translationVi": "Ngày không ô tô: Chủ nhật tới.",
+     "speakEn": "Day of the car-free day: next Sunday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Cars can drive in the centre again after ___ in the evening",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“from seven in the morning to six in the evening”",
+     "translationVi": "Sau sáu giờ tối ô tô lại được vào trung tâm.",
+     "speakEn": "Cars can drive in the centre again after six in the evening"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "All ___ will be free",
+     "accepted": [
+      "buses",
+      "bus"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“All buses will be free”",
+     "translationVi": "Tất cả xe buýt sẽ miễn phí.",
+     "speakEn": "All buses will be free"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Street food from ___ countries",
+     "accepted": [
+      "fourteen",
+      "14"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“street food from fourteen countries”",
+     "translationVi": "Đồ ăn đường phố từ mười bốn nước.",
+     "speakEn": "Street food from fourteen countries"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students will repair ___ for free",
+     "accepted": [
+      "bikes",
+      "bicycles",
+      "bike"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“If your bike needs a check”",
+     "translationVi": "Sinh viên sẽ sửa xe đạp miễn phí.",
+     "speakEn": "Students will repair bikes for free"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Children can draw on the road with ___",
+     "accepted": [
+      "chalk"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can draw on the road with chalk”",
+     "translationVi": "Trẻ em được vẽ lên đường bằng phấn.",
+     "speakEn": "Children can draw on the road with chalk"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• the + so sánh nhất.\n• look one's age: trông đúng tuổi.\n• even though + mệnh đề.\n• So sánh hơn + than.\n• When (he was) young: rút gọn.\n• need sb to V.\n• neither of: không ai trong hai.\n• a good sense of smell: khứu giác tốt.\n• Đoán tuổi: It must be ….\n• pass away: qua đời.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• Trải nghiệm đến hiện tại → hiện tại hoàn thành.\n• too + adj + to V.\n• Điều kiện loại 1.\n• insist on V-ing.",
    "questions": [
@@ -947,7 +1207,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• wonder → wonderful: tuyệt vời.\n• lonely → loneliness: sự cô đơn.\n• health → healthy: khỏe mạnh.\n• Bổ nghĩa cho walks → slowly.\n• born → birthday: sinh nhật.",
    "questions": [
@@ -1048,7 +1308,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• be used to V-ing.\n• Câu hỏi gián tiếp không đảo ngữ.\n• hundred + danh từ số nhiều.\n• Bị động: be treated.\n• Hiện tại hoàn thành + since.",
    "questions": [
@@ -1271,7 +1531,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• feed on: ăn (động vật).\n• hard of hearing: nặng tai.\n• take care of: chăm sóc.\n• in spite of: bất chấp.\n• sure of/about.",
    "questions": [
@@ -1345,7 +1605,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• If + hiện tại đơn.\n• So long that: lâu đến nỗi.\n• Whose turn: lượt của ai.\n• The oldest of them.\n• Without V-ing.",
    "questions": [
@@ -1422,7 +1682,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• A photograph from that time shows that he was already fully grown.\n• his hearing is excellent.\n• The old tortoise could not find good grass any more.\n• he digs himself into the leaves.\n• he has never read a newspaper.",
    "questions": [
@@ -1587,7 +1847,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• older than any other = the oldest.\n• Lùi thì; this → that.\n• Bị động hiện tại đơn.\n• too weak = not strong enough.\n• started = have … since.",
    "questions": [
@@ -1677,7 +1937,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• enjoy V-ing.\n• the only person who.\n• although; need sth to V.\n• How long do + S + V?.\n• It is kind of sb to V.",
    "questions": [

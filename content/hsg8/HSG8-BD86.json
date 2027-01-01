@@ -3,12 +3,272 @@
  "title": "Bộ đề 86 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Harry nói chuyện về một người bán kem già. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• ice cream cart: xe kem.\n• bell: chuông.\n• flavour: vị.\n• notebook: sổ tay.\n• retire: nghỉ hưu.",
+   "transcript": "Harry: Why are there so many people at the school gate, Kate?\nKate: It's Mr Rossi's last day. He's sold ice cream here for thirty-eight years.\nHarry: Really? He sold ice cream to my mother!\nKate: And to mine. He remembers everybody. He has a notebook with all our favourite flavours.\nHarry: What will he do now?\nKate: He wants to go back to Italy for a few months. His brother has a boat there.\nHarry: And who will take the cart?\nKate: His granddaughter. She's twenty-three, and she's just finished cooking school.\nHarry: I hope she keeps the old bell.\nKate: She will. But she's going to make some new flavours, too. Like chilli and chocolate.\nHarry: Chilli? In ice cream?\nKate: I tried it. First you're cold, then you're hot, and then you want another one.\nHarry: So what's everybody giving him?\nKate: We've made a book with photos and letters. And today he isn't paying for his ice cream.\nHarry: But it's his own ice cream!\nKate: I know. He laughed, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD86-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is this day special?",
+     "options": [
+      "Mr Rossi is stopping work.",
+      "The school is thirty-eight years old.",
+      "It is Mr Rossi's birthday.",
+      "Ice cream is free for everybody."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's Mr Rossi's last day”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ba mươi tám là số năm ông bán kem."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao hôm nay đặc biệt? – Ông Rossi nghỉ làm.",
+     "speakEn": "Why is this day special? Mr Rossi is stopping work."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mr Rossi write in his notebook?",
+     "options": [
+      "How much money he has",
+      "Recipes from his brother",
+      "Names of the teachers",
+      "What people like to eat"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“all our favourite flavours”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ông Rossi ghi gì trong sổ? – Món mọi người thích.",
+     "speakEn": "What does Mr Rossi write in his notebook? What people like to eat."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who will sell ice cream from now on?",
+     "options": [
+      "Mr Rossi's brother",
+      "Kate's mother",
+      "Mr Rossi's granddaughter",
+      "A cook from the school"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“His granddaughter”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Em trai ông ở Ý và có thuyền."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Từ giờ ai sẽ bán kem? – Cháu gái ông Rossi.",
+     "speakEn": "Who will sell ice cream from now on? Mr Rossi's granddaughter."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is going to be new?",
+     "options": [
+      "The bell",
+      "Some of the flavours",
+      "The place",
+      "The price"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she's going to make some new flavours, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chiếc chuông cũ sẽ được giữ lại."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sẽ có gì mới? – Vài vị kem.",
+     "speakEn": "What is going to be new? Some of the flavours."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What present has Mr Rossi got?",
+     "options": [
+      "A book",
+      "A boat",
+      "A bell",
+      "A ticket to Italy"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We've made a book with photos and letters”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Thuyền là của em trai ông."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ông Rossi được tặng gì? – Một cuốn sách.",
+     "speakEn": "What present has Mr Rossi got? A book."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Noah gọi điện mượn thiết bị cho buổi cắm trại của lớp. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• equipment: thiết bị.\n• tent: lều.\n• rope: dây thừng.\n• cooker: bếp.\n• deposit: tiền đặt cọc.",
+   "transcript": "Woman: Mountain Shop, good morning.\nNoah: Good morning. My class is going camping. Can we rent some tents from you?\nWoman: Yes, you can. How many do you need?\nNoah: Seven, please. Four people can sleep in one tent, right?\nWoman: Right, if nobody moves too much. When do you need them?\nNoah: From the twentieth to the twenty-second of April.\nWoman: Fine. A tent is six pounds for a weekend.\nNoah: That's good. And do you have a small gas cooker?\nWoman: We do, but our gas cookers are only for adults. Is there a teacher with you?\nNoah: Yes, Mr Dale. He'll come and get everything.\nWoman: Then it's no problem. Please tell him to bring his driving licence.\nNoah: I will. What should we do if a tent gets wet?\nWoman: Please dry it in the sun before you bring it back. Wet tents smell like old fish.\nNoah: We had one like that last year.\nWoman: I know. It was ours. We gave it to a cat.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD86-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of tents: ___",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Seven, please. Four people can sleep”",
+     "translationVi": "Số lều: bảy.",
+     "speakEn": "Number of tents: seven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each tent is for ___ people",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Four people can sleep in one tent”",
+     "translationVi": "Mỗi lều cho bốn người.",
+     "speakEn": "Each tent is for four people"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Month of the class camping trip: ___",
+     "accepted": [
+      "April"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the twenty-second of April”",
+     "translationVi": "Tháng lớp đi cắm trại: tháng Tư.",
+     "speakEn": "Month of the class camping trip: April"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of each tent for a weekend: £___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A tent is six pounds for a weekend”",
+     "translationVi": "Giá thuê mỗi lều cuối tuần: sáu bảng.",
+     "speakEn": "Price of each tent for a weekend: £six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Gas cookers are only for ___",
+     "accepted": [
+      "adults",
+      "adult"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“our gas cookers are only for adults”",
+     "translationVi": "Bếp ga chỉ dành cho người lớn.",
+     "speakEn": "Gas cookers are only for adults"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The teacher has to bring his driving ___",
+     "accepted": [
+      "licence",
+      "license"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“to bring his driving licence”",
+     "translationVi": "Thầy giáo phải mang bằng lái xe.",
+     "speakEn": "The teacher has to bring his driving licence"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Câu gián tiếp: have been → had been.\n• have sth V3: nhờ ai làm gì.\n• where … from: từ đâu.\n• Điều kiện loại 1: may + V.\n• too + adj + to V.\n• It was … that: câu nhấn mạnh.\n• catch a cold: bị cảm.\n• before: trước khi.\n• Hỏi cơn đau đã đỡ chưa.\n• get over: bình phục.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• nobody + số ít, bị động quá khứ.\n• suggest V-ing.\n• Việc kéo dài, còn kết quả ở hiện tại.\n• Điều kiện loại 3.\n• must be V3.",
    "questions": [
@@ -950,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• patience → patient: bệnh nhân.\n• treat → treatment: cách điều trị.\n• healthy → unhealthy: có hại cho sức khỏe.\n• painful → pain: cơn đau.\n• Bổ nghĩa cho spread → rapidly.",
    "questions": [
@@ -1037,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• the ill/the sick: người bệnh.\n• for + khoảng thời gian.\n• needn't + V.\n• advice không đếm được.\n• well → better.",
    "questions": [
@@ -1266,7 +1526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• suffer from: bị (bệnh).\n• allergic to: dị ứng với.\n• on duty: đang trực.\n• recover from.\n• mark sth with.",
    "questions": [
@@ -1340,7 +1600,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• None of them: không ai trong số họ.\n• Everybody who + số ít.\n• It's what: vấn đề là cái gì.\n• Look inside: nhìn vào trong.\n• It = the drawing.",
    "questions": [
@@ -1505,7 +1765,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• almost everyone thought that it came from bad air.\n• The lines stood close together around one place.\n• They were given free beer.\n• she had a bottle brought to her every day.\n• did not accept Snow's idea until after his death.",
    "questions": [
@@ -1670,7 +1930,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• tell sb to V.\n• prevent sb from V-ing.\n• There is no need to V.\n• Bị động hiện tại tiếp diễn.\n• has been … for = … ago.",
    "questions": [
@@ -1766,7 +2026,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Điều kiện loại 3.\n• tell sb to V.\n• such a long time that.\n• V-ing làm chủ ngữ; good for.\n• Câu điều kiện.",
    "questions": [

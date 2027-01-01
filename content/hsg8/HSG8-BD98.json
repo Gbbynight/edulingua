@@ -3,12 +3,270 @@
  "title": "Bộ đề 98 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Luke nói chuyện về một quán cà phê đặc biệt. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• deaf: khiếm thính.\n• sign language: ngôn ngữ ký hiệu.\n• order: gọi món.\n• gesture: cử chỉ.\n• waiter: phục vụ bàn.",
+   "transcript": "Luke: How was the new café, Kate?\nKate: Wonderful, and very quiet. All the waiters there are deaf, so you order with your hands.\nLuke: But you don't know sign language!\nKate: I didn't, but there are pictures on every table. They show you the signs for tea, milk, cake and so on.\nLuke: Did it work?\nKate: Almost. I wanted one piece of cake with cream. I got cream with a very small piece of cake.\nLuke: Ha! Did you send it back?\nKate: Of course not. It was the best mistake of my life.\nLuke: Was anybody there to help?\nKate: The waiter was very patient. He showed me how to say thank you. Look, like this.\nLuke: That's easy. Can you say anything else?\nKate: Yes, twelve words already. I'm going there every Friday now. My aunt's baby can't hear, and I'd like to talk to her when she's bigger.\nLuke: That's a lovely idea. Can I come with you?\nKate: Sure. Just don't talk with your mouth full.\nLuke: I won't need my mouth!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD98-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is special about the café?",
+     "options": [
+      "Everything is free.",
+      "The waiters can't hear.",
+      "It has no tables.",
+      "You can only drink tea."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“All the waiters there are deaf”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Ở đó còn có bánh và sữa."
+      }
+     ],
+     "translationVi": "Quán cà phê có gì đặc biệt? – Người phục vụ không nghe được.",
+     "speakEn": "What is special about the café? The waiters can't hear."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How do new guests know what to do?",
+     "options": [
+      "They ask the boss.",
+      "They read a long text.",
+      "They watch a film.",
+      "They look at pictures."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there are pictures on every table”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Khách mới biết phải làm gì bằng cách nào? – Nhìn tranh.",
+     "speakEn": "How do new guests know what to do? They look at pictures."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Kate feel about the mistake?",
+     "options": [
+      "Angry",
+      "Sad",
+      "Happy",
+      "Worried"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was the best mistake of my life”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Kate cảm thấy thế nào về chỗ nhầm? – Vui.",
+     "speakEn": "How did Kate feel about the mistake? Happy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many signs does Kate know?",
+     "options": [
+      "Twelve",
+      "Two",
+      "Five",
+      "Twenty"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“twelve words already”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Kate biết bao nhiêu từ ký hiệu? – Mười hai.",
+     "speakEn": "How many signs does Kate know? Twelve."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Kate want to learn more?",
+     "options": [
+      "To talk to a child in her family",
+      "To work in the café",
+      "To help Luke",
+      "To become a teacher"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'd like to talk to her when she's bigger”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Kate muốn học thêm? – Để nói chuyện với em bé trong nhà.",
+     "speakEn": "Why does Kate want to learn more? To talk to a child in her family."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe chú Sam thông báo ở công viên nước. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• water slide: cầu trượt nước.\n• locker: tủ khóa.\n• tall: cao.\n• sun cream: kem chống nắng.\n• shade: bóng râm.",
+   "transcript": "Man: Good morning, and welcome to Splash Park! Here's some important information for today.\nMan: The park is open until half past seven. The big slide is closed this morning, but it'll be open again at one o'clock.\nMan: To use the big slide, you have to be at least one metre forty tall.\nMan: You can leave your bags in the lockers near the entrance. You need a one-pound coin, and you'll get it back.\nMan: Remember to use sun cream every two hours.\nMan: Running next to the pools is not allowed. The ground is very wet, and it's harder than your head.\nMan: For lunch I can recommend the noodles at the Coconut Bar. Today children get a free ice cream with them.\nMan: And finally, somebody has lost a pair of false teeth in the wave pool. If you find them, please bring them to me. My name's Sam, and it's hard to eat without them.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD98-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The big slide will be open at ___ o'clock",
+     "accepted": [
+      "one",
+      "1"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it'll be open again at one o'clock”",
+     "translationVi": "Cầu trượt lớn mở lại lúc một giờ.",
+     "speakEn": "The big slide will be open at one o'clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The lockers are near the ___",
+     "accepted": [
+      "entrance"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“in the lockers near the entrance”",
+     "translationVi": "Tủ khóa ở gần lối vào.",
+     "speakEn": "The lockers are near the entrance"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Use sun cream every ___ hours",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“use sun cream every two hours”",
+     "translationVi": "Bôi kem chống nắng hai tiếng một lần.",
+     "speakEn": "Use sun cream every two hours"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Next to the pools, ___ is not allowed",
+     "accepted": [
+      "running"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Running next to the pools is not allowed”",
+     "translationVi": "Không được chạy cạnh bể bơi.",
+     "speakEn": "Next to the pools, running is not allowed"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Food at the Coconut Bar: ___",
+     "accepted": [
+      "noodles",
+      "noodle"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the noodles at the Coconut Bar”",
+     "translationVi": "Món ở quầy Coconut: mì.",
+     "speakEn": "Food at the Coconut Bar: noodles"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Somebody has lost their false ___",
+     "accepted": [
+      "teeth"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a pair of false teeth”",
+     "translationVi": "Ai đó làm mất hàm răng giả.",
+     "speakEn": "Somebody has lost their false teeth"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• run through: chạy qua.\n• another: một nước khác.\n• need sth to V.\n• their own: của riêng họ.\n• Điều kiện loại 0: hiện tại đơn.\n• not … until: cho đến khi.\n• each + danh từ số ít: mỗi.\n• Hiện tại đơn, chủ ngữ số ít.\n• Trả lời Which country.\n• although + mệnh đề.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• for years … still → hiện tại hoàn thành (tiếp diễn).\n• before + quá khứ đơn → quá khứ hoàn thành.\n• think of V-ing.\n• unless + hiện tại đơn.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• destine → destination: điểm đến.\n• nation → nationality: quốc tịch.\n• confuse → confusing: gây rối.\n• agree → agreement: thỏa thuận.\n• Bổ nghĩa cho speak → fluently.",
    "questions": [
@@ -1035,7 +1293,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• much + so sánh hơn.\n• people → động từ số nhiều.\n• tell sb not to V.\n• Chỉ vật → which/that.\n• until + mốc quá khứ → quá khứ hoàn thành.",
    "questions": [
@@ -1492,7 +1750,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• on the border: ở biên giới.\n• on the other side of.\n• different from.\n• from … to.\n• in the past: trong quá khứ.",
    "questions": [
@@ -1570,7 +1828,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Since + mốc.\n• Me and the cat.\n• Too + nguyên cấp.\n• How you slept: ngủ thế nào.\n• Go back to sleep: ngủ lại.",
    "questions": [
@@ -1735,7 +1993,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• consists of more than twenty separate pieces of land.\n• tried to draw a clean border here and gave up.\n• you live in the country where your front door is.\n• she moved her front door a few metres instead.\n• In the Netherlands restaurants had to close earlier.",
    "questions": [
@@ -1900,7 +2158,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• It is (not) adj to V.\n• Bị động hiện tại hoàn thành.\n• Câu hỏi gián tiếp: if/whether.\n• so … that = such an … that.\n• Điều kiện loại 2.",
    "questions": [
@@ -1998,7 +2256,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• would rather V than V.\n• one of the … is; the others are.\n• at the same time.\n• so that + could.\n• so far → hiện tại hoàn thành.",
    "questions": [

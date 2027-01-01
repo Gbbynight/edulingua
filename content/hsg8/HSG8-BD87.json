@@ -3,12 +3,269 @@
  "title": "Bộ đề 87 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Noah nói chuyện về lần đầu đi tàu điện ngầm. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• underground: tàu điện ngầm.\n• escalator: thang cuốn.\n• map: bản đồ.\n• crowded: đông.\n• line: tuyến.",
+   "transcript": "Noah: Did you use the underground in London, Anna?\nAnna: Every day! On the first morning I was very proud, because I understood the map before my father did.\nNoah: I've heard that there are eleven lines.\nAnna: Yes, and each has a different colour. We were on the red one, and everything was fine until we had to get off.\nNoah: What happened?\nAnna: It was so crowded that I couldn't reach the door. My parents got out, and I didn't!\nNoah: Oh no! What did you do?\nAnna: I remembered my mother's rule. Get off at the next station and wait there. So I did, and they came five minutes later.\nNoah: That's a good rule.\nAnna: My father was white as milk. But I had already made a friend. An old man was playing the violin there, and he taught me a song.\nNoah: Weren't you afraid at all?\nAnna: Only when my father asked me to sing it on the train.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD87-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why was Anna proud on the first morning?",
+     "options": [
+      "She sang on the train.",
+      "She could read the map first.",
+      "She bought the tickets.",
+      "She found her parents."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I understood the map before my father did”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô hát là chuyện về sau."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao sáng đầu tiên Anna tự hào? – Cô hiểu bản đồ trước bố.",
+     "speakEn": "Why was Anna proud on the first morning? She could read the map first."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the problem when they wanted to get off?",
+     "options": [
+      "There were too many people.",
+      "The door was broken.",
+      "Anna was asleep.",
+      "The train didn't stop."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was so crowded that I couldn't reach the door”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Có vấn đề gì khi họ muốn xuống tàu? – Quá đông người.",
+     "speakEn": "What was the problem when they wanted to get off? There were too many people."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Anna do next?",
+     "options": [
+      "She phoned her mother.",
+      "She went back alone.",
+      "She waited at the next station.",
+      "She asked a policeman."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Get off at the next station and wait there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sau đó Anna làm gì? – Chờ ở ga kế tiếp.",
+     "speakEn": "What did Anna do next? She waited at the next station."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long did she wait?",
+     "options": [
+      "Eleven minutes",
+      "Fifteen minutes",
+      "One hour",
+      "Five minutes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they came five minutes later”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mười một là số tuyến tàu."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Cô chờ bao lâu? – Năm phút.",
+     "speakEn": "How long did she wait? Five minutes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the old man do?",
+     "options": [
+      "He gave her a map.",
+      "He called her father.",
+      "He taught her a song.",
+      "He took her to the exit."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he taught me a song”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ông cụ đã làm gì? – Dạy cô một bài hát.",
+     "speakEn": "What did the old man do? He taught her a song."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Molly gọi điện đến khách sạn vì quên đồ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• pillow: gối.\n• teddy bear: gấu bông.\n• postage: cước gửi.\n• room: phòng.\n• send: gửi.",
+   "transcript": "Man: Hotel Bellevue, good evening.\nMolly: Good evening. My family stayed with you last night, and we forgot something in the room.\nMan: I'm sorry to hear that. Which room was it?\nMolly: Number thirty-four, on the third floor.\nMan: And what did you leave there?\nMolly: A teddy bear. It's my little brother's. He can't sleep without it.\nMan: Oh dear. What does it look like?\nMolly: It's brown, and it has only one eye. It wears a yellow scarf.\nMan: One moment. Yes! The cleaning lady found it under the pillow.\nMolly: Thank goodness! Could you send it to us?\nMan: Of course. We can put it in the post tomorrow. What's your address?\nMolly: Number eight, Mill Lane, York.\nMan: Good. It'll be there by Friday.\nMolly: Thank you! How much do we have to pay?\nMan: Nothing. But tell your brother that the bear had a good time. He had breakfast with our cook.\nMolly: Really? What did he have?\nMan: Honey, of course.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD87-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Molly's family stayed in room number ___",
+     "accepted": [
+      "thirty-four",
+      "34",
+      "thirty four"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Number thirty-four, on the third floor”",
+     "translationVi": "Gia đình Molly ở phòng số ba mươi tư.",
+     "speakEn": "Molly's family stayed in room number thirty-four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They forgot a teddy ___",
+     "accepted": [
+      "bear"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A teddy bear. It's my little brother's”",
+     "translationVi": "Họ để quên một con gấu bông.",
+     "speakEn": "They forgot a teddy bear"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It has only one ___",
+     "accepted": [
+      "eye"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it has only one eye”",
+     "translationVi": "Nó chỉ có một mắt.",
+     "speakEn": "It has only one eye"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It wears a yellow ___",
+     "accepted": [
+      "scarf"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It wears a yellow scarf”",
+     "translationVi": "Nó quàng khăn vàng.",
+     "speakEn": "It wears a yellow scarf"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It was under the ___",
+     "accepted": [
+      "pillow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“found it under the pillow”",
+     "translationVi": "Nó ở dưới chiếc gối.",
+     "speakEn": "It was under the pillow"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It will arrive by ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It'll be there by Friday”",
+     "translationVi": "Nó sẽ đến nơi trước thứ Sáu.",
+     "speakEn": "It will arrive by Friday"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• nothing: không gì.\n• can't stop V-ing: không ngừng được.\n• sell sth as: bán với tư cách là.\n• another + danh từ số ít: một … khác.\n• adj + enough + for sb + to V.\n• So sánh hơn với than.\n• Mệnh đề quan hệ; company số ít.\n• Bổ nghĩa cho wrapped → trạng từ.\n• Nhận lời phục vụ khách: Certainly.\n• run out of: hết.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• Điều kiện loại 3.\n• love V-ing/to V.\n• for … now → hiện tại hoàn thành.\n• see sb V/V-ing.",
    "questions": [
@@ -949,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• invent → invention: phát minh.\n• break → breakable: dễ vỡ.\n• weigh → weight: cân nặng.\n• use → useful: hữu ích.\n• experience → inexperienced: thiếu kinh nghiệm.",
    "questions": [
@@ -1037,7 +1294,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• what to do with.\n• broken: bị vỡ (tính từ).\n• whose + danh từ.\n• Câu hỏi gián tiếp: if/whether.\n• V-ing làm chủ ngữ → số ít.",
    "questions": [
@@ -1208,7 +1465,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• protected by/with.\n• come up with: nghĩ ra.\n• on/for sale: đang bán.\n• turn into: biến thành.\n• on the lid.",
    "questions": [
@@ -1283,7 +1540,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Interested in.\n• Ask for: xin.\n• The box: cái hộp đã xác định, a box cũng đúng.\n• Quá khứ hoàn thành: đã để.\n• … years old.",
    "questions": [
@@ -1359,7 +1616,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• They wanted to make a new kind of wallpaper.\n• They wrote down hundreds of other uses.\n• which made everything dirty.\n• felt calmer and more awake afterwards.\n• as if somebody had died.",
    "questions": [
@@ -1524,7 +1781,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• even though = but.\n• although = but.\n• Lùi thì.\n• Bị động với must.\n• shouldn't have V3: lẽ ra không nên.",
    "questions": [
@@ -1624,7 +1881,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• what to do.\n• It took sb … to V.\n• adj + enough + to V.\n• Điều kiện loại 2.\n• have fun V-ing.",
    "questions": [

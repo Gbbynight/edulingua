@@ -3,12 +3,272 @@
  "title": "Bộ đề 82 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Jack nói chuyện về việc trồng cây ở sân chơi cũ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• playground: sân chơi.\n• swing: xích đu.\n• rubbish: rác.\n• neighbour: hàng xóm.\n• paint: sơn.",
+   "transcript": "Jack: Zoe, is this the old playground? I don't recognise it!\nZoe: I know! Three months ago it was full of rubbish and broken glass.\nJack: Who changed it?\nZoe: We did. Everyone on our street. First we took away twelve bags of rubbish. Then my father and Mr Lam built the swings from old tyres.\nJack: And these colours?\nZoe: The little ones painted the walls with their hands. Look, that's my brother's hand, and that's our dog's foot.\nJack: Ha! Did it cost a lot?\nZoe: Only forty-five pounds. Most of the things are old. The bench was somebody's bed.\nJack: And those trees?\nZoe: Every family planted one. Ours is the smallest, but it already has five leaves.\nJack: It must be very noisy here now.\nZoe: It is. Old Mrs Gray complained about it on the first day.\nJack: And what does she say now?\nZoe: She's on the swing over there.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD82-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the place like three months ago?",
+     "options": [
+      "Dirty and dangerous",
+      "Small and quiet",
+      "New and colourful",
+      "Full of trees"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it was full of rubbish and broken glass”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Nó chỉ nhiều màu sắc bây giờ."
+      },
+      {
+       "index": 3,
+       "why": "Cây mới được trồng."
+      }
+     ],
+     "translationVi": "Ba tháng trước nơi này thế nào? – Bẩn và nguy hiểm.",
+     "speakEn": "What was the place like three months ago? Dirty and dangerous."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What are the swings made of?",
+     "options": [
+      "A bed",
+      "Wood from trees",
+      "Tyres",
+      "Plastic bottles"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“built the swings from old tyres”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chiếc giường được làm thành ghế dài."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Xích đu làm từ gì? – Lốp xe.",
+     "speakEn": "What are the swings made of? Tyres."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who painted the walls?",
+     "options": [
+      "Zoe's father",
+      "The small children",
+      "Mrs Gray",
+      "An artist"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The little ones painted the walls”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố Zoe làm xích đu."
+      },
+      {
+       "index": 2,
+       "why": "Bà Gray chỉ phàn nàn."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai sơn tường? – Các em nhỏ.",
+     "speakEn": "Who painted the walls? The small children."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did every family do?",
+     "options": [
+      "They built a bench.",
+      "They gave some money.",
+      "They painted a door.",
+      "They planted a tree."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Every family planted one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Mỗi gia đình đã làm gì? – Trồng một cái cây.",
+     "speakEn": "What did every family do? They planted a tree."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How has Mrs Gray changed?",
+     "options": [
+      "She has moved away.",
+      "She is angrier than before.",
+      "She enjoys the playground now.",
+      "She has planted flowers."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She's on the swing over there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bà Gray đã thay đổi thế nào? – Giờ bà thích sân chơi.",
+     "speakEn": "How has Mrs Gray changed? She enjoys the playground now."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Sam gọi điện đến trung tâm gia sư. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• tutor: gia sư.\n• chemistry: hóa học.\n• experiment: thí nghiệm.\n• online: trực tuyến.\n• explode: nổ.",
+   "transcript": "Woman: Bright Minds, good afternoon.\nSam: Good afternoon. I'm looking for a teacher to help me with chemistry.\nWoman: How old are you, and what's the problem?\nSam: I'm thirteen. I like the experiments, but I can't remember the formulas.\nWoman: I see. How often would you like to have a lesson?\nSam: Twice a week, if that's possible.\nWoman: We have a student called Mr Banks. He's free on Monday and Thursday evenings.\nSam: That's good. Can he come to my house?\nWoman: Yes, or you can do it online. At home it's fourteen pounds an hour, and online it's ten.\nSam: At home, please. I learn better when somebody is sitting next to me.\nWoman: Fine. Where do you live?\nSam: In Lake Road, number twenty-seven.\nWoman: Good. He'll be there next week at seven o'clock. Should he bring anything?\nSam: Some coloured pens, please. And maybe safety glasses.\nWoman: Why? Are you planning any experiments?\nSam: No, but my little sister is. She's made something in the bathtub.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD82-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sam needs help with ___",
+     "accepted": [
+      "chemistry"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“help me with chemistry”",
+     "translationVi": "Sam cần giúp môn Hóa học.",
+     "speakEn": "Sam needs help with chemistry"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of lessons a week: ___",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Twice a week”",
+     "translationVi": "Số buổi học một tuần: hai.",
+     "speakEn": "Number of lessons a week: two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Banks is free on Monday and ___ evenings",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on Monday and Thursday evenings”",
+     "translationVi": "Thầy Banks rảnh tối thứ Hai và thứ Năm.",
+     "speakEn": "Mr Banks is free on Monday and Thursday evenings"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of a lesson at home: £___ an hour",
+     "accepted": [
+      "fourteen",
+      "14"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At home it's fourteen pounds an hour”",
+     "translationVi": "Giá học tại nhà: mười bốn bảng một giờ.",
+     "speakEn": "Price of a lesson at home: £fourteen an hour"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sam lives at number ___, Lake Road",
+     "accepted": [
+      "twenty-seven",
+      "27",
+      "twenty seven"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In Lake Road, number twenty-seven”",
+     "translationVi": "Sam ở số hai mươi bảy, đường Lake.",
+     "speakEn": "Sam lives at number twenty-seven, Lake Road"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Banks should bring some coloured ___",
+     "accepted": [
+      "pens",
+      "pen"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Some coloured pens, please”",
+     "translationVi": "Thầy Banks nên mang vài cây bút màu.",
+     "speakEn": "Mr Banks should bring some coloured pens"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• tired of V-ing: chán.\n• had to + V nguyên mẫu.\n• not like it when: không thích khi.\n• had better + V nguyên mẫu.\n• how to V: cách làm gì.\n• taste + tính từ.\n• Would you mind V-ing?.\n• which thay cho cả mệnh đề trước.\n• Đáp lời khen và cảm ơn.\n• nobody else: không ai khác.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• yet → hiện tại hoàn thành, bị động.\n• while + tiếp diễn; việc xen vào → quá khứ đơn.\n• offer to V.\n• Điều kiện loại 2.\n• always + hiện tại tiếp diễn: phàn nàn.",
    "questions": [
@@ -950,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• serve → servant: người giúp việc.\n• practice → practical: thiết thực.\n• equip → equipment: thiết bị.\n• careless → carelessness: sự bất cẩn.\n• Bổ nghĩa cho clean → effectively.",
    "questions": [
@@ -1030,7 +1290,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• hate V-ing.\n• Ý kiến đứng trước tuổi.\n• need V-ing = need to be V3.\n• times: lần (đếm được).\n• salt không đếm được → much.",
    "questions": [
@@ -1211,7 +1471,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• fall off: rơi khỏi.\n• put back in: cất lại vào.\n• made with/from.\n• get rid of: bỏ đi.\n• careful with.",
    "questions": [
@@ -1288,7 +1548,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Why: vì sao.\n• Once a month: mỗi tháng một lần.\n• Quá khứ tiếp diễn.\n• Such a collection.\n• Think about: suy nghĩ về.",
    "questions": [
@@ -1453,7 +1713,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• they kept breaking her beautiful old plates.\n• Josephine's idea of using the force of water.\n• left her with debts and very little money.\n• the machine was expensive.\n• because ladies did not do that.",
    "questions": [
@@ -1618,7 +1878,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại hoàn thành.\n• offer to V.\n• adj + N ↔ V + adv.\n• Điều kiện loại 2.\n• Mệnh đề quan hệ làm tân ngữ.",
    "questions": [
@@ -1746,7 +2006,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• would rather V than V.\n• make it + adj + to V.\n• while + quá khứ tiếp diễn.\n• so sánh nhất + hiện tại hoàn thành.\n• Whose turn is it to V?.",
    "questions": [

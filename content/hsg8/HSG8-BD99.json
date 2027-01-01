@@ -3,12 +3,272 @@
  "title": "Bộ đề 99 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Noah nói chuyện về người ông học dùng mạng xã hội. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• video: video.\n• channel: kênh.\n• viewer: người xem.\n• fix: sửa.\n• comment: bình luận.",
+   "transcript": "Noah: Lucy, is that man in the video your grandfather?\nLucy: Yes! He has his own channel. It's called Grandpa Can Fix It.\nNoah: And what does he fix?\nLucy: Everything. Chairs, taps, umbrellas. He started it in winter, when he broke his leg and couldn't go out.\nNoah: Who films him?\nLucy: I do, every Sunday. At first he talked to the phone as if it were deaf. We had to close the windows!\nNoah: How many people watch him?\nLucy: In the first month we had six, and five of them were in our family. Now there are eighty thousand.\nNoah: That's amazing! Why do they like him?\nLucy: I think it's because he makes mistakes, and he doesn't hide them. Last week he glued his finger to a cup.\nNoah: I saw that one! How did it end?\nLucy: He drank his tea and waited.\nNoah: Does he read the comments?\nLucy: Every evening. Yesterday a girl from Canada thanked him. She'd repaired her bike with his help. He was so happy that he called all his friends.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD99-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the channel about?",
+     "options": [
+      "Cooking",
+      "Family life",
+      "Repairing things",
+      "Travelling"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's called Grandpa Can Fix It”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Kênh nói về điều gì? – Sửa đồ.",
+     "speakEn": "What is the channel about? Repairing things."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did the grandfather start?",
+     "options": [
+      "After a trip to Canada",
+      "After an accident",
+      "When he was young",
+      "Last Sunday"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he broke his leg and couldn't go out”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Canada là nước của người xem."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Chủ nhật là ngày quay hằng tuần."
+      }
+     ],
+     "translationVi": "Ông bắt đầu khi nào? – Sau một tai nạn.",
+     "speakEn": "When did the grandfather start? After an accident."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Lucy do for the channel?",
+     "options": [
+      "She answers the comments.",
+      "She breaks the things.",
+      "She closes the channel.",
+      "She makes the videos."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I do, every Sunday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ông tự đọc bình luận."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lucy làm gì cho kênh? – Quay video.",
+     "speakEn": "What does Lucy do for the channel? She makes the videos."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why do people like the grandfather, according to Lucy?",
+     "options": [
+      "He is honest about his mistakes.",
+      "He never makes mistakes.",
+      "He is very good-looking.",
+      "He gives away cups."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he makes mistakes, and he doesn't hide them”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Theo Lucy, vì sao mọi người thích ông? – Ông không giấu lỗi của mình.",
+     "speakEn": "Why do people like the grandfather, according to Lucy? He is honest about his mistakes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the girl from Canada do?",
+     "options": [
+      "She visited the grandfather.",
+      "She sent him a bike.",
+      "She repaired something herself.",
+      "She broke her leg."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She'd repaired her bike with his help”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Người gãy chân là ông."
+      }
+     ],
+     "translationVi": "Cô gái ở Canada đã làm gì? – Tự sửa một món đồ.",
+     "speakEn": "What did the girl from Canada do? She repaired something herself."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Tom gọi điện hỏi vé tàu đi thăm bạn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• platform: sân ga.\n• return ticket: vé khứ hồi.\n• seat: chỗ ngồi.\n• direct: thẳng.\n• delay: trễ.",
+   "transcript": "Woman: Railway Information. How can I help you?\nTom: Hello. I'd like to go to Bristol this Friday. I finish school at three.\nWoman: There's a direct train at twenty to four. It gets there at a quarter to six.\nTom: That's perfect. And I have to come back on Sunday evening.\nWoman: There's one at seven o'clock. Would you like a return ticket?\nTom: Yes, please. I'm fourteen. Is it cheaper for me?\nWoman: Yes, it's half price. That's eighteen pounds.\nTom: Good. Can I take my bike on the train?\nWoman: Yes, in the last carriage. That's three pounds extra.\nTom: Okay. Could I have a seat next to the window, please?\nWoman: Of course. You're in seat number twenty-four.\nTom: Which platform does the train leave from?\nWoman: From platform nine. But please listen to the announcements, because that can change.\nTom: I will. Is the train usually on time?\nWoman: Yes, nearly always. Only the passengers are late.\nTom: Not me. I'll be there an hour early.\nWoman: Then you'll be earlier than the train driver.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD99-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom wants to go to ___",
+     "accepted": [
+      "Bristol"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like to go to Bristol this Friday”",
+     "translationVi": "Tom muốn đi Bristol.",
+     "speakEn": "Tom wants to go to Bristol"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom will come back on ___ evening",
+     "accepted": [
+      "Sunday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I have to come back on Sunday evening”",
+     "translationVi": "Tom sẽ về vào tối Chủ nhật.",
+     "speakEn": "Tom will come back on Sunday evening"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of Tom's return ticket: £___",
+     "accepted": [
+      "eighteen",
+      "18"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“That's eighteen pounds”",
+     "translationVi": "Giá vé khứ hồi của Tom: mười tám bảng.",
+     "speakEn": "Price of Tom's return ticket: £eighteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom is taking his ___ on the train",
+     "accepted": [
+      "bike",
+      "bicycle"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can I take my bike on the train”",
+     "translationVi": "Tom mang xe đạp lên tàu.",
+     "speakEn": "Tom is taking his bike on the train"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of Tom's seat: ___",
+     "accepted": [
+      "twenty-four",
+      "24",
+      "twenty four"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You're in seat number twenty-four”",
+     "translationVi": "Số ghế của Tom: hai mươi tư.",
+     "speakEn": "Number of Tom's seat: twenty-four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The train to Bristol leaves from platform ___",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“From platform nine”",
+     "translationVi": "Tàu đi Bristol rời từ sân ga số chín.",
+     "speakEn": "The train to Bristol leaves from platform nine"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn: không được phép.\n• the first letters of: các chữ cái đầu.\n• pull off: giật ra.\n• Điều kiện loại 3.\n• the only person: người duy nhất.\n• since then: từ đó đến nay.\n• the right to V: quyền làm gì.\n• hurt badly: đau nhiều.\n• Phản đối một ý kiến: nonsense: vô lí.\n• beside: bên cạnh.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• Việc kéo dài trước → had been V-ing.\n• stop sb from V-ing.\n• It's time + S + quá khứ đơn.\n• promise to V.",
    "questions": [
@@ -946,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• organize → organizer: người tổ chức.\n• equality → equal: bình đẳng.\n• woman → female: nữ.\n• polite → impolite: bất lịch sự.\n• courage → encourage; has + V3: động viên.",
    "questions": [
@@ -1027,7 +1287,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• feel + tính từ.\n• the number of + động từ số ít.\n• as + nguyên cấp + as.\n• make sb V.\n• Thiếu động từ chia ở quá khứ.",
    "questions": [
@@ -1214,7 +1474,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• believe in oneself: tin vào bản thân.\n• shout at.\n• of all ages: mọi lứa tuổi.\n• in + năm.\n• apologize to sb.",
    "questions": [
@@ -1289,7 +1549,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Like that: như thế.\n• For the third time.\n• When: khi.\n• Ask why: hỏi vì sao.\n• Take off: cởi ra.",
    "questions": [
@@ -1368,7 +1628,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• she had written \"K. V. Switzer\".\n• After she had run fifty with him in training.\n• \"Get out of my race and give me those numbers!\".\n• nobody will ever believe that women can do this.\n• Five years later women were officially allowed to run in Boston.",
    "questions": [
@@ -1533,7 +1793,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• order sb to V.\n• as far as = not … farther than.\n• Bị động quá khứ đơn.\n• although = but.\n• It was the first time = had never … before.",
    "questions": [
@@ -1633,7 +1893,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Lùi thì sau didn't think.\n• since → hiện tại hoàn thành, bị động.\n• so + adj + that.\n• regret V-ing: hối hận đã làm gì.\n• Điều kiện loại 2.",
    "questions": [

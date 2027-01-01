@@ -3,12 +3,270 @@
  "title": "Bộ đề 91 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Sam nói chuyện về việc học bơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• swimming pool: bể bơi.\n• deep: sâu.\n• float: nổi.\n• afraid: sợ.\n• goggles: kính bơi.",
+   "transcript": "Sam: Your hair is wet, Lily. Is it raining?\nLily: No, I've just come from the pool. I'm learning to swim with my dad.\nSam: Is he teaching you?\nLily: No, he's learning, too! He grew up in the mountains, and he's never been in deep water.\nSam: How old is he?\nLily: Forty-four. All the others in the class are seven or eight. The water comes up to their chins and to his stomach.\nSam: Doesn't he mind?\nLily: Not at all. The little ones help him. Yesterday a girl showed him how to breathe out under water.\nSam: And who's better, you or your dad?\nLily: I can swim twenty-five metres now. Dad can do five, but he makes more waves than a ship.\nSam: Why did he start, after all these years?\nLily: We're going to the sea in July. He said that he was tired of holding our towels.\nSam: I like your dad.\nLily: So does the teacher. She's given him a star for his swimsuit.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD91-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is Lily learning to swim with?",
+     "options": [
+      "Her teacher",
+      "Her brother",
+      "Sam",
+      "Her father"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm learning to swim with my dad”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Sam chỉ hỏi chuyện."
+      }
+     ],
+     "translationVi": "Lily học bơi cùng ai? – Với bố.",
+     "speakEn": "Who is Lily learning to swim with? Her father."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why couldn't Lily's father swim before?",
+     "options": [
+      "He was afraid of waves.",
+      "He didn't have any time.",
+      "He lived far from deep water.",
+      "Lessons were too expensive."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He grew up in the mountains”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao trước đây bố Lily không biết bơi? – Ông sống xa chỗ nước sâu.",
+     "speakEn": "Why couldn't Lily's father swim before? He lived far from deep water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What are the other students like?",
+     "options": [
+      "As old as Lily's father",
+      "Much younger than the father",
+      "Older than Lily",
+      "All very good swimmers"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“All the others in the class are seven or eight”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Các học viên khác thế nào? – Nhỏ tuổi hơn bố nhiều.",
+     "speakEn": "What are the other students like? Much younger than the father."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How far can Lily swim?",
+     "options": [
+      "25 metres",
+      "5 metres",
+      "7 metres",
+      "44 metres"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I can swim twenty-five metres now”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Năm mét là bố cô."
+      },
+      {
+       "index": 2,
+       "why": "Bảy là tuổi của các bạn nhỏ."
+      },
+      {
+       "index": 3,
+       "why": "Bốn mươi tư là tuổi của bố."
+      }
+     ],
+     "translationVi": "Lily bơi được bao xa? – Hai mươi lăm mét.",
+     "speakEn": "How far can Lily swim? 25 metres."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the father start to swim?",
+     "options": [
+      "His doctor told him to.",
+      "He wants to teach Lily.",
+      "He wants to go into the sea, too.",
+      "He likes the teacher."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he was tired of holding our towels”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao bố bắt đầu học bơi? – Ông cũng muốn xuống biển.",
+     "speakEn": "Why did the father start to swim? He wants to go into the sea, too."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Harry gọi điện đặt tiệc sinh nhật ở công viên trượt băng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• ice rink: sân trượt băng.\n• skates: giày trượt.\n• party room: phòng tiệc.\n• gloves: găng tay.\n• penguin: chim cánh cụt.",
+   "transcript": "Woman: Ice World, good afternoon.\nHarry: Good afternoon. I'd like to have my birthday party on the ice.\nWoman: Lovely! When is your birthday?\nHarry: On the ninth of December, but I'd like the party on the Saturday after that.\nWoman: That's the twelfth. Two o'clock is still free. How many friends are coming?\nHarry: There'll be eleven of us.\nWoman: Good. The price is eight pounds each. That includes skates and a hot drink.\nHarry: Is there a place where we can eat?\nWoman: Yes, there's a party room on the first floor. You can bring your own cake.\nHarry: Great. Some of my friends have never been on ice.\nWoman: No problem. We've got plastic penguins. You can hold on to them and push them.\nHarry: How sweet! Are they only for little children?\nWoman: No. Last week a policeman used one.\nHarry: Should we bring anything else?\nWoman: Yes, everybody needs gloves. And your name, please?\nHarry: Harry Dunn. And please keep a penguin for my mum.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD91-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Date of Harry's birthday: the ninth of ___",
+     "accepted": [
+      "December"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On the ninth of December”",
+     "translationVi": "Sinh nhật Harry: mùng chín tháng Mười hai.",
+     "speakEn": "Date of Harry's birthday: the ninth of December"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of people at the party on the ice: ___",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There'll be eleven of us”",
+     "translationVi": "Số người dự tiệc trên băng: mười một.",
+     "speakEn": "Number of people at the party on the ice: eleven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The price includes skates and a hot ___",
+     "accepted": [
+      "drink"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“That includes skates and a hot drink”",
+     "translationVi": "Giá gồm giày trượt và một đồ uống nóng.",
+     "speakEn": "The price includes skates and a hot drink"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They can eat in the party ___",
+     "accepted": [
+      "room"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there's a party room on the first floor”",
+     "translationVi": "Các bạn có thể ăn trong phòng tiệc.",
+     "speakEn": "They can eat in the party room"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Beginners can hold on to a plastic ___",
+     "accepted": [
+      "penguin",
+      "penguins"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We've got plastic penguins”",
+     "translationVi": "Người mới tập có thể bám vào chim cánh cụt nhựa.",
+     "speakEn": "Beginners can hold on to a plastic penguin"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Everybody needs to bring ___",
+     "accepted": [
+      "gloves",
+      "glove"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“everybody needs gloves”",
+     "translationVi": "Ai cũng cần mang găng tay.",
+     "speakEn": "Everybody needs to bring gloves"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Điều kiện loại 1.\n• even more + adj + than.\n• Chủ ngữ số nhiều + go → do.\n• against the law to V.\n• which làm chủ ngữ.\n• believe in: tin vào.\n• so many + danh từ số nhiều + that.\n• make a wish: ước một điều.\n• Chúc mừng: Well done!.\n• over one's shoulder: qua vai.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• Quá khứ đơn, phủ định.\n• be caught V-ing: bị bắt gặp.\n• hope + hiện tại/tương lai.\n• Điều kiện loại 2.",
    "questions": [
@@ -951,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• history → historic: cổ, có giá trị lịch sử.\n• home → homeless: vô gia cư.\n• complete → completion: việc hoàn thành.\n• care → careful: cẩn thận; caring: biết quan tâm.\n• Bổ nghĩa cho smiled → happily.",
    "questions": [
@@ -1040,7 +1298,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• one of the + số nhiều.\n• wish + could.\n• adj + enough.\n• Chủ ngữ số nhiều → collect.\n• Rút gọn mệnh đề bằng V-ing.",
    "questions": [
@@ -1252,7 +1510,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• from all parts of.\n• in front of: phía trước.\n• at the bottom of.\n• apart from: ngoại trừ.\n• good luck with/in/for.",
    "questions": [
@@ -1329,7 +1587,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Not … any more: không còn.\n• So sánh hơn + than.\n• To clean: mục đích.\n• Wish that + mệnh đề.\n• Where: nơi.",
    "questions": [
@@ -1405,7 +1663,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• One coin means that you will come back to Rome.\n• The custom became famous all over the world through an American film.\n• early in the morning, when the square is still quiet.\n• The money pays for food and beds for the poor.\n• it was not clear whose money it was.",
    "questions": [
@@ -1570,7 +1828,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• Câu hỏi gián tiếp: lùi thì.\n• Điều kiện loại 2.\n• not only … but also.\n• It's … since = haven't … for.",
    "questions": [
@@ -1694,7 +1952,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• wish + could.\n• so + adj + that.\n• for + khoảng thời gian → hiện tại hoàn thành.\n• It is sb's job to V.\n• Điều kiện loại 2.",
    "questions": [
