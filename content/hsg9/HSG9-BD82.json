@@ -1566,7 +1566,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): It was still ___.",
      "accepted": [
-      "there"
+      "there",
+      "open",
+      "standing"
      ],
      "explanationVi": "Still there: vẫn ở đó.",
      "whyCorrect": "Câu hoàn chỉnh: It was still there.",
@@ -1626,7 +1628,8 @@
       "near",
       "at",
       "beside",
-      "on"
+      "on",
+      "under"
      ],
      "explanationVi": "By the bridge: cạnh cầu.",
      "whyCorrect": "Câu hoàn chỉnh: Saturday, three o'clock, by the bridge?”",

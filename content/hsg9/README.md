@@ -72,4 +72,4 @@ Từ v0.13.8, chỉ đề có từ 3 kĩ năng (Nghe, Kiến thức ngôn ngữ,
 - Cùng khuôn 11 bài, 73 câu với Bộ đề 43–52. Dạng bài và điểm kiến thức theo tài liệu chủ dự án cung cấp (các đề Word và sách 20 đề lớp 9); câu, ngữ cảnh, phương án, 144 bài đọc và 96 bài nghe viết mới. Không đưa tài liệu gốc lên GitHub.
 - Soạn bằng tệp chữ `content/hsg9/src/sets/<số mã>.txt`, mỗi đề một tệp; định dạng ghi ở đầu `kit9_txt.py`. Sửa nội dung thì sửa tệp `.txt` rồi chạy `python3 kit9_txt.py 57 58` để sinh lại JSON. Phiên âm IPA của từ vựng lấy từ `ipa9.json`.
 - Phần Nghe: không dùng bản thu trong sách; giọng máy đọc như Bộ đề 13–22. Đổi lời bài nghe thì chạy lại `make_audio.py`.
-- Rà soát độc lập (AI) cả 3.504 câu qua nhiều vòng, có tra cứu sự kiện trong bài đọc. Chưa có giáo viên rà soát.
+- Rà soát độc lập (AI) cả 3.504 câu qua ba lượt (sửa 680 chỗ), có tra cứu các sự kiện chính trong bài đọc. Chưa có giáo viên rà soát.
