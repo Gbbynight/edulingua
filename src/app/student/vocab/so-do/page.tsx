@@ -10,7 +10,7 @@ import { VOCAB_REVIEW_DAYS } from "@/lib/vocab-topics";
 import { BackLink } from "@/components/ui/BackLink";
 import { dueText } from "@/components/vocab-topics/due";
 
-export const metadata: Metadata = { title: "Mind map từ vựng" };
+export const metadata: Metadata = { title: "Từ vựng bằng mind map" };
 
 /** Họ từ chia theo độ khó của từ gốc, chủ đề và cùng vần chia theo nhóm. */
 function sections(kind: MapKind, maps: VocabMap[]) {
@@ -29,8 +29,8 @@ export default async function VocabMapsPage({ searchParams }: { searchParams: Pr
   return (
     <div className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-6 sm:px-6">
       <header className="flex flex-col gap-2">
-        <BackLink href="/student/vocab" label="Từ vựng" />
-        <h1 className="font-headline text-2xl font-extrabold sm:text-3xl">Mind map từ vựng</h1>
+        <BackLink href="/student/practice" label="Luyện" />
+        <h1 className="font-headline text-2xl font-extrabold sm:text-3xl">Từ vựng bằng mind map</h1>
         <p className="text-ink-muted">{MAP_KINDS[kind].intro} Xem sơ đồ, điền lại, đặt vào câu, rồi ôn khi web nhắc sau {VOCAB_REVIEW_DAYS.join(", ")} ngày. Mỗi ngày em chỉ nên học một sơ đồ mới.</p>
         <p className="font-semibold text-ngoc-dam">Đã học {learned}/{all.length} sơ đồ {MAP_KINDS[kind].title.toLowerCase()}</p>
       </header>
