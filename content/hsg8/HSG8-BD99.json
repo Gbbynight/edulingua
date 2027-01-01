@@ -657,7 +657,7 @@
      "type": "MCQ",
      "prompt": "If I had stopped, people ___ that women couldn't do it.",
      "options": [
-      "would say",
+      "had said",
       "will say",
       "said",
       "would have said"
@@ -668,7 +668,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Việc đã qua cần have V3."
+       "why": "Cần would have V3."
       },
       {
        "index": 1,
@@ -1299,8 +1299,7 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (1): It has always been ___ that.",
      "accepted": [
-      "like",
-      "so"
+      "like"
      ],
      "explanationVi": "Like that: như thế.",
      "whyCorrect": "Câu hoàn chỉnh: It has always been like that.",

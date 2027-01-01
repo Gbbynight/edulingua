@@ -719,7 +719,7 @@
      "type": "MCQ",
      "prompt": "Is there ___ that helps you fall asleep quickly?",
      "options": [
-      "nothing",
+      "what",
       "anything",
       "everything that",
       "none"
@@ -730,7 +730,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Nothing không hợp câu hỏi này."
+       "why": "Không dùng what sau Is there."
       },
       {
        "index": 2,
@@ -846,7 +846,7 @@
       "put",
       "turned",
       "dozed",
-      "set"
+      "gave"
      ],
      "correctIndex": 2,
      "explanationVi": "doze off: ngủ gật.",
@@ -862,7 +862,7 @@
       },
       {
        "index": 3,
-       "why": "Set off là khởi hành."
+       "why": "Give off là tỏa ra."
       }
      ],
      "translationVi": "Anh ấy ngủ gật giữa phim nên lỡ mất đoạn kết.",
@@ -957,7 +957,8 @@
      "type": "TEXT",
      "prompt": "I felt ___ after two cups of strong tea and couldn't sleep. (WAKE)",
      "accepted": [
-      "awake"
+      "awake",
+      "wakeful"
      ],
      "explanationVi": "feel awake: tỉnh táo.",
      "whyCorrect": "Câu hoàn chỉnh: I felt awake after two cups of strong tea and couldn't sleep.",
@@ -1036,7 +1037,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành (tiếp diễn).\n• So sánh hơn với than.\n• keep sb awake: làm ai thức.\n• Câu gián tiếp lùi thì.\n• twenty + danh từ số nhiều.",
+   "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành (tiếp diễn).\n• So sánh hơn với than.\n• keep sb awake / up: làm ai thức.\n• Câu gián tiếp lùi thì.\n• twenty + danh từ số nhiều.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1113,6 +1114,7 @@
      "prompt": "The noise kept me [wake] until three in the morning.",
      "accepted": [
       "awake",
+      "up",
       "awake until",
       "awake until three",
       "awake until three in",
@@ -1137,9 +1139,34 @@
       "The noise kept me awake until three",
       "The noise kept me awake until three in",
       "The noise kept me awake until three in the morning",
-      "The noise kept me awake until three in the morning."
+      "The noise kept me awake until three in the morning.",
+      "up until",
+      "up until three",
+      "up until three in",
+      "up until three in the morning",
+      "me up",
+      "me up until",
+      "me up until three",
+      "me up until three in",
+      "me up until three in the morning",
+      "kept me up",
+      "kept me up until",
+      "kept me up until three",
+      "kept me up until three in",
+      "kept me up until three in the morning",
+      "noise kept me up",
+      "noise kept me up until",
+      "noise kept me up until three",
+      "noise kept me up until three in",
+      "noise kept me up until three in the morning",
+      "The noise kept me up",
+      "The noise kept me up until",
+      "The noise kept me up until three",
+      "The noise kept me up until three in",
+      "The noise kept me up until three in the morning",
+      "The noise kept me up until three in the morning."
      ],
-     "explanationVi": "keep sb awake: làm ai thức.",
+     "explanationVi": "keep sb awake / up: làm ai thức.",
      "whyCorrect": "Sửa: wake → awake. Câu đúng: The noise kept me awake until three in the morning.",
      "translationVi": "Tiếng ồn làm tôi thức đến ba giờ sáng.",
      "speakEn": "The noise kept me awake until three in the morning."
@@ -1311,7 +1338,7 @@
      "options": [
       "nothing else",
       "everything",
-      "anything",
+      "each",
       "none"
      ],
      "correctIndex": 1,
@@ -1324,7 +1351,7 @@
       },
       {
        "index": 2,
-       "why": "“anything” không hợp ở chỗ trống này. Everything: mọi thứ."
+       "why": "“each” không hợp ở chỗ trống này. Everything: mọi thứ."
       },
       {
        "index": 3,
@@ -1472,7 +1499,7 @@
      "section": "Đọc hiểu",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "How did the boys choose who would stay awake?",
+     "prompt": "How did the boys choose who would go without sleep?",
      "options": [
       "They used a coin.",
       "They had a race.",
@@ -1497,7 +1524,7 @@
       }
      ],
      "translationVi": "Các cậu bé chọn người phải thức bằng cách nào? – Tung đồng xu.",
-     "speakEn": "How did the boys choose who would stay awake? They used a coin."
+     "speakEn": "How did the boys choose who would go without sleep? They used a coin."
     },
     {
      "section": "Đọc hiểu",
@@ -1624,8 +1651,8 @@
      "speakEn": "Why can't anyone break the record now? It is no longer accepted."
     }
    ],
-   "passage": "In December 1963 two schoolboys from San Diego in California needed an idea for a science competition. They decided to find out what happens when a person doesn't sleep. They threw a coin, and Randy Gardner, who was seventeen, lost. He was the one who had to stay awake.\n\nHis friend Bruce McAllister and another boy, Joe, watched him day and night. Nights were the hardest. Whenever Randy's eyes began to close, they took him out to play basketball or to buy doughnuts. He was not allowed to use coffee or any other drug.\n\nOn the second day he couldn't say a simple tongue twister. Later he became angry easily, forgot things and had trouble with his eyes. Once he thought that a street sign was a person. By then a sleep scientist, William Dement, had read about the experiment in a newspaper and come to help. One night, at about three in the morning, Randy beat the doctor at pinball, which surprised everybody.\n\nAfter eleven days and twenty-five minutes Randy stopped. He had broken the world record, and journalists were waiting to speak to him. Then he slept for about fourteen hours and woke up feeling almost normal. Today nobody can set a new record. The record book has closed this category because going without sleep is too dangerous. Randy himself said, many years later, that he had serious sleep problems when he was older.",
-   "passageVi": "Tháng Mười Hai năm 1963, hai nam sinh ở San Diego, California cần ý tưởng cho một cuộc thi khoa học. Các cậu quyết định tìm hiểu chuyện gì xảy ra khi một người không ngủ. Họ tung đồng xu, và Randy Gardner, mười bảy tuổi, thua. Cậu là người phải thức.\n\nBạn cậu là Bruce McAllister và một cậu khác tên Joe canh cậu ngày đêm. Ban đêm là khó nhất. Hễ mắt Randy bắt đầu díp lại, họ lại kéo cậu ra ngoài chơi bóng rổ hoặc mua bánh vòng. Cậu không được dùng cà phê hay chất kích thích nào.\n\nNgày thứ hai cậu không đọc nổi một câu líu lưỡi đơn giản. Sau đó cậu dễ cáu, hay quên và mắt có vấn đề. Có lần cậu tưởng biển báo trên đường là một người. Lúc ấy nhà khoa học về giấc ngủ William Dement đọc báo biết về thí nghiệm và đến giúp. Một đêm, khoảng ba giờ sáng, Randy thắng vị bác sĩ trong trò bắn bi, khiến ai cũng ngạc nhiên.\n\nSau mười một ngày và hai mươi lăm phút, Randy dừng lại. Cậu đã phá kỉ lục thế giới, và các nhà báo đang chờ phỏng vấn. Rồi cậu ngủ khoảng mười bốn tiếng và thức dậy thấy gần như bình thường. Ngày nay không ai lập được kỉ lục mới. Sách kỉ lục đã bỏ mục này vì nhịn ngủ quá nguy hiểm. Chính Randy nhiều năm sau kể rằng khi lớn tuổi ông bị rối loạn giấc ngủ nặng."
+   "passage": "In December 1963 two schoolboys from San Diego in California needed an idea for a science competition. They decided to find out what happens when a person doesn't sleep. They threw a coin, and Randy Gardner, who was seventeen, lost. He was the one who had to stay awake.\n\nHis friend Bruce McAllister and another boy, Joe, watched him day and night. Nights were the hardest. Whenever Randy's eyes began to close, they took him out to play basketball or to buy doughnuts. He was not allowed to use coffee or any other drug.\n\nOn the second day he had trouble with his eyes, and on the third he couldn't say a simple tongue twister. Later he became angry easily and forgot things. Once he thought that a street sign was a person. By then a sleep scientist, William Dement, had read about the experiment in a newspaper and come to help. One night, at about three in the morning, Randy beat the doctor at pinball, which surprised everybody.\n\nAfter eleven days and twenty-five minutes Randy stopped. He had broken the world record, and journalists were waiting to speak to him. Then he slept for about fourteen hours and woke up feeling almost normal. Today nobody can set a new record. The record book has closed this category because going without sleep is too dangerous. Randy himself said, many years later, that he had serious sleep problems when he was older.",
+   "passageVi": "Tháng Mười Hai năm 1963, hai nam sinh ở San Diego, California cần ý tưởng cho một cuộc thi khoa học. Các cậu quyết định tìm hiểu chuyện gì xảy ra khi một người không ngủ. Họ tung đồng xu, và Randy Gardner, mười bảy tuổi, thua. Cậu là người phải thức.\n\nBạn cậu là Bruce McAllister và một cậu khác tên Joe canh cậu ngày đêm. Ban đêm là khó nhất. Hễ mắt Randy bắt đầu díp lại, họ lại kéo cậu ra ngoài chơi bóng rổ hoặc mua bánh vòng. Cậu không được dùng cà phê hay chất kích thích nào.\n\nNgày thứ hai mắt cậu có vấn đề, và ngày thứ ba cậu không đọc nổi một câu líu lưỡi đơn giản. Sau đó cậu dễ cáu và hay quên. Có lần cậu tưởng biển báo trên đường là một người. Lúc ấy nhà khoa học về giấc ngủ William Dement đọc báo biết về thí nghiệm và đến giúp. Một đêm, khoảng ba giờ sáng, Randy thắng vị bác sĩ trong trò bắn bi, khiến ai cũng ngạc nhiên.\n\nSau mười một ngày và hai mươi lăm phút, Randy dừng lại. Cậu đã phá kỉ lục thế giới, và các nhà báo đang chờ phỏng vấn. Rồi cậu ngủ khoảng mười bốn tiếng và thức dậy thấy gần như bình thường. Ngày nay không ai lập được kỉ lục mới. Sách kỉ lục đã bỏ mục này vì nhịn ngủ quá nguy hiểm. Chính Randy nhiều năm sau kể rằng khi lớn tuổi ông bị rối loạn giấc ngủ nặng."
   },
   {
    "part": "WRITING",
@@ -1700,7 +1727,9 @@
       "since I had a good night's sleep",
       "It's a month since I had a good night's sleep",
       "since I last had a good night's sleep",
-      "It's a month since I last had a good night's sleep"
+      "It's a month since I last had a good night's sleep",
+      "since my last good night's sleep",
+      "It's a month since my last good night's sleep"
      ],
      "explanationVi": "It's + thời gian + since + quá khứ đơn.",
      "whyCorrect": "Câu hoàn chỉnh: It's a month since I had a good night's sleep.",

@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
+   "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
     {
      "section": "Phát âm",
@@ -1049,28 +1049,28 @@
      "section": "Tìm lỗi sai",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "There [is] six different colours on this toy.",
+     "prompt": "There [is] six bright colours on this toy.",
      "accepted": [
       "are",
       "are six",
-      "are six different",
-      "are six different colours",
-      "are six different colours on",
-      "are six different colours on this",
-      "are six different colours on this toy",
+      "are six bright",
+      "are six bright colours",
+      "are six bright colours on",
+      "are six bright colours on this",
+      "are six bright colours on this toy",
       "There are",
       "There are six",
-      "There are six different",
-      "There are six different colours",
-      "There are six different colours on",
-      "There are six different colours on this",
-      "There are six different colours on this toy",
-      "There are six different colours on this toy."
+      "There are six bright",
+      "There are six bright colours",
+      "There are six bright colours on",
+      "There are six bright colours on this",
+      "There are six bright colours on this toy",
+      "There are six bright colours on this toy."
      ],
      "explanationVi": "six colours → are.",
-     "whyCorrect": "Sửa: is → are. Câu đúng: There are six different colours on this toy.",
-     "translationVi": "Trên món đồ chơi này có sáu màu khác nhau.",
-     "speakEn": "There are six different colours on this toy."
+     "whyCorrect": "Sửa: is → are. Câu đúng: There are six bright colours on this toy.",
+     "translationVi": "Trên món đồ chơi này có sáu màu tươi sáng.",
+     "speakEn": "There are six bright colours on this toy."
     },
     {
      "section": "Tìm lỗi sai",
@@ -1315,7 +1315,8 @@
      "accepted": [
       "because",
       "since",
-      "as"
+      "as",
+      "for"
      ],
      "explanationVi": "Vì.",
      "whyCorrect": "Câu hoàn chỉnh: Vy said that we should think first, because people don't choose numbers by accident.",
@@ -1550,6 +1551,8 @@
       "I am not good enough to solve this puzzle",
       "smart enough to solve this puzzle",
       "I am not smart enough to solve this puzzle",
+      "intelligent enough to solve this puzzle",
+      "I am not intelligent enough to solve this puzzle",
       "able to solve this puzzle",
       "I am not able to solve this puzzle"
      ],
@@ -1632,7 +1635,7 @@
    "part": "WRITING",
    "title": "Bài 11. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
-   "summaryVi": "Điểm cần nhớ:\n• so sánh nhất + hiện tại hoàn thành.\n• so as not to V.\n• ask sb for help.\n• since + quá khứ đơn; hiện tại hoàn thành.\n• How many times + did + S + V?.",
+   "summaryVi": "Điểm cần nhớ:\n• so sánh nhất + hiện tại hoàn thành.\n• so as not to V.\n• ask sb for help / ask sb to V.\n• since + quá khứ đơn; hiện tại hoàn thành.\n• How many times + did + S + V?.",
    "questions": [
     {
      "section": "Viết câu theo gợi ý",
@@ -1672,9 +1675,11 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nIf / you / get / stuck, / you / can / ask / me / help.",
      "accepted": [
       "If you get stuck, you can ask me for help.",
-      "If you get stuck you can ask me for help."
+      "If you get stuck, you can ask me to help.",
+      "If you get stuck you can ask me for help.",
+      "If you get stuck you can ask me to help."
      ],
-     "explanationVi": "ask sb for help.",
+     "explanationVi": "ask sb for help / ask sb to V.",
      "whyCorrect": "Câu đúng: If you get stuck, you can ask me for help.",
      "translationVi": "Nếu bí, bạn có thể nhờ mình giúp.",
      "speakEn": "If you get stuck, you can ask me for help."

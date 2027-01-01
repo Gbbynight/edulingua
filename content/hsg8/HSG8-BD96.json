@@ -880,27 +880,27 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "The rats ___ (train) for nine months before they start work.",
+     "prompt": "The rats ___ (train) by experts for nine months before they start work.",
      "accepted": [
       "are trained"
      ],
      "explanationVi": "Bị động hiện tại đơn.",
-     "whyCorrect": "Câu hoàn chỉnh: The rats are trained for nine months before they start work.",
-     "translationVi": "Lũ chuột được huấn luyện chín tháng trước khi bắt đầu làm việc.",
-     "speakEn": "The rats are trained for nine months before they start work."
+     "whyCorrect": "Câu hoàn chỉnh: The rats are trained by experts for nine months before they start work.",
+     "translationVi": "Lũ chuột được các chuyên gia huấn luyện chín tháng trước khi bắt đầu làm việc.",
+     "speakEn": "The rats are trained by experts for nine months before they start work."
     },
     {
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "By the time he stopped working, he ___ (find) more than a hundred mines.",
+     "prompt": "By the time he stopped working, he ___ (find) more than seventy mines.",
      "accepted": [
       "had found"
      ],
      "explanationVi": "By the time → quá khứ hoàn thành.",
-     "whyCorrect": "Câu hoàn chỉnh: By the time he stopped working, he had found more than a hundred mines.",
-     "translationVi": "Khi thôi việc, nó đã tìm được hơn một trăm quả mìn.",
-     "speakEn": "By the time he stopped working, he had found more than a hundred mines."
+     "whyCorrect": "Câu hoàn chỉnh: By the time he stopped working, he had found more than seventy mines.",
+     "translationVi": "Khi thôi việc, nó đã tìm được hơn bảy mươi quả mìn.",
+     "speakEn": "By the time he stopped working, he had found more than seventy mines."
     },
     {
      "section": "Chia động từ",
@@ -948,7 +948,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• clever → cleverness: sự thông minh.\n• accurate → accurately: chính xác.\n• explode → explosive: dễ nổ.\n• inhabit → inhabitant: cư dân.\n• afraid → fear: nỗi sợ.",
+   "summaryVi": "Điểm cần nhớ:\n• clever → cleverness: sự thông minh.\n• accurate → accurately: chính xác.\n• explode → explosive: dễ nổ; unexploded: chưa nổ.\n• inhabit → inhabitant: cư dân.\n• afraid → fear: nỗi sợ.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -982,9 +982,10 @@
      "type": "TEXT",
      "prompt": "War leaves many ___ things in the ground. (EXPLODE)",
      "accepted": [
-      "explosive"
+      "explosive",
+      "unexploded"
      ],
-     "explanationVi": "explode → explosive: dễ nổ.",
+     "explanationVi": "explode → explosive: dễ nổ; unexploded: chưa nổ.",
      "whyCorrect": "Câu hoàn chỉnh: War leaves many explosive things in the ground.",
      "translationVi": "Chiến tranh để lại nhiều vật dễ nổ trong lòng đất.",
      "speakEn": "War leaves many explosive things in the ground."
@@ -1210,6 +1211,7 @@
      "prompt": "Rats can learn [more fast] than some dogs.",
      "accepted": [
       "faster",
+      "more quickly",
       "faster than",
       "faster than some",
       "faster than some dogs",
@@ -1225,7 +1227,23 @@
       "Rats can learn faster than",
       "Rats can learn faster than some",
       "Rats can learn faster than some dogs",
-      "Rats can learn faster than some dogs."
+      "Rats can learn faster than some dogs.",
+      "more quickly than",
+      "more quickly than some",
+      "more quickly than some dogs",
+      "learn more quickly",
+      "learn more quickly than",
+      "learn more quickly than some",
+      "learn more quickly than some dogs",
+      "can learn more quickly",
+      "can learn more quickly than",
+      "can learn more quickly than some",
+      "can learn more quickly than some dogs",
+      "Rats can learn more quickly",
+      "Rats can learn more quickly than",
+      "Rats can learn more quickly than some",
+      "Rats can learn more quickly than some dogs",
+      "Rats can learn more quickly than some dogs."
      ],
      "explanationVi": "fast thêm -er.",
      "whyCorrect": "Sửa: more fast → faster. Câu đúng: Rats can learn faster than some dogs.",
@@ -1656,6 +1674,10 @@
       "A machine can't find mines so fast as the rat",
       "find mines as quickly as the rat",
       "A machine can't find mines as quickly as the rat",
+      "find mines as fast as the rat can",
+      "A machine can't find mines as fast as the rat can",
+      "find mines as quickly as the rat can",
+      "A machine can't find mines as quickly as the rat can",
       "find mines as fast as a rat",
       "A machine can't find mines as fast as a rat"
      ],
@@ -1715,7 +1737,9 @@
       "it was full of mines",
       "Nobody could use the field because it was full of mines",
       "of the mines",
-      "Nobody could use the field because of the mines"
+      "Nobody could use the field because of the mines",
+      "the field was full of mines",
+      "Nobody could use the field because the field was full of mines"
      ],
      "explanationVi": "so ↔ because.",
      "whyCorrect": "Câu hoàn chỉnh: Nobody could use the field because it was full of mines.",

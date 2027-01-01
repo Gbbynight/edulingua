@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
+   "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
     {
      "section": "Phát âm",
@@ -564,7 +564,7 @@
      "type": "MCQ",
      "prompt": "The farmers asked the government ___ help.",
      "options": [
-      "to",
+      "with",
       "about to",
       "for",
       "of"
@@ -575,7 +575,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "To cần động từ theo nghĩa khác."
+       "why": "Sai giới từ."
       },
       {
        "index": 1,
@@ -676,7 +676,7 @@
       },
       {
        "index": 3,
-       "why": "Thừa that và trái ý."
+       "why": "Trái ý với but."
       }
      ],
      "translationVi": "Họ cố ngăn lũ chim, nhưng làm gì cũng vô ích.",
@@ -1052,6 +1052,7 @@
      "accepted": [
       "high",
       "tall",
+      "in height",
       "metres high",
       "two metres high",
       "to two metres high",
@@ -1069,7 +1070,16 @@
       "can grow up to two metres tall",
       "emu can grow up to two metres tall",
       "An emu can grow up to two metres tall",
-      "An emu can grow up to two metres tall."
+      "An emu can grow up to two metres tall.",
+      "metres in height",
+      "two metres in height",
+      "to two metres in height",
+      "up to two metres in height",
+      "grow up to two metres in height",
+      "can grow up to two metres in height",
+      "emu can grow up to two metres in height",
+      "An emu can grow up to two metres in height",
+      "An emu can grow up to two metres in height."
      ],
      "explanationVi": "two metres high/tall.",
      "whyCorrect": "Sửa: height → high. Câu đúng: An emu can grow up to two metres high.",
@@ -1529,6 +1539,8 @@
      "accepted": [
       "run as fast as the birds",
       "The lorry didn't run as fast as the birds",
+      "run as fast as the birds did",
+      "The lorry didn't run as fast as the birds did",
       "go as fast as the birds",
       "The lorry didn't go as fast as the birds",
       "run so fast as the birds",
@@ -1545,15 +1557,15 @@
      "section": "Viết lại câu",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "They gave the farmers money to build fences.\n→ The farmers ___",
+     "prompt": "They promised the soldiers land after the war.\n→ The soldiers ___",
      "accepted": [
-      "were given money to build fences",
-      "The farmers were given money to build fences"
+      "were promised land after the war",
+      "The soldiers were promised land after the war"
      ],
      "explanationVi": "Bị động với hai tân ngữ.",
-     "whyCorrect": "Câu hoàn chỉnh: The farmers were given money to build fences.",
-     "translationVi": "Nông dân được cấp tiền làm hàng rào.",
-     "speakEn": "The farmers were given money to build fences."
+     "whyCorrect": "Câu hoàn chỉnh: The soldiers were promised land after the war.",
+     "translationVi": "Những người lính được hứa cấp đất sau chiến tranh.",
+     "speakEn": "The soldiers were promised land after the war."
     },
     {
      "section": "Viết lại câu",
@@ -1564,7 +1576,15 @@
       "but they lost",
       "The soldiers had guns, but they lost",
       "but lost",
-      "The soldiers had guns, but lost"
+      "The soldiers had guns, but lost",
+      "but they still lost",
+      "The soldiers had guns, but they still lost",
+      "but still lost",
+      "The soldiers had guns, but still lost",
+      "yet they lost",
+      "The soldiers had guns, yet they lost",
+      "yet they still lost",
+      "The soldiers had guns, yet they still lost"
      ],
      "explanationVi": "although = but.",
      "whyCorrect": "Câu hoàn chỉnh: The soldiers had guns, but they lost.",
@@ -1680,7 +1700,9 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nWhy / the army / send / to / the farms?",
      "accepted": [
-      "Why was the army sent to the farms?"
+      "Why was the army sent to the farms?",
+      "Why has the army been sent to the farms?",
+      "Why is the army sent to the farms?"
      ],
      "explanationVi": "Câu hỏi bị động.",
      "whyCorrect": "Câu đúng: Why was the army sent to the farms?",

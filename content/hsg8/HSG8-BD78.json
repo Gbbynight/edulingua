@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.",
+   "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
     {
      "section": "Phát âm",
@@ -1256,7 +1256,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• by V-ing: bằng cách.\n• under: dưới.\n• in a box: trong hộp.\n• a book about/on.\n• in all weathers: bất kể thời tiết.",
+   "summaryVi": "Điểm cần nhớ:\n• by V-ing: bằng cách; earn a living from cũng đúng.\n• under: dưới.\n• in a box: trong hộp.\n• a book about/on.\n• in all weathers: bất kể thời tiết.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1264,9 +1264,10 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nShe earned her living ___ selling fossils to tourists.",
      "accepted": [
-      "by"
+      "by",
+      "from"
      ],
-     "explanationVi": "by V-ing: bằng cách.",
+     "explanationVi": "by V-ing: bằng cách; earn a living from cũng đúng.",
      "whyCorrect": "Câu hoàn chỉnh: She earned her living by selling fossils to tourists.",
      "translationVi": "Bà kiếm sống bằng cách bán hóa thạch cho du khách.",
      "speakEn": "She earned her living by selling fossils to tourists."
@@ -1376,7 +1377,7 @@
      "options": [
       "after",
       "for to",
-      "by",
+      "with",
       "from"
      ],
      "correctIndex": 0,
@@ -1389,7 +1390,7 @@
       },
       {
        "index": 2,
-       "why": "“by” không hợp ở chỗ trống này. Name after."
+       "why": "“with” không hợp ở chỗ trống này. Name after."
       },
       {
        "index": 3,
@@ -1436,7 +1437,7 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (4): They worked for an hour ___ saying a word.",
      "options": [
-      "not",
+      "but",
       "without",
       "no",
       "unless"
@@ -1447,7 +1448,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "“not” không hợp ở chỗ trống này. Without V-ing."
+       "why": "“but” không hợp ở chỗ trống này. Without V-ing."
       },
       {
        "index": 2,
@@ -1759,6 +1760,12 @@
       "Mary knew more about fossils than anybody else in the town",
       "more about fossils than anyone else in the town",
       "Mary knew more about fossils than anyone else in the town",
+      "more about fossils than everybody else in the town",
+      "Mary knew more about fossils than everybody else in the town",
+      "more about fossils than everyone else in the town",
+      "Mary knew more about fossils than everyone else in the town",
+      "more about fossils than any other person in the town",
+      "Mary knew more about fossils than any other person in the town",
       "the most about fossils in the town",
       "Mary knew the most about fossils in the town"
      ],
@@ -1801,7 +1808,8 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe dog / kill / the rocks / which / fall / from / the cliff.",
      "accepted": [
       "The dog was killed by the rocks which fell from the cliff.",
-      "The dog was killed by the rocks which had fallen from the cliff."
+      "The dog was killed by the rocks which had fallen from the cliff.",
+      "The dog was killed by the rocks which were falling from the cliff."
      ],
      "explanationVi": "Bị động + by; mệnh đề quan hệ.",
      "whyCorrect": "Câu đúng: The dog was killed by the rocks which fell from the cliff.",

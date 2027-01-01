@@ -748,7 +748,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "The village is ten kilometres ___.",
+     "prompt": "The nearest village is ten kilometres ___.",
      "options": [
       "away",
       "far away from",
@@ -757,7 +757,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "ten kilometres away: cách mười ki-lô-mét.",
-     "whyCorrect": "Đáp án đúng là “away”: The village is ten kilometres away.",
+     "whyCorrect": "Đáp án đúng là “away”: The nearest village is ten kilometres away.",
      "wrongOptions": [
       {
        "index": 1,
@@ -772,8 +772,8 @@
        "why": "Distance là danh từ."
       }
      ],
-     "translationVi": "Ngôi làng cách đây mười ki-lô-mét.",
-     "speakEn": "The village is ten kilometres away."
+     "translationVi": "Ngôi làng gần nhất cách đây mười ki-lô-mét.",
+     "speakEn": "The nearest village is ten kilometres away."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -1429,7 +1429,7 @@
      "options": [
       "did",
       "made",
-      "had",
+      "built",
       "took"
      ],
      "correctIndex": 1,
@@ -1442,7 +1442,7 @@
       },
       {
        "index": 2,
-       "why": "“had” không hợp ở chỗ trống này. Make tea: pha trà."
+       "why": "“built” không hợp ở chỗ trống này. Make tea: pha trà."
       },
       {
        "index": 3,
@@ -1618,8 +1618,8 @@
      "speakEn": "Why was Seppala a little sad? Togo was not as famous as Balto."
     }
    ],
-   "passage": "In January 1925 children in Nome, a small town in Alaska, began to fall ill. Doctor Curtis Welch knew what it was: diphtheria, a terrible disease of the throat. There was a medicine, but his was old, and he had very little. The nearest supply could be brought by train only as far as Nenana, more than a thousand kilometres away. The sea was frozen, and the town's planes could not fly safely in such cold.\n\nThere was only one way left: dogs. Twenty drivers and about a hundred and fifty dogs carried the box across Alaska like runners in a relay race. Each team took it for a part of the way, gave it to the next one and fell down to rest. The temperature dropped to minus fifty.\n\nThe longest and most dangerous part was covered by a Norwegian, Leonhard Seppala, and his twelve-year-old lead dog, Togo. To save time they crossed the frozen sea, although the ice was breaking. The last team belonged to Gunnar Kaasen. In the storm he could not see his own hand, but his lead dog, Balto, kept to the path. They reached Nome at half past five in the morning on 2 February. The journey usually took the mail almost a month. This time it had taken five and a half days.\n\nNewspapers all over the world wrote about Balto, and there is a statue of him in Central Park in New York. Seppala was glad for the town, but a little sad. Togo, he always said, was the best dog who ever travelled the Alaska trail.",
-   "passageVi": "Tháng Giêng năm 1925, trẻ em ở Nome, một thị trấn nhỏ tại Alaska, bắt đầu ngã bệnh. Bác sĩ Curtis Welch biết đó là gì: bạch hầu, một căn bệnh khủng khiếp ở họng. Có thuốc chữa, nhưng thuốc của ông đã cũ và còn rất ít. Nguồn thuốc gần nhất chỉ có thể chở bằng tàu hỏa đến Nenana, cách hơn một nghìn ki-lô-mét. Biển đã đóng băng, và máy bay của thị trấn không thể bay an toàn khi lạnh như thế.\n\nChỉ còn một cách: chó kéo xe. Hai mươi người đánh xe và khoảng một trăm năm mươi con chó chuyển chiếc hộp qua Alaska như những vận động viên chạy tiếp sức. Mỗi đội đi một chặng, trao hộp cho đội sau rồi gục xuống nghỉ. Nhiệt độ xuống đến âm năm mươi độ.\n\nChặng dài và nguy hiểm nhất do một người Na Uy, Leonhard Seppala, cùng con chó đầu đàn mười hai tuổi Togo đảm nhận. Để tiết kiệm thời gian, họ băng qua biển đóng băng dù băng đang vỡ. Đội cuối cùng là của Gunnar Kaasen. Trong bão tuyết ông không nhìn thấy cả bàn tay mình, nhưng con đầu đàn Balto vẫn bám đúng đường. Họ đến Nome lúc năm rưỡi sáng ngày 2 tháng 2. Bình thường chuyến thư mất gần một tháng. Lần này chỉ mất năm ngày rưỡi.\n\nBáo chí khắp thế giới viết về Balto, và có một bức tượng nó ở Công viên Trung tâm New York. Seppala mừng cho thị trấn, nhưng hơi buồn. Ông luôn nói Togo mới là con chó giỏi nhất từng đi trên con đường Alaska."
+   "passage": "In January 1925 children in Nome, a small town in Alaska, began to fall ill. Doctor Curtis Welch knew what it was: diphtheria, a terrible disease of the throat. There was a medicine, but his was old, and he had very little. The nearest supply could be brought by train only as far as Nenana, more than a thousand kilometres away. The sea was frozen, and the few planes in that part of Alaska could not fly safely in such cold.\n\nThere was only one way left: dogs. Twenty drivers and about a hundred and fifty dogs carried the box across Alaska like runners in a relay race. Each team took it for a part of the way, gave it to the next one and fell down to rest. The temperature dropped to minus fifty.\n\nThe longest and most dangerous part was covered by a Norwegian, Leonhard Seppala, and his twelve-year-old lead dog, Togo. To save time they crossed the frozen sea, although the ice was breaking. The last team belonged to Gunnar Kaasen. In the storm he could not see his own hand, but his lead dog, Balto, kept to the path. They reached Nome at half past five in the morning on 2 February. The journey usually took the mail almost a month. This time it had taken five and a half days.\n\nNewspapers all over the world wrote about Balto, and there is a statue of him in Central Park in New York. Seppala was glad for the town, but a little sad. Togo, he always said, was the best dog who ever travelled the Alaska trail.",
+   "passageVi": "Tháng Giêng năm 1925, trẻ em ở Nome, một thị trấn nhỏ tại Alaska, bắt đầu ngã bệnh. Bác sĩ Curtis Welch biết đó là gì: bạch hầu, một căn bệnh khủng khiếp ở họng. Có thuốc chữa, nhưng thuốc của ông đã cũ và còn rất ít. Nguồn thuốc gần nhất chỉ có thể chở bằng tàu hỏa đến Nenana, cách hơn một nghìn ki-lô-mét. Biển đã đóng băng, và vài chiếc máy bay ở vùng đó của Alaska không thể bay an toàn khi lạnh như thế.\n\nChỉ còn một cách: chó kéo xe. Hai mươi người đánh xe và khoảng một trăm năm mươi con chó chuyển chiếc hộp qua Alaska như những vận động viên chạy tiếp sức. Mỗi đội đi một chặng, trao hộp cho đội sau rồi gục xuống nghỉ. Nhiệt độ xuống đến âm năm mươi độ.\n\nChặng dài và nguy hiểm nhất do một người Na Uy, Leonhard Seppala, cùng con chó đầu đàn mười hai tuổi Togo đảm nhận. Để tiết kiệm thời gian, họ băng qua biển đóng băng dù băng đang vỡ. Đội cuối cùng là của Gunnar Kaasen. Trong bão tuyết ông không nhìn thấy cả bàn tay mình, nhưng con đầu đàn Balto vẫn bám đúng đường. Họ đến Nome lúc năm rưỡi sáng ngày 2 tháng 2. Bình thường chuyến thư mất gần một tháng. Lần này chỉ mất năm ngày rưỡi.\n\nBáo chí khắp thế giới viết về Balto, và có một bức tượng nó ở Công viên Trung tâm New York. Seppala mừng cho thị trấn, nhưng hơi buồn. Ông luôn nói Togo mới là con chó giỏi nhất từng đi trên con đường Alaska."
   },
   {
    "part": "WRITING",
@@ -1751,6 +1751,7 @@
      "accepted": [
       "This dog is the one which saved the little girl.",
       "This dog was the one which saved the little girl.",
+      "This dog was the one which had saved the little girl.",
       "This dog is the one which has saved the little girl."
      ],
      "explanationVi": "Mệnh đề quan hệ.",

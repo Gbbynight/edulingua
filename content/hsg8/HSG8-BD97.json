@@ -660,7 +660,7 @@
       "wants",
       "will want",
       "would want",
-      "wanted"
+      "had wanted"
      ],
      "correctIndex": 2,
      "explanationVi": "Điều kiện loại 2.",
@@ -748,7 +748,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "There is ___ rice left, but it's enough for two people.",
+     "prompt": "We still have ___ rice left, so let's make dinner for two.",
      "options": [
       "little",
       "a little",
@@ -757,7 +757,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "a little: một ít, đủ dùng.",
-     "whyCorrect": "Đáp án đúng là “a little”: There is a little rice left, but it's enough for two people.",
+     "whyCorrect": "Đáp án đúng là “a little”: We still have a little rice left, so let's make dinner for two.",
      "wrongOptions": [
       {
        "index": 0,
@@ -772,8 +772,8 @@
        "why": "Few đi với danh từ đếm được."
       }
      ],
-     "translationVi": "Còn một ít cơm, nhưng đủ cho hai người.",
-     "speakEn": "There is a little rice left, but it's enough for two people."
+     "translationVi": "Vẫn còn một ít gạo, nên ta nấu bữa tối cho hai người nhé.",
+     "speakEn": "We still have a little rice left, so let's make dinner for two."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -1272,7 +1272,8 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nCut the potatoes ___ small pieces.",
      "accepted": [
-      "into"
+      "into",
+      "in"
      ],
      "explanationVi": "cut into.",
      "whyCorrect": "Câu hoàn chỉnh: Cut the potatoes into small pieces.",
@@ -1567,7 +1568,11 @@
       "most delicious food he had ever eaten",
       "It was the most delicious food he had ever eaten",
       "most delicious food that he had ever eaten",
-      "It was the most delicious food that he had ever eaten"
+      "It was the most delicious food that he had ever eaten",
+      "most delicious dish he had ever eaten",
+      "It was the most delicious dish he had ever eaten",
+      "most delicious dish that he had ever eaten",
+      "It was the most delicious dish that he had ever eaten"
      ],
      "explanationVi": "nothing so … before = the most … ever.",
      "whyCorrect": "Câu hoàn chỉnh: It was the most delicious thing he had ever eaten.",

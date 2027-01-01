@@ -717,7 +717,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "I'm not a very good swimmer. I wish I ___ better.",
+     "prompt": "I don't swim very well. I wish I ___ better.",
      "options": [
       "swim",
       "will swim",
@@ -726,7 +726,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "wish + quá khứ đơn.",
-     "whyCorrect": "Đáp án đúng là “swam”: I'm not a very good swimmer. I wish I swam better.",
+     "whyCorrect": "Đáp án đúng là “swam”: I don't swim very well. I wish I swam better.",
      "wrongOptions": [
       {
        "index": 0,
@@ -742,7 +742,7 @@
       }
      ],
      "translationVi": "Mình bơi không giỏi lắm. Ước gì mình bơi khá hơn.",
-     "speakEn": "I'm not a very good swimmer. I wish I swam better."
+     "speakEn": "I don't swim very well. I wish I swam better."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -1086,6 +1086,7 @@
      "prompt": "Nobody [had never] swum so fast before.",
      "accepted": [
       "had ever",
+      "had",
       "had ever swum",
       "had ever swum so",
       "had ever swum so fast",
@@ -1095,7 +1096,17 @@
       "Nobody had ever swum so",
       "Nobody had ever swum so fast",
       "Nobody had ever swum so fast before",
-      "Nobody had ever swum so fast before."
+      "Nobody had ever swum so fast before.",
+      "had swum",
+      "had swum so",
+      "had swum so fast",
+      "had swum so fast before",
+      "Nobody had",
+      "Nobody had swum",
+      "Nobody had swum so",
+      "Nobody had swum so fast",
+      "Nobody had swum so fast before",
+      "Nobody had swum so fast before."
      ],
      "explanationVi": "nobody + ever; quá khứ hoàn thành.",
      "whyCorrect": "Sửa: had never → had ever. Câu đúng: Nobody had ever swum so fast before.",
@@ -1605,6 +1616,8 @@
      "accepted": [
       "first woman to swim the Channel",
       "She was the first woman to swim the Channel",
+      "first woman to have swum the Channel",
+      "She was the first woman to have swum the Channel",
       "first woman who swam the Channel",
       "She was the first woman who swam the Channel",
       "first woman who had swum the Channel",

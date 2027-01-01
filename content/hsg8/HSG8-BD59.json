@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
+   "summaryVi": "Điểm cần nhớ:\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
    "questions": [
     {
      "section": "Phát âm",
@@ -884,10 +884,8 @@
      "accepted": [
       "has not been finished",
       "is not finished",
-      "has not finished",
       "hasn't been finished",
       "isn't finished",
-      "hasn't finished",
       "'s not finished"
      ],
      "explanationVi": "yet → hiện tại hoàn thành, bị động.",
@@ -1183,6 +1181,7 @@
      "prompt": "I prefer visiting museums [than] shopping.",
      "accepted": [
       "to",
+      "rather than",
       "to shopping",
       "museums to",
       "museums to shopping",
@@ -1192,7 +1191,17 @@
       "prefer visiting museums to shopping",
       "I prefer visiting museums to",
       "I prefer visiting museums to shopping",
-      "I prefer visiting museums to shopping."
+      "I prefer visiting museums to shopping.",
+      "rather than shopping",
+      "museums rather than",
+      "museums rather than shopping",
+      "visiting museums rather than",
+      "visiting museums rather than shopping",
+      "prefer visiting museums rather than",
+      "prefer visiting museums rather than shopping",
+      "I prefer visiting museums rather than",
+      "I prefer visiting museums rather than shopping",
+      "I prefer visiting museums rather than shopping."
      ],
      "explanationVi": "prefer V-ing to V-ing.",
      "whyCorrect": "Sửa: than → to. Câu đúng: I prefer visiting museums to shopping.",
@@ -1362,7 +1371,7 @@
      "prompt": "Chỗ trống (3): He put it on the floor, and it rolled slowly ___ the room and out of the door.",
      "accepted": [
       "across",
-      "over"
+      "through"
      ],
      "explanationVi": "Across the room: ngang qua phòng.",
      "whyCorrect": "Câu hoàn chỉnh: He put it on the floor, and it rolled slowly across the room and out of the door.",
@@ -1655,7 +1664,15 @@
       "that they should go to the top of the tower",
       "Mai suggested that they should go to the top of the tower",
       "that they go to the top of the tower",
-      "Mai suggested that they go to the top of the tower"
+      "Mai suggested that they go to the top of the tower",
+      "we should go to the top of the tower",
+      "Mai suggested we should go to the top of the tower",
+      "we go to the top of the tower",
+      "Mai suggested we go to the top of the tower",
+      "they should go to the top of the tower",
+      "Mai suggested they should go to the top of the tower",
+      "they go to the top of the tower",
+      "Mai suggested they go to the top of the tower"
      ],
      "explanationVi": "suggest + V-ing.",
      "whyCorrect": "Câu hoàn chỉnh: Mai suggested going to the top of the tower.",
@@ -1707,8 +1724,7 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThis tower / be / twice / high / the one / in our town.",
      "accepted": [
-      "This tower is twice as high as the one in our town.",
-      "This tower is twice higher than the one in our town."
+      "This tower is twice as high as the one in our town."
      ],
      "explanationVi": "twice as … as.",
      "whyCorrect": "Câu đúng: This tower is twice as high as the one in our town.",

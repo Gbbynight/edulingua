@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.",
+   "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
     {
      "section": "Phát âm",
@@ -874,7 +874,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "Điểm cần nhớ:\n• while + quá khứ tiếp diễn.\n• since → hiện tại hoàn thành.\n• It's no good V-ing.\n• Sự thật → hiện tại đơn.\n• hope + tương lai.",
+   "summaryVi": "Điểm cần nhớ:\n• while + quá khứ tiếp diễn (hoặc quá khứ đơn).\n• since → hiện tại hoàn thành.\n• It's no good V-ing.\n• Sự thật → hiện tại đơn.\n• hope + tương lai.",
    "questions": [
     {
      "section": "Chia động từ",
@@ -882,9 +882,10 @@
      "type": "TEXT",
      "prompt": "While we ___ (lie) on the grass, we saw a cloud like a rabbit.",
      "accepted": [
-      "were lying"
+      "were lying",
+      "lay"
      ],
-     "explanationVi": "while + quá khứ tiếp diễn.",
+     "explanationVi": "while + quá khứ tiếp diễn (hoặc quá khứ đơn).",
      "whyCorrect": "Câu hoàn chỉnh: While we were lying on the grass, we saw a cloud like a rabbit.",
      "translationVi": "Khi đang nằm trên cỏ, chúng tôi thấy một đám mây giống con thỏ.",
      "speakEn": "While we were lying on the grass, we saw a cloud like a rabbit."
@@ -1037,7 +1038,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• Look! → hiện tại tiếp diễn.\n• prevent sb from V-ing.\n• so + tính từ: foggy.\n• So sánh thời tiết với thời tiết: that in.\n• yesterday → quá khứ đơn.",
+   "summaryVi": "Điểm cần nhớ:\n• Look! → hiện tại tiếp diễn.\n• prevent sb (from) V-ing.\n• so + tính từ: foggy.\n• So sánh thời tiết với thời tiết, không so sánh với miền nam: that in the south / in the south.\n• yesterday → quá khứ đơn.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1072,6 +1073,7 @@
      "prompt": "The rain prevented us [to go] out.",
      "accepted": [
       "from going",
+      "going",
       "from going out",
       "us from going",
       "us from going out",
@@ -1081,9 +1083,19 @@
       "rain prevented us from going out",
       "The rain prevented us from going",
       "The rain prevented us from going out",
-      "The rain prevented us from going out."
+      "The rain prevented us from going out.",
+      "going out",
+      "us going",
+      "us going out",
+      "prevented us going",
+      "prevented us going out",
+      "rain prevented us going",
+      "rain prevented us going out",
+      "The rain prevented us going",
+      "The rain prevented us going out",
+      "The rain prevented us going out."
      ],
-     "explanationVi": "prevent sb from V-ing.",
+     "explanationVi": "prevent sb (from) V-ing.",
      "whyCorrect": "Sửa: to go → from going. Câu đúng: The rain prevented us from going out.",
      "translationVi": "Cơn mưa khiến chúng tôi không ra ngoài được.",
      "speakEn": "The rain prevented us from going out."
@@ -1125,68 +1137,51 @@
      "section": "Tìm lỗi sai",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "The weather in the north is colder than [in] the south.",
+     "prompt": "The weather in the north is colder than [the south].",
      "accepted": [
-      "that in",
-      "it is in",
-      "that of",
       "that in the south",
-      "than that in",
+      "in the south",
+      "it is in the south",
+      "that of the south",
       "than that in the south",
-      "colder than that in",
       "colder than that in the south",
-      "is colder than that in",
       "is colder than that in the south",
-      "north is colder than that in",
       "north is colder than that in the south",
-      "the north is colder than that in",
       "the north is colder than that in the south",
-      "in the north is colder than that in",
       "in the north is colder than that in the south",
-      "weather in the north is colder than that in",
       "weather in the north is colder than that in the south",
-      "The weather in the north is colder than that in",
       "The weather in the north is colder than that in the south",
       "The weather in the north is colder than that in the south.",
-      "it is in the south",
-      "than it is in",
+      "than in the south",
+      "colder than in the south",
+      "is colder than in the south",
+      "north is colder than in the south",
+      "the north is colder than in the south",
+      "in the north is colder than in the south",
+      "weather in the north is colder than in the south",
+      "The weather in the north is colder than in the south",
+      "The weather in the north is colder than in the south.",
       "than it is in the south",
-      "colder than it is in",
       "colder than it is in the south",
-      "is colder than it is in",
       "is colder than it is in the south",
-      "north is colder than it is in",
       "north is colder than it is in the south",
-      "the north is colder than it is in",
       "the north is colder than it is in the south",
-      "in the north is colder than it is in",
       "in the north is colder than it is in the south",
-      "weather in the north is colder than it is in",
       "weather in the north is colder than it is in the south",
-      "The weather in the north is colder than it is in",
       "The weather in the north is colder than it is in the south",
       "The weather in the north is colder than it is in the south.",
-      "that of the south",
-      "than that of",
       "than that of the south",
-      "colder than that of",
       "colder than that of the south",
-      "is colder than that of",
       "is colder than that of the south",
-      "north is colder than that of",
       "north is colder than that of the south",
-      "the north is colder than that of",
       "the north is colder than that of the south",
-      "in the north is colder than that of",
       "in the north is colder than that of the south",
-      "weather in the north is colder than that of",
       "weather in the north is colder than that of the south",
-      "The weather in the north is colder than that of",
       "The weather in the north is colder than that of the south",
       "The weather in the north is colder than that of the south."
      ],
-     "explanationVi": "So sánh thời tiết với thời tiết: that in.",
-     "whyCorrect": "Sửa: in → that in. Câu đúng: The weather in the north is colder than that in the south.",
+     "explanationVi": "So sánh thời tiết với thời tiết, không so sánh với miền nam: that in the south / in the south.",
+     "whyCorrect": "Sửa: the south → that in the south. Câu đúng: The weather in the north is colder than that in the south.",
      "translationVi": "Thời tiết miền bắc lạnh hơn thời tiết miền nam.",
      "speakEn": "The weather in the north is colder than that in the south."
     },
@@ -1296,7 +1291,7 @@
    "part": "READING",
    "title": "Bài 8. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• For + khoảng thời gian.\n• That's all: chỉ thế thôi.\n• Hardly ever: hầu như không bao giờ.\n• With + N: có.\n• Within a day: trong vòng một ngày.",
+   "summaryVi": "Điểm cần nhớ:\n• For + khoảng thời gian.\n• That's all / that's it: chỉ thế thôi.\n• Hardly ever: hầu như không bao giờ.\n• With + N: có.\n• Within a day: trong vòng một ngày.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1317,9 +1312,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (2): “That's ___.”",
      "accepted": [
-      "all"
+      "all",
+      "it"
      ],
-     "explanationVi": "That's all: chỉ thế thôi.",
+     "explanationVi": "That's all / that's it: chỉ thế thôi.",
      "whyCorrect": "Câu hoàn chỉnh: “That's all.”",
      "translationVi": "“Chỉ thế thôi.”",
      "speakEn": "“That's all.”"
@@ -1346,7 +1342,8 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (4): She drew a cow, a broken umbrella, an old man ___ a pipe.",
      "accepted": [
-      "with"
+      "with",
+      "smoking"
      ],
      "explanationVi": "With + N: có.",
      "whyCorrect": "Câu hoàn chỉnh: She drew a cow, a broken umbrella, an old man with a pipe.",
@@ -1540,7 +1537,7 @@
    "part": "WRITING",
    "title": "Bài 10. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
-   "summaryVi": "Điểm cần nhớ:\n• wish + quá khứ đơn.\n• so … that = such a … that.\n• in case + hiện tại đơn.\n• Bị động với could.\n• Hiện tại hoàn thành tiếp diễn.",
+   "summaryVi": "Điểm cần nhớ:\n• wish + quá khứ đơn.\n• so … that = such a … that.\n• in case + hiện tại đơn; in case of + danh từ.\n• Bị động với could.\n• Hiện tại hoàn thành tiếp diễn.",
    "questions": [
     {
      "section": "Viết lại câu",
@@ -1585,9 +1582,11 @@
       "it might rain",
       "Take an umbrella in case it might rain",
       "it should rain",
-      "Take an umbrella in case it should rain"
+      "Take an umbrella in case it should rain",
+      "of rain",
+      "Take an umbrella in case of rain"
      ],
-     "explanationVi": "in case + hiện tại đơn.",
+     "explanationVi": "in case + hiện tại đơn; in case of + danh từ.",
      "whyCorrect": "Câu hoàn chỉnh: Take an umbrella in case it rains.",
      "translationVi": "Mang ô đi phòng khi trời mưa.",
      "speakEn": "Take an umbrella in case it rains."

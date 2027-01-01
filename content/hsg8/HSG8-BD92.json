@@ -810,7 +810,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "“Shall we go fishing tomorrow?” – “___”",
+     "prompt": "“Shall we go to the lake tomorrow?” – “___”",
      "options": [
       "I'd rather go to the cinema.",
       "Yes, we went.",
@@ -819,7 +819,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "would rather + V: thích … hơn.",
-     "whyCorrect": "Đáp án đúng là “I'd rather go to the cinema.”: “Shall we go fishing tomorrow?” – “I'd rather go to the cinema.”",
+     "whyCorrect": "Đáp án đúng là “I'd rather go to the cinema.”: “Shall we go to the lake tomorrow?” – “I'd rather go to the cinema.”",
      "wrongOptions": [
       {
        "index": 1,
@@ -835,7 +835,7 @@
       }
      ],
      "translationVi": "“Mai đi câu cá nhé?” – “Mình thích đi xem phim hơn.”",
-     "speakEn": "“Shall we go fishing tomorrow?” – “I'd rather go to the cinema.”"
+     "speakEn": "“Shall we go to the lake tomorrow?” – “I'd rather go to the cinema.”"
     },
     {
      "section": "Chọn đáp án đúng",
@@ -874,7 +874,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• while + quá khứ tiếp diễn.\n• would like sb to V.\n• since → hiện tại hoàn thành.\n• Điều kiện loại 2.",
+   "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• while + quá khứ tiếp diễn (cũng có thể dùng quá khứ đơn).\n• would like sb to V.\n• since → hiện tại hoàn thành.\n• Điều kiện loại 2.",
    "questions": [
     {
      "section": "Chia động từ",
@@ -895,9 +895,10 @@
      "type": "TEXT",
      "prompt": "He caught three fish while his friend ___ (sleep).",
      "accepted": [
-      "was sleeping"
+      "was sleeping",
+      "slept"
      ],
-     "explanationVi": "while + quá khứ tiếp diễn.",
+     "explanationVi": "while + quá khứ tiếp diễn (cũng có thể dùng quá khứ đơn).",
      "whyCorrect": "Câu hoàn chỉnh: He caught three fish while his friend was sleeping.",
      "translationVi": "Anh ấy câu được ba con cá trong khi bạn anh đang ngủ.",
      "speakEn": "He caught three fish while his friend was sleeping."
@@ -1158,10 +1159,11 @@
      "section": "Tìm lỗi sai",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "My father taught me [swimming] when I was six.",
+     "prompt": "My father taught me [swim] when I was six.",
      "accepted": [
       "to swim",
       "how to swim",
+      "swimming",
       "to swim when",
       "to swim when I",
       "to swim when I was",
@@ -1211,10 +1213,35 @@
       "My father taught me how to swim when I",
       "My father taught me how to swim when I was",
       "My father taught me how to swim when I was six",
-      "My father taught me how to swim when I was six."
+      "My father taught me how to swim when I was six.",
+      "swimming when",
+      "swimming when I",
+      "swimming when I was",
+      "swimming when I was six",
+      "me swimming",
+      "me swimming when",
+      "me swimming when I",
+      "me swimming when I was",
+      "me swimming when I was six",
+      "taught me swimming",
+      "taught me swimming when",
+      "taught me swimming when I",
+      "taught me swimming when I was",
+      "taught me swimming when I was six",
+      "father taught me swimming",
+      "father taught me swimming when",
+      "father taught me swimming when I",
+      "father taught me swimming when I was",
+      "father taught me swimming when I was six",
+      "My father taught me swimming",
+      "My father taught me swimming when",
+      "My father taught me swimming when I",
+      "My father taught me swimming when I was",
+      "My father taught me swimming when I was six",
+      "My father taught me swimming when I was six."
      ],
      "explanationVi": "teach sb (how) to V.",
-     "whyCorrect": "Sửa: swimming → to swim. Câu đúng: My father taught me to swim when I was six.",
+     "whyCorrect": "Sửa: swim → to swim. Câu đúng: My father taught me to swim when I was six.",
      "translationVi": "Bố dạy tôi bơi khi tôi sáu tuổi.",
      "speakEn": "My father taught me to swim when I was six."
     },
@@ -1817,7 +1844,8 @@
      "accepted": [
       "It takes a young fish several weeks to learn to shoot.",
       "It took a young fish several weeks to learn to shoot.",
-      "It takes a young fish several weeks to learn how to shoot."
+      "It takes a young fish several weeks to learn how to shoot.",
+      "It took a young fish several weeks to learn how to shoot."
      ],
      "explanationVi": "It takes sb … to V.",
      "whyCorrect": "Câu đúng: It takes a young fish several weeks to learn to shoot.",

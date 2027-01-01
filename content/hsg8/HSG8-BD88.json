@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.",
+   "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
     {
      "section": "Phát âm",
@@ -1571,7 +1571,15 @@
       "the highest",
       "This whale sings the highest",
       "higher than any other",
-      "This whale sings higher than any other"
+      "This whale sings higher than any other",
+      "highest",
+      "This whale sings highest",
+      "highest of all",
+      "This whale sings highest of all",
+      "highest of all whales",
+      "This whale sings highest of all whales",
+      "higher than all others",
+      "This whale sings higher than all others"
      ],
      "explanationVi": "No other … as … as = higher than any other.",
      "whyCorrect": "Câu hoàn chỉnh: This whale sings higher than any other whale.",
@@ -1600,6 +1608,8 @@
       "This whale has never been seen",
       "has never been seen by anybody",
       "This whale has never been seen by anybody",
+      "has never been seen by anyone",
+      "This whale has never been seen by anyone",
       "has been seen by nobody",
       "This whale has been seen by nobody"
      ],
@@ -1651,7 +1661,9 @@
      "prompt": "He followed the whale until he died.\n→ He didn't stop ___",
      "accepted": [
       "following the whale until he died",
-      "He didn't stop following the whale until he died"
+      "He didn't stop following the whale until he died",
+      "following the whale until his death",
+      "He didn't stop following the whale until his death"
      ],
      "explanationVi": "didn't stop … until.",
      "whyCorrect": "Câu hoàn chỉnh: He didn't stop following the whale until he died.",

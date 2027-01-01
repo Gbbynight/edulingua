@@ -1086,7 +1086,7 @@
      "section": "Tìm lỗi sai",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "The players were made [train] in the rain.",
+     "prompt": "The boys were made [train] in the rain.",
      "accepted": [
       "to train",
       "to train in",
@@ -1097,18 +1097,18 @@
       "were made to train",
       "were made to train in",
       "were made to train in the rain",
-      "players were made to train",
-      "players were made to train in",
-      "players were made to train in the rain",
-      "The players were made to train",
-      "The players were made to train in",
-      "The players were made to train in the rain",
-      "The players were made to train in the rain."
+      "boys were made to train",
+      "boys were made to train in",
+      "boys were made to train in the rain",
+      "The boys were made to train",
+      "The boys were made to train in",
+      "The boys were made to train in the rain",
+      "The boys were made to train in the rain."
      ],
      "explanationVi": "be made to V.",
-     "whyCorrect": "Sửa: train → to train. Câu đúng: The players were made to train in the rain.",
-     "translationVi": "Các cầu thủ bị bắt tập dưới mưa.",
-     "speakEn": "The players were made to train in the rain."
+     "whyCorrect": "Sửa: train → to train. Câu đúng: The boys were made to train in the rain.",
+     "translationVi": "Các cậu bé bị bắt tập dưới mưa.",
+     "speakEn": "The boys were made to train in the rain."
     },
     {
      "section": "Tìm lỗi sai",
@@ -1323,7 +1323,7 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (2): She learned during the war, when the students had no balls and played with a wooden one that someone had cut ___ hand.",
+     "prompt": "Chỗ trống (2): She learned during the war, when the students had no proper ball and played with a wooden one that someone had cut ___ hand.",
      "options": [
       "by",
       "with",
@@ -1332,7 +1332,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "By hand: bằng tay.",
-     "whyCorrect": "Câu hoàn chỉnh: She learned during the war, when the students had no balls and played with a wooden one that someone had cut by hand.",
+     "whyCorrect": "Câu hoàn chỉnh: She learned during the war, when the students had no proper ball and played with a wooden one that someone had cut by hand.",
      "wrongOptions": [
       {
        "index": 1,
@@ -1348,7 +1348,7 @@
       }
      ],
      "translationVi": "Bà học chơi hồi chiến tranh, khi học sinh không có bóng và phải dùng một quả bằng gỗ ai đó gọt bằng tay.",
-     "speakEn": "She learned during the war, when the students had no balls and played with a wooden one that someone had cut by hand."
+     "speakEn": "She learned during the war, when the students had no proper ball and played with a wooden one that someone had cut by hand."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1444,7 +1444,7 @@
      "speakEn": "Yesterday, for the first time, I won a game."
     }
    ],
-   "passage": "I am the worst table tennis player in my family. My grandmother, (1) ___ is seventy-three, is the best. She learned during the war, when the students had no balls and played with a wooden one that someone had cut (2) ___ hand.\n\nEvery evening she plays against me after dinner. She holds the bat in her left hand, although she is right-handed, so (3) ___ I have a chance. She has never let me win. “If I did that,” she says, “you would know, and then you (4) ___ believe me when I told you that you were good.”\n\nYesterday, (5) ___ the first time, I won a game. Grandmother put down the bat and looked at me seriously. “You are good,” she said. Then she took the bat in her right hand and smiled. “Now we can begin.”",
+   "passage": "I am the worst table tennis player in my family. My grandmother, (1) ___ is seventy-three, is the best. She learned during the war, when the students had no proper ball and played with a wooden one that someone had cut (2) ___ hand.\n\nEvery evening she plays against me after dinner. She holds the bat in her left hand, although she is right-handed, so (3) ___ I have a chance. She has never let me win. “If I did that,” she says, “you would know, and then you (4) ___ believe me when I told you that you were good.”\n\nYesterday, (5) ___ the first time, I won a game. Grandmother put down the bat and looked at me seriously. “You are good,” she said. Then she took the bat in her right hand and smiled. “Now we can begin.”",
    "passageVi": "Tôi là người chơi bóng bàn kém nhất nhà. Bà tôi, (1) người đã bảy mươi ba tuổi, chơi giỏi nhất. Bà học chơi hồi chiến tranh, khi học sinh không có bóng và phải dùng một quả bằng gỗ ai đó gọt (2) bằng tay.\n\nTối nào bà cũng đấu với tôi sau bữa cơm. Bà cầm vợt tay trái dù thuận tay phải, (3) để tôi có cơ hội. Bà chưa bao giờ nhường cho tôi thắng. “Nếu bà làm thế,” bà nói, “cháu sẽ biết, và rồi cháu (4) sẽ không tin khi bà bảo cháu chơi giỏi.”\n\nHôm qua, (5) lần đầu tiên, tôi thắng một ván. Bà đặt vợt xuống, nhìn tôi nghiêm nghị. “Cháu giỏi rồi,” bà nói. Rồi bà cầm vợt bằng tay phải và mỉm cười. “Giờ ta mới bắt đầu được.”"
   },
   {
@@ -1609,8 +1609,8 @@
      "speakEn": "How many runners did not finish? Eighteen."
     }
    ],
-   "passage": "The Olympic marathon of 1904, in the American city of St. Louis, was probably the strangest race in history. Thirty-two men started on a hot August afternoon. The road was covered with thick dust, and cars drove beside the runners and made clouds of it. In more than forty kilometres there were only two places where the men could get water.\n\nOne of the runners was Felix Carvajal, a postman from Cuba. He had lost his money on the way to St. Louis and arrived just in time, in a white shirt, long trousers and heavy shoes. Somebody cut his trousers at the knee. During the race he stopped to talk to people and to practise his English. He was hungry, so he ate some apples from a garden. They were bad, and he had to lie down and sleep for a while. He still finished fourth.\n\nThe first man to reach the stadium was Fred Lorz. The crowd cheered, and someone was going to put a gold medal around his neck. Then the truth came out. Lorz had felt tired after fourteen kilometres and had travelled a large part of the way in a car. It was only a joke, he said.\n\nThe real winner was Thomas Hicks. He was so weak at the end that his helpers almost had to carry him over the line. Only fourteen of the thirty-two runners finished the race.",
-   "passageVi": "Cuộc chạy marathon Olympic năm 1904 ở thành phố St. Louis của Mỹ có lẽ là cuộc đua kì lạ nhất lịch sử. Ba mươi hai người đàn ông xuất phát vào một buổi chiều tháng Tám nóng nực. Con đường phủ bụi dày, và ô tô chạy bên cạnh các vận động viên làm bụi bay mù mịt. Trong hơn bốn mươi ki-lô-mét chỉ có hai chỗ họ lấy được nước.\n\nMột trong những người chạy là Felix Carvajal, một người đưa thư từ Cuba. Anh mất hết tiền trên đường đến St. Louis và tới vừa kịp giờ, mặc sơ mi trắng, quần dài và đi giày nặng. Ai đó cắt quần anh ở đầu gối. Trong lúc đua, anh dừng lại nói chuyện với mọi người để luyện tiếng Anh. Anh đói nên ăn mấy quả táo trong một khu vườn. Táo bị hỏng, và anh phải nằm xuống ngủ một lúc. Vậy mà anh vẫn về thứ tư.\n\nNgười đầu tiên về đến sân vận động là Fred Lorz. Đám đông reo hò, và ai đó sắp đeo huy chương vàng vào cổ anh ta. Rồi sự thật lộ ra. Lorz thấy mệt sau mười bốn ki-lô-mét và đã đi ô tô một phần lớn quãng đường. Anh ta bảo chỉ là đùa thôi.\n\nNgười thắng thật sự là Thomas Hicks. Lúc cuối anh yếu đến nỗi những người giúp gần như phải khiêng anh qua vạch đích. Chỉ mười bốn trong ba mươi hai người về đích."
+   "passage": "The Olympic marathon of 1904, in the American city of St. Louis, was probably the strangest race in history. Thirty-two men started on a hot August afternoon. The road was covered with thick dust, and cars drove beside the runners and made clouds of it. In about forty kilometres there were only two places where the men could get water.\n\nOne of the runners was Felix Carvajal, a postman from Cuba. He had lost his money on the way to St. Louis and arrived just in time, in a white shirt, long trousers and heavy shoes. Somebody cut his trousers at the knee. During the race he stopped to talk to people and to practise his English. He was hungry, so he ate some apples from a garden. They were bad, and he had to lie down and sleep for a while. He still finished fourth.\n\nThe first man to reach the stadium was Fred Lorz. The crowd cheered, and someone was going to put a gold medal around his neck. Then the truth came out. Lorz had felt tired after fourteen kilometres and had travelled a large part of the way in a car. It was only a joke, he said.\n\nThe real winner was Thomas Hicks. He was so weak at the end that his helpers almost had to carry him over the line. Only fourteen of the thirty-two runners finished the race.",
+   "passageVi": "Cuộc chạy marathon Olympic năm 1904 ở thành phố St. Louis của Mỹ có lẽ là cuộc đua kì lạ nhất lịch sử. Ba mươi hai người đàn ông xuất phát vào một buổi chiều tháng Tám nóng nực. Con đường phủ bụi dày, và ô tô chạy bên cạnh các vận động viên làm bụi bay mù mịt. Trong khoảng bốn mươi ki-lô-mét chỉ có hai chỗ họ lấy được nước.\n\nMột trong những người chạy là Felix Carvajal, một người đưa thư từ Cuba. Anh mất hết tiền trên đường đến St. Louis và tới vừa kịp giờ, mặc sơ mi trắng, quần dài và đi giày nặng. Ai đó cắt quần anh ở đầu gối. Trong lúc đua, anh dừng lại nói chuyện với mọi người để luyện tiếng Anh. Anh đói nên ăn mấy quả táo trong một khu vườn. Táo bị hỏng, và anh phải nằm xuống ngủ một lúc. Vậy mà anh vẫn về thứ tư.\n\nNgười đầu tiên về đến sân vận động là Fred Lorz. Đám đông reo hò, và ai đó sắp đeo huy chương vàng vào cổ anh ta. Rồi sự thật lộ ra. Lorz thấy mệt sau mười bốn ki-lô-mét và đã đi ô tô một phần lớn quãng đường. Anh ta bảo chỉ là đùa thôi.\n\nNgười thắng thật sự là Thomas Hicks. Lúc cuối anh yếu đến nỗi những người giúp gần như phải khiêng anh qua vạch đích. Chỉ mười bốn trong ba mươi hai người về đích."
   },
   {
    "part": "WRITING",
@@ -1676,6 +1676,10 @@
      "accepted": [
       "played chess since he was five",
       "He has played chess since he was five",
+      "played chess since the age of five",
+      "He has played chess since the age of five",
+      "been playing chess since the age of five",
+      "He has been playing chess since the age of five",
       "been playing chess since he was five",
       "He has been playing chess since he was five",
       "played chess since he was five years old",

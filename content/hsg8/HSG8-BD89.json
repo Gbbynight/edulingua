@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
+   "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
     {
      "section": "Phát âm",
@@ -923,6 +923,7 @@
      "prompt": "My class ___ (collect) money for the hospital at the moment.",
      "accepted": [
       "is collecting",
+      "are collecting",
       "'s collecting"
      ],
      "explanationVi": "at the moment → hiện tại tiếp diễn.",
@@ -937,7 +938,9 @@
      "prompt": "I ___ (not finish) the race if you hadn't run beside me.",
      "accepted": [
       "wouldn't have finished",
-      "would not have finished"
+      "would not have finished",
+      "couldn't have finished",
+      "could not have finished"
      ],
      "explanationVi": "Điều kiện loại 3.",
      "whyCorrect": "Câu hoàn chỉnh: I wouldn't have finished the race if you hadn't run beside me.",
@@ -950,7 +953,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• brave → bravery: lòng dũng cảm.\n• curable → cure: cách chữa khỏi.\n• compete → competitive: hiếu thắng, thích cạnh tranh.\n• Bổ nghĩa cho gave → generously: hào phóng.\n• begin → beginning: điểm bắt đầu.",
+   "summaryVi": "Điểm cần nhớ:\n• brave → bravery: lòng dũng cảm.\n• curable → cure: cách chữa khỏi.\n• compete → competitive: hiếu thắng, thích cạnh tranh.\n• Bổ nghĩa cho gave → generously: hào phóng.\n• begin → beginning: phần đầu.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -1015,14 +1018,14 @@
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "The ___ of the race is next to the old bridge. (BEGIN)",
+     "prompt": "The ___ of the race was very slow because of the rain. (BEGIN)",
      "accepted": [
       "beginning"
      ],
-     "explanationVi": "begin → beginning: điểm bắt đầu.",
-     "whyCorrect": "Câu hoàn chỉnh: The beginning of the race is next to the old bridge.",
-     "translationVi": "Điểm xuất phát cuộc đua ở cạnh cây cầu cũ.",
-     "speakEn": "The beginning of the race is next to the old bridge.",
+     "explanationVi": "begin → beginning: phần đầu.",
+     "whyCorrect": "Câu hoàn chỉnh: The beginning of the race was very slow because of the rain.",
+     "translationVi": "Đoạn đầu cuộc đua rất chậm vì trời mưa.",
+     "speakEn": "The beginning of the race was very slow because of the rain.",
      "vocabulary": [
       {
        "term": "beginning",
@@ -1649,8 +1652,8 @@
      "speakEn": "Did he reach his goal of one dollar from every Canadian? Yes, before he died."
     }
    ],
-   "passage": "Terry Fox was eighteen when he lost his right leg. The Canadian student had cancer, and the doctors had to cut the leg off above the knee. In hospital he saw children who were much worse off than he was. He decided to do something for them. He would run across Canada, from one ocean to the other, and ask every Canadian for one dollar to help scientists fight cancer.\n\nHe trained for more than a year. His mother thought that the idea was crazy. Then, on 12 April 1980, he dipped his artificial leg in the Atlantic Ocean and set off towards the west. A friend drove beside him in a van.\n\nEvery day he ran about forty-two kilometres, a whole marathon, in snow, rain and heat. At first hardly anyone knew about him. In some towns nobody came out to see him. But he went on, with his strange hopping step, and slowly the news spread. In Toronto ten thousand people were waiting in the square. Strangers stopped their cars to give him money.\n\nOn 1 September, after 143 days and 5,373 kilometres, he had terrible pains in his chest and asked to be taken to hospital. The cancer had come back. “If I can't make it, somebody will have to go on,” he had said. He died the next June, a month before his twenty-third birthday. By then Canadians had given twenty-four million dollars, one for every person in the country. Since 1981 people in many lands, Viet Nam among them, have run for Terry every year.",
-   "passageVi": "Terry Fox mười tám tuổi khi mất chân phải. Chàng sinh viên Canada bị ung thư, và bác sĩ phải cắt chân anh trên đầu gối. Trong bệnh viện anh gặp những đứa trẻ còn khổ hơn mình nhiều. Anh quyết định làm gì đó cho các em. Anh sẽ chạy xuyên Canada, từ đại dương này đến đại dương kia, và xin mỗi người Canada một đô la để giúp các nhà khoa học chống ung thư.\n\nAnh tập hơn một năm. Mẹ anh nghĩ ý tưởng đó thật điên rồ. Rồi ngày 12 tháng 4 năm 1980, anh nhúng chiếc chân giả xuống Đại Tây Dương và lên đường về phía tây. Một người bạn lái xe tải nhỏ đi bên cạnh.\n\nMỗi ngày anh chạy khoảng bốn mươi hai ki-lô-mét, cả một cuộc marathon, trong tuyết, mưa và nắng nóng. Lúc đầu hầu như không ai biết đến anh. Ở vài thị trấn chẳng ai ra xem. Nhưng anh chạy tiếp, với dáng nhảy lò cò kì lạ, và tin tức dần lan ra. Ở Toronto mười nghìn người chờ trên quảng trường. Người lạ dừng xe để góp tiền cho anh.\n\nNgày 1 tháng 9, sau 143 ngày và 5.373 ki-lô-mét, anh đau ngực dữ dội và xin được đưa đến bệnh viện. Ung thư đã tái phát. “Nếu tôi không làm được, sẽ phải có người đi tiếp,” anh từng nói. Anh mất tháng Sáu năm sau, một tháng trước sinh nhật hai mươi ba tuổi. Lúc ấy người Canada đã góp hai mươi tư triệu đô la, mỗi người dân một đồng. Từ năm 1981, người dân ở nhiều nước, trong đó có Việt Nam, năm nào cũng chạy vì Terry."
+   "passage": "Terry Fox was eighteen when he lost his right leg. The Canadian student had cancer, and the doctors had to cut the leg off above the knee. In hospital he saw children who were much worse off than he was. He decided to do something for them. He would run across Canada, from one ocean to the other, and ask every Canadian for one dollar to help scientists fight cancer.\n\nHe trained for more than a year. His mother thought that the idea was crazy. Then, on 12 April 1980, he dipped his artificial leg in the Atlantic Ocean and set off towards the west. A friend drove beside him in a van.\n\nEvery day he ran about forty-two kilometres, a whole marathon, in snow, rain and heat. At first hardly anyone knew about him. In some towns nobody came out to see him. But he went on, with his strange hopping step, and slowly the news spread. In Toronto ten thousand people were waiting in the square. Strangers stopped their cars to give him money.\n\nOn 1 September, after 143 days and 5,373 kilometres, he had terrible pains in his chest and asked to be taken to hospital. The cancer had come back. “Even if I don't finish, we need others to continue,” he had said. He died the next June, a month before his twenty-third birthday. By then Canadians had given twenty-four million dollars, one for every person in the country. Since 1981 people in many lands, Viet Nam among them, have run for Terry every year.",
+   "passageVi": "Terry Fox mười tám tuổi khi mất chân phải. Chàng sinh viên Canada bị ung thư, và bác sĩ phải cắt chân anh trên đầu gối. Trong bệnh viện anh gặp những đứa trẻ còn khổ hơn mình nhiều. Anh quyết định làm gì đó cho các em. Anh sẽ chạy xuyên Canada, từ đại dương này đến đại dương kia, và xin mỗi người Canada một đô la để giúp các nhà khoa học chống ung thư.\n\nAnh tập hơn một năm. Mẹ anh nghĩ ý tưởng đó thật điên rồ. Rồi ngày 12 tháng 4 năm 1980, anh nhúng chiếc chân giả xuống Đại Tây Dương và lên đường về phía tây. Một người bạn lái xe tải nhỏ đi bên cạnh.\n\nMỗi ngày anh chạy khoảng bốn mươi hai ki-lô-mét, cả một cuộc marathon, trong tuyết, mưa và nắng nóng. Lúc đầu hầu như không ai biết đến anh. Ở vài thị trấn chẳng ai ra xem. Nhưng anh chạy tiếp, với dáng nhảy lò cò kì lạ, và tin tức dần lan ra. Ở Toronto mười nghìn người chờ trên quảng trường. Người lạ dừng xe để góp tiền cho anh.\n\nNgày 1 tháng 9, sau 143 ngày và 5.373 ki-lô-mét, anh đau ngực dữ dội và xin được đưa đến bệnh viện. Ung thư đã tái phát. “Dù tôi không về đích, chúng ta cần những người khác tiếp tục,” anh từng nói. Anh mất tháng Sáu năm sau, một tháng trước sinh nhật hai mươi ba tuổi. Lúc ấy người Canada đã góp hai mươi tư triệu đô la, mỗi người dân một đồng. Từ năm 1981, người dân ở nhiều nước, trong đó có Việt Nam, năm nào cũng chạy vì Terry."
   },
   {
    "part": "WRITING",
@@ -1667,7 +1670,9 @@
       "but he ran across half of Canada",
       "He had only one leg, but he ran across half of Canada",
       "but ran across half of Canada",
-      "He had only one leg, but ran across half of Canada"
+      "He had only one leg, but ran across half of Canada",
+      "yet he ran across half of Canada",
+      "He had only one leg, yet he ran across half of Canada"
      ],
      "explanationVi": "although = but.",
      "whyCorrect": "Câu hoàn chỉnh: He had only one leg, but he ran across half of Canada.",

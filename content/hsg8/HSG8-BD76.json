@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.",
+   "summaryVi": "Điểm cần nhớ:\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.",
    "questions": [
     {
      "section": "Phát âm",
@@ -1283,7 +1283,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• under: bên dưới.\n• patient with.\n• live on: sống bằng.\n• since + mốc.\n• on business: đi công tác.",
+   "summaryVi": "Điểm cần nhớ:\n• under: bên dưới.\n• patient with.\n• live on/off: sống bằng.\n• since + mốc.\n• on business: đi công tác.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1322,9 +1322,10 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nThe family lives ___ the money my father sends home.",
      "accepted": [
-      "on"
+      "on",
+      "off"
      ],
-     "explanationVi": "live on: sống bằng.",
+     "explanationVi": "live on/off: sống bằng.",
      "whyCorrect": "Câu hoàn chỉnh: The family lives on the money my father sends home.",
      "translationVi": "Cả nhà sống bằng tiền bố tôi gửi về.",
      "speakEn": "The family lives on the money my father sends home."
@@ -1432,9 +1433,9 @@
      "prompt": "Chỗ trống (3): On Sunday night I found him sitting on the kitchen floor ___ eleven saucepans, reading my mother's old notebook.",
      "options": [
       "among",
-      "between",
+      "during",
       "along",
-      "above"
+      "into"
      ],
      "correctIndex": 0,
      "explanationVi": "Among: giữa (nhiều thứ).",
@@ -1442,7 +1443,7 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "“between” không hợp ở chỗ trống này. Among: giữa (nhiều thứ)."
+       "why": "“during” không hợp ở chỗ trống này. Among: giữa (nhiều thứ)."
       },
       {
        "index": 2,
@@ -1450,7 +1451,7 @@
       },
       {
        "index": 3,
-       "why": "“above” không hợp ở chỗ trống này. Among: giữa (nhiều thứ)."
+       "why": "“into” không hợp ở chỗ trống này. Among: giữa (nhiều thứ)."
       }
      ],
      "translationVi": "Tối Chủ nhật tôi thấy bố ngồi dưới sàn bếp giữa mười một cái xoong, đọc cuốn sổ cũ của mẹ.",
@@ -1770,7 +1771,11 @@
       "had dinner together for a long time",
       "We haven't had dinner together for a long time",
       "had dinner together for ages",
-      "We haven't had dinner together for ages"
+      "We haven't had dinner together for ages",
+      "had dinner together in a long time",
+      "We haven't had dinner together in a long time",
+      "had dinner together in ages",
+      "We haven't had dinner together in ages"
      ],
      "explanationVi": "It's … since = haven't … for.",
      "whyCorrect": "Câu hoàn chỉnh: We haven't had dinner together for a long time.",
@@ -1809,7 +1814,8 @@
       "The mother left as soon as she had given the egg to the father.",
       "The mother leaves as soon as she gives the egg to the father.",
       "The mother left as soon as she gave the egg to the father.",
-      "The mother will leave as soon as she has given the egg to the father."
+      "The mother will leave as soon as she has given the egg to the father.",
+      "The mother will leave as soon as she gives the egg to the father."
      ],
      "explanationVi": "as soon as.",
      "whyCorrect": "Câu đúng: The mother leaves as soon as she has given the egg to the father.",

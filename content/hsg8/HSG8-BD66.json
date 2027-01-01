@@ -686,16 +686,16 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "The animals in this farm ___ twice a day.",
+     "prompt": "The animals on this farm ___ twice a day.",
      "options": [
       "feed them",
-      "fed",
+      "feeding",
       "are fed",
       "are feeding by"
      ],
      "correctIndex": 2,
      "explanationVi": "Bị động hiện tại đơn.",
-     "whyCorrect": "Đáp án đúng là “are fed”: The animals in this farm are fed twice a day.",
+     "whyCorrect": "Đáp án đúng là “are fed”: The animals on this farm are fed twice a day.",
      "wrongOptions": [
       {
        "index": 0,
@@ -703,7 +703,7 @@
       },
       {
        "index": 1,
-       "why": "Cần bị động."
+       "why": "Thiếu động từ chính."
       },
       {
        "index": 3,
@@ -711,7 +711,7 @@
       }
      ],
      "translationVi": "Động vật ở trang trại này được cho ăn hai lần một ngày.",
-     "speakEn": "The animals in this farm are fed twice a day."
+     "speakEn": "The animals on this farm are fed twice a day."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -841,7 +841,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "A good trainer never ___ his temper with an animal.",
+     "prompt": "A good teacher never ___ his temper with an animal.",
      "options": [
       "misses",
       "drops",
@@ -850,7 +850,7 @@
      ],
      "correctIndex": 2,
      "explanationVi": "lose one's temper: nổi nóng.",
-     "whyCorrect": "Đáp án đúng là “loses”: A good trainer never loses his temper with an animal.",
+     "whyCorrect": "Đáp án đúng là “loses”: A good teacher never loses his temper with an animal.",
      "wrongOptions": [
       {
        "index": 0,
@@ -865,8 +865,8 @@
        "why": "Cụm sai."
       }
      ],
-     "translationVi": "Người huấn luyện giỏi không bao giờ nổi nóng với con vật.",
-     "speakEn": "A good trainer never loses his temper with an animal."
+     "translationVi": "Người thầy giỏi không bao giờ nổi nóng với con vật.",
+     "speakEn": "A good teacher never loses his temper with an animal."
     }
    ]
   },
@@ -1243,7 +1243,9 @@
       "by",
       "near",
       "outside",
-      "behind"
+      "behind",
+      "beside",
+      "inside"
      ],
      "explanationVi": "at the gate.",
      "whyCorrect": "Câu hoàn chỉnh: The dog was waiting at the gate when I got home.",
@@ -1297,37 +1299,37 @@
    "part": "READING",
    "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Are you sure?: bạn chắc chứ.\n• Again: lần nữa.\n• Everybody + số ít.\n• Nobody here.\n• Too much + danh từ không đếm được.",
+   "summaryVi": "Điểm cần nhớ:\n• Belong to: thuộc về, không dùng bị động.\n• Again: lần nữa.\n• Everybody + số ít.\n• Nobody here.\n• In too much of a hurry: vội quá.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Chỗ trống (1): It had belonged to a teacher, and it knew one sentence only: “Are you ___ about that?”",
+     "prompt": "Chỗ trống (1): It had ___ to a teacher, and it knew one sentence only: “Are you sure about that?”",
      "options": [
-      "sure",
-      "surely",
-      "to sure",
-      "surer than"
+      "belonged",
+      "belonging",
+      "been belonged",
+      "belong"
      ],
      "correctIndex": 0,
-     "explanationVi": "Are you sure?: bạn chắc chứ.",
+     "explanationVi": "Belong to: thuộc về, không dùng bị động.",
      "whyCorrect": "Câu hoàn chỉnh: It had belonged to a teacher, and it knew one sentence only: “Are you sure about that?”",
      "wrongOptions": [
       {
        "index": 1,
-       "why": "“surely” không hợp ở chỗ trống này. Are you sure?: bạn chắc chứ."
+       "why": "“belonging” không hợp ở chỗ trống này. Belong to: thuộc về, không dùng bị động."
       },
       {
        "index": 2,
-       "why": "“to sure” không hợp ở chỗ trống này. Are you sure?: bạn chắc chứ."
+       "why": "“been belonged” không hợp ở chỗ trống này. Belong to: thuộc về, không dùng bị động."
       },
       {
        "index": 3,
-       "why": "“surer than” không hợp ở chỗ trống này. Are you sure?: bạn chắc chứ."
+       "why": "“belong” không hợp ở chỗ trống này. Belong to: thuộc về, không dùng bị động."
       }
      ],
-     "translationVi": "Nó từng là của một thầy giáo, và chỉ biết đúng một câu: “Bạn có chắc không đấy?”",
+     "translationVi": "Nó từng thuộc về một thầy giáo, và chỉ biết đúng một câu: “Bạn có chắc không đấy?”",
      "speakEn": "It had belonged to a teacher, and it knew one sentence only: “Are you sure about that?”"
     },
     {
@@ -1435,28 +1437,28 @@
       "few"
      ],
      "correctIndex": 1,
-     "explanationVi": "Too much + danh từ không đếm được.",
+     "explanationVi": "In too much of a hurry: vội quá.",
      "whyCorrect": "Câu hoàn chỉnh: He had been in too much of a hurry to take it.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "“many” không hợp ở chỗ trống này. Too much + danh từ không đếm được."
+       "why": "“many” không hợp ở chỗ trống này. In too much of a hurry: vội quá."
       },
       {
        "index": 2,
-       "why": "“more” không hợp ở chỗ trống này. Too much + danh từ không đếm được."
+       "why": "“more” không hợp ở chỗ trống này. In too much of a hurry: vội quá."
       },
       {
        "index": 3,
-       "why": "“few” không hợp ở chỗ trống này. Too much + danh từ không đếm được."
+       "why": "“few” không hợp ở chỗ trống này. In too much of a hurry: vội quá."
       }
      ],
      "translationVi": "Hắn vội quá nên chẳng kịp mang theo.",
      "speakEn": "He had been in too much of a hurry to take it."
     }
    ],
-   "passage": "Our neighbour's parrot was called Professor. It had belonged to a teacher, and it knew one sentence only: “Are you (1) ___ about that?”\n\nYou would be surprised how useful one sentence can be. When Mr Kim the postman said there were no letters, Professor asked his question, and Mr Kim looked in his bag (2) ___ and found one. When my sister said she had finished her homework, she went red and returned to her desk.\n\nOne night a thief climbed in through the kitchen window. Everybody (3) ___ asleep. He whispered to his friend outside, “There's nobody (4) ___.” Out of the dark a calm voice said, “Are you sure about that?” They found his ladder in the garden the next morning. He had been in too (5) ___ of a hurry to take it.",
-   "passageVi": "Con vẹt nhà hàng xóm tên là Giáo Sư. Nó từng là của một thầy giáo, và chỉ biết đúng một câu: “Bạn có (1) chắc không đấy?”\n\nBạn sẽ ngạc nhiên vì một câu lại hữu ích đến thế. Khi bác Kim đưa thư bảo không có thư, Giáo Sư hỏi câu của nó, và bác Kim nhìn vào túi (2) lần nữa rồi tìm thấy một lá. Khi chị tôi bảo đã làm xong bài, chị đỏ mặt và quay lại bàn học.\n\nMột đêm có tên trộm trèo vào qua cửa sổ bếp. Mọi người (3) đang ngủ cả. Hắn thì thầm với đồng bọn bên ngoài: “Chẳng có ai (4) ở đây đâu.” Từ trong bóng tối, một giọng điềm tĩnh cất lên: “Bạn có chắc không đấy?” Sáng hôm sau người ta thấy cái thang của hắn trong vườn. Hắn (5) vội quá nên chẳng kịp mang theo."
+   "passage": "Our neighbour's parrot was called Professor. It had (1) ___ to a teacher, and it knew one sentence only: “Are you sure about that?”\n\nYou would be surprised how useful one sentence can be. When Mr Kim the postman said there were no letters, Professor asked his question, and Mr Kim looked in his bag (2) ___ and found one. When my sister said she had finished her homework, she went red and returned to her desk.\n\nOne night a thief climbed in through the kitchen window. Everybody (3) ___ asleep. He whispered to his friend outside, “There's nobody (4) ___.” Out of the dark a calm voice said, “Are you sure about that?” They found his ladder in the garden the next morning. He had been in too (5) ___ of a hurry to take it.",
+   "passageVi": "Con vẹt nhà hàng xóm tên là Giáo Sư. Nó từng (1) thuộc về một thầy giáo, và chỉ biết đúng một câu: “Bạn có chắc không đấy?”\n\nBạn sẽ ngạc nhiên vì một câu lại hữu ích đến thế. Khi bác Kim đưa thư bảo không có thư, Giáo Sư hỏi câu của nó, và bác Kim nhìn vào túi (2) lần nữa rồi tìm thấy một lá. Khi chị tôi bảo đã làm xong bài, chị đỏ mặt và quay lại bàn học.\n\nMột đêm có tên trộm trèo vào qua cửa sổ bếp. Mọi người (3) đang ngủ cả. Hắn thì thầm với đồng bọn bên ngoài: “Chẳng có ai (4) ở đây đâu.” Từ trong bóng tối, một giọng điềm tĩnh cất lên: “Bạn có chắc không đấy?” Sáng hôm sau người ta thấy cái thang của hắn trong vườn. Hắn (5) vội quá nên chẳng kịp mang theo."
   },
   {
    "part": "READING",

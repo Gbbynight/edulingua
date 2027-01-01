@@ -562,7 +562,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "This shark swims so slowly that a child could ___ it.",
+     "prompt": "This shark is such a slow swimmer that a child could ___ it.",
      "options": [
       "overtake",
       "overtook",
@@ -571,7 +571,7 @@
      ],
      "correctIndex": 0,
      "explanationVi": "could + V nguyên mẫu.",
-     "whyCorrect": "Đáp án đúng là “overtake”: This shark swims so slowly that a child could overtake it.",
+     "whyCorrect": "Đáp án đúng là “overtake”: This shark is such a slow swimmer that a child could overtake it.",
      "wrongOptions": [
       {
        "index": 1,
@@ -587,7 +587,7 @@
       }
      ],
      "translationVi": "Con cá mập này bơi chậm đến nỗi trẻ con cũng vượt được.",
-     "speakEn": "This shark swims so slowly that a child could overtake it."
+     "speakEn": "This shark is such a slow swimmer that a child could overtake it."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -655,7 +655,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "The scientists ___ the age of the shark by studying its eyes.",
+     "prompt": "The scientists ___ how old the shark was by studying its eyes.",
      "options": [
       "found out of",
       "found out",
@@ -664,7 +664,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "find out: tìm ra.",
-     "whyCorrect": "Đáp án đúng là “found out”: The scientists found out the age of the shark by studying its eyes.",
+     "whyCorrect": "Đáp án đúng là “found out”: The scientists found out how old the shark was by studying its eyes.",
      "wrongOptions": [
       {
        "index": 0,
@@ -680,7 +680,7 @@
       }
      ],
      "translationVi": "Các nhà khoa học tìm ra tuổi con cá mập nhờ nghiên cứu mắt nó.",
-     "speakEn": "The scientists found out the age of the shark by studying its eyes."
+     "speakEn": "The scientists found out how old the shark was by studying its eyes."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -884,7 +884,7 @@
      "accepted": [
       "has probably been swimming",
       "has probably swum",
-      "has been probably swimming"
+      "probably has been swimming"
      ],
      "explanationVi": "since → hiện tại hoàn thành.",
      "whyCorrect": "Câu hoàn chỉnh: The shark has probably been swimming in these waters since before our great-grandparents were born.",
@@ -1204,6 +1204,8 @@
      "prompt": "Nobody has ever seen [how do these sharks give] birth.",
      "accepted": [
       "how these sharks give",
+      "these sharks give",
+      "these sharks giving",
       "how these sharks give birth",
       "seen how these sharks give",
       "seen how these sharks give birth",
@@ -1213,7 +1215,27 @@
       "has ever seen how these sharks give birth",
       "Nobody has ever seen how these sharks give",
       "Nobody has ever seen how these sharks give birth",
-      "Nobody has ever seen how these sharks give birth."
+      "Nobody has ever seen how these sharks give birth.",
+      "these sharks give birth",
+      "seen these sharks give",
+      "seen these sharks give birth",
+      "ever seen these sharks give",
+      "ever seen these sharks give birth",
+      "has ever seen these sharks give",
+      "has ever seen these sharks give birth",
+      "Nobody has ever seen these sharks give",
+      "Nobody has ever seen these sharks give birth",
+      "Nobody has ever seen these sharks give birth.",
+      "these sharks giving birth",
+      "seen these sharks giving",
+      "seen these sharks giving birth",
+      "ever seen these sharks giving",
+      "ever seen these sharks giving birth",
+      "has ever seen these sharks giving",
+      "has ever seen these sharks giving birth",
+      "Nobody has ever seen these sharks giving",
+      "Nobody has ever seen these sharks giving birth",
+      "Nobody has ever seen these sharks giving birth."
      ],
      "explanationVi": "Câu hỏi gián tiếp không đảo ngữ.",
      "whyCorrect": "Sửa: how do these sharks give → how these sharks give. Câu đúng: Nobody has ever seen how these sharks give birth.",
@@ -1226,7 +1248,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• at a depth of: ở độ sâu.\n• surprised at/by.\n• by accident: tình cờ, do vô ý.\n• the age of.\n• at the end of.",
+   "summaryVi": "Điểm cần nhớ:\n• at a depth of: ở độ sâu.\n• surprised at/by.\n• put sth back into: thả lại vào.\n• the age of.\n• at the end of.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1260,14 +1282,15 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nThe shark was caught ___ accident in a fishing net.",
+     "prompt": "Điền một giới từ:\nThe fisherman put the shark back ___ the sea.",
      "accepted": [
-      "by"
+      "into",
+      "in"
      ],
-     "explanationVi": "by accident: tình cờ, do vô ý.",
-     "whyCorrect": "Câu hoàn chỉnh: The shark was caught by accident in a fishing net.",
-     "translationVi": "Con cá mập vô tình mắc lưới đánh cá.",
-     "speakEn": "The shark was caught by accident in a fishing net."
+     "explanationVi": "put sth back into: thả lại vào.",
+     "whyCorrect": "Câu hoàn chỉnh: The fisherman put the shark back into the sea.",
+     "translationVi": "Người ngư dân thả con cá mập lại xuống biển.",
+     "speakEn": "The fisherman put the shark back into the sea."
     },
     {
      "section": "Giới từ",
@@ -1290,7 +1313,8 @@
      "accepted": [
       "at",
       "towards",
-      "toward"
+      "toward",
+      "near"
      ],
      "explanationVi": "at the end of.",
      "whyCorrect": "Câu hoàn chỉnh: Her birthday is at the end of the month.",
@@ -1335,14 +1359,14 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (3): I said, “if nobody had ever touched it, it ___ have lost more than a year by now.”",
+     "prompt": "Chỗ trống (3): I said, “if nobody had ever touched it, it ___ have lost more than half a year by now.”",
      "accepted": [
       "would"
      ],
      "explanationVi": "Điều kiện loại 3: would have V3.",
-     "whyCorrect": "Câu hoàn chỉnh: I said, “if nobody had ever touched it, it would have lost more than a year by now.”",
-     "translationVi": "“Bố ơi,” tôi nói, “nếu chưa ai từng động vào thì đến giờ nó đã chậm hơn một năm rồi.”",
-     "speakEn": "I said, “if nobody had ever touched it, it would have lost more than a year by now.”"
+     "whyCorrect": "Câu hoàn chỉnh: I said, “if nobody had ever touched it, it would have lost more than half a year by now.”",
+     "translationVi": "“Bố ơi,” tôi nói, “nếu chưa ai từng động vào thì đến giờ nó đã chậm hơn nửa năm rồi.”",
+     "speakEn": "I said, “if nobody had ever touched it, it would have lost more than half a year by now.”"
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1371,8 +1395,8 @@
      "speakEn": "By Sunday I was getting up almost an hour later than everybody else and arriving at breakfast when it was cold."
     }
    ],
-   "passage": "The clock in our kitchen is always wrong. It was made by my great-great-grandfather, and it loses seven minutes a day. Every evening my father stands (1) ___ a chair and puts it right. His father did the same, and his father (2) ___ him.\n\nLast month I did some maths. “Dad,” I said, “if nobody had ever touched it, it (3) ___ have lost more than a year by now.” He thought that was wonderful. He went round telling everybody.\n\nThen he went away for a week, and he forgot to ask me to look (4) ___ the clock. I didn't forget. I left it alone on purpose. On Monday it was seven minutes late, on Tuesday fourteen. By Sunday I was getting up almost an hour (5) ___ than everybody else and arriving at breakfast when it was cold. But they were the longest, slowest, loveliest days of the year. When Father came home, he looked at the clock, then at me, and didn't get on the chair until Monday.",
-   "passageVi": "Chiếc đồng hồ trong bếp nhà tôi lúc nào cũng sai. Nó do kị tôi làm ra, và mỗi ngày chậm bảy phút. Tối nào bố cũng đứng (1) lên ghế để chỉnh lại. Ông nội tôi cũng làm thế, và cụ (2) trước ông nữa.\n\nTháng trước tôi làm phép tính. “Bố ơi,” tôi nói, “nếu chưa ai từng động vào thì đến giờ nó (3) đã chậm hơn một năm rồi.” Bố thấy điều đó thật tuyệt. Bố đi kể cho mọi người nghe.\n\nRồi bố đi vắng một tuần, và quên dặn tôi (4) trông cái đồng hồ. Tôi không quên. Tôi cố tình để yên. Thứ Hai nó chậm bảy phút, thứ Ba mười bốn phút. Đến Chủ nhật tôi dậy (5) muộn hơn mọi người gần một tiếng và ra ăn sáng khi đồ đã nguội. Nhưng đó là những ngày dài nhất, chậm nhất, đáng yêu nhất trong năm. Khi bố về, bố nhìn đồng hồ, rồi nhìn tôi, và mãi đến thứ Hai mới trèo lên ghế."
+   "passage": "The clock in our kitchen is always wrong. It was made by my great-great-grandfather, and it loses seven minutes a day. Every evening my father stands (1) ___ a chair and puts it right. His father did the same, and his father (2) ___ him.\n\nLast month I did some maths. “Dad,” I said, “if nobody had ever touched it, it (3) ___ have lost more than half a year by now.” He thought that was wonderful. He went round telling everybody.\n\nThen he went away for a week, and he forgot to ask me to look (4) ___ the clock. I didn't forget. I left it alone on purpose. On Monday it was seven minutes late, on Tuesday fourteen. By Sunday I was getting up almost an hour (5) ___ than everybody else and arriving at breakfast when it was cold. But they were the longest, slowest, loveliest days of the year. When Father came home, he looked at the clock, then at me, and didn't get on the chair until Monday.",
+   "passageVi": "Chiếc đồng hồ trong bếp nhà tôi lúc nào cũng sai. Nó do kị tôi làm ra, và mỗi ngày chậm bảy phút. Tối nào bố cũng đứng (1) lên ghế để chỉnh lại. Ông nội tôi cũng làm thế, và cụ (2) trước ông nữa.\n\nTháng trước tôi làm phép tính. “Bố ơi,” tôi nói, “nếu chưa ai từng động vào thì đến giờ nó (3) đã chậm hơn nửa năm rồi.” Bố thấy điều đó thật tuyệt. Bố đi kể cho mọi người nghe.\n\nRồi bố đi vắng một tuần, và quên dặn tôi (4) trông cái đồng hồ. Tôi không quên. Tôi cố tình để yên. Thứ Hai nó chậm bảy phút, thứ Ba mười bốn phút. Đến Chủ nhật tôi dậy (5) muộn hơn mọi người gần một tiếng và ra ăn sáng khi đồ đã nguội. Nhưng đó là những ngày dài nhất, chậm nhất, đáng yêu nhất trong năm. Khi bố về, bố nhìn đồng hồ, rồi nhìn tôi, và mãi đến thứ Hai mới trèo lên ghế."
   },
   {
    "part": "READING",

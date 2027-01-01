@@ -874,7 +874,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "Điểm cần nhớ:\n• must not + V.\n• since → hiện tại hoàn thành.\n• Việc xảy ra trước → quá khứ hoàn thành.\n• deny V-ing.\n• Lịch bay → hiện tại đơn.",
+   "summaryVi": "Điểm cần nhớ:\n• must not + V.\n• since → hiện tại hoàn thành.\n• Việc xảy ra trước → quá khứ hoàn thành.\n• deny V-ing.\n• Lịch bay → thường dùng hiện tại đơn.",
    "questions": [
     {
      "section": "Chia động từ",
@@ -939,9 +939,10 @@
      "accepted": [
       "leaves",
       "is leaving",
+      "will leave",
       "'s leaving"
      ],
-     "explanationVi": "Lịch bay → hiện tại đơn.",
+     "explanationVi": "Lịch bay → thường dùng hiện tại đơn.",
      "whyCorrect": "Câu hoàn chỉnh: Your plane leaves at 6.40 tomorrow morning, so go to bed early.",
      "translationVi": "Máy bay của bạn cất cánh lúc 6 giờ 40 sáng mai nên ngủ sớm đi.",
      "speakEn": "Your plane leaves at 6.40 tomorrow morning, so go to bed early."
@@ -1038,14 +1039,14 @@
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "He showed his ticket at the ___ of the train. (ENTER)",
+     "prompt": "He showed his ticket at the ___ to the station. (ENTER)",
      "accepted": [
       "entrance"
      ],
      "explanationVi": "enter → entrance: lối vào.",
-     "whyCorrect": "Câu hoàn chỉnh: He showed his ticket at the entrance of the train.",
-     "translationVi": "Anh ấy đưa vé ở lối lên tàu.",
-     "speakEn": "He showed his ticket at the entrance of the train.",
+     "whyCorrect": "Câu hoàn chỉnh: He showed his ticket at the entrance to the station.",
+     "translationVi": "Anh ấy đưa vé ở lối vào nhà ga.",
+     "speakEn": "He showed his ticket at the entrance to the station.",
      "vocabulary": [
       {
        "term": "entrance",
@@ -1060,7 +1061,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• passport số ít → it.\n• luggage không đếm được → was.\n• Câu hỏi gián tiếp không đảo ngữ.\n• So sánh hai hoạt động cùng dạng.\n• adj + enough.",
+   "summaryVi": "Điểm cần nhớ:\n• passport số ít → it.\n• luggage không đếm được → động từ số ít.\n• Câu hỏi gián tiếp không đảo ngữ.\n• So sánh hai hoạt động cùng dạng.\n• adj + enough.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1100,6 +1101,7 @@
      "prompt": "There [were] too much luggage in the car.",
      "accepted": [
       "was",
+      "is",
       "was too",
       "was too much",
       "was too much luggage",
@@ -1111,9 +1113,21 @@
       "There was too much luggage",
       "There was too much luggage in",
       "There was too much luggage in the car",
-      "There was too much luggage in the car."
+      "There was too much luggage in the car.",
+      "is too",
+      "is too much",
+      "is too much luggage",
+      "is too much luggage in",
+      "is too much luggage in the car",
+      "There is",
+      "There is too",
+      "There is too much",
+      "There is too much luggage",
+      "There is too much luggage in",
+      "There is too much luggage in the car",
+      "There is too much luggage in the car."
      ],
-     "explanationVi": "luggage không đếm được → was.",
+     "explanationVi": "luggage không đếm được → động từ số ít.",
      "whyCorrect": "Sửa: were → was. Câu đúng: There was too much luggage in the car.",
      "translationVi": "Trong xe có quá nhiều hành lí.",
      "speakEn": "There was too much luggage in the car."
@@ -1210,7 +1224,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• take off: cất cánh.\n• on the train.\n• full of: đầy.\n• check in: nhận phòng.\n• flight from: chuyến bay từ.",
+   "summaryVi": "Điểm cần nhớ:\n• take off: cất cánh.\n• on the train.\n• full of: đầy.\n• check in: nhận phòng.\n• flight from … to …: chuyến bay từ … đến ….",
    "questions": [
     {
      "section": "Giới từ",
@@ -1268,14 +1282,14 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nThe flight ___ Tokyo arrives at ten o'clock.",
+     "prompt": "Điền một giới từ:\nThe flight ___ Tokyo to Ha Noi arrives at ten o'clock.",
      "accepted": [
       "from"
      ],
-     "explanationVi": "flight from: chuyến bay từ.",
-     "whyCorrect": "Câu hoàn chỉnh: The flight from Tokyo arrives at ten o'clock.",
-     "translationVi": "Chuyến bay từ Tokyo đến lúc mười giờ.",
-     "speakEn": "The flight from Tokyo arrives at ten o'clock."
+     "explanationVi": "flight from … to …: chuyến bay từ … đến ….",
+     "whyCorrect": "Câu hoàn chỉnh: The flight from Tokyo to Ha Noi arrives at ten o'clock.",
+     "translationVi": "Chuyến bay từ Tokyo đến Hà Nội hạ cánh lúc mười giờ.",
+     "speakEn": "The flight from Tokyo to Ha Noi arrives at ten o'clock."
     }
    ]
   },
@@ -1415,10 +1429,10 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (5): “I ___ say, your children's shirts are very badly made.",
      "options": [
-      "can",
+      "ought",
       "must",
-      "should",
-      "will"
+      "have",
+      "am"
      ],
      "correctIndex": 1,
      "explanationVi": "Must say: phải nói là.",
@@ -1426,15 +1440,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "“can” không hợp ở chỗ trống này. Must say: phải nói là."
+       "why": "“ought” không hợp ở chỗ trống này. Must say: phải nói là."
       },
       {
        "index": 2,
-       "why": "“should” không hợp ở chỗ trống này. Must say: phải nói là."
+       "why": "“have” không hợp ở chỗ trống này. Must say: phải nói là."
       },
       {
        "index": 3,
-       "why": "“will” không hợp ở chỗ trống này. Must say: phải nói là."
+       "why": "“am” không hợp ở chỗ trống này. Must say: phải nói là."
       }
      ],
      "translationVi": "“Tôi phải nói là áo của các cháu may tệ quá.",
@@ -1716,7 +1730,9 @@
       "The passengers were angry because their luggage did not arrive.",
       "The passengers were angry because their luggage didn't arrive.",
       "The passengers are angry because their luggage has not arrived.",
-      "The passengers are angry because their luggage hasn't arrived."
+      "The passengers are angry because their luggage hasn't arrived.",
+      "The passengers are angry because their luggage did not arrive.",
+      "The passengers are angry because their luggage didn't arrive."
      ],
      "explanationVi": "Việc xảy ra trước → had V3.",
      "whyCorrect": "Câu đúng: The passengers were angry because their luggage had not arrived.",

@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.",
+   "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
     {
      "section": "Phát âm",
@@ -781,7 +781,7 @@
      "type": "MCQ",
      "prompt": "We have two gardens: one in front of the house and ___ behind it.",
      "options": [
-      "another",
+      "the others",
       "the other",
       "other",
       "others"
@@ -792,7 +792,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Chỉ có hai nên cần the other."
+       "why": "The others là số nhiều."
       },
       {
        "index": 2,
@@ -932,7 +932,7 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "The leaves ___ (not turn) red until the nights get cold.",
+     "prompt": "The maple trees ___ (not turn) red until the nights get cold.",
      "accepted": [
       "don't turn",
       "do not turn",
@@ -940,9 +940,9 @@
       "will not turn"
      ],
      "explanationVi": "not … until, sự thật ở hiện tại.",
-     "whyCorrect": "Câu hoàn chỉnh: The leaves don't turn red until the nights get cold.",
-     "translationVi": "Phải đến khi đêm lạnh, lá mới chuyển đỏ.",
-     "speakEn": "The leaves don't turn red until the nights get cold."
+     "whyCorrect": "Câu hoàn chỉnh: The maple trees don't turn red until the nights get cold.",
+     "translationVi": "Phải đến khi đêm lạnh, cây phong mới chuyển đỏ.",
+     "speakEn": "The maple trees don't turn red until the nights get cold."
     }
    ]
   },
@@ -1029,14 +1029,14 @@
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Cutting down forests makes the ground ___ to farm. (SUIT)",
+     "prompt": "Cutting down forests makes the land ___ for farming. (SUIT)",
      "accepted": [
       "unsuitable"
      ],
      "explanationVi": "suit → unsuitable: không thích hợp.",
-     "whyCorrect": "Câu hoàn chỉnh: Cutting down forests makes the ground unsuitable to farm.",
+     "whyCorrect": "Câu hoàn chỉnh: Cutting down forests makes the land unsuitable for farming.",
      "translationVi": "Chặt rừng làm đất không còn thích hợp để trồng trọt.",
-     "speakEn": "Cutting down forests makes the ground unsuitable to farm.",
+     "speakEn": "Cutting down forests makes the land unsuitable for farming.",
      "vocabulary": [
       {
        "term": "unsuitable",
@@ -1799,7 +1799,8 @@
      "type": "TEXT",
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nHow / tall / the tree / be / when / you / plant / it?",
      "accepted": [
-      "How tall was the tree when you planted it?"
+      "How tall was the tree when you planted it?",
+      "How tall will the tree be when you plant it?"
      ],
      "explanationVi": "How + adj + be + S?",
      "whyCorrect": "Câu đúng: How tall was the tree when you planted it?",

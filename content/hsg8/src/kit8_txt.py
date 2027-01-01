@@ -8,4 +8,5 @@ kit6.GRADE, kit6.SEED, kit6.HERE = 8, 8000, HERE
 kit6.SND = json.loads((HERE / "sounds57.json").read_text(encoding="utf-8"))
 kit6.IPA.clear()
 kit6.IPA.update(kit6.SND["ipa"])
+kit6.TIPS["ea"] = "ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre."
 if __name__ == "__main__": kit6.main()

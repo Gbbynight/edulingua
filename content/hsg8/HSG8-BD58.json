@@ -1689,17 +1689,17 @@
      "section": "Viết lại câu",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Red is brighter than brown.\n→ Brown is not ___",
+     "prompt": "Red is stronger than brown.\n→ Brown is not ___",
      "accepted": [
-      "as bright as red",
-      "Brown is not as bright as red",
-      "so bright as red",
-      "Brown is not so bright as red"
+      "as strong as red",
+      "Brown is not as strong as red",
+      "so strong as red",
+      "Brown is not so strong as red"
      ],
      "explanationVi": "not as … as.",
-     "whyCorrect": "Câu hoàn chỉnh: Brown is not as bright as red.",
-     "translationVi": "Màu nâu không tươi bằng màu đỏ.",
-     "speakEn": "Brown is not as bright as red."
+     "whyCorrect": "Câu hoàn chỉnh: Brown is not as strong as red.",
+     "translationVi": "Màu nâu không đậm bằng màu đỏ.",
+     "speakEn": "Brown is not as strong as red."
     },
     {
      "section": "Viết lại câu",
@@ -1815,11 +1815,17 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe girl / red hat / be / the winner / of / the painting competition.",
      "accepted": [
       "The girl in the red hat is the winner of the painting competition.",
-      "The girl with the red hat is the winner of the painting competition.",
       "The girl in the red hat was the winner of the painting competition.",
+      "The girl in a red hat is the winner of the painting competition.",
+      "The girl in a red hat was the winner of the painting competition.",
+      "The girl with the red hat is the winner of the painting competition.",
       "The girl with the red hat was the winner of the painting competition.",
+      "The girl with a red hat is the winner of the painting competition.",
+      "The girl with a red hat was the winner of the painting competition.",
       "The girl wearing the red hat is the winner of the painting competition.",
-      "The girl in a red hat is the winner of the painting competition."
+      "The girl wearing the red hat was the winner of the painting competition.",
+      "The girl wearing a red hat is the winner of the painting competition.",
+      "The girl wearing a red hat was the winner of the painting competition."
      ],
      "explanationVi": "in + trang phục.",
      "whyCorrect": "Câu đúng: The girl in the red hat is the winner of the painting competition.",

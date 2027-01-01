@@ -717,7 +717,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "If people ___ so much plastic, the sea would be cleaner.",
+     "prompt": "If people ___ so much plastic, the sea would look beautiful again.",
      "options": [
       "don't use",
       "didn't use",
@@ -726,7 +726,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "Điều kiện loại 2.",
-     "whyCorrect": "Đáp án đúng là “didn't use”: If people didn't use so much plastic, the sea would be cleaner.",
+     "whyCorrect": "Đáp án đúng là “didn't use”: If people didn't use so much plastic, the sea would look beautiful again.",
      "wrongOptions": [
       {
        "index": 0,
@@ -742,7 +742,7 @@
       }
      ],
      "translationVi": "Nếu người ta không dùng nhiều nhựa thế, biển sẽ sạch hơn.",
-     "speakEn": "If people didn't use so much plastic, the sea would be cleaner."
+     "speakEn": "If people didn't use so much plastic, the sea would look beautiful again."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -1594,6 +1594,12 @@
       "This is the worst thing that I have ever smelled",
       "worst smell I have ever smelled",
       "This is the worst smell I have ever smelled",
+      "worst smell that I have ever smelled",
+      "This is the worst smell that I have ever smelled",
+      "worst smell I have ever smelt",
+      "This is the worst smell I have ever smelt",
+      "worst smell that I have ever smelt",
+      "This is the worst smell that I have ever smelt",
       "worst thing I have ever smelt",
       "This is the worst thing I have ever smelt",
       "worst thing that I have ever smelt",
@@ -1694,9 +1700,11 @@
      "accepted": [
       "The tunnels are still used although they are very old.",
       "The tunnels are still being used although they are very old.",
+      "The tunnels are still in use although they are very old.",
       "The tunnels were still used although they were very old.",
       "The tunnels are still used although they're very old.",
-      "The tunnels are still being used although they're very old."
+      "The tunnels are still being used although they're very old.",
+      "The tunnels are still in use although they're very old."
      ],
      "explanationVi": "Bị động hiện tại đơn.",
      "whyCorrect": "Câu đúng: The tunnels are still used although they are very old.",

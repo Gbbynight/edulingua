@@ -626,7 +626,7 @@
      "type": "MCQ",
      "prompt": "You can pay by card or ___ cash.",
      "options": [
-      "by",
+      "at",
       "with a",
       "in",
       "on"
@@ -637,7 +637,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Phải nói in cash."
+       "why": "Sai giới từ."
       },
       {
        "index": 1,
@@ -1190,6 +1190,7 @@
       "where",
       "in which",
       "at which",
+      "from which",
       "where I",
       "where I bought",
       "where I bought my",
@@ -1279,7 +1280,37 @@
       "This is the shop at which I bought my",
       "This is the shop at which I bought my school",
       "This is the shop at which I bought my school bag",
-      "This is the shop at which I bought my school bag."
+      "This is the shop at which I bought my school bag.",
+      "from which I",
+      "from which I bought",
+      "from which I bought my",
+      "from which I bought my school",
+      "from which I bought my school bag",
+      "shop from which",
+      "shop from which I",
+      "shop from which I bought",
+      "shop from which I bought my",
+      "shop from which I bought my school",
+      "shop from which I bought my school bag",
+      "the shop from which",
+      "the shop from which I",
+      "the shop from which I bought",
+      "the shop from which I bought my",
+      "the shop from which I bought my school",
+      "the shop from which I bought my school bag",
+      "is the shop from which",
+      "is the shop from which I",
+      "is the shop from which I bought",
+      "is the shop from which I bought my",
+      "is the shop from which I bought my school",
+      "is the shop from which I bought my school bag",
+      "This is the shop from which",
+      "This is the shop from which I",
+      "This is the shop from which I bought",
+      "This is the shop from which I bought my",
+      "This is the shop from which I bought my school",
+      "This is the shop from which I bought my school bag",
+      "This is the shop from which I bought my school bag."
      ],
      "explanationVi": "where = in which.",
      "whyCorrect": "Sửa: which → where. Câu đúng: This is the shop where I bought my school bag.",
@@ -1292,20 +1323,20 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• go back to: kéo dài đến tận.\n• pay for.\n• on/at the corner of.\n• look for: tìm.\n• on the shelf: trên kệ.",
+   "summaryVi": "Điểm cần nhớ:\n• from … to …: từ … đến ….\n• pay for.\n• on/at the corner of.\n• look for: tìm.\n• on the shelf: trên kệ.",
    "questions": [
     {
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nThe queue went all the way ___ to the door.",
+     "prompt": "Điền một giới từ:\nThe queue stretched all the way ___ the cash desk to the door.",
      "accepted": [
-      "back"
+      "from"
      ],
-     "explanationVi": "go back to: kéo dài đến tận.",
-     "whyCorrect": "Câu hoàn chỉnh: The queue went all the way back to the door.",
-     "translationVi": "Hàng người kéo dài tận cửa ra vào.",
-     "speakEn": "The queue went all the way back to the door."
+     "explanationVi": "from … to …: từ … đến ….",
+     "whyCorrect": "Câu hoàn chỉnh: The queue stretched all the way from the cash desk to the door.",
+     "translationVi": "Hàng người kéo dài từ quầy tính tiền ra tận cửa.",
+     "speakEn": "The queue stretched all the way from the cash desk to the door."
     },
     {
      "section": "Giới từ",

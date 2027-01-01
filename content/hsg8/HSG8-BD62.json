@@ -874,7 +874,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• Việc đang diễn ra → hiện tại tiếp diễn.\n• stop to V: dừng lại để làm gì.\n• since → hiện tại hoàn thành (tiếp diễn).\n• Điều kiện loại 2.",
+   "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• Việc đang diễn ra → hiện tại tiếp diễn.\n• stop to V: dừng lại để làm gì.\n• since → hiện tại hoàn thành (tiếp diễn).\n• Điều kiện loại 2 (hoặc hỗn hợp: if + had V3).",
    "questions": [
     {
      "section": "Chia động từ",
@@ -938,9 +938,11 @@
      "prompt": "He would be taller than me if he ___ (not take) off his shoes.",
      "accepted": [
       "didn't take",
-      "did not take"
+      "did not take",
+      "hadn't taken",
+      "had not taken"
      ],
-     "explanationVi": "Điều kiện loại 2.",
+     "explanationVi": "Điều kiện loại 2 (hoặc hỗn hợp: if + had V3).",
      "whyCorrect": "Câu hoàn chỉnh: He would be taller than me if he didn't take off his shoes.",
      "translationVi": "Nếu không cởi giày, cậu ấy sẽ cao hơn tôi.",
      "speakEn": "He would be taller than me if he didn't take off his shoes."
@@ -992,7 +994,8 @@
      "type": "TEXT",
      "prompt": "Walking ___ on hot sand can hurt your feet. (BARE)",
      "accepted": [
-      "barefoot"
+      "barefoot",
+      "barefooted"
      ],
      "explanationVi": "bare → barefoot: đi chân đất.",
      "whyCorrect": "Câu hoàn chỉnh: Walking barefoot on hot sand can hurt your feet.",
@@ -1139,6 +1142,7 @@
      "prompt": "The shop assistant asked me what size [did I wear].",
      "accepted": [
       "I wore",
+      "I wear",
       "size I wore",
       "what size I wore",
       "me what size I wore",
@@ -1146,7 +1150,15 @@
       "assistant asked me what size I wore",
       "shop assistant asked me what size I wore",
       "The shop assistant asked me what size I wore",
-      "The shop assistant asked me what size I wore."
+      "The shop assistant asked me what size I wore.",
+      "size I wear",
+      "what size I wear",
+      "me what size I wear",
+      "asked me what size I wear",
+      "assistant asked me what size I wear",
+      "shop assistant asked me what size I wear",
+      "The shop assistant asked me what size I wear",
+      "The shop assistant asked me what size I wear."
      ],
      "explanationVi": "Câu hỏi gián tiếp không đảo ngữ.",
      "whyCorrect": "Sửa: did I wear → I wore. Câu đúng: The shop assistant asked me what size I wore.",
@@ -1623,6 +1635,8 @@
       "If I had enough money, I would buy them",
       "enough money, I would be able to buy the boots",
       "If I had enough money, I would be able to buy the boots",
+      "enough money, I would be able to buy them",
+      "If I had enough money, I would be able to buy them",
       "enough money I could buy the boots",
       "If I had enough money I could buy the boots",
       "enough money I would buy the boots",
@@ -1633,18 +1647,24 @@
       "If I had enough money I would buy them",
       "enough money I would be able to buy the boots",
       "If I had enough money I would be able to buy the boots",
+      "enough money I would be able to buy them",
+      "If I had enough money I would be able to buy them",
       "enough money, I'd buy the boots",
       "If I had enough money, I'd buy the boots",
       "enough money, I'd buy them",
       "If I had enough money, I'd buy them",
       "enough money, I'd be able to buy the boots",
       "If I had enough money, I'd be able to buy the boots",
+      "enough money, I'd be able to buy them",
+      "If I had enough money, I'd be able to buy them",
       "enough money I'd buy the boots",
       "If I had enough money I'd buy the boots",
       "enough money I'd buy them",
       "If I had enough money I'd buy them",
       "enough money I'd be able to buy the boots",
-      "If I had enough money I'd be able to buy the boots"
+      "If I had enough money I'd be able to buy the boots",
+      "enough money I'd be able to buy them",
+      "If I had enough money I'd be able to buy them"
      ],
      "explanationVi": "Điều kiện loại 2.",
      "whyCorrect": "Câu hoàn chỉnh: If I had enough money, I could buy the boots.",

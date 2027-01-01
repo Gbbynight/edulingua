@@ -784,11 +784,11 @@
       "Yes, we shall not.",
       "I did it, thanks.",
       "No, I'm a jigsaw.",
-      "Good idea. I'll clear the table."
+      "Good idea. I'll get the box."
      ],
      "correctIndex": 3,
      "explanationVi": "Nhận lời đề nghị: Good idea.",
-     "whyCorrect": "Đáp án đúng là “Good idea. I'll clear the table.”: “Shall we do a jigsaw this evening?” – “Good idea. I'll clear the table.”",
+     "whyCorrect": "Đáp án đúng là “Good idea. I'll get the box.”: “Shall we do a jigsaw this evening?” – “Good idea. I'll get the box.”",
      "wrongOptions": [
       {
        "index": 0,
@@ -804,7 +804,7 @@
       }
      ],
      "translationVi": "“Tối nay mình xếp hình nhé?” – “Hay đấy. Để mình dọn bàn.”",
-     "speakEn": "“Shall we do a jigsaw this evening?” – “Good idea. I'll clear the table.”"
+     "speakEn": "“Shall we do a jigsaw this evening?” – “Good idea. I'll get the box.”"
     },
     {
      "section": "Chọn đáp án đúng",
@@ -978,7 +978,9 @@
      "type": "TEXT",
      "prompt": "He worked as a ___ and sold maps of Europe. (MAP)",
      "accepted": [
-      "mapmaker"
+      "mapmaker",
+      "map maker",
+      "map-maker"
      ],
      "explanationVi": "map → mapmaker: người vẽ bản đồ.",
      "whyCorrect": "Câu hoàn chỉnh: He worked as a mapmaker and sold maps of Europe.",
@@ -1109,35 +1111,25 @@
      "section": "Tìm lỗi sai",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "She asked her father [how many was] the game.",
+     "prompt": "She asked her father [how many was the game].",
      "accepted": [
       "how much the game was",
       "how much the game cost",
-      "how much the game was the game",
       "father how much the game was",
-      "father how much the game was the game",
       "her father how much the game was",
-      "her father how much the game was the game",
       "asked her father how much the game was",
-      "asked her father how much the game was the game",
       "She asked her father how much the game was",
-      "She asked her father how much the game was the game",
-      "She asked her father how much the game was the game.",
-      "how much the game cost the game",
+      "She asked her father how much the game was.",
       "father how much the game cost",
-      "father how much the game cost the game",
       "her father how much the game cost",
-      "her father how much the game cost the game",
       "asked her father how much the game cost",
-      "asked her father how much the game cost the game",
       "She asked her father how much the game cost",
-      "She asked her father how much the game cost the game",
-      "She asked her father how much the game cost the game."
+      "She asked her father how much the game cost."
      ],
      "explanationVi": "Câu hỏi gián tiếp về giá: how much.",
-     "whyCorrect": "Sửa: how many was → how much the game was. Câu đúng: She asked her father how much the game was the game.",
+     "whyCorrect": "Sửa: how many was the game → how much the game was. Câu đúng: She asked her father how much the game was.",
      "translationVi": "Cô bé hỏi bố trò chơi giá bao nhiêu.",
-     "speakEn": "She asked her father how much the game was the game."
+     "speakEn": "She asked her father how much the game was."
     },
     {
      "section": "Tìm lỗi sai",
@@ -1222,7 +1214,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• cut into.\n• on the box: trên hộp.\n• satisfied with.\n• help with sth.\n• in + khoảng thời gian: trong vòng.",
+   "summaryVi": "Điểm cần nhớ:\n• cut into.\n• on the box: trên hộp.\n• satisfied with.\n• help with sth.\n• in/within + khoảng thời gian: trong vòng.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1283,9 +1275,10 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nHe solved the puzzle ___ less than a minute.",
      "accepted": [
-      "in"
+      "in",
+      "within"
      ],
-     "explanationVi": "in + khoảng thời gian: trong vòng.",
+     "explanationVi": "in/within + khoảng thời gian: trong vòng.",
      "whyCorrect": "Câu hoàn chỉnh: He solved the puzzle in less than a minute.",
      "translationVi": "Cậu ấy giải câu đố trong chưa đầy một phút.",
      "speakEn": "He solved the puzzle in less than a minute."
@@ -1619,7 +1612,7 @@
      "speakEn": "What do the 1930s and 2020 have in common? They were hard times."
     }
    ],
-   "passage": "The first jigsaw puzzles were not toys for a rainy afternoon. They were lessons. In the 1760s a young London mapmaker called John Spilsbury stuck a map of Europe on a thin piece of wood. Then he cut it carefully along the borders of the countries with a very fine saw. Children had to put Europe together again, and while they did so they learned where France or Sweden was. He called it a “dissected map”.\n\nSuch puzzles were cut by hand, one at a time, and only rich families could pay for them. The children of King George III played with them too. There was no picture on the box to help you. That came much later.\n\nAround 1900 puzzles for adults became the fashion. In the 1930s, when millions of people in America lost their jobs, puzzles became more popular than ever before. They were now made of cardboard, so they were cheap, and in some weeks ten million were sold. Shops and libraries lent them to customers for a few cents a night. A puzzle kept the whole family busy, and at the end you had the good feeling of having finished something. For a person without work that meant a lot.\n\nThe same thing happened in the spring of 2020. When people had to stay at home because of Covid-19, many shops sold out of puzzles in a few days. It seems that when the world falls to pieces, we like to put some of them back together.",
+   "passage": "The first jigsaw puzzles were not toys for a rainy afternoon. They were lessons. In the 1760s a young Londoner called John Spilsbury, who made maps for a living, stuck a map of Europe on a thin piece of wood. Then he cut it carefully along the borders of the countries with a very fine saw. Children had to put Europe together again, and while they did so they learned where France or Sweden was. He called it a “dissected map”.\n\nSuch puzzles were cut by hand, one at a time, and only rich families could pay for them. The children of King George III played with them too. There was no picture on the box to help you. That came much later.\n\nAround 1900 puzzles for adults became the fashion. In the 1930s, when millions of people in America lost their jobs, puzzles became more popular than ever before. They were now made of cardboard, so they were cheap, and in some weeks ten million were sold. Shops and libraries lent them to customers for a few cents a night. A puzzle kept the whole family busy, and at the end you had the good feeling of having finished something. For a person without work that meant a lot.\n\nThe same thing happened in the spring of 2020. When people had to stay at home because of Covid-19, many shops sold out of puzzles in a few days. It seems that when the world falls to pieces, we like to put some of them back together.",
    "passageVi": "Những bộ xếp hình đầu tiên không phải đồ chơi cho buổi chiều mưa. Chúng là bài học. Vào những năm 1760, John Spilsbury, một người vẽ bản đồ trẻ ở London, dán bản đồ châu Âu lên một tấm gỗ mỏng. Rồi anh cẩn thận cắt dọc theo biên giới các nước bằng một lưỡi cưa rất mảnh. Trẻ em phải ghép lại châu Âu, và trong lúc đó chúng học được nước Pháp hay Thụy Điển ở đâu. Anh gọi nó là “bản đồ cắt rời”.\n\nNhững bộ xếp hình ấy được cắt bằng tay, từng bộ một, và chỉ nhà giàu mới mua nổi. Các con của vua George III cũng chơi. Trên hộp không có hình mẫu để giúp bạn. Mãi sau này mới có.\n\nKhoảng năm 1900, xếp hình cho người lớn trở thành mốt. Những năm 1930, khi hàng triệu người Mỹ mất việc, xếp hình phổ biến hơn bao giờ hết. Giờ chúng làm bằng bìa cứng nên rẻ, và có tuần bán được mười triệu bộ. Cửa hàng và thư viện cho khách thuê với giá vài xu một đêm. Một bộ xếp hình làm cả nhà bận rộn, và cuối cùng bạn có cảm giác dễ chịu là đã hoàn thành một việc gì đó. Với người thất nghiệp, điều ấy rất có ý nghĩa.\n\nChuyện tương tự xảy ra mùa xuân năm 2020. Khi mọi người phải ở nhà vì Covid-19, nhiều cửa hàng bán hết xếp hình chỉ sau vài ngày. Dường như khi thế giới vỡ vụn, chúng ta thích ghép lại vài mảnh."
   },
   {
@@ -1766,7 +1759,10 @@
       "The children learnt geography by putting together a wooden map.",
       "The children learn geography by putting together a wooden map.",
       "The children are learning geography by putting together a wooden map.",
-      "The children learned geography by putting a wooden map together."
+      "The children learned geography by putting a wooden map together.",
+      "The children learnt geography by putting a wooden map together.",
+      "The children learn geography by putting a wooden map together.",
+      "The children are learning geography by putting a wooden map together."
      ],
      "explanationVi": "by V-ing.",
      "whyCorrect": "Câu đúng: The children learned geography by putting together a wooden map.",

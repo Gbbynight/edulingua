@@ -556,7 +556,7 @@
    "part": "LANGUAGE",
    "title": "Bài 3. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• be believed to have V3: được cho là đã.\n• as + adj + as: bằng.\n• By + thời điểm tương lai → tương lai hoàn thành.\n• so that + S + would (quá khứ).\n• hardly mang nghĩa phủ định → đuôi khẳng định.\n• nothing to do but V: không còn cách nào ngoài.\n• neither of the two: không cái nào trong hai.\n• name after: đặt tên theo.\n• How was …? hỏi cảm nhận.\n• make out: nhận ra, đọc được.",
+   "summaryVi": "Điểm cần nhớ:\n• be believed to have V3: được cho là đã.\n• as + adj + as: bằng.\n• By + thời điểm tương lai → tương lai hoàn thành.\n• so that + S + would (quá khứ).\n• hardly mang nghĩa phủ định → đuôi khẳng định, had là động từ thường → did.\n• nothing to do but V: không còn cách nào ngoài.\n• neither of the two: không cái nào trong hai.\n• name after: đặt tên theo.\n• How was …? hỏi cảm nhận.\n• make out: nhận ra, đọc được.",
    "questions": [
     {
      "section": "Chọn đáp án đúng",
@@ -688,14 +688,14 @@
      "type": "MCQ",
      "prompt": "They had hardly any water left, ___?",
      "options": [
-      "hadn't they",
-      "did they",
-      "have they",
-      "had they"
+      "didn't they",
+      "were they",
+      "do they",
+      "did they"
      ],
      "correctIndex": 3,
-     "explanationVi": "hardly mang nghĩa phủ định → đuôi khẳng định.",
-     "whyCorrect": "Đáp án đúng là “had they”: They had hardly any water left, had they?",
+     "explanationVi": "hardly mang nghĩa phủ định → đuôi khẳng định, had là động từ thường → did.",
+     "whyCorrect": "Đáp án đúng là “did they”: They had hardly any water left, did they?",
      "wrongOptions": [
       {
        "index": 0,
@@ -703,15 +703,15 @@
       },
       {
        "index": 1,
-       "why": "Câu dùng had left."
+       "why": "Câu không dùng be."
       },
       {
        "index": 2,
-       "why": "Câu ở quá khứ hoàn thành."
+       "why": "Câu ở quá khứ."
       }
      ],
      "translationVi": "Họ gần như hết nước rồi, phải không?",
-     "speakEn": "They had hardly any water left, had they?"
+     "speakEn": "They had hardly any water left, did they?"
     },
     {
      "section": "Chọn đáp án đúng",
@@ -783,7 +783,7 @@
      "options": [
       "like",
       "after",
-      "by",
+      "with",
       "as"
      ],
      "correctIndex": 1,
@@ -796,7 +796,7 @@
       },
       {
        "index": 2,
-       "why": "By chỉ người đặt tên."
+       "why": "With không hợp nghĩa."
       },
       {
        "index": 3,
@@ -1022,14 +1022,14 @@
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "___, the storm changed direction during the night. (FORTUNE)",
+     "prompt": "___, the storm changed direction during the night and missed us. (FORTUNE)",
      "accepted": [
       "Fortunately"
      ],
      "explanationVi": "Trạng từ đứng đầu câu: fortunately.",
-     "whyCorrect": "Câu hoàn chỉnh: Fortunately, the storm changed direction during the night.",
-     "translationVi": "May mắn là cơn bão đổi hướng trong đêm.",
-     "speakEn": "Fortunately, the storm changed direction during the night."
+     "whyCorrect": "Câu hoàn chỉnh: Fortunately, the storm changed direction during the night and missed us.",
+     "translationVi": "May mắn là trong đêm cơn bão đổi hướng và không đi vào chỗ chúng tôi.",
+     "speakEn": "Fortunately, the storm changed direction during the night and missed us."
     }
    ]
   },
@@ -1257,7 +1257,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• sail from … to.\n• on board: trên tàu.\n• short of: thiếu.\n• divide among: chia cho nhiều người.\n• happen to.",
+   "summaryVi": "Điểm cần nhớ:\n• sail from … to.\n• on board: trên tàu.\n• short of/on: thiếu.\n• divide among: chia cho nhiều người.\n• happen to.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1292,9 +1292,10 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nThey were short ___ food and had to eat seaweed.",
      "accepted": [
-      "of"
+      "of",
+      "on"
      ],
-     "explanationVi": "short of: thiếu.",
+     "explanationVi": "short of/on: thiếu.",
      "whyCorrect": "Câu hoàn chỉnh: They were short of food and had to eat seaweed.",
      "translationVi": "Họ thiếu thức ăn và phải ăn rong biển.",
      "speakEn": "They were short of food and had to eat seaweed."
@@ -1401,7 +1402,7 @@
     }
    ],
    "passage": "My little brother Ty ran away to sea when he was nine. He told nobody. He just left a note on the kitchen table: “Gone to sea. Don't wait (1) ___ me with dinner.”\n\nWe live sixty kilometres (2) ___ the coast, so my mother was not very worried. She looked into the fridge and saw (3) ___ a bottle of milk and eight eggs had gone. Then she went down to the pond behind the rice field.\n\nTy was sitting in the middle of it (4) ___ the big washing tub. The wind had blown his paddle away, and he couldn't get back. He had been there (5) ___ two hours, and he had broken all the eggs. “Is there any land near here?” he called. “About two metres,” said my mother. “Stand up and walk.”",
-   "passageVi": "Em trai tôi, Tý, bỏ nhà ra biển khi lên chín. Nó chẳng nói với ai. Nó chỉ để lại mẩu giấy trên bàn bếp: “Con ra biển đây. Đừng chờ cơm (1) con.”\n\nNhà tôi cách bờ biển (2) sáu mươi ki-lô-mét nên mẹ không lo lắm. Mẹ nhìn vào tủ lạnh và thấy (3) rằng một chai sữa và tám quả trứng đã biến mất. Rồi mẹ đi xuống cái ao sau ruộng lúa.\n\nTý đang ngồi giữa ao, (4) trong cái chậu giặt to. Gió đã thổi mái chèo của nó đi mất, và nó không vào bờ được. Nó đã ở đó (5) suốt hai tiếng đồng hồ, và làm vỡ hết trứng. “Gần đây có đất liền không ạ?” nó gọi. “Khoảng hai mét,” mẹ nói. “Đứng dậy mà đi.”"
+   "passageVi": "Em trai tôi, Tý, bỏ nhà ra biển khi lên chín. Nó chẳng nói với ai. Nó chỉ để lại mẩu giấy trên bàn bếp: “Con ra biển đây. Đừng chờ cơm (1) con.”\n\nNhà tôi (2) cách bờ biển sáu mươi ki-lô-mét nên mẹ không lo lắm. Mẹ nhìn vào tủ lạnh và thấy (3) rằng một chai sữa và tám quả trứng đã biến mất. Rồi mẹ đi xuống cái ao sau ruộng lúa.\n\nTý đang ngồi giữa ao, (4) trong cái chậu giặt to. Gió đã thổi mái chèo của nó đi mất, và nó không vào bờ được. Nó đã ở đó (5) suốt hai tiếng đồng hồ, và làm vỡ hết trứng. “Gần đây có đất liền không ạ?” nó gọi. “Khoảng hai mét,” mẹ nói. “Đứng dậy mà đi.”"
   },
   {
    "part": "READING",
@@ -1565,8 +1566,8 @@
      "speakEn": "Why did Jeanne's journey last about nine years? She stayed on Mauritius for a long time."
     }
    ],
-   "passage": "In December 1766 two French ships left for a voyage around the world. Their captain was Louis de Bougainville. On one of the ships there was a scientist named Philibert Commerson, who wanted to collect plants. He was often ill, so he had a helper, a strong young man called Jean. Jean carried the heavy boxes, climbed the mountains and worked from morning to night. The sailors called him “the beast of burden”.\n\nBut some of them began to talk. Jean never took off his shirt, and he never washed with the other men. The truth was that Jean was a woman. Her real name was Jeanne Baret. She came from a poor farming family and knew a great deal about plants. Women were not allowed on French navy ships, so she had cut her hair and put on men's clothes.\n\nHer secret was discovered during the voyage. Bougainville wrote about her kindly in his diary. He said she would be the first woman to sail around the world, and he admired her courage. Together she and Commerson had collected more than six thousand plants.\n\nThey left the ships on the island of Mauritius, where Commerson later died. Jeanne opened a small tavern, married a soldier and returned to France around 1775. So her journey took about nine years. In the end the French navy gave her money every year and called her “an extraordinary woman”.",
-   "passageVi": "Tháng Mười Hai năm 1766, hai con tàu Pháp lên đường đi vòng quanh thế giới. Thuyền trưởng là Louis de Bougainville. Trên một con tàu có nhà khoa học tên Philibert Commerson, người muốn sưu tầm thực vật. Ông hay ốm nên có một người giúp việc, một chàng trai khỏe mạnh tên Jean. Jean khiêng những chiếc hòm nặng, leo núi và làm việc từ sáng đến tối. Thủy thủ gọi anh là “con vật thồ”.\n\nNhưng vài người bắt đầu xì xào. Jean không bao giờ cởi áo và không bao giờ tắm cùng những người khác. Sự thật Jean là phụ nữ. Tên thật của cô là Jeanne Baret. Cô sinh ra trong một gia đình nông dân nghèo và biết rất nhiều về cây cỏ. Phụ nữ không được phép lên tàu hải quân Pháp, nên cô đã cắt tóc và mặc quần áo đàn ông.\n\nBí mật của cô bị lộ trong chuyến đi. Bougainville viết về cô với lời lẽ tử tế trong nhật kí. Ông nói cô sẽ là người phụ nữ đầu tiên đi tàu vòng quanh thế giới, và ông khâm phục lòng can đảm của cô. Cô và Commerson đã cùng nhau sưu tầm hơn sáu nghìn mẫu cây.\n\nHọ rời tàu ở đảo Mauritius, nơi sau này Commerson qua đời. Jeanne mở một quán rượu nhỏ, lấy một người lính và trở về Pháp khoảng năm 1775. Như vậy hành trình của cô kéo dài khoảng chín năm. Cuối cùng hải quân Pháp trả cho cô một khoản tiền hằng năm và gọi cô là “một phụ nữ phi thường”."
+   "passage": "In the winter of 1766–1767 two French ships left for a voyage around the world. Their captain was Louis de Bougainville. On one of the ships there was a scientist named Philibert Commerson, who wanted to collect plants. He was often ill, so he had a helper, a strong young man called Jean. Jean carried the heavy boxes, climbed the mountains and worked from morning to night. Commerson called him his “beast of burden”.\n\nBut some of the sailors began to talk. Jean never took off his shirt, and he never washed with the other men. The truth was that Jean was a woman. Her real name was Jeanne Baret. She came from a poor farming family and knew a great deal about plants. Women were not allowed on French navy ships, so she had cut her hair and put on men's clothes.\n\nHer secret was discovered during the voyage. Bougainville wrote about her kindly in his diary. He said she would be the first woman to sail around the world, and he admired her courage. Together she and Commerson had collected more than six thousand plants.\n\nThey left the ships on the island of Mauritius, where Commerson later died. Jeanne opened a small tavern, married a soldier and returned to France around 1775. So her journey took about nine years. In the end the French navy gave her money every year and called her “an extraordinary woman”.",
+   "passageVi": "Mùa đông năm 1766–1767, hai con tàu Pháp lên đường đi vòng quanh thế giới. Thuyền trưởng là Louis de Bougainville. Trên một con tàu có nhà khoa học tên Philibert Commerson, người muốn sưu tầm thực vật. Ông hay ốm nên có một người giúp việc, một chàng trai khỏe mạnh tên Jean. Jean khiêng những chiếc hòm nặng, leo núi và làm việc từ sáng đến tối. Commerson gọi anh là “con vật thồ” của mình.\n\nNhưng vài thủy thủ bắt đầu xì xào. Jean không bao giờ cởi áo và không bao giờ tắm cùng những người khác. Sự thật Jean là phụ nữ. Tên thật của cô là Jeanne Baret. Cô sinh ra trong một gia đình nông dân nghèo và biết rất nhiều về cây cỏ. Phụ nữ không được phép lên tàu hải quân Pháp, nên cô đã cắt tóc và mặc quần áo đàn ông.\n\nBí mật của cô bị lộ trong chuyến đi. Bougainville viết về cô với lời lẽ tử tế trong nhật kí. Ông nói cô sẽ là người phụ nữ đầu tiên đi tàu vòng quanh thế giới, và ông khâm phục lòng can đảm của cô. Cô và Commerson đã cùng nhau sưu tầm hơn sáu nghìn mẫu cây.\n\nHọ rời tàu ở đảo Mauritius, nơi sau này Commerson qua đời. Jeanne mở một quán rượu nhỏ, lấy một người lính và trở về Pháp khoảng năm 1775. Như vậy hành trình của cô kéo dài khoảng chín năm. Cuối cùng hải quân Pháp trả cho cô một khoản tiền hằng năm và gọi cô là “một phụ nữ phi thường”."
   },
   {
    "part": "WRITING",

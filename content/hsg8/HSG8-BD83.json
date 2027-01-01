@@ -782,7 +782,7 @@
      "prompt": "The film about birds was made ___ an old friend of mine.",
      "options": [
       "from",
-      "with",
+      "to",
       "of",
       "by"
      ],
@@ -796,7 +796,7 @@
       },
       {
        "index": 1,
-       "why": "With chỉ dụng cụ."
+       "why": "To chỉ hướng đến."
       },
       {
        "index": 2,
@@ -874,7 +874,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành (tiếp diễn).\n• teach sb (not) to V.\n• last year → quá khứ đơn.\n• Bị động.\n• Điều kiện loại 2.",
+   "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành (tiếp diễn).\n• teach sb (not) to V.\n• last year → quá khứ đơn; have lost cũng đúng nếu hiểu last year bổ nghĩa cho the fires.\n• Bị động.\n• Điều kiện loại 2.",
    "questions": [
     {
      "section": "Chia động từ",
@@ -909,9 +909,10 @@
      "type": "TEXT",
      "prompt": "Many birds ___ (lose) their homes because of the fires last year.",
      "accepted": [
-      "lost"
+      "lost",
+      "have lost"
      ],
-     "explanationVi": "last year → quá khứ đơn.",
+     "explanationVi": "last year → quá khứ đơn; have lost cũng đúng nếu hiểu last year bổ nghĩa cho the fires.",
      "whyCorrect": "Câu hoàn chỉnh: Many birds lost their homes because of the fires last year.",
      "translationVi": "Năm ngoái nhiều loài chim mất chỗ ở vì cháy rừng.",
      "speakEn": "Many birds lost their homes because of the fires last year."
@@ -1268,7 +1269,9 @@
      "prompt": "Điền một giới từ:\nThe nest is hidden ___ the leaves.",
      "accepted": [
       "among",
+      "amongst",
       "under",
+      "beneath",
       "in",
       "behind",
       "by"
@@ -1344,7 +1347,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (2): One morning in October, twenty minutes after the first lesson had begun, the bell rang, and ___ of us ran out to play.",
      "accepted": [
-      "all"
+      "all",
+      "most",
+      "many",
+      "some"
      ],
      "explanationVi": "All of us: tất cả chúng tôi.",
      "whyCorrect": "Câu hoàn chỉnh: One morning in October, twenty minutes after the first lesson had begun, the bell rang, and all of us ran out to play.",
@@ -1604,7 +1610,11 @@
       "we wouldn't frighten it",
       "We were quiet so that we wouldn't frighten it",
       "we would not frighten it",
-      "We were quiet so that we would not frighten it"
+      "We were quiet so that we would not frighten it",
+      "the bird wouldn't be frightened",
+      "We were quiet so that the bird wouldn't be frightened",
+      "the bird would not be frightened",
+      "We were quiet so that the bird would not be frightened"
      ],
      "explanationVi": "so that + would.",
      "whyCorrect": "Câu hoàn chỉnh: We were quiet so that we wouldn't frighten the bird.",
@@ -1635,6 +1645,8 @@
      "accepted": [
       "since my childhood",
       "I haven't heard this song since my childhood",
+      "since childhood",
+      "I haven't heard this song since childhood",
       "since I was a child",
       "I haven't heard this song since I was a child"
      ],

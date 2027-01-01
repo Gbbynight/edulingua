@@ -10,7 +10,7 @@
    "part": "LANGUAGE",
    "title": "Bài 1. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
-   "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
+   "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
     {
      "section": "Phát âm",
@@ -841,7 +841,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "The glass is half full, or ___ might say it is half empty.",
+     "prompt": "Some people say the glass is half full; ___ say it is half empty.",
      "options": [
       "other",
       "another",
@@ -850,7 +850,7 @@
      ],
      "correctIndex": 2,
      "explanationVi": "others = other people.",
-     "whyCorrect": "Đáp án đúng là “others”: The glass is half full, or others might say it is half empty.",
+     "whyCorrect": "Đáp án đúng là “others”: Some people say the glass is half full; others say it is half empty.",
      "wrongOptions": [
       {
        "index": 0,
@@ -858,15 +858,15 @@
       },
       {
        "index": 1,
-       "why": "Another cần ngữ cảnh số ít."
+       "why": "Another là số ít, không đi với say."
       },
       {
        "index": 3,
-       "why": "Thừa who."
+       "why": "Thừa who, sai số ít."
       }
      ],
-     "translationVi": "Cái cốc đầy một nửa, hoặc người khác có thể nói nó vơi một nửa.",
-     "speakEn": "The glass is half full, or others might say it is half empty."
+     "translationVi": "Có người nói cái cốc đầy một nửa; người khác nói nó vơi một nửa.",
+     "speakEn": "Some people say the glass is half full; others say it is half empty."
     }
    ]
   },
@@ -1069,6 +1069,7 @@
      "prompt": "Most of the water in the moss [have] dried up.",
      "accepted": [
       "has",
+      "had",
       "has dried",
       "has dried up",
       "moss has",
@@ -1092,7 +1093,31 @@
       "Most of the water in the moss has",
       "Most of the water in the moss has dried",
       "Most of the water in the moss has dried up",
-      "Most of the water in the moss has dried up."
+      "Most of the water in the moss has dried up.",
+      "had dried",
+      "had dried up",
+      "moss had",
+      "moss had dried",
+      "moss had dried up",
+      "the moss had",
+      "the moss had dried",
+      "the moss had dried up",
+      "in the moss had",
+      "in the moss had dried",
+      "in the moss had dried up",
+      "water in the moss had",
+      "water in the moss had dried",
+      "water in the moss had dried up",
+      "the water in the moss had",
+      "the water in the moss had dried",
+      "the water in the moss had dried up",
+      "of the water in the moss had",
+      "of the water in the moss had dried",
+      "of the water in the moss had dried up",
+      "Most of the water in the moss had",
+      "Most of the water in the moss had dried",
+      "Most of the water in the moss had dried up",
+      "Most of the water in the moss had dried up."
      ],
      "explanationVi": "water không đếm được → has.",
      "whyCorrect": "Sửa: have → has. Câu đúng: Most of the water in the moss has dried up.",
@@ -1192,7 +1217,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• similar to.\n• look through: nhìn qua.\n• afraid of.\n• on the side of.\n• expert on/in.",
+   "summaryVi": "Điểm cần nhớ:\n• similar to.\n• depend on: phụ thuộc vào.\n• afraid of.\n• on the side of.\n• expert on/in.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1211,14 +1236,15 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nLook ___ this glass and tell me what you see.",
+     "prompt": "Điền một giới từ:\nMany birds depend ___ insects for food.",
      "accepted": [
-      "through"
+      "on",
+      "upon"
      ],
-     "explanationVi": "look through: nhìn qua.",
-     "whyCorrect": "Câu hoàn chỉnh: Look through this glass and tell me what you see.",
-     "translationVi": "Nhìn qua tấm kính này và nói xem bạn thấy gì.",
-     "speakEn": "Look through this glass and tell me what you see."
+     "explanationVi": "depend on: phụ thuộc vào.",
+     "whyCorrect": "Câu hoàn chỉnh: Many birds depend on insects for food.",
+     "translationVi": "Nhiều loài chim phụ thuộc vào côn trùng để có thức ăn.",
+     "speakEn": "Many birds depend on insects for food."
     },
     {
      "section": "Giới từ",

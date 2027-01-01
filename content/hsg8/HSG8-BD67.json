@@ -908,14 +908,14 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Passengers are requested ___ (not leave) bags on the seats.",
+     "prompt": "Travellers are requested ___ (not leave) bags on the seats.",
      "accepted": [
       "not to leave"
      ],
      "explanationVi": "be requested (not) to V.",
-     "whyCorrect": "Câu hoàn chỉnh: Passengers are requested not to leave bags on the seats.",
+     "whyCorrect": "Câu hoàn chỉnh: Travellers are requested not to leave bags on the seats.",
      "translationVi": "Hành khách được yêu cầu không để túi trên ghế.",
-     "speakEn": "Passengers are requested not to leave bags on the seats."
+     "speakEn": "Travellers are requested not to leave bags on the seats."
     },
     {
      "section": "Chia động từ",
@@ -939,7 +939,8 @@
      "accepted": [
       "had travelled",
       "had traveled",
-      "had ever travelled"
+      "had ever travelled",
+      "had ever traveled"
      ],
      "explanationVi": "It was the first time + quá khứ hoàn thành.",
      "whyCorrect": "Câu hoàn chỉnh: It was the first time she had travelled by underground.",
@@ -952,29 +953,20 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• announce → announcement: thông báo.\n• annoy → annoying: gây bực mình.\n• Bổ nghĩa cho answered → politely.\n• die → death: cái chết.\n• pass → passenger: hành khách.",
+   "summaryVi": "Điểm cần nhớ:\n• announce → announcer: phát thanh viên.\n• annoy → annoying: gây bực mình.\n• Bổ nghĩa cho answered → politely.\n• die → death: cái chết.\n• pass → passenger: hành khách.",
    "questions": [
     {
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "We listened to the ___ carefully because the train was late. (ANNOUNCE)",
+     "prompt": "The ___ read the train times so fast that nobody understood him. (ANNOUNCE)",
      "accepted": [
-      "announcement",
-      "announcements",
       "announcer"
      ],
-     "explanationVi": "announce → announcement: thông báo.",
-     "whyCorrect": "Câu hoàn chỉnh: We listened to the announcement carefully because the train was late.",
-     "translationVi": "Chúng tôi nghe kĩ thông báo vì tàu đến muộn.",
-     "speakEn": "We listened to the announcement carefully because the train was late.",
-     "vocabulary": [
-      {
-       "term": "announcement",
-       "meaningVi": "thông báo",
-       "note": "/əˈnaʊnsmənt/"
-      }
-     ]
+     "explanationVi": "announce → announcer: phát thanh viên.",
+     "whyCorrect": "Câu hoàn chỉnh: The announcer read the train times so fast that nobody understood him.",
+     "translationVi": "Phát thanh viên đọc giờ tàu nhanh đến nỗi không ai hiểu.",
+     "speakEn": "The announcer read the train times so fast that nobody understood him."
     },
     {
      "section": "Cấu tạo từ",
@@ -1274,8 +1266,7 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nShe has worked for the railway ___ more than thirty years.",
      "accepted": [
-      "for",
-      "over"
+      "for"
      ],
      "explanationVi": "for + khoảng thời gian.",
      "whyCorrect": "Câu hoàn chỉnh: She has worked for the railway for more than thirty years.",
@@ -1300,28 +1291,28 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nThere is a gap ___ the train and the platform.",
+     "prompt": "Điền một giới từ:\nThere is a small café ___ the bank and the station.",
      "accepted": [
       "between"
      ],
      "explanationVi": "between … and.",
-     "whyCorrect": "Câu hoàn chỉnh: There is a gap between the train and the platform.",
-     "translationVi": "Có một khoảng trống giữa tàu và sân ga.",
-     "speakEn": "There is a gap between the train and the platform."
+     "whyCorrect": "Câu hoàn chỉnh: There is a small café between the bank and the station.",
+     "translationVi": "Có một quán cà phê nhỏ nằm giữa ngân hàng và nhà ga.",
+     "speakEn": "There is a small café between the bank and the station."
     },
     {
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nGet ___ the train quickly! It's leaving.",
+     "prompt": "Điền một giới từ:\nGet ___ the train quickly, or it will leave without you!",
      "accepted": [
       "on",
       "onto"
      ],
      "explanationVi": "get on a train: lên tàu.",
-     "whyCorrect": "Câu hoàn chỉnh: Get on the train quickly! It's leaving.",
-     "translationVi": "Lên tàu nhanh lên! Tàu sắp chạy rồi.",
-     "speakEn": "Get on the train quickly! It's leaving."
+     "whyCorrect": "Câu hoàn chỉnh: Get on the train quickly, or it will leave without you!",
+     "translationVi": "Lên tàu nhanh lên, không thì tàu chạy mất!",
+     "speakEn": "Get on the train quickly, or it will leave without you!"
     }
    ]
   },
@@ -1684,7 +1675,11 @@
       "travelled by train for two years",
       "I haven't travelled by train for two years",
       "traveled by train for two years",
-      "I haven't traveled by train for two years"
+      "I haven't traveled by train for two years",
+      "travelled by train in two years",
+      "I haven't travelled by train in two years",
+      "traveled by train in two years",
+      "I haven't traveled by train in two years"
      ],
      "explanationVi": "since … last = haven't … for.",
      "whyCorrect": "Câu hoàn chỉnh: I haven't travelled by train for two years.",

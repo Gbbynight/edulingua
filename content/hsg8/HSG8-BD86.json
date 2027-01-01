@@ -626,7 +626,7 @@
      "type": "MCQ",
      "prompt": "Many people fell ill, but nobody knew ___ the disease came from.",
      "options": [
-      "what",
+      "when",
       "where",
       "which",
       "that"
@@ -637,7 +637,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "What không hợp nghĩa."
+       "why": "When không đi với from."
       },
       {
        "index": 2,
@@ -686,7 +686,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "The patients were ___ weak to walk.",
+     "prompt": "The old men were ___ weak to walk.",
      "options": [
       "so",
       "enough",
@@ -695,7 +695,7 @@
      ],
      "correctIndex": 2,
      "explanationVi": "too + adj + to V.",
-     "whyCorrect": "Đáp án đúng là “too”: The patients were too weak to walk.",
+     "whyCorrect": "Đáp án đúng là “too”: The old men were too weak to walk.",
      "wrongOptions": [
       {
        "index": 0,
@@ -710,8 +710,8 @@
        "why": "Very không đi với to V theo nghĩa này."
       }
      ],
-     "translationVi": "Bệnh nhân yếu quá không đi nổi.",
-     "speakEn": "The patients were too weak to walk."
+     "translationVi": "Các cụ ông yếu quá không đi nổi.",
+     "speakEn": "The old men were too weak to walk."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -880,14 +880,14 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Nobody ___ (allow) to visit the patients last week.",
+     "prompt": "Nobody ___ (allow) to visit the hospital last week.",
      "accepted": [
       "was allowed"
      ],
      "explanationVi": "nobody + số ít, bị động quá khứ.",
-     "whyCorrect": "Câu hoàn chỉnh: Nobody was allowed to visit the patients last week.",
+     "whyCorrect": "Câu hoàn chỉnh: Nobody was allowed to visit the hospital last week.",
      "translationVi": "Tuần trước không ai được vào thăm bệnh nhân.",
-     "speakEn": "Nobody was allowed to visit the patients last week."
+     "speakEn": "Nobody was allowed to visit the hospital last week."
     },
     {
      "section": "Chia động từ",
@@ -909,9 +909,11 @@
      "prompt": "She ___ (cough) all night, so she is very tired this morning.",
      "accepted": [
       "has been coughing",
+      "has coughed",
       "coughed",
       "was coughing",
-      "'s been coughing"
+      "'s been coughing",
+      "'s coughed"
      ],
      "explanationVi": "Việc kéo dài, còn kết quả ở hiện tại.",
      "whyCorrect": "Câu hoàn chỉnh: She has been coughing all night, so she is very tired this morning.",
@@ -969,14 +971,14 @@
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "The ___ for a flu is to rest and drink a lot. (TREAT)",
+     "prompt": "The ___ for flu is to rest and drink a lot. (TREAT)",
      "accepted": [
       "treatment"
      ],
      "explanationVi": "treat → treatment: cách điều trị.",
-     "whyCorrect": "Câu hoàn chỉnh: The treatment for a flu is to rest and drink a lot.",
+     "whyCorrect": "Câu hoàn chỉnh: The treatment for flu is to rest and drink a lot.",
      "translationVi": "Cách chữa cúm là nghỉ ngơi và uống nhiều nước.",
-     "speakEn": "The treatment for a flu is to rest and drink a lot.",
+     "speakEn": "The treatment for flu is to rest and drink a lot.",
      "vocabulary": [
       {
        "term": "treatment",
@@ -1170,6 +1172,8 @@
      "prompt": "The nurse gave me [some advices] about my diet.",
      "accepted": [
       "some advice",
+      "a piece of advice",
+      "some pieces of advice",
       "some advice about",
       "some advice about my",
       "some advice about my diet",
@@ -1189,7 +1193,47 @@
       "The nurse gave me some advice about",
       "The nurse gave me some advice about my",
       "The nurse gave me some advice about my diet",
-      "The nurse gave me some advice about my diet."
+      "The nurse gave me some advice about my diet.",
+      "a piece of advice about",
+      "a piece of advice about my",
+      "a piece of advice about my diet",
+      "me a piece of advice",
+      "me a piece of advice about",
+      "me a piece of advice about my",
+      "me a piece of advice about my diet",
+      "gave me a piece of advice",
+      "gave me a piece of advice about",
+      "gave me a piece of advice about my",
+      "gave me a piece of advice about my diet",
+      "nurse gave me a piece of advice",
+      "nurse gave me a piece of advice about",
+      "nurse gave me a piece of advice about my",
+      "nurse gave me a piece of advice about my diet",
+      "The nurse gave me a piece of advice",
+      "The nurse gave me a piece of advice about",
+      "The nurse gave me a piece of advice about my",
+      "The nurse gave me a piece of advice about my diet",
+      "The nurse gave me a piece of advice about my diet.",
+      "some pieces of advice about",
+      "some pieces of advice about my",
+      "some pieces of advice about my diet",
+      "me some pieces of advice",
+      "me some pieces of advice about",
+      "me some pieces of advice about my",
+      "me some pieces of advice about my diet",
+      "gave me some pieces of advice",
+      "gave me some pieces of advice about",
+      "gave me some pieces of advice about my",
+      "gave me some pieces of advice about my diet",
+      "nurse gave me some pieces of advice",
+      "nurse gave me some pieces of advice about",
+      "nurse gave me some pieces of advice about my",
+      "nurse gave me some pieces of advice about my diet",
+      "The nurse gave me some pieces of advice",
+      "The nurse gave me some pieces of advice about",
+      "The nurse gave me some pieces of advice about my",
+      "The nurse gave me some pieces of advice about my diet",
+      "The nurse gave me some pieces of advice about my diet."
      ],
      "explanationVi": "advice không đếm được.",
      "whyCorrect": "Sửa: some advices → some advice. Câu đúng: The nurse gave me some advice about my diet.",
@@ -1256,14 +1300,14 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nThe doctor is ___ duty until midnight.",
+     "prompt": "Điền một giới từ:\nThe doctor is ___ duty until midnight, so you can still see her tonight.",
      "accepted": [
       "on"
      ],
      "explanationVi": "on duty: đang trực.",
-     "whyCorrect": "Câu hoàn chỉnh: The doctor is on duty until midnight.",
-     "translationVi": "Bác sĩ trực đến nửa đêm.",
-     "speakEn": "The doctor is on duty until midnight."
+     "whyCorrect": "Câu hoàn chỉnh: The doctor is on duty until midnight, so you can still see her tonight.",
+     "translationVi": "Bác sĩ trực đến nửa đêm nên tối nay bạn vẫn gặp được.",
+     "speakEn": "The doctor is on duty until midnight, so you can still see her tonight."
     },
     {
      "section": "Giới từ",
@@ -1369,9 +1413,9 @@
      "type": "MCQ",
      "prompt": "Chỗ trống (3): “It's ___.”",
      "options": [
-      "that",
-      "which one",
-      "how",
+      "whom",
+      "what's",
+      "who's",
       "what"
      ],
      "correctIndex": 3,
@@ -1380,15 +1424,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "“that” không hợp ở chỗ trống này. It's what: vấn đề là cái gì."
+       "why": "“whom” không hợp ở chỗ trống này. It's what: vấn đề là cái gì."
       },
       {
        "index": 1,
-       "why": "“which one” không hợp ở chỗ trống này. It's what: vấn đề là cái gì."
+       "why": "“what's” không hợp ở chỗ trống này. It's what: vấn đề là cái gì."
       },
       {
        "index": 2,
-       "why": "“how” không hợp ở chỗ trống này. It's what: vấn đề là cái gì."
+       "why": "“who's” không hợp ở chỗ trống này. It's what: vấn đề là cái gì."
       }
      ],
      "translationVi": "“Mà là cái gì.”",
@@ -1622,8 +1666,8 @@
      "speakEn": "When did doctors agree with Snow? After he had died."
     }
    ],
-   "passage": "At the end of August 1854 people in Soho, a poor part of London, began to die. In ten days more than five hundred were dead. It was cholera, and almost everyone thought that it came from bad air. Doctor John Snow, who lived not far away, had a different idea. He believed that people swallowed the disease with their drinking water.\n\nHe went from door to door and asked questions. Then he took a map and drew a small black line for every death. The lines stood close together around one place: a public water pump in Broad Street. But there were some strange cases. Near the pump there was a brewery with seventy workers, and not one of them had cholera. Snow asked why. They were given free beer, the owner told him, and never drank the water. And far away in Hampstead an old lady had died. Her sons explained that she had once lived in Soho and liked the taste of the Broad Street water so much that she had a bottle brought to her every day.\n\nSnow showed his map to the men who ran the district. They were not sure that he was right, but they took the handle off the pump so that nobody could use it. The disease was already getting weaker, and soon it ended.\n\nLater it was found that a broken toilet drain lay less than a metre from the well. Most doctors did not accept Snow's idea until after his death. Today there is a pump without a handle in the street again, and a pub with his name. It's a little funny, because he hardly ever drank alcohol.",
-   "passageVi": "Cuối tháng Tám năm 1854, người dân Soho, một khu nghèo của London, bắt đầu chết. Trong mười ngày hơn năm trăm người mất. Đó là dịch tả, và hầu như ai cũng nghĩ nó đến từ không khí xấu. Bác sĩ John Snow sống cách đó không xa lại nghĩ khác. Ông tin rằng người ta nuốt phải bệnh qua nước uống.\n\nÔng đi từng nhà hỏi han. Rồi ông lấy tấm bản đồ và vẽ một vạch đen nhỏ cho mỗi người chết. Các vạch dồn sát quanh một chỗ: máy bơm nước công cộng ở phố Broad. Nhưng có vài trường hợp lạ. Gần máy bơm có một xưởng bia bảy mươi công nhân, không ai trong số họ bị tả. Snow hỏi vì sao. Ông chủ bảo họ được uống bia miễn phí và không bao giờ uống nước. Còn ở tận Hampstead một bà cụ đã chết. Các con trai bà giải thích bà từng sống ở Soho và thích vị nước phố Broad đến nỗi ngày nào cũng cho người mang đến một chai.\n\nSnow đưa bản đồ cho những người quản lí khu phố xem. Họ không chắc ông đúng, nhưng vẫn tháo tay cầm máy bơm để không ai dùng được. Dịch bệnh lúc ấy đã yếu dần, và chẳng bao lâu thì chấm dứt.\n\nSau này người ta phát hiện một ống thoát nước nhà vệ sinh bị vỡ nằm cách giếng chưa đến một mét. Phần lớn bác sĩ mãi đến sau khi Snow mất mới chấp nhận ý tưởng của ông. Ngày nay trên phố lại có một máy bơm không tay cầm, và một quán rượu mang tên ông. Hơi buồn cười, vì ông hầu như không bao giờ uống rượu."
+   "passage": "At the end of August 1854 people in Soho, a poor part of London, began to die. In ten days more than five hundred were dead. It was cholera, and almost everyone thought that it came from bad air. Doctor John Snow, who lived not far away, had a different idea. He believed that people swallowed the disease with their drinking water.\n\nHe went from door to door and asked questions. Then he took a map and drew a small black line for every death. The lines stood close together around one place: a public water pump in Broad Street. But there were some strange cases. Near the pump there was a brewery with seventy workers, and not one of them had cholera. Snow asked why. They were given free beer, the owner told him, and never drank the water. And far away in Hampstead an old lady had died. Her sons explained that she had once lived in Soho and liked the taste of the Broad Street water so much that she had a bottle brought to her every day.\n\nSnow told the men who ran the district what he had found. They were not sure that he was right, but they took the handle off the pump so that nobody could use it. The disease was already getting weaker, and soon it ended.\n\nLater it was found that a broken toilet drain lay less than a metre from the well. Most doctors did not accept Snow's idea until after his death. Today there is a pump without a handle in the street again, and a pub with his name. It's a little funny, because he hardly ever drank alcohol.",
+   "passageVi": "Cuối tháng Tám năm 1854, người dân Soho, một khu nghèo của London, bắt đầu chết. Trong mười ngày hơn năm trăm người mất. Đó là dịch tả, và hầu như ai cũng nghĩ nó đến từ không khí xấu. Bác sĩ John Snow sống cách đó không xa lại nghĩ khác. Ông tin rằng người ta nuốt phải bệnh qua nước uống.\n\nÔng đi từng nhà hỏi han. Rồi ông lấy tấm bản đồ và vẽ một vạch đen nhỏ cho mỗi người chết. Các vạch dồn sát quanh một chỗ: máy bơm nước công cộng ở phố Broad. Nhưng có vài trường hợp lạ. Gần máy bơm có một xưởng bia bảy mươi công nhân, không ai trong số họ bị tả. Snow hỏi vì sao. Ông chủ bảo họ được uống bia miễn phí và không bao giờ uống nước. Còn ở tận Hampstead một bà cụ đã chết. Các con trai bà giải thích bà từng sống ở Soho và thích vị nước phố Broad đến nỗi ngày nào cũng cho người mang đến một chai.\n\nSnow kể cho những người quản lí khu phố nghe điều ông phát hiện. Họ không chắc ông đúng, nhưng vẫn tháo tay cầm máy bơm để không ai dùng được. Dịch bệnh lúc ấy đã yếu dần, và chẳng bao lâu thì chấm dứt.\n\nSau này người ta phát hiện một ống thoát nước nhà vệ sinh bị vỡ nằm cách giếng chưa đến một mét. Phần lớn bác sĩ mãi đến sau khi Snow mất mới chấp nhận ý tưởng của ông. Ngày nay trên phố lại có một máy bơm không tay cầm, và một quán rượu mang tên ông. Hơi buồn cười, vì ông hầu như không bao giờ uống rượu."
   },
   {
    "part": "WRITING",

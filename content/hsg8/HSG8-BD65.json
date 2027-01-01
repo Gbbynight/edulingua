@@ -686,7 +686,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "The judge asked the man ___ he could explain the drawings.",
+     "prompt": "The judge asked the man ___ he could explain the machine.",
      "options": [
       "that",
       "unless",
@@ -695,7 +695,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "ask sb if: hỏi ai có … không.",
-     "whyCorrect": "Đáp án đúng là “if”: The judge asked the man if he could explain the drawings.",
+     "whyCorrect": "Đáp án đúng là “if”: The judge asked the man if he could explain the machine.",
      "wrongOptions": [
       {
        "index": 0,
@@ -711,7 +711,7 @@
       }
      ],
      "translationVi": "Thẩm phán hỏi người đàn ông có giải thích được bản vẽ không.",
-     "speakEn": "The judge asked the man if he could explain the drawings."
+     "speakEn": "The judge asked the man if he could explain the machine."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -810,7 +810,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "“What do you think of my invention?” – “___”",
+     "prompt": "“What do you think of my new machine?” – “___”",
      "options": [
       "I think so, too.",
       "It's brilliant!",
@@ -819,7 +819,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "What do you think of …? hỏi ý kiến.",
-     "whyCorrect": "Đáp án đúng là “It's brilliant!”: “What do you think of my invention?” – “It's brilliant!”",
+     "whyCorrect": "Đáp án đúng là “It's brilliant!”: “What do you think of my new machine?” – “It's brilliant!”",
      "wrongOptions": [
       {
        "index": 0,
@@ -835,7 +835,7 @@
       }
      ],
      "translationVi": "“Bạn thấy phát minh của mình thế nào?” – “Tuyệt vời!”",
-     "speakEn": "“What do you think of my invention?” – “It's brilliant!”"
+     "speakEn": "“What do you think of my new machine?” – “It's brilliant!”"
     },
     {
      "section": "Chọn đáp án đúng",
@@ -925,7 +925,8 @@
      "type": "TEXT",
      "prompt": "He pretended ___ (not know) whose idea it was.",
      "accepted": [
-      "not to know"
+      "not to know",
+      "to not know"
      ],
      "explanationVi": "pretend (not) to V.",
      "whyCorrect": "Câu hoàn chỉnh: He pretended not to know whose idea it was.",
@@ -1202,6 +1203,8 @@
      "prompt": "The bags were cheap, [however] everyone bought them.",
      "accepted": [
       "so",
+      "and so",
+      "and",
       "so everyone",
       "so everyone bought",
       "so everyone bought them",
@@ -1221,7 +1224,47 @@
       "The bags were cheap, so everyone",
       "The bags were cheap, so everyone bought",
       "The bags were cheap, so everyone bought them",
-      "The bags were cheap, so everyone bought them."
+      "The bags were cheap, so everyone bought them.",
+      "and so everyone",
+      "and so everyone bought",
+      "and so everyone bought them",
+      "cheap, and so",
+      "cheap, and so everyone",
+      "cheap, and so everyone bought",
+      "cheap, and so everyone bought them",
+      "were cheap, and so",
+      "were cheap, and so everyone",
+      "were cheap, and so everyone bought",
+      "were cheap, and so everyone bought them",
+      "bags were cheap, and so",
+      "bags were cheap, and so everyone",
+      "bags were cheap, and so everyone bought",
+      "bags were cheap, and so everyone bought them",
+      "The bags were cheap, and so",
+      "The bags were cheap, and so everyone",
+      "The bags were cheap, and so everyone bought",
+      "The bags were cheap, and so everyone bought them",
+      "The bags were cheap, and so everyone bought them.",
+      "and everyone",
+      "and everyone bought",
+      "and everyone bought them",
+      "cheap, and",
+      "cheap, and everyone",
+      "cheap, and everyone bought",
+      "cheap, and everyone bought them",
+      "were cheap, and",
+      "were cheap, and everyone",
+      "were cheap, and everyone bought",
+      "were cheap, and everyone bought them",
+      "bags were cheap, and",
+      "bags were cheap, and everyone",
+      "bags were cheap, and everyone bought",
+      "bags were cheap, and everyone bought them",
+      "The bags were cheap, and",
+      "The bags were cheap, and everyone",
+      "The bags were cheap, and everyone bought",
+      "The bags were cheap, and everyone bought them",
+      "The bags were cheap, and everyone bought them."
      ],
      "explanationVi": "Nguyên nhân, so + kết quả.",
      "whyCorrect": "Sửa: however → so. Câu đúng: The bags were cheap, so everyone bought them.",
@@ -1234,7 +1277,7 @@
    "part": "LANGUAGE",
    "title": "Bài 7. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• run by/on electricity.\n• angry with/at sb.\n• What … for?: để làm gì.\n• put sth in/into.\n• on the front page.",
+   "summaryVi": "Điểm cần nhớ:\n• run by/on electricity.\n• angry with/at sb.\n• What … for?: để làm gì.\n• put sth in/into/inside.\n• on the front page.",
    "questions": [
     {
      "section": "Giới từ",
@@ -1285,9 +1328,10 @@
      "prompt": "Điền một giới từ:\nPut the apples ___ a paper bag, please.",
      "accepted": [
       "in",
-      "into"
+      "into",
+      "inside"
      ],
-     "explanationVi": "put sth in/into.",
+     "explanationVi": "put sth in/into/inside.",
      "whyCorrect": "Câu hoàn chỉnh: Put the apples in a paper bag, please.",
      "translationVi": "Bỏ táo vào túi giấy giúp mình.",
      "speakEn": "Put the apples in a paper bag, please."
@@ -1345,7 +1389,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): He said he would build a machine that could do the ___.",
      "accepted": [
-      "same"
+      "same",
+      "job",
+      "work"
      ],
      "explanationVi": "Do the same: làm y như vậy.",
      "whyCorrect": "Câu hoàn chỉnh: He said he would build a machine that could do the same.",
@@ -1641,6 +1687,12 @@
       "If we don't have any glue, we cannot make a model",
       "use glue, we can't make a model",
       "If we don't use glue, we can't make a model",
+      "use glue, we cannot make a model",
+      "If we don't use glue, we cannot make a model",
+      "have glue, we won't be able to make a model",
+      "If we don't have glue, we won't be able to make a model",
+      "have glue, we will not be able to make a model",
+      "If we don't have glue, we will not be able to make a model",
       "have glue we can't make a model",
       "If we don't have glue we can't make a model",
       "have glue we cannot make a model",
@@ -1651,22 +1703,28 @@
       "If we don't have any glue we cannot make a model",
       "use glue we can't make a model",
       "If we don't use glue we can't make a model",
+      "use glue we cannot make a model",
+      "If we don't use glue we cannot make a model",
+      "have glue we won't be able to make a model",
+      "If we don't have glue we won't be able to make a model",
+      "have glue we will not be able to make a model",
+      "If we don't have glue we will not be able to make a model",
       "have glue, we can not make a model",
       "If we don't have glue, we can not make a model",
       "have any glue, we can not make a model",
       "If we don't have any glue, we can not make a model",
       "use glue, we can not make a model",
       "If we don't use glue, we can not make a model",
-      "use glue, we cannot make a model",
-      "If we don't use glue, we cannot make a model",
+      "have glue, we'll not be able to make a model",
+      "If we don't have glue, we'll not be able to make a model",
       "have glue we can not make a model",
       "If we don't have glue we can not make a model",
       "have any glue we can not make a model",
       "If we don't have any glue we can not make a model",
       "use glue we can not make a model",
       "If we don't use glue we can not make a model",
-      "use glue we cannot make a model",
-      "If we don't use glue we cannot make a model"
+      "have glue we'll not be able to make a model",
+      "If we don't have glue we'll not be able to make a model"
      ],
      "explanationVi": "without = if … not.",
      "whyCorrect": "Câu hoàn chỉnh: If we don't have glue, we can't make a model.",
@@ -1701,7 +1759,9 @@
      "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nThe boy / whose / idea / win / first prize / be / only twelve.",
      "accepted": [
       "The boy whose idea won first prize is only twelve.",
-      "The boy whose idea won first prize was only twelve."
+      "The boy whose idea won first prize was only twelve.",
+      "The boy whose idea won the first prize is only twelve.",
+      "The boy whose idea won the first prize was only twelve."
      ],
      "explanationVi": "whose + danh từ.",
      "whyCorrect": "Câu đúng: The boy whose idea won first prize is only twelve.",

@@ -1036,7 +1036,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• be taught (how) to V.\n• because of + cụm danh từ.\n• It's the first time + hiện tại hoàn thành.\n• twice as + nguyên cấp + as.\n• ask to V: xin được làm gì.",
+   "summaryVi": "Điểm cần nhớ:\n• be taught (how) to V.\n• because of + cụm danh từ.\n• It's the first time + hiện tại hoàn thành.\n• twice as + nguyên cấp + as.\n• ask to V: xin được làm gì; ask sb for sth; ask sb to V.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1255,6 +1255,9 @@
      "prompt": "The policeman asked [to see me] my driving licence.",
      "accepted": [
       "to see",
+      "me for",
+      "me to show",
+      "me to show him",
       "to see my",
       "to see my driving",
       "to see my driving licence",
@@ -1270,9 +1273,57 @@
       "The policeman asked to see my",
       "The policeman asked to see my driving",
       "The policeman asked to see my driving licence",
-      "The policeman asked to see my driving licence."
+      "The policeman asked to see my driving licence.",
+      "me for my",
+      "me for my driving",
+      "me for my driving licence",
+      "asked me for",
+      "asked me for my",
+      "asked me for my driving",
+      "asked me for my driving licence",
+      "policeman asked me for",
+      "policeman asked me for my",
+      "policeman asked me for my driving",
+      "policeman asked me for my driving licence",
+      "The policeman asked me for",
+      "The policeman asked me for my",
+      "The policeman asked me for my driving",
+      "The policeman asked me for my driving licence",
+      "The policeman asked me for my driving licence.",
+      "me to show my",
+      "me to show my driving",
+      "me to show my driving licence",
+      "asked me to show",
+      "asked me to show my",
+      "asked me to show my driving",
+      "asked me to show my driving licence",
+      "policeman asked me to show",
+      "policeman asked me to show my",
+      "policeman asked me to show my driving",
+      "policeman asked me to show my driving licence",
+      "The policeman asked me to show",
+      "The policeman asked me to show my",
+      "The policeman asked me to show my driving",
+      "The policeman asked me to show my driving licence",
+      "The policeman asked me to show my driving licence.",
+      "me to show him my",
+      "me to show him my driving",
+      "me to show him my driving licence",
+      "asked me to show him",
+      "asked me to show him my",
+      "asked me to show him my driving",
+      "asked me to show him my driving licence",
+      "policeman asked me to show him",
+      "policeman asked me to show him my",
+      "policeman asked me to show him my driving",
+      "policeman asked me to show him my driving licence",
+      "The policeman asked me to show him",
+      "The policeman asked me to show him my",
+      "The policeman asked me to show him my driving",
+      "The policeman asked me to show him my driving licence",
+      "The policeman asked me to show him my driving licence."
      ],
-     "explanationVi": "ask to V: xin được làm gì.",
+     "explanationVi": "ask to V: xin được làm gì; ask sb for sth; ask sb to V.",
      "whyCorrect": "Sửa: to see me → to see. Câu đúng: The policeman asked to see my driving licence.",
      "translationVi": "Cảnh sát yêu cầu xem bằng lái của tôi.",
      "speakEn": "The policeman asked to see my driving licence."
@@ -1537,7 +1588,7 @@
      "type": "MCQ",
      "prompt": "Why did cat's eyes become popular in the war?",
      "options": [
-      "There were no street lights.",
+      "The street lights were off.",
       "There were more cats.",
       "Glass was cheap.",
       "People drove faster."
@@ -1559,8 +1610,8 @@
        "why": "“People drove faster” không đúng với bài. Chi tiết cần xem: all street lights had to be turned off."
       }
      ],
-     "translationVi": "Vì sao trong chiến tranh mắt mèo trở nên phổ biến? – Không có đèn đường.",
-     "speakEn": "Why did cat's eyes become popular in the war? There were no street lights."
+     "translationVi": "Vì sao trong chiến tranh mắt mèo trở nên phổ biến? – Đèn đường bị tắt.",
+     "speakEn": "Why did cat's eyes become popular in the war? The street lights were off."
     },
     {
      "section": "Đọc hiểu",
@@ -1679,10 +1730,14 @@
       "In spite of the fog, he drove very fast",
       "of the fact that it was foggy, he drove very fast",
       "In spite of the fact that it was foggy, he drove very fast",
+      "of the foggy weather, he drove very fast",
+      "In spite of the foggy weather, he drove very fast",
       "of the fog he drove very fast",
       "In spite of the fog he drove very fast",
       "of the fact that it was foggy he drove very fast",
-      "In spite of the fact that it was foggy he drove very fast"
+      "In spite of the fact that it was foggy he drove very fast",
+      "of the foggy weather he drove very fast",
+      "In spite of the foggy weather he drove very fast"
      ],
      "explanationVi": "in spite of + danh từ.",
      "whyCorrect": "Câu hoàn chỉnh: In spite of the fog, he drove very fast.",
@@ -1757,14 +1812,15 @@
      "section": "Viết câu theo gợi ý",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nCycling / at night / without lights / be / very dangerous.",
+     "prompt": "Dùng từ gợi ý viết thành câu hoàn chỉnh:\nCycling / at night / without lights / be / against the law.",
      "accepted": [
-      "Cycling at night without lights is very dangerous."
+      "Cycling at night without lights is against the law.",
+      "Cycling at night without lights was against the law."
      ],
      "explanationVi": "V-ing làm chủ ngữ.",
-     "whyCorrect": "Câu đúng: Cycling at night without lights is very dangerous.",
-     "translationVi": "Đạp xe ban đêm không đèn rất nguy hiểm.",
-     "speakEn": "Cycling at night without lights is very dangerous."
+     "whyCorrect": "Câu đúng: Cycling at night without lights is against the law.",
+     "translationVi": "Đạp xe ban đêm không đèn là trái luật.",
+     "speakEn": "Cycling at night without lights is against the law."
     },
     {
      "section": "Viết câu theo gợi ý",
