@@ -58,11 +58,11 @@ test("mind map từ vựng: xem sơ đồ, điền lại, đặt vào câu, có 
   await expect(page.locator('[data-testid=map-link][href$="/act"]')).toContainText("Ôn lại ngày");
 
   // Chữ không tràn khỏi ô ở sơ đồ có từ dài
-  for (const slug of ["environment", "communicate", "photograph", "disappoint"]) {
+  for (const slug of ["environment", "communicate", "photograph", "disappoint", "employ"]) {
     await page.goto(`/student/vocab/so-do/${slug}`);
     await expect(page.getByTestId("map-node").first()).toBeVisible();
-    // Mỗi từ nằm gọn trên một dòng, không tràn khỏi ô, kể cả điện thoại hẹp 360px
-    for (const width of [390, 360]) {
+    // Mỗi từ nằm gọn trên một dòng, không tràn khỏi ô, kể cả điện thoại hẹp 360px và máy tính bảng, nơi sơ đồ chia cột với thẻ nghĩa
+    for (const width of [390, 360, 768, 1024]) {
       await page.setViewportSize({ width, height: 844 });
       expect(await page.getByTestId("map-word").evaluateAll((els) => els.filter((e) => e.getBoundingClientRect().width > e.parentElement!.clientWidth || e.getBoundingClientRect().height > parseFloat(getComputedStyle(e).fontSize) * 2).map((e) => e.textContent)), `${slug} ${width}`).toEqual([]);
     }

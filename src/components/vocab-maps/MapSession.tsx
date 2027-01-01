@@ -69,8 +69,10 @@ export function MapSession({ map, review, next }: Props) {
   );
 }
 
-/** Thẻ của từ đang chọn; trên điện thoại bám dưới màn hình để vừa nhìn sơ đồ vừa đọc. */
-const PANEL = "card sticky bottom-24 z-10 flex flex-col gap-2 border-2 border-cham p-3 sm:p-4 lg:bottom-4";
+/** Sơ đồ và thẻ của từ đang chọn. Màn hình rộng: hai cột cạnh nhau nên thẻ không che sơ đồ, kể cả màn hình thấp. */
+const BOARD = "flex flex-col gap-4 md:grid md:grid-cols-[minmax(0,1fr)_18rem] md:items-start lg:grid-cols-[minmax(0,1fr)_20rem]";
+/** Trên điện thoại thẻ bám dưới màn hình để vừa nhìn sơ đồ vừa đọc; MindMap tự cuộn để ô đang chọn không nằm dưới thẻ. */
+const PANEL = "card sticky bottom-24 z-10 flex flex-col gap-2 border-2 border-cham p-3 sm:p-4 md:bottom-auto md:top-24";
 
 function Look({ map, onDone }: { map: VocabMap; onDone: () => void }) {
   const [w, setW] = useState<VocabWord>(map.hub);
@@ -79,7 +81,8 @@ function Look({ map, onDone }: { map: VocabMap; onDone: () => void }) {
   return (
     <div className="flex flex-col gap-4">
       <p>{noVoice ? `${NO_VOICE} Em xem phiên âm và câu ví dụ nhé.` : "Em bấm từng từ để nghe, đọc to theo và xem câu ví dụ."}</p>
-      <MindMap map={map} selected={w.word} onSelect={pick} />
+      <div className={BOARD}>
+        <MindMap map={map} selected={w.word} onSelect={pick} />
       <div className={PANEL} data-testid="map-detail" aria-live="polite">
         <div className="flex items-start gap-3">
           <div className="min-w-0 flex-1">
@@ -89,6 +92,7 @@ function Look({ map, onDone }: { map: VocabMap; onDone: () => void }) {
           <SpeakButton key={w.word} text={w.word} touch />
         </div>
         <Example w={w} />
+      </div>
       </div>
       <p className="text-sm"><strong>Ghi nhớ:</strong> <RichText text={map.tip} /></p>
       <button type="button" className="btn-quest self-start" onClick={onDone}>Sang bước Điền lại <ArrowRight className="h-5 w-5" aria-hidden /></button>
@@ -128,7 +132,8 @@ function Fill({ map, onDone }: { map: VocabMap; onDone: () => void }) {
   return (
     <div className="flex flex-col gap-4">
       <p>Nhìn nghĩa, nhớ lại rồi gõ từ tiếng Anh. {map.sound && <>Các từ đều kết thúc bằng âm <span className="ipa">{map.sound}</span>. </>}<span className="font-semibold">Đã điền {filled.size}/{map.words.length} từ.</span></p>
-      <MindMap map={map} selected={all ? null : w.word} onSelect={pick} filled={filled} />
+      <div className={BOARD}>
+        <MindMap map={map} selected={all ? null : w.word} onSelect={pick} filled={filled} />
       {all ? (
         <div ref={done} tabIndex={-1} className="outline-none"><StepDone text={shown.size ? `Em đã điền đủ ${map.words.length} từ, trong đó ${shown.size} từ phải xem đáp án.` : `Em tự điền đủ cả ${map.words.length} từ.`} button="Sang bước Đặt vào câu" onDone={onDone} /></div>
       ) : (
@@ -147,6 +152,7 @@ function Fill({ map, onDone }: { map: VocabMap; onDone: () => void }) {
           </div>
         </form>
       )}
+      </div>
     </div>
   );
 }
