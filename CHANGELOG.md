@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.21.2] – 01/01/2027 – Sửa câu chữ mục từ vựng
+- Trang "Cách học từ vựng": viết lại câu "tiếng Anh phải có to" dễ đọc nhầm là thiếu chữ, in đậm từ tiếng Anh nằm giữa câu tiếng Việt, giải thích chữ viết tắt sth và sb.
+- Tám mẹo nhớ ở lớp 6, 8, 9 đặt từ tiếng Anh trong ngoặc kép. Không đổi từ, nghĩa hay đáp án. Không có migration.
+
 ## [0.21.0] – 01/01/2027 – Cách đặt câu đúng (lớp 6)
 - Thêm bài mở đầu "Cách đặt câu đúng" ở đầu mục Ngữ pháp lớp 6 (khối 6 có 26 chuyên đề): khung câu chủ ngữ + động từ + tân ngữ, động từ cần hay không cần tân ngữ, chỗ khác tiếng Việt (listen to music, I am hungry, It rains), động từ đi với to V hay V-ing.
 - Có bảng so câu tiếng Việt với câu tiếng Anh theo từng mảnh, trò ghép từ thành câu (6 câu, mỗi câu một từ thừa, không tính điểm) và 18 câu bài tập ba mức có giải thích từng lựa chọn.
