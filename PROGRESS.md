@@ -15,6 +15,10 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.21.2** • Giai đoạn hiệ
 - **Đã kiểm tra:** kiểm thử đơn vị liên quan, lint, TypeScript đạt; xem ảnh chụp ở 390 px.
 - **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
 
+## v0.21.1 – So sánh trạng từ lớp 8 (01/01/2027, nhánh `claude/comparison-grade-8`)
+- **Đã làm:** hai chuyên đề so sánh trạng từ lớp 8 có bảng đổi kiểu so sánh (10 trạng từ), trò ghép từ thành câu (12 câu); chuyên đề trạng từ ngắn thêm lý thuyết bằng, không bằng và nhất. Trò ghép từ không ghi kết quả học tập. Không đổi bài tập, không có migration.
+- **Đã kiểm tra:** 2.406 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): sửa một câu đúng bị chấm sai, một câu trùng ví dụ công thức, hai chỗ lời giải thích dễ hiểu nhầm.
+
 ## v0.21.0 – Cách đặt câu đúng, lớp 6 (01/01/2027, nhánh `claude/grammar-sentence-building`)
 - **Đã làm:** bài mở đầu tự soạn ở đầu Ngữ pháp lớp 6 (`grade6-mo-dau.txt`): 9 mục lý thuyết, 10 ví dụ, 7 lỗi sai, 18 câu bài tập; bảng so câu Việt Anh (`SentenceFrames`), trò ghép từ thành câu (6 câu, không ghi kết quả học tập). Không có migration.
 - **Đã kiểm tra:** 2.393 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6); xem ảnh chụp ở 390 px và 1200 px. Rà soát độc lập (AI): không có đáp án sai; đã sửa 12 chỗ, gồm một câu điền giới từ có hai đáp án, vài quy tắc nói quá tuyệt đối, một câu dịch lệch, nhãn cho trình đọc màn hình.
@@ -35,10 +39,16 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.21.2** • Giai đoạn hiệ
 - **Đã kiểm tra:** 2.364 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): 45 đáp án trắc nghiệm đúng; đã sửa thứ tự bảng chọn góc nhìn, một phương án nhiễu vốn đúng ngữ pháp, các chỗ định nghĩa chưa khớp nhau, nhãn cho trình đọc màn hình.
 - **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
 
+## Bộ đề 32–100 lớp 6 (01/01/2027, nhánh `content/hsg6-sets-32-100`)
+- **Đã làm:** HSG6-BD32 … HSG6-BD100 (69 đề, mỗi đề 60 câu, 11 bài, 75 phút, 3 kĩ năng), đưa tổng số Bộ đề lớp 6 lên 100. Tài liệu tham khảo (94 file) phần lớn ở mức lớp 8–9 nên chỉ lấy dạng bài, câu hỏi và bài đọc viết mới ở mức HSG lớp 6, mỗi đề một chủ đề. Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, vị trí đáp án rải đều, không trùng câu với mọi đề đang có); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 4.140 câu, hai lượt, đã sửa 437 chỗ ở lượt 1 và 95 chỗ nhỏ ở lượt 2 (lượt 2 không thấy đáp án trắc nghiệm nào sai): chủ yếu bổ sung cách trả lời đúng còn thiếu, thay lựa chọn nhiễu cũng đúng, sửa chi tiết chưa chính xác trong bài đọc về người thật.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 69 file `HSG6-BD32.json` … `HSG6-BD100.json` trong `content/hsg6` rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
+
 ## v0.17.1 – So sánh lớp 7 (01/01/2027, nhánh `claude/comparison-grade-7`)
 - **Đã làm:** hai chuyên đề so sánh lớp 7 có bảng đổi kiểu so sánh (thêm bảng số lượng: as many, as much, more, the most), trò ghép từ thành câu (12 câu) và ba mục lý thuyết: less ... than, so sánh số lượng hơn, kém, bằng nhau. Trò ghép từ không ghi kết quả học tập. Không đổi bài tập, không có migration.
 - **Đã kiểm tra:** 2.357 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): sửa một câu đúng bị chấm sai, một câu trùng đáp án bài tập, hai chỗ lý thuyết dễ hiểu nhầm, nhãn cho trình đọc màn hình.
-- **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn. Lớp 8 đã có lý thuyết so sánh trạng từ, chưa có bảng và trò ghép câu.
+- **Còn thiếu:** toàn bộ E2E chạy ở CI của yêu cầu gộp; giáo viên chưa rà soát chuyên môn.
 
 ## v0.17.0 – Ôn luyện ngữ pháp lớp 8, lớp 9 (31/12/2026, nhánh `claude/grammar-grade-7`, chung yêu cầu gộp với v0.16.0)
 - **Đã làm:** lớp 8 và lớp 9, mỗi khối 25 chuyên đề trong 5 chặng, 825 câu luyện tập, 375 câu kiểm tra, 50 câu ôn tập cuối chặng. Không gộp hay tách chuyên đề, chỉ đổi thứ tự học. Lớp 8 chọn 750 câu khác nhau nhất từ tài liệu gốc và thêm 75 câu tự điền. Lớp 9: câu gốc chỉ thay tên người, danh từ nên viết mới cả 1.125 câu trắc nghiệm theo đúng 5 kĩ năng của mỗi chuyên đề. Mười một chuyên đề về thì có công thức ghép mảnh, biểu đồ, bài giải mẫu. Không có migration.
