@@ -1,10 +1,12 @@
 """Ghép sẵn 5 câu phát âm và 5 câu trọng âm cho mỗi bộ đề lớp 7 (sounds7.json) hoặc lớp 8 (python make_sounds.py 8 → hsg8/src/sounds8.json).
 Ngân hàng từ: bank7.json (chữ → âm → từ, lấy từ các đề đã soát của lớp 6, 9 và vào 10), stress7.txt (từ|phiên âm|âm tiết nhấn|nghĩa).
+python make_sounds.py 7 51 → sounds51.json cho Bộ đề 51–100 lớp 7, không trùng câu nào đang có.
 Chỉ chạy lại khi muốn đổi toàn bộ hai bài này."""
 import collections, glob, json, pathlib, random, re, sys
 here = pathlib.Path(__file__).resolve().parent
 GRADE = int(sys.argv[1]) if len(sys.argv) > 1 else 7
-rng = random.Random(GRADE)
+START = int(sys.argv[2]) if len(sys.argv) > 2 else 1
+rng = random.Random(GRADE if START == 1 else START)
 bank = json.loads((here / "bank7.json").read_text(encoding="utf-8"))
 # Cặp âm dễ gây tranh cãi giữa các giọng, không dùng trong cùng một câu
 CLASH = [{"i", "ɪ"}, {"uː", "juː"}, {"ɒ", "ɑː"}, {"ə", "ɪ"}, {"ɒ", "ɔː"}, {"ʊ", "uː"}, {"ɪə", "iː"}, {"æ", "ɑː"}]
@@ -15,7 +17,8 @@ bank["s"] = {s: {w: v for w, v in ws.items() if not final(w)} for s, ws in bank[
 used = collections.Counter()
 seen = set()
 key = lambda ws: tuple(sorted(w.replace("**", "").lower() + w for w in ws))
-for f in glob.glob(str(here.parents[1] / ("hsg[69]" if GRADE == 7 else "hsg[679]") / "*.json")) + glob.glob(str(here.parents[1] / "vao10" / "*.json")):
+own = {str(here.parent / f"HSG{GRADE}-BD{n:02d}.json") for n in range(51, 101)}
+for f in (sorted(set(glob.glob(str(here.parents[1] / "hsg[6-9]" / "*.json"))) - own) if START > 1 else []) + glob.glob(str(here.parents[1] / ("hsg[69]" if GRADE == 7 else "hsg[679]") / "*.json")) + glob.glob(str(here.parents[1] / "vao10" / "*.json")):
     for g in json.loads(pathlib.Path(f).read_text(encoding="utf-8"))["groups"]:
         for q in g["questions"]:
             if q.get("options"): seen.add(key(q["options"]))
@@ -61,7 +64,7 @@ common = ["s cuối", "ed", "ea", "th", "ch", "a", "i", "u", "o", "ou", "ow", "o
 rare = [g for g in bank if g not in common]
 out = {}
 bag = []
-for n in range(1, 51 if GRADE == 7 else 57):
+for n in range(START, 101 if START > 1 else 51 if GRADE == 7 else 57):
     qs, gs = [], []
     while len(qs) < 5:
         if not bag: bag = common * 2 + rng.sample(rare, min(4, len(rare))); rng.shuffle(bag)
@@ -71,9 +74,19 @@ for n in range(1, 51 if GRADE == 7 else 57):
         have = {x.split("|")[0].replace("**", "") for q in qs for x in q}
         q = quad(g)
         if q and not have & {x.split("|")[0].replace("**", "") for x in q}: qs.append(q); gs.append(g)
-    out[n] = {"phon": qs, "stress": [squad(k) for k in (2, 2, 3, 3, 4)]}
-(here.parents[1] / f"hsg{GRADE}" / "src" / f"sounds{GRADE}.json").write_text(json.dumps(out, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+    out[n] = {"phon": qs, "stress": [squad(k) for k in (2, 2, 3, 3, 4)], **({"keys": gs} if START > 1 else {})}
+name = f"sounds{GRADE if START == 1 else START}.json"
+if START > 1:  # phiên âm cho phần từ vựng của bài Cấu tạo từ
+    ipa = {}
+    for f in sorted(glob.glob(str(here.parents[1] / "hsg[78]" / "*.json"))):
+        if f not in own:
+            for g in json.loads(pathlib.Path(f).read_text(encoding="utf-8"))["groups"]:
+                for q in g["questions"]:
+                    for x in q.get("vocabulary", []):
+                        if re.fullmatch(r"/.+/", x.get("note", "")): ipa.setdefault(x["term"].lower(), [x["note"], x["meaningVi"]])
+    out = {"ipa": ipa, "sets": out}
+(here.parents[1] / f"hsg{GRADE}" / "src" / name).write_text(json.dumps(out, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
 if __name__ == "__main__":
-    for n, d in out.items():
+    for n, d in (out["sets"] if START > 1 else out).items():
         print(n, " ; ".join(" ".join(x.split("|")[0] + "/" + x.split("|")[2] for x in q) for q in d["phon"]))
         print("   ", " ; ".join(" ".join(x.split("|")[0] + x.split("|")[2] for x in q) for q in d["stress"]))

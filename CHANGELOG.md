@@ -28,6 +28,9 @@
 ## Học liệu Bộ đề 32–100 lớp 6 – 01/01/2027 (không đổi mã ứng dụng)
 - HSG6-BD32 … HSG6-BD100 → Bộ đề 32 … 100 lớp 6: sáu mươi chín đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
 
+## Học liệu Bộ đề 51–100 lớp 7 – 01/01/2027 (không đổi mã ứng dụng)
+- HSG7-BD51 … HSG7-BD100 → Bộ đề 51 … 100 lớp 7: năm mươi đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
+
 ## [0.17.1] – 01/01/2027 – So sánh lớp 7
 - Chuyên đề So sánh hơn và so sánh nhất, So sánh bằng và không bằng (lớp 7) có bảng đổi kiểu so sánh và trò ghép từ thành câu như lớp 6, 12 câu mới. Chuyên đề so sánh bằng có thêm bảng so sánh số lượng (as many, as much, more, the most).
 - Thêm lý thuyết: kém hơn (less ... than), so sánh số lượng với danh từ (more, fewer, less; as many, as much ... as). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.

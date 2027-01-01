@@ -4,10 +4,10 @@ import { importExamSchema, questionHash } from "@/lib/exam-import";
 import { isCorrect } from "@/lib/grading";
 
 const load = (dir: string, file: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/${dir}/${file}`, "utf8")));
-const files = (dir: string) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).sort();
-const CODES = Array.from({ length: 50 }, (_, i) => `HSG7-BD${String(i + 1).padStart(2, "0")}`);
+const files = (dir: string) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
+const CODES = Array.from({ length: 100 }, (_, i) => `HSG7-BD${String(i + 1).padStart(2, "0")}`);
 
-it("Bộ đề lớp 7: đánh số liên tục từ 1 đến 50", () => {
+it("Bộ đề lớp 7: đánh số liên tục từ 1 đến 100", () => {
   expect(files("hsg7")).toEqual(CODES.map((c) => `${c}.json`));
   CODES.forEach((c, i) => expect(load("hsg7", `${c}.json`)).toMatchObject({ code: c, grade: 7, title: `Bộ đề ${i + 1} – Học sinh giỏi Tiếng Anh 7` }));
 });
@@ -55,9 +55,9 @@ describe.each(CODES)("%s", (code) => {
   });
 });
 
-it("không câu nào trùng nhau, kể cả với đề lớp 6, lớp 9 và vào 10", () => {
+it("không câu nào trùng nhau, kể cả với đề lớp 6, lớp 8, lớp 9 và vào 10", () => {
   const seen = new Map<string, string>();
-  for (const dir of ["hsg6", "hsg9", "vao10"]) for (const f of files(dir)) for (const q of load(dir, f).groups.flatMap((g) => g.questions)) seen.set(questionHash(q), f);
+  for (const dir of ["hsg6", "hsg8", "hsg9", "vao10"]) for (const f of files(dir)) for (const q of load(dir, f).groups.flatMap((g) => g.questions)) seen.set(questionHash(q), f);
   const dup: string[] = [];
   for (const f of files("hsg7"))
     for (const q of load("hsg7", f).groups.flatMap((g) => g.questions)) {

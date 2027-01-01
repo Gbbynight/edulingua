@@ -40,6 +40,12 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.21.1** • Giai đoạn hiệ
 - **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 69 file `HSG6-BD32.json` … `HSG6-BD100.json` trong `content/hsg6` rồi phát hành.
 - **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
 
+## Bộ đề 51–100 lớp 7 (01/01/2027, nhánh `content/hsg7-sets-51-100`)
+- **Đã làm:** HSG7-BD51 … HSG7-BD100 (50 đề, mỗi đề 60 câu, 11 bài, 75 phút, 3 kĩ năng), đưa tổng số Bộ đề lớp 7 lên 100. Theo dạng bài của đề 51–100 trong tài liệu giáo viên cung cấp; câu hỏi, bài đọc viết mới. Không đổi mã ứng dụng, không có migration.
+- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, đáp án rải đều, không trùng câu với mọi đề đang có); rà soát độc lập (AI) hai lượt cả 3.000 câu, sửa 321 chỗ ở lượt 1 và 99 chỗ ở lượt 2: chủ yếu bổ sung cách trả lời đúng, thay phương án nhiễu cũng đúng, sửa chi tiết trong bài đọc. Không thấy đáp án trắc nghiệm nào chọn sai.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 50 file `HSG7-BD51.json` … `HSG7-BD100.json` trong `content/hsg7` rồi phát hành.
+- **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
+
 ## v0.17.1 – So sánh lớp 7 (01/01/2027, nhánh `claude/comparison-grade-7`)
 - **Đã làm:** hai chuyên đề so sánh lớp 7 có bảng đổi kiểu so sánh (thêm bảng số lượng: as many, as much, more, the most), trò ghép từ thành câu (12 câu) và ba mục lý thuyết: less ... than, so sánh số lượng hơn, kém, bằng nhau. Trò ghép từ không ghi kết quả học tập. Không đổi bài tập, không có migration.
 - **Đã kiểm tra:** 2.357 kiểm thử đơn vị và tích hợp đạt; lint, TypeScript, build đạt; E2E trang ngữ pháp ở 360 px và 390 px đạt, 1 bỏ qua (dữ liệu mẫu chưa có đề HSG lớp 6). Rà soát độc lập (AI): sửa một câu đúng bị chấm sai, một câu trùng đáp án bài tập, hai chỗ lý thuyết dễ hiểu nhầm, nhãn cho trình đọc màn hình.
