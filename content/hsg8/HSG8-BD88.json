@@ -1269,14 +1269,14 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nThe ship was ___ sight of land for ten days.",
+     "prompt": "Điền một giới từ:\nThe ship was ___ of sight of land for ten days.",
      "accepted": [
       "out"
      ],
      "explanationVi": "out of sight of: không nhìn thấy.",
-     "whyCorrect": "Câu hoàn chỉnh: The ship was out sight of land for ten days.",
+     "whyCorrect": "Câu hoàn chỉnh: The ship was out of sight of land for ten days.",
      "translationVi": "Suốt mười ngày con tàu không nhìn thấy đất liền.",
-     "speakEn": "The ship was out sight of land for ten days."
+     "speakEn": "The ship was out of sight of land for ten days."
     },
     {
      "section": "Giới từ",
@@ -1310,7 +1310,7 @@
    "part": "READING",
    "title": "Bài 8. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Where: nơi.\n• Far away: ở xa.\n• Himself: tự mình.\n• It costs nothing: chẳng mất gì.\n• Nine of them.",
+   "summaryVi": "Điểm cần nhớ:\n• Where: nơi.\n• Far away/off: ở xa.\n• Himself: tự mình.\n• It costs nothing: chẳng mất gì.\n• Nine of them.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1331,9 +1331,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (2): Most of them were far ___.",
      "accepted": [
-      "away"
+      "away",
+      "off"
      ],
-     "explanationVi": "Far away: ở xa.",
+     "explanationVi": "Far away/off: ở xa.",
      "whyCorrect": "Câu hoàn chỉnh: Most of them were far away.",
      "translationVi": "Phần lớn họ ở rất xa.",
      "speakEn": "Most of them were far away."

@@ -981,7 +981,8 @@
      "type": "TEXT",
      "prompt": "All flights were cancelled because of the ___ fog. (THICKEN)",
      "accepted": [
-      "thick"
+      "thick",
+      "thickening"
      ],
      "explanationVi": "thicken → thick: dày đặc.",
      "whyCorrect": "Câu hoàn chỉnh: All flights were cancelled because of the thick fog.",
@@ -1041,7 +1042,8 @@
      "type": "TEXT",
      "prompt": "He showed his ticket at the ___ to the station. (ENTER)",
      "accepted": [
-      "entrance"
+      "entrance",
+      "entry"
      ],
      "explanationVi": "enter → entrance: lối vào.",
      "whyCorrect": "Câu hoàn chỉnh: He showed his ticket at the entrance to the station.",

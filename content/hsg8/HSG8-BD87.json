@@ -752,7 +752,7 @@
      "options": [
       "that makes",
       "makes",
-      "that make",
+      "whose makes",
       "it makes"
      ],
      "correctIndex": 0,
@@ -765,7 +765,7 @@
       },
       {
        "index": 2,
-       "why": "Company là số ít."
+       "why": "Whose + danh từ."
       },
       {
        "index": 3,
@@ -1173,6 +1173,7 @@
      "prompt": "Popping bubbles [make] people feel relaxed.",
      "accepted": [
       "makes",
+      "made",
       "makes people",
       "makes people feel",
       "makes people feel relaxed",
@@ -1184,7 +1185,19 @@
       "Popping bubbles makes people",
       "Popping bubbles makes people feel",
       "Popping bubbles makes people feel relaxed",
-      "Popping bubbles makes people feel relaxed."
+      "Popping bubbles makes people feel relaxed.",
+      "made people",
+      "made people feel",
+      "made people feel relaxed",
+      "bubbles made",
+      "bubbles made people",
+      "bubbles made people feel",
+      "bubbles made people feel relaxed",
+      "Popping bubbles made",
+      "Popping bubbles made people",
+      "Popping bubbles made people feel",
+      "Popping bubbles made people feel relaxed",
+      "Popping bubbles made people feel relaxed."
      ],
      "explanationVi": "V-ing làm chủ ngữ → số ít.",
      "whyCorrect": "Sửa: make → makes. Câu đúng: Popping bubbles makes people feel relaxed.",
@@ -1272,7 +1285,7 @@
    "part": "READING",
    "title": "Bài 8. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Interested in.\n• Ask for: xin.\n• The box: cái hộp đã xác định.\n• Quá khứ hoàn thành: đã để.\n• … years old.",
+   "summaryVi": "Điểm cần nhớ:\n• Interested in.\n• Ask for: xin.\n• The box: cái hộp đã xác định, a box cũng đúng.\n• Quá khứ hoàn thành: đã để.\n• … years old.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1306,9 +1319,10 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (3): On Tuesday it got a second floor, made from ___ box from my father's printer.",
      "accepted": [
-      "the"
+      "the",
+      "a"
      ],
-     "explanationVi": "The box: cái hộp đã xác định.",
+     "explanationVi": "The box: cái hộp đã xác định, a box cũng đúng.",
      "whyCorrect": "Câu hoàn chỉnh: On Tuesday it got a second floor, made from the box from my father's printer.",
      "translationVi": "Thứ Ba nó có tầng hai, làm từ chiếc hộp đựng máy in của bố.",
      "speakEn": "On Tuesday it got a second floor, made from the box from my father's printer."

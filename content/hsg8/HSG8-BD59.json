@@ -1182,6 +1182,7 @@
      "accepted": [
       "to",
       "rather than",
+      "over",
       "to shopping",
       "museums to",
       "museums to shopping",
@@ -1201,7 +1202,17 @@
       "prefer visiting museums rather than shopping",
       "I prefer visiting museums rather than",
       "I prefer visiting museums rather than shopping",
-      "I prefer visiting museums rather than shopping."
+      "I prefer visiting museums rather than shopping.",
+      "over shopping",
+      "museums over",
+      "museums over shopping",
+      "visiting museums over",
+      "visiting museums over shopping",
+      "prefer visiting museums over",
+      "prefer visiting museums over shopping",
+      "I prefer visiting museums over",
+      "I prefer visiting museums over shopping",
+      "I prefer visiting museums over shopping."
      ],
      "explanationVi": "prefer V-ing to V-ing.",
      "whyCorrect": "Sửa: than → to. Câu đúng: I prefer visiting museums to shopping.",
@@ -1343,7 +1354,9 @@
      "prompt": "Chỗ trống (1): My father is an engineer, and he cannot enjoy a building like other people. ___ my mother takes photos, he knocks on the walls.",
      "accepted": [
       "While",
-      "When"
+      "When",
+      "As",
+      "Whenever"
      ],
      "explanationVi": "While: trong khi.",
      "whyCorrect": "Câu hoàn chỉnh: My father is an engineer, and he cannot enjoy a building like other people. While my mother takes photos, he knocks on the walls.",

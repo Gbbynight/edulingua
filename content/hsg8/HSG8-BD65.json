@@ -710,7 +710,7 @@
        "why": "Could explain đã có tân ngữ."
       }
      ],
-     "translationVi": "Thẩm phán hỏi người đàn ông có giải thích được bản vẽ không.",
+     "translationVi": "Thẩm phán hỏi người đàn ông có giải thích được cái máy không.",
      "speakEn": "The judge asked the man if he could explain the machine."
     },
     {
@@ -834,7 +834,7 @@
        "why": "Không hợp nghĩa."
       }
      ],
-     "translationVi": "“Bạn thấy phát minh của mình thế nào?” – “Tuyệt vời!”",
+     "translationVi": "“Bạn thấy cái máy mới của mình thế nào?” – “Tuyệt vời!”",
      "speakEn": "“What do you think of my new machine?” – “It's brilliant!”"
     },
     {
@@ -954,21 +954,20 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• draw → drawing: bản vẽ.\n• invent → invention: phát minh.\n• argue → argument: cuộc tranh cãi.\n• use → useless: vô dụng.\n• honest → dishonesty: sự gian dối.",
+   "summaryVi": "Điểm cần nhớ:\n• draw → drawing: bức vẽ.\n• invent → invention: phát minh.\n• argue → argument: cuộc tranh cãi.\n• use → useless: vô dụng.\n• honest → dishonesty: sự gian dối.",
    "questions": [
     {
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "She showed her ___ to the judge. (DRAW)",
+     "prompt": "There is a beautiful ___ of a ship on our classroom wall. (DRAW)",
      "accepted": [
-      "drawings",
       "drawing"
      ],
-     "explanationVi": "draw → drawing: bản vẽ.",
-     "whyCorrect": "Câu hoàn chỉnh: She showed her drawings to the judge.",
-     "translationVi": "Cô đưa bản vẽ cho thẩm phán xem.",
-     "speakEn": "She showed her drawings to the judge."
+     "explanationVi": "draw → drawing: bức vẽ.",
+     "whyCorrect": "Câu hoàn chỉnh: There is a beautiful drawing of a ship on our classroom wall.",
+     "translationVi": "Trên tường lớp mình có một bức vẽ con tàu rất đẹp.",
+     "speakEn": "There is a beautiful drawing of a ship on our classroom wall."
     },
     {
      "section": "Cấu tạo từ",

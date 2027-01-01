@@ -564,7 +564,7 @@
      "type": "MCQ",
      "prompt": "The doctor asked me how long I ___ ill.",
      "options": [
-      "have been",
+      "had",
       "am",
       "had been",
       "was being"
@@ -575,7 +575,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Cần lùi thì."
+       "why": "Thiếu been."
       },
       {
        "index": 1,
@@ -1329,8 +1329,7 @@
      "type": "TEXT",
      "prompt": "Điền một giới từ:\nHe marked every house ___ a small black line.",
      "accepted": [
-      "with",
-      "by"
+      "with"
      ],
      "explanationVi": "mark sth with.",
      "whyCorrect": "Câu hoàn chỉnh: He marked every house with a small black line.",

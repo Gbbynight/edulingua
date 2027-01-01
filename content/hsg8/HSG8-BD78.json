@@ -779,7 +779,7 @@
      "section": "Chọn đáp án đúng",
      "skill": "Language",
      "type": "MCQ",
-     "prompt": "This is the beach ___ she walked with her dog every morning.",
+     "prompt": "This is the beach ___ she played with her dog every morning.",
      "options": [
       "which",
       "that",
@@ -788,7 +788,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "where = on which.",
-     "whyCorrect": "Đáp án đúng là “where”: This is the beach where she walked with her dog every morning.",
+     "whyCorrect": "Đáp án đúng là “where”: This is the beach where she played with her dog every morning.",
      "wrongOptions": [
       {
        "index": 0,
@@ -803,8 +803,8 @@
        "why": "Whose + danh từ."
       }
      ],
-     "translationVi": "Đây là bãi biển nơi sáng nào bà cũng đi dạo với chú chó.",
-     "speakEn": "This is the beach where she walked with her dog every morning."
+     "translationVi": "Đây là bãi biển nơi sáng nào bà cũng chơi với chú chó.",
+     "speakEn": "This is the beach where she played with her dog every morning."
     },
     {
      "section": "Chọn đáp án đúng",
@@ -1690,12 +1690,16 @@
      "accepted": [
       "being poor, she gave the fossil away",
       "Despite being poor, she gave the fossil away",
+      "her being poor, she gave the fossil away",
+      "Despite her being poor, she gave the fossil away",
       "her poverty, she gave the fossil away",
       "Despite her poverty, she gave the fossil away",
       "the fact that she was poor, she gave the fossil away",
       "Despite the fact that she was poor, she gave the fossil away",
       "being poor she gave the fossil away",
       "Despite being poor she gave the fossil away",
+      "her being poor she gave the fossil away",
+      "Despite her being poor she gave the fossil away",
       "her poverty she gave the fossil away",
       "Despite her poverty she gave the fossil away",
       "the fact that she was poor she gave the fossil away",

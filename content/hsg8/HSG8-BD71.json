@@ -1018,7 +1018,8 @@
      "type": "TEXT",
      "prompt": "It was ___ of you to leave the cat outside all night. (CARE)",
      "accepted": [
-      "careless"
+      "careless",
+      "uncaring"
      ],
      "explanationVi": "care → careless: bất cẩn.",
      "whyCorrect": "Câu hoàn chỉnh: It was careless of you to leave the cat outside all night.",
@@ -1374,7 +1375,9 @@
      "type": "TEXT",
      "prompt": "Chỗ trống (2): Every family has given it a ___ name.",
      "accepted": [
-      "different"
+      "different",
+      "new",
+      "separate"
      ],
      "explanationVi": "A different name.",
      "whyCorrect": "Câu hoàn chỉnh: Every family has given it a different name.",
@@ -1389,7 +1392,8 @@
      "accepted": [
       "Under",
       "Below",
-      "Beneath"
+      "Beneath",
+      "Underneath"
      ],
      "explanationVi": "Under the question: dưới câu hỏi.",
      "whyCorrect": "Câu hoàn chỉnh: Who is feeding it?” Under the question somebody wrote “Not me.”",

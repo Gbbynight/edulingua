@@ -953,7 +953,7 @@
    "part": "LANGUAGE",
    "title": "Bài 5. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
-   "summaryVi": "Điểm cần nhớ:\n• history → historic: cổ, có giá trị lịch sử.\n• home → homeless: vô gia cư.\n• complete → completion: việc hoàn thành.\n• care → careful: cẩn thận.\n• Bổ nghĩa cho smiled → happily.",
+   "summaryVi": "Điểm cần nhớ:\n• history → historic: cổ, có giá trị lịch sử.\n• home → homeless: vô gia cư.\n• complete → completion: việc hoàn thành.\n• care → careful: cẩn thận; caring: biết quan tâm.\n• Bổ nghĩa cho smiled → happily.",
    "questions": [
     {
      "section": "Cấu tạo từ",
@@ -1001,9 +1001,10 @@
      "type": "TEXT",
      "prompt": "Many tourists are not ___ enough. They leave rubbish everywhere. (CARE)",
      "accepted": [
-      "careful"
+      "careful",
+      "caring"
      ],
-     "explanationVi": "care → careful: cẩn thận.",
+     "explanationVi": "care → careful: cẩn thận; caring: biết quan tâm.",
      "whyCorrect": "Câu hoàn chỉnh: Many tourists are not careful enough. They leave rubbish everywhere.",
      "translationVi": "Nhiều du khách chưa đủ ý thức. Họ xả rác khắp nơi.",
      "speakEn": "Many tourists are not careful enough. They leave rubbish everywhere.",
