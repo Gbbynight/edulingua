@@ -1,5 +1,13 @@
 # Bộ đề HSG lớp 6 (Bộ đề 1–100)
 
+## Phần Nghe (cả 100 bộ)
+
+- Mỗi bộ có 2 bài nghe, 10 câu, đặt ở đầu đề, thêm 15 phút làm bài: **Bài 1** nghe và chọn đáp án (6 câu), **Bài 2** nghe và điền một từ hoặc một số (4 câu). Hội thoại hai người, mức A1–A2, viết mới hoàn toàn.
+- Lời bài nghe và câu hỏi ở `src/listening/NN.txt`, quy ước ghi ở đầu `src/listening6.py`. Sửa xong chạy `cd content/hsg6/src && python3 listening6.py NN`. File này chỉ thêm phần Nghe và đánh lại số thứ tự bài, không đổi câu cũ; chạy được cho cả Bộ đề 1–31.
+- Giọng đọc máy Kokoro-82M (giấy phép Apache-2.0), đọc chậm hơn lớp 9 và nghỉ 0,8 giây giữa hai người nói: `src/make_audio.py`, kết quả ở `public/audio/hsg6`. Đổi lời thì phải tạo lại file nghe, rồi chạy `content/listening/src/align.py <thư mục nhận dạng> 6` để có mốc câu cho mục Kĩ năng nghe (`content/listening/timings-6.json`).
+- Từ mới của bài nghe chưa có trong từ điển: `content/listening/glossary-6.json`, `senses-6.json`.
+- Bộ đề sinh lại bằng `bdNN.py` hoặc `kit6.py` thì phải chạy lại `listening6.py`, nếu không sẽ mất phần Nghe.
+
 ## Bộ đề 1–31
 
 - Nguồn: file 31 đề do giáo viên cung cấp (không đưa lên GitHub). Mỗi bộ được **biên soạn lại**: giữ dạng bài và điểm kiến thức, đổi câu, ngữ cảnh, phương án. Đề gốc không có đáp án, mọi đáp án do nhóm biên soạn làm.
@@ -47,4 +55,4 @@
 - 11 bài: phát âm; trọng âm (đề lẻ) hoặc từ khác nhóm (đề chẵn); trắc nghiệm 10 câu; chia động từ; cấu tạo từ; sửa lỗi; giới từ (đề lẻ) hoặc đặt câu hỏi (đề chẵn); điền từ vào đoạn văn (đề lẻ tự điền, đề chẵn chọn đáp án); đọc hiểu; viết lại câu; viết câu theo gợi ý (đề lẻ) hoặc sắp xếp câu (đề chẵn).
 - Bài đọc về người và sự kiện có thật được kể lại cho vừa sức học sinh; lời nói của nhân vật là diễn đạt lại, không phải trích nguyên văn.
 - Sửa nội dung ở `src/sets/NN.txt` (mỗi dòng một câu, quy ước ghi ở đầu `src/kit6.py`), rồi chạy `cd content/hsg6/src && python3 kit6.py NN`. Phát âm, trọng âm, từ khác nhóm ở `src/sounds6.json` (tạo bằng `make_sounds6.py` từ các câu đã soát).
-- Chưa có xác nhận rà soát chuyên môn của giáo viên. Chưa có phần Nghe.
+- Chưa có xác nhận rà soát chuyên môn của giáo viên.

@@ -79,7 +79,7 @@ export function AdminExamImport() {
   return (
     <section className="flex flex-col gap-3 rounded-2xl bg-surface p-5 shadow-[0_1px_3px_rgb(27_42_74/0.12)]" data-testid="exam-import">
       <h2 className="font-headline text-lg font-semibold">Nhập bộ đề từ file JSON</h2>
-      <p className="text-sm text-ink-muted">Theo khuôn trong <code>docs/HSG-IMPORT-FORMAT.md</code>. Hệ thống kiểm tra đủ đáp án, giải thích, lý do sai của từng phương án và bỏ câu trùng (trong file và với đề đã có). Đề mới luôn ở trạng thái Bản nháp. Chọn lại file của bộ đề đã có để cập nhật lời giải, bản dịch, cách trả lời đúng mà không mất kết quả của học sinh. Có thể chọn nhiều file cùng lúc để nhập nhiều đề mới một lượt.</p>
+      <p className="text-sm text-ink-muted">Theo khuôn trong <code>docs/HSG-IMPORT-FORMAT.md</code>. Hệ thống kiểm tra đủ đáp án, giải thích, lý do sai của từng phương án và bỏ câu trùng (trong file và với đề đã có). Đề mới luôn ở trạng thái Bản nháp. Chọn lại file của bộ đề đã có để cập nhật lời giải, bản dịch, cách trả lời đúng mà không mất kết quả của học sinh. Có thể chọn nhiều file cùng lúc để nhập nhiều đề mới hoặc thêm phần Nghe cho nhiều đề đã có một lượt.</p>
       <label className="btn-ghost min-h-11 w-fit cursor-pointer">
         <Upload className="h-4 w-4" aria-hidden /> Chọn file .json
         <input type="file" accept="application/json,.json" multiple className="sr-only" disabled={busy} onChange={(e) => { const f = [...(e.target.files ?? [])]; e.target.value = ""; if (f.length > 0) onPick(f); }} data-testid="exam-import-file" />

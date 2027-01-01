@@ -2,10 +2,14 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { sql } from "drizzle-orm";
 import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
-import bd01 from "../../content/hsg6/HSG6-BD01.json";
-import bd08 from "../../content/hsg6/HSG6-BD08.json";
+import full01 from "../../content/hsg6/HSG6-BD01.json";
+import full08 from "../../content/hsg6/HSG6-BD08.json";
 import np01 from "../../content/hsg9/HSG9-NP01.json";
 import vt01 from "../../content/hsg9/HSG9-VT01.json";
+
+// Chế độ luyện từng câu không dùng phần Nghe (có mục Luyện nghe riêng): kiểm thử với các bài viết của bộ đề
+const written = <T extends { groups: { part: string }[] }>(d: T): T => ({ ...d, groups: d.groups.filter((g) => g.part !== "LISTENING") });
+const bd01 = written(full01), bd08 = written(full08);
 
 let db: DB;
 let svc: typeof import("@/server/services/skill-lessons.service");

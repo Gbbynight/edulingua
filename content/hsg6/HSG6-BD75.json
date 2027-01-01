@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Anna và Alex nói chuyện về việc học tiếng Anh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• word: từ.\n• notebook: cuốn vở.\n• practise: luyện tập.\n• mirror: cái gương.",
+   "summaryVi": "• word: từ.\n• mirror: cái gương.\n• breakfast: bữa sáng.\n• mistake: lỗi.",
    "transcript": "Alex: Anna, your English is so good! How do you learn?\nAnna: I learn five new words every day.\nAlex: Only five? That's easy!\nAnna: Yes, but I do it every day, at breakfast.\nAlex: How do you remember them?\nAnna: I draw a small picture next to each word.\nAlex: Nice! I'm afraid of speaking. I make too many mistakes.\nAnna: Everybody does! I talk to my mirror at home.\nAlex: Your mirror? Does it answer?\nAnna: Ha ha! No, but it's very patient.\nAlex: OK, I'll talk to my turtle. He's patient, too!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD75-1.mp3",
@@ -191,7 +191,7 @@
       },
       {
        "index": 1,
-       "why": "Không được nhắc đến."
+       "why": "Alex không hẹn luyện nói với Anna."
       },
       {
        "index": 2,
@@ -207,7 +207,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Tim đăng kí lớp học tiếng Anh vào mùa hè. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• course: khóa học.\n• level: trình độ.\n• group: nhóm.\n• test: bài kiểm tra.",
+   "summaryVi": "• course: khóa học.\n• test: bài kiểm tra.\n• afternoon: buổi chiều.\n• football: bóng đá.",
    "transcript": "Tim: Hello. I'd like to join a summer English course.\nMrs Cook: Good. When are you free, Tim?\nTim: In the morning. I play football in the afternoon.\nMrs Cook: We have a class from nine to eleven. There are twelve students.\nTim: That's good. When does it start?\nMrs Cook: On the first of July. But there's a short test before that.\nTim: Oh no, a test! What do I need to bring?\nMrs Cook: Only a pencil and a big smile!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD75-2.mp3",
@@ -256,14 +256,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "For the English test Tim needs to bring a ___.",
+     "prompt": "For the English test Tim needs to bring a ___ and a big smile.",
      "accepted": [
       "pencil"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Only a pencil”",
-     "translationVi": "Đi kiểm tra tiếng Anh Tim cần mang bút chì.",
-     "speakEn": "For the English test Tim needs to bring a pencil."
+     "translationVi": "Đi kiểm tra tiếng Anh Tim cần mang bút chì và một nụ cười thật tươi.",
+     "speakEn": "For the English test Tim needs to bring a pencil and a big smile."
     }
    ]
   },

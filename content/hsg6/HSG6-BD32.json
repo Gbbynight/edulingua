@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Lucy và Oscar nói chuyện về ngày sinh nhật của Oscar. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• present: món quà.\n• guess: đoán.\n• puppy: chó con.\n• wrap: gói.",
+   "summaryVi": "• present: món quà.\n• guess: đoán.\n• puppy: chó con.\n• chocolate: sô-cô-la.",
    "transcript": "Lucy: Happy birthday, Oscar! How old are you now?\nOscar: Thanks! I'm twelve today.\nLucy: Did you get any presents this morning?\nOscar: Yes, Mum gave me a watch. And Dad gave me a book about trains.\nLucy: Here's mine. Guess what it is!\nOscar: Is it a football?\nLucy: No, it's too small for that.\nOscar: Some chocolate?\nLucy: No! Open it.\nOscar: It's a whistle! Thank you! But why?\nLucy: Because your puppy never listens to you!\nOscar: Good idea. But my sister won't like the noise!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD32-1.mp3",
@@ -156,7 +156,7 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "Em gái sẽ không thích tiếng ồn."
+       "why": "Chị em gái của Oscar sẽ không thích tiếng ồn."
       },
       {
        "index": 2,
@@ -167,7 +167,7 @@
        "why": "Không có chi tiết này."
       }
      ],
-     "translationVi": "Cái còi dùng để làm gì với ai? – Cho Oscar và chú chó.",
+     "translationVi": "Cái còi dành cho ai? – Cho Oscar và chú chó.",
      "speakEn": "Who is the whistle for? Oscar and his dog."
     },
     {
@@ -207,7 +207,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Mary đặt bánh sinh nhật ở tiệm bánh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• order: đặt hàng.\n• strawberry: dâu tây.\n• write: viết.\n• ready: sẵn sàng.",
+   "summaryVi": "• strawberry: dâu tây.\n• write: viết.\n• chocolate: sô-cô-la.\n• afternoon: buổi chiều.",
    "transcript": "Mr Baker: Good afternoon. Can I help you?\nMary: I'd like a birthday cake for my brother, please.\nMr Baker: Chocolate or strawberry?\nMary: Chocolate, please. He doesn't like fruit.\nMr Baker: And what should I write on it?\nMary: Happy birthday, Toby. He'll be nine.\nMr Baker: Nine candles, then. When do you need it?\nMary: On Saturday morning, please. How much is it?\nMr Baker: Fifteen pounds.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD32-2.mp3",
@@ -216,14 +216,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Mary wants a ___ cake.",
+     "prompt": "Mary wants a birthday cake with ___, not strawberry.",
      "accepted": [
       "chocolate"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Chocolate, please”",
-     "translationVi": "Mary muốn một chiếc bánh sô-cô-la.",
-     "speakEn": "Mary wants a chocolate cake."
+     "translationVi": "Mary muốn một chiếc bánh sinh nhật vị sô-cô-la, không phải dâu tây.",
+     "speakEn": "Mary wants a birthday cake with chocolate, not strawberry."
     },
     {
      "section": "Nghe điền từ",

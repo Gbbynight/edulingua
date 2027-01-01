@@ -10,8 +10,8 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Sara và Ben nói chuyện trong giờ ra chơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• skipping rope: dây nhảy.\n• break: giờ ra chơi.\n• chess: cờ vua.\n• whisper: thì thầm.",
-   "transcript": "Ben: Sara, it's break time! Let's go outside and play football.\nSara: I can't. I hurt my ankle when I was skipping.\nBen: Oh no! Then let's stay here and play chess.\nSara: OK. But I don't know the rules very well.\nBen: I'll teach you. This is the horse. It jumps.\nSara: And this one is the king. He's the tallest.\nBen: Right! If you lose him, the game is over.\nSara: Is this a good move?\nBen: Um... yes. Very good. Where did you learn that?\nSara: I didn't. Your sister is whispering behind you!\nBen: Anna! That's not fair!",
+   "summaryVi": "• break: giờ ra chơi.\n• chess: cờ vua.\n• whisper: thì thầm.\n• football: bóng đá.",
+   "transcript": "Ben: Sara, it's break time! Let's go outside and play football.\nSara: I can't. I hurt my ankle when I was skipping.\nBen: Oh no! Then let's stay here and play chess.\nSara: OK. But I don't know the rules very well.\nBen: I'll teach you. This is the knight. It looks like a horse, and it can jump.\nSara: And this one is the king. He's the tallest.\nBen: Right! If you lose him, the game is over.\nSara: Is this a good move?\nBen: Um... yes. Very good. Where did you learn that?\nSara: I didn't. Your sister is whispering behind you!\nBen: Anna! That's not fair!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD64-1.mp3",
    "questions": [
@@ -112,16 +112,16 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "What does Ben say about the horse?",
+     "prompt": "What does Ben say about the knight?",
      "options": [
       "It is the tallest.",
       "It is slow.",
       "It is black.",
-      "It jumps."
+      "It can jump."
      ],
      "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“This is the horse. It jumps”",
+     "whyCorrect": "“This is the knight. It looks like a horse, and it can jump”",
      "wrongOptions": [
       {
        "index": 0,
@@ -136,8 +136,8 @@
        "why": "Không được nhắc đến."
       }
      ],
-     "translationVi": "Ben nói gì về quân mã? – Nó nhảy.",
-     "speakEn": "What does Ben say about the horse? It jumps."
+     "translationVi": "Ben nói gì về quân mã? – Nó nhảy được.",
+     "speakEn": "What does Ben say about the knight? It can jump."
     },
     {
      "section": "Nghe hiểu",
@@ -147,7 +147,7 @@
      "options": [
       "When a player loses the king",
       "When the bell rings",
-      "When a player loses the horse",
+      "When a player loses the knight",
       "When both are tired"
      ],
      "correctIndex": 0,
@@ -160,7 +160,7 @@
       },
       {
        "index": 2,
-       "why": "Không được nhắc đến."
+       "why": "Ben nói mất vua mới thua, không phải mất mã."
       },
       {
        "index": 3,
@@ -207,7 +207,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Alex hỏi về thẻ bơi ở bể bơi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• swimming pool: bể bơi.\n• towel: khăn tắm.\n• deep: sâu.\n• cap: mũ bơi.",
+   "summaryVi": "• deep: sâu.\n• cap: mũ bơi.\n• children: trẻ em.\n• ticket: vé.",
    "transcript": "Alex: Hi. Can I swim here every day?\nWoman: Every day but Monday. We clean the pool on Mondays.\nAlex: How much is it for children?\nWoman: Three pounds. Or you can buy ten tickets for twenty pounds.\nAlex: Just one for today, please. Do I need a cap?\nWoman: Yes, everyone must wear one.\nAlex: How deep is the big pool?\nWoman: Two metres. The small one is only one metre.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD64-2.mp3",

@@ -2,7 +2,10 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { sql } from "drizzle-orm";
 import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
-import bd01 from "../../content/hsg6/HSG6-BD01.json";
+import full01 from "../../content/hsg6/HSG6-BD01.json";
+
+// Chế độ luyện từng câu không dùng phần Nghe (có mục Luyện nghe riêng): kiểm thử với các bài viết của bộ đề
+const bd01 = { ...full01, groups: full01.groups.filter((g) => g.part !== "LISTENING") };
 
 let db: DB;
 let practice: typeof import("@/server/services/exam-practice.service");

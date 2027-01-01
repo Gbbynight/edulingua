@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Molly và Alex nói chuyện về một đồ vật lạ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• coin: đồng xu.\n• ancient: cổ xưa.\n• dig: đào.\n• museum: bảo tàng.",
+   "summaryVi": "• coin: đồng xu.\n• dig: đào.\n• museum: bảo tàng.\n• chocolate: sô-cô-la.",
    "transcript": "Alex: Molly, what's that dirty thing in your hand?\nMolly: It's an old coin. I found it in our garden.\nAlex: How did you find it?\nMolly: My dog was digging a hole. He found it, really.\nAlex: Clever dog! Are you going to sell it?\nMolly: No, I'm going to show it to my history teacher.\nAlex: There's a picture of a horse on it.\nMolly: Yes, and some strange letters.\nAlex: It may be two thousand years old!\nMolly: I hope so. Then it can go in a museum.\nAlex: Um, Molly? Look at the other side. It says chocolate!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD95-1.mp3",
@@ -50,7 +50,7 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "Where was Molly's old coin?",
+     "prompt": "Where was the coin before Molly found it?",
      "options": [
       "At school",
       "In a museum",
@@ -74,8 +74,8 @@
        "why": "Không được nhắc đến."
       }
      ],
-     "translationVi": "Nó ở đâu? – Trong vườn.",
-     "speakEn": "Where was Molly's old coin? In the garden."
+     "translationVi": "Trước khi được tìm thấy, đồng xu ở đâu? – Trong vườn.",
+     "speakEn": "Where was the coin before Molly found it? In the garden."
     },
     {
      "section": "Nghe hiểu",
@@ -105,7 +105,7 @@
        "why": "Không có chi tiết này."
       }
      ],
-     "translationVi": "Ai mới thật sự tìm ra nó? – Con chó của Molly.",
+     "translationVi": "Ai mới thật sự tìm ra đồng xu? – Con chó của Molly.",
      "speakEn": "Who really found the coin? Molly's dog."
     },
     {
@@ -136,7 +136,7 @@
        "why": "Không có chi tiết này."
       }
      ],
-     "translationVi": "Molly sẽ làm gì với nó? – Cho giáo viên xem.",
+     "translationVi": "Molly sẽ làm gì với đồng xu? – Cho giáo viên xem.",
      "speakEn": "What will Molly do with the coin? Show it to a teacher."
     },
     {
@@ -164,10 +164,10 @@
       },
       {
        "index": 3,
-       "why": "Không được nhắc đến."
+       "why": "Chó là con vật tìm ra đồng xu."
       }
      ],
-     "translationVi": "Trên đó có hình gì? – Một con ngựa.",
+     "translationVi": "Trên đồng xu của Molly có hình gì? – Một con ngựa.",
      "speakEn": "What picture is on Molly's coin? A horse."
     },
     {
@@ -207,7 +207,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Max thăm một ngôi nhà cổ cùng cô hướng dẫn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• century: thế kỉ.\n• kitchen: nhà bếp.\n• ghost: con ma.\n• upstairs: trên tầng.",
+   "summaryVi": "• kitchen: nhà bếp.\n• ghost: con ma.\n• children: trẻ em.\n• garden: khu vườn.",
    "transcript": "Guide Helen: Welcome to Oak House, Max. It's three hundred years old.\nMax: Wow! Who lived here?\nGuide Helen: A rich doctor. He had nine children.\nMax: Was there a bathroom?\nGuide Helen: No, they washed in the kitchen.\nMax: Ha ha! What's behind that small door?\nGuide Helen: Some secret stairs. They go to the garden.\nMax: Is there a ghost?\nGuide Helen: People say so. They hear a piano at night!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD95-2.mp3",

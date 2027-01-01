@@ -4,10 +4,11 @@ import { useRouter } from "next/navigation";
 import { AlertTriangle } from "lucide-react";
 import { apiFetch, ClientApiError, isOutcomeUnknown } from "@/lib/client-api";
 import { classifyBulkPreview, type BulkPreview } from "@/lib/exam-bulk";
+import { ConfirmAction } from "@/components/ui/ConfirmAction";
 import { useExamSelection } from "./ExamSelection";
 
 type State = "waiting" | "checking" | "ready" | "skipped" | "invalid" | "importing" | "done" | "failed";
-type Row = { file: File; state: State; code?: string; note: string; kept?: number; complete?: boolean; /** Lượt nhập trước mất phản hồi: có thể đề đã được lưu. */ maybeSaved?: boolean };
+type Row = { file: File; state: State; code?: string; note: string; kept?: number; complete?: boolean; /** Đề đã có, chỉ thêm phần Nghe. */ addListening?: boolean; /** Lượt nhập trước mất phản hồi: có thể đề đã được lưu. */ maybeSaved?: boolean };
 
 const LABEL: Record<State, string> = { waiting: "Chờ kiểm tra", checking: "Đang kiểm tra…", ready: "Sẵn sàng", skipped: "Bỏ qua", invalid: "File lỗi", importing: "Đang nhập…", done: "Đã nhập", failed: "Chưa xong" };
 const TONE: Record<State, string> = { waiting: "text-ink-muted", checking: "text-ink-muted", ready: "text-[#0A524B]", skipped: "text-ink-muted", invalid: "text-[#8F2A0B]", importing: "text-ink-muted", done: "text-[#0A524B]", failed: "text-[#8F2A0B]" };
@@ -29,7 +30,7 @@ async function checkFile(data: unknown): Promise<{ ok: true; preview: BulkPrevie
   throw new ClientApiError(res.status, body?.error?.code ?? `HTTP_${res.status}`, body?.error?.message ?? "Không kiểm tra được file.");
 }
 
-/** Nhập nhiều file: kiểm tra lần lượt từng file (chưa ghi gì), rồi nhập các đề mới ở trạng thái Bản nháp. */
+/** Nhập nhiều file: kiểm tra lần lượt từng file (chưa ghi gì), rồi nhập các đề mới ở trạng thái Bản nháp và thêm phần Nghe cho các đề đã có. */
 export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy: boolean) => void }) {
   const router = useRouter();
   const { publishable, replace } = useExamSelection();
@@ -60,15 +61,15 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
         const first = owner.get(code);
         if (first) { patch(i, { state: "skipped", code, note: `Trùng mã đề với file ${first}.` }); continue; }
         const v = classifyBulkPreview(c.preview);
-        if (r.maybeSaved && c.preview.codeExists) {
+        if (r.maybeSaved && c.preview.codeExists && !v.addListening) {
           const same = v.same;
           owner.set(code, r.file.name);
           router.refresh(); // đề đã có trong bảng nhưng lần tải trước có thể lỗi mạng
-          patch(i, { state: "done", code, complete: same, maybeSaved: false, note: same ? "Đã lưu ở lần nhập trước." : "Có thể đã lưu ở lần nhập trước nhưng khác file này. Xem lại đề trước khi phát hành." });
+          patch(i, { state: "done", code, complete: same && !r.addListening, maybeSaved: false, note: same ? "Đã lưu ở lần nhập trước." : "Có thể đã lưu ở lần nhập trước nhưng khác file này. Xem lại đề trước khi phát hành." });
           continue;
         }
         if (v.ready) owner.set(code, r.file.name);
-        patch(i, { state: v.ready ? "ready" : "skipped", code, kept: c.preview.kept, note: v.note });
+        patch(i, { state: v.ready ? "ready" : "skipped", code, kept: c.preview.kept, addListening: v.addListening, note: v.note });
       } catch (e) {
         if (mine !== turn.current) return;
         patch(i, { state: "failed", note: messageOf(e) });
@@ -86,6 +87,12 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
       if (r.state !== "ready") continue;
       patch(i, { state: "importing" });
       try {
+        if (r.addListening) {
+          const res = await apiFetch<{ code: string; added: number }>("/api/v1/admin/exams/import?update=1", { method: "POST", json: JSON.parse(await r.file.text()) });
+          if (mine !== turn.current) return;
+          patch(i, { state: "done", note: `Đã thêm ${res.added} câu nghe.` });
+          continue;
+        }
         const res = await apiFetch<{ code: string; imported: number; duplicates: unknown[] }>(`/api/v1/admin/exams/import?commit=1&expect=${r.kept}`, { method: "POST", json: JSON.parse(await r.file.text()) });
         if (mine !== turn.current) return;
         const dup = res.duplicates.length;
@@ -119,6 +126,7 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
   const n = (...s: State[]) => rows.filter((r) => s.includes(r.state)).length;
   const settled = rows.length - n("waiting", "checking");
   const ready = n("ready");
+  const adding = rows.filter((r) => r.state === "ready" && r.addListening).length;
   const retry = n("waiting", "failed");
   const imported = rows.filter((r) => r.state === "done");
   // Chỉ tính đề đủ câu và còn phát hành được
@@ -143,7 +151,10 @@ export function BulkExamImport({ files, onBusy }: { files: File[]; onBusy: (busy
       </ul>
       {!running && (
         <div className="flex flex-wrap gap-2">
-          {ready > 0 && <button type="button" onClick={() => void importAll()} className="btn-primary min-h-11" data-testid="bulk-import-commit">Nhập {ready} đề (Bản nháp)</button>}
+          {adding > 0 && (
+            <ConfirmAction question={`Thêm phần Nghe cho ${adding} bộ đề đã có${ready > adding ? ` và nhập ${ready - adding} đề mới (Bản nháp)` : ""}? Câu hỏi và kết quả cũ giữ nguyên. Đề đã phát hành thì học sinh thấy phần Nghe ngay.`} confirmLabel="Thêm" disabled={false} onConfirm={importAll} className="btn-primary min-h-11" testId="bulk-import-commit">{ready > adding ? `Thêm phần Nghe cho ${adding} đề, nhập ${ready - adding} đề mới` : `Thêm phần Nghe cho ${adding} đề`}</ConfirmAction>
+          )}
+          {ready > 0 && adding === 0 && <button type="button" onClick={() => void importAll()} className="btn-primary min-h-11" data-testid="bulk-import-commit">Nhập {ready} đề (Bản nháp)</button>}
           {retry > 0 && <button type="button" onClick={() => void check(rows)} className="btn-ghost min-h-11" data-testid="bulk-import-retry">Kiểm tra lại {retry} file</button>}
           {complete.length > 0 && (
             <button type="button" className="btn-ghost min-h-11" data-testid="bulk-import-select" onClick={() => { replace(complete); document.querySelector('[data-testid="bulk-publish"]')?.scrollIntoView({ block: "center" }); }}>Chọn {complete.length} đề vừa nhập để phát hành</button>

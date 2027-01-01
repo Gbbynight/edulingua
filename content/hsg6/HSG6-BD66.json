@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Sue và Luke nói chuyện về bức ảnh chụp lớp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• photographer: thợ chụp ảnh.\n• smile: cười.\n• front row: hàng đầu.\n• blink: chớp mắt.",
+   "summaryVi": "• photographer: thợ chụp ảnh.\n• front row: hàng đầu.\n• blink: chớp mắt.\n• surprised: ngạc nhiên.",
    "transcript": "Luke: Sue, have you seen our class photo? It's on the wall now.\nSue: Yes! I'm in the front row, next to Nina.\nLuke: I'm at the back because I'm tall. But look at my eyes!\nSue: Ha ha! They're closed!\nLuke: I know. I always blink. My mum will be so sad.\nSue: And why is Miss Hill laughing?\nLuke: Because a pigeon sat on the photographer's head!\nSue: I remember! He was very surprised.\nLuke: How much is one photo?\nSue: Four pounds. I want two, one for my grandma.\nLuke: I think I'll draw my eyes with a pen!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD66-1.mp3",
@@ -207,8 +207,8 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Emma chụp ảnh thẻ ở cửa hàng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• studio: phòng chụp.\n• background: nền.\n• stool: ghế đẩu.\n• envelope: phong bì.",
-   "transcript": "Emma: Hello. I need some photos for my bus card.\nMan: Sure. Sit on this stool, please.\nEmma: Can I wear my glasses?\nMan: No, take them off. And look at the blue light.\nEmma: OK. Like this?\nMan: Perfect! How many photos do you need?\nEmma: Two, I think.\nMan: We sell them in sixes. They're five pounds, and ready in ten minutes.",
+   "summaryVi": "• stool: ghế đẩu.\n• glasses: cái kính.\n• photo: bức ảnh.\n• light: đèn.",
+   "transcript": "Emma: Hello. I need some photos for my bus pass.\nMan: Sure. Sit on this stool, please.\nEmma: Can I wear my glasses?\nMan: No, take them off. And look at the blue light.\nEmma: OK. Like this?\nMan: Perfect! How many photos do you need?\nEmma: Two, I think.\nMan: We sell them in sixes. They're five pounds, and ready in ten minutes.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD66-2.mp3",
    "questions": [
@@ -216,14 +216,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Emma needs photos for her ___ card.",
+     "prompt": "Emma needs photos for her bus ___.",
      "accepted": [
-      "bus"
+      "pass"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
-     "whyCorrect": "“photos for my bus card”",
+     "whyCorrect": "“photos for my bus pass”",
      "translationVi": "Emma cần ảnh cho thẻ xe buýt.",
-     "speakEn": "Emma needs photos for her bus card."
+     "speakEn": "Emma needs photos for her bus pass."
     },
     {
      "section": "Nghe điền từ",

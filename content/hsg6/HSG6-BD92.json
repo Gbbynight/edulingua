@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Hannah và Billy nói chuyện về chuyến bay khinh khí cầu. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• hot-air balloon: khinh khí cầu.\n• basket: giỏ.\n• field: cánh đồng.\n• pilot: người lái.",
+   "summaryVi": "• hot-air balloon: khinh khí cầu.\n• field: cánh đồng.\n• pilot: người lái.\n• quiet: yên tĩnh.",
    "transcript": "Billy: Hannah, guess what! I went up in a hot-air balloon!\nHannah: No way! Were you scared?\nBilly: Only when it left the ground. Then it was very quiet.\nHannah: Who was with you?\nBilly: My dad and the pilot. Mum stayed on the ground and waved.\nHannah: What could you see?\nBilly: Our school! It looked like a small box.\nHannah: How long did you fly?\nBilly: Fifty minutes. Then we landed in a field.\nHannah: Was it a soft landing?\nBilly: Yes, but there was a big cow, and it ran after us!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg6/HSG6-BD92-1.mp3",
@@ -50,7 +50,7 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "Who didn't go up with Billy?",
+     "prompt": "Who waved to Billy from the ground?",
      "options": [
       "His dad",
       "The pilot",
@@ -59,23 +59,23 @@
      ],
      "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“Mum stayed on the ground”",
+     "whyCorrect": "“Mum stayed on the ground and waved”",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bố có đi cùng."
+       "why": "Bố bay cùng Billy."
       },
       {
        "index": 1,
-       "why": "Người lái có đi cùng."
+       "why": "Người lái bay cùng Billy."
       },
       {
        "index": 2,
        "why": "Không được nhắc đến."
       }
      ],
-     "translationVi": "Ai không bay cùng Billy? – Mẹ.",
-     "speakEn": "Who didn't go up with Billy? His mum."
+     "translationVi": "Ai đứng dưới đất vẫy tay với Billy? – Mẹ.",
+     "speakEn": "Who waved to Billy from the ground? His mum."
     },
     {
      "section": "Nghe hiểu",
