@@ -3,12 +3,257 @@
  "title": "Bộ đề 44 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Rose và Jack nói chuyện về buổi đổi sách ở trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• swap: trao đổi.\n• cover: bìa sách.\n• detective: thám tử.\n• note: mẩu ghi chú.",
+   "transcript": "Rose: Jack, are you bringing anything to the book swap tomorrow?\nJack: I've got six books in my bag already. I've read them all at least twice.\nRose: How does it work? I was away when Miss Hill explained it.\nJack: It's easy. For every book you bring, you get a ticket. Then you use your tickets to choose other books.\nRose: I've only got one that I can give away. The others were presents from my grandfather.\nJack: I'll give you two of my tickets. I don't need six new books.\nRose: Thanks! What are you hoping to find?\nJack: A detective story. Last year I got one with no cover. I didn't even know its name, but it was brilliant.\nRose: I want something funny. I've read too many sad stories this year.\nJack: Here's a good idea. Put a little note inside your book, and write why you liked it. Someone did that in mine.\nRose: Who was it?\nJack: I never found out. It just said, don't read the last page on a bus. And it was right. I shouted so loudly that the driver stopped!\nRose: I hope I get that book!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD44-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Rose know about the book swap?",
+     "options": [
+      "She wasn't listening.",
+      "She wasn't at school.",
+      "She is a new student.",
+      "She doesn't like reading."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was away when Miss Hill explained it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cô không chú ý."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cô là học sinh mới."
+      },
+      {
+       "index": 3,
+       "why": "Cô đọc rất nhiều truyện."
+      }
+     ],
+     "translationVi": "Vì sao Rose chưa biết về buổi đổi sách? – Vì hôm đó cô nghỉ học.",
+     "speakEn": "Why doesn't Rose know about the book swap? She wasn't at school."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do students get for each book they bring?",
+     "options": [
+      "A note",
+      "A prize",
+      "A bag",
+      "A ticket"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“For every book you bring, you get a ticket”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mẩu ghi chú là do bạn đọc để lại."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến giải thưởng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến tặng túi."
+      }
+     ],
+     "translationVi": "Mỗi cuốn sách mang đến được đổi lấy gì? – Một tấm phiếu.",
+     "speakEn": "What do students get for each book they bring? A ticket."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why won't Rose give away her other books?",
+     "options": [
+      "She hasn't read them yet.",
+      "They are too old.",
+      "Her grandfather gave them to her.",
+      "They belong to the school."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The others were presents from my grandfather”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cô chưa đọc."
+      },
+      {
+       "index": 1,
+       "why": "Không nói sách cũ."
+      },
+      {
+       "index": 3,
+       "why": "Không phải sách của trường."
+      }
+     ],
+     "translationVi": "Vì sao Rose không cho những cuốn khác? – Vì đó là quà của ông.",
+     "speakEn": "Why won't Rose give away her other books? Her grandfather gave them to her."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What kind of book does Rose want?",
+     "options": [
+      "A funny one",
+      "A sad one",
+      "A detective story",
+      "A book about travel"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I want something funny”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô đã đọc quá nhiều truyện buồn."
+      },
+      {
+       "index": 2,
+       "why": "Đó là loại Jack muốn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến sách du lịch."
+      }
+     ],
+     "translationVi": "Rose muốn loại sách nào? – Sách hài hước.",
+     "speakEn": "What kind of book does Rose want? A funny one."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Jack do on the bus?",
+     "options": [
+      "He shouted.",
+      "He lost his book.",
+      "He fell asleep.",
+      "He met the writer."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I shouted so loudly that the driver stopped”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói cậu làm mất sách."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cậu ngủ."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Jack làm gì trên xe buýt? – Cậu hét lên.",
+     "speakEn": "What did Jack do on the bus? He shouted."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe phần thi đố vui trên đài phát thanh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• quiz: đố vui.\n• correct: đúng.\n• planet: hành tinh.\n• triangle: hình tam giác.\n• honey: mật ong.",
+   "transcript": "Presenter: Welcome to Quick Quiz! On the line we have Tony. Where are you from, Tony?\nTony: I'm from Leeds. I'm twelve, and I'm in the school kitchen right now!\nPresenter: Ready? You need four correct answers to win. Question one. What is the largest animal in the world?\nTony: It's the blue whale.\nPresenter: Correct! Question two. Which planet is nearest to the sun?\nTony: Um, Mercury?\nPresenter: That's right! Question three. How many sides do two triangles have altogether?\nTony: Six. That's easy.\nPresenter: Yes! Last question. What do bees make?\nTony: Honey, of course!\nPresenter: Well done! You've won a family ticket to the science museum.\nTony: Thank you! I'll take my brother and my parents.\nPresenter: Would you like to say hello to anyone?\nTony: Yes, to my maths teacher, Miss Green. I'm sorry I'm late for your lesson!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD44-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tony needs ___ correct answers to win",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You need four correct answers to win”",
+     "translationVi": "Tony cần bốn câu trả lời đúng để thắng.",
+     "speakEn": "Tony needs four correct answers to win"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tony's answer about the largest animal: the blue ___",
+     "accepted": [
+      "whale"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's the blue whale”",
+     "translationVi": "Câu trả lời của Tony về con vật lớn nhất: cá voi xanh.",
+     "speakEn": "Tony's answer about the largest animal: the blue whale"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tony's answer to question four: ___",
+     "accepted": [
+      "honey"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Honey, of course”",
+     "translationVi": "Câu trả lời của Tony cho câu hỏi bốn: mật ong.",
+     "speakEn": "Tony's answer to question four: honey"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tony's prize is a family ticket to the science ___",
+     "accepted": [
+      "museum"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a family ticket to the science museum”",
+     "translationVi": "Giải thưởng của Tony là vé gia đình vào bảo tàng khoa học.",
+     "speakEn": "Tony's prize is a family ticket to the science museum"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Miss Green teaches ___",
+     "accepted": [
+      "maths",
+      "math",
+      "mathematics"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“to my maths teacher, Miss Green”",
+     "translationVi": "Cô Green dạy Toán.",
+     "speakEn": "Miss Green teaches maths"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• The more, the healthier. • anything + adj. • afraid of. • some information. • since + quá khứ. • mind V-ing. • where = in which. • couldn't. • be married for. • Congratulations!",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• flows. • have read three times. • was picking while. • ask sb not to V. • Unless + khẳng định.",
    "questions": [
@@ -946,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• strong → strength. • clearly. • gardener. • icy. • careless.",
    "questions": [
@@ -1054,7 +1299,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• Each of … has. • tell sb not to V. • asked if I liked. • There were three. • more often than.",
    "questions": [
@@ -1128,7 +1373,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on the desk • at dawn • allergic to • in front of • throw at",
    "questions": [
@@ -1202,7 +1447,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• so … that. • answer it. • haven't got. • say sorry. • look for.",
    "questions": [
@@ -1367,7 +1612,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc về tổ mối và điều con người học được.",
    "questions": [
@@ -1532,7 +1777,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• light enough. • like … best. • not allowed to V. • is sold. • Because of + N.",
    "questions": [
@@ -1649,7 +1894,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• keen on V-ing. • How many … are there. • has already finished. • one of the biggest. • haven't seen since.",
    "questions": [

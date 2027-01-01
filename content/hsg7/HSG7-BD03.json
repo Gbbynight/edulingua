@@ -3,12 +3,257 @@
  "title": "Bộ đề 3 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna gọi điện hỏi thăm Sam vì cậu nghỉ học. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• throat: cổ họng.\n• fever: sốt.\n• honey: mật ong.\n• rainbow: cầu vồng.\n• sore: đau, rát.",
+   "transcript": "Anna: Hi, Sam. Why weren't you at school today?\nSam: I've got a sore throat, and I had a fever last night.\nAnna: Poor you! Did you catch it from your sister?\nSam: No, she's fine. I think I ate too much ice cream at the match on Sunday. It was raining, too.\nAnna: Ice cream in the rain? Oh, Sam!\nSam: I know. Mum wasn't very happy with me. She gives me warm lemon juice with honey every two hours.\nAnna: That sounds nice.\nSam: The first glass was nice. The sixth one wasn't!\nAnna: Well, you missed a good science lesson. We made a small rainbow in a glass of water.\nSam: Oh no. I love science. Was there any homework?\nAnna: Only for English. We have to write about a healthy day. I can send you a photo of my notes.\nSam: Thanks. A healthy day? That's going to be difficult for me this week.\nAnna: Just write what you should do, not what you did!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD03-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Sam think he is ill?",
+     "options": [
+      "His sister made him ill.",
+      "He ate a lot of ice cream.",
+      "He drank dirty water.",
+      "He went swimming."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ate too much ice cream at the match on Sunday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chị em gái của cậu vẫn khỏe."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến nước bẩn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bơi."
+      }
+     ],
+     "translationVi": "Sam nghĩ vì sao mình bị ốm? – Vì cậu ăn nhiều kem.",
+     "speakEn": "Why does Sam think he is ill? He ate a lot of ice cream."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sam's mother give him?",
+     "options": [
+      "A warm drink",
+      "Some medicine",
+      "Hot soup",
+      "More ice cream"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She gives me warm lemon juice with honey every two hours”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến thuốc."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến súp."
+      },
+      {
+       "index": 3,
+       "why": "Kem là thứ làm cậu bị ốm."
+      }
+     ],
+     "translationVi": "Mẹ cho Sam uống gì? – Một loại nước ấm (nước chanh mật ong).",
+     "speakEn": "What does Sam's mother give him? A warm drink."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the class make in science?",
+     "options": [
+      "Lemon juice",
+      "An ice box",
+      "A rainbow",
+      "A poster"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We made a small rainbow in a glass of water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nước chanh là do mẹ Sam pha."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lớp làm gì trong giờ khoa học? – Một chiếc cầu vồng.",
+     "speakEn": "What did the class make in science? A rainbow."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Anna send to Sam?",
+     "options": [
+      "Some honey",
+      "Her science book",
+      "A funny story",
+      "A photo of her notes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I can send you a photo of my notes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mật ong là mẹ Sam dùng."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến sách khoa học."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Anna sẽ gửi gì cho Sam? – Ảnh chụp vở ghi của cô.",
+     "speakEn": "What will Anna send to Sam? A photo of her notes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the English homework about?",
+     "options": [
+      "A healthy day",
+      "A rainy match",
+      "A visit to a doctor",
+      "A favourite food"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We have to write about a healthy day”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Trận đấu chỉ là chuyện của Sam."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đi khám."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bài tập tiếng Anh viết về gì? – Một ngày sống lành mạnh.",
+     "speakEn": "What is the English homework about? A healthy day."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn hỏi thông tin ở trung tâm thể thao. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• locker: tủ khóa.\n• towel: khăn tắm.\n• sports centre: trung tâm thể thao.\n• café: quán cà phê, quán ăn nhỏ.",
+   "transcript": "Receptionist: Hello, City Sports Centre. Can I help you?\nPaul: Yes. I'd like to use the swimming pool. When is it open?\nReceptionist: It's open from seven in the morning to nine at night, but it's closed on Mondays for cleaning.\nPaul: And how much is it?\nReceptionist: Adults pay six pounds, and students pay four.\nPaul: I'm a student. Can I borrow a towel?\nReceptionist: I'm afraid not. You have to bring your own. But we have lockers for your clothes. You need one coin for the locker.\nPaul: OK. Is there a place to eat?\nReceptionist: Yes, there's a café on the top floor. The soup is very good.\nPaul: Great. How do I get there from the station?\nReceptionist: It's too far to walk. Take the number eight bus and get off at the bridge.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD03-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The City Sports Centre pool is closed on ___",
+     "accepted": [
+      "Mondays",
+      "Monday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it's closed on Mondays for cleaning”",
+     "translationVi": "Hồ bơi đóng cửa vào thứ Hai.",
+     "speakEn": "The City Sports Centre pool is closed on Mondays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of a swim for students: ___ pounds",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“students pay four”",
+     "translationVi": "Giá vé bơi cho học sinh: bốn bảng.",
+     "speakEn": "Price of a swim for students: four pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People must bring their own ___ to the pool",
+     "accepted": [
+      "towel",
+      "towels"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You have to bring your own”",
+     "translationVi": "Mọi người phải tự mang khăn tắm khi đến hồ bơi.",
+     "speakEn": "People must bring their own towel to the pool"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There is a café on the ___ floor of the sports centre",
+     "accepted": [
+      "top"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there's a café on the top floor”",
+     "translationVi": "Có quán cà phê ở tầng trên cùng của trung tâm.",
+     "speakEn": "There is a café on the top floor of the sports centre"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "From the station, take bus number eight to the ___",
+     "accepted": [
+      "bridge"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“get off at the bridge”",
+     "translationVi": "Từ nhà ga, đi xe buýt số tám đến cây cầu.",
+     "speakEn": "From the station, take bus number eight to the bridge"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• sense of humour. • similar to; the same as. • make sure that. • where + mệnh đề. • has been V3. • so + adj + that. • How long + have you V3? • by V-ing.",
    "questions": [
@@ -886,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• is covered with. • was held in + năm. • haven't V3 since. • were doing when. • is getting darker and darker.",
    "questions": [
@@ -961,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• un-, dis- mang nghĩa trái ngược. • differ → difference. • perform → performance. • please → pleasure.",
    "questions": [
@@ -1070,7 +1315,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• enjoy V-ing. • ought to V. • seriously hurt. • children. • deeper.",
    "questions": [
@@ -1143,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• happy with • in love with • look for • on Christmas Eve • visited by",
    "questions": [
@@ -1217,7 +1462,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• set off. • narrow path. • enough food. • six times. • tell sb stories.",
    "questions": [
@@ -1382,7 +1627,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc kể chuyến thăm trang trại: đạp xe đi, xem nhà nấm, nấu ăn, đan giỏ. used to V chỉ thói quen đã bỏ.",
    "questions": [
@@ -1547,7 +1792,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• such a … that = so … that. • was won by. • so … that he couldn't. • asked if/whether. • ought to be V3.",
    "questions": [
@@ -1637,7 +1882,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• ought to V. • at the same time. • How old was …? • have been worried about. • What is … going to do?",
    "questions": [

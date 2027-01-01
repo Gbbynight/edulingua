@@ -3,12 +3,255 @@
  "title": "Bộ đề 42 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Ryan nói chuyện về thầy giáo dạy địa lí mới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• geography: môn địa lí.\n• strict: nghiêm khắc.\n• sailor: thủy thủ.\n• compass: la bàn.\n• map: bản đồ.",
+   "transcript": "Lucy: Ryan, have you met the new geography teacher yet?\nRyan: Yes, we had him this morning. His name's Mr Stone. I was afraid he'd be strict, because he's so tall and has a big beard.\nLucy: And is he?\nRyan: Not at all. He's quite quiet, but his stories are wonderful. He was a sailor before he became a teacher!\nLucy: Really? Where has he been?\nRyan: Almost everywhere. He's been round the world twice. He showed us a compass that saved his life in a storm.\nLucy: Wow! What did you do in the lesson?\nRyan: We didn't open our books at all. He drew a huge map on the floor, and we had to walk from Vietnam to Brazil.\nLucy: I wish our lessons were like that. Did he give you homework?\nRyan: Yes, but it's fun. We have to ask an old person in our family about a journey they made.\nLucy: I could ask my grandfather. He once walked for four days to sell a cow.\nRyan: That's better than my story. My grandma went to the next village and forgot her shoes!\nLucy: I have Mr Stone tomorrow. I can't wait!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD42-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Ryan think Mr Stone would be strict?",
+     "options": [
+      "Because of how he looked",
+      "Because of his loud voice",
+      "Because of his old job",
+      "Because of what Lucy said"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“because he's so tall and has a big beard”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Thầy khá ít nói."
+      },
+      {
+       "index": 2,
+       "why": "Lúc đầu cậu chưa biết thầy từng là thủy thủ."
+      },
+      {
+       "index": 3,
+       "why": "Lucy chưa gặp thầy."
+      }
+     ],
+     "translationVi": "Vì sao Ryan tưởng thầy Stone nghiêm khắc? – Vì vẻ ngoài của thầy.",
+     "speakEn": "Why did Ryan think Mr Stone would be strict? Because of how he looked."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mr Stone do before?",
+     "options": [
+      "He made maps.",
+      "He wrote books.",
+      "He sold cows.",
+      "He worked on ships."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He was a sailor before he became a teacher”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thầy chỉ vẽ bản đồ trên sàn lớp."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến viết sách."
+      },
+      {
+       "index": 2,
+       "why": "Bán bò là chuyện ông của Lucy."
+      }
+     ],
+     "translationVi": "Trước đây thầy Stone làm gì? – Thầy làm việc trên tàu biển.",
+     "speakEn": "What did Mr Stone do before? He worked on ships."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the students do in the lesson?",
+     "options": [
+      "They read their books.",
+      "They walked on a map.",
+      "They made a compass.",
+      "They drew ships."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He drew a huge map on the floor, and we had to walk from Vietnam to Brazil”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ không mở sách."
+      },
+      {
+       "index": 2,
+       "why": "Thầy chỉ cho xem la bàn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến vẽ tàu."
+      }
+     ],
+     "translationVi": "Trong giờ học các bạn làm gì? – Đi trên một tấm bản đồ.",
+     "speakEn": "What did the students do in the lesson? They walked on a map."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the geography homework?",
+     "options": [
+      "To draw a map",
+      "To learn country names",
+      "To ask about a journey",
+      "To read a sea story"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“ask an old person in our family about a journey they made”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thầy vẽ bản đồ ở lớp."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến học tên nước."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến đọc truyện."
+      }
+     ],
+     "translationVi": "Bài tập địa lí là gì? – Hỏi về một chuyến đi.",
+     "speakEn": "What is the geography homework? To ask about a journey."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lucy's grandfather do?",
+     "options": [
+      "He walked a long way.",
+      "He lost his shoes.",
+      "He sailed to Brazil.",
+      "He taught geography."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He once walked for four days to sell a cow”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Người quên giày là bà của Ryan."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ông của Lucy đã làm gì? – Ông đi bộ một quãng rất xa.",
+     "speakEn": "What did Lucy's grandfather do? He walked a long way."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thông báo về cuộc chạy gây quỹ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• kilometre: ki-lô-mét.\n• number: số hiệu.\n• medal: huy chương.\n• playground: sân chơi.",
+   "transcript": "Coach: Good morning, runners! Here's some information about the Fun Run this Sunday.\nCoach: You can choose the short run, which is three kilometres, or the long one, which is eight.\nCoach: The long run starts at seven, and the short one starts an hour later, at eight.\nCoach: Please pick up your number from the blue tent. Put it on your chest, not on your back.\nCoach: We'll give you water every two kilometres, but there won't be any food on the way.\nCoach: You can run in any clothes you like. Last year, a man ran in a banana costume, and he came second!\nCoach: There's no place for bags at the start, so leave your things at home.\nCoach: Everyone who finishes will get a medal made of wood.\nCoach: The money from the run will help to build a playground for the children's hospital. Thank you!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD42-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Length of the long run: ___ kilometres",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the long one, which is eight”",
+     "translationVi": "Chiều dài chặng chạy dài: tám ki-lô-mét.",
+     "speakEn": "Length of the long run: eight kilometres"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Runners get their numbers from the blue ___",
+     "accepted": [
+      "tent"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“pick up your number from the blue tent”",
+     "translationVi": "Người chạy nhận số hiệu ở chiếc lều xanh.",
+     "speakEn": "Runners get their numbers from the blue tent"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last year a man ran in a ___ costume",
+     "accepted": [
+      "banana"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a man ran in a banana costume”",
+     "translationVi": "Năm ngoái có một người mặc trang phục quả chuối để chạy.",
+     "speakEn": "Last year a man ran in a banana costume"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The Fun Run medals are made of ___",
+     "accepted": [
+      "wood"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a medal made of wood”",
+     "translationVi": "Huy chương của cuộc chạy làm bằng gỗ.",
+     "speakEn": "The Fun Run medals are made of wood"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The money will help to build a ___ for the children's hospital",
+     "accepted": [
+      "playground"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“help to build a playground”",
+     "translationVi": "Số tiền sẽ giúp xây sân chơi cho bệnh viện nhi.",
+     "speakEn": "The money will help to build a playground for the children's hospital"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• sensitive ≠ sensible. • shortage of. • Two thirds. • Trật tự tính từ. • allow sb to V. • catch sight of. • be used to V-ing. • but. • like best.",
    "questions": [
@@ -886,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• had been playing for. • too … to V. • had started before. • Everyone has. • is being repaired.",
    "questions": [
@@ -962,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• scientist. • active. • uncomfortable. • swimming. • high → height.",
    "questions": [
@@ -1070,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• good at. • the most. • would like to V. • not many. • can't … either.",
    "questions": [
@@ -1143,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• a long way from • angry with • on New Year's Eve • turn into • look at",
    "questions": [
@@ -1218,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• feed on. • can breathe. • learn. • while. • keep away.",
    "questions": [
@@ -1383,7 +1626,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về Lâm và những con ếch trên mái nhà.",
    "questions": [
@@ -1548,7 +1791,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• In spite of V-ing. • better than. • such a … that. • ask sb not to V. • was designed by.",
    "questions": [
@@ -1646,7 +1889,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• opposite + N. • be invited to. • It is hard to V. • spend money on. • would rather V than V.",
    "questions": [

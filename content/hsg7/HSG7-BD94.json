@@ -3,12 +3,255 @@
  "title": "Bộ đề 94 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nina và Jim nói chuyện về việc dắt chó đi dạo thuê. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• walk a dog: dắt chó đi dạo.\n• earn: kiếm tiền.\n• poodle: chó xù.\n• pond: cái ao.\n• duck: con vịt.",
+   "transcript": "Nina: Jim, you're covered in mud! What happened?\nJim: I've started a job. I walk dogs for the people in my street.\nNina: How many dogs have you got?\nJim: Today I had four. Two small ones, a big one called Tiny, and Mrs Ray's old poodle.\nNina: Four at once? That sounds difficult.\nJim: It was fine until Tiny saw a duck. He ran, and the others ran, and I ran, too. Well, I flew!\nNina: Into the pond?\nJim: Almost. Into the mud next to it. The poodle sat on my head.\nNina: Oh, Jim! How much do you earn for that?\nJim: Two pounds for each dog. So I made eight pounds today.\nNina: And how much will it cost to wash your clothes?\nJim: I don't want to think about it. But I really like the job. Mr Hunt has a bad knee, and he can't walk far. When I bring Tiny back, he's so happy.\nNina: You need some help. Shall I take the two small ones tomorrow?\nJim: Would you? We could share the money.\nNina: Keep it. But I'd like an ice cream. And I'm going to wear my old boots.\nJim: Good thinking. And stay away from the ducks!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD94-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Jim dirty?",
+     "options": [
+      "He washed four dogs.",
+      "He worked in a garden.",
+      "He fell in the pond.",
+      "He fell in the mud."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Into the mud next to it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu dắt chó đi dạo, không tắm chó."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến làm vườn."
+      },
+      {
+       "index": 2,
+       "why": "Cậu suýt ngã xuống ao nhưng không phải."
+      }
+     ],
+     "translationVi": "Vì sao Jim lấm lem? – Cậu ngã xuống bùn.",
+     "speakEn": "Why is Jim dirty? He fell in the mud."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What made the dogs run?",
+     "options": [
+      "A cat",
+      "A loud car",
+      "A duck",
+      "Another dog"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was fine until Tiny saw a duck”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến mèo."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến xe."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến con chó khác."
+      }
+     ],
+     "translationVi": "Điều gì làm lũ chó chạy? – Một con vịt.",
+     "speakEn": "What made the dogs run? A duck."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much did Jim earn today?",
+     "options": [
+      "Two pounds",
+      "Eight pounds",
+      "Four pounds",
+      "Ten pounds"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“So I made eight pounds today”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hai bảng là tiền cho mỗi con."
+      },
+      {
+       "index": 2,
+       "why": "Bốn là số con chó."
+      },
+      {
+       "index": 3,
+       "why": "Không có con số này."
+      }
+     ],
+     "translationVi": "Hôm nay Jim kiếm được bao nhiêu? – Tám bảng.",
+     "speakEn": "How much did Jim earn today? Eight pounds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Mr Hunt walk his dog?",
+     "options": [
+      "His knee hurts.",
+      "He works all day.",
+      "He is afraid of ducks.",
+      "He is on holiday."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mr Hunt has a bad knee”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói ông đi làm."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không nói ông đi nghỉ."
+      }
+     ],
+     "translationVi": "Vì sao ông Hunt không dắt chó đi được? – Vì đầu gối ông bị đau.",
+     "speakEn": "Why can't Mr Hunt walk his dog? His knee hurts."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nina want for her help?",
+     "options": [
+      "An ice cream",
+      "Half of the money",
+      "A pair of boots",
+      "A small dog"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“But I'd like an ice cream”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Jim đề nghị chia tiền nhưng cô không lấy."
+      },
+      {
+       "index": 2,
+       "why": "Cô có đôi ủng cũ rồi."
+      },
+      {
+       "index": 3,
+       "why": "Cô chỉ giúp dắt chó."
+      }
+     ],
+     "translationVi": "Nina muốn gì để giúp Jim? – Một cây kem.",
+     "speakEn": "What does Nina want for her help? An ice cream."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thông báo về đêm đố vui gây quỹ ở trường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• quiz night: đêm đố vui.\n• team: đội.\n• roof: mái nhà.\n• round: vòng.\n• question: câu hỏi.",
+   "transcript": "Mr Dean: Good afternoon, students. Don't make any plans for the evening of the twenty-fifth. It's our school Quiz Night!\nMr Dean: We need money to repair the roof of the gym. When it rains, our basketball players have to jump over buckets!\nMr Dean: Make a team of six. At least two people in your team must be adults. They can be parents, neighbours or grandparents.\nMr Dean: There'll be five rounds of questions, about sport, music, food, animals and our town.\nMr Dean: Tickets are three pounds each, and that includes a bowl of soup.\nMr Dean: Please leave your phones in a basket at the door. Last year, one grandfather was caught with a phone in his sock!\nMr Dean: The winning team will have lunch with the head teacher. The team that comes last will wash the dishes.\nMr Dean: Doors open at six thirty. Give your team's name to me before Wednesday. Good luck!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD94-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The school needs money for the roof of the ___",
+     "accepted": [
+      "gym"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“repair the roof of the gym”",
+     "translationVi": "Trường cần tiền sửa mái phòng thể dục.",
+     "speakEn": "The school needs money for the roof of the gym"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each team needs at least two ___",
+     "accepted": [
+      "adults",
+      "adult"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At least two people in your team must be adults”",
+     "translationVi": "Mỗi đội cần ít nhất hai người lớn.",
+     "speakEn": "Each team needs at least two adults"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A Quiz Night ticket includes a bowl of ___",
+     "accepted": [
+      "soup"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“that includes a bowl of soup”",
+     "translationVi": "Vé đêm đố vui gồm một bát súp.",
+     "speakEn": "A Quiz Night ticket includes a bowl of soup"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The winners will have ___ with the head teacher",
+     "accepted": [
+      "lunch"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The winning team will have lunch with the head teacher”",
+     "translationVi": "Đội thắng sẽ ăn trưa với thầy hiệu trưởng.",
+     "speakEn": "The winners will have lunch with the head teacher"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Teams must give their name to Mr Dean before ___",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Give your team's name to me before Wednesday”",
+     "translationVi": "Các đội phải nộp tên cho thầy Dean trước thứ Tư.",
+     "speakEn": "Teams must give their name to Mr Dean before Wednesday"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• article: bài báo.\n• ask sb a question.\n• everything that.\n• news không đếm được, số ít.\n• come out: được phát hành.\n• so + adj + that.\n• Have you …? → Not yet.\n• which thay cho cả mệnh đề trước.\n• headline: tiêu đề.\n• have sth V3: bị làm gì.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• every day, bị động.\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• since → hiện tại hoàn thành.\n• tell sb to V.\n• interested in + V-ing.",
    "questions": [
@@ -948,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• journal → journalist: nhà báo.\n• Chưa từng xảy ra → không đúng sự thật: untrue.\n• advertise → advertisement: quảng cáo.\n• use → useful: hữu ích.\n• listen + trạng từ: attentively.",
    "questions": [
@@ -1051,7 +1294,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• news không đếm được.\n• for + khoảng thời gian.\n• was + V3.\n• spend time + V-ing.\n• Neither of → số ít.",
    "questions": [
@@ -1336,7 +1579,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in the newspaper.\n• on page …: ở trang.\n• responsible for: chịu trách nhiệm.\n• cut out of: cắt ra khỏi.\n• What … about/on?: nói về gì.",
    "questions": [
@@ -1410,7 +1653,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Be + tính từ: empty.\n• At that moment: đúng lúc đó.\n• Đảo ngữ, kể quá khứ: stood.\n• How: bằng cách nào.\n• Since then: từ đó.",
    "questions": [
@@ -1575,7 +1818,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Women were picking long pieces of spaghetti from the branches of trees.\n• few people in Britain ate spaghetti at home.\n• such a serious programme had played an April Fool's joke.\n• Place a piece of spaghetti in a tin of tomato sauce.\n• a teacher used to tell his class.",
    "questions": [
@@ -1740,7 +1983,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• never … -er than = the -est … ever.\n• Câu hỏi gián tiếp; you → me.\n• became in = has been since.\n• because of ↔ so.",
    "questions": [
@@ -1834,7 +2077,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• thói quen → hiện tại đơn.\n• V-ing thay mệnh đề quan hệ.\n• How many làm chủ ngữ, không dùng do.\n• so sánh hơn + to V; on the Internet.\n• refuse + to V.",
    "questions": [

@@ -3,12 +3,255 @@
  "title": "Bộ đề 17 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Will bàn chọn quà sinh nhật cho mẹ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• scarf: khăn quàng.\n• vase: bình hoa.\n• chocolate: sô-cô-la.\n• jar: lọ.\n• burn: làm cháy.",
+   "transcript": "Kate: Will, it's Mum's birthday on Sunday. Have you bought anything?\nWill: Not yet. I was going to get her some chocolates.\nKate: She's trying not to eat sweet things, remember?\nWill: Oh yes. What about a scarf?\nKate: We gave her one last year, and Aunt Jo gave her two at Christmas.\nWill: This is difficult. How much money have we got?\nKate: I've got fourteen pounds, and you've got six. So we can spend twenty.\nWill: We could buy a vase. She's always putting flowers in that old jam jar.\nKate: That's perfect! There's a blue one in the shop next to the bank.\nWill: I saw it. But that one's thirty pounds.\nKate: Oh. Then why don't we make one? Our art teacher can help us.\nWill: You're good at art, but mine will look like a broken shoe.\nKate: I'll make the vase, and you can paint it.\nWill: OK. And I'll get up early and make her breakfast.\nKate: Just don't burn the eggs again!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD17-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why isn't chocolate a good present for their mother?",
+     "options": [
+      "She doesn't like chocolate.",
+      "She is eating less sugar.",
+      "She has too much chocolate.",
+      "Chocolate is too expensive."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She's trying not to eat sweet things”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói bà không thích."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giá sô-cô-la."
+      }
+     ],
+     "translationVi": "Vì sao sô-cô-la không phải quà hợp với mẹ? – Vì mẹ đang ăn ít đồ ngọt.",
+     "speakEn": "Why isn't chocolate a good present for their mother? She is eating less sugar."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much money do Kate and Will have together?",
+     "options": [
+      "Twenty pounds",
+      "Fourteen pounds",
+      "Six pounds",
+      "Thirty pounds"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“So we can spend twenty”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đó là tiền của riêng Kate."
+      },
+      {
+       "index": 2,
+       "why": "Đó là tiền của riêng Will."
+      },
+      {
+       "index": 3,
+       "why": "Đó là giá chiếc bình."
+      }
+     ],
+     "translationVi": "Kate và Will có tất cả bao nhiêu tiền? – Hai mươi bảng.",
+     "speakEn": "How much money do Kate and Will have together? Twenty pounds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does their mother put her flowers now?",
+     "options": [
+      "In a blue vase",
+      "In a cup",
+      "In a bottle",
+      "In a jam jar"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“putting flowers in that old jam jar”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bình xanh còn ở cửa hàng."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến cốc."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến chai."
+      }
+     ],
+     "translationVi": "Hiện mẹ cắm hoa vào đâu? – Vào một lọ mứt cũ.",
+     "speakEn": "Where does their mother put her flowers now? In a jam jar."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What's the problem with the vase in the shop?",
+     "options": [
+      "It is the wrong colour.",
+      "It is broken.",
+      "It costs too much.",
+      "It is too small."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“But that one's thirty pounds”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không chê màu."
+      },
+      {
+       "index": 1,
+       "why": "Chiếc giày hỏng chỉ là câu đùa."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến kích thước."
+      }
+     ],
+     "translationVi": "Chiếc bình ở cửa hàng có vấn đề gì? – Quá đắt.",
+     "speakEn": "What's the problem with the vase in the shop? It costs too much."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Will do for the present?",
+     "options": [
+      "Make it from clay",
+      "Choose the flowers",
+      "Buy a card",
+      "Paint it"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll make the vase, and you can paint it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Kate sẽ nặn chiếc bình."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến chọn hoa."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến thiệp."
+      }
+     ],
+     "translationVi": "Will sẽ làm phần nào của món quà? – Tô màu.",
+     "speakEn": "What will Will do for the present? Paint it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô đầu bếp hướng dẫn làm món bánh chuối. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• banana: chuối.\n• mix: trộn.\n• oven: lò nướng.\n• bowl: cái bát lớn.",
+   "transcript": "Presenter: Hello, and welcome to Easy Cooking. Today I'll show you how to make banana bread.\nPresenter: First, you need three bananas. Don't use new yellow ones. Old brown bananas are sweeter.\nPresenter: Put them in a large bowl and break them up with a fork. Children love this part!\nPresenter: Then add two eggs, some butter and half a cup of sugar. Mix everything slowly.\nPresenter: Next, put in the flour. If you like, you can add some nuts, too. I never add salt.\nPresenter: Now pour everything into a long tin and put it in a hot oven. It takes fifty-five minutes. Don't open the oven before that, or your bread will be flat.\nPresenter: When it's ready, leave it on the table for a while. It tastes best when it's cold, with a glass of milk.\nPresenter: Next week, we'll make apple soup. See you then!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD17-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "For banana bread, the best bananas are old and ___",
+     "accepted": [
+      "brown"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Old brown bananas are sweeter”",
+     "translationVi": "Để làm bánh chuối, chuối ngon nhất là chuối chín nâu.",
+     "speakEn": "For banana bread, the best bananas are old and brown"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Break up the bananas with a ___",
+     "accepted": [
+      "fork"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“break them up with a fork”",
+     "translationVi": "Nghiền chuối bằng một cái nĩa.",
+     "speakEn": "Break up the bananas with a fork"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of eggs in the banana bread: ___",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then add two eggs”",
+     "translationVi": "Số trứng trong bánh chuối: hai quả.",
+     "speakEn": "Number of eggs in the banana bread: two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The bread tastes best when it is ___",
+     "accepted": [
+      "cold"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It tastes best when it's cold”",
+     "translationVi": "Bánh ngon nhất khi đã nguội.",
+     "speakEn": "The bread tastes best when it is cold"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Next week on Easy Cooking: ___ soup",
+     "accepted": [
+      "apple"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll make apple soup”",
+     "translationVi": "Tuần sau trong chương trình Easy Cooking: súp táo.",
+     "speakEn": "Next week on Easy Cooking: apple soup"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• art gallery. • a story by. • such an … that. • the song sung by. • tired of. • revise. • bad → worse. • tell sb that. • report card. • How far?",
    "questions": [
@@ -879,7 +1122,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• invite sb to V. • fall → fell. • hasn't … yet. • had bought the day before. • need V-ing.",
    "questions": [
@@ -954,7 +1197,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• fit → fitness. • wonder → wonderful. • play → player. • employ → employment. • easy → easily.",
    "questions": [
@@ -1062,7 +1305,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• adj + enough. • come across. • , who …. • It's + adj + to V. • brothers-in-law.",
    "questions": [
@@ -1136,7 +1379,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• out of • fall in love with • dressed in • laugh at • on + thứ",
    "questions": [
@@ -1210,7 +1453,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• You are not alone. • when. • For example. • The funnier …, the better. • pleased that.",
    "questions": [
@@ -1375,7 +1618,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc nói về nguồn gốc, ưu nhược điểm và tương lai của rô-bốt.",
    "questions": [
@@ -1540,7 +1783,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• was made by. • V-ing làm chủ ngữ. • didn't say a word when. • Whose …? • not big enough for sb to V.",
    "questions": [
@@ -1638,7 +1881,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• Look! + is V-ing. • usually/today. • The more …, the fewer …. • were planted by. • pleased to V.",
    "questions": [

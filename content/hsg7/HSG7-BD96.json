@@ -3,12 +3,256 @@
  "title": "Bộ đề 96 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Ben nói chuyện về buổi trượt băng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• ice skating: trượt băng.\n• penguin: chim cánh cụt.\n• beginner: người mới bắt đầu học.\n• skate: trượt băng.",
+   "transcript": "Anna: Ben, are you coming skating with us again on Sunday?\nBen: After last time? I spent more time lying on the ice than standing on it!\nAnna: That's normal. You should have taken a penguin.\nBen: A what?\nAnna: A plastic penguin. Beginners push it in front of them, so they don't fall. They're next to the ticket desk.\nBen: Those are for babies, Anna!\nAnna: My uncle used one, and he's a policeman. Nobody laughed at him.\nBen: Hmm. Where did you learn?\nAnna: My mum is from Finland. I could skate before I could ride a bike.\nBen: That explains it. You went round backwards while you were eating a sandwich!\nAnna: I was showing off a bit. Sorry. Listen, I'll stay with you this time. The secret is to bend your knees and look forward.\nBen: I always look at my feet.\nAnna: That's why you fall! Your body goes where your eyes go.\nBen: All right, I'll try. But I want the blue penguin.\nAnna: I thought they were for babies!\nBen: And for policemen. What time shall we meet?\nAnna: At ten, before it gets crowded. And wear thick trousers!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD96-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Ben last time?",
+     "options": [
+      "He broke his arm.",
+      "He lost his skates.",
+      "He arrived too late.",
+      "He fell many times."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I spent more time lying on the ice than standing on it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu gãy tay."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến mất giày."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lần trước Ben thế nào? – Cậu ngã rất nhiều lần.",
+     "speakEn": "What happened to Ben last time? He fell many times."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What are the plastic penguins for?",
+     "options": [
+      "Helping beginners to stand",
+      "Showing people the way",
+      "Selling to children",
+      "Keeping drinks cold"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Beginners push it in front of them, so they don't fall”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không phải để chỉ đường."
+      },
+      {
+       "index": 2,
+       "why": "Không nói để bán."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chim cánh cụt nhựa dùng để làm gì? – Giúp người mới đứng vững.",
+     "speakEn": "What are the plastic penguins for? Helping beginners to stand."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Anna so good at skating?",
+     "options": [
+      "She takes lessons every week.",
+      "She learnt very young.",
+      "Her uncle taught her.",
+      "She lives near the rink."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I could skate before I could ride a bike”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến học hằng tuần."
+      },
+      {
+       "index": 2,
+       "why": "Chú cô cũng phải dùng chim cánh cụt."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến nhà gần sân băng."
+      }
+     ],
+     "translationVi": "Vì sao Anna trượt giỏi? – Cô học từ khi còn rất nhỏ.",
+     "speakEn": "Why is Anna so good at skating? She learnt very young."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ben do wrong?",
+     "options": [
+      "He goes too fast.",
+      "He holds on to people.",
+      "He looks down.",
+      "He wears thin trousers."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I always look at my feet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu đi nhanh."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Quần dày chỉ là lời dặn."
+      }
+     ],
+     "translationVi": "Ben mắc lỗi gì? – Cậu cứ nhìn xuống.",
+     "speakEn": "What does Ben do wrong? He looks down."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why will they meet at ten?",
+     "options": [
+      "It will be cheaper.",
+      "There will be fewer people.",
+      "The ice will be thicker.",
+      "Ben has a lesson later."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“before it gets crowded”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến giá."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến độ dày của băng."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao họ gặp nhau lúc mười giờ? – Vì lúc đó ít người.",
+     "speakEn": "Why will they meet at ten? There will be fewer people."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô Hill dặn Tony trước khi đến ở nhà cô tại Anh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• bathroom: phòng tắm.\n• key: chìa khóa.\n• kettle: ấm đun nước.\n• basket: cái giỏ, cái rổ.",
+   "transcript": "Mrs Hill: Welcome to our home, Tony! Was your flight all right?\nTony: Yes, thank you, Mrs Hill. It took thirteen hours, but I slept a lot.\nMrs Hill: Good. This is your room. You can see the church from the window. The bathroom's opposite.\nTony: It's lovely. Should I take my shoes off in the house?\nMrs Hill: Oh, yes, please. Now, we have breakfast at seven, and dinner at half past six. Is there anything you don't eat?\nTony: I eat everything except cheese.\nMrs Hill: No problem. My son Jake will walk to school with you tomorrow. It's only ten minutes.\nTony: That's great. May I use the washing machine?\nMrs Hill: I wash on Saturdays. Just put your clothes in the brown basket.\nTony: Thank you. And do I get a key?\nMrs Hill: Here you are. Please be home by eight on school days.\nTony: Of course. Oh, this is for you. It's tea from my grandmother's garden.\nMrs Hill: How wonderful! Shall I put the kettle on?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD96-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tony can see the ___ from his window",
+     "accepted": [
+      "church"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can see the church from the window”",
+     "translationVi": "Từ cửa sổ Tony nhìn thấy nhà thờ.",
+     "speakEn": "Tony can see the church from his window"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tony doesn't eat ___",
+     "accepted": [
+      "cheese"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I eat everything except cheese”",
+     "translationVi": "Tony không ăn phô mai.",
+     "speakEn": "Tony doesn't eat cheese"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Hill washes clothes on ___",
+     "accepted": [
+      "Saturdays",
+      "Saturday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I wash on Saturdays”",
+     "translationVi": "Cô Hill giặt đồ vào thứ Bảy.",
+     "speakEn": "Mrs Hill washes clothes on Saturdays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On school days, Tony must be home by ___",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please be home by eight on school days”",
+     "translationVi": "Ngày đi học Tony phải về nhà trước tám giờ.",
+     "speakEn": "On school days, Tony must be home by eight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tony's present for Mrs Hill: ___",
+     "accepted": [
+      "tea"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's tea from my grandmother's garden”",
+     "translationVi": "Quà của Tony tặng cô Hill: trà.",
+     "speakEn": "Tony's present for Mrs Hill: tea"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• -tion đọc /ʃn/; sau s đọc /tʃən/ (question).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• among the + so sánh nhất.\n• die out: tuyệt chủng.\n• a few + số nhiều: một vài.\n• kill sb/sth for sth: vì.\n• while + mệnh đề: trong lúc.\n• when + S + be + V-ing.\n• Why hỏi lí do.\n• neither + be + S: cũng không.\n• itself: chính nó.\n• nothing to eat: không có gì ăn.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành.\n• Sự thật → hiện tại đơn.\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• should be V3.\n• warn against + V-ing.",
    "questions": [
@@ -946,7 +1190,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Sắp biến mất → endangered: có nguy cơ tuyệt chủng.\n• intelligent → intelligence: trí thông minh.\n• Có thể đi tù → bất hợp pháp: illegal.\n• feel → feelings: cảm xúc.\n• adaptation → adapted: thích nghi.",
    "questions": [
@@ -1040,7 +1284,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• the + so sánh nhất.\n• The number of → số ít.\n• have never + V3.\n• watch sb/sth V/V-ing.\n• animals số nhiều → their.",
    "questions": [
@@ -1208,7 +1452,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• run away from: chạy trốn khỏi.\n• on an island.\n• in peace with: hòa bình với.\n• protect … from/against.\n• difference between A and B.",
    "questions": [
@@ -1282,7 +1526,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Had been + V3: bị động.\n• No + so sánh hơn + than: chỉ bằng.\n• One's own.\n• Everywhere: khắp nơi.\n• V-ing: hành động đi kèm.",
    "questions": [
@@ -1447,7 +1691,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• was always dropping food.\n• left something on the empty tray.\n• if they still have the part that says 'friend'.\n• If a present brings more peanuts, a clever bird will bring another one.\n• It was carrying the cover.",
    "questions": [
@@ -1612,7 +1856,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại tiếp diễn.\n• No other … as … as = the -est.\n• tell sb not to V.\n• V-ing thay mệnh đề quan hệ.\n• because of + N = because + mệnh đề.",
    "questions": [
@@ -1720,7 +1964,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• How long can + S + V?.\n• The more …, the fewer ….\n• in the last … years → hoàn thành, bị động.\n• so as not to V: để không.\n• It is adj to V; in a circus.",
    "questions": [

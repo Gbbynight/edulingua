@@ -3,12 +3,257 @@
  "title": "Bộ đề 84 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Harry nói chuyện về chuyến thăm nhà máy giấy. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• factory: nhà máy.\n• paper: giấy.\n• noise: tiếng ồn.\n• earplug: nút tai.\n• roll: cuộn.",
+   "transcript": "Grace: Harry, how was your trip to the paper factory? Was it boring?\nHarry: I thought it would be, but it was brilliant. Have you ever seen a roll of paper as big as a car?\nGrace: No! How do they move it?\nHarry: With robots. They drive around on their own, and they stop if you stand in front of them. Ben tried it six times.\nGrace: Of course he did! Was it noisy?\nHarry: So noisy that we had to wear earplugs. Our teacher was talking to us for five minutes, and nobody heard a word.\nGrace: What was the most interesting part?\nHarry: They don't cut down any trees. They only use old paper, and they wash it to take out the ink.\nGrace: So my old homework could become a birthday card?\nHarry: Or toilet paper!\nGrace: Thank you, Harry. That's how I feel about maths, too.\nHarry: At the end, we all made a sheet of paper by hand. I put some flowers in mine.\nGrace: Is that it? It's beautiful. It even smells nice.\nHarry: It's for my gran. She writes real letters. She'll use it for a special one.\nGrace: I hope it's for you!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD84-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Harry think before the trip?",
+     "options": [
+      "It would be too long.",
+      "It would be dangerous.",
+      "It would be dull.",
+      "It would be expensive."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I thought it would be, but it was brilliant”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến độ dài chuyến đi."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến nguy hiểm."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giá tiền."
+      }
+     ],
+     "translationVi": "Trước chuyến đi Harry nghĩ gì? – Sẽ chán.",
+     "speakEn": "What did Harry think before the trip? It would be dull."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ben do six times?",
+     "options": [
+      "He drove a robot.",
+      "He stood in front of a robot.",
+      "He took out his earplugs.",
+      "He cut a roll of paper."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they stop if you stand in front of them. Ben tried it six times”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Rô-bốt tự chạy."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ben đã làm gì sáu lần? – Đứng chắn trước rô-bốt.",
+     "speakEn": "What did Ben do six times? He stood in front of a robot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't the students hear the teacher?",
+     "options": [
+      "The machines were loud.",
+      "She spoke too quietly.",
+      "They were talking.",
+      "She was far away."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“So noisy that we had to wear earplugs”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói cô nói nhỏ."
+      },
+      {
+       "index": 2,
+       "why": "Không nói các bạn nói chuyện."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cô đứng xa."
+      }
+     ],
+     "translationVi": "Vì sao học sinh không nghe thấy cô? – Vì máy móc quá ồn.",
+     "speakEn": "Why didn't the students hear the teacher? The machines were loud."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the factory make paper from?",
+     "options": [
+      "Young trees",
+      "Old clothes",
+      "Dried flowers",
+      "Used paper"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They only use old paper”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nhà máy không chặt cây."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến quần áo."
+      },
+      {
+       "index": 2,
+       "why": "Hoa là Harry thêm vào tờ giấy của mình."
+      }
+     ],
+     "translationVi": "Nhà máy làm giấy từ gì? – Giấy đã dùng.",
+     "speakEn": "What does the factory make paper from? Used paper."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Harry do with his sheet of paper?",
+     "options": [
+      "Give it to his grandmother",
+      "Write a letter to Grace",
+      "Make a birthday card",
+      "Use it for maths"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's for my gran”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bà mới là người viết thư."
+      },
+      {
+       "index": 2,
+       "why": "Thiệp sinh nhật là lời Grace hỏi."
+      },
+      {
+       "index": 3,
+       "why": "Không phải để làm toán."
+      }
+     ],
+     "translationVi": "Harry sẽ làm gì với tờ giấy của mình? – Tặng bà.",
+     "speakEn": "What will Harry do with his sheet of paper? Give it to his grandmother."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn hỏi đường đến nhà bạn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• roundabout: bùng xoay.\n• bridge: cầu.\n• lane: ngõ.\n• postbox: hòm thư.\n• goose: con ngỗng.",
+   "transcript": "Max: Hello, Mia? I'm at the station, but I can't find your house.\nMia: Hi, Max! Don't worry. Are you in front of the main door?\nMax: Yes. I can see a big clock and a flower shop.\nMia: Good. Walk past the flower shop, and go along Station Road. At the roundabout, turn left.\nMax: Left at the roundabout. OK.\nMia: Then go over a small bridge. After the bridge, take the second street on the right. It's called Pear Lane.\nMax: Pear, like the fruit?\nMia: Yes! Our house is number twenty-one. There's a red postbox outside.\nMax: How long will it take?\nMia: About twelve minutes. If you see a school, you've gone too far.\nMax: All right. Shall I ring the bell?\nMia: No, it's broken. Just knock. And please be careful with our goose.\nMax: Your what?\nMia: Our goose. She thinks she's a guard dog!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD84-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At the roundabout, Max must turn ___",
+     "accepted": [
+      "left"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At the roundabout, turn left”",
+     "translationVi": "Ở bùng xoay, Max phải rẽ trái.",
+     "speakEn": "At the roundabout, Max must turn left"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After the bridge, take the ___ street on the right",
+     "accepted": [
+      "second"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“take the second street on the right”",
+     "translationVi": "Qua cầu, đi vào đường thứ hai bên phải.",
+     "speakEn": "After the bridge, take the second street on the right"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia's house is number ___ Pear Lane",
+     "accepted": [
+      "twenty-one",
+      "21",
+      "twenty one"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our house is number twenty-one”",
+     "translationVi": "Nhà Mia ở số hai mươi mốt ngõ Pear.",
+     "speakEn": "Mia's house is number twenty-one Pear Lane"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Walking from the station takes about ___ minutes",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About twelve minutes”",
+     "translationVi": "Đi bộ từ nhà ga mất khoảng mười hai phút.",
+     "speakEn": "Walking from the station takes about twelve minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Max should ___ because the bell is broken",
+     "accepted": [
+      "knock"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Just knock”",
+     "translationVi": "Max nên gõ cửa vì chuông bị hỏng.",
+     "speakEn": "Max should knock because the bell is broken"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ar thường đọc /ɑː/ (star); đọc /ɔː/ sau w, qu (award, quarter).",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• people in need: người khó khăn.\n• Không nhận lương → volunteer.\n• The more …, the + so sánh hơn.\n• Điều kiện loại 2.\n• ask whether: hỏi xem có … không.\n• so far → hiện tại hoàn thành.\n• Cảm ơn người giúp.\n• Every one of → số ít.\n• offer + danh từ: đề nghị giúp.\n• look after: trông nom.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• every week, bị động.\n• spend time + V-ing.\n• would like + to V.\n• since → hiện tại hoàn thành.",
    "questions": [
@@ -946,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• generosity → generous: hào phóng.\n• pay → payment: tiền công.\n• more + số nhiều: volunteers.\n• Mất việc → thất nghiệp: unemployed.\n• donate → donation: khoản quyên góp.",
    "questions": [
@@ -1028,7 +1273,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• make sb + V.\n• to V chỉ mục đích.\n• Everybody + số ít.\n• have + V3.\n• Tân ngữ → me.",
    "questions": [
@@ -1236,7 +1481,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• collect … for: quyên góp cho.\n• take part in.\n• hand out: phân phát.\n• listen to.\n• on one's own: một mình.",
    "questions": [
@@ -1310,7 +1555,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• A crack in: vết nứt trên.\n• Tell sb a story.\n• Didn't + anybody.\n• For + khoảng thời gian.\n• Đáp lại lời nói: answered.",
    "questions": [
@@ -1475,7 +1720,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• You borrow a person and talk to him or her.\n• wanted people to stop being afraid of each other.\n• the book may say.\n• bring it back in the same condition.\n• And what is your title?",
    "questions": [
@@ -1640,7 +1885,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại tiếp diễn.\n• but ↔ although.\n• Câu hỏi gián tiếp; can → could.\n• It's … since = have … for.\n• Nobody more … than = the most.",
    "questions": [
@@ -1744,7 +1989,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• spend + time + V-ing.\n• good at + V-ing.\n• would like sb to V.\n• will be used to V.\n• so + adj + that.",
    "questions": [

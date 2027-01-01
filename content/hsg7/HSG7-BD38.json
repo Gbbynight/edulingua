@@ -3,12 +3,255 @@
  "title": "Bộ đề 38 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sally và Luke nói chuyện về một buổi tối mất điện. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• power cut: mất điện.\n• candle: nến.\n• board game: trò chơi bàn cờ.\n• freezer: ngăn đá.\n• wardrobe: tủ quần áo.",
+   "transcript": "Sally: Did you have a power cut last night, too, Luke?\nLuke: Yes! The lights went out at seven, just when I was printing my homework.\nSally: We were having dinner. My little sister screamed, and then we couldn't find any candles.\nLuke: We used my dad's bike light. We put it under a bottle of water, and the whole room was bright.\nSally: That's clever! Was it boring without the internet?\nLuke: I thought it would be. But then my mum found an old board game on top of the wardrobe. We played for three hours.\nSally: Who won?\nLuke: My grandma! She's played it for fifty years, and she never told us.\nSally: We sat outside and looked at the sky. Then our neighbours came over with ten boxes of ice cream.\nLuke: Ten boxes? Why?\nSally: They have a shop, and their freezer had stopped. So everyone in the street had to eat very fast!\nLuke: I wish I lived in your street.\nSally: When the lights came back, everybody said Oh no!\nLuke: We did, too. My dad wants to have one evening without electricity every month now.\nSally: With ice cream, I hope!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD38-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Luke doing when the lights went out?",
+     "options": [
+      "Having dinner",
+      "Playing a game",
+      "Riding his bike",
+      "Printing his homework"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“just when I was printing my homework”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Gia đình Sally đang ăn tối."
+      },
+      {
+       "index": 1,
+       "why": "Họ chơi trò chơi sau đó."
+      },
+      {
+       "index": 2,
+       "why": "Chỉ dùng đèn xe đạp của bố."
+      }
+     ],
+     "translationVi": "Lúc mất điện Luke đang làm gì? – In bài tập.",
+     "speakEn": "What was Luke doing when the lights went out? Printing his homework."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Luke's family use for light?",
+     "options": [
+      "A bike light",
+      "Candles",
+      "A phone",
+      "A fire"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We used my dad's bike light”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Nhà Sally tìm nến mà không thấy."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến điện thoại."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến đốt lửa."
+      }
+     ],
+     "translationVi": "Nhà Luke dùng gì để chiếu sáng? – Đèn xe đạp.",
+     "speakEn": "What did Luke's family use for light? A bike light."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Luke learn about his grandmother?",
+     "options": [
+      "She hates the internet.",
+      "She has a shop.",
+      "She is good at a board game.",
+      "She is afraid of the dark."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She's played it for fifty years, and she never told us”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói bà ghét mạng."
+      },
+      {
+       "index": 1,
+       "why": "Cửa hàng là của hàng xóm Sally."
+      },
+      {
+       "index": 3,
+       "why": "Không nói bà sợ tối."
+      }
+     ],
+     "translationVi": "Luke biết được điều gì về bà? – Bà chơi giỏi một trò chơi bàn cờ.",
+     "speakEn": "What did Luke learn about his grandmother? She is good at a board game."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the neighbours give away ice cream?",
+     "options": [
+      "It was somebody's birthday.",
+      "Their freezer wasn't working.",
+      "They were closing their shop.",
+      "Nobody wanted to buy it."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“their freezer had stopped”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến sinh nhật."
+      },
+      {
+       "index": 2,
+       "why": "Không nói họ đóng cửa hàng."
+      },
+      {
+       "index": 3,
+       "why": "Không nói kem ế."
+      }
+     ],
+     "translationVi": "Vì sao hàng xóm phát kem? – Vì tủ đá của họ ngừng chạy.",
+     "speakEn": "Why did the neighbours give away ice cream? Their freezer wasn't working."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Luke's father want to do every month?",
+     "options": [
+      "Have an evening without electricity",
+      "Buy ten boxes of ice cream",
+      "Visit the neighbours",
+      "Print more homework"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“have one evening without electricity every month”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Kem chỉ là lời đùa của Sally."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến thăm hàng xóm."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bố của Luke muốn làm gì mỗi tháng? – Có một buổi tối không dùng điện.",
+     "speakEn": "What does Luke's father want to do every month? Have an evening without electricity."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn gọi báo mất chó. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• collar: vòng cổ.\n• canal: kênh đào.\n• ear: tai.\n• loud: to, ồn.\n• flower pot: chậu hoa.",
+   "transcript": "Woman: Dog Rescue Centre. Can I help you?\nHenry: I hope so. I've lost my dog. His name is Bingo.\nWoman: Oh dear. When did you last see him?\nHenry: Yesterday evening. We were walking near the canal, and there was a loud noise. He ran away.\nWoman: What does he look like?\nHenry: He's small and white, with one black ear.\nWoman: Is he wearing a collar?\nHenry: Yes, a blue one. But our phone number isn't on it. I was going to write it this week.\nWoman: How old is he?\nHenry: Only ten months old.\nWoman: I don't think he's here, but let me check. Wait a minute. A man called from the garden centre an hour ago. He found a little white dog in his shop. It was sleeping in a flower pot!\nHenry: That's Bingo! He loves flower pots. Thank you!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD38-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bingo ran away when they were walking near the ___",
+     "accepted": [
+      "canal"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We were walking near the canal”",
+     "translationVi": "Bingo bỏ chạy khi họ đang đi dạo gần con kênh.",
+     "speakEn": "Bingo ran away when they were walking near the canal"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bingo is white and has one black ___",
+     "accepted": [
+      "ear"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“with one black ear”",
+     "translationVi": "Bingo lông trắng và có một tai đen.",
+     "speakEn": "Bingo is white and has one black ear"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of Bingo's collar: ___",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, a blue one”",
+     "translationVi": "Màu vòng cổ của Bingo: xanh dương.",
+     "speakEn": "Colour of Bingo's collar: blue"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bingo is ___ months old",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Only ten months old”",
+     "translationVi": "Bingo mười tháng tuổi.",
+     "speakEn": "Bingo is ten months old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bingo was sleeping in a flower ___ when the man found him",
+     "accepted": [
+      "pot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It was sleeping in a flower pot”",
+     "translationVi": "Bingo đang ngủ trong một chậu hoa khi người đàn ông tìm thấy nó.",
+     "speakEn": "Bingo was sleeping in a flower pot when the man found him"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• accommodation. • nearly everyone. • Neither can I. • while + was V-ing. • the most … ever. • the girl that. • per cent off. • used to V. • travel free.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• have been looking since. • 'd rather V than V. • is visited by. • If loại 2. • remember V-ing: nhớ đã làm.",
    "questions": [
@@ -946,7 +1189,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• late → lateness. • badly paid. • energetic → energy. • unusually large. • farm → farmer.",
    "questions": [
@@ -1054,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• whose. • too many cars. • too … to V. • exchange for. • cousins have gone.",
    "questions": [
@@ -1127,7 +1370,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• along the coast • out of order • busy with • at a price • behind",
    "questions": [
@@ -1203,7 +1446,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• never used. • used as. • favourite drink. • not … until. • have never tasted.",
    "questions": [
@@ -1368,7 +1611,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc kể về Toni Rüttimann, người xây cầu cho dân nghèo.",
    "questions": [
@@ -1533,7 +1776,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• cheaper than. • is cut. • has taught for. • asked if she would … the next day. • , who ….",
    "questions": [
@@ -1655,7 +1898,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• the first time + has V3. • large enough to V. • Although. • would you go if. • take care of.",
    "questions": [

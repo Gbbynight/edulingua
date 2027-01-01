@@ -3,12 +3,257 @@
  "title": "Bộ đề 90 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Paul nói chuyện về cuộc thi hát. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• judge: giám khảo.\n• stage: sân khấu.\n• clap: vỗ tay.\n• jealous: ghen tị.\n• baker: thợ làm bánh.",
+   "transcript": "Ruby: Paul, I saw you on the local news! You were singing!\nPaul: Don't remind me. I only went there to carry my sister's guitar.\nRuby: So how did you get on the stage?\nPaul: She wanted to sing in the competition, but she lost her voice that morning. She pushed me out and said, you know the song.\nRuby: And did you know it?\nPaul: I'd heard it a thousand times through the wall! But I forgot the second part, so I sang about my dog.\nRuby: About your dog? What did the judges do?\nPaul: One of them laughed so much that she dropped her glasses. Then everybody started clapping.\nRuby: Did you win?\nPaul: No, I came fourth. A boy with a violin won. He was amazing.\nRuby: Fourth out of how many?\nPaul: Thirty-five.\nRuby: That's fantastic! What does your sister say?\nPaul: She's glad and jealous at the same time. She wants us to sing together next year.\nRuby: Will you do it?\nPaul: Only if we finish the song about the dog. He's famous now. The baker gives him a sausage roll every morning!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD90-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Paul go to the competition?",
+     "options": [
+      "To win a prize",
+      "To help his sister",
+      "To meet the judges",
+      "To play the violin"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I only went there to carry my sister's guitar”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu không định dự thi."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến gặp giám khảo."
+      },
+      {
+       "index": 3,
+       "why": "Người chơi vi-ô-lông là cậu bé thắng cuộc."
+      }
+     ],
+     "translationVi": "Vì sao Paul đến cuộc thi? – Để giúp chị gái.",
+     "speakEn": "Why did Paul go to the competition? To help his sister."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Paul's sister sing?",
+     "options": [
+      "She was too shy.",
+      "She forgot the words.",
+      "She arrived too late.",
+      "She couldn't speak."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she lost her voice that morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói chị ngại."
+      },
+      {
+       "index": 1,
+       "why": "Người quên lời là Paul."
+      },
+      {
+       "index": 2,
+       "why": "Không nói chị đến muộn."
+      }
+     ],
+     "translationVi": "Vì sao chị của Paul không hát? – Vì chị bị mất giọng.",
+     "speakEn": "Why didn't Paul's sister sing? She couldn't speak."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Paul do when he forgot the words?",
+     "options": [
+      "He sang about his dog.",
+      "He stopped singing.",
+      "He danced.",
+      "He asked his sister."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“so I sang about my dog”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cậu vẫn hát tiếp."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến nhảy."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Khi quên lời Paul đã làm gì? – Cậu hát về con chó của mình.",
+     "speakEn": "What did Paul do when he forgot the words? He sang about his dog."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What place did Paul get in the competition?",
+     "options": [
+      "First",
+      "Second",
+      "Fourth",
+      "Thirty-fifth"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I came fourth”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Người nhất là cậu bé chơi vi-ô-lông."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến hạng nhì."
+      },
+      {
+       "index": 3,
+       "why": "Ba mươi lăm là tổng số thí sinh."
+      }
+     ],
+     "translationVi": "Paul đứng thứ mấy? – Thứ tư.",
+     "speakEn": "What place did Paul get in the competition? Fourth."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who gives Paul's dog something to eat?",
+     "options": [
+      "The judge",
+      "Ruby",
+      "Paul's sister",
+      "The baker"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The baker gives him a sausage roll every morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Giám khảo chỉ cười đánh rơi kính."
+      },
+      {
+       "index": 1,
+       "why": "Không nói Ruby cho chó ăn."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ai cho chó của Paul đồ ăn? – Người bán bánh mì.",
+     "speakEn": "Who gives Paul's dog something to eat? The baker."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn gọi hỏi về bưu kiện bị trễ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• parcel: bưu kiện.\n• neighbour: hàng xóm.\n• telescope: kính thiên văn.\n• nobody: không ai.\n• feed: cho ăn.",
+   "transcript": "Woman: Fast Post. How can I help you?\nNick: Hello. I'm waiting for a parcel, but it hasn't come. It was for last Monday.\nWoman: I'm sorry. What's in the parcel?\nNick: A telescope. It's a present for my father, and his birthday's tomorrow!\nWoman: Oh dear. What's the number on your email?\nNick: It's B, four, seven, two.\nWoman: Thank you. Let me see. The driver came on Monday at eleven, but nobody was at home.\nNick: We were all at school and at work.\nWoman: He left it with your neighbour at number nine.\nNick: Number nine? That's Mrs Flint. She's on holiday in Greece!\nWoman: Ah. Is there anybody else in the house?\nNick: Yes, her son comes every evening to feed the cat.\nWoman: Then you can ask him today. And next time, I can send the parcel to the corner shop, if you like.\nNick: That's a much better idea. Thank you.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD90-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nick is waiting for a ___",
+     "accepted": [
+      "telescope"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A telescope. It's a present for my father”",
+     "translationVi": "Nick đang đợi một chiếc kính thiên văn.",
+     "speakEn": "Nick is waiting for a telescope"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The driver came at ___ o'clock on Monday",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The driver came on Monday at eleven”",
+     "translationVi": "Người giao hàng đến lúc mười một giờ thứ Hai.",
+     "speakEn": "The driver came at eleven o'clock on Monday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The parcel is at house number ___",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He left it with your neighbour at number nine”",
+     "translationVi": "Bưu kiện ở nhà số chín.",
+     "speakEn": "The parcel is at house number nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Flint's ___ feeds her cat every evening",
+     "accepted": [
+      "son"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“her son comes every evening to feed the cat”",
+     "translationVi": "Con trai cô Flint cho mèo ăn mỗi tối.",
+     "speakEn": "Mrs Flint's son feeds her cat every evening"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Next time the parcel can go to the corner ___",
+     "accepted": [
+      "shop",
+      "store"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I can send the parcel to the corner shop”",
+     "translationVi": "Lần sau bưu kiện có thể gửi đến cửa hàng ở góc phố.",
+     "speakEn": "Next time the parcel can go to the corner shop"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• one's turn: lượt của ai.\n• which thay cho vật, làm chủ ngữ.\n• work out: tìm ra, giải được.\n• hate + V-ing.\n• If I were you, I would(n't).\n• be + tính từ simple.\n• haven't … yet.\n• Khen người thắng.\n• Each + số ít, bị động.\n• mustn't: không được.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• for three hours, vẫn tiếp tục.\n• every show, bị động.\n• would rather + V.\n• Trước một việc quá khứ.\n• How about + V-ing?.",
    "questions": [
@@ -949,7 +1194,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Bổ nghĩa cho tính từ → extremely.\n• play → player: người chơi.\n• excite → excitement: sự phấn khích.\n• un- + fair: không công bằng.\n• solve → solution: lời giải.",
    "questions": [
@@ -1050,7 +1295,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• have + V3.\n• two + số nhiều.\n• how to V.\n• so sánh hơn + than.\n• would like to V.",
    "questions": [
@@ -1194,7 +1439,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• beat sb at a game.\n• the answer to.\n• for fun: cho vui.\n• think of: nghĩ đến.\n• ahead of: dẫn trước.",
    "questions": [
@@ -1267,7 +1512,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Three + số nhiều.\n• Which one: cái nào.\n• Get married: kết hôn.\n• Had never + V3.\n• Where thay cho nơi chốn.",
    "questions": [
@@ -1432,7 +1677,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• he remembered a small word game from his childhood.\n• mixed up the two words by mistake.\n• angry letters arrived from everywhere.\n• they tied a pencil to every copy.\n• It's just a game that people will soon forget.",
    "questions": [
@@ -1597,7 +1842,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• No … more than = the most.\n• suggest V-ing.\n• began … ago = have been V-ing for.\n• can be V3.\n• play well = be a good player.",
    "questions": [
@@ -1703,7 +1948,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• not as … as.\n• It took sb … to V.\n• whoever: bất cứ ai.\n• prefer V-ing / to V.\n• since + quá khứ đơn.",
    "questions": [

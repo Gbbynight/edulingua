@@ -3,12 +3,257 @@
  "title": "Bộ đề 5 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Leo nói chuyện về vở kịch của trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• play: vở kịch.\n• part: vai diễn.\n• costume: trang phục.\n• stage: sân khấu.\n• lunchtime: giờ ăn trưa.",
+   "transcript": "Ella: Leo! Did you get a part in the school play?\nLeo: Yes, I did. I'm going to be a tree.\nElla: A tree? But you wanted to be the king!\nLeo: Mark is the king. He has a louder voice than me. I'm happy, really. A tree doesn't have to remember any words.\nElla: That's true. I have four pages to learn. I'm the old queen.\nLeo: Are you nervous?\nElla: A little. I'm not afraid of the people. I'm afraid of falling over, because my dress is too long.\nLeo: Ask Mrs Park to make it shorter. She's helping with all the costumes.\nElla: Good idea. What about your costume?\nLeo: My mum made it from old green curtains. It looks great, but it's really hot inside.\nElla: When do we practise next?\nLeo: On Thursday at lunchtime, not after school. The hall is being used for the chess final.\nElla: OK. Let's eat our sandwiches on the stage.\nLeo: Can trees eat sandwiches?\nElla: This one can!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD05-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Leo's part in the play?",
+     "options": [
+      "A tree",
+      "The king",
+      "A servant",
+      "The storyteller"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm going to be a tree”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Vai vua là của Mark."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến người hầu."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến người kể chuyện."
+      }
+     ],
+     "translationVi": "Leo đóng vai gì? – Một cái cây.",
+     "speakEn": "What is Leo's part in the play? A tree."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Mark get the part of the king?",
+     "options": [
+      "He is taller.",
+      "He learns faster.",
+      "His voice is louder.",
+      "He has a costume."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He has a louder voice than me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không so sánh chiều cao."
+      },
+      {
+       "index": 1,
+       "why": "Không nói về việc học thuộc."
+      },
+      {
+       "index": 3,
+       "why": "Không nói Mark có trang phục."
+      }
+     ],
+     "translationVi": "Vì sao Mark được vai vua? – Vì giọng cậu to hơn.",
+     "speakEn": "Why did Mark get the part of the king? His voice is louder."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Ella worried about?",
+     "options": [
+      "Forgetting her words",
+      "Falling over on the stage",
+      "Speaking to many people",
+      "Wearing a hot dress"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm afraid of falling over”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô có bốn trang phải học nhưng không nói sợ quên."
+      },
+      {
+       "index": 2,
+       "why": "Cô nói không sợ khán giả."
+      },
+      {
+       "index": 3,
+       "why": "Trang phục nóng là của Leo."
+      }
+     ],
+     "translationVi": "Ella lo điều gì? – Ngã trên sân khấu.",
+     "speakEn": "What is Ella worried about? Falling over on the stage."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Leo's costume made from?",
+     "options": [
+      "Paper",
+      "Leaves",
+      "An old dress",
+      "Curtains"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My mum made it from old green curtains”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến giấy."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến lá cây."
+      },
+      {
+       "index": 2,
+       "why": "Chiếc váy dài là của Ella."
+      }
+     ],
+     "translationVi": "Trang phục của Leo làm từ gì? – Từ rèm cửa.",
+     "speakEn": "What was Leo's costume made from? Curtains."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will they practise next?",
+     "options": [
+      "On Thursday after school",
+      "On Friday at lunchtime",
+      "On Tuesday after school",
+      "On Thursday at lunchtime"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“On Thursday at lunchtime, not after school”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sau giờ học hội trường có trận chung kết cờ."
+      },
+      {
+       "index": 1,
+       "why": "Không phải thứ Sáu."
+      },
+      {
+       "index": 2,
+       "why": "Không phải thứ Ba."
+      }
+     ],
+     "translationVi": "Lần tập tới là khi nào? – Giờ nghỉ trưa thứ Năm.",
+     "speakEn": "When will they practise next? On Thursday at lunchtime."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe lời nhắn ghi âm của một rạp chiếu phim. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• ticket: vé.\n• comedy: phim hài.\n• popcorn: bỏng ngô.\n• whale: cá voi.",
+   "transcript": "Woman: Thank you for calling the Star Cinema. Here is some information about this week.\nWoman: On screen one we have The Funny Farm. It's a comedy for all the family. It starts at two and at five every day.\nWoman: On screen two you can see Night Train. This film is for people over sixteen only.\nWoman: On Friday evening there is a special film about whales. After the film, you can meet the director and ask questions.\nWoman: Tickets are seven pounds for adults and five for children. On Tuesdays all our tickets are half price.\nWoman: Please don't bring hot food into the cinema. You can buy popcorn and cold drinks here.\nWoman: We are in Bridge Road, behind the big supermarket. The car park is free after six o'clock. Goodbye, and enjoy your film!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD05-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The Funny Farm is this type of film: ___",
+     "accepted": [
+      "comedy"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's a comedy for all the family”",
+     "translationVi": "The Funny Farm thuộc thể loại phim: phim hài.",
+     "speakEn": "The Funny Farm is this type of film: comedy"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Night Train is only for people over ___",
+     "accepted": [
+      "sixteen",
+      "16"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“This film is for people over sixteen only”",
+     "translationVi": "Night Train chỉ dành cho người trên mười sáu tuổi.",
+     "speakEn": "Night Train is only for people over sixteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The special film on Friday is about ___",
+     "accepted": [
+      "whales",
+      "whale"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there is a special film about whales”",
+     "translationVi": "Bộ phim đặc biệt tối thứ Sáu nói về cá voi.",
+     "speakEn": "The special film on Friday is about whales"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "All cinema tickets are half price on ___",
+     "accepted": [
+      "Tuesdays",
+      "Tuesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On Tuesdays all our tickets are half price”",
+     "translationVi": "Mọi vé xem phim giảm nửa giá vào thứ Ba.",
+     "speakEn": "All cinema tickets are half price on Tuesdays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The Star Cinema is behind the big ___",
+     "accepted": [
+      "supermarket"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“behind the big supermarket”",
+     "translationVi": "Rạp Star nằm sau siêu thị lớn.",
+     "speakEn": "The Star Cinema is behind the big supermarket"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• easy to V; strong enough to V. • be located in. • never → đuôi khẳng định. • try one's best. • between … and. • keep sb waiting.",
    "questions": [
@@ -893,7 +1138,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• decide to V. • This is the third time + have V3. • is locked. • Be quiet! + is V-ing. • tired of V-ing.",
    "questions": [
@@ -968,7 +1213,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• -ment, -ation tạo danh từ. • successful + -ly. • volunteer. • -able tạo tính từ.",
    "questions": [
@@ -1076,7 +1321,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• since + mốc. • much cheaper. • between … and. • do one's best to V. • Neither … nor + chia theo chủ ngữ sau.",
    "questions": [
@@ -1153,7 +1398,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on a farm • from … until • suitable for • ask sb for • live with",
    "questions": [
@@ -1227,7 +1472,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• but nối ý trái ngược. • look after. • that/who/which. • A, B and C. • at the age of.",
    "questions": [
@@ -1305,7 +1550,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Truyện vui về giờ học động vật mùa đông. Chú ý lời thoại và cách nói ví von của Peter.",
    "questions": [
@@ -1470,7 +1715,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• not as much … as; less … than. • be always V-ing. • by herself. • have lived for. • How about V-ing?",
    "questions": [
@@ -1572,7 +1817,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• so strong that. • used to V. • When did you last V? • before + quá khứ đơn. • Would you like to V?",
    "questions": [

@@ -3,12 +3,255 @@
  "title": "Bộ đề 22 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nina và Mark nói chuyện khi chờ tàu. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• cousin: anh chị em họ.\n• noon: buổi trưa, 12 giờ trưa.\n• bench: ghế dài.\n• late: trễ.\n• wedding: đám cưới.\n• present: món quà.",
+   "transcript": "Nina: Mark, what does the board say? I've left my glasses at home.\nMark: Our train is forty minutes late. There's a tree on the line.\nNina: Oh no! My cousin's wedding starts at noon.\nMark: Don't worry. We'll still get there by half past eleven.\nNina: You're right. Shall we sit in the waiting room?\nMark: It's full. Let's sit on that bench near the clock. It's nice in the sun.\nNina: OK. Have we got anything to eat?\nMark: I had two apples, but I ate them in the taxi.\nNina: Both of them? Thanks a lot!\nMark: Sorry. I'll go and buy you a sandwich. Cheese or egg?\nNina: Cheese, please. And look after the present. Where is it?\nMark: I thought you had it.\nNina: I gave it to you when I was paying the taxi driver!\nMark: Oh. Then it's still in the taxi. I'll call them right now.\nNina: Forget the sandwich, Mark. Just find that present!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD22-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the train late?",
+     "options": [
+      "There is snow on the line.",
+      "The driver is ill.",
+      "There is a tree on the line.",
+      "The engine is broken."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a tree on the line”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến tuyết."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến lái tàu."
+      },
+      {
+       "index": 3,
+       "why": "Không nói đầu máy hỏng."
+      }
+     ],
+     "translationVi": "Vì sao tàu trễ? – Vì có cây đổ trên đường ray.",
+     "speakEn": "Why is the train late? There is a tree on the line."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where are Nina and Mark going?",
+     "options": [
+      "To a birthday party",
+      "To a wedding",
+      "To an eye doctor",
+      "To an airport"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My cousin's wedding starts at noon”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không phải tiệc sinh nhật."
+      },
+      {
+       "index": 2,
+       "why": "Nina chỉ quên kính."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến sân bay."
+      }
+     ],
+     "translationVi": "Nina và Mark đang đi đâu? – Đến một đám cưới.",
+     "speakEn": "Where are Nina and Mark going? To a wedding."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where do they decide to sit?",
+     "options": [
+      "In the waiting room",
+      "In a café",
+      "In a taxi",
+      "On a bench"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's sit on that bench near the clock”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Phòng chờ đã đầy."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến quán cà phê."
+      },
+      {
+       "index": 2,
+       "why": "Họ đã xuống taxi."
+      }
+     ],
+     "translationVi": "Họ quyết định ngồi ở đâu? – Trên một chiếc ghế dài.",
+     "speakEn": "Where do they decide to sit? On a bench."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to the apples?",
+     "options": [
+      "Mark ate them.",
+      "Nina lost them.",
+      "They were in the present.",
+      "The driver took them."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ate them in the taxi”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Nina không làm mất."
+      },
+      {
+       "index": 2,
+       "why": "Không nằm trong món quà."
+      },
+      {
+       "index": 3,
+       "why": "Không phải tài xế lấy."
+      }
+     ],
+     "translationVi": "Mấy quả táo đâu rồi? – Mark đã ăn.",
+     "speakEn": "What happened to the apples? Mark ate them."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Mark do next?",
+     "options": [
+      "Buy a sandwich",
+      "Phone the taxi company",
+      "Pay the driver",
+      "Find Nina's glasses"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll call them right now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nina bảo thôi bánh mì."
+      },
+      {
+       "index": 2,
+       "why": "Nina đã trả tiền rồi."
+      },
+      {
+       "index": 3,
+       "why": "Kính của Nina ở nhà."
+      }
+     ],
+     "translationVi": "Mark sẽ làm gì tiếp theo? – Gọi cho hãng taxi.",
+     "speakEn": "What will Mark do next? Phone the taxi company."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn đưa mèo đến phòng khám thú y. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• weigh: cân nặng.\n• pill: viên thuốc.\n• bandage: băng gạc.\n• kilo: ki-lô-gam, cân.",
+   "transcript": "Nurse: Good afternoon. Who have we got here?\nLily: This is my cat, Pepper. She's hurt her foot.\nNurse: Poor thing. How did it happen?\nLily: She jumped off the garage roof last night.\nNurse: How old is she?\nLily: She's four.\nNurse: Let me see. It isn't broken, but there's a small cut. I'll put a bandage on it.\nLily: Does she need any medicine?\nNurse: Yes, one pill every morning for five days. You can hide it in some fish.\nLily: Good idea. She never takes pills!\nNurse: She's also a bit heavy. She weighs seven kilos. Don't give her any more milk. Water is better.\nLily: OK. Can she go outside?\nNurse: Not this week. Please keep her in the house, and bring her back next Wednesday.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD22-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Pepper the cat has hurt her ___",
+     "accepted": [
+      "foot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She's hurt her foot”",
+     "translationVi": "Con mèo Pepper bị đau bàn chân.",
+     "speakEn": "Pepper the cat has hurt her foot"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Pepper is ___ years old",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She's four”",
+     "translationVi": "Pepper bốn tuổi.",
+     "speakEn": "Pepper is four years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lily can hide the cat's pill in some ___",
+     "accepted": [
+      "fish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can hide it in some fish”",
+     "translationVi": "Lily có thể giấu viên thuốc trong một ít cá.",
+     "speakEn": "Lily can hide the cat's pill in some fish"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Pepper should drink water, not ___",
+     "accepted": [
+      "milk"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Don't give her any more milk”",
+     "translationVi": "Pepper nên uống nước, không uống sữa.",
+     "speakEn": "Pepper should drink water, not milk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lily must bring Pepper back next ___",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“bring her back next Wednesday”",
+     "translationVi": "Lily phải đưa Pepper quay lại vào thứ Tư tới.",
+     "speakEn": "Lily must bring Pepper back next Wednesday"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• the second time + have V3. • was going when. • are being followed. • the lady talking to. • If loại 2. • , who …. • the salt. • increase. • zero degrees. • No, of course not.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• Hardly … when + quá khứ đơn. • found. • be made to V. • before + hiện tại đơn. • stop V-ing.",
    "questions": [
@@ -945,7 +1188,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• entertain → entertainer. • success → successfully. • fly → flight. • engine → engineer. • care → careless.",
    "questions": [
@@ -1053,7 +1296,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• If + hiện tại đơn. • the worst. • good at V-ing. • milk không đếm được. • in 2019 + quá khứ đơn.",
    "questions": [
@@ -1126,7 +1369,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• throw at • for + khoảng thời gian • get off • worried about • pay for",
    "questions": [
@@ -1200,7 +1443,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• have an idea. • can carry. • with their bags full. • no time to V. • start reading.",
    "questions": [
@@ -1365,7 +1608,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc nói về trí nhớ và tình cảm của loài voi.",
    "questions": [
@@ -1530,7 +1773,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• couldn't … because of. • hasn't rained for. • must be got rid of. • What about V-ing. • said she was V-ing then.",
    "questions": [
@@ -1616,7 +1859,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• more … than theirs. • because … had played. • It isn't easy to V. • have been married for. • remember to V.",
    "questions": [

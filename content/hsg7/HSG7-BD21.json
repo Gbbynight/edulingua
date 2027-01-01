@@ -3,12 +3,256 @@
  "title": "Bộ đề 21 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mai và Tony nói chuyện về một cuộc thi ảnh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• prize: giải thưởng.\n• judge: giám khảo.\n• puddle: vũng nước.",
+   "transcript": "Mai: Congratulations, Tony! I heard you won a prize for your photo.\nTony: Thanks, Mai. It was only third prize, but I'm very happy.\nMai: What was the photo of?\nTony: My grandfather fixing his old radio. You can't see his face, only his hands.\nMai: That sounds interesting. How many photos did you take that day?\nTony: More than a hundred! Grandpa got so bored that he fell asleep.\nMai: Did you use your new camera?\nTony: No, that was the strange thing. I'd left it at school, so I used my mum's phone.\nMai: Really? So you don't need an expensive camera.\nTony: No. One of the judges said the light was the best thing in my picture. I took it next to the window, early in the morning.\nMai: Who won first prize?\nTony: A girl who took a photo of a bus in a puddle. It looked like a painting.\nMai: And what did you win?\nTony: A book about birds, and a ticket to a photography show. Do you want to come?\nMai: Yes, please!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD21-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can people see in Tony's photo?",
+     "options": [
+      "His grandfather's face",
+      "His grandfather's hands",
+      "A bird by a window",
+      "A bus in the rain"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You can't see his face, only his hands”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nói không thấy khuôn mặt."
+      },
+      {
+       "index": 2,
+       "why": "Chim là chủ đề cuốn sách giải thưởng."
+      },
+      {
+       "index": 3,
+       "why": "Xe buýt là ảnh đoạt giải nhất."
+      }
+     ],
+     "translationVi": "Trong ảnh của Tony thấy được gì? – Đôi tay của ông cậu.",
+     "speakEn": "What can people see in Tony's photo? His grandfather's hands."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Tony use a phone?",
+     "options": [
+      "His camera was broken.",
+      "His phone was new.",
+      "His camera was at school.",
+      "His mother told him to."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'd left it at school”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Máy ảnh không hỏng."
+      },
+      {
+       "index": 1,
+       "why": "Điện thoại là của mẹ, không nói là mới."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Tony dùng điện thoại? – Vì máy ảnh của cậu để ở trường.",
+     "speakEn": "Why did Tony use a phone? His camera was at school."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the judge like about the photo?",
+     "options": [
+      "The colours",
+      "The size",
+      "The name",
+      "The light"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the light was the best thing in my picture”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến màu sắc."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến kích thước."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến tên ảnh."
+      }
+     ],
+     "translationVi": "Giám khảo thích điều gì ở bức ảnh? – Ánh sáng.",
+     "speakEn": "What did the judge like about the photo? The light."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the best photo in the competition?",
+     "options": [
+      "A bus in a puddle",
+      "A girl with a painting",
+      "An old radio",
+      "A bird on a bus"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A girl who took a photo of a bus in a puddle”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô gái là người chụp, ảnh chỉ trông như tranh vẽ."
+      },
+      {
+       "index": 2,
+       "why": "Radio nằm trong ảnh của Tony."
+      },
+      {
+       "index": 3,
+       "why": "Không có bức ảnh này."
+      }
+     ],
+     "translationVi": "Ảnh đẹp nhất cuộc thi chụp gì? – Một chiếc xe buýt trong vũng nước.",
+     "speakEn": "What was the best photo in the competition? A bus in a puddle."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Tony invite Mai to?",
+     "options": [
+      "A photography show",
+      "A bird park",
+      "A painting class",
+      "A radio programme"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a ticket to a photography show. Do you want to come”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Chim chỉ là chủ đề cuốn sách."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến lớp vẽ."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến chương trình radio."
+      }
+     ],
+     "translationVi": "Tony rủ Mai đi đâu? – Một triển lãm ảnh.",
+     "speakEn": "What does Tony invite Mai to? A photography show."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một nhiếp ảnh gia nói chuyện với học sinh về việc chụp ảnh động vật. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• wild animal: động vật hoang dã.\n• battery: pin.\n• fox: con cáo.\n• sunrise: lúc mặt trời mọc.\n• tiger: con hổ.",
+   "transcript": "Mr Cole: Hello, everyone. I'm a photographer, and I take pictures of wild animals.\nMr Cole: I started when I was nine. My first good photo was of a frog in our garden.\nMr Cole: People often ask me what I need most. It isn't a big camera. It's time. Last winter I waited in the snow for six hours to see one fox.\nMr Cole: Here are some tips. First, don't wear bright clothes. Brown and green are the best colours.\nMr Cole: Second, get up early. Most animals come out to eat just after sunrise.\nMr Cole: Third, always carry an extra battery. Your camera will stop working faster when it's cold.\nMr Cole: And never go too near a mother with her babies. She may think you're dangerous.\nMr Cole: Next month I'm flying to India. I'm going to take photos of tigers there. Wish me luck!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD21-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Cole's first good photo was of a ___",
+     "accepted": [
+      "frog"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My first good photo was of a frog in our garden”",
+     "translationVi": "Bức ảnh đẹp đầu tiên của ông Cole chụp một con ếch.",
+     "speakEn": "Mr Cole's first good photo was of a frog"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Cole waited ___ hours in the snow to see a fox",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I waited in the snow for six hours”",
+     "translationVi": "Ông Cole đợi sáu giờ trong tuyết để thấy một con cáo.",
+     "speakEn": "Mr Cole waited six hours in the snow to see a fox"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The best colours for your clothes are brown and ___",
+     "accepted": [
+      "green"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Brown and green are the best colours”",
+     "translationVi": "Màu quần áo tốt nhất là nâu và xanh lá.",
+     "speakEn": "The best colours for your clothes are brown and green"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Always carry an extra ___ for your camera",
+     "accepted": [
+      "battery"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“always carry an extra battery”",
+     "translationVi": "Luôn mang thêm một cục pin cho máy ảnh.",
+     "speakEn": "Always carry an extra battery for your camera"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Cole is going to India to take photos of ___",
+     "accepted": [
+      "tigers",
+      "tiger"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm going to take photos of tigers there”",
+     "translationVi": "Ông Cole sắp đi Ấn Độ để chụp ảnh hổ.",
+     "speakEn": "Mr Cole is going to India to take photos of tigers"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• -tion đọc /ʃn/; sau s đọc /tʃən/ (question).\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• too … to V. • herself. • enough + N. • either … or. • have sth V3. • had broken down. • is being V3. • horrifying. • different from. • How long?",
    "questions": [
@@ -879,7 +1123,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• used to V. • If loại 1. • was looking when. • ask sb not to V. • has worked since.",
    "questions": [
@@ -957,7 +1201,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• peace → peaceful. • build → building. • chemistry → chemicals. • use → useful. • kind → kindness.",
    "questions": [
@@ -1065,7 +1309,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• asked if I could. • has gone to. • so that … wouldn't. • excited about. • much longer.",
    "questions": [
@@ -1141,7 +1385,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• begin with • leave for • at noon • turn down • made of",
    "questions": [
@@ -1215,7 +1459,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• still. • much later than. • As a result. • in the evening. • will … and be.",
    "questions": [
@@ -1380,7 +1624,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc nói về múi giờ, đường đổi ngày và mệt mỏi sau chuyến bay.",
    "questions": [
@@ -1545,7 +1789,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• would rather V than V. • bigger than. • must not be V3. • speaks fluently. • asked how old … was.",
    "questions": [
@@ -1647,7 +1891,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• love V-ing. • live on a farm. • How much rice. • go on V-ing. • Neither … nor.",
    "questions": [

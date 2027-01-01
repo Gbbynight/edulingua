@@ -3,12 +3,256 @@
  "title": "Bộ đề 57 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Danny nói chuyện về môn trượt ván. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• skateboard: ván trượt.\n• elbow: khuỷu tay.\n• council: hội đồng (địa phương).",
+   "transcript": "Zoe: Danny, where can I learn to skateboard?\nDanny: You? I thought you didn't like sport.\nZoe: I don't like running after a ball. But I saw some girls at the weekend, and it looked like flying.\nDanny: It does feel like that. There's a new skate park near the bus station. I go there on Wednesdays.\nZoe: Was it always there?\nDanny: No. We used to skate in the car park, and people were always angry with us. So we wrote a letter to the council, and three hundred people signed it.\nZoe: And they built you a park? That's amazing!\nDanny: It took two years, but yes. Have you got a board?\nZoe: My cousin gave me his old one. Is it dangerous?\nDanny: It can be. I broke my arm when I was ten, because I wasn't wearing anything on my elbows.\nZoe: Then I'll buy elbow pads first. How long did it take you to learn?\nDanny: I could stand on it after a day. But I fell about a thousand times before I could jump.\nZoe: A thousand!\nDanny: Everybody falls. The good ones just get up faster.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD57-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What made Zoe want to skateboard?",
+     "options": [
+      "Danny asked her to try.",
+      "She watched it on TV.",
+      "She saw some girls doing it.",
+      "Her cousin teaches it."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I saw some girls at the weekend”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Danny ngạc nhiên khi cô hỏi."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến TV."
+      },
+      {
+       "index": 3,
+       "why": "Anh họ chỉ cho cô tấm ván."
+      }
+     ],
+     "translationVi": "Điều gì khiến Zoe muốn trượt ván? – Cô thấy vài bạn nữ trượt.",
+     "speakEn": "What made Zoe want to skateboard? She saw some girls doing it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Danny skate before?",
+     "options": [
+      "At the bus station",
+      "In a car park",
+      "In the school yard",
+      "In the street market"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We used to skate in the car park”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Công viên mới ở gần trạm xe buýt."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến sân trường."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến chợ."
+      }
+     ],
+     "translationVi": "Trước đây Danny trượt ván ở đâu? – Trong bãi đỗ xe.",
+     "speakEn": "Where did Danny skate before? In a car park."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did they get the skate park?",
+     "options": [
+      "They wrote a letter.",
+      "They collected money.",
+      "They built it themselves.",
+      "They won a competition."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“So we wrote a letter to the council”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến gây quỹ."
+      },
+      {
+       "index": 2,
+       "why": "Hội đồng xây cho họ."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến cuộc thi."
+      }
+     ],
+     "translationVi": "Nhờ đâu họ có công viên trượt ván? – Họ đã viết thư.",
+     "speakEn": "How did they get the skate park? They wrote a letter."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Danny break his arm?",
+     "options": [
+      "Somebody pushed him.",
+      "His board was old.",
+      "The ground was wet.",
+      "He had no protection."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I wasn't wearing anything on my elbows”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói ai đẩy."
+      },
+      {
+       "index": 1,
+       "why": "Tấm ván cũ là của Zoe."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến mặt đất ướt."
+      }
+     ],
+     "translationVi": "Vì sao Danny gãy tay? – Vì cậu không đeo đồ bảo vệ.",
+     "speakEn": "Why did Danny break his arm? He had no protection."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Danny say about falling?",
+     "options": [
+      "It only happens to beginners.",
+      "It never hurts.",
+      "It happens to everyone.",
+      "It means you should stop."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Everybody falls”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Người giỏi cũng ngã."
+      },
+      {
+       "index": 1,
+       "why": "Cậu từng gãy tay."
+      },
+      {
+       "index": 3,
+       "why": "Người giỏi chỉ đứng dậy nhanh hơn."
+      }
+     ],
+     "translationVi": "Danny nói gì về chuyện bị ngã? – Ai cũng bị ngã.",
+     "speakEn": "What does Danny say about falling? It happens to everyone."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe hướng dẫn viên giới thiệu lâu đài cổ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• castle: lâu đài.\n• tower: tháp.\n• wall: bức tường.\n• ghost: ma.\n• secret: bí mật.",
+   "transcript": "Guide: Welcome to Raven Castle. Please stay near me, because it's easy to get lost in here.\nGuide: The castle is over eight hundred years old. The walls are three metres thick, so it's always cool inside.\nGuide: This big room was the kitchen. Forty people worked here day and night. Look at that fireplace! You could cook a whole cow in it.\nGuide: Behind this picture there's a secret door. The family used it when enemies came. It goes down to the river.\nGuide: Now we'll climb the north tower. There are a hundred and twelve steps, so take your time.\nGuide: From the top you can see three villages and, on a clear day, the sea.\nGuide: People say there's a ghost here. She's a young cook who's still looking for her silver spoon. I've never seen her, but my spoon disappeared last week!\nGuide: The garden is free to visit until sunset. Thank you.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD57-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The walls of Raven Castle are ___ metres thick",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The walls are three metres thick”",
+     "translationVi": "Tường lâu đài Raven dày ba mét.",
+     "speakEn": "The walls of Raven Castle are three metres thick"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The big room with the fireplace was the ___",
+     "accepted": [
+      "kitchen"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“This big room was the kitchen”",
+     "translationVi": "Căn phòng lớn có lò sưởi từng là nhà bếp.",
+     "speakEn": "The big room with the fireplace was the kitchen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The secret door is behind a ___",
+     "accepted": [
+      "picture",
+      "painting"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Behind this picture there's a secret door”",
+     "translationVi": "Cánh cửa bí mật ở sau một bức tranh.",
+     "speakEn": "The secret door is behind a picture"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On a clear day, you can see the ___ from the tower",
+     "accepted": [
+      "sea"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on a clear day, the sea”",
+     "translationVi": "Ngày đẹp trời, từ tháp có thể nhìn thấy biển.",
+     "speakEn": "On a clear day, you can see the sea from the tower"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ghost is looking for her silver ___",
+     "accepted": [
+      "spoon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“still looking for her silver spoon”",
+     "translationVi": "Hồn ma đang tìm chiếc thìa bạc.",
+     "speakEn": "The ghost is looking for her silver spoon"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Có than → so sánh hơn heavier.\n• without + V-ing.\n• look after: chăm sóc.\n• increase (tăng) trái nghĩa với reduce (giảm).\n• the + so sánh nhất.\n• Bày tỏ thông cảm: poor you.\n• instead of: thay vì.\n• so as not to + V: để không.\n• Ong làm ra mật: honey.\n• make compost: làm phân ủ.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• happy to V.\n• keep sb + V-ing.\n• when … came → quá khứ tiếp diễn.\n• so far, bị động → have been found.\n• Điều kiện loại 1 / sự thật chung.",
    "questions": [
@@ -947,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• be very + tính từ: intelligent.\n• disappear → disappearance: sự biến mất.\n• danger → dangerous.\n• explain → explanation: lời giải thích.\n• Nhốt trong hộp nhỏ → không tử tế: unkind.",
    "questions": [
@@ -1048,7 +1292,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• hate + V-ing / to V.\n• so sánh hơn + than.\n• so + adj + that.\n• one of + danh từ số nhiều.\n• have + V3.",
    "questions": [
@@ -1222,7 +1466,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• full of: đầy.\n• up my arm: bò lên cánh tay.\n• communicate with: giao tiếp với.\n• frightened of: sợ.\n• learn about: tìm hiểu về.",
    "questions": [
@@ -1301,7 +1545,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• In it: trong đó.\n• Happy about/with sth: vui về điều gì.\n• Had forgotten: quá khứ hoàn thành.\n• It takes … to V.\n• The best … of my life: nhất trong đời.",
    "questions": [
@@ -1379,7 +1623,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• they grow a kind of white mushroom, and that is their real food.\n• carrying a piece of leaf above its head like an umbrella.\n• they stop bringing that kind of leaf.\n• ride on the leaves to keep flies away from the carriers.\n• she takes a little piece of the mushroom in her mouth.",
    "questions": [
@@ -1544,7 +1788,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Câu gián tiếp: saw → had seen, yesterday → the day before.\n• not only … but also.\n• so sánh nhất = No other … as … as.\n• never … such = the most … ever.\n• unless = if not.",
    "questions": [
@@ -1648,7 +1892,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Thank you for + N; last week → received.\n• for + khoảng thời gian → hoàn thành.\n• there is + số ít.\n• Bị động quá khứ đơn.\n• Why don't you + V?.",
    "questions": [

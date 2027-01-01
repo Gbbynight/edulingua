@@ -3,12 +3,257 @@
  "title": "Bộ đề 87 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Hoa và Mark nói chuyện về một buổi xem phim không suôn sẻ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• seat: chỗ ngồi.\n• row: hàng.\n• popcorn: bỏng ngô.\n• tall: cao.\n• cowboy: cao bồi.",
+   "transcript": "Hoa: How was the new space film, Mark? I'm going to see it tonight.\nMark: I can tell you about the sound, but not about the pictures.\nHoa: What do you mean?\nMark: A very tall man sat down in front of me. He was wearing a cowboy hat!\nHoa: Couldn't you ask him to take it off?\nMark: I did. He was very polite and took it off. But his hair was even bigger than the hat!\nHoa: Oh no! Why didn't you change seats?\nMark: The cinema was full. So I moved a little to the left. Then a little girl behind me started crying because she couldn't see.\nHoa: What a disaster.\nMark: Wait, it gets worse. In the most exciting moment, my brother jumped, and his popcorn flew everywhere.\nHoa: On you?\nMark: On the man's hair. He didn't even notice! He walked out with popcorn on his head, like snow on a mountain.\nHoa: I can't stop laughing! That's better than any film.\nMark: I'm going again with you tonight. But this time we're sitting in the front row.\nHoa: And no popcorn for your brother!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD87-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Mark's problem in the cinema?",
+     "options": [
+      "He couldn't hear well.",
+      "He arrived late.",
+      "He lost his ticket.",
+      "He couldn't see well."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I can tell you about the sound, but not about the pictures”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nghe được âm thanh."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cậu đến muộn."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến mất vé."
+      }
+     ],
+     "translationVi": "Ở rạp Mark gặp vấn đề gì? – Cậu không nhìn rõ.",
+     "speakEn": "What was Mark's problem in the cinema? He couldn't see well."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the man in front of Mark do?",
+     "options": [
+      "He shouted at Mark.",
+      "He took off his hat.",
+      "He moved to another seat.",
+      "He bought some popcorn."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He was very polite and took it off”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chú rất lịch sự."
+      },
+      {
+       "index": 2,
+       "why": "Rạp đã kín chỗ."
+      },
+      {
+       "index": 3,
+       "why": "Bỏng ngô là của em trai Mark."
+      }
+     ],
+     "translationVi": "Người đàn ông ngồi trước Mark đã làm gì? – Chú bỏ mũ ra.",
+     "speakEn": "What did the man in front of Mark do? He took off his hat."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why couldn't Mark change his seat?",
+     "options": [
+      "All the seats were taken.",
+      "The film had finished.",
+      "His brother was asleep.",
+      "The lights were off."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The cinema was full”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Phim vẫn đang chiếu."
+      },
+      {
+       "index": 2,
+       "why": "Em trai không ngủ."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến đèn tắt."
+      }
+     ],
+     "translationVi": "Vì sao Mark không đổi chỗ được? – Vì rạp kín chỗ.",
+     "speakEn": "Why couldn't Mark change his seat? All the seats were taken."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did the popcorn land?",
+     "options": [
+      "On Mark's shirt",
+      "On the little girl",
+      "In the man's hair",
+      "Under the seat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“On the man's hair”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hoa đoán rơi vào Mark nhưng không phải."
+      },
+      {
+       "index": 1,
+       "why": "Cô bé ngồi phía sau."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến gầm ghế."
+      }
+     ],
+     "translationVi": "Bỏng ngô rơi vào đâu? – Trên tóc người đàn ông.",
+     "speakEn": "Where did the popcorn land? In the man's hair."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Mark going to do tonight?",
+     "options": [
+      "Stay at home",
+      "See the film again",
+      "Buy a cowboy hat",
+      "Look after his brother"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm going again with you tonight”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu đi cùng Hoa."
+      },
+      {
+       "index": 2,
+       "why": "Chiếc mũ là của người đàn ông."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tối nay Mark sẽ làm gì? – Xem lại bộ phim.",
+     "speakEn": "What is Mark going to do tonight? See the film again."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe chị hướng dẫn viên nói về chuyến bay khinh khí cầu. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• basket: giỏ.\n• land: hạ cánh.\n• cabbage: bắp cải.\n• deer: con hươu, nai.\n• awake: còn thức, tỉnh ngủ.",
+   "transcript": "Ella: Good morning! It's five thirty, and you're all awake. Well done!\nElla: I'm Ella, and I'm going to fly your balloon today. We always fly early, because there's less wind.\nElla: There'll be twelve of us in the basket. There aren't any seats, so you'll stand for the whole flight. It takes about an hour.\nElla: It gets cold up there, but the fire above you is very hot. So please wear a cap, especially if you're tall!\nElla: We'll go up to six hundred metres. You'll see the lake, and maybe some deer near the forest.\nElla: People often ask me where we're going to land. The truth is, I don't know! The wind decides. Last week we landed in a field of cabbages.\nElla: When we come down, hold the ropes and bend your knees.\nElla: After that, we'll have a big breakfast in the farmer's kitchen. OK, who's ready to fly?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD87-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Balloons fly early because there is less ___",
+     "accepted": [
+      "wind"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there's less wind”",
+     "translationVi": "Khinh khí cầu bay sớm vì ít gió hơn.",
+     "speakEn": "Balloons fly early because there is less wind"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There will be ___ people in the basket",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There'll be twelve of us in the basket”",
+     "translationVi": "Trong giỏ sẽ có mười hai người.",
+     "speakEn": "There will be twelve people in the basket"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tall people especially should wear a ___",
+     "accepted": [
+      "cap",
+      "hat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please wear a cap, especially if you're tall”",
+     "translationVi": "Đặc biệt người cao nên đội mũ lưỡi trai.",
+     "speakEn": "Tall people especially should wear a cap"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last week the balloon landed in a field of ___",
+     "accepted": [
+      "cabbages",
+      "cabbage"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we landed in a field of cabbages”",
+     "translationVi": "Tuần trước khinh khí cầu đáp xuống ruộng bắp cải.",
+     "speakEn": "Last week the balloon landed in a field of cabbages"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After the flight, they will have a big ___",
+     "accepted": [
+      "breakfast"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll have a big breakfast”",
+     "translationVi": "Sau chuyến bay họ sẽ ăn một bữa sáng lớn.",
+     "speakEn": "After the flight, they will have a big breakfast"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• of + danh từ: sự phát minh.\n• come up with: nghĩ ra.\n• be used for + V-ing: dùng để.\n• wouldn't: nhất định không chịu (quá khứ).\n• Bị động: by + người.\n• yet: vậy mà.\n• without: không có.\n• Does … work? hỏi có chạy không.\n• Of all … → the most + adj.\n• appear là nội động từ, in 1858 → quá khứ đơn.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Tình trạng hiện tại.\n• ago, bị động.\n• all day, kết quả hiện tại.\n• the first + N + to V.\n• Điều kiện loại 2.",
    "questions": [
@@ -953,7 +1198,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• invent → invention.\n• work + trạng từ.\n• develop → development: sự phát triển.\n• curiosity → curious: tò mò.\n• fail → failure: thất bại.",
    "questions": [
@@ -1054,7 +1299,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• was + V3.\n• succeed in + V-ing.\n• things đếm được → many.\n• What + a + adj + N!.\n• Câu hỏi gián tiếp không đảo ngữ.",
    "questions": [
@@ -1245,7 +1490,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• get an idea from.\n• with + công cụ.\n• the size of.\n• work on: làm về.\n• wrong with: có vấn đề.",
    "questions": [
@@ -1323,7 +1568,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• So that: để.\n• Didn't let + anyone.\n• What does it do?: nó dùng để làm gì.\n• When I was your age: hồi bằng tuổi cháu.\n• All of them: tất cả chúng.",
    "questions": [
@@ -1403,7 +1648,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The glue he made was weak.\n• they always fell out.\n• the office next door had some yellow paper left.\n• People didn't know what they were for.\n• for a bad glue to become a good idea.",
    "questions": [
@@ -1568,7 +1813,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• fail to V = not succeed in V-ing.\n• Câu hỏi gián tiếp không đảo ngữ.\n• such a + adj + N = so + adj.\n• never before = the first time.",
    "questions": [
@@ -1650,7 +1895,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• a way to V; make + O + adj.\n• since → hiện tại hoàn thành.\n• Điều kiện loại 2.\n• so much + N + that.\n• proud to V / proud of V-ing.",
    "questions": [

@@ -3,12 +3,258 @@
  "title": "Bộ đề 20 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sally và Oliver kể lại buổi dã ngoại gặp mưa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• picnic: dã ngoại.\n• blanket: tấm trải.\n• barn: nhà kho ở nông trại.\n• farmer: nông dân.\n• goat: con dê.",
+   "transcript": "Sally: Oliver, tell me about your class picnic. I was sorry I couldn't go.\nOliver: You missed the funniest day of the year! The sun was shining when we arrived at the lake.\nSally: And then?\nOliver: We had just put the food on the blanket when the sky went black. Two minutes later, it was pouring.\nSally: Did you go back to the bus?\nOliver: We couldn't. The driver had gone to get some petrol. So we ran to a farm and hid in the barn.\nSally: With the animals?\nOliver: With three goats! They ate all our salad and half of Mr Dean's hat.\nSally: Poor Mr Dean! Was he angry?\nOliver: No, he just said goats needed vitamins, too. Then the farmer's wife came with hot soup for everybody.\nSally: That was so kind.\nOliver: It was. So next month we're going back to help her pick apples.\nSally: I won't miss it this time. Was there anything left of your picnic?\nOliver: Only the bananas. Goats don't like bananas!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD20-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the weather like when the class arrived?",
+     "options": [
+      "Sunny",
+      "Rainy",
+      "Cloudy",
+      "Windy"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The sun was shining when we arrived at the lake”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mưa đến sau đó."
+      },
+      {
+       "index": 2,
+       "why": "Trời tối sầm sau khi bày thức ăn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến gió."
+      }
+     ],
+     "translationVi": "Lúc lớp đến nơi thời tiết thế nào? – Có nắng.",
+     "speakEn": "What was the weather like when the class arrived? Sunny."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why couldn't they go back to the bus?",
+     "options": [
+      "It was too far.",
+      "It was broken.",
+      "It wasn't there.",
+      "It was full of water."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The driver had gone to get some petrol”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói xe ở quá xa."
+      },
+      {
+       "index": 1,
+       "why": "Xe không hỏng."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao họ không quay lại xe buýt được? – Vì xe không ở đó.",
+     "speakEn": "Why couldn't they go back to the bus? It wasn't there."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the goats eat?",
+     "options": [
+      "The bananas",
+      "The apples",
+      "The soup",
+      "The salad"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They ate all our salad”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Dê không thích chuối."
+      },
+      {
+       "index": 1,
+       "why": "Táo là việc của tháng sau."
+      },
+      {
+       "index": 2,
+       "why": "Súp là cho mọi người."
+      }
+     ],
+     "translationVi": "Lũ dê ăn gì? – Món xa-lát.",
+     "speakEn": "What did the goats eat? The salad."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Mr Dean feel about his hat?",
+     "options": [
+      "He was very sad.",
+      "He wasn't angry.",
+      "He was frightened.",
+      "He wanted a new one."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, he just said goats needed vitamins, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói thầy buồn."
+      },
+      {
+       "index": 2,
+       "why": "Không nói thầy sợ."
+      },
+      {
+       "index": 3,
+       "why": "Không nói thầy đòi mũ mới."
+      }
+     ],
+     "translationVi": "Thầy Dean thấy thế nào về chiếc mũ? – Thầy không giận.",
+     "speakEn": "How did Mr Dean feel about his hat? He wasn't angry."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why will the class go back next month?",
+     "options": [
+      "To help the farmer's wife",
+      "To have another picnic",
+      "To feed the goats",
+      "To look for a hat"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we're going back to help her pick apples”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói tổ chức dã ngoại lần nữa."
+      },
+      {
+       "index": 2,
+       "why": "Không phải để cho dê ăn."
+      },
+      {
+       "index": 3,
+       "why": "Không phải để tìm mũ."
+      }
+     ],
+     "translationVi": "Vì sao tháng sau lớp quay lại? – Để giúp vợ người nông dân.",
+     "speakEn": "Why will the class go back next month? To help the farmer's wife."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nina gọi điện hỏi học đàn ghi-ta. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• guitar: đàn ghi-ta.\n• beginner: người mới bắt đầu.\n• lend: cho mượn.\n• chemist's: hiệu thuốc.",
+   "transcript": "Mr Ross: Hello, Ross speaking.\nNina: Hello. Are you the guitar teacher? I saw your notice at the bus station.\nMr Ross: Yes, that's me. Have you played before?\nNina: No, never. I can play the piano a little.\nMr Ross: That will help you. I teach beginners on Saturdays. Is eleven o'clock all right?\nNina: I have a drawing lesson in the morning. Is the afternoon possible?\nMr Ross: Yes, come at two, then. Each lesson is forty-five minutes long.\nNina: How much do you charge?\nMr Ross: Fifteen pounds, but the first lesson is free.\nNina: Great! I don't have a guitar yet. Is that a problem?\nMr Ross: No, I can lend you one for a month. Just cut your nails short before you come.\nNina: OK! And where do you live?\nMr Ross: I live above the chemist's in King Street. Ring the top bell.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD20-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nina saw Mr Ross's notice at the ___ station",
+     "accepted": [
+      "bus"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I saw your notice at the bus station”",
+     "translationVi": "Nina thấy thông báo của thầy Ross ở trạm xe buýt.",
+     "speakEn": "Nina saw Mr Ross's notice at the bus station"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nina can already play the ___ a little",
+     "accepted": [
+      "piano"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I can play the piano a little”",
+     "translationVi": "Nina biết chơi một chút đàn piano.",
+     "speakEn": "Nina can already play the piano a little"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nina's guitar lesson starts at ___ o'clock on Saturday afternoon",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“come at two, then”",
+     "translationVi": "Buổi học ghi-ta của Nina bắt đầu lúc hai giờ chiều thứ Bảy.",
+     "speakEn": "Nina's guitar lesson starts at two o'clock on Saturday afternoon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of a guitar lesson after the first one: ___ pounds",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Fifteen pounds, but the first lesson is free”",
+     "translationVi": "Giá một buổi học ghi-ta sau buổi đầu: mười lăm bảng.",
+     "speakEn": "Price of a guitar lesson after the first one: fifteen pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Ross lives above the ___ in King Street",
+     "accepted": [
+      "chemist's",
+      "chemist",
+      "chemists"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I live above the chemist's in King Street”",
+     "translationVi": "Thầy Ross sống phía trên hiệu thuốc ở phố King.",
+     "speakEn": "Mr Ross lives above the chemist's in King Street"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).",
    "questions": [
@@ -281,7 +527,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +800,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• in order to V. • until. • mother tongue. • Have you ever been. • was bitten. • some information. • himself. • the man sitting. • go off. • No, thanks.",
    "questions": [
@@ -879,7 +1125,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• are learning at the moment. • tell sb to V. • bread kept in. • came. • hasn't been since.",
    "questions": [
@@ -954,7 +1200,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• cheap → cheaper. • invent → invention. • quiet → quietly. • tradition → traditional. • help → helper(s).",
    "questions": [
@@ -1062,7 +1308,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• not as large as. • for a long time. • let sb V. • more than. • How long have you lived.",
    "questions": [
@@ -1136,7 +1382,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in ten minutes • keen on • help sb with • famous for • on me",
    "questions": [
@@ -1211,7 +1457,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• when. • how to grow. • so expensive that. • the same plant. • almost nothing.",
    "questions": [
@@ -1376,7 +1622,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Người viết kể về một tuần đi bán xôi ở chợ đêm cùng bà.",
    "questions": [
@@ -1541,7 +1787,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• because = so. • not tall enough = too short. • who. • haven't been V3. • asked sb to V.",
    "questions": [
@@ -1645,7 +1891,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• usually/today. • Let's buy. • much more … than. • fell asleep while. • don't have to V.",
    "questions": [

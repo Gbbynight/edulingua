@@ -11,6 +11,7 @@ import { compareSets, lessonKind, setRef } from "@/lib/skill-lessons";
 import { vocabSchedule, type VocabSchedule, type WriteAttempt } from "@/lib/vocab-topics";
 import timings9 from "../../../content/listening/timings.json";
 import timings6 from "../../../content/listening/timings-6.json";
+import timings7 from "../../../content/listening/timings-7.json";
 import timings8 from "../../../content/listening/timings-8.json";
 
 /**
@@ -20,7 +21,7 @@ import timings8 from "../../../content/listening/timings-8.json";
  * - Không tính vào điểm đề thi hay Kho câu sai; kết quả ghi ở nhật ký học tập để tính lịch nghe lại.
  */
 // Mỗi khối một tệp mốc câu (lớp 9: timings.json), để các khối làm song song không đụng nhau
-const TIMINGS = { ...timings9, ...timings6, ...timings8 } as unknown as Record<string, ClipRow[]>;
+const TIMINGS = { ...timings9, ...timings6, ...timings7, ...timings8 } as unknown as Record<string, ClipRow[]>;
 const KIND = "listening.test";
 export const LISTENING_GRADES = [...new Set(Object.keys(TIMINGS).map((k) => Number(/^HSG(\d+)-/.exec(k)?.[1])))].filter(Boolean).sort((a, b) => a - b);
 

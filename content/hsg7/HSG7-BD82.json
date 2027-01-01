@@ -3,12 +3,257 @@
  "title": "Bộ đề 82 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Chloe và Simon nói chuyện về chiếc túi tự may của Chloe. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• sew: may.\n• jeans: quần bò.\n• scarf: khăn quàng cổ.",
+   "transcript": "Simon: I like your bag, Chloe. Where did you buy it?\nChloe: I didn't. I made it from my brother's old jeans. Look, this was the back pocket.\nSimon: That's really cool. Did you use a sewing machine?\nChloe: No, I did it by hand. I don't trust that machine. It ate my mum's scarf!\nSimon: How long did it take?\nChloe: Four evenings. I listened to stories while I was sewing, so it went quickly.\nSimon: Does your brother know?\nChloe: He does now. He wanted to wear those jeans to a party on Saturday!\nSimon: Oh no! What did he say?\nChloe: He was angry for about a minute. Then he found ten pounds in the bag. It was still in the pocket.\nSimon: Ha! So he forgave you.\nChloe: Yes, and now he wants a bag, too. Everybody does. I've got five orders from my class.\nSimon: You should sell them at the spring market.\nChloe: Maybe. But I'd need more old jeans.\nSimon: I've got a pair with a big hole in the knee. Would that be a problem?\nChloe: Not at all. I'd put a red heart over the hole. But please check the pockets first!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD82-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Chloe's bag made from?",
+     "options": [
+      "A scarf",
+      "A pair of jeans",
+      "A shirt",
+      "An old curtain"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I made it from my brother's old jeans”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Khăn quàng bị máy may làm hỏng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến áo sơ mi."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến rèm."
+      }
+     ],
+     "translationVi": "Túi của Chloe làm từ gì? – Một chiếc quần bò.",
+     "speakEn": "What is Chloe's bag made from? A pair of jeans."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Chloe use the machine?",
+     "options": [
+      "It was too slow.",
+      "It was broken.",
+      "It had damaged something.",
+      "She doesn't have one."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It ate my mum's scarf”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói máy chậm."
+      },
+      {
+       "index": 1,
+       "why": "Không nói máy đã hỏng."
+      },
+      {
+       "index": 3,
+       "why": "Nhà cô có máy."
+      }
+     ],
+     "translationVi": "Vì sao Chloe không dùng máy may? – Vì nó từng làm hỏng đồ.",
+     "speakEn": "Why didn't Chloe use the machine? It had damaged something."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Chloe do while she was sewing?",
+     "options": [
+      "She listened to stories.",
+      "She watched films.",
+      "She talked to her brother.",
+      "She sang songs."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I listened to stories while I was sewing”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến xem phim."
+      },
+      {
+       "index": 2,
+       "why": "Anh trai chưa biết chuyện."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến hát."
+      }
+     ],
+     "translationVi": "Vừa may Chloe vừa làm gì? – Nghe kể chuyện.",
+     "speakEn": "What did Chloe do while she was sewing? She listened to stories."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did her brother stop being angry?",
+     "options": [
+      "He got a new pair of jeans.",
+      "He didn't like the party.",
+      "Chloe said sorry.",
+      "He found some money."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then he found ten pounds in the bag”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói anh có quần mới."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không nói Chloe xin lỗi."
+      }
+     ],
+     "translationVi": "Vì sao anh trai cô hết giận? – Vì anh tìm thấy tiền.",
+     "speakEn": "Why did her brother stop being angry? He found some money."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with Simon's jeans?",
+     "options": [
+      "They are too short.",
+      "They are dirty.",
+      "They have no pockets.",
+      "They have a hole."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a pair with a big hole in the knee”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói quần ngắn."
+      },
+      {
+       "index": 1,
+       "why": "Không nói quần bẩn."
+      },
+      {
+       "index": 2,
+       "why": "Chloe còn dặn kiểm tra túi."
+      }
+     ],
+     "translationVi": "Quần bò của Simon bị làm sao? – Có một lỗ thủng.",
+     "speakEn": "What is wrong with Simon's jeans? They have a hole."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thông báo về đợt quyên góp quần áo ấm. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• coat: áo khoác dài.\n• collect: thu gom.\n• clean: sạch.\n• glove: găng tay.\n• volunteer: tình nguyện viên.",
+   "transcript": "Lucy: Hi, everyone. I'm Lucy from class eight, and I need two minutes of your time.\nLucy: It's getting cold, and some children in the mountains don't have enough warm clothes. So we're starting a coat collection.\nLucy: Please look in your wardrobe. Have you got a coat that's too small for you? Bring it to school!\nLucy: We also need gloves and thick socks. We don't need shoes this time, because a factory has already given us two hundred pairs.\nLucy: Everything must be clean and have all its buttons. If a button's missing, our sewing club will help you.\nLucy: There's a big purple box next to the school clock. Put your things in there before the end of November.\nLucy: Would you like to write a card, too? Put it in the pocket. Last year, one girl got a letter back!\nLucy: We need six volunteers to fold the clothes on Saturday. Come and tell me after this.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD82-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy's class is collecting warm clothes for children in the ___",
+     "accepted": [
+      "mountains",
+      "mountain"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“some children in the mountains don't have enough warm clothes”",
+     "translationVi": "Lớp của Lucy gom quần áo ấm cho trẻ em vùng núi.",
+     "speakEn": "Lucy's class is collecting warm clothes for children in the mountains"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Two hundred pairs of ___ came from a factory",
+     "accepted": [
+      "shoes",
+      "shoe"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We don't need shoes this time”",
+     "translationVi": "Hai trăm đôi giày do một nhà máy tặng.",
+     "speakEn": "Two hundred pairs of shoes came from a factory"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Put the clothes in the ___ box next to the school clock",
+     "accepted": [
+      "purple"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a big purple box next to the school clock”",
+     "translationVi": "Bỏ quần áo vào thùng màu tím cạnh đồng hồ trường.",
+     "speakEn": "Put the clothes in the purple box next to the school clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bring the clothes before the end of ___",
+     "accepted": [
+      "November"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“before the end of November”",
+     "translationVi": "Mang quần áo đến trước cuối tháng Mười một.",
+     "speakEn": "Bring the clothes before the end of November"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They need ___ volunteers on Saturday",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We need six volunteers”",
+     "translationVi": "Họ cần sáu tình nguyện viên vào thứ Bảy.",
+     "speakEn": "They need six volunteers on Saturday"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• by hand: bằng tay, thủ công.\n• be made of: làm bằng.\n• how to V: cách làm.\n• pottery: đồ gốm.\n• Điều kiện loại 1: hiện tại đơn.\n• would rather V than V.\n• Trả lời Did you …? và nói người làm.\n• cut + trạng từ.\n• Câu phủ định → any.\n• pass on: truyền lại.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• since → hiện tại hoàn thành.\n• while + quá khứ tiếp diễn.\n• offer + to V.\n• Điều kiện loại 1.",
    "questions": [
@@ -949,7 +1194,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• tradition → traditional.\n• skill → skilful: khéo tay.\n• give → gift: món quà.\n• use → useless: vô dụng (cũng nhận unusable).\n• combine → combination: sự kết hợp.",
    "questions": [
@@ -1053,7 +1298,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• be made of + chất liệu: làm bằng.\n• have + been V-ing/V3.\n• Tính từ ý kiến đứng trước tính từ chất liệu.\n• how + to V.\n• not as … as.",
    "questions": [
@@ -1326,7 +1571,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• tie to: buộc vào.\n• proud of.\n• on the side of.\n• for sb: dành cho.\n• hand down from … to …: truyền từ … sang ….",
    "questions": [
@@ -1403,7 +1648,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Can + V nguyên mẫu.\n• Won't + anything.\n• The + so sánh nhất.\n• It takes + tân ngữ.\n• With/have + O + tính từ: áp phẳng.",
    "questions": [
@@ -1568,7 +1813,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• He covers them with gold.\n• held together by ugly pieces of metal.\n• Nobody can prove the story.\n• it has to dry for days or even weeks.\n• She gives each student a cup and a hammer.",
    "questions": [
@@ -1733,7 +1978,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động với tân ngữ chỉ người.\n• first time = never … before.\n• V-ing làm chủ ngữ = It is adj to V.\n• so + adj = such a + adj + N.\n• more careful than = not as carefully as.",
    "questions": [
@@ -1821,7 +2066,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• ago → quá khứ đơn.\n• show sb how to V.\n• whose + danh từ.\n• want + to V.\n• not only … but also.",
    "questions": [

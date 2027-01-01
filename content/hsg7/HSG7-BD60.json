@@ -3,12 +3,256 @@
  "title": "Bộ đề 60 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nina và Paul nói chuyện về việc đi bộ đến trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• traffic jam: kẹt xe.\n• crossing: chỗ sang đường.\n• raincoat: áo mưa.\n• bakery: tiệm bánh, lò bánh.",
+   "transcript": "Nina: Good morning, Paul! Where's your mum's car today?\nPaul: At home. We sat in a traffic jam for forty minutes on Monday, and she said never again!\nNina: So did you walk all the way?\nPaul: Yes, with six other children from my street. We call ourselves the Walking Bus.\nNina: A bus without wheels? How does it work?\nPaul: We meet at seven outside the bakery. One parent walks at the front, and one walks at the back. More children join us on the way.\nNina: That's a great idea. Is it far?\nPaul: Almost two kilometres, but it feels shorter because we talk and play word games.\nNina: What if it rains?\nPaul: We wear raincoats and sing louder! The only bad thing is the crossing near the hospital. The cars never stop there.\nNina: You should tell the school about that.\nPaul: We did. From next week, a police officer is going to stand there every morning.\nNina: Well done! Could my sister and I join the bus?\nPaul: Of course. You live near the bank, don't you? We go past it at ten past seven.\nNina: We'll be there. Do we need a ticket?\nPaul: Yes. One good joke each!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD60-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Paul stop going to school by car?",
+     "options": [
+      "The car broke down.",
+      "There was too much traffic.",
+      "His mother sold the car.",
+      "The car was too small."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We sat in a traffic jam for forty minutes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Xe không hỏng."
+      },
+      {
+       "index": 2,
+       "why": "Xe vẫn ở nhà."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến xe nhỏ."
+      }
+     ],
+     "translationVi": "Vì sao Paul thôi đi học bằng ô tô? – Vì đường quá đông xe.",
+     "speakEn": "Why did Paul stop going to school by car? There was too much traffic."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the Walking Bus?",
+     "options": [
+      "A bus with no driver",
+      "A school car",
+      "A group of children on foot",
+      "A walking competition"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“with six other children from my street”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đây chỉ là tên gọi vui."
+      },
+      {
+       "index": 1,
+       "why": "Không phải ô tô của trường."
+      },
+      {
+       "index": 3,
+       "why": "Không phải cuộc thi."
+      }
+     ],
+     "translationVi": "“Xe buýt đi bộ” là gì? – Một nhóm trẻ đi bộ.",
+     "speakEn": "What is the Walking Bus? A group of children on foot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does the walk feel short to Paul?",
+     "options": [
+      "They walk very fast.",
+      "The school is very near.",
+      "They listen to music.",
+      "They have fun on the way."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it feels shorter because we talk and play word games”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói họ đi nhanh."
+      },
+      {
+       "index": 1,
+       "why": "Quãng đường gần hai ki-lô-mét."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến nghe nhạc."
+      }
+     ],
+     "translationVi": "Vì sao Paul thấy quãng đường ngắn? – Vì họ vui chơi trên đường.",
+     "speakEn": "Why does the walk feel short to Paul? They have fun on the way."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who will help at the crossing?",
+     "options": [
+      "A police officer",
+      "A parent",
+      "A doctor",
+      "A teacher"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a police officer is going to stand there every morning”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Phụ huynh đi đầu và cuối nhóm."
+      },
+      {
+       "index": 2,
+       "why": "Bệnh viện chỉ là địa điểm."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giáo viên."
+      }
+     ],
+     "translationVi": "Ai sẽ giúp ở chỗ sang đường? – Một cảnh sát.",
+     "speakEn": "Who will help at the crossing? A police officer."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where will Nina join the group?",
+     "options": [
+      "Outside the bakery",
+      "Near the hospital",
+      "At the school gate",
+      "Near the bank"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You live near the bank, don't you”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tiệm bánh là nơi Paul bắt đầu."
+      },
+      {
+       "index": 1,
+       "why": "Bệnh viện là chỗ sang đường nguy hiểm."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến cổng trường."
+      }
+     ],
+     "translationVi": "Nina sẽ nhập nhóm ở đâu? – Gần ngân hàng.",
+     "speakEn": "Where will Nina join the group? Near the bank."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe giới thiệu các hoạt động ở bảo tàng khoa học. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• robot: rô-bốt.\n• shadow: cái bóng.\n• space: vũ trụ.\n• bubble: bong bóng.\n• astronaut: phi hành gia.",
+   "transcript": "Presenter: Welcome to Science World, where you can touch everything!\nPresenter: Start in the Water Room on the ground floor. You can make a bubble that's bigger than your dad.\nPresenter: Next door is the Dark Room. There, your shadow stays on the wall after you walk away. Children love it.\nPresenter: Every hour, our robot, Dot, does a show. She can sing in seven languages and play football. She isn't good at football, but please clap anyway!\nPresenter: At three o'clock, a real astronaut will answer your questions in the space hall. Her name's Doctor Young, and she lived in space for five months.\nPresenter: On the top floor, you can build a bridge from spaghetti. The strongest bridge last week held four kilos!\nPresenter: Please don't bring any food into the rooms. It isn't good for the machines.\nPresenter: Don't forget to get a stamp in your museum book on every floor.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD60-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the Water Room visitors can make a very big ___",
+     "accepted": [
+      "bubble"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can make a bubble that's bigger than your dad”",
+     "translationVi": "Ở Phòng Nước, khách có thể tạo một bong bóng rất to.",
+     "speakEn": "In the Water Room visitors can make a very big bubble"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Dot the robot can sing in ___ languages",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She can sing in seven languages”",
+     "translationVi": "Rô-bốt Dot có thể hát bằng bảy thứ tiếng.",
+     "speakEn": "Dot the robot can sing in seven languages"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Doctor Young lived in space for five ___",
+     "accepted": [
+      "months",
+      "month"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“she lived in space for five months”",
+     "translationVi": "Tiến sĩ Young đã sống trong vũ trụ năm tháng.",
+     "speakEn": "Doctor Young lived in space for five months"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On the top floor visitors can build a ___ from spaghetti",
+     "accepted": [
+      "bridge"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can build a bridge from spaghetti”",
+     "translationVi": "Ở tầng trên cùng, khách có thể xây cầu bằng mì Ý.",
+     "speakEn": "On the top floor visitors can build a bridge from spaghetti"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors can get a ___ in their museum book on every floor",
+     "accepted": [
+      "stamp"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“get a stamp in your museum book on every floor”",
+     "translationVi": "Khách được đóng một con dấu vào sổ ở mỗi tầng.",
+     "speakEn": "Visitors can get a stamp in their museum book on every floor"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• try one's best: cố hết sức.\n• adj + enough + to V.\n• ask sb for sth: xin ai cái gì.\n• never mang nghĩa phủ định → đuôi khẳng định.\n• Everyone + động từ số ít.\n• Điều kiện loại 1: will + V.\n• be used to + V-ing; do the ironing.\n• Whose turn hỏi lượt của ai.\n• take off: cởi ra.\n• be made to V (bị động của make sb V).",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• decide + to V.\n• all morning, kết quả hiện tại → hoàn thành (tiếp diễn).\n• at the moment, bị động tiếp diễn.\n• when + quá khứ đơn → was cooking.\n• don't mind + V-ing.",
    "questions": [
@@ -947,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Không thấy cả bàn → bừa bộn: untidy.\n• active → activity: hoạt động.\n• much + so sánh hơn.\n• organise → organised: có tổ chức.\n• difficult → difficulty: khó khăn.",
    "questions": [
@@ -1036,7 +1280,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• housework không đếm được → much.\n• ask sb to V.\n• hardly đã mang nghĩa phủ định.\n• can + V nguyên mẫu.\n• since + quá khứ đơn.",
    "questions": [
@@ -1251,7 +1495,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• help sb with sth.\n• from … until ….\n• take out the rubbish: đổ rác.\n• on the hook: trên móc.\n• in the cupboard: trong tủ.",
    "questions": [
@@ -1326,7 +1570,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Tired of + V-ing: chán.\n• From now on: từ nay trở đi.\n• Which sau dấu phẩy, thay cho công việc.\n• Had never + V3: chưa từng.\n• Xảy ra trước ate → had taken.",
    "questions": [
@@ -1491,7 +1735,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• put it under the bed.\n• she hurt her back and couldn't bend down.\n• She was cleaning its wheels with an old toothbrush.\n• she had given it a name, Ti.\n• Her back is fine now, but Ti still works every morning.",
    "questions": [
@@ -1656,7 +1900,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• by oneself = on one's own: tự mình.\n• more than = not as much as.\n• How long is it since … = When did … last.\n• not as … as = so sánh hơn.\n• V-ing làm chủ ngữ = It is adj to V.",
    "questions": [
@@ -1770,7 +2014,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• want sb to V.\n• Bị động quá khứ đơn.\n• It's one's turn to V.\n• find time to V.\n• forget to V: quên phải làm.",
    "questions": [

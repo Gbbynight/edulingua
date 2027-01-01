@@ -3,12 +3,257 @@
  "title": "Bộ đề 56 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Alice và Sam nói chuyện trước kì thi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• exam: kì thi.\n• nervous: hồi hộp.\n• revise: ôn bài.\n• card: thẻ.\n• breathe: thở.",
+   "transcript": "Alice: Sam, you've drunk three glasses of water in ten minutes. Are you all right?\nSam: I'm nervous. The history exam is tomorrow, and I can't remember a single date.\nAlice: When did you start revising?\nSam: This morning.\nAlice: This morning? Sam! Well, we still have the afternoon. Let me show you what I do.\nSam: What are all those cards?\nAlice: I write a date on one side and a funny picture on the other. Look at this one.\nSam: Why is the king sitting in a fridge?\nAlice: Because he came home in the coldest winter. Now you'll never forget it!\nSam: That's so silly. But you're right, I can remember it. How many cards have you got?\nAlice: Forty. Let's do ten, and then go for a short walk. My teacher says our brain needs fresh air.\nSam: I thought I should study without a break.\nAlice: No! That's why you can't remember anything. And don't study tonight. Just go to bed early.\nSam: What if I forget everything in the exam?\nAlice: Close your eyes, breathe slowly, and think of the king in the fridge.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD56-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Sam's problem?",
+     "options": [
+      "He started to study too late.",
+      "He has lost his history book.",
+      "He has a headache.",
+      "He missed his lessons."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“This morning”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến mất sách."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đau đầu."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu nghỉ học."
+      }
+     ],
+     "translationVi": "Vấn đề của Sam là gì? – Cậu bắt đầu ôn quá muộn.",
+     "speakEn": "What is Sam's problem? He started to study too late."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is on the back of Alice's cards?",
+     "options": [
+      "A question",
+      "A date in English",
+      "A map",
+      "A picture"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a funny picture on the other”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến câu hỏi."
+      },
+      {
+       "index": 1,
+       "why": "Ngày tháng nằm ở mặt kia."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến bản đồ."
+      }
+     ],
+     "translationVi": "Mặt sau thẻ của Alice có gì? – Một bức tranh.",
+     "speakEn": "What is on the back of Alice's cards? A picture."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the king in a fridge?",
+     "options": [
+      "To show that he was hungry",
+      "To show that he was dead",
+      "To help people remember a cold winter",
+      "To make the card beautiful"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Because he came home in the coldest winter”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói vua đói."
+      },
+      {
+       "index": 1,
+       "why": "Không nói vua đã chết."
+      },
+      {
+       "index": 3,
+       "why": "Bức tranh để dễ nhớ, không phải để đẹp."
+      }
+     ],
+     "translationVi": "Vì sao nhà vua ở trong tủ lạnh? – Để giúp nhớ về một mùa đông lạnh.",
+     "speakEn": "Why is the king in a fridge? To help people remember a cold winter."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Alice want to do after ten cards?",
+     "options": [
+      "Have some food",
+      "Take a walk",
+      "Draw more pictures",
+      "Watch a film"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“and then go for a short walk”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến ăn."
+      },
+      {
+       "index": 2,
+       "why": "Không nói vẽ thêm."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến xem phim."
+      }
+     ],
+     "translationVi": "Sau mười tấm thẻ Alice muốn làm gì? – Đi dạo.",
+     "speakEn": "What does Alice want to do after ten cards? Take a walk."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What should Sam do tonight?",
+     "options": [
+      "Study all his cards",
+      "Go to bed early",
+      "Drink more water",
+      "Phone his teacher"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Just go to bed early”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Alice bảo tối nay đừng học."
+      },
+      {
+       "index": 2,
+       "why": "Cậu đã uống nhiều nước rồi."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến gọi cô giáo."
+      }
+     ],
+     "translationVi": "Tối nay Sam nên làm gì? – Đi ngủ sớm.",
+     "speakEn": "What should Sam do tonight? Go to bed early."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cuộc nói chuyện ở cửa hàng giày. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• size: cỡ.\n• lace: dây giày.\n• glow: phát sáng.",
+   "transcript": "Man: Good morning. Do you need any help?\nJack: Yes, please. I need some shoes for running.\nMan: What size do you take?\nJack: I was size five last year, but now they hurt. I think I'm a six.\nMan: Let me measure your foot. Yes, you're a six. What about these grey ones?\nJack: They're nice, but my sister has the same pair. Have you got them in blue?\nMan: We have them in blue and in black.\nJack: Can I try the blue ones, please? Oh, they feel great. Very light.\nMan: They're good for wet weather, too. They were fifty pounds, but this week they're only thirty-eight.\nJack: I'll take them. Can I wear them now?\nMan: Of course. I'll put your old shoes in the box. Would you like some extra laces? They glow in the dark!\nJack: Yes, please. Can I bring the shoes back if there's a problem?\nMan: Yes, within a month. Just keep the receipt.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD56-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack needs shoes for ___",
+     "accepted": [
+      "running"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I need some shoes for running”",
+     "translationVi": "Jack cần giày để chạy bộ.",
+     "speakEn": "Jack needs shoes for running"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack's shoe size now: ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, you're a six”",
+     "translationVi": "Cỡ giày hiện nay của Jack: số sáu.",
+     "speakEn": "Jack's shoe size now: six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack buys the ___ pair of shoes",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can I try the blue ones, please”",
+     "translationVi": "Jack mua đôi giày màu xanh dương.",
+     "speakEn": "Jack buys the blue pair of shoes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the shoes this week: ___ pounds",
+     "accepted": [
+      "thirty-eight",
+      "38",
+      "thirty eight"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“this week they're only thirty-eight”",
+     "translationVi": "Giá đôi giày tuần này: ba mươi tám bảng.",
+     "speakEn": "Price of the shoes this week: thirty-eight pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack can bring the shoes back within a ___",
+     "accepted": [
+      "month"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, within a month”",
+     "translationVi": "Jack có thể đổi trả giày trong vòng một tháng.",
+     "speakEn": "Jack can bring the shoes back within a month"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• which thay cho cả mệnh đề đứng trước.\n• slow down: đi chậm lại.\n• such + adj + N.\n• must: phải (bắt buộc).\n• fish (số nhiều) + than → fewer.\n• which trong mệnh đề có dấu phẩy.\n• How was …? hỏi trải nghiệm thế nào.\n• afraid of + V-ing.\n• Of all → the + so sánh nhất.\n• be about to + V: sắp sửa.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Sự thật hiển nhiên → hiện tại đơn.\n• last night, bị động → were rescued.\n• for ages → hiện tại hoàn thành.\n• at this time tomorrow → tương lai tiếp diễn.\n• tell sb to V.",
    "questions": [
@@ -951,7 +1196,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• long → length: chiều dài.\n• un- + forget + t + -able: không thể quên.\n• harm → harmful: có hại.\n• Bổ nghĩa cho tính từ → surprisingly.\n• brave → bravery: lòng dũng cảm.",
    "questions": [
@@ -1052,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• It takes sb + time + to V.\n• much + so sánh hơn + than.\n• How about + V-ing? (thân mật: How about we go …?).\n• Đại từ quan hệ đã làm chủ ngữ, bỏ it.\n• Câu phủ định → any.",
    "questions": [
@@ -1294,7 +1539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• popular with sb: được ai yêu thích.\n• under: bên dưới cầu.\n• per cent of.\n• save sb from V-ing: cứu khỏi.\n• go for a walk (Anh-Mỹ còn nói go on a walk): đi dạo.",
    "questions": [
@@ -1372,7 +1617,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Castle số ít, lần đầu nhắc đến → a.\n• Take a photo: chụp ảnh.\n• Kết quả thấy ở hiện tại → has destroyed.\n• Ngầm so sánh với buổi sáng → closer.\n• Much + so sánh hơn.",
    "questions": [
@@ -1537,7 +1782,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• When the sea comes back, it is surrounded by water again.\n• it does come in faster than most people can walk on soft sand.\n• many lost their way in the fog.\n• only about thirty people live on the rock all year round.\n• Just follow them.",
    "questions": [
@@ -1702,7 +1947,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• so + adj = such + adj + N không đếm được.\n• What about + V-ing?.\n• Bị động tương lai đơn.\n• better swimmer = swim better.\n• haven't … for = The last time … was … ago.",
    "questions": [
@@ -1792,7 +2037,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• spend + time + V-ing.\n• How far is it from … to …?.\n• mustn't + V: không được.\n• while + quá khứ tiếp diễn.\n• teach sb how to V.",
    "questions": [

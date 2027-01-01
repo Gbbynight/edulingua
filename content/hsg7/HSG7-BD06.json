@@ -3,12 +3,256 @@
  "title": "Bộ đề 6 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Nick nói chuyện về bữa sáng Nick tự nấu. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pancake: bánh kếp.\n• smoke: khói.\n• neighbour: hàng xóm.\n• noodle: mì, bún, phở.\n• bucket: cái xô.",
+   "transcript": "Grace: You look sad, Nick. What's wrong?\nNick: I tried to make pancakes for my parents this morning. It was terrible.\nGrace: What happened?\nNick: First, we had no milk, so I used orange juice.\nGrace: Orange juice? In pancakes?\nNick: Well, I thought it was a clever idea. Then the phone rang, and I talked to my cousin for ten minutes.\nGrace: And the pancakes were still on the cooker?\nNick: Yes. They were as black as my shoes. There was smoke everywhere, and our neighbour came over with a bucket of water.\nGrace: Oh dear! Was your mum angry?\nNick: No, she laughed a lot. Then Dad took us all out for noodles.\nGrace: So it was a good breakfast in the end.\nNick: For them, yes. But I had to clean the whole kitchen afterwards.\nGrace: Listen, come to my house on Sunday. I'll teach you. My pancakes are really good.\nNick: Thanks. Shall I bring some orange juice?\nGrace: Only to drink, please!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD06-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Nick use orange juice?",
+     "options": [
+      "There was no milk.",
+      "His mother told him to.",
+      "He saw it in a book.",
+      "He hates milk."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we had no milk, so I used orange juice”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không ai bảo cậu làm thế."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến sách."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu ghét sữa."
+      }
+     ],
+     "translationVi": "Vì sao Nick dùng nước cam? – Vì hết sữa.",
+     "speakEn": "Why did Nick use orange juice? There was no milk."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the pancakes burn?",
+     "options": [
+      "Nick was watching TV.",
+      "The cooker was broken.",
+      "Nick went next door.",
+      "Nick was talking on the phone."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the phone rang, and I talked to my cousin for ten minutes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến TV."
+      },
+      {
+       "index": 1,
+       "why": "Không nói bếp hỏng."
+      },
+      {
+       "index": 2,
+       "why": "Hàng xóm sang nhà cậu, không phải ngược lại."
+      }
+     ],
+     "translationVi": "Vì sao bánh bị cháy? – Vì Nick mải nói chuyện điện thoại.",
+     "speakEn": "Why did the pancakes burn? Nick was talking on the phone."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the neighbour bring?",
+     "options": [
+      "Some noodles",
+      "Some water",
+      "Some milk",
+      "A new pan"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“our neighbour came over with a bucket of water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mì là món cả nhà đi ăn."
+      },
+      {
+       "index": 2,
+       "why": "Không ai mang sữa."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến chảo."
+      }
+     ],
+     "translationVi": "Người hàng xóm mang gì sang? – Nước.",
+     "speakEn": "What did the neighbour bring? Some water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Nick have to do after breakfast?",
+     "options": [
+      "Buy some milk",
+      "Say sorry to his cousin",
+      "Clean the kitchen",
+      "Cook lunch"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I had to clean the whole kitchen afterwards”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Sau bữa sáng Nick phải làm gì? – Dọn bếp.",
+     "speakEn": "What did Nick have to do after breakfast? Clean the kitchen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Grace do on Sunday?",
+     "options": [
+      "Take Nick to a restaurant",
+      "Teach Nick to cook pancakes",
+      "Visit Nick's parents",
+      "Make orange juice"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“come to my house on Sunday. I'll teach you”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố Nick mới là người đưa cả nhà đi ăn."
+      },
+      {
+       "index": 2,
+       "why": "Nick sẽ đến nhà Grace."
+      },
+      {
+       "index": 3,
+       "why": "Nước cam chỉ là câu đùa."
+      }
+     ],
+     "translationVi": "Chủ nhật Grace sẽ làm gì? – Dạy Nick làm bánh kếp.",
+     "speakEn": "What will Grace do on Sunday? Teach Nick to cook pancakes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mark gọi điện đăng kí lớp nấu ăn cho thiếu niên. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• cookery: việc nấu ăn.\n• apron: tạp dề.\n• course: khóa học.\n• nut: quả hạch.\n• surname: họ (trong họ và tên).",
+   "transcript": "Woman: Young Cooks Kitchen. How can I help you?\nMark: Hi. I'd like to take a cookery course in the summer holidays.\nWoman: Lovely. We have a bread course in June and a soup course in July.\nMark: I'm away in June, so the soup course is better.\nWoman: All right. It takes five mornings, from Monday to Friday.\nMark: How many people are there in the class?\nWoman: Only ten, so the teacher can help everybody.\nMark: Good. Do I need to buy vegetables?\nWoman: No, we have everything. Just bring an apron and wear flat shoes.\nMark: OK. Oh, there's one problem. I can't eat nuts.\nWoman: Thank you for telling me. I'll write that down. What's your surname, Mark?\nMark: It's Field. F, I, E, L, D.\nWoman: Great. On the last day, your parents can come and have lunch with you.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD06-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mark will take the course in the month of ___",
+     "accepted": [
+      "July"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a soup course in July”",
+     "translationVi": "Mark sẽ học khóa vào tháng Bảy.",
+     "speakEn": "Mark will take the course in the month of July"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of students in the soup class: ___",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Only ten, so the teacher can help everybody”",
+     "translationVi": "Số học viên trong lớp nấu súp: mười.",
+     "speakEn": "Number of students in the soup class: ten"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mark needs flat shoes and an ___",
+     "accepted": [
+      "apron"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Just bring an apron and wear flat shoes”",
+     "translationVi": "Mark cần giày đế bằng và một chiếc tạp dề.",
+     "speakEn": "Mark needs flat shoes and an apron"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Food that Mark can't eat: ___",
+     "accepted": [
+      "nuts",
+      "nut"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I can't eat nuts”",
+     "translationVi": "Món Mark không ăn được: các loại hạt.",
+     "speakEn": "Food that Mark can't eat: nuts"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On the last day of the course, Mark's ___ can come for lunch",
+     "accepted": [
+      "parents"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“your parents can come and have lunch with you”",
+     "translationVi": "Ngày cuối khóa, bố mẹ Mark có thể đến ăn trưa.",
+     "speakEn": "On the last day of the course, Mark's parents can come for lunch"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• Do you mind if I + V. • more beautifully than. • leave sth on the bus. • will be V3. • was V-ing when. • belong to. • so + adv + that. • Don't mention it.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• will be V3. • Look! + is going to V. • give up V-ing. • so far + have V3. • When I was small + quá khứ đơn.",
    "questions": [
@@ -952,7 +1196,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• industry → industrial. • absent → absence. • -less: không có. • produce → product. • im- phủ định.",
    "questions": [
@@ -1060,7 +1304,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• since it was built. • made from (biến đổi). • know không dùng tiếp diễn. • The number of + is. • a useful.",
    "questions": [
@@ -1133,7 +1377,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• talk to/with • made of • complain about • at + giờ • turn off",
    "questions": [
@@ -1209,7 +1453,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• from morning to night. • make it hard to V. • near. • unless. • turn down.",
    "questions": [
@@ -1374,7 +1618,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc so sánh sách in và máy tính: lúc đầu hiếm và đắt, sau đó rẻ và phổ biến.",
    "questions": [
@@ -1539,7 +1783,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• is said to be. • asked what time + S + V. • so … that couldn't. • have never … before. • prefer A to B = like A more than B.",
    "questions": [
@@ -1627,7 +1871,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• found … ago. • write for a newspaper. • big enough for. • while + are V-ing. • won't … until + hiện tại đơn.",
    "questions": [

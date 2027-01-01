@@ -3,12 +3,255 @@
  "title": "Bộ đề 40 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Tom nói chuyện về buổi bán bánh gây quỹ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• wheelchair: xe lăn.\n• coconut: dừa.\n• gardener: người làm vườn.\n• duck: con vịt.",
+   "transcript": "Zoe: Tom, we sold everything! Come and help me count the money.\nTom: Already? It's only eleven o'clock. How much have we got?\nZoe: A hundred and ten pounds. That's thirty more than last year.\nTom: Wonderful! Which cakes sold first?\nZoe: The coconut ones from Mai's mum. People were waiting in a long line for them.\nTom: And what about my lemon biscuits?\nZoe: Well, they were a little hard. Mr Brown said he nearly broke a tooth.\nTom: Oh no! So nobody bought them?\nZoe: The school gardener did. He bought all of them for his ducks!\nTom: At least the ducks will be happy. What are we going to do with the money?\nZoe: Last year we bought books for a hospital. This time it's for Peter in class six. He needs a lighter wheelchair, so that he can play basketball.\nTom: How much does he still need?\nZoe: About three hundred pounds. So let's do this again next month.\nTom: OK. But next time I won't bake. I'll make the posters.\nZoe: That's the best idea you've had today!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD40-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much money did they make last year?",
+     "options": [
+      "Eighty pounds",
+      "A hundred and ten pounds",
+      "Thirty pounds",
+      "Three hundred pounds"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That's thirty more than last year”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đó là số tiền năm nay."
+      },
+      {
+       "index": 2,
+       "why": "Ba mươi là phần chênh lệch."
+      },
+      {
+       "index": 3,
+       "why": "Đó là số Peter còn cần."
+      }
+     ],
+     "translationVi": "Năm ngoái họ thu được bao nhiêu? – Tám mươi bảng (110 trừ 30).",
+     "speakEn": "How much money did they make last year? Eighty pounds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which cakes were the most popular?",
+     "options": [
+      "The lemon biscuits",
+      "The coconut cakes",
+      "The chocolate cakes",
+      "The banana cakes"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The coconut ones from Mai's mum”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bánh chanh bị cứng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến bánh sô-cô-la."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bánh chuối."
+      }
+     ],
+     "translationVi": "Loại bánh nào được ưa chuộng nhất? – Bánh dừa.",
+     "speakEn": "Which cakes were the most popular? The coconut cakes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who bought Tom's biscuits?",
+     "options": [
+      "Mr Brown",
+      "Mai's mother",
+      "Nobody",
+      "The gardener"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The school gardener did”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thầy Brown suýt gãy răng vì bánh."
+      },
+      {
+       "index": 1,
+       "why": "Mẹ Mai làm bánh dừa."
+      },
+      {
+       "index": 2,
+       "why": "Tom tưởng không ai mua."
+      }
+     ],
+     "translationVi": "Ai mua bánh quy của Tom? – Bác làm vườn.",
+     "speakEn": "Who bought Tom's biscuits? The gardener."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the money for this year?",
+     "options": [
+      "Hospital books",
+      "Basketballs",
+      "A wheelchair",
+      "School posters"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He needs a lighter wheelchair”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sách là của năm ngoái."
+      },
+      {
+       "index": 1,
+       "why": "Peter muốn chơi bóng rổ nhưng cần xe lăn."
+      },
+      {
+       "index": 3,
+       "why": "Áp phích là việc Tom sẽ làm."
+      }
+     ],
+     "translationVi": "Tiền năm nay dùng để làm gì? – Mua xe lăn.",
+     "speakEn": "What is the money for this year? A wheelchair."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Tom do for the next sale?",
+     "options": [
+      "Bake biscuits",
+      "Count the money",
+      "Make posters",
+      "Feed the ducks"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll make the posters”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nói sẽ không nướng bánh nữa."
+      },
+      {
+       "index": 1,
+       "why": "Đó là việc hôm nay."
+      },
+      {
+       "index": 3,
+       "why": "Vịt là của bác làm vườn."
+      }
+     ],
+     "translationVi": "Lần bán tới Tom sẽ làm gì? – Làm áp phích.",
+     "speakEn": "What will Tom do for the next sale? Make posters."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thông báo về hội chợ sách của thành phố. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• book fair: hội chợ sách.\n• second-hand: đã qua sử dụng.\n• storyteller: người kể chuyện.\n• stall: quầy hàng, gian hàng.",
+   "transcript": "Woman: Book lovers, get ready! The City Book Fair opens this Thursday in Queen's Park.\nWoman: There will be more than eighty stalls with new and second-hand books. Most of the old books cost only one pound.\nWoman: On Friday, you can meet Peter Gold, who wrote The Boy on the Moon. He'll sign your books from ten to twelve.\nWoman: On Saturday there's a show for small children in the big tent. A storyteller will tell tales from Africa with music and drums.\nWoman: Do you have books that you don't read any more? Bring three old books, and take home one new one.\nWoman: Students can get in free, but please show your school card. For adults, it's two pounds.\nWoman: The fair ends on Sunday evening with a big surprise. I can't tell you what it is, but bring a warm coat!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD40-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The City Book Fair opens this ___",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The City Book Fair opens this Thursday”",
+     "translationVi": "Hội chợ sách thành phố khai mạc thứ Năm này.",
+     "speakEn": "The City Book Fair opens this Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Peter Gold wrote The Boy on the ___",
+     "accepted": [
+      "Moon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“who wrote The Boy on the Moon”",
+     "translationVi": "Peter Gold viết cuốn The Boy on the Moon (Cậu bé trên mặt trăng).",
+     "speakEn": "Peter Gold wrote The Boy on the Moon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On Saturday the storyteller will tell tales from ___",
+     "accepted": [
+      "Africa"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“tell tales from Africa”",
+     "translationVi": "Thứ Bảy người kể chuyện sẽ kể chuyện châu Phi.",
+     "speakEn": "On Saturday the storyteller will tell tales from Africa"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bring ___ old books and get one new one",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Bring three old books”",
+     "translationVi": "Mang ba cuốn sách cũ và nhận một cuốn mới.",
+     "speakEn": "Bring three old books and get one new one"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students must show their school ___ to get in free",
+     "accepted": [
+      "card"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please show your school card”",
+     "translationVi": "Học sinh phải xuất trình thẻ học sinh để vào cửa miễn phí.",
+     "speakEn": "Students must show their school card to get in free"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• or thường đọc /ɔː/ (sport); đọc /ɜː/ sau w (work, world).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• asked if. • not any. • crowded. • prefer V-ing to V-ing. • be going to: có dấu hiệu. • Neither of + số ít. • give birth to. • such nice weather. • the first to V.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• Have you been waiting. • Sự thật → hiện tại đơn. • hear – heard. • let sb V. • had been sold.",
    "questions": [
@@ -947,7 +1190,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• instruct → instructions. • poisonous. • differ → difference. • changeable. • choose → choice.",
    "questions": [
@@ -1055,7 +1298,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• one … the other. • fewer lessons. • make sb V. • have lived since. • sing beautifully.",
    "questions": [
@@ -1131,7 +1374,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• over the wall • at the top of • bad for • for + khoảng thời gian • turn down",
    "questions": [
@@ -1209,7 +1452,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• where. • full of. • to V: mục đích. • protect from. • it is better to V.",
    "questions": [
@@ -1374,7 +1617,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về nồi canh của bà Seo ở trường Bản Lác.",
    "questions": [
@@ -1539,7 +1782,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• Don't forget to V. • behind ↔ in front of. • has been stolen. • If loại 2. • How high.",
    "questions": [
@@ -1659,7 +1902,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• give up V-ing. • so … that. • look forward to V-ing. • the restaurant where. • How long did it take.",
    "questions": [

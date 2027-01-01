@@ -3,12 +3,257 @@
  "title": "Bộ đề 8 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Daisy và Max nói chuyện về tai nạn xe đạp của Max. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• knee: đầu gối.\n• helmet: mũ bảo hiểm.\n• fall off: ngã khỏi.\n• ground: mặt đất.\n• owner: người chủ.",
+   "transcript": "Daisy: Max! What happened to your knee?\nMax: I fell off my bike on my way home yesterday.\nDaisy: Oh no. Did a car hit you?\nMax: No, nothing like that. A dog ran across the road, so I stopped too quickly.\nDaisy: Is the dog all right?\nMax: The dog is fine. It sat down and looked at me! Its owner was very kind. She cleaned my knee and called my dad.\nDaisy: Was your bike broken?\nMax: Only the front light. Dad's going to put on a new one tonight.\nDaisy: Were you wearing your helmet?\nMax: Yes, luckily. I hit my head on the ground, but it didn't hurt.\nDaisy: You see? You always said helmets looked silly.\nMax: I know. I've changed my mind now.\nDaisy: So how did you get to school today? By bus?\nMax: No, I walked. It took half an hour, but I met a lot of friends on the way.\nDaisy: Maybe you should walk every day!\nMax: No way. I miss my bike already.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD08-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Max fall off his bike?",
+     "options": [
+      "A car hit him.",
+      "The road was wet.",
+      "His brakes were broken.",
+      "A dog ran in front of him."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A dog ran across the road, so I stopped too quickly”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nói không phải do ô tô."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến đường ướt."
+      },
+      {
+       "index": 2,
+       "why": "Không nói phanh hỏng."
+      }
+     ],
+     "translationVi": "Vì sao Max ngã xe? – Vì một con chó chạy qua trước mặt.",
+     "speakEn": "Why did Max fall off his bike? A dog ran in front of him."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who cleaned Max's knee?",
+     "options": [
+      "His father",
+      "The dog's owner",
+      "Daisy",
+      "A nurse"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She cleaned my knee and called my dad”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố chỉ được gọi điện đến."
+      },
+      {
+       "index": 2,
+       "why": "Daisy hôm sau mới biết."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến y tá."
+      }
+     ],
+     "translationVi": "Ai rửa vết thương ở gối cho Max? – Chủ của con chó.",
+     "speakEn": "Who cleaned Max's knee? The dog's owner."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which part of the bike needs changing?",
+     "options": [
+      "The light",
+      "The wheel",
+      "The seat",
+      "The bell"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Only the front light”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến bánh xe."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến yên xe."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến chuông."
+      }
+     ],
+     "translationVi": "Bộ phận nào của xe cần thay? – Cái đèn.",
+     "speakEn": "Which part of the bike needs changing? The light."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Max think about helmets now?",
+     "options": [
+      "They look silly.",
+      "They are too heavy.",
+      "They are useful.",
+      "They cost too much."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've changed my mind now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó là suy nghĩ trước đây của cậu."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến độ nặng."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giá."
+      }
+     ],
+     "translationVi": "Bây giờ Max nghĩ gì về mũ bảo hiểm? – Chúng có ích.",
+     "speakEn": "What does Max think about helmets now? They are useful."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Max get to school today?",
+     "options": [
+      "By bus",
+      "By bike",
+      "By car",
+      "On foot"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, I walked”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Daisy đoán xe buýt nhưng không phải."
+      },
+      {
+       "index": 1,
+       "why": "Xe đạp của cậu đang hỏng đèn."
+      },
+      {
+       "index": 2,
+       "why": "Không ai chở cậu."
+      }
+     ],
+     "translationVi": "Hôm nay Max đến trường bằng cách nào? – Đi bộ.",
+     "speakEn": "How did Max get to school today? On foot."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn gọi đến phòng đồ thất lạc của công ti xe buýt. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• lost property: đồ thất lạc.\n• pocket: túi nhỏ.\n• stripe: kẻ sọc.\n• describe: mô tả.\n• key: chìa khóa.",
+   "transcript": "Man: Lost property office. Good morning.\nChloe: Hello. I left my bag on a bus yesterday.\nMan: Which bus was it?\nChloe: The number fifteen, from the market to the hospital.\nMan: And what time was that?\nChloe: At about half past four. I was sitting at the back.\nMan: I see. Can you describe the bag?\nChloe: It's a green school bag with white stripes.\nMan: What was inside?\nChloe: My English book, a lunch box and some keys. The keys are the most important thing.\nMan: Just a moment. Yes! A driver brought in a green bag last night. Is there a name on it?\nChloe: No, but there's a little toy monkey on the front pocket.\nMan: Then this is yours. Come to our office before six today, and bring your student card.\nChloe: Thank you so much!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD08-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Chloe was on bus number ___",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The number fifteen”",
+     "translationVi": "Chloe đi xe buýt số mười lăm.",
+     "speakEn": "Chloe was on bus number fifteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The lost bag is green with white ___",
+     "accepted": [
+      "stripes",
+      "stripe"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a green school bag with white stripes”",
+     "translationVi": "Chiếc túi bị mất màu xanh lá có sọc trắng.",
+     "speakEn": "The lost bag is green with white stripes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The most important things in Chloe's bag are her ___",
+     "accepted": [
+      "keys",
+      "key"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The keys are the most important thing”",
+     "translationVi": "Thứ quan trọng nhất trong túi của Chloe là chùm chìa khóa.",
+     "speakEn": "The most important things in Chloe's bag are her keys"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There is a toy ___ on the front pocket of the bag",
+     "accepted": [
+      "monkey"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there's a little toy monkey on the front pocket”",
+     "translationVi": "Có một chú khỉ đồ chơi ở túi trước của chiếc cặp.",
+     "speakEn": "There is a toy monkey on the front pocket of the bag"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "To get the bag, Chloe must bring her student ___",
+     "accepted": [
+      "card"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“bring your student card”",
+     "translationVi": "Để nhận lại túi, Chloe phải mang thẻ học sinh.",
+     "speakEn": "To get the bag, Chloe must bring her student card"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• Would you mind V-ing. • how to V. • make sure. • Here you are. • It takes + thời gian. • isn't …, is he? • valuable. • yet. • If I were you.",
    "questions": [
@@ -879,7 +1124,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• expected. • was taken. • surprised. • said he would. • Listen! + is V-ing.",
    "questions": [
@@ -954,7 +1199,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• advise (v) → advice (n). • child → childhood. • inform → informative. • differ → difference. • patience → patiently.",
    "questions": [
@@ -1062,7 +1307,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• so + adj + that. • neither … nor. • for + khoảng thời gian. • where + S + V. • enjoy V-ing.",
    "questions": [
@@ -1135,7 +1380,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• good at • wait for • on + ngày • between two • throw into",
    "questions": [
@@ -1209,7 +1454,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• every week. • full of. • without + V-ing. • However,. • which book.",
    "questions": [
@@ -1293,7 +1538,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc giới thiệu công việc, điệu nhảy và vai trò của ong mật.",
    "questions": [
@@ -1458,7 +1703,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• know how to V. • In spite of + N. • as tall as. • was stolen. • I wish + quá khứ đơn.",
    "questions": [
@@ -1551,7 +1796,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• encourage sb to V. • so … that. • There were … ago. • interested in V-ing. • spend time V-ing.",
    "questions": [

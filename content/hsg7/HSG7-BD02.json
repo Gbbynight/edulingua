@@ -3,12 +3,257 @@
  "title": "Bộ đề 2 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Ben nói chuyện về việc chọn câu lạc bộ thể thao. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• shoulder: vai.\n• coach: huấn luyện viên.\n• hurt: làm đau.\n• throw: ném.\n• boring: nhàm chán.",
+   "transcript": "Emma: Have you chosen a sports club yet, Ben?\nBen: Not yet. I wanted to play basketball again, but I hurt my shoulder last month.\nEmma: Oh, sorry. Is it better now?\nBen: Much better, but the doctor says I shouldn't throw a ball for a while.\nEmma: Then why don't you come running with me? We run around the lake twice a week.\nBen: Running? That's so boring!\nEmma: It isn't! We talk and listen to the birds. And the coach is really funny.\nBen: Hmm. What time do you start?\nEmma: At six in the morning.\nBen: Six! I don't even open my eyes before seven.\nEmma: I said the same thing in September. Now I sleep better, and I'm never tired in class.\nBen: Well, maybe I'll try it once. What do I need?\nEmma: Just good shoes. Yours look very old, so buy new ones first.\nBen: OK. I'll ask my mum this evening.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD02-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Ben play basketball now?",
+     "options": [
+      "He lost his ball.",
+      "He hurt his shoulder.",
+      "He hates his coach.",
+      "The club is full."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I hurt my shoulder last month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu mất bóng."
+      },
+      {
+       "index": 2,
+       "why": "Huấn luyện viên được nhắc đến là của nhóm chạy."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao bây giờ Ben không chơi bóng rổ được? – Vì cậu bị đau vai.",
+     "speakEn": "Why can't Ben play basketball now? He hurt his shoulder."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does Emma's club run?",
+     "options": [
+      "Along a beach",
+      "In a forest",
+      "Around the school",
+      "Around a lake"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We run around the lake twice a week”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến bãi biển."
+      },
+      {
+       "index": 1,
+       "why": "Có tiếng chim nhưng không nói là trong rừng."
+      },
+      {
+       "index": 2,
+       "why": "Không phải quanh trường."
+      }
+     ],
+     "translationVi": "Câu lạc bộ của Emma chạy ở đâu? – Quanh một cái hồ.",
+     "speakEn": "Where does Emma's club run? Around a lake."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What surprises Ben?",
+     "options": [
+      "The early start",
+      "The long distance",
+      "The high price",
+      "The cold weather"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Six! I don't even open my eyes before seven”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến quãng đường."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến giá tiền."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến thời tiết lạnh."
+      }
+     ],
+     "translationVi": "Điều gì làm Ben ngạc nhiên? – Giờ bắt đầu quá sớm.",
+     "speakEn": "What surprises Ben? The early start."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How has running helped Emma?",
+     "options": [
+      "She has lost weight.",
+      "She wins races.",
+      "She sleeps better.",
+      "She gets up later."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Now I sleep better”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói về cân nặng."
+      },
+      {
+       "index": 1,
+       "why": "Không nói về cuộc thi chạy."
+      },
+      {
+       "index": 3,
+       "why": "Cô dậy sớm, không phải muộn hơn."
+      }
+     ],
+     "translationVi": "Chạy bộ đã giúp Emma thế nào? – Cô ngủ ngon hơn.",
+     "speakEn": "How has running helped Emma? She sleeps better."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What should Ben do before he runs with Emma?",
+     "options": [
+      "Buy new shoes",
+      "Phone the coach",
+      "See the doctor again",
+      "Learn to swim"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“buy new ones first”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không phải gọi cho huấn luyện viên."
+      },
+      {
+       "index": 2,
+       "why": "Bác sĩ đã khám vai cho cậu rồi."
+      },
+      {
+       "index": 3,
+       "why": "Không liên quan đến bơi."
+      }
+     ],
+     "translationVi": "Ben nên làm gì trước khi chạy cùng Emma? – Mua giày mới.",
+     "speakEn": "What should Ben do before he runs with Emma? Buy new shoes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bệnh nhân gọi điện đặt lịch khám bác sĩ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• stomachache: đau bụng.\n• health card: thẻ bảo hiểm y tế.\n• busy: bận.\n• opposite: đối diện.",
+   "transcript": "Receptionist: Good morning, Green Street Doctors. How can I help?\nOliver: Hello. I'd like to see a doctor, please. My name is Oliver Stone.\nReceptionist: What's the matter, Oliver?\nOliver: I've had a stomachache since Monday.\nReceptionist: I'm sorry to hear that. Doctor Brown is busy all day, but Doctor White can see you.\nOliver: That's fine. What time?\nReceptionist: Can you come at ten?\nOliver: I have a maths test at ten. Is there anything later?\nReceptionist: Yes, at three o'clock this afternoon.\nOliver: Perfect. Should I bring anything?\nReceptionist: Please bring your health card. And don't eat anything after lunch. You can only drink water.\nOliver: All right. Where are you exactly?\nReceptionist: We're opposite the post office. Look for the blue door.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD02-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oliver's problem: a ___ since Monday",
+     "accepted": [
+      "stomachache",
+      "stomach-ache",
+      "stomach ache"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I've had a stomachache since Monday”",
+     "translationVi": "Vấn đề của Oliver: đau bụng từ thứ Hai.",
+     "speakEn": "Oliver's problem: a stomachache since Monday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oliver will see Doctor ___",
+     "accepted": [
+      "White"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Doctor White can see you”",
+     "translationVi": "Oliver sẽ gặp bác sĩ White.",
+     "speakEn": "Oliver will see Doctor White"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Time of Oliver's appointment: ___ o'clock",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“at three o'clock this afternoon”",
+     "translationVi": "Giờ hẹn của Oliver: ba giờ.",
+     "speakEn": "Time of Oliver's appointment: three o'clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After lunch Oliver can only drink ___",
+     "accepted": [
+      "water"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can only drink water”",
+     "translationVi": "Sau bữa trưa Oliver chỉ được uống nước.",
+     "speakEn": "After lunch Oliver can only drink water"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The doctor's is opposite the post office and has a ___ door",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Look for the blue door”",
+     "translationVi": "Phòng khám ở đối diện bưu điện và có cánh cửa màu xanh dương.",
+     "speakEn": "The doctor's is opposite the post office and has a blue door"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• or thường đọc /ɔː/ (sport); đọc /ɜː/ sau w (work, world).",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• interested in V-ing. • How about V-ing? • hard khác hardly. • was built … ago. • like best. • Would you mind if + quá khứ đơn. • the same … as. • take part in.",
    "questions": [
@@ -886,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• are V3 (bị động). • It is important to V. • V-ing rút gọn mệnh đề quan hệ. • haven't V3 for …. • can be V3.",
    "questions": [
@@ -964,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• deliver → delivery. • explain → explanation. • solve → solution. • careful + -ly. • skill → skilful.",
    "questions": [
@@ -1068,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• last summer + quá khứ đơn. • between two. • for + khoảng thời gian. • one of the + nhất. • interesting khác interested.",
    "questions": [
@@ -1141,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• go off • help sb with • pick up • fall into • for dinner",
    "questions": [
@@ -1216,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• by V-ing. • unless + hiện tại đơn. • laugh at. • what you need. • how + trạng từ.",
    "questions": [
@@ -1297,7 +1542,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc kể về ngày hội sáng chế và chiếc hộp nhắc uống thuốc của Bảo. Chú ý ai làm ra vật gì để không nhầm.",
    "questions": [
@@ -1462,7 +1707,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• so as to V. • It is important to V. • haven't V3 for. • ask sb to V. • are used to make.",
    "questions": [
@@ -1572,7 +1817,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• am not going. • has collected since. • in two months' time. • not only … but also. • more … than.",
    "questions": [

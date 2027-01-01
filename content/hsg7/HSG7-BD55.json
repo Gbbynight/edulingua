@@ -3,12 +3,256 @@
  "title": "Bộ đề 55 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Mark nói chuyện về một ngày làm việc ở sở thú của Mark. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• dung: phân động vật.\n• trunk: vòi voi.\n• shower: tắm.\n• cheeky: tinh nghịch, hỗn một chút.\n• keeper: người trông coi, người chăm sóc thú.",
+   "transcript": "Ruby: Mark, what's that smell?\nMark: Sorry. I've just spent the day at the zoo with my uncle. He's a keeper there.\nRuby: Lucky you! Did you feed the lions?\nMark: No, that's too dangerous for visitors. I worked with the elephants. First, I had to clean their house.\nRuby: Oh, so that's the smell! How long did that take?\nMark: Two hours. One elephant makes about a hundred kilos of dung every day!\nRuby: I'm not sure I want to know that.\nMark: Then we gave them their breakfast. They eat hay, carrots and lots of apples. One elephant, Ruby, stole my hat with her trunk.\nRuby: Ruby? She has the same name as me?\nMark: Yes, and she's just as cheeky! She threw my hat to her baby, and they played with it.\nRuby: Did you get it back?\nMark: Only half of it. But I didn't mind. In the afternoon I gave the baby a shower, and he gave me one, too.\nRuby: Would you like to work there when you're older?\nMark: Definitely. I've already asked my uncle about it. He says I should work hard at science.\nRuby: Good idea. But first, please go home and wash!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD55-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Mark get into the zoo work?",
+     "options": [
+      "Through his uncle",
+      "Through his school",
+      "Through a competition",
+      "Through Ruby"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's a keeper there”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến trường tổ chức."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến cuộc thi."
+      },
+      {
+       "index": 3,
+       "why": "Ruby chỉ nghe kể lại."
+      }
+     ],
+     "translationVi": "Nhờ đâu Mark được làm việc ở sở thú? – Nhờ chú cậu.",
+     "speakEn": "How did Mark get into the zoo work? Through his uncle."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Mark's first job that day?",
+     "options": [
+      "Feeding the elephants",
+      "Washing a baby elephant",
+      "Cleaning the elephant house",
+      "Feeding the lions"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“First, I had to clean their house”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Việc cho ăn là sau đó."
+      },
+      {
+       "index": 1,
+       "why": "Việc tắm là buổi chiều."
+      },
+      {
+       "index": 3,
+       "why": "Cậu không được cho sư tử ăn."
+      }
+     ],
+     "translationVi": "Việc đầu tiên trong ngày của Mark là gì? – Dọn chuồng voi.",
+     "speakEn": "What was Mark's first job that day? Cleaning the elephant house."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the elephant take?",
+     "options": [
+      "Mark's lunch",
+      "Mark's hat",
+      "A bucket",
+      "Some flowers"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“stole my hat with her trunk”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến bữa trưa của cậu."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến xô."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến hoa."
+      }
+     ],
+     "translationVi": "Con voi đã lấy gì? – Chiếc mũ của Mark.",
+     "speakEn": "What did the elephant take? Mark's hat."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the baby elephant do to Mark?",
+     "options": [
+      "He stepped on his foot.",
+      "He ate his apple.",
+      "He pushed him over.",
+      "He covered him with water."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I gave the baby a shower, and he gave me one, too”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Táo là thức ăn của voi, không phải của cậu."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Voi con đã làm gì Mark? – Nó phun nước ướt người cậu.",
+     "speakEn": "What did the baby elephant do to Mark? He covered him with water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mark's uncle tell him to do?",
+     "options": [
+      "Come back every day",
+      "Read about lions",
+      "Study science",
+      "Wash his clothes"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He says I should work hard at science”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến đọc về sư tử."
+      },
+      {
+       "index": 3,
+       "why": "Ruby bảo cậu đi tắm."
+      }
+     ],
+     "translationVi": "Chú của Mark khuyên cậu làm gì? – Học tốt môn khoa học.",
+     "speakEn": "What does Mark's uncle tell him to do? Study science."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một người hỏi về lớp học máy tính cho người lớn tuổi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• keyboard: bàn phím.\n• notebook: vở.\n• community centre: nhà văn hóa.",
+   "transcript": "Woman: Community Centre. Can I help you?\nSimon: Hello. I'm asking for my grandfather. Do you have computer classes for older people?\nWoman: Yes, we do. The next course starts on the sixth of October.\nSimon: What will he learn?\nWoman: In the first week, they learn to use the keyboard. Later, they learn to send emails and look for information.\nSimon: He really wants to read newspapers online.\nWoman: We'll teach him that, too. The classes are on Tuesday mornings, from nine to eleven.\nSimon: Does he need his own computer?\nWoman: No, we have ten in our room. But he should bring his reading glasses and a notebook.\nSimon: How much does it cost?\nWoman: For people over sixty-five, it's free.\nSimon: Great, he's seventy-two. Oh, and he can't hear very well.\nWoman: Then he can sit in the front row. What's his name?\nSimon: George Miller.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD55-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The computer course starts in the month of ___",
+     "accepted": [
+      "October"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the sixth of October”",
+     "translationVi": "Khóa học máy tính bắt đầu vào tháng Mười.",
+     "speakEn": "The computer course starts in the month of October"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the first week, people learn to use the ___",
+     "accepted": [
+      "keyboard"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“they learn to use the keyboard”",
+     "translationVi": "Tuần đầu, mọi người học dùng bàn phím.",
+     "speakEn": "In the first week, people learn to use the keyboard"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Simon's grandfather wants to read ___ online",
+     "accepted": [
+      "newspapers",
+      "newspaper"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He really wants to read newspapers online”",
+     "translationVi": "Ông của Simon muốn đọc báo trên mạng.",
+     "speakEn": "Simon's grandfather wants to read newspapers online"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "He should bring a notebook and his reading ___",
+     "accepted": [
+      "glasses"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“bring his reading glasses and a notebook”",
+     "translationVi": "Ông nên mang vở và kính đọc sách.",
+     "speakEn": "He should bring a notebook and his reading glasses"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "He can't hear well, so he can sit in the ___ row",
+     "accepted": [
+      "front",
+      "first"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then he can sit in the front row”",
+     "translationVi": "Ông nghe không rõ nên có thể ngồi hàng đầu.",
+     "speakEn": "He can't hear well, so he can sit in the front row"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• because nêu lí do.\n• plenty of + danh từ.\n• give up + V-ing: từ bỏ.\n• Trứng được nhặt → bị động.\n• How often hỏi tần suất.\n• would → điều kiện loại 2: quá khứ đơn.\n• help yourselves to: tự lấy ăn.\n• too + tính từ.\n• Nhận lời giúp và cảm ơn.\n• Có than → so sánh hơn: harder.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Listen! → hiện tại tiếp diễn.\n• after + quá khứ hoàn thành (hoặc quá khứ đơn).\n• be used to + V-ing: quen.\n• since 2019 → hiện tại hoàn thành.\n• see sb + V (song song với walk).",
    "questions": [
@@ -948,7 +1192,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• never + động từ: complain.\n• produce → production: sản lượng, sự sản xuất.\n• look nice, but → không có vị: tasteless.\n• Để cổng mở → bất cẩn: careless.\n• wide → width: chiều rộng.",
    "questions": [
@@ -1049,7 +1293,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• milk không đếm được → is.\n• Nêu lí do → because.\n• Bị động + by + người.\n• used to + V nguyên mẫu.\n• since + mốc thời gian.",
    "questions": [
@@ -1359,7 +1603,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• prepare for: chuẩn bị cho.\n• prevent … from V-ing: ngăn.\n• turn into: biến thành.\n• run after: đuổi theo.\n• divide among: chia cho (nhiều người).",
    "questions": [
@@ -1433,7 +1677,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Used to + V: trước đây từng.\n• Đi sau lưng: behind.\n• Follow + tân ngữ: him.\n• Not … any more: không còn nữa.\n• Ý trái ngược: nhưng.",
    "questions": [
@@ -1516,7 +1760,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• grows vegetables above an old factory.\n• eaten in a restaurant down the road the same evening.\n• the soil holds rain water.\n• an engineer must first check that the roof is strong enough.\n• He had never seen a carrot with leaves on it.",
    "questions": [
@@ -1681,7 +1925,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Whose … is this = Who … belong to.\n• not … any more = used to.\n• advise sb not to V.\n• have → there are.\n• It is + thời gian + since + quá khứ đơn.",
    "questions": [
@@ -1775,7 +2019,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• stop … to V: dừng để làm gì.\n• Of all … the + so sánh nhất.\n• prevent … from V-ing.\n• many times → hoàn thành.\n• hope + will + V.",
    "questions": [

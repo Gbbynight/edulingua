@@ -3,12 +3,257 @@
  "title": "Bộ đề 69 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Hoa và Henry nói chuyện về lần leo núi của Henry. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• climb: leo.\n• top: đỉnh.\n• cloud: mây.\n• blister: vết phồng rộp.\n• guide: người dẫn đường.",
+   "transcript": "Hoa: Henry, did you really climb the highest mountain in the area?\nHenry: I did, with my dad and my cousin. We started at two in the morning!\nHoa: In the dark? Why?\nHenry: Our guide wanted us to see the sunrise from the top. We had lights on our heads, like miners.\nHoa: Was it very steep?\nHenry: The last part was. I wanted to turn round, because my new boots hurt a lot. I had three big blisters.\nHoa: Why didn't you?\nHenry: The guide was sixty-eight years old, and he was wearing plastic sandals! I couldn't stop after that.\nHoa: Ha! And how was the sunrise?\nHenry: We didn't see it. There was too much cloud.\nHoa: Oh no! After all that work?\nHenry: I was sad for a minute. Then the clouds moved below us, and it looked like a white sea. It was better than any sunrise.\nHoa: I'd love to see that. Was going down easy?\nHenry: No, my knees hurt even more! But a woman was selling hot sweet potatoes halfway down.\nHoa: Mmm. Shall we go together next year?\nHenry: Yes, and I'll wear my old shoes.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD69-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did they start at night?",
+     "options": [
+      "To avoid the crowds",
+      "To avoid the rain",
+      "To get home early",
+      "To see the sunrise"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our guide wanted us to see the sunrise from the top”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến đông người."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến mưa."
+      },
+      {
+       "index": 2,
+       "why": "Không nói để về sớm."
+      }
+     ],
+     "translationVi": "Vì sao họ xuất phát ban đêm? – Để ngắm mặt trời mọc.",
+     "speakEn": "Why did they start at night? To see the sunrise."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Henry's problem on the way up?",
+     "options": [
+      "His light broke.",
+      "His boots hurt him.",
+      "He was thirsty.",
+      "He lost the guide."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my new boots hurt a lot”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói đèn hỏng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến khát nước."
+      },
+      {
+       "index": 3,
+       "why": "Họ vẫn đi cùng người dẫn đường."
+      }
+     ],
+     "translationVi": "Trên đường lên Henry gặp vấn đề gì? – Đôi bốt làm đau chân.",
+     "speakEn": "What was Henry's problem on the way up? His boots hurt him."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was surprising about the guide?",
+     "options": [
+      "He was younger than Henry.",
+      "He didn't know the way.",
+      "He was old and wore sandals.",
+      "He carried all the bags."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“sixty-eight years old, and he was wearing plastic sandals”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ông đã sáu mươi tám tuổi."
+      },
+      {
+       "index": 1,
+       "why": "Không nói ông lạc đường."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến mang túi."
+      }
+     ],
+     "translationVi": "Điều gì đáng ngạc nhiên ở người dẫn đường? – Ông lớn tuổi và đi dép.",
+     "speakEn": "What was surprising about the guide? He was old and wore sandals."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Henry see from the top?",
+     "options": [
+      "Clouds below him",
+      "A bright red sun",
+      "A blue sea",
+      "Small villages"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the clouds moved below us”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Họ không thấy mặt trời mọc."
+      },
+      {
+       "index": 2,
+       "why": "Mây trông như biển trắng, không phải biển thật."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến làng."
+      }
+     ],
+     "translationVi": "Từ đỉnh núi Henry thấy gì? – Mây ở bên dưới.",
+     "speakEn": "What did Henry see from the top? Clouds below him."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did somebody sell on the mountain?",
+     "options": [
+      "Sandals",
+      "Bottles of water",
+      "Sweet potatoes",
+      "Head torches"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a woman was selling hot sweet potatoes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Dép là của người dẫn đường."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến bán nước."
+      },
+      {
+       "index": 3,
+       "why": "Họ tự mang đèn."
+      }
+     ],
+     "translationVi": "Trên núi có người bán gì? – Khoai lang.",
+     "speakEn": "What did somebody sell on the mountain? Sweet potatoes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một chú nuôi ong nói chuyện với học sinh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• hive: tổ ong.\n• queen: ong chúa.\n• flower: bông hoa.\n• dance: nhảy.\n• honey: mật ong.",
+   "transcript": "Mr Bush: Good morning, boys and girls. My name's Mr Bush, and my best friends have six legs!\nMr Bush: I look after nine hives in my garden. In summer, about fifty thousand bees live in each hive.\nMr Bush: Every hive has only one queen. She's longer than the others, and I put a small white dot on her back. So I can always find her.\nMr Bush: Bees can't talk, but they can dance. When a bee finds good flowers, she comes home and dances. The dance shows the others where to go.\nMr Bush: To make one spoon of honey, twelve bees have to work all their lives. So please eat it slowly!\nMr Bush: How can you help bees? Plant flowers, even in a small pot. And put out a plate of water with some stones in it. The bees stand on the stones when they drink.\nMr Bush: If a bee comes near you, don't run. Stand like a tree, and it'll go away.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD69-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Bush has ___ hives in his garden",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I look after nine hives in my garden”",
+     "translationVi": "Chú Bush có chín tổ ong trong vườn.",
+     "speakEn": "Mr Bush has nine hives in his garden"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The queen bee has a white ___ on her back",
+     "accepted": [
+      "dot",
+      "spot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I put a small white dot on her back”",
+     "translationVi": "Ong chúa có một chấm trắng trên lưng.",
+     "speakEn": "The queen bee has a white dot on her back"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bees ___ to show the others where the flowers are",
+     "accepted": [
+      "dance"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The dance shows the others where to go”",
+     "translationVi": "Ong nhảy múa để chỉ cho các con khác chỗ có hoa.",
+     "speakEn": "Bees dance to show the others where the flowers are"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Put a plate of water with some ___ in it for the bees",
+     "accepted": [
+      "stones",
+      "stone"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a plate of water with some stones in it”",
+     "translationVi": "Đặt một đĩa nước có vài viên đá cho ong.",
+     "speakEn": "Put a plate of water with some stones in it for the bees"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "If a bee comes near you, stand like a ___",
+     "accepted": [
+      "tree"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Stand like a tree, and it'll go away”",
+     "translationVi": "Nếu ong lại gần, hãy đứng yên như cái cây.",
+     "speakEn": "If a bee comes near you, stand like a tree"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• on + thứ trong tuần.\n• be allowed + to V.\n• few + đại từ số nhiều: rất ít người.\n• be worth + số tiền.\n• be + tính từ -ed: kinh ngạc.\n• Hai vật: one … the other.\n• prefer + N: thích hơn.\n• Hỏi chỗ → chỉ đường.\n• for sure: chắc chắn.\n• Du khách được yêu cầu → bị động.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• last year, bị động.\n• since + quá khứ đơn → hoàn thành.\n• suggest that + S + (should) V.\n• by the time + quá khứ → quá khứ hoàn thành.\n• see sb V-ing.",
    "questions": [
@@ -950,7 +1195,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• discover → discovery.\n• history → historic: có ý nghĩa lịch sử.\n• real → realistic: giống thật.\n• research → researcher: nhà nghiên cứu.\n• Không nên làm → bất lịch sự: impolite.",
    "questions": [
@@ -1038,7 +1283,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• tickets số nhiều → are.\n• spend time + V-ing.\n• the + so sánh nhất + have ever.\n• Neither of → động từ số ít.\n• was + V3.",
    "questions": [
@@ -1199,7 +1444,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• on the other side of.\n• an exhibition of/about.\n• show sb around.\n• belong to: thuộc về.\n• in a glass box.",
    "questions": [
@@ -1276,7 +1521,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• One + danh từ số ít.\n• Xảy ra trước thời điểm trong quá khứ → had carried.\n• So that + mệnh đề: để.\n• As if: cứ như thể.\n• Can't remember: không nhớ nổi.",
    "questions": [
@@ -1441,7 +1686,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• among some rubbish bags at the side of the road.\n• Scott only wanted the frame.\n• The artist must have tried hard.\n• they were delighted.\n• forgot to say where to send the money.",
    "questions": [
@@ -1606,7 +1851,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động: be not allowed to V.\n• have → there are.\n• Bị động quá khứ đơn.\n• so + adj + that.\n• never … more = the most … ever.",
    "questions": [
@@ -1706,7 +1951,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• How old do you think + S + V?.\n• be told not to V.\n• Bị động + while quá khứ tiếp diễn.\n• It is worth + V-ing: đáng.\n• would rather + V.",
    "questions": [

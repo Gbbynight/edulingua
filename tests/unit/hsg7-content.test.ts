@@ -15,10 +15,12 @@ it("Bộ đề lớp 7: đánh số liên tục từ 1 đến 100", () => {
 describe.each(CODES)("%s", (code) => {
   const exam = load("hsg7", `${code}.json`);
   const questions = exam.groups.flatMap((g) => g.questions);
-  it("đúng cấu trúc: 60 câu, 11 bài, 75 phút, 3 kĩ năng", () => {
-    expect(exam.durationMinutes).toBe(75);
-    expect(exam.groups.map((g) => g.questions.length)).toEqual([5, 5, 10, 5, 5, 5, 5, 5, 5, 5, 5]);
-    expect(new Set(exam.groups.map((g) => g.part))).toEqual(new Set(["LANGUAGE", "READING", "WRITING"]));
+  it("đúng cấu trúc: 70 câu, 13 bài, 85 phút, 4 kĩ năng, hai bài Nghe ở đầu", () => {
+    expect(exam.durationMinutes).toBe(85);
+    expect(exam.groups.map((g) => g.questions.length)).toEqual([5, 5, 5, 5, 10, 5, 5, 5, 5, 5, 5, 5, 5]);
+    expect(exam.groups.map((g) => g.part === "LISTENING")).toEqual(exam.groups.map((_, i) => i < 2));
+    expect(new Set(exam.groups.map((g) => g.part))).toEqual(new Set(["LISTENING", "LANGUAGE", "READING", "WRITING"]));
+    exam.groups.forEach((g, i) => expect(g.title).toMatch(new RegExp(`^Bài ${i + 1}\\. `)));
   });
   it("đủ dữ liệu để luyện từng câu", () => {
     for (const g of exam.groups) {
@@ -37,7 +39,7 @@ describe.each(CODES)("%s", (code) => {
   });
   it("trắc nghiệm: đáp án rải đều, không lặp phương án, giải thích đủ ba phương án sai", () => {
     const mcq = questions.filter((q) => q.type === "MCQ");
-    expect([25, 30]).toContain(mcq.length);
+    expect([30, 35]).toContain(mcq.length);
     for (const k of [0, 1, 2, 3]) expect(mcq.filter((q) => q.correctIndex === k).length).toBeGreaterThanOrEqual(5);
     for (const q of mcq) {
       expect(new Set(q.options).size, q.prompt).toBe(4);

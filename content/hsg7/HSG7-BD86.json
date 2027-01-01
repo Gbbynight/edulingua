@@ -3,12 +3,258 @@
  "title": "Bộ đề 86 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Jack nói chuyện về việc Lily ở chung phòng với em gái. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tidy: gọn gàng.\n• dump: bãi rác.\n• genius: thiên tài.\n• tape: băng dính.\n• light switch: công tắc đèn.",
+   "transcript": "Lily: I can't live with my sister any more, Jack!\nJack: What's she done now?\nLily: She put her wet swimming things on my homework. And her side of the room looks like a rubbish dump.\nJack: Have you talked to her?\nLily: Every day! Yesterday I put tape on the floor, right down the middle. Everything of hers must stay on her side.\nJack: That sounds like a good plan.\nLily: It was, until I found out that the door is on her side. She says I have to pay a biscuit every time I go out!\nJack: Ha! She's clever. How old is she?\nLily: Seven. I've already given her eleven biscuits.\nJack: And what's on your side?\nLily: The window and the light switch. Wait a minute. The light switch!\nJack: Exactly. What's she afraid of?\nLily: The dark! Jack, you're a genius. One biscuit for the light, every night.\nJack: Or you could just take the tape away and help each other.\nLily: That's what my mum said. But first I want my biscuits back!\nJack: And then?\nLily: Then we'll tidy up together. It's actually nice to have someone to talk to in the dark.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD86-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Lily annoyed with her sister?",
+     "options": [
+      "She is noisy at night.",
+      "She eats all the food.",
+      "She is untidy.",
+      "She wears Lily's clothes."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“her side of the room looks like a rubbish dump”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói em ồn ào."
+      },
+      {
+       "index": 1,
+       "why": "Em chỉ đòi bánh quy."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến mặc đồ của Lily."
+      }
+     ],
+     "translationVi": "Vì sao Lily bực em gái? – Vì em bừa bộn.",
+     "speakEn": "Why is Lily annoyed with her sister? She is untidy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lily put on the floor?",
+     "options": [
+      "A carpet",
+      "A curtain",
+      "Her homework",
+      "Tape"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I put tape on the floor”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến thảm."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến rèm."
+      },
+      {
+       "index": 2,
+       "why": "Bài tập bị đồ ướt đè lên."
+      }
+     ],
+     "translationVi": "Lily dán gì lên sàn? – Băng dính.",
+     "speakEn": "What did Lily put on the floor? Tape."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why must Lily give her sister biscuits?",
+     "options": [
+      "To go through the door",
+      "To open the window",
+      "To turn on the light",
+      "To get her homework back"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have to pay a biscuit every time I go out”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cửa sổ ở phía Lily."
+      },
+      {
+       "index": 2,
+       "why": "Công tắc đèn ở phía Lily."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Lily phải đưa bánh quy cho em? – Để được đi qua cửa.",
+     "speakEn": "Why must Lily give her sister biscuits? To go through the door."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Jack's hint help Lily to see?",
+     "options": [
+      "Her sister is stronger.",
+      "Her sister needs something, too.",
+      "Her mother is wrong.",
+      "The tape isn't straight."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“What's she afraid of”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không so sánh sức khỏe."
+      },
+      {
+       "index": 2,
+       "why": "Mẹ khuyên hai chị em giúp nhau."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến vạch bị lệch."
+      }
+     ],
+     "translationVi": "Gợi ý của Jack giúp Lily nhận ra gì? – Em gái cũng cần thứ ở phía cô.",
+     "speakEn": "What does Jack's hint help Lily to see? Her sister needs something, too."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Lily feel about sharing a room in the end?",
+     "options": [
+      "It is impossible.",
+      "It has a good side.",
+      "It is too expensive.",
+      "It is bad for her sleep."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's actually nice to have someone to talk to in the dark”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lúc đầu cô mới nói không chịu nổi."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến tiền."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giấc ngủ."
+      }
+     ],
+     "translationVi": "Cuối cùng Lily thấy ở chung phòng thế nào? – Cũng có mặt hay.",
+     "speakEn": "How does Lily feel about sharing a room in the end? It has a good side."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cuộc nói chuyện ở cửa hàng bán trống cũ và nhạc cụ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• second-hand: đồ cũ.\n• drum kit: bộ trống.\n• stick: dùi trống.\n• stool: ghế đẩu.\n• beginner: người mới bắt đầu học.",
+   "transcript": "Man: Hello. Are you looking for anything special?\nAnna: Yes. My brother wants a drum kit for his birthday. Mum says it has to be second-hand.\nMan: That's wise. How old is he?\nAnna: He'll be nine. Is he too young?\nMan: No, that's a good age. This red one is a little smaller than the others. It's perfect for a child.\nAnna: It looks almost new! How much is it?\nMan: It's eighty-five pounds. The stool is included, but the sticks aren't.\nAnna: How much are the sticks?\nMan: Four pounds a pair. He should have two pairs, because beginners break them.\nAnna: OK, two pairs, please. What if something goes wrong?\nMan: We'll repair it for free for six months.\nAnna: Great. Can you keep it here until Friday? He mustn't see it.\nMan: No problem. And take these as well. They're for you.\nAnna: What are they?\nMan: Earplugs!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD86-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna's brother will be ___ years old",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He'll be nine”",
+     "translationVi": "Em trai của Anna sắp chín tuổi.",
+     "speakEn": "Anna's brother will be nine years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the red drum kit: ___ pounds",
+     "accepted": [
+      "eighty-five",
+      "85",
+      "eighty five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's eighty-five pounds”",
+     "translationVi": "Giá bộ trống đỏ: tám mươi lăm bảng.",
+     "speakEn": "Price of the red drum kit: eighty-five pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ___ is included in the price, but the sticks aren't",
+     "accepted": [
+      "stool"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The stool is included, but the sticks aren't”",
+     "translationVi": "Giá đã gồm ghế đẩu nhưng không gồm dùi trống.",
+     "speakEn": "The stool is included in the price, but the sticks aren't"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The shop will repair the drums for free for six ___",
+     "accepted": [
+      "months",
+      "month"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We'll repair it for free for six months”",
+     "translationVi": "Cửa hàng sửa trống miễn phí trong sáu tháng.",
+     "speakEn": "The shop will repair the drums for free for six months"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man keeps the drums until ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can you keep it here until Friday”",
+     "translationVi": "Người bán giữ bộ trống đến thứ Sáu.",
+     "speakEn": "The man keeps the drums until Friday"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +527,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +800,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• one of the + số nhiều.\n• across the river: ngang sông.\n• so + adj + that.\n• take sb + V-ing: đưa ai đi.\n• stop + V-ing: ngừng làm gì.\n• be + tính từ: trơn.\n• Have you ever …? → Yes, twice.\n• under repair: đang được sửa.\n• put back: trả lại chỗ cũ.\n• although + mệnh đề: mặc dù.",
    "questions": [
@@ -872,7 +1118,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Sự thật → hiện tại đơn.\n• since → hiện tại hoàn thành.\n• Look! → đang hoặc vừa xảy ra.\n• Bị động quá khứ.\n• Điều kiện loại 1.",
    "questions": [
@@ -952,7 +1198,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• poison → poisoned/poisonous.\n• pass → passengers: hành khách.\n• relax → relaxing: thư giãn.\n• wait + trạng từ.\n• act → activity: hoạt động.",
    "questions": [
@@ -1033,7 +1279,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• fish số nhiều → fewer.\n• Bỏ he vì who đã là chủ ngữ.\n• so + adj + that.\n• It is adj + to V.\n• Chủ ngữ → I.",
    "questions": [
@@ -1254,7 +1500,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• flow into: chảy vào.\n• on board: trên tàu.\n• on the bank of.\n• famous for.\n• crazy about: mê.",
    "questions": [
@@ -1330,7 +1576,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ: was opened.\n• Ask whether: hỏi liệu.\n• Cả làng: everyone.\n• Full of.\n• Ask for: xin.",
    "questions": [
@@ -1495,7 +1741,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• she thought it would look nice on her bookshelf.\n• It was a form, printed in German.\n• Scientists wanted to know how the water of the oceans moves.\n• There they still had the captain's diary.\n• then slept under the sand.",
    "questions": [
@@ -1660,7 +1906,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• can't be V3.\n• longer than ↔ not as long as.\n• V-ing làm chủ ngữ = It can be adj to V.\n• whose thay cho its.\n• caught → had caught; yesterday → the day before.",
    "questions": [
@@ -1774,7 +2020,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• be told not to V.\n• How many + N + are there?.\n• since + quá khứ đơn; stop V-ing.\n• Điều kiện loại 1 hoặc 2.\n• It is adj to V; on a hot day.",
    "questions": [
