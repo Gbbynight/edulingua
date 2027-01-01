@@ -1,6 +1,6 @@
 # Bộ đề Học sinh giỏi Tiếng Anh 8
 
-- 56 bộ đề, mã `HSG8-BD01` … `HSG8-BD56` = Bộ đề 1 … 56 của lớp 8.
+- 100 bộ đề, mã `HSG8-BD01` … `HSG8-BD100` = Bộ đề 1 … 100 của lớp 8. Ba mục ngay dưới nói về Bộ đề 1–56; Bộ đề 57–100 xem cuối trang.
 - Các file JSON là **bản biên soạn lại** theo cấu trúc tài liệu đề ôn luyện HSG lớp 8: giữ điểm kiến thức; đổi câu chữ, ngữ cảnh, phương án; bài đọc viết mới. File đề gốc **không** đưa lên GitHub.
 - Tài liệu gốc có 101 file, nhiều file trùng nhau; đã chọn 56 đề khác nhau (cột "Theo cấu trúc" ghi tên file gốc).
 - Đề gốc không có phần Nghe nên bộ đề cũng không có. Mỗi đề có 3 kĩ năng: Kiến thức ngôn ngữ, Đọc, Viết.
@@ -68,3 +68,11 @@ Mỗi đề 60 câu, 75 phút, 11 bài: phát âm 5, trọng âm 5, trắc nghi�
 | HSG8-BD56 | Bộ đề 56 | File "đề 48 (bản 2)" |
 
 Tạo lại file: `cd content/hsg8/src && python3 bd01.py` (tương tự với các đề khác). Khuôn `kit8.py` dùng lại khuôn lớp 7; câu phát âm, trọng âm ở `sounds8.json`, tạo bằng `content/hsg7/src/make_sounds.py 8`.
+
+## Bộ đề 57–100
+
+- Theo dạng bài và điểm kiến thức của tài liệu 56 đề ôn luyện HSG lớp 8 do giáo viên cung cấp (không đưa lên GitHub). Mỗi bộ theo một chủ đề riêng, không tương ứng từng đề với tài liệu gốc; toàn bộ câu hỏi và bài đọc được viết mới.
+- Cấu trúc như Bộ đề 1–56: 60 câu, 11 bài, 75 phút, 3 kĩ năng. Bài điền từ: đề lẻ tự điền, đề chẵn chọn đáp án. Chưa có phần Nghe.
+- Bài đọc về người và sự kiện có thật được kể lại cho vừa sức học sinh; lời nói của nhân vật là diễn đạt lại, không phải trích nguyên văn.
+- Sửa nội dung ở `src/sets/NN.txt` (mỗi dòng một câu, quy ước ở đầu `content/hsg6/src/kit6.py`), rồi chạy `cd content/hsg8/src && python3 kit8_txt.py NN`. Phát âm, trọng âm ở `src/sounds57.json`, tạo bằng `cd content/hsg7/src && python3 make_sounds.py 8 57`, sau đó đã sửa tay ba từ.
+- Chưa có xác nhận rà soát chuyên môn của giáo viên.
