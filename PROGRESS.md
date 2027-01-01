@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **01/01/2027** • Phiên bản: **0.28.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **01/01/2027** • Phiên bản: **0.29.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,11 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.28.1** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.29.0 – Phần Nghe cho 100 Bộ đề lớp 6 (01/01/2027)
+- **Đã làm:** 200 bài nghe, 1.000 câu hỏi lớp 6 (lời, câu hỏi, câu dẫn chứng, lí do sai, bản dịch, từ mới), 200 file giọng đọc, mốc từng câu (`timings-6.json`), nghĩa từ mới (`glossary-6.json`, `senses-6.json`); thêm phần Nghe hàng loạt ở trang quản trị.
+- **Đã kiểm tra:** hai lượt rà soát độc lập đọc đủ 100 bộ (sửa khoảng 50 chỗ: câu hỏi hai đáp án, lí do sai chưa đúng, bản dịch, tiếng Anh chưa tự nhiên), một lượt rà soát mã (sửa 10 chỗ); máy nhận dạng giọng nói nghe lại 200 file và so với lời; so 100 đề với bản cũ: câu cũ giống hệt, chỉ khác số thứ tự bài; test, build, E2E điện thoại 390px đạt.
+- **Còn thiếu:** giọng đọc là giọng máy; chưa có giáo viên xác nhận chuyên môn. Chưa thêm phần Nghe vào 100 đề đang phát hành trên trang (làm sau khi lên bản mới).
 
 ## v0.28.1 – Sửa phiên âm "politics" ở hai bộ đề (01/01/2027)
 - **Đã làm:** sửa hai bộ đề trên; ghi nhận Bộ đề 41 đến 100 vào 10 đã phát hành đủ trong `content/vao10/KE-HOACH-41-100.md`. Không đổi mã và CSDL.
