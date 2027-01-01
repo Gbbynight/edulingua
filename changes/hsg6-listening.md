@@ -9,5 +9,5 @@ title: Phần Nghe cho 100 Bộ đề lớp 6
 
 ## PROGRESS
 - **Đã làm:** 200 bài nghe, 1.000 câu hỏi lớp 6 (lời, câu hỏi, câu dẫn chứng, lí do sai, bản dịch, từ mới), 200 file giọng đọc, mốc từng câu (`timings-6.json`), nghĩa từ mới (`glossary-6.json`, `senses-6.json`); thêm phần Nghe hàng loạt ở trang quản trị.
-- **Đã kiểm tra:** KIEMTRA
+- **Đã kiểm tra:** hai lượt rà soát độc lập đọc đủ 100 bộ (sửa khoảng 50 chỗ: câu hỏi hai đáp án, lí do sai chưa đúng, bản dịch, tiếng Anh chưa tự nhiên), một lượt rà soát mã (sửa 10 chỗ); máy nhận dạng giọng nói nghe lại 200 file và so với lời; so 100 đề với bản cũ: câu cũ giống hệt, chỉ khác số thứ tự bài; test, build, E2E điện thoại 390px đạt.
 - **Còn thiếu:** giọng đọc là giọng máy; chưa có giáo viên xác nhận chuyên môn. Chưa thêm phần Nghe vào 100 đề đang phát hành trên trang (làm sau khi lên bản mới).
