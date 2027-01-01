@@ -5,8 +5,8 @@ import { isCorrect } from "@/lib/grading";
 
 const load = (code: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/hsg9/${code}.json`, "utf8")));
 
-/** Bộ đề 3–52 (mã BD07–BD56): cùng một khuôn. Mọi Bộ đề lớp 9 có 2 bài nghe, 11 câu ở đầu đề. */
-const NINE_PART_SETS = Array.from({ length: 50 }, (_, i) => `HSG9-BD${String(i + 7).padStart(2, "0")}`);
+/** Bộ đề 3–100 (mã BD07–BD104): cùng một khuôn. Mọi Bộ đề lớp 9 có 2 bài nghe, 11 câu ở đầu đề. */
+const NINE_PART_SETS = Array.from({ length: 98 }, (_, i) => `HSG9-BD${String(i + 7).padStart(2, "0")}`);
 const LISTENING_SETS = ["HSG9-BD05", "HSG9-BD06", ...NINE_PART_SETS];
 
 /** Các bộ lớp 9 mở chế độ "Luyện từng câu": câu nào cũng phải có bản dịch và câu đọc mẫu, bài nào cũng có giải thích chung. */

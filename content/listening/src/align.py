@@ -1,7 +1,8 @@
 """Chia lời bài nghe thành câu ngắn và tìm mốc thời gian từng câu trong file MP3 (chế độ Luyện nghe 6 bước).
 Cách chạy: python3 align.py <thư mục kết quả nhận dạng>   (cần ffmpeg, numpy)
 Mỗi bài cần một file <mã>-<số bài>.json dạng {"dur": giây, "w": [[từ, bắt đầu, kết thúc], …]} do bộ nhận dạng giọng nói có
-mốc từng từ tạo ra (đã dùng faster-whisper, mô hình base.en). Lời hiện trên web luôn lấy từ content/hsg9, không lấy từ máy nhận dạng;
+mốc từng từ tạo ra (đã dùng faster-whisper base.en; từ BD57 dùng NVIDIA Parakeet TDT 0.6b qua sherpa-onnx). Bài không có
+file nhận dạng thì giữ mốc cũ, nên chỉ cần nhận dạng bài mới hoặc bài vừa tạo lại. Lời hiện trên web luôn lấy từ content/hsg9, không lấy từ máy nhận dạng;
 máy nhận dạng chỉ để tìm chỗ cắt, rồi chỗ cắt được dời vào khoảng lặng thật của file nghe.
 Kết quả: content/listening/timings.json. Đổi lời hoặc tạo lại file nghe thì phải chạy lại."""
 import difflib, json, pathlib, re, subprocess, sys
@@ -61,11 +62,14 @@ def align(segs, asr, runs, breaths, dur):
 
 def main(asr_dir):
     out, bad = {}, 0
+    old = json.loads((ROOT / "content/listening/timings.json").read_text(encoding="utf-8"))
     for f in sorted((ROOT / "content/hsg9").glob("HSG9-BD*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         for i, g in enumerate(d["groups"], 1):
             if g["part"] != "LISTENING": continue
             key = f"{d['code']}-{i}"
+            if not (pathlib.Path(asr_dir) / f"{key}.json").exists():  # không có bản nhận dạng mới: giữ mốc cũ
+                out[key] = old[key]; continue
             segs = [(n, p) for n, line in enumerate(g["transcript"].split("\n")) for p in pieces(line.split(": ", 1)[1])]
             runs, breaths, dur = silences(ROOT / f"public/audio/hsg9/{key}.mp3")
             asr = json.loads((pathlib.Path(asr_dir) / f"{key}.json").read_text())["w"]
