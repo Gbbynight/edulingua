@@ -4,7 +4,7 @@ import { checkPuzzle, type Puzzle } from "@/lib/comparison";
 import { SpeakButton } from "@/components/student/SpeakButton";
 
 /** Trò ghép từ thành câu. Luyện tập ngay trên máy, không tính vào kết quả học tập. */
-export function SentencePuzzle({ puzzles }: { puzzles: Puzzle[] }) {
+export function SentencePuzzle({ puzzles, title = "Ghép câu so sánh" }: { puzzles: Puzzle[]; title?: string }) {
   const [n, setN] = useState(0);
   const [picked, setPicked] = useState<number[]>([]);
   const [result, setResult] = useState<ReturnType<typeof checkPuzzle> | null>(null);
@@ -24,7 +24,7 @@ export function SentencePuzzle({ puzzles }: { puzzles: Puzzle[] }) {
   return (
     <div className="card flex flex-col gap-4 p-4 sm:p-5" data-testid="sentence-puzzle">
       <div>
-        <h3 className="font-headline text-lg font-bold">Ghép câu so sánh</h3>
+        <h3 className="font-headline text-lg font-bold">{title}</h3>
         <p className="text-sm text-ink-muted">Câu {n + 1}/{puzzles.length}. Chạm vào từ để ghép, chạm lại để bỏ ra. Có một từ thừa. Phần này để luyện, không tính điểm.</p>
       </div>
       <p ref={prompt} tabIndex={-1} className="text-lg font-semibold outline-none">{p.vi}</p>

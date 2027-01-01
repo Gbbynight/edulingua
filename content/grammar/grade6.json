@@ -5,6 +5,7 @@
    "title": "Nền tảng",
    "note": "Từ loại và những viên gạch đầu tiên của câu",
    "topics": [
+    "building-sentences",
     "personal-pronouns",
     "verb-to-be",
     "singular-plural-nouns",
@@ -49,33 +50,33 @@
      {
       "id": "g6-on-tap-1-2",
       "level": "review",
-      "prompt": "This is Minh. Do you know _____?",
+      "prompt": "Câu nào đúng?",
       "options": [
        {
         "id": "A",
-        "text": "him"
+        "text": "I want learn English."
        },
        {
         "id": "B",
-        "text": "he"
+        "text": "I listen music every day."
        },
        {
         "id": "C",
-        "text": "his"
+        "text": "I enjoy playing badminton."
        },
        {
         "id": "D",
-        "text": "it"
+        "text": "I very like my school."
        }
       ],
-      "answer": "A",
-      "explain": "Sau động từ know dùng tân ngữ him.",
+      "answer": "C",
+      "explain": "Enjoy + V-ing: enjoy playing.",
       "why": {
-       "B": "He là chủ ngữ, không đứng sau know.",
-       "C": "His chỉ sở hữu.",
-       "D": "It không dùng để thay cho một người như Minh."
+       "A": "Sau want thiếu to.",
+       "B": "Listen cần to trước tân ngữ.",
+       "D": "Very không đứng trước động từ; nói like ... very much."
       },
-      "topic": "personal-pronouns"
+      "topic": "building-sentences"
      },
      {
       "id": "g6-on-tap-1-3",
@@ -1219,6 +1220,735 @@
   }
  ],
  "topics": [
+  {
+   "id": "g6-grammar-00",
+   "slug": "building-sentences",
+   "titleVi": "Cách đặt câu đúng",
+   "titleEn": "How to Build a Correct Sentence",
+   "core": true,
+   "units": [
+    1
+   ],
+   "goal": "Đặt câu đúng trật tự và biết sau mỗi động từ cần gì: tân ngữ, tính từ, giới từ, to V hay V-ing.",
+   "theory": [
+    {
+     "title": "Khung câu cơ bản",
+     "items": [
+      "Chủ ngữ (S): ai, cái gì làm việc đó. Động từ (V): làm gì. Tân ngữ (O): việc đó tác động đến ai, cái gì.",
+      "Ghép theo thứ tự S + V + O: My brother + eats + bananas.",
+      "Nơi chốn và thời gian thường đứng cuối câu: My brother eats bananas at school every day."
+     ]
+    },
+    {
+     "title": "Động từ cần tân ngữ",
+     "items": [
+      "Đọc động từ lên mà còn phải hỏi “ai?” hoặc “cái gì?” thì câu chưa đủ: I need... (cần gì?) → I need a pen.",
+      "Hay gặp: love, like, need, want, buy, make, bring."
+     ]
+    },
+    {
+     "title": "Động từ không cần tân ngữ",
+     "items": [
+      "Nghĩa đã trọn vẹn: It rains. The baby sleeps.",
+      "Hay gặp: sleep, rain, go, come, arrive, smile.",
+      "Có thể thêm ở đâu, khi nào, như thế nào: The baby sleeps in the afternoon. Những phần này không phải tân ngữ."
+     ]
+    },
+    {
+     "title": "Động từ dùng được cả hai cách",
+     "items": [
+      "read, eat, sing, study...: We eat at noon. We eat rice at noon."
+     ]
+    },
+    {
+     "title": "Câu với be, look, feel",
+     "items": [
+      "Khi tả người, vật thế nào, sau be, look (trông), feel (cảm thấy) dùng tính từ: I am hungry. You look great.",
+      "Sau be còn có thể là danh từ: I am a student.",
+      "Tiếng Việt nói “Tôi đói”, tiếng Anh phải có be: I am hungry, không nói I hungry."
+     ]
+    },
+    {
+     "title": "Câu nào cũng cần chủ ngữ",
+     "items": [
+      "Tiếng Việt nói “Lạnh quá”, tiếng Anh phải có chủ ngữ: It is very cold.",
+      "Nói về thời tiết, giờ giấc thì dùng it: It is sunny. It is seven o'clock.",
+      "Riêng câu mệnh lệnh không cần chủ ngữ: Open the door, please."
+     ]
+    },
+    {
+     "title": "Khác tiếng Việt ở giới từ",
+     "items": [
+      "Ở nhiều cụm, tiếng Việt không cần giới từ nhưng tiếng Anh cần: listen to music (nghe nhạc), look at the board (nhìn bảng), wait for me (đợi tớ), go to school (đi học).",
+      "Ngược lại, không thêm to sau visit: visit Hue, không nói visit to Hue. Cũng nói go home, không nói go to home."
+     ]
+    },
+    {
+     "title": "Hai động từ đi liền nhau",
+     "items": [
+      "Động từ thứ nhất quyết định dạng của động từ thứ hai.",
+      "+ to V: want, need, hope, plan, decide: I hope to see you soon.",
+      "+ V-ing: enjoy, finish, practise, keep, mind: She practises speaking every day.",
+      "like, love dùng được cả hai: I like singing. I like to sing.",
+      "Học động từ nào thì nhớ luôn mẫu đi sau của nó: want to do, enjoy doing."
+     ]
+    },
+    {
+     "title": "Làm câu dài hơn",
+     "items": [
+      "Tính từ đứng trước danh từ: I have a new bike.",
+      "Very much, well đứng sau tân ngữ: I like this song very much. She speaks English well.",
+      "Không đặt very ngay trước động từ: không nói I very like."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + V + O",
+     "use": "Động từ cần tân ngữ.",
+     "example": "My brother eats bananas."
+    },
+    {
+     "pattern": "S + V",
+     "use": "Động từ không cần tân ngữ.",
+     "example": "The baby sleeps."
+    },
+    {
+     "pattern": "S + be / look / feel + tính từ",
+     "use": "Nói người, vật như thế nào.",
+     "example": "I feel tired."
+    },
+    {
+     "pattern": "S + V + giới từ + O",
+     "use": "Học giới từ cùng với động từ: listen to, look at, wait for.",
+     "example": "We listen to the teacher."
+    },
+    {
+     "pattern": "S + want / need / hope + to V",
+     "use": "Muốn, cần, hi vọng làm gì.",
+     "example": "I need to drink some water."
+    },
+    {
+     "pattern": "S + enjoy / finish / practise + V-ing",
+     "use": "Thích, làm xong, luyện tập việc gì.",
+     "example": "They enjoy playing chess."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I *love* my family.",
+     "vi": "Tôi yêu gia đình tôi."
+    },
+    {
+     "en": "My sister *reads* comics after dinner.",
+     "vi": "Chị tôi đọc truyện tranh sau bữa tối."
+    },
+    {
+     "en": "It *rains* a lot in July.",
+     "vi": "Tháng Bảy mưa nhiều."
+    },
+    {
+     "en": "The baby *sleeps* in the afternoon.",
+     "vi": "Em bé ngủ vào buổi chiều."
+    },
+    {
+     "en": "You *look* great today.",
+     "vi": "Hôm nay trông bạn rất tuyệt."
+    },
+    {
+     "en": "We *listen to* music at break time.",
+     "vi": "Chúng tôi nghe nhạc vào giờ ra chơi."
+    },
+    {
+     "en": "Please *look at* the board.",
+     "vi": "Hãy nhìn bảng."
+    },
+    {
+     "en": "I *want to speak* English well.",
+     "vi": "Tôi muốn nói tiếng Anh giỏi."
+    },
+    {
+     "en": "My friends *enjoy reading* books.",
+     "vi": "Các bạn tôi thích đọc sách."
+    },
+    {
+     "en": "I like this song *very much*.",
+     "vi": "Tôi rất thích bài hát này."
+    }
+   ],
+   "words": [
+    {
+     "word": "listen",
+     "ipa": "/ˈlɪsn/"
+    },
+    {
+     "word": "want",
+     "ipa": "/wɒnt/"
+    },
+    {
+     "word": "enjoy",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    {
+     "word": "finish",
+     "ipa": "/ˈfɪnɪʃ/"
+    },
+    {
+     "word": "practise",
+     "ipa": "/ˈpræktɪs/"
+    },
+    {
+     "word": "visit",
+     "ipa": "/ˈvɪzɪt/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "I listen music.",
+     "right": "I listen to music.",
+     "why": "Listen cần giới từ to trước tân ngữ, dù tiếng Việt nói “nghe nhạc”."
+    },
+    {
+     "wrong": "I want speak English.",
+     "right": "I want to speak English.",
+     "why": "Sau want, động từ thứ hai phải có to."
+    },
+    {
+     "wrong": "She enjoys to read books.",
+     "right": "She enjoys reading books.",
+     "why": "Sau enjoy dùng V-ing."
+    },
+    {
+     "wrong": "I very love my school.",
+     "right": "I love my school very much.",
+     "why": "Very không đứng trước động từ; very much đứng sau tân ngữ."
+    },
+    {
+     "wrong": "Is cold today.",
+     "right": "It is cold today.",
+     "why": "Câu tiếng Anh cần chủ ngữ; nói về thời tiết dùng it."
+    },
+    {
+     "wrong": "I tired.",
+     "right": "I am tired.",
+     "why": "Tired là tính từ nên phải có be đứng trước."
+    },
+    {
+     "wrong": "We visit to Hue every year.",
+     "right": "We visit Hue every year.",
+     "why": "Visit đi thẳng với tân ngữ, không thêm to."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g6-grammar-00-c1",
+     "level": "recognition",
+     "prompt": "Câu nào đúng trật tự chủ ngữ + động từ + tân ngữ?",
+     "options": [
+      {
+       "id": "A",
+       "text": "Football my brother plays."
+      },
+      {
+       "id": "B",
+       "text": "My brother plays football."
+      },
+      {
+       "id": "C",
+       "text": "Plays my brother football."
+      },
+      {
+       "id": "D",
+       "text": "My brother football plays."
+      }
+     ],
+     "answer": "B",
+     "explain": "Chủ ngữ my brother, động từ plays, tân ngữ football.",
+     "why": {
+      "A": "Tân ngữ football đang đứng đầu câu.",
+      "C": "Trong câu kể, động từ đứng sau chủ ngữ.",
+      "D": "Tân ngữ phải đứng sau động từ."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c2",
+     "level": "recognition",
+     "prompt": "We _____ music after school.",
+     "options": [
+      {
+       "id": "A",
+       "text": "listen"
+      },
+      {
+       "id": "B",
+       "text": "listen at"
+      },
+      {
+       "id": "C",
+       "text": "listen to"
+      },
+      {
+       "id": "D",
+       "text": "listen with"
+      }
+     ],
+     "answer": "C",
+     "explain": "Listen + to + thứ mình nghe: listen to music.",
+     "why": {
+      "A": "Listen không đi thẳng với tân ngữ.",
+      "B": "Listen không đi với at.",
+      "D": "With không dùng trước thứ mình nghe."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c3",
+     "level": "recognition",
+     "prompt": "I want _____ a new bike.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to buy"
+      },
+      {
+       "id": "B",
+       "text": "buy"
+      },
+      {
+       "id": "C",
+       "text": "buying"
+      },
+      {
+       "id": "D",
+       "text": "bought"
+      }
+     ],
+     "answer": "A",
+     "explain": "Want + to V: want to buy.",
+     "why": {
+      "B": "Sau want thiếu to.",
+      "C": "Want không đi với V-ing để nói muốn làm gì.",
+      "D": "Sau want không dùng động từ ở quá khứ."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c4",
+     "level": "recognition",
+     "prompt": "They enjoy _____ in the sea.",
+     "options": [
+      {
+       "id": "A",
+       "text": "swim"
+      },
+      {
+       "id": "B",
+       "text": "to swim"
+      },
+      {
+       "id": "C",
+       "text": "swims"
+      },
+      {
+       "id": "D",
+       "text": "swimming"
+      }
+     ],
+     "answer": "D",
+     "explain": "Enjoy + V-ing: enjoy swimming.",
+     "why": {
+      "A": "Sau enjoy không dùng động từ nguyên thể.",
+      "B": "Enjoy không đi với to V.",
+      "C": "Động từ thứ hai không chia theo chủ ngữ."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c5",
+     "level": "recognition",
+     "prompt": "Trong câu “My mother makes cakes on Sundays.”, đâu là tân ngữ?",
+     "options": [
+      {
+       "id": "A",
+       "text": "My mother"
+      },
+      {
+       "id": "B",
+       "text": "makes"
+      },
+      {
+       "id": "C",
+       "text": "cakes"
+      },
+      {
+       "id": "D",
+       "text": "on Sundays"
+      }
+     ],
+     "answer": "C",
+     "explain": "Hỏi “Mẹ làm cái gì?”, trả lời: cakes.",
+     "why": {
+      "A": "Đây là chủ ngữ: người làm bánh.",
+      "B": "Đây là động từ.",
+      "D": "Phần này trả lời “khi nào”, không phải tân ngữ."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c6",
+     "level": "recognition",
+     "prompt": "Điền một giới từ (Hãy đợi tớ ở cổng): Please wait _____ me at the gate.",
+     "accept": [
+      "for"
+     ],
+     "explain": "Wait for + người hoặc vật mình đợi."
+    },
+    {
+     "id": "g6-grammar-00-c7",
+     "level": "understanding",
+     "prompt": "Câu nào đã đủ nghĩa, không cần thêm tân ngữ?",
+     "options": [
+      {
+       "id": "A",
+       "text": "I need."
+      },
+      {
+       "id": "B",
+       "text": "The baby is sleeping."
+      },
+      {
+       "id": "C",
+       "text": "My mum buys."
+      },
+      {
+       "id": "D",
+       "text": "They want."
+      }
+     ],
+     "answer": "B",
+     "explain": "Sleep không cần tân ngữ nên câu đã trọn nghĩa.",
+     "why": {
+      "A": "Còn phải hỏi “cần gì?”.",
+      "C": "Còn phải hỏi “mua gì?”.",
+      "D": "Còn phải hỏi “muốn gì?”."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c8",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Is raining now.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "It raining now."
+      },
+      {
+       "id": "B",
+       "text": "The sky is raining now."
+      },
+      {
+       "id": "C",
+       "text": "Raining it is now."
+      },
+      {
+       "id": "D",
+       "text": "It is raining now."
+      }
+     ],
+     "answer": "D",
+     "explain": "Câu cần chủ ngữ it: It is raining now.",
+     "why": {
+      "A": "Thiếu is trước raining.",
+      "B": "Nói về thời tiết, tiếng Anh dùng it, không dùng the sky.",
+      "C": "Chủ ngữ it phải đứng trước is raining."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c9",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I very like English.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I like very much English."
+      },
+      {
+       "id": "B",
+       "text": "I am like English very much."
+      },
+      {
+       "id": "C",
+       "text": "I like English very much."
+      },
+      {
+       "id": "D",
+       "text": "I like English very."
+      }
+     ],
+     "answer": "C",
+     "explain": "Trật tự: động từ + tân ngữ + very much.",
+     "why": {
+      "A": "Very much phải đứng sau tân ngữ English.",
+      "B": "Like là động từ thường, không thêm am.",
+      "D": "Very không đứng một mình ở cuối câu; cần very much."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c10",
+     "level": "understanding",
+     "prompt": "Chọn từ thích hợp: She _____ happy today.",
+     "options": [
+      {
+       "id": "A",
+       "text": "looks"
+      },
+      {
+       "id": "B",
+       "text": "makes"
+      },
+      {
+       "id": "C",
+       "text": "listens"
+      },
+      {
+       "id": "D",
+       "text": "wants"
+      }
+     ],
+     "answer": "A",
+     "explain": "Look + tính từ: trông như thế nào.",
+     "why": {
+      "B": "Make cần tân ngữ: làm ai vui, làm cái gì.",
+      "C": "Listen không đi với tính từ.",
+      "D": "Want đi với danh từ hoặc to V, không đi với tính từ."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c11",
+     "level": "understanding",
+     "prompt": "We _____ our grandparents every summer.",
+     "options": [
+      {
+       "id": "A",
+       "text": "visit to"
+      },
+      {
+       "id": "B",
+       "text": "visit"
+      },
+      {
+       "id": "C",
+       "text": "go"
+      },
+      {
+       "id": "D",
+       "text": "arrive"
+      }
+     ],
+     "answer": "B",
+     "explain": "Visit + người hoặc nơi mình đến thăm.",
+     "why": {
+      "A": "Visit đi thẳng với tân ngữ, không thêm to.",
+      "C": "Go không có tân ngữ đứng ngay sau.",
+      "D": "Arrive không có tân ngữ đứng ngay sau."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c12",
+     "level": "understanding",
+     "prompt": "Điền dạng đúng của động từ: Nam finishes (do) _____ his homework at nine.",
+     "accept": [
+      "doing"
+     ],
+     "explain": "Finish + V-ing: finish doing."
+    },
+    {
+     "id": "g6-grammar-00-c13",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tớ đợi xe buýt mỗi sáng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I wait the bus every morning."
+      },
+      {
+       "id": "B",
+       "text": "I wait to the bus every morning."
+      },
+      {
+       "id": "C",
+       "text": "I wait for the bus every morning."
+      },
+      {
+       "id": "D",
+       "text": "I for the bus wait every morning."
+      }
+     ],
+     "answer": "C",
+     "explain": "Wait for + vật mình đợi; thời gian đứng cuối câu.",
+     "why": {
+      "A": "Wait thiếu giới từ for.",
+      "B": "Wait không đi với to trước vật mình đợi.",
+      "D": "For the bus phải đứng sau động từ."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c14",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bọn tớ muốn học bơi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We want learn to swim."
+      },
+      {
+       "id": "B",
+       "text": "We want to learn to swim."
+      },
+      {
+       "id": "C",
+       "text": "We want learning to swim."
+      },
+      {
+       "id": "D",
+       "text": "We want to learning to swim."
+      }
+     ],
+     "answer": "B",
+     "explain": "Want + to V: want to learn. Learn cũng đi với to V: learn to swim.",
+     "why": {
+      "A": "Sau want thiếu to.",
+      "C": "Want không đi với V-ing để nói muốn làm gì.",
+      "D": "Sau want to là động từ nguyên thể, không thêm -ing."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c15",
+     "level": "application",
+     "prompt": "Sắp xếp thành câu đúng: in the garden / my father / flowers / grows",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father grows flowers in the garden."
+      },
+      {
+       "id": "B",
+       "text": "My father grows in the garden flowers."
+      },
+      {
+       "id": "C",
+       "text": "In the garden flowers grows my father."
+      },
+      {
+       "id": "D",
+       "text": "My father flowers grows in the garden."
+      }
+     ],
+     "answer": "A",
+     "explain": "Chủ ngữ my father, động từ grows, tân ngữ flowers, nơi chốn in the garden.",
+     "why": {
+      "B": "Tân ngữ flowers phải đứng ngay sau động từ.",
+      "C": "Chủ ngữ my father phải đứng trước động từ.",
+      "D": "Tân ngữ phải đứng sau động từ."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c16",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Trông cậu mệt.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "You look at tired."
+      },
+      {
+       "id": "B",
+       "text": "You tired look."
+      },
+      {
+       "id": "C",
+       "text": "You are look tired."
+      },
+      {
+       "id": "D",
+       "text": "You look tired."
+      }
+     ],
+     "answer": "D",
+     "explain": "Look + tính từ: trông như thế nào.",
+     "why": {
+      "A": "Look at là nhìn vào ai, vật gì, không đi với tính từ.",
+      "B": "Động từ look phải đứng trước tính từ.",
+      "C": "Look là động từ chính, không thêm are."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c17",
+     "level": "application",
+     "prompt": "Lan: What do you do in your free time? – Hoa: _____",
+     "options": [
+      {
+       "id": "A",
+       "text": "I enjoy to paint pictures."
+      },
+      {
+       "id": "B",
+       "text": "I enjoy paint pictures."
+      },
+      {
+       "id": "C",
+       "text": "I paint enjoy pictures."
+      },
+      {
+       "id": "D",
+       "text": "I enjoy painting pictures."
+      }
+     ],
+     "answer": "D",
+     "explain": "Enjoy + V-ing + tân ngữ: enjoy painting pictures.",
+     "why": {
+      "A": "Enjoy không đi với to V.",
+      "B": "Sau enjoy, động từ phải thêm -ing.",
+      "C": "Enjoy phải đứng trước, sau đó mới đến painting."
+     }
+    },
+    {
+     "id": "g6-grammar-00-c18",
+     "level": "application",
+     "prompt": "Viết thành câu hoàn chỉnh, thêm một từ còn thiếu: I / want / be / a doctor. → _____",
+     "accept": [
+      "I want to be a doctor."
+     ],
+     "explain": "Want + to V: want to be."
+    }
+   ],
+   "map": {
+    "title": "Trước khi đặt câu, hỏi: sau động từ này cần gì?",
+    "branches": [
+     {
+      "when": "Cần ai, cái gì",
+      "use": "S + V + O",
+      "example": "I love my family."
+     },
+     {
+      "when": "Không cần gì thêm",
+      "use": "S + V",
+      "example": "It rains."
+     },
+     {
+      "when": "Cần từ tả người, vật đó thế nào",
+      "use": "S + be / look / feel + tính từ",
+      "example": "You look happy."
+     },
+     {
+      "when": "Cần giới từ trước tân ngữ",
+      "use": "listen to, look at, wait for",
+      "example": "I listen to music."
+     },
+     {
+      "when": "Cần thêm một động từ",
+      "use": "want to V, enjoy V-ing",
+      "example": "I want to speak English."
+     }
+    ]
+   }
+  },
   {
    "id": "g6-grammar-11",
    "slug": "personal-pronouns",

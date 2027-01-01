@@ -7,6 +7,7 @@
 - `src/grade9-source.json`: tài liệu gốc lớp 9 đã bỏ phần câu hỏi (câu gốc chỉ thay tên người, danh từ). Câu hỏi viết mới nằm ở `src/grade9-cau-*.txt`.
 - `src/grade9-them.json`: chuyên đề tự soạn, không có trong tài liệu gốc (số 26: Tọa độ thì). Nội dung ở `src/grade9-26.txt`, `src/grade9-cau-26.txt`; bảng bấm được ở `src/lib/tense-grid.ts`.
 - `src/gradeN-path.json`: thứ tự học, chia chặng, và các chuyên đề gộp hoặc tách (`combined`).
+- `src/grade6-mo-dau.txt`: chuyên đề tự soạn đầu lớp 6 (Cách đặt câu đúng), khai báo ở `combined` với `from` rỗng; bảng so câu và trò ghép từ ở `src/lib/sentence-building.ts`.
 - `src/gradeN-*.txt`: phần biên soạn thêm và phần sửa tài liệu gốc.
 
 - `src/gradeN-cong-thuc.json`: công thức ghép, biểu đồ, bài giải mẫu của các chuyên đề về thì (khóa là số chuyên đề gốc). Mảnh ghép: `s` chủ ngữ, `x` be/trợ động từ, `n` not, `v` động từ, `a` trạng từ, `w` từ để hỏi, `o` phần còn lại, `q` dấu hỏi. Trong ghi chú và lời giải, phần tiếng Anh đặt trong `*...*`.
