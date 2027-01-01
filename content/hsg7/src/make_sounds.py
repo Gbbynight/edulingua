@@ -1,6 +1,7 @@
 """Ghép sẵn 5 câu phát âm và 5 câu trọng âm cho mỗi bộ đề lớp 7 (sounds7.json) hoặc lớp 8 (python make_sounds.py 8 → hsg8/src/sounds8.json).
 Ngân hàng từ: bank7.json (chữ → âm → từ, lấy từ các đề đã soát của lớp 6, 9 và vào 10), stress7.txt (từ|phiên âm|âm tiết nhấn|nghĩa).
 python make_sounds.py 7 51 → sounds51.json cho Bộ đề 51–100 lớp 7, không trùng câu nào đang có.
+python make_sounds.py 8 57 → hsg8/src/sounds57.json cho Bộ đề 57–100 lớp 8.
 Chỉ chạy lại khi muốn đổi toàn bộ hai bài này."""
 import collections, glob, json, pathlib, random, re, sys
 here = pathlib.Path(__file__).resolve().parent
@@ -17,7 +18,7 @@ bank["s"] = {s: {w: v for w, v in ws.items() if not final(w)} for s, ws in bank[
 used = collections.Counter()
 seen = set()
 key = lambda ws: tuple(sorted(w.replace("**", "").lower() + w for w in ws))
-own = {str(here.parent / f"HSG{GRADE}-BD{n:02d}.json") for n in range(51, 101)}
+own = {str(here.parent / f"HSG{GRADE}-BD{n:02d}.json") for n in range(START, 101)}
 for f in (sorted(set(glob.glob(str(here.parents[1] / "hsg[6-9]" / "*.json"))) - own) if START > 1 else []) + glob.glob(str(here.parents[1] / ("hsg[69]" if GRADE == 7 else "hsg[679]") / "*.json")) + glob.glob(str(here.parents[1] / "vao10" / "*.json")):
     for g in json.loads(pathlib.Path(f).read_text(encoding="utf-8"))["groups"]:
         for q in g["questions"]:

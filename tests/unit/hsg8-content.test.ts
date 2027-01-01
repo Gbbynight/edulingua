@@ -4,10 +4,10 @@ import { importExamSchema, questionHash } from "@/lib/exam-import";
 import { isCorrect } from "@/lib/grading";
 
 const load = (dir: string, file: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/${dir}/${file}`, "utf8")));
-const files = (dir: string) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).sort();
-const CODES = Array.from({ length: 56 }, (_, i) => `HSG8-BD${String(i + 1).padStart(2, "0")}`);
+const files = (dir: string) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
+const CODES = Array.from({ length: 100 }, (_, i) => `HSG8-BD${String(i + 1).padStart(2, "0")}`);
 
-it("Bộ đề lớp 8: đánh số liên tục từ 1 đến 56", () => {
+it("Bộ đề lớp 8: đánh số liên tục từ 1 đến 100", () => {
   expect(files("hsg8")).toEqual(CODES.map((c) => `${c}.json`));
   CODES.forEach((c, i) => expect(load("hsg8", `${c}.json`)).toMatchObject({ code: c, grade: 8, title: `Bộ đề ${i + 1} – Học sinh giỏi Tiếng Anh 8` }));
 });

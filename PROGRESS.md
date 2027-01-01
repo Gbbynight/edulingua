@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **01/01/2027** • Phiên bản: **0.24.2** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **01/01/2027** • Phiên bản: **0.24.3** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,12 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.24.2** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.24.3 – Bộ đề 57–100 lớp 8 (01/01/2027)
+- **Đã làm:** 44 đề theo dạng bài và điểm kiến thức của tài liệu 56 đề lớp 8 do giáo viên cung cấp; câu hỏi, bài đọc viết mới. Tổng số Bộ đề lớp 8 là 100.
+- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, đáp án rải đều, không trùng câu với mọi đề đang có); trọng âm, phát âm đối chiếu từ điển bằng máy; rà soát độc lập (AI) ba lượt toàn bộ phần viết tay của 44 đề: lượt 1 sửa 215 chỗ, lượt 2 sửa 74 chỗ, lượt 3 sửa 6 chỗ. Sự kiện trong 44 bài đọc đã tra cứu trên mạng ở lượt 2.
+- **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 44 file `HSG8-BD57.json` … `HSG8-BD100.json` trong `content/hsg8` rồi phát hành.
+- **Còn thiếu:** giáo viên chưa rà soát chuyên môn; chưa có phần Nghe.
 
 ## v0.24.2 – Thẻ nghĩa không còn che sơ đồ mind map (01/01/2027)
 - **Đã làm:** bố cục hai cột từ 768px, tự cuộn tới ô đang chọn. Không có migration, không cần `db:update-content`.

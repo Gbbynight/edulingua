@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.24.3] – 01/01/2027 – Bộ đề 57–100 lớp 8
+- HSG8-BD57 … HSG8-BD100 → Bộ đề 57 … 100 lớp 8: bốn mươi tư đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
+- Không đổi mã ứng dụng. Không có migration, không cần `db:update-content`. Các đề chỉ hiện với học sinh sau khi quản trị viên nhập và phát hành.
+
 ## [0.24.2] – 01/01/2027 – Thẻ nghĩa không còn che sơ đồ mind map
 - Trên máy tính và máy tính bảng, thẻ nghĩa nằm cạnh sơ đồ nên không che từ nào, kể cả màn hình thấp. Trên điện thoại, trang tự cuộn để ô em vừa chọn không nằm dưới thẻ.
 
