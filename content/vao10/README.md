@@ -1,11 +1,11 @@
 # Bộ đề Ôn thi vào 10 THPT – môn Tiếng Anh
 
 - Nhánh "Ôn thi vào 10 THPT" ngang hàng với Ôn HSG lớp 6, 7, 8, 9. Trong CSDL dùng `grade = 10`; mã đề `V10-BDnn`; đánh số riêng, liên tục từ Bộ đề 1.
-- Các file JSON là **bản biên soạn lại** theo cấu trúc đề thi tuyển sinh lớp 10 (Bộ đề 1–8: năm học 2015–2016 đến 2020–2021; Bộ đề 9–37: đề ôn luyện năm học 2020–2021 và 2021–2022; Bộ đề 38, 39, 40: đề tỉnh Lạng Sơn năm học 2026–2027, 2024–2025 và 2025–2026): giữ dạng bài, điểm kiến thức và số câu; đổi câu chữ, ngữ cảnh, phương án; bài đọc viết mới. File đề gốc **không** đưa lên GitHub.
+- Các file JSON là **bản biên soạn lại** theo cấu trúc đề thi tuyển sinh lớp 10 (Bộ đề 1–8: năm học 2015–2016 đến 2020–2021; Bộ đề 9–37: đề ôn luyện năm học 2020–2021 và 2021–2022; Bộ đề 38, 39, 40: đề tỉnh Lạng Sơn năm học 2026–2027, 2024–2025 và 2025–2026; từ Bộ đề 41: soạn mới hoàn toàn theo ma trận, bảng đặc tả 2026–2027 của tỉnh Lạng Sơn): giữ dạng bài, điểm kiến thức và số câu; đổi câu chữ, ngữ cảnh, phương án; bài đọc viết mới. File đề gốc **không** đưa lên GitHub.
 - Đề gốc không có phần Nghe nên bộ đề cũng không có. Mỗi đề có 3 kĩ năng: Kiến thức ngôn ngữ, Đọc, Viết.
 - Chưa có xác nhận rà soát chuyên môn của giáo viên.
 
-Bộ đề 38 và 40 theo cấu trúc mới (từ năm học 2025–2026), mỗi đề 40 câu, 60 phút: phát âm 4, trắc nghiệm 8, cấu tạo từ 4, điền từ vào đoạn văn 6, đọc hiểu 6, tìm phần gạch chân sai 4, chọn câu viết đúng 4, viết lại câu 4.
+Bộ đề 38, 40, 41 và 42 theo cấu trúc mới (từ năm học 2025–2026), mỗi đề 40 câu, 60 phút: phát âm 4, trắc nghiệm 8, cấu tạo từ 4, điền từ vào đoạn văn 6, đọc hiểu 6, tìm phần gạch chân sai 4, chọn câu viết đúng 4, viết lại câu 4.
 
 Bộ đề 1–37 và 39, mỗi đề 40 câu, 60 phút: phát âm 5, trắc nghiệm 10, cấu tạo từ 5, điền từ vào đoạn văn 5, đọc hiểu 5, viết lại câu 5, viết câu theo gợi ý 5.
 
@@ -51,5 +51,7 @@ Bộ đề 1–37 và 39, mỗi đề 40 câu, 60 phút: phát âm 5, trắc ngh
 | V10-BD38 | Bộ đề 38 | Đề tuyển sinh Lạng Sơn 2026–2027 (8 bài) |
 | V10-BD39 | Bộ đề 39 | Đề tuyển sinh Lạng Sơn 2024–2025 |
 | V10-BD40 | Bộ đề 40 | Đề tuyển sinh Lạng Sơn 2025–2026 (8 bài) |
+| V10-BD41 | Bộ đề 41 | Ma trận, đặc tả Lạng Sơn 2026–2027 (8 bài) |
+| V10-BD42 | Bộ đề 42 | Ma trận, đặc tả Lạng Sơn 2026–2027 (8 bài) |
 
 Tạo lại file: `cd content/vao10/src && python3 v01.py` (tương tự với các đề khác). Khuôn chung ở `kit10.py`, dùng lại `content/hsg9/src/kit9.py`.

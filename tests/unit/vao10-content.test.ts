@@ -9,9 +9,9 @@ import { setRefGrade } from "@/lib/skill-lessons";
 
 const load = (dir: string, file: string) => importExamSchema.parse(JSON.parse(readFileSync(`content/${dir}/${file}`, "utf8")));
 const files = (dir: string) => readdirSync(`content/${dir}`).filter((f) => f.endsWith(".json")).sort();
-const CODES = Array.from({ length: 40 }, (_, i) => `V10-BD${String(i + 1).padStart(2, "0")}`);
+const CODES = Array.from({ length: 42 }, (_, i) => `V10-BD${String(i + 1).padStart(2, "0")}`);
 /** Đề theo cấu trúc tuyển sinh từ năm học 2025–2026: 8 bài, 32 câu trắc nghiệm. */
-const NEW_FORMAT = new Set(["V10-BD38", "V10-BD40"]);
+const NEW_FORMAT = new Set(["V10-BD38", "V10-BD40", "V10-BD41", "V10-BD42"]);
 
 describe("Nhánh Ôn thi vào 10 THPT", () => {
   it("tên khối", () => {
