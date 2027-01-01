@@ -1041,7 +1041,7 @@
    "part": "LANGUAGE",
    "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
-   "summaryVi": "Điểm cần nhớ:\n• computer số ít → was.\n• be used to V / for V-ing.\n• these toys số nhiều → do.\n• one of the + so sánh nhất.\n• Tự mình: himself.",
+   "summaryVi": "Điểm cần nhớ:\n• computer số ít → was.\n• be used to V / for V-ing.\n• these toys số nhiều → do.\n• one of the + so sánh nhất.\n• Tự mình: himself / by himself.",
    "questions": [
     {
      "section": "Tìm lỗi sai",
@@ -1200,14 +1200,21 @@
      "prompt": "My father repaired the radio [him].",
      "accepted": [
       "himself",
+      "by himself",
       "radio himself",
       "the radio himself",
       "repaired the radio himself",
       "father repaired the radio himself",
       "My father repaired the radio himself",
-      "My father repaired the radio himself."
+      "My father repaired the radio himself.",
+      "radio by himself",
+      "the radio by himself",
+      "repaired the radio by himself",
+      "father repaired the radio by himself",
+      "My father repaired the radio by himself",
+      "My father repaired the radio by himself."
      ],
-     "explanationVi": "Tự mình: himself.",
+     "explanationVi": "Tự mình: himself / by himself.",
      "whyCorrect": "Sửa: him → himself. Câu đúng: My father repaired the radio himself.",
      "translationVi": "Bố tôi tự sửa cái đài.",
      "speakEn": "My father repaired the radio himself."
@@ -1681,7 +1688,9 @@
      "accepted": [
       "My little sister wants to invent a machine to do her homework.",
       "My little sister wants to invent a machine that does her homework.",
-      "My little sister wants to invent a machine that can do her homework."
+      "My little sister wants to invent a machine which does her homework.",
+      "My little sister wants to invent a machine that can do her homework.",
+      "My little sister wants to invent a machine which can do her homework."
      ],
      "explanationVi": "want to V; to V chỉ mục đích.",
      "whyCorrect": "Câu đúng: My little sister wants to invent a machine to do her homework.",

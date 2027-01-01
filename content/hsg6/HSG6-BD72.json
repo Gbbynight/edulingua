@@ -1726,14 +1726,14 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nchicken / would / with / rice / your / you / like / noodles / or (câu hỏi)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nor / rice / would / you / noodles / with your chicken / like (câu hỏi)",
      "accepted": [
       "Would you like rice or noodles with your chicken?",
       "Would you like noodles or rice with your chicken?",
-      "Would you like your chicken with rice or noodles?",
-      "Would you like your chicken with noodles or rice?",
-      "Would you like chicken with your rice or noodles?",
-      "Would you like chicken with your noodles or rice?"
+      "With your chicken, would you like rice or noodles?",
+      "With your chicken, would you like noodles or rice?",
+      "With your chicken would you like rice or noodles?",
+      "With your chicken would you like noodles or rice?"
      ],
      "explanationVi": "Would you like A or B?",
      "whyCorrect": "Câu đúng: Would you like rice or noodles with your chicken?",
@@ -1744,7 +1744,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nat / very / the / table / the / people / noisy / are / next (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\ntable / at / people / very / the / next / the / noisy / are (câu kể)",
      "accepted": [
       "The people at the next table are very noisy."
      ],
@@ -1757,7 +1757,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nour / to / half / for / an hour / wait / had / food / we (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nhad / an hour / to / our / food / wait / half / we / for (câu kể)",
      "accepted": [
       "We had to wait half an hour for our food.",
       "We had to wait for our food half an hour."
@@ -1771,7 +1771,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nmenu / the / on / anything / there / cheaper / is (câu hỏi)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\non / cheaper / is / menu / there / anything / the (câu hỏi)",
      "accepted": [
       "Is there anything cheaper on the menu?"
      ],
@@ -1784,7 +1784,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nfather / some / money / left / for the waiter / my (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nmoney / for the waiter / father / some / left / my (câu kể)",
      "accepted": [
       "My father left some money for the waiter."
      ],

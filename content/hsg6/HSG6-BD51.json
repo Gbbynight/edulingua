@@ -564,7 +564,7 @@
      "type": "MCQ",
      "prompt": "My uncle ___ rice and corn on his farm.",
      "options": [
-      "raises",
+      "feeds",
       "grows",
       "goes",
       "makes up"
@@ -575,7 +575,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Raise là nuôi (gia súc)."
+       "why": "Feed là cho ăn."
       },
       {
        "index": 2,
@@ -908,7 +908,8 @@
      "type": "TEXT",
      "prompt": "A cow ___ (eat) about forty kilos of grass a day.",
      "accepted": [
-      "eats"
+      "eats",
+      "can eat"
      ],
      "explanationVi": "Sự thật → hiện tại đơn.",
      "whyCorrect": "Câu hoàn chỉnh: A cow eats about forty kilos of grass a day.",
@@ -1267,7 +1268,8 @@
      "prompt": "Điền một giới từ:\nThey sell their fruit ___ the local market.",
      "accepted": [
       "at",
-      "in"
+      "in",
+      "to"
      ],
      "explanationVi": "at/in the market: ở chợ.",
      "whyCorrect": "Câu hoàn chỉnh: They sell their fruit at the local market.",

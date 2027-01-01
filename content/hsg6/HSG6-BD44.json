@@ -1762,7 +1762,9 @@
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nof / are / Venice / the / full / water / in / streets (câu kể)",
      "accepted": [
       "The streets in Venice are full of water.",
-      "The streets are full of water in Venice."
+      "The streets are full of water in Venice.",
+      "In Venice, the streets are full of water.",
+      "In Venice the streets are full of water."
      ],
      "explanationVi": "full of: đầy.",
      "whyCorrect": "Câu đúng: The streets in Venice are full of water.",
@@ -1801,7 +1803,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nis / with / people / a / friendly / city / peaceful / hue (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nis / with / people / a / friendly / city / peaceful / Hue (câu kể)",
      "accepted": [
       "Hue is a peaceful city with friendly people.",
       "Hue is a friendly city with peaceful people."

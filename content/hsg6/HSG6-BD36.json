@@ -874,7 +874,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "Điểm cần nhớ:\n• last January → quá khứ đơn.\n• Sự thật hiển nhiên → hiện tại đơn.\n• now → hiện tại tiếp diễn.\n• will + V trong câu điều kiện loại 1.\n• enjoy + V-ing.",
+   "summaryVi": "Điểm cần nhớ:\n• last January → quá khứ đơn.\n• Sự thật hiển nhiên → hiện tại đơn.\n• now → hiện tại tiếp diễn.\n• tomorrow → tương lai; câu điều kiện loại 1: will + V.\n• enjoy + V-ing.",
    "questions": [
     {
      "section": "Chia động từ",
@@ -920,16 +920,22 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "We ___ (not go) camping if the weather is bad.",
+     "prompt": "We ___ (not go) camping tomorrow if the weather is bad.",
      "accepted": [
       "will not go",
+      "are not going to go",
+      "are not going",
       "won't go",
-      "'ll not go"
+      "aren't going to go",
+      "aren't going",
+      "'ll not go",
+      "'re not going to go",
+      "'re not going"
      ],
-     "explanationVi": "will + V trong câu điều kiện loại 1.",
-     "whyCorrect": "Câu hoàn chỉnh: We will not go camping if the weather is bad.",
-     "translationVi": "Nếu thời tiết xấu, chúng tôi sẽ không đi cắm trại.",
-     "speakEn": "We will not go camping if the weather is bad."
+     "explanationVi": "tomorrow → tương lai; câu điều kiện loại 1: will + V.",
+     "whyCorrect": "Câu hoàn chỉnh: We will not go camping tomorrow if the weather is bad.",
+     "translationVi": "Nếu ngày mai thời tiết xấu, chúng tôi sẽ không đi cắm trại.",
+     "speakEn": "We will not go camping tomorrow if the weather is bad."
     },
     {
      "section": "Chia động từ",
@@ -1266,7 +1272,12 @@
       "What does Ha like best?",
       "Which season does Ha like the best?",
       "Which season does Ha like most?",
-      "What season does Ha like most?"
+      "What season does Ha like most?",
+      "What season does Ha like the best?",
+      "What is Ha's favorite season?",
+      "What's Ha's favorite season?",
+      "What is Ha's favourite season?",
+      "What's Ha's favourite season?"
      ],
      "explanationVi": "Which season: hỏi mùa nào.",
      "whyCorrect": "Câu hỏi đúng: Which season does Ha like best?",
@@ -1760,12 +1771,16 @@
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\ncold / and / is / dry / January / in / usually / it (câu kể)",
      "accepted": [
       "It is usually cold and dry in January.",
+      "Usually it is cold and dry in January.",
+      "Usually it is dry and cold in January.",
       "In January, it is usually cold and dry.",
       "It is usually dry and cold in January.",
       "In January, it is usually dry and cold.",
       "In January it is usually cold and dry.",
       "In January it is usually dry and cold.",
       "It's usually cold and dry in January.",
+      "Usually it's cold and dry in January.",
+      "Usually it's dry and cold in January.",
       "In January, it's usually cold and dry.",
       "It's usually dry and cold in January.",
       "In January, it's usually dry and cold.",

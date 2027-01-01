@@ -145,7 +145,7 @@ def U(line):
     acc = [stop(x, is_q) for x in variants(ex(a))]
     return text("Viết câu theo gợi ý", "Writing", f"Dùng từ gợi ý viết thành câu hoàn chỉnh:\n{p}", acc, rule, f"Câu đúng: {acc[0]}", vi, acc[0])
 
-NAMES = set("Lan Mai Nam Hoa Minh Linh Phong Tom Anna Peter Mary Jack Ben Lucy David Emma Viet Ha Da Ms Mr Mrs Vietnam Quang Long Trang Hung Tuan Vy Khoa Duc An Binh Thu Nga Son Hai Dung Phuc Lam Tet Lang London English".split())
+NAMES = set("Lan Mai Nam Hoa Minh Linh Phong Tom Anna Peter Mary Jack Ben Lucy David Emma Viet Ha Hue Da Ms Mr Mrs Vietnam Quang Long Trang Hung Tuan Vy Khoa Duc An Binh Thu Nga Son Hai Dung Phuc Lam Tet Lang London English".split())
 
 def split(p): return [re.sub(r"\s+", " ", x).strip() for x in p.strip().split("\n")if x.strip()]
 def sentences(para): return re.split(r"(?<=[.!?”])\s+(?=[A-ZĐÀ-Ỹ“{(])", para)

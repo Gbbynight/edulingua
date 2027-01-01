@@ -874,7 +874,7 @@
    "part": "LANGUAGE",
    "title": "Bài 4. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
-   "summaryVi": "Điểm cần nhớ:\n• Sự thật → hiện tại đơn.\n• Last summer → quá khứ đơn.\n• remember + to V: nhớ phải làm.\n• now → hiện tại tiếp diễn.\n• if + hiện tại đơn, will + V.",
+   "summaryVi": "Điểm cần nhớ:\n• Sự thật → hiện tại đơn.\n• Last summer → quá khứ đơn.\n• remember + to V: nhớ phải làm.\n• now → hiện tại tiếp diễn.\n• if + hiện tại đơn, will + V (dự đoán cho hôm nay).",
    "questions": [
     {
      "section": "Chia động từ",
@@ -932,15 +932,17 @@
      "section": "Chia động từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "You ___ (get) a sunburn if you don't wear a hat.",
+     "prompt": "It's very hot today. You ___ (get) a sunburn if you don't wear a hat.",
      "accepted": [
       "will get",
-      "'ll get"
+      "are going to get",
+      "'ll get",
+      "'re going to get"
      ],
-     "explanationVi": "if + hiện tại đơn, will + V.",
-     "whyCorrect": "Câu hoàn chỉnh: You will get a sunburn if you don't wear a hat.",
-     "translationVi": "Bạn sẽ bị cháy nắng nếu không đội mũ.",
-     "speakEn": "You will get a sunburn if you don't wear a hat."
+     "explanationVi": "if + hiện tại đơn, will + V (dự đoán cho hôm nay).",
+     "whyCorrect": "Câu hoàn chỉnh: It's very hot today. You will get a sunburn if you don't wear a hat.",
+     "translationVi": "Hôm nay trời rất nóng. Bạn sẽ bị cháy nắng nếu không đội mũ.",
+     "speakEn": "It's very hot today. You will get a sunburn if you don't wear a hat."
     }
    ]
   },
@@ -954,14 +956,14 @@
      "section": "Cấu tạo từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Phong Nha is a ___ cave in Quang Binh. (WONDER)",
+     "prompt": "Phong Nha is a ___ cave in central Viet Nam. (WONDER)",
      "accepted": [
       "wonderful"
      ],
      "explanationVi": "wonder + -ful = wonderful: tuyệt vời.",
-     "whyCorrect": "Câu hoàn chỉnh: Phong Nha is a wonderful cave in Quang Binh.",
-     "translationVi": "Phong Nha là một hang động tuyệt vời ở Quảng Bình.",
-     "speakEn": "Phong Nha is a wonderful cave in Quang Binh.",
+     "whyCorrect": "Câu hoàn chỉnh: Phong Nha is a wonderful cave in central Viet Nam.",
+     "translationVi": "Phong Nha là một hang động tuyệt vời ở miền Trung Việt Nam.",
+     "speakEn": "Phong Nha is a wonderful cave in central Viet Nam.",
      "vocabulary": [
       {
        "term": "wonderful",
@@ -1096,6 +1098,7 @@
      "prompt": "We [must to] keep the beach clean.",
      "accepted": [
       "must",
+      "have to",
       "must keep",
       "must keep the beach",
       "must keep the beach clean",
@@ -1103,7 +1106,15 @@
       "We must keep",
       "We must keep the beach",
       "We must keep the beach clean",
-      "We must keep the beach clean."
+      "We must keep the beach clean.",
+      "have to keep",
+      "have to keep the beach",
+      "have to keep the beach clean",
+      "We have to",
+      "We have to keep",
+      "We have to keep the beach",
+      "We have to keep the beach clean",
+      "We have to keep the beach clean."
      ],
      "explanationVi": "must + V nguyên mẫu, không có to.",
      "whyCorrect": "Sửa: must to → must. Câu đúng: We must keep the beach clean.",
@@ -1740,7 +1751,8 @@
      "type": "TEXT",
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nhottest / Sahara / desert / in the world / the / is / the (câu hỏi)",
      "accepted": [
-      "Is the Sahara the hottest desert in the world?"
+      "Is the Sahara the hottest desert in the world?",
+      "Is the hottest desert in the world the Sahara?"
      ],
      "explanationVi": "Is + S + the + so sánh nhất + N?",
      "whyCorrect": "Câu đúng: Is the Sahara the hottest desert in the world?",
@@ -1766,7 +1778,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nswimming / are / river / in / cool / children / the / the (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nchildren / are / cool river / the / swimming / in / the (câu kể)",
      "accepted": [
       "The children are swimming in the cool river."
      ],
@@ -1779,7 +1791,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nyour / how / country / have / beautiful / does / many / beaches (câu hỏi)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nbeautiful / many / have / how / country / beaches / your / does (câu hỏi)",
      "accepted": [
       "How many beautiful beaches does your country have?"
      ],
@@ -1792,9 +1804,11 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nleave / not / in / forest / rubbish / the / we / any / must (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nrubbish / leave / any / the / in / we / forest / not / must (câu kể)",
      "accepted": [
-      "We must not leave any rubbish in the forest."
+      "We must not leave any rubbish in the forest.",
+      "In the forest, we must not leave any rubbish.",
+      "In the forest we must not leave any rubbish."
      ],
      "explanationVi": "must not + V nguyên mẫu.",
      "whyCorrect": "Câu đúng: We must not leave any rubbish in the forest.",

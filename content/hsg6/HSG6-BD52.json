@@ -1738,7 +1738,9 @@
      "type": "TEXT",
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nchildren / quiet / corner / young / library / for / a / has / the (câu kể)",
      "accepted": [
-      "The library has a quiet corner for young children."
+      "The library has a quiet corner for young children.",
+      "The quiet library has a corner for young children.",
+      "The library has a corner for quiet young children."
      ],
      "explanationVi": "S số ít + has.",
      "whyCorrect": "Câu đúng: The library has a quiet corner for young children.",
@@ -1779,7 +1781,12 @@
      "type": "TEXT",
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nstory / the / could / boy / the / talk / animals / in / to (câu kể)",
      "accepted": [
-      "The boy in the story could talk to animals."
+      "The boy in the story could talk to animals.",
+      "In the story, the boy could talk to animals.",
+      "Animals in the story could talk to the boy.",
+      "In the story, animals could talk to the boy.",
+      "In the story the boy could talk to animals.",
+      "In the story animals could talk to the boy."
      ],
      "explanationVi": "could + V nguyên mẫu.",
      "whyCorrect": "Câu đúng: The boy in the story could talk to animals.",

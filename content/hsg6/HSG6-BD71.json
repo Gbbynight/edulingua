@@ -1240,7 +1240,7 @@
    "part": "READING",
    "title": "Bài 8. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
-   "summaryVi": "Điểm cần nhớ:\n• Couldn't + V: không tìm thấy.\n• In the fridge.\n• Your + danh từ.\n• With different shoes: với giày khác nhau.\n• Half of: một nửa.",
+   "summaryVi": "Điểm cần nhớ:\n• Couldn't + V: không tìm thấy.\n• In the fridge: trong tủ lạnh (under, behind, on cũng đúng ngữ pháp).\n• Your + danh từ.\n• With different shoes: với giày khác nhau.\n• Half of: một nửa.",
    "questions": [
     {
      "section": "Điền từ vào đoạn văn",
@@ -1263,9 +1263,12 @@
      "prompt": "Chỗ trống (2): I looked under the bed, behind the door and even ___ the fridge.",
      "accepted": [
       "in",
-      "inside"
+      "inside",
+      "under",
+      "behind",
+      "on"
      ],
-     "explanationVi": "In the fridge.",
+     "explanationVi": "In the fridge: trong tủ lạnh (under, behind, on cũng đúng ngữ pháp).",
      "whyCorrect": "Câu hoàn chỉnh: I looked under the bed, behind the door and even in the fridge.",
      "translationVi": "Tôi tìm dưới gầm giường, sau cửa và cả trong tủ lạnh.",
      "speakEn": "I looked under the bed, behind the door and even in the fridge."

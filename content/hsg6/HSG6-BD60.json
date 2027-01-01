@@ -1184,6 +1184,7 @@
      "prompt": "She was happy because everyone [bring] her a present.",
      "accepted": [
       "brought",
+      "had brought",
       "brought her",
       "brought her a present",
       "everyone brought",
@@ -1201,7 +1202,25 @@
       "She was happy because everyone brought",
       "She was happy because everyone brought her",
       "She was happy because everyone brought her a present",
-      "She was happy because everyone brought her a present."
+      "She was happy because everyone brought her a present.",
+      "had brought her",
+      "had brought her a present",
+      "everyone had brought",
+      "everyone had brought her",
+      "everyone had brought her a present",
+      "because everyone had brought",
+      "because everyone had brought her",
+      "because everyone had brought her a present",
+      "happy because everyone had brought",
+      "happy because everyone had brought her",
+      "happy because everyone had brought her a present",
+      "was happy because everyone had brought",
+      "was happy because everyone had brought her",
+      "was happy because everyone had brought her a present",
+      "She was happy because everyone had brought",
+      "She was happy because everyone had brought her",
+      "She was happy because everyone had brought her a present",
+      "She was happy because everyone had brought her a present."
      ],
      "explanationVi": "was → quá khứ: brought.",
      "whyCorrect": "Sửa: bring → brought. Câu đúng: She was happy because everyone brought her a present.",
@@ -1753,7 +1772,10 @@
      "type": "TEXT",
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nyou / party / Sunday / next / to / come / can / my (câu hỏi)",
      "accepted": [
-      "Can you come to my party next Sunday?"
+      "Can you come to my party next Sunday?",
+      "Can you come next Sunday to my party?",
+      "Next Sunday, can you come to my party?",
+      "Next Sunday can you come to my party?"
      ],
      "explanationVi": "Can you + V?",
      "whyCorrect": "Câu đúng: Can you come to my party next Sunday?",

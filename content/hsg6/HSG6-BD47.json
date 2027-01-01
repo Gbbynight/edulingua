@@ -595,7 +595,7 @@
      "type": "MCQ",
      "prompt": "Doctor robots can ___ sick people and give them medicine.",
      "options": [
-      "look for",
+      "look like",
       "look up",
       "look out",
       "look after"
@@ -606,7 +606,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Look for là tìm kiếm."
+       "why": "Look like là trông giống."
       },
       {
        "index": 1,
@@ -882,7 +882,8 @@
      "type": "TEXT",
      "prompt": "In the past, factory workers ___ (do) all the heavy work.",
      "accepted": [
-      "did"
+      "did",
+      "used to do"
      ],
      "explanationVi": "In the past → quá khứ đơn.",
      "whyCorrect": "Câu hoàn chỉnh: In the past, factory workers did all the heavy work.",
@@ -1279,15 +1280,15 @@
      "section": "Giới từ",
      "skill": "Language",
      "type": "TEXT",
-     "prompt": "Điền một giới từ:\nRobots can work ___ the clock.",
+     "prompt": "Điền một giới từ:\nRobots never sleep, so they can work ___ the clock.",
      "accepted": [
       "round",
       "around"
      ],
      "explanationVi": "round the clock: suốt ngày đêm.",
-     "whyCorrect": "Câu hoàn chỉnh: Robots can work round the clock.",
-     "translationVi": "Rô-bốt có thể làm việc suốt ngày đêm.",
-     "speakEn": "Robots can work round the clock."
+     "whyCorrect": "Câu hoàn chỉnh: Robots never sleep, so they can work round the clock.",
+     "translationVi": "Rô-bốt không bao giờ ngủ nên có thể làm việc suốt ngày đêm.",
+     "speakEn": "Robots never sleep, so they can work round the clock."
     },
     {
      "section": "Giới từ",
@@ -1607,8 +1608,12 @@
       "Robot A is the fastest of the three",
       "fastest of all",
       "Robot A is the fastest of all",
+      "fastest of the three robots",
+      "Robot A is the fastest of the three robots",
       "fastest robot of the three",
       "Robot A is the fastest robot of the three",
+      "fastest robot of all",
+      "Robot A is the fastest robot of all",
       "fastest robot",
       "Robot A is the fastest robot",
       "fastest one",

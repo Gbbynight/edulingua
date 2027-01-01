@@ -1213,9 +1213,10 @@
      "type": "TEXT",
      "prompt": "Đặt câu hỏi cho phần gạch chân: Linh uses the Internet **two hours a day**.",
      "accepted": [
-      "How often does Linh use the Internet?",
-      "How long does Linh use the Internet a day?",
       "How many hours a day does Linh use the Internet?",
+      "How long does Linh use the Internet a day?",
+      "How many hours a day does Linh spend on the Internet?",
+      "How much time does Linh spend on the Internet every day?",
       "How long a day does Linh use the Internet?",
       "How much time does Linh spend on the Internet a day?",
       "How many hours does Linh use the Internet a day?",
@@ -1223,9 +1224,9 @@
       "How long does Linh use the Internet each day?"
      ],
      "explanationVi": "How long / How many hours a day: hỏi mấy tiếng mỗi ngày.",
-     "whyCorrect": "Câu hỏi đúng: How often does Linh use the Internet?",
+     "whyCorrect": "Câu hỏi đúng: How many hours a day does Linh use the Internet?",
      "translationVi": "Mỗi ngày Linh dùng mạng bao lâu? – Hai tiếng.",
-     "speakEn": "How often does Linh use the Internet? Linh uses the Internet two hours a day."
+     "speakEn": "How many hours a day does Linh use the Internet? Linh uses the Internet two hours a day."
     },
     {
      "section": "Đặt câu hỏi",
@@ -1612,8 +1613,8 @@
      "speakEn": "Who uses the lights today? Farmers."
     }
    ],
-   "passage": "What do you do when lions want to eat your cows? A nine-year-old boy in Kenya called Richard Turere began to look for an answer.\n\nRichard's family kept cows near Nairobi National Park. At night lions came out of the park and killed the cows, and it was Richard's job to look after them. First he used fire, but the lions were not afraid of it. Then he made a man of old clothes, but lions are clever. After one night they knew that he was not real.\n\nOne night Richard walked around with a torch and saw something important: the lions stayed away from a moving light. He took an old car battery, some broken torches and the part that makes a car's lights go on and off. He connected them, and the lights flashed one after another. The lions thought somebody was walking there!\n\nThe lions never came back. Richard was only eleven at that time. His neighbours asked for the lights too, and today farmers in many places use them.",
-   "passageVi": "Bạn sẽ làm gì khi sư tử muốn ăn thịt bò của bạn? Một cậu bé chín tuổi ở Kenya tên là Richard Turere đã bắt đầu đi tìm câu trả lời.\n\nGia đình Richard nuôi bò gần Vườn quốc gia Nairobi. Ban đêm sư tử ra khỏi vườn và giết bò, và việc của Richard là trông chúng. Đầu tiên cậu dùng lửa, nhưng sư tử không sợ. Rồi cậu làm một hình nộm bằng quần áo cũ, nhưng sư tử rất khôn. Sau một đêm chúng biết đó không phải người thật.\n\nMột đêm Richard cầm đèn pin đi quanh và nhận ra điều quan trọng: sư tử tránh xa ánh sáng di chuyển. Cậu lấy một bình ắc quy ô tô cũ, vài chiếc đèn pin hỏng và bộ phận làm đèn ô tô nhấp nháy. Cậu nối chúng lại, và các đèn lần lượt chớp sáng. Sư tử tưởng có ai đang đi ở đó!\n\nSư tử không bao giờ quay lại. Khi đó Richard mới mười một tuổi. Hàng xóm cũng xin đèn, và ngày nay nông dân ở nhiều nơi dùng chúng."
+   "passage": "What do you do when lions want to eat your cows? A nine-year-old boy in Kenya called Richard Turere began to look for an answer.\n\nRichard's family kept cows near Nairobi National Park. At night lions came out of the park and killed the cows, and it was Richard's job to look after them. First he used fire, but the lions were not afraid of it. Then he made a man of old clothes, but lions are clever. After one night they knew that he was not real.\n\nOne night Richard walked around with a torch and saw something important: the lions stayed away from a moving light. He took an old car battery, some broken torches and the part that makes a motorbike's lights go on and off. He connected them, and the lights flashed one after another. The lions thought somebody was walking there!\n\nThe lions never came back. Richard was only eleven at that time. His neighbours asked for the lights too, and today farmers in many places use them.",
+   "passageVi": "Bạn sẽ làm gì khi sư tử muốn ăn thịt bò của bạn? Một cậu bé chín tuổi ở Kenya tên là Richard Turere đã bắt đầu đi tìm câu trả lời.\n\nGia đình Richard nuôi bò gần Vườn quốc gia Nairobi. Ban đêm sư tử ra khỏi vườn và giết bò, và việc của Richard là trông chúng. Đầu tiên cậu dùng lửa, nhưng sư tử không sợ. Rồi cậu làm một hình nộm bằng quần áo cũ, nhưng sư tử rất khôn. Sau một đêm chúng biết đó không phải người thật.\n\nMột đêm Richard cầm đèn pin đi quanh và nhận ra điều quan trọng: sư tử tránh xa ánh sáng di chuyển. Cậu lấy một bình ắc quy ô tô cũ, vài chiếc đèn pin hỏng và bộ phận làm đèn xe máy nhấp nháy. Cậu nối chúng lại, và các đèn lần lượt chớp sáng. Sư tử tưởng có ai đang đi ở đó!\n\nSư tử không bao giờ quay lại. Khi đó Richard mới mười một tuổi. Hàng xóm cũng xin đèn, và ngày nay nông dân ở nhiều nơi dùng chúng."
   },
   {
    "part": "WRITING",
@@ -1655,6 +1656,10 @@
       "This phone is not as heavy as my old one",
       "not as heavy as my old phone",
       "This phone is not as heavy as my old phone",
+      "not so heavy as my old one",
+      "This phone is not so heavy as my old one",
+      "not so heavy as my old phone",
+      "This phone is not so heavy as my old phone",
       "less heavy than my old one",
       "This phone is less heavy than my old one",
       "less heavy than my old phone",
@@ -1768,7 +1773,8 @@
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nevery day / do / hours / many / online / how / spend / you (câu hỏi)",
      "accepted": [
       "How many hours do you spend online every day?",
-      "How many hours every day do you spend online?"
+      "How many hours every day do you spend online?",
+      "How many hours do you spend every day online?"
      ],
      "explanationVi": "How many hours + do + S + spend?",
      "whyCorrect": "Câu đúng: How many hours do you spend online every day?",

@@ -1238,6 +1238,8 @@
      "accepted": [
       "How far is it from your house to school?",
       "How far is your house from school?",
+      "How far is your school from your house?",
+      "How far is school from your house?",
       "How far is it from your house to your school?",
       "How many kilometres is it from your house to school?"
      ],
@@ -1641,7 +1643,9 @@
       "ride a bicycle to school",
       "I ride a bicycle to school",
       "cycle to school",
-      "I cycle to school"
+      "I cycle to school",
+      "bike to school",
+      "I bike to school"
      ],
      "explanationVi": "go by bike = ride a bike = cycle.",
      "whyCorrect": "Câu hoàn chỉnh: I ride my bike to school.",
@@ -1746,7 +1750,9 @@
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nan hour / the / for / train / to / had / we / for / wait (câu kể)",
      "accepted": [
       "We had to wait for the train for an hour.",
-      "We had to wait for an hour for the train."
+      "We had to wait for an hour for the train.",
+      "For an hour, we had to wait for the train.",
+      "For an hour we had to wait for the train."
      ],
      "explanationVi": "had to + V; wait for.",
      "whyCorrect": "Câu đúng: We had to wait for the train for an hour.",
@@ -1760,7 +1766,11 @@
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nbus / stops / before / get / off / the / don't / it (câu kể)",
      "accepted": [
       "Don't get off the bus before it stops.",
-      "Do not get off the bus before it stops."
+      "Before it stops, don't get off the bus.",
+      "Before it stops don't get off the bus.",
+      "Do not get off the bus before it stops.",
+      "Before it stops, do not get off the bus.",
+      "Before it stops do not get off the bus."
      ],
      "explanationVi": "Don't + V; get off: xuống xe.",
      "whyCorrect": "Câu đúng: Don't get off the bus before it stops.",
@@ -1774,7 +1784,8 @@
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nhere / far / train station / from / is / it / to / the (câu hỏi)",
      "accepted": [
       "Is it far from here to the train station?",
-      "Is it far to the train station from here?"
+      "Is it far to the train station from here?",
+      "Is it far from the train station to here?"
      ],
      "explanationVi": "Is it far from … to …?",
      "whyCorrect": "Câu đúng: Is it far from here to the train station?",

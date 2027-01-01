@@ -12,7 +12,7 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.19.0** • Giai đoạn hiệ
 
 ## Bộ đề 32–100 lớp 6 (01/01/2027, nhánh `content/hsg6-sets-32-100`)
 - **Đã làm:** HSG6-BD32 … HSG6-BD100 (69 đề, mỗi đề 60 câu, 11 bài, 75 phút, 3 kĩ năng), đưa tổng số Bộ đề lớp 6 lên 100. Tài liệu tham khảo (94 file) phần lớn ở mức lớp 8–9 nên chỉ lấy dạng bài, câu hỏi và bài đọc viết mới ở mức HSG lớp 6, mỗi đề một chủ đề. Không đổi mã ứng dụng, không có migration.
-- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, vị trí đáp án rải đều, không trùng câu với mọi đề đang có); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 4.140 câu, đã sửa 437 chỗ: chủ yếu bổ sung cách trả lời đúng còn thiếu, thay lựa chọn nhiễu cũng đúng, sửa chi tiết chưa chính xác trong bài đọc về người thật.
+- **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, vị trí đáp án rải đều, không trùng câu với mọi đề đang có); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 4.140 câu, hai lượt, đã sửa 437 chỗ ở lượt 1 và 95 chỗ nhỏ ở lượt 2 (lượt 2 không thấy đáp án trắc nghiệm nào sai): chủ yếu bổ sung cách trả lời đúng còn thiếu, thay lựa chọn nhiễu cũng đúng, sửa chi tiết chưa chính xác trong bài đọc về người thật.
 - **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 69 file `HSG6-BD32.json` … `HSG6-BD100.json` trong `content/hsg6` rồi phát hành.
 - **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
 

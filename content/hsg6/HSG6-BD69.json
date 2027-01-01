@@ -1264,14 +1264,14 @@
      "section": "Điền từ vào đoạn văn",
      "skill": "Reading",
      "type": "TEXT",
-     "prompt": "Chỗ trống (2): I live ___ my parents and my grandmother in Lang Son, a town in the north of Viet Nam.",
+     "prompt": "Chỗ trống (2): I live ___ my parents and my grandmother in Lang Son, a city in the north of Viet Nam.",
      "accepted": [
       "with"
      ],
      "explanationVi": "Live with: sống cùng.",
-     "whyCorrect": "Câu hoàn chỉnh: I live with my parents and my grandmother in Lang Son, a town in the north of Viet Nam.",
+     "whyCorrect": "Câu hoàn chỉnh: I live with my parents and my grandmother in Lang Son, a city in the north of Viet Nam.",
      "translationVi": "Mình sống cùng bố mẹ và bà ở Lạng Sơn, một thành phố phía bắc Việt Nam.",
-     "speakEn": "I live with my parents and my grandmother in Lang Son, a town in the north of Viet Nam."
+     "speakEn": "I live with my parents and my grandmother in Lang Son, a city in the north of Viet Nam."
     },
     {
      "section": "Điền từ vào đoạn văn",
@@ -1311,7 +1311,6 @@
      "accepted": [
       "any",
       "some",
-      "a",
       "many"
      ],
      "explanationVi": "Any + số nhiều trong câu hỏi.",
@@ -1320,7 +1319,7 @@
      "speakEn": "Do you have any hobbies?"
     }
    ],
-   "passage": "Dear Sam,\n\nThank you for your letter and the photo of your farm. My name (1) ___ Vy, and I'm in grade 6. I live (2) ___ my parents and my grandmother in Lang Son, a town in the north of Viet Nam. It is (3) ___ the mountains, and in winter it can be very cold.\n\nYou asked me what I do in my free time. I love cooking! Last Sunday I made a cake for the (4) ___ time. It looked terrible, but my family ate all of it. Do you have (5) ___ hobbies? Please tell me about them. I'm sending you a small picture of our kitchen. Can you find the cat?\n\nYour new friend, Vy",
+   "passage": "Dear Sam,\n\nThank you for your letter and the photo of your farm. My name (1) ___ Vy, and I'm in grade 6. I live (2) ___ my parents and my grandmother in Lang Son, a city in the north of Viet Nam. It is (3) ___ the mountains, and in winter it can be very cold.\n\nYou asked me what I do in my free time. I love cooking! Last Sunday I made a cake for the (4) ___ time. It looked terrible, but my family ate all of it. Do you have (5) ___ hobbies? Please tell me about them. I'm sending you a small picture of our kitchen. Can you find the cat?\n\nYour new friend, Vy",
    "passageVi": "Sam thân mến,\n\nCảm ơn bạn về lá thư và bức ảnh trang trại. Tên mình (1) là Vy, mình học lớp 6. Mình sống (2) cùng bố mẹ và bà ở Lạng Sơn, một thành phố phía bắc Việt Nam. Nơi đây (3) gần núi và mùa đông có thể rất lạnh.\n\nBạn hỏi mình làm gì lúc rảnh. Mình mê nấu ăn! Chủ nhật vừa rồi mình làm bánh (4) lần đầu tiên. Nó trông kinh khủng nhưng cả nhà ăn hết. Bạn có sở thích (5) nào không? Kể cho mình nghe nhé. Mình gửi bạn một bức tranh nhỏ vẽ căn bếp nhà mình. Bạn có tìm được con mèo không?\n\nBạn mới của cậu, Vy"
   },
   {
@@ -1566,6 +1565,8 @@
      "accepted": [
       "happy because of your letter",
       "I was happy because of your letter",
+      "made happy by your letter",
+      "I was made happy by your letter",
       "happy to get your letter",
       "I was happy to get your letter",
       "happy with your letter",

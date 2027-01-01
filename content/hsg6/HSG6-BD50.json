@@ -959,7 +959,8 @@
      "accepted": [
       "lovable",
       "loving",
-      "lovely"
+      "lovely",
+      "loveable"
      ],
      "explanationVi": "love → lovable / lovely / loving: đáng yêu, tình cảm.",
      "whyCorrect": "Câu hoàn chỉnh: The puppy is so lovable that it always sleeps on my bed.",
@@ -1696,10 +1697,12 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\non / a / little / cat / sleeps / soft / pillow / my (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\non / cat / soft pillow / little / sleeps / a / my (câu kể)",
      "accepted": [
       "My little cat sleeps on a soft pillow.",
-      "My soft cat sleeps on a little pillow."
+      "A little cat sleeps on my soft pillow.",
+      "My cat sleeps on a little soft pillow.",
+      "A cat sleeps on my little soft pillow."
      ],
      "explanationVi": "a + adj + N.",
      "whyCorrect": "Câu đúng: My little cat sleeps on a soft pillow.",
@@ -1710,7 +1713,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nrain / to / walk / have / the / you / do / your / dog / in (câu hỏi)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nto / dog / have / walk / your / the / rain / do / you / in (câu hỏi)",
      "accepted": [
       "Do you have to walk your dog in the rain?"
      ],
@@ -1723,7 +1726,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\ndidn't / the / bark / the / old / dog / man / at (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nbark / dog / the / didn't / man / old / at / the (câu kể)",
      "accepted": [
       "The dog didn't bark at the old man.",
       "The old dog didn't bark at the man."
@@ -1737,7 +1740,7 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nfresh / water / fish / every week / she / gives / her (câu kể)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nevery week / fish / she / water / fresh / gives / her (câu kể)",
      "accepted": [
       "She gives her fish fresh water every week.",
       "Every week, she gives her fish fresh water.",
@@ -1752,9 +1755,12 @@
      "section": "Sắp xếp từ",
      "skill": "Writing",
      "type": "TEXT",
-     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nthe / pet / animal / is / which / for / children / best (câu hỏi)",
+     "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\nchildren / best / the / pet / which / for / is / animal (câu hỏi)",
      "accepted": [
-      "Which animal is the best pet for children?"
+      "Which animal is the best pet for children?",
+      "Which pet is the best animal for children?",
+      "Which is the best pet animal for children?",
+      "Which pet animal is the best for children?"
      ],
      "explanationVi": "the best + N.",
      "whyCorrect": "Câu đúng: Which animal is the best pet for children?",

@@ -1391,7 +1391,7 @@
    "part": "READING",
    "title": "Bài 9. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
-   "summaryVi": "Các chi tiết trả lời câu hỏi:\n• For eighty-three days nobody saw the sun.\n• The friend made a joke.\n• a helicopter carried a huge steel mirror.\n• a computer turns it to follow the sun.\n• Some old people took off their coats.",
+   "summaryVi": "Các chi tiết trả lời câu hỏi:\n• For eighty-three days nobody saw the sun.\n• Giacomo started to draw a plan for a giant mirror.\n• a helicopter carried a huge steel mirror.\n• a computer turns it to follow the sun.\n• Some old people took off their coats.",
    "questions": [
     {
      "section": "Đọc hiểu",
@@ -1428,7 +1428,7 @@
      "section": "Đọc hiểu",
      "skill": "Reading",
      "type": "MCQ",
-     "prompt": "Who had the idea of the mirror first?",
+     "prompt": "Who drew the plan for the mirror?",
      "options": [
       "A computer",
       "A pilot",
@@ -1437,23 +1437,23 @@
      ],
      "correctIndex": 2,
      "explanationVi": "Tìm câu chứa thông tin trong bài rồi so với từng phương án.",
-     "whyCorrect": "Chi tiết trong bài: The friend made a joke.",
+     "whyCorrect": "Chi tiết trong bài: Giacomo started to draw a plan for a giant mirror.",
      "wrongOptions": [
       {
        "index": 0,
-       "why": "“A computer” không đúng với bài. Chi tiết cần xem: The friend made a joke."
+       "why": "“A computer” không đúng với bài. Chi tiết cần xem: Giacomo started to draw a plan for a giant mirror."
       },
       {
        "index": 1,
-       "why": "“A pilot” không đúng với bài. Chi tiết cần xem: The friend made a joke."
+       "why": "“A pilot” không đúng với bài. Chi tiết cần xem: Giacomo started to draw a plan for a giant mirror."
       },
       {
        "index": 3,
-       "why": "“An old woman” không đúng với bài. Chi tiết cần xem: The friend made a joke."
+       "why": "“An old woman” không đúng với bài. Chi tiết cần xem: Giacomo started to draw a plan for a giant mirror."
       }
      ],
-     "translationVi": "Ai nghĩ ra tấm gương đầu tiên? – Bạn của ông trưởng làng.",
-     "speakEn": "Who had the idea of the mirror first? The mayor's friend."
+     "translationVi": "Ai vẽ bản thiết kế tấm gương? – Bạn của ông trưởng làng.",
+     "speakEn": "Who drew the plan for the mirror? The mayor's friend."
     },
     {
      "section": "Đọc hiểu",
@@ -1549,8 +1549,8 @@
      "speakEn": "What did some old people do on the first day? They took off their coats."
     }
    ],
-   "passage": "The village of Viganella lies at the bottom of a deep valley in the mountains of Italy. For hundreds of years its people had a sad winter. On the eleventh of November the sun went behind the mountain, and it did not come back until the second of February. For eighty-three days nobody saw the sun!\n\nIn 1999 the mayor, Franco Midali, was talking about this problem with a friend. The friend made a joke: “If the sun can't come to us, let's bring it with a mirror!” The mayor did not laugh. He started to work on the idea.\n\nIt took seven years. In 2006 a helicopter carried a huge steel mirror to the side of the mountain opposite the village. The mirror is eight metres wide and five metres high, and a computer turns it to follow the sun. The light falls on the village square.\n\nOn the first day the whole village came out to stand in the light. Some old people took off their coats, and the church bells rang.",
-   "passageVi": "Làng Viganella nằm dưới đáy một thung lũng sâu trong vùng núi nước Ý. Hàng trăm năm, người dân nơi đây có mùa đông buồn bã. Ngày mười một tháng Mười một mặt trời khuất sau núi, và đến mồng hai tháng Hai mới trở lại. Tám mươi ba ngày không ai thấy mặt trời!\n\nNăm 1999, ông trưởng làng Franco Midali nói chuyện với một người bạn về vấn đề này. Người bạn đùa: “Nếu mặt trời không đến với ta thì ta dùng gương mang nó về!” Ông trưởng làng không cười. Ông bắt tay thực hiện ý tưởng.\n\nMất bảy năm. Năm 2006 một chiếc trực thăng chở tấm gương thép khổng lồ lên sườn núi đối diện làng. Tấm gương rộng tám mét, cao năm mét, và máy tính xoay nó theo mặt trời. Ánh sáng chiếu xuống quảng trường làng.\n\nNgày đầu tiên cả làng ra đứng trong ánh sáng. Vài cụ già cởi áo khoác, và chuông nhà thờ vang lên."
+   "passage": "The village of Viganella lies at the bottom of a deep valley in the mountains of Italy. For hundreds of years its people had a sad winter. On the eleventh of November the sun went behind the mountain, and it did not come back until the second of February. For eighty-three days nobody saw the sun!\n\nIn 1999 the mayor, Franco Midali, was talking about this problem with a friend, an architect called Giacomo Bonzani. The mayor asked him to find a way to bring the sun to the village. It sounded impossible, but Giacomo started to draw a plan for a giant mirror.\n\nIt took seven years. In 2006 a helicopter carried a huge steel mirror to the side of the mountain opposite the village. The mirror is eight metres wide and five metres high, and a computer turns it to follow the sun. The light falls on the village square.\n\nOn the first day the whole village came out to stand in the light. Some old people took off their coats, and the church bells rang.",
+   "passageVi": "Làng Viganella nằm dưới đáy một thung lũng sâu trong vùng núi nước Ý. Hàng trăm năm, người dân nơi đây có mùa đông buồn bã. Ngày mười một tháng Mười một mặt trời khuất sau núi, và đến mồng hai tháng Hai mới trở lại. Tám mươi ba ngày không ai thấy mặt trời!\n\nNăm 1999, ông trưởng làng Franco Midali nói chuyện về vấn đề này với một người bạn là kiến trúc sư tên Giacomo Bonzani. Ông trưởng làng nhờ bạn tìm cách mang mặt trời về làng. Nghe như chuyện không thể, nhưng Giacomo bắt đầu vẽ bản thiết kế một tấm gương khổng lồ.\n\nMất bảy năm. Năm 2006 một chiếc trực thăng chở tấm gương thép khổng lồ lên sườn núi đối diện làng. Tấm gương rộng tám mét, cao năm mét, và máy tính xoay nó theo mặt trời. Ánh sáng chiếu xuống quảng trường làng.\n\nNgày đầu tiên cả làng ra đứng trong ánh sáng. Vài cụ già cởi áo khoác, và chuông nhà thờ vang lên."
   },
   {
    "part": "WRITING",
@@ -1567,7 +1567,13 @@
       "the highest village in this area",
       "Y Ty is the highest village in this area",
       "the highest in this area",
-      "Y Ty is the highest in this area"
+      "Y Ty is the highest in this area",
+      "higher than any other village in this area",
+      "Y Ty is higher than any other village in this area",
+      "higher than all other villages in this area",
+      "Y Ty is higher than all other villages in this area",
+      "higher than all the other villages in this area",
+      "Y Ty is higher than all the other villages in this area"
      ],
      "explanationVi": "Không … hơn = the highest.",
      "whyCorrect": "Câu hoàn chỉnh: Y Ty is the highest village in this area.",

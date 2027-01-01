@@ -1777,7 +1777,9 @@
       "The fruit in the supermarket is fresher than here.",
       "The fruit is fresher here than in the supermarket.",
       "The fruit is fresher in the supermarket than here.",
-      "Here the fruit is fresher than in the supermarket."
+      "Here the fruit is fresher than in the supermarket.",
+      "In the supermarket, the fruit is fresher than here.",
+      "In the supermarket the fruit is fresher than here."
      ],
      "explanationVi": "So sánh hơn: fresher than.",
      "whyCorrect": "Câu đúng: The fruit here is fresher than in the supermarket.",
@@ -1791,7 +1793,11 @@
      "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh:\na / buy / I / new bike / money / to / am / saving (câu kể)",
      "accepted": [
       "I am saving money to buy a new bike.",
-      "I'm saving money to buy a new bike."
+      "To buy a new bike, I am saving money.",
+      "To buy a new bike I am saving money.",
+      "I'm saving money to buy a new bike.",
+      "To buy a new bike, I'm saving money.",
+      "To buy a new bike I'm saving money."
      ],
      "explanationVi": "to V chỉ mục đích.",
      "whyCorrect": "Câu đúng: I am saving money to buy a new bike.",
