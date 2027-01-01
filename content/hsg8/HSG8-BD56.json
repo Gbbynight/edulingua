@@ -9,8 +9,8 @@
   {
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
-   "instructions": "Em sẽ nghe Chloe và Harry nói chuyện về việc quên sinh nhật bạn thân. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• forget: quên.\n• apologise: xin lỗi.\n• best friend: bạn thân.\n• idea: ý tưởng.\n• cake: bánh.",
+   "instructions": "Em sẽ nghe Chloe và Harry nói chuyện về điều làm Chloe buồn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• forget: quên.\n• best friend: bạn thân.\n• idea: ý tưởng.\n• sunrise: bình minh.\n• pancake: bánh kếp.",
    "transcript": "Harry: You look sad, Chloe. What's the matter?\nChloe: Yesterday was Linda's birthday, and I forgot it. She's my best friend!\nHarry: Oh dear. Was she angry?\nChloe: She didn't say anything, and that's even worse. I only found out this morning, when I saw her new watch.\nHarry: Have you said sorry?\nChloe: Not yet. I don't know how.\nHarry: Just tell her the truth. Good friends understand that.\nChloe: But I want to do something nice, too. Shall I buy her an expensive present?\nHarry: No. I know something better. What does she like?\nChloe: She loves playing badminton, and she's always wanted to see the sunrise from the hill.\nHarry: So get up early on Saturday, take her up there and have breakfast together.\nChloe: That's a brilliant idea! I'll make her favourite pancakes.\nHarry: And put this date in your phone for next year.\nChloe: I'll do it right now. By the way, Harry, when's your birthday?\nHarry: It was last Thursday.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD56-1.mp3",
@@ -71,7 +71,7 @@
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Điện thoại chỉ để ghi ngày sinh nhật cho năm sau."
       }
      ],
      "translationVi": "Chloe phát hiện ra bằng cách nào? – Cô thấy chiếc đồng hồ mới.",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Lucy gọi điện đến khu trượt băng trong nhà. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• ice rink: sân trượt băng.\n• skate: giày trượt.\n• glove: găng tay.\n• size: cỡ.\n• fall: ngã.",
+   "summaryVi": "• skate: giày trượt.\n• glove: găng tay.\n• size: cỡ.\n• beginner: người mới tập.\n• sock: tất.",
    "transcript": "Man: Ice World, good afternoon.\nLucy: Good afternoon. I've never been on ice before. Can beginners come to you?\nMan: Sure! Sunday morning is the best time. It isn't so busy then.\nLucy: How much does it cost?\nMan: Seven pounds for two hours. That includes the skates.\nLucy: Do you have skates for big feet? My dad's coming with me.\nMan: We have all sizes. What's his?\nLucy: Forty-six.\nMan: That's fine. Please bring thick socks and gloves. You can't go on the ice without gloves.\nLucy: Is there anyone who can teach us?\nMan: Yes, we have a teacher called Nina. A lesson is thirty minutes.\nLucy: Good. My dad will need it. He says he was great at skating when he was young.\nMan: They all say that. Is there anything else?\nLucy: Yes. Where are you, please?\nMan: We're behind the train station. There's a big picture of a polar bear on the door.\nLucy: Thanks. And is there a doctor?\nMan: Yes. He's usually busy with the dads.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD56-2.mp3",
@@ -214,7 +214,8 @@
      "type": "TEXT",
      "prompt": "You can't go on the ice without ___",
      "accepted": [
-      "gloves"
+      "gloves",
+      "glove"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“You can't go on the ice without gloves”",
@@ -239,9 +240,9 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Ice World is behind the train ___",
+     "prompt": "Ice World is ___ the train station",
      "accepted": [
-      "station"
+      "behind"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“We're behind the train station”",

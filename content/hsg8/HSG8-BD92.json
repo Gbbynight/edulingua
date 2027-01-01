@@ -9,8 +9,8 @@
   {
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
-   "instructions": "Em sẽ nghe Nora và Tom nói chuyện về người hàng xóm làm tổ chim. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• nest box: hộp làm tổ.\n• carpenter: thợ mộc.\n• wood: gỗ.\n• garden: vườn.\n• mosquito: muỗi.",
+   "instructions": "Em sẽ nghe Nora và Tom nói chuyện về người hàng xóm làm nhà cho chim. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• neighbour: hàng xóm.\n• carpenter: thợ mộc.\n• wood: gỗ.\n• garden: vườn.\n• mosquito: muỗi.",
    "transcript": "Tom: What are all those little houses in your street, Nora? There's one on every tree!\nNora: They're for birds. Mr Hoa makes them. He was a carpenter, and he can't sit still.\nTom: How many has he made?\nNora: More than sixty. He uses old doors and broken tables, so he doesn't pay for the wood.\nTom: And do the birds really live in them?\nNora: Oh yes. At first nobody came. Then he made the door smaller, because the cats could put their feet in.\nTom: Clever! And what do the neighbours say?\nNora: They're happy. There used to be lots of mosquitoes here in summer. Now the birds eat them.\nTom: I'd like one for our garden.\nNora: You can't buy them. But he'll give you one if you help him for an afternoon.\nTom: Did you help him, too?\nNora: Yes, I painted ours. It looks just like our house. There's only one difference.\nTom: What's that?\nNora: The neighbours in there get up at four and sing.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD92-1.mp3",
@@ -125,7 +125,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Mèo chỉ không thò chân vào nhà chim được nữa."
       },
       {
        "index": 1,
@@ -160,7 +160,7 @@
       },
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Nora tự sơn nhà chim của mình."
       },
       {
        "index": 2,
@@ -191,7 +191,7 @@
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“poured orange juice on the keyboard”",
-     "translationVi": "Em trai Sophie làm đổ nước cam lên bàn phím.",
+     "translationVi": "Anh (em) trai Sophie làm đổ nước cam lên bàn phím.",
      "speakEn": "Sophie's brother poured orange juice on the keyboard"
     },
     {
@@ -225,7 +225,7 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "The laptop is ___ years old",
+     "prompt": "Sophie's laptop is ___ years old",
      "accepted": [
       "two",
       "2"
@@ -233,7 +233,7 @@
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Two years old”",
      "translationVi": "Máy tính đã dùng hai năm.",
-     "speakEn": "The laptop is two years old"
+     "speakEn": "Sophie's laptop is two years old"
     },
     {
      "section": "Nghe điền từ",

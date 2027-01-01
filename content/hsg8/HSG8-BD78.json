@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Anna và Ben nói chuyện về cuộc thi đánh vần. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• spell: đánh vần.\n• contest: cuộc thi.\n• nervous: hồi hộp.\n• letter: chữ cái.\n• final: vòng chung kết.",
+   "summaryVi": "• spell: đánh vần.\n• contest: cuộc thi.\n• nervous: hồi hộp.\n• trick: mẹo.\n• necessary: cần thiết.",
    "transcript": "Ben: Congratulations, Anna! Second place in the spelling contest!\nAnna: Thanks, Ben. I still can't believe it. There were eighty students from the whole city.\nBen: Were you nervous?\nAnna: So nervous that I spelled my own name wrong on the list.\nBen: Ha! How did you get ready for it?\nAnna: I learned twenty words every day for three months. I put small papers all over our flat. Even on the toilet door.\nBen: What did your family say?\nAnna: My father loved it. Now he can spell rhinoceros, and he tells everybody at work.\nBen: So what was your last word?\nAnna: It was necessary. I've known that word for years, but I only put one S in it.\nBen: Oh no! And who won?\nAnna: A girl of eleven. She closes her eyes and writes the words on her hand with her finger.\nBen: That's a good trick.\nAnna: It is. I'm going to try it next year. First with my name.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD78-1.mp3",
@@ -125,7 +125,7 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Cô nói đã biết từ này nhiều năm."
       },
       {
        "index": 2,
@@ -164,7 +164,7 @@
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Bố chỉ học đánh vần theo cô."
       }
      ],
      "translationVi": "Ai thắng cuộc thi? – Một cô bé nhỏ tuổi hơn.",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Nora hỏi cách đi xe buýt ở một thành phố lạ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• bus stop: trạm xe buýt.\n• ticket machine: máy bán vé.\n• change: đổi xe.\n• castle: lâu đài.\n• coin: tiền xu.",
+   "summaryVi": "• bus stop: trạm xe buýt.\n• machine: máy bán vé.\n• pharmacy: hiệu thuốc.\n• castle: lâu đài.\n• coin: tiền xu.",
    "transcript": "Nora: Excuse me, sir. How can I get to the castle from here?\nDriver: Take the number nine bus. It stops over there, in front of the pharmacy.\nNora: Does it go all the way to the castle?\nDriver: No, you have to get off at the theatre. Then take the tram. It's the yellow line.\nNora: And how long does it take?\nDriver: About thirty-five minutes altogether.\nNora: Can I buy a ticket on the bus?\nDriver: No, there's a machine at the bus stop. It only takes coins.\nNora: How much is a ticket?\nDriver: Two pounds. But there's a day ticket for five, and that's good for all buses and trams.\nNora: I'll take the day ticket, then. When does the last tram come back?\nDriver: At eleven in the evening. But the castle closes at six.\nNora: Thank you very much!\nDriver: You're welcome. I'm the driver of the number nine.\nNora: So shouldn't you be on the bus?\nDriver: Yes. But it's my lunch break. Would you like a biscuit?",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD78-2.mp3",
@@ -212,14 +212,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Then take the ___ line",
+     "prompt": "Then take the tram. Colour of the line: ___",
      "accepted": [
       "yellow"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“It's the yellow line”",
-     "translationVi": "Sau đó đi tuyến màu vàng.",
-     "speakEn": "Then take the yellow line"
+     "translationVi": "Sau đó đi tàu điện, tuyến màu vàng.",
+     "speakEn": "Then take the tram. Colour of the line: yellow"
     },
     {
      "section": "Nghe điền từ",

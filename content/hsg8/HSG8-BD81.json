@@ -10,8 +10,8 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Grace và Adam nói chuyện về việc ngủ trong bảo tàng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• dinosaur: khủng long.\n• torch: đèn pin.\n• guard: bảo vệ.\n• whale: cá voi.\n• skeleton: bộ xương.",
-   "transcript": "Adam: You look sleepy, Grace. Where were you last night?\nGrace: At the Nature Museum. My class slept there!\nAdam: In the museum? Is that allowed?\nGrace: Yes, once a year. We had our sleeping bags under the big whale. It hangs from the ceiling.\nAdam: I'd be afraid that it might fall on me.\nGrace: So was our teacher. She slept next to the door.\nAdam: What did you do there all night?\nGrace: First we had a tour with torches. In the dark the lions looked alive. Then we had to find ten things, like the smallest egg and the longest tooth.\nAdam: Did you sleep at all?\nGrace: Not much. At two o'clock we heard slow steps and a strange noise. We all thought that it was a dinosaur.\nAdam: And what was it?\nGrace: The night guard. He was eating an apple.\nAdam: I want to do that, too!\nGrace: Eat an apple?\nAdam: No, sleep next to a dinosaur.",
+   "summaryVi": "• dinosaur: khủng long.\n• torch: đèn pin.\n• guard: bảo vệ.\n• whale: cá voi.\n• ceiling: trần nhà.",
+   "transcript": "Adam: You look sleepy, Grace. Where were you last night?\nGrace: At the Nature Museum. My class slept there!\nAdam: In the museum? Is that allowed?\nGrace: Yes, once a year. We had our sleeping bags under the big whale. It hangs from the ceiling.\nAdam: I'd be afraid that it might fall on me.\nGrace: Our teacher was afraid, too. She slept next to the door.\nAdam: What did you do there all night?\nGrace: First we had a tour with torches. In the dark the lions looked alive. Then we had to find ten things, like the smallest egg and the longest tooth.\nAdam: Did you sleep at all?\nGrace: Not much. At two o'clock we heard slow steps and a strange noise. We all thought that it was a dinosaur.\nAdam: And what was it?\nGrace: The night guard. He was eating an apple.\nAdam: I want to do that, too!\nGrace: Eat an apple?\nAdam: No, sleep next to a dinosaur.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD81-1.mp3",
    "questions": [
@@ -90,7 +90,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“So was our teacher”",
+     "whyCorrect": "“Our teacher was afraid, too”",
      "wrongOptions": [
       {
        "index": 0,
@@ -98,7 +98,7 @@
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Tiếng động lạ mãi hai giờ sáng mới có."
       },
       {
        "index": 3,
@@ -125,7 +125,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Các bạn chỉ nhìn thấy sư tử khi tham quan."
       },
       {
        "index": 1,
@@ -133,7 +133,7 @@
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Người bảo vệ vốn đang thức."
       }
      ],
      "translationVi": "Các bạn phải làm gì với đèn pin? – Đi tìm một số thứ.",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Emma gọi điện mua vé xem phim cho cả câu lạc bộ tiếng Anh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• English club: câu lạc bộ tiếng Anh.\n• subtitle: phụ đề.\n• popcorn: bỏng ngô.\n• screen: màn hình.\n• reduce: giảm giá.",
+   "summaryVi": "• English club: câu lạc bộ tiếng Anh.\n• subtitle: phụ đề.\n• popcorn: bỏng ngô.\n• wolf: chó sói.\n• chewing gum: kẹo cao su.",
    "transcript": "Man: Moonlight Cinema, good afternoon.\nEmma: Good afternoon. Our English club would like to see a film in English. Have you got one this week?\nMan: Yes, we've got The Snow Queen on Wednesday, at a quarter past four.\nEmma: Are there any subtitles?\nMan: Yes, in English, so you can read and listen.\nEmma: That's great for us. There are seventeen of us.\nMan: Oh, a big group! Groups of more than ten pay only three pounds each.\nEmma: Wonderful! Is the film for our age? We're all thirteen or fourteen.\nMan: Yes, it's for everybody over eight. It's about two sisters and a talking wolf.\nEmma: Could we ask somebody questions about the film afterwards?\nMan: Well, you can ask me. I've seen it fifty times.\nEmma: Really? You must know every word.\nMan: I do. Please sit in front, in the first two rows. And no chewing gum, please. I have to clean the chairs.\nEmma: Don't worry. We only eat popcorn.\nMan: I have to clean that up, too.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD81-2.mp3",
@@ -241,7 +241,8 @@
      "type": "TEXT",
      "prompt": "The film is about two ___ and a wolf",
      "accepted": [
-      "sisters"
+      "sisters",
+      "sister"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“two sisters and a talking wolf”",

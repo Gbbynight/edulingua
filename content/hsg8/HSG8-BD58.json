@@ -9,8 +9,8 @@
   {
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
-   "instructions": "Em sẽ nghe Grace và Ben nói chuyện về một bài kiểm tra bơi cứu đuối. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• rescue: cứu.\n• drown: đuối nước.\n• rope: dây thừng.\n• shout: hét.\n• calm: bình tĩnh.",
+   "instructions": "Em sẽ nghe Grace và Ben nói chuyện về một sự việc bên bờ kênh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• shout: hét.\n• canal: kênh.\n• coach: huấn luyện viên.\n• panic: hoảng loạn.\n• shake: run.",
    "transcript": "Ben: Is it true that you saved a boy last week, Grace?\nGrace: Well, yes. But I didn't jump into the water. Everybody thinks I did.\nBen: So what happened?\nGrace: I was walking home along the canal when I heard somebody shouting. A little boy had fallen in.\nBen: You're a good swimmer. Why didn't you swim to him?\nGrace: Our coach always tells us not to do that. A person in panic can pull you down.\nBen: What did you do, then?\nGrace: I shouted for help, and I lay down and held out my school bag. He caught it, and I pulled.\nBen: And he was all right?\nGrace: Yes, just cold and very wet. His mother came and hugged us both.\nBen: You're a hero!\nGrace: I don't feel like one. My knees were shaking for an hour.\nBen: And your homework?\nGrace: That was in the bag. For once my teacher believed my story.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD58-1.mp3",
@@ -67,7 +67,7 @@
       },
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Cậu bé bị lạnh, nhưng đó không phải lí do Grace không bơi ra."
       },
       {
        "index": 2,
@@ -156,11 +156,11 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Cậu bé chỉ nắm lấy chiếc cặp để được kéo lên."
       },
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Giáo viên chỉ nghe và tin câu chuyện của Grace."
       },
       {
        "index": 3,
@@ -175,8 +175,8 @@
   {
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
-   "instructions": "Em sẽ nghe một bác bảo tàng giới thiệu ngôi nhà của một nhà phát minh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• inventor: nhà phát minh.\n• attic: gác mái.\n• clock: đồng hồ.\n• bed: giường.\n• museum: bảo tàng.",
+   "instructions": "Em sẽ nghe một bác nhân viên bảo tàng giới thiệu ngôi nhà của một nhà phát minh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• inventor: nhà phát minh.\n• attic: gác mái.\n• bed: giường.\n• boil: luộc.\n• model: mô hình.",
    "transcript": "Man: Welcome to the house of Arthur Penn. He was an inventor, and he lived here from eighteen ninety until he died.\nMan: He had two hundred ideas, but only six of them worked. Let me show you the best ones.\nMan: Here in the kitchen you can see his egg machine. It boils an egg and then rings a bell. It was popular in hotels.\nMan: Upstairs there's his famous bed. At seven in the morning it lifted one side and threw him on the floor. His wife slept in another room.\nMan: In the garden you'll find a bicycle for three people. The family went to church on it every Sunday.\nMan: The last room is the attic. He worked there at night, and his lamp is still on the table.\nMan: You can buy a small model of the bed in our shop. It costs nine pounds.\nMan: We close at half past four today. And please don't lie down on the bed. It still works.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD58-2.mp3",
@@ -199,14 +199,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "The machine in the kitchen boils an ___",
+     "prompt": "The egg machine in the kitchen also rings a ___",
      "accepted": [
-      "egg"
+      "bell"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
-     "whyCorrect": "“It boils an egg”",
-     "translationVi": "Chiếc máy trong bếp luộc trứng.",
-     "speakEn": "The machine in the kitchen boils an egg"
+     "whyCorrect": "“then rings a bell”",
+     "translationVi": "Chiếc máy luộc trứng trong bếp còn rung chuông.",
+     "speakEn": "The egg machine in the kitchen also rings a bell"
     },
     {
      "section": "Nghe điền từ",

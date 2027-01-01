@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Molly và Leo nói chuyện về bức tranh tường ở cổng trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• wall: bức tường.\n• paint: sơn, vẽ.\n• brush: cọ.\n• whale: cá voi.\n• ladder: cái thang.",
+   "summaryVi": "• wall: bức tường.\n• paint: sơn, vẽ.\n• dolphin: cá heo.\n• whale: cá voi.\n• ladder: cái thang.",
    "transcript": "Leo: Wow, Molly! Did you paint that whole wall by yourself?\nMolly: Of course not. Twenty of us worked on it for two weekends.\nLeo: It used to be such an ugly grey wall. Whose idea was it?\nMolly: The art teacher's. She wanted flowers, but we voted for the sea.\nLeo: I love the whale. Who painted it?\nMolly: I did, with my friend Nina. We stood on a ladder all day, and my neck still hurts.\nLeo: Was the paint expensive?\nMolly: A shop gave it to us for free. They only asked us to write their name in a corner.\nLeo: I can't see any name.\nMolly: Look at the small red fish. It's written on its tail.\nLeo: Oh yes! And why is one of the dolphins green?\nMolly: That wasn't the plan. We ran out of blue on the last day.\nLeo: I think it's the best one. It looks a bit sick, but very friendly.\nMolly: My teacher says that it's been on the school bus.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD43-1.mp3",
@@ -125,11 +125,11 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Cá voi là hình Molly vẽ, không có tên cửa hàng."
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Cái thang là chỗ Molly đứng vẽ."
       },
       {
        "index": 3,
@@ -160,7 +160,7 @@
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Molly nói đó không phải là kế hoạch ban đầu."
       },
       {
        "index": 3,
@@ -176,8 +176,8 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe một cô giáo thông báo về chương trình trao đổi học sinh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• exchange programme: chương trình trao đổi.\n• host family: gia đình tiếp đón.\n• passport: hộ chiếu.\n• meeting: cuộc họp.\n• parents: bố mẹ.",
-   "transcript": "Teacher: Good afternoon. I have some exciting news for grade eight.\nTeacher: This spring ten of you can go to our partner school in Denmark. You'll stay there for twelve days.\nTeacher: You won't live in a hotel. Each of you will stay with a family that has a child of your age.\nTeacher: In the mornings you'll go to school with them, and in the afternoons you'll visit museums and ride bikes. Everybody rides a bike there.\nTeacher: The trip itself is free, but you need some pocket money. About fifty euros is enough.\nTeacher: You must have a passport. If you don't have one, please ask your parents to get it this month.\nTeacher: To join, write me a letter in English. Tell me about your family and your hobbies. One page is enough.\nTeacher: I need your letters by next Monday.\nTeacher: There will be a meeting for parents in the music room on the third of February.\nTeacher: And please, don't all write that you love cheese. I know what you eat for lunch.",
+   "summaryVi": "• partner school: trường kết nghĩa.\n• pocket money: tiền tiêu vặt.\n• passport: hộ chiếu.\n• meeting: cuộc họp.\n• parents: bố mẹ.",
+   "transcript": "Teacher: Good afternoon. I have some exciting news for grade eight.\nTeacher: This spring ten of you can go to our partner school in Denmark. You'll stay there for twelve days.\nTeacher: You won't live in a hotel. Each of you will stay with a family that has a child of your age.\nTeacher: In the mornings you'll go to school with them, and in the afternoons you'll visit museums and ride bikes. Everybody rides a bike there.\nTeacher: The trip itself is free, but you need some pocket money. About fifty pounds is enough.\nTeacher: You must have a passport. If you don't have one, please ask your parents to get it this month.\nTeacher: To join, write me a letter in English. Tell me about your family and your hobbies.\nTeacher: I need your letters by next Monday.\nTeacher: There will be a meeting for parents in the music room on the third of February.\nTeacher: And please, don't all write that you love cheese. I know what you eat for lunch.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD43-2.mp3",
    "questions": [
@@ -212,28 +212,28 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Each student will stay with a ___",
+     "prompt": "Each student will live with a host ___",
      "accepted": [
       "family"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“stay with a family”",
-     "translationVi": "Mỗi học sinh sẽ ở với một gia đình.",
-     "speakEn": "Each student will stay with a family"
+     "translationVi": "Mỗi học sinh sẽ ở với một gia đình tiếp đón.",
+     "speakEn": "Each student will live with a host family"
     },
     {
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Pocket money: about ___ euros",
+     "prompt": "Pocket money: about ___ pounds",
      "accepted": [
       "fifty",
       "50"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
-     "whyCorrect": "“About fifty euros is enough”",
-     "translationVi": "Tiền tiêu vặt: khoảng năm mươi euro.",
-     "speakEn": "Pocket money: about fifty euros"
+     "whyCorrect": "“About fifty pounds is enough”",
+     "translationVi": "Tiền tiêu vặt: khoảng năm mươi bảng.",
+     "speakEn": "Pocket money: about fifty pounds"
     },
     {
      "section": "Nghe điền từ",

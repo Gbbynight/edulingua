@@ -9,8 +9,8 @@
   {
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
-   "instructions": "Em sẽ nghe Sophie và Leo nói chuyện về người ông làm đầu bếp trên tàu hỏa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• waiter: bồi bàn.\n• soup: súp.\n• kitchen: bếp.\n• passenger: hành khách.\n• tunnel: đường hầm.",
+   "instructions": "Em sẽ nghe Sophie và Leo nói chuyện về công việc ngày xưa của ông Sophie. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• soup: súp.\n• kitchen: bếp.\n• passenger: hành khách.\n• complain: phàn nàn.\n• sew: khâu.",
    "transcript": "Leo: What's this old white hat, Sophie?\nSophie: It was my grandfather's. He worked as a cook on a train for twenty-six years.\nLeo: They had real cooks on trains?\nSophie: Oh, yes. He had a kitchen as small as a cupboard, and he made lunch for a hundred people every day.\nLeo: That can't have been easy.\nSophie: The soup was the hardest. When the train went round a corner, it jumped out of the pot.\nLeo: So what did he do?\nSophie: He learned the line by heart. He knew every corner, and he lifted the pot at the right moment.\nLeo: Did he enjoy the job?\nSophie: He loved it. He met my grandmother there. She was a passenger, and she complained about the salad.\nLeo: What was wrong with it?\nSophie: There was a button in it. He went to her table to say sorry, and it was from his own jacket.\nLeo: And she married him?\nSophie: First she sewed the button back on.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD63-1.mp3",
@@ -176,8 +176,8 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Adam gọi điện đến phòng khám bác sĩ cho em gái. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• fever: sốt.\n• temperature: nhiệt độ, thân nhiệt.\n• cough: ho.\n• spot: nốt.\n• medicine: thuốc.",
-   "transcript": "Nurse: Doctor Brown's office, good morning.\nAdam: Good morning. I'm calling for my little sister. She's ill.\nNurse: I'm sorry to hear that. What's the matter with her?\nAdam: She's got a high temperature. It's thirty-nine. And she has red spots on her arms.\nNurse: Does she have a cough, too?\nAdam: No, but she's very tired, and she doesn't want to eat.\nNurse: When did it start?\nAdam: Yesterday evening, after school.\nNurse: How old is she?\nAdam: She's six. Her name is Polly.\nNurse: Is there an adult at home with you?\nAdam: Yes, our grandfather. But he doesn't hear well, so he asked me to call.\nNurse: I see. Doctor Brown can visit you at two this afternoon. What's your address?\nAdam: Number fifty, Church Road.\nNurse: Good. Give her a lot of water, and please keep her in bed.\nAdam: She wants to have ice cream. Is that okay?\nNurse: Yes, a little. Ask her to leave some for you.\nAdam: She won't. Maybe I'm getting ill, too.",
+   "summaryVi": "• surgery: phòng khám.\n• temperature: nhiệt độ, thân nhiệt.\n• cough: ho.\n• spot: nốt.\n• adult: người lớn.",
+   "transcript": "Nurse: Doctor Brown's surgery, good morning.\nAdam: Good morning. I'm calling for my little sister. She's ill.\nNurse: I'm sorry to hear that. What's the matter with her?\nAdam: She's got a high temperature. It's thirty-nine. And she has red spots on her arms.\nNurse: Does she have a cough, too?\nAdam: No, but she's very tired, and she doesn't want to eat.\nNurse: When did it start?\nAdam: Yesterday evening, after school.\nNurse: How old is she?\nAdam: She's six. Her name is Polly.\nNurse: Is there an adult at home with you?\nAdam: Yes, our grandfather. But he doesn't hear well, so he asked me to call.\nNurse: I see. Doctor Brown can visit you at two this afternoon. What's your address?\nAdam: Number fifty, Church Road.\nNurse: Good. Give her a lot of water, and please keep her in bed.\nAdam: She wants to have ice cream. Is that okay?\nNurse: Yes, a little. Ask her to leave some for you.\nAdam: She won't. Maybe I'm getting ill, too.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD63-2.mp3",
    "questions": [
@@ -231,7 +231,9 @@
      "prompt": "Adult at home: her ___",
      "accepted": [
       "grandfather",
-      "grandpa"
+      "grandpa",
+      "grandad",
+      "granddad"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Yes, our grandfather”",
@@ -256,14 +258,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Polly can have a little ice ___",
+     "prompt": "Polly should drink a lot of ___",
      "accepted": [
-      "cream"
+      "water"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
-     "whyCorrect": "“She wants to have ice cream”",
-     "translationVi": "Polly được ăn một ít kem.",
-     "speakEn": "Polly can have a little ice cream"
+     "whyCorrect": "“Give her a lot of water”",
+     "translationVi": "Polly nên uống nhiều nước.",
+     "speakEn": "Polly should drink a lot of water"
     }
    ]
   },

@@ -9,8 +9,8 @@
   {
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
-   "instructions": "Em sẽ nghe Ella và Jake nói chuyện về buổi tập kịch. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• play: vở kịch.\n• role: vai diễn.\n• stage: sân khấu.\n• line: lời thoại.\n• nervous: hồi hộp.",
+   "instructions": "Em sẽ nghe Ella và Jake nói chuyện về vở kịch ở trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• play: vở kịch.\n• role: vai diễn.\n• stage: sân khấu.\n• line: lời thoại.\n• costume: trang phục diễn.",
    "transcript": "Jake: Ella, did you get a role in the school play?\nElla: Yes, but it isn't the one that I wanted. I wanted to be the queen, and I'm the tree.\nJake: A tree? Do trees speak?\nElla: This one does. I have four lines. And I'm on the stage from the beginning to the end.\nJake: So who's the queen?\nElla: My best friend, Helen. I was a bit sad at first, but she's really good.\nJake: When is the play?\nElla: On the last day of term. The problem is the costume. It's made of real branches, and there were some ants in it.\nJake: Ants! What did you do?\nElla: I danced! Our teacher thought it was so funny that she put it in the play. Now there's a dancing tree.\nJake: I have to see that. How much are the tickets?\nElla: They're free, but you have to bring a can of food for poor families.\nJake: I'll bring two. And maybe something for the ants.\nElla: Don't you dare!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD19-1.mp3",
@@ -175,8 +175,8 @@
   {
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
-   "instructions": "Em sẽ nghe Holly gọi điện đến trung tâm tiếng Anh hè. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• summer camp: trại hè.\n• native speaker: người bản ngữ.\n• level: trình độ.\n• test: bài kiểm tra.\n• activity: hoạt động.",
+   "instructions": "Em sẽ nghe Holly gọi điện đến trại hè tiếng Anh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• summer camp: trại hè.\n• drama: kịch.\n• wooden: bằng gỗ.\n• test: bài kiểm tra.\n• activity: hoạt động.",
    "transcript": "Man: Blue Sky English Camp, can I help you?\nHolly: Yes, please. I'd like some information about your summer camp.\nMan: Certainly. It's for students from eleven to sixteen, and it lasts three weeks.\nHolly: When does it begin?\nMan: On the tenth of July. There's another one in August, but it's already full.\nHolly: July is fine. What do we do every day?\nMan: You have English lessons in the morning, and in the afternoon there are activities. You can choose cooking, drama or tennis.\nHolly: I'd like to do cooking. How many students are in a class?\nMan: Twelve. And all our teachers come from Australia or England.\nHolly: Do I have to take a test?\nMan: Yes, a short one on the first day. It's only to choose the right class for you.\nHolly: And where do we sleep?\nMan: In small wooden houses by the lake. There are four beds in each of them.\nHolly: Can I use my phone there?\nMan: Only for half an hour after dinner. And only in English!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD19-2.mp3",
@@ -202,7 +202,8 @@
      "prompt": "The camp begins on the ___ of July",
      "accepted": [
       "tenth",
-      "10th"
+      "10th",
+      "10"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“On the tenth of July”",

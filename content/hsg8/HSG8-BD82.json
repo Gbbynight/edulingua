@@ -9,8 +9,8 @@
   {
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
-   "instructions": "Em sẽ nghe Zoe và Jack nói chuyện về việc trồng cây ở sân chơi cũ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• playground: sân chơi.\n• swing: xích đu.\n• rubbish: rác.\n• neighbour: hàng xóm.\n• paint: sơn.",
+   "instructions": "Em sẽ nghe Zoe và Jack nói chuyện về việc làm mới sân chơi cũ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• playground: sân chơi.\n• swing: xích đu.\n• rubbish: rác.\n• tyre: lốp xe.\n• paint: sơn.",
    "transcript": "Jack: Zoe, is this the old playground? I don't recognise it!\nZoe: I know! Three months ago it was full of rubbish and broken glass.\nJack: Who changed it?\nZoe: We did. Everyone on our street. First we took away twelve bags of rubbish. Then my father and Mr Lam built the swings from old tyres.\nJack: And these colours?\nZoe: The little ones painted the walls with their hands. Look, that's my brother's hand, and that's our dog's foot.\nJack: Ha! Did it cost a lot?\nZoe: Only forty-five pounds. Most of the things are old. The bench was somebody's bed.\nJack: And those trees?\nZoe: Every family planted one. Ours is the smallest, but it already has five leaves.\nJack: It must be very noisy here now.\nZoe: It is. Old Mrs Gray complained about it on the first day.\nJack: And what does she say now?\nZoe: She's on the swing over there.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD82-1.mp3",
@@ -36,7 +36,7 @@
       },
       {
        "index": 2,
-       "why": "Nó chỉ nhiều màu sắc bây giờ."
+       "why": "Bây giờ nơi này mới nhiều màu sắc."
       },
       {
        "index": 3,
@@ -125,15 +125,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Ghế dài được làm từ một chiếc giường cũ."
       },
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Bài nghe chỉ nói tổng chi phí là bốn mươi lăm bảng."
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Các em nhỏ sơn tường, không phải cửa."
       }
      ],
      "translationVi": "Mỗi gia đình đã làm gì? – Trồng một cái cây.",
@@ -160,7 +160,7 @@
       },
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Bà chỉ phàn nàn vào ngày đầu tiên."
       },
       {
        "index": 3,
@@ -176,8 +176,8 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Sam gọi điện đến trung tâm gia sư. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• tutor: gia sư.\n• chemistry: hóa học.\n• experiment: thí nghiệm.\n• online: trực tuyến.\n• explode: nổ.",
-   "transcript": "Woman: Bright Minds, good afternoon.\nSam: Good afternoon. I'm looking for a teacher to help me with chemistry.\nWoman: How old are you, and what's the problem?\nSam: I'm thirteen. I like the experiments, but I can't remember the formulas.\nWoman: I see. How often would you like to have a lesson?\nSam: Twice a week, if that's possible.\nWoman: We have a student called Mr Banks. He's free on Monday and Thursday evenings.\nSam: That's good. Can he come to my house?\nWoman: Yes, or you can do it online. At home it's fourteen pounds an hour, and online it's ten.\nSam: At home, please. I learn better when somebody is sitting next to me.\nWoman: Fine. Where do you live?\nSam: In Lake Road, number twenty-seven.\nWoman: Good. He'll be there next week at seven o'clock. Should he bring anything?\nSam: Some coloured pens, please. And maybe safety glasses.\nWoman: Why? Are you planning any experiments?\nSam: No, but my little sister is. She's made something in the bathtub.",
+   "summaryVi": "• formula: công thức.\n• chemistry: hóa học.\n• experiment: thí nghiệm.\n• online: trực tuyến.\n• bathtub: bồn tắm.",
+   "transcript": "Woman: Bright Minds, good afternoon.\nSam: Good afternoon. I'm looking for a teacher to help me with chemistry.\nWoman: How old are you, and what's the problem?\nSam: I'm thirteen. I like the experiments, but I can't remember the formulas.\nWoman: I see. How often would you like to have a lesson?\nSam: Twice a week, if that's possible.\nWoman: We have a teacher called Mr Banks. He's free on Monday and Thursday evenings.\nSam: That's good. Can he come to my house?\nWoman: Yes, or you can do it online. At home it's fourteen pounds an hour, and online it's ten.\nSam: At home, please. I learn better when somebody is sitting next to me.\nWoman: Fine. Where do you live?\nSam: In Lake Road, number twenty-seven.\nWoman: Good. He'll be there next Monday at seven o'clock. Should he bring anything?\nSam: Some coloured pens, please. And maybe safety glasses.\nWoman: Why? Are you planning any experiments?\nSam: No, but my little sister is. She's made something in the bathtub.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD82-2.mp3",
    "questions": [
@@ -185,14 +185,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Sam needs help with ___",
+     "prompt": "School subject Sam needs help with: ___",
      "accepted": [
       "chemistry"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“help me with chemistry”",
      "translationVi": "Sam cần giúp môn Hóa học.",
-     "speakEn": "Sam needs help with chemistry"
+     "speakEn": "School subject Sam needs help with: chemistry"
     },
     {
      "section": "Nghe điền từ",
@@ -201,7 +201,8 @@
      "prompt": "Number of lessons a week: ___",
      "accepted": [
       "two",
-      "2"
+      "2",
+      "twice"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“Twice a week”",

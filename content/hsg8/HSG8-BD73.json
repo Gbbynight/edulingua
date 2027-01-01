@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Emma và Luke nói chuyện về một bức thư trong chai. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• bottle: chai.\n• message: lời nhắn.\n• beach: bãi biển.\n• reply: trả lời.\n• island: đảo.",
+   "summaryVi": "• bottle: chai.\n• beach: bãi biển.\n• island: đảo.\n• harbour: bến cảng.\n• captain: thuyền trưởng.",
    "transcript": "Luke: You won't believe this, Emma. I found a bottle on the beach with a letter in it!\nEmma: Really? What does it say?\nLuke: It's from a girl called Rosa. She lives on an island in Portugal. She was ten when she wrote it.\nEmma: When was that?\nLuke: Look at the date. It's been in the sea for nineteen years.\nEmma: So she's twenty-nine now! Is there an address?\nLuke: Yes, and a small drawing of her house. I wrote to her last week.\nEmma: Do you think she still lives there?\nLuke: I had an answer this morning! Her mother still lives in the house. She phoned Rosa, and Rosa sent me an email.\nEmma: What did she write?\nLuke: She's a captain now. Her ship comes to our harbour twice a year.\nEmma: So are you going to meet her?\nLuke: In October. And she wants to see the bottle.\nEmma: She could have brought the letter herself!\nLuke: Yes, but it was faster this way. Well, almost.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD73-1.mp3",
@@ -36,7 +36,7 @@
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Con tàu là nơi Rosa làm việc."
       },
       {
        "index": 3,
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Max gọi điện đặt pizza giao tận nhà. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• pizza: bánh pizza.\n• olive: quả ô-liu.\n• deliver: giao hàng.\n• doorbell: chuông cửa.\n• cash: tiền mặt.",
+   "summaryVi": "• pizza: bánh pizza.\n• olive: quả ô-liu.\n• doorbell: chuông cửa.\n• knock: gõ.\n• dinner: bữa tối.",
    "transcript": "Woman: Mama Lucia's Pizza, good evening.\nMax: Good evening. I'd like three large pizzas, please. Two with cheese and tomato and one with chicken.\nWoman: Would you like olives on them?\nMax: Only on the chicken one. And four bottles of orange juice.\nWoman: We only have small bottles. Is that all right?\nMax: Yes, that's fine.\nWoman: So that's thirty-one pounds. Where do you live?\nMax: At sixty-two Garden Street. It's the house with the green door.\nWoman: And your phone number?\nMax: You've got it already. I call you every Friday.\nWoman: Ah, it's Max! Your pizzas will be there in forty minutes.\nMax: Great. Please don't ring the doorbell. My baby sister is sleeping. Just knock on the window.\nWoman: No problem. Are you having a party?\nMax: No, just a family dinner. My father has cooked today.\nWoman: So why do you need pizza?\nMax: Because my father has cooked today.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD73-2.mp3",
@@ -199,14 +199,15 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "Drinks: four bottles of orange ___",
+     "prompt": "Max orders ___ bottles of orange juice",
      "accepted": [
-      "juice"
+      "four",
+      "4"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“four bottles of orange juice”",
-     "translationVi": "Đồ uống: bốn chai nước cam.",
-     "speakEn": "Drinks: four bottles of orange juice"
+     "translationVi": "Max gọi bốn chai nước cam.",
+     "speakEn": "Max orders four bottles of orange juice"
     },
     {
      "section": "Nghe điền từ",

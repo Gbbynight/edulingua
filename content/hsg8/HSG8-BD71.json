@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Zoe và Adam nói chuyện về người bạn mới chuyển đến từ thành phố. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• shy: nhút nhát.\n• countryside: nông thôn.\n• climb: trèo.\n• mango: xoài.\n• muddy: lấm bùn.",
+   "summaryVi": "• shy: nhút nhát.\n• climb: trèo.\n• mango: xoài.\n• mud: bùn.\n• reach: với tới.",
    "transcript": "Adam: Who's that boy in the white shoes, Zoe?\nZoe: That's Peter. His family moved here from the city two weeks ago.\nAdam: He's always alone. Is he unfriendly?\nZoe: I don't think so. He's just shy. Yesterday I asked him to come to the river with us.\nAdam: And did he come?\nZoe: Yes, in those shoes! He had never walked in mud before. After ten minutes he was brown up to his knees.\nAdam: Was he upset?\nZoe: He laughed for the first time. Then he told us that he could climb. We didn't believe him.\nAdam: And could he?\nZoe: Like a monkey! He used to go to a climbing club. He got all the mangoes from the top of the tree, and we could never reach those.\nAdam: So now he's your hero.\nZoe: He's everybody's hero. My little brother follows him everywhere.\nAdam: Let's ask him to join our team, then.\nZoe: Good idea. But somebody has to give him some old shoes.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD71-1.mp3",
@@ -156,15 +156,15 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Xoài là thứ Peter đã hái."
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Người leo trèo giỏi là Peter."
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Peter mới là người chuyển từ thành phố đến."
       }
      ],
      "translationVi": "Adam muốn làm gì? – Mời Peter vào đội.",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Ruby gọi điện đặt tranh vẽ chân dung cho bà. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• portrait: tranh chân dung.\n• artist: họa sĩ.\n• frame: khung.\n• smile: cười.\n• pencil: bút chì.",
+   "summaryVi": "• frame: khung.\n• smile: cười.\n• pencil: bút chì.\n• studio: xưởng vẽ.\n• oil colours: màu sơn dầu.",
    "transcript": "Man: Studio Martin, hello.\nRuby: Hello. I saw your pictures in the café, and I really like them. Can you draw my grandmother?\nMan: Thank you! Yes, of course. Can she come to my studio?\nRuby: She lives far away. But I've got a good photo of her.\nMan: A photo is fine. I can make a picture with pencil or with oil colours.\nRuby: How much are they?\nMan: A pencil picture is twenty-four pounds. Oil colours cost three times as much.\nRuby: Pencil, please! How long do you need?\nMan: About a week. When is it for?\nRuby: For the fifteenth of November. That's her birthday.\nMan: No problem. Would you like a frame, too? I have some wooden ones for six pounds.\nRuby: Yes, please. There's just one thing. She never smiles in photos, because she has lost a tooth.\nMan: So shall I draw her with a closed mouth?\nRuby: No, please give her a big smile. And all her teeth!\nMan: I'll give her one more, just to be safe.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD71-2.mp3",
@@ -202,7 +202,8 @@
      "prompt": "The artist will use a ___ of her grandmother",
      "accepted": [
       "photo",
-      "picture"
+      "picture",
+      "photograph"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“A photo is fine”",

@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Megan và Ben nói chuyện về chiếc xe điện của bà nội. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• scooter: xe tay ga.\n• charge: sạc.\n• helmet: mũ bảo hiểm.\n• silent: im lặng.\n• licence: giấy phép.",
+   "summaryVi": "• scooter: xe tay ga.\n• charge: sạc.\n• battery: pin.\n• farm: nông trại.\n• empty: hết (pin).",
    "transcript": "Ben: Was that your grandmother on the green scooter, Megan?\nMegan: Yes! She bought it last week. It's electric, so you can't hear it coming.\nBen: I noticed! She nearly scared me to death. How old is she?\nMegan: Sixty-nine. She says that the bus is too slow for her.\nBen: Isn't your grandfather worried?\nMegan: He was. But then she took him to the sea on it. Now he wants to go somewhere every day.\nBen: How far can it go?\nMegan: About sixty kilometres. Then you have to charge it for four hours.\nBen: That's far enough. What happens if the battery is empty?\nMegan: It happened on Sunday. They stopped at a farm and asked for electricity. The farmer gave them dinner, too.\nBen: That's a good way to make friends.\nMegan: Yes. They're going back next weekend, and this time the battery will be full.\nBen: So why are they going?\nMegan: For the dinner, of course!",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD85-1.mp3",
@@ -52,7 +52,7 @@
      "type": "MCQ",
      "prompt": "Why did the grandmother buy it?",
      "options": [
-      "She doesn't like waiting for slow buses.",
+      "She thinks the bus is too slow.",
       "Her car broke down.",
       "Her husband asked for it.",
       "She lives on a farm."
@@ -75,7 +75,7 @@
       }
      ],
      "translationVi": "Vì sao bà mua xe? – Bà thấy xe buýt quá chậm.",
-     "speakEn": "Why did the grandmother buy it? She doesn't like waiting for slow buses."
+     "speakEn": "Why did the grandmother buy it? She thinks the bus is too slow."
     },
     {
      "section": "Nghe hiểu",
@@ -121,7 +121,7 @@
      ],
      "correctIndex": 1,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“What happens if the battery is empty”",
+     "whyCorrect": "“It happened on Sunday. They stopped at a farm and asked for electricity”",
      "wrongOptions": [
       {
        "index": 0,
@@ -129,11 +129,11 @@
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Ra biển là một chuyến đi khác, họ không bị lạc."
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Họ chỉ dừng ở nông trại để xin sạc điện."
       }
      ],
      "translationVi": "Chủ nhật có chuyện gì? – Chiếc xe hết điện giữa đường.",
@@ -248,7 +248,7 @@
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“If your bike needs a check”",
-     "translationVi": "Sinh viên sẽ sửa xe đạp miễn phí.",
+     "translationVi": "Học sinh trường kỹ thuật sẽ sửa xe đạp miễn phí.",
      "speakEn": "Students will repair bikes for free"
     },
     {

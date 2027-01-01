@@ -10,8 +10,8 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Molly và Jake nói chuyện về kì nghỉ trời mưa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• tent: lều.\n• puddle: vũng nước.\n• card: bài lá.\n• flood: ngập.\n• camp: cắm trại.",
-   "transcript": "Jake: You've got no suntan at all, Molly. Weren't you at the seaside?\nMolly: We were, for ten days. And it rained for nine of them.\nJake: Oh no! Were you in a hotel?\nMolly: In a tent. On the second night I woke up, and my shoes were swimming past my bed.\nJake: Did you go home?\nMolly: My mother wanted to. But an old couple from the next tent invited us into their camper van.\nJake: That was nice of them.\nMolly: They taught us card games from all over the world. We played every evening, and the loser had to cook.\nJake: Who cooked the most?\nMolly: My father. He's a terrible player, but now he can make five different soups.\nJake: So it wasn't such a bad holiday.\nMolly: It was one of the best. On the last day the sun came out, and we all ran into the sea.\nJake: At last!\nMolly: Yes. And then somebody stole my dry clothes.",
+   "summaryVi": "• tent: lều.\n• couple: cặp vợ chồng.\n• camper van: xe cắm trại.\n• card game: trò chơi bài.\n• loser: người thua.",
+   "transcript": "Jake: You've got no suntan at all, Molly. Weren't you at the seaside?\nMolly: We were, for ten days. And it rained for nine of them.\nJake: Oh no! Were you in a hotel?\nMolly: In a tent. On the second night I woke up, and my shoes were swimming past my bed.\nJake: Did you go home?\nMolly: My mother wanted to. But an old couple next to us invited us into their camper van.\nJake: That was nice of them.\nMolly: They taught us card games from all over the world. We played every evening, and the loser had to cook.\nJake: Who cooked the most?\nMolly: My father. He's a terrible player, but now he can make five different soups.\nJake: So it wasn't such a bad holiday.\nMolly: It was one of the best. On the last day the sun came out, and we all ran into the sea.\nJake: At last!\nMolly: Yes. And then somebody stole my dry clothes.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD75-1.mp3",
    "questions": [
@@ -36,7 +36,7 @@
       },
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Trời chỉ nắng đúng một ngày, ngày cuối."
       },
       {
        "index": 2,
@@ -71,7 +71,7 @@
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Jake chỉ hỏi về khách sạn, gia đình Molly ở lều."
       }
      ],
      "translationVi": "Đêm thứ hai có chuyện gì? – Nước tràn vào lều.",
@@ -84,13 +84,13 @@
      "prompt": "Who helped the family?",
      "options": [
       "The hotel manager",
-      "Two people from another tent",
+      "An old couple",
       "Molly's grandparents",
       "The police"
      ],
      "correctIndex": 1,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“an old couple from the next tent”",
+     "whyCorrect": "“an old couple next to us”",
      "wrongOptions": [
       {
        "index": 0,
@@ -105,8 +105,8 @@
        "why": "Bài nghe không nhắc tới chi tiết này."
       }
      ],
-     "translationVi": "Ai giúp gia đình Molly? – Hai người ở lều bên.",
-     "speakEn": "Who helped the family? Two people from another tent."
+     "translationVi": "Ai giúp gia đình Molly? – Một cặp vợ chồng già ở bên cạnh.",
+     "speakEn": "Who helped the family? An old couple."
     },
     {
      "section": "Nghe hiểu",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Ben gọi điện hỏi về buổi chụp ảnh lớp. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• photographer: nhiếp ảnh gia.\n• class photo: ảnh lớp.\n• smile: cười.\n• stairs: bậc thang.\n• print: bản in.",
+   "summaryVi": "• jacket: áo khoác.\n• class photo: ảnh lớp.\n• stairs: bậc thang.\n• trick: mẹo.\n• noise: tiếng ồn.",
    "transcript": "Woman: Miller Photo Studio, good morning.\nBen: Good morning. I'm calling from Park School. We need somebody to take our class photo.\nWoman: Sure. How many students are there?\nBen: Thirty-three, and two teachers.\nWoman: When would you like me to come?\nBen: On Tuesday, please. We have sport in the morning, so after lunch is better.\nWoman: Is half past one all right?\nBen: That's perfect. We'd like to stand in front of the library. There are some nice old stairs.\nWoman: Good idea. Then I can see everybody. What are you going to wear?\nBen: Our blue jackets. Is that okay?\nWoman: Lovely. Each photo costs three pounds. You'll get them after a week.\nBen: Great. There's just one problem. One of my friends always closes his eyes.\nWoman: I know a trick for that. I have a toy chicken, and it makes a terrible noise. Nobody can sleep then.\nBen: And what if everybody laughs?\nWoman: Then it's going to be a good photo.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD75-2.mp3",
@@ -253,14 +253,14 @@
      "section": "Nghe điền từ",
      "skill": "Listening",
      "type": "TEXT",
-     "prompt": "To make them look, she has a toy ___",
+     "prompt": "To keep everybody's eyes open, she has a toy ___",
      "accepted": [
       "chicken"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“I have a toy chicken”",
-     "translationVi": "Để mọi người nhìn vào, cô có một con gà đồ chơi.",
-     "speakEn": "To make them look, she has a toy chicken"
+     "translationVi": "Để không ai nhắm mắt, cô có một con gà đồ chơi.",
+     "speakEn": "To keep everybody's eyes open, she has a toy chicken"
     }
    ]
   },

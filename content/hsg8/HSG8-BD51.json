@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Mia và Jack nói chuyện về con đường đi học qua cầu treo. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• bridge: cây cầu.\n• rope: dây thừng.\n• wood: gỗ.\n• repair: sửa.\n• brave: dũng cảm.",
+   "summaryVi": "• bridge: cây cầu.\n• rope: dây thừng.\n• wood: gỗ.\n• dangerous: nguy hiểm.\n• fall: ngã.",
    "transcript": "Jack: Is this your way to school, Mia? Over that bridge?\nMia: Yes, twice a day. Don't worry, it only looks dangerous.\nJack: It's moving! How old is it?\nMia: My grandfather helped to build it when he was twenty. The ropes are new, though. They change them every three years.\nJack: And what do you do when it rains?\nMia: We take off our shoes. The wood gets wet, and it's easy to fall.\nJack: Has anybody ever fallen into the river?\nMia: Only our teacher. He was reading our tests while he was walking, and he didn't look.\nJack: Oh no! Was he hurt?\nMia: No, he swam to the other side. But the tests were gone, so we all got a ten.\nJack: That's my favourite bridge in the world!\nMia: They're building a new one next year, for cars and motorbikes.\nJack: Are you happy about that?\nMia: My mother is. But I'll miss this one. You can hear the birds here.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD51-1.mp3",
@@ -40,7 +40,7 @@
       },
       {
        "index": 3,
-       "why": "Cầu mới mới dành cho ô tô."
+       "why": "Cây cầu sắp xây mới là cầu cho ô tô và xe máy."
       }
      ],
      "translationVi": "Mia nói gì về cây cầu? – Nó an toàn hơn vẻ ngoài.",
@@ -94,15 +94,15 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Gỗ chỉ ướt khi trời mưa, thầy ngã vì mải đọc."
       },
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Dây được thay ba năm một lần, không hề bị đứt."
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Thầy đang đi bộ chứ không chạy."
       }
      ],
      "translationVi": "Vì sao thầy giáo rơi xuống sông? – Thầy đang mải đọc.",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Harry hỏi về công việc tình nguyện ở trạm cứu hộ rùa biển. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• sea turtle: rùa biển.\n• volunteer: tình nguyện viên.\n• egg: trứng.\n• beach: bãi biển.\n• insurance: bảo hiểm.",
+   "summaryVi": "• turtle: rùa.\n• volunteer: tình nguyện viên.\n• egg: trứng.\n• beach: bãi biển.\n• plastic: nhựa.",
    "transcript": "Woman: Turtle Beach Centre, can I help you?\nHarry: Hello. I'd like to work with you as a volunteer this summer.\nWoman: Wonderful. Are you coming alone?\nHarry: No, with my older sister. She's nineteen.\nWoman: Good, because you need an adult with you. You can stay for one week or two.\nHarry: Two weeks, please. What does a volunteer do?\nWoman: At night you walk along the beach and look for eggs. Then we move them to a safe place.\nHarry: And during the day?\nWoman: You sleep until ten. Then you clean the beach. Last summer we found sixty bags of plastic.\nHarry: That's terrible. What should I bring?\nWoman: Dark clothes, because turtles are afraid of white. And a lot of water.\nHarry: How do I get there?\nWoman: There's a boat from the town every morning at half past eight.\nHarry: Will I see baby turtles?\nWoman: In July, yes. Hundreds of them. They run to the sea and never say thank you.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD51-2.mp3",
@@ -214,7 +214,8 @@
      "type": "TEXT",
      "prompt": "At night volunteers look for turtle ___",
      "accepted": [
-      "eggs"
+      "eggs",
+      "egg"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“look for eggs”",

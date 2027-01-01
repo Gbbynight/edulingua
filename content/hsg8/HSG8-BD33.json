@@ -21,8 +21,8 @@
      "type": "MCQ",
      "prompt": "Why didn't Sophie interview the headmistress?",
      "options": [
-      "She had no time.",
-      "She didn't want to talk.",
+      "The headmistress had no time.",
+      "The headmistress didn't want to talk.",
       "She was away.",
       "Sophie was afraid of her."
      ],
@@ -44,7 +44,7 @@
       }
      ],
      "translationVi": "Vì sao Sophie không phỏng vấn cô hiệu trưởng? – Cô không có thời gian.",
-     "speakEn": "Why didn't Sophie interview the headmistress? She had no time."
+     "speakEn": "Why didn't Sophie interview the headmistress? The headmistress had no time."
     },
     {
      "section": "Nghe hiểu",
@@ -94,7 +94,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Ông nói được năm thứ tiếng và đã trò chuyện với Sophie."
       },
       {
        "index": 1,
@@ -125,7 +125,7 @@
      "wrongOptions": [
       {
        "index": 0,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Nhà vua đã ăn súp cá rồi xin công thức, không xin thêm cá."
       },
       {
        "index": 1,
@@ -133,7 +133,7 @@
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Đi tàu là công việc trước đây của ông Lee."
       }
      ],
      "translationVi": "Nhà vua muốn gì? – Công thức nấu món súp.",
@@ -164,7 +164,7 @@
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Người từng gặp nhà vua là ông Lee."
       }
      ],
      "translationVi": "Oscar định làm gì? – Ăn nhiều súp hơn.",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Lily hỏi thuê trang phục cho buổi diễn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• costume: trang phục.\n• rent: thuê.\n• size: cỡ.\n• pirate: cướp biển.\n• deposit: tiền đặt cọc.",
+   "summaryVi": "• costume: trang phục.\n• sword: thanh kiếm.\n• belt: thắt lưng.\n• pirate: cướp biển.\n• curtain: tấm rèm.",
    "transcript": "Clerk: Good afternoon. Welcome to Fun Costumes. What can I do for you?\nLily: Hi. Our class is doing a play about pirates, and we need some costumes.\nClerk: You've come to the right place. How many do you need?\nLily: Nine. Six for boys and three for girls.\nClerk: And when is the play?\nLily: On Saturday evening, but we'd like to have them on Thursday.\nClerk: No problem. Each costume costs five pounds for the weekend.\nLily: Do they come with hats?\nClerk: Yes, with hats and belts. The swords are plastic, of course.\nLily: That's good. Our teacher will be happy. Can we try them on here?\nClerk: Sure. The changing room is behind that curtain. Please don't eat or drink in the costumes.\nLily: We won't. When do we have to bring them back?\nClerk: On Monday before six. And please wash the shirts.\nLily: One more question. Do you have a parrot?\nClerk: A toy one, yes. The real one is mine, and he's too shy for the theatre.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD33-2.mp3",
@@ -241,7 +241,8 @@
      "type": "TEXT",
      "prompt": "The costumes come with belts and ___",
      "accepted": [
-      "hats"
+      "hats",
+      "hat"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“with hats and belts”",

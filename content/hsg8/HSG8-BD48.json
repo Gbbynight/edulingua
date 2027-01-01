@@ -10,8 +10,8 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Nora và Tom nói chuyện về trò chơi dân gian. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• traditional game: trò chơi dân gian.\n• tug of war: kéo co.\n• blindfold: bịt mắt.\n• laugh: cười.\n• rule: luật.",
-   "transcript": "Tom: Nora, why are you carrying a rope and a scarf to school?\nNora: They're for our games afternoon. We're teaching some visitors from France our traditional games.\nTom: Which ones are you going to play?\nNora: We'll start with pulling the rope. Everybody understands that without any words.\nTom: And the scarf?\nNora: It's for the goat game. Two people cover their eyes. One of them is the goat, and the other tries to catch it.\nTom: I loved that when I was little! I caught my own grandmother once.\nNora: Was she playing?\nTom: No, she was just bringing us some cakes.\nNora: Poor Grandma! Would you like to help us? We need somebody who speaks French.\nTom: I only know three words. Hello, thank you and cheese.\nNora: That's enough for the goat game.\nTom: How do you say goat in French?\nNora: I have no idea. But you can make the noise. You're very good at that.",
+   "summaryVi": "• traditional game: trò chơi dân gian.\n• tug of war: kéo co.\n• rope: dây thừng.\n• goat: con dê.\n• noise: tiếng kêu.",
+   "transcript": "Tom: Nora, why are you carrying a rope and a scarf to school?\nNora: They're for our games afternoon. We're teaching some visitors from France our traditional games.\nTom: Which ones are you going to play?\nNora: We'll start with tug of war. Everybody understands that without any words.\nTom: And the scarf?\nNora: It's for the goat game. One player covers his eyes and tries to catch another player, the goat.\nTom: I loved that when I was little! I caught my own grandmother once.\nNora: Was she playing?\nTom: No, she was just bringing us some cakes.\nNora: Poor Grandma! Would you like to help us? We need somebody who speaks French.\nTom: I only know three words. Hello, thank you and cheese.\nNora: That's enough for the goat game.\nTom: How do you say goat in French?\nNora: I have no idea. But you can make the noise. You're very good at that.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD48-1.mp3",
    "questions": [
@@ -40,7 +40,7 @@
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Nora chỉ nói cần một người biết tiếng Pháp."
       }
      ],
      "translationVi": "Nora sẽ chơi với ai? – Những người khách Pháp.",
@@ -50,7 +50,7 @@
      "section": "Nghe hiểu",
      "skill": "Listening",
      "type": "MCQ",
-     "prompt": "Why will they start with the rope?",
+     "prompt": "Why will they start with tug of war?",
      "options": [
       "It is easy to understand.",
       "It is the newest game.",
@@ -75,7 +75,7 @@
       }
      ],
      "translationVi": "Vì sao họ bắt đầu bằng trò kéo co? – Trò này dễ hiểu.",
-     "speakEn": "Why will they start with the rope? It is easy to understand."
+     "speakEn": "Why will they start with tug of war? It is easy to understand."
     },
     {
      "section": "Nghe hiểu",
@@ -90,7 +90,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“Two people cover their eyes”",
+     "whyCorrect": "“One player covers his eyes”",
      "wrongOptions": [
       {
        "index": 0,
@@ -102,7 +102,7 @@
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Khăn dùng cho trò chơi, không phải quà."
       }
      ],
      "translationVi": "Chiếc khăn dùng làm gì? – Để bịt mắt.",
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Jake gọi điện đến cửa hàng nhạc cụ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• guitar: đàn ghi-ta.\n• string: dây đàn.\n• second-hand: đồ cũ.\n• case: hộp đàn.\n• lesson: bài học.",
+   "summaryVi": "• guitar: đàn ghi-ta.\n• string: dây đàn.\n• second-hand: cũ, đã qua sử dụng.\n• mark: vết xước.\n• ear plugs: nút bịt tai.",
    "transcript": "Woman: Music Corner, good afternoon.\nJake: Good afternoon. I'm looking for a guitar. It's my first one.\nWoman: Good for you! New ones start at ninety pounds.\nJake: Oh, that's too much. Have you got a second-hand one?\nWoman: Yes, we've got a nice one for fifty-five pounds. It's about six years old.\nJake: Is there anything wrong with it?\nWoman: It needs one new string, but we'll put that on for you. And there's a small mark on the back.\nJake: I don't mind that. What colour is it?\nWoman: It's dark brown.\nJake: Great. Does it have a bag?\nWoman: Yes, a black one. And you get a book with twenty easy songs.\nJake: Can I come and try it on Saturday?\nWoman: Of course. We're here from ten to four.\nJake: I'll come at eleven with my sister.\nWoman: Does she play, too?\nJake: No, but she wants to hear it first. Her room is next to mine.\nWoman: I understand. We also sell ear plugs.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD48-2.mp3",

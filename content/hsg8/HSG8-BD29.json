@@ -10,8 +10,8 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Ella và Noah nói chuyện về việc dậy sớm tập thể dục. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• alarm clock: đồng hồ báo thức.\n• jog: chạy bộ.\n• energy: năng lượng.\n• habit: thói quen.\n• snore: ngáy.",
-   "transcript": "Noah: Ella, I saw you running in the park this morning. It was only half past five!\nElla: And I saw you in your window, in your pyjamas. I jog every morning now.\nNoah: Since when? You were always late for school.\nElla: Since my summer holiday at my grandparents' house. They go to bed at nine and get up at five.\nNoah: And you like that?\nElla: I hated it at first. But now I feel better, and I do my homework before breakfast.\nNoah: How do you get up? I never hear my alarm clock.\nElla: I put it in the bathroom. So I have to walk there to turn it off.\nNoah: That's clever. But my whole family would wake up, too.\nElla: Then come with me. I'll throw a small stone at your window.\nNoah: Please don't! That's my sister's room. She'll throw it back.\nElla: So which window is yours?\nNoah: The one with the sleeping cat. I'll be ready at six. On Sunday. Maybe.",
+   "summaryVi": "• alarm clock: đồng hồ báo thức.\n• jog: chạy bộ.\n• pyjamas: đồ ngủ.\n• throw: ném.\n• wake up: thức dậy.",
+   "transcript": "Noah: Ella, I saw you running in the park this morning. It was only half past five!\nElla: And I saw you at a window, in your pyjamas. I jog every morning now.\nNoah: Since when? You were always late for school.\nElla: Since my summer holiday at my grandparents' house. They go to bed at nine and get up at five.\nNoah: And you like that?\nElla: I hated it at first. But now I feel better, and I do my homework before breakfast.\nNoah: How do you get up? I never hear my alarm clock.\nElla: I put it in the bathroom. So I have to walk there to turn it off.\nNoah: That's clever. But my whole family would wake up, too.\nElla: Then come with me. I'll throw a small stone at your window.\nNoah: Please don't! That's my sister's room. She'll throw it back.\nElla: So which window is yours?\nNoah: The one with the sleeping cat. I'll be ready at six. On Sunday. Maybe.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD29-1.mp3",
    "questions": [
@@ -74,7 +74,7 @@
        "why": "Bài nghe không nhắc tới chi tiết này."
       }
      ],
-     "translationVi": "Giờ trước bữa sáng Ella làm gì? – Làm bài tập.",
+     "translationVi": "Bây giờ Ella làm gì trước bữa sáng? – Làm bài tập.",
      "speakEn": "What does Ella do before breakfast now? Her homework."
     },
     {
@@ -129,7 +129,7 @@
       },
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Đồng hồ nằm trong phòng tắm nhà Ella."
       },
       {
        "index": 3,
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe một anh hướng dẫn viên nói với khách trên thuyền. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• bay: vịnh.\n• island: đảo.\n• cave: hang.\n• life jacket: áo phao.\n• fisherman: ngư dân.",
+   "summaryVi": "• captain: thuyền trưởng.\n• island: đảo.\n• cave: hang.\n• life jacket: áo phao.\n• harbour: bến cảng.",
    "transcript": "Guide: Good morning, everybody. Welcome on board the White Bird. My name's Nick, and our captain is my father.\nGuide: First of all, please put on your life jacket. It's under your seat.\nGuide: Our trip takes five hours. We'll see more than forty islands, but we'll only stop at two of them.\nGuide: The first stop is Monkey Island. You can walk up to the top, and it takes about twenty minutes. Hold on to your hats and your bananas.\nGuide: Then we'll go into a cave by small boat. It's dark in there, and the water is very quiet. Please mind your heads.\nGuide: At twelve we'll have lunch on the boat. We have fish, rice and fresh fruit. The fish was still swimming this morning.\nGuide: After that you can swim for an hour. The water is warm, but please stay near the boat.\nGuide: We'll be back in the harbour at two. Any questions? No, sir, my father isn't asleep. He always looks like that.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD29-2.mp3",
@@ -242,7 +242,9 @@
      "prompt": "Lunch on the boat is at ___",
      "accepted": [
       "twelve",
-      "12"
+      "12",
+      "noon",
+      "midday"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“At twelve we'll have lunch on the boat”",

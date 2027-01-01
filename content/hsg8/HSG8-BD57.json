@@ -10,7 +10,7 @@
    "part": "LISTENING",
    "title": "Bài 1. Nghe và chọn đáp án đúng",
    "instructions": "Em sẽ nghe Ella và Noah nói chuyện về việc chọn câu lạc bộ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
-   "summaryVi": "• club: câu lạc bộ.\n• photography: nhiếp ảnh.\n• choose: chọn.\n• gardening: làm vườn.\n• join: tham gia.",
+   "summaryVi": "• club: câu lạc bộ.\n• photography: nhiếp ảnh.\n• gardening: làm vườn.\n• join: tham gia.\n• pond: ao.",
    "transcript": "Noah: Have you chosen a school club yet, Ella? Today's the last day.\nElla: I can't decide, Noah. There are fourteen of them! I like photography, but I don't have a camera.\nNoah: You can use your phone. That's what most of them do.\nElla: And then there's the cooking club. But they meet on Friday, and I have to look after my brother on Fridays.\nNoah: What about my club? We need more people.\nElla: Which one is that?\nNoah: The gardening club. At the moment there are only two of us, me and the teacher.\nElla: That doesn't sound very exciting.\nNoah: It is! We have a pond with frogs. And next month we're going to build a house for hedgehogs.\nElla: Hedgehogs? I love hedgehogs! When do you meet?\nNoah: On Tuesdays after lunch.\nElla: Could I take photos of the frogs, too?\nNoah: Of course. Then you have two clubs in one.\nElla: All right, I'll join. What do I need?\nNoah: Old shoes. And please don't kiss the frogs. I've tried it.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD57-1.mp3",
@@ -98,11 +98,11 @@
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Giáo viên chỉ là một trong hai thành viên của câu lạc bộ."
       },
       {
        "index": 3,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Giờ ăn trưa chỉ liên quan đến lịch họp, sau bữa trưa thứ Ba."
       }
      ],
      "translationVi": "Điều gì khiến Ella thích câu lạc bộ của Noah? – Mấy con nhím.",
@@ -125,11 +125,11 @@
      "wrongOptions": [
       {
        "index": 1,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Nấu ăn là của một câu lạc bộ khác."
       },
       {
        "index": 2,
-       "why": "Bài nghe không nhắc tới chi tiết này."
+       "why": "Em trai là lí do cô bận vào thứ Sáu."
       },
       {
        "index": 3,
@@ -152,7 +152,7 @@
      ],
      "correctIndex": 3,
      "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
-     "whyCorrect": "“What do I need”",
+     "whyCorrect": "“Old shoes”",
      "wrongOptions": [
       {
        "index": 0,
@@ -176,7 +176,7 @@
    "part": "LISTENING",
    "title": "Bài 2. Nghe và điền từ",
    "instructions": "Em sẽ nghe Tom hỏi thông tin ở phòng bán vé tàu thủy. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
-   "summaryVi": "• ship: tàu thủy.\n• cabin: buồng ngủ trên tàu.\n• island: đảo.\n• passport: hộ chiếu.\n• seasick: say sóng.",
+   "summaryVi": "• ship: tàu thủy.\n• cabin: buồng ngủ trên tàu.\n• passport: hộ chiếu.\n• floor: tầng.\n• rough: động (biển).",
    "transcript": "Woman: Good morning. Can I help you?\nTom: Yes, please. How long does the ship to Crete take?\nWoman: The fast one takes five hours, and the night ship takes nine.\nTom: We'd like to take the night ship. When does it leave?\nWoman: At nine in the evening. But please be here one hour earlier.\nTom: Is there a place to sleep?\nWoman: Yes, you can have a cabin with four beds. It's seventy euros. Or you can sleep on a chair for nothing.\nTom: We'll take a cabin. There are three of us and a dog.\nWoman: The dog can come, but he has to sleep in a special room on the top floor.\nTom: He won't like that. Is there a restaurant on the ship?\nWoman: Yes, and it's open until midnight. The pasta is very good.\nTom: Great. Do we need our passports?\nWoman: Yes, please have them ready. And what about your stomach? The sea is a bit rough tonight.\nTom: Mine's fine. But I think Dad won't need any pasta.",
    "maxPlays": 2,
    "audioUrl": "/audio/hsg8/HSG8-BD57-2.mp3",
@@ -242,7 +242,9 @@
      "type": "TEXT",
      "prompt": "The restaurant on the ship is open until ___",
      "accepted": [
-      "midnight"
+      "midnight",
+      "twelve",
+      "12"
      ],
      "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
      "whyCorrect": "“it's open until midnight”",
