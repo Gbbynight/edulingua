@@ -3,12 +3,273 @@
  "title": "Bộ đề 1 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 1) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Tom và Anna nói chuyện về ngày đầu tiên ở trường mới. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• library: thư viện.\n• canteen: căng tin.\n• quiet: yên tĩnh.\n• biscuit: bánh quy.",
+   "transcript": "Tom: Hi, Anna. How was your first day at your new school?\nAnna: It was good, thanks. But I got lost twice.\nTom: Oh dear! Is the school very big?\nAnna: Yes. There are forty classrooms and two playgrounds.\nTom: Did you eat in the canteen?\nAnna: No, I had sandwiches from home. I ate them under a tree with a girl called Lisa.\nTom: Is she in your class?\nAnna: No, she's one year older. She showed me the library. It's my favourite place. It's so quiet!\nTom: And what don't you like?\nAnna: My school bag. It's too heavy!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD01-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Anna on her first day?",
+     "options": [
+      "She was late.",
+      "She felt ill.",
+      "She got lost.",
+      "She lost her bag."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I got lost twice”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói Anna đi muộn."
+      },
+      {
+       "index": 1,
+       "why": "Không nói Anna bị ốm."
+      },
+      {
+       "index": 3,
+       "why": "Anna chỉ nói cặp quá nặng."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với Anna trong ngày đầu tiên? – Bạn ấy bị lạc.",
+     "speakEn": "What happened to Anna on her first day? She got lost."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many classrooms does Anna's school have?",
+     "options": [
+      "Two",
+      "Forty",
+      "Fourteen",
+      "Twenty"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There are forty classrooms”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hai là số sân chơi."
+      },
+      {
+       "index": 2,
+       "why": "Forty là bốn mươi, không phải mười bốn."
+      },
+      {
+       "index": 3,
+       "why": "Không có số này."
+      }
+     ],
+     "translationVi": "Trường của Anna có bao nhiêu phòng học? – Bốn mươi.",
+     "speakEn": "How many classrooms does Anna's school have? Forty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Anna eat her lunch?",
+     "options": [
+      "Under a tree",
+      "In the canteen",
+      "In the library",
+      "In her classroom"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ate them under a tree”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Anna không ăn ở căng tin."
+      },
+      {
+       "index": 2,
+       "why": "Thư viện là nơi Lisa dẫn đi xem."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Anna ăn trưa ở đâu? – Dưới một gốc cây.",
+     "speakEn": "Where did Anna eat her lunch? Under a tree."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is Lisa?",
+     "options": [
+      "Anna's classmate",
+      "Anna's sister",
+      "A new teacher",
+      "An older student"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she's one year older”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lisa không học cùng lớp."
+      },
+      {
+       "index": 1,
+       "why": "Không nói là chị em."
+      },
+      {
+       "index": 2,
+       "why": "Lisa là học sinh."
+      }
+     ],
+     "translationVi": "Lisa là ai? – Một học sinh lớn hơn.",
+     "speakEn": "Who is Lisa? An older student."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Anna like the library?",
+     "options": [
+      "It's big.",
+      "It's near her class.",
+      "It's quiet.",
+      "It has nice chairs."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's my favourite place. It's so quiet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "To là nói về trường."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Anna thích thư viện? – Vì nó yên tĩnh.",
+     "speakEn": "Why does Anna like the library? It's quiet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Anna NOT like?",
+     "options": [
+      "Her heavy bag",
+      "Her new teacher",
+      "The playground",
+      "Her sandwiches"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My school bag. It's too heavy”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói về thầy cô."
+      },
+      {
+       "index": 2,
+       "why": "Anna chỉ nói có hai sân chơi."
+      },
+      {
+       "index": 3,
+       "why": "Không nói bánh dở."
+      }
+     ],
+     "translationVi": "Anna không thích điều gì? – Cái cặp nặng.",
+     "speakEn": "What does Anna NOT like? Her heavy bag."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ben hỏi cô Green về câu lạc bộ của trường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• club: câu lạc bộ.\n• join: tham gia.\n• drawing: môn vẽ.\n• bring: mang theo.",
+   "transcript": "Ben: Good morning, Miss Green. I want to join a school club.\nMiss Green: Great, Ben. We have music on Tuesday and drawing on Thursday.\nBen: I can't sing, so I'd like the drawing club, please.\nMiss Green: OK. It starts at four o'clock in room nine.\nBen: What do I need to bring?\nMiss Green: Just some pencils. We have lots of paper here.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD01-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben's club: ___",
+     "accepted": [
+      "drawing"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like the drawing club”",
+     "translationVi": "Câu lạc bộ của Ben: vẽ.",
+     "speakEn": "Ben's club: drawing"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Club day for Ben: ___",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“drawing on Thursday”",
+     "translationVi": "Ngày sinh hoạt câu lạc bộ của Ben: thứ Năm.",
+     "speakEn": "Club day for Ben: Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Room for the drawing club: ___",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“in room nine”",
+     "translationVi": "Phòng của câu lạc bộ vẽ: số chín.",
+     "speakEn": "Room for the drawing club: nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben needs to bring some ___.",
+     "accepted": [
+      "pencils"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Just some pencils”",
+     "translationVi": "Ben cần mang theo vài cây bút chì.",
+     "speakEn": "Ben needs to bring some pencils."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Cách làm bài phát âm: đọc thầm từng từ, chú ý đúng phần gạch chân, tìm ba từ đọc giống nhau rồi mới chọn từ còn lại.\nQuy tắc đuôi -s: đọc /s/ sau âm vô thanh /p/, /t/, /k/, /f/, /θ/ (caps, parents); đọc /ɪz/ sau /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (watches); còn lại đọc /z/ (beds, singers).\nCụm ea: thường đọc /iː/ (meat), đọc /e/ trong bread, weather, sweater; ear có thể đọc /ɪə/ (hear).\nCụm oo: /ʊ/ (foot, good), /uː/ (food); door và floor đọc /ɔː/.\nĐuôi -y: đọc /i/ ở từ nhiều âm tiết (happy), đọc /aɪ/ ở từ một âm tiết (sky, fly).\nĐuôi -tion: thường đọc /ʃn/; sau chữ s đọc /tʃən/ (suggestion, question).",
    "questions": [
@@ -811,7 +1072,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
    "summaryVi": "Bài này ôn các điểm hay ra trong đề HSG lớp 6:\n• Rủ và đề nghị: Let's + V; What about + V-ing?; Why don't we + V?\n• Lượng từ: any (câu hỏi, phủ định); much, a little + danh từ không đếm được; many, a few + danh từ đếm được số nhiều.\n• Đơn vị: a bar of soap, a tube of toothpaste, a can of peas, a bottle of water.\n• Sở hữu: my/your/his + danh từ; mine/yours/his đứng một mình.\n• So sánh nhất: the + tính từ ngắn + -est.\n• Cụm cố định cần thuộc: by train, on foot, go home, late for, Me too.",
    "questions": [
@@ -1999,7 +2260,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chia động từ",
+   "title": "Bài 5. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "Ba bước khi chia động từ: tìm dấu hiệu thời gian → xác định thì → chia theo chủ ngữ.\n• Hiện tại đơn (often, usually, every day, sự thật, sở thích): he/she/it + V-s/es; phủ định doesn't + V.\n• Hiện tại tiếp diễn (now, at the moment, Look!, Listen!): am/is/are + V-ing.\n• Dự định và dự đoán có dấu hiệu (next month, tomorrow, mây đen): am/is/are + going to + V.\nLưu ý: cùng động từ cook nhưng có now thì dùng is cooking, có often thì dùng cooks.",
    "questions": [
@@ -2224,7 +2485,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Cấu tạo từ",
+   "title": "Bài 6. Cấu tạo từ",
    "instructions": "Dùng dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "Trước khi biến đổi từ, xác định chỗ trống cần loại từ nào:\n• Sau to be, very: tính từ (noisy). • Sau a/an/the + tính từ: danh từ (a famous singer).\n• Trước hoặc sau động từ thường: trạng từ (usually plays). • Có than: so sánh hơn; có the … in/of: so sánh nhất.\nHậu tố hay gặp: -er/-or chỉ người (driver, singer); -y tạo tính từ (noisy, sunny); -ly tạo trạng từ (usually).\nCần thuộc số nhiều bất quy tắc: tooth – teeth, foot – feet, child – children, man – men.",
    "questions": [
@@ -2448,7 +2709,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Giới từ",
+   "title": "Bài 7. Giới từ",
    "instructions": "Điền MỘT giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Giới từ cần thuộc:\n• Nơi chốn: in (trong; làng, thành phố, nước), on (trên bề mặt), under (dưới), between … and … (giữa hai vật).\n• Thời gian: at + giờ; on + ngày, thứ; in + tháng, mùa, năm, buổi.\n• Đi kèm động từ: listen to, come from, look at, wait for.\n• Đơn vị: a packet of, a box of, a bottle of.",
    "questions": [
@@ -2671,7 +2932,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Đặt câu hỏi",
+   "title": "Bài 8. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Các bước đặt câu hỏi: (1) xem phần gạch chân nói về điều gì để chọn từ hỏi; (2) xác định trợ động từ: có to be thì đảo to be, không có thì mượn do/does; (3) sau do/does động từ về nguyên mẫu; (4) đổi my → your, I → you.\nBảng từ hỏi: How (phương tiện, cảm giác), Which grade (khối lớp), How many (số lượng), How much (giá tiền), What color (màu sắc), What … like (thời tiết), Where (nơi chốn), What language (ngôn ngữ).",
    "questions": [
@@ -2883,7 +3144,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Viết lại câu",
+   "title": "Bài 9. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp viết lại câu hay gặp trong đề HSG lớp 6:\n• S + has + N ↔ There is/are + N + in + S • drive to work ↔ go to work by car; walk ↔ go on foot\n• like best ↔ favorite • What is his job? ↔ What does he do?\n• Let's + V ↔ Why don't we + V? ↔ What about + V-ing? • A on the left of B ↔ B on the right of A • not near ↔ far from\nKhi viết nhớ kiểm tra: động từ đã đúng dạng chưa, có thiếu mạo từ hoặc giới từ không.",
    "questions": [
@@ -3071,7 +3332,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Tìm và sửa lỗi sai",
+   "title": "Bài 10. Tìm và sửa lỗi sai",
    "instructions": "Đoạn văn sau có 10 lỗi sai, mỗi câu một lỗi. Tìm và sửa lại cho đúng.",
    "summaryVi": "Khi tìm lỗi, kiểm tra lần lượt năm điểm:\n1. Chủ ngữ và động từ có hợp nhau không (lives, has, doesn't go).\n2. Danh từ số ít hay số nhiều (forty students).\n3. Mạo từ a/an (an English teacher).\n4. Giới từ (on the third floor, by motorbike, listens to).\n5. Đại từ (They) và dạng động từ (goes, không phải going).",
    "questions": [
@@ -3504,7 +3765,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Sắp xếp câu",
+   "title": "Bài 11. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu có nghĩa. Viết cả câu, dùng hết các từ đã cho, không thêm, không bớt. Không bắt buộc viết hoa và dấu câu cuối. Dạng viết tắt (it's, we're, what's) vẫn được chấp nhận.",
    "summaryVi": "Cách sắp xếp câu: (1) tìm động từ và chủ ngữ; (2) nhìn từ hỏi hoặc trợ động từ để biết là câu kể hay câu hỏi; (3) ghép các cụm cố định (go swimming, next to, three times a week); (4) đặt nơi chốn trước, thời gian sau.\nDùng hết các từ cho sẵn, không thêm, không bớt.",
    "questions": [

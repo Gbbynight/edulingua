@@ -3,12 +3,274 @@
  "title": "Bộ đề 27 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 27) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Alex và Sally nói chuyện về thành phố và nông thôn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• countryside: nông thôn.\n• traffic jam: tắc đường.\n• fresh: trong lành.\n• star: ngôi sao.",
+   "transcript": "Sally: Hi, Alex! How's life in the city?\nAlex: It's exciting, but there are traffic jams every day.\nSally: What do you miss about the village?\nAlex: The fresh air. And my old friends, of course.\nSally: We miss you, too. Do you have a garden?\nAlex: No, I live on the tenth floor. But there's a small park near my flat.\nSally: And your new school?\nAlex: It's great. It has a theatre and a big library.\nSally: Lucky you! When are you coming back to see us?\nAlex: At the end of this month. I want to see the stars again!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD27-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the problem in the city?",
+     "options": [
+      "The people",
+      "The traffic",
+      "The weather",
+      "The food"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there are traffic jams every day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ở thành phố có vấn đề gì? – Giao thông.",
+     "speakEn": "What is the problem in the city? The traffic."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Alex miss about the village?",
+     "options": [
+      "The big houses",
+      "The quiet school",
+      "The cheap food",
+      "The clean air"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The fresh air. And my old friends”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Alex nhớ điều gì ở làng? – Không khí trong lành.",
+     "speakEn": "What does Alex miss about the village? The clean air."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does Alex live now?",
+     "options": [
+      "In a small house",
+      "On a farm",
+      "In a flat",
+      "In a hotel"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I live on the tenth floor … my flat”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bây giờ Alex sống ở đâu? – Trong một căn hộ.",
+     "speakEn": "Where does Alex live now? In a flat."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is near Alex's home?",
+     "options": [
+      "A park",
+      "A river",
+      "A market",
+      "A cinema"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there's a small park near my flat”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Gần nhà Alex có gì? – Một công viên.",
+     "speakEn": "What is near Alex's home? A park."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Alex's new school have?",
+     "options": [
+      "A swimming pool",
+      "A garden",
+      "A theatre",
+      "A farm"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It has a theatre and a big library”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Alex nói mình không có vườn."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trường mới của Alex có gì? – Một nhà hát.",
+     "speakEn": "What does Alex's new school have? A theatre."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will Alex visit the village?",
+     "options": [
+      "At the end of the month",
+      "Next weekend",
+      "In the summer",
+      "Tomorrow"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“At the end of this month”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào Alex về thăm làng? – Cuối tháng này.",
+     "speakEn": "When will Alex visit the village? At the end of the month."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Hannah hỏi chú tài xế về chuyến xe đến trung tâm thành phố. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• city centre: trung tâm thành phố.\n• stop: điểm dừng.\n• fare: tiền vé.\n• square: quảng trường.",
+   "transcript": "Hannah: Excuse me. Does this bus go to the city centre?\nDriver: No, it goes to the airport. You need bus nine.\nHannah: Where can I get it?\nDriver: Cross the road. The stop is in front of the bank.\nHannah: How long does it take?\nDriver: About twenty-five minutes.\nHannah: And how much is the ticket?\nDriver: Two pounds. Hurry, it's coming now!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD27-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Hannah needs bus number ___.",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You need bus nine”",
+     "translationVi": "Hannah cần đi xe buýt số chín.",
+     "speakEn": "Hannah needs bus number nine."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Hannah's bus stop is in front of the ___.",
+     "accepted": [
+      "bank"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“in front of the bank”",
+     "translationVi": "Điểm dừng xe ở trước ngân hàng.",
+     "speakEn": "Hannah's bus stop is in front of the bank."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "This bus goes to the ___, not the city centre.",
+     "accepted": [
+      "airport"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it goes to the airport”",
+     "translationVi": "Chuyến xe này đi sân bay, không đến trung tâm.",
+     "speakEn": "This bus goes to the airport, not the city centre."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the bus ticket: £___",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two pounds. Hurry”",
+     "translationVi": "Giá vé xe buýt: hai bảng.",
+     "speakEn": "Price of the bus ticket: £two"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; break đọc /eɪ/. • oo thường đọc /uː/; trước r đọc /ɔː/ (door). • ear thường đọc /ɪə/; bear đọc /eə/.\n• ou đọc /ʌ/ trong country, young, cousin; đọc /aʊ/ trong mountain. • u thường đọc /ʌ/; pull đọc /ʊ/.\n• Đuôi -s đọc /s/ sau /k/ (lakes). • Đuôi -es đọc /ɪz/ sau /s/, /ʃ/, /tʃ/; stoves đọc /z/ sau /v/.",
    "questions": [
@@ -546,7 +808,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• a few + đếm được; any trong câu phủ định; some đứng một mình trong câu khẳng định. • How about + V-ing; be going to + V.\n• on vacation; in the evening. • the world's highest mountain: sau sở hữu cách không có the. • as big as. • half a dozen = 6.\n• should/shouldn't + V. • dangerous (tính từ) đứng trước danh từ.",
    "questions": [
@@ -1354,7 +1616,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chia động từ",
+   "title": "Bài 5. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• every Sunday, never, every night → hiện tại đơn. • now, Listen! → hiện tại tiếp diễn. • next winter → be going to.\n• would like + to V; What about + V-ing; mustn't + V nguyên mẫu. • a lot of noise (không đếm được) đi với is.",
    "questions": [
@@ -1519,7 +1781,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Cấu tạo từ",
+   "title": "Bài 6. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "• Tính từ: noisy, comfortable, friendly (đuôi -ly nhưng là tính từ). • Trạng từ: usually. • Số nhiều đặc biệt: teeth.\n• Chỉ người: swimmer. • go sailing. • Số thứ tự: fifth.",
    "questions": [
@@ -1647,7 +1909,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 5. Đọc và trả lời câu hỏi",
+   "title": "Bài 7. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Bài đọc kể ba bữa ăn của hai anh em sinh đôi. Gạch chân giờ và món ăn của từng bữa để không nhầm.\ntwenty to eight = 7.40; half past six = 6.30. Bài dùng we nên khi trả lời đổi thành they.",
    "questions": [
@@ -1889,7 +2151,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Chọn từ trong khung điền vào mỗi chỗ trống. Mỗi từ dùng một lần. Khung từ: boat – expensive – largest – population – swim – traffic – weather – world.",
    "summaryVi": "Xác định loại từ cần điền rồi mới chọn trong khung:\n• Danh từ: population, world, boat, traffic, weather. • Tính từ: largest, expensive. • Động từ: swim.\nCụm cần nhớ: all over the world, a population of, a lot of traffic, by boat.",
    "questions": [
@@ -2003,7 +2265,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Viết lại câu",
+   "title": "Bài 9. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nWhat about, Why don't we, How about ↔ Let's (gợi ý); her hair is short ↔ She has short hair; like best ↔ favorite; There are … in ↔ has; What … like ↔ How; belong to ↔ sở hữu cách; cooks well ↔ a good cook; age ↔ How old; not near ↔ far from.",
    "questions": [
@@ -2207,7 +2469,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 8. Tìm và sửa lỗi sai",
+   "title": "Bài 10. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi trong bài:\n• These + are. • Trật tự câu hỏi: Where is your brother going? • Tiếp diễn cần đủ is + V-ing. • any trong câu phủ định.\n• Số nhiều: feet, bridges. • like + V-ing. • Từ trái nghĩa: hungry (đói), full (no). • How many + đếm được.",
    "questions": [
@@ -2777,7 +3039,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Viết câu theo gợi ý",
+   "title": "Bài 11. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "• next Friday → be going to; often → hiện tại đơn; at the moment → tiếp diễn.\n• So sánh hai vật: bigger than; trong cả nhóm: the smallest … in the world.\n• Từ hay thiếu: in the winter, come from, on Sunday mornings, at the moment.",
    "questions": [
@@ -2902,7 +3164,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Sắp xếp câu",
+   "title": "Bài 12. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "• so nối lý do và kết quả. • Which …, A or B?: hai lựa chọn đứng cuối câu. • Why don't we + V?\n• Trạng từ often, usually thường đứng trước động từ thường. • in winter, in his free time có thể đứng đầu hoặc cuối câu.",
    "questions": [

@@ -3,12 +3,273 @@
  "title": "Bộ đề 9 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 9) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Leo và bà nói chuyện chuẩn bị đón Tết. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• lucky money: tiền lì xì.\n• peach tree: cây đào.\n• decorate: trang trí.\n• sticky: dính, dẻo.",
+   "transcript": "Leo: Grandma, it's nearly Tet! Can I help you?\nGrandma: Yes, please. Can you clean the windows for me?\nLeo: Sure. Where's Dad?\nGrandma: He went to the flower market. He's buying a peach tree.\nLeo: Yay! And what are you cooking?\nGrandma: Nothing yet. I'm washing the rice. Tonight we'll make sticky rice cakes.\nLeo: I love those! Can I stay up late?\nGrandma: Yes, but only tonight. Your cousins are coming tomorrow morning.\nLeo: Great! How much lucky money will I get?\nGrandma: Leo! That's not a polite question!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD09-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Grandma ask Leo to do?",
+     "options": [
+      "Clean the windows",
+      "Wash the rice",
+      "Buy some flowers",
+      "Cook dinner"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can you clean the windows for me”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bà đang tự vo gạo."
+      },
+      {
+       "index": 2,
+       "why": "Bố là người đi mua cây đào."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bà nhờ Leo làm gì? – Lau cửa sổ.",
+     "speakEn": "What does Grandma ask Leo to do? Clean the windows."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is Leo's dad?",
+     "options": [
+      "At work",
+      "At the flower market",
+      "In the kitchen",
+      "At his cousin's house"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He went to the flower market”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bà mới là người ở bếp."
+      },
+      {
+       "index": 3,
+       "why": "Anh em họ sẽ đến nhà Leo."
+      }
+     ],
+     "translationVi": "Bố của Leo ở đâu? – Ở chợ hoa.",
+     "speakEn": "Where is Leo's dad? At the flower market."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Grandma doing now?",
+     "options": [
+      "Making some tea",
+      "Cleaning the house",
+      "Washing the rice",
+      "Decorating the tree"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm washing the rice”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Leo sẽ lau cửa sổ."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Bây giờ bà đang làm gì? – Vo gạo.",
+     "speakEn": "What is Grandma doing now? Washing the rice."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will they make the cakes?",
+     "options": [
+      "Tomorrow morning",
+      "This afternoon",
+      "Next week",
+      "Tonight"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Tonight we'll make sticky rice cakes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sáng mai là lúc anh em họ đến."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Khi nào họ làm bánh? – Tối nay.",
+     "speakEn": "When will they make the cakes? Tonight."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is coming tomorrow?",
+     "options": [
+      "Leo's friends",
+      "Leo's teacher",
+      "Leo's cousins",
+      "Leo's dad"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Your cousins are coming tomorrow morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Bố chỉ đi chợ hoa."
+      }
+     ],
+     "translationVi": "Ai sẽ đến vào ngày mai? – Anh em họ của Leo.",
+     "speakEn": "Who is coming tomorrow? Leo's cousins."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Grandma not happy with Leo at the end?",
+     "options": [
+      "He asks about money.",
+      "He breaks a window.",
+      "He goes to bed late.",
+      "He eats all the cakes."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That's not a polite question”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bà cho Leo thức khuya tối nay."
+      },
+      {
+       "index": 3,
+       "why": "Bánh chưa được làm."
+      }
+     ],
+     "translationVi": "Vì sao cuối cùng bà không hài lòng với Leo? – Vì bạn ấy hỏi về tiền.",
+     "speakEn": "Why is Grandma not happy with Leo at the end? He asks about money."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Zoe và mẹ viết danh sách đi chợ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• list: danh sách.\n• kilo: ki-lô-gam.\n• fridge: tủ lạnh.\n• market: chợ.",
+   "transcript": "Mum: Zoe, can you help me write a list?\nZoe: OK, Mum. What do we need?\nMum: Two kilos of apples and some fish for dinner.\nZoe: Do we need any milk?\nMum: No, there's some in the fridge. But we don't have any eggs.\nZoe: How many should I write?\nMum: Ten. And let's buy some flowers for your aunt. She likes yellow ones.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD09-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Fruit on Zoe's list: two kilos of ___",
+     "accepted": [
+      "apples"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two kilos of apples”",
+     "translationVi": "Hoa quả trong danh sách của Zoe: hai cân táo.",
+     "speakEn": "Fruit on Zoe's list: two kilos of apples"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Food for dinner at Zoe's house: ___",
+     "accepted": [
+      "fish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“some fish for dinner”",
+     "translationVi": "Thức ăn cho bữa tối nhà Zoe: cá.",
+     "speakEn": "Food for dinner at Zoe's house: fish"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of eggs on Zoe's list: ___",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Ten. And let's buy”",
+     "translationVi": "Số trứng trong danh sách của Zoe: mười.",
+     "speakEn": "Number of eggs on Zoe's list: ten"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Flowers for Zoe's aunt: colour – ___",
+     "accepted": [
+      "yellow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She likes yellow ones”",
+     "translationVi": "Hoa tặng cô của Zoe: màu vàng.",
+     "speakEn": "Flowers for Zoe's aunt: colour – yellow"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a trong kiểu “a + phụ âm + e câm” thường đọc /eɪ/ (grade, skate); many là từ đặc biệt, a đọc /e/.\n• ea thường đọc /iː/ (peach, season), nhưng heavy đọc /e/. • ow đọc /aʊ/ (flower, owl) hoặc /əʊ/ (bowl).\n• oo đứng trước k thường đọc /ʊ/ (cook, bookcase); football cũng đọc /ʊ/, còn tooth đọc /uː/.\n• Đuôi -es đọc /ɪz/ sau các âm /tʃ/, /dʒ/, /ʃ/ (matches, bridges, brushes); stores tận cùng bằng nguyên âm /ɔː/ nên -s đọc /z/.",
    "questions": [
@@ -546,7 +807,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Các điểm chính trong bài:\n• Chủ ngữ số nhiều + V nguyên mẫu; câu hỏi với chủ ngữ số ít dùng Does + V nguyên mẫu.\n• Danh từ không đếm được: advice, rice, flour → some, any, much. Danh từ đếm được số nhiều: oranges → many.\n• Trật tự tính từ: ý kiến + màu sắc + danh từ (a beautiful red dress).\n• Mệnh lệnh phủ định: Don't + V. mustn't: không được phép.",
    "questions": [
@@ -1087,7 +1348,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chia động từ",
+   "title": "Bài 5. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "Tìm dấu hiệu trước khi chia động từ:\n• now, Look! → hiện tại tiếp diễn. • every day, usually → hiện tại đơn. • next week → be (not) going to + V.\n• Let's, can + V nguyên mẫu; What about + V-ing.\nQuy tắc viết: make → making (bỏ e); stop → stopping (gấp đôi p).",
    "questions": [
@@ -1312,7 +1573,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Cấu tạo từ",
+   "title": "Bài 6. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "Nhìn vị trí chỗ trống để biết cần loại từ nào:\n• Sau a, many, your, my cần danh từ: photographer, children, invitation, feet.\n• Sau to be, very, keep + người cần tính từ: windy, healthy. • Bổ nghĩa cho động từ cần trạng từ: talk noisily.\nTừ đặc biệt cần thuộc: foot – feet, child – children, good – better, one – once.",
    "questions": [
@@ -1521,7 +1782,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Tìm và sửa lỗi sai",
+   "title": "Bài 7. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các nhóm lỗi hay gặp:\n• Giới từ: at + số nhà và tên đường; in + tháng.\n• Hòa hợp chủ ngữ – động từ: does your sister; There are many flowers.\n• Số nhiều: three times; How many chairs. • Từ loại: hungry (tính từ), không phải hunger (danh từ).\n• What is … like? hỏi đặc điểm, khác với What does … like? (thích gì).",
    "questions": [
@@ -1908,7 +2169,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Đọc và trả lời câu hỏi",
+   "title": "Bài 8. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Bài đọc dùng ngôi I, nhưng câu hỏi dùng Quynh, she. Khi trả lời cả câu phải đổi: I live with my aunt → She lives with her aunt.\nMỗi từ hỏi ứng với một chi tiết: Which class → 6B; Who … with → her aunt and uncle; How far → about two kilometers; How → on her uncle's motorbike; Why → because it is cool all year round.",
    "questions": [
@@ -2262,7 +2523,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 7. Điền một từ vào đoạn văn",
+   "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống. Chỗ có từ trong ngoặc thì cho dạng đúng của từ đó.",
    "summaryVi": "Từ cần điền trong bài gồm:\n• Giới từ đi theo cụm: next to, good at, make … for. • Cụm động từ: wake up, play the guitar.\n• Dạng động từ: There are; wakes up and feeds; are doing.\nĐoạn đầu nói thói quen (hiện tại đơn), đoạn sau có now (hiện tại tiếp diễn).",
    "questions": [
@@ -2405,7 +2666,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 8. Đặt câu hỏi",
+   "title": "Bài 10. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Chọn từ hỏi theo phần gạch chân: hoạt động → What … doing; đồ vật → What; người làm chủ ngữ → Who; phương tiện, cảm giác → How; màu sắc → What color; lớp → Which class; số lượng → How many; giờ → What time; lý do → Why.\nNhớ đổi ngôi khi hỏi: my → your, we → you.",
    "questions": [
@@ -2573,7 +2834,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Viết lại câu",
+   "title": "Bài 11. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương trong bài:\nWhy don't we + V ↔ How about + V-ing; travel by bike ↔ ride a bike; There are … in X ↔ X has …; left ↔ right; How much is ↔ How much does … cost; favorite ↔ like best; No girl is taller than Thao ↔ Thao is the tallest girl.\nKiểm tra lại động từ sau từ cho sẵn: How about + V-ing, How much does … + V nguyên mẫu.",
    "questions": [
@@ -2773,7 +3034,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết câu theo gợi ý",
+   "title": "Bài 12. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Khi viết câu từ gợi ý, làm theo ba bước:\n1. Tìm dấu hiệu thời gian: now → tiếp diễn; usually → hiện tại đơn; next summer → be going to.\n2. Thêm to be, trợ động từ (do, does), giới từ (at, in, for), mạo từ (a, the).\n3. Kiểm tra số nhiều sau How many và hòa hợp chủ ngữ – động từ.",
    "questions": [

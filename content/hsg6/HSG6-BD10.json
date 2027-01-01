@@ -3,12 +3,274 @@
  "title": "Bộ đề 10 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 10) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Harry và Ella nói chuyện về ngôi nhà tương lai. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• robot: rô-bốt.\n• roof: mái nhà.\n• project: bài tập dự án.\n• space: vũ trụ.",
+   "transcript": "Ella: What's that, Harry? A picture of a boat?\nHarry: No, it's my dream house! It's for our English project.\nElla: It looks strange. Where will it be?\nHarry: On the sea. I'll see fish through the kitchen floor.\nElla: Cool! Will you have any robots?\nHarry: Yes, one. It will wash my clothes and do my homework.\nElla: Miss Brown won't like that!\nHarry: True. What about your house?\nElla: Mine is under a big tree. There's a garden on the roof, and my horse lives downstairs.\nHarry: A horse in the house? That will smell!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD10-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Harry drawing for?",
+     "options": [
+      "An art lesson",
+      "His mum's birthday",
+      "An English project",
+      "A new game"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's for our English project”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Harry vẽ tranh để làm gì? – Cho bài dự án tiếng Anh.",
+     "speakEn": "What is Harry drawing for? An English project."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where will Harry's dream house be?",
+     "options": [
+      "On the sea",
+      "Under a tree",
+      "In space",
+      "On a mountain"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“On the sea”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Dưới gốc cây là nhà của Ella."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ngôi nhà mơ ước của Harry sẽ ở đâu? – Trên biển.",
+     "speakEn": "Where will Harry's dream house be? On the sea."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can Harry see from his kitchen?",
+     "options": [
+      "Horses",
+      "Birds",
+      "Boats",
+      "Fish"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll see fish through the kitchen floor”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ngựa ở nhà của Ella."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Ella chỉ tưởng đó là tranh con thuyền."
+      }
+     ],
+     "translationVi": "Từ bếp, Harry có thể nhìn thấy gì? – Cá.",
+     "speakEn": "What can Harry see from his kitchen? Fish."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Harry's robot do?",
+     "options": [
+      "Cook his dinner",
+      "Wash his clothes",
+      "Feed the fish",
+      "Drive his car"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It will wash my clothes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Rô-bốt của Harry sẽ làm gì? – Giặt quần áo.",
+     "speakEn": "What will Harry's robot do? Wash his clothes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is on the roof of Ella's house?",
+     "options": [
+      "A horse",
+      "A garden",
+      "A big tree",
+      "A swimming pool"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a garden on the roof”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Con ngựa ở tầng dưới."
+      },
+      {
+       "index": 2,
+       "why": "Ngôi nhà ở dưới gốc cây."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Trên mái nhà của Ella có gì? – Một khu vườn.",
+     "speakEn": "What is on the roof of Ella's house? A garden."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is Miss Brown?",
+     "options": [
+      "Ella's aunt",
+      "Harry's robot",
+      "Their teacher",
+      "Harry's neighbour"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“do my homework … Miss Brown won't like that”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Rô-bốt không có tên."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Cô Brown là ai? – Cô giáo của hai bạn.",
+     "speakEn": "Who is Miss Brown? Their teacher."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn nhỏ hỏi chuyện rô-bốt Beep ở bảo tàng khoa học. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• robot: rô-bốt.\n• language: ngôn ngữ.\n• heavy: nặng.\n• battery: pin.",
+   "transcript": "Jenny: Hello! What's your name?\nRobot: My name is Beep. I work in this museum.\nJenny: Wow! How old are you?\nRobot: I'm five years old.\nJenny: How many languages can you speak?\nRobot: Six. And I can sing, but I can't dance.\nJenny: What do you eat?\nRobot: Nothing! But I have to sleep at night. I need to charge my battery.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD10-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Beep works in a ___.",
+     "accepted": [
+      "museum"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I work in this museum”",
+     "translationVi": "Beep làm việc ở một bảo tàng.",
+     "speakEn": "Beep works in a museum."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Beep's age: ___ years old",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm five years old”",
+     "translationVi": "Tuổi của Beep: năm tuổi.",
+     "speakEn": "Beep's age: five years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of languages Beep speaks: ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Six. And I can sing”",
+     "translationVi": "Số ngôn ngữ Beep nói được: sáu.",
+     "speakEn": "Number of languages Beep speaks: six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Beep can't ___.",
+     "accepted": [
+      "dance"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“but I can't dance”",
+     "translationVi": "Beep không biết nhảy.",
+     "speakEn": "Beep can't dance."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Giới từ",
+   "title": "Bài 3. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Các cụm giới từ cần nhớ trong bài:\n• by + phương tiện (by car); on foot là trường hợp riêng. • in front of; a cup of; have … for breakfast.\n• jump over: nhảy qua; write to somebody: viết cho ai; in + tên nước.",
    "questions": [
@@ -136,7 +398,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Cấu tạo từ",
+   "title": "Bài 4. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "Các cách biến đổi từ trong bài:\n• So sánh: old → the oldest; early → earlier than. • Số nhiều: shelf → shelves.\n• Số thứ tự: nine → ninth (bỏ e). • Danh từ: long → length. • Tính từ: Australia → Australian; fun → funny.\n• Trạng từ: beautiful → beautifully, đứng sau động từ thường (sings beautifully).",
    "questions": [
@@ -314,7 +576,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chia động từ",
+   "title": "Bài 5. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• Look!, at the moment → hiện tại tiếp diễn. • every Sunday, at weekends → hiện tại đơn.\n• Sự thật luôn đúng cũng dùng hiện tại đơn: The Mekong River runs through six countries.\n• Sau mustn't và trong câu mệnh lệnh dùng động từ nguyên mẫu; sau enjoy dùng V-ing.",
    "questions": [
@@ -495,7 +757,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 4. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 6. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "Bài đọc kể về cây dừa và công dụng của nó. Các điểm ngữ pháp:\n• Many families / they (số nhiều) → grow, have; A coconut tree (số ít) → gives.\n• It is (not) easy to V. • also đứng trước động từ thường. • its + danh từ, phân biệt với it's = it is.\n• make … from: làm từ; buy … for: mua cho; When nối hai mệnh đề.",
    "questions": [
@@ -815,7 +1077,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 5. Tìm và sửa lỗi sai",
+   "title": "Bài 7. Tìm và sửa lỗi sai",
    "instructions": "Đoạn văn sau có 8 lỗi sai, mỗi câu một lỗi. Tìm và viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Tám lỗi trong đoạn văn thuộc các nhóm:\n• Số nhiều: two pets. • Hòa hợp chủ ngữ – động từ: she has; doesn't like.\n• So sánh hơn: bigger (gấp đôi g). • Số lần: twice a day. • Đại từ sau giới từ: with them.\n• enjoy + V-ing: enjoys running. • Giới từ: with + người, con vật; by + phương tiện.",
    "questions": [
@@ -1105,7 +1367,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Điền một từ vào đoạn văn",
+   "title": "Bài 8. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Phần lớn chỗ trống là giới từ đi theo cụm: share … with, on the second floor, by bike, from … to …, for three hours, at the weekend, listen to.\nChỗ (3) cần từ nối: hai ý trái ngược → but. Chỗ (7): sau can dùng động từ nguyên mẫu. Chỗ (10): đại từ tân ngữ them thay cho her parents.",
    "questions": [
@@ -1255,7 +1517,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Sắp xếp câu",
+   "title": "Bài 9. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh. Câu có ghi (câu kể) thì viết câu kể.",
    "summaryVi": "Ghép thành cụm trước khi viết câu: go camping, want to go, watch television, every Sunday morning, more expensive than.\nĐại từ thay thế: it (Let's make a kite and fly it), one (this shirt … that one) giúp không lặp lại danh từ.",
    "questions": [
@@ -1359,7 +1621,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 8. Viết lại câu",
+   "title": "Bài 10. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương: Shall we + V? ↔ Let's + V; What is the length of ↔ How long is; walk ↔ go on foot; Is there … in X? ↔ Does X have …?; No student runs faster than Hung ↔ Hung runs the fastest.\nKhi so sánh hai đồ vật, xem kỹ giá tiền để chọn cheaper hay more expensive.",
    "questions": [
@@ -1484,7 +1746,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Viết câu theo gợi ý",
+   "title": "Bài 11. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Những từ hay bị thiếu khi viết câu từ gợi ý:\n• to be: are in danger, are going. • giới từ: in danger, to the post office, on the table. • to + V chỉ mục đích: to send a letter.\n• a … of: a bar of chocolate, a bottle of water. • trợ động từ does trong câu hỏi How long does it take …",
    "questions": [

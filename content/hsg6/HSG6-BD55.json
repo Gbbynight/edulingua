@@ -3,12 +3,272 @@
  "title": "Bộ đề 55 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Alex nói chuyện về một giấc mơ lạ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• dream: giấc mơ.\n• cloud: đám mây.\n• whale: cá voi.\n• wake up: thức giấc.",
+   "transcript": "Ruby: Alex, I had a very strange dream last night.\nAlex: What was it about?\nRuby: I was living in a house on a cloud!\nAlex: Wow! Were you alone?\nRuby: No, I had a pet whale. It could fly and speak French.\nAlex: Ha ha! What did you eat up there?\nRuby: Rainbow ice cream. It was free, and I ate a hundred bowls!\nAlex: I want that dream! What happened next?\nRuby: I jumped off the cloud to go to school.\nAlex: Oh no! And then?\nRuby: Then I woke up. I was on the floor next to my bed!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD55-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Ruby live in her dream?",
+     "options": [
+      "On a cloud",
+      "Under the sea",
+      "On the moon",
+      "In a tree"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a house on a cloud”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trong mơ Ruby sống ở đâu? – Trên một đám mây.",
+     "speakEn": "Where did Ruby live in her dream? On a cloud."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What animal was in Ruby's dream?",
+     "options": [
+      "A horse",
+      "A whale",
+      "A bird",
+      "A dog"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I had a pet whale”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trong giấc mơ của Ruby có con vật nào? – Cá voi.",
+     "speakEn": "What animal was in Ruby's dream? A whale."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was strange about the animal?",
+     "options": [
+      "It was pink.",
+      "It could cook.",
+      "It was tiny.",
+      "It could speak."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It could fly and speak French”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Con vật ấy có gì lạ? – Nó biết nói.",
+     "speakEn": "What was strange about the animal? It could speak."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ruby eat in the dream?",
+     "options": [
+      "Bread",
+      "Chocolate",
+      "Ice cream",
+      "Cake"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Rainbow ice cream”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trong mơ Ruby ăn gì? – Kem.",
+     "speakEn": "What did Ruby eat in the dream? Ice cream."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Ruby jump?",
+     "options": [
+      "To go to school",
+      "To catch a bird",
+      "To find her pet",
+      "To get some food"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“jumped off the cloud to go to school”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Ruby nhảy xuống? – Để đi học.",
+     "speakEn": "Why did Ruby jump? To go to school."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was Ruby when she woke up?",
+     "options": [
+      "In her bed",
+      "On the floor",
+      "On the sofa",
+      "At school"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was on the floor next to my bed”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ruby ở cạnh giường, không ở trên giường."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Trường chỉ có trong mơ."
+      }
+     ],
+     "translationVi": "Khi thức giấc Ruby ở đâu? – Trên sàn nhà.",
+     "speakEn": "Where was Ruby when she woke up? On the floor."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Oscar gọi điện về nhà từ trại hè. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• camp: trại.\n• tent: lều.\n• mosquito: con muỗi.\n• homesick: nhớ nhà.",
+   "transcript": "Mum: Hello, Oscar! How's the camp?\nOscar: It's great, Mum! Today we went horse riding.\nMum: How exciting! Who's in your tent?\nOscar: Three boys. One of them is from Spain.\nMum: And how's the food?\nOscar: Good! We had sausages for dinner. But there are so many mosquitoes!\nMum: Oh dear! Use the spray in your blue bag.\nOscar: OK. I have to go now. We're singing around the fire!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD55-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oscar went ___ riding today.",
+     "accepted": [
+      "horse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we went horse riding”",
+     "translationVi": "Hôm nay Oscar đi cưỡi ngựa.",
+     "speakEn": "Oscar went horse riding today."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "One boy in Oscar's tent is from ___.",
+     "accepted": [
+      "Spain"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“One of them is from Spain”",
+     "translationVi": "Một bạn trong lều của Oscar đến từ Tây Ban Nha.",
+     "speakEn": "One boy in Oscar's tent is from Spain."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oscar's dinner at the camp: ___",
+     "accepted": [
+      "sausages"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We had sausages for dinner”",
+     "translationVi": "Bữa tối của Oscar ở trại: xúc xích.",
+     "speakEn": "Oscar's dinner at the camp: sausages"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The mosquito spray is in Oscar's ___ bag.",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the spray in your blue bag”",
+     "translationVi": "Chai xịt muỗi ở trong túi màu xanh dương của Oscar.",
+     "speakEn": "The mosquito spray is in Oscar's blue bag."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Đèn đỏ: dừng lại.\n• pavement: vỉa hè.\n• Mệnh lệnh: Look both ways.\n• traffic jam: tắc đường.\n• helmet: mũ bảo hiểm.\n• can't: không được.\n• What does + S + V nguyên mẫu?.\n• slow down: đi chậm lại.\n• ride + trạng từ: carefully.\n• but nêu ý trái ngược: right ↔ left.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → hiện tại tiếp diễn.\n• last night, số ít → was.\n• must not + V nguyên mẫu.\n• Sự thật → carries (đổi y thành ies).\n• avoid + V-ing.",
    "questions": [
@@ -946,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• safe → safety: sự an toàn.\n• il- + legal: trái luật.\n• cross → crossing: chỗ sang đường.\n• be + tính từ: careful.\n• is + tính từ: terrible.",
    "questions": [
@@ -1040,7 +1300,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• must + V nguyên mẫu.\n• too + tính từ.\n• should + V nguyên mẫu.\n• fewer + số nhiều.\n• drive + trạng từ.",
    "questions": [
@@ -1205,7 +1465,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• at the traffic lights: ở đèn giao thông.\n• run into / onto the road: chạy ra đường.\n• along the river: dọc bờ sông.\n• hold on to: bám vào.\n• careful on the steps.",
    "questions": [
@@ -1288,7 +1548,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• In front of: ở trước.\n• On this road: trên con đường này.\n• Since then: từ đó.\n• When it rains: khi trời mưa.\n• Take sth to: mang đến.",
    "questions": [
@@ -1367,7 +1627,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• At ten minutes to five in the morning, every car in the country stopped.\n• the people in all the countries around them drove on the right.\n• The government worked for four years to get ready.\n• There was even a special song about it on the radio.\n• everybody was driving so carefully.",
    "questions": [
@@ -1532,7 +1792,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• not allowed to = mustn't / can't.\n• meaning (danh từ) → mean (động từ).\n• a slow driver = drive slowly.\n• safer ↔ more dangerous.\n• so ↔ because.",
    "questions": [
@@ -1634,7 +1894,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• must + V; in a car.\n• traffic không đếm được → is.\n• now → tiếp diễn; help sb (to) V.\n• Why didn't + S + V?.\n• It is + adj + to V.",
    "questions": [

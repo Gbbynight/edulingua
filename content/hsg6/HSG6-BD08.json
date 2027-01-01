@@ -3,12 +3,274 @@
  "title": "Bộ đề 8 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 8) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Molly và huấn luyện viên Kim nói chuyện về buổi tập bơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• swimming pool: bể bơi.\n• practise: luyện tập.\n• race: cuộc đua.\n• towel: khăn tắm.",
+   "transcript": "Coach Kim: You're late again, Molly.\nMolly: Sorry, Coach. My bike had a flat tyre, so I walked.\nCoach Kim: All right. Are you ready for the race on Sunday?\nMolly: I think so. But I'm a bit nervous.\nCoach Kim: Don't worry. You're faster than last month.\nMolly: Can my little brother come and watch?\nCoach Kim: Of course. Families can sit upstairs.\nMolly: Great! What should I eat before the race?\nCoach Kim: A banana is fine. No chips, please!\nMolly: OK. Oh no, I left my towel at home!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD08-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Molly late?",
+     "options": [
+      "She got up late.",
+      "She had to walk.",
+      "She missed the bus.",
+      "She helped her brother."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My bike had a flat tyre, so I walked”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Molly đi xe đạp, không đi xe buýt."
+      },
+      {
+       "index": 3,
+       "why": "Em trai chỉ muốn đến xem."
+      }
+     ],
+     "translationVi": "Vì sao Molly đến muộn? – Vì bạn ấy phải đi bộ.",
+     "speakEn": "Why is Molly late? She had to walk."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When is the race?",
+     "options": [
+      "On Saturday",
+      "Next month",
+      "On Sunday",
+      "Tomorrow"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the race on Sunday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Tháng trước là lúc Molly bơi chậm hơn."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cuộc đua diễn ra khi nào? – Chủ nhật.",
+     "speakEn": "When is the race? On Sunday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Molly feel about the race?",
+     "options": [
+      "Angry",
+      "Bored",
+      "Sad",
+      "Nervous"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm a bit nervous”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Molly cảm thấy thế nào về cuộc đua? – Hồi hộp.",
+     "speakEn": "How does Molly feel about the race? Nervous."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Coach Kim say about Molly?",
+     "options": [
+      "She swims faster now.",
+      "She is always early.",
+      "She eats too much.",
+      "She needs new shoes."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You're faster than last month”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô nói Molly lại đến muộn."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Cô Kim nói gì về Molly? – Bây giờ bạn ấy bơi nhanh hơn.",
+     "speakEn": "What does Coach Kim say about Molly? She swims faster now."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where can Molly's family sit?",
+     "options": [
+      "Upstairs",
+      "Near the door",
+      "Next to the pool",
+      "In the garden"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Families can sit upstairs”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Gia đình Molly có thể ngồi ở đâu? – Trên tầng.",
+     "speakEn": "Where can Molly's family sit? Upstairs."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Molly forget?",
+     "options": [
+      "Her lunch",
+      "Her bike",
+      "Her cap",
+      "Her towel"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I left my towel at home”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Xe đạp bị xịt lốp."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Molly quên mang gì? – Khăn tắm.",
+     "speakEn": "What did Molly forget? Her towel."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Billy đăng kí lớp học bóng rổ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• basketball: bóng rổ.\n• lesson: buổi học.\n• spell: đánh vần.\n• trainers: giày thể thao.",
+   "transcript": "Woman: City Sports Centre. Can I help you?\nBilly: Hello. I'd like to learn basketball, please.\nWoman: OK. How old are you?\nBilly: I'm twelve.\nWoman: Your lessons are on Wednesday afternoon. They cost four pounds each.\nBilly: Great! What should I wear?\nWoman: A T-shirt, shorts and some trainers. See you next week!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD08-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Billy wants to learn ___.",
+     "accepted": [
+      "basketball"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like to learn basketball”",
+     "translationVi": "Billy muốn học bóng rổ.",
+     "speakEn": "Billy wants to learn basketball."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Billy's age: ___",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm twelve”",
+     "translationVi": "Tuổi của Billy: mười hai.",
+     "speakEn": "Billy's age: twelve"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of Billy's lessons: ___",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on Wednesday afternoon”",
+     "translationVi": "Ngày học của Billy: thứ Tư.",
+     "speakEn": "Day of Billy's lessons: Wednesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of each lesson at the sports centre: £___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They cost four pounds each”",
+     "translationVi": "Giá mỗi buổi học: bốn bảng.",
+     "speakEn": "Price of each lesson at the sports centre: £four"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Tìm từ khác nhóm",
+   "title": "Bài 3. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Có hai kiểu “bẫy” trong bài này:\n• Từ khác nhóm vẫn liên quan đến chủ đề: glove (găng tay) đi với hand nhưng không phải bộ phận cơ thể; clock đi với hour, minute nhưng là đồ vật.\n• Từ khác nhóm là từ gọi chung: season (mùa) bao gồm spring, summer, autumn, winter.\nVì vậy hãy đặt tên nhóm thật chính xác trước khi chọn.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 2. Đọc và chọn đúng hoặc sai",
+   "title": "Bài 4. Đọc và chọn đúng hoặc sai",
    "instructions": "Đọc đoạn văn, sau đó chọn True (đúng) hoặc False (sai) cho mỗi câu.",
    "summaryVi": "Cách làm bài True/False: gạch chân chi tiết quan trọng trong câu hỏi (five, one night, camera, soft drinks, by bus), rồi tìm chi tiết tương ứng trong bài.\nCó khi phải suy luận: Nam and four of his friends = 5 bạn; Nam's father is going to drive them = đi bằng ô tô, không phải xe buýt.\nChú ý từ phủ định: aren't going to buy any soft drinks.",
    "questions": [
@@ -396,7 +658,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 3. Đặt câu hỏi",
+   "title": "Bài 5. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Chọn từ hỏi theo phần gạch chân: hoạt động → What … doing; số lượng → How many; nơi chốn → Where; người làm chủ ngữ → Who; ngày → When; tuổi → How old; giờ → What time; sở hữu → Whose; cách đi → How.\nRiêng Who làm chủ ngữ thì giữ nguyên trật tự câu kể: Who never eats fish? Các câu khác phải đảo to be hoặc would lên trước chủ ngữ, hoặc mượn do/does.",
    "questions": [
@@ -573,7 +835,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 4. Viết lại câu",
+   "title": "Bài 6. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp viết lại câu trong bài: What time ↔ When; favorite season ↔ likes … best; the price of ↔ How much; This motorbike is blue ↔ This is a blue motorbike; near ↔ not far from.\nKhi câu mới có not, hãy tìm từ trái nghĩa.",
    "questions": [
@@ -656,7 +918,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Chia động từ",
+   "title": "Bài 7. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "Lưu ý trong bài:\n• now, Listen! → hiện tại tiếp diễn, trừ động từ chỉ mong muốn, sở thích như want, like, need: The baby wants to sleep now.\n• Quy tắc viết: study → studies; fly → flying; dig → digging (gấp đôi g).\n• scissors, trousers, glasses (kính) luôn đi với động từ số nhiều. • usually, every + thời gian → hiện tại đơn.",
    "questions": [
@@ -889,7 +1151,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Đọc và trả lời câu hỏi",
+   "title": "Bài 8. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Bài đọc kể bốn mùa ở nơi Kate sống. Mỗi mùa có hai thông tin: thời tiết và hoạt động.\n• spring: rainy, go cycling. • summer: long days, go swimming, have ice cream. • autumn: cool, windy, fly a kite. • winter: cold, snowy, make snowmen.\nKhi trả lời cả câu, đổi chủ ngữ và chia động từ: What does Kate do? → She flies her kite.",
    "questions": [
@@ -1071,7 +1333,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Viết câu theo gợi ý",
+   "title": "Bài 9. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Trước khi viết, xác định câu kể hay câu hỏi (có dấu ? và từ hỏi). Câu hỏi cần thêm is, do hoặc does: What is…?, What time does…?, How often does…?\nCác chỗ hay quên: to (go to the park), giới từ thời gian (on Sunday mornings), -s của động từ (likes) và của danh từ số nhiều (three languages).",
    "questions": [
@@ -1197,7 +1459,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào lá thư",
+   "title": "Bài 10. Điền một từ vào lá thư",
    "instructions": "Đọc lá thư và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Cụm từ cần thuộc để viết thư giới thiệu trường học: Thank you for your letter; I'm in Grade 6; My school has a lot of trees; We have classes from Monday to Friday; My favorite subject is …; I'm good at …; Please write to me soon.\nMở đầu thư bạn bè bằng Dear + tên, kết thúc bằng Love hoặc Best wishes.",
    "questions": [
@@ -1338,7 +1600,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 9. Phát âm",
+   "title": "Bài 11. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Quy tắc trong bài:\n• th đọc /ð/ trong father, mother, this; đọc /θ/ trong birthday, thank, tooth.\n• Đuôi -s đọc /s/ sau /p/, /t/, /k/, /f/, /θ/ (stops); đọc /z/ sau nguyên âm và các phụ âm như /v/, /d/, /n/, /m/, /ɡ/ (lives, plays, reads).\n• ow đọc /əʊ/ (yellow, snow) hoặc /aʊ/ (crowd, town). • s ở đầu từ thường đọc /s/; sugar và sure đọc /ʃ/.\n• a trong cụm -all, -alk thường đọc /ɔː/ (wall, talk); water cũng đọc /ɔː/, còn watch, want đọc /ɒ/.",
    "questions": [
@@ -1664,7 +1926,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 10. Trọng âm",
+   "title": "Bài 12. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Gợi ý về trọng âm:\n• Phần lớn danh từ và tính từ hai âm tiết nhấn âm tiết đầu (kitchen, market, lemon); một số từ phải học thuộc: hotel, July, idea.\n• Từ tận cùng -eer thường nhấn chính đuôi đó: volunteer, engineer. • Các ngày trong tuần nhấn âm tiết đầu: Saturday, Monday.\n• September, October, November, December nhấn âm tiết thứ hai.\nKhi tra từ điển, dấu ˈ đứng ngay trước âm tiết mang trọng âm.",
    "questions": [
@@ -1884,7 +2146,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 11. Chọn đáp án đúng",
+   "title": "Bài 13. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
    "summaryVi": "Kiến thức chính:\n• Hỏi và trả lời: How often – Twice a week; How long – For two weeks; How – By bus; How are you? – I'm fine.\n• Thời gian: on May 5th (ngày), in May (tháng), at six (giờ). • rain (danh từ) khác rainy (tính từ).\n• never eats khác doesn't eat: sau never động từ vẫn chia ngôi, sau doesn't dùng nguyên mẫu.\n• more difficult than (tính từ dài). • turn off the lights. • Ngôn ngữ: Spanish, French, English.",
    "questions": [

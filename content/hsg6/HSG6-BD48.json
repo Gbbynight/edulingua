@@ -3,12 +3,274 @@
  "title": "Bộ đề 48 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Harry và Nina nói chuyện về khu nhà mới chuyển đến. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• move: chuyển nhà.\n• noisy: ồn ào.\n• neighbour: hàng xóm.\n• bakery: tiệm bánh.",
+   "transcript": "Nina: How's your new house, Harry?\nHarry: I like it, but it's very noisy. We live next to a fire station!\nNina: Oh no! Can you sleep at night?\nHarry: Not really. But there's a bakery across the street.\nNina: Lucky you! Fresh bread every morning!\nHarry: Yes. And our neighbour, Mr Lee, has a swimming pool.\nNina: Wow! Did he ask you to swim there?\nHarry: Yes, every Saturday. He's very kind.\nNina: Is your school far now?\nHarry: It's fifteen minutes by bus. Before, I could walk.\nNina: Can I come on Saturday?\nHarry: Sure! Bring your swimsuit and your earplugs!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD48-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is next to Harry's house?",
+     "options": [
+      "A bakery",
+      "A school",
+      "A fire station",
+      "A bank"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We live next to a fire station”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tiệm bánh ở bên kia đường."
+      },
+      {
+       "index": 1,
+       "why": "Trường ở xa hơn."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cạnh nhà Harry có gì? – Trạm cứu hỏa.",
+     "speakEn": "What is next to Harry's house? A fire station."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Harry's problem?",
+     "options": [
+      "He has no friends.",
+      "He can't sleep well.",
+      "His room is small.",
+      "He is always late."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can you sleep at night? … Not really”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Harry gặp vấn đề gì? – Khó ngủ ban đêm.",
+     "speakEn": "What is Harry's problem? He can't sleep well."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can Harry's family buy across the street?",
+     "options": [
+      "Bread",
+      "Fruit",
+      "Books",
+      "Medicine"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there's a bakery across the street”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Gia đình Harry có thể mua gì ở bên kia đường? – Bánh mì.",
+     "speakEn": "What can Harry's family buy across the street? Bread."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mr Lee have?",
+     "options": [
+      "A big dog",
+      "A new car",
+      "A shop",
+      "A swimming pool"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mr Lee, has a swimming pool”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bác Lee có gì? – Một bể bơi.",
+     "speakEn": "What does Mr Lee have? A swimming pool."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Harry go to school now?",
+     "options": [
+      "On foot",
+      "By bus",
+      "By bike",
+      "By car"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“fifteen minutes by bus”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trước đây Harry mới đi bộ."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bây giờ Harry đi học bằng gì? – Xe buýt.",
+     "speakEn": "How does Harry go to school now? By bus."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will Nina visit Harry?",
+     "options": [
+      "On Saturday",
+      "On Sunday",
+      "On Friday",
+      "Tonight"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can I come on Saturday? … Sure”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào Nina đến chơi nhà Harry? – Thứ Bảy.",
+     "speakEn": "When will Nina visit Harry? On Saturday."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ruby giúp một người đàn ông tìm đường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• post office: bưu điện.\n• turn: rẽ.\n• corner: góc.\n• opposite: đối diện.",
+   "transcript": "Man: Excuse me. Is there a post office near here?\nRuby: Yes. Go straight and turn left at the church.\nMan: Left at the church. OK.\nRuby: The post office is opposite the supermarket.\nMan: How far is it?\nRuby: About five minutes on foot.\nMan: Is it open now?\nRuby: Yes, until six. But hurry, there's always a long queue!\nMan: Thank you very much!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD48-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Turn ___ at the church to find Ruby's post office.",
+     "accepted": [
+      "left"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“turn left at the church”",
+     "translationVi": "Rẽ trái ở nhà thờ để đến bưu điện Ruby chỉ.",
+     "speakEn": "Turn left at the church to find Ruby's post office."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ruby's post office is opposite the ___.",
+     "accepted": [
+      "supermarket"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“opposite the supermarket”",
+     "translationVi": "Bưu điện Ruby chỉ nằm đối diện siêu thị.",
+     "speakEn": "Ruby's post office is opposite the supermarket."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Time to walk to the post office: ___ minutes",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About five minutes on foot”",
+     "translationVi": "Thời gian đi bộ đến bưu điện: năm phút.",
+     "speakEn": "Time to walk to the post office: five minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The post office closes at ___ o'clock.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, until six”",
+     "translationVi": "Bưu điện đóng cửa lúc sáu giờ.",
+     "speakEn": "The post office closes at six o'clock."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /ʊ/ (would).\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Ngày trong tuần.\n• Nghề nghiệp.\n• Mùa trong năm.\n• Môn thể thao.\n• Tính từ chỉ thời tiết.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• these shoes số nhiều → are.\n• shop assistant: người bán hàng.\n• enough + N: đủ.\n• try on: mặc thử.\n• Nhận sự giúp đỡ: Yes, please.\n• be closed: đóng cửa.\n• kilo: ki-lô-gam.\n• Nothing: không thứ gì.\n• pay … for: trả tiền cho.\n• one thay cho shirt (số ít).",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• now → hiện tại tiếp diễn.\n• every day → hiện tại đơn.\n• yesterday → quá khứ: spent.\n• Quyết định ngay lúc nói → will + V.\n• want + to V.",
    "questions": [
@@ -947,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• excite → exciting: thú vị (tả sự việc).\n• choose → choice: sự lựa chọn.\n• sell → seller: người bán.\n• Chỉ năm đô la → không đắt: inexpensive.\n• help → helpful.",
    "questions": [
@@ -1041,7 +1303,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• pair bắt đầu bằng phụ âm → a.\n• this hat số ít → does.\n• to V chỉ mục đích.\n• people đếm được → too many.\n• buy → bought.",
    "questions": [
@@ -1216,7 +1478,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How much: hỏi giá.\n• How much + danh từ không đếm được.\n• Why / What … for: hỏi mục đích.\n• Which: hỏi lựa chọn.\n• How: hỏi phương tiện.",
    "questions": [
@@ -1300,7 +1562,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• For + khoảng thời gian.\n• When: khi.\n• Under the potatoes: dưới khoai tây.\n• Quá khứ: didn't + V.\n• The + so sánh nhất.",
    "questions": [
@@ -1465,7 +1727,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• there is a shop with no shop assistant.\n• put the money in a wooden box.\n• They have a farm, so they are too busy.\n• They said people would steal everything.\n• Sorry, I forgot my purse.",
    "questions": [
@@ -1630,7 +1892,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• these oranges số nhiều → are.\n• too small = not big enough.\n• cheaper ↔ more expensive.\n• What do you think of …?: hỏi ý kiến.\n• go shopping = do the shopping.",
    "questions": [
@@ -1724,7 +1986,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• Would you like + N?.\n• buy → bought.\n• How many + bottles of + N + do we need?.\n• So sánh hơn: fresher than.\n• to V chỉ mục đích.",
    "questions": [

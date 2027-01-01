@@ -3,12 +3,273 @@
  "title": "Bộ đề 33 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jane và Leo nói chuyện trên đường đi học. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• bike: xe đạp.\n• helmet: mũ bảo hiểm.\n• traffic light: đèn giao thông.\n• careful: cẩn thận.",
+   "transcript": "Jane: Hi, Leo! Is that a new bike?\nLeo: No, it's my brother's old one. I painted it green.\nJane: It looks great! But where's your helmet?\nLeo: Oh no, I left it at home.\nJane: You must wear one, Leo. It's the rule.\nLeo: I know. I'll walk today. Can I go with you?\nJane: Of course. Stop! The light is red.\nLeo: Sorry, I didn't see it.\nJane: You're not very careful this morning.\nLeo: I'm sleepy. Our baby cried all night.\nJane: Poor you! Let's get some fresh air and walk fast.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD33-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who had the bike before Leo?",
+     "options": [
+      "His dad",
+      "His brother",
+      "Jane",
+      "His uncle"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my brother's old one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trước Leo, ai là chủ chiếc xe đạp? – Anh trai của bạn ấy.",
+     "speakEn": "Who had the bike before Leo? His brother."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Leo do to the bike?",
+     "options": [
+      "He broke it.",
+      "He sold it.",
+      "He washed it.",
+      "He painted it."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I painted it green”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Leo đã làm gì với chiếc xe? – Sơn lại.",
+     "speakEn": "What did Leo do to the bike? He painted it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Leo forget?",
+     "options": [
+      "His lunch",
+      "His book",
+      "His helmet",
+      "His coat"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“where's your helmet … I left it at home”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Leo quên cái gì? – Mũ bảo hiểm.",
+     "speakEn": "What did Leo forget? His helmet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How will Leo go to school today?",
+     "options": [
+      "On foot",
+      "By bike",
+      "By bus",
+      "By car"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll walk today”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có mũ nên Leo không đạp xe."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hôm nay Leo đến trường bằng cách nào? – Đi bộ.",
+     "speakEn": "How will Leo go to school today? On foot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Jane tell Leo to stop?",
+     "options": [
+      "A car is turning.",
+      "She is tired.",
+      "The light is red.",
+      "She sees a friend."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The light is red”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Jane bảo Leo dừng lại? – Vì đèn đỏ.",
+     "speakEn": "Why does Jane tell Leo to stop? The light is red."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Leo sleepy?",
+     "options": [
+      "He watched TV.",
+      "He did his homework.",
+      "He got up early.",
+      "The baby cried."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our baby cried all night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Leo buồn ngủ? – Vì em bé khóc.",
+     "speakEn": "Why is Leo sleepy? The baby cried."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe chú cảnh sát Bell nói chuyện với Mia về an toàn giao thông. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• cross: sang đường.\n• safe: an toàn.\n• side: bên.\n• helmet: mũ bảo hiểm.",
+   "transcript": "Mr Bell: Hello, Mia. How do you go to school?\nMia: I ride my bike. It takes eight minutes.\nMr Bell: Good. Do you have lights on it?\nMia: Yes, a white one in front and a red one at the back.\nMr Bell: Well done. And what do you do before you cross the road?\nMia: I look left and right, and I listen for cars.\nMr Bell: Excellent! Never use your phone when you ride, OK?\nMia: OK. I don't have one!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD33-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mia's bike ride to school takes ___ minutes.",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It takes eight minutes”",
+     "translationVi": "Mia đạp xe đến trường mất tám phút.",
+     "speakEn": "Mia's bike ride to school takes eight minutes."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the light at the back of Mia's bike: ___",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a red one at the back”",
+     "translationVi": "Màu đèn phía sau xe đạp của Mia: đỏ.",
+     "speakEn": "Colour of the light at the back of Mia's bike: red"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Before she crosses the road, Mia looks left and ___.",
+     "accepted": [
+      "right"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I look left and right”",
+     "translationVi": "Trước khi sang đường Mia nhìn trái và phải.",
+     "speakEn": "Before she crosses the road, Mia looks left and right."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Never use your ___ when you ride.",
+     "accepted": [
+      "phone"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Never use your phone”",
+     "translationVi": "Không bao giờ dùng điện thoại khi đạp xe.",
+     "speakEn": "Never use your phone when you ride."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• there is khi danh từ đứng gần nhất là số ít (a sofa).\n• but nối hai ý trái ngược: nhỏ nhưng đủ rộng.\n• Whose hỏi của ai → sở hữu cách 's.\n• fridge: tủ lạnh.\n• turn off: tắt.\n• not much + danh từ không đếm được.\n• so: vì vậy (kết quả).\n• share a bedroom: ở chung phòng ngủ.\n• So sánh nhất: the + adj-est.\n• Đáp lời xin lỗi: Never mind (không sao đâu).",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• at the moment → hiện tại tiếp diễn.\n• ago → quá khứ đơn; build → built.\n• would like + to V.\n• always, she → V-s; y đổi thành ies.\n• next month, đã có kế hoạch → be going to.",
    "questions": [
@@ -950,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• comfort → comfortable (tính từ): thoải mái.\n• six + số nhiều: knife → knives.\n• danger + -ous = dangerous: nguy hiểm.\n• look + tính từ: beauty → beautiful.\n• cooker là cái bếp; cook là người nấu ăn.",
    "questions": [
@@ -1058,7 +1319,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• two + danh từ số nhiều.\n• want + to V.\n• between A and B: ở giữa hai vật.\n• Tính từ ngắn: adj-er + than.\n• your sister số ít → does.",
    "questions": [
@@ -1223,7 +1484,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• on the wall: trên tường.\n• in front of: phía trước.\n• at + số nhà.\n• in: ở trong.\n• next to: bên cạnh.",
    "questions": [
@@ -1300,7 +1561,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• In a village: ở trong làng.\n• The house + has: ngôi nhà có.\n• But nối hai ý trái ngược.\n• Stories about/of: chuyện kể về.\n• Have to + V: phải.",
    "questions": [
@@ -1377,7 +1638,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Their home is a wooden house.\n• you have to climb thirty steps to reach the front door.\n• There is no television.\n• cups sometimes fall off the shelf.\n• I never want to live on the ground again.",
    "questions": [
@@ -1542,7 +1803,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• behind trái nghĩa với in front of.\n• A smaller than B = B bigger than A.\n• It's a good idea to V = should + V.\n• price = How much is …?.\n• There are … in S = S has ….",
    "questions": [
@@ -1642,7 +1903,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• there are + số nhiều; on the floor.\n• now → hiện tại tiếp diễn.\n• don't have; but nối hai vế.\n• every day → Do you + V?.\n• near + danh từ, không thêm to.",
    "questions": [

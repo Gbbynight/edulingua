@@ -3,12 +3,272 @@
  "title": "Bộ đề 18 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 18) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mia và chú bán hàng nói chuyện ở cửa hàng quần áo. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• size: cỡ.\n• try on: mặc thử.\n• sale: giảm giá.\n• pocket: túi áo.",
+   "transcript": "Mia: Excuse me. Do you have this jacket in blue?\nMan: I'm sorry, we only have red and green.\nMia: Hmm. I'll try the green one, please.\nMan: What size are you? Small?\nMia: No, medium, I think. It's for cold days, and I wear a big jumper.\nMan: Here you are. The mirror is behind you.\nMia: I like it! It has four pockets. How much is it?\nMan: It was forty pounds, but it's half price today.\nMia: Great! I'll take it. Oh! There's something in this pocket.\nMan: Ah, my glasses! I looked for them all morning!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD18-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What colour jacket does Mia want first?",
+     "options": [
+      "Green",
+      "Red",
+      "Black",
+      "Blue"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Do you have this jacket in blue”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Xanh lá là màu Mia thử sau đó."
+      },
+      {
+       "index": 1,
+       "why": "Đỏ là màu cửa hàng có."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lúc đầu Mia muốn áo khoác màu gì? – Xanh dương.",
+     "speakEn": "What colour jacket does Mia want first? Blue."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What size does Mia ask for?",
+     "options": [
+      "Small",
+      "Medium",
+      "Large",
+      "Extra large"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, medium, I think”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chú bán hàng đoán cỡ nhỏ nhưng không đúng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mia hỏi cỡ nào? – Cỡ vừa.",
+     "speakEn": "What size does Mia ask for? Medium."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will Mia wear the jacket?",
+     "options": [
+      "On rainy days",
+      "At parties",
+      "On cold days",
+      "At school"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's for cold days”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mia sẽ mặc áo khoác khi nào? – Vào ngày lạnh.",
+     "speakEn": "When will Mia wear the jacket? On cold days."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the mirror?",
+     "options": [
+      "Behind Mia",
+      "Next to the door",
+      "On the left",
+      "Upstairs"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The mirror is behind you”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cái gương ở đâu? – Sau lưng Mia.",
+     "speakEn": "Where is the mirror? Behind Mia."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How much does Mia pay?",
+     "options": [
+      "Forty pounds",
+      "Fourteen pounds",
+      "Twenty pounds",
+      "Four pounds"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was forty pounds, but it's half price”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó là giá cũ."
+      },
+      {
+       "index": 1,
+       "why": "Không có số này."
+      },
+      {
+       "index": 3,
+       "why": "Bốn là số túi áo."
+      }
+     ],
+     "translationVi": "Mia trả bao nhiêu tiền? – Hai mươi bảng.",
+     "speakEn": "How much does Mia pay? Twenty pounds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is in the jacket pocket?",
+     "options": [
+      "Some money",
+      "Mia's phone",
+      "A ticket",
+      "The man's glasses"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Ah, my glasses”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trong túi áo có gì? – Kính của chú bán hàng.",
+     "speakEn": "What is in the jacket pocket? The man's glasses."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Jack đến hỏi đồ bị mất ở văn phòng nhà trường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• lost property: đồ thất lạc.\n• gym: phòng tập.\n• inside: bên trong.\n• stripe: kẻ sọc.",
+   "transcript": "Jack: Excuse me, Mrs Bell. I can't find my school bag.\nMrs Bell: What does it look like, Jack?\nJack: It's black with a white star.\nMrs Bell: Where did you last have it?\nJack: I think it was in the gym.\nMrs Bell: And what was inside?\nJack: My maths book, a pencil case and a water bottle.\nMrs Bell: Is this it? A girl found it an hour ago.\nJack: Yes! Thank you so much!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD18-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of Jack's bag: ___ with a white star",
+     "accepted": [
+      "black"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's black with a white star”",
+     "translationVi": "Màu cặp của Jack: đen có ngôi sao trắng.",
+     "speakEn": "Colour of Jack's bag: black with a white star"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack last had the bag in the ___.",
+     "accepted": [
+      "gym"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it was in the gym”",
+     "translationVi": "Lần cuối Jack có cái cặp là ở phòng tập.",
+     "speakEn": "Jack last had the bag in the gym."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Inside Jack's bag: a maths ___, a pencil case and a bottle",
+     "accepted": [
+      "book"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My maths book”",
+     "translationVi": "Trong cặp của Jack: sách toán, hộp bút và một cái chai.",
+     "speakEn": "Inside Jack's bag: a maths book, a pencil case and a bottle"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A ___ found the bag an hour ago.",
+     "accepted": [
+      "girl"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A girl found it an hour ago”",
+     "translationVi": "Một bạn nữ tìm thấy cái cặp một tiếng trước.",
+     "speakEn": "A girl found the bag an hour ago."
+    }
+   ]
+  },
+  {
    "part": "READING",
-   "title": "Bài 1. Điền một từ vào đoạn văn",
+   "title": "Bài 3. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống. Chỗ có từ trong ngoặc thì cho dạng đúng của từ đó.",
    "summaryVi": "Từ cần điền gồm:\n• Giới từ: in front of, on Saturday mornings, a cup of, for two hours, good at. • Từ nối: because. • too: cũng, đứng sau dấu phẩy.\n• Đại từ tân ngữ: help him. • Động từ: sits … and listens; give … to.",
    "questions": [
@@ -163,7 +423,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 2. Đọc hiểu",
+   "title": "Bài 4. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn phương án đúng.",
    "summaryVi": "Bài tả một bạn nhỏ: nơi sống, ngoại hình, ngày sinh, sở thích theo mùa và khi trời mưa.\nCặp dễ nhầm: look like (ngoại hình); In the summer → beach; In the winter → rugby. Câu NOT true: chi tiết mùa bị đổi.",
    "questions": [
@@ -328,7 +588,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Phát âm",
+   "title": "Bài 5. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/; đuôi -hood đọc /hʊd/ (childhood). • s trong pleasure, measure, television đọc /ʒ/.\n• ch trong character đọc /k/. • ar thường đọc /ɑː/; sau w thường đọc /ɔː/ (award).\n• ou thường đọc /aʊ/; touch đọc /ʌ/. • ea thường đọc /iː/; pleasant đọc /e/.\n• Đuôi -es đọc /ɪz/ sau /s/, /dʒ/, /ʃ/ (slices, messages, wishes); gloves đọc /z/ sau /v/.",
    "questions": [
@@ -866,7 +1126,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chọn đáp án đúng",
+   "title": "Bài 6. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Các điểm chính:\n• Động từ đi với giới từ: listen to, arrive at. • hope / would like + to V; What about + V-ing.\n• How often (tần suất), Where (nơi chốn). • Từ chỉ lượng: a can of cola, a spoon of sugar.\n• My cousin and I = we → are. • Anh–Mỹ: candy; Anh–Anh: sweets. • its (của nó) khác it's (= it is).",
    "questions": [
@@ -1693,7 +1953,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Tìm và sửa lỗi sai",
+   "title": "Bài 7. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi trong bài:\n• her + danh từ, hers đứng một mình. • at the moment → tiếp diễn. • money không đếm được → How much.\n• by plane; go to school. • an engineer. • Tính từ trước danh từ: blue eyes. • My grandparents don't.",
    "questions": [
@@ -2085,7 +2345,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Viết câu theo gợi ý",
+   "title": "Bài 8. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Kiểm tra: dấu hiệu often, usually → hiện tại đơn; next weekend → be going to.\nTừ hay thiếu: to sau want; of trong a loaf of bread; giới từ in, on. Danh từ sau some, any phải ở số nhiều nếu đếm được: eggs; riêng sheep số ít và số nhiều giống nhau.",
    "questions": [

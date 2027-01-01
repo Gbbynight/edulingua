@@ -3,12 +3,274 @@
  "title": "Bộ đề 26 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 26) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sue và Tim nói chuyện về bữa trưa ở trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• canteen: căng tin.\n• noodle: mì.\n• vegetable: rau.\n• queue: xếp hàng.",
+   "transcript": "Sue: What's for lunch today, Tim?\nTim: Fish with rice, or chicken noodles.\nSue: I don't like fish. I'll have the noodles.\nTim: Me too. But look at that long queue!\nSue: Let's sit down and wait. Did you bring any fruit?\nTim: Yes, a big mango. My grandma grows them.\nSue: Yum! Can I have a piece?\nTim: Sure. Do you have a knife?\nSue: No, but the cook has one. I'll ask her.\nTim: Thanks. Oh no! The mango isn't in my bag!\nSue: Tim, it's on the floor. And you're standing on it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD26-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Sue have for lunch?",
+     "options": [
+      "Chicken noodles",
+      "Fish with rice",
+      "Vegetable soup",
+      "A sandwich"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll have the noodles”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Sue không thích cá."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sue sẽ ăn trưa món gì? – Mì gà.",
+     "speakEn": "What will Sue have for lunch? Chicken noodles."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why don't they get their food now?",
+     "options": [
+      "The food isn't ready.",
+      "They aren't hungry.",
+      "There are too many people.",
+      "They have no money."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“look at that long queue”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao hai bạn chưa đi lấy đồ ăn? – Có quá nhiều người.",
+     "speakEn": "Why don't they get their food now? There are too many people."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Tim get the mango?",
+     "options": [
+      "From the canteen",
+      "From the market",
+      "From Sue",
+      "From his grandma"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My grandma grows them”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tim có quả xoài từ đâu? – Từ bà.",
+     "speakEn": "Where did Tim get the mango? From his grandma."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sue need?",
+     "options": [
+      "A spoon",
+      "A knife",
+      "A plate",
+      "A glass"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Do you have a knife? … No”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sue cần cái gì? – Một con dao.",
+     "speakEn": "What does Sue need? A knife."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who will Sue ask for help?",
+     "options": [
+      "Her teacher",
+      "The cook",
+      "Tim's grandma",
+      "A friend"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the cook has one. I'll ask her”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Bà của Tim chỉ trồng xoài."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sue sẽ nhờ ai giúp? – Cô nấu bếp.",
+     "speakEn": "Who will Sue ask for help? The cook."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the mango?",
+     "options": [
+      "In Tim's bag",
+      "On the table",
+      "Under Tim's foot",
+      "In the kitchen"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's on the floor. And you're standing on it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nó không có trong cặp."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Quả xoài ở đâu? – Dưới chân Tim.",
+     "speakEn": "Where is the mango? Under Tim's foot."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô y tá hỏi Molly về thói quen hằng ngày. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• healthy: khỏe mạnh.\n• tooth: răng.\n• headache: đau đầu.\n• enough: đủ.",
+   "transcript": "Nurse: Come in, Molly. What's the matter?\nMolly: I have a headache.\nNurse: What time did you go to bed last night?\nMolly: At eleven. I was playing computer games.\nNurse: That's too late. And what did you have for breakfast?\nMolly: Only a glass of milk.\nNurse: You need more than that! Eat some bread and an egg every morning.\nMolly: OK. Can I go back to my art lesson?\nNurse: Rest here for twenty minutes first.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD26-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Molly's problem: a ___",
+     "accepted": [
+      "headache"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I have a headache”",
+     "translationVi": "Vấn đề của Molly: đau đầu.",
+     "speakEn": "Molly's problem: a headache"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Molly went to bed at ___ o'clock.",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At eleven. I was playing”",
+     "translationVi": "Molly đi ngủ lúc mười một giờ.",
+     "speakEn": "Molly went to bed at eleven o'clock."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Molly's breakfast: a glass of ___",
+     "accepted": [
+      "milk"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Only a glass of milk”",
+     "translationVi": "Bữa sáng của Molly: một cốc sữa.",
+     "speakEn": "Molly's breakfast: a glass of milk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Molly must rest for ___ minutes.",
+     "accepted": [
+      "twenty",
+      "20"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Rest here for twenty minutes”",
+     "translationVi": "Molly phải nghỉ hai mươi phút.",
+     "speakEn": "Molly must rest for twenty minutes."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/; flood đọc /ʌ/. • c đứng trước i, e thường đọc /s/; trước o đọc /k/.\n• y cuối từ một âm tiết thường đọc /aɪ/ (cry, sky, dry); cuối từ hai âm tiết không nhấn đọc /i/ (happy).\n• Đuôi -s đọc /s/ sau /p/, /t/, /k/; đọc /z/ sau /ɡ/ (eggs). • ow đọc /əʊ/ (window) hoặc /aʊ/ (towel).",
    "questions": [
@@ -546,7 +808,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• come home (không có to); by motorbike, on foot; from … to …; in June. • What color; How do you feel?\n• taller than. • a very big animal: a + very + tính từ + danh từ. • a quarter past seven. • have a picnic.",
    "questions": [
@@ -1057,7 +1319,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chia động từ",
+   "title": "Bài 5. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• every day, often → hiện tại đơn: has, visit. • Look!, now, What is … doing? → hiện tại tiếp diễn.\n• Câu trả lời cho biết trợ động từ: Yes, they do → Do; No, he isn't → Is. • run → running (gấp đôi n).",
    "questions": [
@@ -1234,7 +1496,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Tìm và sửa lỗi sai",
+   "title": "Bài 6. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi trong bài:\n• Chia động từ theo chủ ngữ: Their classroom is; Mr. Long has; Her cat doesn't. • Giới từ: on Saturdays, by bus.\n• Từ để hỏi: Where hỏi nơi chốn. • Số nhiều đặc biệt: mice. • mine đứng một mình, my đứng trước danh từ.",
    "questions": [
@@ -1613,7 +1875,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 5. Đọc và trả lời câu hỏi",
+   "title": "Bài 7. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Bài kể thói quen ăn uống của Ben. Từ Why cần câu trả lời có Because.\nhot food trong bài về đồ ăn Ấn Độ nghĩa là đồ ăn cay. In the morning … has a bowl of cereal cho biết bữa sáng (breakfast).",
    "questions": [
@@ -1867,7 +2129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Cấu tạo từ",
+   "title": "Bài 8. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "• Chỉ người: worker, photographer. • Động từ: drives. • Số nhiều: rooms. • Tính từ: interesting, sunny. • Trạng từ: quietly.\n• Số thứ tự: nine → ninth (bỏ e).",
    "questions": [
@@ -1996,7 +2258,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Viết câu theo gợi ý",
+   "title": "Bài 9. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Từ hay thiếu: live with, in an apartment, drive to, at the moment, by bus, cycle to, on Sunday evenings.\nDanh từ sau any ở số nhiều: any bookshelves. Dấu hiệu at the moment → hiện tại tiếp diễn; every day, usually → hiện tại đơn.",
    "questions": [
@@ -2101,7 +2363,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 8. Viết lại câu",
+   "title": "Bài 10. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nAre there … in ↔ Does … have; has a brother, Dat ↔ is Phuong's brother; take a taxi ↔ go by taxi; opposite ↔ opposite; twelve fifteen ↔ a quarter past twelve; want ↔ would like; by bike ↔ ride a bike; not far from ↔ near; Nobody … taller than ↔ the tallest.",
    "questions": [
@@ -2281,7 +2543,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Đặt câu hỏi",
+   "title": "Bài 11. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Từ hỏi theo phần gạch chân: người đi cùng → Who … with; nơi chốn → Where; số lượng → How many; màu → What color; thời tiết → What … like; cảm giác → How … feel; vật → What; giá → How much; ngôn ngữ → What language.\nGiới từ with giữ ở cuối câu hỏi.",
    "questions": [
@@ -2496,7 +2758,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Sắp xếp câu",
+   "title": "Bài 12. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể, câu hỏi hoặc câu rủ.",
    "summaryVi": "• Hai chủ ngữ nối bằng and đi với are. • Trạng ngữ thời gian (next month, twice a month) có thể đứng đầu hoặc cuối câu.\n• How often (bao lâu một lần) khác When … usually (thường vào lúc nào). • a small mouth, black eyes: tính từ đứng trước danh từ.",
    "questions": [

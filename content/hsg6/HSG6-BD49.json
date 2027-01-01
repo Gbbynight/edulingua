@@ -3,12 +3,273 @@
  "title": "Bộ đề 49 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Ben nói chuyện về cuộc thi khoa học. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• volcano: núi lửa.\n• experiment: thí nghiệm.\n• prize: giải thưởng.\n• explode: nổ.",
+   "transcript": "Ben: What's that, Lucy? A cake?\nLucy: No, it's a volcano! It's for the science fair.\nBen: Cool! What's it made of?\nLucy: Old newspaper and paint. When I put vinegar in, it explodes!\nBen: Can I see?\nLucy: Not now. I only have enough for one time.\nBen: My plan is to grow beans in different colours of light.\nLucy: That's clever! Are they growing well?\nBen: The ones under red light are the tallest.\nLucy: When is the fair? Is it on Thursday?\nBen: No, they changed it to Friday.\nLucy: Good. One more day to practise!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD49-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lucy make?",
+     "options": [
+      "A cake",
+      "A volcano",
+      "A lamp",
+      "A boat"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's a volcano”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ben đoán là cái bánh nhưng không đúng."
+      },
+      {
+       "index": 2,
+       "why": "Ánh sáng là thí nghiệm của Ben."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lucy làm gì? – Một ngọn núi lửa.",
+     "speakEn": "What did Lucy make? A volcano."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Lucy use to make it?",
+     "options": [
+      "Wood",
+      "Plastic",
+      "Newspaper",
+      "Stones"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Old newspaper and paint”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lucy dùng gì để làm? – Giấy báo.",
+     "speakEn": "What did Lucy use to make it? Newspaper."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Ben see Lucy's experiment now?",
+     "options": [
+      "She can only do it once.",
+      "It's too dangerous.",
+      "It is broken.",
+      "The teacher said no."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I only have enough for one time”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao bây giờ Ben chưa được xem thí nghiệm? – Lucy chỉ đủ nguyên liệu làm một lần.",
+     "speakEn": "Why can't Ben see Lucy's experiment now? She can only do it once."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Ben growing?",
+     "options": [
+      "Flowers",
+      "Tomatoes",
+      "Carrots",
+      "Beans"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“grow beans in different colours of light”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ben đang trồng gì? – Đậu.",
+     "speakEn": "What is Ben growing? Beans."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which of Ben's plants are the tallest?",
+     "options": [
+      "Those under blue light",
+      "Those under green light",
+      "Those in the sun",
+      "Those under red light"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The ones under red light are the tallest”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Những cây nào của Ben cao nhất? – Cây dưới ánh sáng đỏ.",
+     "speakEn": "Which of Ben's plants are the tallest? Those under red light."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When is the science fair?",
+     "options": [
+      "On Thursday",
+      "On Friday",
+      "On Monday",
+      "Tomorrow"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they changed it to Friday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thứ Năm là ngày cũ, đã đổi."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hội thi khoa học diễn ra khi nào? – Thứ Sáu.",
+     "speakEn": "When is the science fair? On Friday."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thầy Young hướng dẫn Kate làm một thí nghiệm. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• glass: cốc thủy tinh.\n• float: nổi.\n• salt: muối.\n• spoon: cái thìa.",
+   "transcript": "Mr Young: Kate, put this egg in the glass of water.\nKate: OK. It went down to the bottom.\nMr Young: Now take it out and add some salt.\nKate: How much?\nMr Young: Six spoons. Then mix it well.\nKate: And now the egg again? Oh, look! It's floating!\nMr Young: Yes! Salt water is heavier. Now write it in your notebook.\nKate: Can I eat the egg after that?\nMr Young: No, Kate! It isn't cooked!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD49-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate puts an ___ in the glass of water.",
+     "accepted": [
+      "egg"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“put this egg in the glass”",
+     "translationVi": "Kate cho quả trứng vào cốc nước.",
+     "speakEn": "Kate puts an egg in the glass of water."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate adds ___ spoons of salt.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Six spoons”",
+     "translationVi": "Kate thêm sáu thìa muối.",
+     "speakEn": "Kate adds six spoons of salt."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Salt water is ___ than water without salt.",
+     "accepted": [
+      "heavier"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Salt water is heavier”",
+     "translationVi": "Nước muối nặng hơn nước không có muối.",
+     "speakEn": "Salt water is heavier than water without salt."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate must write about the experiment in her ___.",
+     "accepted": [
+      "notebook"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“write it in your notebook”",
+     "translationVi": "Kate phải ghi thí nghiệm vào vở.",
+     "speakEn": "Kate must write about the experiment in her notebook."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• stomachache: đau bụng.\n• stay at home: ở nhà.\n• put on weight: tăng cân.\n• more exercise: tập nhiều hơn.\n• soap: xà phòng.\n• look + tính từ: tired.\n• but nối hai ý trái ngược.\n• How many + số nhiều: glasses.\n• bad for: có hại cho.\n• of + danh từ: sleep.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• last week → quá khứ: broke.\n• should + V nguyên mẫu.\n• at the moment → hiện tại tiếp diễn.\n• if + hiện tại đơn, will + V.\n• She stayed → quá khứ: did not + V.",
    "questions": [
@@ -950,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• healthy food: đồ ăn tốt cho sức khỏe.\n• advise (động từ) → advice (danh từ).\n• ill → illness: căn bệnh.\n• pain → painful: đau.\n• run + trạng từ: regularly.",
    "questions": [
@@ -1051,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• have a headache: đau đầu.\n• shouldn't + V nguyên mẫu.\n• sweets đếm được → fewer.\n• teeth đã là số nhiều.\n• he + V-s.",
    "questions": [
@@ -1191,7 +1452,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• stay away from: tránh xa.\n• in bed with a cold: nằm giường vì cảm.\n• twice a day: hai lần mỗi ngày.\n• absent from: vắng mặt ở.\n• good for: tốt cho.",
    "questions": [
@@ -1267,7 +1528,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Catch a cold: bị cảm.\n• Want + to V.\n• With + nguyên liệu.\n• On my chest: lên ngực.\n• Much + so sánh hơn.",
    "questions": [
@@ -1353,7 +1614,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• many people live to be a hundred years old. Scientists wanted to know why.\n• not much meat or sugar.\n• They stop eating when they are still a little hungry.\n• She works in her garden, walks to the shops.\n• perhaps the best secret is friendship.",
    "questions": [
@@ -1518,7 +1779,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• should V = It's a good idea to V.\n• What's wrong = What's the matter?.\n• My head hurts = I have a headache.\n• not good for = bad for.\n• so nêu kết quả, because nêu lí do.",
    "questions": [
@@ -1612,7 +1873,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• shouldn't + V; too much + không đếm được.\n• stop + V-ing; last year → stopped.\n• How do you feel?.\n• last night → was, went; go to bed.\n• to V chỉ mục đích: to keep fit.",
    "questions": [

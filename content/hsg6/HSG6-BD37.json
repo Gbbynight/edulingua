@@ -3,12 +3,274 @@
  "title": "Bộ đề 37 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mia và Sam nói chuyện về chiếc rô-bốt tương lai. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• future: tương lai.\n• homework: bài tập về nhà.\n• battery: pin.\n• invent: phát minh.",
+   "transcript": "Sam: Mia, if you could invent a robot, what would it do?\nMia: It would clean my room every day. And yours?\nSam: Mine would do my homework!\nMia: Ha ha! Our teacher wouldn't like that.\nSam: OK, then it can teach me maths. I'm really bad at it.\nMia: What would it look like?\nSam: Small and round, like a football. And it can fly!\nMia: Cool! Mine would be tall, with six arms.\nSam: Why so many?\nMia: So it can cook, wash and give me a hug at the same time!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD37-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What would Mia's robot do every day?",
+     "options": [
+      "Clean her room",
+      "Do her homework",
+      "Play football",
+      "Teach her maths"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It would clean my room every day”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đây là điều Sam muốn."
+      },
+      {
+       "index": 2,
+       "why": "Quả bóng chỉ là hình dáng rô-bốt của Sam."
+      },
+      {
+       "index": 3,
+       "why": "Đây là rô-bốt của Sam."
+      }
+     ],
+     "translationVi": "Rô-bốt của Mia sẽ làm gì hằng ngày? – Dọn phòng.",
+     "speakEn": "What would Mia's robot do every day? Clean her room."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who wouldn't like Sam's first idea?",
+     "options": [
+      "Mia's mum",
+      "Sam's dad",
+      "The teacher",
+      "The robot"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our teacher wouldn't like that”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ai sẽ không thích ý tưởng đầu tiên của Sam? – Giáo viên.",
+     "speakEn": "Who wouldn't like Sam's first idea? The teacher."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which subject is hard for Sam?",
+     "options": [
+      "English",
+      "Science",
+      "Art",
+      "Maths"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“teach me maths. I'm really bad at it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Sam thấy môn nào khó? – Toán.",
+     "speakEn": "Which subject is hard for Sam? Maths."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sam's robot look like?",
+     "options": [
+      "A bird",
+      "A ball",
+      "A box",
+      "A man"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Small and round, like a football”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Rô-bốt biết bay nhưng không giống chim."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Rô-bốt của Sam trông giống gì? – Quả bóng.",
+     "speakEn": "What does Sam's robot look like? A ball."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can Sam's robot do?",
+     "options": [
+      "Swim",
+      "Cook",
+      "Sing",
+      "Fly"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“And it can fly”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Nấu ăn là việc của rô-bốt của Mia."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Rô-bốt của Sam có thể làm gì? – Bay.",
+     "speakEn": "What can Sam's robot do? Fly."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many arms does Mia's robot have?",
+     "options": [
+      "Six",
+      "Four",
+      "Two",
+      "Eight"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“tall, with six arms”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nói sáu cánh tay."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói sáu cánh tay."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói sáu cánh tay."
+      }
+     ],
+     "translationVi": "Rô-bốt của Mia có mấy cánh tay? – Sáu.",
+     "speakEn": "How many arms does Mia's robot have? Six."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Luke trò chuyện với một rô-bốt ở nhà ga. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• station: nhà ga.\n• platform: sân ga.\n• left: bên trái.\n• joke: chuyện cười.",
+   "transcript": "Robot: Hello. I am Zip. How can I help you?\nLuke: Wow! A talking robot! Where can I buy a drink?\nRobot: The café is on the left, next to the stairs.\nLuke: And where is the train to London?\nRobot: It leaves from platform eleven at two o'clock.\nLuke: How old are you, Zip?\nRobot: I am two years old. I speak twenty languages.\nLuke: Can you tell me a joke?\nRobot: Yes. But please put your sandwich away. I am hungry!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD37-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The station café is next to the ___.",
+     "accepted": [
+      "stairs"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“next to the stairs”",
+     "translationVi": "Quán cà phê ở nhà ga nằm cạnh cầu thang.",
+     "speakEn": "The station café is next to the stairs."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The London train leaves from platform ___.",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“from platform eleven”",
+     "translationVi": "Tàu đi London rời từ sân ga mười một.",
+     "speakEn": "The London train leaves from platform eleven."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Age of Zip the robot: ___ years old",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I am two years old”",
+     "translationVi": "Tuổi của rô-bốt Zip: hai tuổi.",
+     "speakEn": "Age of Zip the robot: two years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Zip speaks twenty ___.",
+     "accepted": [
+      "languages"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I speak twenty languages”",
+     "translationVi": "Zip nói được hai mươi thứ tiếng.",
+     "speakEn": "Zip speaks twenty languages."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Chị, em gái của mẹ là dì: aunt.\n• Nói tuổi dùng be, không dùng have.\n• Con gái của anh, chị, em là cháu gái: niece.\n• Sau động từ dùng đại từ tân ngữ: them.\n• an only child: con một.\n• Who làm chủ ngữ + V-s; do the housework.\n• the same: giống hệt nhau.\n• What is she like?: tính cách thế nào?.\n• people: số nhiều của person.\n• twice a year: hai lần một năm.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• next Sunday, đã có kế hoạch → tương lai.\n• he + does not + V.\n• when she was young → quá khứ: was.\n• want + O + to V.\n• Look! → hiện tại tiếp diễn.",
    "questions": [
@@ -954,7 +1216,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• photograph + -er = photographer: người chụp ảnh.\n• enjoy + -able = enjoyable: thú vị.\n• Sau of cần danh từ: darkness (bóng tối).\n• both + số nhiều.\n• the + so sánh nhất.",
    "questions": [
@@ -1036,7 +1298,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• father's name là số ít → is.\n• Số nhiều bất quy tắc: child → children.\n• So sánh hơn + than.\n• Chủ ngữ dùng She.\n• My parents số nhiều → V nguyên mẫu.",
    "questions": [
@@ -1173,7 +1435,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• look like: trông giống.\n• look after: chăm sóc.\n• live with: sống cùng.\n• a photo of: ảnh của.\n• proud of: tự hào về.",
    "questions": [
@@ -1246,7 +1508,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• In a house: trong một ngôi nhà.\n• Many + danh từ đếm được số nhiều.\n• Talk to/with: nói chuyện với.\n• Only one: chỉ có một.\n• If + hiện tại đơn: nếu.",
    "questions": [
@@ -1326,7 +1588,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• an old box under her grandmother's bed.\n• That's me … and that's my twin sister, Lily.\n• The sisters lived together until they were eight.\n• She put the photo on the Internet.\n• Lily opened her bag and took out a wooden toy horse.",
    "questions": [
@@ -1491,7 +1753,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• A là bố của B (nữ) = B là con gái của A.\n• 10 < 12 → younger than, kém hai tuổi.\n• What does X do? = What is X's job?.\n• S has … = There are … in S.\n• kind là tính từ, đứng trước danh từ.",
    "questions": [
@@ -1605,7 +1867,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• be + both; in/at a hospital.\n• How many + N + do you have?.\n• S số ít + has.\n• last weekend → quá khứ đơn.\n• Does + S + like + V-ing/to V?.",
    "questions": [

@@ -3,12 +3,273 @@
  "title": "Bộ đề 14 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 14) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Jane và Eric đang chuẩn bị đi cắm trại. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• camping: cắm trại.\n• tent: lều.\n• torch: đèn pin.\n• insect: côn trùng.",
+   "transcript": "Jane: Is everything ready for our camping trip, Eric?\nEric: Nearly. I have the tent and the blankets.\nJane: How many blankets? It gets cold at night.\nEric: Four. Two for you and two for me.\nJane: Perfect. Did you find the torch?\nEric: Yes, but it doesn't work. We need new batteries.\nJane: I'll buy some on the way. And what about food?\nEric: Mum made us a chicken pie. But don't tell Dad. He wants it!\nJane: Ha ha! What's in this big bag?\nEric: That's my guitar. We can sing by the fire!\nJane: Oh no! You always sing the same song!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD14-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many blankets does Eric have?",
+     "options": [
+      "Two",
+      "Three",
+      "Five",
+      "Four"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Four. Two for you and two for me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hai là số chăn cho mỗi người."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Eric có bao nhiêu cái chăn? – Bốn.",
+     "speakEn": "How many blankets does Eric have? Four."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What's wrong with the torch?",
+     "options": [
+      "It's lost.",
+      "It's too heavy.",
+      "It needs batteries.",
+      "It's too small."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We need new batteries”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Eric đã tìm thấy đèn."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Đèn pin bị làm sao? – Nó cần pin.",
+     "speakEn": "What's wrong with the torch? It needs batteries."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Jane do on the way?",
+     "options": [
+      "Buy a tent",
+      "Buy batteries",
+      "Buy some food",
+      "Call Mum"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll buy some on the way”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lều đã có rồi."
+      },
+      {
+       "index": 2,
+       "why": "Mẹ đã làm bánh."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Trên đường đi Jane sẽ làm gì? – Mua pin.",
+     "speakEn": "What will Jane do on the way? Buy batteries."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mum make for them?",
+     "options": [
+      "A chicken pie",
+      "A fruit cake",
+      "Some sandwiches",
+      "Some soup"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mum made us a chicken pie”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mẹ đã làm gì cho hai bạn? – Bánh nhân thịt gà.",
+     "speakEn": "What did Mum make for them? A chicken pie."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is in the big bag?",
+     "options": [
+      "A tent",
+      "The blankets",
+      "The food",
+      "A guitar"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That's my guitar”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lều được nhắc riêng."
+      },
+      {
+       "index": 1,
+       "why": "Chăn được nhắc riêng."
+      },
+      {
+       "index": 2,
+       "why": "Đồ ăn được nhắc riêng."
+      }
+     ],
+     "translationVi": "Trong cái túi lớn có gì? – Một cây đàn ghi ta.",
+     "speakEn": "What is in the big bag? A guitar."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Jane say about Eric?",
+     "options": [
+      "He can't play the guitar.",
+      "He sings only one song.",
+      "He eats too much.",
+      "He is always late."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You always sing the same song”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bố mới là người muốn ăn bánh."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Jane nói gì về Eric? – Bạn ấy chỉ hát một bài.",
+     "speakEn": "What does Jane say about Eric? He sings only one song."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nina hỏi chú bảo vệ rừng về nơi cắm trại. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• camp site: khu cắm trại.\n• river: con sông.\n• fire: lửa.\n• bear: con gấu.",
+   "transcript": "Nina: Excuse me. Can we camp here?\nGuard: Yes, near the river. But you mustn't make a fire under the trees.\nNina: OK. Is the water safe to drink?\nGuard: No, it isn't. Please drink bottled water.\nNina: Are there any animals here?\nGuard: Only deer and monkeys. Don't leave food outside your tent!\nNina: How much is it for one night?\nGuard: Seven pounds. Have fun!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD14-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nina can camp near the ___.",
+     "accepted": [
+      "river"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, near the river”",
+     "translationVi": "Nina có thể cắm trại gần sông.",
+     "speakEn": "Nina can camp near the river."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't make a fire under the ___.",
+     "accepted": [
+      "trees"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“make a fire under the trees”",
+     "translationVi": "Không được đốt lửa dưới những cái cây.",
+     "speakEn": "Don't make a fire under the trees."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Animals near Nina's camp site: deer and ___",
+     "accepted": [
+      "monkeys"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Only deer and monkeys”",
+     "translationVi": "Động vật gần khu cắm trại của Nina: hươu và khỉ.",
+     "speakEn": "Animals near Nina's camp site: deer and monkeys"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of one night at the camp site: £___",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Seven pounds”",
+     "translationVi": "Giá một đêm ở khu cắm trại: bảy bảng.",
+     "speakEn": "Price of one night at the camp site: £seven"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s/, /z/, /dʒ/ (prices, houses, pages); shoes đọc /z/ vì trước đó là nguyên âm.\n• Đuôi -s đọc /s/ sau /t/, /k/ (tents, bikes); đọc /z/ sau /ɡ/ (eggs). • wh thường đọc /w/; who đọc /h/.\n• ou thường đọc /aʊ/; country đọc /ʌ/. • s giữa hai nguyên âm có khi đọc /z/ (visit). • woman: o đọc /ʊ/.",
    "questions": [
@@ -546,7 +807,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Bài gồm từ vựng và ngữ pháp tổng hợp:\n• Từ vựng: môn học, nơi chốn, bộ phận cơ thể, từ chỉ đơn vị (a carton of milk, a pair of scissors).\n• So sánh: hai người → taller; tính từ dài → the most difficult. • by + V-ing. • twice a year.\n• Giới từ: good at, help … with, in + tháng, in + thành phố. • Trạng từ: Drive carefully.\n• Tìm đúng chủ ngữ: The shops in my street close (số nhiều).",
    "questions": [
@@ -1394,7 +1655,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Tìm phần gạch chân sai",
+   "title": "Bài 5. Tìm phần gạch chân sai",
    "instructions": "Mỗi câu có bốn phần gạch chân, trong đó có một phần sai. Chọn phần sai.",
    "summaryVi": "Các lỗi trong bài:\n• information không đếm được, không thêm -s. • Sau don't, can dùng động từ nguyên mẫu (go, play).\n• Look! → hiện tại tiếp diễn. • never không làm đổi cách chia: My grandparents never watch.\n• two bookshelves. • any trong câu phủ định, some trong câu khẳng định.",
    "questions": [
@@ -1671,7 +1932,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 4. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 6. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "Các điểm ngữ pháp trong bài:\n• talk about + chủ đề; talk to/with + người. • want + to V; Let's + V; Why don't we + V.\n• Everybody đi với động từ số ít. • some flowers; much sugar. • this + danh từ số ít.",
    "questions": [
@@ -1991,7 +2252,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 5. Viết lại câu",
+   "title": "Bài 7. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nlonger than ↔ shorter than (đổi vị trí); a slow runner ↔ runs slowly; How about + V-ing ↔ Let's + V; the price of ↔ How much; Nobody plays better than Huy ↔ Huy is the best player; my aunt's car ↔ belongs to my aunt; not far ↔ near; He has a round face ↔ His face is round.",
    "questions": [

@@ -3,12 +3,272 @@
  "title": "Bộ đề 30 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 30) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Dan và chị gái Kate nói chuyện về việc nhà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• housework: việc nhà.\n• sweep: quét.\n• washing-up: rửa bát.\n• fair: công bằng.",
+   "transcript": "Kate: Dan, turn off the computer, please. We have housework to do.\nDan: But it's Saturday!\nKate: I know. Mum and Dad are at work. Let's surprise them.\nDan: OK. What should I do?\nKate: Can you sweep the floor? I'll do the washing-up.\nDan: That's not fair! You only have three plates!\nKate: All right, then I'll clean the bathroom, too.\nDan: Good. And who will walk the dog?\nKate: We can do it together after lunch.\nDan: Look, Kate! The floor is clean now.\nKate: No, it isn't! You put all the dust under the carpet!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD30-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Dan doing before Kate came?",
+     "options": [
+      "Sleeping",
+      "Reading a book",
+      "Walking the dog",
+      "Using the computer"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“turn off the computer”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Dắt chó đi dạo là việc sau bữa trưa."
+      }
+     ],
+     "translationVi": "Trước khi Kate đến Dan đang làm gì? – Dùng máy tính.",
+     "speakEn": "What was Dan doing before Kate came? Using the computer."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where are their parents?",
+     "options": [
+      "At the market",
+      "In the garden",
+      "At work",
+      "On holiday"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mum and Dad are at work”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bố mẹ hai bạn đang ở đâu? – Ở chỗ làm.",
+     "speakEn": "Where are their parents? At work."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Dan have to do?",
+     "options": [
+      "Wash the plates",
+      "Sweep the floor",
+      "Clean the bathroom",
+      "Cook lunch"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can you sweep the floor”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Kate rửa bát."
+      },
+      {
+       "index": 2,
+       "why": "Kate dọn phòng tắm."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Dan phải làm việc gì? – Quét nhà.",
+     "speakEn": "What does Dan have to do? Sweep the floor."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Dan say it's not fair?",
+     "options": [
+      "Kate's job is easy.",
+      "He is tired.",
+      "He did it yesterday.",
+      "Kate is watching TV."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You only have three plates”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Dan nói là không công bằng? – Việc của Kate dễ.",
+     "speakEn": "Why does Dan say it's not fair? Kate's job is easy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will they walk the dog?",
+     "options": [
+      "Before lunch",
+      "After lunch",
+      "In the evening",
+      "Tomorrow"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“do it together after lunch”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Khi nào hai bạn dắt chó đi dạo? – Sau bữa trưa.",
+     "speakEn": "When will they walk the dog? After lunch."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Dan put the dust?",
+     "options": [
+      "In the bin",
+      "Outside the door",
+      "Under the carpet",
+      "Behind the sofa"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“under the carpet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Dan để bụi ở đâu? – Dưới tấm thảm.",
+     "speakEn": "Where did Dan put the dust? Under the carpet."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Anna nhờ bác hàng xóm trông nhà giúp khi đi vắng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• key: chìa khóa.\n• water: tưới nước.\n• holiday: kì nghỉ.\n• letter box: hộp thư.",
+   "transcript": "Anna: Hello, Mr Hill. We're going on holiday tomorrow. Can you help us, please?\nMr Hill: Of course, Anna. What can I do?\nAnna: Can you water our plants every evening?\nMr Hill: Sure. And the cat?\nAnna: She's coming with us. But please feed the fish.\nMr Hill: No problem. When are you coming back?\nAnna: Next Thursday. Here's the key. It's the small one.\nMr Hill: Thanks. Have a nice time at the beach!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD30-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Hill will water Anna's ___ every evening.",
+     "accepted": [
+      "plants"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“water our plants every evening”",
+     "translationVi": "Bác Hill sẽ tưới cây cho nhà Anna mỗi tối.",
+     "speakEn": "Mr Hill will water Anna's plants every evening."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Hill also has to feed the ___.",
+     "accepted": [
+      "fish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please feed the fish”",
+     "translationVi": "Bác Hill cũng phải cho cá ăn.",
+     "speakEn": "Mr Hill also has to feed the fish."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna's family is coming back next ___.",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Next Thursday”",
+     "translationVi": "Gia đình Anna sẽ về vào thứ Năm tuần sau.",
+     "speakEn": "Anna's family is coming back next Thursday."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Anna's family is going to the ___.",
+     "accepted": [
+      "beach"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Have a nice time at the beach”",
+     "translationVi": "Gia đình Anna sẽ đi biển.",
+     "speakEn": "Anna's family is going to the beach."
+    }
+   ]
+  },
+  {
    "part": "READING",
-   "title": "Bài 1. Đọc và chọn đúng hoặc sai",
+   "title": "Bài 3. Đọc và chọn đúng hoặc sai",
    "instructions": "Đọc đoạn văn, sau đó chọn True (đúng) hoặc False (sai) cho mỗi câu.",
    "summaryVi": "Có câu trả lời trực tiếp trong bài, có câu phải suy luận hoặc tính: mở cửa từ 7 giờ sáng đến 6 giờ tối = 11 tiếng.\nChú ý các từ dễ bẫy: same, both, only, very well, in the evening.",
    "questions": [
@@ -186,7 +446,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 2. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 4. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn về đội bóng chuyền của trường và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "• I am; We practice; the two teams have: động từ theo chủ ngữ. • on Saturdays; with us; play for a team. • every + danh từ số ít. • want to + V nguyên mẫu.",
    "questions": [
@@ -444,7 +704,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 3. Điền một từ vào đoạn văn",
+   "title": "Bài 5. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn về sông và núi, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Từ cần điền gồm:\n• Danh từ số nhiều: rivers, countries, meters. • So sánh: shorter than, the highest. • Số đo + tính từ: 6,650 kilometers long, 8,849 meters high.\n• in the northwest of; but nối hai ý trái ngược.",
    "questions": [
@@ -568,7 +828,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chọn đáp án đúng",
+   "title": "Bài 6. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• an honest woman (h câm); the capital of. • would like + to V. • a roll of paper. • no buses = not any buses. • How beautifully she sings!\n• a little (không đếm được); some news (không đếm được). • much better: much đứng trước so sánh hơn. • on Friday, May 20th. • Long and I làm chủ ngữ.",
    "questions": [
@@ -1231,7 +1491,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 5. Hoàn thành hội thoại",
+   "title": "Bài 7. Hoàn thành hội thoại",
    "instructions": "Dùng từ gợi ý viết câu hỏi hoàn chỉnh của ông Tâm. Dựa vào câu trả lời của bà Lan để chọn thì đúng.",
    "summaryVi": "Câu trả lời cho biết thì của câu hỏi: No, they aren't → Are they doing …?; They're playing → What game are they playing?\nWho làm chủ ngữ thì không đảo: Who is winning? Kế hoạch tối nay: What are we having / going to have?",
    "questions": [
@@ -1312,7 +1572,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Viết câu theo gợi ý",
+   "title": "Bài 8. Viết câu theo gợi ý",
    "instructions": "Dùng từ gợi ý viết các câu trong đoạn hội thoại ở cửa hàng. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Mẫu câu mua bán:\n• Can I help you? – I would like some rice. • How much rice do you want? – Two kilos of rice, please. • Do you need anything else?\n• half a kilo of, a bottle of, six eggs. • everything, money đi với is.",
    "questions": [
@@ -1425,7 +1685,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Từ để hỏi",
+   "title": "Bài 9. Từ để hỏi",
    "instructions": "Điền từ hoặc cụm từ để hỏi thích hợp (một hoặc hai từ). Dựa vào câu trả lời.",
    "summaryVi": "Câu trả lời quyết định từ hỏi: lượng (không đếm được) → How much; số lượng → How many; nơi đến → Where; phương tiện → How; màu → What color; gợi ý → Why don't we; tần suất → How often; người → Who.",
    "questions": [
@@ -1541,7 +1801,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 8. Chọn từ trong khung điền vào chỗ trống",
+   "title": "Bài 10. Chọn từ trong khung điền vào chỗ trống",
    "instructions": "Chọn động từ trong khung điền vào mỗi câu. Mỗi từ dùng một lần. Khung từ: bring – do – have – help – see – stay – take – visit.",
    "summaryVi": "Cụm động từ cần nhớ: visit a museum, stay at her aunt's house, have a picnic, help somebody with something, take photos, bring some drinks, see a film.\nSau be going to, can, please dùng động từ nguyên mẫu.",
    "questions": [
@@ -1653,7 +1913,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 9. Phát âm",
+   "title": "Bài 11. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /əʊ/ (grow, know, borrow) hoặc /aʊ/ (crowd). • y cuối từ không nhấn thường đọc /i/; July nhấn âm cuối nên đọc /aɪ/.\n• th đọc /ð/ trong than, đọc /θ/ trong thin, tooth, healthy. • g trước e, i có khi đọc /dʒ/ (gentle), có khi đọc /ɡ/ (gift). • ou đọc /uː/ trong group, soup, you.",
    "questions": [
@@ -1926,7 +2186,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 10. Cấu tạo từ",
+   "title": "Bài 12. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu. Có thể cần nhiều hơn một từ.",
    "summaryVi": "• Danh từ: depth. • Số nhiều đặc biệt: children, loaves. • So sánh: youngest, more peaceful, colder. • Tính từ: Japanese. • Trạng từ: carefully.\n• Chỉ người: writer, workers.",
    "questions": [
@@ -2080,7 +2340,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết lại câu",
+   "title": "Bài 13. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nWhose ↔ belong to; How much is ↔ cost; How heavy ↔ weigh; daughter ↔ father; owns ↔ the owner of; There are … on ↔ has; seven forty ↔ twenty to eight; on foot ↔ walk; more interesting ↔ less interesting / not as interesting as; does … have ↔ are there in.",
    "questions": [

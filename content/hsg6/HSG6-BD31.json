@@ -3,12 +3,274 @@
  "title": "Bộ đề 31 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 31) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Nam và Ella nói chuyện về một bộ phim vừa xem. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• film: bộ phim.\n• hero: anh hùng.\n• sad: buồn.\n• ending: cái kết.",
+   "transcript": "Ella: Well, Nam, did you like the film?\nNam: It was OK, but it was too long. I nearly fell asleep!\nElla: I cried at the end. The old dog was so brave.\nNam: Yes, he was the real hero. He saved the boy from the river.\nElla: And the music was beautiful.\nNam: I didn't hear it. The man behind me was eating popcorn all the time!\nElla: Ha ha! Are you hungry now?\nNam: Very. Let's get a burger.\nElla: I only have two pounds left.\nNam: That's OK. I'll pay. You bought the cinema tickets.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD31-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Nam think of the film?",
+     "options": [
+      "It was too sad.",
+      "It was too long.",
+      "It was very funny.",
+      "It was too loud."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it was too long”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ella mới là người khóc."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Nam nghĩ gì về bộ phim? – Nó quá dài.",
+     "speakEn": "What did Nam think of the film? It was too long."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ella do at the end of the film?",
+     "options": [
+      "She laughed.",
+      "She fell asleep.",
+      "She cried.",
+      "She went home."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I cried at the end”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Nam mới suýt ngủ."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Cuối phim Ella đã làm gì? – Bạn ấy khóc.",
+     "speakEn": "What did Ella do at the end of the film? She cried."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who saved the boy?",
+     "options": [
+      "A dog",
+      "A man",
+      "His father",
+      "A teacher"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The old dog was so brave … He saved the boy”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Người đàn ông là khán giả ngồi sau Nam."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai đã cứu cậu bé? – Một con chó.",
+     "speakEn": "Who saved the boy? A dog."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Nam hear the music?",
+     "options": [
+      "He was sleeping.",
+      "The sound was off.",
+      "He was talking.",
+      "A man was noisy."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The man behind me was eating popcorn”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nam chỉ suýt ngủ."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Nam không nghe thấy nhạc? – Một người đàn ông làm ồn.",
+     "speakEn": "Why didn't Nam hear the music? A man was noisy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do they want to eat?",
+     "options": [
+      "Popcorn",
+      "Burgers",
+      "Pizza",
+      "Noodles"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Let's get a burger”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bỏng ngô là thứ người ngồi sau ăn."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hai bạn muốn ăn gì? – Bánh kẹp thịt.",
+     "speakEn": "What do they want to eat? Burgers."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who paid for the cinema?",
+     "options": [
+      "Nam",
+      "Ella's mum",
+      "Ella",
+      "The man"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You bought the cinema tickets”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nam sẽ trả tiền đồ ăn."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ai đã trả tiền xem phim? – Ella.",
+     "speakEn": "Who paid for the cinema? Ella."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Tom gọi đến rạp chiếu phim. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• cinema: rạp chiếu phim.\n• screen: phòng chiếu.\n• cartoon: phim hoạt hình.\n• student: học sinh.",
+   "transcript": "Woman: Star Cinema. How can I help?\nTom: Hello. What time is the cartoon about the dragon?\nWoman: It's at three and again at eight.\nTom: The first one, please. I need five tickets.\nWoman: Is it for adults or students?\nTom: Students. It's for my friends and me.\nWoman: OK. It's on screen seven, on the second floor.\nTom: Can we bring our own drinks?\nWoman: Only water, I'm afraid. See you later!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD31-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom's cartoon is about a ___.",
+     "accepted": [
+      "dragon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the cartoon about the dragon”",
+     "translationVi": "Phim hoạt hình Tom xem nói về một con rồng.",
+     "speakEn": "Tom's cartoon is about a dragon."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom wants ___ tickets for the cartoon.",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I need five tickets”",
+     "translationVi": "Tom muốn mua năm vé xem phim hoạt hình.",
+     "speakEn": "Tom wants five tickets for the cartoon."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom's film is on screen ___.",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's on screen seven”",
+     "translationVi": "Phim của Tom chiếu ở phòng số bảy.",
+     "speakEn": "Tom's film is on screen seven."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom can only bring ___ to drink.",
+     "accepted": [
+      "water"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Only water, I'm afraid”",
+     "translationVi": "Tom chỉ được mang nước lọc để uống.",
+     "speakEn": "Tom can only bring water to drink."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ou thường đọc /aʊ/; would đọc /ʊ/. • s đọc /ʃ/ trong sure, đọc /z/ trong eraser. • ch trong technology đọc /k/. • ow đọc /aʊ/ hoặc /əʊ/ (own).\n• Đuôi -es đọc /ɪz/ sau /s/, /z/, /dʒ/; tables đọc /z/. • Đuôi -s đọc /s/ sau /t/ (packets).\n• ea thường đọc /iː/, đọc /e/ trong weather, breakfast, sweater. • Đuôi -age trong cabbage đọc /ɪdʒ/.",
    "questions": [
@@ -546,7 +808,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ hai âm tiết thường nhấn âm đầu: kitchen, lesson, picture, doctor. Ngoại lệ: hotel, canteen nhấn âm hai.\n• Động từ hai âm tiết thường nhấn âm hai: begin, forget, repeat. Ngoại lệ: answer nhấn âm đầu.\n• geography nhấn âm hai (trước -graphy). banana, expensive nhấn âm hai.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 3. Sắp xếp câu",
+   "title": "Bài 5. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "• always, usually thường đứng trước động từ thường. • like + V-ing. • should, could + V nguyên mẫu.\n• Trạng ngữ (after lunch, every week) có thể đứng đầu hoặc cuối câu.",
    "questions": [
@@ -966,7 +1228,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 4. Viết lại câu",
+   "title": "Bài 6. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nbelong to ↔ sở hữu cách; the age of ↔ How old; teaches very well ↔ a very good teacher; cycle ↔ get to … by bike; Why don't we ↔ What about + V-ing; doesn't eat ↔ never eats; How long ↔ the length of; easier ↔ more difficult.",
    "questions": [
@@ -1128,7 +1390,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Chọn đáp án đúng",
+   "title": "Bài 7. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• on Saturday evenings; usually goes. • Why don't we + V? • take it home (không có to). • there is no traffic. • a broken leg.\n• waste ↔ save. • better at … than. • yours đứng một mình. • What's the date? hỏi ngày tháng; What day …? hỏi thứ. • good for ≠ good at.",
    "questions": [
@@ -1674,7 +1936,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 6. Đặt câu hỏi",
+   "title": "Bài 8. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Từ hỏi theo phần gạch chân: thời gian → When; vật → What; hành động → What … do; khoảng thời gian → How long; người đi cùng → Who … with; nơi chốn → Where; khoảng cách → How far.\nKhi hỏi, đổi we → you.",
    "questions": [
@@ -1876,7 +2138,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Chia động từ",
+   "title": "Bài 9. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• now, hoặc nói về lúc này → hiện tại tiếp diễn. • often và sự thật (Water boils) → hiện tại đơn. • tomorrow afternoon → be going to.\n• mustn't, Let's + V nguyên mẫu.",
    "questions": [
@@ -2013,7 +2275,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 8. Cấu tạo từ",
+   "title": "Bài 10. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "• Danh từ: happiness, flight, player. • Tính từ: important, dangerous, careless (-less: không có). • So sánh nhất: heaviest. • Số nhiều: stories.",
    "questions": [
@@ -2139,7 +2401,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 9. Tìm và sửa lỗi sai",
+   "title": "Bài 11. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi trong bài:\n• Tiếp diễn: is reading … right now, is having a bath. • good at + V-ing. • does the film start; grandparents live. • a few eggs.\n• times: lần. • width (danh từ) khác wide (tính từ).",
    "questions": [
@@ -2726,7 +2988,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 10. Giới từ",
+   "title": "Bài 12. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• in front of; in August (tháng); on Sundays (thứ). • Đi với từ khác: wait for, listen to, good at, afraid of.",
    "questions": [
@@ -2832,7 +3094,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 11. Đọc và trả lời câu hỏi",
+   "title": "Bài 13. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn. Câu 1–4: chọn True (đúng) hoặc False (sai). Câu 5–8: trả lời câu hỏi, ngắn gọn hoặc cả câu.",
    "summaryVi": "Chú ý từ chỉ số lượng: some (một số), others (những người khác), a few (vài), most (phần lớn), all (tất cả).\nTừ chỉ tần suất: on Fridays, every month, twice a week. Câu 3 đổi month thành week.",
    "questions": [
@@ -3038,7 +3300,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 12. Viết câu theo gợi ý",
+   "title": "Bài 14. Viết câu theo gợi ý",
    "instructions": "Dùng từ gợi ý viết sáu câu về trường em. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Sáu câu ghép lại thành đoạn văn tả trường: vị trí, quy mô, cảnh vật, thầy cô, hoạt động và tình cảm của em.\nTừ hay thiếu: on a quiet street, in the schoolyard, At break time. Danh từ số nhiều: floors, classrooms, flowers, friends.",
    "questions": [

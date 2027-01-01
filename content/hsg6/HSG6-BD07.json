@@ -3,12 +3,273 @@
  "title": "Bộ đề 7 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 7) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Alex và Grace nói chuyện về chương trình tivi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• programme: chương trình.\n• cartoon: phim hoạt hình.\n• channel: kênh.\n• boring: chán.",
+   "transcript": "Grace: What are you watching, Alex?\nAlex: A programme about sharks. It's really interesting.\nGrace: Sharks? They're scary! Can we watch something else?\nAlex: Like what?\nGrace: My favourite cartoon is on now. It's about a cat that can cook.\nAlex: I saw it on Monday. It was so funny! Which channel is it on?\nGrace: Channel three. Quick, it started five minutes ago.\nAlex: OK. But where's the remote control?\nGrace: I don't know. Look under the cushion!\nAlex: No... Oh, the dog has it! Bad dog!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD07-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Alex watching at first?",
+     "options": [
+      "A film about dogs",
+      "A programme about sharks",
+      "A cartoon about a cat",
+      "The news"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A programme about sharks”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Con chó là thú nuôi trong nhà."
+      },
+      {
+       "index": 2,
+       "why": "Đó là phim Grace thích."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lúc đầu Alex đang xem gì? – Chương trình về cá mập.",
+     "speakEn": "What is Alex watching at first? A programme about sharks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Grace want to change the channel?",
+     "options": [
+      "She is afraid of sharks.",
+      "She is too tired.",
+      "She wants to see the news.",
+      "The sound is too loud."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Sharks? They're scary”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Grace muốn đổi kênh? – Vì bạn ấy sợ cá mập.",
+     "speakEn": "Why does Grace want to change the channel? She is afraid of sharks."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can the cat in the cartoon do?",
+     "options": [
+      "Sing",
+      "Swim",
+      "Fly",
+      "Cook"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a cat that can cook”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Con mèo trong phim biết làm gì? – Nấu ăn.",
+     "speakEn": "What can the cat in the cartoon do? Cook."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Alex think of the cartoon?",
+     "options": [
+      "It was boring.",
+      "It was scary.",
+      "It was funny.",
+      "It was too long."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was so funny”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Alex không chê phim chán."
+      },
+      {
+       "index": 1,
+       "why": "Đáng sợ là nói về cá mập."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Alex thấy bộ phim hoạt hình thế nào? – Buồn cười.",
+     "speakEn": "What did Alex think of the cartoon? It was funny."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did the cartoon start?",
+     "options": [
+      "Ten minutes ago",
+      "Three minutes ago",
+      "An hour ago",
+      "Five minutes ago"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it started five minutes ago”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có số này."
+      },
+      {
+       "index": 1,
+       "why": "Ba là số kênh."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Phim hoạt hình bắt đầu khi nào? – Năm phút trước.",
+     "speakEn": "When did the cartoon start? Five minutes ago."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the remote control?",
+     "options": [
+      "Under the cushion",
+      "The dog has it.",
+      "Behind the TV",
+      "On the table"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the dog has it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ đã tìm dưới gối nhưng không thấy."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cái điều khiển tivi ở đâu? – Con chó đang ngậm.",
+     "speakEn": "Where is the remote control? The dog has it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô thủ thư giúp Oscar mượn sách. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• borrow: mượn.\n• space: vũ trụ.\n• shelf: giá sách.\n• card: thẻ.",
+   "transcript": "Oscar: Hello, Mrs Lane. Do you have any books about space?\nMrs Lane: Yes. They're on the top shelf, next to the window.\nOscar: Can I borrow three books?\nMrs Lane: I'm sorry, only two at a time.\nOscar: OK. I'll take these. How long can I keep them?\nMrs Lane: For one week. Can I see your card, please?\nOscar: Here you are. Thank you!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD07-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oscar wants some books about ___.",
+     "accepted": [
+      "space"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“books about space”",
+     "translationVi": "Oscar muốn tìm sách về vũ trụ.",
+     "speakEn": "Oscar wants some books about space."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Those books are on the top shelf, next to the ___.",
+     "accepted": [
+      "window"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“next to the window”",
+     "translationVi": "Những cuốn sách đó ở giá trên cùng, cạnh cửa sổ.",
+     "speakEn": "Those books are on the top shelf, next to the window."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oscar can borrow ___ books at a time.",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“only two at a time”",
+     "translationVi": "Oscar được mượn mỗi lần hai cuốn.",
+     "speakEn": "Oscar can borrow two books at a time."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Oscar can keep the books for one ___.",
+     "accepted": [
+      "week"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“For one week”",
+     "translationVi": "Oscar được giữ sách trong một tuần.",
+     "speakEn": "Oscar can keep the books for one week."
+    }
+   ]
+  },
+  {
    "part": "READING",
-   "title": "Bài 1. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 3. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "Đoạn văn tả trang trại của chú. Các điểm cần nhớ:\n• an old wooden house (an đứng trước âm nguyên âm). • next to, in front of: phải viết đủ to và of.\n• There are + số nhiều (chia theo danh từ đứng gần nhất: three bedrooms). • makes … and sells (hai động từ chia giống nhau).\n• give me, stay with them: sau động từ và giới từ dùng đại từ tân ngữ. • many reasons.",
    "questions": [
@@ -328,7 +589,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 2. Điền một từ vào đoạn văn",
+   "title": "Bài 4. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Đoạn văn kể về cô Thảo trong hai thời điểm: việc thường ngày (works, walks) và việc đang diễn ra hôm nay (are making), cùng dự định chiều nay (are going to have).\nCụm cần thuộc: work in a hospital, on the fourth floor, far from, walk to work, It takes her ten minutes, at home, have a party.",
    "questions": [
@@ -472,7 +733,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 3. Sắp xếp câu",
+   "title": "Bài 5. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu có nghĩa, hợp lí. Viết cả câu, dùng hết các từ đã cho, không thêm, không bớt.",
    "summaryVi": "Tìm “bộ khung” của câu trước: be going to + V; the + adj-est + in the world; Let's + V; There isn't much …; cheaper than.\nTrạng từ usually đứng sau to be (is usually) nhưng đứng trước động từ thường (usually goes).\nTính từ xếp theo thứ tự: kích cỡ trước, màu sắc sau (small white teeth).",
    "questions": [
@@ -614,7 +875,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 4. Viết lại câu",
+   "title": "Bài 6. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp viết lại câu trong bài:\n• Is there … in S? ↔ Does S have …? • How much is…? ↔ How much does … cost? • belongs to Hoa ↔ Hoa's …\n• the age of ↔ How old; How heavy ↔ the weight of. • shorter than ↔ longer than. • No one runs faster than ↔ the fastest runner.\n• spend + thời gian + V-ing ↔ It takes + người + thời gian + to V. • go by bike ↔ ride a bike to.",
    "questions": [
@@ -794,7 +1055,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Phát âm",
+   "title": "Bài 7. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Quy tắc trong bài:\n• a đọc /æ/ trong âm tiết ngắn (black, hat); thường đọc /eɪ/ khi có e câm ở cuối (take, name).\n• o thường đọc /ɒ/ trong doctor, body; đọc /əʊ/ trong post, most, old. • i đọc /ɪ/ trong swim, skip; đọc /aɪ/ trong mind, find, kind.\n• ea có nhiều cách đọc: /iː/ (weak, clean), /e/ (head, heavy, bread), /ɪə/ (theater, idea).",
    "questions": [
@@ -1067,7 +1328,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Chọn đáp án đúng",
+   "title": "Bài 8. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
    "summaryVi": "Kiến thức chính:\n• Từ hỏi: What … like? (tính cách, đặc điểm); How far (khoảng cách); Whose (của ai).\n• Cụm động từ: get on (lên xe), put on (mặc vào), take off (cởi ra), turn off (tắt).\n• Sở hữu cách: children's toys (số nhiều không có -s thì thêm 's). • too đứng cuối câu khẳng định, either đứng cuối câu phủ định.\n• very little + không đếm được; very few + đếm được. • afraid of; by boat; at the moment; three times a day.",
    "questions": [
@@ -1997,7 +2258,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Tìm phần gạch chân sai",
+   "title": "Bài 9. Tìm phần gạch chân sai",
    "instructions": "Chọn phần gạch chân (A, B, C hoặc D) có lỗi sai.",
    "summaryVi": "Mỗi câu chỉ có một phần sai. Các lỗi trong bài:\n• There is + không đếm được. • Sau does dùng động từ nguyên mẫu (work). • How many children. • would like to drink.\n• faster than (không dùng more fast). • My mother cooks. • going to visit. • on Saturdays.\nVới câu có always, usually, hãy bỏ trạng từ ra để kiểm tra: My mother cooks dinner.",
    "questions": [

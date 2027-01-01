@@ -3,12 +3,274 @@
  "title": "Bộ đề 17 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 17) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Tom và mẹ nói chuyện vào buổi sáng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• breakfast: bữa sáng.\n• alarm clock: đồng hồ báo thức.\n• uniform: đồng phục.\n• lift: đi nhờ xe.",
+   "transcript": "Mum: Tom! Wake up! It's half past seven!\nTom: What? Why didn't my alarm clock ring?\nMum: Because you put it in the washing machine with your socks!\nTom: Oops! Is there time for breakfast?\nMum: No. Take this banana and eat it on the way.\nTom: Where's my school shirt?\nMum: It's on the chair in the living room. I ironed it last night.\nTom: Thanks, Mum. Can you drive me to school?\nMum: I can't. Dad has the car. But if you run, you can catch the bus.\nTom: Wait a minute. Mum, what day is it today?\nMum: It's... oh no! It's Sunday!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD17-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What time is it when Mum wakes Tom up?",
+     "options": [
+      "Seven o'clock",
+      "Half past six",
+      "Eight o'clock",
+      "Half past seven"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's half past seven”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói bảy giờ rưỡi."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói bảy giờ rưỡi."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói bảy giờ rưỡi."
+      }
+     ],
+     "translationVi": "Mẹ đánh thức Tom lúc mấy giờ? – Bảy giờ rưỡi.",
+     "speakEn": "What time is it when Mum wakes Tom up? Half past seven."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was Tom's alarm clock?",
+     "options": [
+      "Under the bed",
+      "In the washing machine",
+      "On the chair",
+      "In his school bag"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you put it in the washing machine”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Trên ghế là áo sơ mi."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Đồng hồ báo thức của Tom ở đâu? – Trong máy giặt.",
+     "speakEn": "Where was Tom's alarm clock? In the washing machine."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mum give Tom to eat?",
+     "options": [
+      "Some eggs",
+      "A sandwich",
+      "A banana",
+      "Some cake"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Take this banana”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mẹ đưa cho Tom ăn gì? – Một quả chuối.",
+     "speakEn": "What does Mum give Tom to eat? A banana."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mum do last night?",
+     "options": [
+      "She ironed a shirt.",
+      "She washed the car.",
+      "She made a cake.",
+      "She bought a clock."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ironed it last night”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Xe chỉ được nhắc là bố đang dùng."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tối qua mẹ đã làm gì? – Mẹ là áo.",
+     "speakEn": "What did Mum do last night? She ironed a shirt."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Mum drive Tom to school?",
+     "options": [
+      "The car is broken.",
+      "She is too busy.",
+      "She can't drive.",
+      "Dad is using the car."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Dad has the car”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao mẹ không lái xe đưa Tom đến trường được? – Bố đang dùng xe.",
+     "speakEn": "Why can't Mum drive Tom to school? Dad is using the car."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Tom need to go to school?",
+     "options": [
+      "He is ill.",
+      "It's a holiday week.",
+      "It's the weekend.",
+      "It's too late."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's Sunday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Tom không cần đến trường? – Vì là cuối tuần.",
+     "speakEn": "Why doesn't Tom need to go to school? It's the weekend."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lucy kể về một ngày của mình cho chú Jim, người dẫn chương trình. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• get up: thức dậy.\n• before: trước khi.\n• piano: đàn piano.\n• diary: nhật ký.",
+   "transcript": "Presenter: So, Lucy, tell us about your day. What time do you get up?\nLucy: At six. I feed my chickens before breakfast.\nPresenter: Chickens! How many do you have?\nLucy: Nine. They give us lots of eggs.\nPresenter: And what do you do after school?\nLucy: I play the piano for an hour. Then I help my dad cook.\nPresenter: And before bed?\nLucy: I write in my diary.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD17-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Lucy gets up at ___ o'clock.",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At six. I feed my chickens”",
+     "translationVi": "Lucy thức dậy lúc sáu giờ.",
+     "speakEn": "Lucy gets up at six o'clock."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of Lucy's chickens: ___",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Nine. They give us lots of eggs”",
+     "translationVi": "Số gà của Lucy: chín.",
+     "speakEn": "Number of Lucy's chickens: nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After school Lucy plays the ___ for an hour.",
+     "accepted": [
+      "piano"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I play the piano for an hour”",
+     "translationVi": "Sau giờ học Lucy chơi đàn piano một tiếng.",
+     "speakEn": "After school Lucy plays the piano for an hour."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Before bed Lucy writes in her ___.",
+     "accepted": [
+      "diary"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I write in my diary”",
+     "translationVi": "Trước khi đi ngủ Lucy viết nhật ký.",
+     "speakEn": "Before bed Lucy writes in her diary."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Tìm và sửa lỗi sai",
+   "title": "Bài 3. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu (hoặc đoạn hội thoại ngắn) có một lỗi sai. Viết lại từ hoặc cụm từ đã sửa đúng.",
    "summaryVi": "Các lỗi trong bài:\n• Phủ định hai lần: is never (không dùng isn't never). • Trả lời ngắn: Yes, I am / No, I'm not.\n• Trợ động từ: What do you usually do. • Số thứ tự: fifth. • Từ hỏi: How do you spell.\n• Danh từ: geese (số nhiều của goose); furniture không đếm được. • Hòa hợp chủ ngữ – động từ: goes, hates, Nam and I are.",
    "questions": [
@@ -438,7 +700,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 2. Điền một từ vào đoạn văn",
+   "title": "Bài 4. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống. Chỗ có từ trong ngoặc thì cho dạng đúng của từ đó.",
    "summaryVi": "Các cụm chỉ hoạt động hằng ngày: take a shower, a bowl of noodles, go to school with, close to, favorite subject, stay up late.\nCả đoạn nói thói quen nên dùng hiện tại đơn, he + V-s: takes, plays, helps, stays. Sau can run cần trạng từ quickly.",
    "questions": [
@@ -584,7 +846,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Phát âm",
+   "title": "Bài 5. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• or thường đọc /ɔː/ (corn, storm); đuôi -or không nhấn đọc /ə/ (actor). • island: i đọc /aɪ/, chữ s câm.\n• ea đọc /iː/ (dream) hoặc /e/ (instead, sweater). • rose /rəʊz/ và lose /luːz/ viết giống nhau phần cuối nhưng đọc khác.\n• au thường đọc /ɔː/ (autumn, daughter); aunt đọc /ɑː/. • c trước e thường đọc /s/, trước o thường đọc /k/.\n• Đuôi -es đọc /ɪz/ sau /tʃ/, /dʒ/, /z/; tomatoes đọc /z/ vì trước đó là nguyên âm.",
    "questions": [
@@ -1122,7 +1384,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chọn đáp án đúng",
+   "title": "Bài 6. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Các điểm chính:\n• much + danh từ không đếm được (câu phủ định); a lot of; much + so sánh hơn. • as tall as. • Of the four seasons.\n• Giới từ: listen to, talk to, for dessert, a city with many flowers. • Nghề nghiệp: dentist, mechanic.\n• Câu hỏi có or: chọn một phương án để trả lời. • Tên nước Japan, ngôn ngữ Japanese.",
    "questions": [
@@ -1804,7 +2066,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Chia động từ",
+   "title": "Bài 7. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "Lưu ý:\n• usually wears – today she is wearing. • Chủ ngữ có with: chia theo danh từ đứng trước with (My father, with his friends, is …).\n• Tomorrow → be going to + V. • shouldn't, don't + V nguyên mẫu. • Câu hỏi: Does it often snow …?",
    "questions": [
@@ -1966,7 +2228,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. A, an, some, any",
+   "title": "Bài 8. A, an, some, any",
    "instructions": "Điền a, an, some hoặc any vào mỗi chỗ trống.",
    "summaryVi": "• a dozen + danh từ số nhiều: a dozen eggs. • an orange skirt: chọn a/an theo từ đứng ngay sau.\n• some thường dùng trong câu khẳng định; any thường dùng trong câu phủ định, câu hỏi.",
    "questions": [
@@ -2066,7 +2328,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Sắp xếp câu",
+   "title": "Bài 9. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh. Câu có ghi (câu kể) thì viết câu kể, các câu còn lại viết câu hỏi.",
    "summaryVi": "Ghép cụm trước: next to the library, would like to see, flow through, go to bed early, travel to work by train.\nTrạng từ usually đứng sau to be (is usually cool). Mệnh đề because có thể đứng đầu câu, khi đó cần dấu phẩy.",
    "questions": [
@@ -2220,7 +2482,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 8. Cấu tạo từ",
+   "title": "Bài 10. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "Các cách cấu tạo từ: ghép từ (headache, businessman); hậu tố -y (sandy), -ian (musician), -ful (helpful).\nDanh từ đặc biệt: high → height. Quy tắc viết: hot → hottest; baby → babies.",
    "questions": [
@@ -2387,7 +2649,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Viết lại câu",
+   "title": "Bài 11. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nthe height of ↔ How high; very hot, can't eat ↔ too hot (for me) to eat; the fastest ↔ Nobody … faster than; because she wants to buy ↔ to buy; by motorbike ↔ ride a motorbike; Are there … in X ↔ Does X have; Tuan's father ↔ has a son, Tuan.",
    "questions": [
@@ -2523,7 +2785,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 10. Đọc và trả lời câu hỏi",
+   "title": "Bài 12. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Tìm từ khóa của câu hỏi trong bài: visitors, pick → strawberries; fish pond → behind the house; chickens → about thirty; sell the eggs → at the market; dogs → don't work.\nCâu hỏi Do …? trả lời bằng Yes, they do hoặc No, they don't.",
    "questions": [

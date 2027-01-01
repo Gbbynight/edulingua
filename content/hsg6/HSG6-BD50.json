@@ -3,12 +3,274 @@
  "title": "Bộ đề 50 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Jack nói chuyện ở sân bay. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• airport: sân bay.\n• passport: hộ chiếu.\n• suitcase: va li.\n• flight: chuyến bay.",
+   "transcript": "Jack: I'm so excited! It's my first time on a plane.\nLily: Me too! Do you have your passport?\nJack: Dad has all of them. How heavy is your suitcase?\nLily: Nine kilos. Most of it is books.\nJack: Books? We're only staying for four days!\nLily: I know, but the flight is long. What will you do on the plane?\nJack: I'll watch films and eat everything!\nLily: Look at the board. Our flight is late.\nJack: How late?\nLily: One hour. Let's go and watch the planes from the window.\nJack: OK. Hey, that man has the same suitcase as you.\nLily: Oh no! That one is my suitcase!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD50-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Jack excited?",
+     "options": [
+      "He's going to see a film.",
+      "He's never been on a plane.",
+      "He has a new suitcase.",
+      "He's meeting his dad."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's my first time on a plane”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Xem phim là việc trên máy bay."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bố đi cùng Jack."
+      }
+     ],
+     "translationVi": "Vì sao Jack háo hức? – Lần đầu bạn ấy đi máy bay.",
+     "speakEn": "Why is Jack excited? He's never been on a plane."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who has the passports?",
+     "options": [
+      "Jack's dad",
+      "Lily",
+      "Jack",
+      "The man"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Dad has all of them”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ai đang giữ hộ chiếu? – Bố của Jack.",
+     "speakEn": "Who has the passports? Jack's dad."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is in Lily's suitcase?",
+     "options": [
+      "A lot of food",
+      "Some films",
+      "Some toys",
+      "A lot of books"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Most of it is books”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trong va li của Lily có gì? – Nhiều sách.",
+     "speakEn": "What is in Lily's suitcase? A lot of books."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long is their holiday?",
+     "options": [
+      "Nine days",
+      "One week",
+      "Four days",
+      "Two weeks"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We're only staying for four days”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chín là số cân của va li."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Kì nghỉ của các bạn kéo dài bao lâu? – Bốn ngày.",
+     "speakEn": "How long is their holiday? Four days."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the problem with the flight?",
+     "options": [
+      "It's late.",
+      "It's full.",
+      "It's very short.",
+      "It's at night."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our flight is late”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Lily nói chuyến bay dài."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Chuyến bay có vấn đề gì? – Bị trễ.",
+     "speakEn": "What is the problem with the flight? It's late."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the man have?",
+     "options": [
+      "Jack's ticket",
+      "Lily's book",
+      "Jack's coat",
+      "Lily's suitcase"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That one is my suitcase”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Người đàn ông đang cầm gì? – Va li của Lily.",
+     "speakEn": "What does the man have? Lily's suitcase."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Sam nói chuyện với cô tiếp viên trên máy bay. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• seat: chỗ ngồi.\n• window: cửa sổ.\n• juice: nước ép.\n• land: hạ cánh.",
+   "transcript": "Sam: Excuse me. Where's my seat?\nWoman: Let me see your ticket. It's fourteen A, next to the window.\nSam: Great! Can I see the sea from there?\nWoman: Yes, if it isn't cloudy. Would you like a drink?\nSam: Apple juice, please. When do we land?\nWoman: At half past nine.\nSam: And what's for dinner?\nWoman: Chicken or pasta.\nSam: Chicken, please. And may I have his cake, too? He's asleep!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD50-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sam's seat is number ___ A.",
+     "accepted": [
+      "fourteen",
+      "14"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's fourteen A”",
+     "translationVi": "Ghế của Sam là số mười bốn A.",
+     "speakEn": "Sam's seat is number fourteen A."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sam would like some ___ juice.",
+     "accepted": [
+      "apple"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Apple juice, please”",
+     "translationVi": "Sam muốn uống nước táo.",
+     "speakEn": "Sam would like some apple juice."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sam's plane lands at half past ___.",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At half past nine”",
+     "translationVi": "Máy bay của Sam hạ cánh lúc chín rưỡi.",
+     "speakEn": "Sam's plane lands at half past nine."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sam's dinner on the plane: ___",
+     "accepted": [
+      "chicken"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Chicken, please”",
+     "translationVi": "Bữa tối của Sam trên máy bay: thịt gà.",
+     "speakEn": "Sam's dinner on the plane: chicken"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• a có nhiều cách đọc: /eɪ/ (cake), /æ/ (bag), /ɑː/ (father), /ɔː/ (small), /ɒ/ (watch).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Động vật bốn chân.\n• Nhạc cụ.\n• Côn trùng.\n• Đồ nội thất.\n• Nơi chốn trong thành phố.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• wag its tail: vẫy đuôi.\n• look after: chăm sóc.\n• some + danh từ số nhiều.\n• ours: của chúng tôi, đứng một mình.\n• kitten: mèo con.\n• repeat: nhắc lại.\n• What a/an + adj + N số ít!.\n• afraid of: sợ.\n• vet: bác sĩ thú y.\n• friendly → friendlier + than.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• twice a day → hiện tại đơn.\n• Look! → hiện tại tiếp diễn.\n• last month → quá khứ: found.\n• must not + V nguyên mẫu.\n• if + hiện tại đơn, will + V.",
    "questions": [
@@ -947,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• love → lovable / lovely / loving: đáng yêu, tình cảm.\n• Đừng chạm vào → không thân thiện: un- + friendly.\n• baby → babies.\n• walk + trạng từ: slowly.\n• the + so sánh nhất.",
    "questions": [
@@ -1031,7 +1293,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• mouse → mice.\n• like + V-ing / to V.\n• Sau giới từ dùng them.\n• two cats số nhiều → are.\n• Chỉ dùng một dạng so sánh hơn.",
    "questions": [
@@ -1181,7 +1443,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• What: hỏi vật.\n• Where: hỏi nơi chốn.\n• How often: hỏi mức độ thường xuyên.\n• How many + danh từ số nhiều.\n• Whose + N: hỏi của ai.",
    "questions": [
@@ -1259,7 +1521,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Sat and looked: cùng thì quá khứ.\n• Come from: đến từ đâu.\n• Because nêu lí do.\n• Everyone: mọi người.\n• Is + V-ing: đang ngồi.",
    "questions": [
@@ -1424,7 +1686,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• He played the guitar in the street to get some money.\n• The cat had a hurt leg.\n• Bob jumped on too and sat on the seat next to him.\n• Bob played himself.\n• after that the cat helped him every day.",
    "questions": [
@@ -1589,7 +1851,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• belong to X = X's + N.\n• 3 < 5 → younger than.\n• Don't forget to V = Remember to V.\n• What a + adj + N! = How + adj + S + be!.\n• Không … nhanh hơn = the fastest.",
    "questions": [
@@ -1689,7 +1951,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• a + adj + N.\n• have to + V.\n• didn't + V nguyên mẫu.\n• give sb sth.\n• the best + N.",
    "questions": [

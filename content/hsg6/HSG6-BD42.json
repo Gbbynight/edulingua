@@ -3,12 +3,274 @@
  "title": "Bộ đề 42 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và David nói chuyện về phòng học mới của trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• computer room: phòng máy tính.\n• password: mật khẩu.\n• print: in.\n• mouse: chuột.",
+   "transcript": "Ella: Wow, our new computer room is so big!\nDavid: Yes, there are thirty computers now.\nElla: Mine doesn't work. The screen is black.\nDavid: Did you turn it on, Ella?\nElla: Oh! Ha ha! No, I didn't. What's the password?\nDavid: It's on the board. But it's very long.\nElla: OK, I'm in. Now I want to print my story about a pirate.\nDavid: The printer is behind the teacher's desk.\nElla: Oh no! I pressed the wrong key. It's printing fifty pages!\nDavid: Quick, tell Mr Long!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD42-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many computers are there in the new room?",
+     "options": [
+      "Thirteen",
+      "Thirty",
+      "Twenty",
+      "Fifty"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there are thirty computers now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ba mươi, không phải mười ba."
+      },
+      {
+       "index": 2,
+       "why": "Không có số này."
+      },
+      {
+       "index": 3,
+       "why": "Năm mươi là số trang đang in."
+      }
+     ],
+     "translationVi": "Phòng mới có bao nhiêu máy tính? – Ba mươi.",
+     "speakEn": "How many computers are there in the new room? Thirty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with Ella's computer?",
+     "options": [
+      "It is broken.",
+      "It has no mouse.",
+      "It is too old.",
+      "It isn't on."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Did you turn it on … No, I didn't”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Máy không hỏng, chỉ chưa bật."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Máy tính của Ella bị sao? – Chưa được bật.",
+     "speakEn": "What is wrong with Ella's computer? It isn't on."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the password?",
+     "options": [
+      "On the board",
+      "On the door",
+      "In a book",
+      "On the desk"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's on the board”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Sau bàn giáo viên là máy in."
+      }
+     ],
+     "translationVi": "Mật khẩu ở đâu? – Trên bảng.",
+     "speakEn": "Where is the password? On the board."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Ella's story about?",
+     "options": [
+      "A computer",
+      "A teacher",
+      "A pirate",
+      "A ghost"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my story about a pirate”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến là nội dung truyện."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến là nội dung truyện."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Câu chuyện của Ella viết về gì? – Một tên cướp biển.",
+     "speakEn": "What is Ella's story about? A pirate."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the printer?",
+     "options": [
+      "Next to the window",
+      "Near the door",
+      "Behind the teacher's desk",
+      "Under the board"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The printer is behind the teacher's desk”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Trên bảng là mật khẩu."
+      }
+     ],
+     "translationVi": "Máy in ở đâu? – Sau bàn giáo viên.",
+     "speakEn": "Where is the printer? Behind the teacher's desk."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the problem at the end?",
+     "options": [
+      "The printer has no paper.",
+      "The printer makes too many pages.",
+      "Ella's story is lost.",
+      "The screen goes black."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's printing fifty pages”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Màn hình đen là chuyện lúc đầu."
+      }
+     ],
+     "translationVi": "Cuối cùng có vấn đề gì? – Máy in in quá nhiều trang.",
+     "speakEn": "What is the problem at the end? The printer makes too many pages."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Alex nhờ cửa hàng sửa điện thoại. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• repair: sửa.\n• drop: làm rơi.\n• cost: có giá.\n• tomorrow: ngày mai.",
+   "transcript": "Woman: Good morning. What's the problem?\nAlex: I dropped my phone in the bath!\nWoman: Oh dear! When did it happen?\nAlex: Last night. Now there's no sound.\nWoman: Leave it with me. I can repair it for twenty pounds.\nAlex: When can I have it back?\nWoman: Tomorrow after three. What's your name?\nAlex: Alex Hunt. Please be careful. My cat's photos are on it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD42-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alex dropped his phone in the ___.",
+     "accepted": [
+      "bath"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I dropped my phone in the bath”",
+     "translationVi": "Alex làm rơi điện thoại vào bồn tắm.",
+     "speakEn": "Alex dropped his phone in the bath."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Problem with Alex's phone: no ___",
+     "accepted": [
+      "sound"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Now there's no sound”",
+     "translationVi": "Vấn đề của điện thoại Alex: không có tiếng.",
+     "speakEn": "Problem with Alex's phone: no sound"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price to repair Alex's phone: £___",
+     "accepted": [
+      "twenty",
+      "20"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“for twenty pounds”",
+     "translationVi": "Giá sửa điện thoại của Alex: hai mươi bảng.",
+     "speakEn": "Price to repair Alex's phone: £twenty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alex can have the phone back tomorrow after ___ o'clock.",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Tomorrow after three”",
+     "translationVi": "Alex có thể lấy lại điện thoại ngày mai sau ba giờ.",
+     "speakEn": "Alex can have the phone back tomorrow after three o'clock."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Các nhóm từ trong bài:\n• Nhạc cụ.\n• Người trong gia đình.\n• Loài chim.\n• Màu sắc.\n• Phòng trong nhà.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• cartoon: phim hoạt hình.\n• be on: được chiếu.\n• newsreader: phát thanh viên.\n• turn up: vặn to.\n• Why: hỏi lí do; trả lời Because.\n• but nối hai ý trái ngược.\n• close to: gần.\n• millions of + N: hàng triệu.\n• spend + thời gian + V-ing.\n• remote control: điều khiển từ xa.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Nobody + động từ số ít; now → tiếp diễn.\n• Which channel làm chủ ngữ; last night → quá khứ đơn.\n• every Sunday → hiện tại đơn.\n• would like + to V.\n• let + O + V nguyên mẫu.",
    "questions": [
@@ -946,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• education → educational: mang tính giáo dục.\n• act → actor: diễn viên; are → số nhiều.\n• fun → funny: buồn cười.\n• present + -er = presenter: người dẫn chương trình.\n• Có than → more interesting.",
    "questions": [
@@ -1026,7 +1288,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Nói chung chung dùng số nhiều.\n• programme là vật → What.\n• on TV: không có the.\n• didn't + V nguyên mẫu.\n• Tính từ ghép với số: year không thêm s.",
    "questions": [
@@ -1191,7 +1453,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 7. Đặt câu hỏi",
+   "title": "Bài 9. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Điểm cần nhớ:\n• How long: hỏi khoảng thời gian.\n• How often: hỏi mức độ thường xuyên.\n• What programmes: hỏi loại chương trình.\n• Who làm chủ ngữ + V-s.\n• Where did + S + V?.",
    "questions": [
@@ -1276,7 +1538,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Quá khứ, danh từ số ít → was.\n• His + danh từ house.\n• Sometimes: thỉnh thoảng.\n• Shout back: hét đáp lại.\n• Can't + V: không nhớ.",
    "questions": [
@@ -1441,7 +1703,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• She is the voice of Pip, a little yellow bird.\n• took her to work because her school was closed.\n• Kim goes to the studio every Saturday morning.\n• She has to drink a lot of warm water and she mustn't shout.\n• Kim laughed out loud, and the whole class turned around.",
    "questions": [
@@ -1606,7 +1868,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• favorite … = like … best.\n• A more … than B = B isn't as … as A.\n• How about + V-ing = Let's + V.\n• make sb laugh = sb laugh at ….\n• never … as good as = the best … ever.",
    "questions": [
@@ -1708,7 +1970,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Sắp xếp câu",
+   "title": "Bài 13. Sắp xếp câu",
    "instructions": "Sắp xếp các từ thành câu hoàn chỉnh, dùng hết các từ. Cuối mỗi dòng có ghi câu kể hoặc câu hỏi.",
    "summaryVi": "Điểm cần nhớ:\n• What + N + are + S + V-ing?.\n• shouldn't + V; too much + không đếm được.\n• turn on: bật; to V chỉ mục đích.\n• teach sb about sth.\n• prefer A or B?.",
    "questions": [

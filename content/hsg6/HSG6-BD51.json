@@ -3,12 +3,272 @@
  "title": "Bộ đề 51 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Zoe và Luke nói chuyện về chương trình truyền hình thực tế nấu ăn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• channel: kênh.\n• cook: nấu ăn.\n• judge: giám khảo.\n• remote control: điều khiển từ xa.",
+   "transcript": "Luke: Zoe, can you change the channel? There's a cooking show on now.\nZoe: But I'm watching the news about elephants.\nLuke: Please! My aunt is on the show tonight!\nZoe: Really? That's amazing! What is she cooking?\nLuke: Fish soup. It's my grandma's recipe.\nZoe: Is she the woman in the red apron?\nLuke: No, the one with short black hair.\nZoe: Oh, she looks nervous. How much can she win?\nLuke: Five thousand pounds. She wants to open a café.\nZoe: Look! The judge is tasting it. He's smiling!\nLuke: Go, Aunt Sue! Hey, why did the TV go off?\nZoe: Sorry! I sat on the remote control!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD51-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Zoe watching first?",
+     "options": [
+      "The news",
+      "A cooking show",
+      "A film",
+      "A cartoon"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm watching the news about elephants”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Chương trình nấu ăn là thứ Luke muốn xem."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lúc đầu Zoe đang xem gì? – Tin tức.",
+     "speakEn": "What was Zoe watching first? The news."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Luke want to see the cooking show?",
+     "options": [
+      "He likes cooking.",
+      "His aunt is on it.",
+      "He is hungry.",
+      "It's for homework."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My aunt is on the show tonight”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Luke muốn xem chương trình nấu ăn? – Có cô của bạn ấy tham gia.",
+     "speakEn": "Why does Luke want to see the cooking show? His aunt is on it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Luke's aunt cooking?",
+     "options": [
+      "Cake",
+      "Rice",
+      "Chicken",
+      "Soup"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Fish soup”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cô của Luke đang nấu món gì? – Súp.",
+     "speakEn": "What is Luke's aunt cooking? Soup."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Luke's aunt look like?",
+     "options": [
+      "She has long hair.",
+      "She wears a red apron.",
+      "She has short hair.",
+      "She wears glasses."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the one with short black hair”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Luke nói tóc ngắn."
+      },
+      {
+       "index": 1,
+       "why": "Người mặc tạp dề đỏ không phải cô Luke."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cô của Luke trông thế nào? – Tóc ngắn.",
+     "speakEn": "What does Luke's aunt look like? She has short hair."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Luke's aunt want to do with the money?",
+     "options": [
+      "Open a café",
+      "Buy a house",
+      "Go on holiday",
+      "Write a book"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She wants to open a café”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cô của Luke muốn làm gì với số tiền? – Mở quán cà phê.",
+     "speakEn": "What does Luke's aunt want to do with the money? Open a café."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the TV go off?",
+     "options": [
+      "Luke broke it.",
+      "The show ended.",
+      "There was a storm.",
+      "Zoe sat on something."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I sat on the remote control”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao ti vi tắt? – Zoe ngồi lên điều khiển.",
+     "speakEn": "Why did the TV go off? Zoe sat on something."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Nam đăng kí tham gia một chương trình truyền hình cho trẻ em. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• join: tham gia.\n• talent: tài năng.\n• magic: ảo thuật.\n• rabbit: con thỏ.",
+   "transcript": "Woman: Hello, Young Star TV. What's your name?\nNam: Nam Tran. I want to be on your talent show.\nWoman: How old are you, Nam?\nNam: Eleven and a half.\nWoman: What can you do?\nNam: Magic! I can make a rabbit disappear.\nWoman: Wonderful! Come to our studio on Tuesday at five.\nNam: Can my brother come with me?\nWoman: Of course. And please bring the rabbit back!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD51-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam wants to be on a ___ show.",
+     "accepted": [
+      "talent"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“be on your talent show”",
+     "translationVi": "Nam muốn tham gia chương trình tài năng.",
+     "speakEn": "Nam wants to be on a talent show."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam can make a ___ disappear.",
+     "accepted": [
+      "rabbit"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“make a rabbit disappear”",
+     "translationVi": "Nam có thể làm con thỏ biến mất.",
+     "speakEn": "Nam can make a rabbit disappear."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam must come to the studio on ___.",
+     "accepted": [
+      "Tuesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on Tuesday at five”",
+     "translationVi": "Nam phải đến trường quay vào thứ Ba.",
+     "speakEn": "Nam must come to the studio on Tuesday."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nam wants to bring his ___ with him.",
+     "accepted": [
+      "brother"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can my brother come with me”",
+     "translationVi": "Nam muốn đi cùng anh em trai.",
+     "speakEn": "Nam wants to bring his brother with him."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết đọc /i/ (happy).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +541,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +814,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• grow: trồng.\n• raise cows: nuôi bò.\n• There are: có.\n• so + adv + that: quá … đến nỗi.\n• Gà mái đẻ trứng: eggs.\n• Có than → slower.\n• Nobody + động từ số ít.\n• Đồng ý: Of course you can.\n• grass: cỏ.\n• keep together: giữ cho không lạc đàn.",
    "questions": [
@@ -872,7 +1132,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• at this moment → hiện tại tiếp diễn.\n• Yesterday → quá khứ: saw.\n• Sự thật → hiện tại đơn.\n• how + to V.\n• if + hiện tại đơn, will + V.",
    "questions": [
@@ -946,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• farm → farmer: nông dân.\n• long → length: chiều dài.\n• a lot of + số nhiều: đổi y thành ies.\n• sun → sunny (gấp đôi n).\n• Có thể bị đá → không an toàn: unsafe.",
    "questions": [
@@ -1040,7 +1300,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• sheep: số ít và số nhiều giống nhau.\n• My aunt số ít → V-s.\n• far away from: cách xa.\n• can't + V nguyên mẫu.\n• Did + S + V nguyên mẫu.",
    "questions": [
@@ -1199,7 +1459,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• on + ngày cụ thể.\n• around the yard: quanh sân.\n• come from: đến từ.\n• fall off: ngã khỏi.\n• at/in the market: ở chợ.",
    "questions": [
@@ -1280,7 +1540,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Get off the bus: xuống xe.\n• Dự đoán: will + V.\n• Its own: của riêng nó.\n• Hơn … than.\n• Half a glass: nửa cốc.",
    "questions": [
@@ -1358,7 +1618,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• sprays are expensive and bad for the soil.\n• he read an old book and found a different idea.\n• they do not like its hard leaves.\n• Their feet moved the water and mud.\n• At first his neighbours thought it was a joke.",
    "questions": [
@@ -1523,7 +1783,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• A harder than B = B not as hard as A.\n• S has … = There are … on the farm.\n• so nêu kết quả, because nêu lí do.\n• would love = would like + to V.\n• a hard worker = work hard.",
    "questions": [
@@ -1629,7 +1889,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• in the countryside: ở nông thôn.\n• yesterday → did + S + V.\n• always + V-s.\n• tomorrow → tương lai; help sb (to) V.\n• friendly → friendlier than.",
    "questions": [

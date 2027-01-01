@@ -3,12 +3,274 @@
  "title": "Bộ đề 13 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 60,
+ "durationMinutes": 75,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 13) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe James và cô White nói chuyện trong lớp học. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• spelling: chính tả.\n• mistake: lỗi.\n• aquarium: bể cá.\n• practise: luyện tập.",
+   "transcript": "Mrs White: James, can I speak to you for a minute?\nJames: Yes, Mrs White. Did I do something wrong?\nMrs White: No, no. I read your story about the old clock. It's wonderful!\nJames: Oh, thank you! My grandpa has a clock like that.\nMrs White: There are some spelling mistakes, but that's OK.\nJames: I'll check them tonight.\nMrs White: Good. I want to put your story in the school magazine.\nJames: Really? My mum will be so proud!\nMrs White: Can you draw a picture for it, too?\nJames: I'm not good at drawing. But my friend Sue is great. Can I ask her?\nMrs White: What a good idea!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD13-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Mrs White want to talk to James?",
+     "options": [
+      "He was late.",
+      "She likes his story.",
+      "He broke a clock.",
+      "He didn't do his homework."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I read your story … It's wonderful”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Cái đồng hồ chỉ có trong truyện."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao cô White muốn nói chuyện với James? – Cô thích truyện của bạn ấy.",
+     "speakEn": "Why does Mrs White want to talk to James? She likes his story."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is James's story about?",
+     "options": [
+      "An old clock",
+      "His grandpa",
+      "A lost dog",
+      "A school trip"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“your story about the old clock”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ông chỉ có chiếc đồng hồ giống thế."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Truyện của James viết về gì? – Một chiếc đồng hồ cũ.",
+     "speakEn": "What is James's story about? An old clock."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will James do tonight?",
+     "options": [
+      "Draw a picture",
+      "Write a new story",
+      "Call his grandpa",
+      "Check his spelling"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll check them tonight”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "James không giỏi vẽ."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tối nay James sẽ làm gì? – Kiểm tra lại lỗi chính tả.",
+     "speakEn": "What will James do tonight? Check his spelling."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where will people read the story?",
+     "options": [
+      "On the classroom wall",
+      "In the newspaper",
+      "In the school magazine",
+      "In the library"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“put your story in the school magazine”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mọi người sẽ đọc truyện ở đâu? – Trong tạp chí của trường.",
+     "speakEn": "Where will people read the story? In the school magazine."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How will James's mum feel?",
+     "options": [
+      "Worried",
+      "Proud",
+      "Tired",
+      "Angry"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My mum will be so proud”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Mẹ của James sẽ cảm thấy thế nào? – Tự hào.",
+     "speakEn": "How will James's mum feel? Proud."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who will James ask to draw a picture?",
+     "options": [
+      "Sue",
+      "His mum",
+      "Mrs White",
+      "His grandpa"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my friend Sue is great. Can I ask her”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mẹ chỉ được nhắc là sẽ tự hào."
+      },
+      {
+       "index": 2,
+       "why": "Cô White là người đề nghị vẽ tranh."
+      },
+      {
+       "index": 3,
+       "why": "Ông chỉ có chiếc đồng hồ."
+      }
+     ],
+     "translationVi": "James sẽ nhờ ai vẽ tranh? – Sue.",
+     "speakEn": "Who will James ask to draw a picture? Sue."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Amy hỏi Mark về thời khóa biểu. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• timetable: thời khóa biểu.\n• science: khoa học.\n• geography: địa lý.\n• test: bài kiểm tra.",
+   "transcript": "Amy: Mark, I lost my timetable. What do we have tomorrow?\nMark: First we have science. Then we have music.\nAmy: What time does the first lesson start?\nMark: At eight, as usual.\nAmy: And is there any homework?\nMark: Yes, we must read page fifteen in the history book.\nAmy: Do we have a test this week?\nMark: Only one, geography. It's on Friday.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD13-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The first lesson tomorrow: ___",
+     "accepted": [
+      "science"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“First we have science”",
+     "translationVi": "Tiết học đầu tiên ngày mai: khoa học.",
+     "speakEn": "The first lesson tomorrow: science"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Amy and Mark's lessons start at ___.",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At eight, as usual”",
+     "translationVi": "Giờ học của Amy và Mark bắt đầu lúc tám giờ.",
+     "speakEn": "Amy and Mark's lessons start at eight."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Homework: read page ___ in the history book",
+     "accepted": [
+      "fifteen",
+      "15"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“page fifteen in the history book”",
+     "translationVi": "Bài tập về nhà: đọc trang mười lăm sách lịch sử.",
+     "speakEn": "Homework: read page fifteen in the history book"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Geography ___: on Friday",
+     "accepted": [
+      "test"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Do we have a test … Only one, geography”",
+     "translationVi": "Bài kiểm tra địa lý: thứ Sáu.",
+     "speakEn": "Geography test: on Friday"
+    }
+   ]
+  },
+  {
    "part": "WRITING",
-   "title": "Bài 1. Viết câu theo gợi ý",
+   "title": "Bài 3. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Kiểm tra bốn việc khi viết câu từ gợi ý:\n1. To be hoặc trợ động từ: Is that …? Are there …? Does your brother …?\n2. Thì của động từ: now, at the moment → tiếp diễn; every day → hiện tại đơn.\n3. Giới từ: live with, travel to, by plane, on the roof, at the moment.\n4. Mạo từ, sở hữu: a motorbike, Nam's bike, his homework.",
    "questions": [
@@ -168,7 +430,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 2. Viết lại câu",
+   "title": "Bài 4. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nHow old is X? ↔ What is X's age?; How many … are there in X? ↔ How many … does X have?; What do they do? ↔ What are their jobs?; have a daughter, Vy ↔ are Vy's parents; X has ↔ There are … in X; opposite dùng cho cả hai chiều; ten thirty ↔ half past ten.",
    "questions": [
@@ -327,7 +589,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 3. Điền một từ vào đoạn văn",
+   "title": "Bài 5. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống. Chỗ có từ trong ngoặc thì cho dạng đúng của từ đó.",
    "summaryVi": "Các cụm cần nhớ: an egg, play with friends, do homework, on TV, go to bed.\nĐại từ: his (của em ấy) đứng trước danh từ; it thay cho ice cream.\nChỗ (9): đọc cả vế sau (em không bao giờ ăn rau) mới biết em không thích rau → doesn't.",
    "questions": [
@@ -471,7 +733,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• My sister and I = we → are. • Sự thật luôn đúng dùng hiện tại đơn: The moon goes around the Earth.\n• this Saturday (kế hoạch) → be going to. • Don't + V nguyên mẫu: Don't be late.\n• Sau giới từ (good at, interested in …) dùng V-ing.",
    "questions": [
@@ -646,7 +908,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Chọn đáp án đúng",
+   "title": "Bài 7. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Các điểm chính:\n• mine = my + danh từ. • make meals; go to bed. • on Sunday. • some trong lời mời.\n• Từ hỏi: How far (khoảng cách), What time (giờ). • good → better. • How about + V-ing.\n• now → hiện tại tiếp diễn: isn't raining. • Xin phép: Can I …? – Sure. Here you are.",
    "questions": [

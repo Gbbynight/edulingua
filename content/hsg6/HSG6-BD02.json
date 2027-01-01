@@ -3,12 +3,273 @@
  "title": "Bộ đề 2 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 2) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy giới thiệu căn hộ mới của gia đình mình cho Nick. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• flat: căn hộ.\n• lift: thang máy.\n• balcony: ban công.\n• share: dùng chung.",
+   "transcript": "Nick: Is this your new flat, Lucy? It's lovely!\nLucy: Thank you. We moved here last month.\nNick: Which floor are we on? I'm so tired.\nLucy: The sixth floor. Sorry, the lift isn't working today.\nNick: Do you have your own bedroom now?\nLucy: No, I share it with my little sister. My brother has the small room.\nNick: And what's your favourite room?\nLucy: The kitchen. It's always warm, and Dad makes great soup there.\nNick: Wow, look at the balcony! Are those tomatoes?\nLucy: Yes, they're my grandma's. Please don't eat them. They're still green!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD02-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did Lucy's family move to the new flat?",
+     "options": [
+      "Last week",
+      "Last year",
+      "Yesterday",
+      "Last month"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We moved here last month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói tháng trước."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói tháng trước."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói tháng trước."
+      }
+     ],
+     "translationVi": "Gia đình Lucy chuyển đến căn hộ mới khi nào? – Tháng trước.",
+     "speakEn": "When did Lucy's family move to the new flat? Last month."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Nick tired?",
+     "options": [
+      "He slept badly.",
+      "He carried a big box.",
+      "He walked up the stairs.",
+      "He played football."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the lift isn't working today”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Nick mệt? – Vì bạn ấy phải đi cầu thang bộ.",
+     "speakEn": "Why is Nick tired? He walked up the stairs."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who sleeps in the same room as Lucy?",
+     "options": [
+      "Her brother",
+      "Her sister",
+      "Her grandma",
+      "Nobody"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I share it with my little sister”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Anh em trai có phòng nhỏ riêng."
+      },
+      {
+       "index": 2,
+       "why": "Bà chỉ được nhắc khi nói về cà chua."
+      },
+      {
+       "index": 3,
+       "why": "Lucy ở chung phòng với em gái."
+      }
+     ],
+     "translationVi": "Ai ngủ cùng phòng với Lucy? – Em gái.",
+     "speakEn": "Who sleeps in the same room as Lucy? Her sister."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which room does Lucy like best?",
+     "options": [
+      "The kitchen",
+      "The bedroom",
+      "The living room",
+      "The bathroom"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The kitchen. It's always warm”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Phòng ngủ là phòng dùng chung."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lucy thích phòng nào nhất? – Nhà bếp.",
+     "speakEn": "Which room does Lucy like best? The kitchen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Lucy's dad make well?",
+     "options": [
+      "Cakes",
+      "Soup",
+      "Salad",
+      "Tea"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Dad makes great soup there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Bố của Lucy nấu món gì ngon? – Súp.",
+     "speakEn": "What does Lucy's dad make well? Soup."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why can't Nick eat the tomatoes?",
+     "options": [
+      "They aren't ready.",
+      "They're too small.",
+      "They're dirty.",
+      "They're for dinner."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They're still green”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói về kích thước."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cà chua bẩn."
+      },
+      {
+       "index": 3,
+       "why": "Không nói để nấu bữa tối."
+      }
+     ],
+     "translationVi": "Vì sao Nick không được ăn cà chua? – Vì chúng chưa chín.",
+     "speakEn": "Why can't Nick eat the tomatoes? They aren't ready."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate và bố đi mua đồ cho phòng của Kate. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• desk: bàn học.\n• lamp: đèn.\n• cheap: rẻ.\n• pound: bảng Anh.",
+   "transcript": "Dad: Right, Kate. What do you need for your room?\nKate: I need a desk, Dad. I do my homework on the floor!\nDad: How about this white one? It's fifty pounds.\nKate: I like the brown one better.\nDad: Good, it's cheaper, too. It's only thirty pounds.\nKate: Can we get a lamp as well? My room is very dark.\nDad: OK. And then let's go home. Mum is waiting for us.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD02-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate does her homework on the ___.",
+     "accepted": [
+      "floor"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I do my homework on the floor”",
+     "translationVi": "Kate làm bài tập trên sàn nhà.",
+     "speakEn": "Kate does her homework on the floor."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of Kate's new desk: ___",
+     "accepted": [
+      "brown"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I like the brown one better”",
+     "translationVi": "Màu chiếc bàn mới của Kate: nâu.",
+     "speakEn": "Colour of Kate's new desk: brown"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the brown desk: £___",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's only thirty pounds”",
+     "translationVi": "Giá chiếc bàn màu nâu: ba mươi bảng.",
+     "speakEn": "Price of the brown desk: £thirty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They also buy a ___.",
+     "accepted": [
+      "lamp"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can we get a lamp as well”",
+     "translationVi": "Họ mua thêm một cái đèn.",
+     "speakEn": "They also buy a lamp."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Tìm từ khác nhóm",
+   "title": "Bài 3. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Cách làm dạng tìm từ khác nhóm: xác định nghĩa và từ loại của cả bốn từ, sau đó tìm điểm chung của ba từ.\nCác điểm chung hay gặp: cùng chủ đề (môn học, bữa ăn, ngày trong tuần), cùng từ loại (động từ, danh từ), cùng kiểu số (số đếm: five, eleven; số thứ tự: first, second).\nKhông chọn theo cách viết giống nhau: birthday có đuôi -day nhưng không phải là một thứ trong tuần.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
    "summaryVi": "Điểm chính của bài:\n• Từ hỏi: Which (chọn lựa), How long (bao lâu), How many + đếm được, How much + không đếm được.\n• Lời mời và đề nghị: Would you like + to V?; Let's + V; Why don't we + V? Đáp lại: Great idea! / No, thanks.\n• Lượng từ: little + danh từ không đếm được (rất ít); few + danh từ đếm được (rất ít); some trong câu khẳng định.\n• Trạng từ tần suất: always – usually – often – sometimes – seldom – never, đứng trước động từ thường.\n• Cụm từ: go sailing, fly a kite, have lunch, stay at a hotel.",
    "questions": [
@@ -1054,7 +1315,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chia động từ",
+   "title": "Bài 5. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "Ngoài ba thì quen thuộc, bài này có hai cấu trúc cần nhớ:\n• can + V nguyên mẫu (can speak). • would like + to V (would like to drink).\nQuy tắc thêm -es: động từ tận cùng -ch, -sh, -s, -x, -z, -o (watch → watches, buzz → buzzes, go → goes).\nDấu hiệu của hiện tại tiếp diễn: Look!, Listen!, Be quiet!, now, at the moment.\nThere is/are chia theo danh từ đứng sau: There aren't any chairs.",
    "questions": [
@@ -1274,7 +1535,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Giới từ",
+   "title": "Bài 6. Giới từ",
    "instructions": "Điền MỘT giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Ghi nhớ giới từ thời gian: at + giờ; on + thứ, ngày, buổi của ngày cụ thể (on Sunday evening); in + tháng, mùa, năm (in November).\nGiới từ đi kèm động từ: wait for, look at, talk to.\nCụm cố định: in the countryside, on foot, a bunch of.",
    "questions": [
@@ -1493,7 +1754,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Dùng dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "Các dạng biến đổi trong bài:\n• beauty → beautiful (danh từ → tính từ). • business → businesswoman (chỉ người, chọn theo giới tính trong câu).\n• twelve → twelfth; cần nhớ thêm: five → fifth, nine → ninth, twenty → twentieth.\n• knife → knives; tương tự: leaf → leaves, wife → wives. Chỉ một số danh từ đổi như vậy; ngoại lệ: safe → safes, roof → roofs. • like + V-ing.",
    "questions": [
@@ -1613,7 +1874,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một lỗi sai. Tìm và viết lại phần đã sửa đúng.",
    "summaryVi": "Mười lỗi trong bài thuộc các nhóm hay gặp nhất:\n• Chủ ngữ – động từ: My two cousins live. • Thì: at the moment → is teaching; next Sunday → are going to visit.\n• Lượng từ: aren't any; How much water. • Cấu trúc: Would you like to play. • Vị trí trạng từ: always makes.\n• Danh từ số nhiều: three children, three kilos. • So sánh: taller than, không dùng more tall.",
    "questions": [
@@ -2111,7 +2372,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 7. Điền từ vào lá thư",
+   "title": "Bài 9. Điền từ vào lá thư",
    "instructions": "Đọc lá thư và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Cách điền từ vào thư: đọc cả lá thư để nắm ý (đặt phòng khách sạn ở Sa Pa), sau đó xét từ đứng trước và sau mỗi chỗ trống.\nCác cụm cần thuộc: from … to …; How much does … cost?; a room with a view; by bus; in the morning; look forward to + V-ing.\nCâu look forward to hearing from you thường dùng để kết thư lịch sự.",
    "questions": [
@@ -2241,7 +2502,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 8. Đặt câu hỏi",
+   "title": "Bài 10. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Phân biệt các từ hỏi dễ nhầm:\n• How often (bao lâu một lần – twice a month) khác How long (trong bao lâu – for a week).\n• Why hỏi mục đích (to borrow books). • Who … with? hỏi người cùng làm, nhớ giữ with ở cuối.\n• Hỏi hoạt động: What + do/does + S + do? • Khi trả lời có my, I thì câu hỏi đổi thành your, you.",
    "questions": [
@@ -2427,7 +2688,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Sắp xếp hội thoại",
+   "title": "Bài 11. Sắp xếp hội thoại",
    "instructions": "Sắp xếp các câu (1)–(7) thành đoạn hội thoại hợp lí ở cửa hàng hoa quả. Mỗi câu hỏi: chọn câu đứng ở vị trí được hỏi.",
    "summaryVi": "Thứ tự đúng: (3) – (4) – (6) – (1) – (2) – (5) – (7).\nCách làm: tìm câu mở đầu (lời chào của người bán), rồi ghép từng cặp hỏi – đáp:\nCan I help you? → Yes, please. | How many kilos? → Two kilos. | How much are they? → Sixty thousand dong. | Anything else? → No, that's all.\nCâu cảm ơn và chúc luôn đứng cuối.",
    "questions": [

@@ -3,12 +3,273 @@
  "title": "Bộ đề 53 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sue và Nick nói chuyện về khu vườn trên sân thượng của trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• roof: mái nhà.\n• tomato: cà chua.\n• insect: côn trùng.\n• pick: hái.",
+   "transcript": "Nick: Sue, where are you going with that water?\nSue: To the roof. We have a school garden up there.\nNick: On the roof? I didn't know that!\nSue: Come and see. These are our tomatoes, and those are beans.\nNick: Who started it?\nSue: The science teacher, two years ago.\nNick: Ugh! There's a worm on my shoe!\nSue: Don't hurt it! Worms are good for the garden.\nNick: OK. What do you do with the vegetables?\nSue: We give them to the school kitchen. Today there's tomato salad.\nNick: Can I join the garden club?\nSue: Sure. We meet on Tuesdays. Here, take this. You can start now!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD53-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the school garden?",
+     "options": [
+      "Behind the school",
+      "Next to the gate",
+      "In front of the library",
+      "On the roof"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“To the roof. We have a school garden up there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Vườn trường ở đâu? – Trên sân thượng.",
+     "speakEn": "Where is the school garden? On the roof."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who started the garden?",
+     "options": [
+      "Sue",
+      "A teacher",
+      "The cook",
+      "Some students"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The science teacher, two years ago”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sue chỉ là thành viên."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Ai lập ra khu vườn? – Một giáo viên.",
+     "speakEn": "Who started the garden? A teacher."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nick find on his shoe?",
+     "options": [
+      "A bee",
+      "A leaf",
+      "A worm",
+      "A tomato"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a worm on my shoe”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Cà chua ở trên cây."
+      }
+     ],
+     "translationVi": "Nick thấy gì trên giày? – Một con giun.",
+     "speakEn": "What does Nick find on his shoe? A worm."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sue say about worms?",
+     "options": [
+      "They help the garden.",
+      "They eat the beans.",
+      "They are dangerous.",
+      "They are ugly."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Worms are good for the garden”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Sue nói gì về giun? – Chúng có ích cho vườn.",
+     "speakEn": "What does Sue say about worms? They help the garden."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where do the vegetables go?",
+     "options": [
+      "To the market",
+      "To Sue's house",
+      "To the teachers",
+      "To the school kitchen"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We give them to the school kitchen”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Rau được đưa đi đâu? – Nhà bếp của trường.",
+     "speakEn": "Where do the vegetables go? To the school kitchen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When does the garden club meet?",
+     "options": [
+      "On Thursdays",
+      "On Tuesdays",
+      "On Mondays",
+      "On Fridays"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We meet on Tuesdays”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Câu lạc bộ làm vườn họp khi nào? – Các ngày thứ Ba.",
+     "speakEn": "When does the garden club meet? On Tuesdays."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Eric hỏi bác Fox cách trồng hoa hướng dương. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• sunflower: hoa hướng dương.\n• seed: hạt giống.\n• pot: chậu.\n• grow: mọc.",
+   "transcript": "Eric: Mr Fox, how do I grow a sunflower?\nMr Fox: First, put a seed in a small pot.\nEric: How deep?\nMr Fox: Two centimetres. Then give it a little water every morning.\nEric: Where should I put the pot?\nMr Fox: Near a window. It needs a lot of light.\nEric: How long do I have to wait?\nMr Fox: About ten days. Then you'll see a small green leaf.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD53-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Put Eric's seed in a small ___.",
+     "accepted": [
+      "pot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“put a seed in a small pot”",
+     "translationVi": "Cho hạt giống của Eric vào một chậu nhỏ.",
+     "speakEn": "Put Eric's seed in a small pot."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Give the sunflower a little water every ___.",
+     "accepted": [
+      "morning"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a little water every morning”",
+     "translationVi": "Tưới ít nước cho hoa hướng dương mỗi sáng.",
+     "speakEn": "Give the sunflower a little water every morning."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Eric should put the sunflower near a ___.",
+     "accepted": [
+      "window"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Near a window”",
+     "translationVi": "Eric nên đặt cây hướng dương gần cửa sổ.",
+     "speakEn": "Eric should put the sunflower near a window."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Eric will see a leaf after about ___ days.",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About ten days”",
+     "translationVi": "Eric sẽ thấy lá sau khoảng mười ngày.",
+     "speakEn": "Eric will see a leaf after about ten days."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• u thường đọc /ʌ/ (cup), /juː/ (music) hoặc /ʊ/ (put); busy đọc /ɪ/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• play the + nhạc cụ.\n• musician: nhạc sĩ, nhạc công.\n• be asleep: đang ngủ.\n• listen to: nghe.\n• guitar có sáu dây.\n• dance + trạng từ; but → trái ý: badly.\n• What kind of: loại nào.\n• clap one's hands: vỗ tay.\n• a ticket for: vé xem.\n• hour bắt đầu bằng âm nguyên âm (h câm) → an.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Listen! → hiện tại tiếp diễn.\n• Quá khứ: began.\n• Since last year → hiện tại hoàn thành.\n• would like + to V.\n• every Thursday → hiện tại đơn.",
    "questions": [
@@ -948,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• sing → singer: ca sĩ.\n• dance + trạng từ: happily.\n• perform → performance: buổi biểu diễn.\n• Có than → more boring.\n• become + tính từ: famous.",
    "questions": [
@@ -1049,7 +1310,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• play + trạng từ: well.\n• your brother số ít → Does.\n• people đếm được → many.\n• songs là vật → that/which.\n• interested in.",
    "questions": [
@@ -1237,7 +1498,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in front of: trước mặt.\n• tell sb about: kể cho ai nghe về.\n• learn with/from sb: học với.\n• for + khoảng thời gian.\n• during/in + N: trong (giờ học).",
    "questions": [
@@ -1312,7 +1573,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• A/the + danh từ số ít.\n• Make … from: làm từ.\n• In the morning.\n• During the show: trong buổi diễn.\n• A bowl of soup.",
    "questions": [
@@ -1392,7 +1653,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• beside a very big rubbish dump.\n• he had fifty students but only five instruments.\n• Cola made a violin from an old salad bowl.\n• They looked strange, but they sounded beautiful.\n• The world sends us rubbish. We send back music.",
    "questions": [
@@ -1557,7 +1818,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• sing + adv = a/an + adj + singer.\n• Both A and B + V số nhiều.\n• How old = What is the age of …?.\n• so … that … can't = too … (for sb) to V.\n• can V = know how to V.",
    "questions": [
@@ -1645,7 +1906,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• every Sunday → V-s; for us.\n• What + is + S?.\n• yesterday → quá khứ đơn; at + giờ.\n• too + adj + to V.\n• Have + S + ever + V3?.",
    "questions": [

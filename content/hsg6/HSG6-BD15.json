@@ -3,12 +3,275 @@
  "title": "Bộ đề 15 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 15) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Mary và Dan nói chuyện ở bến xe buýt. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• ticket: vé.\n• miss: lỡ (xe).\n• concert: buổi hòa nhạc.\n• rush hour: giờ cao điểm.",
+   "transcript": "Mary: Hi, Dan. How long have we got before the next bus?\nDan: Fifteen minutes. The last one was full.\nMary: Oh no! My concert starts at six.\nDan: What are you playing? The piano?\nMary: No, the violin. It's in this case.\nDan: It looks heavy.\nMary: It's not. But my music books are! Where are you going?\nDan: To the dentist. I don't want to go.\nMary: Poor you! Is it your first time?\nDan: No, my second. Last time I cried!\nMary: Be brave. Look, here comes a taxi. We can share it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD15-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't they get on the last bus?",
+     "options": [
+      "It was late.",
+      "It was too dirty.",
+      "It was full.",
+      "It didn't stop."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The last one was full”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao hai bạn không lên chuyến xe trước? – Vì xe đầy khách.",
+     "speakEn": "Why didn't they get on the last bus? It was full."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What time does Mary's concert start?",
+     "options": [
+      "At five",
+      "At seven",
+      "At half past six",
+      "At six"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My concert starts at six”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói sáu giờ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nói sáu giờ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói sáu giờ."
+      }
+     ],
+     "translationVi": "Buổi hòa nhạc của Mary bắt đầu lúc mấy giờ? – Sáu giờ.",
+     "speakEn": "What time does Mary's concert start? At six."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mary play?",
+     "options": [
+      "The piano",
+      "The violin",
+      "The guitar",
+      "The drums"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, the violin”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Dan đoán là piano nhưng không đúng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Mary chơi nhạc cụ gì? – Đàn vĩ cầm.",
+     "speakEn": "What does Mary play? The violin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is heavy?",
+     "options": [
+      "Her books",
+      "Her violin",
+      "Dan's bag",
+      "Her shoes"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my music books are”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mary nói hộp đàn không nặng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Cái gì nặng? – Sách của Mary.",
+     "speakEn": "What is heavy? Her books."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is Dan going?",
+     "options": [
+      "To a concert",
+      "To school",
+      "To the music shop",
+      "To the dentist"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“To the dentist”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mary mới là người đi biểu diễn."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Dan đang đi đâu? – Đến nha sĩ.",
+     "speakEn": "Where is Dan going? To the dentist."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mary want to do at the end?",
+     "options": [
+      "Share a taxi",
+      "Walk home",
+      "Wait for the bus",
+      "Call her mum"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“here comes a taxi. We can share it”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Mary muốn đi taxi chứ không chờ nữa."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Cuối cùng Mary muốn làm gì? – Đi chung taxi.",
+     "speakEn": "What does Mary want to do at the end? Share a taxi."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Luke mua vé tàu ở nhà ga. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• return ticket: vé khứ hồi.\n• platform: sân ga.\n• leave: khởi hành.\n• snack: đồ ăn nhẹ.",
+   "transcript": "Luke: Good morning. Two tickets to Oxford, please.\nWoman: Return tickets?\nLuke: Yes, please. We're coming back tonight. What time does the train leave?\nWoman: At ten o'clock, from platform four.\nLuke: Is there a place to buy snacks on the train?\nWoman: I'm afraid not. But there's a shop over there, next to the clock.\nLuke: Thank you very much.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD15-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of tickets Luke buys: ___",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two tickets to Oxford”",
+     "translationVi": "Số vé Luke mua: hai.",
+     "speakEn": "Number of tickets Luke buys: two"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Luke's train leaves at ___ o'clock.",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At ten o'clock”",
+     "translationVi": "Tàu của Luke khởi hành lúc mười giờ.",
+     "speakEn": "Luke's train leaves at ten o'clock."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Platform for the Oxford train: ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“from platform four”",
+     "translationVi": "Sân ga của chuyến tàu đi Oxford: số bốn.",
+     "speakEn": "Platform for the Oxford train: four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The shop in the station is next to the ___.",
+     "accepted": [
+      "clock"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“next to the clock”",
+     "translationVi": "Cửa hàng ở nhà ga nằm cạnh chiếc đồng hồ.",
+     "speakEn": "The shop in the station is next to the clock."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a trong cụm -all thường đọc /ɔː/ (ball, hall, tall); salad đọc /æ/.\n• ow có hai cách đọc hay gặp: /aʊ/ (shower, power) và /əʊ/ (grow).\n• th đọc /θ/ (thirteen) hoặc /ð/ (their, another). • Đuôi -s đọc /s/ sau /k/, /t/ (forks, plates), đọc /z/ sau /n/ (spoons).\n• o đọc /ʌ/ trong một số từ quen thuộc: glove, month, nothing.",
    "questions": [
@@ -281,7 +544,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Chọn đáp án đúng",
+   "title": "Bài 4. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Các điểm chính trong bài:\n• Tần suất: twice a day, never. • would like / need + to V. • What are they like? hỏi tính cách.\n• Whose + danh từ; Each + danh từ số ít. • a little + danh từ không đếm được; hundreds of + danh từ số nhiều.\n• So sánh: bad → worse; hai vật → faster. • by train, opposite, a jar of jam. • Tính từ: short brown hair.",
    "questions": [
@@ -970,7 +1233,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Cấu tạo từ",
+   "title": "Bài 5. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "Các hậu tố trong bài:\n• Chỉ người: -er/-or (dancer, leader, actor). • Tính từ: -y (cloudy), -ly (friendly là tính từ, không phải trạng từ).\n• Danh từ: nationality, relatives, classroom. • good → better khi nói đã khỏe hơn.",
    "questions": [
@@ -1153,7 +1416,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• Sau can, should, Don't dùng động từ nguyên mẫu. • Câu hỏi hiện tại đơn: Do/Does + S + V nguyên mẫu.\n• Nhìn câu trả lời ngắn để chọn trợ động từ: Yes, she can → Can; Yes, I do → Do.\n• at the moment → tiếp diễn; tonight (dự định) → be going to.",
    "questions": [
@@ -1344,7 +1607,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Tìm phần gạch chân sai",
+   "title": "Bài 7. Tìm phần gạch chân sai",
    "instructions": "Mỗi câu có bốn phần gạch chân, trong đó có một phần sai. Chọn phần sai.",
    "summaryVi": "Các nhóm lỗi: hòa hợp chủ ngữ – động từ (school has, potatoes are, Do your parents); từ hỏi (Where, How); giới từ (in the morning); số nhiều (birds); đại từ tân ngữ (to him); số lần (twice); động từ sau can (speak).",
    "questions": [
@@ -1683,7 +1946,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Giới từ",
+   "title": "Bài 8. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Năm cụm cần nhớ: What about + V-ing; on Monday morning (có tên thứ thì dùng on, không dùng in); late for; be from; full of.",
    "questions": [
@@ -1763,7 +2026,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 7. Điền một từ vào hội thoại",
+   "title": "Bài 9. Điền một từ vào hội thoại",
    "instructions": "Đọc hội thoại ở cửa hàng hoa quả và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Các câu hay dùng khi mua hàng:\n• Người bán: Can I help you? Do you need anything else? Here you are. You're welcome.\n• Người mua: I'd like … How much are they? Are there any …? Thank you very much.\nTính tiền: 2 × 60.000 = 120.000 đồng.",
    "questions": [
@@ -1907,7 +2170,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn và chọn phương án đúng cho mỗi chỗ trống.",
    "summaryVi": "Đoạn một nói thói quen (hiện tại đơn: has, practices). Đoạn hai có now (hiện tại tiếp diễn: are sitting, are looking, is working).\nCác cụm cần nhớ: do experiments, things to do, take part in, on Saturdays, have a rest, look at.",
    "questions": [
@@ -2227,7 +2490,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc và trả lời câu hỏi",
+   "title": "Bài 11. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Mỗi câu hỏi ứng với một chi tiết: nơi sống (a small village in Nepal), con vật (goats), thời gian đi bộ (an hour), số phòng học (two), bệnh viện (isn't).\nCâu hỏi Is there …? trả lời bằng Yes, there is hoặc No, there isn't.",
    "questions": [
@@ -2443,7 +2706,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Đặt câu hỏi",
+   "title": "Bài 12. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Phân biệt hai câu hỏi về hoạt động: What does Hoa do every weekend? (thói quen) và What are the students doing? (đang làm).\nCác từ hỏi khác: sức khỏe → How; màu sắc → What color; vị trí → Where.",
    "questions": [
@@ -2533,7 +2796,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Các từ hay bị thiếu: to sau want; of sau kilos; a trong twice a day; in … of trong in front of.\nNhớ chia động từ theo dấu hiệu: now → are playing; twice a day → feeds.",
    "questions": [

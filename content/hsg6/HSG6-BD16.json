@@ -3,12 +3,275 @@
  "title": "Bộ đề 16 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 90,
+ "durationMinutes": 105,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 16) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sara và Adam nói chuyện ở sở thú. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• zoo: sở thú.\n• giraffe: hươu cao cổ.\n• asleep: đang ngủ.\n• feed: cho ăn.",
+   "transcript": "Sara: I'm hungry. Can we go to the café now?\nAdam: Not yet! I want to see the lions first.\nSara: They're asleep, Adam. Lions sleep nearly all day.\nAdam: Oh, that's boring. What about the giraffes?\nSara: Good idea. We can feed them at two o'clock.\nAdam: What do they eat?\nSara: Leaves. A man gives you a small bag.\nAdam: I want to take a photo for my brother. He's ill at home.\nSara: That's nice of you. Look out! A monkey is taking your hat!\nAdam: Hey! Come back! That's my favourite one!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD16-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sara want to do first?",
+     "options": [
+      "See the lions",
+      "Take a photo",
+      "Go home",
+      "Eat something"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm hungry. Can we go to the café”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Adam mới là người muốn xem sư tử."
+      },
+      {
+       "index": 1,
+       "why": "Adam mới là người muốn chụp ảnh."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lúc đầu Sara muốn làm gì? – Ăn gì đó.",
+     "speakEn": "What does Sara want to do first? Eat something."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What are the lions doing?",
+     "options": [
+      "Sleeping",
+      "Eating",
+      "Playing",
+      "Running"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They're asleep”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Những con sư tử đang làm gì? – Ngủ.",
+     "speakEn": "What are the lions doing? Sleeping."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When can they feed the giraffes?",
+     "options": [
+      "At one",
+      "At two",
+      "At three",
+      "At twelve"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We can feed them at two o'clock”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nói hai giờ."
+      },
+      {
+       "index": 2,
+       "why": "Bài nói hai giờ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nói hai giờ."
+      }
+     ],
+     "translationVi": "Hai bạn có thể cho hươu cao cổ ăn lúc mấy giờ? – Hai giờ.",
+     "speakEn": "When can they feed the giraffes? At two."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do the giraffes eat?",
+     "options": [
+      "Bread",
+      "Carrots",
+      "Leaves",
+      "Bananas"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Leaves. A man gives you a small bag”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Hươu cao cổ ăn gì? – Lá cây.",
+     "speakEn": "What do the giraffes eat? Leaves."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is Adam's brother?",
+     "options": [
+      "At the café",
+      "In hospital",
+      "At home",
+      "At school"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's ill at home”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Quán cà phê là nơi Sara muốn đến."
+      },
+      {
+       "index": 1,
+       "why": "Bạn ấy ốm nhưng ở nhà."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Anh em trai của Adam đang ở đâu? – Ở nhà.",
+     "speakEn": "Where is Adam's brother? At home."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happens to Adam's hat?",
+     "options": [
+      "A monkey takes it.",
+      "Sara sits on it.",
+      "It falls into the water.",
+      "He leaves it at home."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A monkey is taking your hat”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với chiếc mũ của Adam? – Một con khỉ lấy mất.",
+     "speakEn": "What happens to Adam's hat? A monkey takes it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ben hỏi vé vào sở thú. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• ticket: vé.\n• child: trẻ em.\n• close: đóng cửa.\n• penguin: chim cánh cụt.",
+   "transcript": "Ben: Hello. Can I have one ticket, please?\nMan: Of course. Tickets for children are six pounds.\nBen: Here you are. What time does the zoo close?\nMan: At half past five. But the shop closes at five.\nBen: Where can I see the penguins?\nMan: They're behind the snake house. They have a new baby! Her name is Snowy.\nBen: How sweet! Can I touch her?\nMan: No, I'm sorry. She's only eight days old.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD16-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Zoo ticket for a child: £___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Tickets for children are six pounds”",
+     "translationVi": "Vé sở thú cho trẻ em: sáu bảng.",
+     "speakEn": "Zoo ticket for a child: £six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The zoo shop closes at ___ o'clock.",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the shop closes at five”",
+     "translationVi": "Cửa hàng của sở thú đóng cửa lúc năm giờ.",
+     "speakEn": "The zoo shop closes at five o'clock."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The penguins are behind the ___ house.",
+     "accepted": [
+      "snake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“behind the snake house”",
+     "translationVi": "Chim cánh cụt ở phía sau nhà rắn.",
+     "speakEn": "The penguins are behind the snake house."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Snowy is only ___ days old.",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She's only eight days old”",
+     "translationVi": "Snowy mới tám ngày tuổi.",
+     "speakEn": "Snowy is only eight days old."
+    }
+   ]
+  },
+  {
    "part": "WRITING",
-   "title": "Bài 1. Viết lại câu",
+   "title": "Bài 3. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương trong bài:\nHung's kitchen is … ↔ Hung has a … kitchen; Vy has a brother, Long ↔ Long is Vy's brother; No lake is deeper ↔ the deepest; want ↔ would like; good at swimming ↔ can swim well; not easy ↔ difficult.",
    "questions": [
@@ -126,7 +389,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 2. Đặt câu hỏi",
+   "title": "Bài 4. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Từ hỏi theo phần gạch chân: tần suất → How often; phương tiện → How; món ăn, đồ vật → What is there; quốc tịch → What nationality; nghề nghiệp → What … do.\nĐổi ngôi khi hỏi: my → your, we → you; her giữ nguyên vì nói về người thứ ba.",
    "questions": [
@@ -258,7 +521,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 3. Viết câu theo gợi ý",
+   "title": "Bài 5. Viết câu theo gợi ý",
    "instructions": "Dùng các từ gợi ý viết thành câu hoàn chỉnh. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Kiểm tra: now → are going; usually, sometimes → hiện tại đơn (listens, watches); câu hỏi dự định → Is … going to …?\nGiới từ dễ quên: go to the station, listen to music, make cakes for the children. to + V chỉ mục đích: to meet.",
    "questions": [
@@ -340,7 +603,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 4. Đọc hiểu",
+   "title": "Bài 6. Đọc hiểu",
    "instructions": "Đọc hội thoại giữa Tom và Linh rồi chọn phương án đúng.",
    "summaryVi": "Hội thoại so sánh hai cách đi học: bus (faster, safer nhưng often late) và bike (cheaper, good for health nhưng không an toàn bằng, bất tiện khi mưa).\nKhi làm bài, xem ai nói câu nào: câu 2 hỏi ý của Tom. Có phương án đúng trong bài nhưng không trả lời câu hỏi (câu 1).",
    "questions": [
@@ -505,7 +768,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Phát âm",
+   "title": "Bài 7. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g đứng trước e ở cuối từ thường đọc /dʒ/ (orange, village); trước phụ âm thường đọc /ɡ/ (grass).\n• ch thường đọc /tʃ/; trong machine đọc /ʃ/. • ie cuối từ một âm tiết đọc /aɪ/ (pie, tie); trong field đọc /iː/.\n• ou thường đọc /aʊ/; soup đọc /uː/. • oo thường đọc /uː/; wool đọc /ʊ/.\n• Đuôi -s đọc /s/ sau /θ/, /p/, /t/ (months, lips, seats); đọc /z/ sau /m/ (arms).",
    "questions": [
@@ -1043,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Chọn đáp án đúng",
+   "title": "Bài 8. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Mẹo làm câu giao tiếp: đọc kỹ câu trả lời trước.\n• They're … → câu hỏi phải có danh từ số nhiều (eyes). • Câu hỏi có or không trả lời Yes/No.\n• What day hỏi thứ; What's the date hỏi ngày tháng. • How many + danh từ số nhiều đếm được.",
    "questions": [
@@ -1368,7 +1631,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Chia động từ",
+   "title": "Bài 9. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "So sánh: usually tidies (thói quen) – is tidying at present (đang làm); usually cycles – isn't cycling today.\n• nothing + to V. • Sau going to, Let's, mustn't dùng động từ nguyên mẫu. • Sự thật: The sun sets in the west.",
    "questions": [
@@ -1535,7 +1798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 8. Giới từ",
+   "title": "Bài 10. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Các cụm trong bài: on a farm; between A and C; a slice of; come home from work; on the first of June; talk to somebody; from … to …; put on; for you: dành cho bạn.",
    "questions": [
@@ -1683,7 +1946,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 9. Cấu tạo từ",
+   "title": "Bài 11. Cấu tạo từ",
    "instructions": "Cho dạng đúng của từ trong ngoặc để hoàn thành câu.",
    "summaryVi": "Các cách cấu tạo từ: -er (writer), -ist (tourist), -y (bakery, healthy), -ful (beautiful), -less (careless: thiếu, không có), -ing (floating), un- (unusually: phủ định), -ly (trạng từ).\nĐọc cả câu để chọn careful hay careless, usually hay unusually.",
    "questions": [
@@ -1859,7 +2122,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 10. Mạo từ và some, any",
+   "title": "Bài 12. Mạo từ và some, any",
    "instructions": "Điền a, an, the, some hoặc any vào mỗi chỗ trống.",
    "summaryVi": "• some thường dùng trong câu khẳng định và lời mời; any thường dùng trong câu phủ định và câu hỏi. • half a kilo, a quarter past: có a.\n• an + âm nguyên âm (an umbrella). • the + vật duy nhất (the Earth, the sun).",
    "questions": [

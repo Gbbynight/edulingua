@@ -3,12 +3,273 @@
  "title": "Bộ đề 29 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 120,
+ "durationMinutes": 135,
  "sourceNote": "Biên soạn lại theo dạng bài của Bộ đề HSG lớp 6 (đề 29) do giáo viên cung cấp: đã đổi câu, ngữ cảnh và phương án.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Mark nói chuyện về người nổi tiếng mà mình yêu thích. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• astronaut: phi hành gia.\n• moon: mặt trăng.\n• poster: áp phích.\n• dream: ước mơ.",
+   "transcript": "Mark: Who's the woman on this poster, Grace? A singer?\nGrace: No, she's an astronaut. She went to space twice.\nMark: Wow! Is that your dream job?\nGrace: Yes. I want to walk on the moon one day.\nMark: Aren't you afraid?\nGrace: A little. But I'm more afraid of spiders!\nMark: Ha ha! What do you have to learn?\nGrace: Maths, science and English. And I have to be strong, so I swim every day.\nMark: I want to be a cook. Can I make your food for space?\nGrace: Yes, please! But no fish. I hate fish.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD29-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is the woman on the poster?",
+     "options": [
+      "An astronaut",
+      "A singer",
+      "A teacher",
+      "A cook"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she's an astronaut”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mark đoán là ca sĩ nhưng không đúng."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Mark mới là người muốn làm đầu bếp."
+      }
+     ],
+     "translationVi": "Người phụ nữ trên áp phích là ai? – Một phi hành gia.",
+     "speakEn": "Who is the woman on the poster? An astronaut."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many times did the woman go to space?",
+     "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She went to space twice”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Twice là hai lần."
+      },
+      {
+       "index": 2,
+       "why": "Twice là hai lần."
+      },
+      {
+       "index": 3,
+       "why": "Twice là hai lần."
+      }
+     ],
+     "translationVi": "Người phụ nữ ấy đã bay vào vũ trụ mấy lần? – Hai lần.",
+     "speakEn": "How many times did the woman go to space? Two."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Grace want to do?",
+     "options": [
+      "Meet a singer",
+      "Open a restaurant",
+      "Live by the sea",
+      "Walk on the moon"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“walk on the moon one day”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Grace muốn làm gì? – Đi bộ trên mặt trăng.",
+     "speakEn": "What does Grace want to do? Walk on the moon."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Grace more afraid of?",
+     "options": [
+      "The dark",
+      "Space",
+      "Spiders",
+      "Dogs"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm more afraid of spiders”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Grace chỉ hơi sợ vũ trụ."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Grace sợ cái gì hơn? – Nhện.",
+     "speakEn": "What is Grace more afraid of? Spiders."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Grace swim every day?",
+     "options": [
+      "To win a race",
+      "To be strong",
+      "To see fish",
+      "To meet friends"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I have to be strong, so I swim”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao ngày nào Grace cũng bơi? – Để khỏe mạnh.",
+     "speakEn": "Why does Grace swim every day? To be strong."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mark want to do for Grace?",
+     "options": [
+      "Draw a poster",
+      "Teach her maths",
+      "Make her food",
+      "Buy her fish"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can I make your food for space”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Áp phích đã có sẵn."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Grace ghét cá."
+      }
+     ],
+     "translationVi": "Mark muốn làm gì cho Grace? – Nấu đồ ăn cho bạn ấy.",
+     "speakEn": "What does Mark want to do for Grace? Make her food."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lily phỏng vấn bác tài xế xe buýt cho tờ báo trường. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• bus driver: tài xế xe buýt.\n• passenger: hành khách.\n• funny: buồn cười.\n• strange: lạ.",
+   "transcript": "Lily: Hello, Mr Grant. How long have you got? I have some questions for our school newspaper.\nMr Grant: I have five minutes, Lily.\nLily: What time do you start work?\nMr Grant: At half past four in the morning. I drink a lot of coffee!\nLily: What do you like about your job?\nMr Grant: The people. They tell me funny stories.\nLily: What was the strangest thing on your bus?\nMr Grant: A goat! An old man took it to the market.\nLily: Ha ha! Thank you, Mr Grant.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD29-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Grant starts work at half past ___ in the morning.",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At half past four in the morning”",
+     "translationVi": "Bác Grant bắt đầu làm việc lúc bốn rưỡi sáng.",
+     "speakEn": "Mr Grant starts work at half past four in the morning."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Grant drinks a lot of ___.",
+     "accepted": [
+      "coffee"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I drink a lot of coffee”",
+     "translationVi": "Bác Grant uống nhiều cà phê.",
+     "speakEn": "Mr Grant drinks a lot of coffee."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People tell Mr Grant funny ___.",
+     "accepted": [
+      "stories"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They tell me funny stories”",
+     "translationVi": "Mọi người kể cho bác Grant những câu chuyện vui.",
+     "speakEn": "People tell Mr Grant funny stories."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The strangest thing on Mr Grant's bus: a ___",
+     "accepted": [
+      "goat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A goat! An old man”",
+     "translationVi": "Điều lạ nhất trên xe của bác Grant: một con dê.",
+     "speakEn": "The strangest thing on Mr Grant's bus: a goat"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a trước phụ âm + e câm thường đọc /eɪ/ (brave, grape, sale); apple đọc /æ/. • ea thường đọc /iː/; measure đọc /e/.\n• o đọc /ʌ/ trong monkey, money, honey; hotel đọc /əʊ/. • s giữa hai nguyên âm thường đọc /z/ (visit, music, noisy); rest đọc /s/.\n• i trước gh đọc /aɪ/ (light).",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Tìm từ khác nhóm",
+   "title": "Bài 4. Tìm từ khác nhóm",
    "instructions": "Chọn từ không cùng nhóm với các từ còn lại.",
    "summaryVi": "Xác định điểm chung của ba từ trước, rồi tìm từ không có điểm chung đó:\nđồ để ngồi; nghề nghiệp; trạng từ tần suất; các loại thịt; tính từ (heavy, easy, strong) khác động từ (carry).",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• do the washing-up; must slow down; feed (cho ăn). • How many bars, How much cheese. • from … to …; stay in + nơi, with + người.\n• a small flower garden: danh từ chính đứng cuối. • Số thứ tự eighth. • the deepest … in the world. • Why don't we + V?",
    "questions": [
@@ -1055,7 +1316,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Cho dạng đúng của động từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• often, on Mondays → hiện tại đơn. • Look!, now → hiện tại tiếp diễn. • next week → be going to (phủ định: isn't going to).\n• Câu trả lời Yes, there is cho biết dùng Is.",
    "questions": [
@@ -1176,7 +1437,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 5. Đặt câu hỏi",
+   "title": "Bài 7. Đặt câu hỏi",
    "instructions": "Viết câu hỏi cho phần gạch chân. Viết cả câu, có thể bỏ dấu hỏi ở cuối.",
    "summaryVi": "Từ hỏi theo phần gạch chân: tần suất → How often; hành động → What … doing; khoảng thời gian → How long; giá → How much; màu → What color; vật → What.\nKhi hỏi, đổi I → you, my → your.",
    "questions": [
@@ -1338,7 +1599,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 6. Đọc và trả lời câu hỏi",
+   "title": "Bài 8. Đọc và trả lời câu hỏi",
    "instructions": "Đọc đoạn văn và trả lời câu hỏi bằng từ ngữ trong bài. Có thể trả lời ngắn gọn hoặc viết cả câu.",
    "summaryVi": "Bài kể một ngày của y tá trực đêm. Chú ý các thì: hiện tại đơn (starts, finishes), tiếp diễn (is watering), be going to (is going to cook).\nCâu 3 phải suy luận: tan làm lúc sáu giờ sáng nên bảy giờ đi ngủ là buổi sáng.",
    "questions": [
@@ -1575,7 +1836,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 7. Điền một từ vào đoạn văn",
+   "title": "Bài 9. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Từ cần điền gồm:\n• Động từ: teaches, reads (He số ít nên thêm -s/-es). • Giới từ: far from, by motorbike, listens to. • off trong two days off; in the morning.",
    "questions": [
@@ -1677,7 +1938,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Hoàn thành hội thoại",
+   "title": "Bài 10. Hoàn thành hội thoại",
    "instructions": "Đọc đoạn hội thoại và chọn câu thích hợp cho mỗi chỗ trống.",
    "summaryVi": "Đọc câu đứng ngay trước và ngay sau chỗ trống:\nNice to meet you → Nice to meet you, too; Where … from → I'm from …; trả lời tả đặc điểm → What … like?; trả lời Yes → Do you …?; For two weeks → How long …?",
    "questions": [
@@ -1842,7 +2103,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 9. Viết lại câu",
+   "title": "Bài 11. Viết lại câu",
    "instructions": "Viết tiếp câu thứ hai sao cho nghĩa không đổi. Chỉ viết phần còn thiếu.",
    "summaryVi": "Các cặp câu tương đương:\nLet's ↔ Why don't we; His face is round ↔ He has a round face; fly ↔ go by plane; No … deeper than ↔ the deepest; Does … have ↔ Is there … in; larger than ↔ smaller than.",
    "questions": [
@@ -1967,7 +2228,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết thư theo gợi ý",
+   "title": "Bài 12. Viết thư theo gợi ý",
    "instructions": "Dùng từ gợi ý viết sáu câu trong lá thư Khang kể về nhà ông bà. Giữ nguyên thứ tự gợi ý, chia động từ và thêm từ cần thiết.",
    "summaryVi": "Sáu câu ghép lại thành bức thư kể kỳ nghỉ ở nhà ông bà. Chú ý thì: now → am staying; Every morning, always → hiện tại đơn; tomorrow → are going to visit.\nTừ hay thiếu: stay in, with my grandparents, at six o'clock, cook food for us.",
    "questions": [
@@ -2068,7 +2329,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 11. Điền một từ vào lá thư",
+   "title": "Bài 13. Điền một từ vào lá thư",
    "instructions": "Đọc lá thư về thời khóa biểu và điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Từ cần điền trong thư kể thời khóa biểu:\n• Động từ: is, starts, have. • Giới từ: at + giờ, from … to …, for lunch. • once a week: một lần một tuần. • break: giờ ra chơi.",
    "questions": [
@@ -2197,7 +2458,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 12. So sánh của tính từ",
+   "title": "Bài 14. So sánh của tính từ",
    "instructions": "Đọc bức thư và cho dạng so sánh đúng của tính từ trong ngoặc. Chỉ viết phần điền vào chỗ trống.",
    "summaryVi": "• Có than → so sánh hơn: smaller, easier, more comfortable, sunnier. • Có the và phạm vi → so sánh nhất: loveliest, oldest, freshest, most interesting.\n• Đuôi -y đổi thành i: lovely → loveliest, easy → easier, sunny → sunnier. • Tính từ dài dùng more, most.",
    "questions": [

@@ -3,12 +3,276 @@
  "title": "Bộ đề 35 – Học sinh giỏi Tiếng Anh 6",
  "grade": 6,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
+ "durationMinutes": 90,
  "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 6. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lan và Sam nói chuyện về món ăn Việt Nam. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• spring roll: nem.\n• fish sauce: nước mắm.\n• taste: có vị.\n• delicious: ngon.",
+   "transcript": "Sam: Mmm! What's this, Lan? It tastes great!\nLan: It's a spring roll. My mum made them.\nSam: What's inside?\nLan: Pork, carrots and noodles. You eat it with fish sauce.\nSam: Is it hard to make?\nLan: No, but it takes a long time. I helped Mum for two hours.\nSam: Can I have one more, please?\nLan: Sam, that's your sixth one!\nSam: Really? Sorry! Can your mum teach me?\nLan: Sure. Come to my house on Sunday. But you have to wash the dishes after that.\nSam: No problem. I'll do anything for spring rolls!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD35-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who made the spring rolls?",
+     "options": [
+      "Sam's mum",
+      "Lan's mum",
+      "Lan's grandma",
+      "Sam"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My mum made them”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mẹ của Lan, không phải mẹ Sam."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 3,
+       "why": "Sam là người ăn."
+      }
+     ],
+     "translationVi": "Ai làm nem? – Mẹ của Lan.",
+     "speakEn": "Who made the spring rolls? Lan's mum."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is in the spring rolls?",
+     "options": [
+      "Chicken and rice",
+      "Fish and eggs",
+      "Pork and carrots",
+      "Beef and beans"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Pork, carrots and noodles”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Nước mắm là để chấm."
+      },
+      {
+       "index": 3,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Trong nem có gì? – Thịt lợn và cà rốt.",
+     "speakEn": "What is in the spring rolls? Pork and carrots."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long did Lan help her mum?",
+     "options": [
+      "Six hours",
+      "One hour",
+      "Half an hour",
+      "Two hours"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I helped Mum for two hours”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sáu là số nem Sam đã ăn."
+      },
+      {
+       "index": 1,
+       "why": "Không có số này."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Lan giúp mẹ bao lâu? – Hai tiếng.",
+     "speakEn": "How long did Lan help her mum? Two hours."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Lan say about making spring rolls?",
+     "options": [
+      "It takes time.",
+      "It's very hard.",
+      "It's expensive.",
+      "It's boring."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it takes a long time”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Lan nói không khó."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lan nói gì về việc làm nem? – Mất nhiều thời gian.",
+     "speakEn": "What does Lan say about making spring rolls? It takes time."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sam want Lan's mum to do?",
+     "options": [
+      "Wash the dishes",
+      "Teach him to cook",
+      "Sell him some food",
+      "Visit his house"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Can your mum teach me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sam mới phải rửa bát."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Sam sẽ đến nhà Lan."
+      }
+     ],
+     "translationVi": "Sam muốn mẹ của Lan làm gì? – Dạy bạn ấy nấu ăn.",
+     "speakEn": "What does Sam want Lan's mum to do? Teach him to cook."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Sam have to do on Sunday?",
+     "options": [
+      "Buy some pork",
+      "Bring some noodles",
+      "Clean the kitchen floor",
+      "Wash the dishes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you have to wash the dishes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 1,
+       "why": "Không được nhắc đến."
+      },
+      {
+       "index": 2,
+       "why": "Không được nhắc đến."
+      }
+     ],
+     "translationVi": "Chủ nhật Sam sẽ phải làm gì? – Rửa bát.",
+     "speakEn": "What will Sam have to do on Sunday? Wash the dishes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Kate mua hoa quả ở chợ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• mango: quả xoài.\n• sweet: ngọt.\n• change: tiền thừa.\n• orange: quả cam.",
+   "transcript": "Man: Good morning! Fresh fruit here!\nKate: How much are the oranges, please?\nMan: Two pounds a kilo. They're very sweet.\nKate: I'll have one kilo. And do you have any mangoes?\nMan: Not today, sorry. But these bananas are good.\nKate: OK, six bananas, please.\nMan: That's three pounds.\nKate: Here's ten pounds.\nMan: Thank you. And seven pounds change. Have a nice day!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg6/HSG6-BD35-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of Kate's oranges: £___ a kilo",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Two pounds a kilo”",
+     "translationVi": "Giá cam Kate mua: hai bảng một cân.",
+     "speakEn": "Price of Kate's oranges: £two a kilo"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man doesn't have any ___ today.",
+     "accepted": [
+      "mangoes",
+      "mangos"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“do you have any mangoes? … Not today”",
+     "translationVi": "Hôm nay chú bán hàng không có xoài.",
+     "speakEn": "The man doesn't have any mangoes today."
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of bananas Kate buys: ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“six bananas, please”",
+     "translationVi": "Số chuối Kate mua: sáu.",
+     "speakEn": "Number of bananas Kate buys: six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate gets £___ change.",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“And seven pounds change”",
+     "translationVi": "Kate nhận lại bảy bảng tiền thừa.",
+     "speakEn": "Kate gets £seven change."
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ea thường đọc /iː/; đọc /e/ trong bread, head, weather; /eɪ/ trong great, break.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +545,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +818,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• a few + danh từ đếm được số nhiều.\n• Từ chối lịch sự: No, thank you.\n• How much + danh từ không đếm được.\n• salty: mặn.\n• Then: sau đó.\n• a bar of chocolate: một thanh sô-cô-la.\n• but nối hai ý trái ngược.\n• Let's + V nguyên mẫu.\n• Tính từ dài: more + adj + than.\n• noodles là mì, món ăn.",
    "questions": [
@@ -872,7 +1136,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Việc đang xảy ra → Are + you + V-ing.\n• Sự thật hiển nhiên → hiện tại đơn.\n• yesterday evening → quá khứ đơn; make → made.\n• shouldn't + V nguyên mẫu.\n• Quyết định ngay lúc nói → will + V.",
    "questions": [
@@ -946,7 +1210,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• juice → juicy (tính từ): mọng nước.\n• un- + healthy: không tốt cho sức khỏe.\n• them → số nhiều: tomato + es.\n• toast → toasted (tính từ): đã nướng.\n• the + so sánh nhất: cheapest.",
    "questions": [
@@ -1033,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• milk không đếm được → How much.\n• bread không đếm được, không thêm s.\n• is + danh từ số ít.\n• would like + to V.\n• Câu hỏi có/không dùng any.",
    "questions": [
@@ -1180,7 +1444,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• good at + V-ing.\n• with + dụng cụ.\n• for breakfast: cho bữa sáng.\n• made from: làm từ (nguyên liệu biến đổi).\n• full of: đầy.",
    "questions": [
@@ -1253,7 +1517,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Here is + danh từ số ít.\n• And nối hai việc nối tiếp nhau.\n• Some oil: một ít dầu.\n• For + khoảng thời gian.\n• With honey: ăn cùng mật ong.",
    "questions": [
@@ -1330,7 +1594,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• put the mixture in the snow.\n• ice was very expensive.\n• people built machines that could make ice.\n• an ice cream seller had no more bowls.\n• He rolled one up and gave it to his neighbour.",
    "questions": [
@@ -1495,7 +1759,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• like A more than B = prefer A to B.\n• How much is X? = How much does X cost?.\n• Let's + V = How about + V-ing?.\n• not any = no.\n• V + well = be a good + danh từ chỉ người.",
    "questions": [
@@ -1581,7 +1845,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• How many + N + do + S + V?.\n• rice không đếm được → isn't any.\n• like + V-ing / to V.\n• should + V; before + V-ing.\n• yesterday → did + S + V; for dinner.",
    "questions": [
