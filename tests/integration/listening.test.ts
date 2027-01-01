@@ -67,7 +67,8 @@ describe("luyện nghe 6 bước", () => {
 
   it("đang thi dở đề đó thì khóa, nộp rồi thì mở", async () => {
     const { attemptId } = (await exam.startAttempt(db, me, "HSG9-BD07")) as { attemptId: string };
-    expect((await svc.listListening(db, me)).every((l) => l.locked)).toBe(true);
+    expect((await svc.listListening(db, me)).every((l) => l.locked && l.attemptId === attemptId)).toBe(true);
+    expect((await svc.listListening(db, other)).every((l) => !l.locked && l.attemptId === null)).toBe(true);
     await expect(svc.getListening(db, me, ID)).rejects.toMatchObject({ code: "EXAM_IN_PROGRESS" });
     await expect(svc.checkListening(db, me, ID, { x: 1 })).rejects.toMatchObject({ code: "EXAM_IN_PROGRESS" });
     await db.execute(sql`update exam_attempts set status = 'SUBMITTED', submitted_at = now(), results = '[]' where id = ${attemptId}`);

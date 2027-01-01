@@ -41,7 +41,7 @@ async function loadAll(db: DB, userId: string, only?: string) {
       const clips = buildClips(group.transcript, TIMINGS[id]);
       if (!clips) return [];
       seen.add(id);
-      return [{ id, set, group, clips, locked: set.inProgressId !== null && !set.inProgressExpired }];
+      return [{ id, set, group, clips, attemptId: set.inProgressExpired ? null : set.inProgressId }];
     }),
   );
 }
@@ -82,7 +82,7 @@ export async function countListening(db: DB, userId: string): Promise<Map<number
 }
 
 type Loaded = Awaited<ReturnType<typeof loadAll>>[number];
-const head = ({ id, set, group, locked }: Loaded) => ({ id, setId: set.id, setCode: set.code, setName: setRef(set), grade: set.grade, kind: lessonKind(group.title), topic: listeningTopic(group.instructions), locked, inReview: set.status === "IN_REVIEW" });
+const head = ({ id, set, group, attemptId }: Loaded) => ({ id, setId: set.id, setCode: set.code, setName: setRef(set), grade: set.grade, kind: lessonKind(group.title), topic: listeningTopic(group.instructions), locked: attemptId !== null, /** Lượt thi đang dở làm bài này bị khóa. */ attemptId, inReview: set.status === "IN_REVIEW" });
 export type ListeningHead = ReturnType<typeof head> & { schedule: VocabSchedule | null };
 
 export async function listListening(db: DB, userId: string): Promise<ListeningHead[]> {
@@ -95,7 +95,7 @@ const loadQuestions = (db: DB, groupId: string) => db.select().from(examQuestion
 async function loadOne(db: DB, userId: string, id: string) {
   const [l] = await loadAll(db, userId, id);
   if (!l) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy bài nghe này.");
-  if (l.locked) throw new ApiError(409, "EXAM_IN_PROGRESS", "Em đang làm dở bài thi của bộ đề này. Nộp bài xong rồi luyện nghe nhé.");
+  if (l.attemptId) throw new ApiError(409, "EXAM_IN_PROGRESS", "Em đang làm dở bài thi của bộ đề này. Nộp bài xong rồi luyện nghe nhé.");
   return l;
 }
 

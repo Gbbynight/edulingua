@@ -19,6 +19,8 @@ export type SkillLesson = {
   questionCount: number;
   /** Đang làm dở lượt thi của bộ đề này → tạm khóa để không lộ đáp án. */
   locked: boolean;
+  /** Lượt thi đang dở đó, để quay lại làm tiếp; null khi không khóa. */
+  attemptId: string | null;
   /** Bộ đề thử nghiệm, giáo viên đang rà soát. */
   inReview: boolean;
 };
