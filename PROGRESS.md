@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **01/01/2027** • Phiên bản: **0.19.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **01/01/2027** • Phiên bản: **0.20.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -15,6 +15,11 @@ Cập nhật: **01/01/2027** • Phiên bản: **0.19.0** • Giai đoạn hiệ
 - **Đã kiểm tra:** kiểm thử tự động (cấu trúc, đáp án mẫu, bản dịch, vị trí đáp án rải đều, không trùng câu với mọi đề đang có); đối chiếu với tài liệu gốc để không giữ nguyên câu; rà soát độc lập (AI) cả 4.140 câu, hai lượt, đã sửa 437 chỗ ở lượt 1 và 95 chỗ nhỏ ở lượt 2 (lượt 2 không thấy đáp án trắc nghiệm nào sai): chủ yếu bổ sung cách trả lời đúng còn thiếu, thay lựa chọn nhiễu cũng đúng, sửa chi tiết chưa chính xác trong bài đọc về người thật.
 - **Sau khi triển khai:** vào Quản trị › Đề HSG, nhập 69 file `HSG6-BD32.json` … `HSG6-BD100.json` trong `content/hsg6` rồi phát hành.
 - **Còn thiếu:** giáo viên chưa xác nhận rà soát chuyên môn. Chưa có phần Nghe.
+
+## v0.20.0 – Luyện nghe 6 bước (01/01/2027, nhánh `claude/listening-6-steps`)
+- **Đã làm:** trang `/student/listening` dùng lại 104 bài nghe của 52 Bộ đề lớp 9; buổi luyện 6 bước (nghe thử, nghe kèm lời và tra từ, nghe lại từng câu, chép chính tả và nói theo, đổi tốc độ, nghe lại sau 2, 4, 7 ngày), trang cách luyện nghe. Không có migration, không thêm bài nghe mới.
+- **Đã kiểm tra:** mốc của 2.016 câu tìm bằng máy nhận dạng giọng nói rồi dời vào khoảng lặng; cắt riêng từng câu theo mốc và cho máy nhận dạng lại, so chữ đầu và chữ cuối với lời bài, không thấy câu nào bị cắt mất chữ. Kiểm thử đơn vị, tích hợp, lint, TypeScript, build đạt; E2E của mục này đạt ở 390 px và máy tính, xem ảnh chụp; toàn bộ E2E chạy ở CI của yêu cầu gộp. Rà soát độc lập (AI): 10 lỗi, đã sửa cả 10 (nặng nhất: đang phát mà bấm câu khác thì im tiếng).
+- **Còn thiếu:** chưa thử trên iPhone thật; chưa có bản dịch tiếng Việt cho từng câu trong lời bài nghe; bước nói theo không chấm điểm, học sinh tự so giọng.
 
 ## v0.19.0 – Từ vựng theo chủ đề lớp 6, 7, 8, 9 (01/01/2027, nhánh `claude/vocab-topics`)
 - **Đã làm:** 48 chủ đề theo Unit sách Global Success, 144 nhóm, 1.021 từ (lớp 6: 263, lớp 7: 251, lớp 8: 256, lớp 9: 251); buổi học 5 bước, lịch ôn cách ngày, mục tiêu ngày, kiểm tra cuối chủ đề, phiếu in, trang hướng dẫn. Nghĩa, câu ví dụ, mẹo nhớ tự viết. Hình phần lớn từ Fluent Emoji Flat (MIT). Không có migration.

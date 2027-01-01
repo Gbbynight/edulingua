@@ -9,7 +9,7 @@ import { WordPracticeDialog } from "@/components/pronunciation/WordPracticeButto
 
 type Entry = { id: string; headword: string; partOfSpeech: string; ipaUk: string; ipaUs: string | null; meaningVi: string; example: string | null; cefr: string | null; saved: boolean };
 
-export function WordPopup({ word, anchor, onClose, onPractice }: { word: string; anchor: DOMRect; onClose: () => void; onPractice: () => void }) {
+export function WordPopup({ word, anchor, onClose, onPractice }: { word: string; anchor: DOMRect; onClose: () => void; /** Luyện đọc cả câu khi từ không có trong từ điển; không truyền thì ẩn nút. */ onPractice?: () => void }) {
   const [state, setState] = useState<{ loading: boolean; entry: Entry | null; error?: string }>({ loading: true, entry: null });
   const [saving, setSaving] = useState(false);
   const [practicing, setPracticing] = useState(false);
@@ -96,9 +96,9 @@ export function WordPopup({ word, anchor, onClose, onPractice }: { word: string;
         </div>
       )}
       {state.error && <p className="mt-2 text-xs text-error">{state.error}</p>}
-      <button type="button" onClick={() => (e ? setPracticing(true) : onPractice())} className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-xl bg-orange-50 py-2 text-xs font-bold text-accent-orange hover:bg-orange-100" data-testid="practice-word">
+      {(e || onPractice) && <button type="button" onClick={() => (e ? setPracticing(true) : onPractice?.())} className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-xl bg-orange-50 py-2 text-xs font-bold text-accent-orange hover:bg-orange-100" data-testid="practice-word">
         <Mic className="h-4 w-4" aria-hidden /> Chạm để Nói – luyện phát âm
-      </button>
+      </button>}
       {practicing && e && <WordPracticeDialog entry={e} onClose={() => { setPracticing(false); onClose(); }} />}
     </div>
   );

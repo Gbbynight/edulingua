@@ -5,6 +5,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listExamSetsForStudent, listMistakes, listRecentAttempts } from "@/server/services/exam.service";
 import { listSkillLessons } from "@/server/services/skill-lessons.service";
+import { LISTENING_GRADES } from "@/server/services/listening.service";
 import { GRAMMAR_GRADES } from "@/server/services/grammar.service";
 import { reviewSummaryForRequest } from "@/server/services/review.service";
 import { MountainHero } from "@/components/brand/MountainHero";
@@ -160,6 +161,12 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
                 {c === "KIEN_THUC" && gradeParam !== null && GRAMMAR_GRADES.includes(gradeParam) && (
                   <Link href={`/student/grammar?grade=${gradeParam}`} className="flex min-h-14 items-center justify-between gap-3 rounded-3xl bg-white p-4 shadow-sm hover:bg-[#FBFCF9]" data-testid="grammar-link">
                     <span><strong className="font-headline">Chưa chắc lý thuyết?</strong> <span className="text-ink-muted">Xem các chuyên đề ngữ pháp lớp {gradeParam} trước khi luyện.</span></span>
+                    <ArrowRight className="h-5 w-5 shrink-0 text-thocam" aria-hidden />
+                  </Link>
+                )}
+                {c === "BO_DE" && gradeParam !== null && LISTENING_GRADES.includes(gradeParam) && (
+                  <Link href="/student/listening" className="flex min-h-14 items-center justify-between gap-3 rounded-3xl bg-white p-4 shadow-sm hover:bg-[#FBFCF9]" data-testid="listening-hub-link">
+                    <span><strong className="font-headline">Muốn nghe tốt hơn?</strong> <span className="text-ink-muted">Luyện 6 bước với các bài nghe của Bộ đề lớp {gradeParam}. Bài nào định thi thử thì nên thi trước.</span></span>
                     <ArrowRight className="h-5 w-5 shrink-0 text-thocam" aria-hidden />
                   </Link>
                 )}

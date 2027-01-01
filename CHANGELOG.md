@@ -3,6 +3,12 @@
 ## Học liệu Bộ đề 32–100 lớp 6 – 01/01/2027 (không đổi mã ứng dụng)
 - HSG6-BD32 … HSG6-BD100 → Bộ đề 32 … 100 lớp 6: sáu mươi chín đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
 
+## [0.20.0] – 01/01/2027 – Luyện nghe 6 bước
+- Thêm mục "Luyện nghe 6 bước" ở trang Luyện, dùng lại 104 bài nghe của 52 Bộ đề lớp 9 (không thêm bài nghe mới). Có lối sang từ trang đề HSG lớp 9 và từ trang kết quả bài thi.
+- Sáu bước: nghe thử rồi trả lời (tối đa hai lần nghe); nghe kèm lời, chạm vào từ để tra nghĩa, nghe riêng từng câu; nghe lại không có lời, đánh dấu câu chưa nghe ra; chép chính tả năm câu rồi nói theo; đổi tốc độ 0,75x đến 1,5x; nghe lại sau 2, 4, 7 ngày, đến hạn thì nhắc.
+- Lời bài nghe và đáp án chỉ gửi sau khi nộp bước 1. Đang thi dở đề nào thì bài nghe của đề đó tạm khóa. Kết quả không tính vào điểm thi hay Kho câu sai. Bản ghi giọng ở bước nói theo chỉ nằm trên máy học sinh.
+- Mốc thời gian 2.016 câu ở `content/listening`. Kết quả lưu trong nhật ký học tập. Không có migration.
+
 ## [0.19.0] – 01/01/2027 – Từ vựng theo chủ đề lớp 6, 7, 8, 9
 - Thêm mục "Từ vựng theo chủ đề" ở trang Luyện: 1.021 từ, chia theo lớp 6, 7, 8, 9, mỗi lớp 12 chủ đề theo 12 Unit sách Global Success, mỗi chủ đề ba nhóm 6 đến 8 từ.
 - Mỗi nhóm học qua 5 bước: Gặp từ, Nhớ lại, Luyện, Nghe chép, Tự viết. Máy chủ chấm bước Tự viết và hẹn ôn sau 1, 3, 7, 14, 30 ngày; đến hạn thì nhắc ở đầu trang.
