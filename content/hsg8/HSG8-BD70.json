@@ -3,12 +3,270 @@
  "title": "Bộ đề 70 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Jack nói chuyện về một chuyến đi chợ đêm. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• night market: chợ đêm.\n• pickpocket: kẻ móc túi.\n• snail: ốc.\n• lamp: đèn.\n• lost: bị lạc.",
+   "transcript": "Jack: How was the night market, Ella? Did you buy anything nice?\nElla: I bought a paper lamp for my room. But then I lost my parents.\nJack: You got lost? You're thirteen!\nElla: There were so many people! I stopped to watch a man who was painting with his feet, and when I turned round, they were gone.\nJack: Why didn't you call them?\nElla: My phone was in my mother's bag.\nJack: So what did you do?\nElla: I thought about it. My father can't walk past food. So I went from one food stand to the next.\nJack: And did you find him?\nElla: At the fourth one. He was eating snails with a very red face, because he had put too much chilli on them.\nJack: Were they worried about you?\nElla: My mother was. She'd asked a policeman for help. But my father said, I knew that you would come when you were hungry.\nJack: He knows you well.\nElla: Yes. And the snails were delicious.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD70-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ella buy?",
+     "options": [
+      "A painting",
+      "A lamp",
+      "A bag",
+      "Some shoes"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I bought a paper lamp for my room”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô chỉ xem người đàn ông vẽ."
+      },
+      {
+       "index": 2,
+       "why": "Túi là của mẹ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ella mua gì? – Một chiếc đèn.",
+     "speakEn": "What did Ella buy? A lamp."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Ella lose her parents?",
+     "options": [
+      "She went to buy food.",
+      "She was angry with them.",
+      "She was talking on the phone.",
+      "She was watching an artist."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“watch a man who was painting with his feet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Điện thoại ở trong túi mẹ."
+      }
+     ],
+     "translationVi": "Vì sao Ella lạc bố mẹ? – Cô mải xem một người vẽ.",
+     "speakEn": "Why did Ella lose her parents? She was watching an artist."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Ella look for her father?",
+     "options": [
+      "At the food stands",
+      "At the police station",
+      "At the gate",
+      "In the car"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I went from one food stand to the next”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mẹ cô nhờ cảnh sát, còn cô thì không."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ella tìm bố ở đâu? – Ở các quầy đồ ăn.",
+     "speakEn": "Where did Ella look for her father? At the food stands."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why was her father's face red?",
+     "options": [
+      "He was angry.",
+      "He had run a lot.",
+      "His food was too hot.",
+      "He was ill."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he had put too much chilli on them”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ông không hề giận."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao mặt bố đỏ? – Món ăn quá cay.",
+     "speakEn": "Why was her father's face red? His food was too hot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did her father feel about Ella?",
+     "options": [
+      "He wasn't worried.",
+      "He was very afraid.",
+      "He was sad.",
+      "He was angry with her."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I knew that you would come”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mẹ mới là người lo."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bố cảm thấy thế nào về Ella? – Ông không lo.",
+     "speakEn": "How did her father feel about Ella? He wasn't worried."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Mr Green giới thiệu về buổi ngắm sao của câu lạc bộ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• telescope: kính thiên văn.\n• planet: hành tinh.\n• blanket: chăn.\n• field: cánh đồng.\n• hot chocolate: sô-cô-la nóng.",
+   "transcript": "Mr Green: Hello, everybody. Our star club is going to have a special evening, and I hope you'll all come.\nMr Green: It's next Thursday. We'll meet at the school gate at eight, and then we'll walk to the football field. It's nice and dark there.\nMr Green: I'll bring my telescope, and we'll look at the moon and at Saturn. Saturn is the one with the rings.\nMr Green: There are only two telescopes, so everybody can look for three minutes. Then it's the next person's turn.\nMr Green: It'll be cold, so bring a blanket and sit on it. Grass is wet at night.\nMr Green: My wife will make hot chocolate for everyone. Please bring your own cup.\nMr Green: No torches, please. Your eyes need twenty minutes to get used to the dark, and one torch can spoil everything.\nMr Green: Your parents can pick you up at half past nine.\nMr Green: If there are clouds, we'll meet in my classroom and watch a film about space. The stars will wait for us. They've been there for a while.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD70-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day of the star evening: ___",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's next Thursday”",
+     "translationVi": "Ngày ngắm sao: thứ Năm.",
+     "speakEn": "Day of the star evening: Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They will walk to the ___ field",
+     "accepted": [
+      "football"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“walk to the football field”",
+     "translationVi": "Họ sẽ đi bộ ra sân bóng đá.",
+     "speakEn": "They will walk to the football field"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each person can look for ___ minutes",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“everybody can look for three minutes”",
+     "translationVi": "Mỗi người được nhìn ba phút.",
+     "speakEn": "Each person can look for three minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Bring your own ___ for the hot chocolate",
+     "accepted": [
+      "cup"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please bring your own cup”",
+     "translationVi": "Tự mang cốc để uống sô-cô-la nóng.",
+     "speakEn": "Bring your own cup for the hot chocolate"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Your eyes need ___ minutes to get used to the dark",
+     "accepted": [
+      "twenty",
+      "20"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Your eyes need twenty minutes”",
+     "translationVi": "Mắt cần hai mươi phút để quen bóng tối.",
+     "speakEn": "Your eyes need twenty minutes to get used to the dark"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "If there are clouds, they will watch a ___",
+     "accepted": [
+      "film",
+      "movie"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“watch a film about space”",
+     "translationVi": "Nếu có mây, họ sẽ xem phim.",
+     "speakEn": "If there are clouds, they will watch a film"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• which thay cho tree, làm tân ngữ.\n• object to V-ing: phản đối.\n• It's high time + S + quá khứ đơn.\n• Đại từ sở hữu: ours.\n• mustn't: cấm, không được.\n• hardly any: hầu như không có.\n• remember V-ing: nhớ đã làm gì.\n• one … the other: cái còn lại trong hai.\n• Who … belong to? hỏi chủ sở hữu.\n• blow down: thổi đổ.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• must be V3: bị động với must.\n• Việc xảy ra trước → quá khứ hoàn thành.\n• suggest V-ing.\n• Look! → hiện tại tiếp diễn.\n• not … until, sự thật ở hiện tại.",
    "questions": [
@@ -948,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• leaf → leaves: lá (số nhiều).\n• peace → peaceful: yên bình.\n• kind → kindness: sự tử tế.\n• prove → proof: bằng chứng.\n• suit → unsuitable: không thích hợp.",
    "questions": [
@@ -1049,7 +1307,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động: is loved.\n• warn sb not to V.\n• fewer + danh từ đếm được.\n• Birds số nhiều → have.\n• taste + tính từ.",
    "questions": [
@@ -1239,7 +1497,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in the shade of: dưới bóng.\n• in memory of: để tưởng nhớ.\n• run up: chạy lên.\n• walk on the grass.\n• in season: đang mùa.",
    "questions": [
@@ -1315,7 +1573,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Painted on.\n• When + mệnh đề.\n• With her name on it: có tên.\n• Burst out laughing: phá lên cười.\n• As well: cũng.",
    "questions": [
@@ -1480,7 +1738,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• the tree owns itself, and all the land within eight feet.\n• he wanted to be sure that nobody would ever cut it down.\n• By law only a person can own something.\n• fell in a storm.\n• some people had grown small trees from its acorns.",
    "questions": [
@@ -1645,7 +1903,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• so … that = such a … that.\n• Bị động với be going to.\n• ask sb not to V.\n• too … to = so … that … not.\n• smaller ↔ bigger.",
    "questions": [
@@ -1745,7 +2003,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• stop V-ing; câu điều kiện.\n• giới từ + which.\n• proud of.\n• How + adj + be + S?.\n• neither … nor: theo chủ ngữ gần nhất.",
    "questions": [

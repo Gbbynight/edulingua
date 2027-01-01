@@ -3,12 +3,270 @@
  "title": "Bộ đề 66 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Harry nói chuyện về việc ở nhà không có bố mẹ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• chore: việc nhà.\n• washing machine: máy giặt.\n• shrink: co lại.\n• dust: bụi.\n• on your own: tự mình.",
+   "transcript": "Harry: Is it true that your parents are away, Anna?\nAnna: Yes, they're visiting my aunt until Sunday. My brother and I are doing everything on our own.\nHarry: Lucky you! No rules!\nAnna: That's what we thought. On the first day we ate crisps and watched films until two.\nHarry: And then?\nAnna: Then we had no clean plates. And my brother put his red socks in the washing machine with all my white shirts.\nHarry: Oh no! Are they pink now?\nAnna: Every single one. So we sat down and made a plan. He cooks and does the shopping, and I do the washing and clean the bathroom.\nHarry: Does it work?\nAnna: Quite well. But I've learned something. My mother does all of that alone, and she has a job, too.\nHarry: So will you help her more?\nAnna: Yes. We've already told her on the phone.\nHarry: Was she happy?\nAnna: She was quiet for a minute. Then she asked, what have you broken?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD66-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When will Anna's parents come back?",
+     "options": [
+      "On Sunday",
+      "On Monday",
+      "Tomorrow",
+      "Next month"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“until Sunday”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Khi nào bố mẹ Anna về? – Chủ nhật.",
+     "speakEn": "When will Anna's parents come back? On Sunday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Anna's shirts?",
+     "options": [
+      "They got smaller.",
+      "They changed colour.",
+      "They got lost.",
+      "They are still dirty."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Are they pink now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Chúng đã được giặt nhưng lẫn màu."
+      }
+     ],
+     "translationVi": "Áo của Anna bị sao? – Chúng đổi màu.",
+     "speakEn": "What happened to Anna's shirts? They changed colour."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the brother's job in the plan?",
+     "options": [
+      "Cleaning the bathroom",
+      "Washing the clothes",
+      "Cooking",
+      "Ironing"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He cooks and does the shopping”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó là việc của Anna."
+      },
+      {
+       "index": 1,
+       "why": "Anna giặt đồ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Theo kế hoạch, em trai làm gì? – Nấu ăn.",
+     "speakEn": "What is the brother's job in the plan? Cooking."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What has Anna learned?",
+     "options": [
+      "Crisps are bad for her.",
+      "Her brother is lazy.",
+      "Washing is easy.",
+      "Her mother works very hard."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My mother does all of that alone”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Em trai cũng làm phần việc của mình."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Anna học được điều gì? – Mẹ cô làm việc rất vất vả.",
+     "speakEn": "What has Anna learned? Her mother works very hard."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Anna's mother think on the phone?",
+     "options": [
+      "Something was wrong.",
+      "They were joking about the food.",
+      "They wanted more money.",
+      "They were ill."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“what have you broken”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Qua điện thoại mẹ Anna nghĩ gì? – Có chuyện gì đó không ổn.",
+     "speakEn": "What did Anna's mother think on the phone? Something was wrong."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Luke gọi điện đến vườn ươm để mua cây. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• tree: cây.\n• lemon: chanh.\n• pot: chậu.\n• root: rễ.\n• sunny: có nắng.",
+   "transcript": "Woman: Green Thumb Garden Shop, good morning.\nLuke: Good morning. I'd like to buy a small tree for my mother. It's Women's Day on Saturday.\nWoman: What a good son! Do you have a garden?\nLuke: No, only a balcony.\nWoman: Then take a lemon tree. It can live in a pot, and it smells wonderful.\nLuke: How tall is it?\nWoman: About one metre now. It can grow to two.\nLuke: And the price?\nWoman: The tree is sixteen pounds. A nice blue pot is four pounds more.\nLuke: I'll take both. Is it difficult to look after?\nWoman: Not at all. Put it in a sunny place, and water it twice a week.\nLuke: When will it have lemons?\nWoman: Next summer, if she talks to it.\nLuke: Talks to it? Are you serious?\nWoman: My mother does, and she has more lemons than she can eat. Will you come and get it?\nLuke: Yes, on Friday after school. I'll come by bike.\nWoman: With a tree? Then please bring a friend and a rope.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD66-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The tree is for Luke's ___",
+     "accepted": [
+      "mother",
+      "mum",
+      "mom"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a small tree for my mother”",
+     "translationVi": "Cây dành tặng mẹ của Luke.",
+     "speakEn": "The tree is for Luke's mother"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kind of tree: a ___ tree",
+     "accepted": [
+      "lemon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then take a lemon tree”",
+     "translationVi": "Loại cây: cây chanh.",
+     "speakEn": "Kind of tree: a lemon tree"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the tree: £___",
+     "accepted": [
+      "sixteen",
+      "16"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The tree is sixteen pounds”",
+     "translationVi": "Giá cây: mười sáu bảng.",
+     "speakEn": "Price of the tree: £sixteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the pot: ___",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A nice blue pot”",
+     "translationVi": "Màu chậu: xanh dương.",
+     "speakEn": "Colour of the pot: blue"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Water the tree ___ a week",
+     "accepted": [
+      "twice"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“water it twice a week”",
+     "translationVi": "Tưới cây hai lần một tuần.",
+     "speakEn": "Water the tree twice a week"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Luke will get the tree on ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, on Friday after school”",
+     "translationVi": "Luke sẽ đến lấy cây vào thứ Sáu.",
+     "speakEn": "Luke will get the tree on Friday"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• tell: nhận biết.\n• much + so sánh hơn.\n• teach sb to V.\n• even though + mệnh đề.\n• Bị động hiện tại đơn.\n• both of + tân ngữ.\n• run away: chạy mất.\n• what = the thing that.\n• You must be joking: bạn đùa à.\n• lose one's temper: nổi nóng.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• see sb V/V-ing.\n• would rather V than V.\n• since → hiện tại hoàn thành.\n• unless + hiện tại đơn.",
    "questions": [
@@ -946,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• intelligent → intelligence: trí thông minh.\n• train → trainer: người huấn luyện.\n• explain → explanation: lời giải thích.\n• Bổ nghĩa cho are afraid → usually.\n• legal → illegal: trái luật.",
    "questions": [
@@ -1047,7 +1305,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• adj + enough.\n• whose + danh từ: sở hữu.\n• let sb V.\n• The + so sánh hơn.\n• surprised: ngạc nhiên (tả người).",
    "questions": [
@@ -1216,7 +1474,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• from all over the country.\n• at the gate.\n• fond of: thích.\n• jump onto: nhảy lên.\n• speak to.",
    "questions": [
@@ -1297,7 +1555,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Belong to: thuộc về, không dùng bị động.\n• Again: lần nữa.\n• Everybody + số ít.\n• Nobody here.\n• In too much of a hurry: vội quá.",
    "questions": [
@@ -1462,7 +1720,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• he tapped the ground twelve times with his foot.\n• They could find no trick at all.\n• which they could not answer themselves.\n• they relax and lift their head.\n• he could read us.",
    "questions": [
@@ -1627,7 +1885,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• possible = can; bị động.\n• not as … as.\n• warn sb not to V.\n• never … such = the most … ever.\n• Điều kiện loại 3.",
    "questions": [
@@ -1731,7 +1989,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• It took sb … to V; teach sb to V.\n• stop V-ing; as soon as.\n• Have you ever + V3?.\n• wish + could.\n• interested in; so sánh hơn.",
    "questions": [

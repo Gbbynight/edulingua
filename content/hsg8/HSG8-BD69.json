@@ -3,12 +3,269 @@
  "title": "Bộ đề 69 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Oscar nói chuyện về người thầy giáo dạy toán bằng kẹo. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• fraction: phân số.\n• maths: toán.\n• test: bài kiểm tra.\n• half: một nửa.\n• surprise: bất ngờ.",
+   "transcript": "Oscar: I hate maths, Lily. I got four out of ten again.\nLily: I used to hate it, too. Then we got a new teacher, Mr Wood.\nOscar: Is he easy?\nLily: No, but he's different. On the first day he put a big bag of sweets on the table. He said, you can have half of a half of this bag.\nOscar: So a quarter.\nLily: See? You can do it! We learned everything with sweets and pizza.\nOscar: I'd be very good in his class.\nLily: And when we don't understand something, we have to draw it. No numbers, only pictures.\nOscar: What does he do with people who get bad marks?\nLily: He asks them to teach the class for ten minutes. I had to do it last month. I was so afraid that I studied for three days.\nOscar: And?\nLily: I got nine in the next test.\nOscar: Can you explain my homework to me?\nLily: No. You're going to explain it to me. Have you got any sweets?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD69-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Oscar unhappy about?",
+     "options": [
+      "His new teacher",
+      "His maths mark",
+      "His lunch",
+      "His friends"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I got four out of ten again”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Thầy mới là thầy của Lily."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Oscar buồn vì chuyện gì? – Điểm toán.",
+     "speakEn": "What is Oscar unhappy about? His maths mark."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mr Wood bring to the first lesson?",
+     "options": [
+      "Sweets",
+      "A pizza",
+      "Some pictures",
+      "A test"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he put a big bag of sweets on the table”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Pizza được dùng về sau."
+      },
+      {
+       "index": 2,
+       "why": "Tranh là do học sinh vẽ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Thầy Wood mang gì đến buổi đầu? – Kẹo.",
+     "speakEn": "What did Mr Wood bring to the first lesson? Sweets."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do students do when they don't understand?",
+     "options": [
+      "They ask their parents.",
+      "They write more numbers.",
+      "They draw a picture.",
+      "They go home."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we have to draw it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Thầy bảo không dùng số."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Khi không hiểu, học sinh làm gì? – Vẽ ra.",
+     "speakEn": "What do students do when they don't understand? They draw a picture."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Lily study for three days?",
+     "options": [
+      "She had an exam.",
+      "She was ill before.",
+      "She wanted some sweets.",
+      "She had to teach the class."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I had to do it last month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Lily học suốt ba ngày? – Cô phải dạy cả lớp.",
+     "speakEn": "Why did Lily study for three days? She had to teach the class."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Lily want Oscar to do?",
+     "options": [
+      "Explain the homework",
+      "Buy a pizza",
+      "Change schools",
+      "Talk to Mr Wood"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You're going to explain it to me”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Lily muốn Oscar làm gì? – Giảng lại bài tập.",
+     "speakEn": "What does Lily want Oscar to do? Explain the homework."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Dan gọi điện đến đài phát thanh để tặng bài hát. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• request: yêu cầu bài hát.\n• singer: ca sĩ.\n• grandparents: ông bà.\n• anniversary: kỉ niệm.\n• dance: nhảy.",
+   "transcript": "Woman: Radio Star, good evening. Who's speaking?\nDan: Hi, I'm Dan. I'd like to ask for a song.\nWoman: Of course, Dan. Where are you calling from?\nDan: From Bristol. We listen to you every evening in our kitchen.\nWoman: How nice! And who's the song for?\nDan: For my grandparents. They got married forty-five years ago today.\nWoman: Wow! Which song would you like?\nDan: It's called Yellow River. They danced to it at their wedding.\nWoman: I know it. It's very old, but I love it. Are they listening now?\nDan: Yes, they're sitting next to me. My grandmother is wearing her red dress.\nWoman: And what does your grandfather do, Dan?\nDan: He was a farmer, and she was a nurse. They met when a cow stepped on his foot.\nWoman: That's very romantic! Would you like to say something to them?\nDan: Yes. Happy anniversary, and please be careful with Grandpa's foot!\nWoman: Here's your song. Push the table to the wall, everybody!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD69-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Dan is calling from ___",
+     "accepted": [
+      "Bristol"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“From Bristol”",
+     "translationVi": "Dan gọi từ Bristol.",
+     "speakEn": "Dan is calling from Bristol"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The song is for his ___",
+     "accepted": [
+      "grandparents"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“For my grandparents”",
+     "translationVi": "Bài hát dành tặng ông bà của cậu.",
+     "speakEn": "The song is for his grandparents"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They got married ___ years ago",
+     "accepted": [
+      "forty-five",
+      "45",
+      "forty five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They got married forty-five years ago”",
+     "translationVi": "Họ cưới nhau cách đây bốn mươi lăm năm.",
+     "speakEn": "They got married forty-five years ago"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Title of the song: Yellow ___",
+     "accepted": [
+      "River"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's called Yellow River”",
+     "translationVi": "Tên bài hát: Yellow River.",
+     "speakEn": "Title of the song: Yellow River"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "His grandmother is wearing a red ___",
+     "accepted": [
+      "dress"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“wearing her red dress”",
+     "translationVi": "Bà đang mặc chiếc váy đỏ.",
+     "speakEn": "His grandmother is wearing a red dress"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "His grandmother was a ___",
+     "accepted": [
+      "nurse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“she was a nurse”",
+     "translationVi": "Bà của cậu từng là y tá.",
+     "speakEn": "His grandmother was a nurse"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• can be V3: bị động.\n• whose + danh từ.\n• much + danh từ không đếm được.\n• The + so sánh hơn, the + so sánh hơn.\n• as well as: cũng như.\n• Điều kiện loại 0: hiện tại đơn.\n• find out: tìm ra.\n• every + danh từ số ít → is.\n• I'd love to: nhận lời mời.\n• others = other people.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• expect sb/sth to V.\n• for + khoảng thời gian → hiện tại hoàn thành.\n• Điều kiện loại 2: could.",
    "questions": [
@@ -945,7 +1202,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• survive → survival: sự sống sót.\n• visible → invisible: không nhìn thấy được.\n• experimental → experiment: thí nghiệm.\n• biologist → biology: sinh học.\n• Bổ nghĩa cho động từ → actually.",
    "questions": [
@@ -1025,7 +1282,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• foot → feet.\n• water không đếm được → has.\n• without V-ing.\n• so sánh nhất + have ever V3.\n• explain sth to sb / explain how.",
    "questions": [
@@ -1215,7 +1472,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• similar to.\n• depend on: phụ thuộc vào.\n• afraid of.\n• on the side of.\n• expert on/in.",
    "questions": [
@@ -1292,7 +1549,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Full of: đầy.\n• Laugh at sb: cười ai.\n• Chỉ vật, làm chủ ngữ.\n• In my life: trong đời.\n• … long: dài ….",
    "questions": [
@@ -1370,7 +1627,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Take a little wet moss from a wall or a roof.\n• Their secret is a kind of deep sleep.\n• had been woken up after thirty years in a freezer.\n• without any protection.\n• a small snail can eat one for breakfast.",
    "questions": [
@@ -1535,7 +1792,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• No … as … as = the …est.\n• Bị động quá khứ đơn.\n• can → could.\n• not necessary = needn't.\n• Bị động với hai tân ngữ.",
    "questions": [
@@ -1641,7 +1898,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• too + adj + to V.\n• for a long time.\n• Câu hỏi gián tiếp.\n• The more …, the more ….\n• It is … since + quá khứ đơn.",
    "questions": [

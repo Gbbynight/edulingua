@@ -3,12 +3,269 @@
  "title": "Bộ đề 72 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Noah nói chuyện về việc đổi đồ chơi cũ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• swap: đổi.\n• puzzle: trò xếp hình.\n• piece: mảnh.\n• missing: thiếu.\n• stall: quầy.",
+   "transcript": "Noah: What's in those bags, Kate? Are you moving house?\nKate: No, there's a toy swap at the sports hall today. You bring old toys and take home different ones.\nNoah: Without paying?\nKate: Yes. You get one ticket for each toy. I've got eleven toys, so I'll get eleven tickets.\nNoah: Aren't you a bit old for toys?\nKate: They're not for me. I want to get some presents for the children at my mother's hospital.\nNoah: That's really kind. What have you got there?\nKate: Two dolls, some cars and a big puzzle of Paris. I did it twenty times when I had a broken leg.\nNoah: Is it complete?\nKate: One piece is missing. It's the top of the Eiffel Tower. My dog ate it.\nNoah: I've got a train set at home. I haven't used it for years.\nKate: Bring it! We're open until four.\nNoah: But I love that train.\nKate: I thought you were too old for toys.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD72-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the toy swap?",
+     "options": [
+      "At a hospital",
+      "At Kate's house",
+      "In a sports hall",
+      "In a toy shop"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there's a toy swap at the sports hall today”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bệnh viện là nơi nhận quà."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Buổi đổi đồ chơi ở đâu? – Trong nhà thể thao.",
+     "speakEn": "Where is the toy swap? In a sports hall."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do people need to get a toy?",
+     "options": [
+      "Money",
+      "A ticket",
+      "A bag",
+      "A letter"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You get one ticket for each toy”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Noah hỏi và Kate nói không phải trả tiền."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Cần gì để nhận đồ chơi? – Một chiếc vé.",
+     "speakEn": "What do people need to get a toy? A ticket."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who will get the new toys?",
+     "options": [
+      "Kate",
+      "Noah",
+      "Kate's dog",
+      "Children in hospital"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the children at my mother's hospital”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Kate nói không phải cho mình."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai sẽ nhận đồ chơi mới? – Trẻ em trong bệnh viện.",
+     "speakEn": "Who will get the new toys? Children in hospital."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is wrong with the puzzle?",
+     "options": [
+      "It isn't complete.",
+      "It is too easy.",
+      "It is very new.",
+      "It is wet."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“One piece is missing”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bộ xếp hình bị sao? – Nó thiếu một mảnh.",
+     "speakEn": "What is wrong with the puzzle? It isn't complete."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Noah feel about his train set?",
+     "options": [
+      "He thinks it is boring.",
+      "He doesn't want to give it away.",
+      "He wants to sell it.",
+      "He plays with it every day."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“But I love that train”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Đã nhiều năm cậu không chơi."
+      }
+     ],
+     "translationVi": "Noah thấy sao về bộ tàu hỏa? – Cậu không muốn cho đi.",
+     "speakEn": "How does Noah feel about his train set? He doesn't want to give it away."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Grace gọi điện đến nông trại để hỏi về chuyến tham quan của trường mẫu giáo. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• kindergarten: trường mẫu giáo.\n• lamb: cừu con.\n• milk: vắt sữa.\n• boots: ủng.\n• hen: gà mái.",
+   "transcript": "Farmer: Hill Farm, good morning.\nGrace: Good morning. My name's Grace. I'm helping at a kindergarten, and we'd like to visit your farm.\nFarmer: You're welcome! How many children are coming?\nGrace: Eighteen, and three adults.\nFarmer: Good. Come on a Thursday, if you can. That's our quiet day.\nGrace: All right. What can they see there?\nFarmer: We have cows, hens and a lot of sheep. In April there are baby lambs, and the children can give them milk.\nGrace: They'll love that! How long should we stay?\nFarmer: About two hours. They can look for eggs, too, and take one home.\nGrace: In their pockets?\nFarmer: No, not again, please! I'll give you egg boxes.\nGrace: How much does it cost?\nFarmer: Three pounds for a child. Adults don't pay.\nGrace: What should they wear?\nFarmer: Boots, and nothing new. Oh, and please count the children before you go home.\nGrace: Why?\nFarmer: Last time one was asleep with the sheep. He had the same hair, so nobody noticed.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD72-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of children: ___",
+     "accepted": [
+      "eighteen",
+      "18"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Eighteen, and three adults”",
+     "translationVi": "Số trẻ em: mười tám.",
+     "speakEn": "Number of children: eighteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Best day to visit Hill Farm: ___",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Come on a Thursday”",
+     "translationVi": "Ngày tốt nhất để thăm nông trại Hill: thứ Năm.",
+     "speakEn": "Best day to visit Hill Farm: Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There are baby lambs in ___",
+     "accepted": [
+      "April"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In April there are baby lambs”",
+     "translationVi": "Tháng Tư có cừu con.",
+     "speakEn": "There are baby lambs in April"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each child can take home an ___",
+     "accepted": [
+      "egg"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“look for eggs, too, and take one home”",
+     "translationVi": "Mỗi em được mang về một quả trứng.",
+     "speakEn": "Each child can take home an egg"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price for a child at the farm: £___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Three pounds for a child”",
+     "translationVi": "Giá cho một em: ba bảng.",
+     "speakEn": "Price for a child at the farm: £three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The children should wear ___",
+     "accepted": [
+      "boots"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Boots, and nothing new”",
+     "translationVi": "Các em nên đi ủng.",
+     "speakEn": "The children should wear boots"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• missing: bị thiếu, bị mất.\n• must have V3: chắc hẳn đã.\n• such a + adj + N + that.\n• since + mốc thời gian.\n• help sb V.\n• give up V-ing: từ bỏ.\n• The more + adj, the + so sánh hơn.\n• Nhận lời đề nghị: Good idea.\n• Câu khẳng định → đuôi phủ định; this map → it.\n• do it myself: tự làm.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ đơn.\n• Điều kiện loại 3.\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• good at V-ing.\n• already → hiện tại hoàn thành.",
    "questions": [
@@ -948,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• wonder → wonderful: tuyệt vời.\n• map → mapmaker: người vẽ bản đồ.\n• solve → solution: lời giải.\n• clearly → clear: rõ ràng.\n• excite → excitement: sự phấn khích.",
    "questions": [
@@ -1051,7 +1308,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• spend time V-ing.\n• one of the + số nhiều.\n• Câu hỏi gián tiếp về giá: how much.\n• Tính từ ngắn: harder, không dùng more.\n• bored: chán (tả người).",
    "questions": [
@@ -1212,7 +1469,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• cut into.\n• on the box: trên hộp.\n• satisfied with.\n• help with sth.\n• in/within + khoảng thời gian: trong vòng.",
    "questions": [
@@ -1287,7 +1544,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Be allowed to V: được phép.\n• Only one piece.\n• Đại từ quan hệ chỉ người.\n• Quá khứ đơn: put.\n• The same thing: y như vậy.",
    "questions": [
@@ -1452,7 +1709,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• they learned where France or Sweden was.\n• cut by hand, one at a time.\n• They were now made of cardboard.\n• the good feeling of having finished something.\n• when the world falls to pieces.",
    "questions": [
@@ -1617,7 +1874,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• has = There are … in.\n• haven't … such … before = the most … ever.\n• It took sb … to V = spend … V-ing.\n• Câu hỏi gián tiếp: lùi thì.\n• Điều kiện loại 3.",
    "questions": [
@@ -1745,7 +2002,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• by V-ing.\n• be allowed to V.\n• find sth + adj; so sánh hơn.\n• It is adj of sb to V.\n• How long + hiện tại hoàn thành.",
    "questions": [

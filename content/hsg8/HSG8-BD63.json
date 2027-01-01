@@ -3,12 +3,273 @@
  "title": "Bộ đề 63 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sophie và Leo nói chuyện về người ông làm đầu bếp trên tàu hỏa. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• waiter: bồi bàn.\n• soup: súp.\n• kitchen: bếp.\n• passenger: hành khách.\n• tunnel: đường hầm.",
+   "transcript": "Leo: What's this old white hat, Sophie?\nSophie: It was my grandfather's. He worked as a cook on a train for twenty-six years.\nLeo: They had real cooks on trains?\nSophie: Oh, yes. He had a kitchen as small as a cupboard, and he made lunch for a hundred people every day.\nLeo: That can't have been easy.\nSophie: The soup was the hardest. When the train went round a corner, it jumped out of the pot.\nLeo: So what did he do?\nSophie: He learned the line by heart. He knew every corner, and he lifted the pot at the right moment.\nLeo: Did he enjoy the job?\nSophie: He loved it. He met my grandmother there. She was a passenger, and she complained about the salad.\nLeo: What was wrong with it?\nSophie: There was a button in it. He went to her table to say sorry, and it was from his own jacket.\nLeo: And she married him?\nSophie: First she sewed the button back on.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD63-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Sophie's grandfather work?",
+     "options": [
+      "On a ship",
+      "In a hotel",
+      "On a train",
+      "In a school"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He worked as a cook on a train”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ông của Sophie làm việc ở đâu? – Trên tàu hỏa.",
+     "speakEn": "Where did Sophie's grandfather work? On a train."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sophie say about the kitchen?",
+     "options": [
+      "It was very hot.",
+      "It was very small.",
+      "It was very clean.",
+      "It was very modern."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“a kitchen as small as a cupboard”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Sophie nói gì về căn bếp? – Nó rất nhỏ.",
+     "speakEn": "What does Sophie say about the kitchen? It was very small."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why was soup difficult to make?",
+     "options": [
+      "There wasn't enough water.",
+      "Nobody liked it.",
+      "It took too long.",
+      "The train moved too much."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it jumped out of the pot”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao nấu súp khó? – Tàu lắc quá nhiều.",
+     "speakEn": "Why was soup difficult to make? The train moved too much."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did he solve the problem?",
+     "options": [
+      "He knew when to lift the pot.",
+      "He stopped making soup.",
+      "He bought a bigger pot.",
+      "He asked the driver to stop."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he lifted the pot at the right moment”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ông giải quyết thế nào? – Ông biết lúc nào cần nhấc nồi.",
+     "speakEn": "How did he solve the problem? He knew when to lift the pot."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the grandmother find in her food?",
+     "options": [
+      "A hair",
+      "A coin",
+      "A button",
+      "A ring"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There was a button in it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bà tìm thấy gì trong đồ ăn? – Một chiếc cúc.",
+     "speakEn": "What did the grandmother find in her food? A button."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Adam gọi điện đến phòng khám bác sĩ cho em gái. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• fever: sốt.\n• temperature: nhiệt độ, thân nhiệt.\n• cough: ho.\n• spot: nốt.\n• medicine: thuốc.",
+   "transcript": "Nurse: Doctor Brown's office, good morning.\nAdam: Good morning. I'm calling for my little sister. She's ill.\nNurse: I'm sorry to hear that. What's the matter with her?\nAdam: She's got a high temperature. It's thirty-nine. And she has red spots on her arms.\nNurse: Does she have a cough, too?\nAdam: No, but she's very tired, and she doesn't want to eat.\nNurse: When did it start?\nAdam: Yesterday evening, after school.\nNurse: How old is she?\nAdam: She's six. Her name is Polly.\nNurse: Is there an adult at home with you?\nAdam: Yes, our grandfather. But he doesn't hear well, so he asked me to call.\nNurse: I see. Doctor Brown can visit you at two this afternoon. What's your address?\nAdam: Number fifty, Church Road.\nNurse: Good. Give her a lot of water, and please keep her in bed.\nAdam: She wants to have ice cream. Is that okay?\nNurse: Yes, a little. Ask her to leave some for you.\nAdam: She won't. Maybe I'm getting ill, too.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD63-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Polly's temperature: ___",
+     "accepted": [
+      "thirty-nine",
+      "39",
+      "thirty nine"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's thirty-nine”",
+     "translationVi": "Thân nhiệt của Polly: ba mươi chín độ.",
+     "speakEn": "Polly's temperature: thirty-nine"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "She has red spots on her ___",
+     "accepted": [
+      "arms",
+      "arm"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“red spots on her arms”",
+     "translationVi": "Cô bé có nốt đỏ trên cánh tay.",
+     "speakEn": "She has red spots on her arms"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Polly is ___ years old",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She's six. Her name is Polly”",
+     "translationVi": "Polly sáu tuổi.",
+     "speakEn": "Polly is six years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Adult at home: her ___",
+     "accepted": [
+      "grandfather",
+      "grandpa"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Yes, our grandfather”",
+     "translationVi": "Người lớn ở nhà: ông.",
+     "speakEn": "Adult at home: her grandfather"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The doctor will come at ___ this afternoon",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“at two this afternoon”",
+     "translationVi": "Bác sĩ sẽ đến lúc hai giờ chiều nay.",
+     "speakEn": "The doctor will come at two this afternoon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Polly can have a little ice ___",
+     "accepted": [
+      "cream"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She wants to have ice cream”",
+     "translationVi": "Polly được ăn một ít kem.",
+     "speakEn": "Polly can have a little ice cream"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.",
    "questions": [
@@ -281,7 +542,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +815,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• look as if + mệnh đề: trông như thể.\n• too + adj + to V.\n• for + khoảng thời gian → hoàn thành tiếp diễn.\n• Câu hỏi gián tiếp: why + S + was.\n• How + adj + S + V!.\n• that làm chủ ngữ, chỉ vật.\n• Điều kiện loại 3: if + had V3.\n• call off: hủy.\n• I hope not: mong là không.\n• a few + danh từ đếm được số nhiều.",
    "questions": [
@@ -872,7 +1133,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• while + quá khứ tiếp diễn (hoặc quá khứ đơn).\n• since → hiện tại hoàn thành.\n• It's no good V-ing.\n• Sự thật → hiện tại đơn.\n• hope + tương lai.",
    "questions": [
@@ -948,7 +1209,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• cloud → cloudless: không một gợn mây.\n• high → height: chiều cao.\n• forecast → forecaster: người dự báo thời tiết.\n• classify → classification: cách phân loại.\n• Bổ nghĩa cho strong → extremely.",
    "questions": [
@@ -1036,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Look! → hiện tại tiếp diễn.\n• prevent sb (from) V-ing.\n• so + tính từ: foggy.\n• So sánh thời tiết với thời tiết, không so sánh với miền nam: that in the south / in the south.\n• yesterday → quá khứ đơn.",
    "questions": [
@@ -1212,7 +1473,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• above the clouds: trên mây.\n• covered with.\n• on and off: lúc mưa lúc tạnh.\n• look up at.\n• be caught in a storm.",
    "questions": [
@@ -1289,7 +1550,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• For + khoảng thời gian.\n• That's all / that's it: chỉ thế thôi.\n• Hardly ever: hầu như không bao giờ.\n• With + N: có.\n• Within a day: trong vòng một ngày.",
    "questions": [
@@ -1370,7 +1631,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Before 1802 clouds had no names.\n• made medicines for a living.\n• stared out of the window at the sky instead of listening to his teachers.\n• Cumulus means \"a pile\".\n• thought at first that somebody was playing a joke on him.",
    "questions": [
@@ -1535,7 +1796,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• wish + quá khứ đơn.\n• so … that = such a … that.\n• in case + hiện tại đơn; in case of + danh từ.\n• Bị động với could.\n• Hiện tại hoàn thành tiếp diễn.",
    "questions": [
@@ -1633,7 +1894,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• It is adj to V.\n• By the time + quá khứ đơn, quá khứ hoàn thành.\n• as … as.\n• enjoy V-ing.\n• Câu hỏi gián tiếp không đảo ngữ.",
    "questions": [

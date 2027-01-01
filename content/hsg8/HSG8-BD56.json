@@ -3,12 +3,269 @@
  "title": "Bộ đề 56 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Chloe và Harry nói chuyện về việc quên sinh nhật bạn thân. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• forget: quên.\n• apologise: xin lỗi.\n• best friend: bạn thân.\n• idea: ý tưởng.\n• cake: bánh.",
+   "transcript": "Harry: You look sad, Chloe. What's the matter?\nChloe: Yesterday was Linda's birthday, and I forgot it. She's my best friend!\nHarry: Oh dear. Was she angry?\nChloe: She didn't say anything, and that's even worse. I only found out this morning, when I saw her new watch.\nHarry: Have you said sorry?\nChloe: Not yet. I don't know how.\nHarry: Just tell her the truth. Good friends understand that.\nChloe: But I want to do something nice, too. Shall I buy her an expensive present?\nHarry: No. I know something better. What does she like?\nChloe: She loves playing badminton, and she's always wanted to see the sunrise from the hill.\nHarry: So get up early on Saturday, take her up there and have breakfast together.\nChloe: That's a brilliant idea! I'll make her favourite pancakes.\nHarry: And put this date in your phone for next year.\nChloe: I'll do it right now. By the way, Harry, when's your birthday?\nHarry: It was last Thursday.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD56-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Chloe sad?",
+     "options": [
+      "Her friend shouted at her.",
+      "She lost her watch.",
+      "She forgot her friend's birthday.",
+      "Nobody came to her party."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Yesterday was Linda's birthday, and I forgot it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Linda không nói gì."
+      },
+      {
+       "index": 1,
+       "why": "Đồng hồ mới là của Linda."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Chloe buồn? – Cô quên sinh nhật bạn.",
+     "speakEn": "Why is Chloe sad? She forgot her friend's birthday."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Chloe find out?",
+     "options": [
+      "She saw a new watch.",
+      "Harry told her.",
+      "Linda told her.",
+      "She looked at her phone."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“when I saw her new watch”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Linda không nói gì."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chloe phát hiện ra bằng cách nào? – Cô thấy chiếc đồng hồ mới.",
+     "speakEn": "How did Chloe find out? She saw a new watch."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Harry think about an expensive present?",
+     "options": [
+      "It is the best way.",
+      "Linda will love it.",
+      "Chloe should buy two.",
+      "It isn't a good idea."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No. I know something better”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Harry nghĩ gì về món quà đắt tiền? – Đó không phải ý hay.",
+     "speakEn": "What does Harry think about an expensive present? It isn't a good idea."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Chloe and Linda do on Saturday?",
+     "options": [
+      "Play badminton",
+      "Watch the sunrise",
+      "Go shopping",
+      "Have dinner together"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“take her up there and have breakfast together”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Linda thích cầu lông nhưng đó không phải kế hoạch."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Hai bạn ăn sáng chứ không ăn tối."
+      }
+     ],
+     "translationVi": "Thứ Bảy Chloe và Linda sẽ làm gì? – Ngắm mặt trời mọc.",
+     "speakEn": "What will Chloe and Linda do on Saturday? Watch the sunrise."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do we learn at the end?",
+     "options": [
+      "Harry forgot Linda's birthday.",
+      "Harry's birthday is today.",
+      "Chloe's birthday is next week.",
+      "Chloe forgot Harry's birthday, too."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was last Thursday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Sinh nhật Harry đã qua."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Cuối bài ta biết điều gì? – Chloe cũng quên sinh nhật Harry.",
+     "speakEn": "What do we learn at the end? Chloe forgot Harry's birthday, too."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Lucy gọi điện đến khu trượt băng trong nhà. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• ice rink: sân trượt băng.\n• skate: giày trượt.\n• glove: găng tay.\n• size: cỡ.\n• fall: ngã.",
+   "transcript": "Man: Ice World, good afternoon.\nLucy: Good afternoon. I've never been on ice before. Can beginners come to you?\nMan: Sure! Sunday morning is the best time. It isn't so busy then.\nLucy: How much does it cost?\nMan: Seven pounds for two hours. That includes the skates.\nLucy: Do you have skates for big feet? My dad's coming with me.\nMan: We have all sizes. What's his?\nLucy: Forty-six.\nMan: That's fine. Please bring thick socks and gloves. You can't go on the ice without gloves.\nLucy: Is there anyone who can teach us?\nMan: Yes, we have a teacher called Nina. A lesson is thirty minutes.\nLucy: Good. My dad will need it. He says he was great at skating when he was young.\nMan: They all say that. Is there anything else?\nLucy: Yes. Where are you, please?\nMan: We're behind the train station. There's a big picture of a polar bear on the door.\nLucy: Thanks. And is there a doctor?\nMan: Yes. He's usually busy with the dads.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD56-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Best time for beginners: Sunday ___",
+     "accepted": [
+      "morning"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Sunday morning is the best time”",
+     "translationVi": "Lúc tốt nhất cho người mới: sáng Chủ nhật.",
+     "speakEn": "Best time for beginners: Sunday morning"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price for two hours on the ice: £___",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Seven pounds for two hours”",
+     "translationVi": "Giá hai tiếng trượt băng: bảy bảng.",
+     "speakEn": "Price for two hours on the ice: £seven"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "You can't go on the ice without ___",
+     "accepted": [
+      "gloves"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can't go on the ice without gloves”",
+     "translationVi": "Không được xuống sân băng nếu không có găng tay.",
+     "speakEn": "You can't go on the ice without gloves"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Length of a skating lesson: ___ minutes",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A lesson is thirty minutes”",
+     "translationVi": "Một buổi học trượt băng dài ba mươi phút.",
+     "speakEn": "Length of a skating lesson: thirty minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ice World is behind the train ___",
+     "accepted": [
+      "station"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We're behind the train station”",
+     "translationVi": "Ice World ở phía sau ga tàu.",
+     "speakEn": "Ice World is behind the train station"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Picture on the door: a polar ___",
+     "accepted": [
+      "bear"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a big picture of a polar bear”",
+     "translationVi": "Hình trên cửa: một con gấu trắng.",
+     "speakEn": "Picture on the door: a polar bear"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother), /uː/ (move) hoặc /ʊ/ (woman, wolf).\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• come up with. • why you like. • what life was like. • not until. • enjoy oneself. • do sb a favour. • as long as. • Trật tự tính từ. • How long have you. • Hold on.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• told. • emigrated. • is getting. • is trying. • remember V-ing.",
    "questions": [
@@ -947,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• beautifully. • decision. • communication. • unexpected. • excitement.",
    "questions": [
@@ -1055,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• not only … but also. • get better. • make sb V. • where. • have seen.",
    "questions": [
@@ -1129,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• come to a decision. • in English. • made of. • run into. • laugh at.",
    "questions": [
@@ -1205,7 +1462,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• put together. • so. • which. • instead of. • still.",
    "questions": [
@@ -1370,7 +1627,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Lá thư gửi chính mình: nỗi sợ, sự thay đổi, thông điệp.",
    "questions": [
@@ -1535,7 +1792,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• how long I had known. • colder and colder. • as long as. • Not only does she. • so … that.",
    "questions": [
@@ -1642,7 +1899,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• want to V. • tell the story of. • teach oneself. • like … about. • will have read.",
    "questions": [

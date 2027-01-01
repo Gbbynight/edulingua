@@ -3,12 +3,271 @@
  "title": "Bộ đề 52 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Oscar nói chuyện về chiếc xe đạp tự phát điện. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• invention: phát minh.\n• electricity: điện.\n• pedal: đạp.\n• wheel: bánh xe.\n• light: bóng đèn.",
+   "transcript": "Oscar: What's that machine in your garage, Emma? It looks like half a bicycle.\nEmma: It's my invention for the science show. When you ride it, it makes electricity.\nOscar: Really? Enough for a television?\nEmma: No, only for a small lamp or a phone. My old bike was too small for me, so I used that.\nOscar: Did anybody help you?\nEmma: My grandfather did. He repaired radios for thirty years.\nOscar: Can I try it?\nEmma: Sure. Sit down and start. Look, the light is on!\nOscar: Wow! But my legs hurt already.\nEmma: That's the idea. Now you know how much work a small lamp is. At home we turn off every light now.\nOscar: How long does it take to fill a phone?\nEmma: About two hours.\nOscar: Two hours on this thing? I'd rather read a book.\nEmma: My mother says the same. She wants to put one in my brother's room. No riding, no computer games!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD52-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Emma use for her machine?",
+     "options": [
+      "A new bike",
+      "A television",
+      "Her old bike",
+      "An old radio"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My old bike was too small for me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Oscar chỉ hỏi máy có đủ chạy ti-vi không."
+      },
+      {
+       "index": 3,
+       "why": "Ông từng sửa radio."
+      }
+     ],
+     "translationVi": "Emma dùng gì để làm máy? – Chiếc xe đạp cũ.",
+     "speakEn": "What did Emma use for her machine? Her old bike."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can the machine give power to?",
+     "options": [
+      "A television",
+      "A computer",
+      "A fridge",
+      "A small lamp"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“only for a small lamp or a phone”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Emma nói là không đủ."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Máy cấp điện được cho thứ gì? – Một chiếc đèn nhỏ.",
+     "speakEn": "What can the machine give power to? A small lamp."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was her grandfather's job?",
+     "options": [
+      "He repaired radios.",
+      "He sold bikes.",
+      "He was a teacher.",
+      "He made lamps."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He repaired radios for thirty years”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ông của Emma từng làm nghề gì? – Sửa radio.",
+     "speakEn": "What was her grandfather's job? He repaired radios."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What has Emma's family learned?",
+     "options": [
+      "To ride faster",
+      "To save electricity",
+      "To read more books",
+      "To repair things"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“At home we turn off every light now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Oscar mới là người muốn đọc sách."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Gia đình Emma học được điều gì? – Tiết kiệm điện.",
+     "speakEn": "What has Emma's family learned? To save electricity."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does the mother want a machine for the brother?",
+     "options": [
+      "He plays too many games.",
+      "He needs a new bike.",
+      "He is ill.",
+      "He is afraid of the dark."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No riding, no computer games”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao mẹ muốn có một cái máy cho em trai? – Em chơi điện tử quá nhiều.",
+     "speakEn": "Why does the mother want a machine for the brother? He plays too many games."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Sophie gọi điện đến vườn thực vật. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• botanic garden: vườn thực vật.\n• cactus: xương rồng.\n• greenhouse: nhà kính.\n• guide: người hướng dẫn.\n• picnic: dã ngoại.",
+   "transcript": "Man: Botanic Garden, how can I help?\nSophie: Hello. My class wants to draw some plants for an art project. Can we come to you?\nMan: Of course. We have many school classes here. How many students are there?\nSophie: There are twenty-six of us, and one teacher.\nMan: Good. Which plants would you like to draw?\nSophie: Our topic is the desert. So we need cactuses, I think.\nMan: Then you should go to house number four. It's very warm in there, so don't wear thick clothes.\nSophie: Can we sit on the floor?\nMan: Yes, but not too close to the plants. Last week a boy sat on one. His drawing wasn't very good after that.\nSophie: Poor boy! When are you open?\nMan: Every day from eight to five. The morning is best, because it's quiet.\nSophie: Do we have to pay?\nMan: Students don't pay on Tuesdays. On other days it's one pound.\nSophie: Then we'll come on Tuesday. Can we eat there?\nMan: Yes, there are tables next to the lake.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD52-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sophie's class will draw plants for an ___ project",
+     "accepted": [
+      "art"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“for an art project”",
+     "translationVi": "Lớp Sophie vẽ cây cho một dự án mĩ thuật.",
+     "speakEn": "Sophie's class will draw plants for an art project"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of students in Sophie's class: ___",
+     "accepted": [
+      "twenty-six",
+      "26",
+      "twenty six"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are twenty-six of us”",
+     "translationVi": "Số học sinh: hai mươi sáu.",
+     "speakEn": "Number of students in Sophie's class: twenty-six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Topic of the drawings: the ___",
+     "accepted": [
+      "desert"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our topic is the desert”",
+     "translationVi": "Chủ đề các bức vẽ: sa mạc.",
+     "speakEn": "Topic of the drawings: the desert"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They should go to house number ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you should go to house number four”",
+     "translationVi": "Họ nên đến nhà kính số bốn.",
+     "speakEn": "They should go to house number four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students don't pay on ___",
+     "accepted": [
+      "Tuesdays",
+      "Tuesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Students don't pay on Tuesdays”",
+     "translationVi": "Học sinh được miễn phí vào thứ Ba.",
+     "speakEn": "Students don't pay on Tuesdays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They can eat next to the ___",
+     "accepted": [
+      "lake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there are tables next to the lake”",
+     "translationVi": "Họ có thể ăn ở cạnh hồ.",
+     "speakEn": "They can eat next to the lake"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• needle. • farm products. • V3 rút gọn. • frightening. • decide not to V. • dare to V. • be used to V. • spend time V-ing. • Sure.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• were raised. • asked if … had. • have lived since. • would like sb to V. • is having.",
    "questions": [
@@ -947,7 +1206,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• struggle. • invitation. • production. • improvements. • opposites.",
    "questions": [
@@ -1057,7 +1316,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• look for. • who. • has been harvested. • not … any. • It took us … to V.",
    "questions": [
@@ -1130,7 +1389,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in order to. • look up. • on his own. • in the middle of. • since childhood.",
    "questions": [
@@ -1204,7 +1463,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• false. • the whole. • long before. • asked if. • were changed.",
    "questions": [
@@ -1369,7 +1628,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Phỏng vấn người nuôi ong: sự thật về ong, giọng hài hước.",
    "questions": [
@@ -1534,7 +1793,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• which. • have learnt since. • asked where. • cheaper than. • Điều kiện loại 2.",
    "questions": [
@@ -1640,7 +1899,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• to V mục đích. • is cleaned. • would like to V. • as he used to. • when … was built.",
    "questions": [

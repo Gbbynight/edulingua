@@ -3,12 +3,269 @@
  "title": "Bộ đề 55 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Leo nói chuyện về chuyến đi chợ phiên vùng cao. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• market: chợ phiên.\n• embroidery: đồ thêu.\n• corn: ngô.\n• flute: sáo.\n• neighbour: hàng xóm.",
+   "transcript": "Leo: That's a beautiful jacket, Kate. Is it new?\nKate: I bought it at a market in the mountains. A woman made it by hand, and it took her three months.\nLeo: Three months for one jacket?\nKate: Yes. Every picture on it tells a story. This one is about a girl who married a tiger.\nLeo: Was it expensive?\nKate: She asked for very little, so my father paid her more. She didn't understand, and she gave him a chicken.\nLeo: A live one?\nKate: Yes! It sat on my knees in the bus for six hours.\nLeo: What else did you see?\nKate: There were people from five different groups, all in colourful clothes. Some of them had walked all night to get there.\nLeo: Just to sell things?\nKate: No, many come to meet friends. They eat, talk and play the flute.\nLeo: So where's the chicken now?\nKate: In our garden. It wakes up the whole street at four. The neighbours want us to take it back.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD55-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How was the jacket made?",
+     "options": [
+      "By machine",
+      "By hand",
+      "In a factory",
+      "By Kate's mother"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A woman made it by hand”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chiếc áo được làm thế nào? – Làm bằng tay.",
+     "speakEn": "How was the jacket made? By hand."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do the pictures on the jacket do?",
+     "options": [
+      "They show the price.",
+      "They keep the rain out.",
+      "They show the woman's family.",
+      "They tell stories."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Every picture on it tells a story”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Các hình trên áo có ý nghĩa gì? – Chúng kể chuyện.",
+     "speakEn": "What do the pictures on the jacket do? They tell stories."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did the woman give Kate's father a chicken?",
+     "options": [
+      "He had bought two jackets.",
+      "He asked for it.",
+      "He had given her extra money.",
+      "He was hungry."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my father paid her more”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao người phụ nữ tặng bố Kate con gà? – Ông trả thêm tiền.",
+     "speakEn": "Why did the woman give Kate's father a chicken? He had given her extra money."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why do many people come to the market?",
+     "options": [
+      "To see their friends",
+      "To learn the flute",
+      "To find work",
+      "To take the bus"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“many come to meet friends”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Họ thổi sáo cho vui."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao nhiều người đến chợ? – Để gặp bạn bè.",
+     "speakEn": "Why do many people come to the market? To see their friends."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the problem now?",
+     "options": [
+      "The chicken is ill.",
+      "The jacket is too small.",
+      "The garden is too small.",
+      "The chicken is too noisy."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It wakes up the whole street at four”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Giờ có vấn đề gì? – Con gà quá ồn.",
+     "speakEn": "What is the problem now? The chicken is too noisy."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Megan gọi điện đến đài truyền hình để tham gia trò chơi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• quiz: trò đố vui.\n• contestant: người chơi.\n• spelling: đánh vần.\n• geography: địa lí.\n• prize: giải thưởng.",
+   "transcript": "Man: Channel Six, Junior Quiz. What's your name?\nMegan: I'm Megan Hill. I'd like to be on your show.\nMan: Great! How old are you, Megan?\nMegan: I'm twelve, but I'll be thirteen in April.\nMan: That's perfect. Everybody on the show must be under fifteen. Which school do you go to?\nMegan: River School, in Oxford.\nMan: And what's your best subject?\nMegan: Geography. I know the capital of every country in the world.\nMan: Really? What's the capital of Mongolia?\nMegan: Ulaanbaatar. That's easy.\nMan: Excellent! And what's your weak point?\nMegan: Sport. I don't know anything about football.\nMan: Don't worry. You can bring a friend to help you with one question.\nMegan: Then I'll bring my brother. He thinks about nothing else.\nMan: Fine. Can you come to the studio on Wednesday the ninth? We start at two.\nMegan: Yes, I can. What can I win?\nMan: A trip to Scotland for four people.\nMegan: I already know the capital!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD55-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan is ___ years old now",
+     "accepted": [
+      "twelve",
+      "12"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm twelve, but I'll be thirteen”",
+     "translationVi": "Megan hiện mười hai tuổi.",
+     "speakEn": "Megan is twelve years old now"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan's best subject: ___",
+     "accepted": [
+      "geography"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Geography. I know the capital”",
+     "translationVi": "Môn Megan giỏi nhất: Địa lí.",
+     "speakEn": "Megan's best subject: geography"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan is not good at ___",
+     "accepted": [
+      "sport",
+      "sports"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Sport. I don't know anything about football”",
+     "translationVi": "Megan không giỏi về thể thao.",
+     "speakEn": "Megan is not good at sport"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan will bring her ___ to help her",
+     "accepted": [
+      "brother"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then I'll bring my brother”",
+     "translationVi": "Megan sẽ đưa anh trai đến giúp.",
+     "speakEn": "Megan will bring her brother to help her"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Day to go to the studio: ___ the ninth",
+     "accepted": [
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on Wednesday the ninth”",
+     "translationVi": "Ngày đến trường quay: thứ Tư ngày chín.",
+     "speakEn": "Day to go to the studio: Wednesday the ninth"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Prize of the quiz: a trip to ___",
+     "accepted": [
+      "Scotland"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A trip to Scotland for four people”",
+     "translationVi": "Giải của trò đố vui: chuyến đi Xcốt-len.",
+     "speakEn": "Prize of the quiz: a trip to Scotland"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch, want), /e/ (any, many), /ɪ/ (đuôi -age của village).\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (rule, include, flute) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +538,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +811,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• remain. • outskirts. • credible. • flesh and blood. • Had they not. • I'd rather you told. • to our regret. • unreasonable. • It was … that. • Never mind.",
    "questions": [
@@ -872,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• would have booked. • was built. • V-ing kết quả. • deny V-ing. • had been sold.",
    "questions": [
@@ -947,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• membership. • knowledgeable. • disqualified. • unpredictable. • determination.",
    "questions": [
@@ -1055,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• irresponsibly. • otherwise. • Were I … would. • belong to. • so many people.",
    "questions": [
@@ -1129,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on the point of. • burst into tears. • turn back. • an expert on. • based on.",
    "questions": [
@@ -1207,7 +1464,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• win a prize. • since. • until. • who. • a game.",
    "questions": [
@@ -1286,7 +1543,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện cứu nhà hát cũ: nguyên nhân, ý tưởng, kết quả.",
    "questions": [
@@ -1451,7 +1708,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• It was because … that. • Had they not. • I'd rather you didn't. • Much to our regret. • determination to V.",
    "questions": [
@@ -1547,7 +1804,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• used to be full of. • Not only was. • wish + had V3. • whose. • couldn't have V3.",
    "questions": [

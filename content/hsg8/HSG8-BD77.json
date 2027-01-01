@@ -3,12 +3,274 @@
  "title": "Bộ đề 77 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Chloe và Leo nói chuyện về con rùa già của gia đình. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tortoise: rùa cạn.\n• shell: mai rùa.\n• lettuce: rau xà lách.\n• winter: mùa đông.\n• fridge: tủ lạnh.",
+   "transcript": "Leo: Is this your pet, Chloe? A tortoise?\nChloe: Yes, this is Henry. He's fifty-eight years old. He belonged to my grandfather first.\nLeo: He's older than my dad! What does he eat?\nChloe: Lettuce, flowers and, if nobody's looking, my mother's strawberries.\nLeo: Does he sleep in the garden?\nChloe: In summer he does. In winter he sleeps for four months, and do you know where? In our fridge!\nLeo: You're joking! In the fridge?\nChloe: No, really. Our old fridge in the garage. The vet told us to do it. It's never too cold or too warm in there.\nLeo: So you open the door for some milk, and there's Henry.\nChloe: We don't keep any food in it, silly!\nLeo: Does he ever run away?\nChloe: Once. We looked for him for five days. He was under the neighbour's car, and he'd only gone forty metres.\nLeo: He wasn't in a hurry, then.\nChloe: He never is. That's why he's fifty-eight.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD77-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who had the tortoise before?",
+     "options": [
+      "Leo's father",
+      "The neighbour",
+      "Chloe's grandfather",
+      "The vet"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He belonged to my grandfather first”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Leo chỉ so tuổi với bố."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Trước đây ai nuôi con rùa? – Ông của Chloe.",
+     "speakEn": "Who had the tortoise before? Chloe's grandfather."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Henry eat secretly?",
+     "options": [
+      "Strawberries",
+      "Flowers",
+      "Lettuce",
+      "Cheese"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“if nobody's looking, my mother's strawberries”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Hoa là thức ăn bình thường."
+      },
+      {
+       "index": 2,
+       "why": "Rau là thức ăn bình thường."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Henry ăn vụng thứ gì? – Dâu tây.",
+     "speakEn": "What does Henry eat secretly? Strawberries."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Henry sleep in a fridge in winter?",
+     "options": [
+      "He likes the food there.",
+      "It is dark and quiet.",
+      "The garden is too small.",
+      "The temperature is right."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's never too cold or too warm in there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trong tủ không có đồ ăn."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao mùa đông Henry ngủ trong tủ lạnh? – Nhiệt độ vừa phải.",
+     "speakEn": "Why does Henry sleep in a fridge in winter? The temperature is right."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where is the fridge?",
+     "options": [
+      "In the kitchen",
+      "In the garage",
+      "In the garden",
+      "At the vet's"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our old fridge in the garage”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Mùa hè Henry mới ngủ ngoài vườn."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chiếc tủ lạnh ở đâu? – Trong nhà để xe.",
+     "speakEn": "Where is the fridge? In the garage."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened when Henry ran away?",
+     "options": [
+      "He was never found.",
+      "He didn't go far.",
+      "A car hit him.",
+      "A neighbour kept him."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he'd only gone forty metres”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Nó chỉ nằm dưới gầm xe."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra khi Henry bỏ đi? – Nó không đi xa.",
+     "speakEn": "What happened when Henry ran away? He didn't go far."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một cô nhân viên cứu hộ dặn khách ở bãi biển. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• lifeguard: nhân viên cứu hộ.\n• flag: cờ.\n• jellyfish: sứa.\n• sunburn: cháy nắng.\n• wave: sóng.",
+   "transcript": "Woman: Good morning, everybody. This is your lifeguard speaking. Welcome to Long Beach.\nWoman: Today the sea is quite calm, and the water is twenty-five degrees. Please swim only between the two yellow flags.\nWoman: If you see a red flag, come out of the water at once. That means the waves are too strong.\nWoman: We have some jellyfish near the rocks this week. They're small, but they can hurt you. If one touches you, come to me. Don't put sand on it.\nWoman: The sun is very strong between eleven and three. Wear a hat, use sun cream and drink enough water.\nWoman: Parents, please stay near your children. Two little girls got lost yesterday. We found them at the ice cream shop, of course.\nWoman: You can rent a small boat behind the café. It's eight pounds an hour.\nWoman: And please don't feed the seabirds. One of them took a man's sandwich this morning.\nWoman: Then it came back for his sunglasses. Have a nice day, and take care.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD77-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The water is ___ degrees today",
+     "accepted": [
+      "twenty-five",
+      "25",
+      "twenty five"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the water is twenty-five degrees”",
+     "translationVi": "Hôm nay nước biển hai mươi lăm độ.",
+     "speakEn": "The water is twenty-five degrees today"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Swim only between the two ___ flags",
+     "accepted": [
+      "yellow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“between the two yellow flags”",
+     "translationVi": "Chỉ bơi giữa hai lá cờ vàng.",
+     "speakEn": "Swim only between the two yellow flags"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There are jellyfish near the ___",
+     "accepted": [
+      "rocks",
+      "rock"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“some jellyfish near the rocks”",
+     "translationVi": "Có sứa gần mấy tảng đá.",
+     "speakEn": "There are jellyfish near the rocks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The sun is very strong between eleven and ___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“between eleven and three”",
+     "translationVi": "Nắng rất gắt từ mười một giờ đến ba giờ.",
+     "speakEn": "The sun is very strong between eleven and three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of a small boat: £___ an hour",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's eight pounds an hour”",
+     "translationVi": "Giá thuê thuyền nhỏ: tám bảng một giờ.",
+     "speakEn": "Price of a small boat: £eight an hour"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors shouldn't feed the ___",
+     "accepted": [
+      "seabirds",
+      "birds",
+      "seabird"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please don't feed the seabirds”",
+     "translationVi": "Khách không nên cho chim biển ăn.",
+     "speakEn": "Visitors shouldn't feed the seabirds"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart; /ɪə/ trong dear, hear, theatre.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.",
    "questions": [
@@ -281,7 +543,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +816,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• ask sb for sth: xin ai cái gì.\n• as + nguyên cấp + as.\n• so much (of) … that.\n• nothing: không gì (câu mang nghĩa phủ định).\n• find it + adj + to V.\n• keep out: ngăn không cho vào.\n• Hardly đứng đầu → đảo ngữ had + S + V3.\n• a war against: cuộc chiến chống lại.\n• Ngạc nhiên: You're kidding!.\n• go down: giảm.",
    "questions": [
@@ -872,7 +1134,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động, việc xảy ra trước.\n• Điều kiện loại 2.\n• tired of V-ing.\n• It is the third time + hiện tại hoàn thành.\n• that week (quá khứ) → quá khứ đơn.",
    "questions": [
@@ -946,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• complain → complaint: lời phàn nàn.\n• fail → failure: thất bại.\n• success → unsuccessful: không thành công.\n• Bổ nghĩa cho move → silently.\n• produce → production: sản lượng, việc sản xuất.",
    "questions": [
@@ -1040,7 +1302,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• two metres high/tall.\n• so + adj + that.\n• Số đếm + danh từ số nhiều.\n• whose + danh từ.\n• decide (not) to V.",
    "questions": [
@@ -1211,7 +1473,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• break through: phá qua.\n• complain about.\n• … miles from.\n• give to.\n• give in: chịu thua.",
    "questions": [
@@ -1286,7 +1548,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Out of: từ.\n• Look like: trông giống.\n• Sit on: đậu trên.\n• Himself: chính chú.\n• Since: kể từ đó.",
    "questions": [
@@ -1363,7 +1625,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• had feathers.\n• water, and fields full of food.\n• the emus broke up into small groups.\n• if he had soldiers as tough as emus.\n• that worked much better than guns.",
    "questions": [
@@ -1528,7 +1790,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• not as … as.\n• Bị động với hai tân ngữ.\n• although = but.\n• Câu hỏi gián tiếp: lùi thì.\n• so … that = such a … that.",
    "questions": [
@@ -1626,7 +1888,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• before + quá khứ đơn; quá khứ hoàn thành.\n• It is adj to V.\n• wish + quá khứ đơn.\n• the second + so sánh nhất.\n• Câu hỏi bị động.",
    "questions": [

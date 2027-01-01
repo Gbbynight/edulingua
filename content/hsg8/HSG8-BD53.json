@@ -3,12 +3,270 @@
  "title": "Bộ đề 53 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 8 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Adam nói chuyện về người bà học dùng mạng xã hội. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• video call: gọi video.\n• message: tin nhắn.\n• smiley: mặt cười.\n• account: tài khoản.\n• proud: tự hào.",
+   "transcript": "Adam: Why are you laughing at your phone, Lily?\nLily: My grandmother has joined our family chat. She's seventy-four, and she writes more messages than all of us together.\nAdam: That's cool. Who taught her?\nLily: I did, last weekend. First she held the phone upside down. Then she took thirty photos of her own thumb.\nAdam: And now?\nLily: Now she sends a picture of her breakfast every morning. Today it was soup, and she put a crying face next to it.\nAdam: Why? Was it bad?\nLily: No, it was delicious! She thinks that the face is sweating, because the soup was hot.\nAdam: I love her. My grandpa doesn't even want a mobile phone.\nLily: Mine says it's wonderful. She lives alone, and now she can see my baby cousin every evening.\nAdam: Does she call you, too?\nLily: Last night she called me at three in the morning.\nAdam: Was something wrong?\nLily: No. She wanted to know how to turn the phone off.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD53-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who taught Lily's grandmother to use the phone?",
+     "options": [
+      "Lily",
+      "Adam",
+      "Lily's cousin",
+      "Lily's mother"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I did, last weekend”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Em họ còn là em bé."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Ai dạy bà của Lily dùng điện thoại? – Lily.",
+     "speakEn": "Who taught Lily's grandmother to use the phone? Lily."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was wrong with her first photos?",
+     "options": [
+      "They were too dark.",
+      "They showed only her finger.",
+      "They were too small.",
+      "They were of other people."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“thirty photos of her own thumb”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Những bức ảnh đầu của bà bị sao? – Chỉ chụp ngón tay.",
+     "speakEn": "What was wrong with her first photos? They showed only her finger."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did she send a crying face?",
+     "options": [
+      "The soup was bad.",
+      "She was sad.",
+      "She had hurt herself.",
+      "She didn't understand the picture."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She thinks that the face is sweating”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Món súp rất ngon."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao bà gửi hình mặt khóc? – Bà hiểu nhầm hình đó.",
+     "speakEn": "Why did she send a crying face? She didn't understand the picture."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the grandmother like most about the phone?",
+     "options": [
+      "Playing games",
+      "Listening to music",
+      "Seeing the family",
+      "Reading the news"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she can see my baby cousin every evening”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Bà thích điều gì nhất ở điện thoại? – Nhìn thấy người thân.",
+     "speakEn": "What does the grandmother like most about the phone? Seeing the family."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did she call at three in the morning?",
+     "options": [
+      "She was ill.",
+      "She couldn't find her glasses.",
+      "She couldn't turn off the phone.",
+      "She was lonely."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“how to turn the phone off”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Bà sống một mình nhưng không gọi vì lí do đó."
+      }
+     ],
+     "translationVi": "Vì sao bà gọi lúc ba giờ sáng? – Bà không biết tắt máy.",
+     "speakEn": "Why did she call at three in the morning? She couldn't turn off the phone."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ben gọi điện đặt vé xem xiếc. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• circus: rạp xiếc.\n• clown: chú hề.\n• row: hàng ghế.\n• magician: ảo thuật gia.\n• acrobat: diễn viên nhào lộn.",
+   "transcript": "Woman: Golden Star Circus, good morning.\nBen: Good morning. Are there any tickets for Saturday evening?\nWoman: No, Saturday evening is full. But we have a show on Sunday afternoon at three.\nBen: That's fine. I need six tickets, please. Two adults and four children.\nWoman: Adults pay ten pounds, and children pay five. So that's forty pounds.\nBen: Okay. Are there any animals in the show?\nWoman: No, we don't use animals any more. But there are singers, dancers and a wonderful magician.\nBen: My little sister loves clowns.\nWoman: We have two. They're twin brothers, and they fight about a cake.\nBen: Ha! Where are our seats?\nWoman: In the first row. But I must tell you something. The people in the first row sometimes get wet.\nBen: From the clowns?\nWoman: Yes. So don't wear your best clothes.\nBen: No problem. My dad always wears his old coat. Where do we get the tickets?\nWoman: At the red tent next to the entrance. Please be there by half past two.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD53-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben will go to the circus on ___ afternoon",
+     "accepted": [
+      "Sunday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a show on Sunday afternoon”",
+     "translationVi": "Ben sẽ đi xem xiếc chiều Chủ nhật.",
+     "speakEn": "Ben will go to the circus on Sunday afternoon"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of circus tickets: ___",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I need six tickets, please”",
+     "translationVi": "Số vé xiếc: sáu.",
+     "speakEn": "Number of circus tickets: six"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben has to pay £___ altogether",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“So that's forty pounds”",
+     "translationVi": "Ben phải trả tất cả bốn mươi bảng.",
+     "speakEn": "Ben has to pay £forty altogether"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There are no ___ in this circus",
+     "accepted": [
+      "animals"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we don't use animals any more”",
+     "translationVi": "Rạp xiếc này không có thú.",
+     "speakEn": "There are no animals in this circus"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Their seats are in the ___ row",
+     "accepted": [
+      "first",
+      "1st"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In the first row”",
+     "translationVi": "Ghế của họ ở hàng đầu.",
+     "speakEn": "Their seats are in the first row"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Get the tickets at the ___ tent",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At the red tent next to the entrance”",
+     "translationVi": "Lấy vé ở chiếc lều đỏ.",
+     "speakEn": "Get the tickets at the red tent"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• y cuối từ một âm tiết và trong động từ như reply, apply, deny, rely đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/. Ở giữa từ, y đọc /aɪ/ (cycle) hoặc /ɪ/ (system).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɪə/ trong dear, hear, theatre; /eə/ trong wear, bear; /ɜː/ trong earth, heard.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +539,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +812,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• accuse of. • Not until … did. • after being V3. • take over. • if possible. • That + mệnh đề. • otherwise. • 90 minutes is. • the older of the two. • I hope not.",
    "questions": [
@@ -872,7 +1130,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• hear sb V-ing. • see sth V3. • are visiting. • without V-ing. • had been put off.",
    "questions": [
@@ -947,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• originally. • popularity. • intelligence. • seriously. • strength.",
    "questions": [
@@ -1055,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• taken. • put off. • charge with. • a way of V-ing. • Neither of … is.",
    "questions": [
@@ -1128,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• accompanied by. • in favour of. • take off. • rely on. • through.",
    "questions": [
@@ -1203,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• sold for. • before. • whose. • make a difference. • enough to V.",
    "questions": [
@@ -1278,7 +1536,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Loài kì giông không chịu lớn: đặc điểm, y học, bảo tồn.",
    "questions": [
@@ -1443,7 +1701,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• Not until … did. • That + mệnh đề. • accuse sb of. • the longer of the two. • put off.",
    "questions": [
@@ -1535,7 +1793,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• V-ing rút gọn. • before V-ing. • such … that. • apologise to … for. • Two hours is.",
    "questions": [

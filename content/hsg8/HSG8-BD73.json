@@ -3,12 +3,271 @@
  "title": "Bộ đề 73 – Học sinh giỏi Tiếng Anh 8",
  "grade": 8,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 8. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Luke nói chuyện về một bức thư trong chai. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• bottle: chai.\n• message: lời nhắn.\n• beach: bãi biển.\n• reply: trả lời.\n• island: đảo.",
+   "transcript": "Luke: You won't believe this, Emma. I found a bottle on the beach with a letter in it!\nEmma: Really? What does it say?\nLuke: It's from a girl called Rosa. She lives on an island in Portugal. She was ten when she wrote it.\nEmma: When was that?\nLuke: Look at the date. It's been in the sea for nineteen years.\nEmma: So she's twenty-nine now! Is there an address?\nLuke: Yes, and a small drawing of her house. I wrote to her last week.\nEmma: Do you think she still lives there?\nLuke: I had an answer this morning! Her mother still lives in the house. She phoned Rosa, and Rosa sent me an email.\nEmma: What did she write?\nLuke: She's a captain now. Her ship comes to our harbour twice a year.\nEmma: So are you going to meet her?\nLuke: In October. And she wants to see the bottle.\nEmma: She could have brought the letter herself!\nLuke: Yes, but it was faster this way. Well, almost.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD73-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Luke find the bottle?",
+     "options": [
+      "In the harbour",
+      "On the beach",
+      "On a ship",
+      "On an island"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I found a bottle on the beach”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bến cảng là nơi tàu của Rosa ghé."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Hòn đảo là nơi Rosa từng sống."
+      }
+     ],
+     "translationVi": "Luke tìm thấy cái chai ở đâu? – Trên bãi biển.",
+     "speakEn": "Where did Luke find the bottle? On the beach."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How old was Rosa when she wrote the letter?",
+     "options": [
+      "Ten",
+      "Nineteen",
+      "Twenty-nine",
+      "Twelve"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She was ten when she wrote it”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mười chín là số năm bức thư ở dưới biển."
+      },
+      {
+       "index": 2,
+       "why": "Hai mươi chín là tuổi hiện nay."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Khi viết thư Rosa bao nhiêu tuổi? – Mười tuổi.",
+     "speakEn": "How old was Rosa when she wrote the letter? Ten."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who lives in the house now?",
+     "options": [
+      "Rosa",
+      "Nobody",
+      "Rosa's children",
+      "Rosa's mother"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Her mother still lives in the house”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Rosa không còn ở đó."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Giờ ai sống trong ngôi nhà? – Mẹ của Rosa.",
+     "speakEn": "Who lives in the house now? Rosa's mother."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Rosa's job?",
+     "options": [
+      "She is a teacher.",
+      "She draws pictures.",
+      "She works on a ship.",
+      "She works at the post office."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She's a captain now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 1,
+       "why": "Bức vẽ là từ hồi nhỏ."
+      },
+      {
+       "index": 3,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Rosa làm nghề gì? – Cô làm việc trên tàu.",
+     "speakEn": "What is Rosa's job? She works on a ship."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will happen in October?",
+     "options": [
+      "Luke will go to Portugal.",
+      "Emma will write a letter.",
+      "Rosa will move house.",
+      "Luke will meet Rosa."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“In October. And she wants to see the bottle”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Rosa sẽ đến chỗ Luke."
+      },
+      {
+       "index": 1,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Bài nghe không nhắc tới chi tiết này."
+      }
+     ],
+     "translationVi": "Tháng Mười sẽ có gì? – Luke gặp Rosa.",
+     "speakEn": "What will happen in October? Luke will meet Rosa."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Max gọi điện đặt pizza giao tận nhà. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• pizza: bánh pizza.\n• olive: quả ô-liu.\n• deliver: giao hàng.\n• doorbell: chuông cửa.\n• cash: tiền mặt.",
+   "transcript": "Woman: Mama Lucia's Pizza, good evening.\nMax: Good evening. I'd like three large pizzas, please. Two with cheese and tomato and one with chicken.\nWoman: Would you like olives on them?\nMax: Only on the chicken one. And four bottles of orange juice.\nWoman: We only have small bottles. Is that all right?\nMax: Yes, that's fine.\nWoman: So that's thirty-one pounds. Where do you live?\nMax: At sixty-two Garden Street. It's the house with the green door.\nWoman: And your phone number?\nMax: You've got it already. I call you every Friday.\nWoman: Ah, it's Max! Your pizzas will be there in forty minutes.\nMax: Great. Please don't ring the doorbell. My baby sister is sleeping. Just knock on the window.\nWoman: No problem. Are you having a party?\nMax: No, just a family dinner. My father has cooked today.\nWoman: So why do you need pizza?\nMax: Because my father has cooked today.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg8/HSG8-BD73-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of pizzas: ___",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“three large pizzas, please”",
+     "translationVi": "Số bánh pizza: ba.",
+     "speakEn": "Number of pizzas: three"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Drinks: four bottles of orange ___",
+     "accepted": [
+      "juice"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“four bottles of orange juice”",
+     "translationVi": "Đồ uống: bốn chai nước cam.",
+     "speakEn": "Drinks: four bottles of orange juice"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Max has to pay £___",
+     "accepted": [
+      "thirty-one",
+      "31",
+      "thirty one"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“So that's thirty-one pounds”",
+     "translationVi": "Max phải trả ba mươi mốt bảng.",
+     "speakEn": "Max has to pay £thirty-one"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Max's house has a green ___",
+     "accepted": [
+      "door"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the house with the green door”",
+     "translationVi": "Nhà Max có cửa màu xanh lá.",
+     "speakEn": "Max's house has a green door"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The pizzas will arrive in ___ minutes",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there in forty minutes”",
+     "translationVi": "Bánh sẽ đến sau bốn mươi phút.",
+     "speakEn": "The pizzas will arrive in forty minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't ring the bell. Knock on the ___",
+     "accepted": [
+      "window"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Just knock on the window”",
+     "translationVi": "Đừng bấm chuông. Hãy gõ cửa sổ.",
+     "speakEn": "Don't ring the bell. Knock on the window"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• -tion đọc /ʃn/; sau s đọc /tʃən/ (question).",
    "questions": [
@@ -281,7 +540,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +813,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• one of the + so sánh nhất.\n• in case: phòng khi.\n• make sth V.\n• without V-ing.\n• so + adj + that.\n• think (that) + mệnh đề.\n• too + adj + to V.\n• except: ngoại trừ.\n• Hỏi khoảng cách, đáp bằng thời gian đi.\n• Việc xảy ra trước một việc trong quá khứ → quá khứ hoàn thành.",
    "questions": [
@@ -872,7 +1131,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động.\n• while + quá khứ tiếp diễn.\n• for + khoảng thời gian → hiện tại hoàn thành.\n• would like sb to V.\n• Điều kiện loại 3.",
    "questions": [
@@ -949,7 +1208,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• mystery → mysterious: bí ẩn.\n• science → scientific: có tính khoa học.\n• surfacing → surface: bề mặt.\n• weight → weigh: nặng (động từ).\n• patience → patient: kiên nhẫn.",
    "questions": [
@@ -1044,7 +1303,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• hardly ever: hầu như không bao giờ.\n• much + so sánh hơn.\n• be made to V.\n• Sau dấu phẩy dùng which.\n• Câu hỏi gián tiếp không đảo ngữ.",
    "questions": [
@@ -1268,7 +1527,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in the middle of.\n• go up to: lên đến.\n• without: không có.\n• at night: vào ban đêm.\n• the size of.",
    "questions": [
@@ -1342,7 +1601,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• There was + danh từ số ít.\n• Call for help: gọi giúp đỡ.\n• Each of them: mỗi cái.\n• Which clock: đồng hồ nào.\n• How long: bao lâu.",
    "questions": [
@@ -1420,7 +1679,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• as if somebody had pulled them along.\n• measure how far they had gone.\n• They expected to wait five or ten years.\n• pushed the big pieces of ice against the stones.\n• The mystery was over.",
    "questions": [
@@ -1585,7 +1844,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại hoàn thành.\n• not as … as.\n• Lùi thì; yesterday → the day before.\n• Điều kiện loại 3.\n• so … that … not = too … to.",
    "questions": [
@@ -1685,7 +1944,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• begin to V/V-ing.\n• It took sb … to V.\n• should not + V.\n• most of the year.\n• Quá khứ đơn.",
    "questions": [
