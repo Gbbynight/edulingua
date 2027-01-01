@@ -90,17 +90,18 @@ export function lookupCandidates(word: string): string[] {
   const w = word.toLowerCase().replace(/[’]/g, "'").replace(/'s$/, "");
   const c = new Set<string>([w]);
   if (w.endsWith("ies") && w.length > 4) c.add(w.slice(0, -3) + "y");
-  if (w.endsWith("es") && w.length > 3) c.add(w.slice(0, -2));
+  // Thử gốc có "e" trước: notes → note (không phải not), hated → hate (không phải hat), caring → care (không phải car)
   if (w.endsWith("s") && !w.endsWith("ss") && w.length > 3) c.add(w.slice(0, -1));
+  if (w.endsWith("es") && w.length > 3) c.add(w.slice(0, -2));
   if (w.endsWith("ied") && w.length > 4) c.add(w.slice(0, -3) + "y");
   if (w.endsWith("ed") && w.length > 4) {
-    c.add(w.slice(0, -2));
     c.add(w.slice(0, -1));
+    c.add(w.slice(0, -2));
     if (/(.)\1ed$/.test(w)) c.add(w.slice(0, -3));
   }
   if (w.endsWith("ing") && w.length > 5) {
-    c.add(w.slice(0, -3));
     c.add(w.slice(0, -3) + "e");
+    c.add(w.slice(0, -3));
     if (/(.)\1ing$/.test(w)) c.add(w.slice(0, -4));
   }
   return [...c];
