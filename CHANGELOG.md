@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.21.1] – 01/01/2027 – So sánh trạng từ lớp 8
+- Hai chuyên đề So sánh hơn của trạng từ ngắn, So sánh trạng từ dài và bất quy tắc (lớp 8) có bảng đổi kiểu so sánh và trò ghép từ thành câu, 12 câu mới.
+- Chuyên đề trạng từ ngắn có thêm lý thuyết bằng, không bằng và nhất (as high as, the highest). Bài tập, đáp án và kết quả đã lưu giữ nguyên. Không có migration.
+
 ## [0.21.0] – 01/01/2027 – Cách đặt câu đúng (lớp 6)
 - Thêm bài mở đầu "Cách đặt câu đúng" ở đầu mục Ngữ pháp lớp 6 (khối 6 có 26 chuyên đề): khung câu chủ ngữ + động từ + tân ngữ, động từ cần hay không cần tân ngữ, chỗ khác tiếng Việt (listen to music, I am hungry, It rains), động từ đi với to V hay V-ing.
 - Có bảng so câu tiếng Việt với câu tiếng Anh theo từng mảnh, trò ghép từ thành câu (6 câu, mỗi câu một từ thừa, không tính điểm) và 18 câu bài tập ba mức có giải thích từng lựa chọn.

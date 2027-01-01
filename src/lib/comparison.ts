@@ -1,4 +1,4 @@
-/** Ghép câu so sánh (v0.15.2, lớp 7 từ v0.17.1): câu gốc giữ nguyên, chỉ thêm phần so sánh. Hàm thuần, không ghi điểm. */
+/** Ghép câu so sánh (v0.15.2, lớp 7 từ v0.17.1, trạng từ lớp 8 từ v0.17.2): câu gốc giữ nguyên, chỉ thêm phần so sánh. Hàm thuần, không ghi điểm. */
 export type Relation = "equal" | "lower" | "higher" | "top";
 type Compared = { vi: string; en: string; note: string };
 /** Một bảng đổi kiểu so sánh. Phần so sánh trong câu đánh dấu bằng *...* như ví dụ của chuyên đề. */
@@ -47,6 +47,26 @@ const quantitySet: BuilderSet = {
   },
 };
 
+type Adverb = { v: string; base: string; vi: [string, string]; er: string; est: string; rule: string };
+/** So sánh cách làm một việc: mỗi trạng từ đi với một động từ hợp nghĩa. */
+function adverbSet(chant: string, first: string, words: Record<string, Adverb>): BuilderSet {
+  return {
+    title: "Một câu gốc, bốn kiểu so sánh",
+    labels: { equal: "Bằng", lower: "Không bằng", higher: "Hơn", top: "Nhất" },
+    words: Object.keys(words), first, chant,
+    base: (w) => `Nam ${words[w].v} ${w}.`,
+    compare(rel, w) {
+      const { v, base, vi: [does, how], er, est, rule } = words[w];
+      switch (rel) {
+        case "equal": return { vi: `Nam ${does} ${how} *bằng* Long.`, en: `Nam ${v} *as* ${w} *as* Long.`, note: "Bằng nhau: kẹp trạng từ vào giữa hai chữ as. Trạng từ giữ nguyên." };
+        case "lower": return { vi: `Nam ${does} *không* ${how} *bằng* Long.`, en: `Nam *doesn't* ${base} *as* ${w} *as* Long.`, note: `Không bằng: đổi câu "bằng" sang phủ định. Sau doesn't dùng ${base}.${er.startsWith("more ") ? ` Cách nói khác: Nam ${v} less ${w} than Long.` : ""}` };
+        case "higher": return { vi: `Nam ${does} ${how} *hơn* Long.`, en: `Nam ${v} *${er} than* Long.`, note: rule };
+        case "top": return { vi: `Nam ${does} ${how} *nhất* lớp.`, en: `Nam ${v} *the ${est}* in the class.`, note: `${rule} So sánh nhất có the đứng trước.` };
+      }
+    },
+  };
+}
+
 const FUNNY = "Funny tận cùng phụ âm + y: đổi y thành i rồi nối đuôi.", GOOD = "Good là từ đặc biệt: better, best. Phải học thuộc.";
 export const SETS = {
   dog: adjectiveSet({ vi: "Chó của tớ", viOther: "chó của cậu", viAll: "trong ba con", en: "My dog is", enOther: "your dog" }, "big", {
@@ -64,6 +84,20 @@ export const SETS = {
     good: { vi: "hay", er: "better", est: "best", rule: GOOD },
   }),
   quantity: quantitySet,
+  shortAdverbs: adverbSet("ngắn thì nối đuôi, không thêm more, most.", "fast", {
+    fast: { v: "runs", base: "run", vi: ["chạy", "nhanh"], er: "faster", est: "fastest", rule: "Fast là trạng từ ngắn: nối đuôi -er, -est." },
+    hard: { v: "works", base: "work", vi: ["làm việc", "chăm"], er: "harder", est: "hardest", rule: "Hard là trạng từ ngắn: nối đuôi -er, -est. Đừng nhầm với hardly (hầu như không)." },
+    high: { v: "jumps", base: "jump", vi: ["nhảy", "cao"], er: "higher", est: "highest", rule: "High là trạng từ ngắn: nối đuôi -er, -est." },
+    late: { v: "goes to bed", base: "go to bed", vi: ["đi ngủ", "muộn"], er: "later", est: "latest", rule: "Late tận cùng là e: chỉ thêm -r, -st." },
+    early: { v: "gets up", base: "get up", vi: ["dậy", "sớm"], er: "earlier", est: "earliest", rule: "Early đổi y thành i rồi nối đuôi." },
+  }),
+  longAdverbs: adverbSet("đuôi -ly thì more, most đứng trước; well, badly phải học thuộc.", "quickly", {
+    quickly: { v: "eats", base: "eat", vi: ["ăn", "nhanh"], er: "more quickly", est: "most quickly", rule: "Quickly có đuôi -ly: giữ nguyên, đặt more, most đứng trước." },
+    carefully: { v: "writes", base: "write", vi: ["viết", "cẩn thận"], er: "more carefully", est: "most carefully", rule: "Carefully có đuôi -ly: giữ nguyên, đặt more, most đứng trước." },
+    clearly: { v: "speaks", base: "speak", vi: ["nói", "rõ"], er: "more clearly", est: "most clearly", rule: "Clearly có đuôi -ly: giữ nguyên, đặt more, most đứng trước." },
+    well: { v: "sings", base: "sing", vi: ["hát", "hay"], er: "better", est: "best", rule: "Well là từ đặc biệt: better, best." },
+    badly: { v: "draws", base: "draw", vi: ["vẽ", "xấu"], er: "worse", est: "worst", rule: "Badly là từ đặc biệt: worse, worst." },
+  }),
 };
 /** Bảng so sánh hiện ở từng chuyên đề. */
 export const BUILDERS: Record<string, { set: keyof typeof SETS; start: Relation }[]> = {
@@ -71,6 +105,8 @@ export const BUILDERS: Record<string, { set: keyof typeof SETS; start: Relation 
   superlatives: [{ set: "dog", start: "top" }],
   "comparatives-superlatives": [{ set: "song", start: "higher" }],
   "as-as": [{ set: "dog", start: "equal" }, { set: "quantity", start: "equal" }],
+  "comparative-adverbs-short": [{ set: "shortAdverbs", start: "higher" }],
+  "comparative-adverbs-long-irregular": [{ set: "longAdverbs", start: "higher" }],
 };
 
 export type Puzzle = { vi: string; /** Các mảnh theo thứ tự hiện trên màn hình, gồm một mảnh bẫy. */ tiles: string[]; answer: string[]; trap: string; why: string; /** Lời nhắc khi sai thứ tự, nếu khác câu so sánh. */ order?: string };
@@ -106,6 +142,22 @@ export const PUZZLES: Record<string, Puzzle[]> = {
     { vi: "Nam chạy không nhanh bằng anh của bạn ấy.", tiles: ["fast", "not", "as", "doesn't run", "his brother.", "as", "Nam"], answer: ["Nam", "doesn't run", "as", "fast", "as", "his brother."], trap: "not", why: "Doesn't đã có nghĩa là không, đừng thêm not." },
     { vi: "Tớ có nhiều bạn bằng cậu.", tiles: ["much", "friends", "as", "you.", "I have", "many", "as"], answer: ["I have", "as", "many", "friends", "as", "you."], trap: "much", why: "Friends đếm được nên dùng many. Much đi với danh từ không đếm được." },
     { vi: "Bố tớ không uống nhiều cà phê bằng mẹ tớ.", tiles: ["as", "many coffee", "my mum.", "doesn't drink", "much coffee", "as", "My dad"], answer: ["My dad", "doesn't drink", "as", "much coffee", "as", "my mum."], trap: "many coffee", why: "Coffee ở đây không đếm được nên dùng much." },
+  ],
+  "comparative-adverbs-short": [
+    { vi: "Thỏ chạy nhanh hơn rùa.", tiles: ["than", "Rabbits", "more", "faster", "tortoises.", "run"], answer: ["Rabbits", "run", "faster", "than", "tortoises."], trap: "more", why: "Faster đã có đuôi -er nghĩa là hơn, không thêm more." },
+    { vi: "Bố tớ dậy sớm hơn mẹ tớ.", tiles: ["earlyer", "my mum.", "gets up", "than", "My dad", "earlier"], answer: ["My dad", "gets up", "earlier", "than", "my mum."], trap: "earlyer", why: "Early đổi y thành i rồi thêm -er: earlier." },
+    { vi: "Xe buýt đến muộn hơn hôm qua.", tiles: ["lateer", "came", "yesterday.", "later", "The bus", "than"], answer: ["The bus", "came", "later", "than", "yesterday."], trap: "lateer", why: "Late tận cùng là e nên chỉ thêm -r: later." },
+    { vi: "Diều của tớ bay cao hơn nhiều so với diều của cậu.", tiles: ["than", "very higher", "flies", "yours.", "My kite", "much higher"], answer: ["My kite", "flies", "much higher", "than", "yours."], trap: "very higher", why: "Trước so sánh hơn dùng much, không dùng very." },
+    { vi: "Nam học chăm hơn anh của bạn ấy.", tiles: ["his brother.", "hardlier", "studies", "than", "harder", "Nam"], answer: ["Nam", "studies", "harder", "than", "his brother."], trap: "hardlier", why: "Trạng từ hard thêm -er: harder. Không có từ hardlier." },
+    { vi: "Lan bơi nhanh nhất lớp.", tiles: ["in the class.", "the fastest", "Lan", "the most fastest", "swims"], answer: ["Lan", "swims", "the fastest", "in the class."], trap: "the most fastest", why: "Fastest đã có đuôi -est nghĩa là nhất, không thêm most." },
+  ],
+  "comparative-adverbs-long-irregular": [
+    { vi: "Long ăn không nhanh bằng anh của bạn ấy.", tiles: ["as", "quick", "doesn't eat", "his brother.", "quickly", "as", "Long"], answer: ["Long", "doesn't eat", "as", "quickly", "as", "his brother."], trap: "quick", why: "Eat là động từ hành động nên dùng trạng từ quickly." },
+    { vi: "Lan viết cẩn thận hơn em trai của bạn ấy.", tiles: ["careful", "than", "writes", "more", "Lan", "carefully", "her brother."], answer: ["Lan", "writes", "more", "carefully", "than", "her brother."], trap: "careful", why: "Writes là động từ hành động nên dùng trạng từ carefully." },
+    { vi: "Cô ấy nói tiếng Anh tốt hơn trước.", tiles: ["better", "before.", "speaks English", "gooder", "than", "She"], answer: ["She", "speaks English", "better", "than", "before."], trap: "gooder", why: "Trạng từ của good là well, so sánh hơn là better." },
+    { vi: "Đội tớ chơi tệ hơn đội cậu.", tiles: ["played", "badlier", "your team.", "My team", "worse", "than"], answer: ["My team", "played", "worse", "than", "your team."], trap: "badlier", why: "Badly là từ đặc biệt, so sánh hơn là worse." },
+    { vi: "Tớ đi bơi ít thường xuyên hơn chị tớ.", tiles: ["less often", "than", "I", "my sister.", "less oftener", "go swimming"], answer: ["I", "go swimming", "less often", "than", "my sister."], trap: "less oftener", why: "Sau less, trạng từ giữ nguyên: less often." },
+    { vi: "Minh làm việc cẩn thận nhất nhóm.", tiles: ["carefully", "the more", "in the group.", "works", "the most", "Minh"], answer: ["Minh", "works", "the most", "carefully", "in the group."], trap: "the more", why: "More nghĩa là hơn. Nhất là the most." },
   ],
 };
 
