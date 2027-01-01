@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.27.1] – 01/01/2027 – 200 bài Ngữ âm lớp 9
+- Mục Phát âm, trọng âm lớp 9 thêm **200 bài, 1.000 câu**, chia 20 chuyên đề: 8 chuyên đề phát âm, 8 chuyên đề trọng âm và 4 chuyên đề "Vào đề" theo đúng cấu trúc phần Ngữ âm của đề HSG tỉnh Lạng Sơn (2 câu phát âm, 3 câu trọng âm).
+- Câu nào cũng có phiên âm cả 4 từ, nghĩa, quy tắc và lý do từng phương án sai. 100 Bộ đề lớp 9 giữ nguyên.
+- Không có migration, không cần `db:update-content`. Bài chỉ hiện với học sinh sau khi quản trị viên nhập 20 file HSG9-PA02 … PA21 và phát hành.
+
 ## [0.27.0] – 01/01/2027 – 60 bộ đề mới ôn thi vào 10 (Bộ đề 41 đến 100)
 - Thêm Bộ đề 41 đến 100 ở nhánh Ôn thi vào 10 THPT, soạn mới theo ma trận và bảng đặc tả 2026–2027 của tỉnh Lạng Sơn: mỗi đề 40 câu, 60 phút, 32 câu trắc nghiệm và 8 câu tự viết, có giải thích từng câu. 40 đề sát mức đề chính thức, 20 đề nhỉnh hơn một chút (mức Vận dụng).
 
