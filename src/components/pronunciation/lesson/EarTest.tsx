@@ -45,22 +45,22 @@ export function EarTest({ pairs }: { pairs: [LessonWord, LessonWord][] }) {
       <button type="button" onClick={start} className="btn-ghost self-start">Làm lượt mới</button>
     </div>
   );
-  const words = pairs[turn.pair], done = s.picked !== null, heard = words[turn.answer];
+  const words = pairs[turn.pair], done = s.picked !== null, skipped = failed && !done, heard = words[turn.answer];
   return (
     <div className="card flex flex-col gap-3 p-4" data-testid="ear-test">
       <p ref={ask} tabIndex={-1} className="font-bold outline-none">Câu {s.at + 1}/{s.turns.length}. Em nghe thấy từ nào?</p>
       <div className="grid grid-cols-2 gap-3">
         {words.map((w, k) => (
-          <button key={w.word} type="button" lang="en" onClick={() => pick(k as 0 | 1)} aria-disabled={done || failed} data-testid="ear-option"
+          <button key={w.word} type="button" lang="en" onClick={() => pick(k as 0 | 1)} aria-disabled={done || skipped} data-testid="ear-option"
             className={`min-h-14 rounded-2xl border-2 px-3 text-lg font-bold ${!done ? "border-slate-300 bg-white" : k === turn.answer ? "border-success bg-success-container" : k === s.picked ? "border-error bg-error-container" : "border-slate-200 bg-white text-ink-muted"}`}>{w.word}</button>
         ))}
       </div>
       <p className="min-h-6 text-sm" role="status" data-testid="ear-result">
-        {failed ? "Máy chưa phát được từ này nên câu này không tính. Em nghe lại hoặc bỏ qua." : done && <>{s.picked === turn.answer ? "Đúng rồi" : "Chưa đúng"}. Từ vừa nghe là <b lang="en">{heard.word}</b> <span className="ipa">/{heard.ipa}/</span>{heard.vi && `: ${heard.vi}`}.</>}
+        {skipped ? "Máy chưa phát được từ này nên câu này không tính. Em nghe lại hoặc bỏ qua." : done && <>{s.picked === turn.answer ? "Đúng rồi" : "Chưa đúng"}. Từ vừa nghe là <b lang="en">{heard.word}</b> <span className="ipa">/{heard.ipa}/</span>{heard.vi && `: ${heard.vi}`}.{failed && " Máy chưa phát lại được từ này."}</>}
       </p>
       <div className="flex flex-wrap gap-2">
         <button type="button" onClick={() => say(turn)} className="btn-ghost"><Volume2 className="h-4 w-4" aria-hidden /> Nghe lại</button>
-        {(done || failed) && <button type="button" onClick={next} className="btn-quest" data-testid="ear-next">{failed ? "Bỏ qua câu này" : s.at + 1 < s.turns.length ? "Câu tiếp theo" : "Xem kết quả"}</button>}
+        {(done || skipped) && <button type="button" onClick={next} className="btn-quest" data-testid="ear-next">{skipped ? "Bỏ qua câu này" : s.at + 1 < s.turns.length ? "Câu tiếp theo" : "Xem kết quả"}</button>}
       </div>
     </div>
   );

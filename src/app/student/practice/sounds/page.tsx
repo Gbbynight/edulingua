@@ -20,7 +20,7 @@ export default async function SoundsPage() {
   const user = await requireRole(["STUDENT"], "/student/practice/sounds");
   // Từ nào có trong từ điển mới có nút "Chạm để Nói"
   const [entries, best] = await Promise.all([entriesByHeadword(getDb(), SOUND_WORDS), pronunciationProgress(getDb(), user.id)]);
-  const done = Object.keys(best).length;
+  const done = PRONUNCIATION_STAGES.flatMap((s) => s.lessons).filter((l) => best[l.slug]).length;
   return (
     <div className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-6 sm:px-6">
       <div className="flex flex-col gap-2">

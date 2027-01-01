@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, statSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { bestLessonScores, gradeLesson, lessonRef, publicLesson, type PronunciationStage } from "@/lib/pronunciation-lessons";
+import { bestLessonScores, gradeLesson, lessonRef, pairHeads, publicLesson, type PronunciationStage } from "@/lib/pronunciation-lessons";
 import { MOUTHS, mouthFor } from "@/lib/mouth";
 import { SOUND_GROUPS } from "@/lib/ipa-sounds";
 import data from "../../content/pronunciation/lessons.json";
@@ -60,6 +60,18 @@ describe("học phát âm: nội dung", () => {
     expect(mouthFor("eɪ")!.to).toBeTruthy();
     expect(MOUTHS.b).toMatchObject({ open: 0, voiced: true });
     expect(MOUTHS.p.voiced).toBeUndefined();
+  });
+});
+
+describe("học phát âm: đầu cột cặp từ", () => {
+  it("ký hiệu âm ở đầu cột đúng với mọi từ bên dưới", () => {
+    for (const l of lessons) {
+      const heads = pairHeads(l);
+      if (!heads || l.pairHeads) continue;
+      for (const p of l.pairs) p.forEach((w, i) => expect(w.ipa, `${l.slug} ${w.word}`).toContain(heads[i].slice(1, -1)));
+    }
+    expect(pairHeads(lessons.find((l) => l.slug === "th-dh")!)).toBeNull();
+    expect(pairHeads(lessons[0])).toEqual(["/e/", "/æ/"]);
   });
 });
 

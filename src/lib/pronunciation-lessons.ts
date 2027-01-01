@@ -27,6 +27,12 @@ export function publicLesson({ questions, ...body }: PronunciationLesson): Publi
   return { ...body, questions: questions.map((q) => ({ id: q.id, kind: q.kind, options: q.options.map(({ word, mark }) => (mark ? { word, mark } : { word })) })) };
 }
 
+/** Đầu hai cột của phần cặp từ. Chỉ dùng ký hiệu âm khi đúng với mọi cặp; không thì để trống, màu chữ cho biết âm. */
+export function pairHeads({ pairHeads: given, sounds, pairs }: Pick<PublicLesson, "pairHeads" | "sounds" | "pairs">): string[] | null {
+  if (given) return given;
+  return sounds.length === 2 && pairs.every(([a, b]) => a.side === 0 && b.side === 1) ? sounds.map((s) => `/${s.symbol}/`) : null;
+}
+
 export function gradeLesson(lesson: PronunciationLesson, answers: Record<string, number>): LessonQuestionResult[] {
   return lesson.questions.map((q) => {
     const given = Object.hasOwn(answers, q.id) ? answers[q.id] : null;

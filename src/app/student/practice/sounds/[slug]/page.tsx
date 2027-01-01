@@ -6,7 +6,8 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { entriesByHeadword } from "@/server/services/dictionary.service";
 import { PRONUNCIATION_LESSON_COUNT, pronunciationLesson, pronunciationProgress } from "@/server/services/pronunciation-lessons.service";
-import { markedParts, publicLesson, sentenceAudio, wordAudio, type LessonWord } from "@/lib/pronunciation-lessons";
+import { mouthFor } from "@/lib/mouth";
+import { markedParts, pairHeads, publicLesson, sentenceAudio, wordAudio, type LessonWord } from "@/lib/pronunciation-lessons";
 import { BackLink } from "@/components/ui/BackLink";
 import { WordPracticeButton } from "@/components/pronunciation/WordPracticeButton";
 import { ClipButton } from "@/components/pronunciation/lesson/ClipButton";
@@ -44,7 +45,9 @@ export default async function PronunciationLessonPage({ params }: Params) {
   const best = progress[slug];
   // Chỉ từ có trong từ điển mới ghi âm, chấm được
   const speak = practice.filter((w) => entries.has(w.word.toLowerCase())).slice(0, SPEAK_WORDS);
-  const heads = l.pairHeads ?? (l.sounds.length === 2 ? l.sounds.map((s) => showSymbol(s.symbol)) : null); // bài ba âm: mỗi cặp một kiểu, màu chữ cho biết âm
+  const heads = pairHeads(l);
+  const drawn = l.sounds.flatMap((s) => mouthFor(s.symbol) ?? []);
+  const legend = [drawn.some((m) => m.from.air) && "mũi tên là hơi đi ra", drawn.some((m) => m.from.air && m.from.voiced) && "đường lượn sóng là cổ họng rung", drawn.some((m) => m.to) && "nét đứt là vị trí lưỡi khi kết thúc âm"].filter(Boolean).join(", ");
   const h2 = "font-headline text-xl font-bold";
   return (
     <div className="mx-auto flex max-w-4xl flex-col gap-8 px-4 py-6 sm:px-6">
@@ -73,7 +76,7 @@ export default async function PronunciationLessonPage({ params }: Params) {
             </li>
           ))}
         </ul>
-        {l.sounds.some((s) => !s.symbol.includes("●")) && <p className="text-xs text-ink-muted">Hình vẽ đơn giản để em bắt chước. Mũi tên là hơi đi ra, đường lượn sóng là cổ họng rung, nét đứt là vị trí lưỡi khi kết thúc âm.</p>}
+        {drawn.length > 0 && <p className="text-xs text-ink-muted">Hình vẽ đơn giản để em bắt chước{legend && `: ${legend}`}.</p>}
       </section>
 
       <section aria-labelledby="meo" className="flex flex-col gap-3">
@@ -121,7 +124,7 @@ export default async function PronunciationLessonPage({ params }: Params) {
         </div>
         <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
           {l.spelling.map((g) => (
-            <li key={g.title} className="card flex flex-col gap-2 p-4">
+            <li key={`${g.side}-${g.title}`} className="card flex flex-col gap-2 p-4">
               <p><b><IpaText>{g.title}</IpaText></b>{g.side != null && <span className={`ipa ml-2 font-bold ${SOUND_TEXT[g.side]}`}>{showSymbol(l.sounds[g.side].symbol)}</span>} <span className="block text-sm text-ink-muted"><IpaText>{g.note}</IpaText></span></p>
               <ul className="flex flex-wrap gap-2">
                 {g.words.map((w) => <li key={w.word}><ClipButton src={wordAudio(w.word)} text={w.word}><span className="text-left"><Marked w={w} /> <span className="ipa text-xs text-ink-muted">/{w.ipa}/</span></span></ClipButton></li>)}
