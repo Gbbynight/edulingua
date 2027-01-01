@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.28.0] – 01/01/2027 – Giới từ lớp 6–9 dễ hiểu, dễ nhớ
+- Sáu bài giới từ của lớp 6, 7, 8 có hình tháp at, on, in bấm được (thời gian và nơi chốn), câu vè, cặp câu đối chiếu có tranh và trò ghép câu. Từ lớp 7 có thêm phần luyện trộn at, on, in và chỗ không cần giới từ. Bài thời gian lớp 8 có trục thời gian before, on, by, since, for.
+- Lớp 9 có bài mới "Giới từ: vai trò trong câu và cụm cố định" ở chặng 2: tìm danh từ chính trong câu dài, good at, depend on, arrive at/in, chỗ không cần giới từ; 48 câu bài tập và kiểm tra.
+- Thêm lý thuyết: between và among, giới từ với đường phố (lớp 7); by, until, before; into, onto, off (lớp 8). Bài tập cũ và kết quả đã lưu giữ nguyên. Không có migration, không cần `db:update-content`.
+
 ## [0.27.1] – 01/01/2027 – 200 bài Ngữ âm lớp 9
 - Mục Phát âm, trọng âm lớp 9 thêm **200 bài, 1.000 câu**, chia 20 chuyên đề: 8 chuyên đề phát âm, 8 chuyên đề trọng âm và 4 chuyên đề "Vào đề" theo đúng cấu trúc phần Ngữ âm của đề HSG tỉnh Lạng Sơn (2 câu phát âm, 3 câu trọng âm).
 - Câu nào cũng có phiên âm cả 4 từ, nghĩa, quy tắc và lý do từng phương án sai. 100 Bộ đề lớp 9 giữ nguyên.

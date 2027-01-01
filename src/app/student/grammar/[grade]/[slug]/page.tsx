@@ -17,6 +17,8 @@ import { SentenceFrames } from "@/components/grammar/SentenceFrames";
 import { SENTENCE_PUZZLES } from "@/lib/sentence-building";
 import { TenseGrid } from "@/components/grammar/TenseGrid";
 import { TenseVisual } from "@/components/grammar/TenseVisual";
+import { PrepositionLab, PrepositionPractice } from "@/components/grammar/PrepositionLab";
+import { LABS } from "@/lib/prepositions";
 import { SubjectSwitcher } from "@/components/grammar/SubjectSwitcher";
 
 type Params = { params: Promise<{ grade: string; slug: string }> };
@@ -60,7 +62,7 @@ export default async function GrammarTopicPage({ params }: Params) {
     <div className="mx-auto flex max-w-4xl flex-col gap-8 px-4 py-6 sm:px-6">
       <header className="flex flex-col gap-2">
         <BackLink href={`/student/grammar?grade=${grade}`} label={`Ngữ pháp lớp ${grade}`} />
-        <p className="text-sm font-bold text-ngoc-dam">Chuyên đề {position} · {t.core ? "Trọng tâm" : "Củng cố nền tảng"} · Unit {t.units.join(", ")}</p>
+        <p className="text-sm font-bold text-ngoc-dam">Chuyên đề {position} · {t.core ? "Trọng tâm" : "Củng cố nền tảng"}{t.units.length > 0 && ` · Unit ${t.units.join(", ")}`}</p>
         <h1 className="font-headline text-2xl font-extrabold sm:text-3xl">{t.titleVi}</h1>
         <p lang="en" className="font-semibold text-ink-muted">{t.titleEn}</p>
         <p><strong>Mục tiêu:</strong> {t.goal}</p>
@@ -76,6 +78,7 @@ export default async function GrammarTopicPage({ params }: Params) {
         {slug === "tense-coordinates" && <TenseGrid />}
         {t.visual && <TenseVisual visual={t.visual} />}
         {slug === "present-simple" && <SubjectSwitcher />}
+        {LABS[`${grade}/${slug}`] && <PrepositionLab key={`${grade}/${slug}`} grade={grade} slug={slug} />}
         {BUILDERS[slug]?.map((b) => <ComparisonBuilder key={`${slug}/${b.set}`} {...b} />)}
         <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-2">
           {t.theory.map((x) => (
@@ -98,6 +101,7 @@ export default async function GrammarTopicPage({ params }: Params) {
           <p className="mt-2 text-sm text-ink-muted">S: chủ ngữ. V (V1): động từ nguyên thể. V-ing: động từ thêm -ing. V2/V-ed: động từ ở quá khứ đơn. O: tân ngữ.</p>
         </div>}
         {PUZZLES[slug] && <SentencePuzzle key={slug} puzzles={PUZZLES[slug]} />}
+        {LABS[`${grade}/${slug}`] && <PrepositionPractice key={`luyen-${grade}/${slug}`} grade={grade} slug={slug} />}
         {slug === "building-sentences" && <SentencePuzzle puzzles={SENTENCE_PUZZLES} title="Ghép từ thành câu" />}
       </section>
 
