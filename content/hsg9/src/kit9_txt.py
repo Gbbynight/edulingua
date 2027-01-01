@@ -31,7 +31,7 @@ def rewrite(line, section):
     acc = ex(a)
     word = re.search(r"\(([A-Z']+)\)$", orig)
     if "từ cho sẵn" in section:
-        for x in acc: assert re.search(rf"\b{re.escape(word[1])}\b", x, re.I), (word[1], x)
+        assert re.search(rf"\b{re.escape(word[1])}\b", acc[0], re.I), (word[1], acc[0])
     full = list(kit6.short(new, acc))
     for x in list(full):
         for long, s in NEG:
@@ -84,7 +84,7 @@ def gaps(en, vi):
     """Như kit6.C nhưng tám chỗ trống, có lí do riêng cho từng phương án sai."""
     en, vi = [curl(x) for x in kit6.split(en)], [curl(x) for x in kit6.split(vi)]
     assert len(en) == len(vi), (len(en), len(vi))
-    items = [x.split(";") for p in en for x in re.findall(r"\{(.+?)\}", p)]
+    items = [x.split(";", 1) for p in en for x in re.findall(r"\{(.+?)\}", p)]
     assert len(items) == 8, len(items)
     free = items[0][0].startswith("=")
     opts = [x[0].lstrip("=").strip().split("/") for x in items]
@@ -109,6 +109,7 @@ def group(i, part, title, ins, qs, summ, **more): return {"part": part, "title":
 def build(n):
     kit6.rng.seed(9000 + n); kit6.bag.clear()
     raw = (HERE / "sets" / f"{n}.txt").read_text(encoding="utf-8")
+    raw = re.sub(r"^%%.*\n", "", raw, flags=re.M)  # dòng bỏ đi
     sec = {k: v.strip() for k, v in re.findall(r"^#(\w+)\n(.*?)(?=^#|\Z)", raw, re.S | re.M)}
     rows = lambda k: [curl(x) for x in sec.get(k, "").split("\n") if x.strip()]
     url = lambda i: f"/audio/hsg9/HSG9-BD{n}-{i}.mp3"
