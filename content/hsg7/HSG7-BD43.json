@@ -3,12 +3,256 @@
  "title": "Bộ đề 43 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Megan và Sam nói chuyện về chuyến xe bị thủng lốp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tyre: lốp xe.\n• flat: xẹp.\n• spare: dự phòng.\n• garage: xưởng sửa xe.\n• wedding: đám cưới.",
+   "transcript": "Megan: You missed the swimming party, Sam. What happened?\nSam: We were on our way when Dad's car started to make a funny noise. We had a flat tyre.\nMegan: Can't your dad change a tyre?\nSam: He can. But when he opened the back of the car, the spare one wasn't there. He'd taken it out to make room for our camping things in June.\nMegan: Oh no! Did you call a garage?\nSam: My dad's phone was at home, and mine had no battery. So we waited by the road for an hour.\nMegan: Didn't anybody stop?\nSam: In the end, a big white car covered with flowers stopped. It was a wedding car!\nMegan: With the bride and everything?\nSam: Yes! She got out in her white dress and gave us their spare tyre. She said she used to fix cars with her brother.\nMegan: I don't believe it!\nSam: Look, I've got a photo. That's her, with Dad's tools in her hand.\nMegan: Did she arrive late for her own wedding?\nSam: Only ten minutes. And she invited us! So I missed the pool, but I had three pieces of wedding cake.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD43-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why couldn't Sam's father change the tyre?",
+     "options": [
+      "He had no spare one.",
+      "He had hurt his hand.",
+      "He didn't know how.",
+      "He had lost his tools."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the spare one wasn't there”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói ông đau tay."
+      },
+      {
+       "index": 2,
+       "why": "Sam nói ông biết thay."
+      },
+      {
+       "index": 3,
+       "why": "Dụng cụ vẫn còn."
+      }
+     ],
+     "translationVi": "Vì sao bố Sam không thay lốp được? – Vì không có lốp dự phòng.",
+     "speakEn": "Why couldn't Sam's father change the tyre? He had no spare one."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Sam use his phone?",
+     "options": [
+      "It was at home.",
+      "It was in the water.",
+      "He had given it to his father.",
+      "The battery was empty."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“mine had no battery”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Điện thoại ở nhà là của bố."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Sam không dùng điện thoại? – Vì hết pin.",
+     "speakEn": "Why didn't Sam use his phone? The battery was empty."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who helped Sam and his father?",
+     "options": [
+      "A garage worker",
+      "A bride",
+      "A policeman",
+      "A taxi driver"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She got out in her white dress and gave us their spare tyre”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ không gọi được xưởng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến cảnh sát."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến taxi."
+      }
+     ],
+     "translationVi": "Ai đã giúp hai bố con Sam? – Một cô dâu.",
+     "speakEn": "Who helped Sam and his father? A bride."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did the woman learn about cars?",
+     "options": [
+      "From her father",
+      "At school",
+      "From her brother",
+      "From a book"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she used to fix cars with her brother”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bố được nhắc đến là bố Sam."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến trường học."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến sách."
+      }
+     ],
+     "translationVi": "Người phụ nữ biết về ô tô từ đâu? – Từ anh (em) trai.",
+     "speakEn": "How did the woman learn about cars? From her brother."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Sam do after the tyre was changed?",
+     "options": [
+      "He went to the pool.",
+      "He went camping.",
+      "He went to a wedding.",
+      "He went straight home."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“And she invited us”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu lỡ buổi bơi."
+      },
+      {
+       "index": 1,
+       "why": "Cắm trại là chuyện hồi tháng Sáu."
+      },
+      {
+       "index": 3,
+       "why": "Cậu được ăn bánh cưới chứ không về nhà ngay."
+      }
+     ],
+     "translationVi": "Thay lốp xong Sam làm gì? – Cậu đi dự đám cưới.",
+     "speakEn": "What did Sam do after the tyre was changed? He went to a wedding."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cuộc nói chuyện ở cửa hàng cây cảnh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• plant: cây.\n• balcony: ban công.\n• sunlight: ánh nắng.\n• pot: chậu.\n• leaf: lá.",
+   "transcript": "Woman: Hello. Are you looking for something special?\nJim: Yes, I'd like a plant for my mum. It's for her office.\nWoman: Is it a bright room?\nJim: No, it's rather dark. And she often forgets to water her plants.\nWoman: Then don't buy roses. This one with the long leaves is very strong. It only needs water twice a month.\nJim: That sounds perfect. What's it called?\nWoman: People call it a snake plant.\nJim: Mum's afraid of snakes! I won't tell her the name. How much is it?\nWoman: The small ones are nine pounds, and the large ones are sixteen.\nJim: A small one, please. Do I need to buy a pot, too?\nWoman: Choose any one you like from that table. They're included in the price.\nJim: I'll take the yellow one, then.\nWoman: Remember to clean the leaves with a soft cloth. And never put it outside in winter.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD43-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim wants a plant for his mother's ___",
+     "accepted": [
+      "office"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's for her office”",
+     "translationVi": "Jim muốn mua cây để ở văn phòng của mẹ.",
+     "speakEn": "Jim wants a plant for his mother's office"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The plant only needs water ___ a month",
+     "accepted": [
+      "twice"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It only needs water twice a month”",
+     "translationVi": "Cây chỉ cần tưới hai lần một tháng.",
+     "speakEn": "The plant only needs water twice a month"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim's mother is afraid of ___",
+     "accepted": [
+      "snakes",
+      "snake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Mum's afraid of snakes”",
+     "translationVi": "Mẹ của Jim sợ rắn.",
+     "speakEn": "Jim's mother is afraid of snakes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of Jim's small plant: ___ pounds",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The small ones are nine pounds”",
+     "translationVi": "Giá cây nhỏ của Jim: chín bảng.",
+     "speakEn": "Price of Jim's small plant: nine pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim chooses a ___ pot",
+     "accepted": [
+      "yellow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'll take the yellow one, then”",
+     "translationVi": "Jim chọn chiếc chậu màu vàng.",
+     "speakEn": "Jim chooses a yellow pot"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• warmth. • tables where. • every other Sunday. • injury. • needn't have V3. • Nobody …, were they? • while + was V-ing. • It was only when … that. • disturb. • I'm full.",
    "questions": [
@@ -893,7 +1137,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• Every student has. • used to V. • smell sth V-ing. • were you doing when. • apologise for V-ing.",
    "questions": [
@@ -967,7 +1211,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• kindness. • boring. • unusual. • argue → argument. • heavy → heavier.",
    "questions": [
@@ -1075,7 +1319,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• has lived since. • too tired. • twice as big as. • thank for V-ing. • where my keys are.",
    "questions": [
@@ -1149,7 +1393,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on the other side • pay for • until • in + thế kỉ • by",
    "questions": [
@@ -1224,7 +1468,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• in it. • show sth to sb. • Many years later. • call sth + tên. • two billion of them.",
    "questions": [
@@ -1389,7 +1633,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Thông báo về đêm mở cửa của bảo tàng thị trấn.",
    "questions": [
@@ -1554,7 +1798,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• How long have you. • Both A and B. • had broken. • don't have to. • have sth V3.",
    "questions": [
@@ -1663,7 +1907,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• adj enough for sb to V. • start V-ing. • the tallest. • hasn't had since. • What is … like?",
    "questions": [

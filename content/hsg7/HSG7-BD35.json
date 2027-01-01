@@ -3,12 +3,257 @@
  "title": "Bộ đề 35 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Alice và Ben nói chuyện về nghề nuôi ong của chú Ben. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• bee: con ong.\n• honey: mật ong.\n• sting: đốt.\n• hive: tổ ong.\n• smoke: khói.",
+   "transcript": "Alice: Ben, what's in that jar?\nBen: Honey from my uncle's bees. I helped him to collect it on Sunday.\nAlice: Weren't you scared?\nBen: A bit. I wore white clothes and a hat with a net. I looked like an astronaut!\nAlice: Why white?\nBen: My uncle says dark colours make bees angry. Maybe they think you're a bear.\nAlice: Did any of them sting you?\nBen: Not while I was working. But then I took off my hat to eat a sandwich, and one stung me on the ear.\nAlice: Ouch! What did you do?\nBen: My aunt put some ice on it. It was big and red for two days.\nAlice: How much honey did you get?\nBen: Twenty jars. My uncle sells most of them at the market. He always leaves some honey for the bees, because they need it in winter.\nAlice: That's fair. It's their honey!\nBen: This jar is for you. You said your throat was sore.\nAlice: Thank you, Ben! Tell the bees I'm very grateful.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD35-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ben look like when he was working?",
+     "options": [
+      "A bear",
+      "An astronaut",
+      "A cook",
+      "A doctor"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I looked like an astronaut”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Gấu chỉ được nhắc khi nói về màu tối."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đầu bếp."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bác sĩ."
+      }
+     ],
+     "translationVi": "Khi làm việc trông Ben giống ai? – Phi hành gia.",
+     "speakEn": "What did Ben look like when he was working? An astronaut."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Ben wear white?",
+     "options": [
+      "It was a hot day.",
+      "It was his uniform.",
+      "White clothes are cheap.",
+      "Bees don't like dark colours."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“dark colours make bees angry”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến trời nóng."
+      },
+      {
+       "index": 1,
+       "why": "Không phải đồng phục."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến giá."
+      }
+     ],
+     "translationVi": "Vì sao Ben mặc đồ trắng? – Vì ong không thích màu tối.",
+     "speakEn": "Why did Ben wear white? Bees don't like dark colours."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When did the bee sting Ben?",
+     "options": [
+      "When he was collecting honey",
+      "When he was sleeping",
+      "When he was eating",
+      "When he was driving home"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I took off my hat to eat a sandwich, and one stung me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nói lúc đang làm thì không bị."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến lúc ngủ."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến lái xe."
+      }
+     ],
+     "translationVi": "Ben bị ong đốt khi nào? – Khi cậu đang ăn.",
+     "speakEn": "When did the bee sting Ben? When he was eating."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Ben's uncle leave some honey in the hives?",
+     "options": [
+      "The bees need it in winter.",
+      "It doesn't taste good.",
+      "He can't reach it.",
+      "It is for the bears."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“because they need it in winter”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói mật dở."
+      },
+      {
+       "index": 2,
+       "why": "Không nói không lấy tới được."
+      },
+      {
+       "index": 3,
+       "why": "Không phải cho gấu."
+      }
+     ],
+     "translationVi": "Vì sao chú của Ben để lại một ít mật? – Vì ong cần mật vào mùa đông.",
+     "speakEn": "Why does Ben's uncle leave some honey in the hives? The bees need it in winter."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Ben give Alice some honey?",
+     "options": [
+      "Her throat hurts.",
+      "It is her birthday.",
+      "She helped his uncle.",
+      "She paid for it."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You said your throat was sore”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến sinh nhật."
+      },
+      {
+       "index": 2,
+       "why": "Alice không giúp chú của Ben."
+      },
+      {
+       "index": 3,
+       "why": "Alice không mua."
+      }
+     ],
+     "translationVi": "Vì sao Ben tặng Alice mật ong? – Vì cô bị đau họng.",
+     "speakEn": "Why does Ben give Alice some honey? Her throat hurts."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Emma hỏi về chương trình trao đổi ngôn ngữ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• exchange: trao đổi.\n• partner: bạn cùng học.\n• level: trình độ.\n• online: trực tuyến.\n• hobby: sở thích.",
+   "transcript": "Man: Hello, Language Friends. How can I help?\nEmma: Hi. I'd like to practise my French with someone of my age.\nMan: Great idea. How does it work? You speak French for half an hour, and then your partner speaks English for half an hour.\nEmma: That sounds fair. Do we meet in person?\nMan: No, online, once a week. Most students choose Sunday evening.\nEmma: I'm free on Saturdays. Is that possible?\nMan: Sure. How long have you studied French?\nEmma: For three years. I can read well, but my listening is weak.\nMan: OK. I have a girl called Julie here. She's fourteen, and she lives by the sea. She likes horses. What about you?\nEmma: I love horses, too!\nMan: Then you have something to talk about. Is your own computer all right?\nEmma: Yes, but I need to buy a microphone.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD35-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma wants to practise her ___",
+     "accepted": [
+      "French"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like to practise my French”",
+     "translationVi": "Emma muốn luyện tiếng Pháp.",
+     "speakEn": "Emma wants to practise her French"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma is free on ___",
+     "accepted": [
+      "Saturdays",
+      "Saturday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'm free on Saturdays”",
+     "translationVi": "Emma rảnh vào thứ Bảy.",
+     "speakEn": "Emma is free on Saturdays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma's weak skill: ___",
+     "accepted": [
+      "listening"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“my listening is weak”",
+     "translationVi": "Kĩ năng yếu của Emma: nghe.",
+     "speakEn": "Emma's weak skill: listening"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Both Julie and Emma like ___",
+     "accepted": [
+      "horses",
+      "horse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I love horses, too”",
+     "translationVi": "Cả Julie và Emma đều thích ngựa.",
+     "speakEn": "Both Julie and Emma like horses"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Emma needs to buy a ___ for her computer",
+     "accepted": [
+      "microphone",
+      "mic"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I need to buy a microphone”",
+     "translationVi": "Emma cần mua một chiếc micrô cho máy tính.",
+     "speakEn": "Emma needs to buy a microphone for her computer"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• play badminton. • so far + has V3. • carefully. • exciting. • 'd better V. • before V-ing. • Neither … nor + chia theo B. • time for us to V. • cement. • I'd love to, but.",
    "questions": [
@@ -879,7 +1124,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• was sleeping when. • to buy: để mua. • is found. • has just gone. • practise V-ing.",
    "questions": [
@@ -954,7 +1199,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• suitable. • surgeon. • dangerous. • collection. • amazed by.",
    "questions": [
@@ -1062,7 +1307,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• ask sb not to V. • on the second of. • Both … are. • how this works. • more carefully.",
    "questions": [
@@ -1135,7 +1380,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• the reason for • look for • at first • judge by • look out",
    "questions": [
@@ -1210,7 +1455,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• had been to. • said … would. • into the air. • shorter than. • years later.",
    "questions": [
@@ -1290,7 +1535,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về chương trình phát thanh của học sinh khối 7.",
    "questions": [
@@ -1455,7 +1700,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• Neither … nor. • Can I V. • It took sb to V. • the tallest. • asked if anyone had V3.",
    "questions": [
@@ -1587,7 +1832,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• although. • one of my hobbies. • was … doing when. • remind sb to V. • take back to.",
    "questions": [

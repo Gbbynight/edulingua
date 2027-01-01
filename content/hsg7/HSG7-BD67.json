@@ -3,12 +3,257 @@
  "title": "Bộ đề 67 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Ryan nói chuyện về nội quy mới của lớp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• rule: nội quy.\n• shout: la hét.\n• raise your hand: giơ tay.\n• quiet: yên lặng.\n• point: điểm.",
+   "transcript": "Ella: Ryan, why is there a green frog on the teacher's desk?\nRyan: It's our new rule. You can only speak when you're holding the frog.\nElla: Are you serious?\nRyan: Yes! Our class was the noisiest in the school. Everybody shouted at the same time, and Miss Dean lost her voice.\nElla: Poor Miss Dean! Was the frog her idea?\nRyan: No, she asked us for ideas. Someone wanted a bell, and someone wanted to give out red cards. Then little Sophie put the frog on the table.\nElla: Does it work?\nRyan: Really well. People think before they ask for it. And quiet students talk more than they did.\nElla: What about you? You love talking!\nRyan: It was hard for me at first. I had to put my hand over my mouth.\nElla: Our class needs something like that.\nRyan: You can't have our frog!\nElla: I've got a rubber duck in my bathroom.\nRyan: A duck would be fine. But don't let Ben throw it. Our frog has already flown out of the window once.\nElla: What happened?\nRyan: It landed on the head teacher!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD67-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the frog do?",
+     "options": [
+      "It shows who can speak.",
+      "It rings like a bell.",
+      "It is a present for the winner.",
+      "It teaches biology."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You can only speak when you're holding the frog”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Chuông là ý tưởng khác."
+      },
+      {
+       "index": 2,
+       "why": "Không phải phần thưởng."
+      },
+      {
+       "index": 3,
+       "why": "Không liên quan đến môn sinh học."
+      }
+     ],
+     "translationVi": "Con ếch dùng để làm gì? – Cho biết ai được nói.",
+     "speakEn": "What does the frog do? It shows who can speak."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Miss Dean?",
+     "options": [
+      "She left the school.",
+      "She bought a frog.",
+      "She rang a bell.",
+      "She couldn't speak."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Miss Dean lost her voice”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cô nghỉ dạy."
+      },
+      {
+       "index": 1,
+       "why": "Con ếch là của Sophie."
+      },
+      {
+       "index": 2,
+       "why": "Không ai dùng chuông."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với cô Dean? – Cô bị mất giọng.",
+     "speakEn": "What happened to Miss Dean? She couldn't speak."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Whose idea was the frog?",
+     "options": [
+      "Miss Dean's",
+      "Sophie's",
+      "Ryan's",
+      "Ben's"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then little Sophie put the frog on the table”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô Dean chỉ hỏi ý kiến cả lớp."
+      },
+      {
+       "index": 2,
+       "why": "Ryan không nói là ý mình."
+      },
+      {
+       "index": 3,
+       "why": "Ben là người hay ném đồ."
+      }
+     ],
+     "translationVi": "Con ếch là ý tưởng của ai? – Của Sophie.",
+     "speakEn": "Whose idea was the frog? Sophie's."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What has changed in Ryan's class?",
+     "options": [
+      "The lessons are shorter.",
+      "The students get more homework.",
+      "Shy students speak more.",
+      "Nobody speaks now."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“quiet students talk more than they did”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến độ dài tiết học."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến bài tập."
+      },
+      {
+       "index": 3,
+       "why": "Các bạn vẫn nói khi cầm ếch."
+      }
+     ],
+     "translationVi": "Lớp của Ryan có gì thay đổi? – Bạn nhút nhát nói nhiều hơn.",
+     "speakEn": "What has changed in Ryan's class? Shy students speak more."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What may Ella's class use?",
+     "options": [
+      "The green frog",
+      "A red card",
+      "A small ball",
+      "A rubber duck"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've got a rubber duck in my bathroom”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ryan không cho mượn ếch."
+      },
+      {
+       "index": 1,
+       "why": "Thẻ đỏ là ý tưởng cũ ở lớp Ryan."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến bóng."
+      }
+     ],
+     "translationVi": "Lớp của Ella có thể dùng gì? – Một con vịt cao su.",
+     "speakEn": "What may Ella's class use? A rubber duck."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn gọi gửi thú cưng khi đi nghỉ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• pet hotel: nơi trông thú cưng.\n• rabbit: con thỏ.\n• cage: lồng.\n• blanket: chăn.\n• vet: bác sĩ thú y.",
+   "transcript": "Woman: Happy Paws Pet Hotel. Good afternoon.\nBen: Hello. We're going on holiday, and I need someone to look after my rabbit.\nWoman: Of course. We love rabbits. When are you leaving?\nBen: On the second of July, for two weeks.\nWoman: Fine. What's your rabbit's name?\nBen: Thunder. He's very small, but he kicks!\nWoman: I'll remember that! What does he eat?\nBen: Hay and green leaves. Please don't give him carrots. They make him ill.\nWoman: Really? That's good to know. We clean the cages every day, and he can play in the garden.\nBen: He needs to sleep with his old blanket. Is that all right?\nWoman: Sure, bring it with you. It's six pounds a day.\nBen: OK. What happens if he gets sick?\nWoman: A vet lives next door. And we'll send you a photo of Thunder every evening.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD67-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ben's rabbit will stay there for two ___",
+     "accepted": [
+      "weeks",
+      "week"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“for two weeks”",
+     "translationVi": "Con thỏ của Ben sẽ ở đó hai tuần.",
+     "speakEn": "Ben's rabbit will stay there for two weeks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Name of Ben's rabbit: ___",
+     "accepted": [
+      "Thunder"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Thunder. He's very small”",
+     "translationVi": "Tên con thỏ của Ben: Thunder.",
+     "speakEn": "Name of Ben's rabbit: Thunder"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't give the rabbit any ___",
+     "accepted": [
+      "carrots",
+      "carrot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please don't give him carrots”",
+     "translationVi": "Đừng cho con thỏ ăn cà rốt.",
+     "speakEn": "Don't give the rabbit any carrots"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The rabbit sleeps with an old ___",
+     "accepted": [
+      "blanket"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He needs to sleep with his old blanket”",
+     "translationVi": "Con thỏ ngủ cùng chiếc chăn cũ.",
+     "speakEn": "The rabbit sleeps with an old blanket"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The pet hotel costs ___ pounds a day",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's six pounds a day”",
+     "translationVi": "Gửi thú cưng giá sáu bảng một ngày.",
+     "speakEn": "The pet hotel costs six pounds a day"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• interested in: thích.\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• Do you mind if I + hiện tại đơn.\n• much too + adj: quá nhiều so với.\n• Trạng từ bổ nghĩa cho stopped.\n• on the floor: trên sàn.\n• Whose hỏi sở hữu → Anna's.\n• can + be + V3.\n• give away: cho, tặng.\n• Of the two → the + so sánh hơn.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• when + quá khứ đơn.\n• for two hours, vẫn tiếp tục.\n• let sb + V nguyên mẫu.\n• Sự thật, bị động → are sold.\n• Trước saw → had taken.",
    "questions": [
@@ -946,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• suit → suitable: phù hợp.\n• imagine → imagination: trí tưởng tượng.\n• friend → friendly: thân thiện.\n• work + trạng từ.\n• open → opening: lễ khai trương.",
    "questions": [
@@ -1048,7 +1293,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Câu hỏi gián tiếp không đảo ngữ.\n• so + adj + that.\n• more … than.\n• good at + V-ing.\n• would like + to V.",
    "questions": [
@@ -1203,7 +1448,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• made of: làm bằng.\n• swap A for B: đổi lấy.\n• hold on to: giữ chặt.\n• under the age of.\n• get sth for/on one's birthday.",
    "questions": [
@@ -1278,7 +1523,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Mend + tân ngữ thay cho toys: them.\n• Nối hai hành động: và, rồi.\n• Want sb to V.\n• Khi bấm nút: when.\n• Since then → hiện tại hoàn thành: have.",
    "questions": [
@@ -1360,7 +1605,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The men who were helping him wanted him to be happy.\n• That, he said, would not be fair.\n• the bear became smaller and sweeter every time.\n• a small sweet shop that belonged to Morris and Rose Michtom.\n• Teddy was a short name for Theodore.",
    "questions": [
@@ -1525,7 +1770,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• No one … younger than = the youngest.\n• Bị động với tân ngữ chỉ người.\n• whose thay cho his.\n• started when … = has … since.\n• Câu hỏi gián tiếp: can → could, your → my.",
    "questions": [
@@ -1619,7 +1864,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• too + adj + to V.\n• should be + V3; share with.\n• when + quá khứ đơn / hiện tại đơn.\n• instead of + V-ing.\n• twice as much as: gấp đôi.",
    "questions": [

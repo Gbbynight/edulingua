@@ -3,12 +3,257 @@
  "title": "Bộ đề 91 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Alice và Luke nói chuyện về buổi cưỡi ngựa đầu tiên của Luke. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• horse: con ngựa.\n• saddle: yên ngựa.\n• stubborn: bướng bỉnh.\n• gallop: phi nước đại.\n• carrot: cà rốt.",
+   "transcript": "Alice: Why are you walking like that, Luke?\nLuke: I went horse riding yesterday for the first time. I can't sit down!\nAlice: Ha! Was the horse too fast?\nLuke: Fast? He didn't move at all! His name was Lightning, and he was the slowest horse on the farm.\nAlice: So why does everything hurt?\nLuke: Because I was trying to make him walk. I used my legs, I asked him nicely, I even pushed him!\nAlice: And nothing worked?\nLuke: No. He just ate the grass. The teacher said, he's testing you. You have to be calm and wait.\nAlice: And then?\nLuke: Then my friend opened a bag of carrots on the other side of the field.\nAlice: Oh no!\nLuke: He ran like the wind! I held on to his neck and shouted. I lost my helmet and one shoe.\nAlice: Did you fall off?\nLuke: No, and everybody clapped. The teacher said it was the best first lesson she'd ever seen.\nAlice: So will you go back?\nLuke: Yes, next Saturday. But I'm going to keep the carrots in my own pocket!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD91-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Luke say about the horse's name?",
+     "options": [
+      "It was hard to remember.",
+      "It was very long.",
+      "It was Luke's idea.",
+      "It didn't suit him."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“His name was Lightning, and he was the slowest horse”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói tên khó nhớ."
+      },
+      {
+       "index": 1,
+       "why": "Không nói tên dài."
+      },
+      {
+       "index": 2,
+       "why": "Con ngựa đã có tên sẵn."
+      }
+     ],
+     "translationVi": "Luke nói gì về tên con ngựa? – Cái tên không hợp với nó.",
+     "speakEn": "What does Luke say about the horse's name? It didn't suit him."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the teacher tell Luke to do?",
+     "options": [
+      "Push the horse",
+      "Be patient",
+      "Shout loudly",
+      "Use his legs"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You have to be calm and wait”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu tự đẩy con ngựa nhưng không có kết quả."
+      },
+      {
+       "index": 2,
+       "why": "Cậu hét vì sợ."
+      },
+      {
+       "index": 3,
+       "why": "Dùng chân là cách cậu tự thử."
+      }
+     ],
+     "translationVi": "Cô giáo bảo Luke làm gì? – Hãy kiên nhẫn.",
+     "speakEn": "What did the teacher tell Luke to do? Be patient."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What made the horse run?",
+     "options": [
+      "A loud noise",
+      "The teacher's voice",
+      "Some carrots",
+      "Another horse"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my friend opened a bag of carrots”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có tiếng động lớn nào làm nó chạy."
+      },
+      {
+       "index": 1,
+       "why": "Cô giáo chỉ khuyên Luke."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến con ngựa khác."
+      }
+     ],
+     "translationVi": "Điều gì làm con ngựa chạy? – Mấy củ cà rốt.",
+     "speakEn": "What made the horse run? Some carrots."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Luke lose?",
+     "options": [
+      "A shoe",
+      "A bag",
+      "A carrot",
+      "A glove"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I lost my helmet and one shoe”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Túi cà rốt là của bạn cậu."
+      },
+      {
+       "index": 2,
+       "why": "Không nói mất cà rốt."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến găng tay."
+      }
+     ],
+     "translationVi": "Luke bị rơi mất gì? – Một chiếc giày.",
+     "speakEn": "What did Luke lose? A shoe."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did the lesson end?",
+     "options": [
+      "Luke fell off the horse.",
+      "The teacher was angry.",
+      "The horse went to sleep.",
+      "People were pleased with Luke."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“everybody clapped”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu không ngã."
+      },
+      {
+       "index": 1,
+       "why": "Cô giáo khen cậu."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Buổi học kết thúc thế nào? – Mọi người khen Luke.",
+     "speakEn": "How did the lesson end? People were pleased with Luke."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn hỏi mua máy ảnh cũ trong cửa hàng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• camera: máy ảnh.\n• film: cuộn phim.\n• strap: dây đeo.\n• repair: sửa.\n• popular: được ưa chuộng.",
+   "transcript": "Sam: Excuse me. How much is that old camera in the window?\nWoman: The silver one? It's fifty-five pounds.\nSam: Does it still work?\nWoman: Perfectly. My husband repaired it last week. It's forty years old.\nSam: Wow, it's older than my dad! Is it a digital camera?\nWoman: No, it uses film. You can take twenty-four pictures, and then you have to take the film to a shop.\nSam: So I can't see the photos at once?\nWoman: No, and that's the fun of it. You have to wait, like we did when I was young!\nSam: I like that. Can I have a strap with it?\nWoman: Yes, there's a leather one in the box. I'll also give you two rolls of film for free.\nSam: Thank you! Can you keep it for me until tomorrow? I have to ask my mum.\nWoman: Of course, but come before noon. We close early on Saturdays.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD91-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Price of the silver camera: ___ pounds",
+     "accepted": [
+      "fifty-five",
+      "55"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's fifty-five pounds”",
+     "translationVi": "Giá chiếc máy ảnh màu bạc: năm mươi lăm bảng.",
+     "speakEn": "Price of the silver camera: fifty-five pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The camera is ___ years old",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's forty years old”",
+     "translationVi": "Chiếc máy ảnh đã bốn mươi năm tuổi.",
+     "speakEn": "The camera is forty years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The woman's ___ repaired the camera last week",
+     "accepted": [
+      "husband"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My husband repaired it last week”",
+     "translationVi": "Chồng của người bán đã sửa máy ảnh tuần trước.",
+     "speakEn": "The woman's husband repaired the camera last week"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sam will also get two free rolls of ___",
+     "accepted": [
+      "film"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“two rolls of film for free”",
+     "translationVi": "Sam còn được tặng hai cuộn phim.",
+     "speakEn": "Sam will also get two free rolls of film"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The camera shop closes early on ___",
+     "accepted": [
+      "Saturdays",
+      "Saturday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We close early on Saturdays”",
+     "translationVi": "Cửa hàng máy ảnh đóng cửa sớm vào thứ Bảy.",
+     "speakEn": "The camera shop closes early on Saturdays"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• It is kind of sb to V.\n• until + mệnh đề: cho đến khi.\n• forget being V3: quên đã được.\n• make sb + V.\n• who làm chủ ngữ, chỉ người.\n• no trouble at all: không phiền gì.\n• Đáp lời xin lỗi: Don't worry.\n• so + adj + that.\n• her own (needs).\n• Điều kiện loại 1/0: hiện tại đơn.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• yesterday → quá khứ đơn.\n• since → hiện tại hoàn thành.\n• apologise for + V-ing.\n• wish + quá khứ đơn hoặc would + V.\n• last night, bị động.",
    "questions": [
@@ -947,7 +1192,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• kind → kindness: lòng tốt.\n• thank → thankful: biết ơn.\n• sympathetic → sympathy: sự cảm thông.\n• gentle → gently: dịu dàng.\n• self → selfish: ích kỉ.",
    "questions": [
@@ -1034,7 +1279,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• they → were.\n• help sb (to) V.\n• such a + adj + N.\n• of all → so sánh nhất.\n• without + V-ing.",
    "questions": [
@@ -1224,7 +1469,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• nice to sb.\n• thank sb for V-ing.\n• help sb across/over the road.\n• care for: chăm sóc.\n• treat sb like/as: đối xử như.",
    "questions": [
@@ -1300,7 +1545,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Try not to: cố không.\n• Nối hai hành động: and.\n• Never … again: không bao giờ … nữa.\n• Her + danh từ.\n• As if: như thể.",
    "questions": [
@@ -1377,7 +1622,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The second is for a person he will never meet.\n• Is there a suspended coffee?\n• Nobody is sure how it began.\n• when many people lost their jobs, it came back.\n• say that you can't pay.",
    "questions": [
@@ -1542,7 +1787,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• the -est … I know = don't know anyone -er than.\n• It was kind of sb to V.\n• offer to V: đề nghị giúp.\n• Bị động với tân ngữ chỉ người.\n• without = If … not.",
    "questions": [
@@ -1828,7 +2073,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• never forget + quá khứ đơn.\n• It costs nothing to V; polite to.\n• give sth to sb; look + adj.\n• Điều kiện loại 2.\n• smile at; on the way to.",
    "questions": [

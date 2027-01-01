@@ -3,12 +3,257 @@
  "title": "Bộ đề 89 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sally và David nói chuyện về những tua-bin gió gần nhà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• wind turbine: tua-bin gió.\n• electricity: điện.\n• noise: tiếng ồn.\n• power station: nhà máy điện.\n• coal: than đá.",
+   "transcript": "Sally: David, is it true that there are wind turbines next to your village now?\nDavid: Yes, twelve of them, on the hill behind the school. They started working in spring.\nSally: Do people like them?\nDavid: Half of the village was against them at first. My grandpa said they'd be ugly and noisy.\nSally: And are they?\nDavid: I think they look like white birds. And you can only hear them if you stand just under them.\nSally: What does your grandpa say now?\nDavid: He's changed his mind. The company pays the village some money every year, and we've used it to open a swimming pool. He swims there every day!\nSally: That's funny! How much electricity do they make?\nDavid: Enough for five thousand homes. The old coal power station closed last month, so the air's cleaner, too.\nSally: What happens when there's no wind?\nDavid: Then we get electricity from the river. But our hill is so windy that it's hard to keep your hat on!\nSally: Can people go inside one?\nDavid: On open days, yes. There's a ladder with two hundred and fifty steps.\nSally: I'll look at it from the ground, thanks. I'd rather see that pool!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD89-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Grandpa's opinion at first?",
+     "options": [
+      "He thought they were beautiful.",
+      "He didn't want the turbines.",
+      "He wanted to build more.",
+      "He didn't care about them."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My grandpa said they'd be ugly and noisy”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "David mới thấy chúng đẹp."
+      },
+      {
+       "index": 2,
+       "why": "Không nói ông muốn xây thêm."
+      },
+      {
+       "index": 3,
+       "why": "Ông có ý kiến rõ ràng."
+      }
+     ],
+     "translationVi": "Lúc đầu ông nghĩ thế nào? – Ông không muốn có tua-bin.",
+     "speakEn": "What was Grandpa's opinion at first? He didn't want the turbines."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does David compare the turbines to?",
+     "options": [
+      "White birds",
+      "Tall trees",
+      "Big ships",
+      "Giant flowers"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I think they look like white birds”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến cây."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến tàu."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến hoa."
+      }
+     ],
+     "translationVi": "David ví tua-bin với gì? – Những con chim trắng.",
+     "speakEn": "What does David compare the turbines to? White birds."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the village do with the money?",
+     "options": [
+      "It repaired the school.",
+      "It bought more land.",
+      "It opened a pool.",
+      "It built a power station."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we've used it to open a swimming pool”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trường chỉ là mốc vị trí."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến mua đất."
+      },
+      {
+       "index": 3,
+       "why": "Nhà máy điện than đã đóng cửa."
+      }
+     ],
+     "translationVi": "Làng dùng số tiền vào việc gì? – Mở một hồ bơi.",
+     "speakEn": "What did the village do with the money? It opened a pool."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the air cleaner now?",
+     "options": [
+      "There is more wind.",
+      "There are fewer cars.",
+      "People have planted trees.",
+      "A power station has closed."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The old coal power station closed last month”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Gió không phải lí do."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến ô tô."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến trồng cây."
+      }
+     ],
+     "translationVi": "Vì sao không khí trong lành hơn? – Vì một nhà máy điện đã đóng cửa.",
+     "speakEn": "Why is the air cleaner now? A power station has closed."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Sally not want to do?",
+     "options": [
+      "Visit the village",
+      "Go swimming",
+      "Climb the turbine",
+      "Walk up the hill"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll look at it from the ground, thanks”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cô không muốn đến làng."
+      },
+      {
+       "index": 1,
+       "why": "Cô lại muốn xem hồ bơi."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Sally không muốn làm gì? – Trèo lên tua-bin.",
+     "speakEn": "What does Sally not want to do? Climb the turbine."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe lời khuyên tiết kiệm điện ở nhà. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• energy: năng lượng.\n• save: tiết kiệm.\n• switch off: tắt.\n• bulb: bóng đèn.\n• lid: nắp.",
+   "transcript": "Presenter: Good evening. How much electricity does your family use? Tonight I've got some easy ideas to help you save energy.\nPresenter: First, switch off your television at the wall. The little red light uses electricity all night.\nPresenter: Second, don't put hot food in the fridge. Wait until it's cold, or the fridge will have to work harder.\nPresenter: When you cook, put a lid on the pan. The water will boil in half the time.\nPresenter: Wash your clothes in cold water. Modern washing powder works well at twenty degrees.\nPresenter: Take a shower, not a bath. And try to finish before the end of your favourite song!\nPresenter: If you're cold in winter, put on a sweater before you turn up the heating.\nPresenter: One family in our town did all of this for a year, and they saved two hundred pounds. They spent it on bicycles!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD89-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The little ___ light on a TV uses electricity all night",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The little red light uses electricity all night”",
+     "translationVi": "Cái đèn đỏ nhỏ trên ti vi tốn điện suốt đêm.",
+     "speakEn": "The little red light on a TV uses electricity all night"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't put ___ food in the fridge",
+     "accepted": [
+      "hot",
+      "warm"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“don't put hot food in the fridge”",
+     "translationVi": "Đừng cho đồ ăn nóng vào tủ lạnh.",
+     "speakEn": "Don't put hot food in the fridge"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Put a ___ on the pan when you cook",
+     "accepted": [
+      "lid"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“put a lid on the pan”",
+     "translationVi": "Đậy nắp nồi khi nấu.",
+     "speakEn": "Put a lid on the pan when you cook"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Wash your clothes in ___ water to save energy",
+     "accepted": [
+      "cold"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Wash your clothes in cold water”",
+     "translationVi": "Giặt quần áo bằng nước lạnh để tiết kiệm điện.",
+     "speakEn": "Wash your clothes in cold water to save energy"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "One family spent the money they saved on ___",
+     "accepted": [
+      "bicycles",
+      "bikes",
+      "bicycle"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They spent it on bicycles”",
+     "translationVi": "Một gia đình dùng tiền tiết kiệm được để mua xe đạp.",
+     "speakEn": "One family spent the money they saved on bicycles"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• stairs: cầu thang bộ.\n• where thay cho nơi chốn.\n• twice as … as: gấp đôi.\n• the + số thứ tự + floor.\n• pull down: phá dỡ.\n• need + V-ing: cần được.\n• Đang diễn ra → is walking.\n• Which floor hỏi tầng mấy.\n• by the time + quá khứ → quá khứ hoàn thành.\n• Neither A nor B: chia theo B số ít.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• at the moment, bị động.\n• since → hiện tại hoàn thành.\n• yesterday → quá khứ đơn.\n• plan + to V.\n• Điều kiện loại 2.",
    "questions": [
@@ -947,7 +1192,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• high → height: chiều cao.\n• architecture → architect: kiến trúc sư.\n• un- + occupied: không có người ở.\n• comfort → comfortable.\n• the building industry: ngành xây dựng.",
    "questions": [
@@ -1048,7 +1293,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• so sánh hơn + than (cũng nhận as … as).\n• four rooms số nhiều → are.\n• for + khoảng thời gian.\n• so + adj + that.\n• ask sb not to V.",
    "questions": [
@@ -1225,7 +1470,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• go up to.\n• at the back of: phía sau.\n• across the road from: bên kia đường.\n• share sth with sb.\n• consist of: gồm có.",
    "questions": [
@@ -1303,7 +1548,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Nhìn cửa hoặc nhìn điện thoại: or.\n• An + nguyên âm.\n• For sb: dành cho.\n• An hour later: một tiếng sau.\n• Ever since: kể từ.",
    "questions": [
@@ -1383,7 +1628,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• \"All safe, gentlemen, all safe,\" said Otis.\n• Everybody knew that ropes sometimes broke.\n• the spring jumped open and caught the teeth.\n• the top floors became the most expensive ones.\n• Cities began to grow up instead of out.",
    "questions": [
@@ -1548,7 +1793,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• How high = What is the height of.\n• Bị động hiện tại hoàn thành.\n• alone = by oneself.\n• too + adj = not + adj trái nghĩa + enough.\n• prefer to V rather than = would rather V than.",
    "questions": [
@@ -1638,7 +1883,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• twice as … as.\n• out of order: hỏng.\n• Mệnh đề quan hệ; live in.\n• V-ing thay mệnh đề quan hệ.\n• wish + quá khứ đơn.",
    "questions": [

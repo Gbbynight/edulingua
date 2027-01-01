@@ -3,12 +3,257 @@
  "title": "Bộ đề 98 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Vicky và Oliver nói chuyện về bữa trưa ở trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• lunch box: hộp cơm.\n• canteen: căng tin.\n• queue: hàng chờ.\n• swap: đổi.\n• leftover: đồ ăn thừa.",
+   "transcript": "Vicky: Oliver, why don't you ever eat in the canteen?\nOliver: The queue's too long. I spent twenty minutes in it once, and then the bell rang!\nVicky: So you bring lunch from home?\nOliver: Yes, I make it myself. My mum leaves for work before six, so I had to learn.\nVicky: I'm impressed! What have you got today?\nOliver: Cold noodles with egg and cucumber. It's last night's dinner. I hate wasting food.\nVicky: It smells delicious. All I've got is a cheese sandwich. Again!\nOliver: Do you want to swap?\nVicky: Really? Yes, please! Mmm, this is so good. You should open a restaurant.\nOliver: Actually, a few of us have started a lunch club. On Wednesdays, everyone brings one dish, and we share.\nVicky: How many people are in it?\nOliver: Seven. We've tasted food from five different countries so far.\nVicky: Can I join? The problem is, I can only make toast.\nOliver: Then bring fruit. Nobody ever remembers that.\nVicky: I can cut a mango into a flower. My aunt showed me.\nOliver: You see? You can do more than make toast!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD98-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Oliver eat in the canteen?",
+     "options": [
+      "The food is bad.",
+      "He doesn't want to wait.",
+      "It is too expensive.",
+      "It is too noisy."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The queue's too long”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không chê đồ ăn."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến giá."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến tiếng ồn."
+      }
+     ],
+     "translationVi": "Vì sao Oliver không ăn ở căng tin? – Cậu không muốn chờ.",
+     "speakEn": "Why doesn't Oliver eat in the canteen? He doesn't want to wait."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Oliver learn to cook?",
+     "options": [
+      "He wants to be a chef.",
+      "He joined a club.",
+      "His mother goes to work early.",
+      "His aunt taught him."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My mum leaves for work before six, so I had to learn”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Mở nhà hàng là lời khen của Vicky."
+      },
+      {
+       "index": 1,
+       "why": "Câu lạc bộ có sau này."
+      },
+      {
+       "index": 3,
+       "why": "Người dì là của Vicky."
+      }
+     ],
+     "translationVi": "Vì sao Oliver học nấu ăn? – Vì mẹ đi làm sớm.",
+     "speakEn": "Why did Oliver learn to cook? His mother goes to work early."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Vicky think of her own lunch?",
+     "options": [
+      "It is boring.",
+      "It is delicious.",
+      "It is too big.",
+      "It is unhealthy."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“All I've got is a cheese sandwich. Again”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô khen món của Oliver."
+      },
+      {
+       "index": 2,
+       "why": "Không nói quá nhiều."
+      },
+      {
+       "index": 3,
+       "why": "Không nói không tốt cho sức khỏe."
+      }
+     ],
+     "translationVi": "Vicky nghĩ gì về bữa trưa của mình? – Chán.",
+     "speakEn": "What does Vicky think of her own lunch? It is boring."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happens on Wednesdays?",
+     "options": [
+      "The canteen is closed.",
+      "Students learn to cook.",
+      "Oliver goes home for lunch.",
+      "Friends share their food."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“everyone brings one dish, and we share”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói căng tin đóng cửa."
+      },
+      {
+       "index": 1,
+       "why": "Không phải lớp học nấu ăn."
+      },
+      {
+       "index": 2,
+       "why": "Cậu ăn cùng nhóm."
+      }
+     ],
+     "translationVi": "Thứ Tư có gì? – Các bạn chia nhau đồ ăn.",
+     "speakEn": "What happens on Wednesdays? Friends share their food."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Vicky probably bring?",
+     "options": [
+      "Toast",
+      "Fruit",
+      "Noodles",
+      "Cheese"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then bring fruit”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô nói chỉ biết làm bánh mì nướng, nhưng Oliver gợi ý món khác."
+      },
+      {
+       "index": 2,
+       "why": "Mì là món của Oliver."
+      },
+      {
+       "index": 3,
+       "why": "Phô mai là bữa trưa hôm nay."
+      }
+     ],
+     "translationVi": "Vicky có lẽ sẽ mang gì? – Trái cây.",
+     "speakEn": "What will Vicky probably bring? Fruit."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn gọi đặt lịch sửa đàn piano. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• piano tuner: thợ lên dây đàn.\n• key: phím đàn.\n• pedal: bàn đạp.\n• mouse: con chuột.\n• neighbour: hàng xóm.",
+   "transcript": "Man: Good morning. This is Hill's Pianos.\nRuby: Hello. Our piano sounds terrible. Can you come and look at it?\nMan: Of course. What's wrong with it?\nRuby: Three keys don't make any sound, and there's a strange noise when I use the pedal.\nMan: I see. How old is the piano?\nRuby: Very old. My great-aunt bought it in nineteen sixty.\nMan: They made good pianos then. Can I come on Tuesday?\nRuby: Tuesday's difficult. What about Thursday at four?\nMan: Yes, I can do that. Where do you live?\nRuby: Nine Church Road. We're on the third floor, and there's no lift. Sorry!\nMan: That's fine. I don't have to carry the piano! It's forty-eight pounds for an hour.\nRuby: OK. Can I ask a silly question? Could there be a mouse in it?\nMan: It isn't silly. Last month I found one with five babies. I'll bring a box!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD98-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "___ keys on Ruby's piano don't make any sound",
+     "accepted": [
+      "Three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Three keys don't make any sound”",
+     "translationVi": "Ba phím đàn của Ruby không kêu.",
+     "speakEn": "Three keys on Ruby's piano don't make any sound"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man will come on ___ at four",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“What about Thursday at four”",
+     "translationVi": "Người thợ sẽ đến lúc bốn giờ thứ Năm.",
+     "speakEn": "The man will come on Thursday at four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ruby lives on the ___ floor",
+     "accepted": [
+      "third",
+      "3rd"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We're on the third floor”",
+     "translationVi": "Ruby sống ở tầng ba.",
+     "speakEn": "Ruby lives on the third floor"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "One hour of work costs ___ pounds",
+     "accepted": [
+      "forty-eight",
+      "48"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's forty-eight pounds for an hour”",
+     "translationVi": "Một giờ làm giá bốn mươi tám bảng.",
+     "speakEn": "One hour of work costs forty-eight pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ruby thinks there may be a ___ in the piano",
+     "accepted": [
+      "mouse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Could there be a mouse in it”",
+     "translationVi": "Ruby nghĩ có thể có chuột trong đàn.",
+     "speakEn": "Ruby thinks there may be a mouse in the piano"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• earn money: kiếm tiền.\n• lend sb sth: cho mượn.\n• afford + N: đủ tiền mua.\n• save up for: để dành mua.\n• Số tiền → động từ số ít.\n• be worth + giá trị.\n• Điều kiện loại 2.\n• Hỏi cách trả tiền → In cash.\n• but nối ý trái ngược.\n• spend money on sth.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ.\n• Kết quả hiện tại → hoàn thành.\n• agree + to V.\n• while + quá khứ tiếp diễn.\n• avoid + V-ing.",
    "questions": [
@@ -949,7 +1194,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• wealth → wealthy: giàu có.\n• Bổ nghĩa cho free → absolutely.\n• collect → collection: bộ sưu tập.\n• Tiêu hết trong một ngày → không khôn ngoan: unwise.\n• current → currency: tiền tệ.",
    "questions": [
@@ -1044,7 +1289,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• money không đếm được → much.\n• lend sb sth: cho ai mượn.\n• of the three → so sánh nhất: least.\n• enough + N + to V.\n• coins số nhiều → were.",
    "questions": [
@@ -1292,7 +1537,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• pay for: trả tiền cho.\n• pay by/with card.\n• change into/for: đổi sang.\n• short of/on: thiếu.\n• in her pocket: vào túi.",
    "questions": [
@@ -1371,7 +1616,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ: tiền tiết kiệm.\n• Two coins: hai đồng.\n• Lift + tân ngữ.\n• Had been + V-ing.\n• A round piece of rubber: miếng cao su tròn.",
    "questions": [
@@ -1536,7 +1781,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• men had to sail in little boats to the islands of Palau.\n• with a wooden pole through the hole.\n• if the journey had been dangerous.\n• You don't move it.\n• The islanders agreed that it was not the owner's fault.",
    "questions": [
@@ -1701,7 +1946,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• pay … for = sth cost sb ….\n• It was stupid of sb to V = shouldn't have V3.\n• Điều kiện loại 2.\n• the same as = as … as.\n• ask sb to V.",
    "questions": [
@@ -1815,7 +2060,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• since + quá khứ đơn → hoàn thành.\n• when you were → did.\n• Mệnh đề quan hệ; take sth to.\n• It is better to V than (to) V.\n• so + adj + that.",
    "questions": [

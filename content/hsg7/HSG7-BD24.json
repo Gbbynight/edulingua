@@ -3,12 +3,257 @@
  "title": "Bộ đề 24 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lan và Nick nói chuyện về dự án tái chế ở lớp. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• recycle: tái chế.\n• bottle: chai.\n• plastic: nhựa.\n• bin: thùng rác.\n• straw: ống hút.",
+   "transcript": "Lan: Nick, why are you carrying so many bottles?\nNick: They're for our class project. We've collected four hundred plastic bottles this month.\nLan: Four hundred! Are you going to sell them?\nNick: The other class sold theirs. We want to build something. We're making a greenhouse for the school garden.\nLan: A house made of bottles? Won't it fall down?\nNick: No. We put the bottles on long sticks, and then we join the sticks together. Mr Young has tested it in the wind.\nLan: How many more do you need?\nNick: About two hundred. So please don't throw yours away.\nLan: I don't use plastic bottles any more. I've got a metal one. But my aunt has a café. I can ask her.\nNick: Fantastic! Only clear ones, please. The green ones don't let in enough light.\nLan: OK. What are you going to grow in there?\nNick: Strawberries first. Then tomatoes.\nLan: If I bring you two hundred bottles, can I have the first strawberry?\nNick: You can have the first ten!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD24-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Nick's class doing with the bottles?",
+     "options": [
+      "Building a greenhouse",
+      "Selling them",
+      "Filling them with water",
+      "Making toys"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We're making a greenhouse for the school garden”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Lớp khác mới đem bán."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đổ nước."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến đồ chơi."
+      }
+     ],
+     "translationVi": "Lớp của Nick làm gì với các vỏ chai? – Dựng một nhà kính.",
+     "speakEn": "What is Nick's class doing with the bottles? Building a greenhouse."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many more bottles do they need?",
+     "options": [
+      "About four hundred",
+      "About ten",
+      "About six hundred",
+      "About two hundred"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“About two hundred”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó là số đã gom được."
+      },
+      {
+       "index": 1,
+       "why": "Mười là số dâu tây Nick hứa."
+      },
+      {
+       "index": 2,
+       "why": "Không có con số này."
+      }
+     ],
+     "translationVi": "Họ cần thêm khoảng bao nhiêu chai? – Khoảng hai trăm.",
+     "speakEn": "How many more bottles do they need? About two hundred."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Lan have any plastic bottles?",
+     "options": [
+      "She has sold them.",
+      "She uses a metal one.",
+      "She gives them to her aunt.",
+      "She drinks only at school."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've got a metal one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lan không bán chai."
+      },
+      {
+       "index": 2,
+       "why": "Cô sẽ xin chai từ dì, không phải đưa cho dì."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Lan không có chai nhựa? – Vì cô dùng chai kim loại.",
+     "speakEn": "Why doesn't Lan have any plastic bottles? She uses a metal one."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why doesn't Nick want green bottles?",
+     "options": [
+      "They break easily.",
+      "They are too heavy.",
+      "They let in less light.",
+      "They are too small."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The green ones don't let in enough light”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói dễ vỡ."
+      },
+      {
+       "index": 1,
+       "why": "Không nói nặng."
+      },
+      {
+       "index": 3,
+       "why": "Không nói nhỏ."
+      }
+     ],
+     "translationVi": "Vì sao Nick không muốn chai màu xanh lá? – Vì chúng cho ít ánh sáng vào hơn.",
+     "speakEn": "Why doesn't Nick want green bottles? They let in less light."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will they grow first?",
+     "options": [
+      "Tomatoes",
+      "Strawberries",
+      "Flowers",
+      "Beans"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Strawberries first. Then tomatoes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cà chua trồng sau."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến hoa."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến đậu."
+      }
+     ],
+     "translationVi": "Họ sẽ trồng gì trước? – Dâu tây.",
+     "speakEn": "What will they grow first? Strawberries."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một nhân viên trung tâm tái chế nói chuyện với học sinh. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• glass: thủy tinh.\n• metal: kim loại.\n• rubbish: rác.\n• paper: giấy.\n• truck: xe tải.",
+   "transcript": "Man: Hello, boys and girls. Welcome to the recycling centre. I've worked here for eight years.\nMan: Every day, twenty trucks bring us things that people don't want any more.\nMan: First, everything goes on a long moving belt. Workers take out the things that are dangerous, like broken glass and old batteries.\nMan: Then a big machine picks up the metal. It works like a giant magnet.\nMan: The paper goes to another building. There it's mixed with water, and it becomes new newspapers or egg boxes.\nMan: What can you do at home? Always wash your bottles and tins before you put them in the bin. Dirty ones are hard to use again.\nMan: And never put old clothes in the blue bins. Take them to a charity shop.\nMan: Now, please put on these yellow hats, and follow me. Don't touch the machines!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD24-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The man has worked at the centre for ___ years",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I've worked here for eight years”",
+     "translationVi": "Người đàn ông đã làm ở trung tâm tám năm.",
+     "speakEn": "The man has worked at the centre for eight years"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of trucks that come to the centre every day: ___",
+     "accepted": [
+      "twenty",
+      "20"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Every day, twenty trucks bring us things”",
+     "translationVi": "Số xe tải đến trung tâm mỗi ngày: hai mươi.",
+     "speakEn": "Number of trucks that come to the centre every day: twenty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A big machine like a magnet picks up the ___",
+     "accepted": [
+      "metal"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then a big machine picks up the metal”",
+     "translationVi": "Một cỗ máy lớn như nam châm hút kim loại.",
+     "speakEn": "A big machine like a magnet picks up the metal"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Old paper becomes new newspapers or ___ boxes",
+     "accepted": [
+      "egg"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it becomes new newspapers or egg boxes”",
+     "translationVi": "Giấy cũ thành báo mới hoặc hộp đựng trứng.",
+     "speakEn": "Old paper becomes new newspapers or egg boxes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Always ___ bottles and tins before you put them in the bin",
+     "accepted": [
+      "wash",
+      "clean"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Always wash your bottles and tins”",
+     "translationVi": "Luôn rửa chai lọ và vỏ hộp trước khi bỏ vào thùng.",
+     "speakEn": "Always wash bottles and tins before you put them in the bin"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• twice a week. • do your best. • as well as. • kind enough to. • come across. • isn't …, is she? • not … yet. • ask sb to V. • temperature. • How do you like …?",
    "questions": [
@@ -879,7 +1124,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• hasn't gone since. • tell sb to V. • has just V3. • If + doesn't V. • was opened.",
    "questions": [
@@ -959,7 +1204,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• demonstrate → demonstration. • assist → assistant. • appear → appearance. • unpleasant. • taste → tasty.",
    "questions": [
@@ -1067,7 +1312,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• play well. • an hour. • give up V-ing. • a lot of work. • were you doing.",
    "questions": [
@@ -1143,7 +1388,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on the shelf • insist on • arrive in + thành phố • take off • about",
    "questions": [
@@ -1216,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• much older than. • the first … to V. • would (loại 2). • a great many of. • less than.",
    "questions": [
@@ -1292,7 +1537,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về Phúc và tài năng nhớ nhạc của bạn ấy.",
    "questions": [
@@ -1457,7 +1702,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• Because + mệnh đề. • I was told. • never … such an. • good at V-ing. • told Ha that … could.",
    "questions": [
@@ -1557,7 +1802,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• to save. • want sb to V. • Which is longer, A or B? • be allowed to V. • absent from.",
    "questions": [

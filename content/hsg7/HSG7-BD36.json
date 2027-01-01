@@ -3,12 +3,255 @@
  "title": "Bộ đề 36 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Laura và Simon nói chuyện sau buổi tham quan bảo tàng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• dinosaur: khủng long.\n• skeleton: bộ xương.\n• guard: bảo vệ.\n• upstairs: ở tầng trên.\n• postcard: bưu thiếp.",
+   "transcript": "Laura: What did you like best at the museum, Simon?\nSimon: The dinosaur skeleton. I stood under it, and I felt as small as a mouse.\nLaura: I liked the old toys more. There was a doll from two hundred years ago.\nSimon: I didn't see that! Where was it?\nLaura: Upstairs, in the last room. I looked for you, but you had disappeared.\nSimon: Ah. I was in the wrong group. I followed a man in a yellow jacket because I thought he was our guide.\nLaura: And who was he?\nSimon: A French tourist! I listened to French for twenty minutes before I noticed.\nLaura: Simon! You're so funny. How did you find us again?\nSimon: A guard helped me. He said two other boys had done the same thing that morning.\nLaura: Did you buy anything?\nSimon: I wanted a dinosaur tooth, but it was only plastic. So I bought postcards for my grandparents. What about you?\nLaura: Nothing. I spent all my money on lunch. That café is awfully expensive.\nSimon: Next time I'll stay with the group, and we'll bring our own lunch.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD36-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Simon feel under the skeleton?",
+     "options": [
+      "Very small",
+      "Very cold",
+      "Very sleepy",
+      "Very brave"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I felt as small as a mouse”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến lạnh."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến buồn ngủ."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu thấy dũng cảm."
+      }
+     ],
+     "translationVi": "Đứng dưới bộ xương Simon thấy thế nào? – Rất nhỏ bé.",
+     "speakEn": "How did Simon feel under the skeleton? Very small."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Simon follow the man in the yellow jacket?",
+     "options": [
+      "He wanted to learn French.",
+      "He had lost his jacket.",
+      "He thought he was the guide.",
+      "He liked his voice."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I thought he was our guide”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nghe tiếng Pháp vì nhầm."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết mất áo."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Simon đi theo người mặc áo khoác vàng? – Cậu tưởng đó là hướng dẫn viên.",
+     "speakEn": "Why did Simon follow the man in the yellow jacket? He thought he was the guide."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who helped Simon to find his group?",
+     "options": [
+      "A French tourist",
+      "A guard",
+      "Laura",
+      "Two boys"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A guard helped me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Du khách Pháp là người cậu đi nhầm theo."
+      },
+      {
+       "index": 2,
+       "why": "Laura chỉ đi tìm mà không thấy."
+      },
+      {
+       "index": 3,
+       "why": "Hai cậu bé cũng bị nhầm như Simon."
+      }
+     ],
+     "translationVi": "Ai giúp Simon tìm lại nhóm? – Một bác bảo vệ.",
+     "speakEn": "Who helped Simon to find his group? A guard."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Simon buy?",
+     "options": [
+      "A dinosaur tooth",
+      "A doll",
+      "A French book",
+      "Postcards"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“So I bought postcards for my grandparents”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chiếc răng chỉ bằng nhựa nên cậu không mua."
+      },
+      {
+       "index": 1,
+       "why": "Búp bê là hiện vật."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến sách."
+      }
+     ],
+     "translationVi": "Simon đã mua gì? – Bưu thiếp.",
+     "speakEn": "What did Simon buy? Postcards."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Laura say about the café?",
+     "options": [
+      "It costs a lot.",
+      "It is dirty.",
+      "It is too small.",
+      "It closes early."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“That café is awfully expensive”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói quán bẩn."
+      },
+      {
+       "index": 2,
+       "why": "Không nói quán nhỏ."
+      },
+      {
+       "index": 3,
+       "why": "Không nói giờ đóng cửa."
+      }
+     ],
+     "translationVi": "Laura nói gì về quán cà phê? – Quán rất đắt.",
+     "speakEn": "What does Laura say about the café? It costs a lot."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô nhân viên phổ biến nội quy bể bơi. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• rule: quy định.\n• shower: tắm vòi sen.\n• whistle: cái còi.\n• dive: lặn, nhảy cắm đầu.\n• ring: vòng, nhẫn.",
+   "transcript": "Woman: Hello, and welcome to the City Pool. Before you swim, please listen to our rules.\nWoman: First, have a shower before you get into the water. Long hair must be under a swimming cap.\nWoman: Please don't run beside the pool, because the floor is wet.\nWoman: The small pool is for children under eight. The big pool is two metres deep at this end, so only good swimmers should use it.\nWoman: You can't bring any glass into this area. Plastic bottles are fine.\nWoman: If you hear one long whistle, everyone must leave the water at once.\nWoman: After you eat, wait for an hour before you swim again.\nWoman: And take off your rings and watches. Last week we found three rings at the bottom of the pool!\nWoman: If you need help, look for someone in an orange shirt. Enjoy your swim!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD36-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Have a ___ before you get into the pool",
+     "accepted": [
+      "shower"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“have a shower before you get into the water”",
+     "translationVi": "Hãy tắm vòi sen trước khi xuống bể.",
+     "speakEn": "Have a shower before you get into the pool"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The small pool is for children under ___",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The small pool is for children under eight”",
+     "translationVi": "Bể nhỏ dành cho trẻ dưới tám tuổi.",
+     "speakEn": "The small pool is for children under eight"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Don't bring any ___ bottles to the pool",
+     "accepted": [
+      "glass"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can't bring any glass into this area”",
+     "translationVi": "Không mang chai thủy tinh vào khu bể bơi.",
+     "speakEn": "Don't bring any glass bottles to the pool"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "After a meal, wait for one ___ before you swim",
+     "accepted": [
+      "hour"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“wait for an hour before you swim again”",
+     "translationVi": "Sau khi ăn, đợi một giờ rồi mới bơi.",
+     "speakEn": "After a meal, wait for one hour before you swim"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The people who help swimmers wear ___ shirts",
+     "accepted": [
+      "orange"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“look for someone in an orange shirt”",
+     "translationVi": "Những người trợ giúp mặc áo màu cam.",
+     "speakEn": "The people who help swimmers wear orange shirts"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• ar thường đọc /ɑː/ (star); đọc /ɔː/ sau w, qu (award, quarter).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• as soon as + hiện tại. • married to. • flood. • The number of + số ít. • be used to V-ing. • have sb V. • mustn't. • red-haired. • some work. • Hold on.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• was offered. • since + quá khứ đơn. • tell sb to V. • was trying when. • It's time you + quá khứ.",
    "questions": [
@@ -945,7 +1188,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• keep fresh. • real life. • criminal. • pleasant. • hungrily.",
    "questions": [
@@ -1053,7 +1296,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• known as. • The harder, the worse. • because of + N. • Two schools were. • ask sb to V.",
    "questions": [
@@ -1127,7 +1370,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• covered with • move to • except • on the way to • consist of",
    "questions": [
@@ -1203,7 +1446,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• metres wide. • built by. • even. • at night. • could.",
    "questions": [
@@ -1368,7 +1611,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về bà Hai học bơi ở tuổi bảy mươi mốt.",
    "questions": [
@@ -1533,7 +1776,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• because of + N. • is grown. • have worn since. • asked how many. • Unless.",
    "questions": [
@@ -1625,7 +1868,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• insist on V-ing. • by V-ing. • full of. • I wonder if you could. • the only student to V.",
    "questions": [

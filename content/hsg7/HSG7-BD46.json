@@ -3,12 +3,255 @@
  "title": "Bộ đề 46 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Nick nói chuyện về lớp học nhảy. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• dance: nhảy.\n• mirror: gương.\n• partner: bạn nhảy.\n• step: bước nhảy.\n• balance: giữ thăng bằng.",
+   "transcript": "Ella: Nick, somebody told me you go to dance classes. Is that right?\nNick: Yes, but please don't laugh. I started because of football.\nElla: Because of football? How?\nNick: Our coach says good players need good balance. He learnt to dance when he was young, and he never falls over.\nElla: That makes sense. Do you enjoy it?\nNick: I hated the first lesson. There's a mirror on every wall, so I could see all my mistakes four times!\nElla: Ha! Who's your partner?\nNick: An old lady called Mrs Fox. She's seventy, and she's the best dancer there. She never gets tired.\nElla: And you?\nNick: I need to sit down after every second song. But I don't step on her feet any more.\nElla: There's a school party in December. Everybody is afraid to dance first. You could show us how.\nNick: Only if you dance with me.\nElla: Me? I've got two left feet.\nNick: So had I! Come with me on Monday. The first class is free, and there are biscuits at the end.\nElla: Well, all right. I'll come for the biscuits.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD46-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Nick start dancing?",
+     "options": [
+      "To prepare for a party",
+      "To lose weight",
+      "To meet new friends",
+      "To become a better footballer"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our coach says good players need good balance”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bữa tiệc là ý của Ella."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến cân nặng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến kết bạn."
+      }
+     ],
+     "translationVi": "Vì sao Nick bắt đầu học nhảy? – Để đá bóng giỏi hơn.",
+     "speakEn": "Why did Nick start dancing? To become a better footballer."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What didn't Nick like in the first lesson?",
+     "options": [
+      "Seeing himself in the mirrors",
+      "The loud music",
+      "The small room",
+      "Dancing with a stranger"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a mirror on every wall, so I could see all my mistakes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến nhạc to."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến phòng nhỏ."
+      },
+      {
+       "index": 3,
+       "why": "Cậu không phàn nàn về bạn nhảy."
+      }
+     ],
+     "translationVi": "Buổi đầu Nick không thích điều gì? – Thấy mình trong gương.",
+     "speakEn": "What didn't Nick like in the first lesson? Seeing himself in the mirrors."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nick say about Mrs Fox?",
+     "options": [
+      "She steps on his feet.",
+      "She needs to rest often.",
+      "She has a lot of energy.",
+      "She is the teacher."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She never gets tired”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nick mới là người từng giẫm chân bà."
+      },
+      {
+       "index": 1,
+       "why": "Người hay phải nghỉ là Nick."
+      },
+      {
+       "index": 3,
+       "why": "Bà là bạn nhảy, không phải cô giáo."
+      }
+     ],
+     "translationVi": "Nick nói gì về bà Fox? – Bà rất dồi dào sức lực.",
+     "speakEn": "What does Nick say about Mrs Fox? She has a lot of energy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ella mean when she says she has two left feet?",
+     "options": [
+      "Her shoes are wrong.",
+      "She dances badly.",
+      "She has hurt her foot.",
+      "She plays football."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've got two left feet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đây là thành ngữ, không nói về giày."
+      },
+      {
+       "index": 2,
+       "why": "Không phải bị đau chân."
+      },
+      {
+       "index": 3,
+       "why": "Không liên quan đến bóng đá."
+      }
+     ],
+     "translationVi": "Ella nói mình có “hai chân trái” nghĩa là gì? – Cô nhảy kém.",
+     "speakEn": "What does Ella mean when she says she has two left feet? She dances badly."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Ella do on Monday?",
+     "options": [
+      "Go to a dance class",
+      "Bake some biscuits",
+      "Go to a party",
+      "Watch a football match"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Come with me on Monday”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bánh quy có sẵn ở lớp."
+      },
+      {
+       "index": 2,
+       "why": "Bữa tiệc vào tháng Mười hai."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến xem bóng đá."
+      }
+     ],
+     "translationVi": "Thứ Hai Ella sẽ làm gì? – Đi học nhảy.",
+     "speakEn": "What will Ella do on Monday? Go to a dance class."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn hỏi thuê lều cắm trại. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• rent: thuê.\n• cooker: bếp.\n• deposit: tiền đặt cọc.\n• waterproof: chống thấm nước.\n• mattress: nệm.",
+   "transcript": "Man: Outdoor World. Good afternoon.\nKate: Hello. I'd like to rent a tent for a school trip, please.\nMan: How many people will sleep in it?\nKate: Four girls.\nMan: Then you need our family tent. It's orange, so it's easy to find in the dark! When do you need it?\nKate: From the tenth to the thirteenth of April.\nMan: That's three nights. It's eight pounds a night, so twenty-four pounds altogether.\nKate: Is it waterproof? It always rains in April.\nMan: Don't worry. It's the best one we've got. Would you like some sleeping bags?\nKate: We have those. But we'd like to rent a cooker.\nMan: Sure. It's small and very light. Just remember to buy gas.\nKate: OK. When can I pick everything up?\nMan: The day before your trip. And please dry the tent before you bring it back.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD46-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Colour of the family tent: ___",
+     "accepted": [
+      "orange"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's orange, so it's easy to find in the dark”",
+     "translationVi": "Màu chiếc lều gia đình: cam.",
+     "speakEn": "Colour of the family tent: orange"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate needs the tent in the month of ___",
+     "accepted": [
+      "April"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“From the tenth to the thirteenth of April”",
+     "translationVi": "Kate cần lều vào tháng Tư.",
+     "speakEn": "Kate needs the tent in the month of April"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The tent costs ___ pounds a night",
+     "accepted": [
+      "eight",
+      "8"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's eight pounds a night”",
+     "translationVi": "Thuê lều giá tám bảng một đêm.",
+     "speakEn": "The tent costs eight pounds a night"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate also wants to rent a ___",
+     "accepted": [
+      "cooker"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'd like to rent a cooker”",
+     "translationVi": "Kate còn muốn thuê một cái bếp.",
+     "speakEn": "Kate also wants to rent a cooker"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Kate must ___ the tent before she brings it back",
+     "accepted": [
+      "dry"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please dry the tent before you bring it back”",
+     "translationVi": "Kate phải làm khô lều trước khi trả.",
+     "speakEn": "Kate must dry the tent before she brings it back"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• interested in. • collector. • natural resources. • made of. • work hard. • take part in. • didn't V. • proud of. • unless. • How far?",
    "questions": [
@@ -886,7 +1129,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• goes round. • was cooking when. • have never ridden. • would like to V. • is cleaned.",
    "questions": [
@@ -960,7 +1203,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• unhealthy. • disappear. • nationality. • make a decision. • traditional.",
    "questions": [
@@ -1068,7 +1311,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• speaks three languages. • so many. • on TV. • longer than. • the man who.",
    "questions": [
@@ -1143,7 +1386,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• in capital letters • on foot • between … and • late for • before",
    "questions": [
@@ -1217,7 +1460,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• surprising. • use sth to V. • never … any. • between two. • how good they were.",
    "questions": [
@@ -1382,7 +1625,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về cô lái xe buýt số 12 và ông Định.",
    "questions": [
@@ -1547,7 +1790,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• is being cleaned. • I wish I could. • the most hard-working. • too … for sb to V. • ask sb to V.",
    "questions": [
@@ -1645,7 +1888,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• Which … like best. • lived before we moved. • such a … that. • not as … as. • remember to V.",
    "questions": [

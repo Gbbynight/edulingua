@@ -3,12 +3,256 @@
  "title": "Bộ đề 81 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Daisy và Peter nói chuyện về đêm ngắm sao. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• star: ngôi sao.\n• telescope: kính thiên văn.\n• planet: hành tinh.\n• satellite: vệ tinh.\n• wish: điều ước.",
+   "transcript": "Daisy: Peter, is that your telescope? It's enormous!\nPeter: It belongs to the school. Mr Young lets me take it home on Fridays if the sky is clear.\nDaisy: What are we looking at?\nPeter: That bright one over the church. Look through here, but don't touch anything.\nDaisy: Oh! It isn't a star at all. It's got rings round it!\nPeter: That's Saturn. The first time I saw it, I thought someone had put a sticker on the glass.\nDaisy: It's beautiful. What's that moving light? A plane?\nPeter: No, planes have red and green lights. It's a satellite. You can see one every few minutes.\nDaisy: My grandma says you can make a wish when a star falls.\nPeter: It's only a small stone burning in the sky.\nDaisy: Don't spoil it, Peter! I want to make a wish.\nPeter: Sorry. What would you wish for?\nDaisy: I can't tell you, or it won't come true. But it's hot, brown and sweet.\nPeter: My mum has just made some cocoa. Is that it?\nDaisy: See? It works! And I didn't even need a falling star.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD81-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Whose telescope is it?",
+     "options": [
+      "Peter's",
+      "Mr Young's",
+      "Daisy's grandmother's",
+      "The school's"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It belongs to the school”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Peter chỉ mượn vào thứ Sáu."
+      },
+      {
+       "index": 1,
+       "why": "Thầy Young là người cho mượn."
+      },
+      {
+       "index": 2,
+       "why": "Bà của Daisy chỉ kể về điều ước."
+      }
+     ],
+     "translationVi": "Kính thiên văn là của ai? – Của trường.",
+     "speakEn": "Whose telescope is it? The school's."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Peter think when he first saw Saturn?",
+     "options": [
+      "It was too small.",
+      "It was a plane.",
+      "It wasn't real.",
+      "It was dangerous."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I thought someone had put a sticker on the glass”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói nó quá nhỏ."
+      },
+      {
+       "index": 1,
+       "why": "Máy bay là điều Daisy đoán về đốm sáng khác."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Lần đầu thấy sao Thổ, Peter nghĩ gì? – Cậu tưởng không phải thật.",
+     "speakEn": "What did Peter think when he first saw Saturn? It wasn't real."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the moving light?",
+     "options": [
+      "A plane",
+      "A satellite",
+      "A falling star",
+      "A planet"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, planes have red and green lights. It's a satellite”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Daisy đoán máy bay nhưng không phải."
+      },
+      {
+       "index": 2,
+       "why": "Họ chưa thấy sao băng."
+      },
+      {
+       "index": 3,
+       "why": "Sao Thổ là vật sáng trên nhà thờ."
+      }
+     ],
+     "translationVi": "Đốm sáng di chuyển là gì? – Một vệ tinh.",
+     "speakEn": "What is the moving light? A satellite."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Daisy say “Don't spoil it”?",
+     "options": [
+      "Peter's facts aren't romantic.",
+      "Peter touched the telescope.",
+      "Peter is talking too loudly.",
+      "Peter told her wish to others."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's only a small stone burning in the sky”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Người không được chạm vào kính là Daisy."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cậu nói to."
+      },
+      {
+       "index": 3,
+       "why": "Cậu chưa biết điều ước của cô."
+      }
+     ],
+     "translationVi": "Vì sao Daisy bảo đừng làm hỏng cảm xúc? – Vì Peter nói sự thật quá khô khan.",
+     "speakEn": "Why does Daisy say “Don't spoil it”? Peter's facts aren't romantic."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Daisy wish for?",
+     "options": [
+      "A telescope",
+      "A hot drink",
+      "A sunny day",
+      "A new sticker"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's hot, brown and sweet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Kính thiên văn đã có ở đây."
+      },
+      {
+       "index": 2,
+       "why": "Cô không nhắc đến thời tiết."
+      },
+      {
+       "index": 3,
+       "why": "Nhãn dán chỉ là điều Peter kể."
+      }
+     ],
+     "translationVi": "Daisy ước gì? – Một cốc đồ uống nóng.",
+     "speakEn": "What does Daisy wish for? A hot drink."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe người hướng dẫn kể về ngọn hải đăng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• lighthouse: ngọn hải đăng.\n• ship: con tàu.\n• storm: cơn bão.\n• lamp: ngọn đèn.\n• keeper: người trông coi.",
+   "transcript": "Mr Bay: Good afternoon, and welcome to North Point Lighthouse. I was the last keeper here, and I'm glad I can show it to you.\nMr Bay: It was built after a terrible storm. In one night, seven ships hit the rocks.\nMr Bay: There are a hundred and forty steps to the top. I climbed them four times a day, so I never needed a gym!\nMr Bay: At first, the lamp burned oil. Then they used electricity. Now a computer does everything, and nobody has to live here.\nMr Bay: Was I lonely? Sometimes. A boat brought food and letters every two weeks. In winter it often couldn't land, so I ate a lot of potatoes.\nMr Bay: My best friend was a parrot. He learnt to say Ship ahead, and he was often right!\nMr Bay: This small room was my bedroom. Look, the bed is curved, because the walls are round.\nMr Bay: You can buy a postcard downstairs. The money goes to the sea rescue team.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD81-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In one night, ___ ships hit the rocks",
+     "accepted": [
+      "seven",
+      "7"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“In one night, seven ships hit the rocks”",
+     "translationVi": "Trong một đêm, bảy con tàu đâm vào đá.",
+     "speakEn": "In one night, seven ships hit the rocks"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At first, the lamp in the lighthouse burned ___",
+     "accepted": [
+      "oil"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“At first, the lamp burned oil”",
+     "translationVi": "Ban đầu ngọn đèn đốt bằng dầu.",
+     "speakEn": "At first, the lamp in the lighthouse burned oil"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In winter Mr Bay ate a lot of ___",
+     "accepted": [
+      "potatoes",
+      "potato"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“so I ate a lot of potatoes”",
+     "translationVi": "Mùa đông ông Bay ăn rất nhiều khoai tây.",
+     "speakEn": "In winter Mr Bay ate a lot of potatoes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Bay's best friend was a ___",
+     "accepted": [
+      "parrot"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My best friend was a parrot”",
+     "translationVi": "Người bạn thân nhất của ông Bay là một con vẹt.",
+     "speakEn": "Mr Bay's best friend was a parrot"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors can buy a ___ downstairs",
+     "accepted": [
+      "postcard"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can buy a postcard downstairs”",
+     "translationVi": "Khách có thể mua bưu thiếp ở tầng dưới.",
+     "speakEn": "Visitors can buy a postcard downstairs"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• by + V-ing.\n• as: vì.\n• would → điều kiện loại 2.\n• use electricity: dùng điện.\n• go out: tắt.\n• enough + danh từ + to V.\n• must be: chắc hẳn.\n• Nhận lời đề nghị: Yes, please.\n• Most of the + số nhiều → động từ số nhiều.\n• noise không đếm được → little.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Sự thật → hiện tại đơn.\n• Bị động hiện tại đơn.\n• Kế hoạch tương lai.\n• when + quá khứ đơn.\n• had better not + V.",
    "questions": [
@@ -950,7 +1194,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• renew → renewable: tái tạo được.\n• invent → inventor: nhà phát minh.\n• electric → electrician: thợ điện.\n• waste → wasteful: lãng phí.\n• solve → solution: giải pháp.",
    "questions": [
@@ -1030,7 +1274,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Có than → more.\n• be + V-ing.\n• the + so sánh nhất.\n• instead of + V-ing.\n• doesn't + V nguyên mẫu.",
    "questions": [
@@ -1229,7 +1473,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• run on: chạy bằng.\n• close to: gần.\n• go up by + số lượng.\n• change into: biến thành.\n• without: không có.",
    "questions": [
@@ -1303,7 +1547,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Without: không có.\n• Each other: nhau.\n• Before: trước đó.\n• Ở lại ăn tối: for.\n• Blow out: thổi tắt.",
    "questions": [
@@ -1379,7 +1623,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• William's father could not pay for school any more.\n• he studied the pictures and looked up the words.\n• He looked through an old scrapyard.\n• A crowd had come to laugh.\n• to charge their phones.",
    "questions": [
@@ -1544,7 +1788,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• should be V3.\n• less ↔ more.\n• unless = if … not.\n• tell sb to V.\n• It's possible to V = can be V3.",
    "questions": [
@@ -1642,7 +1886,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• since + quá khứ đơn → hoàn thành.\n• Điều kiện loại 2.\n• It is adj to V; on a windy day.\n• forget to V; before V-ing.",
    "questions": [

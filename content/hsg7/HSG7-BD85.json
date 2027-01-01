@@ -3,12 +3,259 @@
  "title": "Bộ đề 85 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Tony nói chuyện về việc ăn chay một tuần. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• vegetarian: người ăn chay.\n• meat: thịt.\n• bean: đậu.\n• cheat: gian lận.\n• challenge: thử thách.",
+   "transcript": "Emma: Tony, aren't you having chicken today? It's your favourite!\nTony: No, I'm not eating any meat this week. It's a challenge with my sister.\nEmma: Why are you doing that?\nTony: She read that it's good for the planet. And she said I couldn't do it. So now I have to!\nEmma: How's it going?\nTony: The first day was easy. On the second day, my dad cooked sausages, and I had to leave the room.\nEmma: Poor Tony! What do you eat?\nTony: Beans, eggs, rice, and a lot of cheese. I've also discovered mushrooms. I used to think they were disgusting.\nEmma: And now?\nTony: I had them three times yesterday! My mum fries them with garlic.\nEmma: Has your sister eaten any meat?\nTony: I found a burger box under her bed. She says it was an old one.\nEmma: Was it still warm?\nTony: It was! So I've won, and it's only Thursday.\nEmma: Are you going to stop now, then?\nTony: No, I want to finish the week. And then maybe we'll do one day a week for the whole family.\nEmma: I'll join you. But not on Friday. That's my fish day!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD85-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Tony really start the challenge?",
+     "options": [
+      "His sister said he would fail.",
+      "His doctor told him to.",
+      "He doesn't like chicken.",
+      "His mother is a vegetarian."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she said I couldn't do it. So now I have to”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến bác sĩ."
+      },
+      {
+       "index": 2,
+       "why": "Gà là món cậu thích nhất."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Thật ra vì sao Tony nhận thử thách? – Vì chị (em) gái nói cậu không làm được.",
+     "speakEn": "Why did Tony really start the challenge? His sister said he would fail."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was hard for Tony on the second day?",
+     "options": [
+      "The taste of beans",
+      "Cooking for himself",
+      "The smell of sausages",
+      "Eating mushrooms"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“my dad cooked sausages, and I had to leave the room”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không chê đậu."
+      },
+      {
+       "index": 1,
+       "why": "Mẹ nấu cho cậu."
+      },
+      {
+       "index": 3,
+       "why": "Cậu lại rất thích nấm."
+      }
+     ],
+     "translationVi": "Ngày thứ hai điều gì khó với Tony? – Mùi xúc xích.",
+     "speakEn": "What was hard for Tony on the second day? The smell of sausages."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Tony feel about mushrooms now?",
+     "options": [
+      "He hates them.",
+      "He is tired of them.",
+      "He has never tried them.",
+      "He loves them."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I had them three times yesterday”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trước đây cậu mới ghét."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cậu chán."
+      },
+      {
+       "index": 2,
+       "why": "Cậu đã ăn ba lần hôm qua."
+      }
+     ],
+     "translationVi": "Giờ Tony thấy nấm thế nào? – Cậu rất thích.",
+     "speakEn": "How does Tony feel about mushrooms now? He loves them."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Tony know his sister had cheated?",
+     "options": [
+      "She told him.",
+      "He found a warm box.",
+      "He saw her in a restaurant.",
+      "His father told him."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I found a burger box under her bed”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô ấy nói đó là hộp cũ."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến nhà hàng."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Làm sao Tony biết chị (em) gái gian lận? – Cậu thấy một chiếc hộp còn ấm.",
+     "speakEn": "How did Tony know his sister had cheated? He found a warm box."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Tony going to do?",
+     "options": [
+      "Stop on Thursday",
+      "Eat only fish",
+      "Continue until the end of the week",
+      "Cook sausages for his sister"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No, I want to finish the week”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu đã thắng nhưng không dừng."
+      },
+      {
+       "index": 1,
+       "why": "Cá là món thứ Sáu của Emma."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tony sẽ làm gì? – Tiếp tục đến hết tuần.",
+     "speakEn": "What is Tony going to do? Continue until the end of the week."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn gọi đến trường nhạc. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• trumpet: kèn trôm-pét.\n• instrument: nhạc cụ.\n• orchestra: dàn nhạc.\n• rent: thuê.\n• concert: buổi hòa nhạc.",
+   "transcript": "Woman: City Music School. Good afternoon.\nTom: Hi. I'd like to learn an instrument, but I can't decide which one.\nWoman: What kind of music do you like?\nTom: Jazz, mostly. My grandad plays the trumpet.\nWoman: Then why not try that? We have a very good trumpet teacher, Mr Gold. He also plays in the city orchestra.\nTom: That sounds great. Is it very loud? We live in a flat.\nWoman: You can put a small cup in the end to make it quieter. Your neighbours will thank you!\nTom: Good. When does Mr Gold teach?\nWoman: He's free on Wednesdays at five.\nTom: OK. Do I have to buy a trumpet?\nWoman: No, you can rent one from us for nine pounds a month.\nTom: And do the students give concerts?\nWoman: Yes, one in summer and one in winter. The winter concert is in the town hall. Everyone's nervous, and everyone loves it!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD85-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom likes this kind of music: ___",
+     "accepted": [
+      "jazz"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Jazz, mostly”",
+     "translationVi": "Thể loại nhạc Tom thích: nhạc jazz.",
+     "speakEn": "Tom likes this kind of music: jazz"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom's ___ plays the trumpet",
+     "accepted": [
+      "grandad",
+      "grandfather",
+      "granddad",
+      "grandpa"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My grandad plays the trumpet”",
+     "translationVi": "Ông của Tom thổi kèn trôm-pét.",
+     "speakEn": "Tom's grandad plays the trumpet"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Gold is free on ___ at five",
+     "accepted": [
+      "Wednesdays",
+      "Wednesday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“He's free on Wednesdays at five”",
+     "translationVi": "Thầy Gold rảnh lúc năm giờ thứ Tư.",
+     "speakEn": "Mr Gold is free on Wednesdays at five"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Tom can rent a trumpet for ___ pounds a month",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“for nine pounds a month”",
+     "translationVi": "Tom có thể thuê kèn với giá chín bảng một tháng.",
+     "speakEn": "Tom can rent a trumpet for nine pounds a month"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ___ concert is in the town hall",
+     "accepted": [
+      "winter"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The winter concert is in the town hall”",
+     "translationVi": "Buổi hòa nhạc mùa đông diễn ra ở tòa thị chính.",
+     "speakEn": "The winter concert is in the town hall"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.",
    "questions": [
@@ -281,7 +528,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +801,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• be lost: bị lạc.\n• near here: gần đây.\n• take the second turning: rẽ ở ngã rẽ thứ hai.\n• how far: bao xa.\n• opposite + N: đối diện.\n• out of date: lỗi thời.\n• Điều kiện loại 1: hiện tại đơn.\n• Hỏi đường → chỉ cách đi.\n• look the same: trông giống nhau.\n• so that + mệnh đề: để.",
    "questions": [
@@ -872,7 +1119,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Kéo dài trước một việc quá khứ.\n• in 1750, bị động.\n• since → hiện tại hoàn thành.\n• It's no good + V-ing: vô ích.\n• offer + to V.",
    "questions": [
@@ -949,7 +1196,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• direct → directions: chỉ dẫn đường.\n• fool → foolish: dại dột.\n• have difficulty V-ing.\n• in- + visible: không nhìn thấy.\n• explore → explorer: nhà thám hiểm.",
    "questions": [
@@ -1030,7 +1277,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Câu hỏi gián tiếp không đảo ngữ.\n• drive past: lái qua.\n• be used to + V-ing.\n• the way to: đường đến.\n• Chủ ngữ số ít → goes.",
    "questions": [
@@ -1198,7 +1445,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• on/at the corner of.\n• away from: cách.\n• between A and B.\n• look for: tìm.\n• set off: khởi hành.",
    "questions": [
@@ -1274,7 +1521,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Want + to V.\n• Every day: hằng ngày.\n• Nói với ai đó: somebody.\n• Thay cho tables: them.\n• The best + N: so sánh nhất.",
    "questions": [
@@ -1356,7 +1603,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• If Agloe appeared on another company's map.\n• They mixed the first letters of their names.\n• they had found a building there with a sign.\n• The map said Agloe.\n• take a photo of nothing.",
    "questions": [
@@ -1521,7 +1768,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Câu hỏi gián tiếp: is → was.\n• It isn't far = don't need to walk far.\n• Điều kiện loại 3: trái quá khứ.\n• because ↔ so.\n• How far = What is the distance.",
    "questions": [
@@ -1625,7 +1872,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• at the traffic lights; on your left.\n• stop to V: dừng lại để.\n• Câu hỏi gián tiếp.\n• leave sth at home.\n• lead to: dẫn đến.",
    "questions": [

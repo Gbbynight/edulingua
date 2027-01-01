@@ -3,12 +3,256 @@
  "title": "Bộ đề 7 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sophie và Harry nói chuyện về chuyến thăm một trường học ở Nhật Bản. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• abroad: ở nước ngoài.\n• slipper: dép đi trong nhà.\n• sweep: quét.\n• polite: lịch sự.\n• gift: món quà.",
+   "transcript": "Sophie: Welcome back, Harry! How was Japan?\nHarry: Amazing. We visited a school in a small town for three days.\nSophie: Was it very different from ours?\nHarry: In some ways. We had to take off our shoes at the door and put on slippers. Mine were too small, so I walked like a duck.\nSophie: That's funny! What did the students have for lunch?\nHarry: They eat in their classroom, and the students bring the food from the kitchen themselves. I liked that.\nSophie: And is it true that they clean the school?\nHarry: Yes. Every afternoon everybody sweeps the floor for fifteen minutes. Even the teachers help.\nSophie: We should do that here.\nHarry: I told our head teacher the same thing. He said he would think about it.\nSophie: Did you make any friends?\nHarry: Yes, a boy called Ken. He loves football, and his English is excellent. He gave me this paper bird.\nSophie: It's beautiful. What did you give him?\nHarry: My football shirt. He's coming here in April, so you can meet him.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD07-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was wrong with Harry's slippers?",
+     "options": [
+      "They were too dirty.",
+      "They were too old.",
+      "They were too small.",
+      "They were very heavy."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mine were too small”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói dép bẩn."
+      },
+      {
+       "index": 1,
+       "why": "Không nói dép cũ."
+      },
+      {
+       "index": 3,
+       "why": "Không nói dép nặng."
+      }
+     ],
+     "translationVi": "Đôi dép của Harry có vấn đề gì? – Quá nhỏ.",
+     "speakEn": "What was wrong with Harry's slippers? They were too small."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where do the Japanese students eat lunch?",
+     "options": [
+      "In the kitchen",
+      "In the garden",
+      "At home",
+      "In their classroom"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“They eat in their classroom”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nhà bếp là nơi lấy thức ăn."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến vườn."
+      },
+      {
+       "index": 2,
+       "why": "Không ăn ở nhà."
+      }
+     ],
+     "translationVi": "Học sinh Nhật ăn trưa ở đâu? – Trong lớp học.",
+     "speakEn": "Where do the Japanese students eat lunch? In their classroom."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happens every afternoon at the school?",
+     "options": [
+      "Everyone cleans.",
+      "Everyone plays football.",
+      "Everyone has an English lesson.",
+      "Everyone makes paper birds."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Every afternoon everybody sweeps the floor for fifteen minutes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ken thích bóng đá, không phải cả trường."
+      },
+      {
+       "index": 2,
+       "why": "Chỉ nói Ken giỏi tiếng Anh."
+      },
+      {
+       "index": 3,
+       "why": "Chim giấy là quà của Ken."
+      }
+     ],
+     "translationVi": "Mỗi chiều ở trường có gì? – Mọi người cùng quét dọn.",
+     "speakEn": "What happens every afternoon at the school? Everyone cleans."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ken give Harry?",
+     "options": [
+      "A football shirt",
+      "A paper bird",
+      "A pair of slippers",
+      "A school bag"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He gave me this paper bird”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Áo bóng đá là Harry tặng Ken."
+      },
+      {
+       "index": 2,
+       "why": "Dép là của trường."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Ken tặng Harry cái gì? – Một con chim giấy.",
+     "speakEn": "What did Ken give Harry? A paper bird."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will happen in April?",
+     "options": [
+      "Ken will visit Harry's school.",
+      "Harry will return to Japan.",
+      "Sophie will go abroad.",
+      "The head teacher will leave."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's coming here in April”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ken đến đây, không phải Harry quay lại."
+      },
+      {
+       "index": 2,
+       "why": "Không nói Sophie đi nước ngoài."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Tháng Tư có chuyện gì? – Ken sẽ đến thăm.",
+     "speakEn": "What will happen in April? Ken will visit Harry's school."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe hướng dẫn viên dặn học sinh ở bảo tàng lịch sử. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• museum: bảo tàng.\n• touch: chạm vào.\n• coin: đồng xu.\n• quiz: câu đố.\n• gift shop: cửa hàng quà lưu niệm.",
+   "transcript": "Guide: Good morning, everyone, and welcome to the History Museum. My name is Rosa.\nGuide: We're going to start on the ground floor. There you can see old coins and pots. Some of them are two thousand years old.\nGuide: Next, we'll go up to the first floor. That's my favourite, because it's all about toys. You can touch the toys in the yellow box, but please don't touch anything else.\nGuide: At eleven thirty we'll watch a short film about life on a farm. It's only twelve minutes long.\nGuide: You may take photos, but you can't use a flash. It's bad for the old pictures.\nGuide: After the film, I'll give you a quiz. The winner gets a free poster.\nGuide: We finish at the gift shop near the main gate. Your bus will be waiting there at one o'clock.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD07-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On the ground floor there are old pots and ___",
+     "accepted": [
+      "coins",
+      "coin"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There you can see old coins and pots”",
+     "translationVi": "Ở tầng trệt có những chiếc bình cổ và đồng xu cổ.",
+     "speakEn": "On the ground floor there are old pots and coins"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The first floor of the museum is all about ___",
+     "accepted": [
+      "toys",
+      "toy"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“it's all about toys”",
+     "translationVi": "Tầng một của bảo tàng toàn là đồ chơi.",
+     "speakEn": "The first floor of the museum is all about toys"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The film about life on a ___ lasts twelve minutes",
+     "accepted": [
+      "farm"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a short film about life on a farm”",
+     "translationVi": "Bộ phim về cuộc sống ở nông trại dài mười hai phút.",
+     "speakEn": "The film about life on a farm lasts twelve minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Visitors can take photos without a ___",
+     "accepted": [
+      "flash"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you can't use a flash”",
+     "translationVi": "Khách được chụp ảnh nhưng không dùng đèn flash.",
+     "speakEn": "Visitors can take photos without a flash"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Prize for the winner of the museum quiz: a ___",
+     "accepted": [
+      "poster"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The winner gets a free poster”",
+     "translationVi": "Giải thưởng cho người thắng câu đố ở bảo tàng: một tấm áp phích.",
+     "speakEn": "Prize for the winner of the museum quiz: a poster"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• can't be. • No sooner … than. • make up one's mind. • have been to. • whether. • hate being V3. • Let's …, shall we? • had to. • today → that day.",
    "questions": [
@@ -879,7 +1123,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• If + hiện tại đơn, will. • be used to V-ing. • yesterday + quá khứ. • would rather you didn't. • have been built since.",
    "questions": [
@@ -953,7 +1197,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• attractive + -ly. • -ant chỉ người. • fail → failure. • arrive → arrival. • hospitality → hospitable.",
    "questions": [
@@ -1061,7 +1305,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• what I did. • the most (ba vật). • There are. • stop V-ing. • well → better.",
    "questions": [
@@ -1135,7 +1379,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• famous for • run into • hand in • interested in • on the way to",
    "questions": [
@@ -1209,7 +1453,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• ago. • was covered. • because. • how people lived. • in time: kịp.",
    "questions": [
@@ -1374,7 +1618,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc kể về lớp học nhạc miễn phí của một thầy giáo đã nghỉ hưu.",
    "questions": [
@@ -1539,7 +1783,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• the oldest. • don't have to. • asked me if there was. • is grown. • haven't seen since.",
    "questions": [
@@ -1661,7 +1905,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• used to be afraid of. • How long does it take. • look forward to V-ing. • If loại 1. • the most … I have ever.",
    "questions": [

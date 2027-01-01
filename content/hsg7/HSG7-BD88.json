@@ -3,12 +3,256 @@
  "title": "Bộ đề 88 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Amy và Ryan nói chuyện về kì nghỉ trên đảo. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• island: hòn đảo.\n• ferry: phà.\n• crab: con cua.\n• beach: bãi biển.\n• internet: mạng.",
+   "transcript": "Amy: Ryan, you didn't answer any of my messages for a week!\nRyan: Sorry, Amy. We were on a tiny island. There's no internet there, and only one shop.\nAmy: A week without the internet? How did you survive?\nRyan: The first two days were hard. I kept looking at my phone. Then my dad hid it in the rice!\nAmy: In the rice?\nRyan: Yes, in the big rice jar. By the time I found it, I didn't want it any more.\nAmy: What did you do all day?\nRyan: We swam, and we played cards. An old fisherman showed me how to walk quietly behind a crab.\nAmy: Did you catch one?\nRyan: No, but one caught me! Look at my finger.\nAmy: Ouch! What was the food like?\nRyan: Fish for breakfast, fish for lunch, and a surprise for dinner.\nAmy: What was the surprise?\nRyan: Fish soup!\nAmy: I suppose you were happy to come home.\nRyan: Actually, I wasn't. On the last evening, the sea was full of little blue lights. My sister thought the stars had fallen in.\nAmy: Have you got a photo?\nRyan: No. My phone was still in the rice. But I'll never forget it.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD88-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Ryan answer Amy?",
+     "options": [
+      "There was no internet.",
+      "He was angry with her.",
+      "His phone was broken.",
+      "He had lost her number."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's no internet there”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cậu xin lỗi Amy, không giận."
+      },
+      {
+       "index": 2,
+       "why": "Điện thoại không hỏng."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Ryan không trả lời Amy? – Vì ở đó không có mạng.",
+     "speakEn": "Why didn't Ryan answer Amy? There was no internet."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who hid Ryan's phone?",
+     "options": [
+      "His sister",
+      "His father",
+      "A fisherman",
+      "The shop owner"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then my dad hid it in the rice”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Em gái chỉ nói về những ngôi sao."
+      },
+      {
+       "index": 2,
+       "why": "Ông lão dạy cậu đi theo cua."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến chủ cửa hàng."
+      }
+     ],
+     "translationVi": "Ai giấu điện thoại của Ryan? – Bố cậu.",
+     "speakEn": "Who hid Ryan's phone? His father."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened with the crab?",
+     "options": [
+      "Ryan ate it.",
+      "It got into the jar.",
+      "It hurt Ryan.",
+      "Ryan's sister caught it."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“one caught me! Look at my finger”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu không bắt được nó."
+      },
+      {
+       "index": 1,
+       "why": "Trong hũ gạo là điện thoại."
+      },
+      {
+       "index": 3,
+       "why": "Em gái không bắt cua."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra với con cua? – Nó kẹp Ryan.",
+     "speakEn": "What happened with the crab? It hurt Ryan."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ryan say about the food?",
+     "options": [
+      "It was too spicy.",
+      "It was very expensive.",
+      "It was full of surprises.",
+      "It was always the same."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Fish for breakfast, fish for lunch”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến cay."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến giá."
+      },
+      {
+       "index": 2,
+       "why": "Món bất ngờ cũng chỉ là súp cá."
+      }
+     ],
+     "translationVi": "Ryan nói gì về đồ ăn? – Lúc nào cũng giống nhau.",
+     "speakEn": "What does Ryan say about the food? It was always the same."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did they see on the last evening?",
+     "options": [
+      "Falling stars",
+      "A fishing boat",
+      "Lights in the water",
+      "A big fire"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the sea was full of little blue lights”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Em gái cậu chỉ tưởng là sao rơi."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến thuyền."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến đống lửa."
+      }
+     ],
+     "translationVi": "Tối cuối cùng họ thấy gì? – Những đốm sáng dưới nước.",
+     "speakEn": "What did they see on the last evening? Lights in the water."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe bà hàng xóm dặn cách chăm cây khi bà đi vắng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• water: tưới nước.\n• cactus: cây xương rồng.\n• greenhouse: nhà kính.\n• tap: vòi nước.\n• seed: hạt giống.",
+   "transcript": "Mrs Wood: Thank you for looking after my plants, Leo. Let me show you everything.\nLeo: No problem, Mrs Wood. How often should I water them?\nMrs Wood: The flowers on the balcony need water every evening. But the cactus in the kitchen doesn't need any. Just say hello to it!\nLeo: OK. And the big plant near the sofa?\nMrs Wood: That's a lemon tree. Turn it round on Tuesday, so that the other side gets some sun.\nLeo: Where can I get the water?\nMrs Wood: Use the rainwater in the blue barrel, not the tap. It's much better for them.\nLeo: And what about these little pots?\nMrs Wood: Those are my tomato seeds. Keep the plastic cover on, or the mice will eat them.\nLeo: When are you coming back?\nMrs Wood: On the eighteenth. If you have a problem, call my daughter. Her number is on the door.\nLeo: Have a nice holiday!\nMrs Wood: Thank you, dear. And please, eat all the strawberries while I'm away!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD88-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The cactus is in the ___",
+     "accepted": [
+      "kitchen"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the cactus in the kitchen doesn't need any”",
+     "translationVi": "Cây xương rồng ở trong bếp.",
+     "speakEn": "The cactus is in the kitchen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leo should turn the ___ tree round on Tuesday",
+     "accepted": [
+      "lemon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“That's a lemon tree. Turn it round on Tuesday”",
+     "translationVi": "Leo nên xoay chậu cây chanh vào thứ Ba.",
+     "speakEn": "Leo should turn the lemon tree round on Tuesday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Water for the plants is in the ___ barrel",
+     "accepted": [
+      "blue"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Use the rainwater in the blue barrel”",
+     "translationVi": "Nước tưới cây ở trong thùng màu xanh dương.",
+     "speakEn": "Water for the plants is in the blue barrel"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Without the cover, ___ will eat the tomato seeds",
+     "accepted": [
+      "mice",
+      "mouse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“or the mice will eat them”",
+     "translationVi": "Nếu không đậy, chuột sẽ ăn mất hạt cà chua.",
+     "speakEn": "Without the cover, mice will eat the tomato seeds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Leo can eat all the ___",
+     "accepted": [
+      "strawberries",
+      "strawberry"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“eat all the strawberries while I'm away”",
+     "translationVi": "Leo có thể ăn hết dâu tây.",
+     "speakEn": "Leo can eat all the strawberries"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• go on a trip.\n• by: muộn nhất là.\n• make sure: đảm bảo.\n• break down: hỏng (xe).\n• in case: phòng khi.\n• everyone: mọi người.\n• How was hỏi cảm nhận.\n• in spite of + N.\n• for more than + thời gian.\n• let sb + V.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• the best … + hiện tại hoàn thành.\n• Bị động quá khứ.\n• look forward to + V-ing.\n• Điều kiện loại 1.",
    "questions": [
@@ -948,7 +1192,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• tire → tiring: gây mệt.\n• beautiful → beauty: vẻ đẹp.\n• be + disappointed: thất vọng.\n• permit → permission: sự cho phép.\n• know → knowledgeable: hiểu biết.",
    "questions": [
@@ -1049,7 +1293,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Each + số ít.\n• such a + adj + N.\n• Câu phủ định → any.\n• ask sb not to V.\n• After + quá khứ.",
    "questions": [
@@ -1291,7 +1535,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• set off: khởi hành.\n• divide into.\n• in charge of: phụ trách.\n• in tents.\n• keep away from: tránh xa.",
    "questions": [
@@ -1365,7 +1609,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Count + tân ngữ.\n• Nêu lí do: because.\n• Like + N: giống như.\n• Ngầm so sánh với xe kia → nicer.\n• For the + số thứ tự + time: lần thứ.",
    "questions": [
@@ -1530,7 +1774,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• The others thought it was a joke.\n• Your eyes need twenty minutes.\n• I had thought that the forest was silent at night. It wasn't.\n• They were mushrooms that shine in the dark.\n• there were forty names on the list.",
    "questions": [
@@ -1695,7 +1939,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• cheaper = not as expensive as.\n• Why don't we = Let's.\n• but ↔ in spite of.\n• be made to V.\n• Câu hỏi gián tiếp: if/whether.",
    "questions": [
@@ -1791,7 +2035,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• remember to V.\n• too + adj + to V.\n• Mệnh đề quan hệ; famous for.\n• let sb V.\n• the longest … ever.",
    "questions": [

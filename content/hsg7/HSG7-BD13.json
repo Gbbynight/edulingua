@@ -3,12 +3,259 @@
  "title": "Bộ đề 13 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Henry nói chuyện về kì nghỉ của Henry ở Scotland. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• castle: lâu đài.\n• lake: hồ.\n• kilt: váy truyền thống của đàn ông Scotland.\n• sheep: con cừu.\n• monster: quái vật.",
+   "transcript": "Lily: Hi, Henry. How was your holiday in Scotland?\nHenry: Wet! It rained on five of the seven days.\nLily: Oh dear. Did you stay in the hotel all the time?\nHenry: No, we stayed on a farm, and we went out every day. My dad says there's no bad weather, only bad clothes.\nLily: What did you visit?\nHenry: Two castles and a very deep lake. People say a monster lives there.\nLily: Did you see it?\nHenry: My sister shouted that she could see its head. But it was only an old tree in the water.\nLily: Did you try any Scottish food?\nHenry: I had soup with fish and potatoes. It was so good that I asked for the recipe.\nLily: And did you wear a kilt?\nHenry: My dad did! He wore one to a dance in the village. I was too shy.\nLily: I want to see a photo of that.\nHenry: He says he'll give me ten pounds if I never show it to anyone.\nLily: I'll give you eleven!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD13-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Henry's family stay?",
+     "options": [
+      "In a hotel",
+      "On a farm",
+      "In a castle",
+      "In a tent"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we stayed on a farm”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lily đoán khách sạn nhưng không phải."
+      },
+      {
+       "index": 2,
+       "why": "Họ chỉ tham quan lâu đài."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến lều."
+      }
+     ],
+     "translationVi": "Gia đình Henry ở đâu? – Ở một nông trại.",
+     "speakEn": "Where did Henry's family stay? On a farm."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Henry's sister really see in the lake?",
+     "options": [
+      "A boat",
+      "A big fish",
+      "A tree",
+      "A sheep"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it was only an old tree in the water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến thuyền."
+      },
+      {
+       "index": 1,
+       "why": "Cá chỉ có trong món súp."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến cừu dưới hồ."
+      }
+     ],
+     "translationVi": "Em gái Henry thực ra nhìn thấy gì dưới hồ? – Một cái cây.",
+     "speakEn": "What did Henry's sister really see in the lake? A tree."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Henry say about the fish soup?",
+     "options": [
+      "He wants to make it.",
+      "It was too salty.",
+      "It was cold.",
+      "His father cooked it."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was so good that I asked for the recipe”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cậu khen ngon, không chê mặn."
+      },
+      {
+       "index": 2,
+       "why": "Không nói súp nguội."
+      },
+      {
+       "index": 3,
+       "why": "Không nói bố nấu."
+      }
+     ],
+     "translationVi": "Henry nói gì về món súp cá? – Cậu muốn tự nấu món đó.",
+     "speakEn": "What does Henry say about the fish soup? He wants to make it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who wore a kilt?",
+     "options": [
+      "Henry",
+      "Henry's sister",
+      "The farmer",
+      "Henry's father"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My dad did! He wore one to a dance in the village”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Henry quá ngại."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến em gái mặc váy này."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến chủ nông trại."
+      }
+     ],
+     "translationVi": "Ai đã mặc kilt? – Bố của Henry.",
+     "speakEn": "Who wore a kilt? Henry's father."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Henry's father offer him ten pounds?",
+     "options": [
+      "To keep a photo secret",
+      "To buy a kilt",
+      "To dance with him",
+      "To take more photos"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“if I never show it to anyone”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không phải để mua váy."
+      },
+      {
+       "index": 2,
+       "why": "Không phải để nhảy cùng."
+      },
+      {
+       "index": 3,
+       "why": "Ông không muốn có thêm người xem ảnh."
+      }
+     ],
+     "translationVi": "Vì sao bố đưa Henry mười bảng? – Để giữ kín một bức ảnh.",
+     "speakEn": "Why does Henry's father offer him ten pounds? To keep a photo secret."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một hành khách hỏi thông tin ở nhà ga. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• platform: sân ga.\n• return ticket: vé khứ hồi.\n• direct: đi thẳng.\n• change trains: đổi tàu.\n• waiting room: phòng chờ.",
+   "transcript": "Jim: Excuse me. When is the next train to Oxford?\nWoman: There's one at nine fifteen, but you have to change trains. The direct one leaves at ten.\nJim: I'll take the direct one. How long does it take?\nWoman: Fifty minutes.\nJim: Great. I'd like a return ticket, please. I'm coming back tomorrow.\nWoman: That's eighteen pounds. Do you have a student card?\nJim: Yes, here it is.\nWoman: Then it's only twelve pounds.\nJim: Wonderful. Which platform is it?\nWoman: Platform four. Go over the bridge and turn left.\nJim: Is there anywhere to wait? It's freezing out here!\nWoman: There's a waiting room beside the bookshop. You can get a hot drink there, too.\nJim: Thank you. Can I take my bicycle on the train?\nWoman: Yes, but you must put it in the last carriage.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD13-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim's train leaves at ___ o'clock",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The direct one leaves at ten”",
+     "translationVi": "Tàu của Jim chạy lúc mười giờ.",
+     "speakEn": "Jim's train leaves at ten o'clock"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The direct journey to Oxford takes ___ minutes",
+     "accepted": [
+      "fifty",
+      "50"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Fifty minutes”",
+     "translationVi": "Chuyến tàu thẳng đến Oxford mất năm mươi phút.",
+     "speakEn": "The direct journey to Oxford takes fifty minutes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The train to Oxford goes from platform ___",
+     "accepted": [
+      "four",
+      "4"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Platform four”",
+     "translationVi": "Tàu đi Oxford khởi hành từ sân ga số bốn.",
+     "speakEn": "The train to Oxford goes from platform four"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The waiting room is beside the ___",
+     "accepted": [
+      "bookshop",
+      "bookstore"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a waiting room beside the bookshop”",
+     "translationVi": "Phòng chờ ở cạnh hiệu sách.",
+     "speakEn": "The waiting room is beside the bookshop"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jim must put his ___ in the last carriage",
+     "accepted": [
+      "bicycle",
+      "bike"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can I take my bicycle on the train”",
+     "translationVi": "Jim phải để xe đạp ở toa cuối.",
+     "speakEn": "Jim must put his bicycle in the last carriage"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.",
    "questions": [
@@ -281,7 +528,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +801,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• by not V-ing. • spend time on. • the road leading to. • bikes parked. • overlook. • wide awake. • prevent from V-ing. • All of the + N số nhiều.",
    "questions": [
@@ -879,7 +1126,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• who won. • was taken. • I'm sure … will. • hate V-ing. • have known since.",
    "questions": [
@@ -958,7 +1205,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• destroy → destruction. • un- phủ định. • injure → injury. • represent → representative. • accommodate → accommodation.",
    "questions": [
@@ -1066,7 +1313,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• how much milk. • Everyone likes. • the man who. • have been to. • taste + adj.",
    "questions": [
@@ -1140,7 +1387,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• take part in • at + số nhà • keen on • fill with • fall down",
    "questions": [
@@ -1213,7 +1460,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• Instead,. • who was stronger. • while (đối chiếu). • as well as. • the money that.",
    "questions": [
@@ -1378,7 +1625,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc nói về việc học sinh Nhật tự dọn dẹp và phục vụ bữa trưa.",
    "questions": [
@@ -1543,7 +1790,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• not as big as. • It takes … to V. • Because of + N. • must be V3. • said she would … that night.",
    "questions": [
@@ -1674,7 +1921,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• The number of … increases. • proud of. • because the baby is sleeping. • How often did. • too late to V.",
    "questions": [

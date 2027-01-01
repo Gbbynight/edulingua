@@ -3,12 +3,256 @@
  "title": "Bộ đề 92 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Megan và Will nói chuyện về chiếc xe đạp cũ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• rusty: gỉ sét.\n• chain: xích.\n• workshop: xưởng.\n• brake: phanh.\n• paint: sơn.",
+   "transcript": "Megan: Is that the bike you found at the dump, Will? It looks new!\nWill: It was brown with rust in March. My neighbour, Mrs Long, helped me to repair it.\nMegan: Mrs Long? The lady with the white cats?\nWill: Yes. She used to race bikes when she was young. She's got a whole workshop in her cellar!\nMegan: I had no idea! What was wrong with it?\nWill: The chain was broken, and it had no brakes. We found old parts on other bikes. The only new thing is the bell.\nMegan: And the colour?\nWill: I wanted black, but Mrs Long said cars can't see black at night. So we painted it yellow.\nMegan: She's right. How much did it all cost?\nWill: Seven pounds. And I had to drink a lot of her terrible tea.\nMegan: Ha! Is it for you?\nWill: No, it's for a boy in my class. His family has just come from another country, and he walks five kilometres to school.\nMegan: Will, that's so kind.\nWill: There are three more bikes in the cellar. Do you want to help us?\nMegan: Yes, please. But I'll bring my own tea!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD92-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Will get the bike?",
+     "options": [
+      "At a rubbish dump",
+      "In Mrs Long's cellar",
+      "At a shop",
+      "From a classmate"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the bike you found at the dump”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Hầm là nơi sửa xe."
+      },
+      {
+       "index": 2,
+       "why": "Không mua ở cửa hàng."
+      },
+      {
+       "index": 3,
+       "why": "Cậu sẽ tặng xe cho bạn cùng lớp."
+      }
+     ],
+     "translationVi": "Will có chiếc xe từ đâu? – Ở bãi rác.",
+     "speakEn": "Where did Will get the bike? At a rubbish dump."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What surprises Megan about Mrs Long?",
+     "options": [
+      "She has many cats.",
+      "She likes yellow.",
+      "She was a cyclist.",
+      "She comes from another country."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She used to race bikes when she was young”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Megan đã biết bà có mèo."
+      },
+      {
+       "index": 1,
+       "why": "Màu vàng là để an toàn."
+      },
+      {
+       "index": 3,
+       "why": "Đó là gia đình cậu bạn cùng lớp."
+      }
+     ],
+     "translationVi": "Điều gì về bà Long làm Megan ngạc nhiên? – Bà từng đua xe đạp.",
+     "speakEn": "What surprises Megan about Mrs Long? She was a cyclist."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which part of the bike is new?",
+     "options": [
+      "The chain",
+      "The brakes",
+      "The wheels",
+      "The bell"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The only new thing is the bell”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Xích lấy từ xe cũ khác."
+      },
+      {
+       "index": 1,
+       "why": "Phanh lấy từ xe cũ khác."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến bánh xe mới."
+      }
+     ],
+     "translationVi": "Bộ phận nào của xe là mới? – Chiếc chuông.",
+     "speakEn": "Which part of the bike is new? The bell."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the bike yellow?",
+     "options": [
+      "It is Will's favourite colour.",
+      "It is safer.",
+      "The paint was cheap.",
+      "The boy chose it."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“cars can't see black at night”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Will thích màu đen."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến giá sơn."
+      },
+      {
+       "index": 3,
+       "why": "Cậu bé không chọn màu."
+      }
+     ],
+     "translationVi": "Vì sao chiếc xe màu vàng? – Vì an toàn hơn.",
+     "speakEn": "Why is the bike yellow? It is safer."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who is the bike for?",
+     "options": [
+      "Mrs Long's son",
+      "A new boy in Will's class",
+      "Megan",
+      "Will himself"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's for a boy in my class”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến con trai bà Long."
+      },
+      {
+       "index": 2,
+       "why": "Megan sẽ đến giúp sửa xe."
+      },
+      {
+       "index": 3,
+       "why": "Will nói không phải cho mình."
+      }
+     ],
+     "translationVi": "Chiếc xe dành cho ai? – Một bạn mới trong lớp Will.",
+     "speakEn": "Who is the bike for? A new boy in Will's class."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe lời dặn an toàn khi đi biển. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• flag: lá cờ.\n• lifeguard: nhân viên cứu hộ.\n• jellyfish: con sứa.\n• sunburn: cháy nắng.\n• wave: sóng.",
+   "transcript": "Man: Good morning, everyone. I'm a lifeguard on this beach. Please listen for two minutes before you go into the water.\nMan: Look at the flags first. Green means you can swim, and red means you mustn't. Swim only between the two flags.\nMan: Never swim alone, and don't go in right after lunch.\nMan: There are some jellyfish today. They're small and purple. If one stings you, don't use fresh water. Wash your skin with sea water, and then come to our hut.\nMan: The sun is very strong between eleven and three, so sit under an umbrella. Put on sun cream every two hours.\nMan: If you're in trouble in the sea, don't fight the waves. Lie on your back and put one arm up. We'll see you.\nMan: Please take your rubbish home, and don't leave any holes in the sand. Last week a lady broke her ankle in one.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD92-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People mustn't swim when the flag is ___",
+     "accepted": [
+      "red"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“red means you mustn't”",
+     "translationVi": "Không được bơi khi cờ màu đỏ.",
+     "speakEn": "People mustn't swim when the flag is red"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ___ on the beach today are small and purple",
+     "accepted": [
+      "jellyfish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are some jellyfish today”",
+     "translationVi": "Những con sứa trên bãi biển hôm nay nhỏ và có màu tím.",
+     "speakEn": "The jellyfish on the beach today are small and purple"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Put on sun cream every ___ hours",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Put on sun cream every two hours”",
+     "translationVi": "Bôi kem chống nắng hai giờ một lần.",
+     "speakEn": "Put on sun cream every two hours"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In trouble, lie on your back and put one ___ up",
+     "accepted": [
+      "arm",
+      "hand"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Lie on your back and put one arm up”",
+     "translationVi": "Khi gặp nguy, nằm ngửa và giơ một tay lên.",
+     "speakEn": "In trouble, lie on your back and put one arm up"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last week a lady broke her ___ in a hole",
+     "accepted": [
+      "ankle"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a lady broke her ankle in one”",
+     "translationVi": "Tuần trước một cô bị gãy mắt cá chân vì một cái hố.",
+     "speakEn": "Last week a lady broke her ankle in a hole"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• but nối ý trái ngược.\n• too much + không đếm được + to V.\n• one of the + so sánh nhất.\n• for a year, còn đến nay.\n• look for: tìm kiếm.\n• somewhere: một nơi nào đó.\n• in the last ten years → hiện tại hoàn thành.\n• Trả lời Do you like và nêu lí do.\n• so + adj: đông đúc.\n• where thay cho nơi chốn.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• every year, bị động.\n• when + quá khứ tiếp diễn/đơn.\n• It's worth + V-ing.\n• want + to V.\n• Điều kiện loại 2, cars số nhiều.",
    "questions": [
@@ -947,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• day → daily: hằng ngày.\n• inhabit → inhabitants: cư dân.\n• special → especially: đặc biệt là.\n• Không có đèn → gần như không thể.\n• speak → speech: bài phát biểu.",
    "questions": [
@@ -1042,7 +1286,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Có than → wider.\n• for + khoảng thời gian.\n• Every + số ít.\n• Chỉ người → who/that.\n• used to + V nguyên mẫu.",
    "questions": [
@@ -1260,7 +1504,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• tired of V-ing: chán.\n• divided into.\n• on the outskirts: ở ngoại ô.\n• the population of.\n• from … to ….",
    "questions": [
@@ -1333,7 +1577,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• More than.\n• Ở giữa các xe: between.\n• Thought → was angry.\n• Tomatoes, mint, … số nhiều, quá khứ → were.\n• V-ing chỉ hành động đi kèm.",
    "questions": [
@@ -1498,7 +1742,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• people used to climb hundreds of steps every day.\n• It was like walking to the top of a building.\n• A journey that took thirty-five minutes now takes six.\n• Before, we were ashamed to say where we lived.\n• The hills are still poor.",
    "questions": [
@@ -1663,7 +1907,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• noisier than ↔ not as noisy as.\n• be going to be V3.\n• never … before = It is the first time.\n• Điều kiện loại 2.\n• not allowed = mustn't.",
    "questions": [
@@ -1779,7 +2023,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• more and more; to V chỉ mục đích.\n• How has … changed since …?.\n• much more + adj + than.\n• get used to + N.\n• so that; places to V.",
    "questions": [

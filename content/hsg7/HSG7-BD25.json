@@ -3,12 +3,258 @@
  "title": "Bộ đề 25 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Anna và Tom kể về một đêm cắm trại. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• tent: lều.\n• campsite: khu cắm trại.\n• snore: ngáy.\n• torch: đèn pin.\n• frightened: sợ hãi.",
+   "transcript": "Anna: You look sleepy, Tom. Didn't you sleep well at the campsite?\nTom: I slept for about two hours.\nAnna: Was it too cold in the tent?\nTom: No, it was quite warm. But in the middle of the night I heard a strange noise. It was like a bear.\nAnna: There aren't any bears around here!\nTom: That's what I told myself. But it got louder and louder. My cousin Jack was frightened, too.\nAnna: What did you do?\nTom: We took a torch and went outside. We looked behind the trees, and we looked under the car. Nothing!\nAnna: So what was it?\nTom: It was my dad. He was snoring in the other tent.\nAnna: Oh, Tom! That's so funny.\nTom: My mum wasn't there this time. She always wakes him up when he does it.\nAnna: Are you going camping again?\nTom: Yes, in September. But next time, Dad is going to sleep in the car.\nAnna: Good plan. Take some biscuits for the bear!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD25-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Tom sleep well?",
+     "options": [
+      "He was too cold.",
+      "He heard a strange noise.",
+      "He was hungry.",
+      "His tent was wet."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I heard a strange noise”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trong lều khá ấm."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cậu đói."
+      },
+      {
+       "index": 3,
+       "why": "Không nói lều bị ướt."
+      }
+     ],
+     "translationVi": "Vì sao Tom ngủ không ngon? – Vì cậu nghe một tiếng động lạ.",
+     "speakEn": "Why didn't Tom sleep well? He heard a strange noise."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who was in Tom's tent with him?",
+     "options": [
+      "His cousin",
+      "His father",
+      "His mother",
+      "Anna"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My cousin Jack was frightened, too”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bố ngủ ở lều khác."
+      },
+      {
+       "index": 2,
+       "why": "Lần này mẹ không đi."
+      },
+      {
+       "index": 3,
+       "why": "Anna không đi cắm trại."
+      }
+     ],
+     "translationVi": "Ai ở cùng lều với Tom? – Anh em họ của cậu.",
+     "speakEn": "Who was in Tom's tent with him? His cousin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did the boys look?",
+     "options": [
+      "In the river",
+      "Inside the house",
+      "In the other tent",
+      "Under the car"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we looked under the car”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến sông."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến ngôi nhà."
+      },
+      {
+       "index": 2,
+       "why": "Họ không tìm trong lều kia."
+      }
+     ],
+     "translationVi": "Hai cậu bé đã tìm ở đâu? – Dưới gầm ô tô.",
+     "speakEn": "Where did the boys look? Under the car."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What made the noise?",
+     "options": [
+      "A bear",
+      "The wind",
+      "Tom's father",
+      "A car"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He was snoring in the other tent”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không có gấu."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến gió."
+      },
+      {
+       "index": 3,
+       "why": "Ô tô không gây tiếng động."
+      }
+     ],
+     "translationVi": "Cái gì gây ra tiếng động? – Bố của Tom.",
+     "speakEn": "What made the noise? Tom's father."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will be different next time?",
+     "options": [
+      "Tom will stay at home.",
+      "They will take two torches.",
+      "Anna will go with them.",
+      "Tom's father will sleep in the car."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Dad is going to sleep in the car”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Tom vẫn đi vào tháng Chín."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến mang hai đèn."
+      },
+      {
+       "index": 2,
+       "why": "Không nói Anna sẽ đi."
+      }
+     ],
+     "translationVi": "Lần sau có gì khác? – Bố của Tom sẽ ngủ trong ô tô.",
+     "speakEn": "What will be different next time? Tom's father will sleep in the car."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Ryan mang điện thoại đến tiệm sửa. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• repair: sửa chữa.\n• screen: màn hình.\n• drop: làm rơi.\n• ready: sẵn sàng.\n• receipt: biên nhận.",
+   "transcript": "Woman: Hello. What's the problem with your phone?\nRyan: The screen is broken. I dropped it on the stairs.\nWoman: I see. Does it still turn on?\nRyan: Yes, but I can't read anything. Can you repair it today?\nWoman: I'm sorry, we're very busy. It'll be ready on Friday.\nRyan: OK. How much will it cost?\nWoman: A new screen is thirty-five pounds.\nRyan: Oh. That's all my pocket money! Is there anything cheaper?\nWoman: I'm afraid not. But I'll give you a free case with it, so it won't break again.\nRyan: Thank you. That's really kind.\nWoman: Can you give me another phone number?\nRyan: You can call my dad. I'll write his number down for you.\nWoman: Great. Here's your receipt. Don't lose it! We close at five thirty.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD25-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ryan dropped his phone on the ___",
+     "accepted": [
+      "stairs"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I dropped it on the stairs”",
+     "translationVi": "Ryan làm rơi điện thoại trên cầu thang.",
+     "speakEn": "Ryan dropped his phone on the stairs"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ryan's phone will be ready on ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It'll be ready on Friday”",
+     "translationVi": "Điện thoại của Ryan sẽ sửa xong vào thứ Sáu.",
+     "speakEn": "Ryan's phone will be ready on Friday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A new screen for Ryan's phone costs ___ pounds",
+     "accepted": [
+      "thirty-five",
+      "35"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“A new screen is thirty-five pounds”",
+     "translationVi": "Một màn hình mới giá ba mươi lăm bảng.",
+     "speakEn": "A new screen for Ryan's phone costs thirty-five pounds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The woman will give Ryan a free phone ___",
+     "accepted": [
+      "case",
+      "cover"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'll give you a free case with it”",
+     "translationVi": "Người phụ nữ sẽ tặng Ryan một chiếc ốp điện thoại.",
+     "speakEn": "The woman will give Ryan a free phone case"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The repair shop can call Ryan's ___",
+     "accepted": [
+      "dad",
+      "father",
+      "daddy"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can call my dad”",
+     "translationVi": "Tiệm sửa có thể gọi cho bố của Ryan.",
+     "speakEn": "The repair shop can call Ryan's dad"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.",
    "questions": [
@@ -281,7 +527,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +800,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• sad not to V. • live on: sống bằng. • Would you mind V-ing. • are sent. • prevent from V-ing. • while was V-ing. • leave school. • narrow. • The harder …, the faster …. • Congratulations!",
    "questions": [
@@ -872,7 +1118,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• the first time + has V3. • was invented. • haven't seen since. • enjoy V-ing. • are waiting.",
    "questions": [
@@ -950,7 +1196,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• ill → illness. • attentive → attentively. • snowfall. • complain → complaint. • strength → strong.",
    "questions": [
@@ -1059,7 +1305,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• because: vì. • all of the questions. • information is. • Either … or + chia theo B. • It has …, hasn't it?",
    "questions": [
@@ -1134,7 +1380,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• throw into • on an island • over • for my birthday • send to",
    "questions": [
@@ -1210,7 +1456,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• so. • from Italy. • not …, either. • fewer than. • go off: mất điện.",
    "questions": [
@@ -1375,7 +1621,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc nói về mặt lợi và mặt hại của du lịch ở một thị trấn nhỏ.",
    "questions": [
@@ -1540,7 +1786,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• used to V. • is going to be V3. • Although. • works the hardest. • warn sb not to V.",
    "questions": [
@@ -1646,7 +1892,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• spent … at the seaside. • forget to V. • better than. • kinds of birds are seen. • had better V.",
    "questions": [

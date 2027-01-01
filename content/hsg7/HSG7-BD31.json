@@ -3,12 +3,255 @@
  "title": "Bộ đề 31 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate phỏng vấn bác bảo vệ cho báo trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• newspaper: tờ báo.\n• retire: nghỉ hưu.\n• boxing: quyền anh.\n• gate: cổng.\n• grandson: cháu trai.",
+   "transcript": "Kate: Mr Wood, thank you for talking to our school newspaper.\nMr Wood: You're welcome, Kate. Nobody has ever asked me questions before!\nKate: How long have you worked at the school gate?\nMr Wood: For eleven years. Before that, I drove a taxi, but I didn't like the traffic.\nKate: What do you like about this job?\nMr Wood: The children. I know over five hundred names. When somebody looks sad, I tell them a joke.\nKate: Is there anything difficult?\nMr Wood: Winter mornings. I stand here from six thirty, and sometimes I can't feel my toes.\nKate: Many students say you were a famous boxer. Is it true?\nMr Wood: No! My nose is like this because I walked into a door. But don't write that. The story is better.\nKate: All right! What are you going to do when you stop working?\nMr Wood: I'll grow roses, and I'll teach my grandson to fish. But not yet. I want to stay for two more years.\nKate: I'm glad. School wouldn't be the same without you.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD31-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Mr Wood's job before?",
+     "options": [
+      "A boxer",
+      "A taxi driver",
+      "A gardener",
+      "A fisherman"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Before that, I drove a taxi”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó chỉ là lời đồn."
+      },
+      {
+       "index": 2,
+       "why": "Trồng hoa là kế hoạch sau này."
+      },
+      {
+       "index": 3,
+       "why": "Câu cá là kế hoạch sau này."
+      }
+     ],
+     "translationVi": "Trước đây bác Wood làm nghề gì? – Lái taxi.",
+     "speakEn": "What was Mr Wood's job before? A taxi driver."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Mr Wood do when a student is sad?",
+     "options": [
+      "He calls a teacher.",
+      "He gives them a rose.",
+      "He teaches them to fish.",
+      "He tells a joke."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“When somebody looks sad, I tell them a joke”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến gọi giáo viên."
+      },
+      {
+       "index": 1,
+       "why": "Hoa hồng là kế hoạch sau này."
+      },
+      {
+       "index": 2,
+       "why": "Ông sẽ dạy cháu trai câu cá."
+      }
+     ],
+     "translationVi": "Bác Wood làm gì khi có học sinh buồn? – Bác kể chuyện cười.",
+     "speakEn": "What does Mr Wood do when a student is sad? He tells a joke."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is hard for Mr Wood?",
+     "options": [
+      "Standing in the cold",
+      "Remembering names",
+      "Working at night",
+      "Driving in traffic"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“sometimes I can't feel my toes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bác nhớ hơn năm trăm tên."
+      },
+      {
+       "index": 2,
+       "why": "Bác làm từ sáng sớm."
+      },
+      {
+       "index": 3,
+       "why": "Đó là công việc cũ."
+      }
+     ],
+     "translationVi": "Điều gì khó khăn với bác Wood? – Đứng ngoài trời lạnh.",
+     "speakEn": "What is hard for Mr Wood? Standing in the cold."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Mr Wood hurt his nose?",
+     "options": [
+      "He was in a boxing match.",
+      "He had a taxi accident.",
+      "He walked into a door.",
+      "He fell off a bike."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I walked into a door”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó chỉ là lời đồn của học sinh."
+      },
+      {
+       "index": 1,
+       "why": "Không nói bác bị tai nạn taxi."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến xe đạp."
+      }
+     ],
+     "translationVi": "Vì sao mũi bác Wood bị như vậy? – Bác va vào cửa.",
+     "speakEn": "How did Mr Wood hurt his nose? He walked into a door."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long does Mr Wood want to stay at the school?",
+     "options": [
+      "Two more years",
+      "Eleven more years",
+      "Five more years",
+      "Six more months"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I want to stay for two more years”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mười một năm là thời gian bác đã làm."
+      },
+      {
+       "index": 2,
+       "why": "Năm trăm là số tên bác nhớ."
+      },
+      {
+       "index": 3,
+       "why": "Sáu rưỡi là giờ bác bắt đầu làm."
+      }
+     ],
+     "translationVi": "Bác Wood muốn ở lại trường bao lâu nữa? – Hai năm.",
+     "speakEn": "How long does Mr Wood want to stay at the school? Two more years."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bác nông dân đón học sinh đến thăm nông trại. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• farm: nông trại.\n• goat: con dê.\n• field: cánh đồng.\n• tractor: máy kéo.\n• pumpkin: quả bí ngô.",
+   "transcript": "Mr Reed: Welcome to Long Lane Farm, children. I hope you've all got your boots on!\nMr Reed: My family has lived here for a hundred years. We used to have cows, but now we keep goats.\nMr Reed: We have sixty of them. We make cheese from their milk, and you can taste some later.\nMr Reed: This morning you can choose a job. You can feed the chickens, or you can collect their eggs. Be gentle, please.\nMr Reed: Don't go into the field with the white fence. Our old horse is in there, and he doesn't like noise.\nMr Reed: After lunch, my daughter will take you for a ride behind the tractor.\nMr Reed: Before you go home, everybody can take a pumpkin. Choose a small one, because you have to carry it!\nMr Reed: The toilets are behind the red barn. Any questions?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD31-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Reed's family now keeps ___, not cows",
+     "accepted": [
+      "goats",
+      "goat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“now we keep goats”",
+     "translationVi": "Gia đình bác Reed giờ nuôi dê, không nuôi bò.",
+     "speakEn": "Mr Reed's family now keeps goats, not cows"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Reed's family makes ___ from the milk",
+     "accepted": [
+      "cheese"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We make cheese from their milk”",
+     "translationVi": "Gia đình bác Reed làm phô mai từ sữa.",
+     "speakEn": "Mr Reed's family makes cheese from the milk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the field with the white fence there is an old ___",
+     "accepted": [
+      "horse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our old horse is in there”",
+     "translationVi": "Trong cánh đồng có hàng rào trắng có một con ngựa già.",
+     "speakEn": "In the field with the white fence there is an old horse"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Reed's ___ will take the children for a ride",
+     "accepted": [
+      "daughter"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“my daughter will take you for a ride behind the tractor”",
+     "translationVi": "Con gái bác Reed sẽ cho các em đi một vòng.",
+     "speakEn": "Mr Reed's daughter will take the children for a ride"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each child can take home a small ___",
+     "accepted": [
+      "pumpkin"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“everybody can take a pumpkin”",
+     "translationVi": "Mỗi em được mang về một quả bí ngô nhỏ.",
+     "speakEn": "Each child can take home a small pumpkin"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• ask sb to V. • take the dog out. • for the better. • on a bus/by bus. • too + adj. • has just been V3. • unless. • admit V-ing. • I'm afraid not.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• flew. • decide to V. • had been prepared. • is working. • keep V-ing.",
    "questions": [
@@ -947,7 +1190,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• northern. • difference. • beautiful → beauty. • break → broken. • quickly.",
    "questions": [
@@ -1057,7 +1300,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• work as. • finish V-ing. • where John lives. • feel + adj. • an interesting story.",
    "questions": [
@@ -1130,7 +1373,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• cry for • allergic to • import from • similar to • at the entrance",
    "questions": [
@@ -1206,7 +1449,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• every part. • made into. • there is. • more than. • start growing.",
    "questions": [
@@ -1371,7 +1614,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về giờ Lịch sử và chiếc va-li kỉ vật của cô Thu.",
    "questions": [
@@ -1536,7 +1779,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• In spite of + N. • whose + N. • find sth + adj. • be allowed to V. • asked sb to V.",
    "questions": [
@@ -1642,7 +1885,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• smaller than. • How many times have you been to. • let sb V. • V-ing + động từ số ít. • have a high temperature.",
    "questions": [

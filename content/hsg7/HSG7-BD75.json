@@ -3,12 +3,255 @@
  "title": "Bộ đề 75 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Tom nói chuyện về lớp làm gốm. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• pottery: nghề gốm.\n• clay: đất sét.\n• wheel: bàn xoay.\n• bowl: cái bát.\n• oven: lò nung.",
+   "transcript": "Ruby: What's that, Tom? A hat for a mouse?\nTom: It's a bowl! Well, it was going to be a bowl. I made it in my pottery class.\nRuby: I didn't know you did pottery.\nTom: I started in September. Mum wanted me to do something without a screen.\nRuby: Is it difficult?\nTom: The wheel is. You have to keep your hands still and wet. If you think about something else, the clay flies across the room!\nRuby: Has that ever happened to you?\nTom: Twice. The second time, it hit the teacher's tea.\nRuby: Oh, Tom! Was she cross?\nTom: No. She said her first bowl landed on a cat.\nRuby: Ha! So what are you going to do with this one?\nTom: I want to give it to my dad. He can put his keys in it.\nRuby: That's a good idea. What colour will it be?\nTom: I've painted it grey, but it'll turn blue in the oven. It's like magic.\nRuby: Could you make one for me? I need something for my earrings.\nTom: Sure. Do you want a straight one or a crooked one?\nRuby: Can you make a straight one?\nTom: Not yet!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD75-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Tom start pottery?",
+     "options": [
+      "His mother wanted him to.",
+      "His teacher asked him to.",
+      "His friend does it.",
+      "He needed a new bowl."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Mum wanted me to do something without a screen”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến thầy cô ở trường yêu cầu."
+      },
+      {
+       "index": 2,
+       "why": "Ruby không biết cậu học gốm."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu cần bát."
+      }
+     ],
+     "translationVi": "Vì sao Tom bắt đầu học gốm? – Vì mẹ muốn vậy.",
+     "speakEn": "Why did Tom start pottery? His mother wanted him to."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What must you do when you use the wheel?",
+     "options": [
+      "Work quickly",
+      "Keep your hands dry",
+      "Concentrate",
+      "Talk to the teacher"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“If you think about something else, the clay flies across the room”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói phải làm nhanh."
+      },
+      {
+       "index": 1,
+       "why": "Tay phải ướt, không khô."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Khi dùng bàn xoay phải làm gì? – Tập trung.",
+     "speakEn": "What must you do when you use the wheel? Concentrate."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Tom's clay hit?",
+     "options": [
+      "A cat",
+      "A cup of tea",
+      "A window",
+      "A mouse"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The second time, it hit the teacher's tea”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Con mèo là chuyện của cô giáo."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến cửa sổ."
+      },
+      {
+       "index": 3,
+       "why": "Chuột chỉ là câu đùa của Ruby."
+      }
+     ],
+     "translationVi": "Cục đất sét của Tom trúng vào đâu? – Cốc trà.",
+     "speakEn": "What did Tom's clay hit? A cup of tea."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Tom's bowl for?",
+     "options": [
+      "Earrings",
+      "Sweets",
+      "Cat food",
+      "Keys"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He can put his keys in it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hoa tai là thứ Ruby muốn để."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến kẹo."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đồ ăn cho mèo."
+      }
+     ],
+     "translationVi": "Chiếc bát của Tom dùng để làm gì? – Đựng chìa khóa.",
+     "speakEn": "What is Tom's bowl for? Keys."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What colour will the finished bowl be?",
+     "options": [
+      "Grey",
+      "Blue",
+      "Green",
+      "Brown"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it'll turn blue in the oven”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Xám là màu trước khi nung."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến xanh lá."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến nâu."
+      }
+     ],
+     "translationVi": "Chiếc bát hoàn thành có màu gì? – Xanh dương.",
+     "speakEn": "What colour will the finished bowl be? Blue."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô phụ trách báo trường giao việc cho các bạn. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• magazine: tạp chí.\n• cover: trang bìa.\n• interview: phỏng vấn.\n• deadline: hạn chót.\n• recipe: công thức nấu ăn.",
+   "transcript": "Mrs Hope: Right, everybody. Let's talk about the next school magazine. We have only three weeks to finish it.\nMrs Hope: The theme this time is Our Planet. So I'd like to have a tree on the cover, drawn by a student.\nMrs Hope: Nick, could you interview the man who drives our school bus? He's just bought an electric car, and he loves talking about it.\nMrs Hope: Jane, please write two pages about water. Keep it simple, and use some photos.\nMrs Hope: We also need a recipe without meat. My husband makes a wonderful bean burger, so I'll ask him.\nMrs Hope: Last time, there were eleven spelling mistakes in the magazine, and my mother found all of them! So please check your work carefully.\nMrs Hope: Send everything to me by email before the fifteenth of May.\nMrs Hope: Any questions? No? Then there are biscuits next to the printer.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD75-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They want a student's drawing of a ___ on the cover",
+     "accepted": [
+      "tree"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'd like to have a tree on the cover”",
+     "translationVi": "Họ muốn có tranh vẽ một cái cây trên trang bìa.",
+     "speakEn": "They want a student's drawing of a tree on the cover"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Nick is going to interview the school bus ___",
+     "accepted": [
+      "driver"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“interview the man who drives our school bus”",
+     "translationVi": "Nick sẽ phỏng vấn bác tài xế xe buýt của trường.",
+     "speakEn": "Nick is going to interview the school bus driver"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jane's two pages are about ___",
+     "accepted": [
+      "water"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“please write two pages about water”",
+     "translationVi": "Hai trang của Jane viết về nước.",
+     "speakEn": "Jane's two pages are about water"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last time, the magazine had ___ spelling mistakes",
+     "accepted": [
+      "eleven",
+      "11"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there were eleven spelling mistakes”",
+     "translationVi": "Lần trước tạp chí có mười một lỗi chính tả.",
+     "speakEn": "Last time, the magazine had eleven spelling mistakes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students must send their work before the fifteenth of ___",
+     "accepted": [
+      "May"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“before the fifteenth of May”",
+     "translationVi": "Học sinh phải gửi bài trước ngày mười lăm tháng Năm.",
+     "speakEn": "Students must send their work before the fifteenth of May"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ar thường đọc /ɑː/ (star); đọc /ɔː/ sau w, qu (award, quarter).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• arrive at + nơi nhỏ.\n• Bị động: được bao gồm.\n• have been to: đã từng đến.\n• but nối hai ý trái nhau.\n• check out of: trả phòng.\n• where: ở đâu.\n• journey: hành trình.\n• Đáp lời chúc: Thanks.\n• Điều kiện loại 2: would + V.\n• bad → the worst.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động, kết quả hiện tại.\n• yet → hiện tại hoàn thành.\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• as soon as + hiện tại đơn (tương lai).\n• plan + to V.",
    "questions": [
@@ -952,7 +1195,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• depart → departure: sự khởi hành.\n• tour → tourists: du khách.\n• Đau lưng → không thoải mái.\n• reserve → reservation: việc đặt chỗ.\n• Bổ nghĩa cho lost → totally.",
    "questions": [
@@ -1033,7 +1276,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Số + danh từ số ít làm tính từ.\n• luggage không đếm được → much.\n• be used to + V-ing.\n• Quá khứ → took.\n• every morning, lịch tàu → leaves.",
    "questions": [
@@ -1208,7 +1451,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• on holiday: đi nghỉ.\n• get on a train.\n• within walking distance: đi bộ được.\n• say goodbye to.\n• from … to ….",
    "questions": [
@@ -1282,7 +1525,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• But ours: trừ cái của chúng tôi.\n• For a moment: một lát.\n• Kể chuyện quá khứ: ate.\n• To … and back: khứ hồi.\n• Beside: bên cạnh.",
    "questions": [
@@ -1447,7 +1690,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• Everybody walked at their own speed.\n• some men refused to climb with her.\n• they made their own trousers and gloves from old curtains and car covers.\n• snow fell on their tents and buried them.\n• \"I didn't plan to be the first woman,\" she used to say.",
    "questions": [
@@ -1612,7 +1855,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• It took sb + time + to V.\n• The last time … was in = haven't … since.\n• How about + V-ing?.\n• so ↔ because.\n• more than any other = most.",
    "questions": [
@@ -1764,7 +2007,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• surprised to V.\n• How long does it take to V?.\n• should + V; before + hiện tại đơn.\n• Bị động + while quá khứ tiếp diễn.\n• the most … have ever V3.",
    "questions": [

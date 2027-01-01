@@ -3,12 +3,257 @@
  "title": "Bộ đề 83 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Adam nói chuyện về buổi diễn tập chữa cháy. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• fire drill: diễn tập chữa cháy.\n• alarm: chuông báo động.\n• line: hàng.\n• count: đếm.\n• smoke: khói.",
+   "transcript": "Kate: That was the slowest fire drill ever! Nine minutes!\nAdam: I know. The head teacher wasn't pleased. Last time we only needed four.\nKate: What went wrong? Our class was quick.\nAdam: Ours wasn't. When the alarm rang, half of the class went back to get their bags.\nKate: But you have to leave everything!\nAdam: That's what Miss Green shouted. Then she counted us in the playground, and one person was missing.\nKate: Who was it?\nAdam: Oscar. He was in the library with his headphones on, and he was listening to music. He didn't hear a thing!\nKate: That's dangerous. What if there had been a real fire?\nAdam: Exactly. A firefighter was there, and he talked to us afterwards. He said smoke can fill a room in two minutes.\nKate: Two minutes? I didn't know that.\nAdam: Me neither. Oscar went quite white. He's going to make a poster about it.\nKate: Good. And what about the headphones?\nAdam: He's put them away. He says he only wants to use one ear now!\nKate: We'll have another drill soon, won't we?\nAdam: Yes, but they won't tell us when.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD83-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How long did the fire drill take this time?",
+     "options": [
+      "Four minutes",
+      "Nine minutes",
+      "Two minutes",
+      "Ten minutes"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Nine minutes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bốn phút là lần trước."
+      },
+      {
+       "index": 2,
+       "why": "Hai phút là thời gian khói lan đầy phòng."
+      },
+      {
+       "index": 3,
+       "why": "Không có con số này."
+      }
+     ],
+     "translationVi": "Lần diễn tập này mất bao lâu? – Chín phút.",
+     "speakEn": "How long did the fire drill take this time? Nine minutes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did many students in Adam's class do wrong?",
+     "options": [
+      "They used the lift.",
+      "They ran and pushed.",
+      "They stayed in the library.",
+      "They went to get their bags."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“half of the class went back to get their bags”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến thang máy."
+      },
+      {
+       "index": 1,
+       "why": "Không nói các bạn xô đẩy."
+      },
+      {
+       "index": 2,
+       "why": "Chỉ có Oscar ở thư viện."
+      }
+     ],
+     "translationVi": "Nhiều bạn lớp Adam làm sai điều gì? – Quay lại lấy cặp.",
+     "speakEn": "What did many students in Adam's class do wrong? They went to get their bags."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't Oscar leave the building?",
+     "options": [
+      "He was asleep.",
+      "He had hurt his foot.",
+      "He didn't hear the alarm.",
+      "He was looking for a book."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He didn't hear a thing”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nghe nhạc, không ngủ."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cậu đau chân."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu tìm sách."
+      }
+     ],
+     "translationVi": "Vì sao Oscar không ra khỏi tòa nhà? – Cậu không nghe chuông.",
+     "speakEn": "Why didn't Oscar leave the building? He didn't hear the alarm."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the students learn from the firefighter?",
+     "options": [
+      "Smoke spreads very fast.",
+      "The alarm is too quiet.",
+      "Posters can save people.",
+      "Music is dangerous at school."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“smoke can fill a room in two minutes”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói chuông quá nhỏ."
+      },
+      {
+       "index": 2,
+       "why": "Áp phích là việc Oscar sẽ làm."
+      },
+      {
+       "index": 3,
+       "why": "Chú không nói về âm nhạc."
+      }
+     ],
+     "translationVi": "Học sinh biết được gì từ chú lính cứu hỏa? – Khói lan rất nhanh.",
+     "speakEn": "What did the students learn from the firefighter? Smoke spreads very fast."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Adam say about the next drill?",
+     "options": [
+      "It will be next week.",
+      "It will be shorter.",
+      "It will be a surprise.",
+      "It will be in the library."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they won't tell us when”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Kate chỉ nói sẽ sớm có."
+      },
+      {
+       "index": 1,
+       "why": "Không ai hứa nhanh hơn."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Adam nói gì về lần diễn tập tới? – Sẽ không báo trước.",
+     "speakEn": "What does Adam say about the next drill? It will be a surprise."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe chú lính cứu hỏa giới thiệu trạm cứu hỏa. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• fire station: trạm cứu hỏa.\n• engine: xe cứu hỏa.\n• ladder: thang.\n• pole: cột trượt.\n• boots: ủng.",
+   "transcript": "Mr Cross: Hello, children, and welcome to the fire station. I've been a firefighter for fourteen years.\nMr Cross: This is our newest fire engine. It carries two thousand litres of water, and the ladder is as tall as a building with ten floors.\nMr Cross: When the bell rings, we have to be on the road in ninety seconds. That's why our boots are already inside our trousers!\nMr Cross: We sleep upstairs at night. Yes, we do have a pole, and yes, it's as much fun as it looks.\nMr Cross: People think we only fight fires. In fact, last month we had more calls about floods. And once we got a cow out of a swimming pool.\nMr Cross: What can you do at home? Check your smoke alarm every month. Never leave a pan on the cooker and go away.\nMr Cross: And if your clothes catch fire, don't run. Stop, lie down and roll.\nMr Cross: Now, who would like to sit in the driver's seat?",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD83-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Cross has been a firefighter for ___ years",
+     "accepted": [
+      "fourteen",
+      "14"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I've been a firefighter for fourteen years”",
+     "translationVi": "Chú Cross làm lính cứu hỏa mười bốn năm.",
+     "speakEn": "Mr Cross has been a firefighter for fourteen years"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Firefighters must be on the road in ___ seconds",
+     "accepted": [
+      "ninety",
+      "90"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on the road in ninety seconds”",
+     "translationVi": "Lính cứu hỏa phải lên đường trong chín mươi giây.",
+     "speakEn": "Firefighters must be on the road in ninety seconds"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Last month there were more calls about ___",
+     "accepted": [
+      "floods",
+      "flood"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we had more calls about floods”",
+     "translationVi": "Tháng trước có nhiều cuộc gọi về ngập lụt hơn.",
+     "speakEn": "Last month there were more calls about floods"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The firefighters once got a ___ out of a swimming pool",
+     "accepted": [
+      "cow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“once we got a cow out of a swimming pool”",
+     "translationVi": "Lính cứu hỏa từng đưa một con bò ra khỏi hồ bơi.",
+     "speakEn": "The firefighters once got a cow out of a swimming pool"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People should check their smoke alarm every ___",
+     "accepted": [
+      "month"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Check your smoke alarm every month”",
+     "translationVi": "Mọi người nên kiểm tra chuông báo khói hằng tháng.",
+     "speakEn": "People should check their smoke alarm every month"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• the + so sánh nhất.\n• leap year: năm nhuận.\n• or: nếu không thì.\n• in the morning.\n• just in time: vừa kịp.\n• Đồng hồ chỉ sớm hơn giờ thật → fast.\n• When hỏi ngày.\n• by the end of + tương lai → tương lai hoàn thành.\n• It's time + S + quá khứ đơn.\n• but nối hai ý.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• ago, bị động.\n• yesterday → did + S + V.\n• for an hour, vừa kết thúc.\n• when + hiện tại đơn (tương lai).\n• put off + V-ing: trì hoãn.",
    "questions": [
@@ -949,7 +1194,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• be + tính từ punctual: đúng giờ.\n• celebrate → celebration: lễ đón mừng.\n• Luôn sai giờ → không đáng tin: unreliable.\n• week → weekly: hằng tuần.\n• eat + trạng từ.",
    "questions": [
@@ -1036,7 +1281,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• on + buổi của một ngày cụ thể.\n• for + khoảng thời gian.\n• yesterday → took.\n• Câu hỏi gián tiếp không đảo ngữ.\n• a hundred + số nhiều.",
    "questions": [
@@ -1181,7 +1426,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• from … to ….\n• on a … night.\n• run out of: hết.\n• twice a year.\n• by: trước, chậm nhất là.",
    "questions": [
@@ -1260,7 +1505,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Hoa nở: open.\n• It is time to V.\n• On the wall: trên tường.\n• For + khoảng thời gian.\n• Ý trái ngược: but.",
    "questions": [
@@ -1345,7 +1590,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• it did not agree with the sun any more.\n• Little by little they would arrive at the right date.\n• there was a war, and in 1704 and in 1708 everybody forgot the plan.\n• No other country in the world had the same date.\n• They jumped over eleven days in one night.",
    "questions": [
@@ -1510,7 +1755,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Câu hỏi gián tiếp không đảo ngữ.\n• hasn't … since = last … in.\n• born earlier ↔ younger.\n• Bị động với tân ngữ chỉ người.\n• Trước một việc quá khứ → quá khứ hoàn thành.",
    "questions": [
@@ -1602,7 +1847,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• on the first day of.\n• since + quá khứ đơn → hoàn thành.\n• be used to + V-ing.\n• It is adj to V; in one day.\n• promise to V.",
    "questions": [

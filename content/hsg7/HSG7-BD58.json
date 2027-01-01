@@ -3,12 +3,257 @@
  "title": "Bộ đề 58 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sally và Luke nói chuyện về chuyến câu cá của Luke. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• fishing: câu cá.\n• rod: cần câu.\n• boot: chiếc ủng.\n• net: cái vợt.\n• patient: kiên nhẫn.",
+   "transcript": "Sally: Did you catch anything yesterday, Luke?\nLuke: Yes. An old boot, a plastic bag and a cold!\nSally: Oh dear. I thought you went with your granddad. Isn't he good at fishing?\nLuke: He's fantastic. He caught five fish. I sat next to him, in the same place, with the same kind of food, and got nothing.\nSally: Maybe the fish didn't like you.\nLuke: Granddad says I talk too much. He can sit for two hours without saying a word.\nSally: You can't be quiet for two minutes!\nLuke: I know. But it was nice. We watched the sun come up, and he told me about the war on the way home.\nSally: Did you eat the fish for dinner?\nLuke: No, he always puts them back in the water. He only wants to say hello to them.\nSally: That's sweet. So what did you have for dinner?\nLuke: Fish and chips from the shop!\nSally: Are you going again?\nLuke: Next Sunday. This time I'm taking a book, so that I'll stop talking.\nSally: Good idea. And take a warm coat for that cold!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD58-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Luke catch?",
+     "options": [
+      "No fish at all",
+      "Five fish",
+      "One small fish",
+      "Two big fish"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“An old boot, a plastic bag and a cold”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Năm con là của ông cậu."
+      },
+      {
+       "index": 2,
+       "why": "Cậu không câu được con nào."
+      },
+      {
+       "index": 3,
+       "why": "Cậu không câu được con nào."
+      }
+     ],
+     "translationVi": "Luke câu được gì? – Không con cá nào.",
+     "speakEn": "What did Luke catch? No fish at all."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Granddad think Luke didn't catch fish?",
+     "options": [
+      "He sat in the wrong place.",
+      "He makes too much noise.",
+      "He used the wrong food.",
+      "He arrived too late."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Granddad says I talk too much”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hai ông cháu ngồi cùng chỗ."
+      },
+      {
+       "index": 2,
+       "why": "Hai ông cháu dùng cùng loại mồi."
+      },
+      {
+       "index": 3,
+       "why": "Họ ngắm mặt trời mọc nên đến rất sớm."
+      }
+     ],
+     "translationVi": "Theo ông, vì sao Luke không câu được cá? – Vì cậu nói nhiều quá.",
+     "speakEn": "Why does Granddad think Luke didn't catch fish? He makes too much noise."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Granddad do with his fish?",
+     "options": [
+      "He cooks them.",
+      "He sells them to a shop.",
+      "He gives them to his cat.",
+      "He lets them go."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he always puts them back in the water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bữa tối mua ở cửa hàng."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến bán cá."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến mèo."
+      }
+     ],
+     "translationVi": "Ông làm gì với những con cá? – Ông thả chúng đi.",
+     "speakEn": "What does Granddad do with his fish? He lets them go."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Luke enjoy about the trip?",
+     "options": [
+      "Cooking by the river",
+      "Learning to swim",
+      "Watching the sunrise",
+      "Finding an old boot"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We watched the sun come up”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến nấu ăn bên sông."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến bơi."
+      },
+      {
+       "index": 3,
+       "why": "Chiếc ủng cũ chỉ là lời đùa."
+      }
+     ],
+     "translationVi": "Luke thích điều gì ở chuyến đi? – Ngắm mặt trời mọc.",
+     "speakEn": "What did Luke enjoy about the trip? Watching the sunrise."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why will Luke take a book next time?",
+     "options": [
+      "To learn about fish",
+      "To keep himself quiet",
+      "To read to his granddad",
+      "To do his homework"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“so that I'll stop talking”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói đó là sách về cá."
+      },
+      {
+       "index": 2,
+       "why": "Không nói để đọc cho ông."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bài tập."
+      }
+     ],
+     "translationVi": "Vì sao lần sau Luke mang theo sách? – Để mình giữ im lặng.",
+     "speakEn": "Why will Luke take a book next time? To keep himself quiet."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe bác chủ trại kể cách làm phô mai. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• cheese: phô mai.\n• salt: muối.\n• heat: đun nóng.\n• cellar: hầm.\n• shelf: kệ.",
+   "transcript": "Man: Good morning. My name's Paolo, and I make cheese. My father taught me when I was eight.\nMan: We begin at four in the morning, when the milk is still warm from the cows.\nMan: You need ten litres of milk to make one kilo of cheese. Yes, it's a lot!\nMan: First, we heat the milk slowly in this big copper pot. Then we add a little lemon juice, and the milk changes. Soon you can see small white pieces.\nMan: We take these out and put them in a cloth. The water runs out, and the cheese becomes hard.\nMan: Next comes the salt. It gives the cheese its taste and keeps it fresh.\nMan: After that, it goes down to the cellar. It must sleep there for ninety days. I turn every cheese over by hand, twice a week.\nMan: My secret? I play music to my cheese. My wife says I'm crazy!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD58-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Paolo learnt to make cheese from his ___",
+     "accepted": [
+      "father",
+      "dad"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My father taught me when I was eight”",
+     "translationVi": "Ông Paolo học làm phô mai từ bố.",
+     "speakEn": "Paolo learnt to make cheese from his father"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "One kilo of cheese needs ___ litres of milk",
+     "accepted": [
+      "ten",
+      "10"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You need ten litres of milk to make one kilo of cheese”",
+     "translationVi": "Một ki-lô-gam phô mai cần mười lít sữa.",
+     "speakEn": "One kilo of cheese needs ten litres of milk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "They add some ___ juice to the milk",
+     "accepted": [
+      "lemon"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Then we add a little lemon juice”",
+     "translationVi": "Họ thêm một ít nước chanh vào sữa.",
+     "speakEn": "They add some lemon juice to the milk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The cheese stays in the cellar for ninety ___",
+     "accepted": [
+      "days",
+      "day"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It must sleep there for ninety days”",
+     "translationVi": "Phô mai nằm trong hầm chín mươi ngày.",
+     "speakEn": "The cheese stays in the cellar for ninety days"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Paolo plays ___ to his cheese",
+     "accepted": [
+      "music"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I play music to my cheese”",
+     "translationVi": "Ông Paolo mở nhạc cho phô mai nghe.",
+     "speakEn": "Paolo plays music to his cheese"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• when + mệnh đề: khi.\n• Ngôn ngữ được nói → bị động.\n• look up: tra từ.\n• the way + to V.\n• How long → for + khoảng thời gian.\n• speak + trạng từ well.\n• find it + adj + to V.\n• keep up with: theo kịp.\n• whose + danh từ: chỉ sở hữu.\n• ask sb not to V.",
    "questions": [
@@ -872,7 +1117,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• since → hiện tại hoàn thành.\n• Lùi thì sau asked: came (điều vẫn còn đúng thì có thể giữ come).\n• would like + to V.\n• wish + could.\n• Bị động hiện tại đơn, phủ định.",
    "questions": [
@@ -949,7 +1194,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• pronounce → pronunciation: cách phát âm.\n• translate → translation: bản dịch.\n• be + tính từ: possible.\n• mis- + understand: hiểu nhầm.\n• perform → performance: phần thể hiện.",
    "questions": [
@@ -1044,7 +1289,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Chủ ngữ số ít → does (số nhiều: do your teachers).\n• for + khoảng thời gian.\n• well → better.\n• tell sb not to V.\n• Everyone + động từ số ít.",
    "questions": [
@@ -1205,7 +1450,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• translate into: dịch sang.\n• in + ngôn ngữ.\n• learn by heart: học thuộc lòng.\n• pay attention to: chú ý.\n• apologize for V-ing.",
    "questions": [
@@ -1279,7 +1524,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• As + nghề nghiệp: là.\n• Woke up to find: thức dậy và thấy.\n• Laugh at: cười nhạo.\n• Tự mình: himself.\n• So + adj + that.",
    "questions": [
@@ -1444,7 +1689,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• they could not understand one another.\n• one group would feel more important than the others.\n• Ludwik became an eye doctor.\n• He called himself \"Doctor Esperanto\".\n• It never became the second language of the whole world.",
    "questions": [
@@ -1609,7 +1854,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• have studied for = started … ago.\n• Câu hỏi gián tiếp: if/whether + lùi thì.\n• Bị động hiện tại đơn.\n• V-ing làm chủ ngữ.\n• prefer A to B = like A more/better than B.",
    "questions": [
@@ -1701,7 +1946,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• too + adj + to V; speak to/with.\n• did + use to + V.\n• Bị động + so sánh hơn.\n• so that + can/could.\n• for a long time → hiện tại hoàn thành; a chance to V.",
    "questions": [

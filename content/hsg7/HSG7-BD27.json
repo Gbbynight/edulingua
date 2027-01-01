@@ -3,12 +3,255 @@
  "title": "Bộ đề 27 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Grace và Adam nói chuyện sau khi Adam đi khám răng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• dentist: nha sĩ.\n• tooth: răng.\n• hole: lỗ.\n• brush: đánh răng, bàn chải.\n• sugar: đường.",
+   "transcript": "Grace: Hi, Adam. How was the dentist?\nAdam: Better than I thought. I was so nervous that I nearly ran away from the waiting room.\nGrace: Why did you have to go? Did you have toothache?\nAdam: No. My mum takes me every six months.\nGrace: And is everything all right?\nAdam: The dentist found one small hole, so I have to go back next week. She says I brush too quickly.\nGrace: How long do you brush for?\nAdam: About thirty seconds.\nGrace: Adam! You should do it for two minutes. I always listen to a song while I'm brushing.\nAdam: That's what the dentist told me to do! Well, she told me to use a clock.\nGrace: A song is more fun. And what about all those fizzy drinks?\nAdam: I know. I'm only allowed to have them at the weekend now.\nGrace: So what are you going to drink with your lunch?\nAdam: Water. Look, she gave me a new toothbrush. It's got a dinosaur on it.\nGrace: Isn't that for little children?\nAdam: Yes, but it was the coolest one she had.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD27-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Adam go to the dentist?",
+     "options": [
+      "He had toothache.",
+      "He broke a tooth.",
+      "He goes twice a year.",
+      "He wanted a new toothbrush."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My mum takes me every six months”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Adam nói không bị đau răng."
+      },
+      {
+       "index": 1,
+       "why": "Không có chi tiết gãy răng."
+      },
+      {
+       "index": 3,
+       "why": "Bàn chải chỉ là quà."
+      }
+     ],
+     "translationVi": "Vì sao Adam đi nha sĩ? – Vì cậu khám hai lần một năm.",
+     "speakEn": "Why did Adam go to the dentist? He goes twice a year."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the dentist say about Adam's brushing?",
+     "options": [
+      "It is too hard.",
+      "It is too quick.",
+      "It is too noisy.",
+      "It is very good."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She says I brush too quickly”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu chải quá mạnh."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến tiếng ồn."
+      },
+      {
+       "index": 3,
+       "why": "Nha sĩ không khen."
+      }
+     ],
+     "translationVi": "Nha sĩ nói gì về cách đánh răng của Adam? – Quá nhanh.",
+     "speakEn": "What does the dentist say about Adam's brushing? It is too quick."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Grace know when to stop brushing?",
+     "options": [
+      "She listens to a song.",
+      "She looks at a clock.",
+      "She counts to thirty.",
+      "Her mother tells her."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I always listen to a song while I'm brushing”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đồng hồ là lời khuyên của nha sĩ."
+      },
+      {
+       "index": 2,
+       "why": "Ba mươi giây là thời gian Adam đánh răng."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Làm sao Grace biết lúc nào dừng đánh răng? – Cô nghe một bài hát.",
+     "speakEn": "How does Grace know when to stop brushing? She listens to a song."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When can Adam have fizzy drinks now?",
+     "options": [
+      "At lunchtime",
+      "In the evening",
+      "Every day",
+      "At weekends"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm only allowed to have them at the weekend now”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bữa trưa cậu uống nước lọc."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến buổi tối."
+      },
+      {
+       "index": 2,
+       "why": "Không còn được uống hằng ngày."
+      }
+     ],
+     "translationVi": "Giờ Adam được uống nước có ga khi nào? – Cuối tuần.",
+     "speakEn": "When can Adam have fizzy drinks now? At weekends."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Adam think of his new toothbrush?",
+     "options": [
+      "It is too small.",
+      "It is too childish.",
+      "He likes it.",
+      "It is ugly."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it was the coolest one she had”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói bàn chải quá nhỏ."
+      },
+      {
+       "index": 1,
+       "why": "Đó là ý của Grace."
+      },
+      {
+       "index": 3,
+       "why": "Adam không chê xấu."
+      }
+     ],
+     "translationVi": "Adam nghĩ gì về bàn chải mới? – Cậu thích nó.",
+     "speakEn": "What does Adam think of his new toothbrush? He likes it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô hiệu phó giới thiệu trường cho phụ huynh và học sinh mới. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• building: tòa nhà.\n• lab: phòng thí nghiệm.\n• uniform: đồng phục.\n• lunch break: giờ nghỉ trưa.\n• lift: thang máy.",
+   "transcript": "Mrs Dale: Good morning, parents and new students. Welcome to Hill Road School. Let me show you around.\nMrs Dale: We're standing in the oldest building. The head teacher's office is here, and the new classrooms are across the playground.\nMrs Dale: We have seven hundred students and forty-five teachers.\nMrs Dale: Lessons begin at eight every morning. The gate closes five minutes before that, so don't be late!\nMrs Dale: On your left you can see the science lab. It was finished only last month. Students love it.\nMrs Dale: Every student learns to cook in the first year. In the second year, they can learn to make things from wood.\nMrs Dale: You don't have to wear a uniform on Fridays, but on other days you do.\nMrs Dale: Lunch is from twelve to one. Students may not leave the school during lunch.\nMrs Dale: Now, let's go to the garden. Our gardener, Mr Singh, has made some tea for us.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD27-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Hill Road School has seven ___ students",
+     "accepted": [
+      "hundred"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We have seven hundred students”",
+     "translationVi": "Trường Hill Road có bảy trăm học sinh.",
+     "speakEn": "Hill Road School has seven hundred students"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Newest place in the school: the ___ lab",
+     "accepted": [
+      "science"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“On your left you can see the science lab”",
+     "translationVi": "Nơi mới nhất trong trường: phòng thí nghiệm khoa học.",
+     "speakEn": "Newest place in the school: the science lab"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the first year, every student learns to ___",
+     "accepted": [
+      "cook"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Every student learns to cook in the first year”",
+     "translationVi": "Năm đầu, mọi học sinh đều học nấu ăn.",
+     "speakEn": "In the first year, every student learns to cook"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students don't need to wear a uniform on ___",
+     "accepted": [
+      "Fridays",
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You don't have to wear a uniform on Fridays”",
+     "translationVi": "Học sinh không phải mặc đồng phục vào thứ Sáu.",
+     "speakEn": "Students don't need to wear a uniform on Fridays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Singh is the school's ___",
+     "accepted": [
+      "gardener"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our gardener, Mr Singh”",
+     "translationVi": "Ông Singh là người làm vườn của trường.",
+     "speakEn": "Mr Singh is the school's gardener"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• must be: chắc hẳn. • used to V. • already. • say to sb. • the previous week. • never … before. • round the fire. • taken. • The sooner, the earlier.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• would like to V. • has stood since. • is flying. • too … to V. • had gone when.",
    "questions": [
@@ -948,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• environmentalist. • recognition. • relief → relieved. • mountainous. • wise → wisdom.",
    "questions": [
@@ -1056,7 +1299,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• mind V-ing. • since 2015. • so hot that. • shall we? • see sb V.",
    "questions": [
@@ -1130,7 +1373,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• at the top of one's voice • break into • by mistake • angry with • wave to",
    "questions": [
@@ -1204,7 +1447,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• sell to. • look like. • was killed. • rarely/never. • in history.",
    "questions": [
@@ -1283,7 +1526,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về khu vườn trên mái nhà Tuấn làm cho ông.",
    "questions": [
@@ -1448,7 +1691,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• No one … better than. • Would you mind V-ing. • was made by. • so + kết quả. • asked where she had bought.",
    "questions": [
@@ -1554,7 +1797,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• easier to V than. • famous for. • gave up. • in front of. • had to V.",
    "questions": [

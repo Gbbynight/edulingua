@@ -3,12 +3,256 @@
  "title": "Bộ đề 50 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Max nói chuyện về chiếc diều tự làm. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• kite: diều.\n• string: dây.\n• tail: đuôi.\n• tear: rách.\n• electric wire: dây điện.",
+   "transcript": "Lily: Is that an umbrella, Max?\nMax: It was an umbrella. Now it's a kite. I made it from my grandma's broken one.\nLily: What a good idea! Does it fly well?\nMax: I don't know yet. My first kite was made of newspaper, and it tore after five minutes. This cloth is much stronger.\nLily: It needs a longer tail, I think. My uncle makes kites, and he says short tails make them turn round and round.\nMax: I could use my old tie.\nLily: Perfect! Where are you going to fly it? In the playground?\nMax: No, there are electric wires near there. My dad showed me a hill behind the village. It's safe, and there's always some wind.\nLily: Is there a kite day this year?\nMax: Yes, on the twelfth of June. There are prizes for the biggest, the highest and the funniest.\nLily: Well, an umbrella with a tie is going to be the funniest!\nMax: I hope so. Come on, hold the kite, and I'll run with the string.\nLily: Wait, it's starting to rain.\nMax: Then it can be an umbrella again!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD50-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Max's new kite made from?",
+     "options": [
+      "Newspaper",
+      "An old umbrella",
+      "A shirt",
+      "Plastic bags"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I made it from my grandma's broken one”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Giấy báo là của chiếc diều đầu tiên."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến áo."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến túi ni lông."
+      }
+     ],
+     "translationVi": "Chiếc diều mới của Max làm từ gì? – Một chiếc ô cũ.",
+     "speakEn": "What is Max's new kite made from? An old umbrella."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Lily say about the kite?",
+     "options": [
+      "It is too heavy.",
+      "Its colour is ugly.",
+      "Its tail is too short.",
+      "The string is too thin."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It needs a longer tail, I think”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói diều nặng."
+      },
+      {
+       "index": 1,
+       "why": "Không chê màu."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến độ mảnh của dây."
+      }
+     ],
+     "translationVi": "Lily nói gì về chiếc diều? – Đuôi của nó quá ngắn.",
+     "speakEn": "What does Lily say about the kite? Its tail is too short."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why won't Max fly his kite near the playground?",
+     "options": [
+      "There is no wind there.",
+      "It is too crowded.",
+      "His father is working there.",
+      "It is dangerous there."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“there are electric wires near there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Gió được nhắc đến ở ngọn đồi."
+      },
+      {
+       "index": 1,
+       "why": "Không nói đông người."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Max không thả diều gần sân chơi? – Vì ở đó nguy hiểm.",
+     "speakEn": "Why won't Max fly his kite near the playground? It is dangerous there."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which prize does Lily think Max may win?",
+     "options": [
+      "The funniest kite",
+      "The biggest kite",
+      "The highest kite",
+      "The oldest kite"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“an umbrella with a tie is going to be the funniest”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Lily không nói đến giải này."
+      },
+      {
+       "index": 2,
+       "why": "Lily không nói đến giải này."
+      },
+      {
+       "index": 3,
+       "why": "Không có giải này."
+      }
+     ],
+     "translationVi": "Lily nghĩ Max có thể thắng giải nào? – Chiếc diều ngộ nghĩnh nhất.",
+     "speakEn": "Which prize does Lily think Max may win? The funniest kite."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happens at the end?",
+     "options": [
+      "The kite tears.",
+      "It begins to rain.",
+      "Lily runs away.",
+      "The wind stops."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Wait, it's starting to rain”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chiếc diều rách là chiếc đầu tiên."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Không nói gió lặng."
+      }
+     ],
+     "translationVi": "Cuối bài có chuyện gì? – Trời bắt đầu mưa.",
+     "speakEn": "What happens at the end? It begins to rain."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Amy gọi đến trung tâm nghệ thuật để hỏi lớp múa. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• ballet: múa ba-lê.\n• studio: phòng tập.\n• teenager: thiếu niên.\n• plait: tết tóc.\n• trial lesson: buổi học thử.",
+   "transcript": "Woman: Silver Shoes Dance School. Good morning.\nAmy: Hi. Do you have any dance classes for teenagers?\nWoman: Yes. There's modern dance on Mondays and ballet on Thursdays.\nAmy: I've never done ballet before. Is that a problem?\nWoman: Not at all. Half of the class are beginners.\nAmy: Then I'd like to try ballet. What time is the class?\nWoman: From five to six fifteen. Please come a little earlier to change your clothes.\nAmy: What should I wear?\nWoman: Any comfortable clothes, and soft shoes. Boots aren't allowed on our floor. Long hair must be tied up.\nAmy: OK. How big is the class?\nWoman: There are thirteen students now, so you'll be number fourteen.\nAmy: And what does it cost?\nWoman: It's forty-five pounds a month. The studio is above the music shop in Market Street.\nAmy: I know it! My brother bought his violin there.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD50-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Ballet classes are on ___",
+     "accepted": [
+      "Thursdays",
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“ballet on Thursdays”",
+     "translationVi": "Lớp ba-lê học vào thứ Năm.",
+     "speakEn": "Ballet classes are on Thursdays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "___ aren't allowed on the studio floor",
+     "accepted": [
+      "Boots"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Boots aren't allowed on our floor”",
+     "translationVi": "Không được đi bốt trên sàn phòng tập.",
+     "speakEn": "Boots aren't allowed on the studio floor"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of students in the ballet class now: ___",
+     "accepted": [
+      "thirteen",
+      "13"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There are thirteen students now”",
+     "translationVi": "Số học viên lớp ba-lê hiện nay: mười ba.",
+     "speakEn": "Number of students in the ballet class now: thirteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The dance studio is above the ___ shop",
+     "accepted": [
+      "music"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“above the music shop in Market Street”",
+     "translationVi": "Phòng tập múa ở phía trên cửa hàng nhạc cụ.",
+     "speakEn": "The dance studio is above the music shop"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Amy's brother plays the ___",
+     "accepted": [
+      "violin"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My brother bought his violin there”",
+     "translationVi": "Anh (em) trai của Amy chơi đàn vi-ô-lông.",
+     "speakEn": "Amy's brother plays the violin"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• run after. • but = except. • fit. • busy V-ing. • work as. • A as well as B: chia theo A. • exception. • have sth V3. • a few. • Đáp lời chúc.",
    "questions": [
@@ -879,7 +1123,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• enjoy being V3. • were broken. • has just been repaired. • have you fallen this month. • was having at the time.",
    "questions": [
@@ -955,7 +1199,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• speech. • product. • signature. • healthy. • appearance.",
    "questions": [
@@ -1063,7 +1307,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• a two-day trip. • Although + mệnh đề. • The more, the more. • could hardly. • apologise for.",
    "questions": [
@@ -1140,7 +1384,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• on + ngày • ask for • dress up as • inside • frightened by",
    "questions": [
@@ -1217,7 +1461,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• by itself. • teach sb sth. • stop V-ing. • leave sth for sb. • three times as often as.",
    "questions": [
@@ -1382,7 +1626,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về lá thư gửi chính mình sau năm năm.",
    "questions": [
@@ -1547,7 +1791,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• haven't V3 for. • too … for sb to V. • must be V3. • If loại 2. • asked why she was crying.",
    "questions": [
@@ -1637,7 +1881,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• do the gardening. • old enough to V. • break down. • had better V. • thank sb for V-ing.",
    "questions": [

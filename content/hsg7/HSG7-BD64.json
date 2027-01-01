@@ -3,12 +3,255 @@
  "title": "Bộ đề 64 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lily và Simon nói chuyện về trò ảo thuật. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• magic: ảo thuật.\n• trick: mánh, trò.\n• coin: đồng xu.\n• sleeve: tay áo.\n• audience: khán giả.",
+   "transcript": "Simon: Lily, pick a card. Don't show it to me. Now put it back. Is this your card?\nLily: No. Mine was the queen.\nSimon: Oh no, not again! It worked perfectly in front of my dog.\nLily: Ha! When did you start doing magic?\nSimon: In January. I saw a magician on a ship, and he took a coin out of my ear. I wanted to know how he did it.\nLily: And do you know now?\nSimon: Yes, but I can't tell you. Magicians never tell!\nLily: Come on, Simon. Is it up your sleeve?\nSimon: I'm not saying anything. I've got a show on Saturday for my little cousin's birthday, and I'm worried. What if everything goes wrong?\nLily: Then make them laugh. Say sorry to the card, or ask your dog for help.\nSimon: My dog?\nLily: Yes! Children will love a dog that knows magic better than you do.\nSimon: That's brilliant. He can sit next to me and wear a little hat.\nLily: Can I come and watch?\nSimon: Only if you sit at the back and don't shout that it's the wrong card!\nLily: I promise. Now, try again. I'm thinking of a card.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD64-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happens to Simon's card trick?",
+     "options": [
+      "Lily loves it.",
+      "He drops the cards.",
+      "His dog eats a card.",
+      "It doesn't work."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“No. Mine was the queen”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lily nói lá bài sai."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cậu làm rơi bài."
+      },
+      {
+       "index": 2,
+       "why": "Con chó không ăn bài."
+      }
+     ],
+     "translationVi": "Trò ảo thuật bài của Simon ra sao? – Không thành công.",
+     "speakEn": "What happens to Simon's card trick? It doesn't work."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Simon see a magician?",
+     "options": [
+      "In a theatre",
+      "At a party",
+      "On a ship",
+      "On television"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I saw a magician on a ship”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến nhà hát."
+      },
+      {
+       "index": 1,
+       "why": "Bữa tiệc là buổi cậu sắp diễn."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến TV."
+      }
+     ],
+     "translationVi": "Simon đã thấy ảo thuật gia ở đâu? – Trên một con tàu.",
+     "speakEn": "Where did Simon see a magician? On a ship."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What won't Simon tell Lily?",
+     "options": [
+      "When his show is",
+      "How the coin trick works",
+      "Who his cousin is",
+      "Where his dog is"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Magicians never tell”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu nói buổi diễn vào thứ Bảy."
+      },
+      {
+       "index": 2,
+       "why": "Cậu có nhắc đến em họ."
+      },
+      {
+       "index": 3,
+       "why": "Không ai hỏi chuyện này."
+      }
+     ],
+     "translationVi": "Simon không chịu nói với Lily điều gì? – Bí quyết trò đồng xu.",
+     "speakEn": "What won't Simon tell Lily? How the coin trick works."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Simon feel about the show?",
+     "options": [
+      "Nervous",
+      "Bored",
+      "Sure he will do well",
+      "Angry"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'm worried”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói cậu chán."
+      },
+      {
+       "index": 2,
+       "why": "Cậu sợ mọi thứ trục trặc."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu tức giận."
+      }
+     ],
+     "translationVi": "Simon thấy thế nào về buổi diễn? – Hồi hộp.",
+     "speakEn": "How does Simon feel about the show? Nervous."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Lily think Simon should do?",
+     "options": [
+      "Use his dog in the show",
+      "Buy new cards",
+      "Practise on a ship",
+      "Stop doing magic"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Children will love a dog that knows magic better than you do”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến mua bài mới."
+      },
+      {
+       "index": 2,
+       "why": "Con tàu là chuyện cũ."
+      },
+      {
+       "index": 3,
+       "why": "Cô không khuyên cậu bỏ."
+      }
+     ],
+     "translationVi": "Lily nghĩ Simon nên làm gì? – Cho chú chó cùng diễn.",
+     "speakEn": "What does Lily think Simon should do? Use his dog in the show."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe chị chủ tiệm kem nói về công việc của mình. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• ice cream: kem.\n• flavour: vị.\n• machine: máy.\n• customer: khách hàng.\n• ginger: gừng.",
+   "transcript": "Daisy: Hi, I'm Daisy, and this is my ice cream shop. I opened it three years ago with my best friend.\nDaisy: We make everything here. We start at six in the morning, when the kitchen is cool.\nDaisy: We've got twenty-four flavours. The most popular one is mango. In winter, people like ginger, because it makes them feel warm.\nDaisy: I love trying new things. Last summer I made a tomato ice cream. Only one person bought it, and she was my mother!\nDaisy: On hot days we sell about five hundred ice creams. My arm hurts at the end of the day!\nDaisy: We don't use plastic spoons. Ours are made of wood, and you can also eat your ice cream in a biscuit cup.\nDaisy: At the end of each week, we give the ice cream that's left to the children's home.\nDaisy: What's my favourite? Plain old vanilla. But please don't tell anyone!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD64-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Daisy opened her shop ___ years ago",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I opened it three years ago”",
+     "translationVi": "Daisy mở tiệm ba năm trước.",
+     "speakEn": "Daisy opened her shop three years ago"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The most popular ice cream in Daisy's shop: ___",
+     "accepted": [
+      "mango"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The most popular one is mango”",
+     "translationVi": "Loại kem được ưa thích nhất ở tiệm Daisy: xoài.",
+     "speakEn": "The most popular ice cream in Daisy's shop: mango"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Only Daisy's mother bought the ___ ice cream",
+     "accepted": [
+      "tomato"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I made a tomato ice cream”",
+     "translationVi": "Chỉ có mẹ Daisy mua kem cà chua.",
+     "speakEn": "Only Daisy's mother bought the tomato ice cream"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The spoons in Daisy's shop are made of ___",
+     "accepted": [
+      "wood"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Ours are made of wood”",
+     "translationVi": "Thìa ở tiệm của Daisy làm bằng gỗ.",
+     "speakEn": "The spoons in Daisy's shop are made of wood"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ice cream that's left goes to the children's ___",
+     "accepted": [
+      "home"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we give the ice cream that's left to the children's home”",
+     "translationVi": "Số kem còn lại được tặng cho mái ấm trẻ em.",
+     "speakEn": "The ice cream that's left goes to the children's home"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard; /ɑː/ trong heart.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• expect + to V: trông đợi.\n• be + tính từ đuôi -ed (cảm xúc người).\n• how to V: cách làm gì.\n• Bị động quá khứ đơn, số ít.\n• so sánh hơn + than.\n• flat tyre: lốp xịt.\n• said → lùi thì: will be → would be.\n• both ways: cả hai phía.\n• The more …, the + so sánh hơn.\n• Not at all: không phiền (đồng ý).",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• for ten years now → hoàn thành.\n• It's time + S + quá khứ đơn.\n• must + be + V3.\n• Đang đi quá nhanh lúc đó → was riding (hoặc quá khứ đơn rode).\n• remember V-ing: nhớ đã làm.",
    "questions": [
@@ -948,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Không có đèn → không an toàn.\n• cycle → cyclists: người đi xe đạp.\n• collide → collision: vụ va chạm.\n• travel → traveller: lữ khách, người đi du lịch.\n• pollute → pollution: ô nhiễm.",
    "questions": [
@@ -1029,7 +1272,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• must + V nguyên mẫu.\n• as + nguyên cấp + as.\n• be made to V.\n• by + phương tiện.\n• of all → so sánh nhất.",
    "questions": [
@@ -1182,7 +1425,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• slow down: giảm tốc độ.\n• fall off: ngã khỏi.\n• stop at/for the red light.\n• stuck in a traffic jam.\n• on the pavement: trên vỉa hè.",
    "questions": [
@@ -1258,7 +1501,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Anything else: bất cứ thứ gì khác.\n• Older than.\n• Be allowed to V.\n• On my birthday (đã qua) → quá khứ đơn.\n• At once: ngay lập tức.",
    "questions": [
@@ -1423,7 +1666,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• a bicycle is the quickest way to go anywhere.\n• a driver could not. He had to leave the centre.\n• They thought nobody would come any more.\n• stops more often to look in shop windows.\n• some traffic lights for cyclists turn green sooner.",
    "questions": [
@@ -1588,7 +1831,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Câu gián tiếp: it's → it was, we → they.\n• hasn't … for = It's … since … last.\n• Without = If … not (loại 2).\n• remind sb to V: nhắc ai.\n• After + quá khứ hoàn thành.",
    "questions": [
@@ -1726,7 +1969,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• V-ing thay mệnh đề quan hệ.\n• without + V-ing.\n• Bị động hiện tại tiếp diễn.\n• How long does it take sb to V?.\n• so + adv + that.",
    "questions": [

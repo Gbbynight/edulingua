@@ -3,12 +3,256 @@
  "title": "Bộ đề 16 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Alice và Simon nói chuyện về việc gia đình Simon chuyển nhà. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• move: chuyển nhà.\n• box: thùng.\n• neighbour: hàng xóm.\n• upstairs: ở tầng trên.\n• paint: sơn.",
+   "transcript": "Alice: Simon, is it true that you're moving house?\nSimon: Yes, next Friday. Our flat is too small now that Grandma lives with us.\nAlice: Are you going to change schools?\nSimon: No, luckily. The new house is only two streets away. I'll be able to walk here in five minutes.\nAlice: That's a relief! What's the house like?\nSimon: It's old, and the kitchen is quite dark. But there's a big garden, and I'll have my own bedroom.\nAlice: No more sharing with your brother!\nSimon: Exactly. He snores like a train. I'm going to paint my room myself.\nAlice: What colour? Dark blue, like your bike?\nSimon: I wanted that, but Mum thinks it'll look too small. So it's going to be light green.\nAlice: Nice. Do you need help with the boxes?\nSimon: Yes, please! Dad has hired a van, but we've got over fifty boxes. Most of them are full of Grandma's books.\nAlice: I'll come after school and bring my sister. She's really strong.\nSimon: Thank you. There'll be pizza for everybody.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD16-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Simon's family moving?",
+     "options": [
+      "They want to be near the school.",
+      "Their neighbours are noisy.",
+      "They need more space.",
+      "The flat is too old."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our flat is too small now that Grandma lives with us”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Trường vẫn gần như cũ, không phải lí do."
+      },
+      {
+       "index": 1,
+       "why": "Người gây ồn là anh em trai của cậu."
+      },
+      {
+       "index": 3,
+       "why": "Nhà mới mới là nhà cũ kĩ."
+      }
+     ],
+     "translationVi": "Vì sao gia đình Simon chuyển nhà? – Họ cần chỗ ở rộng hơn.",
+     "speakEn": "Why is Simon's family moving? They need more space."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What doesn't Simon like about the new house?",
+     "options": [
+      "The small garden",
+      "The long walk to school",
+      "The noisy street",
+      "The dark kitchen"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the kitchen is quite dark”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Vườn ở đó rộng."
+      },
+      {
+       "index": 1,
+       "why": "Đi bộ đến trường chỉ năm phút."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đường ồn."
+      }
+     ],
+     "translationVi": "Simon không thích điều gì ở nhà mới? – Nhà bếp tối.",
+     "speakEn": "What doesn't Simon like about the new house? The dark kitchen."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What colour will Simon's room be?",
+     "options": [
+      "Light green",
+      "Dark blue",
+      "White",
+      "Light yellow"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's going to be light green”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Mẹ cậu không đồng ý màu này."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến màu trắng."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến màu vàng."
+      }
+     ],
+     "translationVi": "Phòng của Simon sẽ có màu gì? – Xanh lá nhạt.",
+     "speakEn": "What colour will Simon's room be? Light green."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is in most of the boxes?",
+     "options": [
+      "Clothes",
+      "Books",
+      "Plates",
+      "Toys"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Most of them are full of Grandma's books”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến quần áo."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến bát đĩa."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến đồ chơi."
+      }
+     ],
+     "translationVi": "Phần lớn các thùng đựng gì? – Sách.",
+     "speakEn": "What is in most of the boxes? Books."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who will come with Alice to help?",
+     "options": [
+      "Her brother",
+      "Her sister",
+      "Her father",
+      "Her grandmother"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll come after school and bring my sister”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Anh em trai được nhắc đến là của Simon."
+      },
+      {
+       "index": 2,
+       "why": "Bố được nhắc đến là bố Simon."
+      },
+      {
+       "index": 3,
+       "why": "Bà là bà của Simon."
+      }
+     ],
+     "translationVi": "Ai sẽ đến giúp cùng Alice? – Chị (em) gái cô.",
+     "speakEn": "Who will come with Alice to help? Her sister."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe lời thông báo về giờ cho thú ăn ở vườn thú. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• feed: cho ăn.\n• keeper: người chăm sóc thú.\n• feather: lông vũ.\n• elephant: con voi.\n• playground: sân chơi.",
+   "transcript": "Woman: Good morning, and welcome to Green Park Zoo. Here are some things you can see today.\nWoman: At ten thirty you can watch the keepers feed the penguins. They eat fifteen kilos of fish every morning!\nWoman: At twelve it's bath time for our elephants. Don't stand too near, or you'll get wet.\nWoman: Our new baby is a little giraffe. She's only nine days old. You can see her next to the lion house, but please be very quiet there.\nWoman: At two o'clock, children can hold a snake. It's quite safe, and a keeper will help you.\nWoman: The bird garden is closed today because we're mending the roof.\nWoman: You can have lunch at the Monkey Café. But please don't give your sandwiches to the animals.\nWoman: The zoo closes at six. Have a wonderful day!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD16-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The penguins at the zoo eat fifteen kilos of ___ every morning",
+     "accepted": [
+      "fish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They eat fifteen kilos of fish every morning”",
+     "translationVi": "Chim cánh cụt ở vườn thú ăn mười lăm ki-lô-gam cá mỗi sáng.",
+     "speakEn": "The penguins at the zoo eat fifteen kilos of fish every morning"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The baby giraffe is ___ days old",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She's only nine days old”",
+     "translationVi": "Chú hươu cao cổ con được chín ngày tuổi.",
+     "speakEn": "The baby giraffe is nine days old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "At two o'clock, children can hold a ___",
+     "accepted": [
+      "snake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“children can hold a snake”",
+     "translationVi": "Lúc hai giờ, trẻ em có thể cầm một con rắn.",
+     "speakEn": "At two o'clock, children can hold a snake"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ___ garden is closed today",
+     "accepted": [
+      "bird"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The bird garden is closed today”",
+     "translationVi": "Khu vườn chim hôm nay đóng cửa.",
+     "speakEn": "The bird garden is closed today"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Closing time of Green Park Zoo: ___ o'clock",
+     "accepted": [
+      "six",
+      "6"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The zoo closes at six”",
+     "translationVi": "Giờ đóng cửa của vườn thú Green Park: sáu giờ.",
+     "speakEn": "Closing time of Green Park Zoo: six o'clock"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• e có trọng âm thường đọc /e/; trong be-, re-, de- không nhấn đọc /ɪ/; evening, these đọc /iː/.\n• ar thường đọc /ɑː/ (star); đọc /ɔː/ sau w, qu (award, quarter).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• make up one's mind. • Everybody …, didn't they? • spend time V-ing. • bored with. • official. • It's … since + quá khứ. • the funnier of the two. • once in a while. • between … and.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• I'd rather you + quá khứ. • as if + quá khứ. • By the time …, had V3. • be made to V. • It's … since + quá khứ.",
    "questions": [
@@ -945,7 +1189,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• pronounce → pronunciation. • perform → performance. • unhealthy. • compete → competitor. • wind → windy.",
    "questions": [
@@ -1053,7 +1297,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• look + adj. • seriously injured. • excited. • in order to V. • look out for.",
    "questions": [
@@ -1126,7 +1370,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• all the way to • difference between • allergic to • since + mốc • put out",
    "questions": [
@@ -1199,7 +1443,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• three kinds of. • when. • out of. • a good cry. • tell sb to V.",
    "questions": [
@@ -1364,7 +1608,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc nêu ba cách quản lí tiền tiêu vặt của học sinh.",
    "questions": [
@@ -1529,7 +1773,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• I wish I could. • good at V-ing. • hasn't been cleaned. • not cool enough to. • had bought … the month before.",
    "questions": [
@@ -1644,7 +1888,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• be used to V-ing. • If I were you. • not only … but also. • were you doing at 8 p.m. • keep sth + adj.",
    "questions": [

@@ -3,12 +3,256 @@
  "title": "Bộ đề 49 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sophie và Ben nói chuyện về chiếc va li bị lấy nhầm ở sân bay. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• suitcase: va li.\n• belt: băng chuyền.\n• label: thẻ tên.\n• identical: giống hệt.\n• wedding dress: váy cưới.",
+   "transcript": "Sophie: How was your flight, Ben? Your mum said there was a problem.\nBen: The flight was fine. But when I got home and opened my suitcase, it was full of wigs!\nSophie: Wigs? Do you mean false hair?\nBen: Yes! Red, purple, green. I'd taken the wrong case. It looked exactly like mine.\nSophie: Whose was it?\nBen: There was a phone number inside. It belonged to a clown from a circus. He was going to do a show for sick children that evening.\nSophie: Oh no! And he had your clothes?\nBen: My clothes and my football boots. My dad drove me to the children's hospital at once.\nSophie: Did you get there in time?\nBen: Just in time. He'd already started, without any hair. He was wearing my school tie round his head!\nSophie: I'm sure the children loved that.\nBen: They laughed so much that he kept the tie. I told him I didn't need it.\nSophie: You should put something on your suitcase, so that it doesn't happen again.\nBen: I already have. Look. It's a big red nose. The clown gave it to me!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD49-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ben find in the suitcase?",
+     "options": [
+      "Football boots",
+      "School clothes",
+      "A lot of toys",
+      "False hair"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it was full of wigs”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Giày đá bóng ở trong va li của Ben."
+      },
+      {
+       "index": 1,
+       "why": "Quần áo ở trong va li của Ben."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đồ chơi."
+      }
+     ],
+     "translationVi": "Ben thấy gì trong va li? – Tóc giả.",
+     "speakEn": "What did Ben find in the suitcase? False hair."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who did the suitcase belong to?",
+     "options": [
+      "A doctor",
+      "A clown",
+      "A hairdresser",
+      "A teacher"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It belonged to a clown from a circus”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bệnh viện chỉ là nơi biểu diễn."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến thợ làm tóc."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giáo viên."
+      }
+     ],
+     "translationVi": "Chiếc va li là của ai? – Một chú hề.",
+     "speakEn": "Who did the suitcase belong to? A clown."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Ben go to return the suitcase?",
+     "options": [
+      "To a hospital",
+      "To the airport",
+      "To a circus tent",
+      "To a school"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My dad drove me to the children's hospital at once”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Ben không quay lại sân bay."
+      },
+      {
+       "index": 2,
+       "why": "Chú hề hôm đó diễn ở bệnh viện."
+      },
+      {
+       "index": 3,
+       "why": "Cà vạt của trường nhưng không đến trường."
+      }
+     ],
+     "translationVi": "Ben đến đâu để trả va li? – Một bệnh viện.",
+     "speakEn": "Where did Ben go to return the suitcase? To a hospital."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the man do with Ben's tie?",
+     "options": [
+      "He washed it.",
+      "He sold it.",
+      "He wore it on his head.",
+      "He lost it."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He was wearing my school tie round his head”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói chú giặt."
+      },
+      {
+       "index": 1,
+       "why": "Không nói chú bán."
+      },
+      {
+       "index": 3,
+       "why": "Chú giữ lại, không làm mất."
+      }
+     ],
+     "translationVi": "Người đàn ông làm gì với chiếc cà vạt của Ben? – Chú đeo lên đầu.",
+     "speakEn": "What did the man do with Ben's tie? He wore it on his head."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How can Ben know his suitcase now?",
+     "options": [
+      "It has a red nose on it.",
+      "It has a new colour.",
+      "It has a green ribbon.",
+      "It has his photo on it."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's a big red nose”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói cậu đổi màu."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến ruy băng."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến ảnh."
+      }
+     ],
+     "translationVi": "Giờ Ben nhận ra va li của mình nhờ đâu? – Nhờ chiếc mũi đỏ gắn trên đó.",
+     "speakEn": "How can Ben know his suitcase now? It has a red nose on it."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thông báo ở sân bay về một chuyến bay bị đổi giờ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• flight: chuyến bay.\n• gate: cửa ra máy bay.\n• passport: hộ chiếu.\n• board: lên máy bay.\n• voucher: phiếu.",
+   "transcript": "Woman: Good evening. This is a message for passengers on flight two zero nine to Madrid.\nWoman: I'm sorry, but this flight is late because of fog in London. It'll leave at nine forty.\nWoman: We've also changed the gate. Please go to gate seventeen, not gate five.\nWoman: If you show your ticket at the information desk, you'll get a voucher for a free meal. You can use it in any restaurant on the first floor.\nWoman: Families with babies can wait in the quiet room beside the toy shop.\nWoman: We'll start boarding at nine ten. Please have your passport open at the page with your photo.\nWoman: And here's a message for Mr Peter Dean. Somebody has found your glasses. Please collect them from the police office.\nWoman: Thank you for waiting, and have a good journey.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD49-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The flight to Madrid is late because of ___",
+     "accepted": [
+      "fog"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“because of fog in London”",
+     "translationVi": "Chuyến bay đi Madrid trễ vì sương mù.",
+     "speakEn": "The flight to Madrid is late because of fog"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Passengers should go to gate number ___",
+     "accepted": [
+      "seventeen",
+      "17"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Please go to gate seventeen”",
+     "translationVi": "Hành khách nên đến cửa số mười bảy.",
+     "speakEn": "Passengers should go to gate number seventeen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Passengers can get a voucher for a free ___",
+     "accepted": [
+      "meal"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a voucher for a free meal”",
+     "translationVi": "Hành khách được nhận phiếu ăn miễn phí một bữa.",
+     "speakEn": "Passengers can get a voucher for a free meal"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The quiet room is beside the ___ shop",
+     "accepted": [
+      "toy"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“beside the toy shop”",
+     "translationVi": "Phòng yên tĩnh nằm cạnh cửa hàng đồ chơi.",
+     "speakEn": "The quiet room is beside the toy shop"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Somebody has found Mr Dean's ___",
+     "accepted": [
+      "glasses",
+      "spectacles"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Somebody has found your glasses”",
+     "translationVi": "Có người đã tìm thấy kính của ông Dean.",
+     "speakEn": "Somebody has found Mr Dean's glasses"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• hate being V3. • would rather you + quá khứ. • cousin. • sense of humour. • orphanage. • get used to V-ing. • fall over. • five-storey. • help sb V. • Never mind.",
    "questions": [
@@ -879,7 +1123,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• were having. • was founded. • look forward to V-ing. • Look! + tiếp diễn. • wish + quá khứ.",
    "questions": [
@@ -953,7 +1197,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• flower-arranging. • difficulty. • expensive. • discussion. • illegal.",
    "questions": [
@@ -1062,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• was broken by. • can V. • not much time. • When I was a child. • one of … cities.",
    "questions": [
@@ -1135,7 +1379,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• cut into • for part of the year • shiver with cold • around the corner • agree with",
    "questions": [
@@ -1211,7 +1455,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• brought. • for nothing. • When. • even though. • some of … are.",
    "questions": [
@@ -1376,7 +1620,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc về các mê cung.",
    "questions": [
@@ -1541,7 +1785,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• not … until. • play well. • There are. • have been painted. • asked if he could.",
    "questions": [
@@ -1622,7 +1866,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• would rather you + quá khứ. • was built. • make sb V. • fell … broke. • anything I can do to V.",
    "questions": [

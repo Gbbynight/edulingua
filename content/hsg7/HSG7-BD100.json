@@ -3,12 +3,255 @@
  "title": "Bộ đề 100 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Emma và Leo nói chuyện về buổi tiệc chia tay một người bạn. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• goodbye: tạm biệt.\n• memory: kỉ niệm.\n• album: tập ảnh.\n• move: chuyển đi.\n• miss: nhớ.",
+   "transcript": "Emma: Leo, have you written your page for David's album?\nLeo: Not yet. I don't know what to say. I can't believe he's moving to Canada.\nEmma: Me neither. We've been in the same class since we were six.\nLeo: What did you write?\nEmma: I wrote about our school trip, when he fell asleep on the bus and missed the whole museum.\nLeo: Ha! I remember that. We drew a moustache on his face!\nEmma: You see? Write about something funny. He doesn't want to cry at his own party.\nLeo: I'll write about the day we built a boat from boxes. It sank in ten seconds.\nEmma: Perfect. And have you got a photo of it?\nLeo: Yes, he's standing in the lake with a paper hat on. I'll print it tonight.\nEmma: Good. The party's on Friday, in the art room. Mrs Lane is bringing her piano keyboard.\nLeo: What are we giving him?\nEmma: A warm hat. I've knitted it in the colours of our school. It's minus twenty there in winter!\nLeo: Emma, do you think he'll forget us?\nEmma: Never. Nobody else will ever draw on his face.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD100-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is there going to be a party?",
+     "options": [
+      "It is David's birthday.",
+      "A friend is leaving.",
+      "The school year is ending.",
+      "David has won a prize."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I can't believe he's moving to Canada”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến sinh nhật."
+      },
+      {
+       "index": 2,
+       "why": "Không nói hết năm học."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giải thưởng."
+      }
+     ],
+     "translationVi": "Vì sao có bữa tiệc? – Vì một người bạn sắp đi xa.",
+     "speakEn": "Why is there going to be a party? A friend is leaving."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did David do on the school trip?",
+     "options": [
+      "He got lost in the museum.",
+      "He drew a picture.",
+      "He slept on the bus.",
+      "He fell in a lake."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“he fell asleep on the bus and missed the whole museum”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu không hề vào bảo tàng."
+      },
+      {
+       "index": 1,
+       "why": "Các bạn vẽ lên mặt cậu."
+      },
+      {
+       "index": 3,
+       "why": "Cái hồ là ở chuyện chiếc thuyền."
+      }
+     ],
+     "translationVi": "Trong chuyến dã ngoại David đã làm gì? – Cậu ngủ trên xe buýt.",
+     "speakEn": "What did David do on the school trip? He slept on the bus."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Emma tell Leo to do?",
+     "options": [
+      "Write something amusing",
+      "Write a sad poem",
+      "Draw a boat",
+      "Sing a song"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Write about something funny”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô không muốn David khóc."
+      },
+      {
+       "index": 2,
+       "why": "Leo viết về chiếc thuyền, không phải vẽ."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến hát."
+      }
+     ],
+     "translationVi": "Emma bảo Leo làm gì? – Viết điều gì đó vui.",
+     "speakEn": "What does Emma tell Leo to do? Write something amusing."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the boat made of?",
+     "options": [
+      "Wood",
+      "Plastic bottles",
+      "Newspaper",
+      "Boxes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“we built a boat from boxes”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến gỗ."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến chai nhựa."
+      },
+      {
+       "index": 2,
+       "why": "Giấy là chiếc mũ."
+      }
+     ],
+     "translationVi": "Chiếc thuyền làm bằng gì? – Các thùng giấy.",
+     "speakEn": "What was the boat made of? Boxes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the hat a good present?",
+     "options": [
+      "David has lost his own.",
+      "David likes the colours.",
+      "Canada is very cold.",
+      "It is very cheap."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's minus twenty there in winter”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu mất mũ."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cậu thích màu đó."
+      },
+      {
+       "index": 3,
+       "why": "Emma tự đan, không nhắc đến giá."
+      }
+     ],
+     "translationVi": "Vì sao chiếc mũ là món quà hợp? – Vì Canada rất lạnh.",
+     "speakEn": "Why is the hat a good present? Canada is very cold."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe thầy hiệu trưởng phát biểu cuối năm học. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• head teacher: hiệu trưởng.\n• proud: tự hào.\n• bench: ghế dài.\n• prize: giải thưởng.\n• holiday: kì nghỉ.",
+   "transcript": "Mr King: Good morning, students. This is the last day of the school year, and I have some good news.\nMr King: This year you read four thousand library books. That's a new record! The student who read the most is Sara Hill, in class seven C.\nMr King: Our chess team came second in the country. I'm very proud of them.\nMr King: You also grew three hundred kilos of vegetables in the school garden. My wife says our carrots are better than the supermarket's.\nMr King: There's some sad news, too. Mr Wood, our gate man, is retiring today. He's been here for thirteen years. We've made a wooden bench with his name on it. You can find it beside the gate.\nMr King: During the holidays, please read one book, learn to cook one dish, and call your grandparents.\nMr King: We'll meet again on the fourth of September. Now, there's watermelon for everyone in the playground!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD100-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sara Hill read the most ___ this year",
+     "accepted": [
+      "books",
+      "book"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The student who read the most is Sara Hill”",
+     "translationVi": "Sara Hill đọc nhiều sách nhất năm nay.",
+     "speakEn": "Sara Hill read the most books this year"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The school's ___ team came second in the country",
+     "accepted": [
+      "chess"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our chess team came second in the country”",
+     "translationVi": "Đội cờ vua của trường đứng thứ nhì cả nước.",
+     "speakEn": "The school's chess team came second in the country"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ___ with Mr Wood's name is beside the gate",
+     "accepted": [
+      "bench"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a wooden bench with his name on it”",
+     "translationVi": "Chiếc ghế dài khắc tên bác Wood ở cạnh cổng.",
+     "speakEn": "The bench with Mr Wood's name is beside the gate"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the holidays, students should learn to cook one ___",
+     "accepted": [
+      "dish"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“learn to cook one dish”",
+     "translationVi": "Trong kì nghỉ, học sinh nên học nấu một món.",
+     "speakEn": "In the holidays, students should learn to cook one dish"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students will meet again in the month of ___",
+     "accepted": [
+      "September"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on the fourth of September”",
+     "translationVi": "Học sinh gặp lại nhau vào tháng Chín.",
+     "speakEn": "Students will meet again in the month of September"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• u thường đọc /ʌ/ (cup), /juː/ (student), /uː/ (ruler, truth) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist; đọc /ʃ/ trong machine, chef.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• might + V nguyên mẫu.\n• Lời nói về việc sắp làm → will.\n• look + tính từ.\n• keep in touch: giữ liên lạc.\n• No sooner + had + S + V3 + than.\n• the + so sánh nhất.\n• Đáp lời chúc.\n• Thời điểm trong tương lai → will be V-ing.\n• as long as: miễn là.\n• look back at: ngoái nhìn.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Lời hứa tương lai → will never.\n• by the time + hiện tại đơn → tương lai hoàn thành.\n• in 2016, bị động.\n• look forward to + V-ing.\n• Điều kiện loại 2.",
    "questions": [
@@ -949,7 +1192,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• predict → predictions: dự đoán.\n• emotion → emotional: xúc động.\n• sign → signature: chữ kí.\n• graduate → graduation: lễ tốt nghiệp.\n• success → động từ succeed; quá khứ.",
    "questions": [
@@ -1036,7 +1279,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• for + khoảng thời gian.\n• will + V nguyên mẫu (will do, will be doing).\n• one of the + số nhiều.\n• as soon as + hiện tại đơn.\n• asked → lùi thì: wanted.",
    "questions": [
@@ -1259,7 +1502,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• say goodbye to.\n• dream of/about V-ing.\n• good luck with/in/on/for.\n• on the back of.\n• interested in: quan tâm đến.",
    "questions": [
@@ -1336,7 +1579,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Viết cho chính mình: ourselves.\n• Kể chuyện quá khứ: lost.\n• Through the door: qua khe cửa.\n• Nêu lí do: because.\n• Đại từ sở hữu: yours.",
    "questions": [
@@ -1501,7 +1744,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• the workers found a metal box inside a wall.\n• People laughed until they cried.\n• everyone knew the shop.\n• \"You never asked,\" said Mr Tu.\n• I have crossed out the robots and the holidays on Mars.",
    "questions": [
@@ -1666,7 +1909,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• regret (not) V-ing: hối tiếc.\n• never … better = the best … ever.\n• Perhaps + will = may/might.\n• promise to V.\n• be going to be V3.",
    "questions": [
@@ -1778,7 +2021,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• What do you think + S + will …?.\n• wish sb sth.\n• where + mệnh đề; learn to V.\n• since + quá khứ đơn → hoàn thành.\n• kind to sb; mệnh lệnh + and + will.",
    "questions": [

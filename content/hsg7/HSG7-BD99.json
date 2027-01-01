@@ -3,12 +3,254 @@
  "title": "Bộ đề 99 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Tom nói chuyện sau một cơn bão. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• storm: cơn bão.\n• branch: cành cây.\n• roof: mái nhà.\n• shelter: nơi trú ẩn.\n• brave: dũng cảm.",
+   "transcript": "Lucy: Tom! Is your family all right after the storm?\nTom: We're fine, thanks. We lost part of the roof, but nobody was hurt. What about you?\nLucy: A branch broke our kitchen window. My mum put a mattress in front of it.\nTom: That was quick thinking. We went to the school at six o'clock. There were more than two hundred people sleeping in the gym.\nLucy: Was it frightening?\nTom: The wind sounded like a train. Lots of little kids were crying. Then old Mr Park took out his mouth organ and started to play.\nLucy: Did it help?\nTom: Yes! Soon everybody was singing, and we couldn't hear the wind any more.\nLucy: That's lovely. What does the street look like now?\nTom: There are trees everywhere. My dad and the neighbours are cutting them up. School's closed until Wednesday.\nLucy: I'm making soup for people with no electricity. Could you help me carry it?\nTom: Sure. I'll bring my bike. It's got a big basket.\nLucy: Thanks. And let's take some to Mr Park first.\nTom: Good idea. He's been awake for two days!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD99-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened to Tom's house?",
+     "options": [
+      "The roof was damaged.",
+      "The kitchen window broke.",
+      "It fell down.",
+      "Nothing at all."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We lost part of the roof”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cửa sổ bếp là ở nhà Lucy."
+      },
+      {
+       "index": 2,
+       "why": "Chỉ mất một phần mái."
+      },
+      {
+       "index": 3,
+       "why": "Nhà có bị hư hại."
+      }
+     ],
+     "translationVi": "Nhà Tom bị gì? – Mái nhà bị hư hại.",
+     "speakEn": "What happened to Tom's house? The roof was damaged."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where did Tom's family go during the storm?",
+     "options": [
+      "To Lucy's house",
+      "To the train station",
+      "To Mr Park's house",
+      "To the school gym"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We went to the school at six o'clock”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Nhà Lucy cũng bị hỏng cửa sổ."
+      },
+      {
+       "index": 1,
+       "why": "Tàu chỉ là cách ví tiếng gió."
+      },
+      {
+       "index": 2,
+       "why": "Ông Park cũng ở phòng thể dục."
+      }
+     ],
+     "translationVi": "Lúc bão gia đình Tom đi đâu? – Đến phòng thể dục của trường.",
+     "speakEn": "Where did Tom's family go during the storm? To the school gym."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Mr Park help?",
+     "options": [
+      "He cut up the trees.",
+      "He played some music.",
+      "He repaired the roof.",
+      "He told a story."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“took out his mouth organ and started to play”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Người cưa cây là bố Tom và hàng xóm."
+      },
+      {
+       "index": 2,
+       "why": "Không nói ai đã sửa mái."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến kể chuyện."
+      }
+     ],
+     "translationVi": "Ông Park đã giúp thế nào? – Ông chơi nhạc.",
+     "speakEn": "How did Mr Park help? He played some music."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Lucy making soup?",
+     "options": [
+      "She is ill.",
+      "Her school is open.",
+      "Some people can't cook.",
+      "She wants to sell it."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“for people with no electricity”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cô ốm."
+      },
+      {
+       "index": 1,
+       "why": "Trường đóng cửa đến thứ Tư."
+      },
+      {
+       "index": 3,
+       "why": "Cô đem cho, không bán."
+      }
+     ],
+     "translationVi": "Vì sao Lucy nấu súp? – Vì một số người không nấu ăn được.",
+     "speakEn": "Why is Lucy making soup? Some people can't cook."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What will Tom use to help Lucy?",
+     "options": [
+      "His father's car",
+      "A mattress",
+      "His bike",
+      "A big box"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I'll bring my bike”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến ô tô."
+      },
+      {
+       "index": 1,
+       "why": "Nệm là để chắn cửa sổ nhà Lucy."
+      },
+      {
+       "index": 3,
+       "why": "Cậu dùng giỏ xe, không phải hộp."
+      }
+     ],
+     "translationVi": "Tom sẽ dùng gì để giúp Lucy? – Xe đạp của cậu.",
+     "speakEn": "What will Tom use to help Lucy? His bike."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe giới thiệu chương trình truyền hình tối thứ Bảy. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• programme: chương trình.\n• documentary: phim tài liệu.\n• channel: kênh.\n• contestant: thí sinh.\n• polar bear: gấu Bắc Cực.",
+   "transcript": "Presenter: Good evening! Here's what you can watch on Channel Five this Saturday.\nPresenter: At six there's Pet Doctors. Tonight, a snake has eaten a tennis ball. Can they get it out?\nPresenter: At seven, don't miss our documentary about polar bears. Our cameraman lived in a tent in the snow for eighty days to make it.\nPresenter: After that, it's time for Family Cooks. Two families have to make dinner with only four things, and one of them is always a surprise. This week it's popcorn!\nPresenter: If you prefer sport, turn to Channel Six at eight thirty for the volleyball final.\nPresenter: At ten o'clock we have an old film called The Man with No Shoes. It's in black and white, but it's still very funny.\nPresenter: Would you like to be on TV? We need children who can tell a good joke. Send us a video by the end of the month. The address is on our website.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD99-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In Pet Doctors, a ___ has eaten a tennis ball",
+     "accepted": [
+      "snake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a snake has eaten a tennis ball”",
+     "translationVi": "Trong Pet Doctors, một con rắn đã nuốt quả bóng tennis.",
+     "speakEn": "In Pet Doctors, a snake has eaten a tennis ball"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The documentary is about ___ bears",
+     "accepted": [
+      "polar"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“our documentary about polar bears”",
+     "translationVi": "Phim tài liệu nói về gấu Bắc Cực.",
+     "speakEn": "The documentary is about polar bears"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The surprise food in Family Cooks this week: ___",
+     "accepted": [
+      "popcorn"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“This week it's popcorn”",
+     "translationVi": "Nguyên liệu bất ngờ tuần này trong Family Cooks: bỏng ngô.",
+     "speakEn": "The surprise food in Family Cooks this week: popcorn"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sport on Channel Six: the ___ final",
+     "accepted": [
+      "volleyball"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“for the volleyball final”",
+     "translationVi": "Thể thao trên Kênh Sáu: trận chung kết bóng chuyền.",
+     "speakEn": "Sport on Channel Six: the volleyball final"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The TV channel needs children who can tell a good ___",
+     "accepted": [
+      "joke"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“children who can tell a good joke”",
+     "translationVi": "Kênh truyền hình cần các bạn nhỏ kể chuyện cười hay.",
+     "speakEn": "The TV channel needs children who can tell a good joke"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +523,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +796,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• take place: diễn ra.\n• dress up as: hóa trang thành.\n• Bị động quá khứ.\n• when thay cho dịp, thời gian.\n• hide → hid.\n• so much + không đếm được + that.\n• Đáp lời chúc đi chơi vui.\n• Điều kiện loại 1.\n• Neither A nor B: chia theo B (adults).\n• which thay cho cả mệnh đề trước.",
    "questions": [
@@ -872,7 +1114,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• since 1950, bị động hoàn thành.\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• can't wait + to V.\n• busy + V-ing.\n• by + tương lai → tương lai hoàn thành.",
    "questions": [
@@ -946,7 +1188,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• prepare → preparation(s): sự chuẩn bị.\n• colour → colourful: sặc sỡ.\n• play + trạng từ: noisily.\n• popularity → popular: phổ biến.\n• festival → festive: có không khí lễ hội.",
    "questions": [
@@ -1042,7 +1284,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• time + when.\n• Cảm xúc người → excited.\n• People → clean.\n• Có than → better.\n• told → lùi thì: would.",
    "questions": [
@@ -1244,7 +1486,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• in honour of: để tôn vinh.\n• from all over the world.\n• at/during/for Tet.\n• until midnight: đến nửa đêm.\n• wait for sth to V.",
    "questions": [
@@ -1322,7 +1564,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• The lion: đã xác định.\n• Who sau dấu phẩy, chỉ người.\n• Her + danh từ.\n• In the middle of: giữa.\n• Ask if/whether: hỏi có … không.",
    "questions": [
@@ -1399,7 +1641,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• to thank the monkeys for the tourists.\n• they are the children of Hanuman, the monkey king.\n• They have no table manners at all.\n• because the monkeys are afraid of them.\n• in November I still bring them my best bananas.",
    "questions": [
@@ -1564,7 +1806,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• never … such = the -est … ever.\n• so + adj = such a + adj + N.\n• wish + quá khứ hoàn thành (tiếc quá khứ).\n• Câu hỏi gián tiếp: will → would.",
    "questions": [
@@ -1676,7 +1918,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• on + ngày.\n• V-ing thay mệnh đề quan hệ.\n• What + N + do + S + V?.\n• teach sb (how) to V.\n• although; bị động phủ định.",
    "questions": [

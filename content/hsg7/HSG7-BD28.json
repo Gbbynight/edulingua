@@ -3,12 +3,255 @@
  "title": "Bộ đề 28 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ella và Peter nói chuyện về trận bóng đá của Peter. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• goalkeeper: thủ môn.\n• score: ghi bàn.\n• injured: bị thương.\n• referee: trọng tài.\n• penalty: quả phạt đền.",
+   "transcript": "Ella: How was the big match, Peter? Did you win?\nPeter: No, but we didn't lose either. It was two all.\nElla: Did you score?\nPeter: I didn't even play in my normal place. Our goalkeeper hurt his hand just before the match, so the coach put me in goal.\nElla: You? You're the shortest boy in the team!\nPeter: I know! I had to wear his shirt, and it came down to my knees.\nElla: Poor you. Was it terrible?\nPeter: The first half was. They scored twice in ten minutes. Everyone was looking at me.\nElla: And then?\nPeter: The coach didn't get angry. He just gave us some oranges and told a joke. After that, we played much better.\nElla: So who scored for your team?\nPeter: Ryan got one, and Tim got the other. Then, in the last minute, they had a penalty.\nElla: Oh no! What happened?\nPeter: I closed my eyes and jumped. The ball hit my foot and flew over the goal.\nElla: So you saved the match!\nPeter: Yes, but please don't tell the coach I had my eyes closed.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD28-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was the result of the match?",
+     "options": [
+      "Peter's team won.",
+      "Peter's team lost.",
+      "The match stopped early.",
+      "Nobody won."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was two all”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Peter nói đội không thắng."
+      },
+      {
+       "index": 1,
+       "why": "Peter nói đội không thua."
+      },
+      {
+       "index": 2,
+       "why": "Trận đấu diễn ra đến phút cuối."
+      }
+     ],
+     "translationVi": "Kết quả trận đấu thế nào? – Không đội nào thắng.",
+     "speakEn": "What was the result of the match? Nobody won."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Peter play in goal?",
+     "options": [
+      "He is the tallest player.",
+      "He asked the coach.",
+      "The goalkeeper was hurt.",
+      "The goalkeeper was late."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Our goalkeeper hurt his hand just before the match”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu là người thấp nhất."
+      },
+      {
+       "index": 1,
+       "why": "Huấn luyện viên chọn, cậu không xin."
+      },
+      {
+       "index": 3,
+       "why": "Không nói thủ môn đến muộn."
+      }
+     ],
+     "translationVi": "Vì sao Peter làm thủ môn? – Vì thủ môn bị đau.",
+     "speakEn": "Why did Peter play in goal? The goalkeeper was hurt."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was wrong with the shirt?",
+     "options": [
+      "It was too long.",
+      "It was dirty.",
+      "It was the wrong colour.",
+      "It was too tight."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it came down to my knees”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói áo bẩn."
+      },
+      {
+       "index": 2,
+       "why": "Không nói sai màu."
+      },
+      {
+       "index": 3,
+       "why": "Áo rộng, không chật."
+      }
+     ],
+     "translationVi": "Chiếc áo có vấn đề gì? – Quá dài.",
+     "speakEn": "What was wrong with the shirt? It was too long."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the coach do at half-time?",
+     "options": [
+      "He shouted at Peter.",
+      "He told a joke.",
+      "He changed the goalkeeper.",
+      "He gave them some water."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He just gave us some oranges and told a joke”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ông không nổi giận."
+      },
+      {
+       "index": 2,
+       "why": "Peter vẫn giữ gôn."
+      },
+      {
+       "index": 3,
+       "why": "Ông đưa cam, không nhắc đến nước."
+      }
+     ],
+     "translationVi": "Giờ nghỉ huấn luyện viên làm gì? – Ông kể chuyện cười.",
+     "speakEn": "What did the coach do at half-time? He told a joke."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Peter stop the penalty?",
+     "options": [
+      "With his foot",
+      "With his hands",
+      "With his head",
+      "With his knee"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The ball hit my foot”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói cậu dùng tay."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cậu dùng đầu."
+      },
+      {
+       "index": 3,
+       "why": "Đầu gối chỉ nhắc đến khi tả chiếc áo."
+      }
+     ],
+     "translationVi": "Peter cản quả phạt đền bằng gì? – Bằng bàn chân.",
+     "speakEn": "How did Peter stop the penalty? With his foot."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe huấn luyện viên thông báo về buổi tuyển cầu thủ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• trial: buổi thử.\n• field: sân.\n• boots: giày đá bóng.\n• player: cầu thủ.\n• choose: chọn.",
+   "transcript": "Coach: Good afternoon, everybody. I've got some news about the girls' football team.\nCoach: We're looking for five new players. The trials will be on Monday after school.\nCoach: We were going to use the big field, but the grass is too wet. So come to the sports hall.\nCoach: We'll start at four fifteen. Please be on time.\nCoach: You don't need football boots, because we'll be inside. Ordinary trainers are fine. But bring a bottle of water.\nCoach: First, you'll run for ten minutes. Then you'll play some small games. I don't only look for fast runners. I want to see players who listen and help each other.\nCoach: I'll put the names of the new players on the door of my office on Thursday morning.\nCoach: The first match is in two weeks. It's against Lake School, and they're really good!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD28-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The girls' team needs ___ new players",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We're looking for five new players”",
+     "translationVi": "Đội bóng nữ cần năm cầu thủ mới.",
+     "speakEn": "The girls' team needs five new players"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The football trials will be in the sports ___",
+     "accepted": [
+      "hall"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“So come to the sports hall”",
+     "translationVi": "Buổi thử sẽ diễn ra trong nhà thể thao.",
+     "speakEn": "The football trials will be in the sports hall"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Girls should bring a bottle of ___ to the trials",
+     "accepted": [
+      "water"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“bring a bottle of water”",
+     "translationVi": "Các bạn nữ nên mang một chai nước.",
+     "speakEn": "Girls should bring a bottle of water to the trials"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The names will be on the door of the coach's ___",
+     "accepted": [
+      "office"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“on the door of my office”",
+     "translationVi": "Danh sách tên sẽ dán ở cửa phòng làm việc của huấn luyện viên.",
+     "speakEn": "The names will be on the door of the coach's office"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The first match is against ___ School",
+     "accepted": [
+      "Lake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's against Lake School”",
+     "translationVi": "Trận đầu tiên gặp trường Lake.",
+     "speakEn": "The first match is against Lake School"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/ theo âm đứng trước.\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• made from. • so that + mệnh đề. • recycle. • set back. • Neither … nor. • twice as many … as. • such a … that. • asked what my name was.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• are thrown. • haven't heard since. • had snowed. • let sb V. • are coming next weekend.",
    "questions": [
@@ -949,7 +1192,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• necessary. • nature → natural. • planting. • rare → rarely. • enthusiasm.",
    "questions": [
@@ -1057,7 +1300,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• fewer cars. • longer. • spend on. • both … and. • because: vì.",
    "questions": [
@@ -1132,7 +1375,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• at the bottom of • across • cut off • learn from • at the end of",
    "questions": [
@@ -1210,7 +1453,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• The best way is to V. • because. • but. • become hot. • change into.",
    "questions": [
@@ -1375,7 +1618,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc giới thiệu rừng mưa Amazon và nguy cơ mất rừng.",
    "questions": [
@@ -1540,7 +1783,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• wish … could. • have been planted. • Because + mệnh đề. • Neither … nor. • may V.",
    "questions": [
@@ -1624,7 +1867,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• enjoy V-ing. • important to. • tell sb not to V. • How many kinds of. • should be put.",
    "questions": [

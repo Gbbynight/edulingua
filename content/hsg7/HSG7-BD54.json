@@ -3,12 +3,256 @@
  "title": "Bộ đề 54 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Lucy và Peter nói chuyện về một bữa tối ở nhà hàng. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• waiter: bồi bàn.\n• menu: thực đơn.\n• bill: hóa đơn.\n• snail: ốc.\n• order: gọi món.",
+   "transcript": "Lucy: How was your mum's birthday dinner, Peter?\nPeter: Interesting! We went to that new French restaurant by the river.\nLucy: I've heard it's good. What did you have?\nPeter: The whole menu was in French, and we were too shy to ask the waiter. So I pointed at something with a pretty name.\nLucy: And what was it?\nPeter: Snails! A plate of twelve snails.\nLucy: Yuck! Did you eat them?\nPeter: I tried one, because my mum was watching me. It tasted like garlic. I actually finished them all.\nLucy: You're braver than me. What about your dad?\nPeter: He got the worst dinner. He ordered what he thought was steak, but it was raw fish. He hates fish.\nLucy: Poor him! Was it expensive?\nPeter: Yes, and then the strangest thing happened. When Mum asked for the bill, the waiter spoke to us in Vietnamese. He grew up in our street!\nLucy: So you could have asked him everything!\nPeter: Exactly. Dad was very quiet on the way home.\nLucy: Was he angry?\nPeter: No, just hungry. We stopped for a bowl of noodles.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD54-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Peter order snails?",
+     "options": [
+      "He loves snails.",
+      "His mother chose them.",
+      "They were the cheapest dish.",
+      "He couldn't read the menu."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The whole menu was in French”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu không biết đó là ốc."
+      },
+      {
+       "index": 1,
+       "why": "Mẹ chỉ nhìn cậu ăn."
+      },
+      {
+       "index": 2,
+       "why": "Không nói món này rẻ nhất."
+      }
+     ],
+     "translationVi": "Vì sao Peter gọi món ốc? – Vì cậu không đọc được thực đơn.",
+     "speakEn": "Why did Peter order snails? He couldn't read the menu."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Peter think of the snails?",
+     "options": [
+      "They were too cold.",
+      "They were all right to eat.",
+      "They were too salty.",
+      "They looked terrible."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I actually finished them all”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói món nguội."
+      },
+      {
+       "index": 2,
+       "why": "Cậu chỉ nói có vị tỏi."
+      },
+      {
+       "index": 3,
+       "why": "Lucy mới là người thấy ghê."
+      }
+     ],
+     "translationVi": "Peter thấy món ốc thế nào? – Ăn cũng được.",
+     "speakEn": "What did Peter think of the snails? They were all right to eat."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was wrong with his father's meal?",
+     "options": [
+      "It came too late.",
+      "It was burnt.",
+      "It was something he doesn't like.",
+      "It was too small."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He hates fish”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói món ra muộn."
+      },
+      {
+       "index": 1,
+       "why": "Không nói món bị cháy."
+      },
+      {
+       "index": 3,
+       "why": "Không nói phần ăn nhỏ."
+      }
+     ],
+     "translationVi": "Món của bố cậu có vấn đề gì? – Đó là món ông không thích.",
+     "speakEn": "What was wrong with his father's meal? It was something he doesn't like."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What surprised them at the end?",
+     "options": [
+      "The waiter spoke Vietnamese.",
+      "The dinner was free.",
+      "The bill was wrong.",
+      "The waiter was Peter's cousin."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the waiter spoke to us in Vietnamese”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bữa tối khá đắt."
+      },
+      {
+       "index": 2,
+       "why": "Không nói hóa đơn sai."
+      },
+      {
+       "index": 3,
+       "why": "Anh ấy chỉ lớn lên cùng phố."
+      }
+     ],
+     "translationVi": "Cuối bữa điều gì làm họ ngạc nhiên? – Người bồi bàn nói tiếng Việt.",
+     "speakEn": "What surprised them at the end? The waiter spoke Vietnamese."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did they stop on the way home?",
+     "options": [
+      "To eat more food",
+      "To buy a present",
+      "To call a taxi",
+      "To look at the river"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“We stopped for a bowl of noodles”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến mua quà."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến taxi."
+      },
+      {
+       "index": 3,
+       "why": "Con sông chỉ là nơi có nhà hàng."
+      }
+     ],
+     "translationVi": "Vì sao họ dừng lại trên đường về? – Để ăn thêm.",
+     "speakEn": "Why did they stop on the way home? To eat more food."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một cô gọi cho Zoe để nhờ trông em bé. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• babysit: trông trẻ.\n• twins: cặp song sinh.\n• allergic: dị ứng.\n• bedtime: giờ đi ngủ.\n• snack: đồ ăn nhẹ.",
+   "transcript": "Mrs Kelly: Hello, Zoe. Are you free on Saturday evening? We need a babysitter.\nZoe: Yes, I am, Mrs Kelly. What time should I come?\nMrs Kelly: At six thirty. We'll be back by ten.\nZoe: OK. How old are the twins now?\nMrs Kelly: They were five last week! They're very excited about their new train set.\nZoe: Can they watch television?\nMrs Kelly: Only for half an hour. After that, you can read to them. They love stories about pirates.\nZoe: Great. What about food?\nMrs Kelly: They'll have dinner before you come. If they're hungry, give them a banana. But no milk, please. Jack is allergic to it.\nZoe: I'll remember that. And when is bedtime?\nMrs Kelly: Eight o'clock. Leave the small light on in the hall, because Lily doesn't like the dark.\nZoe: No problem.\nMrs Kelly: I'll leave my sister's number on the fridge. She lives next door, and she's a nurse.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD54-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Kelly's twins are ___ years old",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They were five last week”",
+     "translationVi": "Cặp song sinh nhà cô Kelly năm tuổi.",
+     "speakEn": "Mrs Kelly's twins are five years old"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The twins love stories about ___",
+     "accepted": [
+      "pirates",
+      "pirate"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They love stories about pirates”",
+     "translationVi": "Cặp song sinh thích truyện về cướp biển.",
+     "speakEn": "The twins love stories about pirates"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jack can't have any ___",
+     "accepted": [
+      "milk"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“But no milk, please. Jack is allergic to it”",
+     "translationVi": "Jack không được uống sữa.",
+     "speakEn": "Jack can't have any milk"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Zoe should leave the small ___ on in the hall",
+     "accepted": [
+      "light"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Leave the small light on in the hall”",
+     "translationVi": "Zoe nên để đèn nhỏ ở hành lang.",
+     "speakEn": "Zoe should leave the small light on in the hall"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mrs Kelly's sister works as a ___",
+     "accepted": [
+      "nurse"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“She lives next door, and she's a nurse”",
+     "translationVi": "Chị (em) gái của cô Kelly là y tá.",
+     "speakEn": "Mrs Kelly's sister works as a nurse"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• hospitable: hiếu khách.\n• its own: riêng của mình.\n• who thay cho người làm chủ ngữ.\n• used to + V: đã từng.\n• keep + tân ngữ + tính từ.\n• Trả lời Did you …? và thêm thông tin.\n• listen to sb + V-ing/V: nghe ai đang làm gì.\n• costume: trang phục.\n• made of + chất liệu.\n• Nobody mang nghĩa phủ định → đuôi khẳng định, thay bằng they.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• every Sunday, bị động → are sold.\n• Trước một việc quá khứ → had never seen.\n• suggest + V-ing.\n• next month, bị động tương lai.\n• always → hiện tại đơn.",
    "questions": [
@@ -947,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• tradition → traditional.\n• welcome + trạng từ.\n• music → musician: nhạc sĩ.\n• populate → population: dân số.\n• different → difference: sự khác nhau.",
    "questions": [
@@ -1048,7 +1292,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• live + trạng từ, có than → more simply.\n• Sau dấu phẩy dùng which.\n• wish + quá khứ đơn.\n• Each of + số nhiều → động từ số ít.\n• Of all → so sánh nhất.",
    "questions": [
@@ -1245,7 +1489,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• fond of: thích.\n• at the foot of: dưới chân.\n• dance to music: múa theo nhạc.\n• famous for: nổi tiếng về.\n• look around for: nhìn quanh tìm.",
    "questions": [
@@ -1321,7 +1565,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Sit still: ngồi yên.\n• That thay a flower, số ít → grows.\n• Like + danh từ: giống như.\n• Let sb + V nguyên mẫu.\n• How far: bao xa.",
    "questions": [
@@ -1486,7 +1730,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• \"Only earth,\" he said.\n• filled it with wet earth.\n• later they helped each neighbour in the same way.\n• the room felt cool.\n• There is only one thing such a house is afraid of: water.",
    "questions": [
@@ -1651,7 +1895,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động hiện tại đơn.\n• wish + quá khứ đơn.\n• better than = not as well as.\n• Câu hỏi Yes/No gián tiếp: if/whether, lùi thì.\n• because of ↔ so.",
    "questions": [
@@ -1743,7 +1987,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• proud to V / proud of V-ing.\n• Mệnh đề quan hệ + bị động.\n• so that: để mà.\n• How many + N + are there?.\n• It is the first time + hiện tại hoàn thành.",
    "questions": [

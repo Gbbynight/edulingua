@@ -3,12 +3,257 @@
  "title": "Bộ đề 23 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Vicky và Sam nói chuyện về việc tập trống của Sam. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• drum: trống.\n• neighbour: hàng xóm.\n• noise: tiếng ồn.\n• headphones: tai nghe.\n• garage: ga-ra.",
+   "transcript": "Vicky: How are your drum lessons going, Sam?\nSam: I love them, but I've got a problem. My neighbours don't!\nVicky: Did they shout at you?\nSam: No, Mrs Lee just brought me a cake and asked me to stop after seven o'clock. She has a new baby.\nVicky: That was nice of her. Can't you practise in your garage?\nSam: I tried, but it's too cold in there. I couldn't feel my fingers.\nVicky: What about the music room at school?\nSam: It's free at lunchtime, but the school band uses it after class. And at lunchtime I'm hungry!\nVicky: My cousin plays electric drums. He wears headphones, so nobody else can hear him.\nSam: That's a great idea, but aren't they expensive?\nVicky: He bought a new set in May, and his old one is just standing in his bedroom. Shall I ask if he'll sell it?\nSam: Yes, please! I've got sixty pounds.\nVicky: I'll call him tonight. But there's one condition.\nSam: What's that?\nVicky: You have to play at my birthday party.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD23-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Mrs Lee ask Sam to do?",
+     "options": [
+      "Stop playing in the evening",
+      "Play more quietly",
+      "Move his drums",
+      "Look after her baby"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“asked me to stop after seven o'clock”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Bà không bảo chơi khẽ hơn."
+      },
+      {
+       "index": 2,
+       "why": "Bà không bảo dời trống."
+      },
+      {
+       "index": 3,
+       "why": "Em bé chỉ là lí do."
+      }
+     ],
+     "translationVi": "Cô Lee nhờ Sam làm gì? – Không chơi trống vào buổi tối.",
+     "speakEn": "What did Mrs Lee ask Sam to do? Stop playing in the evening."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What's wrong with the garage?",
+     "options": [
+      "It is too small.",
+      "It is too dark.",
+      "It is too cold.",
+      "It is full of boxes."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“it's too cold in there”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến diện tích."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến ánh sáng."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến thùng đồ."
+      }
+     ],
+     "translationVi": "Ga-ra có gì không ổn? – Quá lạnh.",
+     "speakEn": "What's wrong with the garage? It is too cold."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Who uses the school music room after class?",
+     "options": [
+      "Vicky's cousin",
+      "The teachers",
+      "Vicky's class",
+      "The school band"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the school band uses it after class”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Anh em họ của Vicky chơi ở nhà."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến giáo viên."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến lớp của Vicky."
+      }
+     ],
+     "translationVi": "Ai dùng phòng nhạc của trường sau giờ học? – Ban nhạc của trường.",
+     "speakEn": "Who uses the school music room after class? The school band."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why are electric drums better for Sam?",
+     "options": [
+      "They are easier to play.",
+      "Other people can't hear them.",
+      "They are always cheap.",
+      "They are smaller."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He wears headphones, so nobody else can hear him”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói dễ chơi hơn."
+      },
+      {
+       "index": 2,
+       "why": "Sam còn lo chúng đắt."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến kích thước."
+      }
+     ],
+     "translationVi": "Vì sao trống điện hợp với Sam hơn? – Vì người khác không nghe thấy.",
+     "speakEn": "Why are electric drums better for Sam? Other people can't hear them."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Vicky want Sam to do?",
+     "options": [
+      "Give her sixty pounds",
+      "Play at her party",
+      "Call her cousin",
+      "Teach her the drums"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“You have to play at my birthday party”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Sáu mươi bảng là để mua bộ trống."
+      },
+      {
+       "index": 2,
+       "why": "Vicky tự gọi cho anh em họ."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vicky muốn Sam làm gì? – Chơi trống ở bữa tiệc của cô.",
+     "speakEn": "What does Vicky want Sam to do? Play at her party."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô hướng dẫn viên thông báo trên thuyền du lịch. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• captain: thuyền trưởng.\n• island: hòn đảo.\n• seal: hải cẩu.\n• life jacket: áo phao.\n• harbour: bến cảng.",
+   "transcript": "Woman: Good morning, and welcome on board the Silver Wave. Our captain today is my brother, Martin.\nWoman: This trip takes two and a half hours. Please put on your life jackets now. You'll find them under your seats.\nWoman: First, we'll sail past the old lighthouse. It was built by a rich doctor in eighteen ninety.\nWoman: Then we'll stop at Bird Island. You can't get off the boat there, but you'll see hundreds of seals on the rocks.\nWoman: Please don't throw any food into the sea. It makes the seals ill.\nWoman: At eleven we'll arrive at a small beach. You can swim there for thirty minutes, but the water is cold!\nWoman: There's free tea and coffee at the back of the boat. If you feel sick, drink some water and look at the land, not at your phone.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD23-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The captain of the Silver Wave is the speaker's ___",
+     "accepted": [
+      "brother"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Our captain today is my brother”",
+     "translationVi": "Thuyền trưởng tàu Silver Wave là anh (em) trai của người nói.",
+     "speakEn": "The captain of the Silver Wave is the speaker's brother"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The life jackets are under the ___",
+     "accepted": [
+      "seats",
+      "seat"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You'll find them under your seats”",
+     "translationVi": "Áo phao ở dưới ghế ngồi.",
+     "speakEn": "The life jackets are under the seats"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A rich ___ built the old lighthouse",
+     "accepted": [
+      "doctor"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It was built by a rich doctor”",
+     "translationVi": "Một bác sĩ giàu có đã xây ngọn hải đăng cũ.",
+     "speakEn": "A rich doctor built the old lighthouse"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "On the rocks of Bird Island, people can see ___",
+     "accepted": [
+      "seals",
+      "seal"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you'll see hundreds of seals on the rocks”",
+     "translationVi": "Trên những tảng đá ở đảo Chim, mọi người có thể thấy hải cẩu.",
+     "speakEn": "On the rocks of Bird Island, people can see seals"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People can swim at the beach for ___ minutes",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can swim there for thirty minutes”",
+     "translationVi": "Mọi người được bơi ở bãi biển ba mươi phút.",
+     "speakEn": "People can swim at the beach for thirty minutes"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɪ/ (đuôi -age của village).\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• is going to. • more … than. • source of. • so does. • crowded. • don't have to. • had been … before. • take a photo. • which. • Don't worry.",
    "questions": [
@@ -879,7 +1124,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• met while. • would like to V. • have been since. • is grown. • can't help V-ing.",
    "questions": [
@@ -953,7 +1198,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• laugh → laughter. • high → height. • clear → clearly. • music → musician. • disagree.",
    "questions": [
@@ -1061,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• the same as. • interested in. • tell sb not to V. • trousers are. • one of the most … singers.",
    "questions": [
@@ -1134,7 +1379,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• smell of • in front of • at my aunt's • delayed by • look for",
    "questions": [
@@ -1209,7 +1454,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• the wind blows. • take … to V. • recognise by. • the highest. • fall asleep.",
    "questions": [
@@ -1374,7 +1619,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về chú chó mang thức ăn cho một bà cụ.",
    "questions": [
@@ -1539,7 +1784,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• X has. • What is the weight of. • work hard. • will be held. • asked why she was V-ing.",
    "questions": [
@@ -1624,7 +1869,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• afraid of V-ing. • what time + S + V. • to make sth + adj. • bought me. • not only at … but also at.",
    "questions": [

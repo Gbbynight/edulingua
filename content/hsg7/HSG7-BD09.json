@@ -3,12 +3,256 @@
  "title": "Bộ đề 9 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Ruby và Adam bàn xem nên đi xem phim gì. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• comedy: phim hài.\n• scary: đáng sợ.\n• cartoon: phim hoạt hình.\n• ending: cái kết.\n• cheap: rẻ.",
+   "transcript": "Ruby: Adam, shall we go to the cinema tomorrow?\nAdam: Good idea. What's on?\nRuby: There's a new film about dinosaurs. Everybody says it's exciting.\nAdam: I've already seen it. I went with my cousins last week.\nRuby: Oh. Was it good?\nAdam: The beginning was slow, but the ending was fantastic. I won't tell you anything more!\nRuby: OK. There's also The Empty House.\nAdam: Is that the scary one? I couldn't sleep for two nights after the last scary film.\nRuby: Really? You always laugh at me when I close my eyes!\nAdam: I laugh because I'm afraid. What else is there?\nRuby: A cartoon about a penguin who wants to fly. My little sister loved it, and my dad loved it even more.\nAdam: Let's see that one, then. What time does it start?\nRuby: There's one at a quarter past two and one at six. The early one is cheaper.\nAdam: Then let's go early. I'll meet you at the bus stop at half past one.\nRuby: Don't be late this time!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD09-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why won't Adam watch the dinosaur film?",
+     "options": [
+      "He thinks it is too long.",
+      "He has already seen it.",
+      "He is afraid of dinosaurs.",
+      "It costs too much."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I've already seen it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cậu chỉ nói đoạn đầu hơi chậm."
+      },
+      {
+       "index": 2,
+       "why": "Cậu sợ phim ma, không phải khủng long."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giá phim này."
+      }
+     ],
+     "translationVi": "Vì sao Adam không xem phim khủng long? – Vì cậu đã xem rồi.",
+     "speakEn": "Why won't Adam watch the dinosaur film? He has already seen it."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Adam like about the dinosaur film?",
+     "options": [
+      "The ending",
+      "The beginning",
+      "The music",
+      "The actors"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the ending was fantastic”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đoạn đầu bị chậm."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến nhạc."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến diễn viên."
+      }
+     ],
+     "translationVi": "Adam thích điều gì ở phim khủng long? – Cái kết.",
+     "speakEn": "What did Adam like about the dinosaur film? The ending."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Adam feel about scary films?",
+     "options": [
+      "They bore him.",
+      "They make him sad.",
+      "They are his favourite.",
+      "They frighten him."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I couldn't sleep for two nights after the last scary film”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói là chán."
+      },
+      {
+       "index": 1,
+       "why": "Không nói là buồn."
+      },
+      {
+       "index": 2,
+       "why": "Cậu không thích phim này."
+      }
+     ],
+     "translationVi": "Adam thấy thế nào về phim kinh dị? – Chúng làm cậu sợ.",
+     "speakEn": "How does Adam feel about scary films? They frighten him."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which film will they see?",
+     "options": [
+      "The one about dinosaurs",
+      "The one about an empty house",
+      "The one about a penguin",
+      "The one about two sisters"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A cartoon about a penguin who wants to fly”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Adam đã xem phim này."
+      },
+      {
+       "index": 1,
+       "why": "Adam sợ phim này."
+      },
+      {
+       "index": 3,
+       "why": "Em gái chỉ là người đã xem phim."
+      }
+     ],
+     "translationVi": "Họ sẽ xem phim nào? – Phim về chú chim cánh cụt.",
+     "speakEn": "Which film will they see? The one about a penguin."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What time does their film start?",
+     "options": [
+      "At half past one",
+      "At six o'clock",
+      "At a quarter past two",
+      "At a quarter to two"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's one at a quarter past two”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Đó là giờ gặp nhau ở trạm xe buýt."
+      },
+      {
+       "index": 1,
+       "why": "Đó là suất muộn, đắt hơn."
+      },
+      {
+       "index": 3,
+       "why": "Không có giờ này."
+      }
+     ],
+     "translationVi": "Phim của họ bắt đầu lúc mấy giờ? – Hai giờ mười lăm.",
+     "speakEn": "What time does their film start? At a quarter past two."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cô giáo thông báo về chuyến dã ngoại của lớp. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• trip: chuyến đi.\n• cave: hang động.\n• torch: đèn pin.\n• raincoat: áo mưa.\n• entrance: lối vào.",
+   "transcript": "Teacher: Listen carefully, everyone. Here is the plan for our class trip next Thursday.\nTeacher: We're going to White Rock Caves. They are about forty kilometres from here.\nTeacher: The bus will leave at half past seven, so please be at the school gate by a quarter past.\nTeacher: It's always cold inside the caves, even in summer. So bring a warm jacket. You won't need a torch, because the guide will give you one.\nTeacher: At twelve we'll have lunch beside the lake. There isn't a shop there, so bring your own food.\nTeacher: In the afternoon, you can choose. You can go for a walk in the forest, or you can draw.\nTeacher: The trip costs nine pounds. Please give the money to Mr Lane, not to me, before Tuesday.\nTeacher: And one more thing. Wear old shoes! It can be very wet under the ground.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD09-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The caves are about ___ kilometres from the school",
+     "accepted": [
+      "forty",
+      "40"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“They are about forty kilometres from here”",
+     "translationVi": "Hang động cách trường khoảng bốn mươi ki-lô-mét.",
+     "speakEn": "The caves are about forty kilometres from the school"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "It is cold in the caves, so bring a warm ___",
+     "accepted": [
+      "jacket"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“So bring a warm jacket”",
+     "translationVi": "Trong hang lạnh nên hãy mang áo khoác ấm.",
+     "speakEn": "It is cold in the caves, so bring a warm jacket"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The class will eat lunch beside the ___",
+     "accepted": [
+      "lake"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we'll have lunch beside the lake”",
+     "translationVi": "Lớp sẽ ăn trưa bên hồ.",
+     "speakEn": "The class will eat lunch beside the lake"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the afternoon, students can draw or walk in the ___",
+     "accepted": [
+      "forest"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can go for a walk in the forest”",
+     "translationVi": "Buổi chiều học sinh có thể vẽ hoặc đi dạo trong rừng.",
+     "speakEn": "In the afternoon, students can draw or walk in the forest"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Students should pay Mr Lane ___ pounds",
+     "accepted": [
+      "nine",
+      "9"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The trip costs nine pounds”",
+     "translationVi": "Học sinh nộp cho thầy Lane chín bảng.",
+     "speakEn": "Students should pay Mr Lane nine pounds"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• u thường đọc /ʌ/ (cup), /juː/ (student) hoặc /ʊ/ (push); busy đọc /ɪ/.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• simple = easy; noisy >< quiet. • When + hiện tại đơn. • fit: vừa cỡ. • flight. • useless. • Neither of … is. • old enough to V. • Never mind.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• hasn't eaten since. • make sb V. • while + were V-ing. • as soon as + hiện tại. • suggest V-ing.",
    "questions": [
@@ -950,7 +1194,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• inform → information. • danger → dangerous. • one of + scientists. • happiness → happy. • bad → badly.",
    "questions": [
@@ -1058,7 +1302,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• adj + enough. • such a + adj + N. • warm → warmer. • child → children. • asked where + S + V.",
    "questions": [
@@ -1132,7 +1376,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• above • on foot • apologise for • on the table • proud of",
    "questions": [
@@ -1206,7 +1450,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• a little harder. • much more fun. • when. • started in 1995. • more easily.",
    "questions": [
@@ -1371,7 +1615,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bức thư kể về kì nghỉ hè trên đảo hải đăng.",
    "questions": [
@@ -1536,7 +1780,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• haven't met for. • told us not to. • too … to V. • What is the price of. • the fastest runner.",
    "questions": [
@@ -1633,7 +1877,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• haven't seen since. • It is + adj + to V. • gave up V-ing. • The more, the better. • Would you like to V.",
    "questions": [

@@ -3,12 +3,255 @@
  "title": "Bộ đề 70 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Kate và Nick nói chuyện về chương trình phát thanh của trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• radio: đài phát thanh.\n• microphone: micrô.\n• news: tin tức.\n• joke: chuyện cười.\n• switch: công tắc.",
+   "transcript": "Kate: Nick, was that you on the school radio this morning?\nNick: Yes! It was my first time. I read the news, and then I played two songs.\nKate: You sounded really calm.\nNick: I wasn't! My hands were shaking, and I was holding the paper upside down for the first ten seconds.\nKate: Nobody noticed. But there was one funny thing.\nNick: Oh no. What?\nKate: After the second song, we all heard you say, I'm so hungry, I could eat my shoes.\nNick: What? I thought the microphone was off!\nKate: It wasn't. The whole school heard it. Even Mr King laughed, and he never laughs.\nNick: This is terrible. I'm never going back there.\nKate: Don't be silly. It was the best part of the programme! Look, people have left things on your desk.\nNick: Two bananas, a sandwich and an old shoe!\nKate: The shoe's from me.\nNick: Very funny, Kate. Well, at least I've got lunch.\nKate: So will you do it again next Tuesday?\nNick: I suppose so. But first, somebody has to show me that switch.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD70-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Nick really feel during the programme?",
+     "options": [
+      "Nervous",
+      "Calm",
+      "Bored",
+      "Sleepy"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My hands were shaking”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Kate tưởng cậu bình tĩnh."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cậu chán."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu buồn ngủ."
+      }
+     ],
+     "translationVi": "Trong chương trình Nick thực sự thấy thế nào? – Hồi hộp.",
+     "speakEn": "How did Nick really feel during the programme? Nervous."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What was Nick's mistake?",
+     "options": [
+      "He read the wrong news.",
+      "He played the wrong song.",
+      "He left the microphone on.",
+      "He came too late."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I thought the microphone was off”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu đọc sai tin."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cậu mở nhầm bài."
+      },
+      {
+       "index": 3,
+       "why": "Không nói cậu đến muộn."
+      }
+     ],
+     "translationVi": "Nick mắc lỗi gì? – Cậu quên tắt micrô.",
+     "speakEn": "What was Nick's mistake? He left the microphone on."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did the other students think of it?",
+     "options": [
+      "They were angry.",
+      "They thought it was funny.",
+      "They didn't understand.",
+      "They turned the radio off."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It was the best part of the programme”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không ai tức giận."
+      },
+      {
+       "index": 2,
+       "why": "Ai cũng nghe và hiểu."
+      },
+      {
+       "index": 3,
+       "why": "Cả trường vẫn nghe."
+      }
+     ],
+     "translationVi": "Các bạn khác nghĩ gì về chuyện đó? – Họ thấy buồn cười.",
+     "speakEn": "What did the other students think of it? They thought it was funny."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Kate give Nick?",
+     "options": [
+      "A sandwich",
+      "Two bananas",
+      "Some paper",
+      "An old shoe"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The shoe's from me”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bánh mì là của bạn khác."
+      },
+      {
+       "index": 1,
+       "why": "Chuối là của bạn khác."
+      },
+      {
+       "index": 2,
+       "why": "Tờ giấy là bản tin của Nick."
+      }
+     ],
+     "translationVi": "Kate tặng Nick cái gì? – Một chiếc giày cũ.",
+     "speakEn": "What did Kate give Nick? An old shoe."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Nick want before the next programme?",
+     "options": [
+      "Help with the equipment",
+      "A bigger lunch",
+      "A new song",
+      "A different day"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“somebody has to show me that switch”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cậu đã có bữa trưa."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến bài hát mới."
+      },
+      {
+       "index": 3,
+       "why": "Cậu đồng ý thứ Ba tới."
+      }
+     ],
+     "translationVi": "Trước chương trình tới Nick muốn gì? – Được chỉ cách dùng thiết bị.",
+     "speakEn": "What does Nick want before the next programme? Help with the equipment."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một cô hướng dẫn đường đi bộ quanh làng. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• path: lối đi.\n• church: nhà thờ.\n• bridge: cầu.\n• mill: cối xay.\n• bull: bò đực.",
+   "transcript": "Woman: Hello, walkers! Thank you for coming on our village walk. My name's Jean, and I was born in this village.\nWoman: The walk is five kilometres, and we'll be back in time for lunch.\nWoman: We'll start at the church. Look up at the clock. It's always six minutes fast, because a farmer kept missing his train!\nWoman: Then we'll go down to the old mill. It made flour for two hundred years. Now an artist lives there.\nWoman: After the mill, we'll cross the river on some big flat stones. They aren't slippery today, but please hold hands with your children.\nWoman: We won't go through the second field. There's a bull in it, and his name is Sweetie. Don't believe his name!\nWoman: We'll finish at my house. I've made onion soup for everyone, and there's fresh bread.\nWoman: Is everybody wearing good shoes? Then let's go!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD70-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Length of the village walk: ___ kilometres",
+     "accepted": [
+      "five",
+      "5"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The walk is five kilometres”",
+     "translationVi": "Chiều dài đường đi bộ quanh làng: năm ki-lô-mét.",
+     "speakEn": "Length of the village walk: five kilometres"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The ___ on the church is always six minutes fast",
+     "accepted": [
+      "clock"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Look up at the clock. It's always six minutes fast”",
+     "translationVi": "Đồng hồ trên nhà thờ luôn chạy nhanh sáu phút.",
+     "speakEn": "The clock on the church is always six minutes fast"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "An ___ lives in the old mill now",
+     "accepted": [
+      "artist"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Now an artist lives there”",
+     "translationVi": "Giờ có một họa sĩ sống trong cối xay cũ.",
+     "speakEn": "An artist lives in the old mill now"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There is a ___ called Sweetie in the second field",
+     "accepted": [
+      "bull"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a bull in it, and his name is Sweetie”",
+     "translationVi": "Trong cánh đồng thứ hai có một con bò đực tên Sweetie.",
+     "speakEn": "There is a bull called Sweetie in the second field"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Jean has made ___ soup for everyone",
+     "accepted": [
+      "onion"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I've made onion soup for everyone”",
+     "translationVi": "Cô Jean đã nấu súp hành cho mọi người.",
+     "speakEn": "Jean has made onion soup for everyone"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• have already V3: đã … rồi.\n• tie … to: buộc vào.\n• Điều kiện loại 2: were.\n• dream of + V-ing.\n• Có than → so sánh hơn.\n• take off: cất cánh, phóng lên.\n• I hope so: mình hi vọng thế.\n• the + số thứ tự.\n• make up: bịa ra.\n• boring: tẻ nhạt (tả sự vật).",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Thời điểm cụ thể trong quá khứ → were watching.\n• since 1972 → hiện tại hoàn thành.\n• busy + V-ing.\n• in the next ten years, bị động tương lai.\n• would rather + S + quá khứ đơn.",
    "questions": [
@@ -948,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• fly → flight: chuyến bay.\n• beautiful → beauty: vẻ đẹp.\n• silence → silent: im lặng.\n• Không có thiết bị → không thể: impossible.\n• train → training.",
    "questions": [
@@ -1049,7 +1292,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Sự thật, số ít → moves.\n• Hỏi khoảng cách → How far.\n• so + adj + that.\n• any other + danh từ số ít.\n• should + V nguyên mẫu.",
    "questions": [
@@ -1215,7 +1458,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• travel around: đi quanh.\n• on + hành tinh.\n• an expert on/in.\n• interested in + V-ing.\n• for + khoảng thời gian.",
    "questions": [
@@ -1290,7 +1533,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Make … from/with: làm từ.\n• Vì: because, saying (nói rằng) cũng hợp.\n• Hỏi cách: How.\n• Câu mệnh lệnh phủ định: don't.\n• Take off: cởi ra.",
    "questions": [
@@ -1373,7 +1616,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• to show to schoolchildren.\n• In space it can be anywhere.\n• They said that Frank had eaten it.\n• He flew home in September 2023.\n• They had found the tomato.",
    "questions": [
@@ -1538,7 +1781,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• the best = nobody … better than.\n• never … such = the … -est … ever.\n• Bị động tương lai đơn.\n• Điều kiện loại 2.\n• Câu hỏi gián tiếp: did → had V3.",
    "questions": [
@@ -1678,7 +1921,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• the first + N + to V.\n• so + adj + that.\n• Điều kiện loại 2.\n• since + quá khứ đơn → hoàn thành.\n• It takes + thời gian + to V.",
    "questions": [

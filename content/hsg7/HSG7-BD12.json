@@ -3,12 +3,256 @@
  "title": "Bộ đề 12 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Rose và Ryan nói chuyện về một triển lãm phương tiện giao thông tương lai. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• future: tương lai.\n• driverless: không người lái.\n• fuel: nhiên liệu.\n• fold: gấp lại.\n• ticket: vé.",
+   "transcript": "Rose: Did you enjoy the transport show, Ryan?\nRyan: I loved it. I saw cars that can drive without a driver.\nRose: Did you ride in one?\nRyan: I wanted to, but there were too many people waiting. So I tried a folding electric bike.\nRose: A folding bike? Can you really carry it?\nRyan: Yes. It's lighter than my school bag! You can take it on the train and put it under your seat.\nRose: My mum would love that. She hates looking for a parking place.\nRyan: The best thing was the flying taxi. It can carry two people over the city.\nRose: Did it fly while you were there?\nRyan: No, they only showed us a film of it. They say people will be able to use it in ten years.\nRose: I don't think I'd be brave enough. I even feel sick on a boat.\nRyan: I'd go tomorrow! No traffic jams, no red lights.\nRose: And no money left. Think about the price!\nRyan: That's true. I'll buy the bike first.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD12-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Ryan try at the show?",
+     "options": [
+      "A driverless car",
+      "A flying taxi",
+      "A folding bike",
+      "A fast train"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“So I tried a folding electric bike”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Có quá nhiều người đợi đi ô tô tự lái."
+      },
+      {
+       "index": 1,
+       "why": "Cậu chỉ xem phim về taxi bay."
+      },
+      {
+       "index": 3,
+       "why": "Tàu chỉ được nhắc khi nói mang xe lên tàu."
+      }
+     ],
+     "translationVi": "Ryan đã thử gì ở triển lãm? – Một chiếc xe đạp gấp.",
+     "speakEn": "What did Ryan try at the show? A folding bike."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Ryan say about the electric bike?",
+     "options": [
+      "It is cheap.",
+      "It is light.",
+      "It is fast.",
+      "It is noisy."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's lighter than my school bag”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói giá xe."
+      },
+      {
+       "index": 2,
+       "why": "Không nói tốc độ."
+      },
+      {
+       "index": 3,
+       "why": "Không nói tiếng ồn."
+      }
+     ],
+     "translationVi": "Ryan nói gì về chiếc xe đạp điện? – Nó nhẹ.",
+     "speakEn": "What does Ryan say about the electric bike? It is light."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Rose's mother's problem?",
+     "options": [
+      "She can't find places to park.",
+      "She is afraid of trains.",
+      "She can't ride a bike.",
+      "She feels sick on boats."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She hates looking for a parking place”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói mẹ sợ tàu."
+      },
+      {
+       "index": 2,
+       "why": "Không có chi tiết này."
+      },
+      {
+       "index": 3,
+       "why": "Người say khi đi thuyền là Rose."
+      }
+     ],
+     "translationVi": "Mẹ của Rose gặp khó khăn gì? – Không tìm được chỗ đỗ xe.",
+     "speakEn": "What is Rose's mother's problem? She can't find places to park."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How did Ryan see the taxi fly?",
+     "options": [
+      "From a roof",
+      "Through a window",
+      "From a train",
+      "In a film"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“they only showed us a film of it”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến mái nhà."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến cửa sổ."
+      },
+      {
+       "index": 2,
+       "why": "Không phải từ trên tàu."
+      }
+     ],
+     "translationVi": "Ryan thấy taxi bay bằng cách nào? – Trong một đoạn phim.",
+     "speakEn": "How did Ryan see the taxi fly? In a film."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Rose think about going in a flying taxi?",
+     "options": [
+      "She would enjoy it.",
+      "She would be afraid.",
+      "She would do it tomorrow.",
+      "She would take her mother."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I don't think I'd be brave enough”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô không nói sẽ thích."
+      },
+      {
+       "index": 2,
+       "why": "Ryan mới là người muốn đi ngay."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Rose nghĩ gì về việc đi taxi bay? – Cô sẽ sợ.",
+     "speakEn": "What does Rose think about going in a flying taxi? She would be afraid."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Megan gọi đặt bánh pizza. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• mushroom: nấm.\n• order: đơn hàng, gọi món.\n• deliver: giao hàng.\n• cheese: phô mai.\n• change: tiền thối lại.",
+   "transcript": "Man: Tony's Pizza. Can I take your order?\nMegan: Hi. I'd like two large pizzas, please. One with chicken and one with mushrooms.\nMan: Would you like extra cheese on them?\nMegan: Only on the chicken one, please.\nMan: OK. Anything to drink?\nMegan: Yes, a big bottle of lemonade.\nMan: That's twenty-three pounds altogether. Do you want to pick them up?\nMegan: No, can you bring them to my house? It's sixty Mill Road.\nMan: Is that the house beside the church?\nMegan: No, we're opposite the bakery. There's a yellow gate.\nMan: Fine. The driver will be there in forty minutes.\nMegan: Can you be a little quicker? It's my brother's birthday, and everyone's hungry.\nMan: I'll try! Tell your brother he's getting a free ice cream from us.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD12-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan orders one chicken pizza and one pizza with ___",
+     "accepted": [
+      "mushrooms",
+      "mushroom"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“One with chicken and one with mushrooms”",
+     "translationVi": "Megan gọi một pizza gà và một pizza nấm.",
+     "speakEn": "Megan orders one chicken pizza and one pizza with mushrooms"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan's drink: a big bottle of ___",
+     "accepted": [
+      "lemonade"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“a big bottle of lemonade”",
+     "translationVi": "Đồ uống của Megan: một chai nước chanh lớn.",
+     "speakEn": "Megan's drink: a big bottle of lemonade"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of Megan's house in Mill Road: ___",
+     "accepted": [
+      "sixty",
+      "60"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's sixty Mill Road”",
+     "translationVi": "Số nhà của Megan ở đường Mill: sáu mươi.",
+     "speakEn": "Number of Megan's house in Mill Road: sixty"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan's house is opposite the ___",
+     "accepted": [
+      "bakery"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we're opposite the bakery”",
+     "translationVi": "Nhà Megan đối diện tiệm bánh mì.",
+     "speakEn": "Megan's house is opposite the bakery"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Megan's ___ will get a free ice cream",
+     "accepted": [
+      "brother"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Tell your brother he's getting a free ice cream from us”",
+     "translationVi": "Em (anh) trai của Megan sẽ được một cây kem miễn phí.",
+     "speakEn": "Megan's brother will get a free ice cream"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• g thường đọc /dʒ/ trước e, i, y (page, gym), nhưng đọc /ɡ/ trong girl, gift, tiger, together.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• or thường đọc /ɔː/ (sport); đọc /ɜː/ sau w (work, world).\n• ch thường đọc /tʃ/; đọc /k/ trong school, chemist, character; đọc /ʃ/ trong machine, chef.\n• ou thường đọc /aʊ/ (house); đọc /ʌ/ (young), /uː/ (soup), /əʊ/ (shoulder), /ʊ/ (would).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• the use of. • prefer A to B. • If … were, would. • was being V3. • get rid of. • Hardly … when. • one … the other. • so that + mệnh đề. • Not at all.",
    "questions": [
@@ -879,7 +1123,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• being laughed at. • By the time …, had V3. • the first time + have V3. • think of V-ing. • were told to V.",
    "questions": [
@@ -954,7 +1198,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• -tion: imagination, pollution, collection. • uneconomical: tốn kém. • disappear → disappearance.",
    "questions": [
@@ -1062,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• prefer A to B. • sing beautifully. • too much traffic. • wish … could. • Each of … has.",
    "questions": [
@@ -1135,7 +1379,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• agree with • full of • by V-ing • put off • through",
    "questions": [
@@ -1209,7 +1453,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• as valuable as. • come from. • stop … from V-ing. • is made from. • is left: còn lại.",
    "questions": [
@@ -1294,7 +1538,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Câu chuyện về chiếc xe đạp cũ và sự tự tin của Minh.",
    "questions": [
@@ -1459,7 +1703,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• needn't V. • had started. • If loại 2. • has worked since. • suggest V-ing.",
    "questions": [
@@ -1567,7 +1811,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• must be V3. • prefer V-ing to V-ing. • sitting next to me. • haven't had since. • It was kind of you to V.",
    "questions": [

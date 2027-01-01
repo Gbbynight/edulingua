@@ -3,12 +3,255 @@
  "title": "Bộ đề 18 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Helen và Joe nói chuyện về việc học bơi. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• swim: bơi.\n• breathe: thở.\n• deep: sâu.\n• goggles: kính bơi.\n• float: nổi.",
+   "transcript": "Helen: Joe, are you coming to the beach with us in June?\nJoe: I'd like to, but I can't swim. I'd feel silly.\nHelen: Lots of people can't swim. Why didn't you learn when you were small?\nJoe: I fell into a lake when I was five. After that I was afraid of water.\nHelen: I understand. But you still have three months. My swimming teacher is great with beginners.\nJoe: Is she strict?\nHelen: It's a man, actually. Mr Bell. He's never in a hurry. In my first lesson I only put my face in the water.\nJoe: Only that? I could do that in the bathroom at home!\nHelen: Then you can start tonight. The next week, he taught me to float.\nJoe: How long did you need before you could swim across the pool?\nHelen: About two months. And I was slower than my seven-year-old cousin!\nJoe: OK, I'll do it. What should I buy?\nHelen: Just goggles. You can wear any swimming shorts. The class is on Tuesday evenings.\nJoe: I'm free then. Will you come with me the first time?\nHelen: Of course. I'll hold your towel.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD18-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is Joe afraid of water?",
+     "options": [
+      "He saw a film about the sea.",
+      "He once fell into a lake.",
+      "His cousin had an accident.",
+      "A teacher shouted at him."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I fell into a lake when I was five”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến phim."
+      },
+      {
+       "index": 2,
+       "why": "Anh em họ của Helen chỉ bơi nhanh hơn cô."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Joe sợ nước? – Vì cậu từng ngã xuống hồ.",
+     "speakEn": "Why is Joe afraid of water? He once fell into a lake."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Helen say about Mr Bell?",
+     "options": [
+      "He is strict.",
+      "He is young.",
+      "He is funny.",
+      "He is patient."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“He's never in a hurry”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Joe hỏi có nghiêm khắc không nhưng Helen nói thầy không vội vàng."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến tuổi."
+      },
+      {
+       "index": 2,
+       "why": "Không nói thầy hài hước."
+      }
+     ],
+     "translationVi": "Helen nói gì về thầy Bell? – Thầy kiên nhẫn.",
+     "speakEn": "What does Helen say about Mr Bell? He is patient."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Helen do in her first lesson?",
+     "options": [
+      "She learnt to float.",
+      "She swam across the pool.",
+      "She put her face in the water.",
+      "She watched other people."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I only put my face in the water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Học nổi là tuần sau đó."
+      },
+      {
+       "index": 1,
+       "why": "Sau hai tháng cô mới bơi được qua bể."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Buổi học đầu Helen làm gì? – Cô úp mặt xuống nước.",
+     "speakEn": "What did Helen do in her first lesson? She put her face in the water."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Joe need to buy?",
+     "options": [
+      "Goggles",
+      "Shorts",
+      "A towel",
+      "A swimming cap"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Just goggles”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Quần bơi nào cũng được."
+      },
+      {
+       "index": 2,
+       "why": "Khăn không nằm trong đồ phải mua."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến mũ bơi."
+      }
+     ],
+     "translationVi": "Joe cần mua gì? – Kính bơi.",
+     "speakEn": "What does Joe need to buy? Goggles."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When is the swimming class?",
+     "options": [
+      "On Tuesday evenings",
+      "On Tuesday mornings",
+      "On Sunday evenings",
+      "On Thursday mornings"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The class is on Tuesday evenings”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Lớp học buổi tối, không phải buổi sáng."
+      },
+      {
+       "index": 2,
+       "why": "Không phải Chủ nhật."
+      },
+      {
+       "index": 3,
+       "why": "Không phải thứ Năm."
+      }
+     ],
+     "translationVi": "Lớp học bơi vào lúc nào? – Các tối thứ Ba.",
+     "speakEn": "When is the swimming class? On Tuesday evenings."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe bản tin dự báo thời tiết cuối tuần. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• forecast: dự báo.\n• degree: độ.\n• fog: sương mù.\n• strong wind: gió mạnh.\n• umbrella: ô, dù.",
+   "transcript": "Man: Good evening. Here is the weather for this weekend.\nMan: Saturday morning will start with fog near the river, so please drive slowly. The fog will go away by ten.\nMan: In the afternoon it'll be sunny and warm, about twenty-six degrees. It's a good time for a picnic.\nMan: But don't stay out too late. In the evening there will be strong winds from the north.\nMan: On Sunday you'll need your umbrella. It's going to rain all day in the south.\nMan: In the mountains it'll be much colder, and there may even be some snow.\nMan: If you're going to the beach, be careful. The waves will be up to three metres high, so it isn't safe to swim.\nMan: The good news is for Monday. It'll be dry and bright again, just in time for school!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD18-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Saturday morning starts with ___ near the river",
+     "accepted": [
+      "fog"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Saturday morning will start with fog near the river”",
+     "translationVi": "Sáng thứ Bảy có sương mù gần sông.",
+     "speakEn": "Saturday morning starts with fog near the river"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Saturday afternoon is a good time for a ___",
+     "accepted": [
+      "picnic"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's a good time for a picnic”",
+     "translationVi": "Chiều thứ Bảy thích hợp để đi dã ngoại.",
+     "speakEn": "Saturday afternoon is a good time for a picnic"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Strong winds will come from the ___ on Saturday evening",
+     "accepted": [
+      "north"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“strong winds from the north”",
+     "translationVi": "Tối thứ Bảy có gió mạnh từ phía bắc.",
+     "speakEn": "Strong winds will come from the north on Saturday evening"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the mountains there may be some ___ on Sunday",
+     "accepted": [
+      "snow"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“there may even be some snow”",
+     "translationVi": "Chủ nhật vùng núi có thể có tuyết.",
+     "speakEn": "In the mountains there may be some snow on Sunday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The waves will be up to ___ metres high",
+     "accepted": [
+      "three",
+      "3"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The waves will be up to three metres high”",
+     "translationVi": "Sóng sẽ cao đến ba mét.",
+     "speakEn": "The waves will be up to three metres high"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /ð/ trong this, other, weather và đọc /θ/ trong think, health, month.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• s ở đầu hoặc giữa từ thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy, design và /ʃ/ trong sure, sugar.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).\n• y cuối từ một âm tiết và trong reply, apply đọc /aɪ/; cuối tính từ, danh từ nhiều âm tiết đọc /i/.",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• at the end of. • themselves. • florist. • another pair. • wheelchair. • was having. • is said to be. • Which. • anything + adj. • You should.",
    "questions": [
@@ -879,7 +1122,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• had already started. • finish V-ing. • were caught. • How about V-ing. • Sự thật → hiện tại đơn.",
    "questions": [
@@ -954,7 +1197,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• bore → boring. • colour → colourful. • celebrate → celebration. • succeed → success. • noise → noisy.",
    "questions": [
@@ -1064,7 +1307,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• one of the oldest cities. • a new. • How + adj + S + V! • asked if. • as tall as.",
    "questions": [
@@ -1138,7 +1381,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• without V-ing • in the morning • think of • by boat • fight against",
    "questions": [
@@ -1212,7 +1455,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "• sits and waits. • afraid of. • on his shoulder. • any more. • look after.",
    "questions": [
@@ -1293,7 +1536,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc nói về những chiếc chai mang thư trên biển.",
    "questions": [
@@ -1458,7 +1701,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• What a clever girl! • Is … repaired by. • advise sb to V. • the most … ever. • softer than hers.",
    "questions": [
@@ -1562,7 +1805,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• without glasses. • opposite. • see … V-ing. • Would you mind V-ing. • the most important … in.",
    "questions": [

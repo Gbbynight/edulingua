@@ -3,12 +3,257 @@
  "title": "Bộ đề 29 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Sophie và Max nói chuyện về chuyến đi chợ quê. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• bargain: mặc cả.\n• basket: cái giỏ.\n• chilli: ớt.\n• stallholder: người bán hàng.\n• spicy: cay.",
+   "transcript": "Sophie: That's a beautiful basket, Max. Where did you get it?\nMax: At the village market near my aunt's house. We went there on Sunday.\nSophie: Was it cheap?\nMax: The woman asked for ten pounds at first. Then my aunt smiled and said she would buy two. So we got both for twelve.\nSophie: Your aunt is clever! What else did they sell?\nMax: Everything! Fruit, flowers, chickens, even old clocks. I liked the food best.\nSophie: What did you try?\nMax: A noodle soup. I asked for it without chilli, but the cook didn't hear me. My face went red, and I drank four glasses of water.\nSophie: Oh no! I can't eat spicy food either.\nMax: The funny thing is, I ordered another bowl. It was so tasty.\nSophie: Without chilli?\nMax: With chilli! I think I like it now.\nSophie: Can we go there together one day?\nMax: Sure. But it's only open on Sundays, and you have to arrive before nine. After that, all the good things have gone.\nSophie: That's early for a Sunday. But for that soup, I'll wake up!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD29-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How many baskets did Max and his aunt buy?",
+     "options": [
+      "One",
+      "Four",
+      "Two",
+      "Ten"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“said she would buy two”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ mua hai chiếc, không phải một."
+      },
+      {
+       "index": 1,
+       "why": "Bốn là số cốc nước."
+      },
+      {
+       "index": 3,
+       "why": "Mười là giá ban đầu."
+      }
+     ],
+     "translationVi": "Max và dì mua mấy chiếc giỏ? – Hai.",
+     "speakEn": "How many baskets did Max and his aunt buy? Two."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Max like most at the market?",
+     "options": [
+      "The food",
+      "The clocks",
+      "The flowers",
+      "The chickens"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I liked the food best”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đồng hồ chỉ là thứ có bán."
+      },
+      {
+       "index": 2,
+       "why": "Hoa chỉ là thứ có bán."
+      },
+      {
+       "index": 3,
+       "why": "Gà chỉ là thứ có bán."
+      }
+     ],
+     "translationVi": "Max thích gì nhất ở chợ? – Đồ ăn.",
+     "speakEn": "What did Max like most at the market? The food."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why did Max drink so much water?",
+     "options": [
+      "The soup was too salty.",
+      "The weather was hot.",
+      "He had walked a long way.",
+      "The soup was very spicy."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“My face went red, and I drank four glasses of water”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói súp mặn."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến trời nóng."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đi bộ."
+      }
+     ],
+     "translationVi": "Vì sao Max uống nhiều nước thế? – Vì món súp rất cay.",
+     "speakEn": "Why did Max drink so much water? The soup was very spicy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What did Max do after the first bowl of soup?",
+     "options": [
+      "He spoke to the cook.",
+      "He ordered another one.",
+      "He went home.",
+      "He bought some fruit."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I ordered another bowl”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói cậu phàn nàn với đầu bếp."
+      },
+      {
+       "index": 2,
+       "why": "Không nói cậu về nhà."
+      },
+      {
+       "index": 3,
+       "why": "Trái cây chỉ là thứ có bán."
+      }
+     ],
+     "translationVi": "Sau bát súp đầu tiên Max làm gì? – Cậu gọi thêm một bát.",
+     "speakEn": "What did Max do after the first bowl of soup? He ordered another one."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Max say about the market?",
+     "options": [
+      "It is open every day.",
+      "You must go early.",
+      "It closes at noon.",
+      "It is hard to find."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you have to arrive before nine”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chợ chỉ mở Chủ nhật."
+      },
+      {
+       "index": 2,
+       "why": "Không nói giờ đóng cửa."
+      },
+      {
+       "index": 3,
+       "why": "Không nói khó tìm."
+      }
+     ],
+     "translationVi": "Max nói gì về khu chợ? – Phải đi sớm.",
+     "speakEn": "What does Max say about the market? You must go early."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn đặt bánh sinh nhật ở tiệm. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• candle: nến.\n• write: viết.\n• strawberry: dâu tây.\n• collect: đến lấy.\n• layer: lớp bánh.",
+   "transcript": "Woman: Sweet Dreams Bakery. Good morning.\nDanny: Good morning. I want to order a birthday cake for my grandma.\nWoman: How lovely! What kind of cake would she like?\nDanny: She loves chocolate, but her doctor says no. Can you make one with strawberries?\nWoman: Of course. How many people will there be?\nDanny: Sixteen.\nWoman: Then you need our middle size. What shall we write on it?\nDanny: Just write Happy Birthday Nana.\nWoman: How do you spell Nana?\nDanny: N, A, N, A.\nWoman: Thank you. And when do you need it?\nDanny: The party is on Sunday, but I'll collect the cake on Saturday afternoon.\nWoman: We close at four on Saturdays, so please come before that. It's twenty-four pounds.\nDanny: OK. Do you sell candles, too?\nWoman: We'll give you those for free.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD29-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Danny wants a cake with ___",
+     "accepted": [
+      "strawberries",
+      "strawberry"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Can you make one with strawberries”",
+     "translationVi": "Danny muốn bánh có dâu tây.",
+     "speakEn": "Danny wants a cake with strawberries"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Number of people at the birthday party: ___",
+     "accepted": [
+      "sixteen",
+      "16"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Sixteen”",
+     "translationVi": "Số người ở bữa tiệc: mười sáu.",
+     "speakEn": "Number of people at the birthday party: sixteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Words on the cake: Happy Birthday ___",
+     "accepted": [
+      "Nana"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Just write Happy Birthday Nana”",
+     "translationVi": "Chữ trên bánh: Happy Birthday Nana (Chúc mừng sinh nhật bà).",
+     "speakEn": "Words on the cake: Happy Birthday Nana"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Danny will collect the cake on ___",
+     "accepted": [
+      "Saturday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I'll collect the cake on Saturday afternoon”",
+     "translationVi": "Danny sẽ đến lấy bánh vào thứ Bảy.",
+     "speakEn": "Danny will collect the cake on Saturday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Free things for Danny's cake: ___",
+     "accepted": [
+      "candles",
+      "candle"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We'll give you those for free”",
+     "translationVi": "Thứ được tặng kèm bánh của Danny: nến.",
+     "speakEn": "Free things for Danny's cake: candles"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ khi đứng trước phụ âm cuối (sit).\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ear đọc /ɪə/ (near, year) hoặc /eə/ (bear, wear).\n• ow đọc /aʊ/ (now) hoặc /əʊ/ (snow); knowledge đọc /ɒ/.",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• humorous. • get used to V-ing. • without V-ing. • had better V. • What is sb like? • beautiful new. • not …, either. • It's … since I last saw.",
    "questions": [
@@ -879,7 +1124,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• have known for ages. • too … to V. • is going to rain. • was grown. • until he had checked.",
    "questions": [
@@ -955,7 +1200,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• application form. • orphanage. • sociable. • classical music. • repeatedly.",
    "questions": [
@@ -1063,7 +1308,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• for twenty years. • tell sb not to V. • play beautifully. • such an exciting book. • thank you for.",
    "questions": [
@@ -1136,7 +1381,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• by taxi • at the corner • good at • belong to • by + mốc: muộn nhất",
    "questions": [
@@ -1212,7 +1457,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• rain on earth. • close to. • ours. • allowed to V. • ask sb to V.",
    "questions": [
@@ -1377,7 +1622,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Bài đọc kể về một bạn gái New Zealand học qua mạng ở trang trại.",
    "questions": [
@@ -1542,7 +1787,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• isn't as … as. • How long have you. • were broken. • shouldn't V. • said that he wasn't going to.",
    "questions": [
@@ -1646,7 +1891,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• used to V. • have lived since. • so … that. • the way to. • If loại 1.",
    "questions": [

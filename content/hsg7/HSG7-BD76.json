@@ -3,12 +3,255 @@
  "title": "Bộ đề 76 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Alice và Danny nói chuyện về món ăn đường phố. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• street food: món ăn đường phố.\n• queue: xếp hàng.\n• grill: nướng.\n• sauce: nước sốt.\n• stall: quầy hàng.",
+   "transcript": "Alice: Danny, where shall we have lunch? There are so many stalls here.\nDanny: My rule is easy. Go where the longest queue is.\nAlice: But I'm hungry now! That one has nobody. Look, grilled corn.\nDanny: Nobody is there for a reason, Alice. Last time I chose an empty stall, and I was in bed for two days.\nAlice: All right. What's everyone waiting for over there?\nDanny: Rice pancakes with egg. The old lady has sold them for forty years. My mum ate them when she was at school.\nAlice: How much are they?\nDanny: They were one pound last year. Oh, it's one pound twenty now. That's still cheap.\nAlice: Is the sauce spicy?\nDanny: There are two. The red one is hot, and the brown one is sweet.\nAlice: Brown for me, then. Look, she's so fast! She's making six at a time.\nDanny: And she never writes anything down. She remembers every order.\nAlice: I'd love to learn how to do that.\nDanny: She teaches people on Sunday mornings. My sister went, and now she cooks them for us every week.\nAlice: Then why are we standing here? Let's go to your house!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD76-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "How does Danny choose a place to eat?",
+     "options": [
+      "He looks for low prices.",
+      "He looks for clean tables.",
+      "He looks for a lot of customers.",
+      "He asks his mother."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Go where the longest queue is”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Giá rẻ không phải quy tắc của cậu."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến bàn sạch."
+      },
+      {
+       "index": 3,
+       "why": "Mẹ chỉ từng ăn ở đó."
+      }
+     ],
+     "translationVi": "Danny chọn chỗ ăn thế nào? – Tìm nơi đông khách.",
+     "speakEn": "How does Danny choose a place to eat? He looks for a lot of customers."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What happened after Danny's last visit to an empty stall?",
+     "options": [
+      "He was ill.",
+      "He lost his money.",
+      "He waited a long time.",
+      "He met a friend."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I was in bed for two days”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến mất tiền."
+      },
+      {
+       "index": 2,
+       "why": "Quầy vắng nên không phải đợi."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Chuyện gì xảy ra sau lần Danny ăn ở quầy vắng? – Cậu bị ốm.",
+     "speakEn": "What happened after Danny's last visit to an empty stall? He was ill."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which food will they probably have?",
+     "options": [
+      "Grilled corn",
+      "Noodles",
+      "Fried fish",
+      "Rice pancakes"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Rice pancakes with egg”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Ngô nướng ở quầy vắng khách."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến mì."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến cá."
+      }
+     ],
+     "translationVi": "Họ có lẽ sẽ ăn món gì? – Bánh bột gạo.",
+     "speakEn": "Which food will they probably have? Rice pancakes."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Alice choose the brown sauce?",
+     "options": [
+      "It is cheaper.",
+      "She doesn't want spicy food.",
+      "Danny likes it.",
+      "The red one is finished."
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“The red one is hot, and the brown one is sweet”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói về giá nước sốt."
+      },
+      {
+       "index": 2,
+       "why": "Không nói Danny thích loại nào."
+      },
+      {
+       "index": 3,
+       "why": "Không nói loại đỏ đã hết."
+      }
+     ],
+     "translationVi": "Vì sao Alice chọn nước sốt màu nâu? – Cô không muốn ăn cay.",
+     "speakEn": "Why does Alice choose the brown sauce? She doesn't want spicy food."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What can people do on Sunday mornings?",
+     "options": [
+      "Learn to cook the pancakes",
+      "Buy cheaper pancakes",
+      "Help to clean the stalls",
+      "Eat at Danny's house"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“She teaches people on Sunday mornings”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nói giảm giá."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến dọn quầy."
+      },
+      {
+       "index": 3,
+       "why": "Đó chỉ là câu đùa của Alice."
+      }
+     ],
+     "translationVi": "Sáng Chủ nhật mọi người có thể làm gì? – Học làm món bánh đó.",
+     "speakEn": "What can people do on Sunday mornings? Learn to cook the pancakes."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe cuộc nói chuyện ở tiệm cắt tóc. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• haircut: cắt tóc.\n• fringe: tóc mái.\n• shoulder: vai.\n• wash: gội.\n• appointment: lịch hẹn.",
+   "transcript": "Woman: Hello, Sally. What are we doing today?\nSally: I'd like something different. My hair's too long for basketball.\nWoman: How short do you want it? To your shoulders?\nSally: Shorter, please. Just below my ears.\nWoman: Wow, that's a big change! Are you sure?\nSally: Yes. I want to give the long part to a hospital. They make wigs for sick children.\nWoman: That's a lovely idea. I'll tie it with a ribbon before I cut it. It needs to be thirty centimetres long.\nSally: Is it long enough?\nWoman: Yes, it's thirty-four. Would you like a fringe, too?\nSally: No, thanks. It gets into my eyes.\nWoman: OK. Let's wash it first. How's school?\nSally: Good. I've got a school photo on Friday, so please make me look nice!\nWoman: I will. And today it's free, because you're helping the hospital. Just put a pound in this box for the cat shelter.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD76-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sally's hair is too long for ___",
+     "accepted": [
+      "basketball"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“My hair's too long for basketball”",
+     "translationVi": "Tóc Sally quá dài để chơi bóng rổ.",
+     "speakEn": "Sally's hair is too long for basketball"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sally wants her hair to be just below her ___",
+     "accepted": [
+      "ears",
+      "ear"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Just below my ears”",
+     "translationVi": "Sally muốn tóc ngắn đến dưới tai.",
+     "speakEn": "Sally wants her hair to be just below her ears"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sally will give her long hair to a ___",
+     "accepted": [
+      "hospital"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I want to give the long part to a hospital”",
+     "translationVi": "Sally sẽ tặng phần tóc dài cho bệnh viện.",
+     "speakEn": "Sally will give her long hair to a hospital"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Sally doesn't want a ___",
+     "accepted": [
+      "fringe"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“Would you like a fringe, too”",
+     "translationVi": "Sally không muốn để tóc mái.",
+     "speakEn": "Sally doesn't want a fringe"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There's a school photo on ___",
+     "accepted": [
+      "Friday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“I've got a school photo on Friday”",
+     "translationVi": "Thứ Sáu có buổi chụp ảnh ở trường.",
+     "speakEn": "There's a school photo on Friday"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• oo thường đọc /uː/ (food); đọc /ʊ/ (book), /ʌ/ (blood), /ɔː/ (door).\n• g thường đọc /dʒ/ trước e, i, y, nhưng đọc /ɡ/ trong girl, gift, tiger.\n• s thường đọc /s/, nhưng đọc /z/ trong music, visit, noisy và /ʃ/ trong sure, sugar.\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).",
    "questions": [
@@ -281,7 +524,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +797,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• run out of: chạy ra khỏi.\n• with + N: có.\n• for + khoảng thời gian.\n• their + danh từ: của họ.\n• too + adj + for sb + to V.\n• although + mệnh đề.\n• when: khi nào.\n• Hỏi lời khuyên → câu mệnh lệnh.\n• see sth + V-ing.\n• Of all → so sánh nhất.",
    "questions": [
@@ -872,7 +1115,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• all their lives → hiện tại hoàn thành (tiếp diễn).\n• when + quá khứ đơn → quá khứ tiếp diễn.\n• Bị động quá khứ đơn.\n• be told not to V.\n• Điều kiện loại 1.",
    "questions": [
@@ -946,7 +1189,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• one of the + số nhiều: disasters.\n• hot → heat: sức nóng.\n• describe → description: lời kể, mô tả.\n• Bổ nghĩa cho damaged → seriously.\n• home → homeless: không nhà.",
    "questions": [
@@ -1026,7 +1269,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Sự thật → hiện tại đơn lies.\n• so + adj + that.\n• all the + số nhiều.\n• for + khoảng thời gian.\n• would like + to V.",
    "questions": [
@@ -1214,7 +1457,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• destroyed by.\n• in single file: hàng một.\n• come from / out of: bốc ra từ.\n• under the ground: dưới lòng đất.\n• worry about.",
    "questions": [
@@ -1294,7 +1537,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Deep inside: sâu bên trong.\n• Something that.\n• One at a time: từng … một.\n• Kể quá khứ: went on.\n• Without + N: không có.",
    "questions": [
@@ -1459,7 +1702,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• was getting his cornfield ready for planting.\n• almost nobody had ever seen one being born.\n• The lava moved slowly, so the people had time to leave.\n• only the church tower can still be seen.\n• This volcano is owned and operated by Dionisio Pulido.",
    "questions": [
@@ -1624,7 +1867,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• not only … but also.\n• No … more than = the most.\n• Bị động quá khứ đơn.\n• because of ↔ so.\n• Câu hỏi gián tiếp: if/whether.",
    "questions": [
@@ -1714,7 +1957,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động + while quá khứ tiếp diễn.\n• feel sth V-ing; câu mệnh lệnh.\n• not as … as.\n• How do + S + V?.\n• glad to V.",
    "questions": [

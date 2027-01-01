@@ -3,12 +3,257 @@
  "title": "Bộ đề 19 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng đề ôn luyện HSG Tiếng Anh 7 (tài liệu tham khảo do giáo viên cung cấp). Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Megan và Danny nói chuyện về công việc tình nguyện ở thư viện trường. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• volunteer: tình nguyện viên.\n• shelf: kệ sách.\n• return: trả lại.\n• corner: góc.\n• quiet: yên tĩnh.",
+   "transcript": "Megan: Danny! I didn't know you worked in the library.\nDanny: I'm a volunteer. I come here every Tuesday and Friday at lunchtime.\nMegan: Do you put the books back on the shelves?\nDanny: That's what I did at first. Now I read stories to the youngest students.\nMegan: You? You hate speaking in front of people!\nDanny: Older people, yes. Little children are easy. If I make a mistake, they just laugh.\nMegan: What do you read to them?\nDanny: They always ask for the same book. It's about a hungry crocodile, and I have to do all the voices.\nMegan: I want to hear your crocodile voice!\nDanny: No chance. Anyway, the librarian is looking for someone to help with the new reading corner. We have some big cushions, but the walls look sad.\nMegan: I could paint something. Maybe a tree with birds.\nDanny: She'd love that. She's away today, but you can talk to her tomorrow morning.\nMegan: I will. What do volunteers get?\nDanny: A free hot chocolate every Friday. And nobody asks me to be quiet!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD19-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Danny do in the library now?",
+     "options": [
+      "He reads to children.",
+      "He puts books on shelves.",
+      "He paints the walls.",
+      "He sells hot chocolate."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Now I read stories to the youngest students”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Đó là việc lúc đầu của cậu."
+      },
+      {
+       "index": 2,
+       "why": "Megan mới là người sẽ vẽ."
+      },
+      {
+       "index": 3,
+       "why": "Cậu được uống miễn phí, không bán."
+      }
+     ],
+     "translationVi": "Hiện Danny làm gì ở thư viện? – Cậu đọc truyện cho trẻ em.",
+     "speakEn": "What does Danny do in the library now? He reads to children."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is the children's favourite book about?",
+     "options": [
+      "A bird",
+      "A tree",
+      "A crocodile",
+      "A train"
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“It's about a hungry crocodile”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Chim là ý tưởng vẽ của Megan."
+      },
+      {
+       "index": 1,
+       "why": "Cây là ý tưởng vẽ của Megan."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến tàu hỏa."
+      }
+     ],
+     "translationVi": "Cuốn sách các em thích nhất nói về gì? – Một con cá sấu.",
+     "speakEn": "What is the children's favourite book about? A crocodile."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does the reading corner need?",
+     "options": [
+      "New books",
+      "Big cushions",
+      "A brighter lamp",
+      "A picture on the walls"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the walls look sad”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến thiếu sách mới."
+      },
+      {
+       "index": 1,
+       "why": "Gối lớn đã có rồi."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến đèn."
+      }
+     ],
+     "translationVi": "Góc đọc sách cần gì? – Một bức tranh trên tường.",
+     "speakEn": "What does the reading corner need? A picture on the walls."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "When can Megan speak to the librarian?",
+     "options": [
+      "Today at lunchtime",
+      "Tomorrow morning",
+      "On Friday afternoon",
+      "Next Tuesday"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“you can talk to her tomorrow morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Hôm nay cô thủ thư đi vắng."
+      },
+      {
+       "index": 2,
+       "why": "Thứ Sáu là ngày Danny làm việc."
+      },
+      {
+       "index": 3,
+       "why": "Thứ Ba là ngày Danny làm việc."
+      }
+     ],
+     "translationVi": "Khi nào Megan có thể nói chuyện với cô thủ thư? – Sáng mai.",
+     "speakEn": "When can Megan speak to the librarian? Tomorrow morning."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What do the library volunteers get on Fridays?",
+     "options": [
+      "A free drink",
+      "A new book",
+      "A cushion",
+      "Some biscuits"
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“A free hot chocolate every Friday”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến tặng sách."
+      },
+      {
+       "index": 2,
+       "why": "Gối là của góc đọc sách."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến bánh quy."
+      }
+     ],
+     "translationVi": "Thứ Sáu các tình nguyện viên thư viện được gì? – Một cốc đồ uống miễn phí.",
+     "speakEn": "What do the library volunteers get on Fridays? A free drink."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một bạn hỏi cách quyên góp đồ cho tổ chức từ thiện. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• charity: từ thiện.\n• donate: quyên góp.\n• blanket: chăn.\n• label: dán nhãn.\n• homeless: vô gia cư.",
+   "transcript": "Woman: Warm Hearts Charity. Hello.\nEric: Hello. My class wants to collect some things for you. What do you need?\nWoman: How kind! We have a lot of toys already. At the moment, we really need blankets for homeless people.\nEric: OK. What about food?\nWoman: Yes, please. Rice, oil and tins of fish are best. We can't take fresh fruit.\nEric: I see. How should we pack everything?\nWoman: Put the food in strong boxes, and write what's inside on the top.\nEric: Can you come and get them from our school?\nWoman: We can send a van on Thursday afternoon. How many boxes will there be?\nEric: About thirty, I think.\nWoman: Wonderful! What's the name of your school?\nEric: It's Park Hill School, next to the fire station.\nWoman: Great. We'll take a photo of your class for our website.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD19-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The charity really needs ___ for homeless people",
+     "accepted": [
+      "blankets",
+      "blanket"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“we really need blankets for homeless people”",
+     "translationVi": "Tổ chức từ thiện rất cần chăn cho người vô gia cư.",
+     "speakEn": "The charity really needs blankets for homeless people"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The charity can't take fresh ___",
+     "accepted": [
+      "fruit",
+      "fruits"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We can't take fresh fruit”",
+     "translationVi": "Tổ chức không nhận trái cây tươi.",
+     "speakEn": "The charity can't take fresh fruit"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A van will come to the school on ___",
+     "accepted": [
+      "Thursday"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“We can send a van on Thursday afternoon”",
+     "translationVi": "Một xe tải nhỏ sẽ đến trường vào thứ Năm.",
+     "speakEn": "A van will come to the school on Thursday"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Eric's class will collect about ___ boxes",
+     "accepted": [
+      "thirty",
+      "30"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“About thirty, I think”",
+     "translationVi": "Lớp của Eric sẽ gom được khoảng ba mươi thùng.",
+     "speakEn": "Eric's class will collect about thirty boxes"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Park Hill School is next to the ___ station",
+     "accepted": [
+      "fire"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“next to the fire station”",
+     "translationVi": "Trường Park Hill nằm cạnh trạm cứu hỏa.",
+     "speakEn": "Park Hill School is next to the fire station"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ wicked, naked, ragged đọc /ɪd/.\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• ea thường đọc /iː/; đọc /e/ trong bread, heavy; /eɪ/ trong great, break, steak; /ɜː/ trong earth, heard.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• o đọc /ɒ/ (hot), /əʊ/ (home), /ʌ/ (mother) hoặc /uː/ (move).",
    "questions": [
@@ -281,7 +526,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Từ hai âm tiết: danh từ, tính từ thường nhấn âm đầu; động từ thường nhấn âm hai. Có ngoại lệ như polite, machine, visit, finish.\n• Từ ba âm tiết trở lên: từ tận cùng -tion, -ic, -ity, -logy, -graphy nhấn vào âm tiết ngay trước đuôi; -ee, -eer, -ese nhấn vào chính đuôi.",
    "questions": [
@@ -554,7 +799,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "• bring: mang đến. • hardly any. • nothing worth V-ing. • whose + N. • useless. • let sb V. • have been to. • put pressure on. • Why don't we …?",
    "questions": [
@@ -879,7 +1124,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "• last night + quá khứ đơn. • have sb V. • had better not V. • Sự thật → hiện tại đơn. • had V3.",
    "questions": [
@@ -953,7 +1198,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "• disappear. • important. • medicine → medical. • friend → friendly. • discuss → discussion.",
    "questions": [
@@ -1061,7 +1306,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "• not … any. • news + was. • would rather V. • the tallest. • be made to V.",
    "questions": [
@@ -1134,7 +1379,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ hoặc tiểu từ thích hợp vào chỗ trống.",
    "summaryVi": "• work as • on the wall • look up • among • absent from",
    "questions": [
@@ -1208,7 +1453,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "• come out of. • which contain. • by accident. • changed. • less energy than.",
    "questions": [
@@ -1373,7 +1618,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Thông báo các khóa học hè của câu lạc bộ thanh thiếu niên.",
    "questions": [
@@ -1538,7 +1783,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "• can't cook as well as. • Unless. • so strong that. • asked if I had. • is spoken.",
    "questions": [
@@ -1644,7 +1889,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "• is learning to V. • keep sb V-ing. • believe that. • the girl who won. • It took sb time to V.",
    "questions": [

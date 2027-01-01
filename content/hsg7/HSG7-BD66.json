@@ -3,12 +3,256 @@
  "title": "Bộ đề 66 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Amy và Tony nói chuyện về bộ xếp hình khổng lồ. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• jigsaw: tranh ghép hình.\n• piece: mảnh.\n• missing: bị thiếu.\n• frame: khung.\n• sofa: ghế dài.",
+   "transcript": "Amy: Wow, Tony! Is that a jigsaw or a carpet?\nTony: It's a jigsaw with three thousand pieces. My family started it on the first day of the holidays.\nAmy: What's it going to be?\nTony: A picture of an old harbour at night. That's the problem. Half of it is black!\nAmy: Who's the best at it?\nTony: My little sister. She can't read yet, but she sees shapes better than all of us.\nAmy: Where do you eat now that it's on the table?\nTony: On the floor. Mum says it's like a picnic.\nAmy: How many pieces are left?\nTony: Only about thirty. But look here. There's a hole in the middle of the moon. We've looked everywhere for that piece.\nAmy: Under the sofa?\nTony: Yes, and in the washing machine.\nAmy: Maybe the dog ate it.\nTony: We haven't got a dog. Wait, don't move, Amy! What's that on your shoe?\nAmy: My shoe? Oh! It's yellow and round. It's the moon!\nTony: I don't believe it! You must come and visit us more often.\nAmy: I've finished your jigsaw with my foot!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD66-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why is the jigsaw difficult?",
+     "options": [
+      "Much of it is black.",
+      "The pieces are tiny.",
+      "The picture is lost.",
+      "It is very old."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Half of it is black”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Không nhắc đến mảnh quá nhỏ."
+      },
+      {
+       "index": 2,
+       "why": "Không nói mất hình mẫu."
+      },
+      {
+       "index": 3,
+       "why": "Bến cảng cũ, không phải bộ xếp hình cũ."
+      }
+     ],
+     "translationVi": "Vì sao bộ ghép hình khó? – Vì nhiều phần màu đen.",
+     "speakEn": "Why is the jigsaw difficult? Much of it is black."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Tony say about his sister?",
+     "options": [
+      "She loves reading.",
+      "She lost a piece.",
+      "She is very good at jigsaws.",
+      "She wants a dog."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“she sees shapes better than all of us”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Cô bé chưa biết đọc."
+      },
+      {
+       "index": 1,
+       "why": "Không nói cô bé làm mất."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến muốn nuôi chó."
+      }
+     ],
+     "translationVi": "Tony nói gì về em gái? – Em rất giỏi ghép hình.",
+     "speakEn": "What does Tony say about his sister? She is very good at jigsaws."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where does the family have meals now?",
+     "options": [
+      "In the garden",
+      "On the floor",
+      "In the kitchen",
+      "On the sofa"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“On the floor. Mum says it's like a picnic”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Giống dã ngoại nhưng vẫn ở trong nhà."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến nhà bếp."
+      },
+      {
+       "index": 3,
+       "why": "Họ chỉ tìm dưới ghế dài."
+      }
+     ],
+     "translationVi": "Giờ gia đình ăn cơm ở đâu? – Trên sàn nhà.",
+     "speakEn": "Where does the family have meals now? On the floor."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Which piece was missing?",
+     "options": [
+      "Part of a boat",
+      "Part of a star",
+      "Part of a house",
+      "Part of the moon"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“There's a hole in the middle of the moon”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nhắc đến thuyền."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến ngôi sao."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến ngôi nhà."
+      }
+     ],
+     "translationVi": "Mảnh nào bị thiếu? – Một phần mặt trăng.",
+     "speakEn": "Which piece was missing? Part of the moon."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where was the missing piece?",
+     "options": [
+      "Under the sofa",
+      "In the washing machine",
+      "In Tony's pocket",
+      "On Amy's shoe"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“What's that on your shoe”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Họ đã tìm dưới ghế."
+      },
+      {
+       "index": 1,
+       "why": "Họ đã tìm trong máy giặt."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến túi của Tony."
+      }
+     ],
+     "translationVi": "Mảnh bị thiếu ở đâu? – Trên giày của Amy.",
+     "speakEn": "Where was the missing piece? On Amy's shoe."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe Alex hỏi mua vé câu cá ở hồ. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• licence: giấy phép.\n• rod: cần câu.\n• rule: quy định.\n• hut: nhà chòi.\n• trout: cá hồi.",
+   "transcript": "Man: Hello, young man. Are you here to fish?\nAlex: Yes, with my dad. He's parking the car. How much is a ticket?\nMan: It's ten pounds for adults. It's free for children under fourteen.\nAlex: Great, I'm twelve. Can we rent a rod?\nMan: Yes, at the green hut over there. It's four pounds for the whole day.\nAlex: Are there a lot of fish at the moment?\nMan: Oh, yes. We put two hundred trout in the lake last week.\nAlex: Can we take some home?\nMan: You can keep two each. If you catch any more, you must put them back.\nAlex: All right. Is there a good place to sit?\nMan: The north side is best in the morning, because it's in the shade.\nAlex: Thanks. Can we make a fire?\nMan: No fires, please. It's too dry. And don't swim here. There are a lot of plants under the water.",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD66-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "A fishing ticket is free for children under ___",
+     "accepted": [
+      "fourteen",
+      "14"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It's free for children under fourteen”",
+     "translationVi": "Vé câu cá miễn phí cho trẻ dưới mười bốn tuổi.",
+     "speakEn": "A fishing ticket is free for children under fourteen"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Alex can rent a rod at the green ___",
+     "accepted": [
+      "hut"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“at the green hut over there”",
+     "translationVi": "Alex có thể thuê cần câu ở nhà chòi màu xanh lá.",
+     "speakEn": "Alex can rent a rod at the green hut"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Each person can keep ___ fish",
+     "accepted": [
+      "two",
+      "2"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“You can keep two each”",
+     "translationVi": "Mỗi người được giữ hai con cá.",
+     "speakEn": "Each person can keep two fish"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "In the morning, the ___ side of the lake is best",
+     "accepted": [
+      "north"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“The north side is best in the morning”",
+     "translationVi": "Buổi sáng, phía bắc hồ là tốt nhất.",
+     "speakEn": "In the morning, the north side of the lake is best"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "People can't make a ___ or swim there",
+     "accepted": [
+      "fire"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“No fires, please”",
+     "translationVi": "Ở đó không được đốt lửa hay bơi.",
+     "speakEn": "People can't make a fire or swim there"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• c đọc /s/ trước e, i, y; các chỗ khác đọc /k/. Riêng ocean đọc /ʃ/.\n• Đuôi -es đọc /ɪz/ sau /s, z, ʃ, tʃ, dʒ/; các từ khác đọc /z/ hoặc /s/.\n• a có nhiều cách đọc: /eɪ/ (take), /æ/ (bag), /ɑː/ (ask), /ɔː/ (small), /ɒ/ (watch), /ɪ/ (đuôi -age của village), /e/ (many).\n• or thường đọc /ɔː/ (sport); đọc /ɜː/ sau w (work, world).\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• It's no use + V-ing: vô ích.\n• advise sb to V.\n• had better + V nguyên mẫu.\n• bad for: có hại cho.\n• Đau khi ăn, nói → sore throat.\n• must: chắc hẳn (suy đoán).\n• What's the matter? hỏi bị làm sao.\n• after meals: sau bữa ăn.\n• do morning exercises: tập thể dục sáng.\n• so that + mệnh đề: để.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• two years ago → quá khứ đơn.\n• since → hiện tại hoàn thành.\n• at the moment, bị động tiếp diễn.\n• Điều kiện loại 2.\n• tell sb not to V.",
    "questions": [
@@ -949,7 +1193,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• keep + O + tính từ.\n• discover → discovery: sự khám phá.\n• won't feel anything → không đau: painless.\n• with difficulty: một cách khó khăn.\n• a balanced diet: chế độ ăn cân bằng.",
    "questions": [
@@ -1043,7 +1287,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• spend time + V-ing.\n• because of + cụm danh từ.\n• Quyết định lúc nói → will.\n• coffee không đếm được → less.\n• both + số nhiều.",
    "questions": [
@@ -1452,7 +1696,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• suffer from: bị (bệnh).\n• at least: ít nhất.\n• take sb to hospital.\n• allergic to: dị ứng với.\n• in a few minutes: vài phút nữa.",
    "questions": [
@@ -1527,7 +1771,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Đọc và chọn từ điền vào chỗ trống",
+   "title": "Bài 10. Đọc và chọn từ điền vào chỗ trống",
    "instructions": "Đọc đoạn văn, chọn phương án đúng nhất cho mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Ask + tân ngữ.\n• Nối hai vật: and.\n• Forget to V: quên phải làm.\n• Turn off the light: tắt đèn.\n• Your + danh từ.",
    "questions": [
@@ -1692,7 +1936,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• In the second room, where there were only midwives.\n• he died of the same fever.\n• wash their hands in a strong liquid first.\n• he was telling them that they had killed their own patients.\n• Only a few years later other scientists proved that he was right.",
    "questions": [
@@ -1857,7 +2101,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• advise sb to V.\n• V-ing làm chủ ngữ = It is adj to V.\n• so … that … not = too … to V.\n• Bị động: tân ngữ chỉ người làm chủ ngữ.\n• last … ago = haven't … for.",
    "questions": [
@@ -1961,7 +2205,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• last night → didn't sleep.\n• It is important to V; before V-ing.\n• How long + hiện tại hoàn thành.\n• ask sb to V.\n• S + be said to be.",
    "questions": [

@@ -3,12 +3,256 @@
  "title": "Bộ đề 63 – Học sinh giỏi Tiếng Anh 7",
  "grade": 7,
  "difficulty": "VAN_DUNG",
- "durationMinutes": 75,
- "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh và bài đọc được viết mới.",
+ "durationMinutes": 85,
+ "sourceNote": "Biên soạn theo dạng bài của các bộ đề ôn luyện HSG Tiếng Anh do giáo viên cung cấp, chọn kiến thức vừa sức lớp 7. Câu chữ, ngữ cảnh, bài đọc và bài nghe được viết mới.",
  "groups": [
   {
+   "part": "LISTENING",
+   "title": "Bài 1. Nghe và chọn đáp án đúng",
+   "instructions": "Em sẽ nghe Megan và Jack tranh luận về đồng phục học sinh. Chọn phương án đúng nhất cho mỗi câu. Em được nghe hai lần.",
+   "summaryVi": "• uniform: đồng phục.\n• tie: cà vạt.\n• comfortable: thoải mái.\n• pocket: túi.\n• opinion: ý kiến.",
+   "transcript": "Megan: Jack, have you signed my letter to the head teacher?\nJack: What letter?\nMegan: I want to change our uniform. The skirts have no pockets, and we can't run in them.\nJack: I like our uniform. I never have to think about clothes in the morning.\nMegan: I don't want to stop wearing one! I just want girls to have trousers, too, if they like.\nJack: Oh, that's different. And could you write something about the ties? They're awful in summer.\nMegan: Good idea. What shall I say?\nJack: No ties from May to September.\nMegan: Great. I've got sixty names so far. I need a hundred before Friday.\nJack: Why don't you ask at lunchtime? Everybody's in the same place.\nMegan: I tried that, but the cook told me not to stop people with hot soup!\nJack: That's true. Then ask them in the bus queue. They've got nothing else to do there.\nMegan: You're full of good ideas today, Jack. Here's a pen.\nJack: OK, I'm number sixty-one. My mum will be happy, too.\nMegan: Why?\nJack: I lose about five ties a year!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD63-1.mp3",
+   "questions": [
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What is Megan's main idea?",
+     "options": [
+      "Girls should be able to wear trousers.",
+      "Students shouldn't have a uniform.",
+      "Skirts should be longer.",
+      "The uniform should be cheaper."
+     ],
+     "correctIndex": 0,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I just want girls to have trousers, too”",
+     "wrongOptions": [
+      {
+       "index": 1,
+       "why": "Cô nói không muốn bỏ đồng phục."
+      },
+      {
+       "index": 2,
+       "why": "Cô chỉ chê váy không có túi."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến giá."
+      }
+     ],
+     "translationVi": "Ý chính của Megan là gì? – Nữ sinh nên được mặc quần dài.",
+     "speakEn": "What is Megan's main idea? Girls should be able to wear trousers."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why does Jack like the uniform?",
+     "options": [
+      "It looks smart.",
+      "It is good for sport.",
+      "It makes mornings easy.",
+      "It was a present."
+     ],
+     "correctIndex": 2,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“I never have to think about clothes in the morning”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Không nói đồng phục đẹp."
+      },
+      {
+       "index": 1,
+       "why": "Megan nói khó chạy khi mặc váy."
+      },
+      {
+       "index": 3,
+       "why": "Không có chi tiết này."
+      }
+     ],
+     "translationVi": "Vì sao Jack thích đồng phục? – Buổi sáng đỡ phải nghĩ.",
+     "speakEn": "Why does Jack like the uniform? It makes mornings easy."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "What does Jack want to add to the letter?",
+     "options": [
+      "Something about pockets",
+      "Something about ties",
+      "Something about shoes",
+      "Something about hats"
+     ],
+     "correctIndex": 1,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“could you write something about the ties”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Túi áo là ý của Megan."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến giày."
+      },
+      {
+       "index": 3,
+       "why": "Không nhắc đến mũ."
+      }
+     ],
+     "translationVi": "Jack muốn thêm điều gì vào thư? – Chuyện cà vạt.",
+     "speakEn": "What does Jack want to add to the letter? Something about ties."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Why didn't it go well at lunchtime?",
+     "options": [
+      "Nobody was there.",
+      "The students were rude.",
+      "She forgot her pen.",
+      "The cook stopped her."
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“the cook told me not to stop people with hot soup”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Lúc đó mọi người đều ở đó."
+      },
+      {
+       "index": 1,
+       "why": "Không nói học sinh vô lễ."
+      },
+      {
+       "index": 2,
+       "why": "Cô có mang bút."
+      }
+     ],
+     "translationVi": "Vì sao hỏi vào giờ ăn trưa không ổn? – Cô đầu bếp không cho.",
+     "speakEn": "Why didn't it go well at lunchtime? The cook stopped her."
+    },
+    {
+     "section": "Nghe hiểu",
+     "skill": "Listening",
+     "type": "MCQ",
+     "prompt": "Where should Megan ask people next?",
+     "options": [
+      "In the kitchen",
+      "In the classroom",
+      "At the shop",
+      "In the bus queue"
+     ],
+     "correctIndex": 3,
+     "explanationVi": "Nghe kĩ câu có chứa thông tin; phương án sai thường dùng lại từ trong bài nghe nhưng khác ý.",
+     "whyCorrect": "“Then ask them in the bus queue”",
+     "wrongOptions": [
+      {
+       "index": 0,
+       "why": "Bếp là chỗ cô đầu bếp."
+      },
+      {
+       "index": 1,
+       "why": "Không nhắc đến lớp học."
+      },
+      {
+       "index": 2,
+       "why": "Không nhắc đến cửa hàng."
+      }
+     ],
+     "translationVi": "Tiếp theo Megan nên hỏi mọi người ở đâu? – Ở hàng chờ xe buýt.",
+     "speakEn": "Where should Megan ask people next? In the bus queue."
+    }
+   ]
+  },
+  {
+   "part": "LISTENING",
+   "title": "Bài 2. Nghe và điền từ",
+   "instructions": "Em sẽ nghe một chú hỏi chỗ đỗ xe trong thành phố. Hoàn thành phiếu, mỗi chỗ trống điền MỘT từ hoặc một số. Em được nghe hai lần.",
+   "summaryVi": "• park: đỗ xe.\n• machine: máy.\n• coin: đồng xu.\n• fine: tiền phạt.\n• upstairs: tầng trên.",
+   "transcript": "Mr Hart: Excuse me. Can I leave my car here?\nWoman: Not today, I'm afraid. There's a market in this street on Wednesdays.\nMr Hart: Oh, I see. Is there a car park near here?\nWoman: Yes, there are two. The one beside the hospital is always full. Try the one behind the swimming pool.\nMr Hart: Is it expensive?\nWoman: It's two pounds an hour. But the first hour is free.\nMr Hart: That's good. How do I pay?\nWoman: There's a machine near the exit. It only takes coins, so have some ready.\nMr Hart: All right. And how do I get there?\nWoman: Go straight on and turn right at the museum. You'll see a big letter P.\nMr Hart: Thank you very much.\nWoman: One more thing. Don't park on the yellow lines, or you'll pay eighty pounds!\nMr Hart: Eighty! I could buy a bicycle for that!",
+   "maxPlays": 2,
+   "audioUrl": "/audio/hsg7/HSG7-BD63-2.mp3",
+   "questions": [
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "There is a ___ in this street on Wednesdays",
+     "accepted": [
+      "market"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“There's a market in this street on Wednesdays”",
+     "translationVi": "Con phố này có chợ vào thứ Tư.",
+     "speakEn": "There is a market in this street on Wednesdays"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The best car park is behind the swimming ___",
+     "accepted": [
+      "pool"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“the one behind the swimming pool”",
+     "translationVi": "Bãi đỗ xe tốt nhất ở sau hồ bơi.",
+     "speakEn": "The best car park is behind the swimming pool"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "The machine in the car park only takes ___",
+     "accepted": [
+      "coins",
+      "coin"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“It only takes coins”",
+     "translationVi": "Máy trả tiền ở bãi đỗ chỉ nhận tiền xu.",
+     "speakEn": "The machine in the car park only takes coins"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Mr Hart must turn right at the ___",
+     "accepted": [
+      "museum"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“turn right at the museum”",
+     "translationVi": "Chú Hart phải rẽ phải ở viện bảo tàng.",
+     "speakEn": "Mr Hart must turn right at the museum"
+    },
+    {
+     "section": "Nghe điền từ",
+     "skill": "Listening",
+     "type": "TEXT",
+     "prompt": "Parking on the yellow lines costs ___ pounds",
+     "accepted": [
+      "eighty",
+      "80"
+     ],
+     "explanationVi": "Đọc trước dòng ghi chú để đoán loại từ cần điền (tên nơi chốn, số, ngày, danh từ…), rồi nghe để điền.",
+     "whyCorrect": "“you'll pay eighty pounds”",
+     "translationVi": "Đỗ xe trên vạch vàng bị phạt tám mươi bảng.",
+     "speakEn": "Parking on the yellow lines costs eighty pounds"
+    }
+   ]
+  },
+  {
    "part": "LANGUAGE",
-   "title": "Bài 1. Phát âm",
+   "title": "Bài 3. Phát âm",
    "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• th đọc /ð/ trong this, mother, weather và đọc /θ/ trong think, three, month.\n• Đuôi -s đọc /s/ sau /p, t, k, f, θ/, đọc /z/ sau các âm hữu thanh còn lại.\n• Đuôi -ed đọc /ɪd/ sau /t, d/; đọc /t/ sau /p, k, f, s, ʃ, tʃ/; còn lại đọc /d/. Tính từ ragged, naked, wicked đọc /ɪd/.\n• i thường đọc /aɪ/ khi từ tận cùng bằng e câm (ride) và đọc /ɪ/ trong sit, milk.\n• y cuối từ một âm tiết đọc /aɪ/ (sky); cuối từ nhiều âm tiết thường đọc /i/ (happy), nhưng đọc /aɪ/ khi âm tiết cuối có trọng âm (reply, supply, deny).",
    "questions": [
@@ -281,7 +525,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 2. Trọng âm",
+   "title": "Bài 4. Trọng âm",
    "instructions": "Chọn từ có trọng âm chính rơi vào vị trí khác với các từ còn lại.",
    "summaryVi": "Điểm cần nhớ:\n• Danh từ, tính từ hai âm tiết thường nhấn âm đầu; động từ hai âm tiết thường nhấn âm hai. Có ngoại lệ như hotel, visit, answer.\n• Từ tận cùng -tion, -ic, -ity, -graphy nhấn vào âm tiết ngay trước đuôi.",
    "questions": [
@@ -554,7 +798,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 3. Chọn đáp án đúng",
+   "title": "Bài 5. Chọn đáp án đúng",
    "instructions": "Chọn phương án đúng nhất để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• Chủ ngữ là hai người, số nhiều → themselves.\n• go with: hợp với (màu, đồ).\n• while: trong khi (so sánh hai người).\n• try on: mặc thử, đi thử.\n• which thay cho vật, làm chủ ngữ.\n• adj + enough.\n• Đáp lời khen: Thanks.\n• have sth + V3: nhờ ai làm.\n• one of + số nhiều → động từ số ít.\n• pay for: trả tiền cho.",
    "questions": [
@@ -872,7 +1116,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 4. Chia động từ",
+   "title": "Bài 6. Chia động từ",
    "instructions": "Viết dạng đúng của động từ trong ngoặc.",
    "summaryVi": "Điểm cần nhớ:\n• Bị động quá khứ.\n• Trước một việc quá khứ, bị động.\n• Would you mind if + S + quá khứ đơn.\n• can't help + V-ing: không nhịn được.\n• since, vẫn tiếp tục → has been sewing.",
    "questions": [
@@ -947,7 +1191,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 5. Cấu tạo từ",
+   "title": "Bài 7. Cấu tạo từ",
    "instructions": "Viết dạng đúng của từ in hoa trong ngoặc để hoàn thành câu.",
    "summaryVi": "Điểm cần nhớ:\n• design → designer: nhà thiết kế.\n• always clean → không bao giờ luộm thuộm: untidy.\n• Bổ nghĩa cho made → trạng từ.\n• comfort → comfortable: thoải mái.\n• similar → similarity: sự giống nhau.",
    "questions": [
@@ -1048,7 +1292,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 6. Tìm và sửa lỗi sai",
+   "title": "Bài 8. Tìm và sửa lỗi sai",
    "instructions": "Mỗi câu có một từ hoặc cụm từ trong ngoặc vuông bị sai. Viết dạng đúng của phần đó.",
    "summaryVi": "Điểm cần nhớ:\n• Màu sắc + chất liệu + danh từ.\n• so + adj + a + N + that = such + a + adj + N + that.\n• the same as: giống như.\n• trousers luôn ở số nhiều.\n• apologize for + V-ing.",
    "questions": [
@@ -1250,7 +1494,7 @@
   },
   {
    "part": "LANGUAGE",
-   "title": "Bài 7. Giới từ",
+   "title": "Bài 9. Giới từ",
    "instructions": "Điền một giới từ thích hợp vào chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• dressed in + màu/đồ.\n• popular with/among.\n• sew a button on/onto/to sth.\n• in fashion: hợp mốt.\n• fall to pieces: rách tơi tả.",
    "questions": [
@@ -1326,7 +1570,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 8. Điền một từ vào đoạn văn",
+   "title": "Bài 10. Điền một từ vào đoạn văn",
    "instructions": "Đọc đoạn văn, điền MỘT từ thích hợp vào mỗi chỗ trống.",
    "summaryVi": "Điểm cần nhớ:\n• Care about: quan tâm đến.\n• Shoes số nhiều, quá khứ → were.\n• Each time: mỗi lần.\n• To V chỉ mục đích: để.\n• But: nhưng, dùng and hoặc so cũng hợp nghĩa.",
    "questions": [
@@ -1407,7 +1651,7 @@
   },
   {
    "part": "READING",
-   "title": "Bài 9. Đọc hiểu",
+   "title": "Bài 11. Đọc hiểu",
    "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
    "summaryVi": "Các chi tiết trả lời câu hỏi:\n• then he put one under his microscope.\n• He saw hundreds of tiny hooks.\n• it soon became weak.\n• they thought it looked ugly.\n• they used it to keep their pens and food in place.",
    "questions": [
@@ -1572,7 +1816,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 10. Viết lại câu",
+   "title": "Bài 12. Viết lại câu",
    "instructions": "Hoàn thành câu thứ hai sao cho nghĩa giống với câu đã cho. Chỉ cần viết phần còn thiếu.",
    "summaryVi": "Điểm cần nhớ:\n• suggest that sb (should) V.\n• a three-hour journey = It takes three hours.\n• so sánh nhất = No … more … than.\n• too … to V = so … that … not.\n• Điều kiện hỗn hợp: If + had V3, would + V (now).",
    "questions": [
@@ -1722,7 +1966,7 @@
   },
   {
    "part": "WRITING",
-   "title": "Bài 11. Viết câu theo gợi ý",
+   "title": "Bài 13. Viết câu theo gợi ý",
    "instructions": "Viết câu hoàn chỉnh từ những từ gợi ý. Giữ thứ tự gợi ý, thêm từ và chia động từ khi cần.",
    "summaryVi": "Điểm cần nhớ:\n• spend time + V-ing.\n• need sth V3 / have sth V3.\n• Which do you like better, A or B?.\n• Mệnh đề quan hệ; on her wedding day.\n• make sb + V.",
    "questions": [
