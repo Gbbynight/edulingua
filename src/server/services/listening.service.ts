@@ -10,6 +10,7 @@ import { buildClips, clipKey, LISTEN_REVIEW_DAYS, listeningTopic, listenRef, par
 import { compareSets, lessonKind, setRef } from "@/lib/skill-lessons";
 import { vocabSchedule, type VocabSchedule, type WriteAttempt } from "@/lib/vocab-topics";
 import timings from "../../../content/listening/timings.json";
+import timings8 from "../../../content/listening/timings-8.json";
 
 /**
  * Luyện nghe 6 bước (v0.20.0): dùng lại bài nghe của các Bộ đề học sinh đang làm được, không sao chép câu hỏi.
@@ -17,9 +18,9 @@ import timings from "../../../content/listening/timings.json";
  * - Đang làm dở lượt thi của bộ đề đó thì khóa, để không lộ đáp án giữa giờ thi.
  * - Không tính vào điểm đề thi hay Kho câu sai; kết quả ghi ở nhật ký học tập để tính lịch nghe lại.
  */
-const TIMINGS = timings as unknown as Record<string, ClipRow[]>;
+const TIMINGS = { ...timings, ...timings8 } as unknown as Record<string, ClipRow[]>;
 const KIND = "listening.test";
-export const LISTENING_GRADES = [...new Set(Object.keys(TIMINGS).map((k) => Number(/^HSG(\d+)-/.exec(k)?.[1])))].filter(Boolean);
+export const LISTENING_GRADES = [...new Set(Object.keys(TIMINGS).map((k) => Number(/^HSG(\d+)-/.exec(k)?.[1])))].filter(Boolean).sort((a, b) => a - b);
 
 async function loadAll(db: DB, userId: string, only?: string) {
   const sets = (await listExamSetsForStudent(db, userId)).filter((s) => s.takeable).sort(compareSets);

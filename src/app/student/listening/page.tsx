@@ -12,14 +12,19 @@ import { dueText } from "@/components/vocab-topics/due";
 export const metadata: Metadata = { title: "Luyện nghe 6 bước" };
 const PER_PAGE = 10;
 
-export default async function ListeningHub({ searchParams }: { searchParams: Promise<{ nhom?: string }> }) {
+export default async function ListeningHub({ searchParams }: { searchParams: Promise<{ lop?: string; nhom?: string }> }) {
   const user = await requireRole(["STUDENT"], "/student/listening");
   const all = await listListening(getDb(), user.id);
   const today = localDate();
   const due = all.filter((l) => !l.locked && l.schedule?.due && l.schedule.due <= today);
-  const sets = [...new Set(all.map((l) => l.setId))].map((id) => all.filter((l) => l.setId === id));
+  const params = await searchParams;
+  const grades = [...new Set(all.map((l) => l.grade))].sort((a, b) => a - b);
+  // Chưa chọn lớp thì mở lớp em đang luyện; chưa luyện bài nào thì mở lớp cao nhất có bài nghe
+  const grade = grades.find((g) => g === Number(params.lop)) ?? all.find((l) => l.schedule)?.grade ?? grades.at(-1);
+  const shown = all.filter((l) => l.grade === grade);
+  const sets = [...new Set(shown.map((l) => l.setId))].map((id) => shown.filter((l) => l.setId === id));
   const pages = Array.from({ length: Math.ceil(sets.length / PER_PAGE) }, (_, i) => sets.slice(i * PER_PAGE, (i + 1) * PER_PAGE));
-  const page = Math.min(Math.max(1, Math.trunc(Number((await searchParams).nhom)) || 1), Math.max(1, pages.length));
+  const page = Math.min(Math.max(1, Math.trunc(Number(params.nhom)) || 1), Math.max(1, pages.length));
   const num = (s: ListeningHead[]) => s[0].setName.replace(/^Bộ đề /, "");
   return (
     <div className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-6 sm:px-6">
@@ -46,10 +51,17 @@ export default async function ListeningHub({ searchParams }: { searchParams: Pro
         </section>
       )}
       {sets.length === 0 && <p className="card p-6">Chưa có bài nghe nào mở để luyện.</p>}
+      {grades.length > 1 && (
+        <nav aria-label="Chọn lớp" className="flex flex-wrap gap-2" data-testid="listening-grades">
+          {grades.map((g) => (
+            <Link key={g} href={`/student/listening?lop=${g}`} aria-current={g === grade ? "page" : undefined} className={`inline-flex min-h-11 items-center rounded-2xl border-2 px-4 text-sm font-bold ${g === grade ? "border-cham bg-cham text-white" : "border-slate-300 bg-white"}`}>{gradeLabel(g)}</Link>
+          ))}
+        </nav>
+      )}
       {pages.length > 1 && (
         <nav aria-label="Chọn nhóm bộ đề" className="flex flex-wrap gap-2">
           {pages.map((p, i) => (
-            <Link key={i} href={`/student/listening?nhom=${i + 1}`} aria-current={i + 1 === page ? "page" : undefined} className={`inline-flex min-h-11 items-center rounded-2xl border-2 px-4 text-sm font-bold tabular ${i + 1 === page ? "border-cham bg-cham text-white" : "border-slate-300 bg-white"}`}>
+            <Link key={i} href={`/student/listening?lop=${grade}&nhom=${i + 1}`} aria-current={i + 1 === page ? "page" : undefined} className={`inline-flex min-h-11 items-center rounded-2xl border-2 px-4 text-sm font-bold tabular ${i + 1 === page ? "border-cham bg-cham text-white" : "border-slate-300 bg-white"}`}>
               Bộ đề {num(p[0])}{p.length > 1 && <> đến {num(p[p.length - 1])}</>}
             </Link>
           ))}

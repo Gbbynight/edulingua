@@ -1,10 +1,10 @@
 """Chia lời bài nghe thành câu ngắn và tìm mốc thời gian từng câu trong file MP3 (chế độ Luyện nghe 6 bước).
-Cách chạy: python3 align.py <thư mục kết quả nhận dạng>   (cần ffmpeg, numpy)
+Cách chạy: python3 align.py <thư mục kết quả nhận dạng> [lớp, mặc định 9]   (cần ffmpeg, numpy)
 Mỗi bài cần một file <mã>-<số bài>.json dạng {"dur": giây, "w": [[từ, bắt đầu, kết thúc], …]} do bộ nhận dạng giọng nói có
 mốc từng từ tạo ra (đã dùng faster-whisper base.en; từ BD57 dùng NVIDIA Parakeet TDT 0.6b qua sherpa-onnx). Bài không có
-file nhận dạng thì giữ mốc cũ, nên chỉ cần nhận dạng bài mới hoặc bài vừa tạo lại. Lời hiện trên web luôn lấy từ content/hsg9, không lấy từ máy nhận dạng;
+file nhận dạng thì giữ mốc cũ, nên chỉ cần nhận dạng bài mới hoặc bài vừa tạo lại. Lời hiện trên web luôn lấy từ content/hsg<lớp>, không lấy từ máy nhận dạng;
 máy nhận dạng chỉ để tìm chỗ cắt, rồi chỗ cắt được dời vào khoảng lặng thật của file nghe.
-Kết quả: content/listening/timings.json. Đổi lời hoặc tạo lại file nghe thì phải chạy lại."""
+Kết quả: content/listening/timings.json (lớp 9) hoặc timings-<lớp>.json. Đổi lời hoặc tạo lại file nghe thì phải chạy lại."""
 import difflib, json, pathlib, re, subprocess, sys
 import numpy as np
 
@@ -60,10 +60,11 @@ def align(segs, asr, runs, breaths, dur):
     # Chừa 0,08 giây im lặng hai đầu để không mất âm đầu, âm cuối
     return [(round(max(0, bounds[2 * i] - 0.08), 2), round(min(dur, bounds[2 * i + 1] + 0.08), 2)) for i in range(len(segs))], score, worst
 
-def main(asr_dir):
+def main(asr_dir, grade="9"):
     out, bad = {}, 0
-    old = json.loads((ROOT / "content/listening/timings.json").read_text(encoding="utf-8"))
-    for f in sorted((ROOT / "content/hsg9").glob("HSG9-BD*.json")):
+    p = ROOT / "content/listening" / ("timings.json" if grade == "9" else f"timings-{grade}.json")
+    old = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    for f in sorted((ROOT / f"content/hsg{grade}").glob(f"HSG{grade}-BD*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         for i, g in enumerate(d["groups"], 1):
             if g["part"] != "LISTENING": continue
@@ -71,7 +72,7 @@ def main(asr_dir):
             if not (pathlib.Path(asr_dir) / f"{key}.json").exists():  # không có bản nhận dạng mới: giữ mốc cũ
                 out[key] = old[key]; continue
             segs = [(n, p) for n, line in enumerate(g["transcript"].split("\n")) for p in pieces(line.split(": ", 1)[1])]
-            runs, breaths, dur = silences(ROOT / f"public/audio/hsg9/{key}.mp3")
+            runs, breaths, dur = silences(ROOT / f"public/audio/hsg{grade}/{key}.mp3")
             asr = json.loads((pathlib.Path(asr_dir) / f"{key}.json").read_text())["w"]
             t, score, worst = align(segs, asr, runs, breaths, dur)
             while t is None and worst is not None:  # hai câu đọc liền nhau: gộp lại
@@ -81,9 +82,8 @@ def main(asr_dir):
             if t is None or score < 0.85 or min(rate) < 6 or max(rate) > 22:
                 bad += 1; print(key, "CẦN XEM", round(score, 2), worst, [(s[1], r, round(q, 1)) for s, r, q in zip(segs, t or [], rate) if not 6 <= q <= 22])
             out[key] = [[n, s, *x] for (n, s), x in zip(segs, t or [])]
-    p = ROOT / "content/listening/timings.json"
     p.write_text("{\n" + ",\n".join(f'"{k}": [\n' + ",\n".join(json.dumps(x, ensure_ascii=False) for x in v) + "\n]" for k, v in out.items()) + "\n}\n", encoding="utf-8")
     L = [len(x[1].split()) for v in out.values() for x in v]
     print(len(out), "bài,", len(L), "câu, dài nhất", max(L), "từ,", bad, "bài cần xem")
 
-if __name__ == "__main__": main(sys.argv[1])
+if __name__ == "__main__": main(*sys.argv[1:3])
