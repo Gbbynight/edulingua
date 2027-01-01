@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.22.0] – 01/01/2027 – Nhập và phát hành nhiều đề HSG cùng lúc
+- Quản trị › Đề HSG: chọn nhiều file JSON một lần (tối đa 200). Hệ thống kiểm tra từng file trước, báo file lỗi, câu trùng, đề đã có; bấm một nút để nhập mọi đề mới ở trạng thái Bản nháp. Đề đã có được bỏ qua, không bị ghi đè.
+- Khung “Phát hành nhiều đề”: chọn tất cả, chọn theo lớp, chọn các đề vừa nhập hoặc tích từng đề trong bảng, rồi xác nhận một lần.
+- Kiểm tra câu trùng chỉ tải các câu cần so thay vì cả kho câu hỏi.
+- Không có migration, không cần `db:update-content`.
+
 ## [0.21.4] – 01/01/2027 – Bộ đề 51–100 lớp 7
 - HSG7-BD51 … HSG7-BD100 → Bộ đề 51 … 100 lớp 7: năm mươi đề, mỗi đề 60 câu trong 11 bài, 75 phút, 3 kĩ năng (Kiến thức ngôn ngữ, Đọc, Viết), có đáp án, giải thích, bản dịch và câu đọc mẫu. Chưa có phần Nghe.
 - Không đổi mã ứng dụng. Không có migration, không cần `db:update-content`. Các đề chỉ hiện với học sinh sau khi quản trị viên nhập và phát hành.
