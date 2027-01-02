@@ -21,7 +21,7 @@ import { XuLangAppEntry } from "@/components/discover/DiscoverEntry";
 import { reviewSummaryForRequest } from "@/server/services/review.service";
 import { ReviewTodayCard } from "@/components/review/ReviewTodayCard";
 
-export const metadata: Metadata = { title: "Hành trình học tập" };
+export const metadata: Metadata = { title: "Hôm nay" };
 
 const MODULE_LABEL: Record<string, string> = {
   LESSONS: "Bài học",
@@ -131,7 +131,7 @@ export default async function StudentHome() {
           </picture>
           <div className="relative z-10 px-4 pb-1 sm:px-6 md:absolute md:inset-x-0 md:bottom-0 xl:static xl:max-w-[500px]">
             <div className="-mt-8 flex flex-col gap-2 rounded-3xl bg-white p-5 shadow-[0_6px_18px_rgb(20_60_90/0.18)] md:mt-0" data-testid="next-card">
-              <span className="text-[15px] font-bold text-ngoc-dam">{allDone ? "Hôm nay em đã xong hết" : todo ? `Việc tiếp theo · ${KIND_VI[todo.kind] ?? "Học"}` : "Gợi ý cho em"}</span>
+              <span className="text-[15px] font-bold text-ngoc-dam">{allDone ? "Hôm nay em đã xong hết" : todo ? `Việc nên làm trước · ${KIND_VI[todo.kind] ?? "Học"}` : "Gợi ý cho em"}</span>
               <h2 className="font-headline text-2xl font-bold leading-snug">{allDone ? "Tuyệt vời! Giữ nhịp này nhé." : todo?.title ?? "Đọc thêm một truyện"}</h2>
               {todo && <p className="text-base">{todo.reason}</p>}
               <Link href={todo?.href ?? "/student/stories"} className="btn-quest mt-1 w-full text-lg sm:w-auto sm:self-start sm:px-7" data-testid="next-cta">
@@ -152,7 +152,7 @@ export default async function StudentHome() {
           <section className="flex flex-col gap-3 rounded-3xl bg-[#d3f3ea] p-5 md:col-span-2 lg:col-span-1" aria-labelledby="missions-h">
             <div className="flex items-center gap-3">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-ngoc-dam text-white"><ListChecks className="h-6 w-6" aria-hidden /></span>
-              <h2 id="missions-h" className="flex-1 font-headline text-xl font-semibold">Hôm nay</h2>
+              <h2 id="missions-h" className="flex-1 font-headline text-xl font-semibold">Việc hôm nay</h2>
               <span className="text-lg font-bold tabular text-ngoc-dam">{doneCount}/{quests.length} việc</span>
             </div>
             <ol className="flex flex-col gap-2" data-testid="missions">
@@ -178,7 +178,7 @@ export default async function StudentHome() {
             {path.skills.length > 0 && (
               <section className="flex flex-col gap-3 lg:col-span-3" aria-labelledby="skills-h" data-testid="placement-card">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-                  <h2 id="skills-h" className="font-headline text-2xl font-semibold">Kỹ năng</h2>
+                  <h2 id="skills-h" className="font-headline text-2xl font-semibold">Kĩ năng của em</h2>
                   {path.hasProfile && <Link href="/student/placement" className="inline-flex min-h-11 items-center text-[15px] font-bold text-ngoc-dam underline underline-offset-4">Xem chi tiết / làm lại</Link>}
                 </div>
                 <div className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
@@ -199,7 +199,7 @@ export default async function StudentHome() {
         {/* Lối tắt vào 4 phân hệ */}
         <section className="flex flex-col gap-3" aria-labelledby="modules-title">
           <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-            <h2 id="modules-title" className="font-headline text-2xl font-semibold">Lối tắt</h2>
+            <h2 id="modules-title" className="font-headline text-2xl font-semibold">Khám phá thêm</h2>
             <Link href="/student/notebook" className="inline-flex min-h-11 items-center text-[15px] font-bold text-ngoc-dam underline underline-offset-4">Sổ từ: {d.notebook.total} · {d.notebook.due} đến hạn</Link>
           </div>
           <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
