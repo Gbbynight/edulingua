@@ -1,11 +1,12 @@
 "use client";
 import { useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, ArrowRight, Check, CloudOff, Loader2, RefreshCw, TriangleAlert } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, CloudOff, MonitorPlay, Send, Loader2, RefreshCw, TriangleAlert } from "lucide-react";
 import { ConfirmAction } from "@/components/ui/ConfirmAction";
-import { PhaseNotice } from "@/components/ui/Status";
 import { apiFetch } from "@/lib/client-api";
 import { newUploadId } from "@/lib/chunked-upload";
+import { releaseBlockers } from "@/lib/teacher-exam/assign";
 import { checkExam } from "@/lib/teacher-exam/check-exam";
 import { examMetaSchema, fmtPoints, KIND_VI, UNTITLED, type FileRole } from "@/lib/teacher-exam/model";
 import { errorText, uploadExamFile } from "@/lib/teacher-exam/upload-client";
@@ -15,12 +16,13 @@ import { MetaFields } from "./MetaFields";
 import { PasteBox, type PasteHandle } from "./PasteBox";
 import { PreviewStep } from "./PreviewStep";
 import { ReviewStep } from "./ReviewStep";
+import { ShareBox } from "./ShareBox";
 import { SourceFiles, type FileItem } from "./SourceFiles";
 import { useExamDraft } from "./useExamDraft";
 
 const STEPS = [["Thông tin và file", "Thông tin"], ["Kiểm tra câu hỏi", "Kiểm tra"], ["Xem trước", "Xem trước"]] as const;
 
-export function Workspace({ initial, userId, step: first }: { initial: ExamView; userId: string; step: number }) {
+export function Workspace({ initial, userId, step: first, share }: { initial: ExamView; userId: string; step: number; share: { status: string | null; note: string | null; assigned: number } }) {
   const router = useRouter();
   const draft = useExamDraft(initial, userId);
   const { meta, content } = draft.draft;
@@ -100,13 +102,14 @@ export function Workspace({ initial, userId, step: first }: { initial: ExamView;
       setFiles(e.files);
       setOriginal(e.original);
     });
+  const blockers = useMemo(() => releaseBlockers(content, meta), [content, meta]);
   const titleBad = !examMetaSchema.shape.title.safeParse(meta.title).success;
 
   return (
     <div ref={top} className="flex scroll-mt-4 flex-col gap-5 pb-24">
       <div>
         <h1 className="break-words font-headline text-2xl font-bold">{meta.title || UNTITLED}</h1>
-        <p className="text-sm text-ink-muted">{[meta.grade && `Lớp ${meta.grade}`, KIND_VI[meta.kind], meta.durationMinutes && `${meta.durationMinutes} phút`, `Thang điểm ${fmtPoints(meta.scale)}`, meta.schoolYear && `Năm học ${meta.schoolYear}`].filter(Boolean).join(" • ")}. Chỉ thầy cô xem được đề này.</p>
+        <p className="text-sm text-ink-muted">{[meta.grade && `Lớp ${meta.grade}`, KIND_VI[meta.kind], meta.durationMinutes && `${meta.durationMinutes} phút`, `Thang điểm ${fmtPoints(meta.scale)}`, meta.schoolYear && `Năm học ${meta.schoolYear}`].filter(Boolean).join(" • ")}</p>
       </div>
       <nav aria-label="Các bước đăng đề">
         <ol className="grid grid-cols-3 gap-2">
@@ -181,7 +184,19 @@ export function Workspace({ initial, userId, step: first }: { initial: ExamView;
             </p>
           )}
           <PreviewStep examId={initial.id} meta={meta} content={content} />
-          <PhaseNotice phase={3}>“Giao cho lớp” và “Đề nghị đăng lên kho chung” sẽ có ở giai đoạn sau. Hiện tại đề được lưu riêng trong “Đề của tôi”.</PhaseNotice>
+          <div className="grid gap-4 lg:grid-cols-2">
+            <section className="card flex flex-col items-start gap-3 p-4" aria-labelledby="give-h">
+              <h3 id="give-h" className="font-headline text-lg font-bold">Giao cho lớp</h3>
+              <p>{share.assigned ? `Đề đã giao cho ${share.assigned} lớp. Phần sửa sau khi giao không tự đổi bài các em đang làm.` : "Chỉ thầy cô xem được đề cho tới khi giao."}</p>
+              {blockers.length > 0 && <div className="w-full rounded-2xl bg-warning-container p-3 text-on-warning-container" data-testid="blockers"><p className="font-bold">Cần sửa trước khi giao:</p><ul className="list-disc pl-5">{blockers.map((b) => <li key={b}>{b}</li>)}</ul></div>}
+              <div className="flex flex-wrap gap-2">
+                <button type="button" className="btn-quest" disabled={blockers.length > 0 || draft.state.kind === "conflict"} onClick={async () => { if (await draft.save()) router.push(`/teacher/exams/${initial.id}/assign`); }} data-testid="go-assign"><Send className="h-5 w-5" aria-hidden /> Giao cho lớp</button>
+                <button type="button" className="btn-ghost" disabled={!report.total} onClick={async () => { if (await draft.save()) router.push(`/teacher/exams/${initial.id}/present`); }}><MonitorPlay className="h-4 w-4" aria-hidden /> Trình chiếu</button>
+                <Link href={`/teacher/exams/${initial.id}/versions`} className="btn-ghost">Lịch sử phiên bản</Link>
+              </div>
+            </section>
+            <ShareBox examId={initial.id} share={share.status} note={share.note} disabled={blockers.length > 0 || draft.state.kind === "conflict"} getVersion={async () => ((await draft.save()) ? draft.version.current : null)} />
+          </div>
         </>
       )}
 

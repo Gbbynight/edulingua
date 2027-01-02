@@ -1,11 +1,11 @@
 # Đăng đề dành cho giáo viên
 
-Tài liệu cho người quản lý, bảo trì và trình bày chức năng. Giai đoạn 2: đọc đề, sửa, xem trước, lưu nháp.
+Tài liệu cho người quản lý, bảo trì và trình bày chức năng. Giai đoạn 2: đọc đề, sửa, xem trước, lưu nháp. Giai đoạn 3: giao đề, chấm điểm, trình chiếu, phiên bản (phần cuối tài liệu).
 
 ## Giáo viên làm gì
 1. Bấm **Đăng đề**, chọn một trong bốn cách: tải Word, dán, soạn trực tiếp, nhân bản.
 2. Hệ thống tách câu và ghép đáp án. Giáo viên so với bản gốc, sửa câu được báo.
-3. Xem trước như học sinh rồi lưu. Đề nằm trong **Đề của tôi**, chỉ người soạn xem được.
+3. Xem trước như học sinh rồi lưu. Đề nằm trong **Đề của tôi**, chỉ người soạn xem được cho tới khi giao.
 
 ## Dữ liệu đi như thế nào
 ```
@@ -39,7 +39,7 @@ Mọi nguồn được đổi về cùng một dạng `Block[]` trước khi nh�
 - `teacher_exams`: thông tin đề, `content` (câu hỏi kèm đáp án), `original` (bản gốc rút gọn để đối chiếu), `version` (chống ghi đè), `client_key` (chống tạo trùng).
 - `teacher_exam_files`: file tải lên. Nội dung file nằm ở kho lưu trữ riêng tư, thư mục `teacher-exams/`.
 
-File SQL để dán vào Supabase: `docs/sql/nang-cap-0018.sql` (sinh bằng `npx tsx scripts/migration-sql.ts 0018_teacher_exams edulingua_app`). Chạy file này **trước** khi đưa mã lên web.
+File SQL để dán vào Supabase: `docs/sql/nang-cap-0018.sql` (sinh bằng `npx tsx scripts/migration-sql.ts 0018_teacher_exams edulingua_app --to=0018_teacher_exams`). Chạy file này **trước** khi đưa mã lên web.
 
 Hai bảng mới, không sửa bảng cũ. Gỡ bỏ: xóa hai bảng là đủ.
 
@@ -58,6 +58,54 @@ Mỗi thay đổi được ghi ngay trên trình duyệt, rồi gửi lên máy 
 - Thêm khung đề soạn sẵn: `templates.ts`.
 - Đổi đề mẫu: sửa `scripts/make-exam-templates.ts`, chạy `npx tsx scripts/make-exam-templates.ts`.
 - Gặp file Word đọc sai: thêm đoạn nhỏ tự soạn có cùng kiểu trình bày vào `tests/unit/teacher-exam-parse.test.ts`, sửa `parse-exam.ts` hoặc `parse-answers.ts` cho tới khi đạt.
+
+## Giao đề, làm bài, chấm điểm (Giai đoạn 3)
+```
+Bản thảo ──(Giao / Gửi duyệt)──> Bản phát hành 1, 2, 3…  (chụp nguyên đề, không bao giờ sửa)
+                                        │
+                                Lần giao cho một lớp ──> Lượt làm của từng học sinh ──> Điểm máy + điểm tay
+                                (hạn, lượt, lúc công bố)   (nhớ đúng bản phát hành của mình)
+```
+Vì lượt làm nhớ bản phát hành của riêng nó, giáo viên sửa đề lúc nào cũng được mà câu hỏi, đáp án, điểm của bài đã làm không đổi. Muốn lớp dùng bản đã sửa, giáo viên bấm **Dùng bản đề mới nhất**; chỉ các lượt bắt đầu sau đó dùng bản mới.
+
+| Bảng (migration `0019_teacher_exam_assign`) | Chứa gì |
+|---|---|
+| `teacher_exam_releases` | Bản phát hành: nội dung đề, tình trạng duyệt vào kho chung |
+| `teacher_exam_release_files` | Hình, bài nghe của từng bản. Xóa bản thảo thì file đã giao vẫn còn |
+| `teacher_exam_assignments` | Lần giao: lớp, tự luyện hay kiểm tra, thời gian, số lượt, hạn, lúc công bố. `class_id` trống là đề ở kho chung |
+| `teacher_exam_submissions` | Lượt làm: câu trả lời, số lần nghe, điểm máy chấm, điểm giáo viên chấm |
+| `teacher_exam_recordings` | Bản ghi âm câu nói, mã hóa, tự xóa sau `RECORDING_RETENTION_DAYS` ngày (điểm vẫn giữ) |
+
+Năm bảng mới, không sửa bảng cũ. SQL cho Supabase: `docs/sql/nang-cap-0019.sql`, chạy sau `nang-cap-0018.sql` và **trước** khi đưa mã lên web.
+
+**Vì sao không lưu chung với đề HSG (`exam_sets`)?** Nhiều chỗ trên web đang đọc bảng đó; quên lọc một chỗ là đề riêng của giáo viên lộ ra cho mọi học sinh. Bảng riêng loại hẳn khả năng này, không đụng tới bài làm và điểm HSG đang có, và chứa được câu nhiều đáp án, câu nói, hình, bảng. Đổi lại, bài làm đề giáo viên chưa vào Smart Review; “Làm lại câu sai” nằm ngay ở trang kết quả.
+
+| Tệp | Việc |
+|---|---|
+| `src/lib/teacher-exam/assign.ts` | Quy tắc thuần: điều kiện giao, đảo câu, chấm điểm, khi nào được xem đáp án. `studentView` chép từng trường học sinh được nhận. |
+| `src/server/services/teacher-exam-release.service.ts` | Phiên bản và kho chung |
+| `src/server/services/teacher-exam-assign.service.ts` | Giao đề, làm bài, chấm, báo cáo, ghi âm |
+| `src/server/serve-exam-file.ts` | Trả file riêng tư sau khi nơi gọi đã kiểm tra quyền |
+| `src/components/given-exam/` | Phòng làm bài, ghi âm, kết quả của học sinh |
+| `src/components/teacher-exam/` | `AssignForm`, `AssignActions`, `GradeForm`, `PresentView`, `ShareBox` |
+
+### Đáp án được giữ kín thế nào
+- Trong lúc làm bài, máy chủ chỉ gửi kết quả của `studentView`. Trường mới thêm vào đề mặc định không được gửi.
+- Nộp xong mà chưa tới lúc công bố: chỉ có tổng điểm và nhận xét, không có đúng, sai từng câu.
+- `answersOpen` là nơi duy nhất quyết định lúc mở đáp án. Bài kiểm tra còn lượt làm thì chưa mở.
+- Bài nghe chỉ tải được sau khi máy chủ ghi một lượt nghe. Không gửi tên file gốc cho học sinh.
+
+### Ai được làm gì
+| | Giáo viên soạn | Giáo viên khác | Học sinh | Quản trị viên |
+|---|---|---|---|---|
+| Bản thảo | xem, sửa | không | không | không |
+| Giao, chấm, xem kết quả | lớp mình phụ trách | không | không | không |
+| Đề đã duyệt vào kho chung | xem, không thấy bài của học sinh tự luyện | xem, nhân bản | tự luyện | duyệt, yêu cầu sửa, từ chối, thu hồi |
+
+Không thêm vai trò mới: dùng các quyền có sẵn `exam.author`, `exam.take`, `grading.review_own_class`, `report.export_own_class`, `content.moderate`.
+
+### Thời gian
+Hạn của một lượt là mốc đến trước giữa “hết số phút” và “hết hạn nộp”, tính theo đồng hồ máy chủ, cho gửi muộn 30 giây vì mạng chậm. Học sinh tắt máy thì lượt đó được nộp bằng phần đã lưu vào lần đầu có người mở trang kết quả hoặc danh sách bài. Lịch chạy nền không cần thiết.
 
 ## Kiểm thử
 `npx vitest run tests/unit/teacher-exam-*.test.ts tests/integration/teacher-exam.test.ts` và `npx playwright test e2e/teacher-exam`.

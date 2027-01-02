@@ -1,8 +1,9 @@
 "use client";
 import type { Group, Passage } from "@/lib/teacher-exam/model";
+import { fileUrl, releaseFiles } from "./file-paths";
 import { MarkedText } from "@/components/ui/MarkedText";
 
-export const fileUrl = (examId: string, id: string) => `/api/v1/teacher/exams/${examId}/files/${id}`;
+export { fileUrl, releaseFiles };
 
 /** Hình trong đề: lấy qua API có kiểm tra quyền nên không dùng được bộ tối ưu hình chung. */
 export function ExamImage({ examId, id, className }: { examId: string; id: string; className?: string }) {

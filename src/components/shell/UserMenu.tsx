@@ -39,6 +39,7 @@ export function UserMenu({ name, subtitle, avatarSrc, tone = "dark" }: Props) {
       if (!res.ok) throw new Error();
       clearOfflineUser(); // học ngoại tuyến sau khi đăng xuất không ghi tiến độ cho tài khoản này
       clearLocalDrafts(); // bài làm dở trên máy dùng chung không để lại cho người sau
+      void draftDeletePrefix("given-rec:"); // bản ghi câu nói chưa gửi trong đề thầy cô giao
       void draftDeletePrefix("talk-pending:"); // bản ghi bài nói chưa nộp (IndexedDB)
       router.replace("/login");
       router.refresh();

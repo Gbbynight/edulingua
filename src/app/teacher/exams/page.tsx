@@ -17,7 +17,7 @@ export default async function MyExams() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="font-headline text-2xl font-bold sm:text-3xl">Đề của tôi</h1>
-          <p className="text-base text-ink-muted">Chỉ thầy cô xem được các đề này.</p>
+          <p className="text-base text-ink-muted">Đề chỉ mình thầy cô xem được, cho tới khi giao cho lớp hoặc được duyệt vào kho chung.</p>
         </div>
         <Link href="/teacher/exams/new" className="btn-quest"><FilePlus2 className="h-5 w-5" aria-hidden /> Đăng đề</Link>
       </div>

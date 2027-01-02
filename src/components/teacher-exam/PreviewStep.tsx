@@ -62,7 +62,8 @@ export function PreviewStep({ examId, meta, content }: { examId: string; meta: E
   );
 }
 
-function StudentGroup({ g, prev, examId, answers, done, marks, onAnswer }: { g: Group; prev?: Group; examId: string; answers: Record<string, Given>; done: boolean; marks: Map<string, boolean | null>; onAnswer: (id: string, v: Given) => void }) {
+/** Một nhóm câu như học sinh thấy. `extra`: phần thêm dưới mỗi câu (ô chấm điểm, nhận xét, bản ghi âm). */
+export function StudentGroup({ g, prev, examId, answers, done, marks, onAnswer, extra, hint = true, readOnly }: { /** Chỉ xem đáp án, không có bài làm. */ readOnly?: boolean; extra?: (q: Question) => React.ReactNode; hint?: boolean; g: Group; prev?: Group; examId: string; answers: Record<string, Given>; done: boolean; marks: Map<string, boolean | null>; onAnswer: (id: string, v: Given) => void }) {
   const src = groupAudio(examId, g);
   return (
     <section className="flex flex-col gap-4">
@@ -71,14 +72,15 @@ function StudentGroup({ g, prev, examId, answers, done, marks, onAnswer }: { g: 
         {g.title && <h4 className="break-words font-headline text-base font-bold">{g.title}</h4>}
         {g.instructions && <p className="whitespace-pre-line break-words italic"><MarkedText text={g.instructions} /></p>}
       </div>
-      {src && <div><ExamAudio src={src} label={`Bài nghe ${g.title}`} />{g.maxPlays && <p className="mt-1 text-sm text-ink-muted">Khi làm bài thật, học sinh được nghe {g.maxPlays} lần.</p>}</div>}
+      {src && <div><ExamAudio src={src} label={`Bài nghe ${g.title}`} />{hint && g.maxPlays && <p className="mt-1 text-sm text-ink-muted">Khi làm bài thật, học sinh được nghe {g.maxPlays} lần.</p>}</div>}
       {g.passage.length > 0 && <div className="de-thi rounded-2xl bg-nen p-4 text-sm"><PassageView passage={g.passage} examId={examId} /></div>}
       <ol className="flex flex-col gap-5">
         {g.questions.map((q) => (
           <li key={q.id} className="flex items-start gap-3">
             <span className="w-8 shrink-0 pt-0.5 text-right font-headline font-bold">{q.number}.</span>
             <div className="min-w-0 flex-1">
-              <StudentQuestion q={q} examId={examId} value={answers[q.id]} done={done} mark={marks.get(q.id) ?? null} onAnswer={(v) => onAnswer(q.id, v)} />
+              <StudentQuestion q={q} examId={examId} value={answers[q.id]} done={done} readOnly={readOnly} mark={marks.get(q.id) ?? null} onAnswer={(v) => onAnswer(q.id, v)} />
+              {extra?.(q)}
             </div>
           </li>
         ))}
@@ -90,7 +92,7 @@ function StudentGroup({ g, prev, examId, answers, done, marks, onAnswer }: { g: 
   );
 }
 
-function StudentQuestion({ q, examId, value, done, mark, onAnswer }: { q: Question; examId: string; value?: Given; done: boolean; mark: boolean | null; onAnswer: (v: Given) => void }) {
+function StudentQuestion({ q, examId, value, done, readOnly, mark, onAnswer }: { readOnly?: boolean; q: Question; examId: string; value?: Given; done: boolean; mark: boolean | null; onAnswer: (v: Given) => void }) {
   const picked = Array.isArray(value) ? value : [];
   return (
     <div className="flex flex-col gap-2">
@@ -111,25 +113,29 @@ function StudentQuestion({ q, examId, value, done, mark, onAnswer }: { q: Questi
         </div>
       ) : q.type === "SPEAKING" ? (
         <p className="text-sm text-ink-muted">Học sinh ghi âm câu trả lời.{q.prepSeconds ? ` Chuẩn bị ${q.prepSeconds} giây.` : ""}{q.speakSeconds ? ` Nói ${q.speakSeconds} giây.` : ""}</p>
+      ) : readOnly ? null : done && q.type === "ESSAY" ? (
+        <div className="de-thi whitespace-pre-line break-words rounded-xl border border-slate-300 bg-white p-3 text-sm">{value || <em>Chưa làm câu này.</em>}</div>
       ) : q.type === "ESSAY" ? (
         <textarea className="field" rows={6} disabled={done} aria-label={`Bài làm câu ${q.number}`} value={typeof value === "string" ? value : ""} onChange={(e) => onAnswer(e.target.value)} />
       ) : (
         <input className="field max-w-xl" disabled={done} autoComplete="off" autoCapitalize="off" spellCheck={false} aria-label={`Trả lời câu ${q.number}`} value={typeof value === "string" ? value : ""} onChange={(e) => onAnswer(e.target.value)} />
       )}
-      {done && <AnswerNote q={q} mark={mark} />}
+      {done && <AnswerNote q={q} mark={mark} blank={value === undefined || value === "" || (Array.isArray(value) && !value.length)} />}
     </div>
   );
 }
 
-export function AnswerNote({ q, mark, hideExplanation }: { q: Question; mark?: boolean | null; hideExplanation?: boolean }) {
+export function AnswerNote({ q, mark, blank, hideExplanation }: { q: Question; mark?: boolean | null; blank?: boolean; hideExplanation?: boolean }) {
   const answer = isChoice(q.type) ? q.correct.map((i) => LETTERS[i]).join(", ") : q.type === "TEXT" ? q.accepted.filter(Boolean).join(" / ") : q.sample;
+  const open = q.type === "ESSAY" || q.type === "SPEAKING"; // thầy cô chấm theo thang điểm, không có "đúng", "sai"
   return (
     <div className="rounded-xl bg-nen p-3 text-base">
       <p className="flex flex-wrap items-center gap-x-2 whitespace-pre-line break-words">
-        {mark === true && <span className="inline-flex items-center gap-1 font-bold text-success"><CheckCircle2 className="h-5 w-5" aria-hidden /> Đúng.</span>}
-        {mark === false && <span className="inline-flex items-center gap-1 font-bold text-error"><XCircle className="h-5 w-5" aria-hidden /> Chưa đúng.</span>}
-        {answer ? <span><strong>{q.type === "ESSAY" || q.type === "SPEAKING" ? "Bài mẫu:" : "Đáp án:"}</strong> {answer}</span> : <span>{q.type === "ESSAY" || q.type === "SPEAKING" ? "Thầy cô chấm câu này." : "Câu này chưa có đáp án."}</span>}
+        {!open && mark === true && <span className="inline-flex items-center gap-1 font-bold text-success"><CheckCircle2 className="h-5 w-5" aria-hidden /> Đúng.</span>}
+        {!open && mark === false && <span className="inline-flex items-center gap-1 font-bold text-error"><XCircle className="h-5 w-5" aria-hidden /> {blank ? "Chưa làm." : "Chưa đúng."}</span>}
+        {answer ? <span><strong>{open ? "Bài mẫu:" : "Đáp án:"}</strong> {answer}</span> : <span>{open ? "Thầy cô chấm câu này." : "Câu này chưa có đáp án."}</span>}
       </p>
+      {!hideExplanation && q.translation && <p className="mt-1 whitespace-pre-line break-words"><strong>Dịch nghĩa:</strong> {q.translation}</p>}
       {!hideExplanation && q.explanation && <p className="mt-1 whitespace-pre-line break-words"><StructureText text={q.explanation} /></p>}
     </div>
   );

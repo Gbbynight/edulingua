@@ -1,11 +1,13 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, ListTree, BookOpen, SpellCheck, NotebookPen, ClipboardCheck, Compass, Trophy, Library, FilePlus2, FileText } from "lucide-react";
+import { LayoutDashboard, ListTree, BookOpen, SpellCheck, NotebookPen, ClipboardCheck, Compass, Trophy, Library, FilePlus2, FileText, Send, PenLine } from "lucide-react";
 
 const ITEMS = [
   { href: "/teacher", label: "Lớp & Đội tuyển", Icon: LayoutDashboard, exact: true },
   { href: "/teacher/exams", label: "Đề của tôi", Icon: FileText },
+  { href: "/teacher/assigned", label: "Bài đã giao", Icon: Send },
+  { href: "/teacher/grading", label: "Chấm bài", Icon: PenLine },
   { href: "/teacher/lessons", label: "Bài học", Icon: NotebookPen },
   { href: "/teacher/curriculum", label: "Khung chương trình", Icon: ListTree },
   { href: "/teacher/stories", label: "Kho truyện", Icon: BookOpen },

@@ -122,6 +122,7 @@ export function QuestionEditor({ q, group, groups, examId, files, upload, action
       )}
 
       <RichField label="Giải thích (học sinh xem sau khi nộp bài)" value={q.explanation} onChange={(v) => set({ explanation: v }, "explain")} testId="q-explanation" />
+      <RichField label="Dịch nghĩa (không bắt buộc)" value={q.translation} onChange={(v) => set({ translation: v }, "translate")} testId="q-translation" />
 
       <div className="flex flex-col gap-3">
         {q.imageIds.length > 0 && (
