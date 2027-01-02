@@ -27,7 +27,7 @@ import {
 } from "@/lib/placement";
 import blocksJson from "../../../content/placement/blocks.json";
 
-/** Bản của bài (null = trước v0.32), đọc riêng để không tải cả đề. */
+/** Bản của bài (null = trước v0.33), đọc riêng để không tải cả đề. */
 const version = sql<number | null>`(${placementAttempts.test}->>'version')::int`;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const notFound = () => new ApiError(404, "NOT_FOUND", "Không tìm thấy bài kiểm tra.");
@@ -82,7 +82,7 @@ async function own(db: DB, userId: string, id: string) {
   return a;
 }
 
-/** Bắt đầu (hoặc tiếp tục bài đang làm dở). Bài dở của bản trước v0.32 được đổi sang bài mới. */
+/** Bắt đầu (hoặc tiếp tục bài đang làm dở). Bài dở của bản trước v0.33 được đổi sang bài mới. */
 export async function startPlacement(db: DB, userId: string) {
   const mine = await db
     .select({ id: placementAttempts.id, status: placementAttempts.status, version })

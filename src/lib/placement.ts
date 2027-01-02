@@ -1,11 +1,11 @@
 /**
  * Kiểm tra đầu vào & hồ sơ năng lực theo kỹ năng. Thuần, không phụ thuộc CSDL, có kiểm thử đơn vị.
  *
- * v0.32: làm theo CHẶNG, mỗi chặng là một lớp (6–9), đủ 6 kỹ năng, 18 câu (content/placement/blocks.json, không dùng AI lúc chấm).
+ * v0.33: làm theo CHẶNG, mỗi chặng là một lớp (6–9), đủ 6 kỹ năng, 18 câu (content/placement/blocks.json, không dùng AI lúc chấm).
  *  - Bắt đầu ở lớp em đang học. Đúng từ 60% thì lên chặng lớp trên, chưa đủ thì xuống lớp dưới; dừng khi đã tìm ra ranh giới.
  *  - Mức lớp = lớp cao nhất em vững (5 = chưa vững lớp 6).
  * Kết quả chỉ tính từ câu trả lời thật; phần Nghe bị bỏ qua (máy không phát được) KHÔNG tính điểm.
- * Bài nộp trước v0.32 không có `gradeLevel`; hồ sơ cũ vẫn xem được.
+ * Bài nộp trước v0.33 không có `gradeLevel`; hồ sơ cũ vẫn xem được.
  */
 import { normalizeText } from "./grading";
 
@@ -41,7 +41,7 @@ export type PlacementItem = {
   groupId?: string;
   /** Chặng (lớp) của câu. */
   grade?: number;
-  /** Chỉ có ở bài trước v0.32. */
+  /** Chỉ có ở bài trước v0.33. */
   cefr?: CefrStep;
   /** Mã mục từ trong từ điển (từ làm sai được đưa vào sổ từ). */
   entryId?: string;
@@ -117,9 +117,9 @@ export type PlacementProfile = {
   skills: SkillScore[];
   /** Kỹ năng không chấm (vd máy không phát được bài nghe). */
   skipped: PlacementSkill[];
-  /** Bậc dùng để chọn truyện vừa sức. Từ v0.32 suy từ mức lớp (6 → A1, 7–8 → A2, 9 → B1); null = dưới A1. */
+  /** Bậc dùng để chọn truyện vừa sức. Từ v0.33 suy từ mức lớp (6 → A1, 7–8 → A2, 9 → B1); null = dưới A1. */
   vocabLevel: CefrStep | null;
-  /** Mức lớp của em (từ v0.32). */
+  /** Mức lớp của em (từ v0.33). */
   gradeLevel?: GradeLevel;
   /** Lớp em đang học khi làm bài (bỏ trống nếu tài khoản chưa ghi lớp); `skills` tính trên các chặng không vượt quá lớp này (chưa ghi lớp thì lớp 7). */
   ownGrade?: number;

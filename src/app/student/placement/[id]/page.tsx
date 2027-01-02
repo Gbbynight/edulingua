@@ -24,7 +24,7 @@ export default async function PlacementAttempt({ params }: { params: Promise<{ i
     if (e instanceof ApiError && e.status === 404) notFound();
     throw e;
   }
-  // Bài dở của bản trước v0.32: về trang đầu để bắt đầu bài mới
+  // Bài dở của bản trước v0.33: về trang đầu để bắt đầu bài mới
   if (v.status === "IN_PROGRESS" && !v.stage) redirect("/student/placement");
   const many = new Set((v.results ?? []).map((r) => r.grade)).size > 1;
   return (
