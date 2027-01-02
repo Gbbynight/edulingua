@@ -1021,12 +1021,13 @@
    }
   },
   {
-   "title": "So sánh kép, nguyên nhân, nhượng bộ",
-   "note": "Nối các ý bằng quan hệ càng ... càng, vì, mặc dù",
+   "title": "So sánh kép, nguyên nhân, nhượng bộ, đảo ngữ",
+   "note": "Nối các ý bằng quan hệ càng ... càng, vì, mặc dù; nhấn mạnh bằng đảo ngữ",
    "topics": [
     "double-comparatives",
     "cause-result-clauses",
-    "concession-clauses"
+    "concession-clauses",
+    "inversion"
    ],
    "review": {
     "slug": "on-tap-5",
@@ -1065,12 +1066,33 @@
      {
       "id": "g9-on-tap-5-2",
       "level": "review",
-      "prompt": "Điền dạng đúng, dùng and: After the rain, the river rose (high) _____.",
-      "accept": [
-       "higher and higher"
+      "prompt": "Minh doesn't like tea, nor _____ coffee. Never _____ him drink either of them.",
+      "options": [
+       {
+        "id": "A",
+        "text": "he likes / have I seen"
+       },
+       {
+        "id": "B",
+        "text": "does he like / have I seen"
+       },
+       {
+        "id": "C",
+        "text": "does he like / I have seen"
+       },
+       {
+        "id": "D",
+        "text": "he likes / I have seen"
+       }
       ],
-      "explain": "Trạng từ ngắn: lặp lại so sánh hơn, nối bằng and.",
-      "topic": "double-comparatives"
+      "answer": "B",
+      "explain": "Sau nor và sau never đứng đầu câu, trợ động từ đứng trước chủ ngữ.",
+      "why": {
+       "A": "Sau nor cần đảo ngữ: does he like.",
+       "C": "Never đứng đầu câu thì đảo: have I seen.",
+       "D": "Cả hai chỗ đều cần đảo ngữ."
+      },
+      "topic": "inversion"
      },
      {
       "id": "g9-on-tap-5-3",
@@ -40612,6 +40634,1366 @@
       "when": "Nối hai câu riêng",
       "use": "Câu 1. However, câu 2.",
       "example": "He is old. However, he is strong."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g9-grammar-29",
+   "slug": "inversion",
+   "titleVi": "Đảo ngữ với nor, never, not only, hardly",
+   "titleEn": "Inversion after Negative Words",
+   "core": false,
+   "units": [],
+   "goal": "Đưa trợ động từ lên trước chủ ngữ sau nor và sau từ phủ định đứng đầu câu; biết khi nào không đảo.",
+   "theory": [
+    {
+     "title": "Đảo ngữ là gì?",
+     "items": [
+      "Đưa trợ động từ hoặc be lên trước chủ ngữ, giống trật tự câu hỏi Yes/No, nhưng câu kết thúc bằng dấu chấm.",
+      "Câu đã có be, can, will, have thì đảo chính từ đó: Never have I seen it.",
+      "Câu chưa có thì mượn do, does, did, động từ trở về nguyên thể: Rarely does he cry."
+     ]
+    },
+    {
+     "title": "Nor: và cũng không",
+     "items": [
+      "Câu trước phải có nghĩa phủ định: Lan doesn't eat meat, nor does she eat fish.",
+      "Khi nor mở đầu một mệnh đề mới (có chủ ngữ và động từ riêng) thì bắt buộc đảo ngữ. Nor đã có nghĩa “không” nên không thêm not.",
+      "Neither ... nor nối hai danh từ thì không đảo: Neither Lan nor Mai came.",
+      "Trả lời ngắn: I can't swim. – Nor can I. Cũng nói Neither can I."
+     ]
+    },
+    {
+     "title": "Never, rarely, seldom đứng đầu câu",
+     "items": [
+      "Dùng để nhấn mạnh, thường gặp trong văn viết và bài viết lại câu.",
+      "Khi nói thường ngày, để các từ này ở giữa câu và không đảo: I have never seen snow."
+     ]
+    },
+    {
+     "title": "Not only và only",
+     "items": [
+      "Not only đứng đầu câu, theo sau là chủ ngữ và động từ: đảo ở vế thứ nhất, vế thứ hai giữ trật tự thường.",
+      "Not only ở giữa câu thì không đảo: She not only sings but also dances.",
+      "Only then (chỉ đến lúc đó), Only after + danh từ: đảo ở phần chính của câu: Only then did I understand."
+     ]
+    },
+    {
+     "title": "Hardly ... when, No sooner ... than",
+     "items": [
+      "Nói việc này vừa xong thì việc kia xảy ra.",
+      "Hardly had + S + V3 + when ...; No sooner had + S + V3 + than ...",
+      "Nhớ cặp: hardly đi với when, no sooner đi với than."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "câu phủ định, nor + trợ động từ + S + V",
+     "use": "Và cũng không.",
+     "example": "I don't like tea, nor do I like coffee."
+    },
+    {
+     "pattern": "Never / Rarely / Seldom + trợ động từ + S + V",
+     "use": "Nhấn mạnh mức độ hiếm.",
+     "example": "Seldom does he smile."
+    },
+    {
+     "pattern": "Hardly had + S + V3 + when + S + V2",
+     "use": "Vừa mới ... thì.",
+     "example": "Hardly had we left when it started to snow."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My phone isn't new, *nor is it* expensive.",
+     "vi": "Điện thoại của tôi không mới và cũng không đắt."
+    },
+    {
+     "en": "They don't have a car, *nor do they* want one.",
+     "vi": "Họ không có ô tô và cũng không muốn có."
+    },
+    {
+     "en": "*Never have* we worked so hard.",
+     "vi": "Chưa bao giờ chúng tôi làm việc chăm như vậy."
+    },
+    {
+     "en": "*Rarely does* my father sleep late.",
+     "vi": "Hiếm khi bố tôi ngủ dậy muộn."
+    },
+    {
+     "en": "*Not only did* he lose his key, but he also lost his bag.",
+     "vi": "Anh ấy không những mất chìa khoá mà còn mất cả túi."
+    },
+    {
+     "en": "*Only then did* she smile.",
+     "vi": "Chỉ đến lúc đó cô ấy mới mỉm cười."
+    },
+    {
+     "en": "*Hardly had* the rain stopped when the sun came out.",
+     "vi": "Mưa vừa tạnh thì mặt trời ló ra."
+    },
+    {
+     "en": "*No sooner had* we sat down than the show began.",
+     "vi": "Chúng tôi vừa ngồi xuống thì buổi diễn bắt đầu."
+    }
+   ],
+   "words": [
+    {
+     "word": "nor",
+     "ipa": "/nɔː(r)/"
+    },
+    {
+     "word": "never",
+     "ipa": "/ˈnevə(r)/"
+    },
+    {
+     "word": "rarely",
+     "ipa": "/ˈreəli/"
+    },
+    {
+     "word": "seldom",
+     "ipa": "/ˈseldəm/"
+    },
+    {
+     "word": "hardly",
+     "ipa": "/ˈhɑːdli/"
+    },
+    {
+     "word": "no sooner",
+     "ipa": "/nəʊ ˈsuːnə(r)/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "He can't cook, nor he can clean.",
+     "right": "He can't cook, nor can he clean.",
+     "why": "Sau nor phải đưa can lên trước chủ ngữ."
+    },
+    {
+     "wrong": "She isn't tall, nor isn't she short.",
+     "right": "She isn't tall, nor is she short.",
+     "why": "Nor đã có nghĩa không, không thêm not."
+    },
+    {
+     "wrong": "Never I have eaten snails.",
+     "right": "Never have I eaten snails.",
+     "why": "Never đứng đầu câu thì đưa have lên trước chủ ngữ."
+    },
+    {
+     "wrong": "Rarely does she goes out.",
+     "right": "Rarely does she go out.",
+     "why": "Đã mượn does thì động từ trở về nguyên thể."
+    },
+    {
+     "wrong": "I never have I been there.",
+     "right": "I have never been there.",
+     "why": "Never ở giữa câu thì không đảo."
+    },
+    {
+     "wrong": "No sooner had I left when it started to rain.",
+     "right": "No sooner had I left than it started to rain.",
+     "why": "No sooner đi với than."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g9-grammar-29-q01",
+     "level": "recognition",
+     "prompt": "Nam can't swim, nor _____ ride a bike.",
+     "options": [
+      {
+       "id": "A",
+       "text": "can't he"
+      },
+      {
+       "id": "B",
+       "text": "can he"
+      },
+      {
+       "id": "C",
+       "text": "he can't"
+      },
+      {
+       "id": "D",
+       "text": "he can"
+      }
+     ],
+     "answer": "B",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not."
+    },
+    {
+     "id": "g9-grammar-29-q02",
+     "level": "recognition",
+     "prompt": "Never _____ such a beautiful beach.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I saw"
+      },
+      {
+       "id": "B",
+       "text": "I have seen"
+      },
+      {
+       "id": "C",
+       "text": "have I see"
+      },
+      {
+       "id": "D",
+       "text": "have I seen"
+      }
+     ],
+     "answer": "D",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3."
+    },
+    {
+     "id": "g9-grammar-29-q03",
+     "level": "recognition",
+     "prompt": "Not only _____, but he also plays the guitar.",
+     "options": [
+      {
+       "id": "A",
+       "text": "he sings"
+      },
+      {
+       "id": "B",
+       "text": "does he sings"
+      },
+      {
+       "id": "C",
+       "text": "do he sing"
+      },
+      {
+       "id": "D",
+       "text": "does he sing"
+      }
+     ],
+     "answer": "D",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ."
+    },
+    {
+     "id": "g9-grammar-29-q04",
+     "level": "recognition",
+     "prompt": "Hardly _____ when it started to rain.",
+     "options": [
+      {
+       "id": "A",
+       "text": "had we arrived"
+      },
+      {
+       "id": "B",
+       "text": "had we arrive"
+      },
+      {
+       "id": "C",
+       "text": "we arrived"
+      },
+      {
+       "id": "D",
+       "text": "we had arrived"
+      }
+     ],
+     "answer": "A",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than."
+    },
+    {
+     "id": "g9-grammar-29-q05",
+     "level": "recognition",
+     "prompt": "I _____ to Japan.",
+     "options": [
+      {
+       "id": "A",
+       "text": "have never been"
+      },
+      {
+       "id": "B",
+       "text": "have never be"
+      },
+      {
+       "id": "C",
+       "text": "never have I been"
+      },
+      {
+       "id": "D",
+       "text": "have I never been"
+      }
+     ],
+     "answer": "A",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats."
+    },
+    {
+     "id": "g9-grammar-29-q06",
+     "level": "recognition",
+     "prompt": "My parents don't drink coffee, nor _____ like tea.",
+     "options": [
+      {
+       "id": "A",
+       "text": "they do"
+      },
+      {
+       "id": "B",
+       "text": "don't they"
+      },
+      {
+       "id": "C",
+       "text": "do they"
+      },
+      {
+       "id": "D",
+       "text": "they don't"
+      }
+     ],
+     "answer": "C",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not."
+    },
+    {
+     "id": "g9-grammar-29-q07",
+     "level": "recognition",
+     "prompt": "Rarely _____ arrive late.",
+     "options": [
+      {
+       "id": "A",
+       "text": "do he"
+      },
+      {
+       "id": "B",
+       "text": "he do"
+      },
+      {
+       "id": "C",
+       "text": "does he"
+      },
+      {
+       "id": "D",
+       "text": "he does"
+      }
+     ],
+     "answer": "C",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3."
+    },
+    {
+     "id": "g9-grammar-29-q08",
+     "level": "recognition",
+     "prompt": "Not only _____ clever, but she is also kind.",
+     "options": [
+      {
+       "id": "A",
+       "text": "she are"
+      },
+      {
+       "id": "B",
+       "text": "she is"
+      },
+      {
+       "id": "C",
+       "text": "is she"
+      },
+      {
+       "id": "D",
+       "text": "are she"
+      }
+     ],
+     "answer": "C",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ."
+    },
+    {
+     "id": "g9-grammar-29-q09",
+     "level": "recognition",
+     "prompt": "No sooner had I closed my eyes _____ the phone rang.",
+     "options": [
+      {
+       "id": "A",
+       "text": "then"
+      },
+      {
+       "id": "B",
+       "text": "that"
+      },
+      {
+       "id": "C",
+       "text": "as"
+      },
+      {
+       "id": "D",
+       "text": "than"
+      }
+     ],
+     "answer": "D",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than."
+    },
+    {
+     "id": "g9-grammar-29-q10",
+     "level": "recognition",
+     "prompt": "He _____ fish.",
+     "options": [
+      {
+       "id": "A",
+       "text": "does rarely eats"
+      },
+      {
+       "id": "B",
+       "text": "rarely eats"
+      },
+      {
+       "id": "C",
+       "text": "rarely eat"
+      },
+      {
+       "id": "D",
+       "text": "rarely does he eat"
+      }
+     ],
+     "answer": "B",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats."
+    },
+    {
+     "id": "g9-grammar-29-t1",
+     "level": "recognition",
+     "prompt": "Điền do, does hoặc did: Lan didn't cry, nor _____ she complain.",
+     "accept": [
+      "did"
+     ],
+     "explain": "Câu trước ở quá khứ (didn't) nên mượn did."
+    },
+    {
+     "id": "g9-grammar-29-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She isn't tired, nor isn't she hungry.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She isn't tired, nor she isn't hungry."
+      },
+      {
+       "id": "B",
+       "text": "She isn't tired, nor she is hungry."
+      },
+      {
+       "id": "C",
+       "text": "She isn't tired, nor isn't she hungry."
+      },
+      {
+       "id": "D",
+       "text": "She isn't tired, nor is she hungry."
+      }
+     ],
+     "answer": "D",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not."
+    },
+    {
+     "id": "g9-grammar-29-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Seldom we do eat in restaurants.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Seldom we eat in restaurants."
+      },
+      {
+       "id": "B",
+       "text": "Seldom do we eats in restaurants."
+      },
+      {
+       "id": "C",
+       "text": "Seldom we do eat in restaurants."
+      },
+      {
+       "id": "D",
+       "text": "Seldom do we eat in restaurants."
+      }
+     ],
+     "answer": "D",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3."
+    },
+    {
+     "id": "g9-grammar-29-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Not only they cleaned the room, but they also cooked dinner.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Not only did they cleaned the room, but they also cooked dinner."
+      },
+      {
+       "id": "B",
+       "text": "Not only they did clean the room, but they also cooked dinner."
+      },
+      {
+       "id": "C",
+       "text": "Not only did they clean the room, but they also cooked dinner."
+      },
+      {
+       "id": "D",
+       "text": "Not only they cleaned the room, but they also cooked dinner."
+      }
+     ],
+     "answer": "C",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ."
+    },
+    {
+     "id": "g9-grammar-29-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Hardly had the lesson begun that the lights went out.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Hardly had the lesson begun when the lights went out."
+      },
+      {
+       "id": "B",
+       "text": "Hardly had the lesson begun so the lights went out."
+      },
+      {
+       "id": "C",
+       "text": "Hardly had the lesson begun then the lights went out."
+      },
+      {
+       "id": "D",
+       "text": "Hardly had the lesson begun that the lights went out."
+      }
+     ],
+     "answer": "A",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than."
+    },
+    {
+     "id": "g9-grammar-29-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She have never driven a car.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She never has she driven a car."
+      },
+      {
+       "id": "B",
+       "text": "She has never drive a car."
+      },
+      {
+       "id": "C",
+       "text": "She have never driven a car."
+      },
+      {
+       "id": "D",
+       "text": "She has never driven a car."
+      }
+     ],
+     "answer": "D",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats."
+    },
+    {
+     "id": "g9-grammar-29-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He didn't phone me, nor did he sent a message.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He didn't phone me, nor did he send a message."
+      },
+      {
+       "id": "B",
+       "text": "He didn't phone me, nor did he sent a message."
+      },
+      {
+       "id": "C",
+       "text": "He didn't phone me, nor he did send a message."
+      },
+      {
+       "id": "D",
+       "text": "He didn't phone me, nor he sent a message."
+      }
+     ],
+     "answer": "A",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not."
+    },
+    {
+     "id": "g9-grammar-29-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Never has she feel so happy.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Never has she feel so happy."
+      },
+      {
+       "id": "B",
+       "text": "Never she has felt so happy."
+      },
+      {
+       "id": "C",
+       "text": "Never has she felt so happy."
+      },
+      {
+       "id": "D",
+       "text": "Never have she felt so happy."
+      }
+     ],
+     "answer": "C",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3."
+    },
+    {
+     "id": "g9-grammar-29-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Only then I realised my mistake.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Only then I realised my mistake."
+      },
+      {
+       "id": "B",
+       "text": "Only then did I realise my mistake."
+      },
+      {
+       "id": "C",
+       "text": "Only then did I realised my mistake."
+      },
+      {
+       "id": "D",
+       "text": "Only then I did realise my mistake."
+      }
+     ],
+     "answer": "B",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ."
+    },
+    {
+     "id": "g9-grammar-29-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “No sooner had he leave than his friends came.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "No sooner had he leave than his friends came."
+      },
+      {
+       "id": "B",
+       "text": "No sooner had he left than his friends came."
+      },
+      {
+       "id": "C",
+       "text": "No sooner he left than his friends came."
+      },
+      {
+       "id": "D",
+       "text": "No sooner he had left than his friends came."
+      }
+     ],
+     "answer": "B",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than."
+    },
+    {
+     "id": "g9-grammar-29-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My brother does seldom gets up late.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My brother seldom gets up late."
+      },
+      {
+       "id": "B",
+       "text": "My brother does seldom gets up late."
+      },
+      {
+       "id": "C",
+       "text": "My brother seldom does he get up late."
+      },
+      {
+       "id": "D",
+       "text": "My brother seldom get up late."
+      }
+     ],
+     "answer": "A",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats."
+    },
+    {
+     "id": "g9-grammar-29-t2",
+     "level": "understanding",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: I have never seen such a big fish. → Never _____ such a big fish.",
+     "accept": [
+      "have I seen",
+      "have I ever seen"
+     ],
+     "explain": "Never đứng đầu câu: đưa have lên trước I."
+    },
+    {
+     "id": "g9-grammar-29-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi không biết hát và cũng không biết nhảy.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I can't sing, nor I can dance."
+      },
+      {
+       "id": "B",
+       "text": "I can't sing, nor can't I dance."
+      },
+      {
+       "id": "C",
+       "text": "I can't sing, nor can I dance."
+      },
+      {
+       "id": "D",
+       "text": "I can't sing, nor can I dancing."
+      }
+     ],
+     "answer": "C",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not."
+    },
+    {
+     "id": "g9-grammar-29-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chưa bao giờ tôi gặp một người tốt bụng như vậy.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Never have I meet such a kind person."
+      },
+      {
+       "id": "B",
+       "text": "Never I met such a kind person."
+      },
+      {
+       "id": "C",
+       "text": "Never I have met such a kind person."
+      },
+      {
+       "id": "D",
+       "text": "Never have I met such a kind person."
+      }
+     ],
+     "answer": "D",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3."
+    },
+    {
+     "id": "g9-grammar-29-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Mãi đến lúc đó tôi mới hiểu.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Only then did I understand."
+      },
+      {
+       "id": "B",
+       "text": "Only then do I understood."
+      },
+      {
+       "id": "C",
+       "text": "Only then I understood."
+      },
+      {
+       "id": "D",
+       "text": "Only then did I understood."
+      }
+     ],
+     "answer": "A",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ."
+    },
+    {
+     "id": "g9-grammar-29-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi vừa đi ngủ thì chuông cửa reo.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Hardly I had gone to bed when the doorbell rang."
+      },
+      {
+       "id": "B",
+       "text": "Hardly had I went to bed when the doorbell rang."
+      },
+      {
+       "id": "C",
+       "text": "Hardly had I gone to bed when the doorbell rang."
+      },
+      {
+       "id": "D",
+       "text": "Hardly I went to bed when the doorbell rang."
+      }
+     ],
+     "answer": "C",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than."
+    },
+    {
+     "id": "g9-grammar-29-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi chưa bao giờ ăn món này.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I have never eat this dish."
+      },
+      {
+       "id": "B",
+       "text": "I have I never eaten this dish."
+      },
+      {
+       "id": "C",
+       "text": "I have never eaten this dish."
+      },
+      {
+       "id": "D",
+       "text": "I never have I eaten this dish."
+      }
+     ],
+     "answer": "C",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats."
+    },
+    {
+     "id": "g9-grammar-29-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cô ấy không thích môn Toán và cũng không thích môn Lí.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "She doesn't like maths, nor doesn't she like physics."
+      },
+      {
+       "id": "B",
+       "text": "She doesn't like maths, nor does she like physics."
+      },
+      {
+       "id": "C",
+       "text": "She doesn't like maths, nor she likes physics."
+      },
+      {
+       "id": "D",
+       "text": "She doesn't like maths, nor does she likes physics."
+      }
+     ],
+     "answer": "B",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not."
+    },
+    {
+     "id": "g9-grammar-29-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hiếm khi chúng tôi thấy tuyết ở đây.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Rarely do we see snow here."
+      },
+      {
+       "id": "B",
+       "text": "Rarely we see snow here."
+      },
+      {
+       "id": "C",
+       "text": "Rarely do we sees snow here."
+      },
+      {
+       "id": "D",
+       "text": "Rarely we do see snow here."
+      }
+     ],
+     "answer": "A",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3."
+    },
+    {
+     "id": "g9-grammar-29-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Lúc đó không những trời lạnh mà còn mưa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Not only was it cold, but it was also raining."
+      },
+      {
+       "id": "B",
+       "text": "Not only were it cold, but it was also raining."
+      },
+      {
+       "id": "C",
+       "text": "Not only it were cold, but it was also raining."
+      },
+      {
+       "id": "D",
+       "text": "Not only it was cold, but it was also raining."
+      }
+     ],
+     "answer": "A",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ."
+    },
+    {
+     "id": "g9-grammar-29-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cô ấy vừa về đến nhà thì trời bắt đầu mưa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "No sooner she got home than it began to rain."
+      },
+      {
+       "id": "B",
+       "text": "No sooner she had got home than it began to rain."
+      },
+      {
+       "id": "C",
+       "text": "No sooner had she get home than it began to rain."
+      },
+      {
+       "id": "D",
+       "text": "No sooner had she got home than it began to rain."
+      }
+     ],
+     "answer": "D",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than."
+    },
+    {
+     "id": "g9-grammar-29-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hiếm khi Nam đi học muộn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Rarely Nam is late for school."
+      },
+      {
+       "id": "B",
+       "text": "Rarely is Nam late for school."
+      },
+      {
+       "id": "C",
+       "text": "Rarely are Nam late for school."
+      },
+      {
+       "id": "D",
+       "text": "Nam rarely are late for school."
+      }
+     ],
+     "answer": "B",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats."
+    },
+    {
+     "id": "g9-grammar-29-t3",
+     "level": "application",
+     "prompt": "Viết lại câu bằng nor: He can't drive a car and he can't ride a motorbike. → He can't drive a car, nor _____ a motorbike.",
+     "accept": [
+      "can he ride"
+     ],
+     "explain": "Nor + can + he + động từ nguyên thể."
+    },
+    {
+     "id": "g9-grammar-29-m01",
+     "level": "test",
+     "prompt": "The film wasn't long, nor _____ boring.",
+     "options": [
+      {
+       "id": "A",
+       "text": "was it"
+      },
+      {
+       "id": "B",
+       "text": "wasn't it"
+      },
+      {
+       "id": "C",
+       "text": "it wasn't"
+      },
+      {
+       "id": "D",
+       "text": "it was"
+      }
+     ],
+     "answer": "A",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-29-m02",
+     "level": "test",
+     "prompt": "Never _____ that I would win.",
+     "options": [
+      {
+       "id": "A",
+       "text": "did I think"
+      },
+      {
+       "id": "B",
+       "text": "I did think"
+      },
+      {
+       "id": "C",
+       "text": "I thought"
+      },
+      {
+       "id": "D",
+       "text": "did I thought"
+      }
+     ],
+     "answer": "A",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-29-m03",
+     "level": "test",
+     "prompt": "Only after the exam _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "she relaxed"
+      },
+      {
+       "id": "B",
+       "text": "did she relaxed"
+      },
+      {
+       "id": "C",
+       "text": "did she relax"
+      },
+      {
+       "id": "D",
+       "text": "she did relax"
+      }
+     ],
+     "answer": "C",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-29-m04",
+     "level": "test",
+     "prompt": "Hardly _____ when he fell asleep.",
+     "options": [
+      {
+       "id": "A",
+       "text": "had the film start"
+      },
+      {
+       "id": "B",
+       "text": "the film started"
+      },
+      {
+       "id": "C",
+       "text": "the film had started"
+      },
+      {
+       "id": "D",
+       "text": "had the film started"
+      }
+     ],
+     "answer": "D",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-29-m05",
+     "level": "test",
+     "prompt": "We _____ down when the bell rang.",
+     "options": [
+      {
+       "id": "A",
+       "text": "had hardly sit"
+      },
+      {
+       "id": "B",
+       "text": "had hardly sat"
+      },
+      {
+       "id": "C",
+       "text": "had we hardly sat"
+      },
+      {
+       "id": "D",
+       "text": "hardly had we sat"
+      }
+     ],
+     "answer": "B",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-29-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “We haven't seen the play, nor have we reads the book.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We haven't seen the play, nor we have read the book."
+      },
+      {
+       "id": "B",
+       "text": "We haven't seen the play, nor have we reads the book."
+      },
+      {
+       "id": "C",
+       "text": "We haven't seen the play, nor haven't we read the book."
+      },
+      {
+       "id": "D",
+       "text": "We haven't seen the play, nor have we read the book."
+      }
+     ],
+     "answer": "D",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-29-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “Rarely the shop be open on Sundays.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Rarely are the shop open on Sundays."
+      },
+      {
+       "id": "B",
+       "text": "Rarely is the shop open on Sundays."
+      },
+      {
+       "id": "C",
+       "text": "Rarely the shop be open on Sundays."
+      },
+      {
+       "id": "D",
+       "text": "Rarely the shop is open on Sundays."
+      }
+     ],
+     "answer": "B",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-29-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “Not only Mai can draw, but she can also sing.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Not only can Mai drawing, but she can also sing."
+      },
+      {
+       "id": "B",
+       "text": "Not only can Mai draw, but she can also sing."
+      },
+      {
+       "id": "C",
+       "text": "Not only Mai can draw, but she can also sing."
+      },
+      {
+       "id": "D",
+       "text": "Not only can Mai draws, but she can also sing."
+      }
+     ],
+     "answer": "B",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-29-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “No sooner had they finished dinner that the guests arrived.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "No sooner had they finished dinner then the guests arrived."
+      },
+      {
+       "id": "B",
+       "text": "No sooner had they finished dinner that the guests arrived."
+      },
+      {
+       "id": "C",
+       "text": "No sooner had they finished dinner than the guests arrived."
+      },
+      {
+       "id": "D",
+       "text": "No sooner had they finished dinner as the guests arrived."
+      }
+     ],
+     "answer": "C",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-29-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “My parents do seldom goes to the cinema.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My parents seldom goes to the cinema."
+      },
+      {
+       "id": "B",
+       "text": "My parents do seldom goes to the cinema."
+      },
+      {
+       "id": "C",
+       "text": "My parents seldom do they go to the cinema."
+      },
+      {
+       "id": "D",
+       "text": "My parents seldom go to the cinema."
+      }
+     ],
+     "answer": "D",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-29-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Họ đã không đến và cũng không gọi điện.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "They didn't come, nor didn't they call."
+      },
+      {
+       "id": "B",
+       "text": "They didn't come, nor they called."
+      },
+      {
+       "id": "C",
+       "text": "They didn't come, nor did they call."
+      },
+      {
+       "id": "D",
+       "text": "They didn't come, nor did they called."
+      }
+     ],
+     "answer": "C",
+     "explain": "Nor nối hai câu: đưa trợ động từ hoặc be lên trước chủ ngữ, như câu hỏi. Nor đã có nghĩa không nên không thêm not.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-29-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Hiếm khi cô ấy than phiền.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Seldom she complains."
+      },
+      {
+       "id": "B",
+       "text": "Seldom does she complains."
+      },
+      {
+       "id": "C",
+       "text": "Seldom do she complain."
+      },
+      {
+       "id": "D",
+       "text": "Seldom does she complain."
+      }
+     ],
+     "answer": "D",
+     "explain": "Never, rarely, seldom đứng đầu câu thì đảo: trợ động từ hoặc be + chủ ngữ. Mượn do, does, did thì động từ về nguyên thể; sau have, has dùng V3.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-29-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Không những anh ấy quên tên tôi mà còn quên cả số điện thoại của tôi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Not only did he forget my name, but he also forgot my phone number."
+      },
+      {
+       "id": "B",
+       "text": "Not only did he forgot my name, but he also forgot my phone number."
+      },
+      {
+       "id": "C",
+       "text": "Not only he did forget my name, but he also forgot my phone number."
+      },
+      {
+       "id": "D",
+       "text": "Not only he forgot my name, but he also forgot my phone number."
+      }
+     ],
+     "answer": "A",
+     "explain": "Not only, Only then, Only after + danh từ đứng đầu câu: đảo trợ động từ hoặc be lên trước chủ ngữ.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-29-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi vừa đến ga thì tàu chạy.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Hardly we reached the station when the train left."
+      },
+      {
+       "id": "B",
+       "text": "Hardly we had reached the station when the train left."
+      },
+      {
+       "id": "C",
+       "text": "Hardly had we reached the station when the train left."
+      },
+      {
+       "id": "D",
+       "text": "Hardly had we reach the station when the train left."
+      }
+     ],
+     "answer": "C",
+     "explain": "Hardly had + chủ ngữ + V3 + when. No sooner had + chủ ngữ + V3 + than.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-29-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Bà tôi chưa bao giờ đi máy bay.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandmother never has she travelled by plane."
+      },
+      {
+       "id": "B",
+       "text": "My grandmother has never travelled by plane."
+      },
+      {
+       "id": "C",
+       "text": "My grandmother has never travel by plane."
+      },
+      {
+       "id": "D",
+       "text": "My grandmother have never travelled by plane."
+      }
+     ],
+     "answer": "B",
+     "explain": "Chỉ đảo khi từ phủ định đứng đầu câu. Chủ ngữ đứng đầu thì giữ trật tự thường: I have never, he rarely eats.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Câu mở đầu bằng từ phủ định, viết tiếp thế nào?",
+    "branches": [
+     {
+      "when": "Sau câu phủ định, thêm một ý phủ định",
+      "use": "nor + trợ động từ + S + V",
+      "example": "He can't sing, nor can he dance."
+     },
+     {
+      "when": "Nhấn mạnh “chưa bao giờ, hiếm khi”",
+      "use": "Never, Rarely, Seldom + trợ động từ + S",
+      "example": "Never have I been so happy."
+     },
+     {
+      "when": "Không những ... mà còn",
+      "use": "Not only + trợ động từ + S + V, but S also + V",
+      "example": "Not only does she sing, but she also dances."
+     },
+     {
+      "when": "Vừa mới ... thì",
+      "use": "Hardly had + S + V3 + when",
+      "example": "Hardly had I sat down when he came."
+     },
+     {
+      "when": "Từ phủ định ở giữa câu",
+      "use": "không đảo",
+      "example": "I have never been so happy."
      }
     ]
    }
