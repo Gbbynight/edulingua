@@ -3,13 +3,14 @@
  "stages": [
   {
    "title": "Câu và danh từ",
-   "note": "Viết câu đơn; nói về đồ vật, số lượng và vật của ai",
+   "note": "Viết câu đơn; nói về đồ vật, số lượng, vật của ai; dùng everyone, nobody, something",
    "topics": [
     "simple-sentences",
     "possessive-adjectives-pronouns",
     "articles",
     "countable-uncountable",
     "some-any",
+    "indefinite-pronouns",
     "quantifiers",
     "how-much-how-many"
    ],
@@ -91,12 +92,33 @@
      {
       "id": "g7-on-tap-1-4",
       "level": "review",
-      "prompt": "Điền dạng đúng: These books belong to Mai and Lan. They are (they) _____.",
-      "accept": [
-       "theirs"
+      "prompt": "_____ in my family plays the piano, but my sister plays the guitar.",
+      "options": [
+       {
+        "id": "A",
+        "text": "Somebody don't"
+       },
+       {
+        "id": "B",
+        "text": "Nobody"
+       },
+       {
+        "id": "C",
+        "text": "Anybody"
+       },
+       {
+        "id": "D",
+        "text": "Nothing"
+       }
       ],
-      "explain": "Không có danh từ theo sau nên dùng theirs.",
-      "topic": "possessive-adjectives-pronouns"
+      "answer": "B",
+      "explain": "Nobody là không ai, đi với động từ số ít ở dạng khẳng định: plays.",
+      "why": {
+       "A": "Somebody là số ít và câu đã có động từ plays.",
+       "C": "Câu khẳng định này cần nghĩa không ai; anybody không dùng ở đây.",
+       "D": "Nothing chỉ vật, không chơi đàn được."
+      },
+      "topic": "indefinite-pronouns"
      },
      {
       "id": "g7-on-tap-1-5",
@@ -7840,6 +7862,1376 @@
       "when": "Nghĩa “bất kỳ”",
       "use": "any",
       "example": "Take any seat you like."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g7-grammar-26",
+   "slug": "indefinite-pronouns",
+   "titleVi": "Everyone, nobody, something và động từ",
+   "titleEn": "Indefinite Pronouns and Singular Verbs",
+   "core": false,
+   "units": [],
+   "goal": "Ghép đúng các từ everyone, nobody, something. Chia động từ số ít sau các từ này và đặt tính từ đúng chỗ.",
+   "theory": [
+    {
+     "title": "Ghép 7 mảnh thành 12 từ",
+     "items": [
+      "Nửa đầu: some- (nào đó), any- (bất kì), no- (không), every- (mọi).",
+      "Nửa sau: -body, -one chỉ người và nghĩa như nhau; -thing chỉ vật hoặc việc.",
+      "Viết liền một từ: something, anybody. Riêng no one viết rời."
+     ]
+    },
+    {
+     "title": "Luôn đi với động từ số ít",
+     "items": [
+      "Everyone nghĩa là mọi người, nhưng tiếng Anh tính là từng người một nên động từ như với he, she, it.",
+      "Everyone likes music. Nobody is at home. Something has happened.",
+      "Câu hỏi: Does anyone know? Is everything ready?"
+     ]
+    },
+    {
+     "title": "Mẹo nhìn chữ s ở hiện tại đơn",
+     "items": [
+      "Danh từ số nhiều có s thì động từ không s: Dogs eat bones.",
+      "Danh từ số ít không có s đó thì động từ có s: A dog eats bones.",
+      "Mẹo này không dùng cho danh từ số nhiều đặc biệt (Children eat), danh từ số ít vốn có s (The bus stops here), I và you (I eat) và các thì khác (A dog will eat).",
+      "Everyone không có s, nên động từ có s: Everyone eats."
+     ]
+    },
+    {
+     "title": "Some- hay any-?",
+     "items": [
+      "Khẳng định: some-. There is something in the box.",
+      "Phủ định và câu hỏi: any-. There isn't anything in the box. Is there anything in the box?",
+      "Any- trong câu khẳng định nghĩa là bất kì: Anyone can join.",
+      "Lời mời dùng some-: Would you like something to drink?"
+     ]
+    },
+    {
+     "title": "Chỉ phủ định một lần",
+     "items": [
+      "Nobody came. hoặc I didn't see anybody.",
+      "Không viết Nobody didn't come, I didn't see nobody."
+     ]
+    },
+    {
+     "title": "Tính từ đứng sau",
+     "items": [
+      "Với danh từ thường, tính từ đứng trước: a new song.",
+      "Với something, anyone, nothing, tính từ đứng sau: something new, nothing special.",
+      "Else (khác) cũng đứng sau: anything else, someone else."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "everyone / nobody / something + V số ít",
+     "use": "Chia động từ như với he, she, it.",
+     "example": "Everybody needs a friend."
+    },
+    {
+     "pattern": "nobody / nothing + V khẳng định",
+     "use": "Đã có nghĩa phủ định, không thêm not.",
+     "example": "Nothing is free here."
+    },
+    {
+     "pattern": "something / anyone + tính từ",
+     "use": "Tính từ đứng ngay sau.",
+     "example": "I want something hot."
+    }
+   ],
+   "examples": [
+    {
+     "en": "*Everyone is* ready for the trip.",
+     "vi": "Mọi người đã sẵn sàng cho chuyến đi."
+    },
+    {
+     "en": "*Somebody has* left the light on.",
+     "vi": "Ai đó đã để đèn sáng."
+    },
+    {
+     "en": "*Nobody lives* on that island.",
+     "vi": "Không ai sống trên hòn đảo đó."
+    },
+    {
+     "en": "*Does anyone* want this seat?",
+     "vi": "Có ai muốn ngồi chỗ này không?"
+    },
+    {
+     "en": "I don't want *anything* for my birthday.",
+     "vi": "Sinh nhật này tôi không muốn quà gì."
+    },
+    {
+     "en": "*Everything* in the kitchen *smells* good.",
+     "vi": "Mọi thứ trong bếp đều thơm."
+    },
+    {
+     "en": "Tell me *something interesting*.",
+     "vi": "Kể cho tôi nghe điều gì thú vị đi."
+    },
+    {
+     "en": "Ask *someone else*, please.",
+     "vi": "Bạn hỏi người khác nhé."
+    }
+   ],
+   "words": [
+    {
+     "word": "everyone",
+     "ipa": "/ˈevriwʌn/"
+    },
+    {
+     "word": "somebody",
+     "ipa": "/ˈsʌmbədi/"
+    },
+    {
+     "word": "nobody",
+     "ipa": "/ˈnəʊbədi/"
+    },
+    {
+     "word": "no one",
+     "ipa": "/ˈnəʊ wʌn/"
+    },
+    {
+     "word": "nothing",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    {
+     "word": "anything",
+     "ipa": "/ˈeniθɪŋ/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "Everyone are happy.",
+     "right": "Everyone is happy.",
+     "why": "Everyone đi với động từ số ít."
+    },
+    {
+     "wrong": "Nobody don't like him.",
+     "right": "Nobody likes him.",
+     "why": "Nobody đã có nghĩa phủ định, không thêm don't."
+    },
+    {
+     "wrong": "I don't know nothing.",
+     "right": "I don't know anything.",
+     "why": "Câu đã có don't nên dùng anything."
+    },
+    {
+     "wrong": "She bought new something.",
+     "right": "She bought something new.",
+     "why": "Tính từ đứng sau something."
+    },
+    {
+     "wrong": "Do anybody have a pen?",
+     "right": "Does anybody have a pen?",
+     "why": "Anybody là số ít nên dùng does."
+    },
+    {
+     "wrong": "Everything are cheap here.",
+     "right": "Everything is cheap here.",
+     "why": "Everything đi với is."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g7-grammar-26-q01",
+     "level": "recognition",
+     "prompt": "Everyone in my class _____ our new teacher.",
+     "options": [
+      {
+       "id": "A",
+       "text": "liking"
+      },
+      {
+       "id": "B",
+       "text": "likes"
+      },
+      {
+       "id": "C",
+       "text": "are liking"
+      },
+      {
+       "id": "D",
+       "text": "like"
+      }
+     ],
+     "answer": "B",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does."
+    },
+    {
+     "id": "g7-grammar-26-q02",
+     "level": "recognition",
+     "prompt": "There isn't _____ in the fridge. We need to go shopping.",
+     "options": [
+      {
+       "id": "A",
+       "text": "someone"
+      },
+      {
+       "id": "B",
+       "text": "nothing"
+      },
+      {
+       "id": "C",
+       "text": "anything"
+      },
+      {
+       "id": "D",
+       "text": "something"
+      }
+     ],
+     "answer": "C",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa."
+    },
+    {
+     "id": "g7-grammar-26-q03",
+     "level": "recognition",
+     "prompt": "_____ in the team wears a blue shirt.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Everything"
+      },
+      {
+       "id": "B",
+       "text": "Anything"
+      },
+      {
+       "id": "C",
+       "text": "Something"
+      },
+      {
+       "id": "D",
+       "text": "Everyone"
+      }
+     ],
+     "answer": "D",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không."
+    },
+    {
+     "id": "g7-grammar-26-q04",
+     "level": "recognition",
+     "prompt": "No one _____ to the meeting yesterday.",
+     "options": [
+      {
+       "id": "A",
+       "text": "doesn't come"
+      },
+      {
+       "id": "B",
+       "text": "not came"
+      },
+      {
+       "id": "C",
+       "text": "didn't come"
+      },
+      {
+       "id": "D",
+       "text": "came"
+      }
+     ],
+     "answer": "D",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything."
+    },
+    {
+     "id": "g7-grammar-26-q05",
+     "level": "recognition",
+     "prompt": "I have _____ to show you.",
+     "options": [
+      {
+       "id": "A",
+       "text": "something a funny"
+      },
+      {
+       "id": "B",
+       "text": "funny something"
+      },
+      {
+       "id": "C",
+       "text": "something funnily"
+      },
+      {
+       "id": "D",
+       "text": "something funny"
+      }
+     ],
+     "answer": "D",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g7-grammar-26-q06",
+     "level": "recognition",
+     "prompt": "Nobody _____ the answer to this question.",
+     "options": [
+      {
+       "id": "A",
+       "text": "know"
+      },
+      {
+       "id": "B",
+       "text": "knows"
+      },
+      {
+       "id": "C",
+       "text": "are knowing"
+      },
+      {
+       "id": "D",
+       "text": "have known"
+      }
+     ],
+     "answer": "B",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does."
+    },
+    {
+     "id": "g7-grammar-26-q07",
+     "level": "recognition",
+     "prompt": "Listen! _____ is singing in the next room.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Someone"
+      },
+      {
+       "id": "B",
+       "text": "No one"
+      },
+      {
+       "id": "C",
+       "text": "Anything"
+      },
+      {
+       "id": "D",
+       "text": "Anyone"
+      }
+     ],
+     "answer": "A",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa."
+    },
+    {
+     "id": "g7-grammar-26-q08",
+     "level": "recognition",
+     "prompt": "My grandma can cook _____: soup, cakes and noodles.",
+     "options": [
+      {
+       "id": "A",
+       "text": "someone"
+      },
+      {
+       "id": "B",
+       "text": "everyone"
+      },
+      {
+       "id": "C",
+       "text": "everything"
+      },
+      {
+       "id": "D",
+       "text": "everybody"
+      }
+     ],
+     "answer": "C",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không."
+    },
+    {
+     "id": "g7-grammar-26-q09",
+     "level": "recognition",
+     "prompt": "Nothing _____ after the storm.",
+     "options": [
+      {
+       "id": "A",
+       "text": "happened"
+      },
+      {
+       "id": "B",
+       "text": "didn't happen"
+      },
+      {
+       "id": "C",
+       "text": "wasn't happened"
+      },
+      {
+       "id": "D",
+       "text": "not happen"
+      }
+     ],
+     "answer": "A",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything."
+    },
+    {
+     "id": "g7-grammar-26-q10",
+     "level": "recognition",
+     "prompt": "Would you like _____?",
+     "options": [
+      {
+       "id": "A",
+       "text": "something else"
+      },
+      {
+       "id": "B",
+       "text": "other something"
+      },
+      {
+       "id": "C",
+       "text": "something other"
+      },
+      {
+       "id": "D",
+       "text": "else something"
+      }
+     ],
+     "answer": "A",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g7-grammar-26-t1",
+     "level": "recognition",
+     "prompt": "Chia động từ ở hiện tại đơn: Everyone in my house (like) _____ noodles.",
+     "accept": [
+      "likes"
+     ],
+     "explain": "Everyone đi với động từ số ít nên thêm -s."
+    },
+    {
+     "id": "g7-grammar-26-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Something am wrong with my bike.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Something is wrong with my bike."
+      },
+      {
+       "id": "B",
+       "text": "Something be wrong with my bike."
+      },
+      {
+       "id": "C",
+       "text": "Something are wrong with my bike."
+      },
+      {
+       "id": "D",
+       "text": "Something am wrong with my bike."
+      }
+     ],
+     "answer": "A",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does."
+    },
+    {
+     "id": "g7-grammar-26-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I didn't meet nothing at the park yesterday.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I didn't meet nobody at the park yesterday."
+      },
+      {
+       "id": "B",
+       "text": "I didn't meet no one at the park yesterday."
+      },
+      {
+       "id": "C",
+       "text": "I didn't meet anybody at the park yesterday."
+      },
+      {
+       "id": "D",
+       "text": "I didn't meet nothing at the park yesterday."
+      }
+     ],
+     "answer": "C",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa."
+    },
+    {
+     "id": "g7-grammar-26-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Nothing in my family wants to cook tonight.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Anything in my family wants to cook tonight."
+      },
+      {
+       "id": "B",
+       "text": "Everything in my family wants to cook tonight."
+      },
+      {
+       "id": "C",
+       "text": "Nothing in my family wants to cook tonight."
+      },
+      {
+       "id": "D",
+       "text": "Nobody in my family wants to cook tonight."
+      }
+     ],
+     "answer": "D",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không."
+    },
+    {
+     "id": "g7-grammar-26-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Nobody don't live in that old house.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nobody not lives in that old house."
+      },
+      {
+       "id": "B",
+       "text": "Nobody doesn't live in that old house."
+      },
+      {
+       "id": "C",
+       "text": "Nobody don't live in that old house."
+      },
+      {
+       "id": "D",
+       "text": "Nobody lives in that old house."
+      }
+     ],
+     "answer": "D",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything."
+    },
+    {
+     "id": "g7-grammar-26-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “There was nothing interest on TV last night.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There was interesting nothing on TV last night."
+      },
+      {
+       "id": "B",
+       "text": "There was nothing interesting on TV last night."
+      },
+      {
+       "id": "C",
+       "text": "There was nothing interestingly on TV last night."
+      },
+      {
+       "id": "D",
+       "text": "There was nothing interest on TV last night."
+      }
+     ],
+     "answer": "B",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g7-grammar-26-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Everybody having a dream.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Everybody having a dream."
+      },
+      {
+       "id": "B",
+       "text": "Everybody has a dream."
+      },
+      {
+       "id": "C",
+       "text": "Everybody are having a dream."
+      },
+      {
+       "id": "D",
+       "text": "Everybody have a dream."
+      }
+     ],
+     "answer": "B",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does."
+    },
+    {
+     "id": "g7-grammar-26-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “There is some things in my eye.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is some things in my eye."
+      },
+      {
+       "id": "B",
+       "text": "There is anything in my eye."
+      },
+      {
+       "id": "C",
+       "text": "There is something in my eye."
+      },
+      {
+       "id": "D",
+       "text": "There is any thing in my eye."
+      }
+     ],
+     "answer": "C",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa."
+    },
+    {
+     "id": "g7-grammar-26-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I want to tell you someone important about the test.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I want to tell you someone important about the test."
+      },
+      {
+       "id": "B",
+       "text": "I want to tell you something important about the test."
+      },
+      {
+       "id": "C",
+       "text": "I want to tell you somebody important about the test."
+      },
+      {
+       "id": "D",
+       "text": "I want to tell you some one important about the test."
+      }
+     ],
+     "answer": "B",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không."
+    },
+    {
+     "id": "g7-grammar-26-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I can't hear no thing. Please speak louder.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I can't hear no thing. Please speak louder."
+      },
+      {
+       "id": "B",
+       "text": "I can't hear nobody. Please speak louder."
+      },
+      {
+       "id": "C",
+       "text": "I can't hear nothing. Please speak louder."
+      },
+      {
+       "id": "D",
+       "text": "I can't hear anything. Please speak louder."
+      }
+     ],
+     "answer": "D",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything."
+    },
+    {
+     "id": "g7-grammar-26-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Let's do something difference this weekend.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Let's do something different this weekend."
+      },
+      {
+       "id": "B",
+       "text": "Let's do something difference this weekend."
+      },
+      {
+       "id": "C",
+       "text": "Let's do different something this weekend."
+      },
+      {
+       "id": "D",
+       "text": "Let's do something differ this weekend."
+      }
+     ],
+     "answer": "A",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g7-grammar-26-t2",
+     "level": "understanding",
+     "prompt": "Điền một từ bắt đầu bằng any: My bag is empty. There isn't _____ in it.",
+     "accept": [
+      "anything"
+     ],
+     "explain": "Câu phủ định, nói về đồ vật nên dùng anything."
+    },
+    {
+     "id": "g7-grammar-26-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Mọi người trong gia đình tôi đều dậy sớm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Everyone in my family get up early."
+      },
+      {
+       "id": "B",
+       "text": "Everyone in my family getting up early."
+      },
+      {
+       "id": "C",
+       "text": "Everyone in my family are getting up early."
+      },
+      {
+       "id": "D",
+       "text": "Everyone in my family gets up early."
+      }
+     ],
+     "answer": "D",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does."
+    },
+    {
+     "id": "g7-grammar-26-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ai đó đã để quên cái ô ở đây.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Someone left an umbrella here."
+      },
+      {
+       "id": "B",
+       "text": "No one left an umbrella here."
+      },
+      {
+       "id": "C",
+       "text": "Everyone left an umbrella here."
+      },
+      {
+       "id": "D",
+       "text": "Anyone left an umbrella here."
+      }
+     ],
+     "answer": "A",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa."
+    },
+    {
+     "id": "g7-grammar-26-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Mọi người đều thích bộ phim đó.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nobody likes that film."
+      },
+      {
+       "id": "B",
+       "text": "Everything likes that film."
+      },
+      {
+       "id": "C",
+       "text": "Everybody likes that film."
+      },
+      {
+       "id": "D",
+       "text": "Somebody likes that film."
+      }
+     ],
+     "answer": "C",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không."
+    },
+    {
+     "id": "g7-grammar-26-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Không ai giúp tôi cả.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nobody didn't help me."
+      },
+      {
+       "id": "B",
+       "text": "Nobody helped me."
+      },
+      {
+       "id": "C",
+       "text": "Nobody wasn't help me."
+      },
+      {
+       "id": "D",
+       "text": "Nobody not helped me."
+      }
+     ],
+     "answer": "B",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything."
+    },
+    {
+     "id": "g7-grammar-26-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi muốn ăn gì đó ngọt.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I want to eat something sweetly."
+      },
+      {
+       "id": "B",
+       "text": "I want to eat something sweet."
+      },
+      {
+       "id": "C",
+       "text": "I want to eat something sweetness."
+      },
+      {
+       "id": "D",
+       "text": "I want to eat sweet something."
+      }
+     ],
+     "answer": "B",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g7-grammar-26-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Không có gì trong hộp bút của tôi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "There be nothing in my pencil case."
+      },
+      {
+       "id": "B",
+       "text": "There are nothing in my pencil case."
+      },
+      {
+       "id": "C",
+       "text": "There is nothing in my pencil case."
+      },
+      {
+       "id": "D",
+       "text": "There were nothing in my pencil case."
+      }
+     ],
+     "answer": "C",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does."
+    },
+    {
+     "id": "g7-grammar-26-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bạn có muốn ăn chút gì không?”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Would you like something to eat?"
+      },
+      {
+       "id": "B",
+       "text": "Would you like nothing to eat?"
+      },
+      {
+       "id": "C",
+       "text": "Would you like everything to eat?"
+      },
+      {
+       "id": "D",
+       "text": "Would you like someone to eat?"
+      }
+     ],
+     "answer": "A",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa."
+    },
+    {
+     "id": "g7-grammar-26-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi không mua gì ở chợ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I bought everything at the market."
+      },
+      {
+       "id": "B",
+       "text": "I bought nothing at the market."
+      },
+      {
+       "id": "C",
+       "text": "I bought something at the market."
+      },
+      {
+       "id": "D",
+       "text": "I bought nobody at the market."
+      }
+     ],
+     "answer": "B",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không."
+    },
+    {
+     "id": "g7-grammar-26-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hôm nay tôi không gặp ai.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I didn't see anyone today."
+      },
+      {
+       "id": "B",
+       "text": "I didn't see nothing today."
+      },
+      {
+       "id": "C",
+       "text": "I didn't see no one today."
+      },
+      {
+       "id": "D",
+       "text": "I didn't see nobody today."
+      }
+     ],
+     "answer": "A",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything."
+    },
+    {
+     "id": "g7-grammar-26-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bạn có gặp ai nổi tiếng không?”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Did you meet famous anyone?"
+      },
+      {
+       "id": "B",
+       "text": "Did you meet anyone famously?"
+      },
+      {
+       "id": "C",
+       "text": "Did you meet anyone fame?"
+      },
+      {
+       "id": "D",
+       "text": "Did you meet anyone famous?"
+      }
+     ],
+     "answer": "D",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g7-grammar-26-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: There isn't anybody in the garden. → There is _____ in the garden.",
+     "accept": [
+      "nobody",
+      "no one",
+      "no-one"
+     ],
+     "explain": "Not ... anybody bằng nghĩa với nobody, no one."
+    },
+    {
+     "id": "g7-grammar-26-m01",
+     "level": "test",
+     "prompt": "Somebody _____ at the door a minute ago.",
+     "options": [
+      {
+       "id": "A",
+       "text": "was"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "have"
+      },
+      {
+       "id": "D",
+       "text": "were"
+      }
+     ],
+     "answer": "A",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-26-m02",
+     "level": "test",
+     "prompt": "Lan is very quiet. She never says _____ in class.",
+     "options": [
+      {
+       "id": "A",
+       "text": "nobody"
+      },
+      {
+       "id": "B",
+       "text": "nothing"
+      },
+      {
+       "id": "C",
+       "text": "anything"
+      },
+      {
+       "id": "D",
+       "text": "anyone"
+      }
+     ],
+     "answer": "C",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-26-m03",
+     "level": "test",
+     "prompt": "_____ called Mr Hai is waiting for you.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Something"
+      },
+      {
+       "id": "B",
+       "text": "Nothing"
+      },
+      {
+       "id": "C",
+       "text": "Someone"
+      },
+      {
+       "id": "D",
+       "text": "Everything"
+      }
+     ],
+     "answer": "C",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-26-m04",
+     "level": "test",
+     "prompt": "Nobody in my class _____ speak Japanese.",
+     "options": [
+      {
+       "id": "A",
+       "text": "cannot"
+      },
+      {
+       "id": "B",
+       "text": "can"
+      },
+      {
+       "id": "C",
+       "text": "not can"
+      },
+      {
+       "id": "D",
+       "text": "can't"
+      }
+     ],
+     "answer": "B",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-26-m05",
+     "level": "test",
+     "prompt": "We need _____ to carry this table.",
+     "options": [
+      {
+       "id": "A",
+       "text": "someone strength"
+      },
+      {
+       "id": "B",
+       "text": "strong someone"
+      },
+      {
+       "id": "C",
+       "text": "someone strongly"
+      },
+      {
+       "id": "D",
+       "text": "someone strong"
+      }
+     ],
+     "answer": "D",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-26-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “Is anyone want some more rice?” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Do anyone want some more rice?"
+      },
+      {
+       "id": "B",
+       "text": "Is anyone want some more rice?"
+      },
+      {
+       "id": "C",
+       "text": "Are anyone want some more rice?"
+      },
+      {
+       "id": "D",
+       "text": "Does anyone want some more rice?"
+      }
+     ],
+     "answer": "D",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-26-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “We don't know nothing in this town.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We don't know nobody in this town."
+      },
+      {
+       "id": "B",
+       "text": "We don't know anyone in this town."
+      },
+      {
+       "id": "C",
+       "text": "We don't know nothing in this town."
+      },
+      {
+       "id": "D",
+       "text": "We don't know no one in this town."
+      }
+     ],
+     "answer": "B",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-26-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “The box is empty. There is anything in it.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The box is empty. There is nothings in it."
+      },
+      {
+       "id": "B",
+       "text": "The box is empty. There is nothing in it."
+      },
+      {
+       "id": "C",
+       "text": "The box is empty. There is anything in it."
+      },
+      {
+       "id": "D",
+       "text": "The box is empty. There is any thing in it."
+      }
+     ],
+     "answer": "B",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-26-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “There is anything to worry about.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is not nothing to worry about."
+      },
+      {
+       "id": "B",
+       "text": "There is anything to worry about."
+      },
+      {
+       "id": "C",
+       "text": "There is nothing to worry about."
+      },
+      {
+       "id": "D",
+       "text": "There is nobody to worry about."
+      }
+     ],
+     "answer": "C",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-26-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “Is there anything cheapness in this shop?” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Is there anything cheaper in this shop?"
+      },
+      {
+       "id": "B",
+       "text": "Is there anything cheaply in this shop?"
+      },
+      {
+       "id": "C",
+       "text": "Is there anything cheapness in this shop?"
+      },
+      {
+       "id": "D",
+       "text": "Is there cheaper anything in this shop?"
+      }
+     ],
+     "answer": "A",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-26-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Mọi thứ trong cửa hàng này đều rẻ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Everything in this shop am cheap."
+      },
+      {
+       "id": "B",
+       "text": "Everything in this shop is cheap."
+      },
+      {
+       "id": "C",
+       "text": "Everything in this shop are cheap."
+      },
+      {
+       "id": "D",
+       "text": "Everything in this shop be cheap."
+      }
+     ],
+     "answer": "B",
+     "explain": "Everyone, somebody, nothing... đi với động từ số ít như he, she, it: is, was, has, động từ thêm -s hoặc -es; câu hỏi dùng does.",
+     "of": "application"
+    },
+    {
+     "id": "g7-grammar-26-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Có gì đó ở dưới gầm bàn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is something under the table."
+      },
+      {
+       "id": "B",
+       "text": "There is nothing under the table."
+      },
+      {
+       "id": "C",
+       "text": "There is everything under the table."
+      },
+      {
+       "id": "D",
+       "text": "There is someone under the table."
+      }
+     ],
+     "answer": "A",
+     "explain": "Câu khẳng định và lời mời dùng some-. Câu phủ định (not, never) dùng any-. Em nhìn xem câu đã có từ phủ định chưa.",
+     "of": "application"
+    },
+    {
+     "id": "g7-grammar-26-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Ai đó đã gọi điện cho bạn sáng nay.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nobody phoned you this morning."
+      },
+      {
+       "id": "B",
+       "text": "Something phoned you this morning."
+      },
+      {
+       "id": "C",
+       "text": "Somebody phoned you this morning."
+      },
+      {
+       "id": "D",
+       "text": "Everybody phoned you this morning."
+      }
+     ],
+     "answer": "C",
+     "explain": "Đuôi -body và -one chỉ người, đuôi -thing chỉ vật hoặc việc. Every- là tất cả, some- là một người hay vật nào đó, no- là không.",
+     "of": "application"
+    },
+    {
+     "id": "g7-grammar-26-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Không có gì thay đổi ở làng tôi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nothing has changed in my village."
+      },
+      {
+       "id": "B",
+       "text": "Nothing have changed in my village."
+      },
+      {
+       "id": "C",
+       "text": "Nothing hasn't changed in my village."
+      },
+      {
+       "id": "D",
+       "text": "Nothing haven't changed in my village."
+      }
+     ],
+     "answer": "A",
+     "explain": "Nobody, no one, nothing đã có nghĩa phủ định nên động từ ở dạng khẳng định. Nếu động từ đã có not thì dùng anybody, anything.",
+     "of": "application"
+    },
+    {
+     "id": "g7-grammar-26-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Hôm qua không có gì đặc biệt xảy ra.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Special nothing happened yesterday."
+      },
+      {
+       "id": "B",
+       "text": "Nothing specials happened yesterday."
+      },
+      {
+       "id": "C",
+       "text": "Not special happened yesterday."
+      },
+      {
+       "id": "D",
+       "text": "Nothing special happened yesterday."
+      }
+     ],
+     "answer": "D",
+     "explain": "Tính từ và else đứng ngay sau something, anyone, nothing: something new, anyone famous, anything else. Ở đây dùng tính từ, không dùng trạng từ hay danh từ.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Chọn từ nào, chia động từ ra sao?",
+    "branches": [
+     {
+      "when": "Nói về người",
+      "use": "-body hoặc -one",
+      "example": "Everyone is here."
+     },
+     {
+      "when": "Nói về vật, việc",
+      "use": "-thing",
+      "example": "Everything is ready."
+     },
+     {
+      "when": "Câu khẳng định",
+      "use": "some-",
+      "example": "I can hear someone."
+     },
+     {
+      "when": "Câu phủ định, câu hỏi",
+      "use": "any-",
+      "example": "I can't hear anyone."
+     },
+     {
+      "when": "Muốn nói không ai, không gì",
+      "use": "no- + động từ khẳng định",
+      "example": "Nobody knows."
      }
     ]
    }

@@ -18,6 +18,8 @@ import { SENTENCE_PUZZLES } from "@/lib/sentence-building";
 import { TenseGrid } from "@/components/grammar/TenseGrid";
 import { TenseVisual } from "@/components/grammar/TenseVisual";
 import { PrepositionLab, PrepositionPractice } from "@/components/grammar/PrepositionLab";
+import { AgreementLab, AgreementPractice } from "@/components/grammar/AgreementLab";
+import { AGREEMENT } from "@/lib/agreement";
 import { LABS } from "@/lib/prepositions";
 import { SubjectSwitcher } from "@/components/grammar/SubjectSwitcher";
 
@@ -79,6 +81,7 @@ export default async function GrammarTopicPage({ params }: Params) {
         {t.visual && <TenseVisual visual={t.visual} />}
         {slug === "present-simple" && <SubjectSwitcher />}
         {LABS[`${grade}/${slug}`] && <PrepositionLab key={`${grade}/${slug}`} grade={grade} slug={slug} />}
+        {AGREEMENT[`${grade}/${slug}`] && <AgreementLab key={`${grade}/${slug}`} id={`${grade}/${slug}`} />}
         {BUILDERS[slug]?.map((b) => <ComparisonBuilder key={`${slug}/${b.set}`} {...b} />)}
         <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-2">
           {t.theory.map((x) => (
@@ -102,6 +105,7 @@ export default async function GrammarTopicPage({ params }: Params) {
         </div>}
         {PUZZLES[slug] && <SentencePuzzle key={slug} puzzles={PUZZLES[slug]} />}
         {LABS[`${grade}/${slug}`] && <PrepositionPractice key={`luyen-${grade}/${slug}`} grade={grade} slug={slug} />}
+        {AGREEMENT[`${grade}/${slug}`] && <AgreementPractice key={`luyen-${grade}/${slug}`} id={`${grade}/${slug}`} />}
         {slug === "building-sentences" && <SentencePuzzle puzzles={SENTENCE_PUZZLES} title="Ghép từ thành câu" />}
       </section>
 
